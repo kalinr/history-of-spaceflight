@@ -16,7 +16,7 @@
   - [x] Era 8: 2010–2019 *(added 2026-12-12: 33 events)*
   - [x] Era 9: 2020–2026 *(added 2026-12-12: 43 events through 12 Dec 2026; everything after mid-2026 researched fresh)*
   - [x] Keep / maybe / drop system: `status` and `outputs` fields, `data/outputs.yaml`, `scripts/selection.py` *(2026-12-12)*
-  - [ ] Editorial review: Kalin marks every event keep, maybe or drop (review sheet, then written into the YAML)
+  - [ ] Editorial review: Kalin marks every event keep, maybe or drop in the review sheet (see "Working efficiently"), then Claude applies the marks to the YAML
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -126,7 +126,7 @@ Starts **only after the event list is locked**, so no image research is wasted o
 **Kalin's time**
 - Make the editorial calls once, up front (questions below).
 - Review in era-sized chunks: skim the generated doc and send cuts, additions, and tone notes in one message per era.
-- For keep / maybe / drop, mark a review sheet (one row per event); Claude writes the marks into the YAML in one commit. The YAML stays the only source of truth.
+- For keep / maybe / drop, mark the review sheet (one row per event): https://claude.ai/artifact/CvX2aj7h6pnNTpDGArptY1 (a Claude Sheet, private to Kalin). Claude reads its Status, output and comment columns with the Claude Docs connector, saves the marks as a decisions JSON, and runs `python3 scripts/review_sheet.py apply <file>`, which edits only the `status` and `outputs` lines. Comments get handled by hand. The YAML stays the only source of truth; `review_sheet.py export` regenerates the sheet's contents.
 - No need to fact-check. Every entry carries a source link, so spot-checking is fast.
 
 **Claude's tokens**

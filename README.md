@@ -29,6 +29,7 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `data/outputs.yaml` | The outputs, and which tiers each takes by default |
 | `scripts/build_text.py` | Validates the data and generates the text timeline |
 | `scripts/selection.py` | Decides which events go into which output (keep / maybe / drop) |
+| `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the marks back to the YAML |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
