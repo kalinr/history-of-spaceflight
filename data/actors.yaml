@@ -1,0 +1,55 @@
+# Who did it: the codes used in each event's `actors`.
+# name:  shown in the text-only version and next to the flag on the web
+# emoji: optional; used in the Markdown text doc. The web version will use SVG flags
+#        (Windows doesn't render flag emoji, and some actors have no emoji at all).
+# flag:  false = deliberately show no flag, just the name (see note)
+
+US:
+  name: United States
+  emoji: "🇺🇸"
+USSR:
+  name: Soviet Union
+  emoji: null          # no emoji exists; the web version will use an SVG of the Soviet flag
+RU:
+  name: Russia
+  emoji: "🇷🇺"
+RU-EMPIRE:
+  name: Russian Empire
+  emoji: null
+DE-NAZI:
+  name: Nazi Germany
+  emoji: null
+  flag: false          # never display the swastika flag; the name alone is honest and enough
+FR:
+  name: France
+  emoji: "🇫🇷"
+UK:
+  name: United Kingdom
+  emoji: "🇬🇧"
+CN:
+  name: China
+  emoji: "🇨🇳"
+JP:
+  name: Japan
+  emoji: "🇯🇵"
+IN:
+  name: India
+  emoji: "🇮🇳"
+CA:
+  name: Canada
+  emoji: "🇨🇦"
+IL:
+  name: Israel
+  emoji: "🇮🇱"
+AE:
+  name: United Arab Emirates
+  emoji: "🇦🇪"
+AR:
+  name: Argentina
+  emoji: "🇦🇷"
+ESA:
+  name: European Space Agency
+  emoji: null          # ESA is not the EU, so no EU flag
+ISS:
+  name: International Space Station partners
+  emoji: null

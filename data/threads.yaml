@@ -1,0 +1,36 @@
+# Story threads that tie events together across decades (see docs/VISION.md).
+# An event lists thread ids in its `threads` field.
+
+dreamers:
+  name: The dreamers
+  description: The thinkers, stories and shows that made people believe space was reachable.
+who-gets-to-go:
+  name: Who gets to go
+  description: Each new kind of person to leave Earth, from the first human to the first of every nation, gender, background and age.
+looking-back-at-earth:
+  name: Looking back at Earth
+  description: The pictures that showed us our own planet, and changed how we see it.
+the-fallen:
+  name: The fallen
+  description: The people who died reaching for space. Every one of them is named.
+animals-who-went-first:
+  name: The animals who went first
+  description: The animals sent ahead of us, many of whom never came home.
+hard-truths:
+  name: Hard truths
+  description: The parts of the story that are uncomfortable to tell, told plainly.
+machines-that-outlived-their-missions:
+  name: Machines that outlived their missions
+  description: Spacecraft that kept working long past what anyone expected.
+rivals-to-partners:
+  name: Rivals to partners
+  description: How a race between enemies became a shared home in orbit.
+new-worlds:
+  name: New worlds
+  description: The first visits to the Moon, planets, moons, asteroids and comets.
+gifts-to-earth:
+  name: Gifts to Earth
+  description: What spaceflight gave back to everyday life on the ground.
+opening-space-to-everyone:
+  name: Opening space to everyone
+  description: Private companies, civilians and new nations joining in.

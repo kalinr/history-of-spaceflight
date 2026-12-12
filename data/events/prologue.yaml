@@ -1,0 +1,87 @@
+# Prologue: events before 1945. Every event here carries `prologue: true`, so the
+# timeline can be built with or without it (scripts/build_text.py --no-prologue).
+
+- id: 1903-tsiolkovsky-rocket-equation
+  date: 1903-01-01
+  date_precision: year
+  date_note: "First submitted for publication in 1898; published 1903."
+  prologue: true
+  title: Konstantin Tsiolkovsky works out the mathematics of reaching space
+  actors:
+    - country: RU-EMPIRE
+  people: [Konstantin Tsiolkovsky]
+  categories: [idea]
+  threads: [dreamers]
+  tier: 2
+  why_it_matters: >-
+    A self-taught schoolteacher in provincial Russia proved with pencil and paper that
+    rockets could carry people off the Earth, decades before anyone could build one.
+  quote:
+    text: "Earth is the cradle of humanity, but one cannot live in the cradle forever."
+    speaker: Konstantin Tsiolkovsky
+    source: letter, 1911 (as quoted by ESA)
+  sources:
+    - title: NASA, Sputnik Biographies, Konstantin E. Tsiolkovskiy
+      url: https://www.nasa.gov/history/sputnik/kon.html
+    - title: NASA, Rockets Educator Guide, A Pictorial History of Rockets
+      url: https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf
+    - title: ESA, Konstantin Tsiolkovsky
+      url: https://www.esa.int/articles/konstantin-tsiolkovsky
+  verified: true
+  notes: "His 1903 work was published the same year the Wright brothers first flew."
+
+- id: 1926-03-16-goddard-first-liquid-rocket
+  date: 1926-03-16
+  prologue: true
+  title: Robert Goddard launches the world's first liquid-fueled rocket
+  actors:
+    - country: US
+  craft: '"Nell"'
+  people: [Robert Goddard, Esther Goddard, Henry Sachs, Percy Roope]
+  categories: [first]
+  threads: [dreamers]
+  tier: 1
+  why_it_matters: >-
+    It flew for two and a half seconds and landed in a snowy cabbage patch, but this
+    hop by a professor the newspapers had mocked was the first flight of the kind of
+    rocket that would one day carry people to the Moon.
+  sources:
+    - title: NASA, 95 Years Ago, Goddard's First Liquid-Fueled Rocket
+      url: https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/
+    - title: NASA, From Cabbages to Countdowns, NASA Marks 100 Years of Modern Rocketry
+      url: https://www.nasa.gov/centers-and-facilities/goddard/from-cabbages-to-craters-nasa-marks-one-century-of-modern-rocketry/
+  verified: true
+  notes: >-
+    Rose 41 ft, landed 184 ft away, at his relative "Aunt Effie" Ward's farm in Auburn,
+    Massachusetts. His wife Esther photographed and filmed much of his work. Human detail
+    for the full entry: a 1920 New York Times editorial ridiculed him; the Times printed
+    "A Correction" on 17 July 1969, the day after Apollo 11 launched.
+
+- id: 1944-06-20-mw-18014-first-object-in-space
+  date: 1944-06-20
+  prologue: true
+  title: A V-2 test rocket becomes the first human-made object to reach space
+  actors:
+    - country: DE-NAZI
+  craft: A-4 (V-2) test rocket MW 18014
+  people: [Wernher von Braun]
+  categories: [first]
+  threads: [hard-truths]
+  tier: 1
+  why_it_matters: >-
+    Humanity's first touch of space came from a weapon built partly by concentration-camp
+    prisoners, and more people died building the V-2 than were killed by it. The space
+    age began in that shadow, and this story should never forget it.
+  sources:
+    - title: Smithsonian National Air and Space Museum, "Wonder Weapons" and Slave Labor (Michael Neufeld)
+      url: https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor
+    - title: Astronomy, Devil's bargain, Remembering MW 18014, 80 years later
+      url: https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/
+    - title: Guinness World Records, First man-made object to enter space
+      url: https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space
+  verified: true
+  notes: >-
+    Launched from Greifswalder Oie off Peenemünde; peak altitude about 175 km. Nobody
+    marked the moment, because the 100 km boundary of space wasn't defined until later.
+    The Smithsonian's V-2 curator estimates at least 10,000 prisoners died in V-2
+    production at Mittelbau-Dora alone, against a bit over 5,000 killed by V-2 attacks.

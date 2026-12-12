@@ -3,11 +3,31 @@
 ## Status
 
 - [x] **Phase 0: Setup.** Repo structure, 2018 list kept as-is, review notes, vision, schema, plan *(2026-12-12)*
-- [ ] **Phase 1: Text timeline.** Verified, complete through 2026
+- [ ] **Phase 1: Text timeline.** Verified, complete through 2026 *(in progress)*
+  - [x] Decisions made *(2026-12-12, see below)*
+  - [x] Text generator (`scripts/build_text.py`)
+  - [x] Era 1: prologue to 1957
+  - [x] Era 2: Sputnik to Gagarin (Oct 1957 – Apr 1961)
+  - [ ] Era 3: race to the Moon (1961–1969)
+  - [ ] Era 4: 1969–1975
+  - [ ] Era 5: 1976–1989
+  - [ ] Era 6: 1990–2000
+  - [ ] Era 7: 2001–2011
+  - [ ] Era 8: 2012–2019
+  - [ ] Era 9: 2020–2026
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
-- [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (~12 min)
+- [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
+
+## Decisions *(2026-12-12)*
+
+1. **Prologue:** try it both ways. Pre-1945 events carry `prologue: true`, and the generator builds the timeline with and without them so we can compare.
+2. **The hard parts:** cover them honestly. No sugarcoating of the V-2's forced labor, animal deaths, or Cold War roots.
+3. **Culture entries:** yes, a few (Star Trek, the Disney space specials, and so on), tagged `culture`.
+4. **Announcements that never happened:** cut. They're listed in `docs/notes/cuts.md`.
+5. **Size:** about 200 events, flexible. At 14:40, that's about 4.4 seconds per event in the video on average.
+6. **Music licensing:** Kalin is handling it.
 
 ---
 
@@ -15,9 +35,8 @@
 
 **Goal:** a verified, sourced list from the beginning through Dec 2026. Each entry has a date, a flag (actor), a title, and one sentence on why it matters.
 
-1. **Decisions first.** Kalin answers the open questions below. This is about 10 minutes of his time and saves rework.
-2. **Convert the 2018 list** into `data/events/*.yaml` (see SCHEMA). Apply the clear corrections from `notes/2018-list-review.md` and mark everything `verified: false`.
-3. **Research and verify by era**, about 20–30 events per batch:
+1. **Decisions first.** Done; see Decisions above.
+2. **Convert, research and verify by era**, about 20–30 events per batch. Each 2018 entry is converted into `data/events/*.yaml` as its era is researched, so every entry is written once and fully. Entries from the 2018 list carry `from_2018: L<line>`.
    - 1926–1957 prologue and early rockets
    - 1957–1961 Sputnik to Gagarin
    - 1961–1969 race to the Moon
@@ -29,7 +48,7 @@
    - 2020–2026 commercial crew, JWST, the return to the Moon
 
    For each era: check every date and claim against a source, add the missing events, write `why_it_matters`, and set the tier and threads. Commit after each era.
-4. **Generate the text document** from the data with a small script: a Markdown file in `outputs/`, plus a Claude Doc if Kalin wants an easy version to read and comment on. Kalin reviews era by era.
+3. **Generate the text document** from the data with a small script: a Markdown file in `outputs/`, plus a Claude Doc if Kalin wants an easy version to read and comment on. Kalin reviews era by era.
 
 **Inclusion test.** An event goes in if it is at least one of these:
 - a first for humanity
@@ -41,7 +60,7 @@
 
 Routine flights and announcements that never happened stay out.
 
-**Size target:** about 200–250 events. All of them go on the web. Tiers 1–2 go in the PDF. Tier 1 (about 80–120) goes in the video.
+**Size target:** about 200 events, flexible. All of them go on the web and in the PDF. The video may show all of them at about 4.4 seconds each on average: tier 1 gets longer holds, tier 3 gets quick cuts.
 
 ## Phase 2: Media research
 
@@ -78,8 +97,8 @@ Starts **only after the event list is locked**, so no image research is wasted o
 ## Phase 5: Music video
 
 - Map the structure of *Icarus* (quiet builds, peaks, release) onto the eras and threads. For example, the fallen during a quiet passage and the Moon landing at a peak.
-- Generate a storyboard (timestamps → events → shots) from the tier-1 data, then assemble it from stills (slow pans and zooms) and archival clips.
-- **⚠ Licensing:** the song is copyrighted. Posting the video publicly (YouTube or the website) needs permission from the band or label; otherwise YouTube's Content ID may block or claim it. **Recommend contacting Monkey3 early**, since a "yes" may take months. Archival footage also needs license checks, though NASA footage is mostly public domain.
+- The song runs 14:40. Generate a storyboard (timestamps → events → shots) from the data, then assemble it from stills (slow pans and zooms) and archival clips.
+- **Licensing:** Kalin is handling the music. Archival footage still needs license checks, though NASA footage is mostly public domain.
 
 ---
 
@@ -103,10 +122,7 @@ Starts **only after the event list is locked**, so no image research is wasted o
 
 ## Open questions for Kalin
 
-1. **Start point:** begin at 1945 as in 2018, or add a short prologue (Tsiolkovsky 1903, Goddard 1926, the first V-2 to reach space in 1944)?
-2. **The hard parts:** how directly to cover the costs (V-2 forced labor, animal deaths, Cold War weapons roots)? *Recommendation:* honestly and briefly, in the "why it matters" voice.
-3. **Culture entries:** keep a few (Star Trek and its thread) or keep the list strictly to spaceflight?
-4. **Announcements that never happened** (Mars One, Bigelow lunar habitat, Gateway Foundation): cut them? *Recommendation:* cut.
-5. **Size:** does about 200–250 events feel right?
-6. **Text document format:** Markdown in the repo is the source either way. Do you also want a Claude Doc to read and comment on?
-7. *(Later)* Where on your WordPress site will this live?
+Questions 1–5 were answered on 2026-12-12 (see Decisions). Still open:
+
+- **Text document format:** Markdown in the repo is the source either way. Do you also want a Claude Doc to read and comment on?
+- *(Later)* Where on your WordPress site will this live?

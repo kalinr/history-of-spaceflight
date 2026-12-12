@@ -1,0 +1,128 @@
+# 1945–1949
+
+- id: 1945-05-02-von-braun-surrenders
+  date: 1945-05-02
+  from_2018: L2
+  title: Wernher von Braun's rocket team surrenders to the U.S. Army
+  actors:
+    - country: US
+      org: U.S. Army
+  people: [Wernher von Braun, Magnus von Braun]
+  categories: [turning-point]
+  threads: [hard-truths]
+  tier: 2
+  why_it_matters: >-
+    The engineers behind the V-2 came to America through Project Paperclip with their
+    Nazi records kept quiet. It was an uncomfortable bargain, and the American space
+    program grew from it.
+  sources:
+    - title: NASA, Wernher von Braun
+      url: https://www.nasa.gov/people/wernher-von-braun/
+    - title: Smithsonian National Air and Space Museum, Project Paperclip and American Rocketry after World War II
+      url: https://www.airandspace.si.edu/stories/editorial/project-paperclip-and-american-rocketry-after-world-war-ii
+    - title: White Sands Missile Range Museum, Operation Paperclip at Fort Bliss, 1945–1950
+      url: https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/
+  verified: true
+  notes: >-
+    Corrected typo from 2018 ("Amercans"). His brother Magnus, the best English speaker,
+    went out to find American troops on 2 May 1945; von Braun was photographed in custody
+    the next day with his arm in a cast from a car accident. Von Braun had been a Nazi
+    Party member and SS officer; about 125 of the team went to Fort Bliss, Texas.
+
+- id: 1946-05-10-v2-cosmic-radiation
+  date: 1946-05-10
+  from_2018: L3
+  title: The first successful American V-2 flight carries science instruments to space
+  actors:
+    - country: US
+      org: U.S. Army / Johns Hopkins Applied Physics Laboratory
+  craft: V-2 No. 3
+  categories: [science, first]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    A captured weapon became a flying laboratory, and for the first time scientists sent
+    instruments up past the edge of space simply to learn what was there.
+  sources:
+    - title: White Sands Missile Range Museum, The V-2 Program, Operation Backfire to the Hermes Project
+      url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/
+    - title: White Sands Missile Range, V-2 firing table (archived)
+      url: https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm
+  verified: true
+  notes: >-
+    Reached 70 miles (about 113 km) carrying a cosmic-radiation experiment from Johns
+    Hopkins APL. An attempt on 16 Apr 1946 failed. The rocket came down intact and the
+    instruments were destroyed; ways to recover instruments came on later flights.
+
+- id: 1946-10-24-first-photo-of-earth-from-space
+  date: 1946-10-24
+  title: The first photographs of Earth from space
+  actors:
+    - country: US
+      org: U.S. Army / Johns Hopkins Applied Physics Laboratory
+  craft: V-2 No. 13
+  people: [Clyde Holliday, Fred Rulli]
+  categories: [first, earth-observation]
+  threads: [looking-back-at-earth]
+  tier: 1
+  why_it_matters: >-
+    For the first time, people saw their own world from above the sky: grainy frames from
+    a film camera 65 miles up, showing the curve of the Earth against the black of space.
+  sources:
+    - title: NASA, 90 Years of Our Changing Views of Earth
+      url: https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/
+    - title: Smithsonian Air & Space, The First Photo From Space
+      url: https://www.smithsonianmag.com/air-space-magazine/the-first-photo-from-space-13721411/
+  verified: true
+  notes: >-
+    The camera was smashed on impact, but the film survived in a steel cassette. Fred Rulli,
+    a 19-year-old soldier on the recovery team, remembered the scientists jumping up and
+    down like kids when they found it intact. Clyde Holliday of APL built the camera.
+
+- id: 1947-02-20-fruit-flies
+  date: 1947-02-20
+  from_2018: L4
+  title: Fruit flies become the first animals sent to space and brought back alive
+  actors:
+    - country: US
+      org: U.S. Army / Harvard / Naval Research Laboratory
+  craft: V-2 (Blossom capsule)
+  categories: [first, animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    The first living things to cross into space were insects in a canister with some
+    seeds, sent to find out whether the radiation up there would harm a living body, and
+    they came back alive.
+  sources:
+    - title: American Physical Society, February 1947, The First Animals, Fruit Flies, Rocket Into Space and Return to Earth
+      url: https://www.aps.org/apsnews/2023/01/fruit-flies-space
+    - title: White Sands Missile Range Museum, The V-2 Program (Blossom Project)
+      url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/
+  verified: true
+  notes: "Reached about 109 km; the canister parachuted down and was recovered. Harvard found no detectable radiation changes in the flies or seeds."
+
+- id: 1949-06-14-albert-ii
+  date: 1949-06-14
+  title: Albert II becomes the first monkey in space
+  actors:
+    - country: US
+      org: U.S. Air Force Aeromedical Laboratory
+  craft: V-2 (Blossom series)
+  people: [Albert II]
+  categories: [first, animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground.
+    He was one of many animals whose lives were spent finding out whether a body like
+    ours could survive the trip.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: >-
+    Corrects 2018 L11, which called Gordo (1958) the first monkey in space. NASA's history
+    describes Albert I's flight (11 June 1948) as a space launch, but that flight is
+    generally reported to have stayed below 100 km, which is why Albert II is credited as
+    the first. Verify Albert I's altitude if we ever feature him.

@@ -14,6 +14,7 @@ Load only the `data/events/<decade>.yaml` files you need for the current task.
 - **Write in your own words.** No copying text from sources. Quotes stay short and attributed.
 - **Every media item needs credit and license** recorded before it's used.
 - **Research tools:** Kalin prefers the Exa connector for discovery searches; use web search and fetch to verify.
+- **Run `python3 scripts/build_text.py`** after any data change. It validates the data, regenerates `outputs/`, and must pass before committing.
 - **Commit after each batch** (for example, one era) with a clear message, and update the status in `docs/PLAN.md`.
 - **Log Kalin's prompts** that set direction in `PROMPTS.md` (date + text).
 - Kalin is a senior front-end engineer (Angular/TypeScript). Technical explanations can assume that.

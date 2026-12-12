@@ -2,13 +2,15 @@
 
 One structured data source feeds all four outputs: the text timeline, the web pages, the PDF, and the video storyboard. Nothing is written twice.
 
-- Events live in `data/events/<decade>.yaml` (`1940s.yaml` … `2020s.yaml`), so a session only has to load the era it's working on.
+- Events live in `data/events/<decade>.yaml` (`1940s.yaml` … `2020s.yaml`), so a session only has to load the era it's working on. Pre-1945 events go in `prologue.yaml` with `prologue: true`.
+- Lookup tables: `data/actors.yaml` (flags and names) and `data/threads.yaml` (story threads).
+- `scripts/build_text.py --check` validates everything: required fields, known actor codes and threads, unique ids.
 - YAML because it's easy for a human to read and edit in a GitHub diff.
 - Fields marked *(Phase 2+)* stay empty until that phase.
 
 ```yaml
 - id: 1961-04-12-gagarin-vostok-1      # date + short slug; doubles as the web page URL
-  date: 1961-04-12                     # ISO 8601, UTC
+  date: 1961-04-12                     # ISO 8601; see "Dates" below
   date_precision: day                  # day | month | year
   date_note: ""                        # e.g. "landing date; launched 22 Feb"
   title: Yuri Gagarin becomes the first human in space
@@ -27,7 +29,9 @@ One structured data source feeds all four outputs: the text timeline, the web pa
   sources:
     - title: NASA — Yuri Gagarin, First Man in Space
       url: https://...
-  verified: true                       # false until checked against a source
+  verified: true                       # true | false (not yet checked) | disputed (sources conflict on the core claim)
+  from_2018: L18                       # line in data/original-2018.txt this came from, if any
+  prologue: false                      # true only for pre-1945 events in prologue.yaml
   notes: "Corrected from 2018 list: ..."  # corrections, open questions
   media: []                            # (Phase 2)
 ```
@@ -58,4 +62,6 @@ The VISION rule of "as many people as spacecraft" is checked by counting `subjec
 
 ## Dates
 
-All dates are UTC. Where that changes the local date (Apollo 13, Luna 2), `date_note` gives the local date. Each mission uses the date of the moment that matters (the landing, the photo, the docking), and the note gives the launch date if it's different.
+Use the date the authoritative source gives, which is usually local time at the launch site or mission control (Explorer 1 is 31 January 1958, as NASA gives it). When UTC or another country's local date differs (Apollo 13, Luna 2), `date_note` says so. Each event uses the date of the moment that matters (the landing, the photo, the docking), and the note gives the launch date if it's different.
+
+*(Changed 2026-12-12 from "always UTC": readers know the dates history books use, and UTC made famous dates look wrong.)*

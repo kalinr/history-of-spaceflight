@@ -1,0 +1,480 @@
+# 1950–1959
+
+- id: 1950-07-24-first-launch-cape-canaveral
+  date: 1950-07-24
+  title: The first rocket launch from Cape Canaveral
+  actors:
+    - country: US
+      org: U.S. Army
+  craft: Bumper 8 (V-2 with WAC Corporal upper stage)
+  categories: [infrastructure]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    On a remote stretch of Florida coast with a single new launch pad, the place that
+    would one day send people to the Moon fired its first rocket.
+  sources:
+    - title: NASA, 70 Years Ago, First Launch from Cape Canaveral
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/
+    - title: U.S. Space Force, Space Launch Delta 45, Assured Access to Space (heritage book)
+      url: https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf
+  verified: true
+  notes: "The upper stage separated but failed to ignite. Since then the Eastern Range has seen thousands of launches."
+
+- id: 1950-08-31-first-mouse
+  date: 1950-08-31
+  from_2018: L5
+  title: A mouse is filmed in weightlessness during a V-2 flight
+  actors:
+    - country: US
+  craft: V-2
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 3
+  why_it_matters: >-
+    A camera watched a mouse during its flight so scientists could see how a living animal
+    handled weightlessness. It did not survive the landing.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: "2018 list says the rocket disintegrated after a parachute failure; NASA's history confirms only that the mouse did not survive impact."
+
+- id: 1951-07-22-dezik-and-tsygan
+  date: 1951-07-22
+  date_note: "Most sources give 22 July 1951; NASA's 1998 history gives 15 Aug 1951."
+  from_2018: L6
+  title: Dezik and Tsygan, the first dogs to fly to space, come home alive
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: R-1 geophysical rocket
+  people: [Dezik, Tsygan, Sergei Korolev, Vladimir Yazdovsky]
+  categories: [first, animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
+    home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist
+    and lived out her life as a family pet.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+    - title: Guinness World Records, First dog in space
+      url: https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space
+    - title: RussianSpaceWeb, Rocket dogs
+      url: https://www.russianspaceweb.com/rockets_dogs.html
+  verified: true
+  notes: >-
+    The Soviet team chose small female dogs, thinking they would be calmer than monkeys.
+    NASA's history says Korolev was devastated by the loss of Dezik and Lisa. Tsygan
+    ("Gypsy") was adopted by physicist Anatoli Blagonravov.
+
+- id: 1955-03-09-disney-man-in-space
+  date: 1955-03-09
+  title: Disney's "Man in Space" shows American families how people could really go to space
+  actors:
+    - country: US
+      org: Walt Disney Productions
+  people: [Walt Disney, Ward Kimball, Wernher von Braun, Willy Ley, Heinz Haber]
+  categories: [culture]
+  threads: [dreamers]
+  tier: 2
+  why_it_matters: >-
+    Before any satellite had flown, a Disney TV special mixed animation with real
+    engineering to show how humans might travel to space. It helped turn science fiction
+    into something the public expected to happen.
+  sources:
+    - title: Smithsonian National Air and Space Museum, The Disney–von Braun TV Space Specials, 1955–57
+      url: https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57
+    - title: The Walt Disney Family Museum, Walt Disney and Space Exploration
+      url: https://www.waltdisney.org/blog/disney-space
+  verified: true
+  notes: >-
+    First of three Disney space specials (1955–57). When Apollo 8 orbited the Moon in 1968,
+    von Braun reportedly called director Ward Kimball to say they were following "our
+    script". Don't use the often-told story that Eisenhower asked for a copy; sources call
+    it apocryphal. The audience is sometimes estimated at 42 million; verify before using.
+
+- id: 1957-08-21-r7-first-successful-flight
+  date: 1957-08-21
+  title: The R-7, the world's first intercontinental missile, completes its first successful flight
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: R-7 "Semyorka"
+  people: [Sergei Korolev]
+  categories: [first]
+  threads: [machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    Built to throw a nuclear warhead across the world, Sergei Korolev's R-7 instead became
+    humanity's ride to orbit. It launched Sputnik and Yuri Gagarin, and its descendants
+    still carry people to space as the Soyuz rocket.
+  sources:
+    - title: ESA, Sergei Korolev, Father of the Soviet Union's success in space
+      url: https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space
+    - title: RussianSpaceWeb, R-7 family of launchers and ICBMs
+      url: https://www.russianspaceweb.com/r7.html
+  verified: true
+  notes: >-
+    Replaces 2018 L7 (Atlas A's failed first flight, 11 June 1957); see docs/notes/cuts.md.
+    The dummy warhead broke up on reentry, but the flight proved the rocket, and the Soviet
+    news agency TASS announced it days later.
+
+- id: 1957-10-04-sputnik-1
+  date: 1957-10-04
+  from_2018: L8
+  title: Sputnik 1, the first artificial satellite, orbits the Earth
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Sputnik 1 (PS-1)
+  people: [Sergei Korolev]
+  categories: [first]
+  threads: [rivals-to-partners]
+  tier: 1
+  why_it_matters: >-
+    A polished metal ball about two feet across, beeping as it crossed the sky every hour
+    and a half, told anyone on Earth with a radio that the space age had begun. It also
+    started the race that would carry people to the Moon.
+  sources:
+    - title: NASA, 65 Years Ago, Sputnik Ushers in the Space Age
+      url: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
+    - title: NASA, Sputnik and the Origins of the Space Age
+      url: https://www.nasa.gov/history/sputnik/sputorig.html
+  verified: true
+  notes: >-
+    Launched as the Soviet contribution to the International Geophysical Year, a 67-nation
+    science effort. Amateur radio operators around the world tracked its signal. Most people
+    who "saw Sputnik" were actually seeing its much larger rocket stage. In the U.S. the shock
+    was compared to Pearl Harbor, and it led directly to the creation of NASA.
+
+- id: 1957-11-03-sputnik-2-laika
+  date: 1957-11-03
+  from_2018: L9
+  title: Laika becomes the first animal to orbit the Earth, on a one-way trip
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Sputnik 2
+  people: [Laika]
+  categories: [first, animals, loss]
+  threads: [animals-who-went-first, hard-truths]
+  tier: 1
+  why_it_matters: >-
+    Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
+    to bring her home. She died of overheating within hours, a truth that stayed hidden
+    for 45 years.
+  sources:
+    - title: BBC News, First dog in space died within hours (2002)
+      url: http://news.bbc.co.uk/2/hi/science/nature/2367681.stm
+    - title: Smithsonian Air & Space, Laika Declassified (Anatoly Zak)
+      url: https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: >-
+    Corrects 2018 ("dies in orbit as planned"). Her real name was Kudryavka ("Little Curly").
+    For decades the official story was that she lived about a week. In 2002 Dimitri
+    Malashenkov of Moscow's Institute of Biomedical Problems showed she died 5–7 hours into
+    the flight as her cabin overheated. Her readings still showed that a living body could
+    tolerate weightlessness.
+
+- id: 1957-12-06-vanguard-tv3-explodes
+  date: 1957-12-06
+  title: America's first attempt to launch a satellite explodes on the pad
+  actors:
+    - country: US
+      org: Naval Research Laboratory (Project Vanguard)
+  craft: Vanguard TV3
+  categories: [failure]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    The first American answer to Sputnik rose about four feet, fell back and exploded.
+    Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try
+    harder.
+  sources:
+    - title: NASA, 60 Years Ago, Vanguard Fails to Reach Orbit
+      url: https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/
+    - title: Smithsonian National Air and Space Museum, Flopnik, The Vanguard TV-3 Disaster
+      url: https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster
+  verified: true
+  notes: "The tiny six-inch satellite was thrown clear of the fireball and is on display at the Smithsonian."
+
+- id: 1958-01-31-explorer-1
+  date: 1958-01-31
+  date_note: "Launched 10:48 p.m. EST on 31 January (1 February UTC)."
+  title: Explorer 1, America's first satellite, discovers the Van Allen radiation belts
+  actors:
+    - country: US
+      org: U.S. Army / Jet Propulsion Laboratory
+  craft: Explorer 1 (Juno I rocket)
+  people: [James Van Allen, William Pickering, Wernher von Braun]
+  categories: [first, science]
+  threads: []
+  tier: 1
+  why_it_matters: >-
+    America's first satellite carried a simple radiation counter, and it found something
+    nobody expected: belts of charged particles trapped around the Earth by its magnetic
+    field. It was the first scientific discovery of the space age.
+  sources:
+    - title: NASA JPL, Explorer 1, The Beginning of American Space Science
+      url: https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/
+    - title: NASA, Story of Explorer 1
+      url: https://www.nasa.gov/history/story-of-explorer-1/
+  verified: true
+  notes: >-
+    Van Allen designed his instrument to fit either the Vanguard or the Army rocket, and
+    JPL quietly built a backup satellite "just in case". It launched 84 days after the
+    go-ahead. Van Allen later called it "one of the landmarks in the technical and
+    scientific history of the human race".
+
+- id: 1958-03-17-vanguard-1
+  date: 1958-03-17
+  title: Vanguard 1, the first solar-powered satellite and now the oldest object in orbit
+  actors:
+    - country: US
+      org: Naval Research Laboratory (Project Vanguard)
+  craft: Vanguard 1
+  categories: [first, science]
+  threads: [machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    A six-inch sphere covered in solar cells is still circling the Earth more than 65 years
+    later, the oldest human-made object in orbit. Along the way it showed that our planet
+    is slightly pear-shaped.
+  sources:
+    - title: NASA, Vanguard Satellite, 1958
+      url: https://www.nasa.gov/image-article/vanguard-satellite-1958/
+    - title: U.S. Naval Research Laboratory, Vanguard I Celebrates its 59th Anniversary in Space
+      url: https://www.nrl.navy.mil/Media/News/Article/2515444/vanguard-i-celebrates-its-59th-anniversary-in-space/
+    - title: U.S. Naval Research Laboratory, NRL Achieves 65-Year Milestone in Space Satellite Exploration
+      url: https://www.nrl.navy.mil/Media/News/Article/3332003/nrl-achieves-65-year-milestone-in-space-satellite-exploration
+  verified: true
+  notes: "Launched on St. Patrick's Day. Transmitted until 1964 on solar power, when battery-powered satellites of the day lasted only weeks."
+
+- id: 1958-07-29-nasa-created
+  date: 1958-07-29
+  date_note: "The Space Act was signed 29 July 1958; NASA opened for business on 1 October 1958."
+  from_2018: L10
+  title: President Eisenhower signs the law creating NASA, a civilian space agency
+  actors:
+    - country: US
+      org: NASA
+  people: [Dwight D. Eisenhower, Lyndon B. Johnson, T. Keith Glennan, Eilene Galloway]
+  categories: [policy]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Instead of handing space to the military, the United States built a civilian agency
+    for exploration and peaceful research, open about its work in a way its rival was not.
+  sources:
+    - title: NASA, 65 Years Ago, The National Aeronautics and Space Act of 1958 Creates NASA
+      url: https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/
+    - title: NASA, 65 Years Ago, NASA Begins Operations
+      url: https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/
+  verified: true
+  notes: >-
+    Corrects 2018 date (5 March 1958, which was actually a failed Explorer 2 launch).
+    Congressional analyst Eilene Galloway, who helped shape the law, said the hearings changed
+    space from a purely military problem into something that "meant that we could hope for
+    peace". NASA's first headquarters was the Dolley Madison House in Washington.
+
+- id: 1958-12-13-gordo
+  date: 1958-12-13
+  from_2018: L11
+  title: Gordo the squirrel monkey is lost at sea after a flight 600 miles up
+  actors:
+    - country: US
+      org: U.S. Army
+  craft: Jupiter AM-13
+  people: [Gordo]
+  categories: [animals, loss]
+  threads: [animals-who-went-first]
+  tier: 3
+  why_it_matters: >-
+    Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his
+    heartbeat and breathing, radioed down during the flight, told doctors that a person
+    could survive the same trip.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: "Corrects 2018, which called him the first monkey in space; that was Albert II in 1949."
+
+- id: 1958-12-19-score-eisenhower-christmas-message
+  date: 1958-12-19
+  date_note: "SCORE launched 18 Dec 1958; the message played on its second orbit, 19 Dec."
+  title: The first human voice from space, a Christmas wish for peace
+  actors:
+    - country: US
+      org: U.S. Army Signal Corps / U.S. Air Force
+  craft: SCORE (Atlas B)
+  people: [Dwight D. Eisenhower]
+  categories: [first, communications]
+  threads: [gifts-to-earth]
+  tier: 2
+  why_it_matters: >-
+    The world's first communications satellite played a recorded message from President
+    Eisenhower, so the first human voice ever to come down from orbit carried a wish for
+    peace to all of humanity.
+  quote:
+    text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
+    speaker: President Dwight D. Eisenhower
+    source: SCORE broadcast, 19 Dec 1958 (U.S. government work)
+  sources:
+    - title: Library of Congress, National Recording Registry, President's Message Relayed from Atlas Satellite
+      url: https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Eisenhower-Atlas-Satellite-Message.pdf
+    - title: U.S. Army (archived), Project SCORE
+      url: https://web.archive.org/web/20070624221727/http:/www.narmc.amedd.army.mil/patterson/score.htm
+  verified: true
+  notes: "Built in secret; only 35 people knew the message was planned. SCORE proved that satellites could relay messages anywhere on the planet."
+
+- id: 1959-01-02-luna-1
+  date: 1959-01-02
+  title: Luna 1 becomes the first spacecraft to escape Earth's gravity
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Luna 1 ("Soviet Space Rocket")
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the
+    first human-made object to break free of Earth's gravity and the first to orbit the Sun.
+  sources:
+    - title: NASA, Pioneer 4 Marked NASA's First Exploration Mission Beyond Earth
+      url: https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/
+    - title: NASA History, Beyond Earth, A Chronicle of Deep Space Exploration (Siddiqi, SP-2018-4041)
+      url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+  verified: true
+  notes: "Passed the Moon at about 6,400 km on 4 Jan 1959. A ground antenna error made its upper stage burn too long."
+
+- id: 1959-04-09-mercury-seven
+  date: 1959-04-09
+  title: NASA introduces the Mercury Seven, America's first astronauts
+  actors:
+    - country: US
+      org: NASA
+  people: [Scott Carpenter, Gordon Cooper, John Glenn, Gus Grissom, Wally Schirra, Alan Shepard, Deke Slayton]
+  categories: [human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    Seven test pilots became national heroes before any of them had flown, giving the
+    public human faces to cheer for. Asked whether they expected to come back, every one
+    raised a hand; John Glenn raised both.
+  sources:
+    - title: NASA, 60 Years Ago, NASA Introduces Mercury 7 Astronauts
+      url: https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/
+    - title: NASA, 40th Anniversary of the Selection of the Mercury 7 Astronauts
+      url: https://www.nasa.gov/history/40thmerc7/
+  verified: true
+  notes: >-
+    For the "who gets to go" thread: requiring military jet test pilots shut out women and,
+    in practice, people of color. Pick this up with the women of the Lovelace "Mercury 13"
+    tests and Ed Dwight. Their wives were swept into the spotlight too, through NASA's
+    LIFE magazine deal.
+
+- id: 1959-05-28-able-and-baker
+  date: 1959-05-28
+  from_2018: L12
+  title: Able and Baker, two monkeys, fly 300 miles up and come home alive
+  actors:
+    - country: US
+      org: U.S. Army
+  craft: Jupiter AM-18
+  people: [Able, Baker]
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered
+    unharmed. Able died days later during surgery to remove an electrode; Baker lived to
+    the age of 27.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: >-
+    The 2018 list calls them the first monkeys to survive spaceflight. NASA's history says
+    Yorick (Sept 1951, about 72 km) was billed at the time as the first monkey to live
+    through a space flight, but that was below today's 100 km line. Able was an
+    American-born rhesus monkey; Baker was a South American squirrel monkey.
+
+- id: 1959-08-14-explorer-6-first-photo-from-orbit
+  date: 1959-08-14
+  date_note: "Explorer 6 launched 7 Aug 1959; NASA released the picture 28 Aug."
+  from_2018: L13
+  title: Explorer 6 takes the first picture of Earth from orbit
+  actors:
+    - country: US
+      org: NASA
+  craft: Explorer 6
+  categories: [first, earth-observation]
+  threads: [looking-back-at-earth]
+  tier: 2
+  why_it_matters: >-
+    From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the
+    Pacific, the first picture of our planet taken from orbit and the start of a long line
+    of satellites watching over it.
+  sources:
+    - title: National Gallery of Art, NASA press photo, "This Is the First Crude Picture Obtained from Explorer VI..."
+      url: https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite
+    - title: NASA Scientific Visualization Studio, Seeing Earth as Only NASA Can
+      url: https://svs.gsfc.nasa.gov/14831/
+  verified: true
+  notes: "Corrects 2018 date (7 Aug was the launch). The signal was received at South Point, Hawaii, while the satellite passed over Mexico."
+
+- id: 1959-09-13-luna-2-impacts-moon
+  date: 1959-09-13
+  date_note: "Impact was late on 13 Sept UTC, already 14 Sept in Moscow; NSSDCA's older lunar page lists 14 Sept."
+  from_2018: L14
+  title: Luna 2 becomes the first human-made object to reach the Moon
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Luna 2
+  categories: [first]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Less than two years after the first satellite, something made by human hands touched
+    another world for the first time, when the probe Luna 2 crashed into the Moon.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+    - title: NASA NSSDCA, Soviet Lunar Missions
+      url: https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html
+  verified: true
+  notes: "Corrects 2018 'lands' — it hit the Moon on purpose, with no attempt to land. Impact site near Palus Putredinis."
+
+- id: 1959-10-07-luna-3-far-side
+  date: 1959-10-07
+  date_note: "Launched 4 Oct 1959, the second anniversary of Sputnik; photographed the far side 7 Oct."
+  title: Luna 3 sends back the first pictures of the far side of the Moon
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Luna 3
+  categories: [first]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    For all of human history, people had seen only one face of the Moon. Luna 3 looped
+    behind it and sent home grainy pictures of the hidden side, a rugged landscape
+    strikingly different from the one we know.
+  sources:
+    - title: NASA NSSDCA, Earth's Moon, Luna 3, first image of the far side
+      url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html
+    - title: NASA NSSDCA Master Catalog, Luna 3 (archived)
+      url: https://web.archive.org/web/20130226011215/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1959-008A
+  verified: true
+  notes: >-
+    29 photos covering about 70% of the far side, developed on board and transmitted as the
+    probe swung back toward Earth. One crater seen in the first image was later named for
+    Tsiolkovsky (a link back to the prologue). Image rights belong to Roscosmos and may not
+    be public domain; check before use.

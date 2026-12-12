@@ -20,10 +20,15 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | [`docs/SCHEMA.md`](docs/SCHEMA.md) | Data format for events and media |
 | [`docs/notes/2018-list-review.md`](docs/notes/2018-list-review.md) | Suspected errors and gaps in the 2018 list |
 | [`data/original-2018.txt`](data/original-2018.txt) | The original 2018 list, unchanged |
-| `data/events/` | *(Phase 1)* The structured timeline, one YAML file per decade |
-| `outputs/` | *(Phase 1+)* Generated text document, later the PDF |
+| `data/events/` | The structured timeline: `prologue.yaml` plus one YAML file per decade |
+| `data/actors.yaml`, `data/threads.yaml` | Flags and names; story threads |
+| `scripts/build_text.py` | Validates the data and generates the text timeline |
+| [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
+| [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
 
 ## Status
 
-Phase 0 (setup and planning) is done. Next: Phase 1, the verified text timeline. See [`docs/PLAN.md`](docs/PLAN.md).
+Phase 1 (the verified text timeline) is under way: 36 events from 1903 through Gagarin's flight in April 1961. See [`docs/PLAN.md`](docs/PLAN.md).
+
+To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--plain` for country names without flag emoji, or `--check` to validate only.

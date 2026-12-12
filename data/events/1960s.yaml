@@ -1,0 +1,236 @@
+# 1960–1969
+
+- id: 1960-03-11-pioneer-5
+  date: 1960-03-11
+  from_2018: L15
+  title: Pioneer 5 maps the space between the planets
+  actors:
+    - country: US
+      org: NASA / U.S. Air Force
+  craft: Pioneer 5
+  categories: [science]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    A 95-pound probe went into orbit around the Sun between Earth and Venus, made the first
+    map of the faint magnetic field stretching between the planets, and called home from a
+    record 22.5 million miles away.
+  sources:
+    - title: NASA Science, Pioneer 5
+      url: https://science.nasa.gov/mission/pioneer-5/
+    - title: NASA NSSDC Master Catalog, Pioneer 5 (archived)
+      url: https://web.archive.org/web/20070921142508/http:/nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1960-001A
+  verified: true
+  notes: "2018 called it the 'first solar probe'; Luna 1 reached solar orbit first (Jan 1959). Pioneer 5's first was mapping interplanetary space. Originally meant for Venus."
+
+- id: 1960-04-01-tiros-1
+  date: 1960-04-01
+  title: TIROS-1, the first weather satellite, sends back pictures of Earth's clouds
+  actors:
+    - country: US
+      org: NASA
+  craft: TIROS-1
+  categories: [first, earth-observation]
+  threads: [gifts-to-earth, looking-back-at-earth]
+  tier: 1
+  why_it_matters: >-
+    The first weather satellite sent back television pictures of clouds and the spiral
+    shapes of great storms. That was the beginning of the forecasts that now give people
+    days of warning before a hurricane reaches the coast.
+  sources:
+    - title: NASA, First Photo of Earth From a Weather Satellite, TIROS-1
+      url: https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/
+    - title: NASA Goddard, Launch of TIROS 1, World's 1st Weather Satellite
+      url: https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/
+  verified: true
+  notes: "Its first picture was taken on launch day. TIROS satellites gave continuous coverage of Earth's weather from 1962 and were used by meteorologists worldwide."
+
+- id: 1960-08-12-echo-1
+  date: 1960-08-12
+  title: Echo 1, a 100-foot balloon, bounces voices across the continent
+  actors:
+    - country: US
+      org: NASA
+  craft: Echo 1
+  categories: [communications]
+  threads: [gifts-to-earth]
+  tier: 3
+  why_it_matters: >-
+    A silvery Mylar balloon as wide as a ten-story building is tall reflected phone calls
+    and radio signals from one side of the country to the other, and people could step
+    outside at night and watch it glide across the sky.
+  sources:
+    - title: NASA, Echo, NASA's First Communications Satellite
+      url: https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/
+    - title: NASA, 50 Years of Communications in Space
+      url: https://www.nasa.gov/image-article/50-years-of-communications-space/
+  verified: true
+  notes: >-
+    Carried the first coast-to-coast telephone call by satellite. NASA credits Echo with the
+    first voice communication by satellite (by Eisenhower). That's a live relay, different
+    from SCORE's recorded broadcast in 1958; word both carefully. The "ten-story building"
+    comparison is ours (100 ft is roughly ten stories).
+
+- id: 1960-08-19-belka-and-strelka
+  date: 1960-08-19
+  from_2018: L16
+  title: Belka and Strelka spend a day in orbit and come home alive
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Korabl-Sputnik 2 (Sputnik 5)
+  people: [Belka, Strelka]
+  categories: [first, animals]
+  threads: [animals-who-went-first]
+  tier: 1
+  why_it_matters: >-
+    Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
+    day in a prototype of the capsule Gagarin would fly, and they came home alive. A puppy
+    from Strelka's later litter was given to President Kennedy's family.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: >-
+    The previous attempt (28 July 1960, dogs Bars and Lisichka) exploded on launch, killing
+    both. The 2018 list calls these the first animals to orbit and return safely; that's
+    widely stated, but find an explicit source before the web page says it.
+
+- id: 1960-10-24-nedelin-disaster
+  date: 1960-10-24
+  title: A rocket explodes on the pad at Baikonur, killing more than 90 people, and the disaster is kept secret for decades
+  actors:
+    - country: USSR
+      org: Strategic Missile Forces (R-16 program)
+  craft: R-16 missile
+  people: [Mitrofan Nedelin]
+  categories: [loss]
+  threads: [the-fallen, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    Rushing to launch a new missile in time for a national holiday, about 250 people kept
+    working around a fully fueled rocket until it fired on the pad. Families of the dead
+    were told to say their loved ones had died in a plane crash, and the truth stayed
+    hidden for almost 30 years.
+  sources:
+    - title: RussianSpaceWeb, Nedelin disaster
+      url: https://www.russianspaceweb.com/r16_disaster.html
+    - title: Smithsonian Air & Space, The Nedelin Disaster
+      url: https://www.smithsonianmag.com/air-space-magazine/the-nedelin-disaster-146124579/
+    - title: Los Angeles Times (AP), Soviets Reveal Details of '60 Launch-Pad Disaster (1989)
+      url: https://www.latimes.com/archives/la-xpm-1989-04-17-mn-1968-story.html
+  verified: true
+  notes: >-
+    A missile test, not a space launch, but the deadliest rocket disaster of the space race
+    and part of its true cost. The official casualty list released after the Soviet era
+    counts 92 dead; other estimates run higher. Marshal Nedelin had pushed the schedule up
+    to hit the 7 November revolution anniversary. First told publicly in Ogonyok magazine
+    in April 1989.
+
+- id: 1961-01-31-ham
+  date: 1961-01-31
+  title: Ham the chimpanzee flies a Mercury capsule and splashes down safely
+  actors:
+    - country: US
+      org: NASA
+  craft: Mercury-Redstone 2
+  people: [Ham]
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    A three-year-old chimpanzee born in Cameroon rode the capsule built for America's
+    astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came
+    back tired but healthy, clearing the way for Alan Shepard three months later.
+  sources:
+    - title: NASA, A Brief History of Animals in Space
+      url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+  verified: true
+  notes: "The flight went higher and faster than planned (157 miles) and landed 422 miles downrange. His name comes from Holloman Aero Med."
+
+- id: 1961-02-22-hector-the-rat
+  date: 1961-02-22
+  from_2018: L17
+  title: France sends Hector the rat to space, its first living passenger
+  actors:
+    - country: FR
+  craft: Véronique sounding rocket
+  people: [Hector]
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 3
+  why_it_matters: >-
+    A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara
+    and was recovered in good health. Later that year France founded its space agency,
+    CNES.
+  sources:
+    - title: Le Monde, Un rat lancé à 150 kilomètres d'altitude par une fusée Véronique est récupéré en bonne santé (24 Feb 1961)
+      url: https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html
+    - title: 20 Minutes (AFP), Le CNES s'expose à Paris pour fêter ses 50 ans d'aventures spatiales
+      url: https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales
+  verified: true
+  notes: >-
+    Launched from Hammaguir, the French military range in Algeria. The exact launch date
+    comes from the 2018 list and is consistent with Le Monde's report of 24 Feb 1961.
+    The government decided to create CNES on 22 July 1961, and Parliament passed the law
+    on 19 Dec 1961. Félicette the cat followed in 1963.
+
+- id: 1961-03-23-valentin-bondarenko
+  date: 1961-03-23
+  title: Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight
+  actors:
+    - country: USSR
+  people: [Valentin Bondarenko]
+  categories: [loss]
+  threads: [the-fallen, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    The youngest of the first cosmonauts, 24 years old, died after a fire swept through
+    the oxygen-rich test chamber where he was training. His name was kept secret for 25
+    years.
+  sources:
+    - title: NASA, 60 Years Ago, Soviets Select Their First Cosmonauts
+      url: https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/
+    - title: James Oberg, Uncovering Soviet Disasters, ch. 10 "Dead Cosmonauts" (hosted by NASA)
+      url: https://sma.nasa.gov/SignificantIncidents/assets/chapter-10--dead-cosmonauts.pdf
+  verified: true
+  notes: >-
+    At the end of a ten-day isolation test, a cotton swab he tossed aside landed on a hot
+    plate. First revealed by Yaroslav Golovanov in Izvestia in April 1986, who reported
+    that Bondarenko kept saying it was his own fault. The same oxygen-fire danger would
+    kill the Apollo 1 crew in 1967.
+
+- id: 1961-04-12-gagarin-vostok-1
+  date: 1961-04-12
+  from_2018: L18
+  title: Yuri Gagarin becomes the first human in space
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Vostok 1
+  people: [Yuri Gagarin, Sergei Korolev, Gherman Titov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 1
+  why_it_matters: >-
+    A 27-year-old pilot became the first person to leave the Earth, circling it once in
+    108 minutes. He came down by parachute into a farm field, where he told a frightened
+    woman and a girl not to be afraid; he was a friend who had just come from space.
+  quote:
+    text: "Poyekhali! (Let's go!)"
+    speaker: Yuri Gagarin, at liftoff
+    source: Vostok 1 communications
+  sources:
+    - title: ESA, The flight of Vostok 1
+      url: https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1
+    - title: NASA, Remembering Yuri Gagarin 50 Years Later
+      url: https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/
+    - title: New Scientist, Yuri Gagarin, 108 minutes in space
+      url: https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/
+  verified: true
+  notes: >-
+    In orbit he radioed that he could see the Earth and called it beautiful. He ejected at
+    about 7 km and landed apart from his capsule, near Engels in the Saratov region. ESA
+    says a farmer and her daughter met him; New Scientist names Anna Takhtarova and "a
+    girl" (often said to be her granddaughter, so verify). Gagarin died in a jet crash on
+    27 Mar 1968, aged 34; his ashes are in the Kremlin wall.
