@@ -1,10 +1,11 @@
 # Data schema (proposed)
 
-One structured data source feeds all four outputs: the text timeline, the web pages, the PDF, and the video storyboard. Nothing is written twice.
+One structured data source feeds every output: the text timeline, the web pages, the printable PDF, the print book, the music video, and the tweet series. Nothing is written twice.
 
 - Events live in `data/events/<decade>.yaml` (`1940s.yaml` … `2020s.yaml`), so a session only has to load the era it's working on. Pre-1945 events go in `prologue.yaml` with `prologue: true`.
 - Lookup tables: `data/actors.yaml` (flags and names) and `data/threads.yaml` (story threads).
-- `scripts/build_text.py --check` validates everything: required fields, known actor codes and threads, unique ids.
+- The outputs and their default rules: `data/outputs.yaml` (see "Choosing what each output includes" below).
+- `scripts/build_text.py --check` validates everything: required fields, known actor codes and threads, unique ids, status and output names. It also prints review progress and how many events each output gets.
 - YAML because it's easy for a human to read and edit in a GitHub diff.
 - Fields marked *(Phase 2+)* stay empty until that phase.
 
@@ -21,7 +22,9 @@ One structured data source feeds all four outputs: the text timeline, the web pa
   people: [Yuri Gagarin, Sergei Korolev]
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go]            # see VISION.md
-  tier: 1                              # 1 headline (web + PDF + video) | 2 full entry (web + PDF) | 3 brief (web only)
+  tier: 1                              # prominence: 1 headline | 2 full entry | 3 brief (see below)
+  status: keep                         # keep | maybe | drop; leave out until reviewed (see below)
+  outputs: {}                          # optional per-output exceptions, e.g. {book: drop} (see below)
   why_it_matters: >-
     One sentence: what this meant for humanity.
   summary: ""                          # (Phase 3) one or two paragraphs for the page and PDF
@@ -37,6 +40,30 @@ One structured data source feeds all four outputs: the text timeline, the web pa
   notes: "Corrected from 2018 list: ..."  # internal only: corrections, open questions, things to verify (never shown)
   media: []                            # (Phase 2)
 ```
+
+## Choosing what each output includes
+
+**Nothing is ever deleted from the data.** Cutting an event is a soft delete: it stays in the YAML, so it can come back, and so a bigger output (the web, the tweets) can keep what a smaller one (the print book) leaves out. Three settings decide what each output gets.
+
+1. **`status`** is the editorial call, and it applies to every output.
+   - `keep`: in.
+   - `maybe`: undecided. Left out of final builds; draft builds show it, marked "(maybe)", so it can be judged in context.
+   - `drop`: soft-deleted. Out of every output, and Phase 2 media research skips it. Put a one-line reason in `notes`.
+   - *Left out:* not reviewed yet. It counts as `keep`, so drafts don't empty out while the review is underway.
+2. **`data/outputs.yaml`** holds each output's default rule. For now that's a list of the tiers it takes, so one line resizes a whole output (for example, `book: tiers: [1]`).
+3. **`outputs`** on an event holds exceptions for single outputs, using the same three values. Only add it when an event breaks its output's rule:
+
+   ```yaml
+   outputs: {book: drop}                 # tier 1, but not in the print book
+   outputs: {video: keep}                # tier 3, but the video needs this shot
+   outputs: {book: maybe, tweets: keep}  # several at once
+   ```
+
+**Precedence, first match wins:** the event's own exception for that output, then `status: drop`, then the output's tier rule, then the event's status. Because the exception comes first, it can also bring a dropped event back into one output: `status: drop` with `outputs: {tweets: keep}` means tweets only.
+
+The logic lives in `scripts/selection.py`. Every output builder picks its events through `included()` there, so the rules live in one place. `build_text.py --output book` writes the list exactly as one output will use it, and `--draft` adds that output's maybes.
+
+**Tier** is how prominent an event is, not where it appears: tier 1 gets a headline treatment (a bigger page, a longer hold in the video), tier 3 a brief one. It feeds the default rules in `outputs.yaml`, but the decision to include or leave out an event is made by the three settings above.
 
 ## Media items *(Phase 2)*
 

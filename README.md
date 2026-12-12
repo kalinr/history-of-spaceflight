@@ -7,7 +7,11 @@ It will become:
 1. **A text timeline:** every major event with a flag for the nation or organization behind it, and a sentence on why it matters.
 2. **A series of web pages:** one per event, with images (as many of people as of spacecraft), navigable by timeline, embeddable in WordPress.
 3. **A printable PDF:** one event per page.
-4. **A music video:** the timeline set to *Icarus* by Monkey3.
+4. **A print book:** the most selective version.
+5. **A music video:** the timeline set to *Icarus* by Monkey3.
+6. **A tweet series:** about one event a day.
+
+All of them come from the same data. Each output can include a different set of events (see "Choosing what each output includes" in [`docs/SCHEMA.md`](docs/SCHEMA.md)).
 
 Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 
@@ -22,13 +26,15 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | [`data/original-2018.txt`](data/original-2018.txt) | The original 2018 list, unchanged |
 | `data/events/` | The structured timeline: `prologue.yaml` plus one YAML file per decade |
 | `data/actors.yaml`, `data/threads.yaml` | Flags and names; story threads |
+| `data/outputs.yaml` | The outputs, and which tiers each takes by default |
 | `scripts/build_text.py` | Validates the data and generates the text timeline |
+| `scripts/selection.py` | Decides which events go into which output (keep / maybe / drop) |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
 
 ## Status
 
-Phase 1 (the verified text timeline) has its first full pass: 326 events from 1903 through 12 December 2026. See [`docs/PLAN.md`](docs/PLAN.md).
+Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. Next is the editorial review, marking each event keep, maybe or drop. See [`docs/PLAN.md`](docs/PLAN.md).
 
-To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), or `--check` to validate only.
+To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.

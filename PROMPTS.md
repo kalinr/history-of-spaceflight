@@ -72,3 +72,17 @@ Running log of the prompts that set direction for this project, newest last.
 ## 2026-12-12: Gap-filling pass
 
 > Can you go through the whole list, particularly the earlier years and poke around the internet and find any events we might have missed that meet our qualifications for entry and if you find any, you can add them
+
+---
+
+## 2026-12-12: Keep / maybe / drop
+
+> I have another chat updating the list right now to find any entries we might have missed, but once that's done, what is the best way for me to mark items in the data as either keep, drop or maybe?
+> I do want to keep all entries in the data. We'll basically be soft deleting them so they just don't show up in the exported final products. and we probably want to create a system so that we can have some deleted for some outputs and not for others, like the webpages might include more items than the book for example. what's the best way to do that?
+
+---
+
+## 2026-12-12: Status system, print book and tweets
+
+> Okay go ahead. I should say though that I want to add two more output types: a print book (probably the fewest entries), and a series of tweets (like one a day so probably most entries). let me know if that changes anything important here
+> I'm not sure about the docs disagreement. I don't think we've really decided all that yet

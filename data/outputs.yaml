@@ -1,0 +1,40 @@
+# The outputs built from data/events/, and which events each one takes by default.
+#
+# `tiers` is the default rule: an event whose tier isn't listed is left out of that
+# output. Per-event exceptions go in the event's own `outputs` field, and an event's
+# `status` (keep | maybe | drop) applies to every output. See docs/SCHEMA.md,
+# "Choosing what each output includes", and scripts/selection.py.
+#
+# NOT DECIDED YET (2026-12-12): every output takes every tier until Kalin decides how
+# big each one should be. Expected: the print book has the fewest events, the tweet
+# series the most. Changing one `tiers` line here resizes a whole output.
+
+text:
+  name: Text timeline
+  description: The Markdown document in outputs/.
+  tiers: [1, 2, 3]
+
+web:
+  name: Web pages
+  description: One page per event plus timeline navigation, embeddable in WordPress.
+  tiers: [1, 2, 3]
+
+pdf:
+  name: Printable PDF
+  description: One event per page.
+  tiers: [1, 2, 3]
+
+book:
+  name: Print book
+  description: Expected to have the fewest events.
+  tiers: [1, 2, 3]
+
+video:
+  name: Music video
+  description: Set to Icarus by Monkey3 (14:40).
+  tiers: [1, 2, 3]
+
+tweets:
+  name: Tweet series
+  description: About one a day; expected to have the most events.
+  tiers: [1, 2, 3]

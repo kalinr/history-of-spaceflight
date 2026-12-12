@@ -2,9 +2,16 @@
 """
 Build the text version of the timeline from the YAML data.
 
-    python3 scripts/build_text.py                 # writes outputs/timeline.md and outputs/timeline-no-prologue.md
+    python3 scripts/build_text.py                 # review drafts: outputs/timeline.md and outputs/timeline-no-prologue.md
     python3 scripts/build_text.py --check         # validate the data only, write nothing
     python3 scripts/build_text.py --emoji         # also add flag emoji (renders on Mac/phones, not Windows)
+    python3 scripts/build_text.py --output book   # the list exactly as one output will use it: outputs/timeline-book.md
+    python3 scripts/build_text.py --output book --draft   # same, plus its "maybe" events, marked
+
+The review drafts hold every event that is still in at least one output, with
+"maybe" events marked. Events with `status: drop` are soft-deleted: they stay in the
+data but don't appear. `--output` applies that output's rules from data/outputs.yaml
+(see scripts/selection.py).
 
 Data lives in data/events/*.yaml (one file per decade, plus prologue.yaml), with
 lookup tables in data/actors.yaml and data/threads.yaml. See docs/SCHEMA.md.
@@ -21,6 +28,8 @@ from collections import Counter
 from pathlib import Path
 
 import yaml
+
+from selection import included, load_outputs, placement, review_status, validate_event, validate_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -58,7 +67,7 @@ def as_date(value):
 
 # ---------------------------------------------------------------- validation
 
-def validate(events, actors, threads):
+def validate(events, actors, threads, outputs):
     """Return a list of human-readable problems. Empty list = data is good."""
     problems = []
     ids = Counter(ev.get("id") for ev in events)
@@ -88,6 +97,7 @@ def validate(events, actors, threads):
             problems.append(f"{where}: moments must be a list of non-empty strings")
         if ev.get("verified") not in (True, False, "disputed"):
             problems.append(f"{where}: verified must be true, false or disputed")
+        problems += validate_event(ev, outputs, where)
         # Prologue events belong in prologue.yaml and nowhere else.
         if bool(ev.get("prologue")) != (ev.get("_file") == "prologue.yaml"):
             problems.append(f"{where}: prologue flag doesn't match file")
@@ -142,16 +152,22 @@ def section_name(ev):
     return f"{year - year % 10}s"
 
 
-def render(events, actors, threads, emoji=False, include_prologue=True):
-    chosen = [ev for ev in events if include_prologue or not ev.get("prologue")]
-    chosen.sort(key=lambda ev: as_date(ev["date"]))
+def render(chosen, actors, threads, outputs, emoji=False, is_maybe=lambda ev: False, subtitle=""):
+    """Render the given events (already chosen by the caller) as Markdown.
+
+    is_maybe(ev) says which events to mark "(maybe)": undecided ones in a draft.
+    """
+    chosen = sorted(chosen, key=lambda ev: as_date(ev["date"]))
+    maybes = sum(1 for ev in chosen if is_maybe(ev))
 
     lines = [
         "# History of Spaceflight",
         "",
         "*What each step off our planet meant to the people who took it, and to the rest of us.*",
         "",
-        f"{len(chosen)} events · generated {dt.date.today().isoformat()} from `data/events/` "
+        f"{len(chosen)} events" + (f" ({maybes} marked maybe)" if maybes else "")
+        + (f" · {subtitle}" if subtitle else "")
+        + f" · generated {dt.date.today().isoformat()} from `data/events/` "
         "· this file is generated, so edit the data, not this file.",
         "",
     ]
@@ -169,6 +185,8 @@ def render(events, actors, threads, emoji=False, include_prologue=True):
             title += " *(unverified)*"
         elif ev["verified"] == "disputed":
             title += " *(disputed)*"
+        if is_maybe(ev):
+            title += " *(maybe)*"
         lines.append(f"**{title}**")
         lines.append("")
         lines.append(" ".join(ev["why_it_matters"].split()))
@@ -184,6 +202,10 @@ def render(events, actors, threads, emoji=False, include_prologue=True):
         if ev.get("threads"):
             meta.append("Threads: " + ", ".join(threads[t]["name"] for t in ev["threads"]))
         meta.append("Sources: " + fmt_sources(ev))
+        if ev.get("outputs"):
+            # Per-event exceptions, so they're visible while reviewing.
+            meta.append("Output exceptions: " + ", ".join(
+                f"{outputs[o]['name']} {v}" for o, v in ev["outputs"].items()))
         lines.append(f"<sub>{' · '.join(meta)}</sub>")
         lines.append("")
 
@@ -196,26 +218,54 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--check", action="store_true", help="validate only")
     parser.add_argument("--emoji", action="store_true", help="add flag emoji (Mac/phones only; Windows shows letters)")
+    parser.add_argument("--output", metavar="NAME", help="build the list for one output in data/outputs.yaml (text, web, pdf, book, video, tweets)")
+    parser.add_argument("--draft", action="store_true", help="with --output: also include that output's maybe events, marked")
     args = parser.parse_args()
 
     actors = load_yaml(DATA / "actors.yaml")
     threads = load_yaml(DATA / "threads.yaml")
+    outputs = load_outputs()
     events = load_events()
 
-    problems = validate(events, actors, threads)
+    problems = validate_outputs(outputs) + validate(events, actors, threads, outputs)
+    if args.output and args.output not in outputs:
+        problems.append(f"--output: unknown output {args.output!r} (choose from {', '.join(outputs)})")
     if problems:
         print("Data problems:", *problems, sep="\n  ")
         sys.exit(1)
 
     counts = Counter(ev["tier"] for ev in events)
     print(f"OK: {len(events)} events (tier 1: {counts[1]}, tier 2: {counts[2]}, tier 3: {counts[3]})")
+    review = Counter(review_status(ev) for ev in events)
+    print(f"Review: {review['keep']} keep, {review['maybe']} maybe, {review['drop']} drop, "
+          f"{review[None]} not reviewed yet (counted as keep)")
+    print("Per output (final, +maybe): " + " · ".join(
+        f"{name} {sum(included(ev, name, outputs) for ev in events)}"
+        f" (+{sum(placement(ev, name, outputs) == 'maybe' for ev in events)})"
+        for name in outputs))
     if args.check:
         return
 
     OUT.mkdir(exist_ok=True)
     suffix = "-emoji" if args.emoji else ""
+
+    if args.output:
+        name = args.output
+        chosen = [ev for ev in events if included(ev, name, outputs, draft=args.draft)]
+        label = outputs[name]["name"] + (" (draft, with maybes)" if args.draft else "")
+        is_maybe = lambda ev: placement(ev, name, outputs) == "maybe"
+        filename = f"timeline-{name}{'-draft' if args.draft else ''}{suffix}.md"
+        (OUT / filename).write_text(
+            render(chosen, actors, threads, outputs, args.emoji, is_maybe, subtitle=label), encoding="utf-8")
+        print(f"wrote outputs/{filename}")
+        return
+
+    # Review drafts: everything still in at least one output, maybes marked.
+    alive = [ev for ev in events if any(included(ev, o, outputs, draft=True) for o in outputs)]
+    is_maybe = lambda ev: review_status(ev) == "maybe"
     for include_prologue, name in [(True, f"timeline{suffix}.md"), (False, f"timeline-no-prologue{suffix}.md")]:
-        (OUT / name).write_text(render(events, actors, threads, args.emoji, include_prologue), encoding="utf-8")
+        chosen = [ev for ev in alive if include_prologue or not ev.get("prologue")]
+        (OUT / name).write_text(render(chosen, actors, threads, outputs, args.emoji, is_maybe), encoding="utf-8")
         print(f"wrote outputs/{name}")
 
 
