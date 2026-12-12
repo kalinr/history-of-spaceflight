@@ -377,6 +377,25 @@
     The NTRS paper says Webb has fuel for nearly 20 years; "by years" in the moment is
     deliberately loose.
 
+- id: 2022-06-21-nuri
+  date: 2022-06-21
+  title: South Korea reaches orbit on a rocket entirely its own
+  actors:
+    - country: KR
+  craft: Nuri (KSLV-II)
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the
+    country's south coast. South Korea joined the short list of nations that can put satellites in
+    orbit with homegrown rockets.
+  sources:
+    - title: BBC News, South Korea successfully launches its first satellites into space (2022)
+      url: https://www.bbc.co.uk/news/av/world-asia-61886555
+  verified: true
+  notes: "Added 2026-12-12. Only one source so far; add the Korea Aerospace Research Institute's account in the polish pass. The earlier Naro rocket (2013) used a Russian first stage, from memory, unverified."
+
 - id: 2022-07-12-jwst-first-images
   date: 2022-07-12
   title: Webb's first pictures show thousands of galaxies in a speck of sky
@@ -504,6 +523,32 @@
     drawing FAA and environmental scrutiny (source needed). Later flights: booster catch (Oct
     2024) and beyond, below.
 
+- id: 2023-05-21-rayyanah-barnawi
+  date: 2023-05-21
+  title: Rayyanah Barnawi becomes the first Saudi woman in space
+  actors:
+    - country: SA
+      org: Saudi Space Agency
+    - country: US
+      org: Axiom Space / SpaceX
+  craft: Crew Dragon (Axiom Mission 2)
+  people: [Rayyanah Barnawi, Ali Alqarni, Peggy Whitson]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 3
+  why_it_matters: >-
+    A cancer stem-cell researcher, she spent her days on the space station studying breast cancer and
+    stem cells. She flew 38 years after Saudi Arabia's Sultan bin Salman became the first Arab in space.
+  sources:
+    - title: NASA, Axiom Space Private Astronauts Headed to International Space Station (2023)
+      url: https://www.nasa.gov/news-release/axiom-space-private-astronauts-headed-to-international-space-station/
+    - title: Axiom Space, Astronaut Rayyanah Barnawi
+      url: https://www.axiomspace.com/astronaut/rayyanah-barnawi
+    - title: AP News, SpaceX sends Saudi astronauts, including nation's 1st woman in space (2023)
+      url: https://apnews.com/article/spacex-private-launch-saudi-arabia-3caf2f6538f3fe6059dfb84e6f627517
+  verified: true
+  notes: "Added 2026-12-12. Not claimed as the first Arab woman in space: Egypt's Sara Sabry flew a suborbital New Shepard flight in 2022 (unverified here). Needs a human moment."
+
 - id: 2023-08-23-chandrayaan-3
   date: 2023-08-23
   title: India lands Chandrayaan-3 near the Moon's south pole, four years after its last lander crashed
@@ -603,6 +648,34 @@
   notes: >-
     The ball rover is LEV-2/SORA-Q, built with Takara Tomy, Sony and Doshisha University;
     LEV-1 relayed its photo home. Sakai's full sentence opens "We proved that you can..."
+
+- id: 2024-02-21-varda-w1
+  date: 2024-02-21
+  title: A capsule lands in the Utah desert carrying medicine crystals grown in a private factory in orbit
+  actors:
+    - country: US
+      org: Varda Space Industries / Rocket Lab
+  craft: Varda W-1 (on a Rocket Lab Photon)
+  categories: [science]
+  threads: [gifts-to-earth, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Inside a capsule less than a meter wide, crystals of the antiviral drug ritonavir formed in
+    weightlessness, where molecules settle differently than on the ground. It was a first step toward
+    making medicines in small orbiting factories, not only on a government space station.
+  moments:
+    - "The crystals had formed by about a week after launch. Then the capsule waited in orbit for eight months while the company sought permission to land."
+  sources:
+    - title: Varda Space Industries, W-1 mission
+      url: https://www.varda.com/mission/w-1
+    - title: SpaceNews, Varda capsule lands in Utah (2024)
+      url: https://spacenews.com/varda-capsule-lands-in-utah/
+    - title: Space.com, Private Varda Space capsule returns to Earth with space-grown antiviral drug aboard (2024)
+      url: https://www.space.com/varda-in-space-manufacturing-capsule-landing-success
+    - title: Rocket Lab, Successfully Returns Spacecraft Capsule to Earth (2024)
+      url: https://rocketlabcorp.com/updates/rocket-lab-successfully-returns-spacecraft-capsule-to-earth-brings-back-pharmaceuticals-made-in-space/
+  verified: true
+  notes: "Added 2026-12-12. Launched June 2023 on SpaceX Transporter-8. Varda calls it the first orbital drug processing outside a government-run space station. Ritonavir treats HIV."
 
 - id: 2024-02-22-odysseus-im-1
   date: 2024-02-22
@@ -1025,6 +1098,36 @@
     (Sergey Kud-Sverchkov, Sergei Mikayev, NASA's Chris Williams) reached the ISS safely. First
     launch after repairs: Progress MS-33, 22 March 2026. Site 1 (Gagarin's Start) was retired
     in 2019.
+
+- id: 2025-12-20-michaela-benthaus
+  date: 2025-12-20
+  title: Michaela Benthaus becomes the first wheelchair user to fly to space
+  actors:
+    - country: DE
+    - country: US
+      org: Blue Origin
+  craft: New Shepard (NS-37)
+  people: [Michaela Benthaus]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    Seven years after a mountain-bike accident injured her spinal cord, the ESA engineer left her
+    wheelchair behind and floated above the Kármán line. The capsule flies itself, and the launch tower
+    has an elevator.
+  moments:
+    - "Before the flight she had trained on a zero-gravity research plane and completed an analog astronaut mission."
+  sources:
+    - title: Blue Origin, New Shepard Completes 37th Mission (2025)
+      url: https://www.blueorigin.com/news/new-shepard-ns-37-mission
+    - title: AP News, Paraplegic engineer becomes the first wheelchair user to blast into space (2025)
+      url: https://apnews.com/article/blue-origin-wheelchair-rocket-launch-e1b993bc7a66a1d587d94a0fb37aff8f
+    - title: SpaceNews, Blue Origin flies first wheelchair user to space (2025)
+      url: https://spacenews.com/blue-origin-flies-first-wheelchair-user-to-space/
+    - title: CNN, She just became the first wheelchair user to travel to space (2025)
+      url: https://www.cnn.com/2025/12/20/science/blue-origin-koenigsmann-benthaus-wheelchair
+  verified: true
+  notes: "Added 2026-12-12. Suborbital, from West Texas. She was 33 (CNN). Blue Origin says New Shepard has also flown people who are hard of hearing, have limited mobility or limb differences, or are legally blind."
 
 - id: 2026-01-15-crew-11-medical-return
   date: 2026-01-15

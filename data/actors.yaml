@@ -101,6 +101,24 @@ BD:
 PK:
   name: Pakistan
   emoji: "🇵🇰"
+AU:
+  name: Australia
+  emoji: "🇦🇺"
+DE-GDR:
+  name: East Germany
+  emoji: null          # the German Democratic Republic (1949–1990); no emoji exists
+MY:
+  name: Malaysia
+  emoji: "🇲🇾"
+IR:
+  name: Iran
+  emoji: "🇮🇷"
+KP:
+  name: North Korea
+  emoji: "🇰🇵"
+KR:
+  name: South Korea
+  emoji: "🇰🇷"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

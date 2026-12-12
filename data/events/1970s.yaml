@@ -114,6 +114,33 @@
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
 
+- id: 1970-12-12-uhuru
+  date: 1970-12-12
+  title: Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole
+  actors:
+    - country: US
+      org: NASA
+  craft: Uhuru (Small Astronomy Satellite 1, Explorer 42)
+  people: [Marjorie Townsend, Bruno Rossi]
+  categories: [first, science]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    It was named Uhuru, Swahili for "freedom," to thank Kenya, whose seventh anniversary of
+    independence fell on launch day. Its map of 339 X-ray sources revealed neutron stars, hot gas
+    between galaxies, and the first black hole candidate, Cygnus X-1.
+  moments:
+    - "Its project manager, Marjorie Townsend, had been the first woman to earn an engineering degree from George Washington University."
+  sources:
+    - title: NASA HEASARC, The Uhuru Satellite
+      url: https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/uhuru.html
+    - title: NASA HEASARC, High Energy Astrophysics Picture of the Week, The First Orbiting X-ray Astronomy Facility
+      url: https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/technology/uhuru.html
+    - title: Center for Astrophysics, Harvard & Smithsonian, Uhuru
+      url: https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/uhuru
+  verified: true
+  notes: "Added 2026-12-12. Launched from the San Marco platform off the Kenyan coast near Mombasa. NASA's later Chandra X-ray Observatory descends from it. Who ran the launch (an Italian team) wasn't checked, so Italy isn't listed as an actor."
+
 - id: 1970-12-15-venera-7
   date: 1970-12-15
   title: Venera 7 lands on Venus and sends a signal from the surface
@@ -130,6 +157,36 @@
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
+
+- id: 1971-02-05-apollo-14
+  date: 1971-02-05
+  date_note: "Launched 31 Jan 1971; landed on the Moon 5 Feb; the golf shots came on the second moonwalk, 6 Feb."
+  title: Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 14
+  people: [Alan Shepard, Edgar Mitchell, Stuart Roosa, Fred Haise]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    America's first astronaut had been grounded by an inner-ear disorder until experimental surgery
+    fixed it, and he became the only Mercury astronaut to walk on the Moon. Orbiting overhead, Stuart
+    Roosa, a former smoke jumper, carried hundreds of tree seeds.
+  moments:
+    - "Shepard swung a six-iron head fixed to a sample-tool handle. \"That looked like a slice to me, Al,\" said Fred Haise in mission control."
+    - "Roosa's seeds burst out of their bags in a vacuum chamber after landing, but most still grew. The Moon trees were planted across the country for the 1976 bicentennial, one of them at the White House."
+    - "At 47, Shepard was the oldest person ever to walk on the Moon."
+  sources:
+    - title: NASA SP-4029, Apollo by the Numbers, Apollo 14
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_14a_Summary.htm
+    - title: NASA, Apollo 14 Demonstrated Spaceflight Challenges Are Solvable (2016)
+      url: https://www.nasa.gov/missions/apollo/apollo-14/apollo-14-demonstrated-spaceflight-challenges-are-solvable/
+    - title: NASA, Moon Trees
+      url: https://www.nasa.gov/history/moon-trees/
+  verified: true
+  notes: "Added 2026-12-12. Grounded in 1964 by Ménière's disease; surgery in 1969; restored to flight status in May 1969. Seed count is given as 400 to 500 (NASA, 2021) or possibly 2,000 or more (NASA Moon Trees page), hence 'hundreds'."
 
 - id: 1971-04-19-salyut-1
   date: 1971-04-19
@@ -207,6 +264,36 @@
       url: https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon
   verified: true
   notes: "The memorial wasn't mentioned publicly until the post-flight press conference. Scott also dropped a hammer and a feather to show Galileo was right. A new focus on science, as the 2018 list noted."
+
+- id: 1971-10-28-prospero-black-arrow
+  date: 1971-10-28
+  title: Britain launches Prospero on its own Black Arrow rocket, three months after cancelling the program
+  actors:
+    - country: UK
+      org: Royal Aircraft Establishment
+  craft: Black Arrow R3 / Prospero (X3)
+  people: [Roy Dommett, Richard Tremayne-Smith]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The team was already in the Australian desert with the rocket when the government gave up on it,
+    and they flew it anyway. Britain became the only country to build a working satellite launcher and
+    then abandon it, and Prospero is still in orbit.
+  moments:
+    - "News of the launch took two days to reach Britain, and it didn't make the front pages."
+    - "Prospero isn't expected to fall back to Earth until the 2070s."
+  sources:
+    - title: Science Museum, In pictures, The Black Arrow rocket
+      url: https://www.sciencemuseum.org.uk/objects-and-stories/pictures-black-arrow-rocket
+    - title: Science Museum Group Collection, X3 British satellite Prospero
+      url: https://collection.sciencemuseumgroup.org.uk/objects/co40258/x3-british-satellite-prospero
+    - title: BBC News, Britain's first space pioneers (2004)
+      url: http://news.bbc.co.uk/2/hi/uk_news/magazine/3388535.stm
+    - title: UK Space Agency, 50 years since Black Arrow launched the UK into space
+      url: https://www.gov.uk/government/news/50-years-since-black-arrow-launched-the-uk-into-space
+  verified: true
+  notes: "Added 2026-12-12. Launched from Woomera, South Australia. Sixth nation to launch its own satellite (Science Museum). Named for the magician in The Tempest; the RAF says it was renamed from Puck after the cancellation, the Science Museum says the name was given once it reached orbit."
 
 - id: 1971-11-14-mariner-9
   date: 1971-11-14
@@ -454,6 +541,31 @@
   verified: true
   notes: "Venus flyby 5 Feb 1974; first spacecraft to visit two planets."
 
+- id: 1975-04-05-soyuz-18a-abort
+  date: 1975-04-05
+  title: A rocket fails under two cosmonauts on the way to orbit, the first time a crewed launch is aborted in flight
+  actors:
+    - country: USSR
+  craft: Soyuz 18a
+  people: [Vasily Lazarev, Oleg Makarov]
+  categories: [failure, human-spaceflight]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    Their capsule was flung back to Earth under more than 20 g, landed on a snowy mountainside and
+    rolled toward a cliff until its parachute snagged on bushes. Makarov flew again; Lazarev, injured,
+    never did.
+  moments:
+    - "Afraid they had come down in China, then hostile to the Soviet Union, they reportedly burned secret papers. Local people who spoke Russian found them."
+    - "Both men were at first denied their spaceflight bonus and had to appeal all the way to Brezhnev."
+  sources:
+    - title: NASA Safety and Mission Assurance, Significant Incidents, Soyuz 18-1
+      url: https://sma.nasa.gov/SignificantIncidents/assets/soyuz-18-1.pdf
+    - title: AmericaSpace, Creeping and Unpleasant, The Near-Space Experience of Soyuz 18A (Ben Evans, 2013)
+      url: https://www.americaspace.com/2013/09/29/creeping-and-unpleasant-the-near-space-experience-of-soyuz-18a/
+  verified: true
+  notes: "Added 2026-12-12. The flight lasted about 21 minutes and reached about 192 km. Landing near Aleysk in the Altai region of Siberia, well inside the USSR. The bonus story comes from Encyclopedia Astronautica as reproduced by NASA SMA."
+
 - id: 1975-04-19-aryabhata
   date: 1975-04-19
   title: India launches Aryabhata, its first satellite
@@ -639,6 +751,32 @@
   verified: true
   notes: "NASA's first new astronaut group since 1969, closing the door left shut at the 1962 Mercury 13 hearing. Resnik, McNair and Onizuka would die on Challenger in 1986."
 
+- id: 1978-01-22-progress-1
+  date: 1978-01-22
+  date_note: "Launched 20 Jan 1978; docked with Salyut 6 on 22 Jan."
+  title: Progress 1, the first robot cargo ship, docks with a space station
+  actors:
+    - country: USSR
+      org: TsKBEM (today RKK Energia)
+  craft: Progress 1 / Salyut 6
+  people: [Yuri Romanenko, Georgi Grechko]
+  categories: [first, infrastructure]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    It brought food, mail and equipment, refilled the station's fuel and air, then left loaded with
+    trash to burn up in the atmosphere. Long stays in orbit have relied on cargo ships ever since, and Progress still
+    supplies the International Space Station.
+  moments:
+    - "The cosmonauts unpacked the personal mail, newspapers and fresh fruit first."
+  sources:
+    - title: NASA, 45 Years Ago, Progress 1 Begins the Era of Space Station Resupply
+      url: https://www.nasa.gov/history/45-years-ago-progress-1-begins-the-era-of-space-station-resupply/
+    - title: RussianSpaceWeb, Progress cargo ship
+      url: https://www.russianspaceweb.com/progress.html
+  verified: true
+  notes: "Added 2026-12-12. NASA's article has a typo giving the launch as 20 Feb; RussianSpaceWeb and NASA's own lead paragraph give 20 Jan. Its supplies let Romanenko and Grechko finish a then-record 96-day flight."
+
 - id: 1978-02-22-first-gps-satellite
   date: 1978-02-22
   title: The first GPS satellite is launched
@@ -681,6 +819,34 @@
     - title: ESA, European astronauts in space
       url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space
   verified: true
+
+- id: 1978-08-26-sigmund-jahn
+  date: 1978-08-26
+  title: Sigmund Jähn of East Germany becomes the first German in space
+  actors:
+    - country: DE-GDR
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 31 / Salyut 6
+  people: [Sigmund Jähn, Valery Bykovsky]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 3
+  why_it_matters: >-
+    A printer's apprentice turned fighter pilot, he became an instant celebrity in both East and West
+    Germany. After the Wall fell, the former East German cosmonaut helped train astronauts from reunified
+    Germany and the rest of Europe for their flights to Mir.
+  moments:
+    - "He helped found the Association of Space Explorers, the international group of people who have flown in space."
+  sources:
+    - title: DLR, Sigmund Jähn
+      url: https://www.dlr.de/en/research-and-transfer/projects-and-missions/german-astronauts-and-their-missions/sigmund-jahn
+    - title: ESA, Sigmund Jähn, the first German in space (2018)
+      url: https://www.esa.int/articles/about-us/who-we-are/history/sigmund-jahn-the-first-german-in-space
+    - title: ESA, Intercosmos
+      url: https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/intercosmos
+  verified: true
+  notes: "Added 2026-12-12. Nearly eight days in space; came home in Soyuz 29. Worked for DLR and then ESA at Star City until 2002. Died 2019."
 
 - id: 1979-03-09-io-volcanoes
   date: 1979-03-09

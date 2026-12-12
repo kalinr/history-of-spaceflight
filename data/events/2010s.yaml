@@ -213,6 +213,29 @@
   verified: true
   date_note: "Crossing dated 25 Aug 2012; announced 12 Sept 2013 after the plasma data came in."
 
+- id: 2012-12-12-north-korea-satellite
+  date: 2012-12-12
+  title: North Korea puts its first satellite in orbit, on a rocket the world calls a missile test
+  actors:
+    - country: KP
+  craft: Unha-3 / Kwangmyongsong-3 Unit 2
+  categories: [first]
+  threads: [hard-truths]
+  tier: 3
+  why_it_matters: >-
+    After claiming orbits in 1998 and 2009 that no one could ever detect, it finally succeeded, and
+    NORAD confirmed an object in orbit. People danced in the snow in Pyongyang while the UN Security
+    Council condemned the launch as a banned missile test.
+  sources:
+    - title: BBC News, North Korea defies warnings in rocket launch success (2012)
+      url: https://www.bbc.com/news/world-asia-20690338
+    - title: BBC News, North Korea thumbs nose at enemies (Aidan Foster-Carter, 2012)
+      url: https://www.bbc.com/news/world-asia-20695913
+    - title: CBC News / Associated Press, North Korean satellite in orbit after rocket launch (2012)
+      url: https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683
+  verified: true
+  notes: "Added 2026-12-12. Whether the satellite ever worked was never established. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
+
 - id: 2013-05-12-hadfield-space-oddity
   date: 2013-05-12
   title: Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch
@@ -879,6 +902,33 @@
   notes: >-
     Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);
     source before saying so. MS-12 launched 14 Mar 2019 (from memory).
+
+- id: 2018-11-05-voyager-2-interstellar
+  date: 2018-11-05
+  date_note: "Crossed the heliopause 5 Nov 2018; announced 10 Dec 2018."
+  title: Voyager 2 follows its twin out of the Sun's bubble and into interstellar space
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Voyager 2
+  people: [Ed Stone, John Richardson]
+  categories: [science]
+  threads: [machines-that-outlived-their-missions]
+  tier: 3
+  why_it_matters: >-
+    Forty-one years after launch, it still carried something Voyager 1 lost in 1980, a working plasma
+    instrument. That gave humanity its first direct measurements of the matter between the stars.
+  moments:
+    - "\"Working on Voyager makes me feel like an explorer,\" said John Richardson, whose MIT group built the plasma instrument in the 1970s."
+  sources:
+    - title: NASA, NASA's Voyager 2 Probe Enters Interstellar Space (release 18-115)
+      url: https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/
+    - title: NASA JPL, NASA's Voyager 2 Probe Enters Interstellar Space
+      url: https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/
+    - title: MIT News, 3 Questions, MIT goes interstellar with Voyager 2 (2018)
+      url: https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210
+  verified: true
+  notes: "Added 2026-12-12. About 18 billion km from Earth at the crossing; signals took about 16.5 hours. NASA notes neither Voyager has left the solar system."
 
 - id: 2019-01-03-change-4-far-side
   date: 2019-01-03

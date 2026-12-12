@@ -3,7 +3,7 @@
 ## Status
 
 - [x] **Phase 0: Setup.** Repo structure, 2018 list kept as-is, review notes, vision, schema, plan *(2026-12-12)*
-- [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Open items: a few earlier tier 2 entries still need a moment, 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
+- [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Gap-filling pass the same day added 41 more, mostly pre-1980, for 367; see `docs/notes/gap-pass-2026-12-12.md`. Open items: a few earlier tier 2 entries still need a moment, 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
   - [x] Decisions made *(2026-12-12, see below)*
   - [x] Text generator (`scripts/build_text.py`)
   - [x] Era 1: prologue to 1957

@@ -2,6 +2,35 @@
 # (Kalin, 2026-12-12): tier 3 entries are the first candidates for the polish-pass cuts.
 # 2010–2011 events (Dragon L108, last shuttle L109) go with the 2010s batch.
 
+- id: 2000-02-11-srtm
+  date: 2000-02-11
+  date_note: "Mapping ran 11 to 22 Feb 2000."
+  title: In eleven days, Endeavour maps the height of nearly all the land on Earth
+  actors:
+    - country: US
+      org: NASA / National Imagery and Mapping Agency
+    - country: DE
+    - country: IT
+  craft: Space shuttle Endeavour (STS-99), Shuttle Radar Topography Mission
+  categories: [science, earth-observation]
+  threads: [gifts-to-earth, looking-back-at-earth]
+  tier: 3
+  why_it_matters: >-
+    Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of
+    humanity lives. The elevation data, still publicly available, went into flood control, aircraft
+    ground-collision warnings and the placing of cell towers.
+  moments:
+    - "Its project manager predicted its maps would be among the most useful data any science mission had ever produced, for everyone from earthquake researchers to city planners."
+  sources:
+    - title: NASA JPL, Shuttle Radar Topography Mission
+      url: https://www.jpl.nasa.gov/missions/shuttle-radar-topography-mission-srtm/
+    - title: NASA Earthdata, Shuttle Radar Topography Mission (SRTM)
+      url: https://www.earthdata.nasa.gov/data/instruments/srtm
+    - title: NASA JPL, Pictures from the Real Edge, NASA Posts U.S. Topography Data (2002)
+      url: https://www.jpl.nasa.gov/news/pictures-from-the-real-edge-nasa-posts-us-topography-data/
+  verified: true
+  notes: "Added 2026-12-12. Covered about 80 percent of Earth's land, between 60°N and 56°S. Germany and Italy were partners (JPL, 2002)."
+
 - id: 2000-09-08-blue-origin-founded
   date: 2000-09-08
   from_2018: L85
@@ -283,6 +312,35 @@
       url: https://www.nasa.gov/history/space-station-20th-space-flight-participants/
   verified: true
   date_note: "Launched 25 Apr 2002, Moscow time (NASA gives 24 Apr, US time)."
+
+- id: 2002-11-23-john-herrington
+  date: 2002-11-23
+  title: John Herrington, an enrolled member of the Chickasaw Nation, becomes the first Native American in space
+  actors:
+    - country: US
+      org: NASA
+  craft: Space shuttle Endeavour (STS-113)
+  people: [John Herrington, Nicole Aunapu Mann]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 3
+  why_it_matters: >-
+    He carried the Chickasaw flag, a traditional flute and an eagle feather given to him by tribal
+    elders, and made three spacewalks to help build the station. He wanted something with him that
+    stood for the heritage of all Native people.
+  moments:
+    - "Twenty years later, Nicole Aunapu Mann, of the Wailacki of the Round Valley Indian Tribes, commanded SpaceX's Crew-5 and became NASA's first Indigenous woman in space."
+  sources:
+    - title: NASA, STS-113
+      url: https://www.nasa.gov/mission/sts-113/
+    - title: NASA, John Herrington, First Native American in Space (image article)
+      url: https://www.nasa.gov/image-article/john-herrington-first-native-american-space/
+    - title: NASA Kennedy Space Center, Spaceport News, 1 Nov 2002
+      url: https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf
+    - title: NASA, Astronaut Nicole A. Mann
+      url: https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/
+  verified: true
+  notes: "Added 2026-12-12. KSC described him as the first tribally enrolled Native American in space. The eagle feather was a gift from the American Indian Science and Engineering Society's tribal elders. Mann launched 5 Oct 2022."
 
 - id: 2003-02-01-columbia
   date: 2003-02-01
@@ -906,6 +964,35 @@
     1 cm and larger. China had accepted international debris guidelines in 2002. Pairs with
     the 2009 Iridium–Cosmos collision; consider merging the two into one debris entry.
 
+- id: 2007-07-26-scaled-composites-explosion
+  date: 2007-07-26
+  title: An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert
+  actors:
+    - country: US
+      org: Scaled Composites
+  people: [Eric Blackwell, Glen May, Todd Ivens]
+  categories: [loss]
+  threads: [the-fallen]
+  tier: 2
+  why_it_matters: >-
+    Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a
+    chain-link fence when the tank exploded, and three more people were badly hurt. The company said
+    nothing then known about the propellant had hinted at the danger.
+  moments:
+    - "Founder Burt Rutan said it was the first injury in a test in the company's 25 years."
+    - "The company redesigned the tank and promised to share what it learned with the rest of the young industry."
+  sources:
+    - title: Los Angeles Times, 3 workers killed in Mojave test site explosion are identified (2007)
+      url: https://www.latimes.com/archives/la-xpm-2007-jul-28-me-mojave28-story.html
+    - title: Los Angeles Times, Firm is fined over 3 fatalities (2008)
+      url: https://www.latimes.com/archives/la-xpm-2008-jan-19-sci-rutan19-story.html
+    - title: New York Times, Safety Lapse Is Suggested in Fatal Blast at Test Site (2008)
+      url: https://www.nytimes.com/2008/02/09/us/09scaled.html
+    - title: SpaceNews, Scaled Composites, Accident Investigation Update (2008)
+      url: https://spacenews.com/scaled-composites-accident-investigation-update/
+  verified: true
+  notes: "Added 2026-12-12. Full names: Eric Dean Blackwell (38), Charles Glen May (45), Todd Ivens (33). Cal/OSHA fined the company $25,870, including for not properly training workers handling hazardous materials, but did not determine a cause."
+
 - id: 2007-08-08-barbara-morgan
   date: 2007-08-08
   title: Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger
@@ -932,6 +1019,37 @@
     - title: Los Angeles Times / AP, Today's lesson from space, weightlessness (2007)
       url: https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html
   verified: true
+
+- id: 2007-10-10-muszaphar-shukor
+  date: 2007-10-10
+  title: Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit
+  actors:
+    - country: MY
+      org: ANGKASA (National Space Agency)
+    - country: RU
+  craft: Soyuz TMA-11
+  people: [Sheikh Muszaphar Shukor]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 3
+  why_it_matters: >-
+    How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises
+    a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there
+    for every Muslim astronaut who follows.
+  moments:
+    - "The answer for prayer: face Mecca if you can, Earth if you can't, and any direction if even that's impossible."
+    - "Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan."
+  sources:
+    - title: Department of Islamic Development Malaysia (JAKIM), Guideline for Performing Islamic Rites at the ISS (2007)
+      url: https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf
+    - title: Reuters, Guidebook issued for Muslims in space (2007)
+      url: https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/
+    - title: New York Times Magazine, Interstellar Ramadan (2007)
+      url: https://www.nytimes.com/2007/12/09/magazine/09interstellar.html
+    - title: The Guardian, Islamic scholars produce guide to praying at 17,000mph (2007)
+      url: https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration
+  verified: true
+  notes: "Added 2026-12-12. An orthopedic surgeon. Not the first Muslim in space (Sultan bin Salman, 1985). Harvard's case study notes the seat came as part of a Malaysian deal to buy Russian fighter jets."
 
 - id: 2007-10-24-change-1
   date: 2007-10-24
@@ -1044,6 +1162,32 @@
   notes: >-
     "Kibo means hope" is common knowledge; add a JAXA source. The main Kibo lab arrived on
     STS-124 (June 2008) and the exposed facility on STS-127 (July 2009).
+
+- id: 2008-05-12-neuroarm
+  date: 2008-05-12
+  title: A surgical robot built with the makers of Canadarm removes a young woman's brain tumor
+  actors:
+    - country: CA
+      org: University of Calgary / MDA
+  people: [Paige Nickason, Garnette Sutherland]
+  categories: [first, science]
+  threads: [gifts-to-earth]
+  tier: 3
+  why_it_matters: >-
+    neuroArm, designed with the engineers behind the robot arms on the space shuttle and space station,
+    can operate inside an MRI scanner. After 21-year-old Paige Nickason, it went on to help patients
+    whose tumors had been judged inoperable.
+  moments:
+    - "\"I had to have the tumour removed anyway,\" Nickason said, so she was glad to be part of history."
+  sources:
+    - title: Canadian Space Agency, Robotic arms lend a healing touch, neuroArm and its legacy
+      url: https://www.asc-csa.gc.ca/eng/canadarm/neuroarm.asp
+    - title: University of Calgary, Our history, Human and animal health (2008)
+      url: https://www.ucalgary.ca/about-ucalgary/our-history/human-and-animal-health
+    - title: CBC News, Calgary woman recovering after robotic arm removes brain tumour (2008)
+      url: https://www.cbc.ca/news/canada/calgary/calgary-woman-recovering-after-robotic-arm-removes-brain-tumour-1.710041
+  verified: true
+  notes: "Added 2026-12-12. Surgery at Foothills Medical Centre, Calgary, led by Dr. Garnette Sutherland. By 2011 used on about 70 otherwise inoperable patients (CSA). Answers Kalin's 2018-review interest in space medicine."
 
 - id: 2008-06-19-phoenix-ice
   date: 2008-06-19
@@ -1162,6 +1306,31 @@
   notes: >-
     Orbital: $1.9B for eight flights. Two days later Tesla's investors also came through
     (60 Minutes). Musk reportedly changed his password to "ilovenasa" (Isaacson), unchecked.
+
+- id: 2009-02-03-iran-omid
+  date: 2009-02-03
+  date_note: "The date Iran announced it; the launch itself may have been late on 2 Feb."
+  title: Iran puts its first homemade satellite, Omid ("Hope"), in orbit
+  actors:
+    - country: IR
+      org: Iranian Space Agency
+  craft: Safir-2 / Omid
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Timed for the 30th anniversary of the Islamic revolution, it made Iran one of the few countries able
+    to reach orbit on its own rocket. Western governments warned that the same technology could carry
+    missiles.
+  sources:
+    - title: BBC News, Iran launches homegrown satellite (2009)
+      url: http://news.bbc.co.uk/2/hi/7866357.stm
+    - title: Reuters, Iran launches first own satellite (2009)
+      url: https://www.reuters.com/article/world/-iran-launches-first-own-satellite-idUSTRE5121X7/
+    - title: The Guardian, Iran launches first domestically produced satellite (2009)
+      url: https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid
+  verified: true
+  notes: "Added 2026-12-12. Often counted as the ninth nation to launch its own satellite; that count wasn't checked here."
 
 - id: 2009-02-10-iridium-cosmos-collision
   date: 2009-02-10

@@ -481,7 +481,7 @@
       org: NASA
     - country: RU
   craft: Space shuttle Discovery (STS-63)
-  people: [Eileen Collins, James Wetherbee, Vladimir Titov, Alexander Viktorenko, Valeri Polyakov]
+  people: [Eileen Collins, James Wetherbee, Vladimir Titov, Alexander Viktorenko, Valeri Polyakov, Bernard Harris]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, rivals-to-partners]
   tier: 2
@@ -497,6 +497,7 @@
     - "The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman."
     - "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too."
     - "Valeri Polyakov, then 13 months into his record stay, photographed Discovery from Mir's window."
+    - "On the same flight, physician Bernard Harris became the first African American to walk in space."
   sources:
     - title: NASA, Mercury 13
       url: https://www.nasa.gov/image-article/mercury-13/

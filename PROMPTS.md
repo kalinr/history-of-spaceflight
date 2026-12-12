@@ -66,3 +66,9 @@ Running log of the prompts that set direction for this project, newest last.
 ## 2026-12-12: To the present
 
 > Okay awesome. Can you just continue on until present day?
+
+---
+
+## 2026-12-12: Gap-filling pass
+
+> Can you go through the whole list, particularly the earlier years and poke around the internet and find any events we might have missed that meet our qualifications for entry and if you find any, you can add them

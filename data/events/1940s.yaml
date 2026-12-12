@@ -107,6 +107,35 @@
   verified: true
   notes: "Reached about 109 km; the canister parachuted down and was recovered. Harvard found no detectable radiation changes in the flies or seeds."
 
+- id: 1949-02-24-bumper-5
+  date: 1949-02-24
+  title: Bumper 5, a small rocket riding on a captured V-2, climbs 393 kilometers, higher than anything before
+  actors:
+    - country: US
+      org: Army / General Electric / Jet Propulsion Laboratory
+  craft: Bumper-WAC (V-2 with WAC Corporal upper stage)
+  categories: [first]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    Firing a second rocket from the top of the first more than doubled the old altitude
+    record. Staging is the trick every launch to orbit still depends on.
+  moments:
+    - "Radar tracked the flight, but it took more than a year to find the smashed wreckage in the New Mexico desert."
+  sources:
+    - title: NASA, 75 Years Ago, First Launch of a Two-Stage Rocket
+      url: https://www.nasa.gov/history/75-years-ago-first-launch-of-a-two-stage-rocket/
+    - title: NASA, First Human-Made Object to Enter Space (image article)
+      url: https://www.nasa.gov/image-article/first-human-made-object-enter-space/
+    - title: White Sands Missile Range Museum, The V-2 Program, Operation Backfire to the Hermes Project
+      url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/6/
+  verified: true
+  notes: >-
+    Added 2026-12-12. NASA's image caption calls it the "first human-made object to enter
+    space", which conflicts with the 1944 V-2 MW 18014 (about 175 km), so this entry claims
+    only the altitude record and staging. Top speed 5,150 mph. The often-repeated idea that
+    "WAC" stood for Women's Army Corps is disputed, so it isn't used.
+
 - id: 1949-06-14-albert-ii
   date: 1949-06-14
   title: Albert II becomes the first monkey in space

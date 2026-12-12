@@ -1,6 +1,35 @@
 # Prologue: events before 1945. Every event here carries `prologue: true`, so the
 # timeline can be built with or without it (scripts/build_text.py --no-prologue).
 
+- id: 1865-verne-from-the-earth-to-the-moon
+  date: 1865-01-01
+  date_precision: year
+  prologue: true
+  title: Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida
+  actors:
+    - country: FR
+  people: [Jules Verne]
+  categories: [culture, idea]
+  threads: [dreamers]
+  tier: 2
+  why_it_matters: >-
+    Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really
+    be done, all drew inspiration from Verne. His giant cannon would have crushed its
+    passengers, but the dream outlived the physics.
+  moments:
+    - "Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad."
+    - "He correctly guessed that his travelers would float weightless on the way."
+  sources:
+    - title: Smithsonian National Air and Space Museum, Pioneers of Flight, Rockets and the Dream of Spaceflight
+      url: https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight
+    - title: NASA, Rockets Educator Guide, A Pictorial History of Rockets
+      url: https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf
+  verified: true
+  notes: >-
+    Added 2026-12-12 in the gap-filling pass. Year precision only; the exact publication
+    month wasn't checked. The Columbiad/Columbia parallel is NASA's observation, not a
+    claim that Apollo 11's ship was named for Verne's cannon.
+
 - id: 1903-tsiolkovsky-rocket-equation
   date: 1903-01-01
   date_precision: year
@@ -32,6 +61,34 @@
   verified: true
   notes: "His 1903 work was published the same year the Wright brothers first flew."
 
+- id: 1923-oberth-rocket-into-interplanetary-space
+  date: 1923-01-01
+  date_precision: year
+  prologue: true
+  title: Hermann Oberth publishes "The Rocket into Interplanetary Space"
+  actors:
+    - country: DE
+  people: [Hermann Oberth, Wernher von Braun]
+  categories: [idea]
+  threads: [dreamers]
+  tier: 2
+  why_it_matters: >-
+    His university rejected the work as too speculative, so he turned it into a book. It
+    showed that liquid-fueled rockets could carry people to space, and it set off the
+    rocket clubs where a teenage Wernher von Braun got his start.
+  moments:
+    - "Oberth reached his conclusions without drawing on Tsiolkovsky or Goddard. Three men in three countries had found the same road to space on their own."
+    - "In 1930 he demonstrated a liquid-fuel rocket engine in Berlin. Standing near him in the photograph is an 18-year-old Wernher von Braun."
+  sources:
+    - title: NASA, Rockets Educator Guide, A Pictorial History of Rockets
+      url: https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf
+    - title: Smithsonian National Air and Space Museum, Early Rocket Societies
+      url: https://airandspace.si.edu/stories/editorial/early-rocket-societies
+    - title: DLR, History of space research in Germany (timeline)
+      url: https://www.dlr.de/en/dlr/about-us/history-of-dlr/timeline-of-important-events
+  verified: true
+  notes: "Added 2026-12-12. Oberth was born in Transylvania (then Austria-Hungary, later Romania) and later took German citizenship; the book was published in Germany."
+
 - id: 1926-03-16-goddard-first-liquid-rocket
   date: 1926-03-16
   prologue: true
@@ -62,6 +119,101 @@
     Massachusetts. His wife Esther photographed and filmed much of his work. Human detail
     for the full entry: a 1920 New York Times editorial ridiculed him; the Times printed
     "A Correction" on 17 July 1969, the day after Apollo 11 launched.
+
+- id: 1929-10-15-frau-im-mond-countdown
+  date: 1929-10-15
+  prologue: true
+  title: Fritz Lang's film "Woman in the Moon" invents the launch countdown
+  actors:
+    - country: DE
+      org: UFA
+  people: [Fritz Lang, Hermann Oberth]
+  categories: [culture]
+  threads: [dreamers]
+  tier: 3
+  why_it_matters: >-
+    To build suspense before his movie rocket lifted off, Lang counted backward to zero on
+    screen. Every real launch since has done the same.
+  moments:
+    - "Lang explained that if you count up, the audience doesn't know when the rocket will go; count down to zero and they do."
+    - "The studio paid Hermann Oberth, the film's adviser, to build a real rocket to launch at the premiere as a publicity stunt. It wasn't ready in time."
+  sources:
+    - title: DLR, History of space research in Germany (timeline)
+      url: https://www.dlr.de/en/dlr/about-us/history-of-dlr/timeline-of-important-events
+    - title: DLR, COUNTDOWN magazine (on the origin of the name)
+      url: https://www.dlr.de/en/ar/multimedia/publications/countdown-magazine
+    - title: DLR, History of German Space Flight (2010 brochure)
+      url: https://www.dlr.de/en/media/publications/brochures/history-of-german-spaceflight/@@download/file
+    - title: WDR ZeitZeichen, Die Erfindung des Countdowns am 15.10.1929 (in German)
+      url: https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-die-erfindung-des-countdowns-am--100.html
+    - title: TCM, Woman in the Moon (Lang's 1965 explanation to Peter Bogdanovich)
+      url: https://www.tcm.com/articles/1518096/woman-in-the-moon
+  verified: true
+  notes: "Added 2026-12-12. Premiere date from WDR. DLR calls it the first countdown anywhere."
+
+- id: 1933-08-17-gird-09
+  date: 1933-08-17
+  prologue: true
+  title: The Soviet Union's first liquid-fueled rocket flies, launched by Sergei Korolev's amateur group
+  actors:
+    - country: USSR
+      org: GIRD (Group for the Study of Reactive Motion)
+  craft: GIRD-09
+  people: [Mikhail Tikhonravov, Sergei Korolev, Friedrich Tsander]
+  categories: [first]
+  threads: [dreamers]
+  tier: 3
+  why_it_matters: >-
+    Young enthusiasts raced their rocket to a forest outside Moscow in a rented truck before
+    its liquid oxygen boiled away, and it climbed about 400 meters. Twenty-four years later
+    their leader, Sergei Korolev, launched Sputnik.
+  moments:
+    - "The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: \"Examination passed.\""
+    - "Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team."
+    - "The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier."
+  sources:
+    - title: Smithsonian Air & Space, The Man Behind the Curtain (Asif Siddiqi, 2007)
+      url: https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/
+    - title: Smithsonian National Air and Space Museum, Early Rocket Societies
+      url: https://airandspace.si.edu/stories/editorial/early-rocket-societies
+  verified: true
+  notes: "Added 2026-12-12. Height given as about 1,300 ft. Seven years after Goddard's first liquid-fueled rocket."
+
+- id: 1938-06-27-korolev-arrested
+  date: 1938-06-27
+  date_note: "Siddiqi gives 27 June 1938; ESA's biography gives 7 June."
+  prologue: true
+  title: Sergei Korolev is arrested in Stalin's purges and sent to the Gulag
+  actors:
+    - country: USSR
+  people: [Sergei Korolev, Kseniia Koroleva, Valentin Glushko, Andrei Tupolev]
+  categories: [turning-point]
+  threads: [hard-truths]
+  tier: 2
+  why_it_matters: >-
+    Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was
+    sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken
+    jaw and teeth lost to scurvy, and asked his family never to ask him about it.
+  moments:
+    - "The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight."
+    - "He was pulled out of the camps because Andrei Tupolev, a famous aircraft designer also in prison, asked for him for a prison design bureau."
+    - "His daughter recalled that on his first night home he told the adults everything once, then said never to ask him again."
+  sources:
+    - title: Asif Siddiqi, The Rockets' Red Glare, Technology and Culture 44:3 (2003)
+      url: https://doi.org/10.1353/tech.2003.0133
+    - title: NASA, Sputnik Biographies, Sergei P. Korolev
+      url: https://www.nasa.gov/history/sputnik/korolev.html
+    - title: ESA, Sergei Korolev, Father of the Soviet Union's success in space
+      url: https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space
+    - title: BBC News, The man who mined the stars (2007)
+      url: http://news.bbc.co.uk/2/hi/europe/6255475.stm
+  verified: true
+  notes: >-
+    Added 2026-12-12. Siddiqi: Moscow prisons Jun 1938 to Aug 1939, Kolyma gold mines Aug to
+    Dec 1939, then prison design bureaus; freed July 1944. ESA says Glushko's testimony led
+    to the arrest. The 1966 entry mentions the arrest only in notes; this entry tells it.
+    BBC's "set free in 1946" conflicts with Siddiqi's July 1944, so no release year is used
+    in the moments.
 
 - id: 1944-06-20-mw-18014-first-object-in-space
   date: 1944-06-20
