@@ -29,6 +29,6 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 
 ## Status
 
-Phase 1 (the verified text timeline) is under way: 168 events from 1903 through the end of 1989. See [`docs/PLAN.md`](docs/PLAN.md).
+Phase 1 (the verified text timeline) is under way: 208 events from 1903 through the end of 1999. See [`docs/PLAN.md`](docs/PLAN.md).
 
 To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), or `--check` to validate only.

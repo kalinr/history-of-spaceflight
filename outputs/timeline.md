@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-168 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+208 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -1440,3 +1440,435 @@ Twelve years after launch, with its pictures taking four hours to reach home, it
 - Ed Stone called Triton a bookend: the planetary journey had begun with volcanoes on Io ten years earlier, and ended with geysers on the coldest world it found.
 
 <sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/30-years-ago-voyager-2s-historic-neptune-flyby/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/25-years-after-neptune-reflections-on-voyager/) · [nasa.gov](https://www.nasa.gov/solar-system/30-years-ago-voyager-2s-historic-neptune-flyby/)</sub>
+
+## 1990s
+
+### 24 January 1990 · Japan · ISAS
+**Japan sends Hiten to the Moon, the third country to get there**
+
+The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
+
+- Hiten is named for a flying, music-playing angel from Buddhist art.
+- The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun.
+
+<sub>Threads: Opening space to everyone, New worlds · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/hiten.html) · [science.nasa.gov](https://science.nasa.gov/mission/hiten-hagoromo/) · [archive.org](https://web.archive.org/web/20130126122842/http:/solarsystem.nasa.gov/missions/profile.cfm?MCode=Hiten)</sub>
+
+### 14 February 1990 · United States · NASA / JPL
+**Voyager 1 looks back from 6 billion kilometers and photographs Earth as a pale blue dot**
+
+Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl Sagan, who had pushed for the picture for years, turned it into one of the most quoted reflections on what our planet is.
+
+> “That's here. That's home. That's us.” — Carl Sagan
+
+- Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.
+- The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun.
+- Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good.
+- Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable.
+
+<sub>Threads: Looking back at Earth, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/earth/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-celebrates-20-year-old-valentine-to-solar-system/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia23645-pale-blue-dot-revisited/)</sub>
+
+### 24 April 1990 · United States · NASA + European Space Agency
+**The Hubble Space Telescope reaches orbit, and two months later NASA admits its mirror is flawed**
+
+Discovery's crew set a telescope the size of a school bus above the blur of Earth's air. Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and Hubble became a national joke.
+
+- The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place.
+- Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released.
+- The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'
+
+<sub>Threads: Hard truths, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/impacts-and-benefits/comeback-story/)</sub>
+
+### 10 August 1990 · United States · NASA / JPL
+**Magellan reaches Venus and maps almost the whole planet through its clouds by radar**
+
+Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.
+
+- Magellan returned more data than all of NASA's earlier planetary missions put together.
+- For its last experiment, engineers set its solar panels at angles like the sails of a windmill to measure the air as it fell into Venus.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/magellan/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/magellan.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/magellan-scientists-discuss-venus-findings-and-future-explorations/)</sub>
+
+### 2 December 1990 · Japan · Tokyo Broadcasting System + Soviet Union
+**A Japanese TV reporter flies to Mir on a seat his network bought, the first journalist in space**
+
+Tokyo Broadcasting System paid the Soviet Union a reported $12 million to send its reporter Toyohiro Akiyama to Mir and broadcast the trip at home. He was also the first Japanese person in space.
+
+- A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: 'To smoke.'
+- Space sickness hit him hard in his first days aboard.
+- Home again, he described himself as a bundle of appetites, starting with beer and cigarettes.
+
+<sub>Threads: Opening space to everyone, Who gets to go · Sources: [upi.com](https://www.upi.com/Archives/1990/12/02/Soviets-launch-Japanese-reporter/9130660114000/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1990-12-11-mn-6334-story.html) · [nytimes.com](https://www.nytimes.com/2026/09/10/world/asia/toyohiro-akiyama-dead.html)</sub>
+
+### December 1990 · United States · NASA / JPL / Cornell University
+**Carl Sagan's team uses a passing spacecraft to test whether life on Earth can be detected from space**
+
+Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, methane that shouldn't last without something making it, a green pigment covering the land and radio signals no natural process produces. It became the control experiment for every search for life on another world.
+
+<sub>Threads: Looking back at Earth · Sources: [nature.com](https://www.nature.com/articles/365715a0) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20040112275)</sub>
+
+### 18 May 1991 · United Kingdom · Project Juno + Soviet Union
+**Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space**
+
+She heard "Astronaut wanted. No experience necessary" on her car radio and was chosen from about 13,000 applicants. When the private British funding fell through, a Soviet-owned bank in London stepped in and she flew anyway.
+
+- She was working as a chemist at Mars, the confectionery company, when she applied.
+- Mir's wake-up alarm sounded exactly like its emergency alarm.
+- When the hatch opened after landing, the first thing she noticed was the air: fresh, and full of the smell of flowers.
+- When some batteries failed after docking, cosmonaut Viktor Afanasyev just shrugged: they had thought that might happen.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno)</sub>
+
+### 25 March 1992 · Soviet Union + Russia
+**Sergei Krikalev lands after ten months on Mir, having left Earth from a country that no longer exists**
+
+He launched as a Soviet citizen in May 1991 and agreed to stay on when his relief flight was cut. While he circled Earth, the Soviet Union broke up, his hometown of Leningrad became St. Petersburg, and his capsule came down in a newly independent Kazakhstan.
+
+- The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed.
+- His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself.
+- Ham radio operators around the world chatted with him as he passed overhead.
+- The Los Angeles Times called him the Rip Van Winkle of the Space Age.
+
+<sub>Threads: Rivals to partners, Hard truths · Sources: [esa.int](https://www.esa.int/articles/sergei-konstantinovich-krikalev) · [archive.org](https://web.archive.org/web/2016/https://www.jsc.nasa.gov/Bios/htmlbios/krikalev.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1992-03-21-mn-4000-story.html) · [discovermagazine.com](https://www.discovermagazine.com/the-last-soviet-citizen-1492) · [bbc.com](https://www.bbc.com/mundo/noticias-59771544)</sub>
+
+### 23 April 1992 · United States · NASA
+**The COBE satellite finds the faint ripples in the Big Bang's afterglow that grew into galaxies**
+
+COBE found the afterglow of the Big Bang uneven by about ten parts per million, the seeds of every galaxy, ours included. Stephen Hawking called it the most important discovery of the century, if not of all time.
+
+- When John Mather first showed COBE's measurement of the afterglow in January 1990, more than a thousand astronomers rose in a standing ovation he hadn't seen coming.
+- The team sat on the ripple result for months, afraid of becoming the next cold fusion.
+- George Smoot told reporters that seeing the ripples was like seeing the face of God.
+
+<sub>Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf) · [www3.nasa.gov](https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/03oct06.html)</sub>
+
+### 12 September 1992 · United States · NASA + Japan · NASDA
+**Mae Jemison becomes the first African American woman in space**
+
+A physician and engineer who had applied after the Challenger disaster, Jemison opened her shifts aboard Endeavour with Uhura's line from Star Trek: "Hailing frequencies open."
+
+- She carried a photo of Bessie Coleman, the first African American woman to earn a pilot's license, and a flag of the Organization of African Unity.
+- LeVar Burton invited her onto Star Trek: The Next Generation, and she played a lieutenant in a 1993 episode.
+- The same flight carried Mamoru Mohri, the first Japanese astronaut on the shuttle, and Jan Davis and Mark Lee, the first married couple to fly in space together.
+
+<sub>Threads: Who gets to go, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-47/) · [prologue.blogs.archives.gov](https://prologue.blogs.archives.gov/2020/03/30/mae-jemison-first-black-woman-in-space/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/she-had-dream-mae-c-jemison-first-african-american-woman-space) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/aiming-for-the-stars/)</sub>
+
+### 16 November 1992 · Russia · Foundation for Social Inventions / TsSKB-Progress
+**A privately sponsored Russian capsule full of gifts splashes down off the coast of Washington State**
+
+A year after the Soviet Union fell, a Russian citizens' foundation paid for a spy-satellite capsule to circle Earth for a week loaded with gifts and messages for Americans. It was Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
+
+- Its organizer explained why a rocket was available for a goodwill stunt: Russia now had 'more rockets than eggs.'
+- A Russian navy ship, the Marshal Krylov, fished the capsule out of the Pacific and carried it into Seattle. It now sits in the Museum of Flight.
+
+<sub>Threads: Rivals to partners, Opening space to everyone · Sources: [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/40) · [museumofflight.org](https://www.museumofflight.org/exhibits-and-events/spacecraft/resurs-500-capsule) · [latimes.com](https://www.latimes.com/archives/la-xpm-1992-11-16-mn-496-story.html) · [upi.com](https://www.upi.com/Archives/1992/11/16/Promotional-Russian-space-flight-launched/2022721890000/) · [en.samspace.ru](https://en.samspace.ru/about/chronology_of_events/)</sub>
+
+### 8 April 1993 · United States · NASA
+**Ellen Ochoa becomes the first Hispanic woman in space**
+
+An engineer and co-inventor on optics patents, she flew on Discovery to study how the Sun's energy affects Earth's ozone layer. She later ran the Johnson Space Center.
+
+- A classically trained flutist, she brought her flute and played the Marine Corps Hymn for the crew, and some Vivaldi for herself.
+- NASA accepted her on her third try.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/people/ellen-ochoa/) · [nasa.gov](https://www.nasa.gov/image-article/dr-ellen-ochoa-flight-deck-of-shuttle-atlantis/) · [text-message.blogs.archives.gov](https://text-message.blogs.archives.gov/2021/06/10/ellen-ochoa/)</sub>
+
+### 2 December 1993 · United States · NASA + European Space Agency
+**Astronauts fix Hubble's eyesight in five spacewalks**
+
+In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like a pair of glasses, and a new main camera. The first sharp images turned a national joke into a scientific triumph.
+
+> “It's fixed beyond our wildest expectations.” — Ed Weiler, Hubble chief scientist
+
+- Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird.
+- Some of the correcting mirrors were the size of a nickel.
+- At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in.
+- In January 1994 Senator Mikulski, once Hubble's harshest critic, showed off the new pictures, declared the trouble with Hubble over, and had NASA's chief hold up her chart.
+
+<sub>Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter16.html)</sub>
+
+### 16 July 1994 · United States · NASA
+**Pieces of a broken comet slam into Jupiter, and the world watches**
+
+Over six days, 21 fragments of Comet Shoemaker–Levy 9 plunged into Jupiter while the newly repaired Hubble and the Galileo spacecraft watched. Seeing a planet get hit made "planetary defense" a serious idea, and Congress soon told NASA to find the big asteroids that could hit Earth.
+
+- Heidi Hammel, who led the Hubble imaging team, said the first picture hit her like a punch in the gut: astonishment, then elation. She barely slept that week.
+- Carolyn and Gene Shoemaker and David Levy found the comet in March 1993, already torn into a string of pieces.
+- Galileo, still on its way to Jupiter, had the only direct view of the impacts, which happened on the far side from Earth.
+
+<sub>Threads: New worlds, Gifts to Earth · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/how-historic-jupiter-comet-impact-led-to-planetary-defense/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/looking-back-at-the-jupiter-crash-20-years-later/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/comet_body.html)</sub>
+
+### 3 February 1995 · United States · NASA + Russia
+**Eileen Collins becomes the first woman to pilot a space shuttle, with seven of the Mercury 13 watching**
+
+More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 37 feet of Mir, a rehearsal for docking.
+
+> “We are one. We are human.” — Alexander Viktorenko, Mir commander, answering Discovery
+
+- The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.
+- With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.
+- Valeri Polyakov, then 13 months into his record stay, photographed Discovery from Mir's window.
+
+<sub>Threads: Who gets to go, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/image-article/mercury-13/) · [nasa.gov](https://www.nasa.gov/mission/sts-63/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/30-years-ago-sts-63-first-shuttle-and-mir-rendezvous-mission/) · [nasa.gov](https://www.nasa.gov/former-astronaut-eileen-collins/)</sub>
+
+### 22 March 1995 · Russia
+**Valeri Polyakov lands after 437 days in space, the longest single spaceflight ever**
+
+A doctor who volunteered to prove a human body could survive the trip to Mars, he lived on Mir for more than 14 months. Then he walked from the capsule to a chair to show he could.
+
+- Norman Thagard, who reached Mir as the stay was ending, said Polyakov looked like he could wrestle a bear.
+- Climbing out, he reportedly told an old friend: 'We can fly to Mars.'
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/mir/mir.htm) · [wired.com](https://www.wired.com/2010/03/0322cosmonaut-space-record/) · [nmspacemuseum.dca.nm.gov](https://nmspacemuseum.dca.nm.gov/inductee/valeri-vladimirovich-polyakov/)</sub>
+
+### 29 June 1995 · United States · NASA + Russia
+**Atlantis docks with Mir, and an American and a Russian shake hands in a hatchway again**
+
+Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dezhurov shook hands in the hatch. For the first time ten people were aboard one spacecraft, and the joined ships were the heaviest ever put in orbit.
+
+- It was the 100th American human spaceflight launch.
+- Gibson flew Atlantis in to within about an inch of its target point.
+- Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm) · [nasa.gov](https://www.nasa.gov/mission/sts-71/)</sub>
+
+### 6 October 1995 · Switzerland · Geneva Observatory + France · Haute-Provence Observatory
+**Astronomers announce the first planet found orbiting a star like the Sun**
+
+Michel Mayor and his student Didier Queloz found a giant planet whipping around the star 51 Pegasi every four days, closer than any theory said a planet like that could be. Thousands of other worlds have been found since.
+
+- When the strange wobble first showed up, Queloz, still a PhD student, thought their instrument was broken.
+- Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one.
+- Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics.
+
+<sub>Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/prizes/physics/2019/popular-information/) · [nobelprize.org](https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf) · [science.nasa.gov](https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/)</sub>
+
+### 7 December 1995 · United States · NASA / JPL
+**Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna**
+
+The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70% of the planned science.
+
+- The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays.
+- Engineers pulsed its motors more than 13,000 times trying to shake it loose.
+- The probe hit Jupiter's atmosphere at about 106,000 mph and braked at forces up to 230 times Earth's gravity.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf) · [nasa.gov](https://www.nasa.gov/image-article/july-1995-galileo-reached-jupiter/)</sub>
+
+### 15 January 1996 · United States · NASA / Space Telescope Science Institute
+**Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies**
+
+Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length, Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions of years ago. There is no empty sky.
+
+- Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.
+- Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubbles-deepest-view-of-the-universe-unveils-bewildering-galaxies-across-billions-of-years/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/) · [science.nasa.gov](https://science.nasa.gov/image-detail/full-wfpc2-mosaic-full-resolution/)</sub>
+
+### 15 February 1996 · China · China Academy of Launch Vehicle Technology
+**A Chinese rocket veers off course and crashes into a village seconds after launch *(disputed)***
+
+The first Long March 3B tipped over and hit the ground 22 seconds after liftoff, near a village outside the Xichang launch center. China reported six dead and 57 injured; outside estimates run far higher and have never been confirmed.
+
+- The village, Mayelin, later disappeared from the map. There is no memorial.
+- Two of the dead named afterward were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
+
+<sub>Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1)</sub>
+
+### 18 May 1996 · United States · X Prize Foundation
+**A $10 million prize is offered for the first private spaceship**
+
+Modeled on the prize Charles Lindbergh won for flying the Atlantic, the X Prize was announced under the Gateway Arch in St. Louis for the first private team to reach space twice in two weeks. Its founder didn't have the $10 million yet.
+
+- Peter Diamandis got the idea from a copy of Lindbergh's The Spirit of St. Louis, given to him by a friend to nudge him to finish his pilot's license.
+- Lindbergh's grandson Erik stood on stage with Buzz Aldrin and a crowd of astronauts.
+- The purse wasn't secured until 2001, when the Ansari family signed on. SpaceShipOne won it in 2004.
+
+<sub>Threads: Opening space to everyone, The dreamers · Sources: [archive.org](https://web.archive.org/web/20100728232727/http:/www.xprize.org/about/the-x-prize-heritage) · [huffpost.com](https://www.huffpost.com/entry/launching-commercial-spac_b_276645) · [xprize.org](https://www.xprize.org/competitions/ansari) · [nbcnews.com](https://www.nbcnews.com/id/wbna6248958)</sub>
+
+### 4 June 1996 · European Space Agency + France · CNES / Arianespace
+**Europe's new Ariane 5 breaks up 37 seconds into its first flight, undone by reused software**
+
+Guidance code borrowed from Ariane 4 tried to fit a number from the faster new rocket into a 16-bit space, crashed, and fed nonsense to the steering. The lesson every software engineer learns from it: test with the real flight's numbers.
+
+- The calculation that failed served no purpose after liftoff. It was left running for convenience.
+- The backup guidance computer ran the same code and had failed the same way 72 milliseconds earlier.
+- No test had run the system against Ariane 5's actual flight path.
+
+<sub>Threads: Hard truths · Sources: [esamultimedia.esa.int](https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf) · [sci.esa.int](https://sci.esa.int/web/cluster/-/38889-ariane-501-report-by-board-of-inquiry)</sub>
+
+### 7 August 1996 · United States · NASA Johnson Space Center / Stanford University
+**NASA scientists announce possible signs of ancient life in a meteorite from Mars *(disputed)***
+
+David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock that might have been left by bacteria. Most scientists came to doubt it, but the claim revived the search for life on Mars.
+
+> “Today, rock 84001 speaks to us across all those billions of years” — President Bill Clinton
+
+- Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993.
+
+<sub>Threads: New worlds · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/1996/96-160.txt) · [sciencefocus.com](https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf)</sub>
+
+### 26 September 1996 · United States · NASA + Russia
+**Shannon Lucid comes home after six months on Mir, an American record**
+
+A biochemist, she spent 188 days in space, the longest of any American or any woman at the time, and walked off the shuttle on her own legs. Every Sunday she shared Jell-O with her two Russian crewmates.
+
+- Her daughter kept her supplied with books, and one ended on a cliffhanger with no second volume aboard. Her emails home made playful threats about it.
+- She read Dickens on Mir and admitted she missed M&Ms.
+
+<sub>Threads: Who gets to go, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa2/nasa2.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/lucid-letters/letter1.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts79/sts-79.htm)</sub>
+
+### 24 February 1997 · Russia + United States · NASA
+**Fire breaks out aboard Mir**
+
+An oxygen-generating canister burst into flame with six people aboard, filling the station with smoke and cutting off the way to one of the two Soyuz escape ships.
+
+- Valery Korzun fought the flames while American Jerry Linenger held on to him.
+
+<sub>Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-fire-aboard-space-station-mir/)</sub>
+
+### 21 April 1997 · United States · Celestis
+**The first memorial spaceflight carries the ashes of Gene Roddenberry, Timothy Leary and 22 others into orbit**
+
+A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized capsules, each holding a quarter-ounce of ashes. They circled Earth for five years before burning up in 2002.
+
+- Among them were Gerard O'Neill, who dreamed of space colonies, and rocket engineer Krafft Ehricke.
+- Roddenberry's ashes had already flown once, tucked aboard a shuttle by an astronaut in 1992.
+
+<sub>Threads: The dreamers · Sources: [celestis.com](https://www.celestis.com/launch-schedule/founders-flight/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1997-04-22-me-51241-story.html)</sub>
+
+### 25 June 1997 · Russia + United States · NASA
+**A cargo ship crashes into Mir, punching a hole in the station**
+
+Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on a TV screen, when it smashed into the Spektr module and air began to hiss out. Sasha Lazutkin and Michael Foale cut cables and sealed the hatch, saving the station.
+
+> “Michael, get in the escape ship!” — Aleksandr Lazutkin, as the Progress closed in
+
+- Lazutkin said the approaching Progress looked like a shark.
+- With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars.
+- Shannon Lucid's books, left behind for later crews, were sealed inside Spektr.
+
+<sub>Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf)</sub>
+
+### 4 July 1997 · United States · NASA / JPL
+**Mars Pathfinder bounces onto Mars on airbags and sends out the first rover**
+
+Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.
+
+- Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom.
+- The lander was renamed the Carl Sagan Memorial Station; Sagan had died months before.
+- On 7 July the mission's websites logged about 80 million hits, a record for the young web.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/)</sub>
+
+### 15 October 1997 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
+**Cassini and its Huygens probe launch for Saturn, carrying 616,400 signatures from Earth**
+
+The American, European and Italian mission would orbit Saturn for 13 years and land a probe on its moon Titan. Aboard was a disc of signatures sent by people in 81 countries.
+
+- The disc also carries the signatures of Jean-Dominique Cassini and Christiaan Huygens, copied from letters they wrote in the 1680s and 1690.
+- Volunteers spent a year and a half scanning the postcards and letters by hand.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/) · [nasa.gov](https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/cassini-huygens/)</sub>
+
+### 19 November 1997 · United States · NASA
+**Kalpana Chawla becomes the first Indian-born woman in space**
+
+An aerospace engineer and pilot from Karnal who came to the US for graduate school, she ran Columbia's robotic arm. She died aboard Columbia on its final flight in 2003.
+
+- India's prime minister, I. K. Gujral, called her in orbit to say how proud the country was.
+- She held licenses to fly airplanes, seaplanes and gliders, and loved flying aerobatics.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2020/09/chawla_kalpana.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/kalpana-chawla)</sub>
+
+### 25 June 1998 · European Space Agency + United States · NASA
+**The Sun-watching SOHO spacecraft goes silent, and is found again by radar a month later**
+
+A chain of operator mistakes sent the observatory spinning out of control, until the giant Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen fuel, pointed it back at the Sun and brought every instrument back to life.
+
+- The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear.
+- When all three of its gyroscopes later failed, engineers wrote new software so it could fly without them, a first for a spacecraft of its kind.
+
+<sub>Threads: Machines that outlived their missions · Sources: [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1998-soho-is-pointing-at-the-sun-again) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/newsroom/oldesapr/press35.html) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/)</sub>
+
+### 29 October 1998 · United States · NASA + European Space Agency + Japan · NASDA
+**John Glenn flies to space again, at 77**
+
+Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery as a test subject for research on aging, then the oldest person ever to fly in space.
+
+- At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn,' on NASA TV. The crew couldn't hear him.
+- The same crew included Pedro Duque, the first Spaniard in space, and Japan's Chiaki Mukai on her second flight.
+- About 250,000 people came to watch the launch.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-95-john-glenn-returns-to-space/) · [cbsnews.com](https://www.cbsnews.com/network/news/space/STS-95_Archive.txt)</sub>
+
+### 20 November 1998 · Russia · Khrunichev / Russian Space Agency + United States · NASA
+**Zarya, the first piece of the International Space Station, launches from Kazakhstan**
+
+A Russian Proton rocket lifted the first module of a station built by the two old rivals together. President Reagan had proposed an American station in 1984; President Clinton invited Russia aboard in 1993.
+
+- Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/) · [nasa.gov](https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/)</sub>
+
+### 4 December 1998 · United States · NASA + Russia
+**Endeavour carries up the American module Unity and joins it to Zarya**
+
+Built thousands of miles apart and never fitted together on Earth, the two modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by side, so that no one could claim to be first.
+
+- Cabana said an international crew should enter as an international crew.
+- Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-sts-88-adds-unity-to-iss/) · [nasa.gov](https://www.nasa.gov/mission/sts-88/) · [nasa.gov](https://www.nasa.gov/humans-in-space/nasa-celebrates-20th-anniversary-of-historic-space-station-mission/)</sub>
+
+### 17 May 1999 · United States · University of California, Berkeley
+**SETI@home turns millions of home computers into a search for alien signals**
+
+A free screensaver sifted radio data from the Arecibo telescope whenever a computer sat idle. The team hoped for 50,000 volunteers and had a million within months; more than 5 million people took part over 21 years.
+
+- Within months of launch, the volunteers together were running about twice as fast as the best supercomputer of the day.
+- No alien signal turned up, but in 2025 the team was rechecking its 100 best candidates with China's giant FAST telescope.
+
+<sub>Threads: The dreamers, Opening space to everyone · Sources: [newsarchive.berkeley.edu](https://newsarchive.berkeley.edu/news/media/releases/2009/05/19_setianniv.shtml) · [news.berkeley.edu](https://news.berkeley.edu/2026/01/12/for-21-years-enthusiasts-used-their-home-computers-to-search-for-et-uc-berkeley-scientists-are-homing-in-on-100-signals-they-found/) · [wired.com](https://www.wired.com/story/setihome-is-over-but-the-search-for-alien-life-continues/)</sub>
+
+### 23 July 1999 · United States · NASA + France · CNES
+**Eileen Collins becomes the first woman to command a space shuttle, launching the Chandra X-ray Observatory**
+
+Columbia carried the heaviest payload any shuttle ever launched: Chandra, an X-ray telescope named for astrophysicist Subrahmanyan Chandrasekhar. Built for five years, it was still working more than 25 years later.
+
+- Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'
+- Collins invited women who had flown in World War II and members of the Mercury 13 to her launches.
+- First Lady Hillary Clinton announced Collins as commander.
+- Chandra's name came from a contest that drew 6,000 entries from all 50 states and 61 countries.
+
+<sub>Threads: Who gets to go, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-93-launch-of-the-chandra-x-ray-observatory/) · [nasa.gov](https://www.nasa.gov/mission/sts-93/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-pilot-and-commander/) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/28jan99.html) · [chandra.si.edu](https://chandra.si.edu/about/deployment.html)</sub>
+
+### 31 July 1999 · United States · NASA
+**Lunar Prospector crashes into the Moon carrying the ashes of Gene Shoemaker**
+
+The geologist who trained the Apollo astronauts had longed to go to the Moon himself but was ruled out on medical grounds. When the spacecraft ended its mission in a crater near the lunar south pole, a capsule of his ashes went with it.
+
+- He once said that not going to the Moon to hit it with his own hammer was the biggest disappointment of his life.
+- Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: 'cut him out in little stars.'
+- His widow, Carolyn, said that when she looked at the Moon she would wave and ask how Gene was doing.
+
+<sub>Threads: The dreamers, The fallen · Sources: [archive.org](https://web.archive.org/web/20100603034457/http:/www2.jpl.nasa.gov/sl9/news82.html) · [science.nasa.gov](https://science.nasa.gov/people/carolyn-shoemaker/) · [ciclops.org](https://ciclops.org/public/tribute.html) · [nasonline.org](https://www.nasonline.org/wp-content/uploads/2024/06/shoemaker-eugene.pdf)</sub>
+
+### 23 September 1999 · United States · NASA / JPL / Lockheed Martin
+**Mars Climate Orbiter is lost because one team used pounds and another used newtons**
+
+Ground software reported thruster force in English units while the navigators assumed metric, so small errors piled up for months and the spacecraft flew far too low into the Martian atmosphere. Navigators had noticed the drift but raised it only informally.
+
+> “The problem here was not the error” — Ed Weiler, NASA associate administrator for space science
+
+- The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.
+- Ten weeks later its sister craft, Mars Polar Lander, was lost too.
+
+<sub>Threads: Hard truths · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/) · [llis.nasa.gov](https://llis.nasa.gov/lesson/641) · [llis.nasa.gov](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)</sub>
+
+### 20 November 1999 · China · China Manned Space Engineering
+**China flies its first Shenzhou spacecraft, uncrewed, on a 21-hour test**
+
+Seven years after China approved a three-step plan to fly people, build a space lab and then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in Inner Mongolia the next morning.
+
+- President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'
+
+<sub>Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html)</sub>

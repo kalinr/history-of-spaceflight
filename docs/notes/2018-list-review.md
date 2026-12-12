@@ -19,7 +19,7 @@ First pass over `data/original-2018.txt`, done from Claude's own knowledge on 20
 | L42 | 14 Sept 1968 Zond 5 | Launched 14 Sept, looped the Moon 18 Sept, came home 21 Sept. "Wine flies" = fruit flies. First living things to circle the Moon and return. |
 | L54 | Apollo 13, 14 April 1970 | The explosion was 13 Apr in US time (14 Apr UTC). Crew splashed down 17 Apr. Pick one convention and stick to it (see SCHEMA). |
 | L64 | 6 Nov 1973 Pioneer 10 photographs Jupiter | Closest approach was 3–4 Dec 1973. 6 Nov may be when imaging began. Last signal Jan 2003. |
-| L76 | 16 Nov 1992 "first private rocket launch" | Couldn't place this one from memory. Conflicts with Conestoga I (9 Sept 1982), usually called the first privately funded rocket to reach space. Verify or replace. |
+| L76 | 16 Nov 1992 "first private rocket launch" | Couldn't place this one from memory. Conflicts with Conestoga I (9 Sept 1982), usually called the first privately funded rocket to reach space. Verify or replace. **Resolved 2026-12-12:** it was "Europe–America 500," a privately sponsored Russian goodwill flight whose Resurs-500 capsule of gifts splashed down off Washington State. Kept as a tier 3 entry with corrected wording. |
 | L90 | SpaceX founded 6 May 2002 | Sources disagree (March vs May 2002). Verify. |
 | L93 | Spirit "continues working 5 years" | Last contact March 2010, so about 6 years. |
 | L94 | Opportunity "still in operation after 14 years" | Last contact June 2018, mission declared over Feb 2019. Nearly 15 years, and it drove farther than a marathon. |

@@ -68,6 +68,18 @@ AF:
 NL:
   name: Netherlands
   emoji: "🇳🇱"
+CH:
+  name: Switzerland
+  emoji: "🇨🇭"
+IT:
+  name: Italy
+  emoji: "🇮🇹"
+ES:
+  name: Spain
+  emoji: "🇪🇸"
+KZ:
+  name: Kazakhstan
+  emoji: "🇰🇿"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag
