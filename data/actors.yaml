@@ -89,6 +89,15 @@ NZ:
 ZA:
   name: South Africa
   emoji: "🇿🇦"
+DE:
+  name: Germany
+  emoji: "🇩🇪"
+LU:
+  name: Luxembourg
+  emoji: "🇱🇺"
+BD:
+  name: Bangladesh
+  emoji: "🇧🇩"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

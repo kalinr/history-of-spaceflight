@@ -1,0 +1,996 @@
+# 2010–2019. Written to the tightened voice rules (VISION.md). Over-collected on purpose
+# (Kalin, 2026-12-12): tier 3 entries are the first candidates for the polish-pass cuts.
+# Cut per Decision 4 (see docs/notes/cuts.md): L110 Mars One, L127 ULA/Bigelow lunar
+# habitat, L128 Gateway Spaceport Foundation. Merges are noted in each entry.
+
+- id: 2010-06-13-hayabusa-returns
+  date: 2010-06-13
+  title: Japan's battered Hayabusa brings home the first sample from an asteroid
+  actors:
+    - country: JP
+      org: JAXA / ISAS
+  craft: Hayabusa
+  people: [Jun'ichiro Kawaguchi, Hitoshi Kuninaka]
+  categories: [first, science]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    After seven years, a fuel leak, two months of lost contact and the failure of every ion
+    engine but parts of two, Hayabusa dropped its capsule over the Australian desert and
+    burned up behind it like a shooting star. Inside were about 1,500 grains of the
+    asteroid Itokawa.
+  moments:
+    - "Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff."
+    - "With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran."
+    - "Just before the end, Hayabusa turned its camera back and sent a final picture of Earth."
+  sources:
+    - title: ISAS, Welcome back HAYABUSA to Earth (2010)
+      url: https://www.isas.jaxa.jp/e/topics/2010/0614.shtml
+    - title: JAXA Today No. 3, Particles brought back from asteroid Itokawa (interview with Kawaguchi)
+      url: https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf
+    - title: JAXA, Hayabusa's engine turned our hopes into reality (interview with Kuninaka)
+      url: https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html
+  verified: true
+  date_note: "Capsule released 7:51 p.m. JST, reentry 10:51 p.m. JST, 13 June 2010. Particles confirmed as Itokawa's on 16 Nov 2010."
+  notes: >-
+    Launched May 2003; touched Itokawa Nov 2005. The 2018 review asked for this as a
+    headline. Kawaguchi's mission scoring reached its 500-point maximum only when the grains
+    were confirmed.
+
+- id: 2010-12-08-dragon-first-orbit
+  date: 2010-12-08
+  from_2018: L108
+  title: SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit
+  actors:
+    - country: US
+      org: SpaceX / NASA COTS
+  craft: Falcon 9 / Dragon (COTS Demo Flight 1)
+  people: [Elon Musk]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Dragon circled the planet twice and splashed down in the Pacific, a feat only six
+    government space agencies had managed before. It was the first test flight under NASA's
+    commercial cargo program.
+  moments:
+    - "Musk teased a 'humorous secret payload' he would reveal only if the flight worked. It was a wheel of Le Brouère cheese, a tribute to Monty Python's cheese shop sketch."
+  sources:
+    - title: collectSPACE, Say cheese! SpaceX all smiles over historic spacecraft recovery (2010)
+      url: https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html
+    - title: Spaceflight Now, 'Top secret' payload packed inside Dragon (2010)
+      url: https://www.spaceflightnow.com/falcon9/002/cheese/
+    - title: CBS Sacramento / AP, SpaceX test rocket's secret payload, wheel of cheese (2010)
+      url: https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/
+  verified: true
+
+- id: 2011-07-21-last-shuttle-flight
+  date: 2011-07-21
+  from_2018: L109
+  title: Atlantis lands for the last time, ending 30 years of space shuttle flights
+  actors:
+    - country: US
+      org: NASA
+  craft: Space shuttle Atlantis (STS-135)
+  people: [Chris Ferguson, Doug Hurley, Sandra Magnus, Rex Walheim]
+  categories: [human-spaceflight, turning-point]
+  threads: [machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    The final crew, just four veterans, stocked the space station with a year of supplies
+    and glided home before dawn. For the next nine years, the only way for anyone to reach
+    the station was a Russian Soyuz.
+  moments:
+    - "They left a small American flag on the station's hatch, one that had flown on the first shuttle mission. It was to stay until the next crew launched from US soil came to take it home."
+    - "Nine years later, Doug Hurley, Atlantis's pilot, floated through that hatch on SpaceX's Crew Dragon and collected it."
+    - "On the runway Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey."
+  sources:
+    - title: NASA, STS-135, The Final Voyage
+      url: https://www.nasa.gov/missions/space-shuttle/sts-135/sts-135-the-final-voyage/
+    - title: NASA History, 10 Years Ago, STS-135, the space shuttle's grand finale
+      url: https://www.nasa.gov/history/10-years-ago-sts-135-the-space-shuttles-grand-finale/
+    - title: NASA History, Flag Day 2020, one small American flag's incredible journey
+      url: https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/
+  verified: true
+  date_note: "Launched 8 July 2011; wheels stopped at 5:57:54 a.m. EDT on 21 July."
+  notes: >-
+    Corrects the 2018 wording ("134th"): STS-135 was the 135th and final shuttle mission. "The
+    only way ... was a Russian Soyuz" holds for crews; cargo also flew on Russian, European,
+    Japanese and (from 2012) commercial ships.
+
+- id: 2012-05-25-dragon-reaches-iss
+  date: 2012-05-25
+  from_2018: L111
+  title: Dragon becomes the first commercial spacecraft to reach the space station
+  actors:
+    - country: US
+      org: SpaceX / NASA
+  craft: Dragon (COTS 2/3)
+  people: [Don Pettit, André Kuipers]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the
+    station and was caught by its robotic arm. Supply runs to orbit were becoming something
+    NASA could buy.
+  moments:
+    - "Grabbing it with the arm, Don Pettit radioed: 'looks like we've got us a dragon by the tail.'"
+    - "He joked that the simulation had gone really well, and they were ready to do it for real."
+  sources:
+    - title: CBS News, SpaceX cargo ship captured by space station (2012)
+      url: https://www.cbsnews.com/network/news/space/home/spacenews/files/spacex_cots2_berthing.html
+    - title: The Planetary Society, Dragon makes history, berths with ISS (2012)
+      url: https://www.planetary.org/articles/dragon-makes-history-berths
+  verified: true
+  notes: "Launched 22 May 2012; captured 9:56 a.m. EDT and berthed 12:02 p.m. on 25 May."
+
+- id: 2012-06-16-liu-yang
+  date: 2012-06-16
+  title: Liu Yang becomes the first Chinese woman in space, on China's first crewed docking
+  actors:
+    - country: CN
+      org: China Manned Space Engineering
+  craft: Shenzhou 9 / Tiangong-1
+  people: [Liu Yang, Jing Haipeng, Liu Wang]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 3
+  why_it_matters: >-
+    A military transport pilot with 1,680 flying hours, she flew with two crewmates to
+    China's first small space lab, Tiangong-1, on the country's first crewed docking
+    mission.
+  sources:
+    - title: China Manned Space, Liu Yang
+      url: https://www.cmse.gov.cn/col/col113/index.html
+  verified: true
+  notes: >-
+    Add an independent source (BBC, 16 June 2012). Launched 49 years to the day after
+    Valentina Tereshkova (via Wikipedia; confirm before using). She flew again on Shenzhou 14
+    (2022). No human moment yet.
+
+- id: 2012-08-05-curiosity-lands
+  date: 2012-08-05
+  title: NASA lowers the car-sized Curiosity rover onto Mars on cables from a rocket-powered crane
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Mars Science Laboratory / Curiosity
+  people: [Adam Steltzner, Al Chen, Charles Elachi]
+  categories: [science]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    The landing looked crazy even to its designers: a hovering rocket stage winched the
+    one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity
+    went on to find that Gale Crater once held a lake where microbes could have lived.
+  moments:
+    - "The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth."
+    - "An hour and a half before landing, JPL's director stepped outside, looked up at Mars and whispered that it was going to have a visitor."
+    - "Entry, descent and landing lead Adam Steltzner said he would be forever satisfied if this was the greatest thing he was ever given to do."
+  sources:
+    - title: NASA JPL, NASA lands car-size rover beside Martian mountain (2012)
+      url: https://www.jpl.nasa.gov/news/nasa-lands-car-size-rover-beside-martian-mountain/
+    - title: NASA JPL Universe, Touchdown! (2012)
+      url: https://www.jpl.nasa.gov/universe/archive/un1208.pdf
+    - title: NASA JPL, Curiosity's seven minutes of terror (video transcript, 2012)
+      url: https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/
+  verified: true
+  date_note: "10:32 p.m. PDT on 5 Aug 2012 (6 Aug UTC)."
+  notes: >-
+    The "ancient lake" finding (announced 2013, from the Yellowknife Bay mudstone) needs its
+    own NASA source before publishing; candidate: JPL release "NASA rover finds conditions
+    once suited for ancient life on Mars" (12 Mar 2013). Still driving in 2026.
+
+- id: 2012-08-25-voyager-1-interstellar
+  date: 2012-08-25
+  title: Voyager 1 leaves the Sun's bubble and becomes the first human-made object in interstellar space
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Voyager 1
+  people: [Ed Stone, Don Gurnett]
+  categories: [first, science]
+  threads: [machines-that-outlived-their-missions, new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying
+    the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
+  quote:
+    text: "'Are we there yet?' Yes, we are."
+    speaker: Ed Stone, Voyager project scientist
+    source: NASA JPL (2013)
+  moments:
+    - "Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer."
+    - "Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations."
+  sources:
+    - title: NASA JPL, NASA spacecraft embarks on historic journey into interstellar space (2013)
+      url: https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/
+    - title: NASA Science, Voyager interstellar mission
+      url: https://science.nasa.gov/mission/voyager/interstellar-mission/
+    - title: NASA Science, Questions and answers with Dr. Ed Stone
+      url: https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/
+  verified: true
+  date_note: "Crossing dated 25 Aug 2012; announced 12 Sept 2013 after the plasma data came in."
+
+- id: 2013-05-12-hadfield-space-oddity
+  date: 2013-05-12
+  title: Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch
+  actors:
+    - country: CA
+      org: Canadian Space Agency
+  craft: International Space Station (Expedition 35)
+  people: [Chris Hadfield, David Bowie]
+  categories: [culture]
+  threads: [dreamers, looking-back-at-earth]
+  tier: 2
+  why_it_matters: >-
+    On his last days as the station's first Canadian commander, Hadfield floated through the
+    modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of
+    tweeted photos and kitchen experiments had already made him the most public astronaut
+    of his time.
+  moments:
+    - "Bowie called it possibly the most poignant version of the song ever created."
+  sources:
+    - title: The Guardian, Chris Hadfield, astronaut, troubadour, tweeter and a true Space Oddity (2013)
+      url: https://www.theguardian.com/science/2013/may/13/chris-hadfield-international-space-station
+    - title: Canadian Aviation Hall of Fame, Chris Hadfield biography
+      url: https://cahf.ca/wp-content/uploads/2023/01/C.-Hadfield-Biography-April-2022.pdf
+  verified: true
+  notes: >-
+    Viewed more than 75 million times (speaker biography; find a neutral count). Posted 12 May
+    2013, the day before he left the station. "Most public astronaut" paraphrases the
+    Guardian's framing; soften if challenged.
+
+- id: 2013-07-19-day-the-earth-smiled
+  date: 2013-07-19
+  title: Cassini photographs Earth from Saturn while people around the world wave back
+  actors:
+    - country: US
+      org: NASA / JPL
+    - country: ESA
+    - country: IT
+      org: Italian Space Agency
+  craft: Cassini
+  people: [Carolyn Porco]
+  categories: [earth-observation, culture]
+  threads: [looking-back-at-earth]
+  tier: 2
+  why_it_matters: >-
+    Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale dot
+    beneath the rings, with the Moon beside it. For the first time, the people being
+    photographed from that far away knew it was happening.
+  moments:
+    - "Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile."
+  sources:
+    - title: NASA JPL, PIA17172, The Day the Earth Smiled (2013)
+      url: https://www.jpl.nasa.gov/images/pia17172-the-day-the-earth-smiled/
+    - title: Carolyn Porco, The Day the Earth Smiled, about
+      url: https://thedaytheearthsmiled.com/info.php
+  verified: true
+  notes: >-
+    The 2018 review asked for this as a headline; it echoes the Pale Blue Dot (1990). Earth
+    frames taken 21:27–21:42 UTC. NASA's MESSENGER photographed Earth from Mercury the same
+    day (source needed).
+
+- id: 2013-12-14-change-3-yutu
+  date: 2013-12-14
+  title: China lands on the Moon with Chang'e 3 and its rover, Yutu, the Jade Rabbit
+  actors:
+    - country: CN
+      org: CNSA
+  craft: Chang'e 3 / Yutu
+  categories: [first, science]
+  threads: [new-worlds, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    China became the third country to soft-land on the Moon, the first landing there by anyone
+    since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the
+    rover's voice made millions care about a machine.
+  quote:
+    text: "Goodnight, Earth. Goodnight, humanity."
+    speaker: The unofficial "Yutu" account on Weibo
+    source: The Planetary Society (2014)
+  moments:
+    - "Even China's state news agency reported the breakdown in the rover's voice: its masters were up all night trying to fix it, their eyes as red as a rabbit's."
+    - "The farewell was written by space fans outside the program, not by the space agency."
+  sources:
+    - title: Science News, China's Chang'e-3 craft lands on the moon (2013)
+      url: https://www.sciencenews.org/blog/science-ticker/chinas-change-3-craft-lands-moon
+    - title: BBC News, China lands Jade Rabbit robot rover on Moon (2013)
+      url: https://www.bbc.com/news/science-environment-25356603
+    - title: The Planetary Society, Behind-the-scenes story of Yutu (2014)
+      url: https://www.planetary.org/articles/behind-the-scenes-story-of-yutu
+    - title: CNN, China's imperiled Jade Rabbit moon rover, 'Goodnight, humanity' (2014)
+      url: https://www.cnn.com/2014/01/27/world/asia/china-jade-rabbit-moon-rover-goodnight
+    - title: The Guardian, China's first lunar rover, Jade Rabbit, signs off (2014)
+      url: https://www.theguardian.com/science/2014/jan/27/china-lunar-rover-jade-rabbit-breakdown-moon
+  verified: true
+  date_note: "Landed about 13:11 UTC on 14 Dec 2013 (Yutu rolled off early on 15 Dec, Beijing time)."
+  notes: >-
+    Aimed for Sinus Iridum (the Bay of Rainbows), landed just east of it in Mare Imbrium.
+    Yutu survived the night and kept working in a limited way.
+
+- id: 2014-09-24-mangalyaan
+  date: 2014-09-24
+  title: India reaches Mars orbit on its first try, for less than the cost of the film Gravity
+  actors:
+    - country: IN
+      org: ISRO
+  craft: Mars Orbiter Mission (Mangalyaan)
+  people: [Narendra Modi]
+  categories: [first, science]
+  threads: [opening-space-to-everyone, new-worlds]
+  tier: 2
+  why_it_matters: >-
+    After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet,
+    India's $74 million orbiter was circling Mars. No country had ever got there on its first
+    attempt, and no Asian country had got there at all.
+  moments:
+    - "Many of the scientists cheering in the Bangalore control room were women, and young."
+    - "The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one."
+  sources:
+    - title: BBC News, India's first Mars satellite 'Mangalyaan' enters orbit (2014)
+      url: https://www.bbc.com/news/science-environment-28268186
+    - title: Reuters, India triumphs in maiden Mars mission (2014)
+      url: https://www.reuters.com/article/world/india-triumphs-in-maiden-mars-mission-sets-record-in-space-race-idUSKCN0HJ064/
+    - title: New York Times, On a shoestring, India sends orbiter to Mars on its first try (2014)
+      url: https://www.nytimes.com/2014/09/25/world/asia/on-a-shoestring-india-sends-orbiter-to-mars.html
+  verified: true
+  notes: >-
+    Launched 5 Nov 2013. Planned for six months; contact lost in 2022 (source needed). The
+    2018 review listed it for this decade.
+
+- id: 2014-10-31-spaceshiptwo-crash
+  date: 2014-10-31
+  from_2018: L112
+  title: Virgin Galactic's SpaceShipTwo breaks apart on a test flight, killing copilot Michael Alsbury
+  actors:
+    - country: US
+      org: Scaled Composites / Virgin Galactic
+  craft: SpaceShipTwo VSS Enterprise
+  people: [Michael Alsbury, Peter Siebold]
+  categories: [loss, failure]
+  threads: [the-fallen, hard-truths, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too
+    early, and air loads swung it open and tore the craft apart over the Mojave Desert.
+    Investigators blamed the company for a design in which one human slip could be fatal.
+  moments:
+    - "Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself."
+    - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018."
+  sources:
+    - title: NTSB, In-flight breakup during test flight, SpaceShipTwo (AAR-15/02)
+      url: https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf
+    - title: SpacePolicyOnline, NTSB, Scaled's failure to protect against human error led to loss of SpaceShipTwo
+      url: https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/
+  verified: true
+  notes: >-
+    NTSB probable cause: Scaled Composites' failure to protect against a single human error.
+    The VSS Unity date (13 Dec 2018) needs its own source.
+
+- id: 2014-11-12-philae-comet-landing
+  date: 2014-11-12
+  title: Europe's Philae lands on a comet, bounces, and keeps working where it falls
+  actors:
+    - country: ESA
+    - country: DE
+      org: DLR (German Aerospace Center)
+  craft: Rosetta / Philae
+  people: [Stephan Ulamec, Matt Taylor]
+  categories: [first, science]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    After ten years and 500 million kilometers, the washing-machine-sized lander touched down
+    on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It
+    still finished 80% of its planned science before its battery died.
+  moments:
+    - "Sensors in its feet made the first recording of a human-made object touching a comet."
+    - "Philae woke briefly in June 2015, then went silent. Rosetta finally spotted it, wedged in a dark crack, less than a month before the orbiter's own mission ended."
+    - "Rosetta finished by landing on the comet itself on 30 September 2016."
+  sources:
+    - title: ESA, Philae's extraordinary comet landing relived (2024)
+      url: https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived
+    - title: ESA Science, Rosetta and Philae, one year since landing on a comet (2015)
+      url: https://sci.esa.int/web/rosetta/-/56826-rosetta-and-philae-one-year-since-landing-on-a-comet
+    - title: ESA Rosetta blog, Philae found! (2016)
+      url: https://blogs.esa.int/rosetta/2016/09/05/philae-found/
+  verified: true
+  notes: >-
+    Rosetta arrived 6 Aug 2014. "Washing-machine-sized" is a common description; source it.
+    The 2018 review asked for this as a headline.
+
+- id: 2015-07-14-new-horizons-pluto
+  date: 2015-07-14
+  title: New Horizons flies past Pluto and finds a world with a heart
+  actors:
+    - country: US
+      org: NASA / Johns Hopkins APL / Southwest Research Institute
+  craft: New Horizons
+  people: [Alan Stern, Alice Bowman, Clyde Tombaugh]
+  categories: [first, science]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and
+    revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain
+    with no craters at all. Scientists had expected a dead ball of ice.
+  moments:
+    - "New Horizons stayed silent for 22 hours while it gathered data. When the 'phone home' signal finally came, mission operations manager Alice Bowman reported: 'We have a healthy spacecraft.'"
+    - "The heart was nicknamed Tombaugh Regio, after Pluto's discoverer, whose ashes rode past it."
+  sources:
+    - title: JHU Applied Physics Laboratory, Alice Bowman, An unforgettable flyby (2020)
+      url: https://www.pluto.jhuapl.edu/News-Center/Pluto-Perspective/20200713_An-Unforgettable-Flyby.php
+    - title: Nature, Pluto's massive mountains hint at geological mysteries (2015)
+      url: https://www.nature.com/articles/nature.2015.17986
+    - title: Science, Pluto's icy face revealed, spacecraft 'phones home' (2015)
+      url: https://www.science.org/content/article/updated-plutos-icy-face-revealed-spacecraft-phones-home
+  verified: true
+  notes: >-
+    "Expected a dead ball of ice" paraphrases the general surprise; Nature says geologists had
+    few expectations. Closes the 2006 launch entry. New Horizons later flew past Arrokoth
+    (1 Jan 2019).
+
+- id: 2015-08-10-space-lettuce
+  date: 2015-08-10
+  title: Astronauts eat the first lettuce grown on the space station
+  actors:
+    - country: US
+      org: NASA
+    - country: JP
+      org: JAXA
+  craft: International Space Station (Veggie experiment)
+  people: [Scott Kelly, Kjell Lindgren, Kimiya Yui]
+  categories: [science]
+  threads: [gifts-to-earth]
+  tier: 3
+  why_it_matters: >-
+    The crew clinked red romaine leaves together in a toast and ate them with oil and
+    vinegar, a small first step toward crews that grow their own food on the way to Mars.
+  moments:
+    - "Scott Kelly's verdict: tastes good, kind of like arugula. They saved some for two cosmonauts who were out on a spacewalk."
+  sources:
+    - title: ABC News, Lettuce feast, astronauts get first taste of veggies harvested in space (2015)
+      url: https://abcnews.com/Technology/lettuce-feast-astronauts-taste-veggies-harvested-space/story?id=32990693
+    - title: New York Times video, Astronauts eat lettuce grown in space (2015)
+      url: https://www.nytimes.com/video/science/space/100000003846257/astronauts-eat-lettuce-grown-in-space.html
+  verified: true
+  notes: >-
+    Variety: 'Outredgeous.' The first crop was sent back to Earth in 2014 for safety tests.
+    The 2018 review listed it for this decade.
+
+- id: 2015-11-23-new-shepard-lands
+  date: 2015-11-23
+  from_2018: L115
+  title: Blue Origin's New Shepard flies to space and lands upright, and then does it again with the same rocket
+  actors:
+    - country: US
+      org: Blue Origin
+  craft: New Shepard
+  people: [Jeff Bezos]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set
+    down on its pad at walking pace, the first rocket to reach space and land vertically. In
+    January 2016 the same booster flew again.
+  moments:
+    - "Bezos announced that Blue Origin now owned 'the rarest of beasts, a used rocket.'"
+  sources:
+    - title: Blue Origin, Blue Origin makes historic rocket landing (2015)
+      url: https://www.blueorigin.com/news/blue-origin-makes-historic-rocket-landing
+    - title: Blue Origin, Launch. Land. Repeat. (2016)
+      url: https://www.blueorigin.com/news/launch-land-repeat
+  verified: true
+  notes: >-
+    Merges 2018 L114 (first test flight, 29 Apr 2015, booster lost), L117 (reflight 22 Jan
+    2016) and L118 (third flight, 2 Apr 2016); logged in cuts.md. Suborbital: a much easier
+    landing than an orbital booster's, which matters for the next entry.
+
+- id: 2015-12-21-falcon-9-lands
+  date: 2015-12-21
+  from_2018: L116
+  title: A Falcon 9 booster comes back from launching satellites and lands upright at Cape Canaveral
+  actors:
+    - country: US
+      org: SpaceX
+  craft: Falcon 9 (Orbcomm-2 mission)
+  people: [Elon Musk]
+  categories: [first, turning-point]
+  threads: [opening-space-to-everyone]
+  tier: 1
+  why_it_matters: >-
+    After delivering 11 satellites toward orbit, the 15-story first stage flew back and
+    touched down on a giant X near the launch pad. It was the first time an orbital-class
+    booster had returned intact, and the beginning of the end of throwaway rockets.
+  moments:
+    - "At SpaceX headquarters, employees packed outside mission control erupted, chanting 'USA! USA!'"
+    - "The first try, in January 2015, crashed onto a drone ship at sea. Musk's verdict: close, but no cigar."
+  sources:
+    - title: CBC News / AP, SpaceX reusable rocket launch and landing test successful (2015)
+      url: https://www.cbc.ca/news/science/spacex-launch-1.3374541
+    - title: The Telegraph, SpaceX succeeds in historic rocket launch and landing (2015)
+      url: https://www.telegraph.co.uk/news/science/space/12062912/SpaceX-succeeds-in-historic-in-rocket-launch-and-landing-live.html
+    - title: NBC News, 'Close, but no cigar', SpaceX rocket lifts off and lands with a crash (2015)
+      url: https://www.nbcnews.com/science/space/close-no-cigar-spacex-launches-falcon-9-rocket-misses-landing-n283401
+  verified: true
+  notes: >-
+    Merges 2018 L113 (first drone-ship attempt, 10 Jan 2015) as a moment; logged in cuts.md.
+    First drone-ship landing: 8 Apr 2016.
+
+- id: 2016-03-01-scott-kelly-year-in-space
+  date: 2016-03-01
+  title: Scott Kelly returns from almost a year in space, while his identical twin served as the control
+  actors:
+    - country: US
+      org: NASA
+    - country: RU
+  craft: International Space Station
+  people: [Scott Kelly, Mark Kelly, Mikhail Kornienko]
+  categories: [human-spaceflight, science]
+  threads: [who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    Scott Kelly and Mikhail Kornienko spent 340 days on the station to learn what a Mars-length
+    trip does to a body. Because Scott has an identical twin, Mark, who stayed on Earth, NASA
+    could compare the two almost gene by gene.
+  moments:
+    - "In space, Scott's telomeres, the protective caps on his chromosomes, grew longer. Within 48 hours of landing they began shrinking back."
+    - "About 91% of the gene-expression changes went back to normal after he returned."
+  sources:
+    - title: NASA, NASA's Twins Study results published in Science (2019)
+      url: https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/
+    - title: Garrett-Bakelman et al., The NASA Twins Study, Science (2019)
+      url: https://www.science.org/doi/10.1126/science.aau8650
+  verified: true
+  date_note: "27 Mar 2015 to 1 Mar 2016 (US dates)."
+  notes: >-
+    Mark Kelly later became a US senator (not needed here). Kelly and Kornienko came home on
+    Soyuz TMA-18M.
+
+- id: 2016-04-16-beam
+  date: 2016-04-16
+  from_2018: L119
+  title: An inflatable room is attached to the space station and blown up to full size
+  actors:
+    - country: US
+      org: NASA / Bigelow Aerospace
+  craft: Bigelow Expandable Activity Module (BEAM)
+  categories: [infrastructure, first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Bigelow's soft-walled module, descended from its Genesis tests, became the first
+    expandable habitat people could go inside. Meant to last two years, it was still attached
+    years later, used as a closet.
+  moments:
+    - "Expanding it took more than seven hours and 25 short bursts of air."
+  sources:
+    - title: NASA, Bigelow Expandable Activity Module (BEAM)
+      url: https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/
+    - title: NASA TechPort, BEAM project
+      url: https://techport.nasa.gov/projects/11692
+  verified: true
+  date_note: "Launched 8 Apr 2016 (the 2018 date); attached 16 Apr; expanded 28 May; first entered 6 June."
+  notes: "The first expansion attempt, on 26 May, stalled (source needed). Extended to the end of the station's life in 2018."
+
+- id: 2016-09-01-amos-6-explosion
+  date: 2016-09-01
+  from_2018: L120
+  title: A Falcon 9 explodes on the pad, destroying a satellite meant to bring internet to Africa
+  actors:
+    - country: US
+      org: SpaceX
+    - country: IL
+      org: Spacecom
+  craft: Falcon 9 / Amos-6
+  categories: [failure]
+  threads: [hard-truths]
+  tier: 3
+  why_it_matters: >-
+    During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6
+    with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
+  moments:
+    - "Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed."
+    - "The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited."
+  sources:
+    - title: NBC News, SpaceX rocket explosion destroys Facebook internet satellite (2016)
+      url: https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261
+    - title: NBC News, SpaceX explains September explosion (2017)
+      url: https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421
+  verified: true
+  notes: "No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source before mentioning."
+
+- id: 2016-09-27-musk-mars-plan
+  date: 2016-09-27
+  from_2018: L121
+  title: Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship
+  actors:
+    - country: US
+      org: SpaceX
+  people: [Elon Musk]
+  categories: [idea, culture]
+  threads: [dreamers]
+  tier: 3
+  why_it_matters: >-
+    At a congress in Mexico, Musk described a rocket with 42 engines and ships carrying 100
+    people each to found a million-person city on Mars. A year later he shrank it and called
+    it BFR; in 2018 it was renamed Starship.
+  moments:
+    - "Asked how he would pay for it, Musk joked in 2017 that they had considered a Kickstarter and collecting underpants."
+  sources:
+    - title: Space.com, Elon Musk wants giant SpaceX spaceship to fly people to Mars by 2024 (2017)
+      url: https://www.space.com/38313-elon-musk-spacex-fly-people-to-mars-2024.html
+    - title: SpaceNews, Musk unveils revised version of giant interplanetary launch system (2017)
+      url: https://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/
+    - title: Space.com, No more BFR, SpaceX changing name of Mars-colonizing rocket (2018)
+      url: https://www.space.com/42499-spacex-bfr-mars-spaceship-name-change.html
+  verified: true
+  notes: >-
+    Merges 2018 L126 ("SpaceX scales back plans for BFR," 29 Sept 2017), reframed as the design
+    becoming Starship, per the 2018 review; logged in cuts.md. The dates promised (cargo to
+    Mars 2022, crew 2024) didn't happen; Starship's own flights are in the 2020s.
+
+- id: 2017-03-30-falcon-9-reflight
+  date: 2017-03-30
+  from_2018: L125
+  title: SpaceX launches a used rocket booster, and lands it again
+  actors:
+    - country: US
+      org: SpaceX
+    - country: LU
+      org: SES
+  craft: Falcon 9 (SES-10 mission)
+  people: [Elon Musk, Martin Halliwell]
+  categories: [first, turning-point]
+  threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    The booster that had launched a station cargo run a year earlier flew a satellite to
+    high orbit and landed on a drone ship again, the first orbital-class rocket ever
+    reflown. Musk compared it to the difference between throwing away an airliner after
+    every flight and flying it again.
+  moments:
+    - "Luxembourg's SES volunteered to go first. Its technology chief said someone had to, and it wasn't just about the discount."
+    - "Musk, at a loss for words on the webcast, said it had taken 15 years to get there."
+  sources:
+    - title: The Verge, SpaceX makes aerospace history with successful launch and landing of a used rocket (2017)
+      url: https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing
+    - title: SpaceX, SES-10 mission
+      url: https://www.spacex.com/launches/ses10
+  verified: true
+  notes: >-
+    Merges 2018 L124 (3 June 2017: first reflown Dragon capsule, on CRS-11, and the 100th
+    launch from pad 39A); logged in cuts.md. Source L124 before using it as a moment. The
+    2018 review noted L125 was out of order in the original list.
+
+- id: 2017-05-25-electron-first-launch
+  date: 2017-05-25
+  from_2018: L123
+  title: Rocket Lab's small Electron rocket flies for the first time, from New Zealand
+  actors:
+    - country: NZ
+      org: Rocket Lab
+  craft: Electron ("It's a Test")
+  people: [Peter Beck]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Built around 3D-printed engines whose fuel pumps are driven by batteries and electric
+    motors, Electron reached space on its first try and orbit on its second, in January 2018.
+    Cheap, dedicated rides for small satellites were now a business.
+  moments:
+    - "The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had left one box unticked on ground equipment. Beck called it an incorrect tick box."
+    - "The second flight was named 'Still Testing.'"
+  sources:
+    - title: Rocket Lab, Rocket Lab completes post-flight analysis for Electron 'It's a Test' (2017)
+      url: https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/
+    - title: NASASpaceFlight, Rocket Lab successfully conducts second Electron launch (2018)
+      url: https://www.nasaspaceflight.com/2018/01/rocket-lab-second-electron-launch/
+    - title: The Verge, Rocket Lab sends its Electron rocket to orbit for the first time (2018)
+      url: https://www.theverge.com/2018/1/21/16915996/rocket-lab-electron-orbit-still-testing-small-satellites-success
+  verified: true
+  notes: >-
+    The 2018 wording called it a "$6 million" rocket; price not checked. The second flight
+    secretly carried the "Humanity Star," a reflective sphere astronomers criticized as light
+    pollution (source needed).
+
+- id: 2017-09-15-cassini-grand-finale
+  date: 2017-09-15
+  title: Cassini dives into Saturn on purpose, to protect moons that might hold life
+  actors:
+    - country: US
+      org: NASA / JPL
+    - country: ESA
+    - country: IT
+      org: Italian Space Agency
+  craft: Cassini
+  people: [Earl Maize, Julie Webster, Linda Spilker]
+  categories: [science]
+  threads: [machines-that-outlived-their-missions, new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Low on fuel after 13 years at Saturn, Cassini was steered into the planet so it could
+    never crash into Enceladus or Titan, moons it had shown might be habitable. It sent back
+    data until the moment the atmosphere tore it apart.
+  moments:
+    - "Project manager Earl Maize told the room the signal was gone, 'and within the next 45 seconds so will be the spacecraft.'"
+    - "A sequencing team leader said that its last pass of Titan, which bent its path toward Saturn, was 'the lethal injection.'"
+    - "Spacecraft operations chief Julie Webster, who had refused to think of Cassini as a living thing, was the one who took off her glasses to wipe away tears."
+  sources:
+    - title: NASA JPL, Final moments in Cassini mission control (2017)
+      url: https://www.jpl.nasa.gov/videos/final-moments-in-cassini-mission-control/
+    - title: NASA Science, Cassini's family takes the plunge (2017)
+      url: https://science.nasa.gov/missions/cassini/cassinis-family-takes-the-plunge/
+    - title: NASA JPL, Farewell to Saturn, highlights from the end of the Cassini mission (2017)
+      url: https://www.jpl.nasa.gov/videos/farewell-to-saturn-highlights-from-the-end-of-nasas-cassini-mission/
+  verified: true
+  notes: >-
+    Loss of signal 11:55:46 UTC. The 2018 review asked for this as a headline. Enceladus's
+    plumes from a hidden ocean (2005 onward) could be their own entry.
+
+- id: 2018-02-06-falcon-heavy
+  date: 2018-02-06
+  from_2018: L129
+  title: Falcon Heavy's first launch sends a car toward Mars, and two boosters land side by side
+  actors:
+    - country: US
+      org: SpaceX
+  craft: Falcon Heavy
+  people: [Elon Musk]
+  categories: [first, culture]
+  threads: [opening-space-to-everyone, dreamers]
+  tier: 2
+  why_it_matters: >-
+    The most powerful rocket flying at the time carried Elon Musk's own red Tesla Roadster,
+    with a dummy astronaut called Starman at the wheel, into an orbit reaching past Mars.
+    Its two side boosters came back and touched down on neighboring pads at almost the same
+    instant.
+  moments:
+    - "The dashboard screen read 'Don't Panic,' the car's stereo looped Bowie's 'Space Oddity,' and a circuit board said 'Made on Earth by humans.'"
+    - "Musk called the twin landings so ridiculous and impossible. The center booster missed its drone ship and hit the ocean."
+  sources:
+    - title: CBC News, SpaceX's 'Starman' misses Mars orbit, heads to asteroid belt (2018)
+      url: https://www.cbc.ca/news/science/spacex-starman-1.4524624
+    - title: The Guardian, Falcon Heavy, world's most powerful rocket, launches (2018)
+      url: https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates
+  verified: true
+
+- id: 2018-02-22-starlink
+  date: 2018-02-22
+  from_2018: L130
+  title: SpaceX launches its first Starlink test satellites, the start of a constellation that would fill the sky
+  actors:
+    - country: US
+      org: SpaceX
+  craft: Tintin A and B, then Starlink
+  categories: [communications, turning-point]
+  threads: [opening-space-to-everyone, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019
+    and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned
+    that the bright, moving dots could threaten their view of the universe.
+  moments:
+    - "Days after the first 60 launched, an amateur satellite tracker filmed them crossing the night sky in a single line, like a train of lights."
+    - "The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework."
+  sources:
+    - title: SpaceNews, SpaceX launches pair of its demo internet satellites (2018)
+      url: https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/
+    - title: MIT Technology Review, SpaceX's Starlink satellites are clearly visible in the sky (2019)
+      url: https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/
+    - title: IAU, Statement on satellite constellations (2019)
+      url: https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx
+    - title: Space.com, Astronomy group says Starlink could threaten science (2019)
+      url: https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html
+  verified: true
+  notes: >-
+    Add a current satellite count in the 2020s batch (well over half of all active satellites
+    by the mid-2020s, from memory). Musk said the name came from the novel The Fault in Our
+    Stars. Musk first said helping billions of people was the greater
+    good, then asked his team to make the satellites less reflective.
+
+- id: 2018-05-11-bangabandhu-1
+  date: 2018-05-11
+  from_2018: L131
+  title: Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters
+  actors:
+    - country: BD
+    - country: US
+      org: SpaceX
+  craft: Falcon 9 Block 5 / Bangabandhu Satellite-1
+  categories: [first, communications]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its
+    rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work
+    between flights.
+  sources:
+    - title: SpaceX, Bangabandhu Satellite-1 mission
+      url: https://www.spacex.com/launches/bangabandhusatellite1
+  verified: true
+  notes: >-
+    Launched 4:14 p.m. EDT 11 May 2018 (SpaceX). Wikipedia says Bangladesh became the 57th
+    country to operate its own satellite, and that the satellite was renamed Bangladesh
+    Satellite-1 after the 2024 change of government; find primary sources. No human moment.
+
+- id: 2018-08-12-parker-solar-probe
+  date: 2018-08-12
+  title: NASA launches a probe to touch the Sun, with the scientist it is named for watching
+  actors:
+    - country: US
+      org: NASA / Johns Hopkins APL
+  craft: Parker Solar Probe
+  people: [Eugene Parker, Nicola Fox]
+  categories: [science]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    The spacecraft was built to fly through the Sun's outer atmosphere, and became both the
+    closest any object has come to the Sun and the fastest object people have ever made.
+  moments:
+    - "It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off."
+  sources:
+    - title: NASA Science, 10 things to know about Parker Solar Probe
+      url: https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/
+    - title: NASA, Eugene Parker watches the liftoff of the mission named in his honor
+      url: https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/
+  verified: true
+  notes: >-
+    Parker was 91; his solar-wind theory was famously doubted at first (source both before
+    adding). Record approach 24 Dec 2024 at about 6.1
+    million km, up to 692,000 km/h (source the 2024 pass). Parker died 15 Mar 2022.
+
+- id: 2018-10-11-soyuz-ms-10-abort
+  date: 2018-10-11
+  title: A Soyuz rocket fails two minutes after launch, and its crew rides the escape system home unhurt
+  actors:
+    - country: RU
+      org: Roscosmos
+    - country: US
+      org: NASA
+  craft: Soyuz-FG / Soyuz MS-10
+  people: [Nick Hague, Aleksey Ovchinin]
+  categories: [human-spaceflight, failure]
+  threads: [hard-truths, rivals-to-partners]
+  tier: 2
+  why_it_matters: >-
+    One of the four strap-on boosters failed to separate cleanly and smashed into the core
+    stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the
+    Kazakh steppe, a reminder that the escape tower is there for a reason.
+  moments:
+    - "The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur."
+    - "Both men flew again on Soyuz MS-12 the following spring and reached the station."
+  sources:
+    - title: NASA, NASA statement on Soyuz MS-10 launch abort (2018)
+      url: https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/
+    - title: NASA, Rocket investigation complete (2018)
+      url: https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/
+    - title: ESA, Alexander Gerst's Horizons blog, Launch and return updates (2018)
+      url: https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/
+    - title: ESA, ESA expertise aids UAE spaceflight (2019; Hague and Ovchinin on Soyuz MS-12)
+      url: https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight
+  verified: true
+  notes: >-
+    Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);
+    source before saying so. MS-12 launched 14 Mar 2019 (from memory).
+
+- id: 2019-01-03-change-4-far-side
+  date: 2019-01-03
+  title: China's Chang'e 4 makes the first landing on the far side of the Moon
+  actors:
+    - country: CN
+      org: CNSA
+  craft: Chang'e 4 / Yutu-2 / Queqiao relay satellite
+  people: [Xie Gengxin]
+  categories: [first, science]
+  threads: [new-worlds, opening-space-to-everyone]
+  tier: 1
+  why_it_matters: >-
+    All 27 earlier Moon landings had been on the side that faces us, because the Moon blocks
+    radio contact with the far side. China first parked a relay satellite beyond the Moon,
+    then set a lander and rover down in Von Kármán crater.
+  moments:
+    - "A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it."
+  sources:
+    - title: Science, Chinese spacecraft successfully lands on moon's far side (2019)
+      url: https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home
+    - title: Xinhua, Moon sees first cotton-seed sprout (2019)
+      url: http://www.xinhuanet.com/english/2019-01/15/c%5F137745505.htm
+    - title: The Planetary Society, Chang'e-4 and Yutu-2
+      url: https://www.planetary.org/space-missions/change-4
+  verified: true
+  notes: >-
+    Touchdown 10:26 a.m. Beijing time. Queqiao launched May 2018. Yutu-2 became the
+    longest-working lunar rover (source needed); it hasn't moved since March 2024.
+
+- id: 2019-04-11-beresheet
+  date: 2019-04-11
+  title: Israel's privately funded Beresheet lander crashes on the Moon
+  actors:
+    - country: IL
+      org: SpaceIL / Israel Aerospace Industries
+  craft: Beresheet
+  people: [Morris Kahn, Opher Doron]
+  categories: [failure, first]
+  threads: [opening-space-to-everyone, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back
+    a selfie 22 km above the surface before its main engine cut out. Israel became the
+    seventh country to orbit the Moon, and no private group had ever got that close.
+  moments:
+    - "Watching from the control room, Prime Minister Benjamin Netanyahu said: 'If at first you don't succeed, try again.'"
+    - "Months later the founder of a foundation that had put a 'lunar library' aboard revealed he had secretly added thousands of dried tardigrades, without telling the mission team."
+  sources:
+    - title: CNBC, Israeli spacecraft Beresheet crashes as moon landing fails (2019)
+      url: https://www.cnbc.com/2019/04/11/israeli-spacecraft-beresheet-falls-short-of-history-as-moon-landing-fails-in-final-moments.html
+    - title: Jewish Telegraphic Agency, Israeli spacecraft Beresheet crashes during moon landing (2019)
+      url: https://www.jta.org/2019/04/11/israel/israeli-spacecraft-beresheet-crashes-during-lunar-landing
+    - title: The Space Review, The curious case of the transgressing tardigrades (2019)
+      url: https://www.thespacereview.com/article/3783/1
+  verified: true
+  notes: >-
+    "Thousands" of tardigrades is from memory (Space Review doesn't give a count); trim to
+    "tardigrades" if unsourced. Beresheet means Genesis. Major donor Morris Kahn gave $40M.
+
+- id: 2019-09-25-hazzaa-al-mansouri
+  date: 2019-09-25
+  title: Hazzaa Al Mansouri becomes the first Emirati in space
+  actors:
+    - country: AE
+      org: Mohammed Bin Rashid Space Centre
+    - country: RU
+  craft: Soyuz MS-15 / International Space Station
+  people: [Hazzaa Al Mansouri, Jessica Meir, Oleg Skripochka]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    A military pilot spent eight days on the station, the opening step of a space program
+    that would send an orbiter to Mars within two years.
+  sources:
+    - title: ESA, ESA expertise aids UAE spaceflight (2019)
+      url: https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight
+    - title: CTV News / AP, Space launch includes 1st flyer from United Arab Emirates (2019)
+      url: https://www.ctvnews.ca/sci-tech/article/space-launch-includes-1st-flyer-from-united-arab-emirates/
+  verified: true
+  notes: >-
+    Links forward to the Hope orbiter (Feb 2021). No human moment yet. Spelling varies
+    (Hazza Al Mansoori in ESA's text).
+
+- id: 2019-10-18-all-woman-spacewalk
+  date: 2019-10-18
+  title: Christina Koch and Jessica Meir make the first spacewalk by an all-woman team
+  actors:
+    - country: US
+      org: NASA
+  craft: International Space Station
+  people: [Christina Koch, Jessica Meir, Anne McClain]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    Fifty-four years after the first spacewalk, two women went outside together to replace a
+    broken battery charger, the first time men weren't part of the job. Both came from the
+    2013 astronaut class, the first with equal numbers of women and men.
+  moments:
+    - "The first attempt, planned for March with Anne McClain, was called off because only one spacesuit torso in the right size was ready."
+    - "Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space."
+  sources:
+    - title: NASA, NASA astronauts wrap up historic all-woman spacewalk (2019)
+      url: https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/
+    - title: Reuters, U.S. astronauts embark on the first all-female spacewalk (2019)
+      url: https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/
+    - title: AP News, First all-female spacewalking team makes history (2019)
+      url: https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade
+  verified: true
+  notes: >-
+    7 h 17 min. Meir was the 15th woman to spacewalk. "Only one torso in the right size" is a
+    paraphrase of Reuters' "one of the medium-sized suits was not configured"; check the
+    NASA explanation. Koch: 328 days, a women's record at the time.

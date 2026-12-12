@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-247 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+280 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -2263,3 +2263,326 @@ A NASA instrument riding on India's first Moon mission found traces of water and
 - As the lead scientist put it, this wasn't lakes or puddles but molecules mixed into the top millimeters of rock and dust.
 
 <sub>Threads: New worlds, Opening space to everyone · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-lunar-surface/) · [science.org](https://www.science.org/doi/10.1126/science.1178658) · [thehindu.com](https://www.thehindu.com/sci-tech/science/MIP-detected-water-on-Moon-way-back-in-June-ISRO-Chairman/article16883362.ece) · [science.nasa.gov](https://science.nasa.gov/mission/chandrayaan-1/)</sub>
+
+## 2010s
+
+### 13 June 2010 · Japan · JAXA / ISAS
+**Japan's battered Hayabusa brings home the first sample from an asteroid**
+
+After seven years, a fuel leak, two months of lost contact and the failure of every ion engine but parts of two, Hayabusa dropped its capsule over the Australian desert and burned up behind it like a shooting star. Inside were about 1,500 grains of the asteroid Itokawa.
+
+- Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff.
+- With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran.
+- Just before the end, Hayabusa turned its camera back and sent a final picture of Earth.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html)</sub>
+
+### 8 December 2010 · United States · SpaceX / NASA COTS
+**SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit**
+
+Dragon circled the planet twice and splashed down in the Pacific, a feat only six government space agencies had managed before. It was the first test flight under NASA's commercial cargo program.
+
+- Musk teased a 'humorous secret payload' he would reveal only if the flight worked. It was a wheel of Le Brouère cheese, a tribute to Monty Python's cheese shop sketch.
+
+<sub>Threads: Opening space to everyone · Sources: [collectspace.com](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cheese/) · [cbsnews.com](https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/)</sub>
+
+### 21 July 2011 · United States · NASA
+**Atlantis lands for the last time, ending 30 years of space shuttle flights**
+
+The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
+
+- They left a small American flag on the station's hatch, one that had flown on the first shuttle mission. It was to stay until the next crew launched from US soil came to take it home.
+- Nine years later, Doug Hurley, Atlantis's pilot, floated through that hatch on SpaceX's Crew Dragon and collected it.
+- On the runway Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.
+
+<sub>Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/space-shuttle/sts-135/sts-135-the-final-voyage/) · [nasa.gov](https://www.nasa.gov/history/10-years-ago-sts-135-the-space-shuttles-grand-finale/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/)</sub>
+
+### 25 May 2012 · United States · SpaceX / NASA
+**Dragon becomes the first commercial spacecraft to reach the space station**
+
+Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the station and was caught by its robotic arm. Supply runs to orbit were becoming something NASA could buy.
+
+- Grabbing it with the arm, Don Pettit radioed: 'looks like we've got us a dragon by the tail.'
+- He joked that the simulation had gone really well, and they were ready to do it for real.
+
+<sub>Threads: Opening space to everyone · Sources: [cbsnews.com](https://www.cbsnews.com/network/news/space/home/spacenews/files/spacex_cots2_berthing.html) · [planetary.org](https://www.planetary.org/articles/dragon-makes-history-berths)</sub>
+
+### 16 June 2012 · China · China Manned Space Engineering
+**Liu Yang becomes the first Chinese woman in space, on China's first crewed docking**
+
+A military transport pilot with 1,680 flying hours, she flew with two crewmates to China's first small space lab, Tiangong-1, on the country's first crewed docking mission.
+
+<sub>Threads: Who gets to go · Sources: [cmse.gov.cn](https://www.cmse.gov.cn/col/col113/index.html)</sub>
+
+### 5 August 2012 · United States · NASA / JPL
+**NASA lowers the car-sized Curiosity rover onto Mars on cables from a rocket-powered crane**
+
+The landing looked crazy even to its designers: a hovering rocket stage winched the one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
+
+- The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth.
+- An hour and a half before landing, JPL's director stepped outside, looked up at Mars and whispered that it was going to have a visitor.
+- Entry, descent and landing lead Adam Steltzner said he would be forever satisfied if this was the greatest thing he was ever given to do.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-lands-car-size-rover-beside-martian-mountain/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/universe/archive/un1208.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/)</sub>
+
+### 25 August 2012 · United States · NASA / JPL
+**Voyager 1 leaves the Sun's bubble and becomes the first human-made object in interstellar space**
+
+Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
+
+> “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist
+
+- Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer.
+- Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
+
+<sub>Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/)</sub>
+
+### 12 May 2013 · Canada · Canadian Space Agency
+**Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch**
+
+On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
+
+- Bowie called it possibly the most poignant version of the song ever created.
+
+<sub>Threads: The dreamers, Looking back at Earth · Sources: [theguardian.com](https://www.theguardian.com/science/2013/may/13/chris-hadfield-international-space-station) · [cahf.ca](https://cahf.ca/wp-content/uploads/2023/01/C.-Hadfield-Biography-April-2022.pdf)</sub>
+
+### 19 July 2013 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
+**Cassini photographs Earth from Saturn while people around the world wave back**
+
+Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale dot beneath the rings, with the Moon beside it. For the first time, the people being photographed from that far away knew it was happening.
+
+- Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile.
+
+<sub>Threads: Looking back at Earth · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia17172-the-day-the-earth-smiled/) · [thedaytheearthsmiled.com](https://thedaytheearthsmiled.com/info.php)</sub>
+
+### 14 December 2013 · China · CNSA
+**China lands on the Moon with Chang'e 3 and its rover, Yutu, the Jade Rabbit**
+
+China became the third country to soft-land on the Moon, the first landing there by anyone since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the rover's voice made millions care about a machine.
+
+> “Goodnight, Earth. Goodnight, humanity.” — The unofficial "Yutu" account on Weibo
+
+- Even China's state news agency reported the breakdown in the rover's voice: its masters were up all night trying to fix it, their eyes as red as a rabbit's.
+- The farewell was written by space fans outside the program, not by the space agency.
+
+<sub>Threads: New worlds, Opening space to everyone · Sources: [sciencenews.org](https://www.sciencenews.org/blog/science-ticker/chinas-change-3-craft-lands-moon) · [bbc.com](https://www.bbc.com/news/science-environment-25356603) · [planetary.org](https://www.planetary.org/articles/behind-the-scenes-story-of-yutu) · [cnn.com](https://www.cnn.com/2014/01/27/world/asia/china-jade-rabbit-moon-rover-goodnight) · [theguardian.com](https://www.theguardian.com/science/2014/jan/27/china-lunar-rover-jade-rabbit-breakdown-moon)</sub>
+
+### 24 September 2014 · India · ISRO
+**India reaches Mars orbit on its first try, for less than the cost of the film Gravity**
+
+After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet, India's $74 million orbiter was circling Mars. No country had ever got there on its first attempt, and no Asian country had got there at all.
+
+- Many of the scientists cheering in the Bangalore control room were women, and young.
+- The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one.
+
+<sub>Threads: Opening space to everyone, New worlds · Sources: [bbc.com](https://www.bbc.com/news/science-environment-28268186) · [reuters.com](https://www.reuters.com/article/world/india-triumphs-in-maiden-mars-mission-sets-record-in-space-race-idUSKCN0HJ064/) · [nytimes.com](https://www.nytimes.com/2014/09/25/world/asia/on-a-shoestring-india-sends-orbiter-to-mars.html)</sub>
+
+### 31 October 2014 · United States · Scaled Composites / Virgin Galactic
+**Virgin Galactic's SpaceShipTwo breaks apart on a test flight, killing copilot Michael Alsbury**
+
+Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too early, and air loads swung it open and tore the craft apart over the Mojave Desert. Investigators blamed the company for a design in which one human slip could be fatal.
+
+- Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
+- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.
+
+<sub>Threads: The fallen, Hard truths, Opening space to everyone · Sources: [ntsb.gov](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf) · [spacepolicyonline.com](https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/)</sub>
+
+### 12 November 2014 · European Space Agency + Germany · DLR (German Aerospace Center)
+**Europe's Philae lands on a comet, bounces, and keeps working where it falls**
+
+After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80% of its planned science before its battery died.
+
+- Sensors in its feet made the first recording of a human-made object touching a comet.
+- Philae woke briefly in June 2015, then went silent. Rosetta finally spotted it, wedged in a dark crack, less than a month before the orbiter's own mission ended.
+- Rosetta finished by landing on the comet itself on 30 September 2016.
+
+<sub>Threads: New worlds · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived) · [sci.esa.int](https://sci.esa.int/web/rosetta/-/56826-rosetta-and-philae-one-year-since-landing-on-a-comet) · [blogs.esa.int](https://blogs.esa.int/rosetta/2016/09/05/philae-found/)</sub>
+
+### 14 July 2015 · United States · NASA / Johns Hopkins APL / Southwest Research Institute
+**New Horizons flies past Pluto and finds a world with a heart**
+
+Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
+
+- New Horizons stayed silent for 22 hours while it gathered data. When the 'phone home' signal finally came, mission operations manager Alice Bowman reported: 'We have a healthy spacecraft.'
+- The heart was nicknamed Tombaugh Regio, after Pluto's discoverer, whose ashes rode past it.
+
+<sub>Threads: New worlds · Sources: [pluto.jhuapl.edu](https://www.pluto.jhuapl.edu/News-Center/Pluto-Perspective/20200713_An-Unforgettable-Flyby.php) · [nature.com](https://www.nature.com/articles/nature.2015.17986) · [science.org](https://www.science.org/content/article/updated-plutos-icy-face-revealed-spacecraft-phones-home)</sub>
+
+### 10 August 2015 · United States · NASA + Japan · JAXA
+**Astronauts eat the first lettuce grown on the space station**
+
+The crew clinked red romaine leaves together in a toast and ate them with oil and vinegar, a small first step toward crews that grow their own food on the way to Mars.
+
+- Scott Kelly's verdict: tastes good, kind of like arugula. They saved some for two cosmonauts who were out on a spacewalk.
+
+<sub>Threads: Gifts to Earth · Sources: [abcnews.com](https://abcnews.com/Technology/lettuce-feast-astronauts-taste-veggies-harvested-space/story?id=32990693) · [nytimes.com](https://www.nytimes.com/video/science/space/100000003846257/astronauts-eat-lettuce-grown-in-space.html)</sub>
+
+### 23 November 2015 · United States · Blue Origin
+**Blue Origin's New Shepard flies to space and lands upright, and then does it again with the same rocket**
+
+The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.
+
+- Bezos announced that Blue Origin now owned 'the rarest of beasts, a used rocket.'
+
+<sub>Threads: Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/blue-origin-makes-historic-rocket-landing) · [blueorigin.com](https://www.blueorigin.com/news/launch-land-repeat)</sub>
+
+### 21 December 2015 · United States · SpaceX
+**A Falcon 9 booster comes back from launching satellites and lands upright at Cape Canaveral**
+
+After delivering 11 satellites toward orbit, the 15-story first stage flew back and touched down on a giant X near the launch pad. It was the first time an orbital-class booster had returned intact, and the beginning of the end of throwaway rockets.
+
+- At SpaceX headquarters, employees packed outside mission control erupted, chanting 'USA! USA!'
+- The first try, in January 2015, crashed onto a drone ship at sea. Musk's verdict: close, but no cigar.
+
+<sub>Threads: Opening space to everyone · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-launch-1.3374541) · [telegraph.co.uk](https://www.telegraph.co.uk/news/science/space/12062912/SpaceX-succeeds-in-historic-in-rocket-launch-and-landing-live.html) · [nbcnews.com](https://www.nbcnews.com/science/space/close-no-cigar-spacex-launches-falcon-9-rocket-misses-landing-n283401)</sub>
+
+### 1 March 2016 · United States · NASA + Russia
+**Scott Kelly returns from almost a year in space, while his identical twin served as the control**
+
+Scott Kelly and Mikhail Kornienko spent 340 days on the station to learn what a Mars-length trip does to a body. Because Scott has an identical twin, Mark, who stayed on Earth, NASA could compare the two almost gene by gene.
+
+- In space, Scott's telomeres, the protective caps on his chromosomes, grew longer. Within 48 hours of landing they began shrinking back.
+- About 91% of the gene-expression changes went back to normal after he returned.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/) · [science.org](https://www.science.org/doi/10.1126/science.aau8650)</sub>
+
+### 16 April 2016 · United States · NASA / Bigelow Aerospace
+**An inflatable room is attached to the space station and blown up to full size**
+
+Bigelow's soft-walled module, descended from its Genesis tests, became the first expandable habitat people could go inside. Meant to last two years, it was still attached years later, used as a closet.
+
+- Expanding it took more than seven hours and 25 short bursts of air.
+
+<sub>Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/) · [techport.nasa.gov](https://techport.nasa.gov/projects/11692)</sub>
+
+### 1 September 2016 · United States · SpaceX + Israel · Spacecom
+**A Falcon 9 explodes on the pad, destroying a satellite meant to bring internet to Africa**
+
+During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6 with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
+
+- Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed.
+- The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.
+
+<sub>Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421)</sub>
+
+### 27 September 2016 · United States · SpaceX
+**Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship**
+
+At a congress in Mexico, Musk described a rocket with 42 engines and ships carrying 100 people each to found a million-person city on Mars. A year later he shrank it and called it BFR; in 2018 it was renamed Starship.
+
+- Asked how he would pay for it, Musk joked in 2017 that they had considered a Kickstarter and collecting underpants.
+
+<sub>Threads: The dreamers · Sources: [space.com](https://www.space.com/38313-elon-musk-spacex-fly-people-to-mars-2024.html) · [spacenews.com](https://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/) · [space.com](https://www.space.com/42499-spacex-bfr-mars-spaceship-name-change.html)</sub>
+
+### 30 March 2017 · United States · SpaceX + Luxembourg · SES
+**SpaceX launches a used rocket booster, and lands it again**
+
+The booster that had launched a station cargo run a year earlier flew a satellite to high orbit and landed on a drone ship again, the first orbital-class rocket ever reflown. Musk compared it to the difference between throwing away an airliner after every flight and flying it again.
+
+- Luxembourg's SES volunteered to go first. Its technology chief said someone had to, and it wasn't just about the discount.
+- Musk, at a loss for words on the webcast, said it had taken 15 years to get there.
+
+<sub>Threads: Opening space to everyone, Machines that outlived their missions · Sources: [theverge.com](https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing) · [spacex.com](https://www.spacex.com/launches/ses10)</sub>
+
+### 25 May 2017 · New Zealand · Rocket Lab
+**Rocket Lab's small Electron rocket flies for the first time, from New Zealand**
+
+Built around 3D-printed engines whose fuel pumps are driven by batteries and electric motors, Electron reached space on its first try and orbit on its second, in January 2018. Cheap, dedicated rides for small satellites were now a business.
+
+- The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had left one box unticked on ground equipment. Beck called it an incorrect tick box.
+- The second flight was named 'Still Testing.'
+
+<sub>Threads: Opening space to everyone · Sources: [rocketlabcorp.com](https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2018/01/rocket-lab-second-electron-launch/) · [theverge.com](https://www.theverge.com/2018/1/21/16915996/rocket-lab-electron-orbit-still-testing-small-satellites-success)</sub>
+
+### 15 September 2017 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
+**Cassini dives into Saturn on purpose, to protect moons that might hold life**
+
+Low on fuel after 13 years at Saturn, Cassini was steered into the planet so it could never crash into Enceladus or Titan, moons it had shown might be habitable. It sent back data until the moment the atmosphere tore it apart.
+
+- Project manager Earl Maize told the room the signal was gone, 'and within the next 45 seconds so will be the spacecraft.'
+- A sequencing team leader said that its last pass of Titan, which bent its path toward Saturn, was 'the lethal injection.'
+- Spacecraft operations chief Julie Webster, who had refused to think of Cassini as a living thing, was the one who took off her glasses to wipe away tears.
+
+<sub>Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/final-moments-in-cassini-mission-control/) · [science.nasa.gov](https://science.nasa.gov/missions/cassini/cassinis-family-takes-the-plunge/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/farewell-to-saturn-highlights-from-the-end-of-nasas-cassini-mission/)</sub>
+
+### 6 February 2018 · United States · SpaceX
+**Falcon Heavy's first launch sends a car toward Mars, and two boosters land side by side**
+
+The most powerful rocket flying at the time carried Elon Musk's own red Tesla Roadster, with a dummy astronaut called Starman at the wheel, into an orbit reaching past Mars. Its two side boosters came back and touched down on neighboring pads at almost the same instant.
+
+- The dashboard screen read 'Don't Panic,' the car's stereo looped Bowie's 'Space Oddity,' and a circuit board said 'Made on Earth by humans.'
+- Musk called the twin landings so ridiculous and impossible. The center booster missed its drone ship and hit the ocean.
+
+<sub>Threads: Opening space to everyone, The dreamers · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-starman-1.4524624) · [theguardian.com](https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates)</sub>
+
+### 22 February 2018 · United States · SpaceX
+**SpaceX launches its first Starlink test satellites, the start of a constellation that would fill the sky**
+
+Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019 and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned that the bright, moving dots could threaten their view of the universe.
+
+- Days after the first 60 launched, an amateur satellite tracker filmed them crossing the night sky in a single line, like a train of lights.
+- The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
+
+<sub>Threads: Opening space to everyone, Hard truths · Sources: [spacenews.com](https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/) · [technologyreview.com](https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/) · [iau.org](https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx) · [space.com](https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html)</sub>
+
+### 11 May 2018 · Bangladesh + United States · SpaceX
+**Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters**
+
+The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
+
+<sub>Threads: Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/bangabandhusatellite1)</sub>
+
+### 12 August 2018 · United States · NASA / Johns Hopkins APL
+**NASA launches a probe to touch the Sun, with the scientist it is named for watching**
+
+The spacecraft was built to fly through the Sun's outer atmosphere, and became both the closest any object has come to the Sun and the fastest object people have ever made.
+
+- It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/) · [nasa.gov](https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/)</sub>
+
+### 11 October 2018 · Russia · Roscosmos + United States · NASA
+**A Soyuz rocket fails two minutes after launch, and its crew rides the escape system home unhurt**
+
+One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, a reminder that the escape tower is there for a reason.
+
+- The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur.
+- Both men flew again on Soyuz MS-12 the following spring and reached the station.
+
+<sub>Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/) · [blogs.esa.int](https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/) · [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight)</sub>
+
+### 3 January 2019 · China · CNSA
+**China's Chang'e 4 makes the first landing on the far side of the Moon**
+
+All 27 earlier Moon landings had been on the side that faces us, because the Moon blocks radio contact with the far side. China first parked a relay satellite beyond the Moon, then set a lander and rover down in Von Kármán crater.
+
+- A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it.
+
+<sub>Threads: New worlds, Opening space to everyone · Sources: [science.org](https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home) · [xinhuanet.com](http://www.xinhuanet.com/english/2019-01/15/c%5F137745505.htm) · [planetary.org](https://www.planetary.org/space-missions/change-4)</sub>
+
+### 11 April 2019 · Israel · SpaceIL / Israel Aerospace Industries
+**Israel's privately funded Beresheet lander crashes on the Moon**
+
+A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.
+
+- Watching from the control room, Prime Minister Benjamin Netanyahu said: 'If at first you don't succeed, try again.'
+- Months later the founder of a foundation that had put a 'lunar library' aboard revealed he had secretly added thousands of dried tardigrades, without telling the mission team.
+
+<sub>Threads: Opening space to everyone, Hard truths · Sources: [cnbc.com](https://www.cnbc.com/2019/04/11/israeli-spacecraft-beresheet-falls-short-of-history-as-moon-landing-fails-in-final-moments.html) · [jta.org](https://www.jta.org/2019/04/11/israel/israeli-spacecraft-beresheet-crashes-during-lunar-landing) · [thespacereview.com](https://www.thespacereview.com/article/3783/1)</sub>
+
+### 25 September 2019 · United Arab Emirates · Mohammed Bin Rashid Space Centre + Russia
+**Hazzaa Al Mansouri becomes the first Emirati in space**
+
+A military pilot spent eight days on the station, the opening step of a space program that would send an orbiter to Mars within two years.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight) · [ctvnews.ca](https://www.ctvnews.ca/sci-tech/article/space-launch-includes-1st-flyer-from-united-arab-emirates/)</sub>
+
+### 18 October 2019 · United States · NASA
+**Christina Koch and Jessica Meir make the first spacewalk by an all-woman team**
+
+Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
+
+- The first attempt, planned for March with Anne McClain, was called off because only one spacesuit torso in the right size was ready.
+- Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade)</sub>

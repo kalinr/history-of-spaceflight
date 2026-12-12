@@ -13,8 +13,8 @@
   - [x] Era 5: 1976–1989 *(1980s added 2026-12-12: 52 events, over-collected; 3 tier 2 entries still need a moment)*
   - [x] Era 6: 1990–1999 *(added 2026-12-12: 40 events, over-collected; Zarya still needs a true human moment; 2 entries marked disputed)*
   - [x] Era 7: 2000–2009 *(added 2026-12-12: 42 events; eras now match decade files)*
-  - [ ] Era 8: 2010–2019 *(next)*
-  - [ ] Era 9: 2020–2026
+  - [x] Era 8: 2010–2019 *(added 2026-12-12: 33 events)*
+  - [ ] Era 9: 2020–2026 *(in progress)*
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
