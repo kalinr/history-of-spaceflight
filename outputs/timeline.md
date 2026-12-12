@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-116 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+168 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -945,3 +945,498 @@ For all of history Saturn had been a ringed jewel seen only through telescopes. 
 After an engine shutdown at zero and a week of delays, Europe's rocket rose from French Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.
 
 <sub>Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane)</sub>
+
+## 1980s
+
+### 18 March 1980 · Soviet Union · Strategic Missile Forces (Plesetsk Cosmodrome)
+**A rocket explodes during fueling at Plesetsk, killing 48 people, and the disaster stays secret for nine years**
+
+Two hours before launch, a Vostok rocket blew up on the pad and burned the launch crew, most of them young soldiers. Pravda reported that the launch had been a success.
+
+- The official inquiry blamed one of the crew, many of whom had died in the fire. They were cleared in 1996, and the likely culprit turned out to be the rocket's fuel filters.
+
+<sub>Threads: The fallen, Hard truths · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm)</sub>
+
+### 26 March 1980 · France · Arianespace
+**Arianespace, the world's first commercial launch company, is founded**
+
+Owned by France's space agency together with European companies and banks, it sold rides on Ariane to customers around the world, and ended America's monopoly on commercial launches.
+
+<sub>Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF)</sub>
+
+### 18 July 1980 · India · ISRO
+**India puts a satellite in orbit on a rocket of its own**
+
+A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3 rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul Kalam, later became India's president.
+
+- After the 1979 failure, ISRO chairman Satish Dhawan faced the reporters himself and took the blame. After the 1980 success he sent Kalam out to take the credit, a lesson Kalam retold for the rest of his life.
+
+<sub>Threads: Opening space to everyone · Sources: [isro.gov.in](https://www.isro.gov.in/mission_SLV_3E2.html) · [isro.gov.in](https://www.isro.gov.in/SLV.html) · [presidentofindia.nic.in](https://presidentofindia.nic.in/dr-apj-abdul-kalam/speeches/laying-foundation-stone-isro-training-complex-and-presentation) · [presidentofindia.gov.in](https://www.presidentofindia.gov.in/dr-apj-abdul-kalam/speeches/address-students-satish-dhawan-space-centre-shar)</sub>
+
+### 23 July 1980 · Vietnam + Soviet Union · Interkosmos
+**Phạm Tuân of Vietnam becomes the first person from Asia in space**
+
+A farmer's son who grew up tending buffalo flew to a space station five years after the war in his country ended. Up there, he said, home stopped being Vietnam or Russia and became the Earth.
+
+- He and his backup trained in parallel and were never told their scores. He learned he would fly only three days before launch.
+- Looking down, he picked out Vietnam by the S-shaped curve of its coastline.
+
+<sub>Threads: Who gets to go · Sources: [e.vnexpress.net](https://e.vnexpress.net/news/news/home-isn-t-just-vietnam-it-s-earth-asia-s-1st-astronaut-recalls-historic-journey-3752597.html) · [vovworld.vn](https://vovworld.vn/sunday-show/pham-tuan-vietnams-journey-into-space-2464591.vov5) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/asia-pacific/3189768.stm) · [vietnamjournal.ru](https://vietnamjournal.ru/2618-9453/article/view/87023)</sub>
+
+### 18 September 1980 · Cuba + Soviet Union · Interkosmos
+**Arnaldo Tamayo Méndez of Cuba becomes the first person from Latin America, and the first of African descent, in space**
+
+Orphaned as a small child, he was shining shoes by 13 and grew up watching warplanes over Guantánamo, sure that flying was only for the rich. He spent a week aboard a Soviet space station.
+
+- For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford.
+
+<sub>Threads: Who gets to go · Sources: [blackpast.org](https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/) · [contraloria.gob.cu](https://www.contraloria.gob.cu/en/noticias/glorious-84-years-first-cuban-cosmonaut-arnaldo-tamayo) · [cambridge.org](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/black-in-space-arnaldo-tamayo-and-the-cuban-cosmic-revolution/4B1D250F90C2B85C82D8FE8C1107768E) · [repository.si.edu](https://repository.si.edu/bitstream/handle/10088/99397/Lewis_Cathleen_S_-20181220-Lewis_Final_edited.pdf?sequence=1)</sub>
+
+### 28 September 1980 · United States · PBS / KCET
+**Carl Sagan's Cosmos premieres on public television**
+
+Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+
+- A porter at Washington's Union Station once refused a tip from Sagan, telling him, "You gave me the universe."
+- "Billions and billions" became his catchphrase, though he never actually said it on the show.
+
+<sub>Threads: The dreamers · Sources: [pbssocal.org](https://www.pbssocal.org/kcet-50th-anniversary/september-1980-carl-sagans-cosmos-a-personal-journey-airs) · [paleycenter.org](https://www.paleycenter.org/collection/item?item=T%3A13722) · [smithsonianmag.com](https://www.smithsonianmag.com/science-nature/why-carl-sagan-truly-irreplaceable-180949818/) · [pbssocal.org](https://www.pbssocal.org/tv-talk/cosmos-a-look-at-the-old-on-the-eve-of-the-new)</sub>
+
+### 12 November 1980 · United States · NASA / Jet Propulsion Laboratory
+**Voyager 1 explores Saturn and its haze-wrapped moon Titan**
+
+To get a close look at Titan, the only moon with a thick atmosphere, the team gave up every other planet: the flyby flung Voyager 1 out of the plane of the planets for good. It found an orange smog hiding Titan's surface, and rings made of thousands of ringlets.
+
+- Because Voyager 1's look at Titan went perfectly, Voyager 2 didn't need to try again, and stayed free to go on to Uranus and Neptune.
+- Ed Stone sketched the strange braided F ring in his notebook and wrote no explanation beside it. Nobody had one yet.
+
+<sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/saturn-then-and-now-30-years-since-voyager-visit/) · [science.nasa.gov](https://science.nasa.gov/solar-system/40-years-on-remembering-voyagers-legacy-at-saturn/)</sub>
+
+### 19 March 1981 · United States · NASA / Rockwell International
+**Three technicians die preparing Columbia for the first Space Shuttle flight**
+
+After a countdown rehearsal, workers stepped into the shuttle's engine compartment without knowing it was still filled with pure nitrogen, and passed out within a few breaths. John Bjornstad died that day and Forrest Cole on April 1; Nick Mullon died of his injuries in 1995.
+
+- Coworkers who rushed in to drag them out collapsed too.
+- Three weeks later, John Young and Bob Crippen honored them from orbit: "They believed in the space program, and it meant a lot to them."
+
+<sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-three-weeks-before-launch-the-sts-1-crew-completes-a-countdown-demonstration/) · [sma.nasa.gov](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2011-10-03-sts1prelaunchaccident-vits.pdf) · [upi.com](https://www.upi.com/Archives/1981/03/19/A-space-shuttle-worker-was-killed-Thursday-apparently-by/5620353826000/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/)</sub>
+
+### 12 April 1981 · United States · NASA
+**Columbia makes the first Space Shuttle flight**
+
+Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
+
+- Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?"
+- Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
+- Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-space-shuttle-columbia-returns-home/) · [nasa.gov](https://www.nasa.gov/history/sts-1-astronaut-bob-crippen-remembers-the-ride-of-his-life/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/)</sub>
+
+### 1 March 1982 · Soviet Union · Lavochkin design bureau
+**Venera 13 sends the first color pictures from the surface of Venus**
+
+In heat hot enough to melt lead and pressure like the deep sea, it drilled into the ground and photographed orange rocks under an orange sky. Built to last 32 minutes, it kept talking for 127.
+
+<sub>Threads: New worlds · Sources: [archive.org](https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html) · [archive.org](https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/)</sub>
+
+### 24 June 1982 · France · CNES + Soviet Union · Interkosmos
+**Jean-Loup Chrétien becomes the first Western European in space**
+
+A French fighter pilot flew to a Soviet space station in the middle of the Cold War, and ran the first ultrasound scans of the human heart in space.
+
+- The French air force told him he was too old to apply at 41, so he applied to the space agency as a civilian, and got in.
+- His hosts gave him the "honor" of ejecting the station's weekly bag of trash.
+
+<sub>Threads: Who gets to go, Rivals to partners · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/premier-vol-habite) · [cnes.fr](https://cnes.fr/actualites/40-ans-pvh-24-juin-1982-un-francais-lespace) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space)</sub>
+
+### 19 August 1982 · Soviet Union
+**Svetlana Savitskaya becomes the second woman in space**
+
+Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+
+- The men already aboard the station welcomed her with a gift: an apron.
+
+<sub>Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nytimes.com](https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html) · [space.com](https://www.space.com/svetlana-savitskaya-biography)</sub>
+
+### 9 September 1982 · United States · Space Services Inc. of America
+**Conestoga I becomes the first privately funded rocket to reach space**
+
+Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
+
+- Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
+
+<sub>Threads: Opening space to everyone · Sources: [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [wired.com](https://www.wired.com/2009/09/dayintech0909privaterocket/) · [celestis.com](https://www.celestis.com/about/conestoga-1/) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off)</sub>
+
+### 10 September 1982 · Canada + Soviet Union + United States + France
+**A Soviet satellite helps save three men from a plane crash in Canada, the first satellite-aided rescue**
+
+A Soviet satellite switched on only days earlier heard a crashed plane's distress beacon in the mountains of British Columbia, and a Canadian ground station pinned down the spot. The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+
+- The three men had been flying their own search for a pilot lost weeks earlier, the son of one of them.
+- Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day.
+
+<sub>Threads: Gifts to Earth, Rivals to partners · Sources: [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/Bul24_Eng_small.pdf) · [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/bul25%20v%2021102013.pdf) · [cospas-sarsat.int](http://cospas-sarsat.int/images/stories/media/Documents/CospasSarsat_quietsuccessstory.pdf) · [nesdis.noaa.gov](https://www.nesdis.noaa.gov/news/global-search-and-rescue-day-will-recognize-international-effort-save-people-distress)</sub>
+
+### 25 January 1983 · United States · NASA / Jet Propulsion Laboratory + Netherlands + United Kingdom
+**IRAS maps the sky in infrared and finds dust circling the star Vega**
+
+Checking a bright star they were using only to calibrate the telescope, scientists found a ring of solid material around it: the first direct look at the stuff planets are made from, around a star other than the Sun.
+
+<sub>Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/)</sub>
+
+### 13 June 1983 · United States · NASA (Ames Research Center)
+**Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind**
+
+Built to last 21 months, it was eleven years out and still calling home on a transmitter about as strong as a Christmas-tree light. NASA expected it to outlast the Earth.
+
+- At Ames Research Center, people applauded as a model on the wall was moved past a red line marking Neptune's orbit, hours before the signal could confirm it.
+- A longtime team member compared it to driving across the state line into Oregon: nothing actually changes, but it still feels like something.
+
+<sub>Threads: Machines that outlived their missions, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [hdl.handle.net](https://hdl.handle.net/2060/19830017473) · [upi.com](https://www.upi.com/Archives/1983/06/13/Pioneer-10-one-of-the-greatest-of-the-human/5020424324800/)</sub>
+
+### 18 June 1983 · United States · NASA
+**Sally Ride becomes the first American woman in space**
+
+Reporters had asked whether she cried when things went wrong in training; she spent the mission running the robot arm and launching satellites. Hundreds of thousands of people gathered at the Cape, under signs reading "Ride, Sally Ride."
+
+- Reaching orbit, she radioed: "Ever been to Disneyland? That was definitely an E ticket."
+- NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half.
+- She looked forward to a time when a woman going to space wasn't news: "It'll be a wonderful day when this isn't news."
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-7-and-the-flight-of-sally-ride/) · [upi.com](https://www.upi.com/Archives/1983/06/18/The-shuttle-Challenger-flawlessly-rocketed-Sally-Ride-into-history/5066424756800/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/11/ridesk-10-22-02.pdf) · [pbs.org](https://www.pbs.org/video/blank-blank-ride/) · [newsweek.com](https://www.newsweek.com/sally-ride-dies-1983-newsweek-profile-space-pioneer-207036)</sub>
+
+### 30 August 1983 · United States · NASA
+**Guion Bluford becomes the first African American in space**
+
+A high school counselor had told him to learn a trade instead of going to college. After 144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first night launch into a rainy Florida sky and released a weather satellite for India.
+
+- He'd hoped someone else would go first, figuring the number two spot would be more fun.
+- Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford.
+- He said he wanted to do the job so well that other people would be comfortable with African Americans flying in space.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-8-the-first-african-american-in-space-and-the-first-space-shuttle-night-launch-and-landing/) · [nasa.gov](https://www.nasa.gov/history/guy-bluford-remembered-30-years-later/) · [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/quietly-soaring-history-first-african-american-space)</sub>
+
+### 26 September 1983 · Soviet Union · Air Defense Forces
+**A Soviet early-warning satellite reports an American missile attack, and one officer decides it is a false alarm**
+
+Sunlight glinting off high clouds looked to the new satellite system like five missile launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war with five missiles, and reported a malfunction instead of an attack.
+
+- "I felt like I was sitting on a hot frying pan," he said of the minutes when he couldn't move.
+- Instead of thanks he got a reprimand, for mistakes in his logbook, and he kept the story to himself for ten years.
+
+<sub>Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-europe-24280831) · [armscontrol.org](https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77) · [armscontrol.ru](https://www.armscontrol.ru/start/publications/petrov.htm)</sub>
+
+### 26 September 1983 · Soviet Union
+**Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad**
+
+A minute before launch, a fire at the base of the rocket burned through the cables that should have fired the escape system. Two officers had to send the command by radio within five seconds of each other; they made it with a second to spare, moments before the rocket blew up.
+
+- When rescuers reached the capsule, the cosmonauts' first request was for a cigarette.
+- The Soviet Union said nothing for about a month before confirming that the crew had survived.
+
+<sub>Sources: [thespacereview.com](https://www.thespacereview.com/article/4692/1) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz_sas.html) · [tass.com](https://tass.com/science/1025605) · [drewexmachina.com](https://www.drewexmachina.com/2019/09/26/soyuz-t-10a-the-first-crewed-on-pad-abort/)</sub>
+
+### 28 November 1983 · European Space Agency + United States · NASA
+**Spacelab 1 carries Europe's first astronaut and the first scientists from outside NASA's astronaut corps**
+
+Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the US, Canada and Japan.
+
+- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio built by volunteer hams at a Motorola plant, the first amateur radio from space.
+
+<sub>Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/spacelab-1-factsheet) · [nasa.gov](https://www.nasa.gov/mission/sts-9/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-009-press-kit.pdf) · [csmonitor.com](https://www.csmonitor.com/1983/1201/120122.html) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on)</sub>
+
+### 25 January 1984 · United States · NASA
+**President Reagan directs NASA to build a permanently crewed space station "within a decade"**
+
+He told NASA to invite America's friends to help. It took 14 years and many redesigns before the first piece flew, and by then the partners included Russia: the station had become the International Space Station.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984)</sub>
+
+### 7 February 1984 · United States · NASA
+**Bruce McCandless flies free of the shuttle on the first untethered spacewalk**
+
+With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
+
+- To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, "but it's a heck of a big leap for me." He had been the capcom talking to Armstrong on the Moon.
+- His visor was down against the Sun, so no face shows in the famous photo. He liked that: anyone could imagine themselves inside.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41b-the-first-flight-of-the-manned-maneuvering-unit/) · [nasa.gov](https://www.nasa.gov/history/photos-from-sts-41b/) · [nasa.gov](https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/)</sub>
+
+### 1 March 1984 · United States · NASA / NOAA / USGS
+**Landsat 5 launches and goes on to watch the Earth for nearly 29 years**
+
+Designed for three years, it sent home millions of images of forests, farms, cities and disasters while the world's population grew from under 5 billion to more than 7 billion. Guinness lists it as the longest-operating Earth-observation satellite.
+
+- When its solar panel drive jammed in 2005, engineers tilted the whole satellite toward the Sun on every orbit to keep its batteries charged.
+- In 2012, with its main camera dead, they switched on an instrument that had been off for 17 years. It worked.
+
+<sub>Threads: Gifts to Earth, Machines that outlived their missions, Looking back at Earth · Sources: [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-5) · [science.nasa.gov](https://science.nasa.gov/mission/landsat-5/) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/historic-landsat-5-mission-ends/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/longest-operating-earth-observation-satellite)</sub>
+
+### 3 April 1984 · India · Indian Air Force + Soviet Union · Interkosmos
+**Rakesh Sharma becomes the first Indian in space**
+
+On a live link watched across India, Prime Minister Indira Gandhi asked him how India looked from up there. He answered with a patriotic line every schoolchild knew: "Saare jahan se achha," better than the whole world.
+
+- He said there was nothing boastful in it: he had recited the poem every school morning after the national anthem, and India really did look that beautiful.
+- Another Indian citizen would not go to space for 41 years.
+
+<sub>Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/)</sub>
+
+### 11 April 1984 · United States · NASA
+**Astronauts catch a crippled satellite and repair it in orbit**
+
+The first try to grab it failed and set it tumbling, so the crew backed off while ground controllers calmed it down. On the second try the robot arm caught it, and a spacewalk later the sun-watching satellite was back at work.
+
+- Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
+- The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41c-the-solar-max-repair-mission/) · [appel.nasa.gov](https://appel.nasa.gov/2022/02/07/this-month-in-nasa-history-solar-maximum-mission/)</sub>
+
+### 25 July 1984 · Soviet Union
+**Svetlana Savitskaya becomes the first woman to walk in space**
+
+Outside Salyut 7 she spent three and a half hours cutting, welding and soldering metal with an experimental hand tool. On the same trip she became the first woman to fly to space twice.
+
+- The Soviets assigned her to the spacewalk less than a month after NASA named Kathy Sullivan to one. Sullivan and Sally Ride had predicted exactly that.
+- Asked thirty years later how she felt that day, she said there were no special emotions: what mattered was doing the job without mistakes.
+
+<sub>Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nasa.gov](https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space/) · [gctc.ru](https://www.gctc.ru/main.php?id=2610)</sub>
+
+### 30 August 1984 · United States · NASA / McDonnell Douglas
+**Discovery's first flight carries the first person to fly for a private company**
+
+McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 105 feet long.
+
+- On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: "Gee, I thought we'd be a little higher at main engine cutoff."
+- Nobody could see the hydrogen fire burning at the back of the orbiter. The pad's water spray drenched the crew on their way out.
+
+<sub>Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41d-first-flight-of-space-shuttle-discovery/) · [nasa.gov](https://www.nasa.gov/history/sts-41d-and-the-first-space-shuttle-launch-pad-abort/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-41d-press-kit.pdf)</sub>
+
+### 5 October 1984 · Canada + United States · NASA
+**Marc Garneau becomes the first Canadian in space**
+
+NASA offered Canada a seat as thanks for building the shuttle's robot arm. Garneau flew on the first seven-person crew, which also carried the first two women to fly together.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41g-a-flight-of-many-firsts-and-records/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-41g-a-flight-of-many-firsts/)</sub>
+
+### 11 October 1984 · United States · NASA
+**Kathryn Sullivan becomes the first American woman to walk in space**
+
+Her spacesuit never fit her properly, but she decided the first American woman's spacewalk was not the moment to make that the story. She and David Leestma spent three and a half hours outside, showing that a satellite could be refueled in orbit.
+
+- At the preflight press conference, reporters asked her commander and Sally Ride whether Kathy could handle it. She reminded them: "Hello, I'm right here!"
+- Trainers urged her to stay out a few extra minutes to beat Savitskaya's time. She wouldn't, and came in five or six minutes short.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41g-a-flight-of-many-firsts-and-records/)</sub>
+
+### 30 October 1984 · United States · Congress / Department of Transportation
+**The Commercial Space Launch Act lets private companies launch rockets under one license**
+
+Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
+
+<sub>Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast)</sub>
+
+### 14 November 1984 · United States · NASA
+**Astronauts bring two stranded satellites home, and hold up a "For Sale" sign**
+
+Left in useless orbits by faulty rocket motors, the two satellites were caught by spacewalkers on jetpacks, wrestled into the cargo bay by hand when a fitting didn't match, and flown back to Earth. Both were refurbished and launched again in 1990.
+
+- Dale Gardner posed above the recovered satellites holding a "For Sale" sign.
+- Anna Fisher, who ran the robot arm, was the first mother to fly in space.
+- Lloyd's of London, which had insured the satellites, gave the crew its medal for meritorious salvage.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-51a-the-ace-repo-company/) · [images.nasa.gov](https://images.nasa.gov/details/51a-39-063) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/remembering-dale-allan-gardner)</sub>
+
+### 8 June 1985 · Soviet Union
+**Two cosmonauts bring a dead, frozen space station back to life**
+
+Salyut 7 had lost all power and gone silent, so Vladimir Dzhanibekov had to dock with it by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired the drained batteries one by one until the station came back to life, after power engineers had said it couldn't be done.
+
+- Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold.
+- Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong.
+- They kept the wall heaters off until the frost had gone, so meltwater wouldn't seep into the electronics.
+
+<sub>Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860012092/downloads/19860012092.pdf) · [astronomy.com](https://www.astronomy.com/space-exploration/the-forgotten-rescue-of-the-salyut-7-space-station/) · [spacefacts.de](https://spacefacts.de/mission/english/soyuz-t13.htm) · [latimes.com](https://www.latimes.com/archives/la-xpm-1985-08-06-mn-4741-story.html)</sub>
+
+### 11 June 1985 · Soviet Union + France · CNES
+**The first balloons on another planet drift through the clouds of Venus, tracked from around the world**
+
+Dropped off on the way to Halley's Comet, two small balloons rode Venus's winds a third of the way around the planet in two days. Twenty radio telescopes on several continents, NASA's among them, tracked them in a rare Cold War collaboration.
+
+<sub>Threads: New worlds, Rivals to partners · Sources: [ipnpr.jpl.nasa.gov](https://ipnpr.jpl.nasa.gov/progress_report/42-85/85Q.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-receives-first-signals-from-soviet-vega-space-probes/) · [science.org](https://www.science.org/doi/10.1126/science.231.4744.1407)</sub>
+
+### 17 June 1985 · Saudi Arabia + United States · NASA
+**Sultan bin Salman Al Saud becomes the first Arab and first Muslim in space**
+
+The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite for the Arab world. Over the week, he said, the crew went from pointing out their own countries to their continents to the whole Earth.
+
+> “By the fifth day we were aware of only one Earth.” — Sultan bin Salman Al Saud
+
+- Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
+
+<sub>Threads: Who gets to go, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-51g/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-51g-press-kit.pdf) · [arabnews.com](https://www.arabnews.com/SaudiInSpace) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-10-28-vw-241-story.html)</sub>
+
+### 11 September 1985 · United States · NASA (Goddard Space Flight Center)
+**A NASA probe flies through a comet's tail, the first visit to a comet**
+
+Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.
+
+- The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/isee-3-ice/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19860049505) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19850026414/downloads/19850026414.pdf) · [ion.org](https://www.ion.org/awards/2001-Tycho-Brahe-Farquhar.cfm)</sub>
+
+### 21 November 1985 · Soviet Union
+**For the first time, a crew cuts a mission short because one of them is sick**
+
+Two months into a long stay, commander Vladimir Vasyutin fell ill with an inflammation the station's medicine chest couldn't treat, and all three came home. It was a reminder of how far from a hospital space really is.
+
+- A cosmonaut explained the decision to TASS simply: "in our country, man comes first."
+
+<sub>Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1985-11-21-mn-2169-story.html) · [upi.com](https://www.upi.com/Archives/1985/11/21/The-illness-of-a-Soviet-cosmonaut-forced-the-termination/7596501397200/) · [doi.org](https://doi.org/10.1038/318306c0)</sub>
+
+### 26 November 1985 · Mexico + United States · NASA
+**Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas**
+
+He flew to launch Mexico's second communications satellite, and asked for tortillas in his food supply. They make no crumbs to drift into equipment, and astronauts have eaten them in orbit ever since.
+
+- Two days after launch, the crew ate the first Thanksgiving dinner aboard a space shuttle.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/thanksgiving-celebrations-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-61b-press-kit.pdf) · [airandspace.si.edu](https://airandspace.si.edu/multimedia-gallery/image/cropped-velajpg)</sub>
+
+### 12 January 1986 · United States · NASA
+**Franklin Chang-Díaz becomes the first Hispanic American astronaut in space**
+
+He arrived in Connecticut from Costa Rica at 18 with $50 and no English, failed his first two terms of high school, and was turned down the first time he applied to NASA. He went on to fly seven times, tying the record.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/special-session-with-dr-franklin-chang-d%c3%adaz-former-nasa-astronaut/) · [starchild.gsfc.nasa.gov](https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/diaz.html) · [congress.gov](https://www.congress.gov/115/meeting/house/106189/witnesses/HHRG-115-SY16-Bio-Chang-DiazF-20170629.pdf)</sub>
+
+### 24 January 1986 · United States · NASA / Jet Propulsion Laboratory
+**Voyager 2 makes the first and only visit to Uranus**
+
+Eight years after launch it found ten new moons, a magnetic field knocked sideways, and a small moon, Miranda, that looks as if it was shattered and put back together. Four days later Challenger was lost, and the news from Uranus was all but forgotten.
+
+- The new moons were named for characters from Shakespeare, among them Puck, Juliet, Ophelia and Desdemona.
+- It was the first planetary encounter for a young engineer, Suzanne Dodd, who later became Voyager's project manager.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-mission-celebrates-30-years-since-uranus/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-2/)</sub>
+
+### 28 January 1986 · United States · NASA
+**Challenger breaks apart 73 seconds after launch, killing all seven aboard**
+
+On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle carrying America's first teacher in space vanish in a cloud. Engineers had warned the night before that the cold could do exactly this, and were overruled.
+
+- Christa McAuliffe, chosen from more than 11,000 teachers, wrote on her application: "I watched the Space Age being born and I would like to participate."
+- The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch.
+- Ron McNair had rehearsed a saxophone piece by Jean-Michel Jarre to play in orbit, the first music to be recorded in space. Jarre called it "Ron's Piece."
+- That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
+
+<sub>Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous)</sub>
+
+### 11 February 1986 · United States · Rogers Commission
+**Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong**
+
+In a televised hearing, the physicist squeezed a sliver of the seal's rubber in a small clamp, chilled it in his glass of ice water, and showed that it no longer sprang back. His report ended with a warning to NASA that nature cannot be fooled.
+
+- The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. He steered Feynman toward it, and kept her secret until she died.
+- Feynman bought the clamp that morning, waiting in the snow for a Washington hardware store to open.
+- Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
+
+<sub>Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/rogersrep/v2appf.htm) · [doi.org](https://doi.org/10.1063/1.881143) · [popularmechanics.com](https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/)</sub>
+
+### 20 February 1986 · Soviet Union
+**The Soviet Union launches the core of Mir, the first modular space station**
+
+Its name means both "peace" and "world." Built up module by module over ten years, it outlived the country that launched it, hosted more than a hundred people from a dozen countries, and taught former rivals to live together in orbit before the ISS.
+
+- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-launch-of-mir-space-stations-first-module/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/mir/mir.htm) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [russianspaceweb.com](https://russianspaceweb.com/mir.html)</sub>
+
+### 14 March 1986 · European Space Agency + Soviet Union + Japan
+**An international fleet meets Halley's Comet, and Giotto sees its heart**
+
+When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.
+
+- Seconds before closest approach, a grain of dust sent Giotto spinning and the screens in mission control went blank. Then, to everyone's amazement, bursts of data began to come through.
+- The probe was named for the painter Giotto di Bondone, who saw Halley's Comet in 1301 and painted it as the Star of Bethlehem.
+
+<sub>Threads: New worlds, Rivals to partners · Sources: [sci.esa.int](https://sci.esa.int/web/giotto/-/48529-esa-remembers-the-night-of-the-comet) · [esa.int](https://www.esa.int/missions/about-us/directorates/science/giotto-overview) · [esa.int](https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esoc/giotto-esa-s-first-deep-space-mission-25-years-ago) · [esa.int](https://www.esa.int/media/giotto-approaching-comet-halley)</sub>
+
+### 16 September 1987 · United States · NASA (Nimbus 7 TOMS) + United Kingdom · British Antarctic Survey
+**With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it**
+
+British scientists measuring from the ground in Antarctica found the ozone layer thinning each spring, and NASA's satellite maps then showed the hole was as big as the continent. The Montreal Protocol that followed, now ratified by every country, has been called the most successful international agreement ever.
+
+- A popular story says NASA's computers threw the low readings out as errors. The satellite team says the values were flagged, not discarded, and that they were already checking them when the British paper came out.
+- Before publishing, Jonathan Shanklin wrote to the satellite data center asking whether it saw the same low values. He never got an answer.
+- On the day the treaty was signed, NASA's Susan Strahan and colleagues in Chile were looking at the airborne measurements that would tie the hole to chlorine from CFCs.
+
+<sub>Threads: Gifts to Earth, Looking back at Earth · Sources: [ozonewatch.gsfc.nasa.gov](https://ozonewatch.gsfc.nasa.gov/facts/history_SH.html) · [science.nasa.gov](https://science.nasa.gov/earth/earth-observatory/watching-the-ozone-hole-before-and-after-the-montreal-protocol-79198/) · [nasa.gov](https://www.nasa.gov/earth-and-climate/nasa-data-aids-ozone-holes-journey-to-recovery/) · [archive.org](https://web.archive.org/web/20090306131834/http:/www.nas.nasa.gov/About/Education/Ozone/history.html) · [acd-ext.gsfc.nasa.gov](https://acd-ext.gsfc.nasa.gov/People/Stolarski/history_files/465034a.pdf)</sub>
+
+### 2 September 1988 · Soviet Union · Space Research Institute (IKI) / Lavochkin
+**Phobos 1 is lost on the way to Mars because one letter was missing from a command**
+
+A command typed at a different control center lacked a single letter, and the spacecraft's computer read it as an order to switch off its thrusters. With its solar panels turned away from the Sun, it "froze to death," in the words of the head of the institute that ran the mission.
+
+- A Soviet scientist summed it up with a Russian proverb: measure seven times before you cut.
+
+<sub>Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/phobos.html) · [upi.com](https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/) · [newyorker.com](https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i)</sub>
+
+### 6 September 1988 · Afghanistan + Soviet Union · Interkosmos
+**The first Afghan in space is stranded in orbit for a day when his capsule won't come home**
+
+Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
+
+- Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
+
+<sub>Threads: Who gets to go · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-07-mn-1542-story.html) · [deseret.com](https://www.deseret.com/1988/9/7/18777593/2-cosmonauts-float-to-a-safe-landing/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-09-mn-1940-story.html)</sub>
+
+### 19 September 1988 · Israel · Israel Space Agency / Israel Aircraft Industries
+**Israel launches its first satellite, Ofeq 1**
+
+It made Israel the eighth nation to reach orbit on its own rocket. Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+
+<sub>Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm)</sub>
+
+### 29 September 1988 · United States · NASA
+**Discovery returns Americans to space, 32 months after Challenger**
+
+More than a million people crowded the beaches, and the country held its breath as the shuttle climbed past the point where Challenger had been lost. In orbit, each of the five veterans spoke in turn to remember the seven.
+
+- Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard.
+- Commander Rick Hauck ended the tribute by telling the lost crew, "we have resumed the journey that we promised to continue for you."
+
+<sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-26-returns-shuttle-to-flight/) · [planetary.org](https://www.planetary.org/articles/20130702-patriotic-return-to-space) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/)</sub>
+
+### 15 November 1988 · Soviet Union · NPO Energia / NPO Molniya
+**The Soviet shuttle Buran flies to orbit and lands itself with no one aboard**
+
+After two orbits, its computer flew it home through gusty winds and set it down within a few meters of the runway's center line, the first spaceplane to land entirely on autopilot. It never flew again; the money ran out, and in 2002 its hangar roof collapsed on it.
+
+- On final approach the computer swung into a sharp, unexpected turn. Some in mission control thought it was out of control, and a failure announcement was already being drafted, until it lined up and landed perfectly.
+- Watching it come out of the clouds, cosmonaut Sergei Krikalev, a pilot himself, admitted to feeling a little jealous.
+
+<sub>Sources: [buran.tass.com](https://buran.tass.com/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/soviet-buran-shuttle-one-flight-long-history) · [russianspaceweb.com](https://www.russianspaceweb.com/buran.html)</sub>
+
+### 21 December 1988 · Soviet Union
+**Vladimir Titov and Musa Manarov come home after the first full year in space**
+
+They lived aboard Mir for a whole year, a stay Soviet officials saw as a step toward flying to Mars. Back on the ground, Titov said, the hardest part was trying to "convince the doctors that we are still healthy."
+
+- Five years earlier, Titov had been pulled off an exploding rocket by its escape tower.
+- Soviet tradition kept the families away from the landing site; their wives waited at Star City.
+- Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the US and USSR. He called it the best month of his life.
+
+<sub>Sources: [upi.com](https://www.upi.com/Archives/1988/12/21/Two-Soviet-cosmonauts-who-spent-a-record-366-days/6625598683600/) · [upi.com](https://www.upi.com/Archives/1988/12/23/Cosmonauts-take-long-walks-after-year-in-space/2163598856400/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/07/mirfinal.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/mir_1988.html) · [thespacereview.com](https://www.thespacereview.com/article/4692/1)</sub>
+
+### 25 August 1989 · United States · NASA / Jet Propulsion Laboratory
+**Voyager 2 reaches Neptune, completing the first tour of all four giant planets**
+
+Twelve years after launch, with its pictures taking four hours to reach home, it showed a deep-blue world with a great dark storm and a frozen moon, Triton, shooting geysers into its thin sky. No spacecraft has been back since.
+
+- That night Chuck Berry played at JPL's celebration. His "Johnny B. Goode" is the only rock song on the Golden Record.
+- A radio scientist said he felt as if he were standing in the bow of one of Captain Cook's ships, sailing where no one had been.
+- Ed Stone called Triton a bookend: the planetary journey had begun with volcanoes on Io ten years earlier, and ended with geysers on the coldest world it found.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/30-years-ago-voyager-2s-historic-neptune-flyby/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/25-years-after-neptune-reflections-on-voyager/) · [nasa.gov](https://www.nasa.gov/solar-system/30-years-ago-voyager-2s-historic-neptune-flyby/)</sub>

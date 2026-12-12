@@ -42,3 +42,9 @@ Running log of the prompts that set direction for this project, newest last.
 
 > On the "Some of the moments I found" section -- these are all fantastic. Try to be on the lookout for more human moments like this. Can we fit those ones that you found into either their own entries or facts inside other entries?
 > Should we continue in this chat into the 80's or should I start a new one?
+
+---
+
+## 2026-12-12: The 1980s
+
+> Let's continue the History of Spaceflight project in the GitHub repo kalinr/history-of-spaceflight (public; you can push to it). Clone it and read CLAUDE.md, docs/PLAN.md and docs/VISION.md first. Then research and write the 1980s (1980–1989): convert my 2018 entries L67–L73, add everything else that belongs, over-collect, and hunt hard for human moments. Commit and push when done, and send me the updated timeline.

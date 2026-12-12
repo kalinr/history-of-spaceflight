@@ -50,6 +50,24 @@ AR:
 CS:
   name: Czechoslovakia
   emoji: null
+VN:
+  name: Vietnam
+  emoji: "🇻🇳"
+CU:
+  name: Cuba
+  emoji: "🇨🇺"
+SA:
+  name: Saudi Arabia
+  emoji: "🇸🇦"
+MX:
+  name: Mexico
+  emoji: "🇲🇽"
+AF:
+  name: Afghanistan
+  emoji: "🇦🇫"
+NL:
+  name: Netherlands
+  emoji: "🇳🇱"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag
