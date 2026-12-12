@@ -1,0 +1,1315 @@
+# 2000–2009. Written to the tightened voice rules (VISION.md). Over-collected on purpose
+# (Kalin, 2026-12-12): tier 3 entries are the first candidates for the polish-pass cuts.
+# 2010–2011 events (Dragon L108, last shuttle L109) go with the 2010s batch.
+
+- id: 2000-09-08-blue-origin-founded
+  date: 2000-09-08
+  from_2018: L85
+  title: Jeff Bezos founds Blue Origin, and keeps it secret for years
+  actors:
+    - country: US
+      org: Blue Origin
+  people: [Jeff Bezos]
+  categories: [policy]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The Amazon founder set up a rocket company in Kent, Washington, with the goal of millions
+    of people living and working in space. The public didn't learn it existed until 2003,
+    when Bezos started buying ranch land in West Texas for a test site.
+  moments:
+    - "Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets."
+  sources:
+    - title: Engadget, Blue Origin has been trying to get off this planet for 20 years (2020)
+      url: https://www.engadget.com/blue-origin-celebrates-its-20th-anniversary-163055108.html
+    - title: New York Times, A secretive aerospace company sheds a bit of light (2007)
+      url: https://www.nytimes.com/2007/01/09/science/space/09rock.html
+    - title: New York Times, Jeff Bezos lifts veil on his rocket company (2016)
+      url: https://www.nytimes.com/2016/03/09/science/space/jeff-bezos-lifts-veil-on-his-rocket-company-blue-origin.html
+  verified: true
+  notes: >-
+    Registered at first under another name (Blue Operations LLC, per Engadget). Its first test
+    flight, of the Goddard vehicle, was 13 Nov 2006, with no announcement. A primary-source
+    record of the founding date (Washington state filing) would be better than Engadget.
+
+- id: 2000-11-02-expedition-1
+  date: 2000-11-02
+  from_2018: L86
+  title: The first crew moves into the International Space Station, and humans have lived in space ever since
+  actors:
+    - country: US
+      org: NASA
+    - country: RU
+      org: Russian Aviation and Space Agency
+  craft: Soyuz TM-31 / International Space Station
+  people: [William Shepherd, Yuri Gidzenko, Sergei Krikalev]
+  categories: [human-spaceflight, turning-point]
+  threads: [rivals-to-partners]
+  tier: 1
+  why_it_matters: >-
+    Sergei Krikalev floated into the dark Zvezda module and switched on the lights, with Yuri
+    Gidzenko and Bill Shepherd behind him. Since that day there has always been someone
+    living off the Earth.
+  moments:
+    - "Less than two hours after arriving, Shepherd surprised NASA's chief on live TV by asking to use the radio call sign Alpha. Dan Goldin, taken aback, approved it for the mission."
+    - "Russian officials disliked Alpha because it implied the station was the first. To them, Mir was. They had suggested Beta, or Mir 2."
+    - "On the toilet hung a sign left by the last shuttle crew: 'Sanitized for your safety and health by the crew of STS-106.'"
+    - "The first jobs were turning on the hot water dispenser, for a warm drink, and the toilet."
+  sources:
+    - title: NASA History, Space Station 20th, Expedition 1 Arrives at the ISS
+      url: https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/
+    - title: NASA, Looking back, ISS at the start of Expedition 1
+      url: https://www.nasa.gov/image-article/looking-back-international-space-station-start-of-expedition-1/
+    - title: UPI, Astronauts give space station new name (2000)
+      url: https://www.upi.com/Archives/2000/11/02/Astronauts-give-space-station-new-name/7438973141200/
+    - title: BBC News, Crew enters historic home (2000)
+      url: http://news.bbc.co.uk/2/hi/science/nature/999675.stm
+  verified: true
+  date_note: "Launched from Baikonur 31 Oct 2000; docked and entered the station 2 Nov."
+  notes: >-
+    The 2018 review asked for this to be the headline of the decade. Krikalev again: the "last
+    Soviet citizen" (1992) and the first crew to enter the ISS (1998). Shepherd is the
+    spelling NASA uses.
+
+- id: 2001-02-10-destiny-lab
+  date: 2001-02-10
+  from_2018: L87
+  title: The American laboratory Destiny is added to the space station
+  actors:
+    - country: US
+      org: NASA
+  craft: Space shuttle Atlantis (STS-98) / Destiny
+  people: [Marsha Ivins, Robert Curbeam, Thomas Jones, Kenneth Cockrell, Mark Polansky]
+  categories: [infrastructure, science]
+  threads: [rivals-to-partners]
+  tier: 3
+  why_it_matters: >-
+    Destiny became the station's main American science lab and grew its living space by
+    41%, the start of the ISS as a working research facility.
+  moments:
+    - "Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station."
+    - "When a cooling line leaked ammonia crystals onto Bob Curbeam's suit, he stood in the sunlight for half an hour to bake them off before going back inside."
+  sources:
+    - title: NASA History, Space Station 20th, STS-98 Delivers Destiny
+      url: https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/
+    - title: NASA, STS-98
+      url: https://www.nasa.gov/mission/sts-98/
+  verified: true
+  date_note: "Launched 7 Feb 2001 (the 2018 date); attached to the station 10 Feb."
+
+- id: 2001-02-12-near-shoemaker-eros
+  date: 2001-02-12
+  from_2018: L88
+  title: NEAR Shoemaker lands on the asteroid Eros, though it was never built to land
+  actors:
+    - country: US
+      org: NASA / Johns Hopkins Applied Physics Laboratory
+  craft: NEAR Shoemaker
+  people: [Robert Farquhar]
+  categories: [first, science]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    After a year circling Eros, the little orbiter was steered down to its surface at
+    walking pace, and to everyone's amazement it kept talking. It was the first spacecraft
+    to land on an asteroid.
+  moments:
+    - "Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros."
+    - "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away."
+  sources:
+    - title: JHU Applied Physics Laboratory, NEAR Shoemaker makes historic touchdown on Eros (2001)
+      url: https://near.jhuapl.edu/news/pr/010212.htm
+    - title: NASA Science, NEAR Shoemaker's historic landing exceeds expectations (2001)
+      url: https://science.nasa.gov/solar-system/near-shoemakers-historic-landing-on-eros-exceeds-science-engineering-expectations/
+    - title: JHU Applied Physics Laboratory, The end of an asteroidal adventure (2001)
+      url: https://near.jhuapl.edu/news/pr/010228.htm
+  verified: true
+  notes: >-
+    Named for Gene Shoemaker (see 1999). First spacecraft to orbit an asteroid, 14 Feb 2000.
+    Touchdown speed 1.5–1.8 m/s. Last data 28 Feb 2001.
+
+- id: 2001-03-23-mir-deorbited
+  date: 2001-03-23
+  title: Russia brings Mir down into the South Pacific after 15 years in orbit
+  actors:
+    - country: RU
+      org: Russian Aviation and Space Agency
+  craft: Mir / Progress M1-5
+  categories: [human-spaceflight]
+  threads: [rivals-to-partners, machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    After 86,000 orbits and 104 visitors from 13 countries and agencies, the first modular
+    space station streaked across the evening sky over Fiji in glowing pieces and fell into
+    the ocean, right on target.
+  moments:
+    - "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'"
+    - "Five former Mir residents flew to Fiji to watch their old home come down."
+    - "Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close."
+  sources:
+    - title: NASA History, 20 Years Ago, Space Station Mir Reenters Earth's Atmosphere
+      url: https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/
+    - title: New York Times, Russians find pride, and regret, in Mir's splashdown (2001)
+      url: https://www.nytimes.com/2001/03/24/world/russians-find-pride-and-regret-in-mir-s-splashdown.html
+    - title: NBC News, Russia bids farewell to Mir (2001)
+      url: https://www.nbcnews.com/id/wbna3077781
+    - title: BBC News, Mir meets fiery end (2001)
+      url: http://news.bbc.co.uk/2/hi/science/nature/1236899.stm
+  verified: true
+  notes: >-
+    The five in Fiji: Sergei Avdeyev, Yelena Kondakova, Musa Manarov, Vladimir Titov and Mir
+    designer Leonid Gorshkov. Russia had bought $200 million in insurance against damage.
+
+- id: 2001-04-28-dennis-tito
+  date: 2001-04-28
+  from_2018: L89
+  title: Dennis Tito pays his own way to the space station, the first space tourist
+  actors:
+    - country: US
+      org: Space Adventures
+    - country: RU
+  craft: Soyuz TM-32 / International Space Station
+  people: [Dennis Tito, Talgat Musabayev, Yuri Baturin]
+  categories: [first, human-spaceflight]
+  threads: [opening-space-to-everyone, who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    A 60-year-old financier who had once been a JPL engineer paid Russia a reported
+    $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a
+    ticket to space was something a private person could buy.
+  moments:
+    - "Floating through the hatch, grinning, he announced: 'I love space!'"
+    - "He agreed to pay for anything he broke, and not to enter the American part of the station without an escort."
+    - "He had trained at Star City for eight months without knowing if he would be allowed to fly."
+  sources:
+    - title: BBC News, 'I love space' says pioneer tourist (2001)
+      url: http://news.bbc.co.uk/2/hi/science/nature/1304200.stm
+    - title: BBC News, Space tourist hails 'trip to paradise' (2001)
+      url: http://news.bbc.co.uk/2/hi/science/nature/1315214.stm
+    - title: Space.com, First space tourist, how a US millionaire bought a ticket to orbit (2011)
+      url: https://www.space.com/11492-space-tourism-pioneer-dennis-tito.html
+  verified: true
+  notes: >-
+    Landed 6 May 2001. NASA's position: not opposed in principle, but his training wouldn't be
+    complete during a critical assembly period. His fare was reportedly close to 15% of the
+    Russian agency's annual budget (BBC).
+
+- id: 2001-09-11-culbertson-9-11
+  date: 2001-09-11
+  title: From the space station, Frank Culbertson watches smoke rise from New York
+  actors:
+    - country: US
+      org: NASA
+    - country: RU
+  craft: International Space Station (Expedition 3)
+  people: [Frank Culbertson, Vladimir Dezhurov, Mikhail Tyurin]
+  categories: [earth-observation]
+  threads: [looking-back-at-earth, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    The only American off the planet on 9/11 grabbed a camera and filmed the plume over
+    Manhattan as the station passed overhead. The next day he learned that the captain of
+    the plane that hit the Pentagon was a Naval Academy classmate.
+  moments:
+    - "Over the next orbits the crew watched the jet contrails over the United States disappear as the airspace was shut down."
+    - "In a letter home he wrote that tears don't flow the same in space."
+    - "For his class reunion a few days later, he recorded a message and played Taps aboard the station for his classmate, Chic Burlingame."
+  sources:
+    - title: NASA, Astronaut Frank Culbertson letter from September 11, 2001
+      url: https://www.nasa.gov/humans-in-space/astronaut-frank-culbertson-letter-from-september-11-2001/
+    - title: NASA History, 20 Years Ago, Bad News from Earth
+      url: https://www.nasa.gov/history/20-years-ago-bad-news-from-earth/
+  verified: true
+  notes: >-
+    He likely filmed New York around the time the second tower fell. Written plainly on
+    purpose: an attack, not a space story, but a defining view of Earth from orbit.
+
+- id: 2002-03-14-spacex-founded
+  date: 2002-03-14
+  from_2018: L90
+  title: Elon Musk founds SpaceX to make rockets cheaper
+  actors:
+    - country: US
+      org: SpaceX
+  people: [Elon Musk, Tom Mueller, Jim Cantrell]
+  categories: [policy]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    After Russian rocket makers raised their price on him, an internet millionaire decided
+    he could build launchers for a fraction of the going rate. SpaceX went on to make
+    reusable rockets routine.
+  moments:
+    - "On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, 'I think we can build a rocket ourselves.'"
+    - "He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry."
+  sources:
+    - title: SpaceX, Form S-1 registration statement (2026), corporate information
+      url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm
+    - title: Esquire, Elon Musk, Triumph of His Will (2012)
+      url: https://www.esquire.com/news-politics/a16681/elon-musk-interview-1212/
+    - title: Bloomberg, Elon Musk's space dream almost killed Tesla (2015)
+      url: https://www.bloomberg.com/graphics/2015-elon-musk-spacex/
+  verified: true
+  notes: >-
+    Date: incorporated in Delaware 14 Mar 2002 (SpaceX's own S-1). The 2018 date, 6 May 2002,
+    is its registration with the State of California. The Russian trips were for "Mars Oasis,"
+    a plan to land a small greenhouse on Mars. "Reusable rockets routine" rests on later
+    entries (2015 onward); tie to them in the 2010s batch.
+
+- id: 2002-04-25-mark-shuttleworth
+  date: 2002-04-25
+  title: Mark Shuttleworth becomes the first African in space
+  actors:
+    - country: ZA
+    - country: RU
+  craft: Soyuz TM-34 / International Space Station
+  people: [Mark Shuttleworth, Yuri Gidzenko, Roberto Vittori]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The second space tourist, a 28-year-old South African internet entrepreneur, flew
+    experiments designed by South African universities. Nelson Mandela called him the
+    "Afronaut."
+  moments:
+    - "Asked from orbit whether the money should have gone to people in need, he said he wanted to show African children that dreams can come true."
+    - "One of his experiments grew crystals of HIV proteins, in the hope of better drugs."
+  sources:
+    - title: The Guardian, Second space tourist lifts off (2002)
+      url: https://www.theguardian.com/science/2002/apr/25/spaceexploration
+    - title: BBC News, Space tourist's 'fascinating' holiday (2002)
+      url: http://news.bbc.co.uk/2/hi/science/nature/1959369.stm
+    - title: NASA History, Space Station 20th, Space Flight Participants
+      url: https://www.nasa.gov/history/space-station-20th-space-flight-participants/
+  verified: true
+  date_note: "Launched 25 Apr 2002, Moscow time (NASA gives 24 Apr, US time)."
+
+- id: 2003-02-01-columbia
+  date: 2003-02-01
+  from_2018: L91
+  title: Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven
+  actors:
+    - country: US
+      org: NASA
+    - country: IL
+  craft: Space shuttle Columbia (STS-107)
+  people: [Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon]
+  categories: [loss, human-spaceflight]
+  threads: [the-fallen, hard-truths]
+  tier: 1
+  why_it_matters: >-
+    Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing,
+    and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband,
+    William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon
+    died 16 minutes before landing.
+  moments:
+    - "Engineers asked three times for spy-satellite photos of the wing during the flight, and managers turned them down. Rodney Rocha wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads."
+    - "The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'"
+    - "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16."
+    - "Pages of Ramon's diary survived the fall to Earth."
+    - "Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek."
+  sources:
+    - title: Columbia Accident Investigation Board, Report Volume 1 (2003)
+      url: https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf
+    - title: NASA History, 20 Years Ago, Remembering Columbia and Her Crew
+      url: https://www.nasa.gov/history/20-years-ago-remembering-columbia-and-her-crew/
+    - title: NBC News / AP, Astronaut's final e-mail to family, friends (2003)
+      url: https://www.nbcnews.com/id/wbna3077592
+    - title: Yad Vashem, Holocaust-era art with Israeli astronaut into space (2003)
+      url: https://www.yadvashem.org/press-release/05-february-2003-07-55.html
+    - title: National Library of Israel, Ilan Ramon's diary
+      url: https://blog.nli.org.il/en/ilan_ramon_diary/
+  verified: true
+  notes: >-
+    Strike at 81.9 s (CAIB). Over 4,000 searchers within a month. Rocha's unsent email and
+    the imaging requests: CAIB ch. 6. Chawla (1997 entry) and Ramon link to earlier and later
+    events. Laurel Clark was a Navy flight surgeon from Racine, Wisconsin.
+
+- id: 2003-08-22-alcantara-vls
+  date: 2003-08-22
+  title: A Brazilian rocket ignites on the launch pad at Alcântara, killing 21 technicians
+  actors:
+    - country: BR
+      org: Centro Técnico Aeroespacial
+  craft: VLS-1 V03
+  categories: [loss]
+  threads: [the-fallen]
+  tier: 2
+  why_it_matters: >-
+    During launch preparations, one of the rocket's first-stage motors fired without warning
+    while 21 engineers and technicians worked on the tower around it. It was the worst
+    accident in the history of Brazil's launch center.
+  moments:
+    - "The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior."
+    - "Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21."
+    - "The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk."
+  sources:
+    - title: Brazilian Air Force, Report of the investigation of the VLS-1 V03 accident (2004, in Portuguese)
+      url: https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf
+    - title: Folha Online, Air Force releases names of the dead (2003, in Portuguese)
+      url: https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml
+    - title: Instituto de Aeronáutica e Espaço, Tribute to the heroes of the VLS-1 project (in Portuguese)
+      url: https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1
+    - title: Agência Espacial Brasileira, 20 years since the Alcântara tragedy (in Portuguese)
+      url: https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara
+  verified: true
+  notes: >-
+    To confirm before the web page: launch was reportedly planned for 25 Aug, and the VLS
+    program was later cancelled. Cause: most likely an electrostatic discharge set off the detonator of
+    booster A; the report also faults the absence of a mechanical safety device.
+
+- id: 2003-10-15-yang-liwei
+  date: 2003-10-15
+  from_2018: L92
+  title: Yang Liwei becomes China's first astronaut, making China the third country to send a person into space
+  actors:
+    - country: CN
+      org: China Manned Space Engineering
+  craft: Long March 2F / Shenzhou 5
+  people: [Yang Liwei]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, opening-space-to-everyone]
+  tier: 1
+  why_it_matters: >-
+    A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
+    Soviet Union and the United States as the only nations to launch people on their own.
+  quote:
+    text: "I thought I was going to die."
+    speaker: Yang Liwei, on 26 seconds of violent shaking during launch
+    source: Xinhua, via CNSA (2018)
+  moments:
+    - "He learned he had been chosen over the two other finalists only the night before launch, and went to sleep at 8 p.m."
+    - "In orbit he held up two small flags, China's and the United Nations'."
+    - "He phoned his wife, Zhang Yumei, to say it looked splendid up there. She didn't sleep that night, and wept when the parachute opened."
+  sources:
+    - title: CNSA / Xinhua, Ground control to Yang Liwei, recalling China's first crewed mission (2018)
+      url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6799621/content.html
+    - title: People's Daily, China's astronaut Yang says 'hello' to world people (2003)
+      url: https://en.people.cn/200310/15/eng20031015_126095.shtml
+    - title: China.org.cn, Memorable 21 hours in outer space (2003)
+      url: http://www.china.org.cn/english/2003/Oct/77818.htm
+  verified: true
+  notes: >-
+    The shaking was a low-frequency resonance at 30–40 km altitude, fixed on later flights.
+    Landed in Inner Mongolia at 6:23 a.m. on 16 Oct.
+
+- id: 2003-12-25-beagle-2
+  date: 2003-12-25
+  title: Britain's Beagle 2 lands on Mars on Christmas Day and is never heard from, until it is found in 2015
+  actors:
+    - country: UK
+      org: Open University and partners
+    - country: ESA
+  craft: Beagle 2 (carried by Mars Express)
+  people: [Colin Pillinger, Michael Croon]
+  categories: [failure, culture]
+  threads: [new-worlds, hard-truths]
+  tier: 3
+  why_it_matters: >-
+    Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went silent.
+    Twelve years later a NASA orbiter found that it had landed after all, its solar panels
+    only partly unfolded and covering its antenna.
+  moments:
+    - "Pillinger enlisted the band Blur to write its call sign and Damien Hirst to paint its camera calibration chart."
+    - "Live on television on Christmas morning, he kept insisting it was early days, while his wife Judith's face told the real story."
+    - "Pillinger died in May 2014, months before a former Mars Express engineer, Michael Croon, found Beagle 2 in the images."
+  sources:
+    - title: ESA, Beagle-2 lander found on Mars (2015)
+      url: https://www.esa.int/articles/about-us/directorates/science/mars-express/beagle-2-lander-found-on-mars
+    - title: UK Space Agency, UK-led Beagle 2 lander found on Mars (2015)
+      url: https://www.gov.uk/government/news/uk-led-beagle-2-lander-found-on-mars
+    - title: NASA JPL, 'Lost' 2003 Mars lander found by Mars Reconnaissance Orbiter (2015)
+      url: https://www.jpl.nasa.gov/news/lost-2003-mars-lander-found-by-mars-reconnaissance-orbiter/
+    - title: BBC News, What does Beagle 2 say about how to handle failure? (2015)
+      url: https://www.bbc.com/news/science-environment-30842576
+  verified: true
+  notes: >-
+    Released 19 Dec 2003. Mars Express itself entered orbit 25 Dec 2003 and became one of
+    Europe's longest-running missions; possible separate entry. Beagle 2 team members George
+    Fraser and David Barnes also died in 2014.
+
+- id: 2004-01-03-spirit-lands
+  date: 2004-01-03
+  from_2018: L93
+  title: The Spirit rover lands on Mars for a 90-day mission and works for six years
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Mars Exploration Rover Spirit
+  people: [Sofi Collis, Steve Squyres]
+  categories: [science]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after
+    agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009
+    and went silent the next March.
+  moments:
+    - "Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'"
+    - "She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries."
+  sources:
+    - title: NASA JPL, Girl with dreams names Mars rovers 'Spirit' and 'Opportunity' (2003)
+      url: https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/
+    - title: The Planetary Society, MER update, Opportunity mission complete (2019)
+      url: https://www.planetary.org/articles/02-mer-update-opportunity-complete
+    - title: NASA podcast, A Lifetime on Mars, the adventures of Spirit and Opportunity
+      url: https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/
+  verified: true
+  date_note: "3 Jan 2004 Pacific time (4 Jan UTC). Last contact 22 Mar 2010; NASA stopped trying in May 2011."
+  notes: >-
+    Corrects the 2018 wording ("continues working 5 years"): about six years. Collis's essay
+    quoted across two moments to keep each quote short.
+
+- id: 2004-01-24-opportunity-lands
+  date: 2004-01-24
+  from_2018: L94
+  title: Opportunity lands on the other side of Mars for 90 days, and keeps going for nearly 15 years
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Mars Exploration Rover Opportunity
+  people: [Steve Squyres, John Callas]
+  categories: [science, first]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    Spirit's twin rolled to a stop inside a small crater, an interplanetary hole in one, right
+    beside bedrock that showed liquid water had once soaked the ground. It went on to drive
+    more than a marathon across Mars.
+  moments:
+    - "In June 2018 a planet-wide dust storm blacked out the sky over the solar-powered rover. Engineers sent more than a thousand commands over eight months, and never heard from it again."
+    - "As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing 'I'll Be Seeing You.'"
+    - "Opportunity never said 'my battery is low and it's getting dark.' A reporter's loose translation of its last data went viral as if it had."
+  sources:
+    - title: NASA JPL, Six things to know about NASA's Opportunity Mars rover (2019)
+      url: https://www.jpl.nasa.gov/news/six-things-to-know-about-nasas-opportunity-mars-rover/
+    - title: NASA, Science, a deeply emotional affair (Thomas Zurbuchen, 2019)
+      url: https://blogs.nasa.gov/drthomasz/2019/02/15/science-a-deeply-emotional-affair/
+    - title: NASA History Division, News & Notes 36-1, Goodbye, Robot (2019)
+      url: https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-36-1-Spring-2019.pdf
+    - title: NASA podcast, A Lifetime on Mars, the adventures of Spirit and Opportunity
+      url: https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/
+  verified: true
+  date_note: "24 Jan 2004 Pacific time (25 Jan Eastern/UTC, the 2018 date). Last contact 10 Jun 2018; mission declared over 13 Feb 2019."
+  notes: >-
+    Corrects the 2018 wording ("still in operation after 14 years"). Drove 28.06 miles (45.16
+    km), a record for driving on another world. The battery line is a myth the 2018 review
+    flagged: the moment is there to set it straight.
+
+- id: 2004-06-30-cassini-saturn
+  date: 2004-06-30
+  title: Cassini threads a gap in Saturn's rings and becomes the first spacecraft to orbit Saturn
+  actors:
+    - country: US
+      org: NASA / JPL
+    - country: ESA
+    - country: IT
+      org: Italian Space Agency
+  craft: Cassini–Huygens
+  people: [Carolyn Porco, Charles Elachi]
+  categories: [first, science]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    After seven years in flight, Cassini rose through a gap between two of Saturn's rings,
+    fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups
+    showed ripples in the rings like waves on a pond.
+  moments:
+    - "Dust grains pinging off the spacecraft as it crossed the ring plane, about 700 a second, sounded on its radio instrument like hail on a tin roof."
+    - "Imaging team leader Carolyn Porco, who had worked on the mission for 14 years, called the first ring images mind-boggling."
+    - "JPL's director, Charles Elachi, said it felt awfully good to be in orbit around the lord of the rings."
+  sources:
+    - title: NASA JPL, Cassini spacecraft arrives at Saturn (2004)
+      url: https://www.jpl.nasa.gov/news/cassini-spacecraft-arrives-at-saturn/
+    - title: NASA JPL, At the edge of an alien world, Cassini arrives at Saturn (2004)
+      url: https://www.jpl.nasa.gov/news/at-the-edge-of-an-alien-world-cassini-arrives-at-saturn/
+    - title: Carolyn Porco, Remembering Cassini, In Orbit! (2024)
+      url: https://carolynporco.substack.com/p/remembering-cassini-in-orbit
+  verified: true
+  date_note: "Orbit confirmed at 9:12 p.m. Pacific time on 30 June 2004 (1 July UTC)."
+
+- id: 2004-10-04-spaceshipone
+  date: 2004-10-04
+  from_2018: L95
+  title: SpaceShipOne wins the X Prize, months after the first privately funded human spaceflight
+  actors:
+    - country: US
+      org: Scaled Composites / Mojave Aerospace Ventures
+  craft: SpaceShipOne and White Knight
+  people: [Mike Melvill, Brian Binnie, Burt Rutan, Paul Allen]
+  categories: [first, human-spaceflight]
+  threads: [opening-space-to-everyone]
+  tier: 1
+  why_it_matters: >-
+    A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004,
+    then did it twice in five days that autumn to win the $10 million prize. No government had
+    paid for any of it.
+  moments:
+    - "At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit."
+    - "Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'"
+    - "Burt Rutan said the team had worked in secret for two years; the government didn't know it was running a human spaceflight program."
+  sources:
+    - title: Scaled Composites, Twenty years since breaking a boundary, SpaceShipOne (2024)
+      url: https://scaled.com/2024/06/21/twenty-years-spaceshipone/
+    - title: Smithsonian National Air and Space Museum, SpaceShipOne
+      url: https://avpreservation.si.edu/object/nasm_A20050459000
+    - title: Space.com, How SpaceShipOne's historic launch 20 years ago paved the way (2024)
+      url: https://www.space.com/spaceshipone-first-private-spaceflight-20-year-anniversary
+    - title: XPRIZE, Ansari XPRIZE
+      url: https://www.xprize.org/competitions/ansari
+  verified: true
+  date_note: "First private spaceflight 21 June 2004 (Melvill); prize flights 29 Sept (Melvill) and 4 Oct 2004 (Binnie)."
+  notes: >-
+    Corrects the 2018 wording ("first manned reusable orbital vehicle"): SpaceShipOne was
+    suborbital. Its technology was licensed to Virgin Galactic. Closes the loop on the 1996
+    X Prize entry. The sign was made by libertarian spectators, per Rutan.
+
+- id: 2004-12-23-commercial-space-launch-amendments
+  date: 2004-12-23
+  from_2018: L96
+  title: A new US law opens the door to paying passengers on private rockets
+  actors:
+    - country: US
+      org: Congress / FAA
+  categories: [policy]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The Commercial Space Launch Amendments Act let companies fly paying passengers as long
+    as they warned them in writing that the government had not certified the vehicle as safe.
+    It also barred most passenger-safety rules for a "learning period."
+  sources:
+    - title: Congress.gov, H.R.5382, Commercial Space Launch Amendments Act of 2004
+      url: https://www.congress.gov/bill/108th-congress/house-bill/5382
+    - title: Public Law 108-492 (full text)
+      url: https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf
+    - title: 51 U.S.C. 50905, current text
+      url: https://uscode.house.gov/us/usc/119-124/t51/s50905/
+  verified: true
+  notes: >-
+    Corrects the 2018 date (30 Dec): signed 23 Dec 2004. The learning period was meant to
+    last eight years and has been extended repeatedly; the current code lets the FAA
+    propose broader rules starting 1 Jan 2028. No human moment; candidate for a cut or a
+    merge into SpaceShipOne.
+
+- id: 2005-01-14-huygens-titan
+  date: 2005-01-14
+  title: Europe's Huygens probe lands on Titan, the most distant landing ever made
+  actors:
+    - country: ESA
+    - country: US
+      org: NASA / JPL
+    - country: IT
+      org: Italian Space Agency
+  craft: Huygens (released from Cassini)
+  people: [Boris Smeds, Jean-Pierre Lebreton, John Zarnecki]
+  categories: [first, science]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon,
+    among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed
+    what looked like drainage channels and a shoreline.
+  moments:
+    - "In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it."
+    - "On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data."
+    - "One scientist compared the surface to crème brûlée, a crust over something softer."
+  sources:
+    - title: IEEE Spectrum, Titan Calling (2004)
+      url: https://spectrum.ieee.org/titan-calling
+    - title: IEEE Spectrum, Huygens probe delivers data from Saturnian moon (2005)
+      url: https://spectrum.ieee.org/huygens-probe-delivers-data-from-saturnian-moon
+    - title: Lebreton et al., An overview of the descent and landing of the Huygens probe on Titan, Nature (2005)
+      url: https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/HUYGENS_HK/HP-SSA-HK-2-3-V1.0/DOCUMENT/PUBLICATIONS/HUYGENS_OVERVIEW_NATURE2005.PDF
+    - title: BBC News, Our Saturn years, told by the people who made it happen
+      url: https://www.bbc.co.uk/news/resources/idt-sh/cassini_huygens_saturn
+  verified: true
+  notes: >-
+    Landed 11:38 UTC after a 2 h 28 min descent. The 2018 review asked for this as a headline.
+    The crème brûlée line was John Zarnecki's; later read as hitting a pebble. The channels are thought
+    to be carved by liquid methane; add an ESA results source before saying so.
+
+- id: 2005-07-04-deep-impact
+  date: 2005-07-04
+  title: NASA's Deep Impact fires a probe into a comet to see what's inside
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Deep Impact impactor and flyby spacecraft
+  categories: [science, first]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flash, the
+    first attempt to see beneath a comet's surface. The comet turned out to be a fluffy ball
+    of dust weaker than powder snow, rich in carbon compounds.
+  moments:
+    - "A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out."
+  sources:
+    - title: BBC News, Astrologer sues Nasa over probe (2005)
+      url: http://news.bbc.co.uk/2/hi/europe/4649423.stm
+    - title: BBC News, Russian sues Nasa for comet upset (2005)
+      url: http://news.bbc.co.uk/2/hi/europe/4649987.stm
+    - title: NASA JPL, Deep Impact mission page
+      url: https://www.jpl.nasa.gov/missions/deep-impact/
+  verified: true
+  notes: >-
+    About 625,000 names flew on a disc aboard the impactor (via Wikipedia; find the NASA
+    "Send Your Name to a Comet" page before using). The court ruled against the astrologer
+    on 9 Aug 2005. A NASA engineer compared the impact's effect on the comet's orbit to a
+    mosquito hitting an airliner.
+
+- id: 2005-07-26-return-to-flight
+  date: 2005-07-26
+  from_2018: L97
+  title: The shuttle flies again after Columbia, already scheduled for retirement
+  actors:
+    - country: US
+      org: NASA
+    - country: JP
+      org: JAXA
+  craft: Space shuttle Discovery (STS-114)
+  people: [Eileen Collins, Stephen Robinson, Soichi Noguchi, Wendy Lawrence]
+  categories: [human-spaceflight]
+  threads: [hard-truths]
+  tier: 2
+  why_it_matters: >-
+    Commanded by Eileen Collins, Discovery flew after two and a half years of safety work, and
+    a large piece of foam still broke off the tank at launch. The fleet was grounded again,
+    and President Bush had already decided the shuttle would retire once the station was built.
+  moments:
+    - "Before docking, Collins flipped the shuttle end over end below the station so its crew could photograph the heat shield, a maneuver never done before."
+    - "Steve Robinson rode the station's robotic arm under the shuttle and pulled two loose gap fillers out from between the tiles by hand."
+    - "From orbit Collins saw fires burning in Africa and rivers turned brown by soil eroding from cleared land in Madagascar."
+  sources:
+    - title: NASA, STS-114
+      url: https://www.nasa.gov/mission/sts-114/
+    - title: BBC News, Shuttle crew reflect on crucial flight (2005)
+      url: https://newsimg.bbc.co.uk/1/hi/sci/tech/4136544.stm
+    - title: NASA History, Vision for Space Exploration (2004)
+      url: https://www.nasa.gov/history/vision-for-space-exploration/
+  verified: true
+  notes: >-
+    Bush's Vision for Space Exploration (14 Jan 2004) set the 2010 retirement, along with a
+    return to the Moon by 2020 that didn't happen (so no separate entry; see Decision 4). The
+    fleet next flew in July 2006. Soichi Noguchi did three spacewalks.
+
+- id: 2006-01-15-stardust-returns
+  date: 2006-01-15
+  from_2018: L98
+  title: The Stardust capsule parachutes into Utah with dust from a comet
+  actors:
+    - country: US
+      org: NASA / JPL
+  craft: Stardust sample return capsule
+  people: [Andrew Westphal, Jamie Elsila]
+  categories: [science, first]
+  threads: [new-worlds, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2
+    caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found
+    glycine in the samples, the first amino acid ever found in a comet.
+  moments:
+    - "Volunteers who called themselves 'Dusters' scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system."
+  sources:
+    - title: NASA JPL, NASA's comet tale draws to a successful close in Utah desert (2006)
+      url: https://www.jpl.nasa.gov/news/nasas-comet-tale-draws-to-a-successful-close-in-utah-desert/
+    - title: NASA JPL, First discovery of life's building block in a comet (2009)
+      url: https://www.jpl.nasa.gov/news/nasa-researchers-make-first-discovery-of-lifes-building-block-in-comet/
+    - title: NASA JPL, Stardust discovers potential interstellar space particles (2014)
+      url: https://www.jpl.nasa.gov/news/stardust-discovers-potential-interstellar-space-particles/
+    - title: Westphal et al., Evidence for interstellar origin of seven dust particles, Science (2014)
+      url: https://www.science.org/doi/10.1126/science.1252496
+  verified: true
+  notes: "Comet flyby 2 Jan 2004. Touchdown 2:10 a.m. Pacific (3:10 a.m. Mountain)."
+
+- id: 2006-01-19-new-horizons-pluto
+  date: 2006-01-19
+  title: New Horizons leaves for Pluto with its discoverer's ashes aboard, and seven months later Pluto is no longer a planet
+  actors:
+    - country: US
+      org: NASA / Johns Hopkins APL / Southwest Research Institute
+  craft: New Horizons
+  people: [Clyde Tombaugh, Alan Stern, Patricia Tombaugh]
+  categories: [science, culture]
+  threads: [new-worlds, dreamers]
+  tier: 3
+  why_it_matters: >-
+    The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to
+    the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and
+    New Horizons flew on anyway.
+  moments:
+    - "Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him 'astronomer, teacher, punster, and friend.'"
+    - "His widow, Patsy, said she thought of her husband as the rocket went up, because a part of him was on it."
+  sources:
+    - title: NASA, NASA's Pluto mission launched toward New Horizons (2006)
+      url: https://www.nasa.gov/news-release/nasas-pluto-mission-launched-toward-new-horizons/
+    - title: NASA History, 15 Years Ago, New Horizons launched to Pluto and beyond
+      url: https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/
+    - title: JHU Applied Physics Laboratory, Happy 100th birthday, Clyde Tombaugh (2006)
+      url: https://www.jhuapl.edu/news/news-releases/060203-clyde-tombaugh-100th-birthday-new-horizons
+  verified: true
+  notes: >-
+    IAU vote: 24 Aug 2006 in Prague (date from memory; NASA source says only "August 2006").
+    The Pluto flyby (14 Jul 2015) belongs in the 2010s as a likely tier 1.
+
+- id: 2006-06-rocket-lab-founded
+  date: 2006-06-01
+  date_precision: month
+  from_2018: L99
+  title: Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
+  actors:
+    - country: NZ
+      org: Rocket Lab
+  people: [Peter Beck, Mark Rocket]
+  categories: [policy]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    A self-taught engineer from Invercargill who never went to university set out to launch
+    small satellites cheaply. In 2009 Rocket Lab became the first private company in the
+    Southern Hemisphere to reach space.
+  moments:
+    - "Beck learned his trade as an apprentice toolmaker at the appliance maker Fisher & Paykel."
+    - "One of his first investors was a Christchurch entrepreneur who had legally changed his name to Mark Rocket."
+  sources:
+    - title: Rocket Lab, Rocket Lab celebrates rich ten-year history (2016)
+      url: https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/
+    - title: National Business Review, 10 things about Rocket Lab (2017)
+      url: https://www.nbr.co.nz/10-things-about-rocket-lab/
+  verified: true
+  notes: >-
+    The 2018 date (30 June 2006) is unconfirmed; Rocket Lab says June 2006, so month precision.
+    The New Zealand Companies Office record (company 1835428) would settle the day. Ātea-1
+    sounding rocket: 30 Nov 2009, Great Mercury Island.
+
+- id: 2006-07-12-genesis-i
+  date: 2006-07-12
+  from_2018: L100
+  title: Bigelow Aerospace's Genesis I unfolds in orbit, the first private test of an inflatable space habitat
+  actors:
+    - country: US
+      org: Bigelow Aerospace
+    - country: RU
+      org: ISC Kosmotras
+  craft: Dnepr / Genesis I
+  people: [Robert Bigelow]
+  categories: [infrastructure, first]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Robert Bigelow's company launched a one-third-scale module that expanded like a balloon
+    once in orbit. Genesis II followed in 2007, and both kept working for over two years.
+  moments:
+    - "Both rode to orbit on converted Soviet nuclear missiles, launched from an active Russian missile base, because American rockets were too expensive."
+    - "Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class."
+  sources:
+    - title: Bigelow Aerospace, Genesis program
+      url: https://bigelowaerospace.com/pages/genesis/
+    - title: Space.com, Bigelow orbital module launched into space (2006)
+      url: https://www.space.com/2618-exclusive-bigelow-orbital-module-launched-space.html
+    - title: Space.com, Bigelow's second orbital module launches into space (2007)
+      url: https://www.space.com/4007-bigelow-orbital-module-launches-space.html
+  verified: true
+  notes: >-
+    Merges 2018 L102 (Genesis II, 28 June 2007) into this entry; logged in cuts.md. The
+    idea descends from NASA's cancelled TransHab design (not yet sourced). Bigelow's BEAM
+    module was attached to the ISS in 2016 (2010s batch). Bigelow made his fortune in hotels
+    (Budget Suites of America); source before using.
+
+- id: 2006-08-18-cots
+  date: 2006-08-18
+  from_2018: L101
+  title: NASA hires private companies to build cargo ships for the space station
+  actors:
+    - country: US
+      org: NASA
+  people: [Michael Griffin, Alan Lindenmoyer, Scott Horowitz]
+  categories: [policy, turning-point]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed amounts
+    for reaching milestones, acting more like an investor than a customer. The model later
+    carried astronauts too.
+  moments:
+    - "SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running."
+    - "Rocketplane Kistler couldn't raise its share of private money and was dropped in 2007. Its investors balked because NASA couldn't promise to buy the service afterward."
+  sources:
+    - title: NASA news release, NASA selects crew and cargo transportation to orbit partners (2006)
+      url: https://www3.nasa.gov/home/hqnews/2006/aug/HQ_06295_COTS_phase_1.html
+    - title: NASA SP-2014-617, Commercial Orbital Transportation Services, a new era in spaceflight
+      url: https://nasa.gov/wp-content/uploads/2016/08/sp-2014-617.pdf
+    - title: NASA Office of Inspector General, IG-13-016 (2013)
+      url: https://oig.nasa.gov/wp-content/uploads/2024/02/ig-13-016.pdf
+  verified: true
+  notes: >-
+    Corrects the 2018 wording ("Kistler Aerospace"): Rocketplane Kistler. SpaceX $278M, RpK
+    $207M; Orbital Sciences replaced RpK in Feb 2008. "Later carried astronauts" refers to
+    Commercial Crew (2010s).
+
+- id: 2006-09-18-anousheh-ansari
+  date: 2006-09-18
+  title: Anousheh Ansari becomes the first woman to pay her own way to space, and the first Iranian-born person in orbit
+  actors:
+    - country: US
+    - country: RU
+  craft: Soyuz TMA-9 / International Space Station
+  people: [Anousheh Ansari, Mikhail Tyurin, Michael Lopez-Alegria]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored
+    the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons.
+    She became the first Muslim woman in space, and blogged the whole trip.
+  moments:
+    - "Her blog began like a fairy tale, with a young girl in Tehran staring at the stars."
+    - "She wrote that space smelled like a burnt almond cookie."
+    - "Saying goodbye to Star City, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true."
+  sources:
+    - title: ESA, First woman space tourist on her way to the ISS (2006)
+      url: https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss
+    - title: BBC News, Lift-off for woman space tourist (2006)
+      url: http://news.bbc.co.uk/2/hi/science/nature/5355022.stm
+    - title: The Guardian, The first space blogger (2006)
+      url: https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms
+    - title: Anousheh Ansari, Space Blog (archived)
+      url: https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/
+    - title: XPRIZE, Ansari XPRIZE
+      url: https://www.xprize.org/competitions/ansari
+  verified: true
+  notes: "She replaced Daisuke Enomoto of Japan. Ran four ESA experiments, including one on back pain."
+
+- id: 2007-01-11-china-asat-test
+  date: 2007-01-11
+  title: China destroys one of its own satellites with a missile, creating the worst debris cloud in history
+  actors:
+    - country: CN
+  craft: Fengyun-1C weather satellite
+  categories: [failure]
+  threads: [hard-truths]
+  tier: 3
+  why_it_matters: >-
+    The test shattered an old weather satellite at 850 km, high enough that thousands of
+    fragments will circle Earth for decades, crossing the paths of working satellites and
+    crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
+  sources:
+    - title: NASA Orbital Debris Quarterly News 11-2, Chinese anti-satellite test creates most severe orbital debris cloud in history (2007)
+      url: https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf
+    - title: NASA Orbital Debris Quarterly News 12-1, Fengyun-1C debris, one year later (2008)
+      url: https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf
+  verified: true
+  notes: >-
+    About 2,600–2,700 large tracked fragments by 2008; NASA estimated at least 150,000 pieces
+    1 cm and larger. China had accepted international debris guidelines in 2002. Pairs with
+    the 2009 Iridium–Cosmos collision; consider merging the two into one debris entry.
+
+- id: 2007-08-08-barbara-morgan
+  date: 2007-08-08
+  title: Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger
+  actors:
+    - country: US
+      org: NASA
+  craft: Space shuttle Endeavour (STS-118)
+  people: [Barbara Morgan, Christa McAuliffe]
+  categories: [human-spaceflight]
+  threads: [who-gets-to-go, the-fallen]
+  tier: 2
+  why_it_matters: >-
+    The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after
+    the disaster, and became NASA's first educator astronaut. In orbit she finally taught the
+    lessons from space.
+  moments:
+    - "She said she had thought about Christa and the Challenger crew just about every day for more than 20 years."
+    - "She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves."
+  sources:
+    - title: NASA, Barbara Morgan biographical data
+      url: https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf
+    - title: NASA JSC Oral History, Barbara Morgan (2011)
+      url: https://www.nasa.gov/wp-content/uploads/2025/08/morganbr-9-22-11.pdf
+    - title: Los Angeles Times / AP, Today's lesson from space, weightlessness (2007)
+      url: https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html
+  verified: true
+
+- id: 2007-10-24-change-1
+  date: 2007-10-24
+  title: China sends its first probe to the Moon, Chang'e 1
+  actors:
+    - country: CN
+      org: CNSA
+  craft: Long March 3A / Chang'e 1
+  categories: [first, science]
+  threads: [new-worlds, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    China's first lunar orbiter mapped the whole Moon, the first step of a three-step plan to
+    orbit, then land, then bring samples home.
+  moments:
+    - "Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song 'Ode to the Motherland' from lunar orbit."
+  sources:
+    - title: CNSA, China's first lunar exploration project a complete success (in Chinese)
+      url: https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html
+    - title: CNSA (archived), China releases first lunar image from Chang'e 1 (2007, in Chinese)
+      url: https://web.archive.org/web/20121123044233/http:/www.cnsa.gov.cn/n615708/n620172/n677078/n751578/132087.html
+    - title: CCTV, Looking back at Chang'e 1 (in Chinese)
+      url: http://news.cntv.cn/special/change2/change1/index.shtml
+  verified: true
+  notes: >-
+    Entered lunar orbit 5–7 Nov 2007; first image 26 Nov 2007; full lunar map Nov 2008;
+    crashed into the Moon on purpose 1 Mar 2009. Named for the moon goddess of Chinese legend
+    (common knowledge; source before using).
+
+- id: 2007-11-07-kaguya-earthrise
+  date: 2007-11-07
+  title: Japan's Kaguya films Earth rising over the Moon in high definition
+  actors:
+    - country: JP
+      org: JAXA / NHK
+  craft: Kaguya (SELENE)
+  categories: [earth-observation, culture]
+  threads: [looking-back-at-earth]
+  tier: 3
+  why_it_matters: >-
+    Thirty-nine years after Apollo 8's Earthrise, a Japanese lunar orbiter carrying an NHK
+    television camera recorded the first high-definition video of Earth rising and setting
+    over the lunar horizon.
+  moments:
+    - "In one clip Australia appears upside down, because the camera was looking from over the Moon's south pole."
+  sources:
+    - title: JAXA, KAGUYA (SELENE) image taking of Earth-rise by HDTV (2007)
+      url: https://global.jaxa.jp/press/2007/11/20071113_kaguya_e.html
+    - title: ISAS, 'Earth-rise' and 'Earth-set' images taken by KAGUYA (2007)
+      url: https://www.isas.jaxa.jp/e/topics/2007/1113.shtml
+  verified: true
+  notes: "Kaguya launched 14 Sept 2007. Footage taken 7 Nov, released 13 Nov 2007 (JST)."
+
+- id: 2008-02-11-columbus-lab
+  date: 2008-02-11
+  from_2018: L103
+  title: Europe's Columbus laboratory joins the space station
+  actors:
+    - country: ESA
+    - country: US
+      org: NASA
+  craft: Space shuttle Atlantis (STS-122) / Columbus
+  people: [Hans Schlegel, Léopold Eyharts]
+  categories: [infrastructure, science]
+  threads: [rivals-to-partners]
+  tier: 3
+  why_it_matters: >-
+    Columbus gave Europe its own permanent research laboratory in orbit. A French astronaut,
+    Léopold Eyharts, stayed aboard to bring it to life.
+  sources:
+    - title: ESA, ISS science and system operations status report 61 (Columbus anniversary)
+      url: https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22
+    - title: NASA, STS-123 press kit (Eyharts and Columbus commissioning)
+      url: https://www.nasa.gov/wp-content/uploads/2023/05/215905main-sts123-press-kit-b.pdf
+  verified: true
+  date_note: "Launched 7 Feb 2008 (the 2018 date); attached 11 Feb at 22:44 CET; first entered 12 Feb."
+  notes: >-
+    Needs a human moment. Run from the Columbus Control Centre in Oberpfaffenhofen, Germany
+    (source needed). Candidate for merging with Kibo into
+    one "the station becomes truly international" entry.
+
+- id: 2008-03-14-kibo
+  date: 2008-03-14
+  from_2018: L104
+  title: The first piece of Japan's Kibo laboratory is attached to the space station
+  actors:
+    - country: JP
+      org: JAXA
+    - country: US
+      org: NASA
+  craft: Space shuttle Endeavour (STS-123) / Kibo logistics module
+  people: [Takao Doi]
+  categories: [infrastructure]
+  threads: [rivals-to-partners]
+  tier: 3
+  why_it_matters: >-
+    With Kibo's storage module in place, the station held pieces from the United States,
+    Russia, Canada, Europe and Japan.
+  moments:
+    - "Takao Doi installed it himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled."
+  sources:
+    - title: JAXA, STS-123 mission (1J/A)
+      url: https://iss.jaxa.jp/en/kibo/mission/1ja/
+    - title: JAXA, Flight Day 4, ELM-PS installed
+      url: https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html
+    - title: NASA, STS-123
+      url: https://www.nasa.gov/mission/sts-123/
+  verified: true
+  date_note: "Launched 11 Mar 2008 (the 2018 date); module installed 14 Mar (JST)."
+  notes: >-
+    "Kibo means hope" is common knowledge; add a JAXA source. The main Kibo lab arrived on
+    STS-124 (June 2008) and the exposed facility on STS-127 (July 2009).
+
+- id: 2008-06-19-phoenix-ice
+  date: 2008-06-19
+  title: Phoenix digs into Mars and watches chunks of ice vanish
+  actors:
+    - country: US
+      org: NASA / University of Arizona
+  craft: Phoenix Mars Lander
+  people: [Peter Smith]
+  categories: [science]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench were gone
+    four days later, turned straight to vapor. Salt couldn't do that; it had to be water ice.
+  moments:
+    - "Principal investigator Peter Smith: 'It must be ice.'"
+  sources:
+    - title: NASA JPL, Bright chunks at Phoenix lander's Mars site must have been ice (2008)
+      url: https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/
+    - title: NASA JPL, NASA Phoenix Mars Lander confirms frozen water (2008)
+      url: https://www.jpl.nasa.gov/news/nasa-phoenix-mars-lander-confirms-frozen-water/
+  verified: true
+  notes: >-
+    Landed 25 May 2008; the trench was nicknamed "Dodo-Goldilocks." Ended in Nov 2008 when
+    winter darkness cut its solar power. Phoenix's first-person Twitter account was an early
+    social-media first; unsourced, so left out.
+
+- id: 2008-09-27-shenzhou-7-spacewalk
+  date: 2008-09-27
+  title: Zhai Zhigang makes China's first spacewalk
+  actors:
+    - country: CN
+      org: China Manned Space Engineering
+  craft: Shenzhou 7
+  people: [Zhai Zhigang, Liu Boming, Jing Haipeng]
+  categories: [first, human-spaceflight]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Wearing a Chinese-made suit, Zhai floated out of the orbital module for about 20 minutes
+    and waved China's flag, making China the third country to carry out a spacewalk on its
+    own.
+  moments:
+    - "The hatch fought him. Viewers heard him breathing hard as it opened a crack, closed again, and finally gave way."
+    - "Moments after he climbed out, a fire alarm sounded from the module he had just left. It was a faulty sensor; with the module open to space, there was no air to burn."
+  sources:
+    - title: CNSA, Shenzhou VII
+      url: https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480694/content.html
+    - title: China.org.cn / Xinhua, Spokesman says fire alarm in Shenzhou-VII false (2008)
+      url: http://www.china.org.cn/china/shenzhouVII_spacewalk/2008-09/27/content_16547908.htm
+    - title: China Youth Daily, Zhai Zhigang, 'the feeling of walking in space is good' (2008, in Chinese)
+      url: https://zqb.cyol.com/content/2008-09/28/content_2376946.htm
+  verified: true
+  notes: "Spacewalk lasted 19 min 35 s (China Youth Daily). Liu Boming wore a Russian Orlan suit."
+
+- id: 2008-09-28-falcon-1-orbit
+  date: 2008-09-28
+  from_2018: L105
+  title: On its fourth try, SpaceX's Falcon 1 reaches orbit, the first privately developed liquid-fueled rocket to do it
+  actors:
+    - country: US
+      org: SpaceX
+  craft: Falcon 1 (Flight 4)
+  people: [Elon Musk, Gwynne Shotwell]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    After three failures and with almost no money left, SpaceX launched from a tiny island in
+    the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would
+    have ended the company.
+  moments:
+    - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
+    - "The payload was a 364-pound aluminum stand-in built by SpaceX, because no customer would fly on the fourth attempt."
+  sources:
+    - title: SpaceX (archived), Falcon 1 Flight 4 summary (2008)
+      url: https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php
+    - title: Space.com, Why SpaceX's Elon Musk says 2008 was his 'worst year' ever (2014)
+      url: https://www.space.com/25355-elon-musk-60-minutes-interview.html
+    - title: Business Insider, Elon Musk unveils rocket ship design (2019)
+      url: https://www.businessinsider.com/elon-musk-starship-mars-rocket-update-mars-colonization-texas-2019-9
+  verified: true
+  notes: >-
+    "No customer would fly" is from Eric Berger's Liftoff via an unofficial archive; check the
+    book. The dummy was nicknamed RatSat (same source). Musk's line to the factory floor,
+    "fourth time's the charm," is in the launch webcast. Launched from Omelek Island,
+    Kwajalein Atoll.
+
+- id: 2008-12-23-crs-contract
+  date: 2008-12-23
+  from_2018: L107
+  title: NASA awards SpaceX $1.6 billion to fly cargo to the space station, days before the company would have run out of money
+  actors:
+    - country: US
+      org: NASA / SpaceX
+  people: [Elon Musk, Bill Gerstenmaier]
+  categories: [policy]
+  threads: [opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had
+    never flown, and a second contract from Orbital Sciences. It saved SpaceX.
+  quote:
+    text: "I couldn't even hold the phone, I just blurted out, 'I love you guys!'"
+    speaker: Elon Musk, on NASA's call
+    source: CBS 60 Minutes (2014), via Space.com
+  sources:
+    - title: Space.com, Why SpaceX's Elon Musk says 2008 was his 'worst year' ever (2014)
+      url: https://www.space.com/25355-elon-musk-60-minutes-interview.html
+    - title: Space.com, NASA taps SpaceX, Orbital Sciences to haul cargo to space station (2008)
+      url: https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html
+    - title: SpaceX (archived), NASA selects SpaceX for Cargo Resupply Services (2008)
+      url: https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223
+  verified: true
+  notes: >-
+    Orbital: $1.9B for eight flights. Two days later Tesla's investors also came through
+    (60 Minutes). Musk reportedly changed his password to "ilovenasa" (Isaacson), unchecked.
+
+- id: 2009-02-10-iridium-cosmos-collision
+  date: 2009-02-10
+  title: Two satellites collide by accident over Siberia, the first crash of its kind
+  actors:
+    - country: US
+      org: Iridium
+    - country: RU
+  craft: Iridium 33 and Cosmos 2251
+  categories: [failure]
+  threads: [hard-truths]
+  tier: 3
+  why_it_matters: >-
+    A working American communications satellite and a dead Russian one met at about 11.6 km
+    a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how
+    crowded low orbit had become.
+  sources:
+    - title: NASA Orbital Debris Program, The collision of Iridium 33 and Cosmos 2251, the shape of things to come (2009)
+      url: https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf
+    - title: NASA Orbital Debris Quarterly News 13-3 (2009)
+      url: https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf
+    - title: Anz-Meador and Liou, Analysis and consequences of the Iridium 33–Cosmos 2251 collision (NASA)
+      url: https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf
+  verified: true
+
+- id: 2009-03-06-kepler
+  date: 2009-03-06
+  title: NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars
+  actors:
+    - country: US
+      org: NASA Ames
+  craft: Kepler space telescope
+  people: [William Borucki]
+  categories: [science]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Staring at 150,000 stars for tiny dips in their light, Kepler found more than 2,600
+    planets, many in the zone where liquid water could pool. Its data showed there are more
+    planets than stars in our galaxy.
+  moments:
+    - "William Borucki's proposal was rejected four times starting in 1992. It was selected in 2001, 17 years after he first wrote about the idea."
+    - "Carl Sagan was one of the team members who suggested renaming the mission for Johannes Kepler."
+  sources:
+    - title: NASA History, More planets than stars, Kepler's legacy (2024)
+      url: https://www.nasa.gov/history/more-planets-than-stars-keplers-legacy/
+    - title: NASA, NASA retires Kepler space telescope (2018)
+      url: https://www.nasa.gov/news-release/nasa-retires-kepler-space-telescope-passes-planet-hunting-torch/
+    - title: NASA History, 10 Years Ago, Kepler planet finder is launched (2019)
+      url: https://www.nasa.gov/history/10-years-ago-kepler-planet-finder-is-launched/
+  verified: true
+  notes: >-
+    Launched 6 Mar 2009 US time (7 Mar UTC). Fewer than 400 exoplanets known at launch.
+    Retired 30 Oct 2018. Its original name was FRESIP.
+
+- id: 2009-05-11-hubble-final-servicing
+  date: 2009-05-11
+  title: Astronauts service Hubble for the last time, leaving it better than ever
+  actors:
+    - country: US
+      org: NASA
+  craft: Space shuttle Atlantis (STS-125)
+  people: [Mike Massimino, Michael Good, John Grunsfeld, Andrew Feustel, Megan McArthur]
+  categories: [human-spaceflight, science]
+  threads: [machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    In five spacewalks the crew installed a new camera, repaired two instruments never meant
+    to be fixed in space, and took out the corrective optics added in 1993. Hubble was still
+    working more than 15 years later.
+  moments:
+    - "Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe."
+    - "After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly."
+    - "On the way up he posted the first tweet from space: launch was awesome."
+  sources:
+    - title: NASA Science, 10 years ago, Hubble's final servicing mission made it better than ever (2019)
+      url: https://science.nasa.gov/missions/hubble/10-years-ago-hubbles-final-servicing-mission-made-it-better-than-ever/
+    - title: NASA History, 15 Years Ago, STS-125, the final Hubble servicing mission
+      url: https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/
+    - title: Mike Massimino, Spaceman (2016), chapter 23
+      url: https://publicism.info/biography/spaceman/24.html
+  verified: true
+  notes: >-
+    Massimino's handrail spacewalk was 17 May 2009. The Spaceman link is an unofficial copy of
+    the book; cite the book itself on the web page. Tweet: "From orbit: Launch was awesome!!"
+
+- id: 2009-05-20-iss-recycled-water
+  date: 2009-05-20
+  title: Astronauts drink water recycled from their own urine and sweat
+  actors:
+    - country: US
+      org: NASA
+    - country: RU
+    - country: JP
+      org: JAXA
+  craft: International Space Station water recovery system
+  people: [Michael Barratt, Koichi Wakata, Gennady Padalka, Don Pettit]
+  categories: [science]
+  threads: [gifts-to-earth]
+  tier: 3
+  why_it_matters: >-
+    The station's new system boiled and filtered urine, sweat and breath into drinking water,
+    so a crew could live far from Earth without shipping up all its water. The technology
+    had already helped purify water after the 2004 Asian tsunami.
+  moments:
+    - "Their water bags carried joke labels: drink when real water is over 200 miles away."
+    - "Don Pettit toasted from Houston with yesterday's coffee, and Mike Barratt replied that they'd be drinking yesterday's coffee up there often, and happily."
+  sources:
+    - title: Space.com, Astronauts drink recycled urine, and celebrate (2009)
+      url: https://www.space.com/6733-astronauts-drink-recycled-urine-celebrate.html
+    - title: NBC News / AP, Cheers! Crew drinks up recycled urine in space (2009)
+      url: https://www.nbcnews.com/id/wbna30855045
+    - title: Phys.org / NASA, NASA gives space station crew 'go' to drink recycled water (2009)
+      url: https://phys.org/news/2009-05-nasa-space-station-crew-recycled.html
+  verified: true
+
+- id: 2009-09-24-water-on-the-moon
+  date: 2009-09-24
+  title: India's Chandrayaan-1 and NASA instruments find water on the Moon
+  actors:
+    - country: IN
+      org: ISRO
+    - country: US
+      org: NASA
+  craft: Chandrayaan-1 (with NASA's Moon Mineralogy Mapper)
+  people: [Carle Pieters, G. Madhavan Nair]
+  categories: [science, first]
+  threads: [new-worlds, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    A NASA instrument riding on India's first Moon mission found traces of water and hydroxyl
+    bound into the lunar soil, after a search lasting 40 years. That water could one day help
+    supply people living there.
+  moments:
+    - "Chandrayaan-1's impact probe crashed near the south pole in November 2008 carrying the Indian flag. ISRO said its instrument had sensed water on the way down, months before the announcement."
+    - "As the lead scientist put it, this wasn't lakes or puddles but molecules mixed into the top millimeters of rock and dust."
+  sources:
+    - title: NASA JPL, NASA instruments reveal water molecules on lunar surface (2009)
+      url: https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-lunar-surface/
+    - title: Pieters et al., Character and spatial distribution of OH/H2O on the surface of the Moon seen by M3 on Chandrayaan-1, Science (2009)
+      url: https://www.science.org/doi/10.1126/science.1178658
+    - title: The Hindu, MIP detected water on Moon way back in June, ISRO chairman (2009)
+      url: https://www.thehindu.com/sci-tech/science/MIP-detected-water-on-Moon-way-back-in-June-ISRO-Chairman/article16883362.ece
+    - title: NASA Science, Chandrayaan-1 / Moon Impact Probe
+      url: https://science.nasa.gov/mission/chandrayaan-1/
+  verified: true
+  notes: >-
+    Chandrayaan-1 launched 22 Oct 2008; impact probe hit 14 Nov 2008. Confirmed with Cassini
+    (1999 flyby) and Deep Impact/EPOXI data. NASA's LCROSS impact (9 Oct 2009) then found
+    water ice in a shadowed crater (announced 13 Nov 2009): possible separate entry. The
+    "40 years" is from the Science abstract.

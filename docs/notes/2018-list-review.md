@@ -20,12 +20,12 @@ First pass over `data/original-2018.txt`, done from Claude's own knowledge on 20
 | L54 | Apollo 13, 14 April 1970 | The explosion was 13 Apr in US time (14 Apr UTC). Crew splashed down 17 Apr. Pick one convention and stick to it (see SCHEMA). |
 | L64 | 6 Nov 1973 Pioneer 10 photographs Jupiter | Closest approach was 3–4 Dec 1973. 6 Nov may be when imaging began. Last signal Jan 2003. |
 | L76 | 16 Nov 1992 "first private rocket launch" | Couldn't place this one from memory. Conflicts with Conestoga I (9 Sept 1982), usually called the first privately funded rocket to reach space. Verify or replace. **Resolved 2026-12-12:** it was "Europe–America 500," a privately sponsored Russian goodwill flight whose Resurs-500 capsule of gifts splashed down off Washington State. Kept as a tier 3 entry with corrected wording. |
-| L90 | SpaceX founded 6 May 2002 | Sources disagree (March vs May 2002). Verify. |
-| L93 | Spirit "continues working 5 years" | Last contact March 2010, so about 6 years. |
-| L94 | Opportunity "still in operation after 14 years" | Last contact June 2018, mission declared over Feb 2019. Nearly 15 years, and it drove farther than a marathon. |
-| L95 | SpaceShipOne "first manned reusable **orbital** vehicle" | It was **suborbital**. Won the Ansari X Prize 4 Oct 2004. |
-| L96 | Commercial Space Launch Amendments Act 30 Dec 2004 | Probably signed 23 Dec 2004. Verify. |
-| L99 | Rocket Lab founded 30 June 2006 | Founded mid-2006 in New Zealand. Verify the exact day. |
+| L90 | SpaceX founded 6 May 2002 | Sources disagree (March vs May 2002). Verify. **Resolved 2026-12-12:** incorporated in Delaware 14 Mar 2002 (SpaceX's own S-1); 6 May 2002 was its California registration. |
+| L93 | Spirit "continues working 5 years" | Last contact March 2010, so about 6 years. **Fixed 2026-12-12.** |
+| L94 | Opportunity "still in operation after 14 years" | Last contact June 2018, mission declared over Feb 2019. Nearly 15 years, and it drove farther than a marathon. **Fixed 2026-12-12.** |
+| L95 | SpaceShipOne "first manned reusable **orbital** vehicle" | It was **suborbital**. Won the Ansari X Prize 4 Oct 2004. **Fixed 2026-12-12.** |
+| L96 | Commercial Space Launch Amendments Act 30 Dec 2004 | Probably signed 23 Dec 2004. Verify. **Resolved 2026-12-12:** signed 23 Dec 2004 (Public Law 108-492). |
+| L99 | Rocket Lab founded 30 June 2006 | Founded mid-2006 in New Zealand. Verify the exact day. **Partly resolved 2026-12-12:** Rocket Lab says June 2006; entry uses month precision until the Companies Office record is checked. |
 | L109 | Atlantis "134th and final" Shuttle mission | STS-135 was the 135th mission. Launched 8 Jul 2011, landed 21 Jul 2011. |
 | L110 | Mars One announced 31 Mar 2012 | Probably announced late May 2012. It went bankrupt in 2019 (see §4). |
 | L119 | 8 Apr 2016 BEAM attached to ISS | Launched 8 Apr, attached 16 Apr, inflated 28 May 2016. |

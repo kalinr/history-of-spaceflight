@@ -80,6 +80,15 @@ ES:
 KZ:
   name: Kazakhstan
   emoji: "🇰🇿"
+BR:
+  name: Brazil
+  emoji: "🇧🇷"
+NZ:
+  name: New Zealand
+  emoji: "🇳🇿"
+ZA:
+  name: South Africa
+  emoji: "🇿🇦"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

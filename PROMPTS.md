@@ -54,3 +54,9 @@ Running log of the prompts that set direction for this project, newest last.
 ## 2026-12-12: The 1990s
 
 > Awesome. go ahead with the 90's
+
+---
+
+## 2026-12-12: The 2000s
+
+> Okay, can you go ahead and do 2000's unless you think I should start a new chat for that
