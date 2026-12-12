@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-79 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+113 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -572,3 +572,247 @@ Lightning knocked out its electronics on the way up, until a young flight contro
 A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and came back safe. Argentina became the fourth country to launch a living creature and recover it.
 
 <sub>Threads: The animals who went first · Sources: [argentinaspace.com](https://www.argentinaspace.com/en/mono-juan) · [museoespacial.org](https://www.museoespacial.org/chicos-en-orbita/)</sub>
+
+## 1970s
+
+### 11 February 1970 · Japan · University of Tokyo, Institute of Space and Astronautical Science
+**Japan's Ohsumi makes it the fourth nation to launch its own satellite**
+
+After four straight failures and harsh public criticism, a university team's fifth try put a 24-kilogram satellite into orbit.
+
+<sub>Threads: Opening space to everyone · Sources: [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/no082/02.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html)</sub>
+
+### 13 April 1970 · United States · NASA
+**"Houston, we've had a problem": Apollo 13 fights its way home**
+
+Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) · [nasa.gov](https://www.nasa.gov/history/houston-weve-had-a-problem/)</sub>
+
+### 24 April 1970 · China
+**China's first satellite, Dong Fang Hong 1, plays "The East Is Red" from orbit**
+
+Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made China the fifth nation to reach orbit on its own, and crowds filled the streets to hear its song on the radio. It is still circling the Earth.
+
+<sub>Threads: Opening space to everyone, Machines that outlived their missions · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6480475/content.html) · [cast.cn](https://www.cast.cn/english/news/4240)</sub>
+
+### 20 September 1970 · Soviet Union
+**Luna 16 brings Moon soil home with no one aboard**
+
+A robot landed, drilled into the Moon and launched its sample back to Earth, proof that machines could bring home pieces of other worlds.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 17 November 1970 · Soviet Union
+**Lunokhod 1 begins driving on the Moon**
+
+Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 15 December 1970 · Soviet Union
+**Venera 7 lands on Venus and sends a signal from the surface**
+
+A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 19 April 1971 · Soviet Union
+**Salyut 1, humanity's first space station**
+
+For the first time people had somewhere to live in orbit, not just a capsule to ride. Its first crew stayed more than three weeks, and Viktor Patsayev became the first person to celebrate a birthday in space.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/)</sub>
+
+### 30 June 1971 · Soviet Union
+**The Soyuz 11 crew die on the way home from the first space station**
+
+Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find all three still strapped in their seats. Since then, every cosmonaut has worn a pressure suit for launch and landing.
+
+<sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf)</sub>
+
+### 30 July 1971 · United States · NASA
+**Apollo 15 brings the first car to the Moon, and a memorial to the fallen**
+
+Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
+
+> “Man must explore. And this is exploration at its greatest.” — David Scott, stepping onto the Moon
+
+<sub>Threads: The fallen, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-15-on-the-moon-at-hadley-apennine/) · [science.nasa.gov](https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon)</sub>
+
+### 14 November 1971 · United States · NASA / Jet Propulsion Laboratory
+**Mariner 9 becomes the first spacecraft to orbit another planet**
+
+Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 2 December 1971 · Soviet Union
+**Mars 3 lands on Mars, then falls silent within seconds**
+
+It survived the fall to the surface, the first machine to do so, and then its signal vanished. A truly working landing on Mars would take five more years.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/)</sub>
+
+### 2 March 1972 · United States · NASA
+**Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it**
+
+Built for 21 months, it called home for nearly 31 years. It carries a plaque showing a man, a woman and a map back to our Sun, drawn in case anyone, someday, finds it.
+
+<sub>Threads: Machines that outlived their missions, The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/)</sub>
+
+### 15 July 1972 · United States · NASA
+**Pioneer 10 enters the asteroid belt**
+
+Nobody knew whether the belt was a minefield that would shred any spacecraft. Seven months later Pioneer 10 came out the other side untouched, opening the way to the outer planets.
+
+<sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/)</sub>
+
+### 23 July 1972 · United States · NASA / USGS
+**Landsat 1 begins watching over Earth's land**
+
+Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
+
+<sub>Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1)</sub>
+
+### 7 December 1972 · United States · NASA
+**The Blue Marble, the whole Earth in one photograph**
+
+On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
+
+<sub>Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/blue-marble-view-from-apollo-17/) · [nasa.gov](https://www.nasa.gov/image-article/apollo-17-blue-marble/)</sub>
+
+### 14 December 1972 · United States · NASA
+**Apollo 17: the last people to walk on the Moon**
+
+A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the last person to leave its surface, promising to come back.
+
+> “We leave as we came and, God willing, as we shall return, with peace and hope for all mankind.” — Eugene Cernan
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/)</sub>
+
+### 14 May 1973 · United States · NASA
+**Skylab, America's first space station, reaches orbit badly damaged**
+
+During launch its sun shield tore away, one solar wing was ripped off and the other jammed. With the inside heating toward unlivable, the crew's flight was postponed while engineers scrambled for a fix.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/)</sub>
+
+### 25 May 1973 · United States · NASA
+**Skylab 2: "We can fix anything"**
+
+Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out through an airlock and saved the station. Skylab went on to host three crews studying the Sun, the Earth and the human body.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/)</sub>
+
+### 4 December 1973 · United States · NASA
+**Pioneer 10 makes the first flyby of Jupiter**
+
+The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/)</sub>
+
+### 29 March 1974 · United States · NASA / Jet Propulsion Laboratory
+**Mariner 10 reaches Mercury by slingshotting past Venus**
+
+To reach the innermost planet it borrowed Venus's gravity on the way, the first time a spacecraft used one world to fling itself to another.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 19 April 1975 · India · ISRO (launched by the Soviet Union)
+**India launches Aryabhata, its first satellite**
+
+Designed and built entirely in India and named for a famous astronomer of ancient India, it rode a Soviet rocket into orbit. For two decades its picture was printed on the two-rupee note.
+
+<sub>Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp)</sub>
+
+### 30 May 1975 · European Space Agency
+**Ten European nations create the European Space Agency**
+
+Thirty years after a war that tore Europe apart, ten of its nations agreed to explore space as one.
+
+<sub>Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/about-us/who-we-are/governance/the-esa-convention) · [historicalarchives.esa.int](https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention)</sub>
+
+### 17 July 1975 · United States · NASA + Soviet Union
+**Apollo and Soyuz dock in orbit, and rivals shake hands**
+
+Eighteen years after Sputnik started the race, American and Soviet crews docked and shook hands through an open hatch. Waiting on the Soviet side was Alexei Leonov, the first spacewalker; on the American side, Deke Slayton, a Mercury Seven astronaut flying at last after years grounded by a heart condition.
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/)</sub>
+
+### 22 October 1975 · Soviet Union · Lavochkin design bureau
+**Venera 9 sends the first photograph from the surface of another planet**
+
+It lasted 53 minutes on the scorching surface of Venus, long enough to show flat rocks under light like a cloudy day on Earth. Its orbiter became the first spacecraft to circle Venus.
+
+<sub>Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html) · [archive.org](https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/)</sub>
+
+### 20 July 1976 · United States · NASA
+**Viking 1 makes the first successful landing on Mars**
+
+Seven years to the day after Apollo 11, a robot set down on Mars and within minutes sent back a picture of its own footpad on the rocky ground. Its experiments tested the soil for life and found no clear answer, a question that still drives Mars exploration.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/)</sub>
+
+### 17 September 1976 · United States · NASA
+**Star Trek fans get the first Space Shuttle named Enterprise**
+
+NASA planned to call it Constitution. A letter-writing campaign by fans changed the President's mind, and the first orbiter rolled out bearing the name of a fictional starship.
+
+<sub>Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/)</sub>
+
+### 20 August 1977 · United States · NASA / Jet Propulsion Laboratory
+**The Voyagers launch, carrying a golden record of life on Earth**
+
+Each carries greetings in 55 languages, music from many cultures and the sounds of surf, wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said launching it said something very hopeful about life on this planet.
+
+<sub>Threads: Machines that outlived their missions, The dreamers, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/)</sub>
+
+### January 1978 · United States · NASA
+**NASA picks its first women, African American and Asian American astronauts**
+
+After Star Trek's Nichelle Nichols toured the country urging women and minorities to apply, the "Thirty-Five New Guys" were anything but. Among them were Sally Ride, Guion Bluford, Judith Resnik, Ronald McNair and Ellison Onizuka.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/1978-astronaut-class/) · [nasa.gov](https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/)</sub>
+
+### 22 February 1978 · United States · Air Force
+**The first GPS satellite is launched**
+
+A military navigation satellite was the first of a constellation that now guides ships, planes, farm tractors, hikers and anyone with a phone.
+
+<sub>Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use)</sub>
+
+### 2 March 1978 · Czechoslovakia + Soviet Union · Interkosmos
+**Vladimír Remek becomes the first person in space from neither superpower**
+
+A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space)</sub>
+
+### 9 March 1979 · United States · NASA / Jet Propulsion Laboratory
+**Voyager 1 reveals erupting volcanoes on Jupiter's moon Io**
+
+On a quiet Friday afternoon, after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
+
+<sub>Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/) · [science.nasa.gov](https://science.nasa.gov/people/ed-stone/)</sub>
+
+### 11 July 1979 · United States · NASA
+**Skylab falls back to Earth over Western Australia**
+
+With the Space Shuttle years late to rescue it, America's first space station came down in a streak of fire, its sonic booms rolling over the Australian outback. No one was hurt, and pieces now sit in a museum in Esperance.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/skylab-falling)</sub>
+
+### 1 September 1979 · United States · NASA
+**Pioneer 11 makes the first flyby of Saturn**
+
+For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+
+### 24 December 1979 · European Space Agency
+**Ariane 1 lifts off, giving Europe its own way to space**
+
+After an engine shutdown at zero and a week of delays, Europe's rocket rose from French Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.
+
+<sub>Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane)</sub>

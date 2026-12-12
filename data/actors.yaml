@@ -47,6 +47,9 @@ AE:
 AR:
   name: Argentina
   emoji: "🇦🇷"
+CS:
+  name: Czechoslovakia
+  emoji: null
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

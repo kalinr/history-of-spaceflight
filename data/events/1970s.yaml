@@ -1,0 +1,751 @@
+# 1970–1979. Written to the tightened voice rules (VISION.md).
+
+- id: 1970-02-11-ohsumi
+  date: 1970-02-11
+  title: Japan's Ohsumi makes it the fourth nation to launch its own satellite
+  actors:
+    - country: JP
+      org: University of Tokyo, Institute of Space and Astronautical Science
+  craft: Ohsumi (L-4S-5)
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    After four straight failures and harsh public criticism, a university team's fifth try
+    put a 24-kilogram satellite into orbit.
+  sources:
+    - title: JAXA, The Beginning of Japan's Space Exploration
+      url: https://global.jaxa.jp/activity/pr/jaxas/no082/02.html
+    - title: JAXA ISAS, Ohsumi
+      url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html
+  verified: true
+  notes: "'Fourth' follows from France being third (1965, CNES) and China fifth (1970, CNSA). Named for the peninsula of its launch site. Its signal faded after a day."
+
+- id: 1970-04-13-apollo-13
+  date: 1970-04-13
+  date_note: "Explosion at 9:08 p.m. CST on 13 Apr (14 Apr UTC); splashdown 17 Apr."
+  from_2018: L54
+  title: '"Houston, we''ve had a problem": Apollo 13 fights its way home'
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 13 (Odyssey and Aquarius)
+  people: [Jim Lovell, Jack Swigert, Fred Haise, Glynn Lunney, Ed Smylie]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 1
+  why_it_matters: >-
+    Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing
+    became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix
+    improvised from plastic bags, cardboard and duct tape, the crew made it back four days
+    later.
+  sources:
+    - title: NASA, Apollo 13 Mission Details
+      url: https://www.nasa.gov/missions/apollo/apollo-13-mission-details/
+    - title: NASA, "Houston, We've Had a Problem"
+      url: https://www.nasa.gov/history/houston-weve-had-a-problem/
+  verified: true
+  notes: "Corrects 2018 ('rescued three days later'). The lunar module was built for two men for two days and kept three alive for four. Ed Smylie's team designed the scrubber fix using only copies of items on board."
+
+- id: 1970-04-24-dong-fang-hong-1
+  date: 1970-04-24
+  title: China's first satellite, Dong Fang Hong 1, plays "The East Is Red" from orbit
+  actors:
+    - country: CN
+  craft: Dong Fang Hong 1 (Long March 1)
+  people: [He Zhenghua]
+  categories: [first]
+  threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
+  tier: 2
+  why_it_matters: >-
+    Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made
+    China the fifth nation to reach orbit on its own, and crowds filled the streets to hear
+    its song on the radio. It is still circling the Earth.
+  sources:
+    - title: CNSA (Xinhua), China's long march into space
+      url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6480475/content.html
+    - title: China Academy of Space Technology (Xinhua), China long march into space
+      url: https://www.cast.cn/english/news/4240
+  verified: true
+  notes: "24 April is now China's Space Day. Engineers tested the music endlessly, because an out-of-tune song from orbit would have been a political disaster."
+
+- id: 1970-09-20-luna-16-sample-return
+  date: 1970-09-20
+  date_note: "Landed on the Moon 20 Sept 1970 (NASA). The 2018 list gives 24 Sept for the return to Earth; NASA's firsts list gives 12–21 Sept for the whole mission. Verify the return date."
+  from_2018: L55
+  title: Luna 16 brings Moon soil home with no one aboard
+  actors:
+    - country: USSR
+  craft: Luna 16
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    A robot landed, drilled into the Moon and launched its sample back to Earth, proof that
+    machines could bring home pieces of other worlds.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+
+- id: 1970-11-17-lunokhod-1
+  date: 1970-11-17
+  from_2018: L56
+  title: Lunokhod 1 begins driving on the Moon
+  actors:
+    - country: USSR
+  craft: Luna 17 / Lunokhod 1
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam
+    another world, the forerunner of every rover since.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+
+- id: 1970-12-15-venera-7
+  date: 1970-12-15
+  title: Venera 7 lands on Venus and sends a signal from the surface
+  actors:
+    - country: USSR
+  craft: Venera 7
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    A capsule hardened against Venus's crushing heat parachuted down and kept transmitting
+    after it hit the ground: the first message ever sent from the surface of another planet.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+
+- id: 1971-04-19-salyut-1
+  date: 1971-04-19
+  from_2018: L57
+  title: Salyut 1, humanity's first space station
+  actors:
+    - country: USSR
+  craft: Salyut 1
+  people: [Georgy Dobrovolsky, Vladislav Volkov, Viktor Patsayev]
+  categories: [first, human-spaceflight]
+  threads: []
+  tier: 1
+  why_it_matters: >-
+    For the first time people had somewhere to live in orbit, not just a capsule to ride.
+    Its first crew stayed more than three weeks, and Viktor Patsayev became the first person
+    to celebrate a birthday in space.
+  sources:
+    - title: NASA, 50 Years Ago, Launch of Salyut, the World's First Space Station
+      url: https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/
+  verified: true
+  notes: "The 2018 list said 'our first space station', a phrasing worth keeping in the full entry. The crew boarded on 7 June 1971."
+
+- id: 1971-06-30-soyuz-11
+  date: 1971-06-30
+  title: The Soyuz 11 crew die on the way home from the first space station
+  actors:
+    - country: USSR
+  craft: Soyuz 11
+  people: [Georgy Dobrovolsky, Vladislav Volkov, Viktor Patsayev]
+  categories: [loss]
+  threads: [the-fallen]
+  tier: 1
+  why_it_matters: >-
+    Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into
+    space in under a minute. Recovery crews opened the hatch to find all three still strapped
+    in their seats. Since then, every cosmonaut has worn a pressure suit for launch and
+    landing.
+  sources:
+    - title: NASA, 50 Years Ago, Remembering the Crew of Soyuz 11
+      url: https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/
+    - title: NASA OCHMO, Decompression Incidents, Launch, Entry & Abort Suits (technical brief)
+      url: https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf
+  verified: true
+  notes: "Often described as the only people to have died in space (above 100 km); confirm that wording with a source. Astronaut Tom Stafford represented the U.S. president at their state funeral."
+
+- id: 1971-07-30-apollo-15
+  date: 1971-07-30
+  date_note: "Launched 26 July 1971; landed at Hadley-Apennine 30 July; memorial placed 2 Aug."
+  from_2018: L58
+  title: Apollo 15 brings the first car to the Moon, and a memorial to the fallen
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 15 (Falcon, Endeavour, Lunar Roving Vehicle)
+  people: [David Scott, James Irwin, Alfred Worden]
+  categories: [human-spaceflight, science]
+  threads: [the-fallen, rivals-to-partners]
+  tier: 2
+  why_it_matters: >-
+    Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down
+    a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans
+    and Soviets side by side.
+  quote:
+    text: "Man must explore. And this is exploration at its greatest."
+    speaker: David Scott, stepping onto the Moon
+    source: Apollo 15, 31 July 1971
+  sources:
+    - title: NASA, 50 Years Ago, Apollo 15 on the Moon at Hadley-Apennine
+      url: https://www.nasa.gov/history/50-years-ago-apollo-15-on-the-moon-at-hadley-apennine/
+    - title: NASA Science, Memorial to Fallen Astronauts on the Moon
+      url: https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon
+  verified: true
+  notes: "The memorial wasn't mentioned publicly until the post-flight press conference. Scott also dropped a hammer and a feather to show Galileo was right. A new focus on science, as the 2018 list noted."
+
+- id: 1971-11-14-mariner-9
+  date: 1971-11-14
+  title: Mariner 9 becomes the first spacecraft to orbit another planet
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Mariner 9
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Mars stopped being a world glimpsed in quick flybys and became a place under steady
+    watch.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+  notes: "Popular details (arriving during a global dust storm, revealing Olympus Mons and Valles Marineris) are true to memory but need a source for the full entry."
+
+- id: 1971-12-02-mars-3
+  date: 1971-12-02
+  date_note: "Day from memory and Siddiqi's chronicle; confirm."
+  title: Mars 3 lands on Mars, then falls silent within seconds
+  actors:
+    - country: USSR
+  craft: Mars 3
+  categories: [first]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    It survived the fall to the surface, the first machine to do so, and then its signal
+    vanished. A truly working landing on Mars would take five more years.
+  sources:
+    - title: NASA Science, Viking 1
+      url: https://science.nasa.gov/mission/viking-1/
+  verified: true
+  notes: "Its sister, Mars 2, crashed days earlier (27 Nov 1971), the first object to reach Mars's surface (NASA firsts list)."
+
+- id: 1972-03-02-pioneer-10-plaque
+  date: 1972-03-02
+  title: Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it
+  actors:
+    - country: US
+      org: NASA
+  craft: Pioneer 10
+  people: [Carl Sagan, Frank Drake, Linda Salzman Sagan]
+  categories: [science]
+  threads: [machines-that-outlived-their-missions, dreamers]
+  tier: 2
+  why_it_matters: >-
+    Built for 21 months, it called home for nearly 31 years. It carries a plaque showing a
+    man, a woman and a map back to our Sun, drawn in case anyone, someday, finds it.
+  sources:
+    - title: NASA Science, Pioneer 10
+      url: https://science.nasa.gov/mission/pioneer-10/
+    - title: NASA, 45 Years Ago, Pioneer 10 First to Explore Jupiter
+      url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
+  verified: true
+  notes: "Fastest object ever launched at the time; passed the Moon's orbit in 11 hours. Last signal 23 Jan 2003 from 7.6 billion miles. It's heading toward Aldebaran, about two million years away."
+
+- id: 1972-07-15-pioneer-10-asteroid-belt
+  date: 1972-07-15
+  from_2018: L60
+  title: Pioneer 10 enters the asteroid belt
+  actors:
+    - country: US
+      org: NASA
+  craft: Pioneer 10
+  categories: [first]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    Nobody knew whether the belt was a minefield that would shred any spacecraft. Seven
+    months later Pioneer 10 came out the other side untouched, opening the way to the outer
+    planets.
+  sources:
+    - title: NASA, 45 Years Ago, Pioneer 10 First to Explore Jupiter
+      url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
+    - title: NASA Science, Pioneer 10
+      url: https://science.nasa.gov/mission/pioneer-10/
+  verified: true
+
+- id: 1972-07-23-landsat-1
+  date: 1972-07-23
+  title: Landsat 1 begins watching over Earth's land
+  actors:
+    - country: US
+      org: NASA / USGS
+  craft: Landsat 1 (ERTS-1)
+  categories: [first, earth-observation]
+  threads: [gifts-to-earth, looking-back-at-earth]
+  tier: 1
+  why_it_matters: >-
+    Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still
+    burning. Its successors have watched the planet's land without a break ever since,
+    tracking crops, forests, cities and disasters.
+  sources:
+    - title: NASA Science, Landsat 1
+      url: https://science.nasa.gov/mission/landsat-1/
+    - title: USGS, Landsat 1
+      url: https://www.usgs.gov/landsat-missions/landsat-1
+  verified: true
+  notes: "Designed for one year, it worked nearly six. After the 1972 'Great Grain Robbery' wheat crisis, the government turned to Landsat to track crops worldwide."
+
+- id: 1972-12-07-blue-marble
+  date: 1972-12-07
+  title: The Blue Marble, the whole Earth in one photograph
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 17
+  people: [Eugene Cernan, Ronald Evans, Harrison Schmitt]
+  categories: [earth-observation]
+  threads: [looking-back-at-earth]
+  tier: 1
+  why_it_matters: >-
+    On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from
+    the Mediterranean to the Antarctic ice. It became one of the most widely known pictures
+    ever taken.
+  sources:
+    - title: NASA, The Blue Marble, The View From Apollo 17
+      url: https://www.nasa.gov/image-article/blue-marble-view-from-apollo-17/
+    - title: NASA, Apollo 17, Blue Marble
+      url: https://www.nasa.gov/image-article/apollo-17-blue-marble/
+  verified: true
+  notes: "First time an Apollo trajectory allowed a photo of the south polar ice cap. Photo AS17-148-22727."
+
+- id: 1972-12-14-apollo-17-last-moonwalk
+  date: 1972-12-14
+  date_note: "Launched 7 Dec 1972; landed 11 Dec; left the surface 14 Dec."
+  from_2018: L61
+  title: "Apollo 17: the last people to walk on the Moon"
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 17 (Challenger and America)
+  people: [Eugene Cernan, Harrison Schmitt, Ronald Evans]
+  categories: [human-spaceflight, science]
+  threads: []
+  tier: 1
+  why_it_matters: >-
+    A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the
+    last person to leave its surface, promising to come back.
+  quote:
+    text: "We leave as we came and, God willing, as we shall return, with peace and hope for all mankind."
+    speaker: Eugene Cernan
+    source: Apollo 17, 14 Dec 1972
+  sources:
+    - title: NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow
+      url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
+    - title: NASA, Apollo 17 at 50, A Historian's Look Back (Brian Odom)
+      url: https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/
+  verified: true
+  notes: "They drove 22 miles and brought back 254 lb of samples. As of the 2020s no one has walked on the Moon since; check against 2026 events (Artemis) before saying so."
+
+- id: 1973-05-14-skylab-launch
+  date: 1973-05-14
+  from_2018: L62
+  title: Skylab, America's first space station, reaches orbit badly damaged
+  actors:
+    - country: US
+      org: NASA
+  craft: Skylab (on a modified Saturn V)
+  categories: [human-spaceflight]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    During launch its sun shield tore away, one solar wing was ripped off and the other
+    jammed. With the inside heating toward unlivable, the crew's flight was postponed while
+    engineers scrambled for a fix.
+  sources:
+    - title: NASA, 50 Years Ago, Skylab 2, The "We Fix Anything" Crew
+      url: https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/
+  verified: true
+
+- id: 1973-05-25-skylab-2-rescue
+  date: 1973-05-25
+  from_2018: L63
+  title: 'Skylab 2: "We can fix anything"'
+  actors:
+    - country: US
+      org: NASA
+  craft: Skylab 2
+  people: [Pete Conrad, Joseph Kerwin, Paul Weitz]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out
+    through an airlock and saved the station. Skylab went on to host three crews studying
+    the Sun, the Earth and the human body.
+  sources:
+    - title: NASA, Skylab 2, "We can fix anything!"
+      url: https://www.nasa.gov/history/skylab-2-we-can-fix-anything/
+    - title: NASA, 50 Years Ago, Skylab 2, The "We Fix Anything" Crew
+      url: https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/
+  verified: true
+  notes: "Joseph Kerwin was the first American physician in space (verify). They later freed the jammed solar wing on a spacewalk."
+
+- id: 1973-12-04-pioneer-10-jupiter
+  date: 1973-12-04
+  from_2018: L64
+  title: Pioneer 10 makes the first flyby of Jupiter
+  actors:
+    - country: US
+      org: NASA
+  craft: Pioneer 10
+  categories: [first]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in
+    1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+  sources:
+    - title: NASA Science, Pioneer 10
+      url: https://science.nasa.gov/mission/pioneer-10/
+    - title: NASA, 45 Years Ago, Pioneer 10 First to Explore Jupiter
+      url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
+  verified: true
+  notes: "Corrects 2018 date (6 Nov 1973); closest approach was 4 Dec UTC (3 Dec in U.S. time). 'Continues communicating for 30 years' is right: last signal Jan 2003."
+
+- id: 1974-03-29-mariner-10-mercury
+  date: 1974-03-29
+  title: Mariner 10 reaches Mercury by slingshotting past Venus
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Mariner 10
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    To reach the innermost planet it borrowed Venus's gravity on the way, the first time a
+    spacecraft used one world to fling itself to another.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+  notes: "Venus flyby 5 Feb 1974; first spacecraft to visit two planets."
+
+- id: 1975-04-19-aryabhata
+  date: 1975-04-19
+  title: India launches Aryabhata, its first satellite
+  actors:
+    - country: IN
+      org: ISRO (launched by the Soviet Union)
+  craft: Aryabhata (Kosmos-3M)
+  people: [Satish Dhawan]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Designed and built entirely in India and named for a famous astronomer of ancient India,
+    it rode a Soviet rocket into orbit. For two decades its picture was printed on the
+    two-rupee note.
+  sources:
+    - title: ISRO U R Rao Satellite Centre, Aryabhata
+      url: https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp
+  verified: true
+
+- id: 1975-05-30-esa-founded
+  date: 1975-05-30
+  title: Ten European nations create the European Space Agency
+  actors:
+    - country: ESA
+  categories: [policy]
+  threads: [rivals-to-partners]
+  tier: 2
+  why_it_matters: >-
+    Thirty years after a war that tore Europe apart, ten of its nations agreed to explore
+    space as one.
+  sources:
+    - title: ESA, The ESA Convention
+      url: https://www.esa.int/about-us/who-we-are/governance/the-esa-convention
+    - title: ESA Archives, Marking 50 years of ESA with the digitised 1975 ESA Convention
+      url: https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention
+  verified: true
+  notes: "Belgium, Denmark, France, West Germany, Italy, the Netherlands, Spain, Sweden, Switzerland and the UK; Ireland signed on 31 Dec 1975. Merged the earlier ESRO and ELDO. Entered into force 30 Oct 1980."
+
+- id: 1975-07-17-apollo-soyuz-handshake
+  date: 1975-07-17
+  date_note: "Both craft launched 15 July 1975; docked 17 July."
+  from_2018: L65
+  title: Apollo and Soyuz dock in orbit, and rivals shake hands
+  actors:
+    - country: US
+      org: NASA
+    - country: USSR
+  craft: Apollo–Soyuz Test Project
+  people: [Thomas Stafford, Vance Brand, Deke Slayton, Alexei Leonov, Valery Kubasov]
+  categories: [first, human-spaceflight]
+  threads: [rivals-to-partners]
+  tier: 1
+  why_it_matters: >-
+    Eighteen years after Sputnik started the race, American and Soviet crews docked and
+    shook hands through an open hatch. Waiting on the Soviet side was Alexei Leonov, the
+    first spacewalker; on the American side, Deke Slayton, a Mercury Seven astronaut flying
+    at last after years grounded by a heart condition.
+  sources:
+    - title: NASA, Apollo-Soyuz Test Project
+      url: https://www.nasa.gov/apollo-soyuz-test-project/
+    - title: NASA, 45 Years Ago, Soyuz and Apollo Launch
+      url: https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/
+    - title: NASA, 40th Anniversary of the Selection of the Mercury 7 Astronauts
+      url: https://www.nasa.gov/history/40thmerc7/
+  verified: true
+  notes: "The last flight of an Apollo spacecraft and of the Saturn IB, as the 2018 list notes. Vance Brand announced reaching orbit in Russian."
+
+- id: 1975-10-22-venera-9
+  date: 1975-10-22
+  title: Venera 9 sends the first photograph from the surface of another planet
+  actors:
+    - country: USSR
+      org: Lavochkin design bureau
+  craft: Venera 9
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    It lasted 53 minutes on the scorching surface of Venus, long enough to show flat rocks
+    under light like a cloudy day on Earth. Its orbiter became the first spacecraft to
+    circle Venus.
+  sources:
+    - title: NASA NSSDCA, Venus, Venera 9 Lander
+      url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html
+    - title: NASA Solar System Exploration (archived; from Siddiqi), Venera 9 In Depth
+      url: https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/
+  verified: true
+  notes: "NASA's 'Deep Space Robotic Firsts' page credits Venera 10 with the first surface photos on 22 Oct 1975, but Venera 10 landed 25 Oct; NSSDCA and Siddiqi credit Venera 9. One camera cover stuck, so only half the panorama came back."
+
+- id: 1976-07-20-viking-1
+  date: 1976-07-20
+  title: Viking 1 makes the first successful landing on Mars
+  actors:
+    - country: US
+      org: NASA
+  craft: Viking 1
+  categories: [first]
+  threads: [new-worlds, machines-that-outlived-their-missions]
+  tier: 1
+  why_it_matters: >-
+    Seven years to the day after Apollo 11, a robot set down on Mars and within minutes sent
+    back a picture of its own footpad on the rocky ground. Its experiments tested the soil
+    for life and found no clear answer, a question that still drives Mars exploration.
+  sources:
+    - title: NASA Science, Viking 1
+      url: https://science.nasa.gov/mission/viking-1/
+    - title: NASA, 45 Years Ago, Viking 1 Touches Down on Mars
+      url: https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/
+  verified: true
+  notes: "Planned for 4 July, the U.S. bicentennial, but delayed to find a safer site. Built for 90 days, the lander worked until Nov 1982."
+
+- id: 1976-09-17-shuttle-enterprise-named
+  date: 1976-09-17
+  title: Star Trek fans get the first Space Shuttle named Enterprise
+  actors:
+    - country: US
+      org: NASA
+  craft: Space Shuttle Enterprise (OV-101)
+  people: [Gene Roddenberry, Gerald Ford]
+  categories: [culture]
+  threads: [dreamers]
+  tier: 3
+  why_it_matters: >-
+    NASA planned to call it Constitution. A letter-writing campaign by fans changed the
+    President's mind, and the first orbiter rolled out bearing the name of a fictional
+    starship.
+  sources:
+    - title: NASA, 55 Years Ago, Star Trek Debuts, Begins an Enduring Relationship with NASA
+      url: https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/
+  verified: true
+  notes: "Rolled out 10 years and 9 days after Star Trek premiered."
+
+- id: 1977-08-20-voyager-golden-record
+  date: 1977-08-20
+  date_note: "Voyager 2 launched 20 Aug 1977; Voyager 1 launched 5 Sept."
+  title: The Voyagers launch, carrying a golden record of life on Earth
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Voyager 1 and Voyager 2
+  people: [Carl Sagan]
+  categories: [science, culture]
+  threads: [machines-that-outlived-their-missions, dreamers, new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Each carries greetings in 55 languages, music from many cultures and the sounds of surf,
+    wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said
+    launching it said something very hopeful about life on this planet.
+  sources:
+    - title: NASA Science, Golden Record Contents
+      url: https://science.nasa.gov/mission/voyager/golden-record-contents/
+    - title: NASA JPL, Five Things About NASA's Voyager Mission
+      url: https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/
+  verified: true
+  notes: "Between them the Voyagers explored all four giant planets. Voyager 1 is the most distant human-made object. Check their current operating status before stating it."
+
+- id: 1978-01-astronaut-class-of-1978
+  date: 1978-01-01
+  date_precision: month
+  date_note: "NASA sources say January 1978; often given as 16 Jan."
+  title: NASA picks its first women, African American and Asian American astronauts
+  actors:
+    - country: US
+      org: NASA
+  people: [Sally Ride, Judith Resnik, Kathryn Sullivan, Guion Bluford, Ronald McNair, Frederick Gregory, Ellison Onizuka, Nichelle Nichols]
+  categories: [human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 1
+  why_it_matters: >-
+    After Star Trek's Nichelle Nichols toured the country urging women and minorities to
+    apply, the "Thirty-Five New Guys" were anything but. Among them were Sally Ride, Guion
+    Bluford, Judith Resnik, Ronald McNair and Ellison Onizuka.
+  sources:
+    - title: NASA, 1978 Astronaut Class
+      url: https://www.nasa.gov/image-article/1978-astronaut-class/
+    - title: NASA, 50 Years of NASA and Star Trek Connections
+      url: https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/
+  verified: true
+  notes: "NASA's first new astronaut group since 1969, closing the door left shut at the 1962 Mercury 13 hearing. Resnik, McNair and Onizuka would die on Challenger in 1986."
+
+- id: 1978-02-22-first-gps-satellite
+  date: 1978-02-22
+  title: The first GPS satellite is launched
+  actors:
+    - country: US
+      org: Air Force
+  craft: Navstar 1
+  categories: [first]
+  threads: [gifts-to-earth]
+  tier: 2
+  why_it_matters: >-
+    A military navigation satellite was the first of a constellation that now guides ships,
+    planes, farm tractors, hikers and anyone with a phone.
+  sources:
+    - title: U.S. Space Force (Los Angeles AFB), GPS Wing Observes Navstar's 30th Anniversary
+      url: https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/
+    - title: U.S. Space Force SpOC, Space Warfighter Heritage, GPS Improved for Public Use
+      url: https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use
+  verified: true
+  notes: "For years civilians got a deliberately degraded signal ('selective availability'). When it opened up fully is a candidate event for era 7."
+
+- id: 1978-03-02-vladimir-remek
+  date: 1978-03-02
+  title: Vladimír Remek becomes the first person in space from neither superpower
+  actors:
+    - country: CS
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 28 / Salyut 6
+  people: [Vladimír Remek, Aleksei Gubarev]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    A Czechoslovak pilot flew to a Soviet space station, the first person to go to space
+    who was neither American nor Soviet. Within months, Poland and East Germany followed.
+  sources:
+    - title: ESA, 25 Years of Human Spaceflight in Europe
+      url: https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe
+    - title: ESA, European astronauts in space
+      url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space
+  verified: true
+
+- id: 1979-03-09-io-volcanoes
+  date: 1979-03-09
+  date_note: "Voyager 1 passed Jupiter 5 Mar 1979; the image was taken 8 Mar and the plume spotted 9 Mar."
+  title: Voyager 1 reveals erupting volcanoes on Jupiter's moon Io
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Voyager 1
+  people: [Linda Morabito, Ed Stone]
+  categories: [science]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    On a quiet Friday afternoon, after the reporters had gone home, navigation engineer
+    Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever
+    seen beyond Earth.
+  sources:
+    - title: NASA JPL, Volcanic Eruptions on Io (PIA00379)
+      url: https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/
+    - title: NASA Science, Ed Stone
+      url: https://science.nasa.gov/people/ed-stone/
+  verified: true
+  notes: "Project scientist Ed Stone called it his favorite Voyager memory. Io turned out to have about ten times Earth's volcanic activity."
+
+- id: 1979-07-11-skylab-falls
+  date: 1979-07-11
+  from_2018: L66
+  title: Skylab falls back to Earth over Western Australia
+  actors:
+    - country: US
+      org: NASA
+  craft: Skylab
+  categories: [human-spaceflight]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    With the Space Shuttle years late to rescue it, America's first space station came down
+    in a streak of fire, its sonic booms rolling over the Australian outback. No one was
+    hurt, and pieces now sit in a museum in Esperance.
+  sources:
+    - title: NASA, 45 Years Ago, Skylab Reenters Earth's Atmosphere
+      url: https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/
+    - title: Smithsonian National Air and Space Museum, Skylab is Falling!
+      url: https://airandspace.si.edu/stories/editorial/skylab-falling
+  verified: true
+  notes: "'The surprise is over... Skylab is on the planet Earth' (flight director Charles Harlan). The popular story that Esperance fined NASA for littering needs a source before it's used."
+
+- id: 1979-09-01-pioneer-11-saturn
+  date: 1979-09-01
+  title: Pioneer 11 makes the first flyby of Saturn
+  actors:
+    - country: US
+      org: NASA
+  craft: Pioneer 11
+  categories: [first]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer
+    11 swept past and showed it to us up close.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+  verified: true
+  notes: "Kalin asked specifically for 'first pictures of Saturn' moments; find Pioneer 11's best images and a source on what it found for the full entry. Voyager 1 followed in Nov 1980."
+
+- id: 1979-12-24-ariane-1
+  date: 1979-12-24
+  title: Ariane 1 lifts off, giving Europe its own way to space
+  actors:
+    - country: ESA
+  craft: Ariane 1 (L01)
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    After an engine shutdown at zero and a week of delays, Europe's rocket rose from French
+    Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.
+  sources:
+    - title: ESA, History, Ariane L01, 1979
+      url: https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979
+    - title: ESA, Launch of the first Ariane
+      url: https://www.esa.int/media/launch-of-the-first-ariane
+  verified: true
+  notes: "Arianespace, the company created to sell these launches, followed on 26 Mar 1980 (2018 L67, era 5)."

@@ -9,8 +9,8 @@
   - [x] Era 1: prologue to 1957
   - [x] Era 2: Sputnik to Gagarin (Oct 1957 – Apr 1961)
   - [x] Era 3: race to the Moon (1961–1969)
-  - [ ] Era 4: 1969–1975
-  - [ ] Era 5: 1976–1989
+  - [x] Era 4: 1969–1975 *(done as part of the 1970s batch)*
+  - [ ] Era 5: 1976–1989 *(1976–79 done; 1980s next)*
   - [ ] Era 6: 1990–2000
   - [ ] Era 7: 2001–2011
   - [ ] Era 8: 2012–2019
