@@ -112,6 +112,8 @@
     working around a fully fueled rocket until it fired on the pad. Families of the dead
     were told to say their loved ones had died in a plane crash, and the truth stayed
     hidden for almost 30 years.
+  moments:
+    - "Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years."
   sources:
     - title: RussianSpaceWeb, Nedelin disaster
       url: https://www.russianspaceweb.com/r16_disaster.html
@@ -188,6 +190,8 @@
     The youngest of the first cosmonauts, 24 years old, died after a fire swept through
     the oxygen-rich test chamber where he was training. His name was kept secret for 25
     years.
+  moments:
+    - "Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame."
   sources:
     - title: NASA, 60 Years Ago, Soviets Select Their First Cosmonauts
       url: https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/
@@ -220,6 +224,8 @@
     text: "Poyekhali! (Let's go!)"
     speaker: Yuri Gagarin, at liftoff
     source: Vostok 1 communications
+  moments:
+    - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
   sources:
     - title: ESA, The flight of Vostok 1
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1
@@ -252,6 +258,8 @@
   why_it_matters: >-
     Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a
     human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
+  moments:
+    - "Katherine Johnson worked his flight backward: tell her when and where you wanted the capsule to come down, she said, and she would tell you when to launch."
   sources:
     - title: NASA, Mercury Crewed Flights Summary
       url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
@@ -278,6 +286,8 @@
     text: "…before this decade is out, of landing a man on the Moon and returning him safely to the Earth."
     speaker: President John F. Kennedy, address to Congress
     source: U.S. government work
+  moments:
+    - "Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had \"a sporting chance.\""
   sources:
     - title: NASA, President John F. Kennedy and NASA
       url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
@@ -322,6 +332,9 @@
   why_it_matters: >-
     Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved
     a person could live up there, not just pass through.
+  moments:
+    - "Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes."
+    - "Asked by his backup what the flight was like, he answered: \"Andryukha, train your vestibular system!\""
   sources:
     - title: NASA (archived from RussianSpaceWeb), Vostok-2 mission
       url: https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf
@@ -346,6 +359,8 @@
     Before he would fly, Glenn asked for one person to check the computer's math by hand:
     Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he
     said, "then I'm ready to go."
+  moments:
+    - "President Kennedy watched the launch on live television along with millions of other Americans."
   sources:
     - title: NASA, Katherine Johnson Biography (Margot Lee Shetterly)
       url: https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/
@@ -391,6 +406,8 @@
   why_it_matters: >-
     Hours after launch, live pictures of an American flag flickered onto screens in France.
     For the first time, people could watch events on another continent as they happened.
+  moments:
+    - "A poll found Telstar better known in Britain than Sputnik had been."
   sources:
     - title: NASA, Telstar Opened Era of Global Satellite Television
       url: https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/
@@ -416,6 +433,9 @@
     Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required
     military jet test pilots, a job closed to women. It would be 16 more years before NASA
     picked a woman astronaut.
+  moments:
+    - "The oldest, Jane Hart, was a 41-year-old mother of eight; the youngest, Wally Funk, was a 23-year-old flight instructor."
+    - "Two of the women had quit their jobs to attend the next round of tests, which was cancelled by telegram days before it began."
   sources:
     - title: NASA, Lovelace's Woman in Space Program (Margaret Weitekamp)
       url: https://www.nasa.gov/history/lovelaces-woman-in-space-program/
@@ -468,6 +488,8 @@
     text: "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard."
     speaker: President John F. Kennedy
     source: Rice University, 12 Sept 1962 (U.S. government work)
+  moments:
+    - "In the middle of the speech, Kennedy worked in a football joke: \"Why does Rice play Texas?\""
   sources:
     - title: NASA, President John F. Kennedy at Rice University
       url: https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/
@@ -534,6 +556,8 @@
     A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more
     time in orbit than every American astronaut before her combined. No other woman would
     fly for 19 years.
+  moments:
+    - "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other."
   sources:
     - title: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
       url: https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf
@@ -560,6 +584,9 @@
     A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
     she was put down for an autopsy that, scientists later admitted, taught them nothing
     useful.
+  moments:
+    - "Her capsule landed with her hanging upside down until a helicopter crew arrived."
+    - "In 2019, more than 1,100 people crowdfunded a bronze statue of her."
   sources:
     - title: Smithsonian, Félicette, the First Cat in Space, Finally Gets a Memorial
       url: https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/
@@ -628,6 +655,8 @@
     get back inside, so without telling the ground he bled off its air to squeeze through
     the hatch. Then the capsule came down far off course, and the crew spent a night in a
     forest surrounded by wolves.
+  moments:
+    - "Liters of sweat were recovered from his suit afterward."
   sources:
     - title: ESA, Alexei Leonov, the artistic spaceman
       url: https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman
@@ -691,6 +720,8 @@
     Too impatient to wait for the computers, JPL engineers colored the first image by hand
     from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert,
     ended a century of dreams about canals and Martians.
+  moments:
+    - "The hand-colored picture was framed, presented to JPL's director, and still hangs at JPL."
   sources:
     - title: NASA, 55 Years Ago, Mariner 4 First to Explore Mars
       url: https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/
@@ -775,6 +806,8 @@
     The first pictures from the surface of another world reached the West through a British
     radio telescope and a fax machine borrowed from a newspaper, which printed them before
     Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
+  moments:
+    - "Jodrell Bank guessed the picture's proportions wrong, so the first version the world saw made the Moon look jagged."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
@@ -1020,6 +1053,8 @@
     For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon
     dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data
     ever sent from inside another planet's atmosphere.
+  moments:
+    - "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
@@ -1103,6 +1138,8 @@
     Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the
     Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and
     still hungry.
+  moments:
+    - "A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive."
   sources:
     - title: NASA Solar System Exploration (archived), Zond 5 In Depth
       url: https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/
@@ -1126,6 +1163,8 @@
   why_it_matters: >-
     Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew
     sent the first live television of Americans in space.
+  moments:
+    - "\"She is riding like a dream,\" Wally Schirra radioed after liftoff."
   sources:
     - title: NASA, About Apollo 7, the First Crewed Apollo Space Mission
       url: https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/
@@ -1149,6 +1188,8 @@
     Three men went to study the Moon and found themselves photographing home: a small blue
     Earth rising over a dead gray horizon. That picture is credited with helping spark the
     environmental movement.
+  moments:
+    - "On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit."
   sources:
     - title: NASA, Apollo 8
       url: https://www.nasa.gov/mission/apollo-8/
@@ -1223,6 +1264,10 @@
     text: "That's one small step for a man, one giant leap for mankind."
     speaker: Neil Armstrong
     source: Apollo 11, 20 July 1969
+  moments:
+    - "When Eagle landed, Mission Control radioed back: \"You got a bunch of guys about to turn blue. We're breathing again.\""
+    - "They left behind a patch honoring the Apollo 1 crew."
+    - "Aldrin summed up the view in two words: \"magnificent desolation.\""
   sources:
     - title: NASA, July 20, 1969, One Giant Leap For Mankind
       url: https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/
@@ -1247,6 +1292,8 @@
     Lightning knocked out its electronics on the way up, until a young flight controller,
     John Aaron, remembered an obscure switch. Five days later the crew landed within walking
     distance of Surveyor 3, which had waited on the Moon for two and a half years.
+  moments:
+    - "Once the crisis passed, Pete Conrad radioed: \"I think we need to do a little more all-weather testing.\""
   sources:
     - title: NASA, 55 Years Ago, Apollo 12 Makes a Pinpoint Landing on the Moon
       url: https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/
@@ -1271,6 +1318,8 @@
     A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and
     came back safe. Argentina became the fourth country to launch a living creature and
     recover it.
+  moments:
+    - "He lived about two more years at the Córdoba zoo."
   sources:
     - title: Argentina Space, An Argentine monkey that grazed space
       url: https://www.argentinaspace.com/en/mono-juan

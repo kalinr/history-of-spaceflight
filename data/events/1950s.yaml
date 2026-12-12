@@ -57,6 +57,9 @@
     Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
     home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist
     and lived out her life as a family pet.
+  moments:
+    - "Korolev was devastated when Dezik died on her next flight."
+    - "When a dog named Bobik ran off before a later launch, the team found a stray near the canteen and named her ZIB, the Russian initials for \"Substitute for Missing Dog Bobik.\""
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -84,6 +87,8 @@
     Before any satellite had flown, a Disney TV special mixed animation with real
     engineering to show how humans might travel to space. It helped turn science fiction
     into something the public expected to happen.
+  moments:
+    - "When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director, Ward Kimball, to say they were \"following our script.\""
   sources:
     - title: Smithsonian National Air and Space Museum, The Disney–von Braun TV Space Specials, 1955–57
       url: https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57
@@ -138,6 +143,8 @@
     A polished metal ball about two feet across, beeping as it crossed the sky every hour
     and a half, told anyone on Earth with a radio that the space age had begun. It also
     started the race that would carry people to the Moon.
+  moments:
+    - "Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage."
   sources:
     - title: NASA, 65 Years Ago, Sputnik Ushers in the Space Age
       url: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
@@ -166,6 +173,8 @@
     Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
     to bring her home. She died of overheating within hours, a truth that stayed hidden
     for 45 years.
+  moments:
+    - "Her real name was Kudryavka, \"Little Curly.\""
   sources:
     - title: BBC News, First dog in space died within hours (2002)
       url: http://news.bbc.co.uk/2/hi/science/nature/2367681.stm
@@ -195,6 +204,8 @@
     The first American answer to Sputnik rose about four feet, fell back and exploded.
     Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try
     harder.
+  moments:
+    - "The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian."
   sources:
     - title: NASA, 60 Years Ago, Vanguard Fails to Reach Orbit
       url: https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/
@@ -219,6 +230,9 @@
     America's first satellite carried a simple radiation counter, and it found something
     nobody expected: belts of charged particles trapped around the Earth by its magnetic
     field. It was the first scientific discovery of the space age.
+  moments:
+    - "When the tracking signal confirmed orbit, JPL's Frank Goddard said simply: \"We've got the bird.\""
+    - "JPL had quietly built a backup satellite \"just in case,\" which is how it was ready to launch 84 days after the go-ahead."
   sources:
     - title: NASA JPL, Explorer 1, The Beginning of American Space Science
       url: https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/
@@ -270,6 +284,8 @@
   why_it_matters: >-
     Instead of handing space to the military, the United States built a civilian agency
     for exploration and peaceful research, open about its work in a way its rival was not.
+  moments:
+    - "Eilene Galloway, a congressional analyst who helped shape the law, said the hearings turned space from a defense problem into something that \"meant that we could hope for peace.\""
   sources:
     - title: NASA, 65 Years Ago, The National Aeronautics and Space Act of 1958 Creates NASA
       url: https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/
@@ -324,6 +340,8 @@
     text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
     speaker: President Dwight D. Eisenhower
     source: SCORE broadcast, 19 Dec 1958 (U.S. government work)
+  moments:
+    - "Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled."
   sources:
     - title: Library of Congress, National Recording Registry, President's Message Relayed from Atlas Satellite
       url: https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Eisenhower-Atlas-Satellite-Message.pdf
@@ -367,6 +385,8 @@
     Seven test pilots became national heroes before any of them had flown, giving the
     public human faces to cheer for. Asked whether they expected to come back, every one
     raised a hand; John Glenn raised both.
+  moments:
+    - "Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine."
   sources:
     - title: NASA, 60 Years Ago, NASA Introduces Mercury 7 Astronauts
       url: https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/
@@ -467,6 +487,8 @@
     For all of human history, people had seen only one face of the Moon. Luna 3 looped
     behind it and sent home grainy pictures of the hidden side, a rugged landscape
     strikingly different from the one we know.
+  moments:
+    - "One of the craters in its first picture was later named for Tsiolkovsky."
   sources:
     - title: NASA NSSDCA, Earth's Moon, Luna 3, first image of the far side
       url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html

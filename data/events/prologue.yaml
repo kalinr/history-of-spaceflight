@@ -20,6 +20,8 @@
     text: "Earth is the cradle of humanity, but one cannot live in the cradle forever."
     speaker: Konstantin Tsiolkovsky
     source: letter, 1911 (as quoted by ESA)
+  moments:
+    - "His great work came out in 1903, the same year the Wright brothers first flew."
   sources:
     - title: NASA, Sputnik Biographies, Konstantin E. Tsiolkovskiy
       url: https://www.nasa.gov/history/sputnik/kon.html
@@ -45,6 +47,10 @@
     It flew for two and a half seconds and landed in a snowy cabbage patch, but this
     hop by a professor the newspapers had mocked was the first flight of the kind of
     rocket that would one day carry people to the Moon.
+  moments:
+    - "His wife, Esther, photographed and filmed much of his work."
+    - "The next day he wrote that the rocket rose as if it said, \"I've been here long enough; I think I'll be going somewhere else.\""
+    - "In 1920 the New York Times scoffed that a rocket couldn't work in a vacuum. On 17 July 1969, the day after Apollo 11 launched, it printed a correction."
   sources:
     - title: NASA, 95 Years Ago, Goddard's First Liquid-Fueled Rocket
       url: https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/

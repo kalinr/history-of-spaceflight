@@ -12,6 +12,7 @@ Load only the `data/events/<decade>.yaml` files you need for the current task.
 - **Never edit `data/original-2018.txt`.** It's the historical record of where the project started.
 - **Every fact needs a source** in the event's `sources`. Prefer primary or authoritative sources (NASA, ESA, JAXA, ISRO, NSSDCA, Smithsonian) over Wikipedia; use Wikipedia to find events, not as the only citation. Mark anything unchecked `verified: false`.
 - **Write in your own words.** No copying text from sources. Quotes stay short and attributed.
+- **Hunt for human moments** while researching (what someone said, a mistake, a joke, the person who noticed). Put them in each event's `moments` field, sourced. This is what Kalin values most; see VISION.md.
 - **Every media item needs credit and license** recorded before it's used.
 - **Research tools:** Kalin prefers the Exa connector for discovery searches; use web search and fetch to verify.
 - **Run `python3 scripts/build_text.py`** after any data change. It validates the data, regenerates `outputs/`, and must pass before committing.

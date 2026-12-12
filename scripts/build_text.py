@@ -83,6 +83,9 @@ def validate(events, actors, threads):
                 problems.append(f"{where}: unknown thread {t!r} (add it to data/threads.yaml)")
         if ev.get("tier") not in (1, 2, 3):
             problems.append(f"{where}: tier must be 1, 2 or 3")
+        moments = ev.get("moments", [])
+        if not isinstance(moments, list) or not all(isinstance(m, str) and m.strip() for m in moments):
+            problems.append(f"{where}: moments must be a list of non-empty strings")
         if ev.get("verified") not in (True, False, "disputed"):
             problems.append(f"{where}: verified must be true, false or disputed")
         # Prologue events belong in prologue.yaml and nowhere else.
@@ -172,6 +175,10 @@ def render(events, actors, threads, emoji=False, include_prologue=True):
         if ev.get("quote"):
             q = ev["quote"]
             lines += ["", f"> “{q['text']}” — {q['speaker']}"]
+        if ev.get("moments"):
+            # Human moments: short, sourced details that make the event land.
+            lines.append("")
+            lines += [f"- {m}" for m in ev["moments"]]
         lines.append("")
         meta = []
         if ev.get("threads"):

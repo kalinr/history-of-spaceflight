@@ -35,3 +35,10 @@ Running log of the prompts that set direction for this project, newest last.
 
 > Okay, this is great so far. i see places where language can be cleaned up and made more dramatic and less redundant, but it's a great first pass. I also see a small error where "us" is displayed as well as "United States".
 > Why don't you keep going into the next decade or two and see where we get. Let's not worry about going over the 200 limit. I'd prefer to get too many and then figure out which ones to cut later.
+
+---
+
+## 2026-12-12: Human moments
+
+> On the "Some of the moments I found" section -- these are all fantastic. Try to be on the lookout for more human moments like this. Can we fit those ones that you found into either their own entries or facts inside other entries?
+> Should we continue in this chat into the 80's or should I start a new one?

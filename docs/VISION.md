@@ -26,6 +26,29 @@ Everything in this project (the text timeline, the web pages, the PDF, the music
 
 **A light touch is welcome.** The 2018 list had wry humor ("always test everything first"). Humor is human. Use it sparingly, and never about losses.
 
+## Human moments
+
+*(Kalin, 2026-12-12: "be on the lookout for more human moments like this.")*
+
+These details are the heart of the project. Some examples:
+- Glenn asking for Katherine Johnson to check the computer's math by hand.
+- Leonov secretly letting air out of his suit to get back inside.
+- JPL engineers coloring the first Mars picture by hand.
+- A newspaper's fax machine scooping Moscow on the first photos from the Moon.
+- Soviets and Americans named side by side on the Apollo 15 memorial.
+
+**While researching, actively hunt for them.** Things to look for:
+- what someone said
+- a mistake, or a joke
+- a small kindness
+- the person on the ground who noticed
+- a child who watched and grew up to fly
+- what happened to the animal afterward
+
+They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into `why_it_matters`. The rest appear as bullets in the text, captions and pull quotes on the web and in the PDF, and on-screen text in the video.
+
+Aim for at least one moment on every tier 1 and tier 2 event. `notes` stays internal: corrections, open questions and things to verify.
+
 ## Threads
 
 Threads are stories that run across decades and tie entries together. They give the web version a second way to navigate besides chronology, and they give the music video its emotional arcs. A starting set:

@@ -26,13 +26,15 @@ One structured data source feeds all four outputs: the text timeline, the web pa
     One sentence: what this meant for humanity.
   summary: ""                          # (Phase 3) one or two paragraphs for the page and PDF
   quote: null                          # optional short quote, with speaker and source
+  moments:                             # human moments: short, vivid, sourced details (see VISION.md)
+    - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
   sources:
     - title: NASA — Yuri Gagarin, First Man in Space
       url: https://...
   verified: true                       # true | false (not yet checked) | disputed (sources conflict on the core claim)
   from_2018: L18                       # line in data/original-2018.txt this came from, if any
   prologue: false                      # true only for pre-1945 events in prologue.yaml
-  notes: "Corrected from 2018 list: ..."  # corrections, open questions
+  notes: "Corrected from 2018 list: ..."  # internal only: corrections, open questions, things to verify (never shown)
   media: []                            # (Phase 2)
 ```
 

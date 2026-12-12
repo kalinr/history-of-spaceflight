@@ -11,6 +11,8 @@
 
 The engineers behind the V-2 came to America through Project Paperclip with their Nazi records kept quiet. It was an uncomfortable bargain, and the American space program grew from it.
 
+- His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident.
+
 <sub>Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/people/wernher-von-braun/) · [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/project-paperclip-and-american-rocketry-after-world-war-ii) · [wsmrmuseum.com](https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/)</sub>
 
 ### 10 May 1946 · United States · Army / Johns Hopkins Applied Physics Laboratory
@@ -24,6 +26,9 @@ A captured weapon became a flying laboratory, and for the first time scientists 
 **The first photographs of Earth from space**
 
 For the first time, people saw their own world from above the sky: grainy frames from a film camera 65 miles up, showing the curve of the Earth against the black of space.
+
+- Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists "jumping up and down like kids" when they found the film intact.
+- The camera's designer, Clyde Holliday, wrote that the pictures showed for the first time how Earth would look to visitors arriving from another planet.
 
 <sub>Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-first-photo-from-space-13721411/)</sub>
 
@@ -62,12 +67,17 @@ A camera watched a mouse during its flight so scientists could see how a living 
 
 Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.
 
+- Korolev was devastated when Dezik died on her next flight.
+- When a dog named Bobik ran off before a later launch, the team found a stray near the canteen and named her ZIB, the Russian initials for "Substitute for Missing Dog Bobik."
+
 <sub>Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets_dogs.html)</sub>
 
 ### 9 March 1955 · United States · Walt Disney Productions
 **Disney's "Man in Space" shows American families how people could really go to space**
 
 Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
+
+- When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
 
 <sub>Threads: The dreamers · Sources: [airandspace.si.edu](https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57) · [waltdisney.org](https://www.waltdisney.org/blog/disney-space)</sub>
 
@@ -83,12 +93,16 @@ Built to throw a nuclear warhead across the world, Sergei Korolev's R-7 instead 
 
 A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 
+- Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
+
 <sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) · [nasa.gov](https://www.nasa.gov/history/sputnik/sputorig.html)</sub>
 
 ### 3 November 1957 · Soviet Union · OKB-1 (Sergei Korolev)
 **Laika becomes the first animal to orbit the Earth, on a one-way trip**
 
 Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way to bring her home. She died of overheating within hours, a truth that stayed hidden for 45 years.
+
+- Her real name was Kudryavka, "Little Curly."
 
 <sub>Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
 
@@ -97,12 +111,17 @@ Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had 
 
 The first American answer to Sputnik rose about four feet, fell back and exploded. Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try harder.
 
+- The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian.
+
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/) · [airandspace.si.edu](https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster)</sub>
 
 ### 31 January 1958 · United States · Army / Jet Propulsion Laboratory
 **Explorer 1, America's first satellite, discovers the Van Allen radiation belts**
 
 America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
+
+- When the tracking signal confirmed orbit, JPL's Frank Goddard said simply: "We've got the bird."
+- JPL had quietly built a backup satellite "just in case," which is how it was ready to launch 84 days after the go-ahead.
 
 <sub>Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/) · [nasa.gov](https://www.nasa.gov/history/story-of-explorer-1/)</sub>
 
@@ -117,6 +136,8 @@ A six-inch sphere covered in solar cells is still circling the Earth more than 6
 **President Eisenhower signs the law creating NASA, a civilian space agency**
 
 Instead of handing space to the military, the United States built a civilian agency for exploration and peaceful research, open about its work in a way its rival was not.
+
+- Eilene Galloway, a congressional analyst who helped shape the law, said the hearings turned space from a defense problem into something that "meant that we could hope for peace."
 
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/) · [nasa.gov](https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/)</sub>
 
@@ -134,6 +155,8 @@ The world's first communications satellite played a recorded message from Presid
 
 > “Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere.” — President Dwight D. Eisenhower
 
+- Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled.
+
 <sub>Threads: Gifts to Earth · Sources: [loc.gov](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Eisenhower-Atlas-Satellite-Message.pdf) · [archive.org](https://web.archive.org/web/20070624221727/http:/www.narmc.amedd.army.mil/patterson/score.htm)</sub>
 
 ### 2 January 1959 · Soviet Union · OKB-1 (Sergei Korolev)
@@ -147,6 +170,8 @@ Aimed at the Moon, it missed by a few thousand kilometers and kept going. It bec
 **NASA introduces the Mercury Seven, America's first astronauts**
 
 Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for. Asked whether they expected to come back, every one raised a hand; John Glenn raised both.
+
+- Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine.
 
 <sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/)</sub>
 
@@ -175,6 +200,8 @@ Less than two years after the first satellite, something made by human hands tou
 **Luna 3 sends back the first pictures of the far side of the Moon**
 
 For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
+
+- One of the craters in its first picture was later named for Tsiolkovsky.
 
 <sub>Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html) · [archive.org](https://web.archive.org/web/20130226011215/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1959-008A)</sub>
 
@@ -213,6 +240,8 @@ Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth f
 
 Rushing to launch a new missile in time for a national holiday, about 250 people kept working around a fully fueled rocket until it fired on the pad. Families of the dead were told to say their loved ones had died in a plane crash, and the truth stayed hidden for almost 30 years.
 
+- Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years.
+
 <sub>Threads: The fallen, Hard truths · Sources: [russianspaceweb.com](https://www.russianspaceweb.com/r16_disaster.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-nedelin-disaster-146124579/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-04-17-mn-1968-story.html)</sub>
 
 ### 31 January 1961 · United States · NASA
@@ -234,6 +263,8 @@ A white rat named Hector rode a French rocket about 150 km up from the Algerian 
 
 The youngest of the first cosmonauts, 24 years old, died after a fire swept through the oxygen-rich test chamber where he was training. His name was kept secret for 25 years.
 
+- Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame.
+
 <sub>Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/) · [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/chapter-10--dead-cosmonauts.pdf)</sub>
 
 ### 12 April 1961 · Soviet Union · OKB-1 (Sergei Korolev)
@@ -243,12 +274,16 @@ A 27-year-old pilot became the first person to leave the Earth, circling it once
 
 > “Poyekhali! (Let's go!)” — Yuri Gagarin, at liftoff
 
+- Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
+
 <sub>Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1) · [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [newscientist.com](https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/)</sub>
 
 ### 5 May 1961 · United States · NASA
 **Alan Shepard becomes the first American in space**
 
 Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
+
+- Katherine Johnson worked his flight backward: tell her when and where you wanted the capsule to come down, she said, and she would tell you when to launch.
 
 <sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [science.nasa.gov](https://science.nasa.gov/people/katherine-johnson/)</sub>
 
@@ -258,6 +293,8 @@ Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's ans
 America's entire experience of human spaceflight was one 15-minute hop, and a president bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled again.
 
 > “…before this decade is out, of landing a man on the Moon and returning him safely to the Earth.” — President John F. Kennedy, address to Congress
+
+- Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had "a sporting chance."
 
 <sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [nasa.gov](https://www.nasa.gov/image-article/an-audacious-vision-realized/)</sub>
 
@@ -273,12 +310,17 @@ The flight went perfectly; the ending nearly didn't. Minutes after splashdown th
 
 Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
 
+- Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
+- Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
+
 <sub>Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/)</sub>
 
 ### 20 February 1962 · United States · NASA
 **John Glenn becomes the first American to orbit the Earth**
 
 Before he would fly, Glenn asked for one person to check the computer's math by hand: Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he said, "then I'm ready to go."
+
+- President Kennedy watched the launch on live television along with millions of other Americans.
 
 <sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/) · [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
 
@@ -294,12 +336,17 @@ Above the atmosphere that shields us, a spinning satellite measured the ultravio
 
 Hours after launch, live pictures of an American flag flickered onto screens in France. For the first time, people could watch events on another continent as they happened.
 
+- A poll found Telstar better known in Britain than Sputnik had been.
+
 <sub>Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/) · [memorial.bellsystem.com](https://memorial.bellsystem.com/telstar.html)</sub>
 
 ### 17 July 1962 · United States
 **Women who passed the astronaut medical tests take their case to Congress, and lose**
 
 Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required military jet test pilots, a job closed to women. It would be 16 more years before NASA picked a woman astronaut.
+
+- The oldest, Jane Hart, was a 41-year-old mother of eight; the youngest, Wally Funk, was a 23-year-old flight instructor.
+- Two of the women had quit their jobs to attend the next round of tests, which was cancelled by telegram days before it began.
 
 <sub>Threads: Who gets to go, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/lovelaces-woman-in-space-program/) · [blogs.loc.gov](https://blogs.loc.gov/inside_adams/2019/10/mercury13/)</sub>
 
@@ -316,6 +363,8 @@ The law committed the United States to a global satellite network and created a 
 In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it was hard. He also asked whether space would become a sea of peace or a new theater of war.
 
 > “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.” — President John F. Kennedy
+
+- In the middle of the speech, Kennedy worked in a football joke: "Why does Rice play Texas?"
 
 <sub>Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
 
@@ -338,12 +387,17 @@ Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, con
 
 A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
 
+- Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.
+
 <sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf) · [starchild.gsfc.nasa.gov](https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html)</sub>
 
 ### 18 October 1963 · France
 **Félicette becomes the only cat to fly to space and return**
 
 A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
+
+- Her capsule landed with her hanging upside down until a helicopter crew arrived.
+- In 2019, more than 1,100 people crowdfunded a bronze statue of her.
 
 <sub>Threads: The animals who went first, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space)</sub>
 
@@ -366,6 +420,8 @@ To beat America to a multi-person crew, three men were squeezed into a capsule b
 
 Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't get back inside, so without telling the ground he bled off its air to squeeze through the hatch. Then the capsule came down far off course, and the crew spent a night in a forest surrounded by wolves.
 
+- Liters of sweat were recovered from his suit afterward.
+
 <sub>Sources: [esa.int](https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away)</sub>
 
 ### 6 April 1965 · United States · COMSAT / INTELSAT
@@ -386,6 +442,8 @@ His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his
 **Mariner 4 sends back the first close-up pictures of Mars**
 
 Too impatient to wait for the computers, JPL engineers colored the first image by hand from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert, ended a century of dreams about canals and Martians.
+
+- The hand-colored picture was framed, presented to JPL's director, and still hangs at JPL.
 
 <sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/)</sub>
 
@@ -414,6 +472,8 @@ The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era 
 **Luna 9 makes the first soft landing on the Moon**
 
 The first pictures from the surface of another world reached the West through a British radio telescope and a fax machine borrowed from a newspaper, which printed them before Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
+
+- Jodrell Bank guessed the picture's proportions wrong, so the first version the world saw made the Moon look jagged.
 
 <sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface)</sub>
 
@@ -492,6 +552,8 @@ His new spacecraft failed in orbit, and on the way home its parachutes tangled a
 
 For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data ever sent from inside another planet's atmosphere.
 
+- Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up.
+
 <sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ### 9 November 1967 · United States · NASA
@@ -520,6 +582,8 @@ The first human in space died at 34, with his instructor Vladimir Seryogin, in b
 
 Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and still hungry.
 
+- A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive.
+
 <sub>Threads: The animals who went first · Sources: [archive.org](https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/) · [archive.org](https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A)</sub>
 
 ### 11 October 1968 · United States · NASA
@@ -527,12 +591,16 @@ Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to
 
 Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew sent the first live television of Americans in space.
 
+- "She is riding like a dream," Wally Schirra radioed after liftoff.
+
 <sub>Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/)</sub>
 
 ### 24 December 1968 · United States · NASA
 **Apollo 8: the first humans to orbit the Moon see the Earth rise**
 
 Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
+
+- On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit.
 
 <sub>Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/)</sub>
 
@@ -557,6 +625,10 @@ With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a
 
 > “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong
 
+- When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
+- They left behind a patch honoring the Apollo 1 crew.
+- Aldrin summed up the view in two words: "magnificent desolation."
+
 <sub>Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html)</sub>
 
 ### 19 November 1969 · United States · NASA
@@ -564,12 +636,16 @@ With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a
 
 Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
 
+- Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
+
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/)</sub>
 
 ### 23 December 1969 · Argentina · CNIE (today CONAE)
 **Argentina sends Juan the monkey to the edge of space and brings him home**
 
 A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and came back safe. Argentina became the fourth country to launch a living creature and recover it.
+
+- He lived about two more years at the Córdoba zoo.
 
 <sub>Threads: The animals who went first · Sources: [argentinaspace.com](https://www.argentinaspace.com/en/mono-juan) · [museoespacial.org](https://www.museoespacial.org/chicos-en-orbita/)</sub>
 
@@ -587,12 +663,16 @@ After four straight failures and harsh public criticism, a university team's fif
 
 Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
 
+- The lunar module was built to keep two men alive for two days. It kept three alive for four.
+
 <sub>Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) · [nasa.gov](https://www.nasa.gov/history/houston-weve-had-a-problem/)</sub>
 
 ### 24 April 1970 · China
 **China's first satellite, Dong Fang Hong 1, plays "The East Is Red" from orbit**
 
 Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made China the fifth nation to reach orbit on its own, and crowds filled the streets to hear its song on the radio. It is still circling the Earth.
+
+- Zhu Jin, later director of the Beijing Planetarium, turned five the day it launched, and he still looks for it through his telescope.
 
 <sub>Threads: Opening space to everyone, Machines that outlived their missions · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6480475/content.html) · [cast.cn](https://www.cast.cn/english/news/4240)</sub>
 
@@ -629,6 +709,8 @@ For the first time people had somewhere to live in orbit, not just a capsule to 
 
 Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find all three still strapped in their seats. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 
+- At their state funeral, American astronaut Tom Stafford represented the President of the United States.
+
 <sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf)</sub>
 
 ### 30 July 1971 · United States · NASA
@@ -637,6 +719,8 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
 
 > “Man must explore. And this is exploration at its greatest.” — David Scott, stepping onto the Moon
+
+- Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted.
 
 <sub>Threads: The fallen, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-15-on-the-moon-at-hadley-apennine/) · [science.nasa.gov](https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon)</sub>
 
@@ -658,6 +742,8 @@ It survived the fall to the surface, the first machine to do so, and then its si
 **Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it**
 
 Built for 21 months, it called home for nearly 31 years. It carries a plaque showing a man, a woman and a map back to our Sun, drawn in case anyone, someday, finds it.
+
+- It is drifting toward the star Aldebaran and should pass it in about two million years.
 
 <sub>Threads: Machines that outlived their missions, The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/)</sub>
 
@@ -689,6 +775,8 @@ A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder 
 
 > “We leave as we came and, God willing, as we shall return, with peace and hope for all mankind.” — Eugene Cernan
 
+- Stepping off the ladder days earlier, Cernan had dedicated Apollo 17's first step "to all those who made it possible."
+
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/)</sub>
 
 ### 14 May 1973 · United States · NASA
@@ -702,6 +790,8 @@ During launch its sun shield tore away, one solar wing was ripped off and the ot
 **Skylab 2: "We can fix anything"**
 
 Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out through an airlock and saved the station. Skylab went on to host three crews studying the Sun, the Earth and the human body.
+
+- While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/)</sub>
 
@@ -738,6 +828,8 @@ Thirty years after a war that tore Europe apart, ten of its nations agreed to ex
 
 Eighteen years after Sputnik started the race, American and Soviet crews docked and shook hands through an open hatch. Waiting on the Soviet side was Alexei Leonov, the first spacewalker; on the American side, Deke Slayton, a Mercury Seven astronaut flying at last after years grounded by a heart condition.
 
+- Reaching orbit, first-time flier Vance Brand called out "We're in orbit!" in Russian.
+
 <sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/)</sub>
 
 ### 22 October 1975 · Soviet Union · Lavochkin design bureau
@@ -751,6 +843,8 @@ It lasted 53 minutes on the scorching surface of Venus, long enough to show flat
 **Viking 1 makes the first successful landing on Mars**
 
 Seven years to the day after Apollo 11, a robot set down on Mars and within minutes sent back a picture of its own footpad on the rocky ground. Its experiments tested the soil for life and found no clear answer, a question that still drives Mars exploration.
+
+- The landing was planned for 4 July 1976, America's bicentennial, but the chosen site looked too rough.
 
 <sub>Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/)</sub>
 
@@ -794,12 +888,16 @@ A Czechoslovak pilot flew to a Soviet space station, the first person to go to s
 
 On a quiet Friday afternoon, after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
 
+- Project scientist Ed Stone later called it his favorite memory of the whole Voyager mission.
+
 <sub>Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/) · [science.nasa.gov](https://science.nasa.gov/people/ed-stone/)</sub>
 
 ### 11 July 1979 · United States · NASA
 **Skylab falls back to Earth over Western Australia**
 
 With the Space Shuttle years late to rescue it, America's first space station came down in a streak of fire, its sonic booms rolling over the Australian outback. No one was hurt, and pieces now sit in a museum in Esperance.
+
+- "The surprise is over," flight director Charles Harlan told reporters. "Skylab is on the planet Earth."
 
 <sub>Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/skylab-falling)</sub>
 
