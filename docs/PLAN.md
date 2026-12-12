@@ -8,7 +8,7 @@
   - [x] Text generator (`scripts/build_text.py`)
   - [x] Era 1: prologue to 1957
   - [x] Era 2: Sputnik to Gagarin (Oct 1957 – Apr 1961)
-  - [ ] Era 3: race to the Moon (1961–1969)
+  - [x] Era 3: race to the Moon (1961–1969)
   - [ ] Era 4: 1969–1975
   - [ ] Era 5: 1976–1989
   - [ ] Era 6: 1990–2000

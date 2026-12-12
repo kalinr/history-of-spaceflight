@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-33 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+79 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -244,3 +244,331 @@ A 27-year-old pilot became the first person to leave the Earth, circling it once
 > “Poyekhali! (Let's go!)” — Yuri Gagarin, at liftoff
 
 <sub>Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1) · [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [newscientist.com](https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/)</sub>
+
+### 5 May 1961 · United States · NASA
+**Alan Shepard becomes the first American in space**
+
+Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [science.nasa.gov](https://science.nasa.gov/people/katherine-johnson/)</sub>
+
+### 25 May 1961 · United States
+**President Kennedy asks Congress to commit to landing a man on the Moon within the decade**
+
+America's entire experience of human spaceflight was one 15-minute hop, and a president bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled again.
+
+> “…before this decade is out, of landing a man on the Moon and returning him safely to the Earth.” — President John F. Kennedy, address to Congress
+
+<sub>Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [nasa.gov](https://www.nasa.gov/image-article/an-audacious-vision-realized/)</sub>
+
+### 21 July 1961 · United States · NASA
+**Gus Grissom's Liberty Bell 7 sinks after splashdown**
+
+The flight went perfectly; the ending nearly didn't. Minutes after splashdown the capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/project-mercury/)</sub>
+
+### 6 August 1961 · Soviet Union · OKB-1 (Sergei Korolev)
+**Gherman Titov spends a full day in orbit**
+
+Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
+
+<sub>Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/)</sub>
+
+### 20 February 1962 · United States · NASA
+**John Glenn becomes the first American to orbit the Earth**
+
+Before he would fly, Glenn asked for one person to check the computer's math by hand: Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he said, "then I'm ready to go."
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/) · [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
+
+### 7 March 1962 · United States · NASA
+**OSO-1, the first orbiting solar observatory**
+
+Above the atmosphere that shields us, a spinning satellite measured the ultraviolet, X-rays and gamma rays pouring off our star, the start of watching the Sun's storms from space.
+
+<sub>Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html)</sub>
+
+### 10 July 1962 · United States · AT&T / Bell Labs (launched by NASA)
+**Telstar relays the first live television across the Atlantic**
+
+Hours after launch, live pictures of an American flag flickered onto screens in France. For the first time, people could watch events on another continent as they happened.
+
+<sub>Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/) · [memorial.bellsystem.com](https://memorial.bellsystem.com/telstar.html)</sub>
+
+### 17 July 1962 · United States
+**Women who passed the astronaut medical tests take their case to Congress, and lose**
+
+Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required military jet test pilots, a job closed to women. It would be 16 more years before NASA picked a woman astronaut.
+
+<sub>Threads: Who gets to go, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/lovelaces-woman-in-space-program/) · [blogs.loc.gov](https://blogs.loc.gov/inside_adams/2019/10/mercury13/)</sub>
+
+### 31 August 1962 · United States
+**Kennedy signs the Communications Satellite Act**
+
+The law committed the United States to a global satellite network and created a company to run it, an early step toward space as a place of business and toward the satellites that now carry the world's calls and broadcasts.
+
+<sub>Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/)</sub>
+
+### 12 September 1962 · United States
+**"We choose to go to the Moon": Kennedy at Rice University**
+
+In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it was hard. He also asked whether space would become a sea of peace or a new theater of war.
+
+> “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.” — President John F. Kennedy
+
+<sub>Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
+
+### 29 September 1962 · Canada · Defence Research Telecommunications Establishment (launched by NASA)
+**Canada's Alouette 1 makes it the third nation to build its own satellite**
+
+A team with no experience building spacecraft made one designed to last a year. It worked for ten, mapping the electrified upper air that carries long-distance radio.
+
+<sub>Threads: Machines that outlived their missions · Sources: [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/satellites/alouette.asp) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/about/milestones.asp)</sub>
+
+### 14 December 1962 · United States · NASA / Jet Propulsion Laboratory
+**Mariner 2 flies past Venus, the first successful visit to another planet**
+
+Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, confirming a young Carl Sagan's prediction of a runaway greenhouse effect.
+
+<sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/)</sub>
+
+### 16 June 1963 · Soviet Union
+**Valentina Tereshkova becomes the first woman in space**
+
+A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
+
+<sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf) · [starchild.gsfc.nasa.gov](https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html)</sub>
+
+### 18 October 1963 · France
+**Félicette becomes the only cat to fly to space and return**
+
+A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
+
+<sub>Threads: The animals who went first, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space)</sub>
+
+### 10 October 1964 · United States · NASA / Hughes Aircraft
+**Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific**
+
+Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much of the world's television.
+
+<sub>Threads: Gifts to Earth · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A) · [hdl.handle.net](https://hdl.handle.net/2060/19670015715)</sub>
+
+### 12 October 1964 · Soviet Union · OKB-1 (Sergei Korolev)
+**Voskhod 1 carries the first crew of three, including the first doctor in space *(unverified)***
+
+To beat America to a multi-person crew, three men were squeezed into a capsule built for one, with no room for spacesuits or ejection seats. It was a political stunt with real risk, and it flew the first engineer and the first physician into space.
+
+<sub>Threads: Who gets to go, Hard truths · Sources: [en.wikipedia.org](https://en.wikipedia.org/wiki/Voskhod_1)</sub>
+
+### 18 March 1965 · Soviet Union · OKB-1 (Sergei Korolev)
+**Alexei Leonov makes the first spacewalk**
+
+Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't get back inside, so without telling the ground he bled off its air to squeeze through the hatch. Then the capsule came down far off course, and the crew spent a night in a forest surrounded by wolves.
+
+<sub>Sources: [esa.int](https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away)</sub>
+
+### 6 April 1965 · United States · COMSAT / INTELSAT
+**Early Bird, the first commercial communications satellite, opens a permanent link across the Atlantic**
+
+Global satellite communication stopped being an experiment and became a service. By the end of the year it had carried 80 hours of television between continents.
+
+<sub>Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/communications-satellites/)</sub>
+
+### 3 June 1965 · United States · NASA
+**Ed White becomes the first American to walk in space**
+
+His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether and twisting his body, and stayed out 23 minutes. Less than two years later he died in the Apollo 1 fire.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/)</sub>
+
+### 14 July 1965 · United States · NASA / Jet Propulsion Laboratory
+**Mariner 4 sends back the first close-up pictures of Mars**
+
+Too impatient to wait for the computers, JPL engineers colored the first image by hand from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert, ended a century of dreams about canals and Martians.
+
+<sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/)</sub>
+
+### 26 November 1965 · France
+**France launches Astérix on its own rocket, becoming the third space power**
+
+Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+
+<sub>Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix)</sub>
+
+### 15 December 1965 · United States · NASA
+**Gemini 6A and Gemini 7 make the first rendezvous in space**
+
+Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/)</sub>
+
+### 14 January 1966 · Soviet Union
+**Sergei Korolev dies, and the world finally learns the Chief Designer's name**
+
+The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary told the world who he was.
+
+<sub>Threads: Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/)</sub>
+
+### 3 February 1966 · Soviet Union
+**Luna 9 makes the first soft landing on the Moon**
+
+The first pictures from the surface of another world reached the West through a British radio telescope and a fax machine borrowed from a newspaper, which printed them before Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface)</sub>
+
+### 22 February 1966 · Soviet Union
+**Two dogs, Veterok and Ugolyok, spend 22 days in orbit**
+
+They came home thin, exhausted and losing clumps of fur to radiation, then fully recovered and later had healthy puppies. It's still the longest any dog has spent in space.
+
+<sub>Threads: The animals who went first · Sources: [tass.com](https://tass.com/science/1266591) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog)</sub>
+
+### 1 March 1966 · Soviet Union
+**Venera 3 becomes the first spacecraft to reach another planet**
+
+Its radio had gone silent two weeks earlier, but the dead probe kept falling, and its lander struck Venus. It was the first human-made object to touch another planet.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+
+### 16 March 1966 · United States · NASA
+**Gemini 8 makes the first docking in space, then nearly spins out of control**
+
+Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly. Neil Armstrong cut loose and wrestled the capsule back under control, three years before he would land on the Moon.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/)</sub>
+
+### 3 April 1966 · Soviet Union
+**Luna 10 becomes the first spacecraft to orbit the Moon**
+
+Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/)</sub>
+
+### 2 June 1966 · United States · NASA / Jet Propulsion Laboratory
+**Surveyor 1 makes America's first soft landing on the Moon**
+
+Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface)</sub>
+
+### 23 August 1966 · United States · NASA
+**Lunar Orbiter 1 takes the first picture of Earth from the Moon**
+
+From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
+
+<sub>Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-view-of-earth-from-moon/) · [science.nasa.gov](https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/)</sub>
+
+### 8 September 1966 · United States · NBC / Desilu
+**Star Trek premieres**
+
+At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+
+<sub>Threads: The dreamers, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/)</sub>
+
+### 27 January 1967 · United States + Soviet Union + United Kingdom
+**The Outer Space Treaty declares space the province of all humankind**
+
+Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out of orbit, and that astronauts are "envoys of mankind." The same day, a fire on a Florida launch pad killed three of them.
+
+<sub>Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space)</sub>
+
+### 27 January 1967 · United States · NASA
+**Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire**
+
+In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds, and the inner hatch opened inward against the pressure. Every Apollo after them flew with a hatch that opened in three seconds.
+
+<sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/)</sub>
+
+### 24 April 1967 · Soviet Union
+**Vladimir Komarov becomes the first person to die during a spaceflight**
+
+His new spacecraft failed in orbit, and on the way home its parachutes tangled and never opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
+
+<sub>Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/)</sub>
+
+### 18 October 1967 · Soviet Union · Lavochkin design bureau
+**Venera 4 parachutes into the atmosphere of Venus**
+
+For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data ever sent from inside another planet's atmosphere.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+
+### 9 November 1967 · United States · NASA
+**Apollo 4, the first flight of the Saturn V Moon rocket**
+
+NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site miles away.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html)</sub>
+
+### 22 January 1968 · United States · NASA / Grumman
+**Apollo 5, the first test flight of the lunar module**
+
+The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html)</sub>
+
+### 27 March 1968 · Soviet Union
+**Yuri Gagarin dies in a training jet crash**
+
+The first human in space died at 34, with his instructor Vladimir Seryogin, in bad weather on a routine flight. Crews still visit his resting place in the Kremlin wall before they launch.
+
+<sub>Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/)</sub>
+
+### 18 September 1968 · Soviet Union
+**Zond 5 carries the first living things around the Moon and home**
+
+Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and still hungry.
+
+<sub>Threads: The animals who went first · Sources: [archive.org](https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/) · [archive.org](https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A)</sub>
+
+### 11 October 1968 · United States · NASA
+**Apollo 7, the first crewed Apollo flight**
+
+Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew sent the first live television of Americans in space.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/)</sub>
+
+### 24 December 1968 · United States · NASA
+**Apollo 8: the first humans to orbit the Moon see the Earth rise**
+
+Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
+
+<sub>Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/)</sub>
+
+### 21 February 1969 · Soviet Union
+**The Soviet N1 Moon rocket fails on its first flight**
+
+The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out, and it crashed about a minute after liftoff.
+
+<sub>Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html)</sub>
+
+### 3 July 1969 · Soviet Union
+**The second N1 falls back onto its pad and explodes**
+
+Seconds after liftoff the giant came back down, destroying its launch complex and any Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.
+
+<sub>Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html)</sub>
+
+### 20 July 1969 · United States · NASA
+**Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon**
+
+With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a field of boulders and set Eagle down. Hours later more than half a billion people watched him step onto another world, beside a plaque that read "We came in peace for all mankind."
+
+> “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong
+
+<sub>Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html)</sub>
+
+### 19 November 1969 · United States · NASA
+**Apollo 12 survives two lightning strikes and lands beside a waiting robot**
+
+Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
+
+<sub>Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/)</sub>
+
+### 23 December 1969 · Argentina · CNIE (today CONAE)
+**Argentina sends Juan the monkey to the edge of space and brings him home**
+
+A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and came back safe. Argentina became the fourth country to launch a living creature and recover it.
+
+<sub>Threads: The animals who went first · Sources: [argentinaspace.com](https://www.argentinaspace.com/en/mono-juan) · [museoespacial.org](https://www.museoespacial.org/chicos-en-orbita/)</sub>

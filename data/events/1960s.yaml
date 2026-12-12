@@ -234,3 +234,1047 @@
     says a farmer and her daughter met him; New Scientist names Anna Takhtarova and "a
     girl" (often said to be her granddaughter, so verify). Gagarin died in a jet crash on
     27 Mar 1968, aged 34; his ashes are in the Kremlin wall.
+
+# ---- Era 3: race to the Moon (May 1961 – Dec 1969). Written to the tightened voice rules.
+
+- id: 1961-05-05-shepard-freedom-7
+  date: 1961-05-05
+  from_2018: L19
+  title: Alan Shepard becomes the first American in space
+  actors:
+    - country: US
+      org: NASA
+  craft: Freedom 7 (Mercury-Redstone 3)
+  people: [Alan Shepard, Katherine Johnson]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 1
+  why_it_matters: >-
+    Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a
+    human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
+  sources:
+    - title: NASA, Mercury Crewed Flights Summary
+      url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
+    - title: NASA Science, Katherine Johnson (1918–2020)
+      url: https://science.nasa.gov/people/katherine-johnson/
+  verified: true
+  notes: "Suborbital, 15 min 28 s. Katherine Johnson calculated the trajectory: she worked backward from where they wanted him to land."
+
+- id: 1961-05-25-kennedy-moon-goal
+  date: 1961-05-25
+  from_2018: L20
+  title: President Kennedy asks Congress to commit to landing a man on the Moon within the decade
+  actors:
+    - country: US
+  people: [John F. Kennedy, Lyndon B. Johnson, Wernher von Braun]
+  categories: [policy]
+  threads: [rivals-to-partners]
+  tier: 1
+  why_it_matters: >-
+    America's entire experience of human spaceflight was one 15-minute hop, and a president
+    bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled
+    again.
+  quote:
+    text: "…before this decade is out, of landing a man on the Moon and returning him safely to the Earth."
+    speaker: President John F. Kennedy, address to Congress
+    source: U.S. government work
+  sources:
+    - title: NASA, President John F. Kennedy and NASA
+      url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
+    - title: NASA, An Audacious Vision Realized
+      url: https://www.nasa.gov/image-article/an-audacious-vision-realized/
+  verified: true
+  notes: "NASA's budget rose 89% after the speech and another 101% the following year (Logsdon, via NASA). Von Braun had told Johnson there was 'a sporting chance'."
+
+- id: 1961-07-21-grissom-liberty-bell-7
+  date: 1961-07-21
+  title: Gus Grissom's Liberty Bell 7 sinks after splashdown
+  actors:
+    - country: US
+      org: NASA
+  craft: Liberty Bell 7 (Mercury-Redstone 4)
+  people: [Gus Grissom]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    The flight went perfectly; the ending nearly didn't. Minutes after splashdown the
+    capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
+  sources:
+    - title: NASA, Mercury Crewed Flights Summary
+      url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
+    - title: NASA, Project Mercury
+      url: https://www.nasa.gov/project-mercury/
+  verified: true
+  notes: "Popular details (the hatch blowing early, his suit filling with water, the capsule raised from the seafloor in 1999) need a source before they go in the full entry."
+
+- id: 1961-08-06-titov-vostok-2
+  date: 1961-08-06
+  title: Gherman Titov spends a full day in orbit
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Vostok 2
+  people: [Gherman Titov]
+  categories: [first, human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved
+    a person could live up there, not just pass through.
+  sources:
+    - title: NASA (archived from RussianSpaceWeb), Vostok-2 mission
+      url: https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf
+    - title: NASA, 60 Years Ago, Astronaut Glenn Meets Cosmonaut Titov
+      url: https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/
+  verified: true
+  notes: "25 h 18 min. He woke to find his arms floating above him, tucked them under his belts, and overslept by 35 minutes. The Soviet press admitted only 'unpleasant feelings'."
+
+- id: 1962-02-20-glenn-friendship-7
+  date: 1962-02-20
+  from_2018: L27
+  title: John Glenn becomes the first American to orbit the Earth
+  actors:
+    - country: US
+      org: NASA
+  craft: Friendship 7 (Mercury-Atlas 6)
+  people: [John Glenn, Katherine Johnson]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 1
+  why_it_matters: >-
+    Before he would fly, Glenn asked for one person to check the computer's math by hand:
+    Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he
+    said, "then I'm ready to go."
+  sources:
+    - title: NASA, Katherine Johnson Biography (Margot Lee Shetterly)
+      url: https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/
+    - title: NASA, Mercury Crewed Flights Summary
+      url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
+    - title: NASA, President John F. Kennedy and NASA
+      url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
+  verified: true
+  notes: "Three orbits, 4 h 55 min, watched on live national TV. Launched on an Atlas, the rocket whose failed 1957 first flight was in the 2018 list (see cuts.md)."
+
+- id: 1962-03-07-oso-1
+  date: 1962-03-07
+  from_2018: L21
+  title: OSO-1, the first orbiting solar observatory
+  actors:
+    - country: US
+      org: NASA
+  craft: OSO-1
+  categories: [science]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    Above the atmosphere that shields us, a spinning satellite measured the ultraviolet,
+    X-rays and gamma rays pouring off our star, the start of watching the Sun's storms
+    from space.
+  sources:
+    - title: NASA HEASARC, The First Orbiting Solar Observatory
+      url: https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html
+  verified: true
+  notes: "Transmitted until Aug 1963."
+
+- id: 1962-07-10-telstar
+  date: 1962-07-10
+  from_2018: L22
+  title: Telstar relays the first live television across the Atlantic
+  actors:
+    - country: US
+      org: AT&T / Bell Labs (launched by NASA)
+  craft: Telstar 1
+  categories: [first, communications]
+  threads: [gifts-to-earth, opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Hours after launch, live pictures of an American flag flickered onto screens in France.
+    For the first time, people could watch events on another continent as they happened.
+  sources:
+    - title: NASA, Telstar Opened Era of Global Satellite Television
+      url: https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/
+    - title: Bell System Memorial, Telstar
+      url: https://memorial.bellsystem.com/telstar.html
+  verified: true
+  notes: >-
+    Corrects 2018 wording ("first radio, television and telegraph signals from space"). The
+    first privately financed satellite: AT&T paid for it and reimbursed NASA for the launch.
+    A poll found it better known in Britain than Sputnik had been. It could relay for only
+    about 18 minutes per pass.
+
+- id: 1962-07-17-mercury-13-hearing
+  date: 1962-07-17
+  title: Women who passed the astronaut medical tests take their case to Congress, and lose
+  actors:
+    - country: US
+  people: [Jerrie Cobb, Jane Hart, Wally Funk, John Glenn, Scott Carpenter]
+  categories: [human-spaceflight]
+  threads: [who-gets-to-go, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required
+    military jet test pilots, a job closed to women. It would be 16 more years before NASA
+    picked a woman astronaut.
+  sources:
+    - title: NASA, Lovelace's Woman in Space Program (Margaret Weitekamp)
+      url: https://www.nasa.gov/history/lovelaces-woman-in-space-program/
+    - title: Library of Congress, The First Lady Astronaut Trainees
+      url: https://blogs.loc.gov/inside_adams/2019/10/mercury13/
+  verified: true
+  notes: >-
+    Hearings 17–18 July 1962, two years before the Civil Rights Act outlawed sex
+    discrimination. Glenn and Carpenter testified that the women couldn't qualify. The
+    youngest, Wally Funk, flew to space in 2021 (source in era 9). "Mercury 13" is an
+    informal name; the program was Lovelace's privately funded Woman in Space Program.
+
+- id: 1962-08-31-communications-satellite-act
+  date: 1962-08-31
+  date_note: "Day from the 2018 list; the NASA sources found so far give only August 1962."
+  from_2018: L23
+  title: Kennedy signs the Communications Satellite Act
+  actors:
+    - country: US
+  people: [John F. Kennedy]
+  categories: [policy, communications]
+  threads: [gifts-to-earth, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    The law committed the United States to a global satellite network and created a company
+    to run it, an early step toward space as a place of business and toward the satellites
+    that now carry the world's calls and broadcasts.
+  sources:
+    - title: NASA, August 1962, Communications Satellite Act Signed
+      url: https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/
+    - title: NASA, Communications Satellites, Making the Global Village Possible
+      url: https://www.nasa.gov/history/communications-satellites/
+  verified: true
+
+- id: 1962-09-12-kennedy-rice-speech
+  date: 1962-09-12
+  from_2018: L24
+  title: '"We choose to go to the Moon": Kennedy at Rice University'
+  actors:
+    - country: US
+  people: [John F. Kennedy]
+  categories: [policy]
+  threads: [dreamers]
+  tier: 1
+  why_it_matters: >-
+    In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it
+    was hard. He also asked whether space would become a sea of peace or a new theater of
+    war.
+  quote:
+    text: "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard."
+    speaker: President John F. Kennedy
+    source: Rice University, 12 Sept 1962 (U.S. government work)
+  sources:
+    - title: NASA, President John F. Kennedy at Rice University
+      url: https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/
+    - title: NASA, President John F. Kennedy and NASA
+      url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
+  verified: true
+  notes: "The 2018 list had the quote but not who said it or where; fixed."
+
+- id: 1962-09-29-alouette-1
+  date: 1962-09-29
+  date_note: "29 Sept EST; still 28 Sept local time at Vandenberg (CSA)."
+  title: Canada's Alouette 1 makes it the third nation to build its own satellite
+  actors:
+    - country: CA
+      org: Defence Research Telecommunications Establishment (launched by NASA)
+  craft: Alouette 1
+  people: [John Chapman]
+  categories: [first, science]
+  threads: [machines-that-outlived-their-missions]
+  tier: 3
+  why_it_matters: >-
+    A team with no experience building spacecraft made one designed to last a year. It
+    worked for ten, mapping the electrified upper air that carries long-distance radio.
+  sources:
+    - title: Canadian Space Agency, Alouette I and II
+      url: https://www.asc-csa.gc.ca/eng/satellites/alouette.asp
+    - title: Canadian Space Agency, Canadian space milestones
+      url: https://www.asc-csa.gc.ca/eng/about/milestones.asp
+  verified: true
+
+- id: 1962-12-14-mariner-2-venus
+  date: 1962-12-14
+  from_2018: L25
+  title: Mariner 2 flies past Venus, the first successful visit to another planet
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Mariner 2
+  people: [Carl Sagan]
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, confirming
+    a young Carl Sagan's prediction of a runaway greenhouse effect.
+  sources:
+    - title: NASA, 60 Years Ago, Mariner 2 First to Explore Venus
+      url: https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/
+  verified: true
+  notes: "JPL designed and flew the mission in about a year; its twin, Mariner 1, was destroyed after launch."
+
+- id: 1963-06-16-tereshkova-vostok-6
+  date: 1963-06-16
+  from_2018: L28
+  title: Valentina Tereshkova becomes the first woman in space
+  actors:
+    - country: USSR
+  craft: Vostok 6
+  people: [Valentina Tereshkova]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go]
+  tier: 1
+  why_it_matters: >-
+    A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more
+    time in orbit than every American astronaut before her combined. No other woman would
+    fly for 19 years.
+  sources:
+    - title: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf
+    - title: NASA StarChild, Valentina Tereshkova
+      url: https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html
+  verified: true
+  notes: >-
+    48 orbits, 70.8 hours, against 53 h 55 min for all six Mercury flights combined (NASA).
+    Vostok 5 was up at the same time, and she and Valery Bykovsky talked by radio. The Soviet
+    women's cosmonaut group was disbanded in 1969.
+
+- id: 1963-10-18-felicette
+  date: 1963-10-18
+  from_2018: L29
+  title: Félicette becomes the only cat to fly to space and return
+  actors:
+    - country: FR
+  craft: Véronique AGI 47
+  people: [Félicette]
+  categories: [animals]
+  threads: [animals-who-went-first, hard-truths]
+  tier: 3
+  why_it_matters: >-
+    A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
+    she was put down for an autopsy that, scientists later admitted, taught them nothing
+    useful.
+  sources:
+    - title: Smithsonian, Félicette, the First Cat in Space, Finally Gets a Memorial
+      url: https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/
+    - title: BBC Sky at Night Magazine, The story of Félicette, the first cat in space
+      url: https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space
+  verified: true
+  notes: "Known only as C341 until the press nicknamed her. A bronze statue was unveiled at the International Space University in Strasbourg in Dec 2019, crowdfunded by more than 1,100 people."
+
+- id: 1964-10-10-syncom-3-tokyo-olympics
+  date: 1964-10-10
+  date_note: "Syncom 3 launched 19 Aug 1964; the Olympic opening ceremony was relayed 10 Oct."
+  title: Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific
+  actors:
+    - country: US
+      org: NASA / Hughes Aircraft
+  craft: Syncom 3
+  categories: [first, communications]
+  threads: [gifts-to-earth]
+  tier: 3
+  why_it_matters: >-
+    Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the
+    opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much
+    of the world's television.
+  sources:
+    - title: NASA NSSDCA, Syncom 3
+      url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A
+    - title: NASA, Syncom Engineering Report, vol. II (TR R-252)
+      url: https://hdl.handle.net/2060/19670015715
+  verified: true
+
+- id: 1964-10-12-voskhod-1
+  date: 1964-10-12
+  title: Voskhod 1 carries the first crew of three, including the first doctor in space
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Voskhod 1
+  people: [Vladimir Komarov, Konstantin Feoktistov, Boris Yegorov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, hard-truths]
+  tier: 2
+  why_it_matters: >-
+    To beat America to a multi-person crew, three men were squeezed into a capsule built for
+    one, with no room for spacesuits or ejection seats. It was a political stunt with real
+    risk, and it flew the first engineer and the first physician into space.
+  sources:
+    - title: Wikipedia, Voskhod 1 (finder only; cites RussianSpaceWeb)
+      url: https://en.wikipedia.org/wiki/Voskhod_1
+  verified: false
+  notes: "Needs an authoritative source (RussianSpaceWeb, NASA, or ESA) before it counts as verified. Feoktistov, a Vostok designer, was the only Soviet spacecraft designer ever to fly."
+
+- id: 1965-03-18-leonov-first-spacewalk
+  date: 1965-03-18
+  from_2018: L30
+  title: Alexei Leonov makes the first spacewalk
+  actors:
+    - country: USSR
+      org: OKB-1 (Sergei Korolev)
+  craft: Voskhod 2
+  people: [Alexei Leonov, Pavel Belyayev]
+  categories: [first, human-spaceflight]
+  threads: []
+  tier: 1
+  why_it_matters: >-
+    Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't
+    get back inside, so without telling the ground he bled off its air to squeeze through
+    the hatch. Then the capsule came down far off course, and the crew spent a night in a
+    forest surrounded by wolves.
+  sources:
+    - title: ESA, Alexei Leonov, the artistic spaceman
+      url: https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman
+    - title: ESA, Alexei Leonov, the first spacewalker, passes away
+      url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away
+  verified: true
+  notes: "Liters of sweat were recovered from his suit. Leonov was also an artist and later commanded the Soviet side of Apollo–Soyuz."
+
+- id: 1965-04-06-early-bird
+  date: 1965-04-06
+  title: Early Bird, the first commercial communications satellite, opens a permanent link across the Atlantic
+  actors:
+    - country: US
+      org: COMSAT / INTELSAT
+  craft: Early Bird (Intelsat I)
+  categories: [first, communications]
+  threads: [gifts-to-earth, opening-space-to-everyone]
+  tier: 3
+  why_it_matters: >-
+    Global satellite communication stopped being an experiment and became a service. By the
+    end of the year it had carried 80 hours of television between continents.
+  sources:
+    - title: NASA, Communications Satellites, Making the Global Village Possible
+      url: https://www.nasa.gov/history/communications-satellites/
+  verified: true
+  notes: "INTELSAT, the international body that took ownership of the system, was formed in Aug 1964."
+
+- id: 1965-06-03-ed-white-first-american-spacewalk
+  date: 1965-06-03
+  title: Ed White becomes the first American to walk in space
+  actors:
+    - country: US
+      org: NASA
+  craft: Gemini IV
+  people: [Ed White, James McDivitt]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether
+    and twisting his body, and stayed out 23 minutes. Less than two years later he died in
+    the Apollo 1 fire.
+  sources:
+    - title: NASA, Gemini IV
+      url: https://www.nasa.gov/mission/gemini-iv/
+  verified: true
+  notes: "Even closing the hatch afterward was a struggle for both men. White's often-quoted reluctance to come back in needs a source before it's used."
+
+- id: 1965-07-14-mariner-4-mars
+  date: 1965-07-14
+  from_2018: L32
+  title: Mariner 4 sends back the first close-up pictures of Mars
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Mariner 4
+  categories: [first]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    Too impatient to wait for the computers, JPL engineers colored the first image by hand
+    from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert,
+    ended a century of dreams about canals and Martians.
+  sources:
+    - title: NASA, 55 Years Ago, Mariner 4 First to Explore Mars
+      url: https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/
+    - title: NASA JPL, Advances in NASA Imaging Changed How World Sees Mars
+      url: https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/
+  verified: true
+  notes: "Flyby on the night of 14–15 July at 6,118 miles. Its photos covered about 1% of the planet, and by chance mostly its oldest, most cratered ground. The hand-colored image hangs at JPL."
+
+- id: 1965-11-26-asterix
+  date: 1965-11-26
+  title: France launches Astérix on its own rocket, becoming the third space power
+  actors:
+    - country: FR
+  craft: Astérix (A-1) on Diamant A
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 2
+  why_it_matters: >-
+    Launched from the Algerian Sahara on a French rocket, a small satellite made France the
+    third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+  sources:
+    - title: CNES, 60 years of history
+      url: https://cnes.fr/en/history
+    - title: CNES, Il y a 60 ans, l'avènement de la France spatiale avec Diamant et Astérix
+      url: https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix
+  verified: true
+  notes: "A military test satellite whose antennas were damaged at launch, so it never transmitted; CNES tracked it by radar. Canada built a satellite earlier (1962) but launched it on an American rocket."
+
+- id: 1965-12-15-gemini-6a-7-rendezvous
+  date: 1965-12-15
+  title: Gemini 6A and Gemini 7 make the first rendezvous in space
+  actors:
+    - country: US
+      org: NASA
+  craft: Gemini 6A and Gemini 7
+  people: [Wally Schirra, Tom Stafford, Frank Borman, Jim Lovell]
+  categories: [first, human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Two crewed ships found each other in orbit and flew in formation, the maneuver every
+    Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+  sources:
+    - title: NASA, Project Gemini, Apollo's Training Ground
+      url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
+    - title: NASA, Project Gemini
+      url: https://www.nasa.gov/gemini/
+  verified: true
+
+- id: 1966-01-14-korolev-dies
+  date: 1966-01-14
+  title: Sergei Korolev dies, and the world finally learns the Chief Designer's name
+  actors:
+    - country: USSR
+  people: [Sergei Korolev]
+  categories: [loss]
+  threads: [hard-truths]
+  tier: 2
+  why_it_matters: >-
+    The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor
+    camp, and he died on an operating table at 59. Only his obituary told the world who he
+    was.
+  sources:
+    - title: ESA, Sergei Korolev, Father of the Soviet Union's success in space
+      url: https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space
+    - title: Smithsonian, The First Manned Space Flight Was the Rocket Designer's Victory as Much as Yuri Gagarin's
+      url: https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/
+  verified: true
+  notes: "Born 12 Jan 1907; arrested in 1938 after a colleague denounced him. Luna 9 landed two weeks after his death, the last big Soviet first for a long time (ESA)."
+
+- id: 1966-02-03-luna-9
+  date: 1966-02-03
+  from_2018: L33
+  title: Luna 9 makes the first soft landing on the Moon
+  actors:
+    - country: USSR
+  craft: Luna 9
+  categories: [first]
+  threads: [new-worlds]
+  tier: 1
+  why_it_matters: >-
+    The first pictures from the surface of another world reached the West through a British
+    radio telescope and a fax machine borrowed from a newspaper, which printed them before
+    Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+    - title: Smithsonian Air & Space, Scooping the Soviets (Paul Spudis)
+      url: https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/
+    - title: Smithsonian National Air and Space Museum, The First Pictures from the Moon's Surface
+      url: https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface
+  verified: true
+  notes: "Jodrell Bank, run by Sir Bernard Lovell, guessed the image proportions wrong, so its version looked jagged. Battery-powered, it lasted three days. Landed on Oceanus Procellarum."
+
+- id: 1966-02-22-kosmos-110
+  date: 1966-02-22
+  date_note: "Launched 22 Feb 1966; landed 16 Mar 1966."
+  from_2018: L35
+  title: Two dogs, Veterok and Ugolyok, spend 22 days in orbit
+  actors:
+    - country: USSR
+  craft: Kosmos 110
+  people: [Veterok, Ugolyok]
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 3
+  why_it_matters: >-
+    They came home thin, exhausted and losing clumps of fur to radiation, then fully
+    recovered and later had healthy puppies. It's still the longest any dog has spent in
+    space.
+  sources:
+    - title: TASS, Russian space agency publishes declassified materials on dogs' orbital flight
+      url: https://tass.com/science/1266591
+    - title: Guinness World Records, Longest spaceflight by a dog
+      url: https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog
+  verified: true
+  notes: "Corrects 2018 date (16 Mar was the landing). The flight tested life support for long crewed missions."
+
+- id: 1966-03-01-venera-3
+  date: 1966-03-01
+  from_2018: L34
+  title: Venera 3 becomes the first spacecraft to reach another planet
+  actors:
+    - country: USSR
+  craft: Venera 3
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    Its radio had gone silent two weeks earlier, but the dead probe kept falling, and its
+    lander struck Venus. It was the first human-made object to touch another planet.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+    - title: NASA History, Beyond Earth (Siddiqi, SP-2018-4041)
+      url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+  verified: true
+
+- id: 1966-03-16-gemini-8-first-docking
+  date: 1966-03-16
+  from_2018: L36
+  title: Gemini 8 makes the first docking in space, then nearly spins out of control
+  actors:
+    - country: US
+      org: NASA
+  craft: Gemini 8 and Agena target vehicle
+  people: [Neil Armstrong, David Scott]
+  categories: [first, human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly.
+    Neil Armstrong cut loose and wrestled the capsule back under control, three years before
+    he would land on the Moon.
+  sources:
+    - title: NASA, Project Gemini, Apollo's Training Ground
+      url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
+    - title: NASA, Project Gemini (incl. 55 Years Ago, Gemini VIII, the First Docking in Space)
+      url: https://www.nasa.gov/gemini/
+  verified: true
+
+- id: 1966-04-03-luna-10
+  date: 1966-04-03
+  date_note: "Launched 31 Mar 1966; entered lunar orbit 3 Apr."
+  from_2018: L37
+  title: Luna 10 becomes the first spacecraft to orbit the Moon
+  actors:
+    - country: USSR
+  craft: Luna 10
+  categories: [first]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    Eight and a half years after Sputnik, people had built a moon for the Moon: the first
+    machine to circle another world.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+  verified: true
+  notes: "Corrects 2018 date (31 Mar was the launch)."
+
+- id: 1966-06-02-surveyor-1
+  date: 1966-06-02
+  title: Surveyor 1 makes America's first soft landing on the Moon
+  actors:
+    - country: US
+      org: NASA / Jet Propulsion Laboratory
+  craft: Surveyor 1
+  categories: [first]
+  threads: [new-worlds]
+  tier: 3
+  why_it_matters: >-
+    Four months after Luna 9, an American robot set down gently too and began scouting the
+    ground that astronauts would walk on.
+  sources:
+    - title: NASA Science, Moon Missions
+      url: https://science.nasa.gov/moon/missions/
+    - title: Smithsonian National Air and Space Museum, The First Pictures from the Moon's Surface
+      url: https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface
+  verified: true
+
+- id: 1966-08-23-lunar-orbiter-1-earth-from-moon
+  date: 1966-08-23
+  title: Lunar Orbiter 1 takes the first picture of Earth from the Moon
+  actors:
+    - country: US
+      org: NASA
+  craft: Lunar Orbiter 1
+  categories: [first, earth-observation]
+  threads: [looking-back-at-earth]
+  tier: 2
+  why_it_matters: >-
+    From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar
+    horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years
+    later.
+  sources:
+    - title: NASA, First View of Earth From Moon
+      url: https://www.nasa.gov/image-article/first-view-of-earth-from-moon/
+    - title: NASA Science, First View of Earth From the Moon and Oblique View of the Lunar Surface
+      url: https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/
+  verified: true
+  notes: "Received at NASA's tracking station near Madrid. The day–night line on Earth ran through Odessa, Istanbul and near Cape Town."
+
+- id: 1966-09-08-star-trek-premieres
+  date: 1966-09-08
+  from_2018: L38
+  title: Star Trek premieres
+  actors:
+    - country: US
+      org: NBC / Desilu
+  people: [Gene Roddenberry, Nichelle Nichols]
+  categories: [culture]
+  threads: [dreamers, who-gets-to-go]
+  tier: 2
+  why_it_matters: >-
+    At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an
+    Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A
+    decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women
+    and minority astronauts.
+  sources:
+    - title: NASA, 55 Years Ago, Star Trek Debuts, Begins an Enduring Relationship with NASA
+      url: https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/
+    - title: Smithsonian Air & Space, Starship Enterprise, The Extended Mission
+      url: https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/
+  verified: true
+  notes: "Thread: fans got the first Space Shuttle named Enterprise (1976); Nichols's recruiting drive (1977–78); Mae Jemison (1992); William Shatner flew in 2021."
+
+- id: 1967-01-27-outer-space-treaty
+  date: 1967-01-27
+  title: The Outer Space Treaty declares space the province of all humankind
+  actors:
+    - country: US
+    - country: USSR
+    - country: UK
+  categories: [policy]
+  threads: [rivals-to-partners]
+  tier: 2
+  why_it_matters: >-
+    Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out
+    of orbit, and that astronauts are "envoys of mankind." The same day, a fire on a Florida
+    launch pad killed three of them.
+  sources:
+    - title: U.S. Department of State, Outer Space Treaty
+      url: https://www.state.gov/outer-space-treaty
+    - title: United Nations, Outer Space
+      url: https://www.un.org/en/global-issues/outer-space
+  verified: true
+  notes: "Opened for signature in Washington, London and Moscow; entered into force 10 Oct 1967. It still frames space law, including for private companies."
+
+- id: 1967-01-27-apollo-1-fire
+  date: 1967-01-27
+  from_2018: L39
+  title: "Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire"
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 1 (AS-204)
+  people: [Gus Grissom, Ed White, Roger Chaffee]
+  categories: [loss]
+  threads: [the-fallen]
+  tier: 1
+  why_it_matters: >-
+    In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds,
+    and the inner hatch opened inward against the pressure. Every Apollo after them flew
+    with a hatch that opened in three seconds.
+  sources:
+    - title: NASA, 55 Years Ago, The Apollo 1 Fire and its Aftermath
+      url: https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/
+    - title: NASA, 55 Years Ago, Tragedy on the Launch Pad
+      url: https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/
+  verified: true
+  notes: "Launch Complex 34, 25 days before their planned launch. Flammable materials were cut back and suits redesigned afterward. Bondarenko died of the same oxygen-fire danger in 1961."
+
+- id: 1967-04-24-soyuz-1-komarov
+  date: 1967-04-24
+  date_note: "Launched 23 Apr 1967; died on landing 24 Apr."
+  title: Vladimir Komarov becomes the first person to die during a spaceflight
+  actors:
+    - country: USSR
+  craft: Soyuz 1
+  people: [Vladimir Komarov]
+  categories: [loss]
+  threads: [the-fallen, hard-truths]
+  tier: 1
+  why_it_matters: >-
+    His new spacecraft failed in orbit, and on the way home its parachutes tangled and never
+    opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
+  sources:
+    - title: NASA Safety & Mission Assurance, Tragic Tangle (System Failure Case Study)
+      url: https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf
+    - title: Smithsonian Air & Space, The First Fatal Spaceflight (Anatoly Zak)
+      url: https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/
+  verified: true
+  notes: "Don't use the popular story of Komarov cursing Soviet leaders over the radio; no credible recording exists, and the antenna that would have carried it was in the stuck parachute (Zak)."
+
+- id: 1967-10-18-venera-4
+  date: 1967-10-18
+  title: Venera 4 parachutes into the atmosphere of Venus
+  actors:
+    - country: USSR
+      org: Lavochkin design bureau
+  craft: Venera 4
+  categories: [first]
+  threads: [new-worlds]
+  tier: 2
+  why_it_matters: >-
+    For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon
+    dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data
+    ever sent from inside another planet's atmosphere.
+  sources:
+    - title: NASA Science, Deep Space Robotic Firsts
+      url: https://science.nasa.gov/deep-space-exploration/
+    - title: NASA History, Beyond Earth (Siddiqi, SP-2018-4041)
+      url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+  verified: true
+  notes: "The Soviets first claimed it transmitted all the way to the surface; later analysis showed it failed about 28 km up."
+
+- id: 1967-11-09-apollo-4
+  date: 1967-11-09
+  from_2018: L40
+  title: Apollo 4, the first flight of the Saturn V Moon rocket
+  actors:
+    - country: US
+      org: NASA
+  craft: Saturn V (uncrewed)
+  categories: [first]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and
+    it worked. The launch was one of the loudest sounds people have ever made, and it rattled
+    the press site miles away.
+  sources:
+    - title: NASA, 55 Years Ago, Apollo 4, the First Flight of the Saturn V
+      url: https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/
+    - title: NASA SP-350, Apollo Expeditions to the Moon, ch. 4
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
+  verified: true
+  notes: "First launch from Pad 39A. Its heat shield survived a return at lunar speed, 25,000 mph."
+
+- id: 1968-01-22-apollo-5
+  date: 1968-01-22
+  from_2018: L44
+  title: Apollo 5, the first test flight of the lunar module
+  actors:
+    - country: US
+      org: NASA / Grumman
+  craft: Lunar Module 1 (uncrewed)
+  categories: [first]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    The spidery craft that would land on the Moon flew for the first time, with no one
+    aboard. Despite a glitch, NASA decided the next one would carry people.
+  sources:
+    - title: NASA SP-350, Apollo Expeditions to the Moon, ch. 4
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
+  verified: true
+
+- id: 1968-03-27-gagarin-dies
+  date: 1968-03-27
+  title: Yuri Gagarin dies in a training jet crash
+  actors:
+    - country: USSR
+  people: [Yuri Gagarin, Vladimir Seryogin]
+  categories: [loss]
+  threads: [the-fallen]
+  tier: 3
+  why_it_matters: >-
+    The first human in space died at 34, with his instructor Vladimir Seryogin, in bad
+    weather on a routine flight. Crews still visit his resting place in the Kremlin wall
+    before they launch.
+  sources:
+    - title: NASA, Remembering Yuri Gagarin 50 Years Later
+      url: https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/
+  verified: true
+
+- id: 1968-09-18-zond-5
+  date: 1968-09-18
+  date_note: "Launched mid-September 1968 (NASA sources give 14–16 Sept); looped the Moon 18 Sept; splashed down 21 Sept."
+  from_2018: L42
+  title: Zond 5 carries the first living things around the Moon and home
+  actors:
+    - country: USSR
+  craft: Zond 5
+  categories: [first, animals]
+  threads: [animals-who-went-first]
+  tier: 2
+  why_it_matters: >-
+    Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the
+    Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and
+    still hungry.
+  sources:
+    - title: NASA Solar System Exploration (archived), Zond 5 In Depth
+      url: https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/
+    - title: NASA NSSDC (archived), Zond 5
+      url: https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A
+  verified: true
+  notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came."
+
+- id: 1968-10-11-apollo-7
+  date: 1968-10-11
+  from_2018: L45
+  title: Apollo 7, the first crewed Apollo flight
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 7 (Saturn IB)
+  people: [Wally Schirra, Donn Eisele, Walter Cunningham]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew
+    sent the first live television of Americans in space.
+  sources:
+    - title: NASA, About Apollo 7, the First Crewed Apollo Space Mission
+      url: https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/
+  verified: true
+  notes: "'She is riding like a dream,' Schirra reported. The decision to carry a TV camera was made just before the flight."
+
+- id: 1968-12-24-apollo-8-earthrise
+  date: 1968-12-24
+  date_note: "Launched 21 Dec 1968; entered lunar orbit and photographed Earthrise 24 Dec; splashed down 27 Dec."
+  from_2018: L46
+  title: "Apollo 8: the first humans to orbit the Moon see the Earth rise"
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 8
+  people: [Frank Borman, Jim Lovell, Bill Anders]
+  categories: [first, human-spaceflight]
+  threads: [looking-back-at-earth]
+  tier: 1
+  why_it_matters: >-
+    Three men went to study the Moon and found themselves photographing home: a small blue
+    Earth rising over a dead gray horizon. That picture is credited with helping spark the
+    environmental movement.
+  sources:
+    - title: NASA, Apollo 8
+      url: https://www.nasa.gov/mission/apollo-8/
+    - title: NASA, This Week in NASA History, Apollo 8 Captures "Earthrise"
+      url: https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/
+  verified: true
+  notes: "First crewed Saturn V. On Christmas Eve the crew read from Genesis in a live broadcast. Anders took the photo while the spacecraft was turning."
+
+- id: 1969-02-21-n1-first-launch
+  date: 1969-02-21
+  from_2018: L48
+  title: The Soviet N1 Moon rocket fails on its first flight
+  actors:
+    - country: USSR
+  craft: N1
+  categories: [failure]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out,
+    and it crashed about a minute after liftoff.
+  sources:
+    - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
+      url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
+    - title: NASA Safety & Mission Assurance, N1 launch history
+      url: https://sma.nasa.gov/LaunchVehicle/n1.html
+  verified: true
+  notes: "The 2018 list calls it 'almost successful', which is generous."
+
+- id: 1969-07-03-n1-explodes-on-pad
+  date: 1969-07-03
+  from_2018: L49
+  title: The second N1 falls back onto its pad and explodes
+  actors:
+    - country: USSR
+  craft: N1
+  categories: [failure]
+  threads: []
+  tier: 2
+  why_it_matters: >-
+    Seconds after liftoff the giant came back down, destroying its launch complex and any
+    Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.
+  sources:
+    - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
+      url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
+    - title: NASA Safety & Mission Assurance, N1 launch history
+      url: https://sma.nasa.gov/LaunchVehicle/n1.html
+  verified: true
+  notes: >-
+    All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim of
+    "largest non-nuclear explosion ever" is often repeated but unverified here, so it stays
+    out until it's sourced.
+
+- id: 1969-07-20-apollo-11-moon-landing
+  date: 1969-07-20
+  date_note: "Landed 4:17 p.m. EDT on 20 July; first step 10:56 p.m. EDT (21 July UTC). Launched 16 July, splashed down 24 July."
+  from_2018: L51
+  title: "Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon"
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 11 (Eagle and Columbia)
+  people: [Neil Armstrong, Buzz Aldrin, Michael Collins]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, new-worlds]
+  tier: 1
+  why_it_matters: >-
+    With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a field of
+    boulders and set Eagle down. Hours later more than half a billion people watched him step
+    onto another world, beside a plaque that read "We came in peace for all mankind."
+  quote:
+    text: "That's one small step for a man, one giant leap for mankind."
+    speaker: Neil Armstrong
+    source: Apollo 11, 20 July 1969
+  sources:
+    - title: NASA, July 20, 1969, One Giant Leap For Mankind
+      url: https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/
+    - title: NASA, Apollo 11 Lunar Surface Journal, Mission Overview
+      url: https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html
+  verified: true
+  notes: "Michael Collins orbited alone in Columbia. They left a patch honoring the Apollo 1 crew. Aldrin called the view 'magnificent desolation.'"
+
+- id: 1969-11-19-apollo-12
+  date: 1969-11-19
+  date_note: "Launched 14 Nov 1969; landed 19 Nov."
+  title: Apollo 12 survives two lightning strikes and lands beside a waiting robot
+  actors:
+    - country: US
+      org: NASA
+  craft: Apollo 12 (Intrepid and Yankee Clipper)
+  people: [Pete Conrad, Richard Gordon, Alan Bean, John Aaron]
+  categories: [human-spaceflight]
+  threads: []
+  tier: 3
+  why_it_matters: >-
+    Lightning knocked out its electronics on the way up, until a young flight controller,
+    John Aaron, remembered an obscure switch. Five days later the crew landed within walking
+    distance of Surveyor 3, which had waited on the Moon for two and a half years.
+  sources:
+    - title: NASA, 55 Years Ago, Apollo 12 Makes a Pinpoint Landing on the Moon
+      url: https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/
+    - title: NASA, Apollo 12, The Pinpoint Mission
+      url: https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/
+  verified: true
+  notes: "'I think we need to do a little more all-weather testing,' Conrad radioed. They brought Surveyor parts home for study."
+
+- id: 1969-12-23-juan-the-monkey
+  date: 1969-12-23
+  from_2018: L53
+  title: Argentina sends Juan the monkey to the edge of space and brings him home
+  actors:
+    - country: AR
+      org: CNIE (today CONAE)
+  craft: Canopus II
+  people: [Juan, Aldo Zeoli]
+  categories: [animals]
+  threads: [animals-who-went-first]
+  tier: 3
+  why_it_matters: >-
+    A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and
+    came back safe. Argentina became the fourth country to launch a living creature and
+    recover it.
+  sources:
+    - title: Argentina Space, An Argentine monkey that grazed space
+      url: https://www.argentinaspace.com/en/mono-juan
+    - title: Museo Argentino del Espacio, Conocé al Mono Juan
+      url: https://www.museoespacial.org/chicos-en-orbita/
+  verified: true
+  notes: "About 90 km is just below the 100 km line, so 'the edge of space' is the honest phrasing. Launched from Chamical, La Rioja. Juan lived about two more years at the Córdoba zoo."
