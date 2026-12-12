@@ -4,6 +4,7 @@ Build the text version of the timeline from the YAML data.
 
     python3 scripts/build_text.py                 # writes outputs/timeline.md and outputs/timeline-no-prologue.md
     python3 scripts/build_text.py --check         # validate the data only, write nothing
+    python3 scripts/build_text.py --emoji         # also add flag emoji (renders on Mac/phones, not Windows)
 
 Data lives in data/events/*.yaml (one file per decade, plus prologue.yaml), with
 lookup tables in data/actors.yaml and data/threads.yaml. See docs/SCHEMA.md.
@@ -102,13 +103,17 @@ def fmt_date(ev):
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
-def fmt_actors(ev, actors, plain):
-    """'🇺🇸 United States · U.S. Army', or the text-only form without the emoji."""
+def fmt_actors(ev, actors, emoji):
+    """'United States · Army', or with --emoji: '🇺🇸 United States · Army'.
+
+    Plain names are the default because Windows doesn't render flag emoji: it shows
+    the two letters instead ("US United States"). The web version will use SVG flags.
+    """
     parts = []
     for a in ev["actors"]:
         info = actors[a["country"]]
         label = info["name"]
-        if not plain and info.get("emoji"):
+        if emoji and info.get("emoji"):
             label = f"{info['emoji']} {label}"
         if a.get("org"):
             label += f" · {a['org']}"
@@ -134,7 +139,7 @@ def section_name(ev):
     return f"{year - year % 10}s"
 
 
-def render(events, actors, threads, plain=False, include_prologue=True):
+def render(events, actors, threads, emoji=False, include_prologue=True):
     chosen = [ev for ev in events if include_prologue or not ev.get("prologue")]
     chosen.sort(key=lambda ev: as_date(ev["date"]))
 
@@ -155,7 +160,7 @@ def render(events, actors, threads, plain=False, include_prologue=True):
             lines += [f"## {sec}", ""]
             current = sec
 
-        lines.append(f"### {fmt_date(ev)} · {fmt_actors(ev, actors, plain)}")
+        lines.append(f"### {fmt_date(ev)} · {fmt_actors(ev, actors, emoji)}")
         title = ev["title"]
         if ev["verified"] is False:
             title += " *(unverified)*"
@@ -183,7 +188,7 @@ def render(events, actors, threads, plain=False, include_prologue=True):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--check", action="store_true", help="validate only")
-    parser.add_argument("--plain", action="store_true", help="text-only country names, no flag emoji")
+    parser.add_argument("--emoji", action="store_true", help="add flag emoji (Mac/phones only; Windows shows letters)")
     args = parser.parse_args()
 
     actors = load_yaml(DATA / "actors.yaml")
@@ -201,9 +206,9 @@ def main():
         return
 
     OUT.mkdir(exist_ok=True)
-    suffix = "-plain" if args.plain else ""
+    suffix = "-emoji" if args.emoji else ""
     for include_prologue, name in [(True, f"timeline{suffix}.md"), (False, f"timeline-no-prologue{suffix}.md")]:
-        (OUT / name).write_text(render(events, actors, threads, args.plain, include_prologue), encoding="utf-8")
+        (OUT / name).write_text(render(events, actors, threads, args.emoji, include_prologue), encoding="utf-8")
         print(f"wrote outputs/{name}")
 
 

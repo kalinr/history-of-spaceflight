@@ -48,7 +48,8 @@
    - 2020–2026 commercial crew, JWST, the return to the Moon
 
    For each era: check every date and claim against a source, add the missing events, write `why_it_matters`, and set the tier and threads. Commit after each era.
-3. **Generate the text document** from the data with a small script: a Markdown file in `outputs/`, plus a Claude Doc if Kalin wants an easy version to read and comment on. Kalin reviews era by era.
+3. **Editorial polish pass** once all eras are in. Rewrite every `why_it_matters` and title to the voice rules in VISION.md (cleaner, more dramatic, no repeating the title), then make the cuts down toward the target size. *(Kalin, 2026-12-12: over-collect now, cut later.)*
+4. **Generate the text document** from the data with a small script: a Markdown file in `outputs/`, plus a Claude Doc if Kalin wants an easy version to read and comment on. Kalin reviews era by era.
 
 **Inclusion test.** An event goes in if it is at least one of these:
 - a first for humanity
@@ -60,7 +61,7 @@
 
 Routine flights and announcements that never happened stay out.
 
-**Size target:** about 200 events, flexible. All of them go on the web and in the PDF. The video may show all of them at about 4.4 seconds each on average: tier 1 gets longer holds, tier 3 gets quick cuts.
+**Size target:** about 200 events in the end, but **over-collect during research** and cut in the polish pass. All of them go on the web and in the PDF. The video may show all of them at about 4.4 seconds each on average: tier 1 gets longer holds, tier 3 gets quick cuts.
 
 ## Phase 2: Media research
 

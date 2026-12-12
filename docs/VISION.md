@@ -46,3 +46,9 @@ Threads are stories that run across decades and tie entries together. They give 
 ## Voice
 
 Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika's capsule had no way home" lands harder than "a tragic sacrifice." Write for a curious 14-year-old and a retired engineer at the same time.
+
+**Kalin's feedback on the first draft (2026-12-12):** cleaner, more dramatic, less redundant. In practice:
+- **`why_it_matters` never repeats the title.** The title says what happened. The sentence says what it *meant*, or gives the human detail that makes it land.
+- **Lead with the strongest image or fact.** Cut warm-up clauses ("For the first time, …", "In a first, …").
+- **One idea per sentence; two sentences max.** If it needs more, it goes in `summary` later.
+- **Drama comes from specifics and stakes,** not adjectives: who was at risk, what was unknown, what it cost.

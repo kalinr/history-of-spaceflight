@@ -28,3 +28,10 @@ Running log of the prompts that set direction for this project, newest last.
 > 5) I'm thinking around 200, but I'm not sure exactly. I think that's about 4.4 seconds each on average in the video (looks like it's 14:40 long). we can play with it and see
 >
 > don't worry about the icarus copyright. I'll handle that
+
+---
+
+## 2026-12-12: Feedback on eras 1–2; keep going
+
+> Okay, this is great so far. i see places where language can be cleaned up and made more dramatic and less redundant, but it's a great first pass. I also see a small error where "us" is displayed as well as "United States".
+> Why don't you keep going into the next decade or two and see where we get. Let's not worry about going over the 200 limit. I'd prefer to get too many and then figure out which ones to cut later.

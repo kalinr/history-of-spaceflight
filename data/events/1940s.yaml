@@ -6,7 +6,7 @@
   title: Wernher von Braun's rocket team surrenders to the U.S. Army
   actors:
     - country: US
-      org: U.S. Army
+      org: Army
   people: [Wernher von Braun, Magnus von Braun]
   categories: [turning-point]
   threads: [hard-truths]
@@ -35,7 +35,7 @@
   title: The first successful American V-2 flight carries science instruments to space
   actors:
     - country: US
-      org: U.S. Army / Johns Hopkins Applied Physics Laboratory
+      org: Army / Johns Hopkins Applied Physics Laboratory
   craft: V-2 No. 3
   categories: [science, first]
   threads: []
@@ -59,7 +59,7 @@
   title: The first photographs of Earth from space
   actors:
     - country: US
-      org: U.S. Army / Johns Hopkins Applied Physics Laboratory
+      org: Army / Johns Hopkins Applied Physics Laboratory
   craft: V-2 No. 13
   people: [Clyde Holliday, Fred Rulli]
   categories: [first, earth-observation]
@@ -85,7 +85,7 @@
   title: Fruit flies become the first animals sent to space and brought back alive
   actors:
     - country: US
-      org: U.S. Army / Harvard / Naval Research Laboratory
+      org: Army / Harvard / Naval Research Laboratory
   craft: V-2 (Blossom capsule)
   categories: [first, animals]
   threads: [animals-who-went-first]
@@ -107,7 +107,7 @@
   title: Albert II becomes the first monkey in space
   actors:
     - country: US
-      org: U.S. Air Force Aeromedical Laboratory
+      org: Air Force Aeromedical Laboratory
   craft: V-2 (Blossom series)
   people: [Albert II]
   categories: [first, animals]

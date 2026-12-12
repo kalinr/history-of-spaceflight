@@ -5,7 +5,7 @@
   title: The first rocket launch from Cape Canaveral
   actors:
     - country: US
-      org: U.S. Army
+      org: Army
   craft: Bumper 8 (V-2 with WAC Corporal upper stage)
   categories: [infrastructure]
   threads: []
@@ -209,7 +209,7 @@
   title: Explorer 1, America's first satellite, discovers the Van Allen radiation belts
   actors:
     - country: US
-      org: U.S. Army / Jet Propulsion Laboratory
+      org: Army / Jet Propulsion Laboratory
   craft: Explorer 1 (Juno I rocket)
   people: [James Van Allen, William Pickering, Wernher von Braun]
   categories: [first, science]
@@ -288,7 +288,7 @@
   title: Gordo the squirrel monkey is lost at sea after a flight 600 miles up
   actors:
     - country: US
-      org: U.S. Army
+      org: Army
   craft: Jupiter AM-13
   people: [Gordo]
   categories: [animals, loss]
@@ -310,7 +310,7 @@
   title: The first human voice from space, a Christmas wish for peace
   actors:
     - country: US
-      org: U.S. Army Signal Corps / U.S. Air Force
+      org: Army Signal Corps / Air Force
   craft: SCORE (Atlas B)
   people: [Dwight D. Eisenhower]
   categories: [first, communications]
@@ -385,7 +385,7 @@
   title: Able and Baker, two monkeys, fly 300 miles up and come home alive
   actors:
     - country: US
-      org: U.S. Army
+      org: Army
   craft: Jupiter AM-18
   people: [Able, Baker]
   categories: [animals]

@@ -31,4 +31,4 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 
 Phase 1 (the verified text timeline) is under way: 36 events from 1903 through Gagarin's flight in April 1961. See [`docs/PLAN.md`](docs/PLAN.md).
 
-To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--plain` for country names without flag emoji, or `--check` to validate only.
+To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), or `--check` to validate only.
