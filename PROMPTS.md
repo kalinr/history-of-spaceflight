@@ -1,0 +1,18 @@
+# Prompt log
+
+Running log of the prompts that set direction for this project, newest last.
+
+---
+
+## 2026-12-12: Project kickoff
+
+*(Attached: the 2018 list, now saved as `data/original-2018.txt`.)*
+
+> Okay, here's a new project. I want you to work in this github repo for everything in this project: https://github.com/kalinr/history-of-spaceflight
+> do you already have access to that? It is a public repo. Anyone can view it. Feel free to push to it.
+>
+> I started working on this in 2018 and put together something, which I have pasted into the chat. I stopped working on it because the project was too big, but now I have you.
+> I want a history of space travel page where there's a list of every major event in the humans going to space timeline. I want a little flag on each one designating which country or organization did it. We'll start with just filling out the list as I have it, correcting any errors, filling it out to 2026, adding the flag (or in a text only version, the country name). Maybe a one sentence statement about why each item is important to humanity. Then once we have a decent text document, the next step would be to collect images and video for each item, and figure out how to turn each one into it's own web page or "page" inside an app (hopefully something that can sit in a page on my wordpress website). Each page would have several images and a paragraph or two about why the event was significant. users will be able to navigate through some sort of timeline to select pages. We can work that out later. Then we turn that into a printable PDF where each entry fits cleanly on a single page
+> Then once we've built those, then we will put together a music video of the timeline to the 12 minute song Icarus by Monkey3. So let's start by first getting the repository set up, writing up your notes, and making a plan. This sounds like a lot of research and compilation for you, so let me know how should we approach this to make most efficient use of your tokens and my time.
+> I want everything in this project to be about what these things mean to humanity and the emotion of it all. On the surface it's about spaceships and engineering, but underneath i want it to be about the human spirit. I want as many images of people as we have of spacecraft. I would also like to look into events like first pictures of saturn or first medicine that was developed in space, and find ways to connect people to the human purpose behind all this.
+> Okay, but just start by setting up the repo, taking some notes and maybe proposing a plan.

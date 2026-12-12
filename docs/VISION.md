@@ -1,0 +1,48 @@
+# Vision and editorial guide
+
+> On the surface it's about spaceships and engineering. Underneath, it's about the human spirit.
+
+Everything in this project (the text timeline, the web pages, the PDF, the music video) follows this guide. When in doubt, ask: **what did this mean to people?**
+
+## What every entry has to answer
+
+1. **What happened**, in plain words.
+2. **Who did it:** the nation or organization (shown as a flag or badge), and the named people where we know them.
+3. **Why it matters to humanity.** One sentence in the text version, one or two paragraphs on the web and in the PDF. Not "the first X-class booster to achieve Y." Instead: what changed for us, how we saw ourselves, who got to dream afterwards.
+
+## Principles
+
+**People as much as machines.** For every photo of hardware, find one of people: crews, engineers, mission controllers, the seamstresses who sewed Apollo suits, families at the launch, crowds watching on TV, kids. Bring the hidden figures forward too. Katherine Johnson, Margaret Hamilton, and Sergei Korolev, whose name was a state secret until he died.
+
+**Honor the cost.** Name every person who died. Acknowledge the animals who went first, plainly, without glossing over it and without milking it. The space age grew out of weapons and rivalry, and the V-2 was built with forced labor. Say so briefly and honestly. Part of the story is how people turned those beginnings into a way of seeing our whole planet.
+
+**The whole world, not just two superpowers.** Every nation's first, international partnerships, private and nonprofit efforts. The ISS was built by former rivals.
+
+**Wonder.** The images that changed how we see ourselves get prominence: Earthrise, Blue Marble, the Pale Blue Dot, the Deep Field, "The Day the Earth Smiled," JWST's first light.
+
+**Why it matters back home.** Weather forecasting, GPS, search and rescue, medicine developed in orbit, climate monitoring. These connect a reader's everyday life to all of this.
+
+**Truth over legend.** Every fact needs a source. No myths (NASA didn't invent Tang or Velcro; Opportunity's "last words" were a journalist's paraphrase; Armstrong never said "Good luck, Mr. Gorsky"). If something is disputed, say it's disputed.
+
+**A light touch is welcome.** The 2018 list had wry humor ("always test everything first"). Humor is human. Use it sparingly, and never about losses.
+
+## Threads
+
+Threads are stories that run across decades and tie entries together. They give the web version a second way to navigate besides chronology, and they give the music video its emotional arcs. A starting set:
+
+| Thread | Example arc |
+|---|---|
+| **Who gets to go** | Gagarin → Tereshkova → Remek → Ride → Bluford → Jemison → Tito → Ed Dwight at 90 → Artemis II |
+| **Looking back at Earth** | V-2 photo 1946 → Explorer 6 → Earthrise → Blue Marble → Pale Blue Dot → The Day the Earth Smiled |
+| **The fallen** | Komarov → Apollo 1 → Soyuz 11 → Challenger → Columbia → Alsbury |
+| **The animals who went first** | fruit flies → Albert II → Dezik & Tsygan → Laika → Belka & Strelka → Ham → Félicette |
+| **Machines that outlived their missions** | Pioneer 10 → Voyager → Spirit & Opportunity → Ingenuity |
+| **Star Trek and the dream** | 1966 premiere → Nichelle Nichols recruits astronauts → Mae Jemison → Shatner flies in 2021 |
+| **Rivals to partners** | Sputnik → Apollo–Soyuz → Shuttle–Mir → ISS |
+| **New worlds** | Luna 2 → Venera → Viking → Voyager → Huygens → New Horizons → Perseverance |
+| **Gifts to Earth** | TIROS → Landsat → GPS → COSPAS-SARSAT → space medicine |
+| **Opening space to everyone** | Commercial Space Act → SpaceShipOne → Falcon 1 → Dragon → Inspiration4 → Polaris Dawn |
+
+## Voice
+
+Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika's capsule had no way home" lands harder than "a tragic sacrifice." Write for a curious 14-year-old and a retired engineer at the same time.

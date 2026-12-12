@@ -1,0 +1,19 @@
+# Instructions for Claude sessions in this repo
+
+## Start every session by reading
+1. `docs/PLAN.md`: status checkboxes and open questions tell you where things stand.
+2. `docs/VISION.md`: the editorial guide. Everything is about what spaceflight means to humanity, not just engineering.
+3. `docs/SCHEMA.md`: before touching `data/`.
+
+Load only the `data/events/<decade>.yaml` files you need for the current task.
+
+## Rules
+- **Data is the source of truth.** The text doc, web pages, PDF and video storyboard are generated from `data/events/*.yaml`. Don't hand-write content in the outputs that isn't in the data.
+- **Never edit `data/original-2018.txt`.** It's the historical record of where the project started.
+- **Every fact needs a source** in the event's `sources`. Prefer primary or authoritative sources (NASA, ESA, JAXA, ISRO, NSSDCA, Smithsonian) over Wikipedia; use Wikipedia to find events, not as the only citation. Mark anything unchecked `verified: false`.
+- **Write in your own words.** No copying text from sources. Quotes stay short and attributed.
+- **Every media item needs credit and license** recorded before it's used.
+- **Research tools:** Kalin prefers the Exa connector for discovery searches; use web search and fetch to verify.
+- **Commit after each batch** (for example, one era) with a clear message, and update the status in `docs/PLAN.md`.
+- **Log Kalin's prompts** that set direction in `PROMPTS.md` (date + text).
+- Kalin is a senior front-end engineer (Angular/TypeScript). Technical explanations can assume that.
