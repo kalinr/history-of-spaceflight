@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-280 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
+323 events · generated 2026-12-12 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -2586,3 +2586,438 @@ Fifty-four years after the first spacewalk, two women went outside together to r
 - Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
 
 <sub>Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade)</sub>
+
+## 2020s
+
+### 30 May 2020 · United States · NASA / SpaceX
+**SpaceX launches two NASA astronauts, the first crew to orbit on a privately built spacecraft**
+
+From the same pad as the first and last shuttle flights, Bob Behnken and Doug Hurley became the first astronauts launched from the United States in nine years, on a spacecraft NASA bought as a service rather than owned. Ever since, crews have reached the station this way.
+
+- Once in orbit they named the capsule Endeavour, after the shuttle each of them had first flown.
+- Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011.
+- Their splashdown in the Gulf of Mexico was the first for American astronauts since Apollo–Soyuz in 1975.
+
+<sub>Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-safely-splash-down-after-first-commercial-crew-flight-to-space-station/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/)</sub>
+
+### 6 December 2020 · Japan · JAXA / ISAS
+**Hayabusa2 drops off a capsule of asteroid Ryugu, including rock from beneath its surface**
+
+Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times its goal. Then it flew on toward another asteroid.
+
+- The capsule streaked over the Australian desert like a shooting star before dawn.
+- Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [sj.jst.go.jp](https://sj.jst.go.jp/stories/2021/s0401-02p.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/topics/002526.html) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/en/sample-curation/ryugu/)</sub>
+
+### 16 December 2020 · China · CNSA
+**China's Chang'e 5 brings home the first Moon rocks in 44 years**
+
+In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.
+
+- Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of a fabric a textile university spent a year developing so its red wouldn't fade in raw sunlight.
+- The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove.
+
+<sub>Threads: New worlds, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6810963/content.html) · [news.cgtn.com](https://news.cgtn.com/news/2020-12-04/Chang-e-5-displays-China-s-national-flag-on-moon--VWXr9OA4bC/index.html) · [nature.com](https://www.nature.com/articles/s41586-021-04100-2)</sub>
+
+### 9 February 2021 · United Arab Emirates · Mohammed Bin Rashid Space Centre / UAE Space Agency
+**The United Arab Emirates puts the Arab world's first interplanetary probe into orbit around Mars**
+
+A country with no space agency and no planetary scientists when it set the goal in 2014 built a Mars orbiter in six years, with US university partners, and got it there on the first try. It mapped the whole Martian atmosphere and shared the data freely.
+
+- The engineers, average age 27, kept hearing: 'You guys are a bunch of kids. How are you going to reach Mars?'
+- Eighty percent of the mission's scientists were women.
+
+<sub>Threads: Opening space to everyone, New worlds · Sources: [nature.com](https://www.nature.com/immersive/d41586-020-01862-z/index.html) · [cnn.com](https://www.cnn.com/2021/02/09/world/uae-hope-probe-mars-mission-orbit-scn-trnd) · [skyandtelescope.org](https://skyandtelescope.org/astronomy-news/united-arab-emirates-hope-enters-orbit-mars/)</sub>
+
+### 18 February 2021 · United States · NASA / JPL
+**The Perseverance rover lands on Mars to collect rocks that might hold signs of ancient life**
+
+Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to seal up Martian rock samples for a future mission to bring home. A small helicopter rode under its belly.
+
+- Its orange-and-white parachute hid a message in binary code. Systems engineer Ian Clark had spelled out JPL's motto, 'Dare Mighty Things,' and a father-son team cracked it within two hours.
+
+<sub>Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia24431-mars-decoder-ring/) · [aviationweek.com](https://aviationweek.com/space/perseverance-arrives-mars) · [apnews.com](https://apnews.com/article/mars-rover-parachute-secret-message-75577c274ebddf8eaa4a637d57ef564d)</sub>
+
+### 19 April 2021 · United States · NASA / JPL
+**NASA's Ingenuity helicopter makes the first powered flight on another planet**
+
+In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
+
+- Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, 'and here it is.'
+- It carried a small swatch of fabric from the original Wright Flyer, and the patch of ground it flew from was named Wright Brothers Field.
+- On its 72nd flight in January 2024 a rotor blade broke on landing. It never flew again, but it stayed upright and kept talking to Earth.
+
+<sub>Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/) · [nasa.gov](https://www.nasa.gov/news-release/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/) · [aviationweek.com](https://aviationweek.com/space/perseverance-arrives-mars)</sub>
+
+### 29 April 2021 · China · China Manned Space Engineering
+**China launches the first module of its own space station, Tiangong**
+
+Kept out of the International Space Station, China built its own. The Tianhe core went up in April 2021, its first crew arrived in June, and by late 2022 the T-shaped, three-module station was complete and permanently staffed.
+
+- Liu Yang, China's first woman in space, was one of the three astronauts aboard when the last module was moved into place in November 2022.
+
+<sub>Threads: Opening space to everyone · Sources: [en.cmse.gov.cn](https://en.cmse.gov.cn/missions/CMTH/) · [planetary.org](https://www.planetary.org/space-missions/chinese-space-station) · [space.com](https://www.space.com/china-completes-tiangong-space-station)</sub>
+
+### 14 May 2021 · China · CNSA
+**China lands the Zhurong rover on Mars, on its first attempt**
+
+No country had tried to put an orbiter, lander and rover on Mars in its first mission. Tianwen-1 did all three, and China became only the second country to land and operate a rover on Mars.
+
+- To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
+
+<sub>Threads: New worlds, Opening space to everyone · Sources: [planetary.org](https://www.planetary.org/space-missions/tianwen-1) · [newscientist.com](https://www.newscientist.com/article/2280697-chinas-zhurong-mars-rover-took-a-group-selfie-with-its-lander/)</sub>
+
+### 20 July 2021 · United States · Blue Origin
+**Wally Funk, passed over in the 1960s because she was a woman, flies to space at 82**
+
+One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch student, becoming the oldest person yet to reach space.
+
+> “I want to go again, fast.” — Wally Funk, after landing
+
+- The same flight carried the youngest person to fly in space, Oliver Daemen, 18, the first paying customer.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/first-human-flight-updates) · [theguardian.com](https://www.theguardian.com/science/2021/jul/20/wally-funk-space-blue-origin-flight) · [reuters.com](https://www.reuters.com/business/aerospace-defense/pioneering-female-aviator-wally-funk-is-americas-new-sweetheart-2021-07-20/)</sub>
+
+### 15 September 2021 · United States · SpaceX / Jared Isaacman
+**Inspiration4 flies the first crew of private citizens to orbit, including a childhood cancer survivor**
+
+For three days, four people with no government behind them circled Earth higher than the space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude as a child and went back to work there as a physician assistant.
+
+- Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis.
+- Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
+- The flight raised more than $250 million for St. Jude.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [stjude.org](https://www.stjude.org/get-involved/other-ways/inspiration4.html) · [fai.org](https://www.fai.org/news/meet-crew-aboard-first-ever-all-civilian-spaceflight) · [reuters.com](https://www.reuters.com/lifestyle/science/profiles-first-all-civilian-space-crew-headed-orbit-2021-09-15/)</sub>
+
+### 13 October 2021 · United States · Blue Origin
+**William Shatner, Star Trek's Captain Kirk, flies to space at 90 and comes back shaken**
+
+Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the edge of space. He stepped out quiet while others popped champagne, and then tried to tell Bezos what he had seen.
+
+> “This air, which is keeping us alive, is thinner than your skin.” — William Shatner, moments after landing
+
+- He described punching through the blue 'comforter' of the sky into blackness and wondering whether that was what death is like.
+- He told Bezos it was the most profound experience he could imagine, and that he hoped he never recovered from it.
+
+<sub>Threads: The dreamers, Looking back at Earth · Sources: [cnbc.com](https://www.cnbc.com/2021/10/13/william-shatner-speech-to-jeff-bezos-after-blue-origin-launch.html) · [reuters.com](https://www.reuters.com/lifestyle/science/star-trek-actor-shatner-poised-blue-origin-space-jaunt-2021-10-13/)</sub>
+
+### 25 December 2021 · United States · NASA + European Space Agency + Canada · Canadian Space Agency
+**The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out**
+
+The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from Earth. More than 300 parts had to work the first time, with no way to fix them.
+
+- The Ariane 5 put Webb on its path so precisely that it barely needed to correct course, saving enough fuel to stretch its working life by years.
+
+<sub>Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/webb/deployment/) · [science.nasa.gov](https://science.nasa.gov/mission/webb/fact-sheet/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf)</sub>
+
+### 12 July 2022 · United States · NASA + European Space Agency + Canada · Canadian Space Agency
+**Webb's first pictures show thousands of galaxies in a speck of sky**
+
+In 12.5 hours of exposure, Webb went deeper than Hubble's deep fields had in weeks, showing galaxies whose light left them when the universe was less than a billion years old. The patch of sky was about the size of a grain of sand held at arm's length.
+
+> “Personally, I went and had an ugly cry.” — Jane Rigby, Webb operations project scientist, on the first sharp images
+
+- The first person to see the deep field was Klaus Pontoppidan, alone in his basement. He spent about two hours just staring at it.
+- When the image team saw it together, the room went quiet for a long time.
+
+<sub>Threads: New worlds, Looking back at Earth · Sources: [space.com](https://www.space.com/james-webb-space-telescope-1st-photos-emotions) · [scientificamerican.com](https://www.scientificamerican.com/article/nasa-triumphantly-unveils-full-set-of-webb-rsquo-s-first-images/) · [nasa.gov](https://www.nasa.gov/news-release/president-biden-reveals-first-image-from-nasas-webb-telescope/) · [science.nasa.gov](https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/)</sub>
+
+### 26 September 2022 · United States · NASA / Johns Hopkins APL + Italy · Italian Space Agency
+**NASA crashes a spacecraft into an asteroid and changes its orbit, the first test of planetary defense**
+
+DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500 km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
+
+- An Italian cubesat that had separated 15 days earlier flew past to photograph the plume of rock blasted off the surface.
+
+<sub>Threads: Gifts to Earth · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/) · [science.nasa.gov](https://science.nasa.gov/planetary-defense-dart/)</sub>
+
+### 16 November 2022 · United States · NASA + European Space Agency
+**Artemis I sends an empty Orion capsule around the Moon, testing the ship meant to carry crews back**
+
+The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.
+
+- In the commander's seat sat a suited mannequin named, by public vote, Commander Moonikin Campos, after Arturo Campos, an engineer who helped save Apollo 13.
+- The heat shield came back with chunks missing, an unexpected problem that had to be solved before people flew.
+
+<sub>Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/mission/artemis-i/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/hq/splashdown-nasas-orion-returns-to-earth-after-historic-moon-mission/)</sub>
+
+### 20 April 2023 · United States · SpaceX
+**SpaceX's Starship, the largest rocket ever built, flies for the first time and blows up**
+
+The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.
+
+- Employees watching at headquarters cheered as it exploded. 'Everything after clearing the tower was icing on the cake,' the webcast host said.
+
+<sub>Threads: Opening space to everyone, The dreamers · Sources: [space.com](https://www.space.com/spacex-starship-first-space-launch) · [apnews.com](https://apnews.com/article/spacex-starship-launch-elon-musk-d9989401e2e07cdfc9753f352e44f6e2)</sub>
+
+### 23 August 2023 · India · ISRO
+**India lands Chandrayaan-3 near the Moon's south pole, four years after its last lander crashed**
+
+Days after Russia's Luna 25 crashed trying for the same region, the Vikram lander set down near the lunar south pole, where water ice is thought to wait in the shadows. India became the fourth country to soft-land on the Moon, and the first that far south.
+
+- In 2019, when Chandrayaan-2's lander was lost minutes before touchdown, ISRO chief K. Sivan broke down in tears and Prime Minister Modi held him in a long hug. As Chandrayaan-3 landed, those photos trended across India.
+- Somanath took the microphone and said simply: 'India is on the Moon.'
+
+<sub>Threads: Opening space to everyone, New worlds · Sources: [reuters.com](https://www.reuters.com/world/india/india-counts-down-crucial-moon-landing-2023-08-23/) · [sciencenews.org](https://www.sciencenews.org/article/india-chandrayaan-moon-landing) · [ndtv.com](https://www.ndtv.com/india-news/chandrayaan-3-k-sivan-pm-narendra-modi-a-2019-moment-trends-on-twitter-as-chandrayaan-3-lands-on-moon-4323329) · [theprint.in](https://theprint.in/india/from-agony-over-chandrayaan-2-to-ecstasy-about-chandrayaan-3-team-isro-celebrates-big-time/1727794/)</sub>
+
+### 24 September 2023 · United States · NASA / University of Arizona
+**OSIRIS-REx drops a capsule of asteroid Bennu into the Utah desert, the biggest asteroid sample yet**
+
+About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.
+
+- Two of 35 fasteners on the sampler wouldn't budge with the approved tools. Curators scooped what they could and waited months for a custom tool to get the rest.
+
+<sub>Threads: New worlds · Sources: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/full/10.1111/maps.14227) · [nasa.gov](https://www.nasa.gov/news-release/nasas-bennu-asteroid-sample-contains-carbon-water/) · [nasa.gov](https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/)</sub>
+
+### 19 January 2024 · Japan · JAXA
+**Japan's SLIM lands on the Moon within meters of its target, but on its nose**
+
+Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters up, and SLIM settled with its solar panels facing away from the Sun.
+
+> “Land wherever you want, rather than where you are able to.” — Shinichiro Sakai, SLIM project manager
+
+- Two tiny rovers hopped off just before touchdown. One, a tennis-ball-sized robot co-built by a toy company, split open, crawled across the dust and sent home the photo of SLIM standing on its head.
+- When the sunlight swung around, SLIM woke up and kept working. It survived three freezing lunar nights it was never built to live through.
+
+<sub>Threads: New worlds · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2024/01/20240125-1_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/outreach/announcements/files/SLIM-pressconf-20240125.pdf) · [space.com](https://www.space.com/japan-slim-moon-lander-photo-lunar-surface) · [reuters.com](https://www.reuters.com/world/asia-pacific/japan-says-slim-spacecrafts-pinpoint-moon-landing-is-success-2024-01-25/) · [apnews.com](https://apnews.com/article/japan-jaxa-moon-probe-slim-78edbd90fd46837d272277700431ed95)</sub>
+
+### 22 February 2024 · United States · Intuitive Machines / NASA CLPS
+**Odysseus becomes the first privately built spacecraft to land on the Moon, and tips over**
+
+It was the first American landing on the Moon since Apollo 17 and the closest anyone had come to the south pole. Coming down too fast, it caught a foot and ended up on its side, propped on a rock, and still sent back its data.
+
+- In lunar orbit the team found its laser rangefinders dead: a safety switch had never been flipped before launch. In about 90 minutes they rewired the landing software to use a NASA experiment's lasers instead.
+- The company's CEO called the discovery like a punch in the stomach.
+
+<sub>Threads: Opening space to everyone · Sources: [spacenews.com](https://spacenews.com/im-1-lunar-lander-tipped-over-on-its-side/) · [reuters.com](https://www.reuters.com/technology/space/moon-lander-described-alive-well-day-after-white-knuckle-lunar-touchdown-2024-02-23/) · [investors.intuitivemachines.com](https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-historic-im-1-mission-success-american)</sub>
+
+### 19 May 2024 · United States · Blue Origin
+**Ed Dwight, America's first Black astronaut candidate, finally flies to space at 90**
+
+In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an Air Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black history, and 60 years later made the trip, then the oldest person to reach space.
+
+> “I thought I didn't need it in my life. But I lied.” — Ed Dwight, after landing
+
+- He said the fan mail had never stopped since 1964, and flying was a way to answer it.
+
+<sub>Threads: Who gets to go, Hard truths · Sources: [cbsnews.com](https://www.cbsnews.com/news/first-black-astronaut-candidate-now-90-finally-reaches-space/) · [apnews.com](https://apnews.com/article/ed-dwight-blue-origin-jeff-bezos-9fb11af587996ba6833f2b19e9aee68f) · [upi.com](https://www.upi.com/Science_News/2024/05/19/blue-origin-launch-ed-dwight/3091716136477/)</sub>
+
+### 5 June 2024 · United States · NASA / Boeing
+**Boeing's Starliner carries its first crew to the station, and comes home without them**
+
+Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their stay lasted 286 days, and they returned on a SpaceX Dragon.
+
+- During docking, five thrusters shut themselves off and the capsule briefly lost full control of its movement. The crew and ground recovered four of them.
+- Williams set the record for the most total spacewalking time by a woman, 62 hours.
+
+<sub>Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/missions/station/commercial-crew/starliner-faq/) · [nasa.gov](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/02/nasa-report-with-redactions-021926.pdf)</sub>
+
+### 25 June 2024 · China · CNSA
+**China's Chang'e 6 brings home the first rocks from the far side of the Moon**
+
+The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
+
+- It unfurled a Chinese flag woven from basalt fiber, a thread spun from volcanic rock like the Moon's own.
+- It also carried instruments from Europe, France and Italy, and released a small Pakistani satellite near the Moon.
+
+<sub>Threads: New worlds, Opening space to everyone · Sources: [english.scio.gov.cn](http://english.scio.gov.cn/pressroom/2024-07/08/content_117297436.htm) · [vsso.nssdc.ac.cn](https://vsso.nssdc.ac.cn/mobile/nssdc_en/html/task/change6.html) · [unoosa.org](https://www.unoosa.org/documents/pdf/copuos/stsc/2025/ListOfTechnicalPresentations/7_Tuesday11th/1b_-_CHINA_ChangE-6_mission_Mr._Yang_Ruihong_China.pdf)</sub>
+
+### 12 September 2024 · United States · SpaceX / Jared Isaacman
+**Polaris Dawn makes the first spacewalk by private astronauts, from the highest crewed orbit since Apollo**
+
+Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
+
+> “From here, Earth sure looks like a perfect world.” — Jared Isaacman, during the spacewalk
+
+- Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.
+
+<sub>Threads: Opening space to everyone, Who gets to go · Sources: [polarisprogram.com](https://polarisprogram.com/dawn/) · [spacex.com](https://www.spacex.com/launches/polarisdawn/) · [apnews.com](https://apnews.com/article/spacex-private-spacewalk-polaris-dawn-e5635c75b15b2f298e426b4992bcde86)</sub>
+
+### 13 October 2024 · United States · SpaceX
+**The launch tower catches a returning Starship booster in mid-air**
+
+About seven minutes after launch, the Super Heavy booster flew back to its pad, hovered beside the tower, and was grabbed by two giant mechanical arms, on the first try. A rocket no longer needed legs, a ship or a runway to come home.
+
+- 'Even in this day and age, what we just saw, that looked like magic,' said SpaceX's Dan Huot.
+- Behind the webcast host at headquarters, employees screamed and cheered. 'This is absolutely insane!' she said.
+
+<sub>Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/spacex-starship-flight-5-launch-super-heavy-booster-catch-success-video) · [apnews.com](https://apnews.com/article/spacex-starship-rocket-launch-7af865e987bb4a2aad38759e06013626)</sub>
+
+### 14 October 2024 · United States · NASA / JPL / Johns Hopkins APL
+**Europa Clipper leaves for Jupiter's ice-covered ocean moon, carrying a poem in its author's handwriting**
+
+NASA's largest planetary spacecraft set off on a 1.8-billion-mile trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
+
+- Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching it go, the poet laureate wiped away a tear, unsure if it was all okay until everyone started clapping.
+
+<sub>Threads: New worlds, The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/blogs/europa-clipper/2024/10/14/in-praise-of-mystery-a-poem-for-europa/) · [space.com](https://www.space.com/spacex-falcon-heavy-europa-clipper-launch) · [blogs.loc.gov](https://blogs.loc.gov/bookmarked/2024/10/22/in-praise-of-earth-ada-limon-sends-poem-to-space/)</sub>
+
+### 2 March 2025 · United States · Firefly Aerospace / NASA CLPS
+**Firefly's Blue Ghost makes the first fully successful commercial Moon landing, and films a sunset**
+
+The lander touched down upright within its 100-meter target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.
+
+- On the way down, stereo cameras took about 9,000 pictures of the lander's own exhaust blasting the dust, to learn how rockets scour a landing site.
+
+<sub>Threads: Opening space to everyone, New worlds · Sources: [nasa.gov](https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/) · [fireflyspace.com](https://fireflyspace.com/news/firefly-aerospace-becomes-first-commercial-company-to-successfully-land-on-the-moon/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/)</sub>
+
+### 1 April 2025 · United States · SpaceX / Chun Wang
+**Fram2 carries the first crew over Earth's poles**
+
+Every crew before had stayed within 65 degrees of the equator; this private flight circled pole to pole for nearly four days under a domed window. Its crew of four came from Malta, Norway, Germany and Australia, and none were professional astronauts.
+
+- The trip was chartered by Chun Wang, who lives most of the year on Svalbard in the high Arctic. His commander was a Norwegian cinematographer, and an Australian polar explorer came along.
+- They took the first X-ray in space and grew mushrooms, then climbed out of the capsule after landing without help, as an experiment.
+
+<sub>Threads: Looking back at Earth, Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/fram2) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/776849-first-crewed-mission-in-polar-orbit) · [apnews.com](https://apnews.com/article/spacex-private-polar-flight-09b238658a30ecabd957c5a72f7e8d23)</sub>
+
+### 25 June 2025 · United States · Axiom Space / SpaceX + India · ISRO + European Space Agency
+**Astronauts from India, Poland and Hungary return their countries to space after four decades**
+
+Shubhanshu Shukla became the first Indian aboard the space station and the first Indian in space since Rakesh Sharma in 1984. Poland's Sławosz Uznański-Wiśniewski and Hungary's Tibor Kapu were their nations' first in space since 1978 and 1980.
+
+- Shukla said he was learning again, like a baby, how to walk, eat and read.
+- Their zero-g indicator was a toy swan named Joy; Shukla said it stood for knowing what matters in an age of distractions.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [bbc.com](https://www.bbc.com/news/articles/crenw0nyqnqo) · [axiomspace.com](https://www.axiomspace.com/missions/ax4) · [theguardian.com](http://www.theguardian.com/science/2025/jun/25/india-poland-hungary-us-astronauts-iss-axiom-mission-4)</sub>
+
+### 2 November 2025 · International Space Station partners
+**The space station marks 25 years with people always aboard**
+
+Since the first crew floated in on 2 November 2000, there has not been a single day without humans in space. More than 290 people from 26 countries have lived or visited there, built by two former rivals and their partners.
+
+- The first crew was one American and two Russians. One of them, Sergei Krikalev, had once been stranded on Mir while the country that launched him ceased to exist.
+
+<sub>Threads: Rivals to partners, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/the-international-space-station-marks-25-years-of-continuous-human-presence/) · [nasa.gov](https://www.nasa.gov/international-space-station/iss25/)</sub>
+
+### 13 November 2025 · United States · Blue Origin
+**Blue Origin's New Glenn lands its booster at sea on only its second flight**
+
+After reaching orbit on its first try in January, the giant rocket sent NASA's twin ESCAPADE probes on their way to Mars and set its first stage down on a ship in the Atlantic. A second company could now land orbital boosters.
+
+- Blue Origin had named the booster Never Tell Me the Odds. Its CEO said afterward that the odds had turned out to be perfect.
+
+<sub>Threads: Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/watch-blue-origins-huge-new-glenn-rocket-ace-its-epic-landing-on-a-ship-at-sea-video) · [reuters.com](https://www.reuters.com/science/blue-origin-launches-new-glenn-rocket-companys-first-nasa-scale-science-mission-2025-11-13/)</sub>
+
+### 25 November 2025 · China · CMSA
+**A cracked window strands a lifeboat, and China flies its first emergency launch to bring a new one**
+
+A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.
+
+- The day before they were due home, the crew noticed a small triangular mark like a dab of paint at the edge of a window. They photographed it from every angle and under different lights.
+
+<sub>Threads: Hard truths · Sources: [english.news.cn](https://english.news.cn/20251201/cb752fd5688f4c2e93a11c5bc158d079/c.html) · [english.news.cn](https://english.news.cn/20251125/33b434deeca34129a221eb1d158ac9b8/c.html) · [reuters.com](https://www.reuters.com/business/media-telecom/china-launch-shenzhou-22-spaceship-0411-gmt-state-media-reports-2025-11-25/)</sub>
+
+### 27 November 2025 · Russia · Roscosmos
+**A Soyuz launch wrecks Russia's only crew pad, and a spare from the 1970s saves it**
+
+The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
+
+- The replacement came from spare service cabins left over from refurbishment plans in the 1970s. More than 150 workers modified and installed one in under two months.
+
+<sub>Threads: Hard truths, Machines that outlived their missions · Sources: [nasaspaceflight.com](https://www.nasaspaceflight.com/2026/03/baikonur-launch-pad-restored-progress-ms-33/) · [reuters.com](https://www.reuters.com/science/russia-says-damaged-launch-pad-baikonur-cosmodrome-has-been-repaired-2026-03-03/)</sub>
+
+### 15 January 2026 · United States · NASA / SpaceX + Japan · JAXA + Russia · Roscosmos
+**For the first time, NASA brings a crew home early for a crew member's health**
+
+After astronaut Mike Fincke had a medical event aboard the station, NASA ended Crew-11's mission early so he could get medical imaging the station doesn't have. It was the first time an American mission had been cut short for a crew member's health.
+
+> “Sometimes it reminds us just how human we are.” — Mike Fincke
+
+- NASA kept the patient's name private. Six weeks later Fincke identified himself, thanking the crewmates whose quick response had stabilized him.
+
+<sub>Threads: Hard truths · Sources: [apnews.com](https://apnews.com/article/nasa-astronauts-space-crew-spacex-medical-california-13d6c5246a1afec200a811e6cfc049bf) · [nasa.gov](https://www.nasa.gov/blogs/commercialcrew/2026/02/25/nasas-spacex-crew-11-astronaut-update/) · [apnews.com](https://apnews.com/article/nasa-sick-astronaut-space-station-evacuation-a02ef6878b294e4e3d46dd821a8daebf)</sub>
+
+### 1 April 2026 · United States · NASA + Canada · Canadian Space Agency
+**Artemis II carries four people around the Moon, farther from Earth than anyone has ever been**
+
+The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
+
+> “And we would like to call it 'Carroll.'” — Jeremy Hansen, proposing a crater name for Reid Wiseman's late wife
+
+- Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.
+- Their zero-gravity mascot, a plush figure named Rise, was picked from more than 2,600 designs sent in from around the world.
+- Passing behind the Moon, they watched it eclipse the Sun, the first people to use eclipse glasses at the Moon.
+
+<sub>Threads: Who gets to go, Looking back at Earth, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/) · [npr.org](https://www.npr.org/2026/04/07/nx-s1-5776440/artemis-moon-crater-carroll-wiseman) · [apnews.com](https://apnews.com/article/artemis-apollo-nasa-moon-crater-names-26017ccb57b285e66d504852ed80900e) · [reuters.com](https://www.reuters.com/science/artemis-ii-crew-includes-first-woman-black-astronaut-canadian-ever-flown-moon-2026-04-02/)</sub>
+
+### 10 July 2026 · China · CASC
+**China recovers a rocket booster for the first time, by flying it into a net at sea**
+
+On the rocket's first flight, the spent first stage flew back six minutes after separating and hooked itself onto a giant cross-shaped net on a ship, hanging there unharmed. China became the second country to bring an orbital booster home.
+
+- The recovery ship is 144 meters long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.
+
+<sub>Threads: Opening space to everyone · Sources: [english.news.cn](https://english.news.cn/20260710/3ad9cf3d515642f0ba3922040b9a28c6/c.html) · [reuters.com](https://www.reuters.com/science/china-successfully-tests-sea-based-rocket-booster-recovery-system-state-media-2026-07-10/) · [bbc.com](https://www.bbc.com/news/articles/cm2rmmx86pdo)</sub>
+
+### 30 August 2026 · United States · NASA
+**The Nancy Grace Roman Space Telescope launches to map the universe in wide angle**
+
+Roman sees as sharply as Hubble across a field at least 100 times larger, and in December its first images showed why: a billion-pixel view of the Carina Nebula took 9 hours instead of a month. Its data goes public as soon as it is processed.
+
+- It is named for Nancy Grace Roman, NASA's first chief astronomer, known as the mother of Hubble, who argued for telescopes above the atmosphere and for sharing their data widely.
+
+<sub>Threads: New worlds, The dreamers · Sources: [assets.science.nasa.gov](https://assets.science.nasa.gov/content/dam/science/missions/rst/education/aug%20Roman%20Press%20Kit-508compliant.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)</sub>
+
+### 14 November 2026 · United States · SpaceX
+**Starship's upper stage comes back from orbit and is caught by its tower**
+
+Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back through reentry and was plucked out of the air by the same arms that catch its booster. Both halves of the largest rocket ever flown had now been caught, though not yet on one flight.
+
+> “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast
+
+- Employees went outside to watch it drop through the clouds, and the webcast played 'Baby Come Back' as it settled into the arms.
+- The booster, meant to be caught first, ran low on fuel, diverted to the Gulf and blew up over the water.
+
+<sub>Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14) · [bbc.com](https://www.bbc.com/news/articles/ckregdgnl0xpo) · [cnbc.com](https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html)</sub>
+
+### 18 November 2026 · United States · NASA / JPL
+**Voyager 1 becomes the first spacecraft one light-day from Earth**
+
+After 49 years of travel, Voyager 1 is so far away that its radio signal, moving at the speed of light, takes a full day to reach us, about 16.1 billion miles. It still carries the Golden Record, a message for whoever might someday find it.
+
+> “Voyager 1 will become humanity's silent ambassador to the stars.” — Suzanne Dodd, Voyager project manager
+
+- The probe crossed the mark during a glitch: no science data had come down for four days. Engineers confirmed the milestone from its bare carrier signal and the math of its path.
+- To keep it going, engineers had swapped three devices aboard for lower-power ones earlier that year, a risky fix to stretch a 50-year-old nuclear battery.
+
+<sub>Threads: Machines that outlived their missions, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)</sub>
+
+### 21 November 2026 · European Space Agency + Japan · JAXA
+**Europe and Japan's BepiColombo slips into orbit around Mercury after eight years**
+
+Nine planetary flybys and years of electric thrust slowed the spacecraft enough to be caught by the Sun's nearest planet, the first time a weak gravitational capture was used at another planet. It carries two orbiters, one European and one Japanese.
+
+- The braking burn cut off early from a software glitch and the spacecraft fell into safe mode. Around 1 a.m. in Darmstadt, flight dynamics came on the voice loop: 'We confirm Mercury orbit capture!'
+
+<sub>Threads: New worlds, Rivals to partners · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury)</sub>
+
+### 25 November 2026 · European Space Agency + Japan · JAXA (thermal camera)
+**Europe's Hera arrives to inspect the asteroid humanity pushed**
+
+Four years after DART slammed into Dimorphos, Hera found the impact had flattened one whole face of the little asteroid into a stadium-sized crater and left it tumbling. Knowing what a push does is what could make deflection a tool rather than a stunt.
+
+> “Much to our surprise the answer turns out to be all three at once!” — Patrick Michel, Hera principal investigator, on whether DART left a crater, reshaped the asteroid or changed nothing
+
+- Mission manager Ian Carnelli unveiled the first close-ups in the dinosaur hall of Berlin's natural history museum, as a reminder of what an asteroid once did to life on Earth.
+
+<sub>Threads: Gifts to Earth · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact) · [esa.int](https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-first-close-up-view-of-didymos-asteroids)</sub>
+
+### 25 November 2026 · China · CMSA + Pakistan
+**Pakistan's first astronaut becomes the first foreigner to visit China's space station**
+
+Since China's first crewed flight in 2003, every one of its astronauts had been Chinese. Muhammad Zeeshan Ali flew to Tiangong as a payload specialist, opening China's station to other countries much as Soviet Soyuz flights once carried guest cosmonauts.
+
+- Commander Tang Hongbo became the first person to visit Tiangong three times; Ali's own experiment grows photosynthetic cyanobacteria in orbit.
+
+<sub>Threads: Who gets to go, Opening space to everyone · Sources: [english.news.cn](https://english.news.cn/20261125/3ecfd338c3c44c4896a7a4fa4bf96b5b/c.html) · [english.news.cn](https://english.news.cn/20261124/a5d6948e5cb049d6bf9ebf6f17da4d83/c.html) · [apnews.com](https://apnews.com/article/china-space-shenzhou-24-543306bfe17419395d10fae107500564)</sub>
+
+### 5 December 2026 · China · CNSA
+**China's Tianwen-2 scoops dust from a tiny asteroid that may be a piece of the Moon**
+
+Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.
+
+- Its Hawaiian name means an oscillating celestial fragment. Matching its complex spin made the touch-and-go one of the riskiest steps of the mission.
+
+<sub>Threads: New worlds · Sources: [news.cgtn.com](https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html) · [spacenews.com](https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/) · [link.springer.com](https://link.springer.com/article/10.1007/s11214-026-01268-9)</sub>

@@ -26,15 +26,15 @@ First pass over `data/original-2018.txt`, done from Claude's own knowledge on 20
 | L95 | SpaceShipOne "first manned reusable **orbital** vehicle" | It was **suborbital**. Won the Ansari X Prize 4 Oct 2004. **Fixed 2026-12-12.** |
 | L96 | Commercial Space Launch Amendments Act 30 Dec 2004 | Probably signed 23 Dec 2004. Verify. **Resolved 2026-12-12:** signed 23 Dec 2004 (Public Law 108-492). |
 | L99 | Rocket Lab founded 30 June 2006 | Founded mid-2006 in New Zealand. Verify the exact day. **Partly resolved 2026-12-12:** Rocket Lab says June 2006; entry uses month precision until the Companies Office record is checked. |
-| L109 | Atlantis "134th and final" Shuttle mission | STS-135 was the 135th mission. Launched 8 Jul 2011, landed 21 Jul 2011. |
-| L110 | Mars One announced 31 Mar 2012 | Probably announced late May 2012. It went bankrupt in 2019 (see §4). |
-| L119 | 8 Apr 2016 BEAM attached to ISS | Launched 8 Apr, attached 16 Apr, inflated 28 May 2016. |
+| L109 | Atlantis "134th and final" Shuttle mission | STS-135 was the 135th mission. Launched 8 Jul 2011, landed 21 Jul 2011. **Resolved 2026-12-12.** |
+| L110 | Mars One announced 31 Mar 2012 | Probably announced late May 2012. It went bankrupt in 2019 (see §4). **Resolved 2026-12-12: cut** (see cuts.md). |
+| L119 | 8 Apr 2016 BEAM attached to ISS | Launched 8 Apr, attached 16 Apr, inflated 28 May 2016. **Resolved 2026-12-12.** |
 
 ## 2. Ordering problems
 
 - L27 John Glenn (20 Feb 1962) sits after Dec 1962 entries.
 - L42 Zond 5 (Sept 1968) sits before Apollo 5 (Jan 1968).
-- L125 first booster reuse (30 Mar 2017) sits after June 2017.
+- L125 first booster reuse (30 Mar 2017) sits after June 2017. *(Resolved: sorted by date in 2010s.yaml.)*
 - Two entries share 16 Mar 1966 (L35/L36). That goes away once L35 uses its launch date.
 
 Once the data is structured and sorted by date, all of these fix themselves.
@@ -50,8 +50,8 @@ Once the data is structured and sorted by date, all of these fix themselves.
 ## 4. Entries to reconsider
 
 - **L7 Atlas A failure (1957).** A routine test failure. Two possible swaps: the R-7's first successful flight (21 Aug 1957), whose descendants still fly people on Soyuz today, or keep Atlas and point ahead to it carrying John Glenn.
-- **L110 Mars One (2012), L127 ULA/Bigelow lunar habitat (2017), L128 Gateway Spaceport Foundation (2018).** All announcements that never happened. Suggest cutting them, unless we want a small "dreams that didn't fly" thread.
-- **L126 "SpaceX scales back plans for BFR."** Better framed as the design that became Starship.
+- **L110 Mars One (2012), L127 ULA/Bigelow lunar habitat (2017), L128 Gateway Spaceport Foundation (2018).** All announcements that never happened. Suggest cutting them, unless we want a small "dreams that didn't fly" thread. *(Resolved 2026-12-12: cut per Decision 4; logged in cuts.md.)*
+- **L126 "SpaceX scales back plans for BFR."** Better framed as the design that became Starship. *(Resolved 2026-12-12: merged into the 2016 Mars-plan entry.)*
 - **L2 von Braun.** It's a real turning point, but honesty matters here. The V-2 was built with forced labor at Mittelwerk, and more people are commonly estimated to have died building it than were killed by it as a weapon (verify). See the open question in PLAN.
 
 ## 5. Big gaps before 2018

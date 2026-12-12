@@ -98,6 +98,9 @@ LU:
 BD:
   name: Bangladesh
   emoji: "🇧🇩"
+PK:
+  name: Pakistan
+  emoji: "🇵🇰"
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

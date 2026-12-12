@@ -3,7 +3,7 @@
 ## Status
 
 - [x] **Phase 0: Setup.** Repo structure, 2018 list kept as-is, review notes, vision, schema, plan *(2026-12-12)*
-- [ ] **Phase 1: Text timeline.** Verified, complete through 2026 *(in progress)*
+- [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Open items: a few earlier tier 2 entries still need a moment, 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
   - [x] Decisions made *(2026-12-12, see below)*
   - [x] Text generator (`scripts/build_text.py`)
   - [x] Era 1: prologue to 1957
@@ -14,7 +14,7 @@
   - [x] Era 6: 1990–1999 *(added 2026-12-12: 40 events, over-collected; Zarya still needs a true human moment; 2 entries marked disputed)*
   - [x] Era 7: 2000–2009 *(added 2026-12-12: 42 events; eras now match decade files)*
   - [x] Era 8: 2010–2019 *(added 2026-12-12: 33 events)*
-  - [ ] Era 9: 2020–2026 *(in progress)*
+  - [x] Era 9: 2020–2026 *(added 2026-12-12: 43 events through 12 Dec 2026; everything after mid-2026 researched fresh)*
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
