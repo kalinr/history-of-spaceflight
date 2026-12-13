@@ -46,7 +46,7 @@ KEY_LINES = [
     ["0 Not used", "Nowhere. The event stays in the data (a soft delete)."],
     [],
     ["Tweets … Book", "Rare exceptions for one output: keep or drop. Leave blank to follow the tier."],
-    ["", "Example: tier 6 with Video drop = in the book, but not the video."],
+    [None, "Example: tier 6 with Video drop = in the book, but not the video."],
     ["Your comments", "Anything else for Claude: retitle, merge with another event, check a fact."],
     [],
     ["Starting tiers came from the old 1–3 scale (1→5, 2→4, 3→3), so 3s and 4s you haven't changed may not have been reviewed yet."],
