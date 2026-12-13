@@ -86,3 +86,28 @@ Running log of the prompts that set direction for this project, newest last.
 
 > Okay go ahead. I should say though that I want to add two more output types: a print book (probably the fewest entries), and a series of tweets (like one a day so probably most entries). let me know if that changes anything important here
 > I'm not sure about the docs disagreement. I don't think we've really decided all that yet
+
+---
+
+## 2026-12-13: One tier scale instead of status + tiers
+
+> actually, can we simplify this whole system? I think we might really only need the tier column. We can get rid of the status column and instead do 0-6
+> 0=not used at all
+> 1=tweets
+> 2=text
+> 3=web
+> 4=PDF
+> 5=video
+> 6=book
+>
+> so tweets would include everything from 2-6 as well, text would include all of 3-6 as well. Since text, web and PDF are probably going to all have the same  set, we probably won't have any in tier 3 or 4.
+>
+> So basically most important items would be 6 and least important would be 0
+>
+> Or maybe it would be better to run them in the reverse order? 1=book and 6=tweets?
+>
+> Then let me adjust the tier values
+>
+> we can keep the override columns just in case we have a special situation, but in theory I shouldn't need to use them at all.
+>
+> Does that all make sense and seem reasonable? if so can you go ahead and make the change?

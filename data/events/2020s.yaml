@@ -12,7 +12,7 @@
   people: [Robert Behnken, Douglas Hurley]
   categories: [first, human-spaceflight, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     From the same pad as the first and last shuttle flights, Bob Behnken and Doug Hurley
     became the first astronauts launched from the United States in nine years, on a
@@ -46,7 +46,7 @@
   people: [Yuichi Tsuda]
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small
     crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times
@@ -76,7 +76,7 @@
   craft: Chang'e 5
   categories: [science, first]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back
     to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became
@@ -108,7 +108,7 @@
   people: [Sarah Al Amiri]
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A country with no space agency and no planetary scientists when it set the goal in 2014
     built a Mars orbiter in six years, with US university partners, and got it there on the
@@ -138,7 +138,7 @@
   people: [Ian Clark, Allen Chen]
   categories: [science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to seal up
     Martian rock samples for a future mission to bring home. A small helicopter rode under its
@@ -167,7 +167,7 @@
   people: [MiMi Aung, Bob Balaram]
   categories: [first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered
     and landed, 117 years after the Wright brothers' first flight. Built for five test hops in
@@ -199,7 +199,7 @@
   craft: Long March 5B / Tianhe core module
   categories: [infrastructure, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Kept out of the International Space Station, China built its own. The Tianhe core went up
     in April 2021, its first crew arrived in June, and by late 2022 the T-shaped, three-module
@@ -228,7 +228,7 @@
   craft: Tianwen-1 / Zhurong
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     No country had tried to put an orbiter, lander and rover on Mars in its first mission.
     Tianwen-1 did all three, and China became only the second country to land and operate a
@@ -256,7 +256,7 @@
   people: [Wally Funk, Jeff Bezos, Mark Bezos, Oliver Daemen]
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue
     Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch
@@ -290,7 +290,7 @@
   people: [Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     For three days, four people with no government behind them circled Earth higher than the
     space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude
@@ -323,7 +323,7 @@
   people: [William Shatner, Jeff Bezos]
   categories: [culture, human-spaceflight]
   threads: [dreamers, looking-back-at-earth]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the
     edge of space. He stepped out quiet while others popped champagne, and then tried to tell
@@ -357,7 +357,7 @@
   craft: Ariane 5 / James Webb Space Telescope
   categories: [science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two
     weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from
@@ -409,7 +409,7 @@
   people: [Bill Nelson]
   categories: [science]
   threads: [new-worlds, looking-back-at-earth]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     In 12.5 hours of exposure, Webb went deeper than Hubble's deep fields had in weeks,
     showing galaxies whose light left them when the universe was less than a billion years
@@ -449,7 +449,7 @@
   people: [Nancy Chabot]
   categories: [first, science]
   threads: [gifts-to-earth]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500
     km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For
@@ -478,7 +478,7 @@
   craft: Space Launch System / Orion
   categories: [human-spaceflight]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than
     any spacecraft built for people had gone. It splashed down 50 years to the day after
@@ -505,7 +505,7 @@
   craft: Starship / Super Heavy (Integrated Flight Test 1)
   categories: [failure, first]
   threads: [opening-space-to-everyone, dreamers]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to
     separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing
@@ -559,7 +559,7 @@
   people: [S. Somanath, K. Sivan, Narendra Modi]
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     Days after Russia's Luna 25 crashed trying for the same region, the Vikram lander set down
     near the lunar south pole, where water ice is thought to wait in the shadows. India became
@@ -591,7 +591,7 @@
   people: [Dante Lauretta]
   categories: [science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025
     scientists reported 14 of the 20 amino acids life uses and all five of the bases that
@@ -687,7 +687,7 @@
   people: [Steve Altemus]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     It was the first American landing on the Moon since Apollo 17 and the closest anyone had
     come to the south pole. Coming down too fast, it caught a foot and ended up on its side,
@@ -717,7 +717,7 @@
   people: [Ed Dwight]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an Air
     Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black
@@ -750,7 +750,7 @@
   people: [Butch Wilmore, Suni Williams]
   categories: [human-spaceflight, failure]
   threads: [hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule
     too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their
@@ -781,7 +781,7 @@
   craft: Chang'e 6 / Queqiao-2 relay
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the
     Moon's largest, oldest crater, then launched them off the far side, out of direct radio
@@ -812,7 +812,7 @@
   people: [Jared Isaacman, Sarah Gillis, Anna Menon, Scott Poteet]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone, who-gets-to-go]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared
     Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in
@@ -846,7 +846,7 @@
   people: [Kate Tice]
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     About seven minutes after launch, the Super Heavy booster flew back to its pad, hovered
     beside the tower, and was grabbed by two giant mechanical arms, on the first try. A rocket
@@ -903,7 +903,7 @@
   craft: Blue Ghost Mission 1
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The lander touched down upright within its 100-meter target in Mare Crisium and ran all
     ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and
@@ -966,7 +966,7 @@
   people: [Shubhanshu Shukla, Sławosz Uznański-Wiśniewski, Tibor Kapu, Peggy Whitson]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Shubhanshu Shukla became the first Indian aboard the space station and the first Indian in
     space since Rakesh Sharma in 1984. Poland's Sławosz Uznański-Wiśniewski and Hungary's
@@ -996,7 +996,7 @@
   people: [William Shepherd, Yuri Gidzenko, Sergei Krikalev]
   categories: [infrastructure, human-spaceflight]
   threads: [rivals-to-partners, who-gets-to-go]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Since the first crew floated in on 2 November 2000, there has not been a single day without
     humans in space. More than 290 people from 26 countries have lived or visited there, built by
@@ -1051,7 +1051,7 @@
   craft: Shenzhou-20 / Shenzhou-21 / Shenzhou-22
   categories: [human-spaceflight, failure]
   threads: [hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 capsule, so
     its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride.
@@ -1110,7 +1110,7 @@
   people: [Michaela Benthaus]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Seven years after a mountain-bike accident injured her spinal cord, the ESA engineer left her
     wheelchair behind and floated above the Kármán line. The capsule flies itself, and the launch tower
@@ -1143,7 +1143,7 @@
   people: [Mike Fincke, Zena Cardman, Kimiya Yui, Oleg Platonov]
   categories: [human-spaceflight]
   threads: [hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After astronaut Mike Fincke had a medical event aboard the station, NASA ended Crew-11's
     mission early so he could get medical imaging the station doesn't have. It was the first
@@ -1179,7 +1179,7 @@
   people: [Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen]
   categories: [human-spaceflight, first, turning-point]
   threads: [who-gets-to-go, looking-back-at-earth, dreamers]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     The first people to fly to the Moon since 1972 swung around its far side and reached
     252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and
@@ -1248,7 +1248,7 @@
   craft: Falcon Heavy / Nancy Grace Roman Space Telescope
   categories: [science]
   threads: [new-worlds, dreamers]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Roman sees as sharply as Hubble across a field at least 100 times larger, and in December
     its first images showed why: a billion-pixel view of the Carina Nebula took 9 hours instead
@@ -1275,7 +1275,7 @@
   craft: Starship (Flight 15, Ship 42)
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back
     through reentry and was plucked out of the air by the same arms that catch its booster.
@@ -1311,7 +1311,7 @@
   people: [Suzanne Dodd]
   categories: [science]
   threads: [machines-that-outlived-their-missions, dreamers]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     After 49 years of travel, Voyager 1 is so far away that its radio signal, moving at the speed
     of light, takes a full day to reach us, about 16.1 billion miles. It still carries the Golden
@@ -1374,7 +1374,7 @@
   people: [Patrick Michel, Ian Carnelli]
   categories: [science]
   threads: [gifts-to-earth]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Four years after DART slammed into Dimorphos, Hera found the impact had flattened one whole
     face of the little asteroid into a stadium-sized crater and left it tumbling. Knowing what
@@ -1407,7 +1407,7 @@
   people: [Muhammad Zeeshan Ali, Tang Hongbo, Wu Yi]
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Since China's first crewed flight in 2003, every one of its astronauts had been Chinese.
     Muhammad Zeeshan Ali flew to Tiangong as a payload specialist, opening China's station to

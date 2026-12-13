@@ -1,5 +1,5 @@
 # 2000–2009. Written to the tightened voice rules (VISION.md). Over-collected on purpose
-# (Kalin, 2026-12-12): tier 3 entries are the first candidates for the polish-pass cuts.
+# (Kalin, 2026-12-12): tier 3 entries are the first candidates for the polish-pass cuts. (Old 1–3 scale; tier 3 kept the same number on the 0–6 scale.)
 # 2010–2011 events (Dragon L108, last shuttle L109) go with the 2010s batch.
 
 - id: 2000-02-11-srtm
@@ -74,7 +74,7 @@
   people: [William Shepherd, Yuri Gidzenko, Sergei Krikalev]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     Sergei Krikalev floated into the dark Zvezda module and switched on the lights, with Yuri
     Gidzenko and Bill Shepherd behind him. Since that day there has always been someone
@@ -137,7 +137,7 @@
   people: [Robert Farquhar]
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After a year circling Eros, the little orbiter was steered down to its surface at
     walking pace, and to everyone's amazement it kept talking. It was the first spacecraft
@@ -166,7 +166,7 @@
   craft: Mir / Progress M1-5
   categories: [human-spaceflight]
   threads: [rivals-to-partners, machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After 86,000 orbits and 104 visitors from 13 countries and agencies, the first modular
     space station streaked across the evening sky over Fiji in glowing pieces and fell into
@@ -201,7 +201,7 @@
   people: [Dennis Tito, Talgat Musabayev, Yuri Baturin]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone, who-gets-to-go]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A 60-year-old financier who had once been a JPL engineer paid Russia a reported
     $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a
@@ -234,7 +234,7 @@
   people: [Frank Culbertson, Vladimir Dezhurov, Mikhail Tyurin]
   categories: [earth-observation]
   threads: [looking-back-at-earth, hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The only American off the planet on 9/11 grabbed a camera and filmed the plume over
     Manhattan as the station passed overhead. The next day he learned that the captain of
@@ -354,7 +354,7 @@
   people: [Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon]
   categories: [loss, human-spaceflight]
   threads: [the-fallen, hard-truths]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing,
     and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband,
@@ -392,7 +392,7 @@
   craft: VLS-1 V03
   categories: [loss]
   threads: [the-fallen]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     During launch preparations, one of the rocket's first-stage motors fired without warning
     while 21 engineers and technicians worked on the tower around it. It was the worst
@@ -427,7 +427,7 @@
   people: [Yang Liwei]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
     Soviet Union and the United States as the only nations to launch people on their own.
@@ -497,7 +497,7 @@
   people: [Sofi Collis, Steve Squyres]
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after
     agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009
@@ -529,7 +529,7 @@
   people: [Steve Squyres, John Callas]
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     Spirit's twin rolled to a stop inside a small crater, an interplanetary hole in one, right
     beside bedrock that showed liquid water had once soaked the ground. It went on to drive
@@ -567,7 +567,7 @@
   people: [Carolyn Porco, Charles Elachi]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After seven years in flight, Cassini rose through a gap between two of Saturn's rings,
     fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups
@@ -597,7 +597,7 @@
   people: [Mike Melvill, Brian Binnie, Burt Rutan, Paul Allen]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004,
     then did it twice in five days that autumn to win the $10 million prize. No government had
@@ -663,7 +663,7 @@
   people: [Boris Smeds, Jean-Pierre Lebreton, John Zarnecki]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon,
     among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed
@@ -730,7 +730,7 @@
   people: [Eileen Collins, Stephen Robinson, Soichi Noguchi, Wendy Lawrence]
   categories: [human-spaceflight]
   threads: [hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Commanded by Eileen Collins, Discovery flew after two and a half years of safety work, and
     a large piece of foam still broke off the tank at launch. The fleet was grounded again,
@@ -763,7 +763,7 @@
   people: [Andrew Westphal, Jamie Elsila]
   categories: [science, first]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2
     caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found
@@ -810,7 +810,7 @@
   verified: true
   notes: >-
     IAU vote: 24 Aug 2006 in Prague (date from memory; NASA source says only "August 2006").
-    The Pluto flyby (14 Jul 2015) belongs in the 2010s as a likely tier 1.
+    The Pluto flyby (14 Jul 2015) belongs in the 2010s as a likely tier 5 (tier 1 on the old 1–3 scale).
 
 - id: 2006-06-rocket-lab-founded
   date: 2006-06-01
@@ -886,7 +886,7 @@
   people: [Michael Griffin, Alan Lindenmoyer, Scott Horowitz]
   categories: [policy, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed amounts
     for reaching milestones, acting more like an investor than a customer. The model later
@@ -917,7 +917,7 @@
   people: [Anousheh Ansari, Mikhail Tyurin, Michael Lopez-Alegria]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored
     the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons.
@@ -973,7 +973,7 @@
   people: [Eric Blackwell, Glen May, Todd Ivens]
   categories: [loss]
   threads: [the-fallen]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a
     chain-link fence when the tank exploded, and three more people were badly hurt. The company said
@@ -1003,7 +1003,7 @@
   people: [Barbara Morgan, Christa McAuliffe]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, the-fallen]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after
     the disaster, and became NASA's first educator astronaut. In orbit she finally taught the
@@ -1255,7 +1255,7 @@
   people: [Elon Musk, Gwynne Shotwell]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     After three failures and with almost no money left, SpaceX launched from a tiny island in
     the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would
@@ -1366,7 +1366,7 @@
   people: [William Borucki]
   categories: [science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Staring at 150,000 stars for tiny dips in their light, Kepler found more than 2,600
     planets, many in the zone where liquid water could pool. Its data showed there are more
@@ -1396,7 +1396,7 @@
   people: [Mike Massimino, Michael Good, John Grunsfeld, Andrew Feustel, Megan McArthur]
   categories: [human-spaceflight, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     In five spacewalks the crew installed a new camera, repaired two instruments never meant
     to be fixed in space, and took out the corrective optics added in 1993. Hubble was still
@@ -1459,7 +1459,7 @@
   people: [Carle Pieters, G. Madhavan Nair]
   categories: [science, first]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A NASA instrument riding on India's first Moon mission found traces of water and hydroxyl
     bound into the lunar soil, after a search lasting 40 years. That water could one day help

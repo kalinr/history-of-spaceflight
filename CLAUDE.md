@@ -10,7 +10,7 @@ Load only the `data/events/<decade>.yaml` files you need for the current task.
 ## Rules
 - **Data is the source of truth.** The text doc, web pages, PDF, print book, video storyboard and tweets are generated from `data/events/*.yaml`, each picking its events through `scripts/selection.py`. Don't hand-write content in the outputs that isn't in the data.
 - **Never edit `data/original-2018.txt`.** It's the historical record of where the project started.
-- **Never delete an event from the data.** To cut one, set `status: drop` (with a one-line reason in `notes`), or use the event's `outputs` field to leave it out of just one output. See SCHEMA.md, "Choosing what each output includes".
+- **Never delete an event from the data.** To cut one, lower its `tier` (0 = not used anywhere, with a one-line reason in `notes`), or, rarely, use the event's `outputs` field to leave it out of just one output. See SCHEMA.md, "Choosing what each output includes".
 - **Every fact needs a source** in the event's `sources`. Prefer primary or authoritative sources (NASA, ESA, JAXA, ISRO, NSSDCA, Smithsonian) over Wikipedia; use Wikipedia to find events, not as the only citation. Mark anything unchecked `verified: false`.
 - **Write in your own words.** No copying text from sources. Quotes stay short and attributed.
 - **Hunt for human moments** while researching (what someone said, a mistake, a joke, the person who noticed). Put them in each event's `moments` field, sourced. This is what Kalin values most; see VISION.md.

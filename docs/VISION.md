@@ -47,7 +47,7 @@ These details are the heart of the project. Some examples:
 
 They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into `why_it_matters`. The rest appear as bullets in the text, captions and pull quotes on the web and in the PDF, and on-screen text in the video.
 
-Aim for at least one moment on every tier 1 and tier 2 event. `notes` stays internal: corrections, open questions and things to verify.
+Aim for at least one moment on every event that makes the PDF (tier 4 and up). `notes` stays internal: corrections, open questions and things to verify.
 
 ## Threads
 

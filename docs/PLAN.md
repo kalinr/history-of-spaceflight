@@ -3,20 +3,20 @@
 ## Status
 
 - [x] **Phase 0: Setup.** Repo structure, 2018 list kept as-is, review notes, vision, schema, plan *(2026-12-12)*
-- [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Gap-filling pass the same day added 41 more, mostly pre-1980, for 367; see `docs/notes/gap-pass-2026-12-12.md`. Open items: a few earlier tier 2 entries still need a moment, 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
+- [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Gap-filling pass the same day added 41 more, mostly pre-1980, for 367; see `docs/notes/gap-pass-2026-12-12.md`. Open items: a few earlier tier 4 entries still need a moment, 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
   - [x] Decisions made *(2026-12-12, see below)*
   - [x] Text generator (`scripts/build_text.py`)
   - [x] Era 1: prologue to 1957
   - [x] Era 2: Sputnik to Gagarin (Oct 1957 – Apr 1961)
   - [x] Era 3: race to the Moon (1961–1969)
   - [x] Era 4: 1969–1975 *(done as part of the 1970s batch)*
-  - [x] Era 5: 1976–1989 *(1980s added 2026-12-12: 52 events, over-collected; 3 tier 2 entries still need a moment)*
+  - [x] Era 5: 1976–1989 *(1980s added 2026-12-12: 52 events, over-collected; 3 tier 4 entries still need a moment)*
   - [x] Era 6: 1990–1999 *(added 2026-12-12: 40 events, over-collected; Zarya still needs a true human moment; 2 entries marked disputed)*
   - [x] Era 7: 2000–2009 *(added 2026-12-12: 42 events; eras now match decade files)*
   - [x] Era 8: 2010–2019 *(added 2026-12-12: 33 events)*
   - [x] Era 9: 2020–2026 *(added 2026-12-12: 43 events through 12 Dec 2026; everything after mid-2026 researched fresh)*
-  - [x] Keep / maybe / drop system: `status` and `outputs` fields, `data/outputs.yaml`, `scripts/selection.py` *(2026-12-12)*
-  - [ ] Editorial review: Kalin marks every event keep, maybe or drop in the review sheet (see "Working efficiently"), then Claude applies the marks to the YAML
+  - [x] Output selection: tiers 0–6 that nest by output, rare per-output exceptions, `data/outputs.yaml`, `scripts/selection.py` *(2026-12-12; simplified to 0–6 tiers 2026-12-13)*
+  - [ ] Editorial review: Kalin sets every event's tier in the review sheet (see "Working efficiently"), then Claude applies them to the YAML
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -32,7 +32,7 @@
 4. **Announcements that never happened:** cut. They're listed in `docs/notes/cuts.md`.
 5. **Size:** about 200 events, flexible. At 14:40, that's about 4.4 seconds per event in the video on average.
 6. **Music licensing:** Kalin is handling it.
-7. **Soft deletes, per output:** no event is ever deleted from the data. Each event gets a `status` (keep, maybe or drop), each output has a default rule in `data/outputs.yaml`, and an event can carry exceptions for single outputs. See SCHEMA.md, "Choosing what each output includes".
+7. **Soft deletes, per output:** no event is ever deleted from the data. Each event's `tier` (0–6) says which outputs it appears in, and the outputs nest: 6 book, 5 video, 4 PDF, 3 web, 2 text, 1 tweets, 0 nowhere. Rare per-output exceptions go in the event's `outputs` field. See SCHEMA.md, "Choosing what each output includes". *(2026-12-12; simplified from a keep/maybe/drop status plus 1–3 tiers on 2026-12-13.)*
 8. **Two more outputs:** a print book (expected to have the fewest events) and a tweet series (about one a day, expected to have the most).
 
 ---
@@ -54,7 +54,7 @@
    - 2020–2026 commercial crew, JWST, the return to the Moon
 
    For each era: check every date and claim against a source, add the missing events, write `why_it_matters`, and set the tier and threads. Commit after each era.
-3. **Editorial polish pass** once all eras are in. Rewrite every `why_it_matters` and title to the voice rules in VISION.md (cleaner, more dramatic, no repeating the title), then make the cuts down toward the target size. *(Kalin, 2026-12-12: over-collect now, cut later.)* Cuts are soft: set `status: drop` (or `maybe`), never delete. Also give every tier 1–2 event at least one `moments` entry, and trim `notes` lines that now duplicate a moment.
+3. **Editorial polish pass** once all eras are in. Rewrite every `why_it_matters` and title to the voice rules in VISION.md (cleaner, more dramatic, no repeating the title), then make the cuts down toward the target size. *(Kalin, 2026-12-12: over-collect now, cut later.)* Cuts are soft: lower the tier (0 = not used anywhere), never delete. Also give every event that makes the PDF at least one `moments` entry, and trim `notes` lines that now duplicate a moment.
 4. **Generate the text document** from the data with a small script: a Markdown file in `outputs/`, plus a Claude Doc if Kalin wants an easy version to read and comment on. Kalin reviews era by era.
 
 **Inclusion test.** An event goes in if it is at least one of these:
@@ -67,11 +67,11 @@
 
 Routine flights and announcements that never happened stay out.
 
-**Size target:** about 200 events in the end, but **over-collect during research** and cut in the polish pass. Each output can be a different size: the print book smallest, the tweets largest. Which tiers go in which output isn't decided yet; until it is, `data/outputs.yaml` gives every output every tier. In the video, tier 1 gets longer holds and tier 3 gets quick cuts (about 4.4 seconds per event on average at 200 events).
+**Size target:** about 200 events in the end, but **over-collect during research** and cut in the polish pass. Each output can be a different size: the print book smallest, the tweets largest. Tiers nest by output (6 book, 5 video, 4 PDF, 3 web, 2 text, 1 tweets, 0 nowhere), and Kalin sets each event's tier in the review. In the video, tier 6 events get longer holds than tier 5 (about 4.4 seconds per event on average at 200 events).
 
 ## Phase 2: Media research
 
-Starts **only after the event list is locked**, so no image research is wasted on events that get cut. Skip events with `status: drop`; leave `maybe` events until they're decided.
+Starts **only after the event list is locked**, so no image research is wasted on events that get cut. Skip tier 0 events. Tweet-only events (tier 1) need at most one image.
 
 - For each event: 4–8 candidate images and any archival video, with at least as many images of people as of hardware. Record URL, credit, and **license** in the data (see SCHEMA). Download only the selected files.
 - Sources by license friendliness:
@@ -126,7 +126,7 @@ Starts **only after the event list is locked**, so no image research is wasted o
 **Kalin's time**
 - Make the editorial calls once, up front (questions below).
 - Review in era-sized chunks: skim the generated doc and send cuts, additions, and tone notes in one message per era.
-- For keep / maybe / drop, mark the review sheet (one row per event): https://claude.ai/artifact/CvX2aj7h6pnNTpDGArptY1 (a Claude Sheet, private to Kalin). Claude reads its Status, output and comment columns with the Claude Docs connector, saves the marks as a decisions JSON, and runs `python3 scripts/review_sheet.py apply <file>`, which edits only the `status` and `outputs` lines. Comments get handled by hand. The YAML stays the only source of truth; `review_sheet.py export` regenerates the sheet's contents.
+- For tiers, use the review sheet (one row per event): https://claude.ai/artifact/CvX2aj7h6pnNTpDGArptY1 (a Claude Sheet, private to Kalin). Claude reads its Tier, exception and comment columns with the Claude Docs connector, saves the values as a decisions JSON, and runs `python3 scripts/review_sheet.py apply <file>`, which edits only the `tier` and `outputs` lines. Comments get handled by hand. The YAML stays the only source of truth; `review_sheet.py export` regenerates the sheet's contents.
 - No need to fact-check. Every entry carries a source link, so spot-checking is fast.
 
 **Claude's tokens**
@@ -146,6 +146,5 @@ Questions 1–5 were answered on 2026-12-12 (see Decisions). Still open:
 
 - **Text document format:** Markdown in the repo is the source either way. Do you also want a Claude Doc to read and comment on?
 - *(Later)* Where on your WordPress site will this live?
-- **How big is each output?** Which tiers go into the text timeline, web, PDF, print book, video and tweets? (Older docs disagreed: one said tier 3 is web-only, another said everything goes in the PDF. Not decided as of 2026-12-12.)
 - **PDF vs print book:** is the PDF the complete printable version and the book the curated one, or are they the same selection?
 - **Tweets:** post on anniversaries, in chronological order, or a mix?

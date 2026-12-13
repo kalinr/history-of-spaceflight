@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """
-Round-trip the keep / maybe / drop review between the YAML data and a spreadsheet.
+Round-trip the tier review between the YAML data and a spreadsheet.
 
     python3 scripts/review_sheet.py export review.xlsx      # one row per event, for the review Sheet
     python3 scripts/review_sheet.py apply decisions.json    # write the marks back into data/events/*.yaml
 
-The YAML stays the only source of truth. The Sheet is just a form for marking events:
-Claude reads its Status and per-output columns (through the Claude Docs connector),
-saves them as decisions.json, and runs `apply`, which edits only the `status` and
-`outputs` lines of each event and leaves the rest of the file exactly as it was.
+The YAML stays the only source of truth. The Sheet is just a form for setting tiers:
+Claude reads its Tier and per-output exception columns (through the Claude Docs
+connector), saves them as decisions.json, and runs `apply`, which edits only the `tier`
+and `outputs` lines of each event and leaves the rest of the file exactly as it was.
 
-decisions.json maps event ids to their marks. Leave a key out to leave it alone;
-use null (or {}) to clear it back to "not reviewed yet" / "no exceptions":
+The Sheet shows tiers as labels like "6 Book"; only the leading number matters.
+decisions.json maps event ids to their values. Leave a key out to leave it alone; use
+null (or {}) for outputs to clear the exceptions:
 
-    {"1961-04-12-gagarin-vostok-1": {"status": "keep", "outputs": {"book": "drop"}}}
+    {"1961-04-12-gagarin-vostok-1": {"tier": 6, "outputs": {"video": "drop"}}}
 
 Comments typed in the Sheet aren't written anywhere by this script: they're notes to
 Claude (retitle this, merge with that) and get handled by hand.
@@ -26,10 +27,31 @@ import sys
 from pathlib import Path
 
 from build_text import DATA, as_date, fmt_actors, load_events, load_yaml
-from selection import STATUSES, load_outputs
+from selection import EXCEPTION_VALUES, TIERS, load_outputs, short_name, tier_label
 
-HEADERS = ["Date", "Title", "Tier", "Status", "Why it matters", "Who", "Your comments"]
+HEADERS = ["Date", "Title", "Tier", "Why it matters", "Who", "Your comments"]
 TRAILING = ["Threads", "Decade", "ID"]
+
+
+KEY_LINES = [
+    ["How to use this sheet"],
+    [],
+    ["Tier", "Where the event appears. Each output takes its own tier and everything above it."],
+    ["6 Book", "Book, video, PDF, web, text and tweets"],
+    ["5 Video", "Video, PDF, web, text and tweets"],
+    ["4 PDF", "PDF, web, text and tweets"],
+    ["3 Web", "Web, text and tweets"],
+    ["2 Text", "Text and tweets"],
+    ["1 Tweets", "Tweets only"],
+    ["0 Not used", "Nowhere. The event stays in the data (a soft delete)."],
+    [],
+    ["Tweets … Book", "Rare exceptions for one output: keep or drop. Leave blank to follow the tier."],
+    ["", "Example: tier 6 with Video drop = in the book, but not the video."],
+    ["Your comments", "Anything else for Claude: retitle, merge with another event, check a fact."],
+    [],
+    ["Starting tiers came from the old 1–3 scale (1→5, 2→4, 3→3), so 3s and 4s you haven't changed may not have been reviewed yet."],
+    ["The YAML in the GitHub repo stays the source of truth. When you're done, ask Claude to apply the sheet."],
+]
 
 
 def date_text(ev):
@@ -62,10 +84,8 @@ def export(path):
     outputs = load_outputs()
     events = sorted(load_events(), key=lambda ev: as_date(ev["date"]))
 
-    out_names = list(outputs)
-    # Short column headers for the outputs, so six of them fit side by side.
-    short = {"text": "Text", "web": "Web", "pdf": "PDF", "book": "Book", "video": "Video", "tweets": "Tweets"}
-    header = HEADERS + [short.get(o, o) for o in out_names] + TRAILING
+    out_names = list(outputs)  # largest output first, as listed in data/outputs.yaml
+    header = HEADERS + [short_name(o) for o in out_names] + TRAILING
 
     wb = Workbook()
     ws = wb.active
@@ -74,7 +94,7 @@ def export(path):
     for ev in events:
         exceptions = ev.get("outputs") or {}
         ws.append(
-            [date_text(ev), ev["title"], ev["tier"], ev.get("status"),
+            [date_text(ev), ev["title"], tier_label(ev["tier"], outputs),
              " ".join(ev["why_it_matters"].split()), fmt_actors(ev, actors, emoji=False), None]
             + [exceptions.get(o) for o in out_names]
             + [", ".join(threads[t]["name"] for t in ev.get("threads") or []), decade(ev), ev["id"]]
@@ -90,30 +110,18 @@ def export(path):
     top = Alignment(vertical="top")
     for row in ws.iter_rows(min_row=2, max_row=last_row):
         for cell in row:
-            cell.alignment = wrap if cell.column_letter in ("B", "E", "G") else top
+            cell.alignment = wrap if cell.column_letter in ("B", "D", "F") else top
 
-    widths = {"A": 12, "B": 40, "C": 6, "D": 10, "E": 56, "F": 28, "G": 32, "N": 34, "O": 10, "P": 44}
+    widths = {"A": 12, "B": 40, "C": 12, "D": 56, "E": 28, "F": 32, "M": 34, "N": 10, "O": 44}
     for i, _ in enumerate(out_names):
-        widths[chr(ord("H") + i)] = 9
+        widths[chr(ord("G") + i)] = 9
     for col, w in widths.items():
         ws.column_dimensions[col].width = w
     ws.freeze_panes = "A2"
     ws.add_table(Table(displayName="Events", ref=f"A1:{last_col}{last_row}"))
 
     key = wb.create_sheet("Key")
-    for line in [
-        ["How to use this sheet"],
-        [],
-        ["Status", "keep, maybe or drop. Applies to every output. Blank = not reviewed yet (counts as keep)."],
-        ["drop", "Soft delete: the event stays in the data but appears in no output."],
-        ["maybe", "Left out of final builds, shown marked in drafts."],
-        ["Text … Tweets", "Exceptions for one output only. Leave blank to follow the output's default rule."],
-        ["", "Example: Status keep, Book drop = everywhere except the print book."],
-        ["", "Example: Status drop, Tweets keep = tweets only."],
-        ["Your comments", "Anything else for Claude: retitle, merge with another event, check a fact."],
-        [],
-        ["The YAML in the GitHub repo stays the source of truth. When you're done, ask Claude to apply the sheet."],
-    ]:
+    for line in KEY_LINES:
         key.append(line)
     key["A1"].font = Font(bold=True, size=12)
     key.column_dimensions["A"].width = 16
@@ -135,13 +143,13 @@ def apply(path):
         if ev_id not in known:
             problems.append(f"unknown event id {ev_id!r}")
             continue
-        if marks.get("status") not in (None, *STATUSES):
-            problems.append(f"{ev_id}: status must be keep, maybe, drop or null")
+        if "tier" in marks and marks["tier"] not in TIERS:
+            problems.append(f"{ev_id}: tier must be a whole number from 0 to 6")
         for name, value in (marks.get("outputs") or {}).items():
             if name not in outputs:
                 problems.append(f"{ev_id}: unknown output {name!r}")
-            if value not in STATUSES:
-                problems.append(f"{ev_id}: outputs.{name} must be keep, maybe or drop")
+            if value not in EXCEPTION_VALUES:
+                problems.append(f"{ev_id}: outputs.{name} must be keep or drop")
     if problems:
         print("Not applied:", *problems, sep="\n  ")
         sys.exit(1)
@@ -161,22 +169,20 @@ def apply(path):
                 current = m.group(1)
             marks = marks_by_id.get(current)
             if marks is not None:
-                # Drop the old lines for any key we're setting; re-add them after `tier:`.
-                if "status" in marks and re.match(r"^  status:", line):
-                    continue
+                # Drop the old lines for any key we're setting; re-add them at `tier:`.
                 if "outputs" in marks and re.match(r"^  outputs:", line):
                     continue
+                if "tier" in marks and re.match(r"^  tier:", line):
+                    line = f"  tier: {marks['tier']}"
             out.append(line)
             if marks is not None and re.match(r"^  tier:", line):
-                if marks.get("status"):
-                    out.append(f"  status: {marks['status']}")
                 if marks.get("outputs"):
                     pairs = ", ".join(f"{k}: {v}" for k, v in marks["outputs"].items())
                     out.append(f"  outputs: {{{pairs}}}")
                 changed += 1
         p.write_text("\n".join(out), encoding="utf-8")
 
-    print(f"applied marks to {changed} events in {len(by_file)} files; now run scripts/build_text.py")
+    print(f"applied values to {changed} events in {len(by_file)} files; now run scripts/build_text.py")
 
 
 def main():

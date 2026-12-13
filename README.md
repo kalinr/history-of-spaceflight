@@ -26,16 +26,16 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | [`data/original-2018.txt`](data/original-2018.txt) | The original 2018 list, unchanged |
 | `data/events/` | The structured timeline: `prologue.yaml` plus one YAML file per decade |
 | `data/actors.yaml`, `data/threads.yaml` | Flags and names; story threads |
-| `data/outputs.yaml` | The outputs, and which tiers each takes by default |
+| `data/outputs.yaml` | The outputs, and the tier each one starts at (6 book … 1 tweets) |
 | `scripts/build_text.py` | Validates the data and generates the text timeline |
-| `scripts/selection.py` | Decides which events go into which output (keep / maybe / drop) |
-| `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the marks back to the YAML |
+| `scripts/selection.py` | Decides which events go into which output (tiers 0–6, plus rare exceptions) |
+| `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the tiers back to the YAML |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
 
 ## Status
 
-Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. Next is the editorial review, marking each event keep, maybe or drop. See [`docs/PLAN.md`](docs/PLAN.md).
+Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. Next is the editorial review: setting each event's tier (6 book … 1 tweets, 0 not used). See [`docs/PLAN.md`](docs/PLAN.md).
 
 To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.

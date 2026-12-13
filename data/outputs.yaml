@@ -1,40 +1,44 @@
-# The outputs built from data/events/, and which events each one takes by default.
+# The outputs built from data/events/, and the tier each one starts at.
 #
-# `tiers` is the default rule: an event whose tier isn't listed is left out of that
-# output. Per-event exceptions go in the event's own `outputs` field, and an event's
-# `status` (keep | maybe | drop) applies to every output. See docs/SCHEMA.md,
-# "Choosing what each output includes", and scripts/selection.py.
+# Tiers nest: an output takes every event whose `tier` is at least its `min_tier`. So
+# the book (6) is the smallest set, and every book event is also in the video, the PDF,
+# the web pages, the text timeline and the tweets. Tier 0 means "not used anywhere".
 #
-# NOT DECIDED YET (2026-12-12): every output takes every tier until Kalin decides how
-# big each one should be. Expected: the print book has the fewest events, the tweet
-# series the most. Changing one `tiers` line here resizes a whole output.
+#   6 book · 5 video · 4 PDF · 3 web · 2 text · 1 tweets · 0 not used
+#
+# Per-event exceptions go in the event's own `outputs` field ({video: drop},
+# {book: keep}); they should be rare. See docs/SCHEMA.md and scripts/selection.py.
+#
+# Text, web and PDF will probably end up with the same events (Kalin, 2026-12-13), in
+# which case tiers 3 and 4 just stay empty. Outputs can also share a min_tier.
+# Listed from the largest output to the smallest.
+
+tweets:
+  name: Tweet series
+  description: About one a day.
+  min_tier: 1
 
 text:
   name: Text timeline
   description: The Markdown document in outputs/.
-  tiers: [1, 2, 3]
+  min_tier: 2
 
 web:
   name: Web pages
   description: One page per event plus timeline navigation, embeddable in WordPress.
-  tiers: [1, 2, 3]
+  min_tier: 3
 
 pdf:
   name: Printable PDF
   description: One event per page.
-  tiers: [1, 2, 3]
-
-book:
-  name: Print book
-  description: Expected to have the fewest events.
-  tiers: [1, 2, 3]
+  min_tier: 4
 
 video:
   name: Music video
   description: Set to Icarus by Monkey3 (14:40).
-  tiers: [1, 2, 3]
+  min_tier: 5
 
-tweets:
-  name: Tweet series
-  description: About one a day; expected to have the most events.
-  tiers: [1, 2, 3]
+book:
+  name: Print book
+  description: The most selective version.
+  min_tier: 6

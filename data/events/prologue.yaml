@@ -11,7 +11,7 @@
   people: [Jules Verne]
   categories: [culture, idea]
   threads: [dreamers]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really
     be done, all drew inspiration from Verne. His giant cannon would have crushed its
@@ -41,7 +41,7 @@
   people: [Konstantin Tsiolkovsky]
   categories: [idea]
   threads: [dreamers]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     A self-taught schoolteacher in provincial Russia proved with pencil and paper that
     rockets could carry people off the Earth, decades before anyone could build one.
@@ -71,7 +71,7 @@
   people: [Hermann Oberth, Wernher von Braun]
   categories: [idea]
   threads: [dreamers]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     His university rejected the work as too speculative, so he turned it into a book. It
     showed that liquid-fueled rockets could carry people to space, and it set off the
@@ -99,7 +99,7 @@
   people: [Robert Goddard, Esther Goddard, Henry Sachs, Percy Roope]
   categories: [first]
   threads: [dreamers]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     It flew for two and a half seconds and landed in a snowy cabbage patch, but this
     hop by a professor the newspapers had mocked was the first flight of the kind of
@@ -189,7 +189,7 @@
   people: [Sergei Korolev, Kseniia Koroleva, Valentin Glushko, Andrei Tupolev]
   categories: [turning-point]
   threads: [hard-truths]
-  tier: 2
+  tier: 4
   why_it_matters: >-
     Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was
     sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken
@@ -225,7 +225,7 @@
   people: [Wernher von Braun]
   categories: [first]
   threads: [hard-truths]
-  tier: 1
+  tier: 5
   why_it_matters: >-
     Humanity's first touch of space came from a weapon built partly by concentration-camp
     prisoners, and more people died building the V-2 than were killed by it. The space

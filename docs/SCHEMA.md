@@ -4,8 +4,8 @@ One structured data source feeds every output: the text timeline, the web pages,
 
 - Events live in `data/events/<decade>.yaml` (`1940s.yaml` … `2020s.yaml`), so a session only has to load the era it's working on. Pre-1945 events go in `prologue.yaml` with `prologue: true`.
 - Lookup tables: `data/actors.yaml` (flags and names) and `data/threads.yaml` (story threads).
-- The outputs and their default rules: `data/outputs.yaml` (see "Choosing what each output includes" below).
-- `scripts/build_text.py --check` validates everything: required fields, known actor codes and threads, unique ids, status and output names. It also prints review progress and how many events each output gets.
+- The outputs and the tier each starts at: `data/outputs.yaml` (see "Choosing what each output includes" below).
+- `scripts/build_text.py --check` validates everything: required fields, known actor codes and threads, unique ids, tiers and output names. It also prints how many events are at each tier and in each output.
 - YAML because it's easy for a human to read and edit in a GitHub diff.
 - Fields marked *(Phase 2+)* stay empty until that phase.
 
@@ -22,9 +22,8 @@ One structured data source feeds every output: the text timeline, the web pages,
   people: [Yuri Gagarin, Sergei Korolev]
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go]            # see VISION.md
-  tier: 1                              # prominence: 1 headline | 2 full entry | 3 brief (see below)
-  status: keep                         # keep | maybe | drop; leave out until reviewed (see below)
-  outputs: {}                          # optional per-output exceptions, e.g. {book: drop} (see below)
+  tier: 6                              # 0-6: where it appears (6 book ... 1 tweets, 0 nowhere); see below
+  outputs: {}                          # optional, rare per-output exceptions, e.g. {video: drop}; see below
   why_it_matters: >-
     One sentence: what this meant for humanity.
   summary: ""                          # (Phase 3) one or two paragraphs for the page and PDF
@@ -43,27 +42,33 @@ One structured data source feeds every output: the text timeline, the web pages,
 
 ## Choosing what each output includes
 
-**Nothing is ever deleted from the data.** Cutting an event is a soft delete: it stays in the YAML, so it can come back, and so a bigger output (the web, the tweets) can keep what a smaller one (the print book) leaves out. Three settings decide what each output gets.
+**Nothing is ever deleted from the data.** Cutting an event is a soft delete: it stays in the YAML, so it can come back, and so a bigger output (the tweets) can keep what a smaller one (the print book) leaves out.
 
-1. **`status`** is the editorial call, and it applies to every output.
-   - `keep`: in.
-   - `maybe`: undecided. Left out of final builds; draft builds show it, marked "(maybe)", so it can be judged in context.
-   - `drop`: soft-deleted. Out of every output, and Phase 2 media research skips it. Put a one-line reason in `notes`.
-   - *Left out:* not reviewed yet. It counts as `keep`, so drafts don't empty out while the review is underway.
-2. **`data/outputs.yaml`** holds each output's default rule. For now that's a list of the tiers it takes, so one line resizes a whole output (for example, `book: tiers: [1]`).
-3. **`outputs`** on an event holds exceptions for single outputs, using the same three values. Only add it when an event breaks its output's rule:
+**`tier` decides where an event appears.** It runs from 0 to 6, and each output in `data/outputs.yaml` has a `min_tier`. An output takes every event at or above its own tier, so the outputs nest:
 
-   ```yaml
-   outputs: {book: drop}                 # tier 1, but not in the print book
-   outputs: {video: keep}                # tier 3, but the video needs this shot
-   outputs: {book: maybe, tweets: keep}  # several at once
-   ```
+| Tier | Appears in |
+|---|---|
+| 6 | Book, video, PDF, web, text, tweets |
+| 5 | Video, PDF, web, text, tweets |
+| 4 | PDF, web, text, tweets |
+| 3 | Web, text, tweets |
+| 2 | Text, tweets |
+| 1 | Tweets only |
+| 0 | Nowhere (soft-deleted; put a one-line reason in `notes`) |
 
-**Precedence, first match wins:** the event's own exception for that output, then `status: drop`, then the output's tier rule, then the event's status. Because the exception comes first, it can also bring a dropped event back into one output: `status: drop` with `outputs: {tweets: keep}` means tweets only.
+Text, web and PDF will probably end up with the same events, in which case tiers 3 and 4 stay empty. Higher numbers are the more important events, so the scale is open at the top: a smaller output added later (a poster of the top 20, say) takes tier 7 without renumbering anything. Inside an output, tier also sets prominence: in the video, for example, tier 6 events get longer holds than tier 5.
 
-The logic lives in `scripts/selection.py`. Every output builder picks its events through `included()` there, so the rules live in one place. `build_text.py --output book` writes the list exactly as one output will use it, and `--draft` adds that output's maybes.
+**`outputs` holds rare exceptions for one output,** `keep` or `drop`. They beat the tier for that output only:
 
-**Tier** is how prominent an event is, not where it appears: tier 1 gets a headline treatment (a bigger page, a longer hold in the video), tier 3 a brief one. It feeds the default rules in `outputs.yaml`, but the decision to include or leave out an event is made by the three settings above.
+```yaml
+outputs: {video: drop}     # tier 6: in the book, but it doesn't work in the video
+outputs: {book: keep}      # tier 5, but the book needs it
+outputs: {tweets: keep}    # tier 0: tweets only
+```
+
+The logic lives in `scripts/selection.py`. Every output builder picks its events through `included()` there, so the rules live in one place. `build_text.py --output book` writes the list exactly as one output will use it.
+
+*(Changed 2026-12-13. Tier was a 1–3 prominence scale with a separate keep/maybe/drop status; Kalin simplified it to one 0–6 scale. Old tiers became 1→5, 2→4, 3→3, matching what they originally meant: headline = web + PDF + video, full entry = web + PDF, brief = web.)*
 
 ## Media items *(Phase 2)*
 
