@@ -111,3 +111,11 @@ Running log of the prompts that set direction for this project, newest last.
 > we can keep the override columns just in case we have a special situation, but in theory I shouldn't need to use them at all.
 >
 > Does that all make sense and seem reasonable? if so can you go ahead and make the change?
+
+---
+
+## 2026-12-13: Collapse to two main sets
+
+> Excellent, but I think I made one mistake which is that i probably won't be using 2 and 3 much since tweets, text, web and PDF will likely have the same set of items.
+> I updated a couple of them already, but can you just change all 3s to 4s?
+> Also, can you change all 5s to 6s since the book and video will likely have the same or close to the same set.

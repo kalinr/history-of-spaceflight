@@ -9,8 +9,9 @@
 # Per-event exceptions go in the event's own `outputs` field ({video: drop},
 # {book: keep}); they should be rare. See docs/SCHEMA.md and scripts/selection.py.
 #
-# Text, web and PDF will probably end up with the same events (Kalin, 2026-12-13), in
-# which case tiers 3 and 4 just stay empty. Outputs can also share a min_tier.
+# Expected (Kalin, 2026-12-13): tweets, text, web and PDF will probably share one set,
+# and the video and book another, so most events sit at 4, 6 or 0 and tiers 1-3 and 5
+# are for the rare event that belongs in only some of them.
 # Listed from the largest output to the smallest.
 
 tweets:

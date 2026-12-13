@@ -56,7 +56,7 @@ One structured data source feeds every output: the text timeline, the web pages,
 | 1 | Tweets only |
 | 0 | Nowhere (soft-deleted; put a one-line reason in `notes`) |
 
-Text, web and PDF will probably end up with the same events, in which case tiers 3 and 4 stay empty. Higher numbers are the more important events, so the scale is open at the top: a smaller output added later (a poster of the top 20, say) takes tier 7 without renumbering anything. Inside an output, tier also sets prominence: in the video, for example, tier 6 events get longer holds than tier 5.
+Tweets, text, web and PDF will probably share one set, and the video and book another, so most events sit at 4, 6 or 0; tiers 1–3 and 5 are for the rare event that belongs in only some of those (Kalin, 2026-12-13). Higher numbers are the more important events, so the scale is open at the top: a smaller output added later (a poster of the top 20, say) takes tier 7 without renumbering anything. Inside an output, tier also sets prominence: in the video, for example, tier 6 events get longer holds than tier 5.
 
 **`outputs` holds rare exceptions for one output,** `keep` or `drop`. They beat the tier for that output only:
 
