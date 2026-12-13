@@ -40,7 +40,7 @@
       org: Arianespace
   categories: [first, policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Owned by France's space agency together with European companies and banks, it sold rides
     on Ariane to customers around the world, and ended America's monopoly on commercial
@@ -69,7 +69,7 @@
   people: [A. P. J. Abdul Kalam, Satish Dhawan]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3
     rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul
@@ -102,7 +102,7 @@
   people: [Phạm Tuân, Viktor Gorbatko]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     A farmer's son who grew up tending buffalo flew to a space station five years after the
     war in his country ended. Up there, he said, home stopped being Vietnam or Russia and
@@ -137,7 +137,7 @@
   people: [Arnaldo Tamayo Méndez, Yuri Romanenko]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     Orphaned as a small child, he was shining shoes by 13 and grew up watching warplanes over
     Guantánamo, sure that flying was only for the rich. He spent a week aboard a Soviet space
@@ -168,7 +168,7 @@
   people: [Carl Sagan, Ann Druyan, Steven Soter]
   categories: [culture]
   threads: [dreamers]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Thirteen hours on everything from the Library of Alexandria to the death of stars reached
     hundreds of millions of people, and made an astronomer the most famous scientist in
@@ -262,7 +262,7 @@
   people: [John Young, Robert Crippen]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Twenty years to the day after Gagarin, two men rode a winged spaceship on the first
     launch of a rocket that had never flown, something no crew has done since. Two days later
@@ -327,7 +327,7 @@
   people: [Jean-Loup Chrétien, Vladimir Dzhanibekov, Aleksandr Ivanchenkov]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, rivals-to-partners]
-  tier: 3
+  tier: 0
   why_it_matters: >-
     A French fighter pilot flew to a Soviet space station in the middle of the Cold War, and
     ran the first ultrasound scans of the human heart in space.
@@ -353,7 +353,7 @@
   people: [Svetlana Savitskaya, Leonid Popov, Alexander Serebrov]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Nineteen years passed between the first woman in space and the second, a Soviet test
     pilot who flew ten months before America's first.
@@ -379,7 +379,7 @@
   people: [Deke Slayton, David Hannah Jr., Charles Chafer]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch,
     it carried 40 pounds of water into space. Running the countdown was Mercury astronaut
@@ -414,7 +414,7 @@
   people: [Jonathan Ziegelheim]
   categories: [first]
   threads: [gifts-to-earth, rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A Soviet satellite switched on only days earlier heard a crashed plane's distress beacon
     in the mountains of British Columbia, and a Canadian ground station pinned down the spot.
@@ -450,7 +450,7 @@
   craft: Infrared Astronomical Satellite
   categories: [science]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Checking a bright star they were using only to calibrate the telescope, scientists found a
     ring of solid material around it: the first direct look at the stuff planets are made from,
@@ -500,7 +500,7 @@
   people: [Sally Ride, Robert Crippen, Frederick Hauck, John Fabian, Norman Thagard]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Reporters had asked whether she cried when things went wrong in training; she spent the
     mission running the robot arm and launching satellites. Hundreds of thousands of people
@@ -535,7 +535,7 @@
   people: [Guion Bluford, Richard Truly, Daniel Brandenstein, Dale Gardner, William Thornton]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A high school counselor had told him to learn a trade instead of going to college. After
     144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first
@@ -565,7 +565,7 @@
   people: [Stanislav Petrov]
   categories: [turning-point]
   threads: [hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Sunlight glinting off high clouds looked to the new satellite system like five missile
     launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war
@@ -665,7 +665,7 @@
   people: [Ronald Reagan]
   categories: [policy]
   threads: [rivals-to-partners]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     He told NASA to invite America's friends to help. It took 14 years and many redesigns
     before the first piece flew, and by then the partners included Russia: the station had
@@ -690,7 +690,7 @@
   people: [Bruce McCandless II, Robert Stewart]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 5
+  tier: 6
   why_it_matters: >-
     With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320
     feet out over the blue Earth. The photo of him alone in the black became one of NASA's
@@ -717,7 +717,7 @@
   craft: Landsat 5
   categories: [earth-observation]
   threads: [gifts-to-earth, machines-that-outlived-their-missions, looking-back-at-earth]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Designed for three years, it sent home millions of images of forests, farms, cities and
     disasters while the world's population grew from under 5 billion to more than 7 billion.
@@ -749,7 +749,7 @@
   people: [Rakesh Sharma, Yury Malyshev, Gennady Strekalov, Indira Gandhi]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     On a live link watched across India, Prime Minister Indira Gandhi asked him how India
     looked from up there. He answered with a patriotic line every schoolchild knew: "Saare
@@ -780,7 +780,7 @@
   people: [Robert Crippen, Dick Scobee, Terry Hart, James van Hoften, George Nelson]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The first try to grab it failed and set it tumbling, so the crew backed off while ground
     controllers calmed it down. On the second try the robot arm caught it, and a spacewalk
@@ -805,7 +805,7 @@
   people: [Svetlana Savitskaya, Vladimir Dzhanibekov, Igor Volk]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Outside Salyut 7 she spent three and a half hours cutting, welding and soldering metal
     with an experimental hand tool. On the same trip she became the first woman to fly to
@@ -832,7 +832,7 @@
   people: [Charles Walker, Judith Resnik, Henry Hartsfield, Michael Coats, Mike Mullane, Steven Hawley]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology
     experiment, the first person to go to space for a private business. Judith Resnik, the
@@ -861,7 +861,7 @@
   people: [Marc Garneau]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     NASA offered Canada a seat as thanks for building the shuttle's robot arm. Garneau flew
     on the first seven-person crew, which also carried the first two women to fly together.
@@ -883,7 +883,7 @@
   people: [Kathryn Sullivan, David Leestma, Sally Ride]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     Her spacesuit never fit her properly, but she decided the first American woman's
     spacewalk was not the moment to make that the story. She and David Leestma spent three and
@@ -909,7 +909,7 @@
   people: [Ronald Reagan, Elizabeth Dole, Jennifer Dorn]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Two years earlier, the little Conestoga rocket had needed permission from 18 federal
     agencies to fly. The new law gave private launches a single licensing office, the one
@@ -943,7 +943,7 @@
   people: [Joseph Allen, Dale Gardner, Anna Fisher, Frederick Hauck, David Walker]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Left in useless orbits by faulty rocket motors, the two satellites were caught by
     spacewalkers on jetpacks, wrestled into the cargo bay by hand when a fitting didn't
@@ -1004,7 +1004,7 @@
   people: [Jacques Blamont, Roald Sagdeev]
   categories: [first, science]
   threads: [new-worlds, rivals-to-partners]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     Dropped off on the way to Halley's Comet, two small balloons rode Venus's winds a third
     of the way around the planet in two days. Twenty radio telescopes on several continents,
@@ -1030,7 +1030,7 @@
   people: [Sultan bin Salman Al Saud, Patrick Baudry, Shannon Lucid, Daniel Brandenstein, John Creighton, Steven Nagel, John Fabian]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, looking-back-at-earth]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite
     for the Arab world. Over the week, he said, the crew went from pointing out their own
@@ -1063,7 +1063,7 @@
   people: [Robert Farquhar]
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the
     last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the
@@ -1091,7 +1091,7 @@
   people: [Vladimir Vasyutin, Viktor Savinykh, Alexander Volkov]
   categories: [human-spaceflight]
   threads: []
-  tier: 3
+  tier: 2
   why_it_matters: >-
     Two months into a long stay, commander Vladimir Vasyutin fell ill with an inflammation
     the station's medicine chest couldn't treat, and all three came home. It was a reminder
@@ -1118,7 +1118,7 @@
   people: [Rodolfo Neri Vela, Charles Walker, Jerry Ross, Mary Cleave, Brewster Shaw, Bryan O'Connor, Sherwood Spring]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     He flew to launch Mexico's second communications satellite, and asked for tortillas in his
     food supply. They make no crumbs to drift into equipment, and astronauts have eaten them
@@ -1144,7 +1144,7 @@
   people: [Franklin Chang-Díaz]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     He arrived in Connecticut from Costa Rica at 18 with $50 and no English, failed his first
     two terms of high school, and was turned down the first time he applied to NASA. He went
@@ -1198,7 +1198,7 @@
   people: [Francis R. Scobee, Michael J. Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis, Christa McAuliffe]
   categories: [loss]
   threads: [the-fallen, hard-truths]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed,
     and children watching in classrooms saw the shuttle carrying America's first teacher in
@@ -1239,7 +1239,7 @@
   people: [Richard Feynman, Donald Kutyna, Sally Ride, William Rogers]
   categories: [science]
   threads: [hard-truths]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     In a televised hearing, the physicist squeezed a sliver of the seal's rubber in a small
     clamp, chilled it in his glass of ice water, and showed that it no longer sprang back. His
@@ -1268,7 +1268,7 @@
   people: [Leonid Kizim, Vladimir Solovyov]
   categories: [first, human-spaceflight]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Its name means both "peace" and "world." Built up module by module over ten years, it
     outlived the country that launched it, hosted more than a hundred people from a dozen
@@ -1299,7 +1299,7 @@
   people: [Gerhard Schwehm]
   categories: [first, science]
   threads: [new-worlds, rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as
     pathfinders so Giotto could aim within 600 km of the nucleus. It found a black,
@@ -1332,7 +1332,7 @@
   people: [Joseph Farman, Brian Gardiner, Jonathan Shanklin, Susan Strahan]
   categories: [earth-observation]
   threads: [gifts-to-earth, looking-back-at-earth]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     British scientists measuring from the ground in Antarctica found the ozone layer
     thinning each spring, and NASA's satellite maps then showed the hole was as big as the
@@ -1370,7 +1370,7 @@
   people: [Roald Sagdeev]
   categories: [failure]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A command typed at a different control center lacked a single letter, and the
     spacecraft's computer read it as an order to switch off its thrusters. With its solar
@@ -1400,7 +1400,7 @@
   people: [Abdul Ahad Mohmand, Vladimir Lyakhov]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov
     spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet
@@ -1427,7 +1427,7 @@
   craft: Ofeq 1 (Shavit rocket)
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     It made Israel the eighth nation to reach orbit on its own rocket. Israel launches
     westward over the Mediterranean, against the Earth's spin, so its rockets never fly over
@@ -1551,7 +1551,7 @@
   people: [Ed Stone, Carl Sagan, Chuck Berry, Tom Spilker]
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Twelve years after launch, with its pictures taking four hours to reach home, it showed a
     deep-blue world with a great dark storm and a frozen moon, Triton, shooting geysers into

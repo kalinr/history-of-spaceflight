@@ -14,7 +14,7 @@
   craft: Space shuttle Endeavour (STS-99), Shuttle Radar Topography Mission
   categories: [science, earth-observation]
   threads: [gifts-to-earth, looking-back-at-earth]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of
     humanity lives. The elevation data, still publicly available, went into flood control, aircraft
@@ -41,7 +41,7 @@
   people: [Jeff Bezos]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     The Amazon founder set up a rocket company in Kent, Washington, with the goal of millions
     of people living and working in space. The public didn't learn it existed until 2003,
@@ -74,7 +74,7 @@
   people: [William Shepherd, Yuri Gidzenko, Sergei Krikalev]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Sergei Krikalev floated into the dark Zvezda module and switched on the lights, with Yuri
     Gidzenko and Bill Shepherd behind him. Since that day there has always been someone
@@ -111,7 +111,7 @@
   people: [Marsha Ivins, Robert Curbeam, Thomas Jones, Kenneth Cockrell, Mark Polansky]
   categories: [infrastructure, science]
   threads: [rivals-to-partners]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Destiny became the station's main American science lab and grew its living space by
     41%, the start of the ISS as a working research facility.
@@ -137,7 +137,7 @@
   people: [Robert Farquhar]
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     After a year circling Eros, the little orbiter was steered down to its surface at
     walking pace, and to everyone's amazement it kept talking. It was the first spacecraft
@@ -201,7 +201,7 @@
   people: [Dennis Tito, Talgat Musabayev, Yuri Baturin]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone, who-gets-to-go]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     A 60-year-old financier who had once been a JPL engineer paid Russia a reported
     $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a
@@ -234,7 +234,7 @@
   people: [Frank Culbertson, Vladimir Dezhurov, Mikhail Tyurin]
   categories: [earth-observation]
   threads: [looking-back-at-earth, hard-truths]
-  tier: 4
+  tier: 0
   why_it_matters: >-
     The only American off the planet on 9/11 grabbed a camera and filmed the plume over
     Manhattan as the station passed overhead. The next day he learned that the captain of
@@ -263,7 +263,7 @@
   people: [Elon Musk, Tom Mueller, Jim Cantrell]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     After Russian rocket makers raised their price on him, an internet millionaire decided
     he could build launchers for a fraction of the going rate. SpaceX went on to make
@@ -295,7 +295,7 @@
   people: [Mark Shuttleworth, Yuri Gidzenko, Roberto Vittori]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     The second space tourist, a 28-year-old South African internet entrepreneur, flew
     experiments designed by South African universities. Nelson Mandela called him the
@@ -323,7 +323,7 @@
   people: [John Herrington, Nicole Aunapu Mann]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     He carried the Chickasaw flag, a traditional flute and an eagle feather given to him by tribal
     elders, and made three spacewalks to help build the station. He wanted something with him that
@@ -354,7 +354,7 @@
   people: [Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon]
   categories: [loss, human-spaceflight]
   threads: [the-fallen, hard-truths]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing,
     and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband,
@@ -427,7 +427,7 @@
   people: [Yang Liwei]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
     Soviet Union and the United States as the only nations to launch people on their own.
@@ -462,7 +462,7 @@
   people: [Colin Pillinger, Michael Croon]
   categories: [failure, culture]
   threads: [new-worlds, hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went silent.
     Twelve years later a NASA orbiter found that it had landed after all, its solar panels
@@ -497,7 +497,7 @@
   people: [Sofi Collis, Steve Squyres]
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after
     agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009
@@ -529,7 +529,7 @@
   people: [Steve Squyres, John Callas]
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Spirit's twin rolled to a stop inside a small crater, an interplanetary hole in one, right
     beside bedrock that showed liquid water had once soaked the ground. It went on to drive
@@ -567,7 +567,7 @@
   people: [Carolyn Porco, Charles Elachi]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     After seven years in flight, Cassini rose through a gap between two of Saturn's rings,
     fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups
@@ -597,7 +597,7 @@
   people: [Mike Melvill, Brian Binnie, Burt Rutan, Paul Allen]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004,
     then did it twice in five days that autumn to win the $10 million prize. No government had
@@ -631,7 +631,7 @@
       org: Congress / FAA
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The Commercial Space Launch Amendments Act let companies fly paying passengers as long
     as they warned them in writing that the government had not certified the vehicle as safe.
@@ -663,7 +663,7 @@
   people: [Boris Smeds, Jean-Pierre Lebreton, John Zarnecki]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon,
     among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed
@@ -696,7 +696,7 @@
   craft: Deep Impact impactor and flyby spacecraft
   categories: [science, first]
   threads: [new-worlds]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flash, the
     first attempt to see beneath a comet's surface. The comet turned out to be a fluffy ball
@@ -792,7 +792,7 @@
   people: [Clyde Tombaugh, Alan Stern, Patricia Tombaugh]
   categories: [science, culture]
   threads: [new-worlds, dreamers]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to
     the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and
@@ -823,7 +823,7 @@
   people: [Peter Beck, Mark Rocket]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     A self-taught engineer from Invercargill who never went to university set out to launch
     small satellites cheaply. In 2009 Rocket Lab became the first private company in the
@@ -855,7 +855,7 @@
   people: [Robert Bigelow]
   categories: [infrastructure, first]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Robert Bigelow's company launched a one-third-scale module that expanded like a balloon
     once in orbit. Genesis II followed in 2007, and both kept working for over two years.
@@ -917,7 +917,7 @@
   people: [Anousheh Ansari, Mikhail Tyurin, Michael Lopez-Alegria]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored
     the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons.
@@ -948,7 +948,7 @@
   craft: Fengyun-1C weather satellite
   categories: [failure]
   threads: [hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The test shattered an old weather satellite at 850 km, high enough that thousands of
     fragments will circle Earth for decades, crossing the paths of working satellites and
@@ -1003,7 +1003,7 @@
   people: [Barbara Morgan, Christa McAuliffe]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, the-fallen]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after
     the disaster, and became NASA's first educator astronaut. In orbit she finally taught the
@@ -1031,7 +1031,7 @@
   people: [Sheikh Muszaphar Shukor]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises
     a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there
@@ -1060,7 +1060,7 @@
   craft: Long March 3A / Chang'e 1
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     China's first lunar orbiter mapped the whole Moon, the first step of a three-step plan to
     orbit, then land, then bring samples home.
@@ -1088,7 +1088,7 @@
   craft: Kaguya (SELENE)
   categories: [earth-observation, culture]
   threads: [looking-back-at-earth]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Thirty-nine years after Apollo 8's Earthrise, a Japanese lunar orbiter carrying an NHK
     television camera recorded the first high-definition video of Earth rising and setting
@@ -1115,7 +1115,7 @@
   people: [Hans Schlegel, Léopold Eyharts]
   categories: [infrastructure, science]
   threads: [rivals-to-partners]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Columbus gave Europe its own permanent research laboratory in orbit. A French astronaut,
     Léopold Eyharts, stayed aboard to bring it to life.
@@ -1144,7 +1144,7 @@
   people: [Takao Doi]
   categories: [infrastructure]
   threads: [rivals-to-partners]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     With Kibo's storage module in place, the station held pieces from the United States,
     Russia, Canada, Europe and Japan.
@@ -1172,7 +1172,7 @@
   people: [Paige Nickason, Garnette Sutherland]
   categories: [first, science]
   threads: [gifts-to-earth]
-  tier: 3
+  tier: 0
   why_it_matters: >-
     neuroArm, designed with the engineers behind the robot arms on the space shuttle and space station,
     can operate inside an MRI scanner. After 21-year-old Paige Nickason, it went on to help patients
@@ -1199,7 +1199,7 @@
   people: [Peter Smith]
   categories: [science]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench were gone
     four days later, turned straight to vapor. Salt couldn't do that; it had to be water ice.
@@ -1226,7 +1226,7 @@
   people: [Zhai Zhigang, Liu Boming, Jing Haipeng]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Wearing a Chinese-made suit, Zhai floated out of the orbital module for about 20 minutes
     and waved China's flag, making China the third country to carry out a spacewalk on its
@@ -1255,7 +1255,7 @@
   people: [Elon Musk, Gwynne Shotwell]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     After three failures and with almost no money left, SpaceX launched from a tiny island in
     the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would
@@ -1287,7 +1287,7 @@
   people: [Elon Musk, Bill Gerstenmaier]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had
     never flown, and a second contract from Orbital Sciences. It saved SpaceX.
@@ -1317,7 +1317,7 @@
   craft: Safir-2 / Omid
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Timed for the 30th anniversary of the Islamic revolution, it made Iran one of the few countries able
     to reach orbit on its own rocket. Western governments warned that the same technology could carry
@@ -1342,7 +1342,7 @@
   craft: Iridium 33 and Cosmos 2251
   categories: [failure]
   threads: [hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A working American communications satellite and a dead Russian one met at about 11.6 km
     a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how
@@ -1396,7 +1396,7 @@
   people: [Mike Massimino, Michael Good, John Grunsfeld, Andrew Feustel, Megan McArthur]
   categories: [human-spaceflight, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     In five spacewalks the crew installed a new camera, repaired two instruments never meant
     to be fixed in space, and took out the corrective optics added in 1993. Hubble was still
@@ -1430,7 +1430,7 @@
   people: [Michael Barratt, Koichi Wakata, Gennady Padalka, Don Pettit]
   categories: [science]
   threads: [gifts-to-earth]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The station's new system boiled and filtered urine, sweat and breath into drinking water,
     so a crew could live far from Earth without shipping up all its water. The technology
@@ -1459,7 +1459,7 @@
   people: [Carle Pieters, G. Madhavan Nair]
   categories: [science, first]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     A NASA instrument riding on India's first Moon mission found traces of water and hydroxyl
     bound into the lunar soil, after a search lasting 40 years. That water could one day help

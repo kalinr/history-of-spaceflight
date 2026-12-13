@@ -119,3 +119,11 @@ Running log of the prompts that set direction for this project, newest last.
 > Excellent, but I think I made one mistake which is that i probably won't be using 2 and 3 much since tweets, text, web and PDF will likely have the same set of items.
 > I updated a couple of them already, but can you just change all 3s to 4s?
 > Also, can you change all 5s to 6s since the book and video will likely have the same or close to the same set.
+
+---
+
+## 2026-12-13: Tiers applied; images next
+
+> Okay, awesome. I've gone through and updated Tiers for a lot of them. I'm sure I'll fiddle with those later. Now, how does this timeline review page work? do you now need to save my changes to the repo?
+>
+> next step is, I think, having you start to search for images, starting with all the items marked 6. Do you have any advice for that step?

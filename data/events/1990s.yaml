@@ -11,7 +11,7 @@
   craft: Hiten (MUSES-A) and Hagoromo
   categories: [first]
   threads: [opening-space-to-everyone, new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The first lunar probe from any country since 1976, Hiten swung past the Moon again and
     again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed
@@ -42,7 +42,7 @@
   people: [Carl Sagan, Candice Hansen]
   categories: [earth-observation, culture]
   threads: [looking-back-at-earth, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl
     Sagan, who had pushed for the picture for years, turned it into one of the most quoted
@@ -82,7 +82,7 @@
   people: [Loren Shriver, Charles Bolden, Bruce McCandless II, Steven Hawley, Kathryn Sullivan]
   categories: [science, failure]
   threads: [hard-truths, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Discovery's crew set a telescope the size of a school bus above the blur of Earth's air.
     Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and
@@ -117,7 +117,7 @@
   craft: Magellan
   categories: [science]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan
     imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also
@@ -182,7 +182,7 @@
   people: [Carl Sagan]
   categories: [science, idea]
   threads: [looking-back-at-earth]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, methane that
     shouldn't last without something making it, a green pigment covering the land and radio
@@ -209,7 +209,7 @@
   people: [Helen Sharman, Anatoly Artsebarsky, Sergei Krikalev]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     She heard "Astronaut wanted. No experience necessary" on her car radio and was chosen from
     about 13,000 applicants. When the private British funding fell through, a Soviet-owned
@@ -243,7 +243,7 @@
   people: [Sergei Krikalev]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners, hard-truths]
-  tier: 5
+  tier: 4
   why_it_matters: >-
     He launched as a Soviet citizen in May 1991 and agreed to stay on when his relief flight
     was cut. While he circled Earth, the Soviet Union broke up, his hometown of Leningrad
@@ -315,7 +315,7 @@
   people: [Mae Jemison, Mamoru Mohri, Jan Davis, Mark Lee]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, dreamers]
-  tier: 5
+  tier: 4
   why_it_matters: >-
     A physician and engineer who had applied after the Challenger disaster, Jemison opened her
     shifts aboard Endeavour with Uhura's line from Star Trek: "Hailing frequencies open."
@@ -348,7 +348,7 @@
   people: [Gennady Alferenko]
   categories: [culture, first]
   threads: [rivals-to-partners, opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     A year after the Soviet Union fell, a Russian citizens' foundation paid for a spy-satellite
     capsule to circle Earth for a week loaded with gifts and messages for Americans. It was
@@ -385,7 +385,7 @@
   people: [Ellen Ochoa]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     An engineer and co-inventor on optics patents, she flew on Discovery to study how the
     Sun's energy affects Earth's ozone layer. She later ran the Johnson Space Center.
@@ -413,7 +413,7 @@
   people: [Richard Covey, Kenneth Bowersox, Kathryn Thornton, Claude Nicollier, Jeffrey Hoffman, Story Musgrave, Thomas Akers]
   categories: [human-spaceflight, science, turning-point]
   threads: [machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like
     a pair of glasses, and a new main camera. The first sharp images turned a national joke
@@ -450,7 +450,7 @@
   people: [Carolyn Shoemaker, Eugene Shoemaker, David Levy, Heidi Hammel]
   categories: [science, turning-point]
   threads: [new-worlds, gifts-to-earth]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Over six days, 21 fragments of Comet Shoemaker–Levy 9 plunged into Jupiter while the
     newly repaired Hubble and the Galileo spacecraft watched. Seeing a planet get hit made
@@ -552,7 +552,7 @@
   people: [Robert Gibson, Vladimir Dezhurov, Norman Thagard]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dezhurov shook
     hands in the hatch. For the first time ten people were aboard one spacecraft, and the
@@ -585,7 +585,7 @@
   people: [Michel Mayor, Didier Queloz]
   categories: [science, first]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Michel Mayor and his student Didier Queloz found a giant planet whipping around the star
     51 Pegasi every four days, closer than any theory said a planet like that could be. Thousands
@@ -646,7 +646,7 @@
   people: [Robert Williams]
   categories: [science]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length,
     Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions
@@ -709,7 +709,7 @@
   people: [Peter Diamandis, Erik Lindbergh]
   categories: [policy, idea]
   threads: [opening-space-to-everyone, dreamers]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Modeled on the prize Charles Lindbergh won for flying the Atlantic, the X Prize was
     announced under the Gateway Arch in St. Louis for the first private team to reach space
@@ -740,7 +740,7 @@
   craft: Ariane 5 (Flight 501) carrying four Cluster satellites
   categories: [failure]
   threads: [hard-truths]
-  tier: 4
+  tier: 0
   why_it_matters: >-
     Guidance code borrowed from Ariane 4 tried to fit a number from the faster new rocket into
     a 16-bit space, crashed, and fed nonsense to the steering. The lesson every software
@@ -771,7 +771,7 @@
   people: [David McKay, Everett Gibson, Kathie Thomas-Keprta, Richard Zare, Roberta Score]
   categories: [science]
   threads: [new-worlds]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock
     that might have been left by bacteria. Most scientists came to doubt it, but the claim
@@ -806,7 +806,7 @@
   people: [Shannon Lucid, Yuri Onufriyenko, Yury Usachev]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, rivals-to-partners]
-  tier: 4
+  tier: 2
   why_it_matters: >-
     A biochemist, she spent 188 days in space, the longest of any American or any woman at the
     time, and walked off the shuttle on her own legs. Every Sunday she shared Jell-O with her
@@ -838,7 +838,7 @@
   people: [Valery Korzun, Jerry Linenger]
   categories: [human-spaceflight]
   threads: [hard-truths, rivals-to-partners]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     An oxygen-generating canister burst into flame with six people aboard, filling the station
     with smoke and cutting off the way to one of the two Soyuz escape ships.
@@ -863,7 +863,7 @@
   people: [Gene Roddenberry, Timothy Leary, Gerard K. O'Neill, Krafft Ehricke]
   categories: [culture, first]
   threads: [dreamers]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized capsules,
     each holding a quarter-ounce of ashes. They circled Earth for five years before burning
@@ -924,7 +924,7 @@
   people: [Valerie Ambroise]
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little
     six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi,
@@ -960,7 +960,7 @@
   craft: Cassini–Huygens on a Titan IVB/Centaur
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The American, European and Italian mission would orbit Saturn for 13 years and land a
     probe on its moon Titan. Aboard was a disc of signatures sent by people in 81 countries.
@@ -990,7 +990,7 @@
   people: [Kalpana Chawla]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     An aerospace engineer and pilot from Karnal who came to the US for graduate school, she
     ran Columbia's robotic arm. She died aboard Columbia on its final flight in 2003.
@@ -1014,7 +1014,7 @@
   craft: SOHO
   categories: [science]
   threads: [machines-that-outlived-their-missions]
-  tier: 3
+  tier: 2
   why_it_matters: >-
     A chain of operator mistakes sent the observatory spinning out of control, until the giant
     Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen
@@ -1046,7 +1046,7 @@
   people: [John Glenn, Scott Carpenter, Pedro Duque, Chiaki Mukai]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 4
   why_it_matters: >-
     Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery
     as a test subject for research on aging, then the oldest person ever to fly in space.
@@ -1075,7 +1075,7 @@
   craft: Proton / Zarya (Functional Cargo Block)
   categories: [infrastructure, turning-point]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A Russian Proton rocket lifted the first module of a station built by the two old rivals
     together. President Reagan had proposed an American station in 1984; President Clinton
@@ -1130,7 +1130,7 @@
   people: [David Anderson, Dan Werthimer, Eric Korpela]
   categories: [culture, science, idea]
   threads: [dreamers, opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A free screensaver sifted radio data from the Arecibo telescope whenever a computer sat
     idle. The team hoped for 50,000 volunteers and had a million within months; more than
@@ -1163,7 +1163,7 @@
   people: [Eileen Collins, Jeffrey Ashby, Steven Hawley, Catherine Coleman, Michel Tognini]
   categories: [first, science, human-spaceflight]
   threads: [who-gets-to-go, machines-that-outlived-their-missions]
-  tier: 5
+  tier: 4
   why_it_matters: >-
     Columbia carried the heaviest payload any shuttle ever launched: Chandra, an X-ray
     telescope named for astrophysicist Subrahmanyan Chandrasekhar. Built for five years, it
@@ -1234,7 +1234,7 @@
   craft: Mars Climate Orbiter
   categories: [failure]
   threads: [hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Ground software reported thruster force in English units while the navigators assumed
     metric, so small errors piled up for months and the spacecraft flew far too low into the
@@ -1268,7 +1268,7 @@
   craft: Long March 2F / Shenzhou 1
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Seven years after China approved a three-step plan to fly people, build a space lab and
     then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in

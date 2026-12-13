@@ -10,7 +10,7 @@
   craft: Pioneer 5
   categories: [science]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A 95-pound probe went into orbit around the Sun between Earth and Venus, made the first
     map of the faint magnetic field stretching between the planets, and called home from a
@@ -32,7 +32,7 @@
   craft: TIROS-1
   categories: [first, earth-observation]
   threads: [gifts-to-earth, looking-back-at-earth]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     The first weather satellite sent back television pictures of clouds and the spiral
     shapes of great storms. That was the beginning of the forecasts that now give people
@@ -55,7 +55,7 @@
   people: [William Guier, George Weiffenbach, Frank McClure, Richard Kershner]
   categories: [first]
   threads: [gifts-to-earth]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Two scientists listening to Sputnik's beeps out of curiosity realized they could work out
     its orbit from the shift in pitch. A colleague turned the idea around: if you knew the
@@ -87,7 +87,7 @@
   people: [Harold Mitchell, Charles Mathison, Dwight Eisenhower]
   categories: [first, earth-observation]
   threads: [hard-truths]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Hidden behind a cover story about science, America's first spy satellite photographed more
     of the Soviet Union in one mission than every U-2 flight combined. It showed the Soviets were
@@ -118,7 +118,7 @@
   craft: Echo 1
   categories: [communications]
   threads: [gifts-to-earth]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A silvery Mylar balloon as wide as a ten-story building is tall reflected phone calls
     and radio signals from one side of the country to the other, and people could step
@@ -146,7 +146,7 @@
   people: [Belka, Strelka]
   categories: [first, animals]
   threads: [animals-who-went-first]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
     day in a prototype of the capsule Gagarin would fly, and they came home alive. A puppy
@@ -170,7 +170,7 @@
   people: [Mitrofan Nedelin]
   categories: [loss]
   threads: [the-fallen, hard-truths]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Rushing to launch a new missile in time for a national holiday, about 250 people kept
     working around a fully fueled rocket until it fired on the pad. Families of the dead
@@ -224,7 +224,7 @@
   people: [Hector]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara
     and was recovered in good health. Later that year France founded its space agency,
@@ -279,7 +279,7 @@
   people: [Yuri Gagarin, Sergei Korolev, Gherman Titov]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A 27-year-old pilot became the first person to leave the Earth, circling it once in
     108 minutes. He came down by parachute into a farm field, where he told a frightened
@@ -318,7 +318,7 @@
   people: [Alan Shepard, Katherine Johnson]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a
     human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
@@ -341,7 +341,7 @@
   people: [John F. Kennedy, Lyndon B. Johnson, Wernher von Braun]
   categories: [policy]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     America's entire experience of human spaceflight was one 15-minute hop, and a president
     bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled
@@ -370,7 +370,7 @@
   people: [Gus Grissom]
   categories: [human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The flight went perfectly; the ending nearly didn't. Minutes after splashdown the
     capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
@@ -417,7 +417,7 @@
   people: [Enos]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     When a lever broke, it shocked him dozens of times even for right answers, and he kept doing
     the task exactly as trained. He died of dysentery a year later, and no one knows what became
@@ -443,7 +443,7 @@
   people: [Lance Ginner]
   categories: [first, communications]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Ham radio operators built it in their basements and garages for less than $70 and hitched a
     ride on an Air Force rocket. More than 570 listeners in 28 countries reported hearing it.
@@ -473,7 +473,7 @@
   people: [John Glenn, Katherine Johnson]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Before he would fly, Glenn asked for one person to check the computer's math by hand:
     Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he
@@ -500,7 +500,7 @@
   craft: OSO-1
   categories: [science]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Above the atmosphere that shields us, a spinning satellite measured the ultraviolet,
     X-rays and gamma rays pouring off our star, the start of watching the Sun's storms
@@ -522,7 +522,7 @@
   people: [Ken Pounds, Harold Macmillan]
   categories: [first, science]
   threads: [hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth
     space with radiation and wrecked its power supply. Several other satellites were damaged too,
@@ -552,7 +552,7 @@
   craft: Telstar 1
   categories: [first, communications]
   threads: [gifts-to-earth, opening-space-to-everyone]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Hours after launch, live pictures of an American flag flickered onto screens in France.
     For the first time, people could watch events on another continent as they happened.
@@ -578,7 +578,7 @@
   people: [Jerrie Cobb, Jane Hart, Wally Funk, John Glenn, Scott Carpenter]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, hard-truths]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required
     military jet test pilots, a job closed to women. It would be 16 more years before NASA
@@ -608,7 +608,7 @@
   people: [John F. Kennedy]
   categories: [policy, communications]
   threads: [gifts-to-earth, opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The law committed the United States to a global satellite network and created a company
     to run it, an early step toward space as a place of business and toward the satellites
@@ -629,7 +629,7 @@
   people: [John F. Kennedy]
   categories: [policy]
   threads: [dreamers]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it
     was hard. He also asked whether space would become a sea of peace or a new theater of
@@ -659,7 +659,7 @@
   people: [John Chapman]
   categories: [first, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     A team with no experience building spacecraft made one designed to last a year. It
     worked for ten, mapping the electrified upper air that carries long-distance radio.
@@ -681,7 +681,7 @@
   people: [Carl Sagan]
   categories: [first]
   threads: [new-worlds]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, confirming
     a young Carl Sagan's prediction of a runaway greenhouse effect.
@@ -701,7 +701,7 @@
   people: [Valentina Tereshkova]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more
     time in orbit than every American astronaut before her combined. No other woman would
@@ -766,7 +766,7 @@
   people: [Félicette]
   categories: [animals]
   threads: [animals-who-went-first, hard-truths]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
     she was put down for an autopsy that, scientists later admitted, taught them nothing
@@ -793,7 +793,7 @@
   people: [Dick Wallace]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures
     up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were
@@ -821,7 +821,7 @@
   craft: Syncom 3
   categories: [first, communications]
   threads: [gifts-to-earth]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the
     opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much
@@ -863,7 +863,7 @@
   people: [Theodore Freeman, Jim Lovell, Pete Conrad]
   categories: [loss]
   threads: [the-fallen]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A snow goose shattered his canopy as he came in to land near Houston, and both engines died.
     He steered away from buildings and ejected, too low for his parachute to open.
@@ -892,7 +892,7 @@
   people: [Alexei Leonov, Pavel Belyayev]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't
     get back inside, so without telling the ground he bled off its air to squeeze through
@@ -918,7 +918,7 @@
   people: [Gus Grissom, John Young, Wally Schirra]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     By firing thrusters to reshape their orbit, Grissom and Young proved a spacecraft could be
     steered, the skill every rendezvous and Moon landing would need. It was the last flight run
@@ -946,7 +946,7 @@
   craft: Early Bird (Intelsat I)
   categories: [first, communications]
   threads: [gifts-to-earth, opening-space-to-everyone]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Global satellite communication stopped being an experiment and became a service. By the
     end of the year it had carried 80 hours of television between continents.
@@ -987,7 +987,7 @@
   craft: Mariner 4
   categories: [first]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Too impatient to wait for the computers, JPL engineers colored the first image by hand
     from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert,
@@ -1073,7 +1073,7 @@
   craft: Luna 9
   categories: [first]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     The first pictures from the surface of another world reached the West through a British
     radio telescope and a fax machine borrowed from a newspaper, which printed them before
@@ -1101,7 +1101,7 @@
   people: [Veterok, Ugolyok]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     They came home thin, exhausted and losing clumps of fur to radiation, then fully
     recovered and later had healthy puppies. It's still the longest any dog has spent in
@@ -1194,7 +1194,7 @@
   craft: Luna 10
   categories: [first]
   threads: [new-worlds]
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Eight and a half years after Sputnik, people had built a moon for the Moon: the first
     machine to circle another world.
@@ -1213,7 +1213,7 @@
   craft: Surveyor 1
   categories: [first]
   threads: [new-worlds]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Four months after Luna 9, an American robot set down gently too and began scouting the
     ground that astronauts would walk on.
@@ -1256,7 +1256,7 @@
   people: [Gene Roddenberry, Nichelle Nichols]
   categories: [culture]
   threads: [dreamers, who-gets-to-go]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an
     Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A
@@ -1303,7 +1303,7 @@
   people: [Gus Grissom, Ed White, Roger Chaffee]
   categories: [loss]
   threads: [the-fallen]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds,
     and the inner hatch opened inward against the pressure. Every Apollo after them flew
@@ -1326,7 +1326,7 @@
   people: [Vladimir Komarov]
   categories: [loss]
   threads: [the-fallen, hard-truths]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     His new spacecraft failed in orbit, and on the way home its parachutes tangled and never
     opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
@@ -1347,7 +1347,7 @@
   people: [Clifton C. Williams, Alan Bean, Pete Conrad, Richard Gordon, Beth Williams]
   categories: [loss]
   threads: [the-fallen]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A mechanical failure brought down his T-38 near Tallahassee while he was flying to visit his
     parents. Two years later the Apollo 12 crew put a fourth star on their patch for him and left
@@ -1401,7 +1401,7 @@
   craft: Saturn V (uncrewed)
   categories: [first]
   threads: []
-  tier: 4
+  tier: 6
   why_it_matters: >-
     NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and
     it worked. The launch was one of the loudest sounds people have ever made, and it rattled
@@ -1484,7 +1484,7 @@
   people: [Bryan Rofe, John Carver]
   categories: [first, science]
   threads: [opening-space-to-everyone]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A small team designed, built and launched it in just eleven months on a spare American rocket,
     making Australia one of the first nations to launch a satellite from its own soil. Then the
@@ -1539,7 +1539,7 @@
   craft: Lunar Module 1 (uncrewed)
   categories: [first]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The spidery craft that would land on the Moon flew for the first time, with no one
     aboard. Despite a glitch, NASA decided the next one would carry people.
@@ -1556,7 +1556,7 @@
   people: [Yuri Gagarin, Vladimir Seryogin]
   categories: [loss]
   threads: [the-fallen]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The first human in space died at 34, with his instructor Vladimir Seryogin, in bad
     weather on a routine flight. Crews still visit his resting place in the Kremlin wall
@@ -1602,7 +1602,7 @@
   people: [Wally Schirra, Donn Eisele, Walter Cunningham]
   categories: [human-spaceflight]
   threads: []
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew
     sent the first live television of Americans in space.
@@ -1626,7 +1626,7 @@
   people: [Frank Borman, Jim Lovell, Bill Anders]
   categories: [first, human-spaceflight]
   threads: [looking-back-at-earth]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Three men went to study the Moon and found themselves photographing home: a small blue
     Earth rising over a dead gray horizon. That picture is credited with helping spark the
@@ -1651,7 +1651,7 @@
   people: [Vladimir Shatalov, Boris Volynov, Aleksei Yeliseyev, Yevgeny Khrunov]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov,
     left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
@@ -1679,7 +1679,7 @@
   craft: N1
   categories: [failure]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out,
     and it crashed about a minute after liftoff.
@@ -1702,7 +1702,7 @@
   people: [Thomas Stafford, John Young, Eugene Cernan, Charlie Duke]
   categories: [human-spaceflight]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Stafford and Cernan flew everything but the touchdown, dropping to 47,400 feet over the site
     picked for Apollo 11. Coming home, the three became the fastest humans ever, at 24,791 miles an hour.
@@ -1758,7 +1758,7 @@
   people: [Neil Armstrong, Buzz Aldrin, Michael Collins]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a field of
     boulders and set Eagle down. Hours later more than half a billion people watched him step
@@ -1790,7 +1790,7 @@
   people: [Pete Conrad, Richard Gordon, Alan Bean, John Aaron]
   categories: [human-spaceflight]
   threads: []
-  tier: 3
+  tier: 6
   why_it_matters: >-
     Lightning knocked out its electronics on the way up, until a young flight controller,
     John Aaron, remembered an obscure switch. Five days later the crew landed within walking
@@ -1816,7 +1816,7 @@
   people: [Juan, Aldo Zeoli]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and
     came back safe. Argentina became the fourth country to launch a living creature and

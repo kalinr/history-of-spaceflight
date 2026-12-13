@@ -16,7 +16,7 @@
   - [x] Era 8: 2010–2019 *(added 2026-12-12: 33 events)*
   - [x] Era 9: 2020–2026 *(added 2026-12-12: 43 events through 12 Dec 2026; everything after mid-2026 researched fresh)*
   - [x] Output selection: tiers 0–6 that nest by output, rare per-output exceptions, `data/outputs.yaml`, `scripts/selection.py` *(2026-12-12; simplified to 0–6 tiers 2026-12-13)*
-  - [ ] Editorial review: Kalin sets every event's tier in the review sheet (see "Working efficiently"), then Claude applies them to the YAML
+  - [x] Editorial review, first pass: Kalin set tiers in the review sheet, applied 2026-12-13 (154 at 6, 174 at 4, 31 at 2, 8 at 0). He'll keep adjusting; re-apply the sheet after each round.
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page

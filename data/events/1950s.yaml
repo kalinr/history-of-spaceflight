@@ -9,7 +9,7 @@
   craft: Bumper 8 (V-2 with WAC Corporal upper stage)
   categories: [infrastructure]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     On a remote stretch of Florida coast with a single new launch pad, the place that
     would one day send people to the Moon fired its first rocket.
@@ -30,7 +30,7 @@
   craft: V-2
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     A camera watched a mouse during its flight so scientists could see how a living animal
     handled weightlessness. It did not survive the landing.
@@ -52,7 +52,7 @@
   people: [Dezik, Tsygan, Sergei Korolev, Vladimir Yazdovsky]
   categories: [first, animals]
   threads: [animals-who-went-first]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
     home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist
@@ -82,7 +82,7 @@
   people: [Walt Disney, Ward Kimball, Wernher von Braun, Willy Ley, Heinz Haber]
   categories: [culture]
   threads: [dreamers]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Before any satellite had flown, a Disney TV special mixed animation with real
     engineering to show how humans might travel to space. It helped turn science fiction
@@ -111,7 +111,7 @@
   people: [Sergei Korolev]
   categories: [first]
   threads: [machines-that-outlived-their-missions]
-  tier: 4
+  tier: 0
   why_it_matters: >-
     Built to throw a nuclear warhead across the world, Sergei Korolev's R-7 instead became
     humanity's ride to orbit. It launched Sputnik and Yuri Gagarin, and its descendants
@@ -138,7 +138,7 @@
   people: [Sergei Korolev]
   categories: [first]
   threads: [rivals-to-partners]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     A polished metal ball about two feet across, beeping as it crossed the sky every hour
     and a half, told anyone on Earth with a radio that the space age had begun. It also
@@ -168,7 +168,7 @@
   people: [Laika]
   categories: [first, animals, loss]
   threads: [animals-who-went-first, hard-truths]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
     to bring her home. She died of overheating within hours, a truth that stayed hidden
@@ -199,7 +199,7 @@
   craft: Vanguard TV3
   categories: [failure]
   threads: []
-  tier: 3
+  tier: 4
   why_it_matters: >-
     The first American answer to Sputnik rose about four feet, fell back and exploded.
     Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try
@@ -225,7 +225,7 @@
   people: [James Van Allen, William Pickering, Wernher von Braun]
   categories: [first, science]
   threads: []
-  tier: 5
+  tier: 6
   why_it_matters: >-
     America's first satellite carried a simple radiation counter, and it found something
     nobody expected: belts of charged particles trapped around the Earth by its magnetic
@@ -254,7 +254,7 @@
   craft: Vanguard 1
   categories: [first, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     A six-inch sphere covered in solar cells is still circling the Earth more than 65 years
     later, the oldest human-made object in orbit. Along the way it showed that our planet
@@ -280,7 +280,7 @@
   people: [Dwight D. Eisenhower, Lyndon B. Johnson, T. Keith Glennan, Eilene Galloway]
   categories: [policy]
   threads: []
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Instead of handing space to the military, the United States built a civilian agency
     for exploration and peaceful research, open about its work in a way its rival was not.
@@ -309,7 +309,7 @@
   people: [Gordo]
   categories: [animals, loss]
   threads: [animals-who-went-first]
-  tier: 3
+  tier: 4
   why_it_matters: >-
     Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his
     heartbeat and breathing, radioed down during the flight, told doctors that a person
@@ -331,7 +331,7 @@
   people: [Dwight D. Eisenhower]
   categories: [first, communications]
   threads: [gifts-to-earth]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     The world's first communications satellite played a recorded message from President
     Eisenhower, so the first human voice ever to come down from orbit carried a wish for
@@ -359,7 +359,7 @@
   craft: Luna 1 ("Soviet Space Rocket")
   categories: [first]
   threads: [new-worlds]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the
     first human-made object to break free of Earth's gravity and the first to orbit the Sun.
@@ -380,7 +380,7 @@
   people: [Scott Carpenter, Gordon Cooper, John Glenn, Gus Grissom, Wally Schirra, Alan Shepard, Deke Slayton]
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 6
   why_it_matters: >-
     Seven test pilots became national heroes before any of them had flown, giving the
     public human faces to cheer for. Asked whether they expected to come back, every one
@@ -460,7 +460,7 @@
   craft: Luna 2
   categories: [first]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     Less than two years after the first satellite, something made by human hands touched
     another world for the first time, when the probe Luna 2 crashed into the Moon.
@@ -482,7 +482,7 @@
   craft: Luna 3
   categories: [first]
   threads: [new-worlds]
-  tier: 5
+  tier: 6
   why_it_matters: >-
     For all of human history, people had seen only one face of the Moon. Luna 3 looped
     behind it and sent home grainy pictures of the hidden side, a rugged landscape
