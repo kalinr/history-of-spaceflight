@@ -90,7 +90,7 @@ media:
     where: NASA Images search "Apollo 8 crew suit-up"; Commons category for the mission
 ```
 
-**License policy:** the repo is CC0, so prefer images that anyone can reuse for anything: public domain, CC0, CC BY, CC BY-SA. Record NC, ND and restricted images honestly, and use them only when nothing else exists (see PLAN, Phase 2).
+**License policy:** any license that fits Kalin's non-commercial use is fine, NC included; pick the best image, not the freest. Record each license exactly, so a build (or a fork) can filter by it. `restricted` (all rights reserved) images need permission before use; note who holds the rights. See PLAN, Phase 2.
 
 **People photos:** Claude doesn't download or link photos of identifiable people. It writes a `wanted` entry instead (what to look for, and where), and Kalin fills in `url`, `credit`, `license` and size.
 

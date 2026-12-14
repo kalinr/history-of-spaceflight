@@ -137,3 +137,13 @@ Running log of the prompts that set direction for this project, newest last.
 > Should I do image searching in another chat?
 > No, I don't intend to monetize this at all. Even the print book I could sell at cost.
 > I also want this to be all open source so anyone is free to fork this repo and do whatever they want with it. We should update the repo to reflect that.
+
+---
+
+## 2026-12-13: Use any image license
+
+> Oh, are you saying my access to images is lessened because I'm allowing people to fork it and use it commercially? If I changed that could I legally use more photos?
+
+(After the answer that the repo license doesn't change what any image's own license allows:)
+
+> Okay awesome, yeah so we don't need to avoid anything.
