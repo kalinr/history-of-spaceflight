@@ -25,7 +25,9 @@ The spec maps event ids to the candidates Claude picked, with only what needs ju
         where: NASA Images, search "Apollo 8 crew" (public domain)
 
 Each listed event's whole `media` list is replaced, so a spec is the full candidate list
-for its events. `selected` starts false; the review sheet sets it (media_review.py).
+for its events, unless --append is given: then the spec's items are added to the event's
+media (an item with the same ref is replaced). `selected` starts false unless the spec
+says otherwise; the review page sets it (media_review.py).
 Spec files are scratch: the YAML in data/events is the record.
 """
 
@@ -77,10 +79,18 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("spec")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--append", action="store_true", help="add to each event's media instead of replacing it")
     a = ap.parse_args()
     spec = yaml.safe_load(open(a.spec, encoding="utf-8"))
     resolved = resolve(spec)
     files = {p: p.read_text(encoding="utf-8") for p in DATA.glob("*.yaml")}
+    if a.append:
+        current = {e["id"]: e.get("media") or [] for p in DATA.glob("*.yaml")
+                   for e in (yaml.safe_load(p.read_text(encoding="utf-8")) or [])}
+        for event_id, rows in resolved.items():
+            new = {r["ref"]: r for r in rows}
+            kept = [new.pop(m["ref"]) if m["ref"] in new else m for m in current.get(event_id, [])]
+            resolved[event_id] = kept + list(new.values())
     for event_id, rows in resolved.items():
         path = next((p for p, t in files.items() if f"\n- id: {event_id}\n" in "\n" + t), None)
         if path is None:

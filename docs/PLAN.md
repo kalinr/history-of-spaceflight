@@ -24,7 +24,7 @@
   - [ ] Kalin finds the 5 picked wanted shots (Mercury 13 at STS-63, the hearing record page, McAuliffe in training, Yang in orbit, Musk)
   - [x] **Workflow changed to browse-first** *(Kalin, 2026-12-14)*: instead of Claude proposing candidates, Claude builds an **image map** (links into the collections for each event, checked where possible, with licenses) and Kalin browses and pastes back links he likes. Claude records credit, license and size, flags anything that needs permission, and still finds hardware and place shots itself. Collections and per-event queries live in `data/media-sources.yaml`; `scripts/image_map.py` builds the page data.
   - [x] Image map for the 1950s and 60s: 43 tier 6 events, 129 links (https://claude.ai/artifact/JyotLsT7aPbhxkGbLmh1pF, private to Kalin; slug 9199e702-774c-471b-a2a4-c4e57c249d94; links save in its `finds` collection) *(2026-12-14)*
-  - [ ] Record Kalin's pasted links from the map as media items
+  - [ ] Record Kalin's pasted links from the map as media items *(first 3 events recorded 2026-12-14: Dezik and Tsygan, Disney's Man in Space, Sputnik 1; `media_add.py --append`)*
   - [ ] Image maps for the other eras
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -105,6 +105,7 @@ Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully 
   - Smithsonian Open Access
   - Roscosmos and Soviet-era archives (often restricted, so harder)
   - SpaceX and other companies (check per image)
+  - **Pinterest and other repost sites are not sources** *(2026-12-14)*: they hold copies with no license of their own. Trace a find there to its original (the pin's source link, or a reverse image search such as Google Lens or TinEye) and record the original's license.
 - Flag the events where good people photos are scarce, so Kalin can decide how to handle them.
 
 ## Phase 3: Web experience

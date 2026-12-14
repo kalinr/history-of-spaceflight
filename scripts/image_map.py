@@ -21,6 +21,7 @@ import argparse
 import json
 import sys
 import urllib.parse
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -68,12 +69,9 @@ def build(years, tier, ids):
             if key not in q:
                 continue
             term, src, count = q[key], sources[key], None
-            extra_params = ""
+            y0, y1 = q.get("nasa_years", (None, None))
             if key == "nasa":
-                y0, y1 = q.get("nasa_years", (None, None))
                 count, _ = nasa_search(term, page_size=1, year_start=y0, year_end=y1)
-                if y0:
-                    extra_params = f"&yearStart={y0}&yearEnd={y1}"
                 if not count:
                     print(f"  {ev['id']}: no NASA hits for {term!r}, dropped", file=sys.stderr)
                     continue
@@ -91,7 +89,8 @@ def build(years, tier, ids):
                    else urllib.parse.quote_plus(term) if key in ("commons", "rian", "newsreels", "loc")
                    else urllib.parse.quote(term))
             links.append({"source": key, "label": src["name"], "detail": term,
-                          "url": src["url"].replace("{q}", enc) + extra_params, "count": count,
+                          "url": src["url"].replace("{q}", enc).replace("{y0}", str(y0 or 1920))
+                                 .replace("{y1}", str(y1 or date.today().year)), "count": count,
                           "subcats": subcats,
                           "license": src["license"], "free": bool(src.get("free"))})
         for x in q.get("extra", []):

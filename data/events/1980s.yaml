@@ -1355,7 +1355,7 @@
       type: image
       subject: people
       wanted: Christa McAuliffe in training, weightless on the KC-135 or at work in class
-      where: "NASA Images, search \"McAuliffe\" (NASA, public domain): https://images.nasa.gov/search?q=McAuliffe"
+      where: "NASA Images, search \"McAuliffe\" (NASA, public domain): https://images.nasa.gov/search?q=McAuliffe&page=1&media=image,video,audio&yearStart=1920&yearEnd=2026"
       selected: true
     - ref: wanted:mission-control
       type: image

@@ -727,7 +727,7 @@
       type: image
       subject: people
       wanted: Seven of the women at the February 1995 launch where Eileen Collins became the first woman to pilot a shuttle
-      where: "NASA Images, search \"Jerrie Cobb\" (NASA, public domain): https://images.nasa.gov/search?q=Jerrie%20Cobb"
+      where: "NASA Images, search \"Jerrie Cobb\" (NASA, public domain): https://images.nasa.gov/search?q=Jerrie%20Cobb&page=1&media=image,video,audio&yearStart=1920&yearEnd=2026"
       hero: true
       selected: true
     - ref: wanted:mercury13-2019

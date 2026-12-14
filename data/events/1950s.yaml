@@ -72,6 +72,33 @@
     The Soviet team chose small female dogs, thinking they would be calmer than monkeys.
     NASA's history says Korolev was devastated by the loss of Dezik and Lisa. Tsygan
     ("Gypsy") was adopted by physicist Anatoli Blagonravov.
+  media:
+    - ref: commons:Russian space dog box.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/64/Russian_space_dog_box.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Russian_space_dog_box.jpg
+      credit: Bricktop (Wikimedia Commons)
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-3.0-migrated, GFDL"
+      width: 637
+      height: 800
+      caption: A box for carrying Soviet space dogs, shown at the 2002 exhibition "Russia in Space".
+      note: Kalin's pick from the image map. Small (637×800), so web and PDF only.
+      selected: true
+    - ref: commons:Cigan dog in Moscow streets.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Cigan_dog_in_Moscow_streets.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Cigan_dog_in_Moscow_streets.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1600
+      height: 2104
+      caption: Tsygan in Moscow in 1957. After his flight he spent the rest of his life at the home of Anatoly Blagonravov, who had chaired the launch commission.
+      note: Claude's find (mos.ru, CC BY 4.0), not picked yet. The crew, not hardware.
+      selected: false
 
 - id: 1955-03-09-disney-man-in-space
   date: 1955-03-09
@@ -100,6 +127,72 @@
     von Braun reportedly called director Ward Kimball to say they were following "our
     script". Don't use the often-told story that Eisenhower asked for a copy; sources call
     it apocryphal. The audience is sometimes estimated at 42 million; verify before using.
+  media:
+    - ref: nasa:9131097
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9131097/9131097~orig.jpg
+      source_page: https://images.nasa.gov/details/9131097
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2312
+      caption: Wernher von Braun beside a model of the rocket's upper stage, built for Disney's space films in the mid-1950s.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:9605274
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9605274/9605274~orig.jpg
+      source_page: https://images.nasa.gov/details/9605274
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1869
+      caption: Von Braun (center) with Heinz Haber and Willy Ley and a model of a "bottle suit", 1954.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:9132000
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9132000/9132000~orig.jpg
+      source_page: https://images.nasa.gov/details/9132000
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2459
+      height: 3000
+      caption: Wernher von Braun with Walt Disney (NASA dates the photo to 1954).
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6522327
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6522327/6522327~orig.jpg
+      source_page: https://images.nasa.gov/details/6522327
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1961
+      caption: Walt Disney visits von Braun at NASA's Marshall Space Flight Center, 13 April 1965.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6522332
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6522332/6522332~orig.jpg
+      source_page: https://images.nasa.gov/details/6522332
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2339
+      height: 3000
+      caption: Disney tours Marshall's test area with von Braun and test director Karl Heimburg, 13 April 1965.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1957-08-21-r7-first-successful-flight
   date: 1957-08-21
@@ -220,7 +313,7 @@
       height: 480
       duration: 45
       caption: Universal Newsreel's first report on Sputnik, 7 October 1957.
-      note: 45 seconds at 640×480; fine as a short clip in the video.
+      note: "45 seconds at 640×480; fine as a short clip in the video. Kalin also found it on the Internet Archive, which may have a better copy: https://archive.org/details/1957-10-07_New_Moon"
       selected: true
     - ref: wanted:korolev
       type: image
@@ -234,6 +327,19 @@
       wanted: People in October 1957 watching for Sputnik, listening to its beep on the radio, or reading the headlines
       where: Smithsonian Institution Archives on Flickr Commons (search "Moonwatch" or "Sputnik", no known copyright restrictions); Commons search "Sputnik 1957 radio"; news agency photos (AP, Getty) would need permission
       selected: false
+    - ref: commons:Sputnik 1 satellite replica.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/07/Sputnik_1_satellite_replica.png
+      source_page: https://commons.wikimedia.org/wiki/File:Sputnik_1_satellite_replica.png
+      credit: NASA (via Wikimedia Commons)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt, PD-USGov-NASA"
+      width: 666
+      height: 460
+      caption: A Sputnik 1 replica at the National Air and Space Museum.
+      note: Kalin's pick from the image map. Small (666×460), so web and PDF only.
+      selected: true
 
 - id: 1957-11-03-sputnik-2-laika
   date: 1957-11-03

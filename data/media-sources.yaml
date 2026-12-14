@@ -4,7 +4,8 @@
 # sources: the collections, each with a search URL template ({q} is the event's query)
 # events:  per event, the query to use in each source (only the sources that fit)
 #          short: the event's name in the page's jump links
-#          nasa_years: [from, to] narrows a NASA search that's too broad
+#          nasa_years: [from, to] narrows a NASA search that's too broad ({y0} and {y1} in its URL;
+#            otherwise 1920 to this year, as the site's own searches do)
 #          extra: hand-picked pages, as {label, url, license}
 
 sources:
@@ -12,7 +13,7 @@ sources:
     name: NASA Image and Video Library
     license: Public domain
     free: true
-    url: https://images.nasa.gov/search?q={q}
+    url: https://images.nasa.gov/search?q={q}&page=1&media=image,video,audio&yearStart={y0}&yearEnd={y1}
     good_for: US missions, crews, Mission Control, launches, recoveries, NASA's own films
   commons_cat:
     name: Wikimedia Commons category
