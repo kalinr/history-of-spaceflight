@@ -31,6 +31,7 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/selection.py` | Decides which events go into which output (tiers 0–6, plus rare exceptions) |
 | `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the tiers back to the YAML |
 | `scripts/media_lookup.py`, `media_add.py`, `media_review.py` | Phase 2: find images and video with their real sizes and licenses, write them into the data, and round-trip Kalin's picks |
+| `scripts/image_map.py` | Phase 2: builds the image map, links into the photo and film collections for each event (from `data/media-sources.yaml`) |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`docs/notes/media-test-batch-2026-12-13.md`](docs/notes/media-test-batch-2026-12-13.md) | What the Phase 2 test batch found, source by source |

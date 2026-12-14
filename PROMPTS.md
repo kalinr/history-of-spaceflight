@@ -160,3 +160,10 @@ Running log of the prompts that set direction for this project, newest last.
 ## 2026-12-14: Test batch picks
 
 Kalin pasted his picks from the image review page (21 picks, a hero for each event) and answered its two questions: **more** candidates per event in the decade batches, and wanted shots as **a list of links** rather than cards.
+
+## 2026-12-14: Browse-first image research
+
+> Okay, I'm thinking there should be a better way to work through this. Maybe if instead of picking out pictures, you just send me to places on the internet that have the images and content that I can look through.
+> How do the space people on youtube get their visuals?
+
+Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60s).

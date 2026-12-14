@@ -22,7 +22,10 @@
   - [x] Test batch candidates: 8 events, 44 found + 33 wanted *(2026-12-13; findings in `docs/notes/media-test-batch-2026-12-13.md`)*
   - [x] Kalin picked on the review page (https://claude.ai/artifact/WXenGXnG3MKqVw14MzcVYD, private to Kalin; slug ef209e06-8571-45f3-91c7-c2cb526c744a); 21 picks applied, 8 heroes *(2026-12-14)*
   - [ ] Kalin finds the 5 picked wanted shots (Mercury 13 at STS-63, the hearing record page, McAuliffe in training, Yang in orbit, Musk)
-  - [ ] Decade batches of the tier 6 events
+  - [x] **Workflow changed to browse-first** *(Kalin, 2026-12-14)*: instead of Claude proposing candidates, Claude builds an **image map** (links into the collections for each event, checked where possible, with licenses) and Kalin browses and pastes back links he likes. Claude records credit, license and size, flags anything that needs permission, and still finds hardware and place shots itself. Collections and per-event queries live in `data/media-sources.yaml`; `scripts/image_map.py` builds the page data.
+  - [x] Image map for the 1950s and 60s: 43 tier 6 events, 129 links (https://claude.ai/artifact/JyotLsT7aPbhxkGbLmh1pF, private to Kalin; slug 9199e702-774c-471b-a2a4-c4e57c249d94; links save in its `finds` collection) *(2026-12-14)*
+  - [ ] Record Kalin's pasted links from the map as media items
+  - [ ] Image maps for the other eras
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)

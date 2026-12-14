@@ -1,0 +1,270 @@
+# Where to look for images and footage, event by event. scripts/image_map.py turns this
+# into the image map page that Kalin browses (PLAN, Phase 2). Not an output: a research aid.
+#
+# sources: the collections, each with a search URL template ({q} is the event's query)
+# events:  per event, the query to use in each source (only the sources that fit)
+#          short: the event's name in the page's jump links
+#          nasa_years: [from, to] narrows a NASA search that's too broad
+#          extra: hand-picked pages, as {label, url, license}
+
+sources:
+  nasa:
+    name: NASA Image and Video Library
+    license: Public domain
+    free: true
+    url: https://images.nasa.gov/search?q={q}
+    good_for: US missions, crews, Mission Control, launches, recoveries, NASA's own films
+  commons_cat:
+    name: Wikimedia Commons category
+    license: Varies; each file page says
+    url: https://commons.wikimedia.org/wiki/Category:{q}
+    good_for: Everything, sorted by mission; the main free source for Soviet, Chinese and Japanese events
+  commons:
+    name: Wikimedia Commons search
+    license: Varies; each file page says
+    url: https://commons.wikimedia.org/w/index.php?search={q}&title=Special:MediaSearch&type=image
+    good_for: When there's no category
+  rian:
+    name: RIA Novosti archive on Commons
+    license: CC BY-SA 3.0
+    url: https://commons.wikimedia.org/w/index.php?search=RIAN+archive+{q}&title=Special:MediaSearch&type=image
+    good_for: Soviet cosmonauts, crowds and celebrations
+  newsreels:
+    name: Universal Newsreels (Internet Archive)
+    license: Public domain (Universal gave the library and its copyright to the US government; some reels include others' footage)
+    free: true
+    url: https://archive.org/search?query={q}+AND+collection%3Auniversal_newsreels
+    good_for: Crowds, reactions and how the news looked at the time (1929 to 1967 only)
+  loc:
+    name: Library of Congress photos
+    license: Varies; look for "No known restrictions" (World-Telegram staff photos and US government photos)
+    url: https://www.loc.gov/photos/?q={q}
+    good_for: Press photos of people from the 1950s and 60s
+  si:
+    name: Smithsonian Open Access (CC0 only)
+    license: CC0
+    free: true
+    url: https://www.si.edu/search/collection-images?edan_q={q}&edan_fq=media_usage%3A%22CC0%22
+    good_for: The real objects in the National Air and Space Museum (capsules, suits, satellites)
+  nssdca:
+    name: NASA Space Science Data Coordinated Archive
+    license: NASA pages; images from other agencies keep their makers' rights
+    url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id={q}
+    good_for: Soviet and early probes, with their first pictures
+  apollo_archive:
+    name: Project Apollo Archive (Flickr)
+    license: Public domain (NASA scans)
+    free: true
+    url: https://www.flickr.com/photos/projectapolloarchive/albums
+    good_for: Every photo from every Apollo mission, in high resolution, by film magazine
+  afj:
+    name: Apollo Flight Journal
+    license: Text by the editors; photos are NASA's
+    url: https://www.apollojournals.org/afj/index.html
+    good_for: The flight minute by minute, with what was said (a mine of human moments)
+  alsj:
+    name: Apollo Lunar Surface Journal
+    license: Text by the editors; photos are NASA's
+    url: https://apollojournals.org/alsj/main.html
+    good_for: The moonwalks minute by minute, with photos and video
+
+events:
+  1951-07-22-dezik-and-tsygan:
+    short: Dezik and Tsygan
+    commons: Dezik Tsygan dogs
+    rian: dog rocket
+  1955-03-09-disney-man-in-space:
+    short: Disney and von Braun
+    nasa: von Braun Disney
+    commons: Man in Space Disney von Braun
+  1957-10-04-sputnik-1:
+    commons_cat: Sputnik-1
+    si: Sputnik
+    rian: Sputnik
+    newsreels: Sputnik
+    loc: Sputnik 1957
+  1957-11-03-sputnik-2-laika:
+    short: Laika
+    commons_cat: Laika
+    rian: Laika
+    newsreels: Sputnik dog
+  1958-01-31-explorer-1:
+    nasa: Explorer 1
+    nasa_years: [1957, 1959]
+    commons_cat: Explorer 1
+    si: Explorer 1
+    newsreels: Explorer satellite
+  1958-03-17-vanguard-1:
+    nasa: Vanguard
+    commons_cat: Vanguard I
+    si: Vanguard satellite
+    newsreels: Vanguard
+  1958-07-29-nasa-created:
+    short: NASA founded
+    nasa: Glennan
+    commons: National Aeronautics and Space Act 1958
+    newsreels: space agency 1958
+  1958-12-19-score-eisenhower-christmas-message:
+    commons_cat: SCORE (satellite)
+    nasa: Project SCORE
+    newsreels: Atlas satellite Eisenhower
+  1959-01-02-luna-1:
+    commons_cat: Luna 1
+    nssdca: 1959-012A
+    rian: Luna 1
+  1959-04-09-mercury-seven:
+    short: Mercury Seven
+    nasa: Mercury Seven
+    commons_cat: Mercury Seven
+    newsreels: astronauts 1959
+    loc: Mercury astronauts
+  1959-09-13-luna-2-impacts-moon:
+    commons_cat: Luna 2
+    nssdca: 1959-014A
+    rian: Luna 2
+  1959-10-07-luna-3-far-side:
+    commons_cat: Luna 3
+    nssdca: 1959-008A
+  1960-04-01-tiros-1:
+    commons_cat: TIROS 1
+    si: TIROS
+  1960-04-13-transit-1b:
+    commons: Transit 1B satellite
+  1960-08-11-discoverer-13-corona:
+    short: Discoverer 13
+    commons_cat: Discoverer 13
+    si: Discoverer 13
+    newsreels: Discoverer capsule
+  1960-08-19-belka-and-strelka:
+    short: Belka and Strelka
+    commons_cat: Belka and Strelka
+    rian: Belka Strelka
+  1960-10-24-nedelin-disaster:
+    short: Nedelin disaster
+    commons_cat: Nedelin catastrophe
+  1961-02-22-hector-the-rat:
+    short: Hector the rat
+    commons: Hector rat Veronique rocket
+  1961-04-12-gagarin-vostok-1:
+    commons_cat: Vostok 1
+    rian: Gagarin
+    newsreels: Gagarin
+    loc: Gagarin
+  1961-05-05-shepard-freedom-7:
+    nasa: Freedom 7
+    commons_cat: Mercury-Redstone 3
+    si: Shepard Mercury
+    newsreels: Shepard
+  1961-05-25-kennedy-moon-goal:
+    short: Kennedy moon goal
+    nasa: Kennedy Congress 1961
+    newsreels: Kennedy space
+    extra:
+      - label: JFK Library, the speech to Congress
+        url: https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-to-joint-session-of-congress-may-25-1961
+        license: White House photos and film are public domain; check each
+  1961-12-12-oscar-1:
+    commons_cat: OSCAR 1
+    si: OSCAR 1
+  1962-02-20-glenn-friendship-7:
+    nasa: Friendship 7
+    commons_cat: Mercury-Atlas 6
+    si: Friendship 7
+    newsreels: Glenn
+    loc: John Glenn
+  1962-07-10-telstar:
+    nasa: Telstar
+    commons_cat: Telstar 1
+    si: Telstar
+    newsreels: Telstar
+  1962-07-17-mercury-13-hearing:
+    short: Mercury 13
+    nasa: Jerrie Cobb
+    loc: Jerrie Cobb
+    extra:
+      - label: The hearing record (HathiTrust)
+        url: https://babel.hathitrust.org/cgi/pt?id=uc1.a0000094904
+        license: Public domain (US government)
+  1962-09-12-kennedy-rice-speech:
+    short: Rice speech
+    nasa: Kennedy Rice
+    commons: Kennedy Rice University speech 1962
+    extra:
+      - label: JFK Library, the Rice speech
+        url: https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort
+        license: White House photos and film are public domain; check each
+  1962-09-29-alouette-1:
+    commons_cat: Alouette 1
+  1962-12-14-mariner-2-venus:
+    nasa: Mariner 2
+    commons_cat: Mariner 2
+    si: Mariner 2
+  1963-06-16-tereshkova-vostok-6:
+    commons_cat: Vostok 6
+    rian: Tereshkova
+    newsreels: Tereshkova
+  1964-10-10-syncom-3-tokyo-olympics:
+    nasa: Syncom
+    commons_cat: Syncom 3
+    newsreels: Olympics satellite
+  1965-03-18-leonov-first-spacewalk:
+    commons_cat: Voskhod 2
+    rian: Leonov
+    newsreels: Leonov
+  1965-04-06-early-bird:
+    commons_cat: INTELSAT I
+    si: Early Bird
+    newsreels: Early Bird
+  1965-07-14-mariner-4-mars:
+    nasa: Mariner 4
+    commons_cat: Mariner 4
+  1966-02-03-luna-9:
+    commons_cat: Luna 9
+    nssdca: 1966-006A
+    rian: Luna 9
+  1966-04-03-luna-10:
+    commons_cat: Luna 10
+    nssdca: 1966-027A
+  1966-09-08-star-trek-premieres:
+    short: Star Trek
+    nasa: Nichelle Nichols
+    si: Star Trek
+    commons: Star Trek Enterprise model Smithsonian
+  1967-01-27-apollo-1-fire:
+    nasa: Apollo 1
+    commons_cat: Apollo 1
+    newsreels: Apollo astronauts
+  1967-04-24-soyuz-1-komarov:
+    commons_cat: Soyuz 1
+    rian: Komarov
+  1967-11-09-apollo-4:
+    short: Apollo 4
+    nasa: Apollo 4
+    commons_cat: Apollo 4
+    apollo_archive: Apollo 4
+    newsreels: Saturn V
+  1968-10-11-apollo-7:
+    nasa: Apollo 7
+    commons_cat: Apollo 7
+    apollo_archive: Apollo 7
+    afj: Apollo 7
+  1968-12-24-apollo-8-earthrise:
+    nasa: Apollo 8
+    commons_cat: Apollo 8
+    apollo_archive: Apollo 8
+    afj: Apollo 8
+    extra:
+      - label: Earthrise in 4K (NASA visualization)
+        url: https://svs.gsfc.nasa.gov/4593
+        license: Public domain
+  1969-07-20-apollo-11-moon-landing:
+    nasa: Apollo 11
+    commons_cat: Apollo 11
+    apollo_archive: Apollo 11
+    alsj: Apollo 11
+    si: Apollo 11
+  1969-11-19-apollo-12:
+    nasa: Apollo 12
+    commons_cat: Apollo 12
+    apollo_archive: Apollo 12
+    alsj: Apollo 12
