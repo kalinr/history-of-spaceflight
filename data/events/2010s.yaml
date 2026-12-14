@@ -74,7 +74,7 @@
       height: 477
       caption: The asteroid Itokawa, about 500 meters long, seen by Hayabusa's own camera.
       note: Small (800 px). Larger versions are on JAXA's site, under JAXA's terms.
-      selected: false
+      selected: true
     - ref: commons:Hayabusa hover.jpg
       type: image
       subject: other
@@ -86,7 +86,8 @@
       width: 970
       height: 653
       caption: An artist's impression of Hayabusa over Itokawa, by J. R. C. Garry (2000).
-      selected: false
+      hero: true
+      selected: true
     - ref: commons:NASA team captures Hayabusa spacecraft reentry.ogv
       type: video
       subject: space
@@ -673,7 +674,8 @@
       width: 2000
       height: 3000
       caption: The first stage touches down on its legs.
-      selected: false
+      hero: true
+      selected: true
     - ref: commons:Falcon 9 first stage at LZ-1 (23827554109).jpg
       type: image
       subject: craft
@@ -714,8 +716,8 @@
       type: image
       subject: people
       wanted: Elon Musk with the team after the landing
-      where: SpaceX's Flickr or news agencies (check each license)
-      selected: false
+      where: "Commons (check each license; SpaceX and news agency photos may need permission): https://commons.wikimedia.org/w/index.php?search=Elon+Musk+2015&title=Special:MediaSearch&type=image"
+      selected: true
     - ref: wanted:landing-video
       type: video
       subject: craft

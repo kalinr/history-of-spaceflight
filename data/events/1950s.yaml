@@ -169,7 +169,8 @@
       height: 896
       caption: A Sputnik 1 replica, the polished sphere with its four long antennas.
       note: Small (1094 px), so web and PDF only; the classic view.
-      selected: false
+      hero: true
+      selected: true
     - ref: commons:Sputnik 1 at the National Air and Space Museum, Dec 2017.jpg
       type: image
       subject: craft
@@ -220,7 +221,7 @@
       duration: 45
       caption: Universal Newsreel's first report on Sputnik, 7 October 1957.
       note: 45 seconds at 640×480; fine as a short clip in the video.
-      selected: false
+      selected: true
     - ref: wanted:korolev
       type: image
       subject: people

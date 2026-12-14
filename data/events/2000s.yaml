@@ -463,7 +463,7 @@
       height: 2133
       caption: Yang Liwei's Shenzhou 5 return capsule at the National Museum of China in Beijing.
       note: 1600×2133, so web and PDF; book use would be tight.
-      selected: false
+      selected: true
     - ref: commons:Shenzhou-5 return capsule and space suit at NMC 02.jpg
       type: image
       subject: craft
@@ -488,7 +488,7 @@
       height: 720
       caption: The view from Shenzhou 5 in orbit, from China News Service video (2003).
       note: A 1280×720 video frame, so web and PDF only.
-      selected: false
+      selected: true
     - ref: commons:Jiuquan Launch Center Vertical Assembly Building.png
       type: image
       subject: place
@@ -505,8 +505,9 @@
       type: image
       subject: people
       wanted: Yang Liwei in orbit, holding up China's flag and the UN flag
-      where: Commons, Category:Shenzhou 5 (China News Service video frames, CC BY 3.0, 1280×720); Xinhua and CMSA photos need permission
-      selected: false
+      where: "Commons, Shenzhou 5 files (China News Service video frames, CC BY 3.0, 1280×720; Xinhua and CMSA photos need permission): https://commons.wikimedia.org/w/index.php?search=Shenzhou+5&title=Special:MediaSearch&type=image"
+      hero: true
+      selected: true
     - ref: wanted:yang-landing
       type: image
       subject: people

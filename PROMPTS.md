@@ -156,3 +156,7 @@ Running log of the prompts that set direction for this project, newest last.
 > Clone kalinr/history-of-spaceflight and read CLAUDE.md, docs/PLAN.md, docs/VISION.md
 > and docs/SCHEMA.md first. Follow the Phase 2 decisions (licenses, sizes, people photos).
 > When the batch is done, give me a review sheet to pick from.
+
+## 2026-12-14: Test batch picks
+
+Kalin pasted his picks from the image review page (21 picks, a hero for each event) and answered its two questions: **more** candidates per event in the decade batches, and wanted shots as **a list of links** rather than cards.

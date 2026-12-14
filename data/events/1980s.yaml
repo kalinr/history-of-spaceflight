@@ -1253,7 +1253,8 @@
       width: 3000
       height: 2400
       caption: Challenger rolls out to the pad on 22 December 1985 for its last flight.
-      selected: false
+      hero: true
+      selected: true
     - ref: nasa:51l-s-155
       type: image
       subject: craft
@@ -1315,7 +1316,7 @@
       width: 6720
       height: 4480
       caption: The Space Mirror Memorial at Kennedy Space Center, where the crews' names are cut into the granite.
-      selected: false
+      selected: true
     - ref: commons:Space Shuttle Challenger Launch and Breakup.webm
       type: video
       subject: craft
@@ -1354,8 +1355,8 @@
       type: image
       subject: people
       wanted: Christa McAuliffe in training, weightless on the KC-135 or at work in class
-      where: NASA Images, search "McAuliffe" (NASA, public domain)
-      selected: false
+      where: "NASA Images, search \"McAuliffe\" (NASA, public domain): https://images.nasa.gov/search?q=McAuliffe"
+      selected: true
     - ref: wanted:mission-control
       type: image
       subject: people

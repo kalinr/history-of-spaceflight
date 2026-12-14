@@ -20,7 +20,8 @@
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
   - [x] Tools: `media_lookup.py` (NASA + Commons lookups with real sizes and licenses), `media_add.py` (spec → media entries), `media_review.py` (review page export, apply picks); media checks in `build_text.py` *(2026-12-13)*
   - [x] Test batch candidates: 8 events, 44 found + 33 wanted *(2026-12-13; findings in `docs/notes/media-test-batch-2026-12-13.md`)*
-  - [ ] Kalin picks on the review page (https://claude.ai/artifact/WXenGXnG3MKqVw14MzcVYD, private to Kalin; slug ef209e06-8571-45f3-91c7-c2cb526c744a); apply the picks; settle candidates per event and the wanted-shot format
+  - [x] Kalin picked on the review page (https://claude.ai/artifact/WXenGXnG3MKqVw14MzcVYD, private to Kalin; slug ef209e06-8571-45f3-91c7-c2cb526c744a); 21 picks applied, 8 heroes *(2026-12-14)*
+  - [ ] Kalin finds the 5 picked wanted shots (Mercury 13 at STS-63, the hearing record page, McAuliffe in training, Yang in orbit, Musk)
   - [ ] Decade batches of the tier 6 events
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -90,7 +91,9 @@ Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully 
 
 **Review page** *(test batch, 2026-12-13)*: a claude.ai artifact with a card per candidate (thumbnail, size, fit for book/video, license, credit) and Hero / Use / No buttons; wanted cards have fields for the link, credit and license. Picks save in the page's own database. To apply them, Claude reads the `picks` collection with the artifact tools, saves it as a decisions JSON, and runs `python3 scripts/media_review.py apply <file>`. To rebuild it for a new batch: `media_review.py export <dir> --ids ...` (thumbnails stay out of Git), then republish the page with the new `data.json` and thumbnails.
 
-- For each event: 4–8 candidate images and any archival video, with at least as many images of people as of hardware. Record URL, credit, size and **license** in the data (see SCHEMA). Download only the selected files.
+- For each event: **more candidates than the test batch** *(Kalin, 2026-12-14; the test batch had up to 10 found per event)*: aim for 10 or more found images and clips where the sources have them, plus wanted shots, with at least as many images of people as of hardware. Look harder for book-size heroes: four of the eight test heroes are under 3,000 px (Sputnik, Gagarin, Hayabusa, and Yang's wanted video frame).
+- **Wanted shots go to Kalin as a list of search links** *(2026-12-14)*, not as cards: each `where` ends with a search URL (NASA Images, Commons MediaSearch, an archive page), and Claude gives Kalin the list for the picked ones. He pastes back the link, credit and license.
+- Record URL, credit, size and **license** in the data (see SCHEMA). Download only the selected files.
 - Sources by license friendliness:
   - NASA Image and Video Library (mostly public domain)
   - Wikimedia Commons (license varies per file)
