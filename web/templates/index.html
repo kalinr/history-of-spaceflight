@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% block body_class %}home{% endblock %}
+{% block og_image %}{% if cover %}<meta property="og:image" content="{{ cover.image.absolute }}">{% endif %}{% endblock %}
+{% block main %}
+<section class="cover">
+  <div class="wrap cover-grid">
+    <div class="cover-text">
+      <h1>{{ site.title }}</h1>
+      <p class="lede">{{ site.intro }}</p>
+      {% if subset %}
+      <p class="note">Work in progress: this test build has {{ events|length }} of the {{ web_total }} events so far.</p>
+      {% endif %}
+    </div>
+    {% if cover %}
+    <figure class="cover-pic">
+      <a href="{{ cover.event.url }}"><img src="{{ cover.image.src }}" srcset="{{ cover.image.srcset }}" sizes="(min-width: 900px) 55vw, 100vw"
+        width="{{ cover.image.width }}" height="{{ cover.image.height }}" alt="{{ cover.image.caption }}" fetchpriority="high"></a>
+      <figcaption>{{ cover.image.caption }} {{ ui.credit(cover.image) }}</figcaption>
+    </figure>
+    {% endif %}
+  </div>
+  <nav class="years wrap" aria-label="Jump to a year">
+    <ol>
+    {% for y in years %}
+      <li{% if y.decade_start %} class="decade-start"{% endif %}>
+        {% if y.count %}
+        <a href="#y{{ y.year }}" style="--h: {{ y.pct }}%" title="{{ y.year }}: {{ y.count }} event{{ 's' if y.count > 1 }}"><span class="sr">{{ y.year }}</span></a>
+        {% else %}
+        <span class="empty" title="{{ y.year }}"></span>
+        {% endif %}
+        {% if y.decade_start %}<span class="label" aria-hidden="true">{{ y.year }}</span>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+  </nav>
+</section>
+
+<nav class="decades" aria-label="Decades">
+  <div class="wrap">
+  {% for decade, evs in decades %}
+    <a href="#d{{ decade }}" data-decade="{{ decade }}">{{ decade }}</a>
+  {% endfor %}
+  </div>
+</nav>
+
+<div class="wrap">
+  {{ ui.timeline(decades) }}
+</div>
+{% endblock %}

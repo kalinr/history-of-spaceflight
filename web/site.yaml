@@ -1,0 +1,25 @@
+# Settings for the web build (scripts/build_web.py). A fork changes these and rebuilds.
+
+title: History of Spaceflight
+description: Every major step off our planet, one page each, with what it meant to the people who lived it.
+intro: >-
+  Every major step off our planet, from the first rockets to the return to the Moon:
+  who took it, what it cost, and what it meant to the people watching from the ground.
+lang: en
+
+# Where the built folder is served. Links between pages are relative, so this is only
+# used for the canonical URL, social previews and the sitemap.
+base_url: https://www.kalinflash.com/spaceflight/
+
+# The timeline's cover picture: this event's hero image.
+cover_event: 1968-12-24-apollo-8-earthrise
+
+author: Kalin Ringkvist
+repo: https://github.com/kalinr/history-of-spaceflight
+home:
+  name: KalinFlash.com
+  url: https://www.kalinflash.com/
+
+# true keeps search engines out (a robots noindex tag on every page). On for the test
+# run, so a half-built version doesn't get indexed; set to false at launch.
+noindex: true

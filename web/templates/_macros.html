@@ -1,0 +1,62 @@
+{# Shared pieces: who did it, one picture with its credit, one row of the timeline. #}
+
+{% macro actors(list) %}
+<span class="actors">
+{% for a in list %}
+  <span class="actor">
+    {% if a.flag %}<img class="flag" src="{{ a.flag }}" alt="" height="18">{% endif %}
+    <span class="nation">{{ a.name }}</span>
+    {% if a.org %}<span class="org">{{ a.org }}</span>{% endif %}
+  </span>
+{% endfor %}
+</span>
+{% endmacro %}
+
+{% macro credit(m) %}
+<span class="credit">{% if m.credit %}{{ m.credit | trim('.') }}. {% endif %}{% if m.license_url %}<a href="{{ m.license_url }}" rel="license">{{ m.license }}</a>.{% else %}{{ m.license }}.{% endif %}{% if m.source_page %} <a href="{{ m.source_page }}">Source</a>{% endif %}</span>
+{% if not m.cleared %}<span class="uncleared">License not cleared</span>{% endif %}
+{% endmacro %}
+
+{% macro picture(m, sizes="(min-width: 1000px) 33vw, 100vw", eager=false) %}
+<figure class="pic{% if not m.cleared %} not-cleared{% endif %}">
+  <a class="frame" href="{{ m.full }}">
+    <img src="{{ m.src }}"{% if m.srcset %} srcset="{{ m.srcset }}" sizes="{{ sizes }}"{% endif %}
+      {% if m.width %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}
+      alt="{{ m.caption }}" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+  </a>
+  <figcaption>
+    {% if m.caption %}<span class="caption">{{ m.caption }}</span>{% endif %}
+    {{ credit(m) }}
+  </figcaption>
+</figure>
+{% endmacro %}
+
+{% macro row(ev, anchor=true, first_of_year=false) %}
+<article class="row"{% if first_of_year %} id="y{{ ev.year }}"{% endif %}>
+  <time class="when" datetime="{{ ev.iso }}">{{ ev.date }}</time>
+  <div class="dot" aria-hidden="true"></div>
+  <div class="body">
+    <h3><a href="{{ ev.url }}">{{ ev.title }}</a></h3>
+    {{ actors(ev.actors) }}
+    <p>{{ ev.why }}</p>
+  </div>
+  {% if ev.hero %}
+  <a class="thumb{% if not ev.hero.cleared %} not-cleared{% endif %}" href="{{ ev.url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ ev.hero.src }}" alt="" loading="lazy" decoding="async"{% if ev.hero.width %} width="{{ ev.hero.width }}" height="{{ ev.hero.height }}"{% endif %}>
+  </a>
+  {% endif %}
+</article>
+{% endmacro %}
+
+{% macro timeline(decades) %}
+<div class="timeline">
+{% for decade, evs in decades %}
+  <section class="decade" id="d{{ decade }}" aria-labelledby="h{{ decade }}">
+    <h2 id="h{{ decade }}">{{ decade }}</h2>
+    {% for ev in evs %}
+    {{ row(ev, first_of_year=(loop.first or evs[loop.index0 - 1].year != ev.year)) }}
+    {% endfor %}
+  </section>
+{% endfor %}
+</div>
+{% endmacro %}

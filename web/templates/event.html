@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% block title %}{{ ev.title }} ({{ ev.date }}) | {{ site.title }}{% endblock %}
+{% block description %}{{ ev.why | striptags | truncate(158, killwords=False, end='…') }}{% endblock %}
+{% block og_title %}{{ ev.title }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_image %}{% if ev.hero and ev.hero.cleared and ev.hero.absolute %}<meta property="og:image" content="{{ ev.hero.absolute }}">{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": ev.title,
+  "description": ev.why,
+  "about": {"@type": "Thing", "name": ev.craft or ev.title},
+  "temporalCoverage": ev.iso,
+  "image": ([ev.hero.absolute] if ev.hero and ev.hero.cleared and ev.hero.absolute else []),
+  "author": {"@type": "Person", "name": site.author},
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "isPartOf": {"@type": "WebSite", "name": site.title, "url": site.base_url},
+  "url": canonical
+} | tojson }}
+</script>
+{% endblock %}
+{% block body_class %}event{% endblock %}
+{% block main %}
+<article>
+  <header class="event-head">
+    <div class="wrap head-grid{% if not ev.hero %} no-pic{% endif %}">
+      <div class="head-text">
+        <a class="back" href="{{ timeline_at }}">Timeline, {{ ev.year }}</a>
+        <time class="big-date" datetime="{{ ev.iso }}">{{ ev.date }}</time>
+        {% if ev.date_note %}<p class="date-note">{{ ev.date_note }}</p>{% endif %}
+        <h1>{{ ev.title }}</h1>
+        {{ ui.actors(ev.actors) }}
+      </div>
+      {% if ev.hero %}
+      <div class="head-pic">
+        {{ ui.picture(ev.hero, sizes="(min-width: 980px) 52vw, 100vw", eager=true) }}
+      </div>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="wrap event-grid">
+    <div class="story">
+      <p class="why">{{ ev.why }}</p>
+      {% for para in ev.summary %}<p>{{ para }}</p>{% endfor %}
+      {% if ev.verified == 'disputed' %}
+      <p class="disputed">Sources disagree on part of this story; see the sources below.</p>
+      {% endif %}
+
+      {% if ev.quote %}
+      <blockquote class="quote">
+        <p>{{ ev.quote.text | sq }}</p>
+        <footer>{{ ev.quote.speaker }}{% if ev.quote.source %}, <cite>{{ ev.quote.source }}</cite>{% endif %}</footer>
+      </blockquote>
+      {% endif %}
+
+      {% if ev.moments %}
+      <section class="moments" aria-labelledby="moments-h">
+        <h2 id="moments-h">Moments</h2>
+        <ul>
+        {% for m in ev.moments %}<li>{{ m }}</li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </div>
+
+    <aside class="facts" aria-label="Facts">
+      <dl>
+        {% if ev.craft %}<dt>Craft</dt><dd>{{ ev.craft }}</dd>{% endif %}
+        {% if ev.people %}<dt>People</dt><dd>{{ ev.people | join(', ') }}</dd>{% endif %}
+        {% if ev.threads %}
+        <dt>Threads</dt>
+        <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+        {% endif %}
+      </dl>
+    </aside>
+  </div>
+
+  {% if ev.gallery %}
+  <section class="gallery-band" aria-labelledby="pictures-h">
+    <div class="wrap">
+      <h2 id="pictures-h">Pictures</h2>
+      <div class="gallery">
+      {% for m in ev.gallery %}{{ ui.picture(m) }}{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if ev.films %}
+  <section class="wrap films" aria-labelledby="film-h">
+    <h2 id="film-h">Film</h2>
+    {% for f in ev.films %}
+    <figure class="film{% if not f.cleared %} not-cleared{% endif %}">
+      {% if f.kind == 'video' %}
+      <video controls preload="none" playsinline src="{{ f.src }}" poster="{{ f.poster }}"{% if f.width %} width="{{ f.width }}" height="{{ f.height }}"{% endif %}></video>
+      {% else %}
+      <a class="film-link" href="{{ f.href }}">Watch on {{ f.host }}</a>
+      {% endif %}
+      <figcaption>
+        {% if f.caption %}<span class="caption">{{ f.caption }}</span>{% endif %}
+        {{ ui.credit(f) }}
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="wrap sources" aria-labelledby="sources-h">
+    <h2 id="sources-h">Sources</h2>
+    <ol>
+    {% for s in ev.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
+    </ol>
+  </section>
+</article>
+
+<nav class="wrap neighbours" aria-label="Earlier and later events">
+  {% if prev %}<a class="prev" href="{{ prev.url }}"><span class="dir">Earlier</span><time datetime="{{ prev.iso }}">{{ prev.date }}</time><span class="t">{{ prev.title }}</span></a>{% else %}<span></span>{% endif %}
+  {% if next %}<a class="next" href="{{ next.url }}"><span class="dir">Later</span><time datetime="{{ next.iso }}">{{ next.date }}</time><span class="t">{{ next.title }}</span></a>{% endif %}
+</nav>
+{% endblock %}

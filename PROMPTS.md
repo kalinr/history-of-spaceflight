@@ -173,3 +173,13 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Okay, I've added some more. some are not from the sites that you linked to. If you can't figure out the legals on those, would you be allowed to create the web pages and tweets and stuff and just mark those images as unknown licensing and let me figure out permissions later?
 >
 > I think now I'd like you to do a test run where we create some test web pages for the items that have images, and figure out the best way to put them on my website. I'm guessing I should do that in another chat? Anything else we need to do before we do that?
+
+## 2026-12-14: Phase 3 web test run
+
+> Start the Phase 3 web test run. Clone kalinr/history-of-spaceflight and read CLAUDE.md, docs/PLAN.md, docs/VISION.md and docs/SCHEMA.md first, then follow "Test run: start here" in PLAN, Phase 3. Here are my answers to the WordPress questions: …
+>
+> Is your site self-hosted WordPress - I'm using godaddy with a wordpress installation
+> Can you upload files to the server directly - I've used FTP and their manager in the past so we can again
+> Can you install plugins, and does your theme allow a Custom HTML block or a full-width page? - I'm using supermag. I'm not sure if it does.
+> What's the site's address, and where should the timeline live (for example yoursite.com/spaceflight)? - Kalinflash.com. yeah, kalinflash.com/spaceflight sounds good to me
+> Would you set up a WordPress application password so I could create draft pages for you? - no, I'm thinking these should be straight up web pages that can run anywhere. I think I should upload them to my website via FTP and they'll just be separate from the main wordpress site. I think that's the best way, since I want them to be generic HTML pages so anyone can use them, but maybe a set of generic web pages would work inside my wordpress theme? but I also want them to be search engine friendly on my site, so unless you think otherwise I'm guessing I'll just upload them via FTP as a separate section.

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang or 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+{% if draft %}
+<meta name="claude:search" content="A timeline of the history of spaceflight: one illustrated page per event, with the date, the nation or organization behind it, why it mattered, human moments, archival photos with credits and licenses, and sources. Browse by decade or by story thread.">
+{% endif %}
+<meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+{% if noindex %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{% block og_title %}{{ site.title }}{% endblock %}">
+<meta property="og:description" content="{{ self.description() | trim }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}">
+{% block og_image %}{% endblock %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="{{ asset('fonts/jost-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('fonts/source-serif-4-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('style.css') }}">
+<link rel="icon" href="{{ asset('icon.svg') }}" type="image/svg+xml">
+{% block head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">Skip to content</a>
+{% if draft %}
+<p class="draft-banner">Private draft. Images marked “license not cleared” stay off the public site until their permissions are sorted out.</p>
+{% endif %}
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="{{ home }}">{{ site.title }}</a>
+    <nav aria-label="Site">
+      <a href="{{ home }}">Timeline</a>
+      <a href="{{ threads_url }}">Threads</a>
+      {% if site.home %}<a href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="colophon">
+  <div class="wrap">
+    <p>Written for everyone: the text is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), so you can copy, translate or remix it freely. Every image keeps its own license, shown beside it.</p>
+    <p>Built from open data. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork.</p>
+    {% if site.home %}<p>A project by {{ site.author }} at <a href="{{ site.home.url }}">{{ site.home.name }}</a>.</p>{% endif %}
+  </div>
+</footer>
+<script src="{{ asset('site.js') }}" defer></script>
+</body>
+</html>

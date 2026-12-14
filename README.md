@@ -32,6 +32,8 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the tiers back to the YAML |
 | `scripts/media_lookup.py`, `media_add.py`, `media_review.py` | Phase 2: find images and video with their real sizes and licenses, write them into the data, and round-trip Kalin's picks |
 | `scripts/image_map.py` | Phase 2: builds the image map, links into the photo and film collections for each event (from `data/media-sources.yaml`) |
+| `scripts/fetch_media.py` | Downloads the selected images and video into the gitignored `media/` folder and makes web-sized copies |
+| `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `build/`. Settings in `web/site.yaml` |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`docs/notes/media-test-batch-2026-12-13.md`](docs/notes/media-test-batch-2026-12-13.md) | What the Phase 2 test batch found, source by source |
@@ -41,7 +43,11 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 
 Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. The first editorial review has set each event's tier (6 book … 1 tweets, 0 not used). Phase 2, images and video, has started with a test batch of eight events. See [`docs/PLAN.md`](docs/PLAN.md).
 
-To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
+Phase 3, the web pages, has a test build of the 26 events with picked images, headed for www.kalinflash.com/spaceflight/.
+
+To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML).
+
+To build the web pages: `python3 scripts/fetch_media.py --with-images`, then `python3 scripts/build_web.py --with-images --zip` (needs PyYAML, Jinja2, Pillow, and ffmpeg for video). Upload the `spaceflight` folder from `build/web.zip` to any web host; drop `--with-images` for every web event, add `--draft` for a private preview that includes images whose license isn't cleared yet. Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
 
 ## License
 
@@ -53,5 +59,6 @@ Some things here aren't ours to give away, and keep their own terms:
 
 - **Images and video** listed in each event's `media` field belong to their creators. Each entry records its credit and license; most are public domain (NASA) or Creative Commons. Check the entry before reusing one.
 - **Short quotes** in `moments` belong to the people and publications quoted, credited in `sources`.
+- **Fonts** in `web/static/fonts/` (Jost, Source Serif 4) are under the SIL Open Font License; **flags** in `web/static/flags/` are from flag-icons (MIT) and Wikimedia Commons (public domain). Their license files sit beside them.
 - **The music** for the video, *Icarus* by Monkey3, is copyrighted and not covered by CC0. Its use here is arranged separately; a fork would need its own permission.
 

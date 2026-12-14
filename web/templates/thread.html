@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% block title %}{{ thread.name }} | {{ site.title }}{% endblock %}
+{% block description %}{{ thread.description }}{% endblock %}
+{% block og_title %}{{ thread.name }}{% endblock %}
+{% block body_class %}thread{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <a class="back" href="{{ threads_url }}">All threads</a>
+    <h1>{{ thread.name }}</h1>
+    <p class="lede">{{ thread.description }}</p>
+  </div>
+</header>
+<div class="wrap">
+  {{ ui.timeline(decades) }}
+</div>
+{% endblock %}

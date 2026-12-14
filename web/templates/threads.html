@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Threads | {{ site.title }}{% endblock %}
+{% block description %}Stories that run through the history of spaceflight: who gets to go, the fallen, the animals who went first, the pictures that changed how we see Earth, and more.{% endblock %}
+{% block og_title %}Threads through the history of spaceflight{% endblock %}
+{% block body_class %}threads{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Threads</h1>
+    <p class="lede">Some stories run across decades. Follow one from its first step to the latest.</p>
+  </div>
+</header>
+<div class="wrap">
+  <ul class="thread-list">
+  {% for t in threads %}
+    <li>
+      <a href="{{ t.url }}"><span class="name">{{ t.name }}</span> <span class="count">{{ t.count }} event{{ 's' if t.count != 1 }}</span></a>
+      <p>{{ t.description }}</p>
+    </li>
+  {% endfor %}
+  </ul>
+</div>
+{% endblock %}

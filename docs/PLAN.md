@@ -26,7 +26,11 @@
   - [x] Image map for the 1950s and 60s: 43 tier 6 events, 129 links (https://claude.ai/artifact/JyotLsT7aPbhxkGbLmh1pF, private to Kalin; slug 9199e702-774c-471b-a2a4-c4e57c249d94; links save in its `finds` collection) *(2026-12-14)*
   - [x] Record Kalin's pasted links from the map as media items *(2026-12-14: 21 events, 66 picks; `media_add.py --append`. Links to repost sites are kept with `license: unknown` and a note on how to trace the original)*
   - [ ] Image maps for the other eras
-- [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
+- [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, served as plain static pages at www.kalinflash.com/spaceflight/
+  - [x] Hosting decided: a static folder uploaded by FTP, next to WordPress *(Kalin, 2026-12-14; see "Test run" below)*
+  - [x] Test run built: `fetch_media.py` + `build_web.py`, 26 events, private preview (https://claude.ai/artifact/Tm9o9aFkXj8bsyFqr4rJky, private to Kalin; slug d8b7c065-c495-47ec-bef1-522ad781a0d2) *(2026-12-14)*
+  - [ ] Kalin uploads the test build to /spaceflight/ and reacts to the design
+  - [ ] `summary` paragraphs for the web and PDF, then the full build (all 328 web events)
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
@@ -112,12 +116,8 @@ Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully 
 
 - **One page per event:** several images, one or two paragraphs on why it mattered, the flag, people, sources. Each page gets its own shareable URL.
 - **Navigation:** a timeline you can scrub through by decade, plus browsing by thread ("Who gets to go," "The fallen," and so on).
-- **Build:** a static site generated from the YAML. The framework is open; Kalin's Angular background is a real option, and Astro or plain HTML/JS are lighter.
-- **WordPress options, to decide later:**
-  - (a) Host the static build in a folder on the site (`/spaceflight/`). Best for search engines and deep links.
-  - (b) Embed it in a page with an iframe. Easiest, but weaker for search engines.
-  - (c) A small shortcode plugin.
-- Before building, we can mock up the page and timeline design visually so Kalin can react to it.
+- **Build:** a static site generated from the YAML by `scripts/build_web.py` (Python, Jinja2 templates in `web/templates/`, one stylesheet and a small script in `web/static/`). No framework and no server code, so a fork can host it anywhere. *(2026-12-14)*
+- **WordPress options:** (a) a static folder on the site, (b) an iframe in a page, (c) a shortcode plugin. **Decided: (a)** *(2026-12-14, see the test run below)*.
 
 ### Test run: start here *(set up 2026-12-14)*
 
@@ -126,12 +126,22 @@ Kalin wants a test run in a fresh chat: build test web pages for the events that
 - **Which events:** the 26 with at least one selected image (`media` items with `selected: true` and a `url`), mostly 1951–1962 plus the eight test-batch events. Use `scripts/selection.py` for the web set as usual; the test run is a subset.
 - **Licenses on the pages** *(Kalin, 2026-12-14)*: images marked `unknown` (source not found yet) or `restricted` (Getty, AFP, iStock and the like) can appear in **private drafts and previews** with a visible "license not cleared" mark, so Kalin can sort out permissions later. Anything published publicly, web pages and tweets alike, leaves them out until Kalin clears them. Every image shows its credit and license on its page.
 - **Image files** stay out of Git. The test needs somewhere to serve web-sized copies (the WordPress media library, the site's own folder, or another host): part of what the test decides.
-- **Questions to settle at the start** (Kalin's answers decide options a/b/c above):
-  - Is the site self-hosted WordPress (WordPress.org on a host) or WordPress.com, and on which plan?
-  - Can Kalin upload files to the server (FTP, SFTP or a file manager), or only through WordPress?
-  - Can he install plugins? Does his theme allow a Custom HTML block or a full-width page template?
-  - What's the site's address, and where should the timeline live (`/spaceflight/`, a page, a subdomain)?
-  - Is an application password for the WordPress REST API an option, so Claude could create draft pages directly?
+- **Answers** *(Kalin, 2026-12-14)*: GoDaddy hosting with WordPress installed (self-hosted); uploads by FTP or GoDaddy's file manager; theme SuperMag (Acme Themes), not sure about full-width pages; site www.kalinflash.com, timeline at **www.kalinflash.com/spaceflight/**; no application password. He wants "straight up web pages that can run anywhere," search-engine friendly, uploaded by FTP as their own section.
+- **Decision: option (a), a static folder.** Apache serves a real folder before WordPress's rewrite rules look at the address, so `/spaceflight/` and WordPress don't collide. Why not inside the theme: every event keeps its own real URL (search engines, shared links, the tweet series), nothing depends on WordPress or SuperMag (anyone can host a fork), and the timeline gets the full width instead of the theme's content column. The two sites are tied together by a Custom Link in the WordPress menu and a KalinFlash.com link in the pages' header.
+
+**What the test run built** *(2026-12-14)*:
+- `scripts/fetch_media.py` downloads each selected media item into gitignored `media/` and makes web copies (800 and 1600 px JPEGs; videos re-encoded to H.264 MP4 with a poster frame, since Chrome no longer plays Ogg Theora). Web builds fetch web-sized versions (NASA's `~large`, Commons' standard 1280 px thumbnail and 480p transcode); `--originals` fetches full files for the PDF and book.
+- `scripts/build_web.py` writes `build/web/` (public) or `build/web-draft/` (`--draft`): the timeline (cover picture, a year strip with one bar per year, a sticky decade bar), one page per event (`/spaceflight/<event-id>/`), thread pages (`/spaceflight/threads/<id>/`) and `sitemap.xml`. `--with-images` limits it to the events with picked images, `--zip` packs a `spaceflight/` folder ready to upload, `--explicit-index` makes links end in `index.html` so a draft opens straight from disk.
+- Site settings in `web/site.yaml`: address, title, intro, cover event, and `noindex: true` while testing (flip at launch, rebuild, re-upload, then submit `sitemap.xml` in Google Search Console).
+- All links between pages are relative, so the folder works at any address; only the canonical URL, social-preview tags and sitemap use `base_url`. Each page has a title, description, Open Graph tags and a small JSON-LD block.
+- Design: the atmosphere's blue for bands, photographs on the night side, a flame accent for "you are here"; Jost for titles (in the spirit of the Futura on the Apollo 11 plaque), Source Serif 4 for reading. Fonts are self-hosted (SIL OFL), flags are SVG files (flag-icons, MIT; the Soviet flag from Commons). Light and dark modes.
+- Licenses: the public build leaves out `unknown` and `restricted` images (10 in the test set; Hector the rat's page has no pictures as a result). The draft shows them with a dashed outline and a "License not cleared" tag, plus a banner and noindex.
+- Size: about 1 MB of images per event, 27 MB for the 26.
+
+**Found in the test run:**
+- **Commons throttles the workspace** (HTTP 429, even for thumbnails after a burst), so 9 Commons files and the 2 TIROS images on www.nasa.gov (not reachable from the workspace) aren't local copies yet: the public pages load them from Commons and nasa.gov instead, which works in a normal browser. Re-run `fetch_media.py` in a later session, or on Kalin's machine, to make them local.
+- The private preview can't show images from other sites (the artifact viewer blocks them), so the uncleared ones appear there as "can't be shown here" boxes. The draft zip, opened from disk, shows everything.
+- Pages show `why_it_matters`, the quote, moments, pictures, film and sources. `summary` (one or two paragraphs) is still empty for every event; that's the next writing job if Kalin wants the longer pages.
 
 ## Phase 4: Printable PDF
 
@@ -183,6 +193,6 @@ Kalin wants a test run in a fresh chat: build test web pages for the events that
 Questions 1–5 were answered on 2026-12-12 (see Decisions). Still open:
 
 - **Text document format:** Markdown in the repo is the source either way. Do you also want a Claude Doc to read and comment on?
-- *(Later)* Where on your WordPress site will this live?
+- **Web pages:** after seeing the test build, do you want the one-or-two-paragraph `summary` on every page, or are `why_it_matters` plus moments enough?
 - **PDF vs print book:** is the PDF the complete printable version and the book the curated one, or are they the same selection?
 - **Tweets:** post on anniversaries, in chronological order, or a mix?
