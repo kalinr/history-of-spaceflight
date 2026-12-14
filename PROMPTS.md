@@ -183,3 +183,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Can you install plugins, and does your theme allow a Custom HTML block or a full-width page? - I'm using supermag. I'm not sure if it does.
 > What's the site's address, and where should the timeline live (for example yoursite.com/spaceflight)? - Kalinflash.com. yeah, kalinflash.com/spaceflight sounds good to me
 > Would you set up a WordPress application password so I could create draft pages for you? - no, I'm thinking these should be straight up web pages that can run anywhere. I think I should upload them to my website via FTP and they'll just be separate from the main wordpress site. I think that's the best way, since I want them to be generic HTML pages so anyone can use them, but maybe a set of generic web pages would work inside my wordpress theme? but I also want them to be search engine friendly on my site, so unless you think otherwise I'm guessing I'll just upload them via FTP as a separate section.
+
+## 2026-12-14: Commit the web build, no zips
+
+> That looks wonderful! I love how you put it together visually. I'm also glad you made the call to make templates to build the pages instead of creating separate .html pages for each event.
+>
+> I don't think I need the .zip files though. Can you just run the build so that it creates the pages in the outputs folder? I can just do a git pull on my computer and grab everything I need from the outputs folder when I need to
+>
+> and in the future when this gets updated, I don't think you need to do the zip. just run the build

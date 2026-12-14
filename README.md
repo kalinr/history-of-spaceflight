@@ -33,7 +33,8 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/media_lookup.py`, `media_add.py`, `media_review.py` | Phase 2: find images and video with their real sizes and licenses, write them into the data, and round-trip Kalin's picks |
 | `scripts/image_map.py` | Phase 2: builds the image map, links into the photo and film collections for each event (from `data/media-sources.yaml`) |
 | `scripts/fetch_media.py` | Downloads the selected images and video into the gitignored `media/` folder and makes web-sized copies |
-| `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `build/`. Settings in `web/site.yaml` |
+| `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `outputs/web/`. Templates and styles in `web/`, settings in `web/site.yaml` |
+| [`outputs/web/`](outputs/web/) | Generated web pages, ready to upload (with web-sized copies of the images in `img/`; each image's credit and license is on its page) |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
 | [`docs/notes/media-test-batch-2026-12-13.md`](docs/notes/media-test-batch-2026-12-13.md) | What the Phase 2 test batch found, source by source |
@@ -45,9 +46,9 @@ Phase 1 (the verified text timeline) has its first full pass plus a gap-filling 
 
 Phase 3, the web pages, has a test build of the 26 events with picked images, headed for www.kalinflash.com/spaceflight/.
 
-To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML).
+To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
 
-To build the web pages: `python3 scripts/fetch_media.py --with-images`, then `python3 scripts/build_web.py --with-images --zip` (needs PyYAML, Jinja2, Pillow, and ffmpeg for video). Upload the `spaceflight` folder from `build/web.zip` to any web host; drop `--with-images` for every web event, add `--draft` for a private preview that includes images whose license isn't cleared yet. Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
+To rebuild the web pages: `python3 scripts/fetch_media.py --with-images` (only needed for newly picked images), then `python3 scripts/build_web.py --with-images` (needs PyYAML, Jinja2 and Pillow, plus ffmpeg for video). The pages land in [`outputs/web/`](outputs/web/), which is committed: upload its contents to any web host (Kalin's site serves them at www.kalinflash.com/spaceflight/). Drop `--with-images` to build every web event. `--draft` writes a private preview to the gitignored `build/web-draft/` that also shows images whose license isn't cleared yet; drafts never go in the repo.
 
 ## License
 

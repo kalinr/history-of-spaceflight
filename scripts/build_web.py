@@ -4,9 +4,13 @@ Build the web version: plain static HTML pages, one per event, plus the timeline
 the thread pages and a sitemap. No server code, no database, no WordPress: the
 output folder can be uploaded anywhere (Kalin's site serves it at /spaceflight/).
 
-    python3 scripts/fetch_media.py --with-images       # first: download the picked images
-    python3 scripts/build_web.py --with-images         # public build    -> build/web/
-    python3 scripts/build_web.py --with-images --draft # private preview -> build/web-draft/
+    python3 scripts/fetch_media.py --with-images       # first: download any newly picked images
+    python3 scripts/build_web.py --with-images         # public build    -> outputs/web/  (committed)
+    python3 scripts/build_web.py --with-images --draft # private preview -> build/web-draft/  (gitignored)
+
+The public build is committed, so Kalin can `git pull` and upload outputs/web/ to
+www.kalinflash.com/spaceflight/ by FTP. Drafts never go in the repo: they can show
+images whose license isn't cleared, and the repo is public.
 
 Options:
     --with-images     only events with at least one picked image (the Phase 3 test run)
@@ -15,23 +19,24 @@ Options:
                       page. Drafts are for private previews only (PLAN, Phase 3).
     --explicit-index  links end in index.html instead of a folder ("1958-.../index.html"),
                       for previews that can't serve a folder's index page
-    --out DIR         where to write (default build/web or build/web-draft)
-    --zip             also pack the folder as build/<folder>.zip, its contents inside a
-                      `spaceflight/` folder, ready to upload by FTP
+    --out DIR         where to write (default outputs/web, or build/web-draft for drafts)
 
 How it fits together:
 - Events come from data/events/*.yaml through selection.py, like every other output.
 - Site settings (address, title, noindex during the test run) are in web/site.yaml.
 - Templates are in web/templates/ (Jinja2), CSS, script, fonts and flags in web/static/.
-- Images come from media/web/ (made by fetch_media.py). An image that wasn't fetched is
-  linked from its original host instead, and listed in the report at the end.
+- Images come from media/web/ (made by fetch_media.py, gitignored). When an image isn't
+  there (a fresh clone, say), the copy already committed in outputs/web/img/ is reused,
+  so a rebuild doesn't have to download everything again. An image that's in neither
+  place is linked from its original host instead, and listed in the report at the end.
+- Every build rewrites the output folder from scratch, so an image that is deselected,
+  or whose license changes to `unknown` or `restricted`, disappears from it.
 
 Every link between pages is relative, so the folder works at any address. Only the
 canonical URL, the social-preview tags and the sitemap use web/site.yaml's base_url.
 """
 
 import argparse
-import datetime as dt
 import json
 import re
 import shutil
@@ -42,13 +47,15 @@ from urllib.parse import urlparse
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from build_text import as_date, fmt_date, load_events, load_yaml, validate
-from fetch_media import MANIFEST, WEB as MEDIA_WEB, WEB_WIDTH, commons_thumb, has_picked_image, is_file_url
+from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
+                         is_file_url, item_name)
 from selection import included, load_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 WEBSRC = ROOT / "web"
 BUILD = ROOT / "build"
+PUBLIC_OUT = ROOT / "outputs" / "web"     # committed; uploaded to the site as /spaceflight/
 
 NOT_CLEARED = {"unknown", "restricted"}   # left out of public builds (PLAN, Phase 3)
 
@@ -95,7 +102,9 @@ class Site:
     def __init__(self, args):
         self.args = args
         self.config = load_yaml(WEBSRC / "site.yaml")
-        self.out = Path(args.out) if args.out else BUILD / ("web-draft" if args.draft else "web")
+        self.out = Path(args.out) if args.out else (BUILD / "web-draft" if args.draft else PUBLIC_OUT)
+        # Web copies from an earlier public build: used when media/web/ doesn't have them.
+        self.previous_img = PUBLIC_OUT / "img"
         self.draft = args.draft
         self.noindex = args.draft or bool(self.config.get("noindex"))
         self.manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
@@ -154,7 +163,7 @@ class Site:
             "source_page": item.get("source_page") or item.get("url"),
             "hero": bool(item.get("hero")),
         }
-        made = self.manifest.get(f"{ev['id']}|{item['ref']}")
+        made = self.manifest.get(f"{ev['id']}|{item['ref']}") or self.from_previous(ev["id"], item)
         img_dir = f"img/{ev['id']}/"
         if made and view["kind"] == "video":
             self.copy_media(ev["id"], [made["video"], made["poster"]])
@@ -198,9 +207,27 @@ class Site:
                 self.report["linked"].append(f"{ev['id']}  {item['ref']}  (video: linked to its page)")
         return view
 
+    def from_previous(self, ev_id, item):
+        """A manifest-style entry for web copies left by an earlier public build, or None."""
+        from PIL import Image
+        name = item_name(item)
+        folder = self.previous_img / ev_id
+        if item.get("type") == "video":
+            video, poster = folder / f"{name}.mp4", folder / f"{name}-poster.jpg"
+            return {"video": video.name, "poster": poster.name} if video.exists() and poster.exists() else None
+        sizes = {}
+        for size in WEB_SIZES:
+            f = folder / f"{name}-{size}.jpg"
+            if f.exists():
+                with Image.open(f) as im:
+                    sizes[str(size)] = list(im.size)
+        return {"sizes": sizes, "name": name} if sizes else None
+
     def copy_media(self, ev_id, names):
         for name in names:
             src = MEDIA_WEB / ev_id / name
+            if not src.exists():
+                src = self.previous_img / ev_id / name
             dest = self.out / "img" / ev_id / name
             if src.exists() and dest not in self.copied_images:
                 dest.parent.mkdir(parents=True, exist_ok=True)
@@ -267,7 +294,6 @@ class Site:
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
             "asset": lambda p: self.link(depth, "assets/" + p),
             "canonical": self.absolute(page_path),
-            "year_now": dt.date.today().year,
         }
         base.update(extra)
         return base
@@ -279,9 +305,26 @@ class Site:
         self.report["pages"] += 1
 
     def build(self):
+        kept = None
         if self.out.exists():
+            if self.out.resolve() == PUBLIC_OUT.resolve() and (self.out / "img").exists():
+                # Set the last build's images aside: copy_media reuses them, and anything
+                # no longer used is dropped when the folder is rebuilt.
+                kept = BUILD / "previous-web-img"
+                if kept.exists():
+                    shutil.rmtree(kept)
+                kept.parent.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(self.out / "img"), kept)
+                self.previous_img = kept
             shutil.rmtree(self.out)
         self.out.mkdir(parents=True)
+        try:
+            return self._build()
+        finally:
+            if kept and kept.exists():
+                shutil.rmtree(kept)
+
+    def _build(self):
         shutil.copytree(WEBSRC / "static", self.out / "assets")
 
         # Event pages, each with its neighbours in time.
@@ -363,8 +406,8 @@ class Site:
     def write_sitemap(self, views, thread_list):
         urls = [self.absolute("")] + [v["absolute"] for v in views]
         urls += [self.absolute("threads/")] + [self.absolute(f"threads/{t['id']}/") for t in thread_list]
-        today = dt.date.today().isoformat()
-        body = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
+        # No <lastmod>: a date that changed on every build would make every build a diff.
+        body = "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls)
         (self.out / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n",
@@ -377,25 +420,16 @@ def main():
     parser.add_argument("--draft", action="store_true", help="private preview: show uncleared images, marked")
     parser.add_argument("--explicit-index", action="store_true", help="links end in index.html")
     parser.add_argument("--out", help="output folder")
-    parser.add_argument("--zip", action="store_true", help="also write build/<folder>.zip for uploading")
     args = parser.parse_args()
 
     site = Site(args)
     report = site.build()
     size = sum(f.stat().st_size for f in site.out.rglob("*") if f.is_file())
     print(f"{report['pages']} pages, {len(site.events)} events ({'draft' if args.draft else 'public'}"
-          f"{', noindex' if site.noindex else ''}) -> {site.out.relative_to(ROOT)}  ({size / 1e6:.1f} MB)")
+          f"{', noindex' if site.noindex else ''}) -> {site.out.resolve().relative_to(ROOT) if site.out.resolve().is_relative_to(ROOT) else site.out}  ({size / 1e6:.1f} MB)")
     print(f"  {report['local']} media files served from the site")
     if report["left_out"]:
         print(f"  {report['left_out']} images left out until their license is cleared")
-    if args.zip:
-        import zipfile
-        dest = site.out.with_suffix(".zip")
-        with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
-            for f in sorted(site.out.rglob("*")):
-                if f.is_file():
-                    z.write(f, "spaceflight/" + str(f.relative_to(site.out)))
-        print(f"  zipped -> {dest.relative_to(ROOT)} ({dest.stat().st_size / 1e6:.1f} MB)")
     if report["linked"]:
         print(f"  {len(report['linked'])} linked from their original host (not fetched; run fetch_media.py where it can reach them):")
         for line in report["linked"]:
