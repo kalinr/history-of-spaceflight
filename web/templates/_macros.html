@@ -13,8 +13,8 @@
 {% endmacro %}
 
 {% macro credit(m) %}
-<span class="credit">{% if m.credit %}{{ m.credit | trim('.') }}. {% endif %}{% if m.license_url %}<a href="{{ m.license_url }}" rel="license">{{ m.license }}</a>.{% else %}{{ m.license }}.{% endif %}{% if m.source_page %} <a href="{{ m.source_page }}">Source</a>{% endif %}</span>
-{% if not m.cleared %}<span class="uncleared">License not cleared</span>{% endif %}
+<span class="credit">{% if m.credit %}{{ m.credit | trim('.') }}. {% endif %}{% if m.cleared %}{% if m.license_url %}<a href="{{ m.license_url }}" rel="license">{{ m.license }}</a>.{% else %}{{ m.license }}.{% endif %}{% endif %}{% if m.source_page %} <a href="{{ m.source_page }}">Source</a>{% endif %}</span>
+{% if not m.cleared %}<span class="uncleared">{{ m.license }}</span>{% endif %}
 {% endmacro %}
 
 {% macro picture(m, sizes="(min-width: 1000px) 33vw, 100vw", eager=false) %}

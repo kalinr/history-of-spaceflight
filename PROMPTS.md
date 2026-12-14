@@ -191,3 +191,12 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I don't think I need the .zip files though. Can you just run the build so that it creates the pages in the outputs folder? I can just do a git pull on my computer and grab everything I need from the outputs folder when I need to
 >
 > and in the future when this gets updated, I don't think you need to do the zip. just run the build
+
+## 2026-12-14: Scrolling, local browsing, unknown licenses on public pages
+
+> awesome! looks great.
+> One issue is with scrolling: when i scroll down a ways on the main page, the scrolling gets all jittery. can you fix that?
+>
+> also, I opened this locally and the main page looks great but when I click on each link to go to the event's html page, it shows an index page. If I click on the index.html page it then works. I assume that won't be an issue on the actual web because web browsers automatically go to the index but my local machine doesn't?
+>
+> Is there any way I can get you to bring in the unknown licensed pictures the way you do all the other ones but just tag them as having a licensing issue, even if that tag is displayed in the page?

@@ -25,10 +25,10 @@
 <link rel="icon" href="{{ asset('icon.svg') }}" type="image/svg+xml">
 {% block head %}{% endblock %}
 </head>
-<body class="{% block body_class %}{% endblock %}">
+<body class="{% block body_class %}{% endblock %}{% if draft %} is-draft{% endif %}">
 <a class="skip" href="#main">Skip to content</a>
 {% if draft %}
-<p class="draft-banner">Private draft. Images marked “license not cleared” stay off the public site until their permissions are sorted out.</p>
+<p class="draft-banner">Private draft. It also shows images tagged “Needs permission”, which stay off the public site until permission is granted.</p>
 {% endif %}
 <header class="masthead">
   <div class="wrap">

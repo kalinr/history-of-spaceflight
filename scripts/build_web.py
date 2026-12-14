@@ -14,9 +14,9 @@ images whose license isn't cleared, and the repo is public.
 
 Options:
     --with-images     only events with at least one picked image (the Phase 3 test run)
-    --draft           also show images whose license isn't cleared (`unknown`, `restricted`),
-                      each marked "License not cleared", with a banner and noindex on every
-                      page. Drafts are for private previews only (PLAN, Phase 3).
+    --draft           also show `restricted` images (they need permission), with a banner,
+                      noindex and a dashed outline on every uncleared image. Drafts are for
+                      private previews only (PLAN, Phase 3).
     --explicit-index  links end in index.html instead of a folder ("1958-.../index.html"),
                       for previews that can't serve a folder's index page
     --out DIR         where to write (default outputs/web, or build/web-draft for drafts)
@@ -57,7 +57,11 @@ WEBSRC = ROOT / "web"
 BUILD = ROOT / "build"
 PUBLIC_OUT = ROOT / "outputs" / "web"     # committed; uploaded to the site as /spaceflight/
 
-NOT_CLEARED = {"unknown", "restricted"}   # left out of public builds (PLAN, Phase 3)
+# Licenses that aren't cleared yet. Every image with one carries a visible tag.
+# `restricted` (Getty, AFP, iStock ...) appears only in private drafts. `unknown`
+# (source not traced yet) appears on the public pages too when web/site.yaml says
+# show_unknown_licenses: true (Kalin, 2026-12-14), and in drafts either way.
+NOT_CLEARED = {"unknown", "restricted"}
 
 
 # ---------------------------------------------------------------- licenses
@@ -68,7 +72,7 @@ def license_label(lic):
         "public-domain": ("Public domain", None),
         "CC0": ("CC0", "https://creativecommons.org/publicdomain/zero/1.0/"),
         "no-known-restrictions": ("No known copyright restrictions", "https://www.flickr.com/commons/usage/"),
-        "unknown": ("License not cleared", None),
+        "unknown": ("License unknown", None),
         "restricted": ("Needs permission", None),
     }
     if lic in fixed:
@@ -108,7 +112,7 @@ class Site:
         self.draft = args.draft
         self.noindex = args.draft or bool(self.config.get("noindex"))
         self.manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
-        self.report = {"local": 0, "linked": [], "left_out": 0, "pages": 0}
+        self.report = {"local": 0, "linked": [], "left_out": 0, "tagged": 0, "pages": 0}
         self.copied_images = set()
         self.flags_used = set()
 
@@ -150,9 +154,11 @@ class Site:
         lic = item.get("license")
         cleared = lic not in NOT_CLEARED
         count = depth == 1          # event_view runs at three depths; count each item once
-        if not cleared and not self.draft:
+        if not self.shows(lic):
             self.report["left_out"] += count
             return None
+        if not cleared:
+            self.report["tagged"] += count
         label, deed = license_label(lic)
         view = {
             "kind": item.get("type", "image"),
@@ -206,6 +212,14 @@ class Site:
             if count and is_file_url(item["url"]):
                 self.report["linked"].append(f"{ev['id']}  {item['ref']}  (video: linked to its page)")
         return view
+
+    def shows(self, lic):
+        """Whether this build includes an image with this license (see NOT_CLEARED)."""
+        if lic == "restricted":
+            return self.draft
+        if lic == "unknown":
+            return self.draft or bool(self.config.get("show_unknown_licenses"))
+        return True
 
     def from_previous(self, ev_id, item):
         """A manifest-style entry for web copies left by an earlier public build, or None."""
@@ -428,6 +442,8 @@ def main():
     print(f"{report['pages']} pages, {len(site.events)} events ({'draft' if args.draft else 'public'}"
           f"{', noindex' if site.noindex else ''}) -> {site.out.resolve().relative_to(ROOT) if site.out.resolve().is_relative_to(ROOT) else site.out}  ({size / 1e6:.1f} MB)")
     print(f"  {report['local']} media files served from the site")
+    if report["tagged"]:
+        print(f"  {report['tagged']} images shown with a license tag (unknown{' or restricted' if args.draft else ''})")
     if report["left_out"]:
         print(f"  {report['left_out']} images left out until their license is cleared")
     if report["linked"]:

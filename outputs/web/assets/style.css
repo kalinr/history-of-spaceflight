@@ -211,7 +211,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .credit { display: block; font: 13px/1.45 var(--sans); color: var(--muted); margin-top: 4px; }
 .credit a { color: var(--muted); }
 
-.not-cleared .frame, .thumb.not-cleared img { outline: 3px dashed var(--flame); outline-offset: 3px; }
+.is-draft .not-cleared .frame, .is-draft .thumb.not-cleared img { outline: 3px dashed var(--flame); outline-offset: 3px; }
 .uncleared { display: inline-block; margin-top: 6px; padding: 2px 8px; border-radius: 3px; background: var(--flame); color: #fff; font: 500 13px/1.5 var(--sans); }
 .pic.missing .frame { min-height: 140px; display: grid; place-items: center; color: #c9d0de; font: 15px/1.4 var(--sans); padding: 20px; text-align: center; }
 .pic.missing img { display: none; }

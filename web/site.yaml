@@ -20,6 +20,12 @@ home:
   name: KalinFlash.com
   url: https://www.kalinflash.com/
 
+# Images whose license is `unknown` (source not traced yet) appear on the public pages
+# with a "License unknown" tag when this is true (Kalin, 2026-12-14); false leaves them
+# out until they're cleared. `restricted` images (they need permission) are never on
+# the public pages; drafts show both.
+show_unknown_licenses: true
+
 # true keeps search engines out (a robots noindex tag on every page). On for the test
 # run, so a half-built version doesn't get indexed; set to false at launch.
 noindex: true
