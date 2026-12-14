@@ -13,7 +13,7 @@ import re
 TYPES = {"image", "video", "audio"}
 SUBJECTS = {"people", "craft", "earth", "space", "place", "other"}
 LICENSE_RE = re.compile(
-    r"^(public-domain|CC0|no-known-restrictions|restricted|"
+    r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|"
     r"CC-BY(-SA)?(-NC)?(-ND)?-\d\.\d(-IGO)?)$")
 
 # Order fields are written in. Anything else goes after these, before `selected`.
@@ -56,15 +56,14 @@ def validate_media(ev, where):
         if not has_url and not has_wanted:
             problems.append(f"{at}: needs a url, or a wanted description")
         if has_url:
-            for field in ("credit", "license", "source_page"):
+            for field in ("credit", "license", "source_page"):  # width/height can wait when a host can't be reached
                 if not m.get(field):
                     problems.append(f"{at}: missing {field}")
             if m.get("license") and not LICENSE_RE.match(str(m["license"])):
                 problems.append(f"{at}: unknown license {m['license']!r} (see SCHEMA.md)")
-            if m.get("type") in ("image", "video"):
-                for field in ("width", "height"):
-                    if not isinstance(m.get(field), int):
-                        problems.append(f"{at}: {field} must be the published pixel size")
+            for field in ("width", "height"):
+                if field in m and not isinstance(m[field], int):
+                    problems.append(f"{at}: {field} must be the published pixel size")
         if has_wanted and not m.get("where"):
             problems.append(f"{at}: a wanted item needs a where")
         if not isinstance(m.get("selected", False), bool):

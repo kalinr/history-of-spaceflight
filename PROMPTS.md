@@ -167,3 +167,9 @@ Kalin pasted his picks from the image review page (21 picks, a hero for each eve
 > How do the space people on youtube get their visuals?
 
 Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60s).
+
+## 2026-12-14: Unknown licenses, and a web test run next
+
+> Okay, I've added some more. some are not from the sites that you linked to. If you can't figure out the legals on those, would you be allowed to create the web pages and tweets and stuff and just mark those images as unknown licensing and let me figure out permissions later?
+>
+> I think now I'd like you to do a test run where we create some test web pages for the items that have images, and figure out the best way to put them on my website. I'm guessing I should do that in another chat? Anything else we need to do before we do that?

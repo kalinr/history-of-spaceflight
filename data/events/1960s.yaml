@@ -44,6 +44,53 @@
       url: https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/
   verified: true
   notes: "Its first picture was taken on launch day. TIROS satellites gave continuous coverage of Earth's weather from 1962 and were used by meteorologists worldwide."
+  media:
+    - ref: commons:TIROS-1 image (cropped).jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/2/29/TIROS-1_image_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:TIROS-1_image_(cropped).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 589
+      height: 760
+      caption: A television picture of Earth from TIROS-1, April 1960.
+      note: Kalin's pick from the image map. Small (589×760).
+      selected: true
+    - ref: commons:Celebrating 60 Years of the World’s First Weather Satellite (NESDIS 2020-03-31 TIROS-image).png
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/Celebrating_60_Years_of_the_World%E2%80%99s_First_Weather_Satellite_%28NESDIS_2020-03-31_TIROS-image%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:Celebrating_60_Years_of_the_World%E2%80%99s_First_Weather_Satellite_(NESDIS_2020-03-31_TIROS-image).png
+      credit: NOAA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NOAA"
+      width: 497
+      height: 378
+      caption: TIROS-1's first image, as NOAA showed it for the satellite's 60th anniversary.
+      note: Kalin's pick from the image map. Small (497×378).
+      selected: true
+    - ref: nasa-web:338885main_tiros-full
+      type: image
+      subject: other
+      url: https://www.nasa.gov/wp-content/uploads/2019/03/338885main_tiros-full.jpg
+      source_page: https://www.nasa.gov/
+      credit: NASA
+      license: public-domain
+      license_note: NASA media
+      note: Kalin's pick from the image map. Size not checked (nasa.gov isn't reachable from the workspace).
+      selected: true
+    - ref: nasa-web:436437main_GPN-2003-00028
+      type: image
+      subject: other
+      url: https://www.nasa.gov/wp-content/uploads/2023/03/436437main_GPN-2003-00028_full.jpg
+      source_page: https://www.nasa.gov/
+      credit: NASA
+      license: public-domain
+      license_note: NASA media (GPN-2003-00028)
+      note: Kalin's pick from the image map. Size not checked.
+      selected: true
 
 - id: 1960-04-13-transit-1b
   date: 1960-04-13
@@ -75,6 +122,30 @@
       url: https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V29-N03/29-03-Henderson.pdf
   verified: true
   notes: "Added 2026-12-12. Transit 1A (Sept 1959) failed to reach orbit; 1B was the first success. The Navy was using Transit operationally by 1964."
+  media:
+    - ref: commons:GRAB 1 and Transit 2A (launch preparations).png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e5/GRAB_1_and_Transit_2A_%28launch_preparations%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:GRAB_1_and_Transit_2A_(launch_preparations).png
+      credit: U.S. Naval Research Laboratory (via the NRO)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NRO"
+      width: 458
+      height: 618
+      caption: GRAB 1 riding on top of Transit 2A during launch preparations, 1960.
+      note: Kalin's pick from the image map. This is Transit 2A, launched two months after Transit 1B. Small (458×618).
+      selected: true
+    - ref: web:gstatic-transit
+      type: image
+      subject: other
+      url: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hzKCXUlYPfmeJUG-s4AD0cwPvaI_hBC2VxJRpwcdh6a7rKgZ7H1qT3c&s=10
+      source_page: https://images.google.com/
+      credit: Unknown (a Google Images thumbnail)
+      license: unknown
+      license_note: A search-result thumbnail, not a source; open the Google result to find the page the image came from
+      note: Kalin's pick from the image map. Thumbnail size only.
+      selected: true
 
 - id: 1960-08-11-discoverer-13-corona
   date: 1960-08-11
@@ -108,6 +179,20 @@
       url: https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198108/discoverer-xiv/
   verified: true
   notes: "Added 2026-12-12. The colonel was Charles 'Moose' Mathison (NRO). Corona flew until 1972. Its later declassification and use by scientists wasn't checked here."
+  media:
+    - ref: commons:President Eisenhower inspects the capsule from Discover XIII.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/14/President_Eisenhower_inspects_the_capsule_from_Discover_XIII.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:President_Eisenhower_inspects_the_capsule_from_Discover_XIII.jpg
+      credit: Dwight D. Eisenhower Library
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 504
+      height: 396
+      caption: President Eisenhower inspects the capsule recovered from Discoverer 13, 15 August 1960.
+      note: Kalin's pick from the image map. Small (504×396).
+      selected: true
 
 - id: 1960-08-12-echo-1
   date: 1960-08-12
@@ -159,6 +244,46 @@
     The previous attempt (28 July 1960, dogs Bars and Lisichka) exploded on launch, killing
     both. The 2018 list calls these the first animals to orbit and return safely; that's
     widely stated, but find an explicit source before the web page says it.
+  media:
+    - ref: commons:Armen Gurdzhian with Belka and Strelka.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Armen_Gurdzhian_with_Belka_and_Strelka.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Armen_Gurdzhian_with_Belka_and_Strelka.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1600
+      height: 1025
+      caption: Armen Gurdzhian of the Air Force Institute of Aviation Medicine with Belka and Strelka.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Belka and Strelka after returning from space.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/6/67/Belka_and_Strelka_after_returning_from_space.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Belka_and_Strelka_after_returning_from_space.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1600
+      height: 850
+      caption: Belka and Strelka after their orbital flight.
+      note: Kalin's pick from the image map. The crew, not hardware.
+      selected: true
+    - ref: commons:Belka and Strelka at working.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/81/Belka_and_Strelka_at_working.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Belka_and_Strelka_at_working.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 3200
+      height: 1842
+      caption: Belka and Strelka at work (Memorial Museum of Cosmonautics collection).
+      note: Kalin's pick from the image map. The crew, not hardware.
+      selected: true
 
 - id: 1960-10-24-nedelin-disaster
   date: 1960-10-24
@@ -192,6 +317,20 @@
     counts 92 dead; other estimates run higher. Marshal Nedelin had pushed the schedule up
     to hit the 7 November revolution anniversary. First told publicly in Ogonyok magazine
     in April 1989.
+  media:
+    - ref: commons:Nedelin catastrophe.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/7/75/Nedelin_catastrophe.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Nedelin_catastrophe.jpg
+      credit: Unknown
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 194
+      height: 141
+      caption: The launch pad during the Nedelin disaster, 24 October 1960.
+      note: Kalin's pick from the image map. Tiny (194×141) and of unknown origin; Commons calls it public domain only because of its age. Check what it shows before captioning.
+      selected: true
 
 - id: 1961-01-31-ham
   date: 1961-01-31
@@ -240,6 +379,37 @@
     comes from the 2018 list and is consistent with Le Monde's report of 24 Feb 1961.
     The government decided to create CNES on 22 July 1961, and Parliament passed the law
     on 19 Dec 1961. Félicette the cat followed in 1963.
+  media:
+    - ref: web:soundcloud-hector
+      type: image
+      subject: other
+      url: https://i1.sndcdn.com/avatars-000395065788-3xb5x2-t1080x1080.jpg
+      source_page: https://soundcloud.com/
+      credit: Unknown (used as a SoundCloud profile picture)
+      license: unknown
+      license_note: A copy used as an avatar; trace the original
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: web:getty-866674254
+      type: image
+      subject: other
+      url: https://media.gettyimages.com/id/866674254/photo/france-astronautics-animal.jpg?s=594x594&w=gi&k=20&c=sncDAJ83qwtouO0XxqCcXVQaG0fdS4lbHshUui-F-4o=
+      source_page: https://www.gettyimages.com/detail/866674254
+      credit: Getty Images
+      license: restricted
+      license_note: Getty sells licenses per use and enforces them actively; the found copy is a watermarked preview
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: web:afp-sciencesetavenir
+      type: image
+      subject: other
+      url: https://www.sciencesetavenir.fr/assets/afp/2017/11/02/a8379138718356856a01554273f4512696b332e0.jpg
+      source_page: https://www.sciencesetavenir.fr/
+      credit: AFP (via Sciences et Avenir)
+      license: restricted
+      license_note: An AFP photo; AFP sells licenses
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1961-03-23-valentin-bondarenko
   date: 1961-03-23
@@ -410,6 +580,39 @@
       wanted: Newsreel footage of the Vostok 1 launch
       where: Net-Film (Russian newsreel archive) or Roscosmos; probably restricted. None found on Commons or in NASA's library.
       selected: false
+    - ref: commons:Yuri Gagarin (1961) - Restoration.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Yuri_Gagarin_%281961%29_-_Restoration.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961)_-_Restoration.jpg
+      credit: Arto Jousi / Finnish Museum of Photography (restored by Adam Cuerden)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-1996, PD-1996-text, PD-Finland50"
+      width: 2213
+      height: 2767
+      caption: Gagarin at a press conference on his visit to Finland, 1961.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: web:futurecdn-oPokc4
+      type: image
+      subject: people
+      url: https://cdn.mos.cms.futurecdn.net/v2/t:0,l:547,cw:1406,ch:1406,q:80,w:1406/oPokc4rVY8SB8wT77vzz84.jpg
+      source_page: https://cdn.mos.cms.futurecdn.net/
+      credit: Unknown (found on a Future plc site such as Space.com)
+      license: unknown
+      license_note: Future plc's sites credit each photo on the article page; find that article to learn the source
+      note: Kalin's pick from the image map. Size not checked.
+      selected: true
+    - ref: web:gw2ru-69d51010
+      type: image
+      subject: people
+      url: https://cdn.gw2ru.com/images/2026.04/original/1280_0_69d51010dc76de041b3abd17.jpg
+      source_page: https://gw2ru.com/
+      credit: Unknown (found on gw2ru.com)
+      license: unknown
+      license_note: Probably a TASS or RIA photo; find the original
+      note: Kalin's pick from the image map. Size not checked.
+      selected: true
 
 # ---- Era 3: race to the Moon (May 1961 – Dec 1969). Written to the tightened voice rules.
 
@@ -437,6 +640,98 @@
       url: https://science.nasa.gov/people/katherine-johnson/
   verified: true
   notes: "Suborbital, 15 min 28 s. Katherine Johnson calculated the trajectory: she worked backward from where they wanted him to land."
+  media:
+    - ref: nasa:6417075
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6417075/6417075~orig.jpg
+      source_page: https://images.nasa.gov/details/6417075
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2220
+      height: 3000
+      caption: Shepard's physical exam before his flight.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6414825
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6414825/6414825~orig.jpg
+      source_page: https://images.nasa.gov/details/6414825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2578
+      height: 3000
+      caption: Freedom 7 lifts off, 5 May 1961.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6101191
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6101191/6101191~orig.jpg
+      source_page: https://images.nasa.gov/details/6101191
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2888
+      caption: A Marine helicopter recovers Freedom 7 from the Atlantic.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:9248359
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9248359/9248359~orig.jpg
+      source_page: https://images.nasa.gov/details/9248359
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2670
+      height: 3000
+      caption: Shepard suiting up for the flight.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:8772553
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8772553/8772553~orig.jpg
+      source_page: https://images.nasa.gov/details/8772553
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1928
+      height: 3000
+      caption: Alan Shepard.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S61-01928
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S61-01928/S61-01928~orig.jpg
+      source_page: https://images.nasa.gov/details/S61-01928
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2024
+      height: 3000
+      caption: Mercury-Redstone 3 lifts off with Shepard aboard.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Alan Shepard - GPN-2000-001005.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Alan_Shepard_-_GPN-2000-001005.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Alan_Shepard_-_GPN-2000-001005.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2333
+      height: 3000
+      caption: Shepard in Freedom 7 before launch.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1961-05-25-kennedy-moon-goal
   date: 1961-05-25
@@ -465,6 +760,45 @@
       url: https://www.nasa.gov/image-article/an-audacious-vision-realized/
   verified: true
   notes: "NASA's budget rose 89% after the speech and another 101% the following year (Logsdon, via NASA). Von Braun had told Johnson there was 'a sporting chance'."
+  media:
+    - ref: nasa:9260665
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9260665/9260665~orig.jpg
+      source_page: https://images.nasa.gov/details/9260665
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2672
+      caption: President Kennedy addresses a joint session of Congress, 25 May 1961.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:President Kennedy Challenges NASA to Go to the Moon
+      type: video
+      subject: people
+      url: https://images-assets.nasa.gov/video/President%20Kennedy%20Challenges%20NASA%20to%20Go%20to%20the%20Moon/President%20Kennedy%20Challenges%20NASA%20to%20Go%20to%20the%20Moon~orig.mp4
+      source_page: https://images.nasa.gov/details/President%20Kennedy%20Challenges%20NASA%20to%20Go%20to%20the%20Moon
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 640
+      height: 360
+      duration: 0:02:05
+      caption: Kennedy's challenge to Congress, on film.
+      note: Kalin's pick from the image map. 640×360.
+      selected: true
+    - ref: archive:1962-09-13_Kennedy_Tour
+      type: video
+      subject: other
+      url: https://archive.org/details/1962-09-13_Kennedy_Tour
+      source_page: https://archive.org/details/1962-09-13_Kennedy_Tour
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      caption: Universal Newsreel on Kennedy's tour of the space centers, September 1962.
+      note: Kalin's pick from the image map. From the same week as the Rice speech, so it may fit that event better. Size not checked.
+      selected: true
 
 - id: 1961-07-21-grissom-liberty-bell-7
   date: 1961-07-21
@@ -567,6 +901,33 @@
       url: https://www.arrl.org/files/file/Technology/Bilsing.pdf
   verified: true
   notes: "Added 2026-12-12. Cost given as $63 (Smithsonian) or $68 out of pocket (ARRL). Also the first satellite to ride as a secondary payload and enter its own orbit (AMSAT). In orbit 22 days."
+  media:
+    - ref: commons:OSCAR 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2d/OSCAR_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:OSCAR_1.jpg
+      credit: AMSAT (via Wikimedia Commons)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 280
+      height: 347
+      caption: An OSCAR amateur radio satellite.
+      note: Kalin's pick from the image map. Tiny (280×347), and its Commons description says OSCAR 2, not OSCAR 1.
+      selected: true
+    - ref: commons:OSCAR 1 Communications Satellite model - Udvar-Hazy Center.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d9/OSCAR_1_Communications_Satellite_model_-_Udvar-Hazy_Center.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:OSCAR_1_Communications_Satellite_model_-_Udvar-Hazy_Center.JPG
+      credit: Daderot
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 3264
+      height: 2448
+      caption: A model of OSCAR 1 at the Smithsonian's Udvar-Hazy Center.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1962-02-20-glenn-friendship-7
   date: 1962-02-20
@@ -595,6 +956,59 @@
       url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
   verified: true
   notes: "Three orbits, 4 h 55 min, watched on live national TV. Launched on an Atlas, the rocket whose failed 1957 first flight was in the 2018 list (see cuts.md)."
+  media:
+    - ref: nasa:s62-00303
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s62-00303/s62-00303~orig.jpg
+      source_page: https://images.nasa.gov/details/s62-00303
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4524
+      height: 3425
+      caption: Glenn in orbit, photographed by Friendship 7's onboard camera.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6205817
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6205817/6205817~orig.jpg
+      source_page: https://images.nasa.gov/details/6205817
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2258
+      caption: Glenn climbs into Friendship 7 before launch.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:s62-00304
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s62-00304/s62-00304~orig.jpg
+      source_page: https://images.nasa.gov/details/s62-00304
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4477
+      height: 3292
+      caption: Glenn aboard Friendship 7, from the onboard camera.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:s62-00302
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s62-00302/s62-00302~orig.jpg
+      source_page: https://images.nasa.gov/details/s62-00302
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4488
+      height: 3296
+      caption: Glenn in orbit, from the onboard camera.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1962-03-07-oso-1
   date: 1962-03-07

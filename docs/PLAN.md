@@ -24,7 +24,7 @@
   - [ ] Kalin finds the 5 picked wanted shots (Mercury 13 at STS-63, the hearing record page, McAuliffe in training, Yang in orbit, Musk)
   - [x] **Workflow changed to browse-first** *(Kalin, 2026-12-14)*: instead of Claude proposing candidates, Claude builds an **image map** (links into the collections for each event, checked where possible, with licenses) and Kalin browses and pastes back links he likes. Claude records credit, license and size, flags anything that needs permission, and still finds hardware and place shots itself. Collections and per-event queries live in `data/media-sources.yaml`; `scripts/image_map.py` builds the page data.
   - [x] Image map for the 1950s and 60s: 43 tier 6 events, 129 links (https://claude.ai/artifact/JyotLsT7aPbhxkGbLmh1pF, private to Kalin; slug 9199e702-774c-471b-a2a4-c4e57c249d94; links save in its `finds` collection) *(2026-12-14)*
-  - [ ] Record Kalin's pasted links from the map as media items *(first 3 events recorded 2026-12-14: Dezik and Tsygan, Disney's Man in Space, Sputnik 1; `media_add.py --append`)*
+  - [x] Record Kalin's pasted links from the map as media items *(2026-12-14: 21 events, 66 picks; `media_add.py --append`. Links to repost sites are kept with `license: unknown` and a note on how to trace the original)*
   - [ ] Image maps for the other eras
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -118,6 +118,20 @@ Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully 
   - (b) Embed it in a page with an iframe. Easiest, but weaker for search engines.
   - (c) A small shortcode plugin.
 - Before building, we can mock up the page and timeline design visually so Kalin can react to it.
+
+### Test run: start here *(set up 2026-12-14)*
+
+Kalin wants a test run in a fresh chat: build test web pages for the events that have picked images, and work out the best way to put them on his WordPress site.
+
+- **Which events:** the 26 with at least one selected image (`media` items with `selected: true` and a `url`), mostly 1951–1962 plus the eight test-batch events. Use `scripts/selection.py` for the web set as usual; the test run is a subset.
+- **Licenses on the pages** *(Kalin, 2026-12-14)*: images marked `unknown` (source not found yet) or `restricted` (Getty, AFP, iStock and the like) can appear in **private drafts and previews** with a visible "license not cleared" mark, so Kalin can sort out permissions later. Anything published publicly, web pages and tweets alike, leaves them out until Kalin clears them. Every image shows its credit and license on its page.
+- **Image files** stay out of Git. The test needs somewhere to serve web-sized copies (the WordPress media library, the site's own folder, or another host): part of what the test decides.
+- **Questions to settle at the start** (Kalin's answers decide options a/b/c above):
+  - Is the site self-hosted WordPress (WordPress.org on a host) or WordPress.com, and on which plan?
+  - Can Kalin upload files to the server (FTP, SFTP or a file manager), or only through WordPress?
+  - Can he install plugins? Does his theme allow a Custom HTML block or a full-width page template?
+  - What's the site's address, and where should the timeline live (`/spaceflight/`, a page, a subdomain)?
+  - Is an application password for the WordPress REST API an option, so Claude could create draft pages directly?
 
 ## Phase 4: Printable PDF
 
