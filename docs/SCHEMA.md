@@ -79,10 +79,20 @@ media:
     url: https://...                   # direct file
     source_page: https://...           # where it was found
     credit: NASA
-    license: public-domain             # public-domain | CC-BY-4.0 | CC-BY-SA-3.0-IGO | ... | restricted
+    license: public-domain             # public-domain | CC0 | CC-BY-4.0 | CC-BY-SA-3.0-IGO | ... | NC | restricted
+    width: 3900                        # pixels, as published (book needs ~3000 on the long side,
+    height: 3900                       #   video at least 1920 wide)
     caption: ""
-    selected: false                    # chosen for the final page
+    selected: false                    # chosen for the final outputs
+  - type: image                        # a people shot for Kalin to find: no url yet
+    subject: people
+    wanted: The crew walking out to the van on launch morning
+    where: NASA Images search "Apollo 8 crew suit-up"; Commons category for the mission
 ```
+
+**License policy:** the repo is CC0, so prefer images that anyone can reuse for anything: public domain, CC0, CC BY, CC BY-SA. Record NC, ND and restricted images honestly, and use them only when nothing else exists (see PLAN, Phase 2).
+
+**People photos:** Claude doesn't download or link photos of identifiable people. It writes a `wanted` entry instead (what to look for, and where), and Kalin fills in `url`, `credit`, `license` and size.
 
 The VISION rule of "as many people as spacecraft" is checked by counting `subject: people` against `subject: craft` per event.
 

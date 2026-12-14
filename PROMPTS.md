@@ -127,3 +127,13 @@ Running log of the prompts that set direction for this project, newest last.
 > Okay, awesome. I've gone through and updated Tiers for a lot of them. I'm sure I'll fiddle with those later. Now, how does this timeline review page work? do you now need to save my changes to the repo?
 >
 > next step is, I think, having you start to search for images, starting with all the items marked 6. Do you have any advice for that step?
+
+---
+
+## 2026-12-13: Open source, not monetized
+
+> Okay I gave access to those four sites.
+> Can you tell me why we don't want images in the repo?
+> Should I do image searching in another chat?
+> No, I don't intend to monetize this at all. Even the print book I could sell at cost.
+> I also want this to be all open source so anyone is free to fork this repo and do whatever they want with it. We should update the repo to reflect that.

@@ -39,3 +39,16 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. Next is the editorial review: setting each event's tier (6 book … 1 tweets, 0 not used). See [`docs/PLAN.md`](docs/PLAN.md).
 
 To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
+
+## License
+
+Everything written for this project (the timeline text, the data, the scripts and the docs) is dedicated to the public domain under [CC0 1.0](LICENSE). Fork it, change it, sell it, build on it: no permission or credit needed, though credit is always appreciated.
+
+To the extent possible under law, Kalin Ringkvist has waived all copyright and related or neighboring rights to History of Spaceflight. This work is published from: United States.
+
+Some things here aren't ours to give away, and keep their own terms:
+
+- **Images and video** listed in each event's `media` field belong to their creators. Each entry records its credit and license; most are public domain (NASA) or Creative Commons. Check the entry before reusing one.
+- **Short quotes** in `moments` belong to the people and publications quoted, credited in `sources`.
+- **The music** for the video, *Icarus* by Monkey3, is copyrighted and not covered by CC0. Its use here is arranged separately; a fork would need its own permission.
+

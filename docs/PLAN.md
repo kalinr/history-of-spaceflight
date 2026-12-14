@@ -71,9 +71,20 @@ Routine flights and announcements that never happened stay out.
 
 ## Phase 2: Media research
 
-Starts **only after the event list is locked**, so no image research is wasted on events that get cut. Skip tier 0 events. Tweet-only events (tier 1) need at most one image.
+Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully locked: an event that later drops to 4 still needs images for the web and PDF. Skip tier 0 events. Tweet- and text-only events (tiers 1–2) need at most one image.
 
-- For each event: 4–8 candidate images and any archival video, with at least as many images of people as of hardware. Record URL, credit, and **license** in the data (see SCHEMA). Download only the selected files.
+**Decisions (2026-12-13):**
+- **Not monetized.** The print book may be sold at cost; nothing else earns money.
+- **Open license.** The repo is CC0 (see README), so anyone can fork it and use it for anything, commercial uses included. To keep that true for images, prefer public domain, CC0, CC BY and CC BY-SA. Record but avoid NC (non-commercial), ND (no derivatives) and all-rights-reserved images: use one only when nothing else exists, and flag it so forks know.
+- **Tier 6 means book and video,** so look for print-quality stills (about 3,000 px on the long side for a full page) and landscape images or footage for the video (at least 1920 px wide, 3840 for 4K). Record every candidate's pixel size.
+- **People photos:** Claude doesn't download or link photos of identifiable people into files. For each people shot, Claude adds a `wanted` media entry saying what to look for and where; Kalin picks the photo and fills in the link, credit and license. Claude handles hardware, places, Earth and space images, documents, crowds and unnamed teams end to end.
+- **Image files stay out of Git.** The YAML holds the link, credit and license; NASA and Wikimedia Commons already host the files permanently. A fetch script will download the selected files into a gitignored `media/` folder when outputs are built, so forks can rebuild the same way. (Git keeps every version of every file forever, so full-resolution images would make every clone and fork download gigabytes.)
+- **Network:** Kalin allowed images-api.nasa.gov, images-assets.nasa.gov, commons.wikimedia.org and upload.wikimedia.org for Claude's workspace. Use the NASA Images API and the Commons API to get real sizes, credits and licenses rather than guessing from search snippets.
+- **Workflow:** a test batch first, in a fresh chat; then batches by decade, one chat per batch, with a review sheet like the tier review for Kalin to pick from.
+
+**Test batch** (mixed eras, agencies and kinds of story): `1957-10-04-sputnik-1`, `1961-04-12-gagarin-vostok-1`, `1962-07-17-mercury-13-hearing`, `1968-12-24-apollo-8-earthrise`, `1986-01-28-challenger`, `2003-10-15-yang-liwei`, `2010-06-13-hayabusa-returns`, `2015-12-21-falcon-9-lands`. Goal: settle the media fields, the review sheet, and how many candidates per event Kalin actually wants (the plan below says 4–8).
+
+- For each event: 4–8 candidate images and any archival video, with at least as many images of people as of hardware. Record URL, credit, size and **license** in the data (see SCHEMA). Download only the selected files.
 - Sources by license friendliness:
   - NASA Image and Video Library (mostly public domain)
   - Wikimedia Commons (license varies per file)
