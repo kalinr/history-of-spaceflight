@@ -74,27 +74,41 @@ The logic lives in `scripts/selection.py`. Every output builder picks its events
 
 ```yaml
 media:
-  - type: image                        # image | video
-    subject: people                    # people | craft | earth | space | place | other
-    url: https://...                   # direct file
-    source_page: https://...           # where it was found
-    credit: NASA
-    license: public-domain             # public-domain | CC0 | CC-BY-4.0 | CC-BY-SA-3.0-IGO | ... | NC | restricted
-    width: 3900                        # pixels, as published (book needs ~3000 on the long side,
-    height: 3900                       #   video at least 1920 wide)
-    caption: ""
-    selected: false                    # chosen for the final outputs
-  - type: image                        # a people shot for Kalin to find: no url yet
+  - ref: nasa:as08-14-2383             # stable key: nasa:<NASA id> | commons:<File name> | svs:<id> | wanted:<slug>
+    type: image                        # image | video | audio
+    subject: earth                     # people | craft | earth | space | place | other
+    url: https://images-assets.nasa.gov/image/as08-14-2383/as08-14-2383~orig.jpg   # the file itself
+    source_page: https://images.nasa.gov/details/as08-14-2383                      # where it's described
+    credit: NASA/Bill Anders
+    license: public-domain             # see "Licenses" below
+    license_note: NASA media, not copyrighted in the US   # why, and anything to check
+    width: 3000                        # pixels, as published (book needs ~3000 on the long side,
+    height: 3000                       #   video at least 1920 wide, 3840 for 4K)
+    duration: 62                       # seconds, video and audio only
+    caption: Earthrise, photographed by Bill Anders on 24 December 1968.
+    note: Small scan, so web and PDF only.   # for Kalin: size, sensitivity, what to check
+    hero: true                         # optional: the lead image (book page, PDF, video, tweet)
+    selected: true                     # chosen for the outputs
+  - ref: wanted:crew-walkout           # a shot still to find: no url yet
+    type: image
     subject: people
-    wanted: The crew walking out to the van on launch morning
-    where: NASA Images search "Apollo 8 crew suit-up"; Commons category for the mission
+    wanted: The crew walking out on launch morning, 21 December 1968
+    where: NASA Images, search "Apollo 8 crew leaves" (NASA, public domain)
+    selected: false
 ```
 
-**License policy:** any license that fits Kalin's non-commercial use is fine, NC included; pick the best image, not the freest. Record each license exactly, so a build (or a fork) can filter by it. `restricted` (all rights reserved) images need permission before use; note who holds the rights. See PLAN, Phase 2.
+Every item has a `url` or a `wanted`. When Kalin picks a photo for a `wanted` item, it keeps its `ref` and gains `url`, `source_page`, `credit`, `license` and the size.
 
-**People photos:** Claude doesn't download or link photos of identifiable people. It writes a `wanted` entry instead (what to look for, and where), and Kalin fills in `url`, `credit`, `license` and size.
+**Licenses** (checked by `build_text.py`): `public-domain`, `CC0`, `no-known-restrictions` (Flickr Commons), `CC-BY-<version>`, `CC-BY-SA-<version>`, with `-NC` or `-ND` and `-IGO` where they apply (`CC-BY-SA-3.0-IGO`, `CC-BY-NC-2.0`), and `restricted` for anything that needs permission (JAXA, news agencies, most company and Soviet-era footage). Any license that fits Kalin's non-commercial use is fine, NC included; pick the best image, not the freest. Record each license exactly, so a build (or a fork) can filter by it, and put the reason and any doubt in `license_note`. `restricted` items need permission before use; `where` or `license_note` says who to ask.
 
-The VISION rule of "as many people as spacecraft" is checked by counting `subject: people` against `subject: craft` per event.
+**People photos:** Claude doesn't download or link photos of identifiable people. It writes a `wanted` entry instead (what to look for, and where), and Kalin fills in the link, credit and license. Crowds and unnamed teams (Mission Control, a recovery crew, a queue of visitors) are fine for Claude to link; their `note` says "Crowd shot" or "Team shot", and they count as `subject: people`.
+
+The VISION rule of "as many people as spacecraft" is checked by counting `subject: people` against `subject: craft` per event (the review page shows the counts).
+
+**Tools** (Phase 2):
+- `scripts/media_lookup.py` searches the NASA Image and Video Library and Wikimedia Commons and prints ready-made entries with real sizes, credits and licenses.
+- `scripts/media_add.py spec.yaml` writes an event's candidates from a short spec (ref, subject, caption, note), filling in the rest from the APIs. It replaces the listed events' whole `media` lists.
+- `scripts/media_review.py export` builds the review page's data and thumbnails; `apply` writes Kalin's picks (`hero`, `selected`, filled-in wanted items) back into the YAML.
 
 ## Actor codes
 

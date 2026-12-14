@@ -28,6 +28,7 @@ from pathlib import Path
 
 import yaml
 
+from media import validate_media
 from selection import TIERS, included, load_outputs, tier_label, validate_event, validate_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -95,6 +96,7 @@ def validate(events, actors, threads, outputs):
         if ev.get("verified") not in (True, False, "disputed"):
             problems.append(f"{where}: verified must be true, false or disputed")
         problems += validate_event(ev, outputs, where)
+        problems += validate_media(ev, where)
         # Prologue events belong in prologue.yaml and nowhere else.
         if bool(ev.get("prologue")) != (ev.get("_file") == "prologue.yaml"):
             problems.append(f"{where}: prologue flag doesn't match file")

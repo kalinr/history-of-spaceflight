@@ -450,6 +450,81 @@
   notes: >-
     The shaking was a low-frequency resonance at 30–40 km altitude, fixed on later flights.
     Landed in Inner Mongolia at 6:23 a.m. on 16 Oct.
+  media:
+    - ref: commons:Shenzhou-5 return capsule at NMC.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/17/Shenzhou-5_return_capsule_at_NMC.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou-5_return_capsule_at_NMC.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 1600
+      height: 2133
+      caption: Yang Liwei's Shenzhou 5 return capsule at the National Museum of China in Beijing.
+      note: 1600×2133, so web and PDF; book use would be tight.
+      selected: false
+    - ref: commons:Shenzhou-5 return capsule and space suit at NMC 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Shenzhou-5_return_capsule_and_space_suit_at_NMC_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou-5_return_capsule_and_space_suit_at_NMC_02.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 2400
+      height: 1600
+      caption: The Shenzhou 5 capsule with a spacesuit displayed beside it, National Museum of China.
+      selected: false
+    - ref: commons:Shenzhou 5 view from orbit.png
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/Shenzhou_5_view_from_orbit.png
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_5_view_from_orbit.png
+      credit: 中国新闻社
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0"
+      width: 1280
+      height: 720
+      caption: The view from Shenzhou 5 in orbit, from China News Service video (2003).
+      note: A 1280×720 video frame, so web and PDF only.
+      selected: false
+    - ref: commons:Jiuquan Launch Center Vertical Assembly Building.png
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/6/65/Jiuquan_Launch_Center_Vertical_Assembly_Building.png
+      source_page: https://commons.wikimedia.org/wiki/File:Jiuquan_Launch_Center_Vertical_Assembly_Building.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 1920
+      height: 1080
+      caption: A Long March 2F rolls out at Jiuquan, the launch site of Shenzhou 5 (a 2021 photo of a later flight).
+      selected: false
+    - ref: wanted:yang-in-orbit
+      type: image
+      subject: people
+      wanted: Yang Liwei in orbit, holding up China's flag and the UN flag
+      where: Commons, Category:Shenzhou 5 (China News Service video frames, CC BY 3.0, 1280×720); Xinhua and CMSA photos need permission
+      selected: false
+    - ref: wanted:yang-landing
+      type: image
+      subject: people
+      wanted: Yang climbing out and waving after landing in Inner Mongolia
+      where: Commons, Category:Shenzhou 5 (China News Service video frames, CC BY 3.0)
+      selected: false
+    - ref: wanted:shenzhou5-launch
+      type: image
+      subject: craft
+      wanted: The Long March 2F launch of Shenzhou 5 on 15 October 2003
+      where: Xinhua or CMSA (needs permission); Commons search "Shenzhou 5 launch"
+      selected: false
+    - ref: wanted:china-watching
+      type: image
+      subject: people
+      wanted: People in China watching the flight on TV or celebrating the landing
+      where: Xinhua or China News Service (CNS video frames on Commons are CC BY 3.0)
+      selected: false
 
 - id: 2003-12-25-beagle-2
   date: 2003-12-25

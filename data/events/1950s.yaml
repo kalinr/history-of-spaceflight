@@ -156,6 +156,83 @@
     science effort. Amateur radio operators around the world tracked its signal. Most people
     who "saw Sputnik" were actually seeing its much larger rocket stage. In the U.S. the shock
     was compared to Pearl Harbor, and it led directly to the creation of NASA.
+  media:
+    - ref: commons:Sputnik asm.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg
+      credit: NSSDC, NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA, PDreview"
+      width: 1094
+      height: 896
+      caption: A Sputnik 1 replica, the polished sphere with its four long antennas.
+      note: Small (1094 px), so web and PDF only; the classic view.
+      selected: false
+    - ref: commons:Sputnik 1 at the National Air and Space Museum, Dec 2017.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Sputnik_1_at_the_National_Air_and_Space_Museum%2C_Dec_2017.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sputnik_1_at_the_National_Air_and_Space_Museum,_Dec_2017.jpg
+      credit: Mys 721tx
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0"
+      width: 5568
+      height: 3712
+      caption: A Sputnik 1 replica hanging in the Smithsonian's National Air and Space Museum (2017).
+      selected: false
+    - ref: commons:Replica of Sputnik 1 at the Musée de l'air et de l'espace, Le Bourget, France (53431989120).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Replica_of_Sputnik_1_at_the_Mus%C3%A9e_de_l%27air_et_de_l%27espace%2C_Le_Bourget%2C_France_%2853431989120%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Replica_of_Sputnik_1_at_the_Mus%C3%A9e_de_l%27air_et_de_l%27espace,_Le_Bourget,_France_(53431989120).jpg
+      credit: Alan Wilson from Peterborough, Cambs, UK
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0"
+      width: 4555
+      height: 3037
+      caption: A Sputnik 1 replica at the Musée de l'Air et de l'Espace, Le Bourget (2022).
+      selected: false
+    - ref: commons:Operation Moonwatch Event, Biloxi, Mississippi (8722704077).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Operation_Moonwatch_Event%2C_Biloxi%2C_Mississippi_%288722704077%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Operation_Moonwatch_Event,_Biloxi,_Mississippi_(8722704077).jpg
+      credit: Smithsonian Institution from United States
+      license: no-known-restrictions
+      license_note: "Commons: No restrictions"
+      width: 3000
+      height: 2303
+      caption: People line up under an Operation Moonwatch banner for a satellite demonstration in Biloxi, Mississippi, about 1958.
+      note: Crowd shot. Moonwatch volunteers tracked Sputnik in 1957; this photo is from about a year later.
+      selected: false
+    - ref: commons:1957-10-07 New Moon.ogv
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/6/62/1957-10-07_New_Moon.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:1957-10-07_New_Moon.ogv
+      credit: Universal Newsreel
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-Universal Newsreel, PD-copyright holder"
+      width: 640
+      height: 480
+      duration: 45
+      caption: Universal Newsreel's first report on Sputnik, 7 October 1957.
+      note: 45 seconds at 640×480; fine as a short clip in the video.
+      selected: false
+    - ref: wanted:korolev
+      type: image
+      subject: people
+      wanted: Sergei Korolev, the chief designer whose name was kept secret until he died
+      where: Commons, Category:Sergei Korolev (Soviet-era photos vary, so check each file); RIA Novosti archive files on Commons are CC BY-SA 3.0
+      selected: false
+    - ref: wanted:sputnik-watchers
+      type: image
+      subject: people
+      wanted: People in October 1957 watching for Sputnik, listening to its beep on the radio, or reading the headlines
+      where: Smithsonian Institution Archives on Flickr Commons (search "Moonwatch" or "Sputnik", no known copyright restrictions); Commons search "Sputnik 1957 radio"; news agency photos (AP, Getty) would need permission
+      selected: false
 
 - id: 1957-11-03-sputnik-2-laika
   date: 1957-11-03

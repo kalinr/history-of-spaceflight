@@ -18,6 +18,10 @@
   - [x] Output selection: tiers 0–6 that nest by output, rare per-output exceptions, `data/outputs.yaml`, `scripts/selection.py` *(2026-12-12; simplified to 0–6 tiers 2026-12-13)*
   - [x] Editorial review, first pass: Kalin set tiers in the review sheet, applied 2026-12-13 (154 at 6, 174 at 4, 31 at 2, 8 at 0). He'll keep adjusting; re-apply the sheet after each round.
 - [ ] **Phase 2: Media research.** Images and video per event, with licenses
+  - [x] Tools: `media_lookup.py` (NASA + Commons lookups with real sizes and licenses), `media_add.py` (spec → media entries), `media_review.py` (review page export, apply picks); media checks in `build_text.py` *(2026-12-13)*
+  - [x] Test batch candidates: 8 events, 44 found + 33 wanted *(2026-12-13; findings in `docs/notes/media-test-batch-2026-12-13.md`)*
+  - [ ] Kalin picks on the review page (https://claude.ai/artifact/WXenGXnG3MKqVw14MzcVYD, private to Kalin; slug ef209e06-8571-45f3-91c7-c2cb526c744a); apply the picks; settle candidates per event and the wanted-shot format
+  - [ ] Decade batches of the tier 6 events
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, embeddable in WordPress
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
@@ -83,6 +87,8 @@ Starts with the **tier 6 events** (Kalin, 2026-12-13), before the list is fully 
 - **Workflow:** a test batch first, in a fresh chat; then batches by decade, one chat per batch, with a review sheet like the tier review for Kalin to pick from.
 
 **Test batch** (mixed eras, agencies and kinds of story): `1957-10-04-sputnik-1`, `1961-04-12-gagarin-vostok-1`, `1962-07-17-mercury-13-hearing`, `1968-12-24-apollo-8-earthrise`, `1986-01-28-challenger`, `2003-10-15-yang-liwei`, `2010-06-13-hayabusa-returns`, `2015-12-21-falcon-9-lands`. Goal: settle the media fields, the review sheet, and how many candidates per event Kalin actually wants (the plan below says 4–8).
+
+**Review page** *(test batch, 2026-12-13)*: a claude.ai artifact with a card per candidate (thumbnail, size, fit for book/video, license, credit) and Hero / Use / No buttons; wanted cards have fields for the link, credit and license. Picks save in the page's own database. To apply them, Claude reads the `picks` collection with the artifact tools, saves it as a decisions JSON, and runs `python3 scripts/media_review.py apply <file>`. To rebuild it for a new batch: `media_review.py export <dir> --ids ...` (thumbnails stay out of Git), then republish the page with the new `data.json` and thumbnails.
 
 - For each event: 4–8 candidate images and any archival video, with at least as many images of people as of hardware. Record URL, credit, size and **license** in the data (see SCHEMA). Download only the selected files.
 - Sources by license friendliness:

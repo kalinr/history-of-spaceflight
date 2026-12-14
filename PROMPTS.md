@@ -147,3 +147,12 @@ Running log of the prompts that set direction for this project, newest last.
 (After the answer that the repo license doesn't change what any image's own license allows:)
 
 > Okay awesome, yeah so we don't need to avoid anything.
+
+---
+
+## 2026-12-13: Phase 2 test batch
+
+> Start Phase 2 image research with the test batch listed in docs/PLAN.md (Phase 2).
+> Clone kalinr/history-of-spaceflight and read CLAUDE.md, docs/PLAN.md, docs/VISION.md
+> and docs/SCHEMA.md first. Follow the Phase 2 decisions (licenses, sizes, people photos).
+> When the batch is done, give me a review sheet to pick from.

@@ -30,13 +30,15 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/build_text.py` | Validates the data and generates the text timeline |
 | `scripts/selection.py` | Decides which events go into which output (tiers 0–6, plus rare exceptions) |
 | `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the tiers back to the YAML |
+| `scripts/media_lookup.py`, `media_add.py`, `media_review.py` | Phase 2: find images and video with their real sizes and licenses, write them into the data, and round-trip Kalin's picks |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
+| [`docs/notes/media-test-batch-2026-12-13.md`](docs/notes/media-test-batch-2026-12-13.md) | What the Phase 2 test batch found, source by source |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
 
 ## Status
 
-Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. Next is the editorial review: setting each event's tier (6 book … 1 tweets, 0 not used). See [`docs/PLAN.md`](docs/PLAN.md).
+Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. The first editorial review has set each event's tier (6 book … 1 tweets, 0 not used). Phase 2, images and video, has started with a test batch of eight events. See [`docs/PLAN.md`](docs/PLAN.md).
 
 To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
 

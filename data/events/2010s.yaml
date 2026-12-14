@@ -36,6 +36,112 @@
     Launched May 2003; touched Itokawa Nov 2005. The 2018 review asked for this as a
     headline. Kawaguchi's mission scoring reached its 500-point maximum only when the grains
     were confirmed.
+  media:
+    - ref: commons:Hayabusa Reentry (18426076679).jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Hayabusa_Reentry_%2818426076679%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hayabusa_Reentry_(18426076679).jpg
+      credit: NASA on The Commons
+      license: no-known-restrictions
+      license_note: Flickr Commons "no known copyright restrictions"; a NASA Ames photo, so public domain in the US
+      width: 3212
+      height: 2020
+      caption: Hayabusa burns up over the Australian outback, photographed from NASA's DC-8 flying laboratory.
+      selected: false
+    - ref: commons:Hayabusa-6.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Hayabusa-6.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hayabusa-6.jpg
+      credit: 江戸村のとくぞう (Wikimedia Commons)
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 2048
+      height: 1536
+      caption: Visitors queue at JAXA's Sagamihara campus to see the returned capsule, 30 July 2010.
+      note: Crowd shot.
+      selected: false
+    - ref: commons:Itokawa06 hayabusa.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/Itokawa06_hayabusa.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Itokawa06_hayabusa.jpg
+      credit: ISAS/JAXA
+      license: CC-BY-4.0
+      license_note: Commons lists CC BY 4.0, credit ISAS/JAXA; JAXA's own site terms are stricter, so confirm before the book
+      width: 800
+      height: 477
+      caption: The asteroid Itokawa, about 500 meters long, seen by Hayabusa's own camera.
+      note: Small (800 px). Larger versions are on JAXA's site, under JAXA's terms.
+      selected: false
+    - ref: commons:Hayabusa hover.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/59/Hayabusa_hover.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hayabusa_hover.jpg
+      credit: JGarry at English Wikipedia
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-user-at-project, PD-user-en"
+      width: 970
+      height: 653
+      caption: An artist's impression of Hayabusa over Itokawa, by J. R. C. Garry (2000).
+      selected: false
+    - ref: commons:NASA team captures Hayabusa spacecraft reentry.ogv
+      type: video
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/a/aa/NASA_team_captures_Hayabusa_spacecraft_reentry.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:NASA_team_captures_Hayabusa_spacecraft_reentry.ogv
+      credit: NASA TV
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1280
+      height: 720
+      duration: 62
+      caption: NASA's DC-8 team films the reentry, with the capsule's glow running ahead of the breaking-up spacecraft.
+      selected: false
+    - ref: commons:Hayabusa reentry from Ames Research 2010-06-13.ogv
+      type: video
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0a/Hayabusa_reentry_from_Ames_Research_2010-06-13.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:Hayabusa_reentry_from_Ames_Research_2010-06-13.ogv
+      credit: NASA Ames, one of the cameras operated onboard NASA's DC-8 Airborne Laboratory by Jesse Carpenter and Greg Merkes of NASA Ames Research Center, or those operated by Ron Dantowitz, Marek Kozubal, James Brietmeyer and Brigitte Berman of Clay Center Observatory, or those operated by Mike Taylor and Jonathan Snively of Utah State University
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1120
+      height: 480
+      duration: 45
+      caption: The reentry, filmed from a camera aboard NASA's DC-8.
+      selected: false
+    - ref: wanted:last-earth
+      type: image
+      subject: earth
+      wanted: Hayabusa's last picture of Earth, taken just before reentry
+      where: ISAS, "Welcome back HAYABUSA to Earth" (https://www.isas.jaxa.jp/e/topics/2010/0614.shtml)
+      license: restricted
+      note: JAXA's terms allow non-commercial use with credit but no cropping or alteration, and publications need an application through JAXA Digital Archives (https://jda.jaxa.jp).
+      selected: false
+    - ref: wanted:capsule-recovered
+      type: image
+      subject: craft
+      wanted: The capsule lying in the Woomera desert the morning after
+      where: JAXA Digital Archives (https://jda.jaxa.jp)
+      license: restricted
+      selected: false
+    - ref: wanted:kawaguchi
+      type: image
+      subject: people
+      wanted: Jun'ichiro Kawaguchi, the project manager
+      where: JAXA Digital Archives (photos of people need JAXA's permission)
+      license: restricted
+      selected: false
+    - ref: wanted:ops-room
+      type: image
+      subject: people
+      wanted: The JAXA team in the operations room at the moment of reentry
+      where: JAXA Digital Archives
+      license: restricted
+      selected: false
 
 - id: 2010-12-08-dragon-first-orbit
   date: 2010-12-08
@@ -543,6 +649,79 @@
   notes: >-
     Merges 2018 L113 (first drone-ship attempt, 10 Jan 2015) as a moment; logged in cuts.md.
     First drone-ship landing: 8 Apr 2016.
+  media:
+    - ref: commons:ORBCOMM-2 First-Stage Landing (23604164970).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/ORBCOMM-2_First-Stage_Landing_%2823604164970%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23604164970).jpg
+      credit: SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 6641
+      height: 4430
+      caption: One long exposure catches both the launch and the booster's return to Landing Zone 1.
+      selected: false
+    - ref: commons:ORBCOMM-2 (23282658734).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/44/ORBCOMM-2_%2823282658734%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ORBCOMM-2_(23282658734).jpg
+      credit: SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0"
+      width: 2000
+      height: 3000
+      caption: The first stage touches down on its legs.
+      selected: false
+    - ref: commons:Falcon 9 first stage at LZ-1 (23827554109).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Falcon_9_first_stage_at_LZ-1_%2823827554109%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1_(23827554109).jpg
+      credit: SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0"
+      width: 6000
+      height: 4000
+      caption: The booster standing on the landing pad that night.
+      selected: false
+    - ref: commons:First SpaceX Falcon 9 Booster to Return to Earth (29255027964).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/aa/First_SpaceX_Falcon_9_Booster_to_Return_to_Earth_%2829255027964%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_SpaceX_Falcon_9_Booster_to_Return_to_Earth_(29255027964).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0"
+      width: 3648
+      height: 5176
+      caption: The same booster, retired and displayed outside SpaceX headquarters in Hawthorne (2016).
+      selected: false
+    - ref: wanted:spacex-cheering
+      type: image
+      subject: people
+      wanted: SpaceX employees in Hawthorne cheering as the booster lands
+      where: SpaceX's launch webcast (needs permission); SpaceX's Flickr; news agency photos (need permission)
+      selected: false
+    - ref: wanted:spectators
+      type: image
+      subject: people
+      wanted: Spectators on the beaches watching the booster come back
+      where: Commons and Flickr, search "ORBCOMM-2 landing" (many are Creative Commons)
+      selected: false
+    - ref: wanted:musk
+      type: image
+      subject: people
+      wanted: Elon Musk with the team after the landing
+      where: SpaceX's Flickr or news agencies (check each license)
+      selected: false
+    - ref: wanted:landing-video
+      type: video
+      subject: craft
+      wanted: SpaceX's footage of the landing
+      where: SpaceX's YouTube channel (needs permission); Commons search "Falcon 9 landing video"
+      selected: false
 
 - id: 2016-03-01-scott-kelly-year-in-space
   date: 2016-03-01

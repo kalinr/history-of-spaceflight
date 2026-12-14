@@ -304,6 +304,111 @@
     says a farmer and her daughter met him; New Scientist names Anna Takhtarova and "a
     girl" (often said to be her granddaughter, so verify). Gagarin died in a jet crash on
     27 Mar 1968, aged 34; his ashes are in the Kremlin wall.
+  media:
+    - ref: commons:Vostok 1 after landing.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/70/Vostok_1_after_landing.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vostok_1_after_landing.jpg
+      credit: Errabee (Wikimedia Commons)
+      license: CC-BY-SA-2.5
+      license_note: "Commons: CC BY-SA 2.5; templates: Cc-by-sa-2.5, Cc-by-sa-layout"
+      width: 1024
+      height: 1536
+      caption: The real Vostok 1 capsule, scorched by reentry, at the RKK Energia museum near Moscow.
+      note: The only free photo of the actual capsule found; 1024 px, so web and PDF only.
+      selected: false
+    - ref: commons:Vostok-1-musee-du-Bourget-P.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Vostok-1-musee-du-Bourget-P.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vostok-1-musee-du-Bourget-P.jpg
+      credit: Pline
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 4000
+      height: 3000
+      caption: A full-size Vostok mockup at the Musée de l'Air et de l'Espace, Le Bourget.
+      selected: false
+    - ref: commons:Vostokpanel.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Vostokpanel.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Vostokpanel.JPG
+      credit: Tempe
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 2786
+      height: 2064
+      caption: A Vostok instrument panel, with the small globe that showed where the ship was over Earth.
+      selected: false
+    - ref: commons:Vostok-K Carrier Rocket – VDNKh, Moscow (38921927071).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/87/Vostok-K_Carrier_Rocket_%E2%80%93_VDNKh%2C_Moscow_%2838921927071%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vostok-K_Carrier_Rocket_%E2%80%93_VDNKh,_Moscow_(38921927071).jpg
+      credit: Alan Wilson from Stilton, Peterborough, Cambs, UK
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0"
+      width: 3065
+      height: 4598
+      caption: A Vostok-K, the type of rocket that launched Gagarin, on display in Moscow.
+      selected: false
+    - ref: commons:Electrocardiogram of Gagarin.JPG
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/59/Electrocardiogram_of_Gagarin.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Electrocardiogram_of_Gagarin.JPG
+      credit: Габышев Дмитрий Николаевич
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2416
+      height: 1652
+      caption: Gagarin's heartbeat, recorded at 7:35 p.m. the evening before his flight (Memorial Museum of Cosmonautics, Moscow).
+      selected: false
+    - ref: commons:Gagarin-Poyekhali.ogg
+      type: audio
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Gagarin-Poyekhali.ogg
+      source_page: https://commons.wikimedia.org/wiki/File:Gagarin-Poyekhali.ogg
+      credit: Yuri Gagarin
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-because"
+      duration: 1
+      caption: "Gagarin at liftoff: \"Poyekhali!\" (Let's go!)"
+      note: One second of audio, for the video's soundtrack.
+      selected: false
+    - ref: wanted:gagarin-launch-morning
+      type: image
+      subject: people
+      wanted: Gagarin on launch morning, in his orange suit on the bus or at the foot of the rocket
+      where: Commons, Category:Yuri Gagarin during the Vostok 1 mission; RIA Novosti archive files are CC BY-SA 3.0
+      selected: false
+    - ref: wanted:gagarin-korolev
+      type: image
+      subject: people
+      wanted: Gagarin with Sergei Korolev
+      where: Commons, Category:Yuri Gagarin and Category:Sergei Korolev
+      selected: false
+    - ref: wanted:moscow-crowds
+      type: image
+      subject: people
+      wanted: Crowds filling Red Square to welcome Gagarin on 14 April 1961
+      where: Commons search "RIAN archive" with "1961" or "Gagarin" (RIA Novosti donation, CC BY-SA 3.0)
+      note: A crowd shot I couldn't find; Commons search was rate-limited.
+      selected: false
+    - ref: wanted:nasa-reacts
+      type: image
+      subject: people
+      wanted: NASA's press conference the same day, as the United States absorbed the news
+      where: Commons, Category:Vostok 1 (a NASA photo, public domain)
+      selected: false
+    - ref: wanted:vostok-launch-film
+      type: video
+      subject: craft
+      wanted: Newsreel footage of the Vostok 1 launch
+      where: Net-Film (Russian newsreel archive) or Roscosmos; probably restricted. None found on Commons or in NASA's library.
+      selected: false
 
 # ---- Era 3: race to the Moon (May 1961 – Dec 1969). Written to the tightened voice rules.
 
@@ -597,6 +702,44 @@
     discrimination. Glenn and Carpenter testified that the women couldn't qualify. The
     youngest, Wally Funk, flew to space in 2021 (source in era 9). "Mercury 13" is an
     informal name; the program was Lovelace's privately funded Woman in Space Program.
+  media:
+    - ref: wanted:hearing-record
+      type: image
+      subject: other
+      wanted: "A page of the printed hearing record, \"Qualifications for Astronauts\": the title page, or page 67, where Glenn talks about \"the way our social order is organized\""
+      where: HathiTrust full view, public domain (https://babel.hathitrust.org/cgi/pt?id=uc1.a0000094904); GovInfo (https://www.govinfo.gov/app/details/CHRG-87hhrg88295)
+      note: Not a people shot; I couldn't get the page images from the workspace, so pick a page and I'll record it.
+      selected: false
+    - ref: wanted:cobb-mastif
+      type: image
+      subject: people
+      wanted: Jerrie Cobb training in the MASTIF spin rig at NASA's Lewis center, April 1960
+      where: NASA Images, search "Jerrie Cobb" (NASA, public domain)
+      selected: false
+    - ref: wanted:hearing-day
+      type: image
+      subject: people
+      wanted: Jerrie Cobb and Jane Hart at the hearing, July 1962
+      where: Library of Congress Prints and Photographs; news agency photos (AP, UPI) would need permission
+      selected: false
+    - ref: wanted:sts63-1995
+      type: image
+      subject: people
+      wanted: Seven of the women at the February 1995 launch where Eileen Collins became the first woman to pilot a shuttle
+      where: NASA Images, search "Jerrie Cobb" or "STS-63 Mercury" (NASA, public domain)
+      selected: false
+    - ref: wanted:mercury13-2019
+      type: image
+      subject: people
+      wanted: The surviving women visiting NASA Glenn Research Center in 2019
+      where: NASA Images, search "Mercury 13" (NASA, public domain)
+      selected: false
+    - ref: wanted:wally-funk-2021
+      type: image
+      subject: people
+      wanted: Wally Funk after her 2021 flight to space, at 82
+      where: Blue Origin media (needs permission); Commons search "Wally Funk"
+      selected: false
 
 - id: 1962-08-31-communications-satellite-act
   date: 1962-08-31
@@ -1640,6 +1783,151 @@
       url: https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/
   verified: true
   notes: "First crewed Saturn V. On Christmas Eve the crew read from Genesis in a live broadcast. Anders took the photo while the spacecraft was turning."
+  media:
+    - ref: nasa:as08-14-2383
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as08-14-2383/as08-14-2383~orig.jpg
+      source_page: https://images.nasa.gov/details/as08-14-2383
+      credit: NASA/Bill Anders
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Earthrise, photographed by Bill Anders on 24 December 1968.
+      selected: false
+    - ref: nasa:AS08-16-2593
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/AS08-16-2593/AS08-16-2593~orig.jpg
+      source_page: https://images.nasa.gov/details/AS08-16-2593
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Nearly the whole Western Hemisphere, photographed by the crew on the way to the Moon.
+      selected: false
+    - ref: nasa:S68-56050
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S68-56050/S68-56050~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-56050
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5516
+      height: 8104
+      caption: Apollo 8 lifts off on the first crewed Saturn V, 21 December 1968.
+      selected: false
+    - ref: nasa:S68-56007
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-56007/S68-56007~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-56007
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3991
+      height: 2596
+      caption: Mission Control in Houston on day three, with the crew's live TV picture of Earth on the big screen.
+      note: Team shot.
+      selected: false
+    - ref: nasa:S69-16402
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-16402/S69-16402~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-16402
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5737
+      height: 3798
+      caption: More than 2,000 people waited past 2 a.m. at Ellington Air Force Base to welcome the crew home.
+      note: Crowd shot.
+      selected: false
+    - ref: nasa:S69-15732
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-15732/S69-15732~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-15732
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4560
+      height: 3529
+      caption: Navy frogmen at the Apollo 8 capsule in the Pacific, 27 December 1968.
+      note: Team shot.
+      selected: false
+    - ref: commons:Apollo VIII Christmas menu, by the U.S. Army Natick Soldier Systems Center, March 7, 1969, from the Digital Commonwealth - 000008 image primary.tif
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/9/94/Apollo_VIII_Christmas_menu%2C_by_the_U.S._Army_Natick_Soldier_Systems_Center%2C_March_7%2C_1969%2C_from_the_Digital_Commonwealth_-_000008_image_primary.tif
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_VIII_Christmas_menu,_by_the_U.S._Army_Natick_Soldier_Systems_Center,_March_7,_1969,_from_the_Digital_Commonwealth_-_000008_image_primary.tif
+      credit: U.S. Army Natick Soldier Systems Center
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 3972
+      height: 3192
+      caption: The crew's Christmas dinner, as packed by the Army's Natick food lab.
+      selected: false
+    - ref: commons:Scott 1371, Apollo 8.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Scott_1371%2C_Apollo_8.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Scott_1371,_Apollo_8.jpg
+      credit: United States Post Office Department
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 880
+      height: 1369
+      caption: The 1969 U.S. stamp for Apollo 8, with the words "In the beginning God…"
+      note: Small scan (880×1369).
+      selected: false
+    - ref: svs:4593
+      type: video
+      subject: earth
+      url: https://svs.gsfc.nasa.gov/vis/a000000/a004500/a004593/G2018_Earthrise_Master.mp4
+      source_page: https://svs.gsfc.nasa.gov/4593
+      credit: NASA's Scientific Visualization Studio
+      license: public-domain
+      license_note: NASA media; SVS asks for the credit "NASA's Scientific Visualization Studio"
+      width: 3840
+      height: 2160
+      caption: "Earthrise in 4K: NASA's reconstruction of the moment, with the crew's own voices."
+      note: Size from the SVS download list (the SVS host isn't open to the workspace). Narrated by Andrew Chaikin.
+      selected: false
+    - ref: commons:Apollo 8 Genesis Reading.webm
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Apollo_8_Genesis_Reading.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_8_Genesis_Reading.webm
+      credit: NASA and the crew of Apollo 8
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 640
+      height: 480
+      duration: 143
+      caption: NASA's film of the Christmas Eve broadcast from lunar orbit, with the reading from Genesis.
+      selected: false
+    - ref: wanted:crew-portrait
+      type: image
+      subject: people
+      wanted: Borman, Lovell and Anders together (a crew portrait, or in the simulator)
+      where: NASA Images, search "Apollo 8 crew" (NASA, public domain)
+      selected: false
+    - ref: wanted:crew-walkout
+      type: image
+      subject: people
+      wanted: The crew walking out on launch morning, 21 December 1968
+      where: NASA Images, search "Apollo 8 crew leaves" (NASA, public domain)
+      selected: false
+    - ref: wanted:lovell-inflight
+      type: image
+      subject: people
+      wanted: Jim Lovell at the navigation station during the flight
+      where: NASA Images, search "Lovell Apollo VIII" (NASA, public domain)
+      selected: false
 
 - id: 1969-01-16-soyuz-4-5
   date: 1969-01-16

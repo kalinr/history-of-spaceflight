@@ -1229,6 +1229,151 @@
     (January 1985); Gregory Jarvis was a Hughes Aircraft engineer. Thiokol's engineers,
     including Roger Boisjoly, recommended not launching below 53 °F; their managers reversed
     the recommendation after a caucus.
+  media:
+    - ref: commons:Ice on the Pad on the Day of STS-51-L's Launch - GPN-2004-00011.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Ice_on_the_Pad_on_the_Day_of_STS-51-L%27s_Launch_-_GPN-2004-00011.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ice_on_the_Pad_on_the_Day_of_STS-51-L%27s_Launch_-_GPN-2004-00011.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2244
+      height: 2830
+      caption: Icicles on the launch tower the morning of 28 January 1986, the coldest launch day yet.
+      selected: false
+    - ref: commons:STS-51-L - Space Shuttle Challenger on the Crawler-Transporter.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/STS-51-L_-_Space_Shuttle_Challenger_on_the_Crawler-Transporter.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS-51-L_-_Space_Shuttle_Challenger_on_the_Crawler-Transporter.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 3000
+      height: 2400
+      caption: Challenger rolls out to the pad on 22 December 1985 for its last flight.
+      selected: false
+    - ref: nasa:51l-s-155
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/51l-s-155/51l-s-155~orig.jpg
+      source_page: https://images.nasa.gov/details/51l-s-155
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5795
+      height: 4683
+      caption: Challenger lifts off at 11:38 a.m., 28 January 1986.
+      selected: false
+    - ref: nasa:S86-38989
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S86-38989/S86-38989~orig.jpg
+      source_page: https://images.nasa.gov/details/S86-38989
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8172
+      height: 6320
+      caption: The sky seconds after Challenger broke apart, 73 seconds into the flight.
+      note: This is the moment of loss. Decide whether to show it at all, and where.
+      selected: false
+    - ref: nasa:KSC-20210128-PH-KLS01_0186
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0186/KSC-20210128-PH-KLS01_0186~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20210128-PH-KLS01_0186
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6720
+      height: 4480
+      caption: Kennedy Space Center workers and guests leave flowers at the Space Mirror Memorial on the Day of Remembrance, 2021.
+      note: Crowd shot.
+      selected: false
+    - ref: nasa:KSC-20210128-PH-KLS01_0237
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0237/KSC-20210128-PH-KLS01_0237~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20210128-PH-KLS01_0237
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4480
+      height: 6720
+      caption: Flowers and a wreath at the Space Mirror Memorial, Day of Remembrance 2021.
+      selected: false
+    - ref: nasa:KSC-20210128-PH-KLS01_0055
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0055/KSC-20210128-PH-KLS01_0055~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20210128-PH-KLS01_0055
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6720
+      height: 4480
+      caption: The Space Mirror Memorial at Kennedy Space Center, where the crews' names are cut into the granite.
+      selected: false
+    - ref: commons:Space Shuttle Challenger Launch and Breakup.webm
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Space_Shuttle_Challenger_Launch_and_Breakup.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Space_Shuttle_Challenger_Launch_and_Breakup.webm
+      credit: NASA STI Program
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1280
+      height: 720
+      duration: 170
+      caption: NASA film of the launch and breakup.
+      note: Shows the loss. 1280×720, digitized from a VHS tape.
+      selected: false
+    - ref: commons:STS-51L Challenger Engineering Camera E-207.webm
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/58/STS-51L_Challenger_Engineering_Camera_E-207.webm
+      source_page: https://commons.wikimedia.org/wiki/File:STS-51L_Challenger_Engineering_Camera_E-207.webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1280
+      height: 720
+      duration: 224
+      caption: NASA's engineering camera E-207 following the booster plume that breached the external tank.
+      note: Technical footage of the failure; probably not for the music video.
+      selected: false
+    - ref: wanted:crew-portrait
+      type: image
+      subject: people
+      wanted: The official STS-51L crew portrait, all seven
+      where: NASA Images, search "STS-51L crew portrait" (NASA, public domain)
+      selected: false
+    - ref: wanted:mcauliffe-training
+      type: image
+      subject: people
+      wanted: Christa McAuliffe in training, weightless on the KC-135 or at work in class
+      where: NASA Images, search "McAuliffe" (NASA, public domain)
+      selected: false
+    - ref: wanted:mission-control
+      type: image
+      subject: people
+      wanted: Flight controllers in Mission Control in the moments after
+      where: NASA Images, search "51-L Mission Control" (NASA, public domain)
+      selected: false
+    - ref: wanted:mcdonald-boisjoly
+      type: image
+      subject: people
+      wanted: Allan McDonald or Roger Boisjoly, the Thiokol engineers who argued against launching
+      where: NASA Images, search "presidential commission Challenger"; news photos would need permission
+      selected: false
+    - ref: wanted:reagan-address
+      type: video
+      subject: people
+      wanted: President Reagan's address to the nation that evening
+      where: Commons (Reagan Library video, public domain)
+      selected: false
 
 - id: 1986-02-11-feynman-o-ring
   date: 1986-02-11
