@@ -974,3 +974,160 @@ events:
     short: Titov and Manarov
     commons_cat: Mir
     look_for: Titov and Manarov on Mir, their landing in Kazakhstan
+  # ---- 1990s (added 2026-12-16 for the starter picks; tier 3+ events) ----
+  # NASA searches were run for the starter sheets. The Commons categories are first
+  # guesses, not checked yet (Commons was skipped in this pass): check them in one batch
+  # (commons_categories() in image_map.py) before the image map or a Commons starter run.
+  1990-01-24-hiten:
+    short: Hiten
+    commons_cat: Hiten
+    commons: Hiten MUSES-A spacecraft
+    look_for: The spacecraft, the M-3SII launch from Uchinoura. JAXA's own photos need permission (ask JAXA).
+  1990-02-14-pale-blue-dot:
+    short: Pale Blue Dot
+    nasa: [Pale Blue Dot, Voyager 1 family portrait]
+    commons_cat: Pale Blue Dot
+    look_for: The picture itself, the family portrait mosaic, Carl Sagan with the image, Candy Hansen and the imaging team who planned the shot
+  1990-04-24-hubble-launch:
+    short: Hubble launch
+    nasa: [STS-31 Hubble deploy, STS-31 launch]
+    commons_cat: STS-31
+    look_for: Discovery's launch, Hubble in the arm before release, the blurry first light picture, the Goddard and STScI teams
+  1990-08-10-magellan-venus:
+    short: Magellan
+    nasa: [Magellan Venus, Magellan spacecraft]
+    commons_cat: Magellan (spacecraft)
+    look_for: The global radar map, pancake domes, Maat Mons, the spacecraft leaving Atlantis on STS-30
+  1990-12-02-akiyama:
+    short: Akiyama
+    commons_cat: Soyuz TM-11
+    look_for: Akiyama on Mir with his TBS broadcast, the Soyuz TM-11 launch. TBS footage belongs to the network.
+  1990-12-08-galileo-finds-life-on-earth:
+    short: Galileo sees Earth
+    nasa: [Galileo Earth 1990, Galileo Earth Moon]
+    commons_cat: Galileo (spacecraft)
+    look_for: Galileo's pictures of Earth and the Moon, Carl Sagan and the team who wrote the Nature paper
+  1992-03-25-krikalev-returns:
+    short: Krikalev
+    commons_cat: [Soyuz TM-12, Soyuz TM-13]
+    look_for: Krikalev on Mir, his landing in Kazakhstan, Mir in 1991-92
+  1992-04-23-cobe-ripples:
+    short: COBE
+    nasa: [COBE, Cosmic Background Explorer]
+    commons_cat: Cosmic Background Explorer
+    look_for: The all-sky map of the ripples, the satellite, John Mather and George Smoot at the announcement
+  1992-09-12-mae-jemison:
+    short: Mae Jemison
+    nasa: [STS-47 Spacelab-J, STS-47 launch]
+    commons_cat: STS-47
+    look_for: Jemison at work in Spacelab-J, the Endeavour launch, the crew of seven (with Mamoru Mohri)
+  1992-11-16-europe-america-500:
+    short: Europe-America 500
+    commons: Resurs-500
+    look_for: The capsule, its recovery off Washington state, the gift handover in Seattle
+  1993-12-02-hubble-repaired:
+    short: Hubble repaired
+    nasa: [STS-61 Hubble, STS-61 spacewalk]
+    commons_cat: STS-61
+    look_for: Spacewalkers on Hubble, the before-and-after pictures (M100), Story Musgrave on the arm, the team at Goddard
+  1994-07-16-shoemaker-levy-9:
+    short: Shoemaker-Levy 9
+    nasa: [Shoemaker-Levy 9, Comet Shoemaker-Levy 9 Jupiter impact]
+    commons_cat: Comet Shoemaker-Levy 9
+    look_for: The string of fragments, the dark scars on Jupiter, the Shoemakers and David Levy, crowds at observatories
+  1995-02-03-sts63-collins-pilot:
+    short: Collins, first woman pilot
+    nasa: [STS-63 Mir, STS-63 launch]
+    commons_cat: STS-63
+    look_for: Collins at the controls, the Mercury 13 women at the launch, Discovery near Mir
+  1995-03-22-polyakov-437-days:
+    short: Polyakov
+    nasa: [STS-63 Mir rendezvous]
+    commons_cat: Valeri Polyakov
+    look_for: Polyakov looking out of Mir's window as Discovery approached (STS-63), his landing and walk to the chair
+  1995-06-29-shuttle-mir-docking:
+    short: Shuttle meets Mir
+    nasa: [STS-71 Mir, STS-71 docking]
+    commons_cat: STS-71
+    look_for: Atlantis docked to Mir (taken from Soyuz), the handshake in the hatch, the ten people together
+  1995-10-06-51-pegasi-b:
+    short: 51 Pegasi b
+    nasa: [51 Pegasi b, hot Jupiter exoplanet]
+    commons_cat: 51 Pegasi b
+    look_for: Haute-Provence Observatory and its telescope, Mayor and Queloz, artist's impressions
+  1995-12-07-galileo-jupiter:
+    short: Galileo at Jupiter
+    nasa: [Galileo probe Jupiter, Galileo spacecraft Jupiter]
+    commons_cat: Galileo (spacecraft)
+    look_for: The probe, Europa's ice, Io, the team at JPL and Ames on arrival day
+  1996-01-15-hubble-deep-field:
+    short: Hubble Deep Field
+    nasa: [Hubble Deep Field]
+    commons_cat: Hubble Deep Field
+    look_for: The Deep Field, Robert Williams who gave his director's time to it, its place in the sky
+  1996-02-15-xichang-long-march-crash:
+    short: Xichang crash
+    commons_cat: [Long March 3B, Xichang Satellite Launch Center]
+    look_for: The Long March 3B, the launch center, the village afterwards. Most footage belongs to news agencies.
+  1996-05-18-x-prize:
+    short: X Prize
+    commons_cat: Ansari X Prize
+    look_for: The announcement under the Gateway Arch, Peter Diamandis, the trophy
+  1997-02-24-mir-fire:
+    short: Mir fire
+    nasa: [Mir space station 1997, STS-84 Mir]
+    commons_cat: Mir
+    look_for: Mir in 1997, Jerry Linenger and the crew, the oxygen candles
+  1997-06-25-mir-collision:
+    short: Mir collision
+    nasa: [Spektr damage Mir, STS-86 Mir]
+    commons_cat: Spektr
+    look_for: The crumpled solar panel on Spektr, Michael Foale and the crew
+  1997-07-04-mars-pathfinder:
+    short: Mars Pathfinder
+    nasa: [Mars Pathfinder, Sojourner rover]
+    commons_cat: Mars Pathfinder
+    look_for: Sojourner at Barnacle Bill and Yogi, the airbags, the panorama, the team cheering at JPL, record web traffic
+  1997-10-15-cassini-launch:
+    short: Cassini launch
+    nasa: [Cassini launch 1997, Cassini Huygens spacecraft]
+    commons_cat: Cassini–Huygens
+    look_for: The night launch on a Titan IV, the spacecraft being stacked, the signature disc
+  1998-10-29-john-glenn-sts95:
+    short: Glenn returns
+    nasa: [STS-95 launch, STS-95 Discovery]
+    commons_cat: STS-95
+    look_for: Glenn in 1962 and 1998, the crowds at the Cape, the launch
+  1998-11-20-zarya:
+    short: Zarya
+    nasa: [Zarya module, Zarya FGB, STS-88 Zarya]
+    commons_cat: Zarya
+    look_for: The Proton launch from Baikonur, Zarya alone in orbit, the workers who built it at Khrunichev
+  1998-12-04-unity-sts88:
+    short: Unity
+    nasa: [STS-88 Unity, STS-88 Endeavour]
+    commons_cat: STS-88
+    look_for: Unity and Zarya joined, the spacewalkers, Cabana and Krikalev opening the hatch together
+  1999-05-17-seti-at-home:
+    short: SETI@home
+    commons_cat: [Arecibo Observatory, SETI@home]
+    look_for: The screensaver, the Arecibo dish, the Berkeley team
+  1999-07-23-chandra-collins:
+    short: Chandra and Collins
+    nasa: [STS-93 Chandra, STS-93 launch]
+    commons_cat: STS-93
+    look_for: Collins on the flight deck, the night launch, Chandra leaving the bay, Chandra's first pictures
+  1999-07-31-shoemaker-ashes-moon:
+    short: Shoemaker's ashes
+    nasa: [Lunar Prospector]
+    commons_cat: Lunar Prospector
+    look_for: Lunar Prospector, the capsule of ashes, Gene and Carolyn Shoemaker in the field
+  1999-09-23-mars-climate-orbiter:
+    short: Mars Climate Orbiter
+    nasa: [Mars Climate Orbiter]
+    commons_cat: Mars Climate Orbiter
+    look_for: The spacecraft before launch, the launch, the JPL team after the loss
+  1999-11-20-shenzhou-1:
+    short: Shenzhou 1
+    commons_cat: Shenzhou 1
+    look_for: The Long March 2F launch from Jiuquan, the capsule after landing. Chinese official photos need permission.

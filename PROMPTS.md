@@ -264,3 +264,10 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-16: Starter picks, 1980s
 
 > Go ahead with the 80sfor now. Let me know when this chat gets too long and slow
+
+## 2026-12-16: Starter picks, 1990s and 2000s
+
+> Starter picks for the 1990s (then later decades), NASA-covered events first.
+> git pull, read CLAUDE.md and PLAN, Phase 2, "Starter picks".
+> Run starter_sheets.py --decade 1990s --nasa-only, pick 3–5 per event,
+> then do the same for the 2000s if there's room. Skip Commons this time.
