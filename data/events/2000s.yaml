@@ -363,7 +363,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 760
       height: 838
-      caption: Eros, about 33 kilometers long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.
+      caption: Eros, about 34 kilometers long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.
       hero: true
       picked_by: claude
       selected: true
@@ -1191,7 +1191,7 @@
       credit: NASA/JPL-Caltech
       license: public-domain
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
-      caption: Opportunity's first selfie, pieced together from microscope-camera frames for its 5,000th Martian day, February 2018. It was then on the slopes of Endeavour crater, a marathon's distance from where it landed.
+      caption: Opportunity's first selfie, pieced together from microscope-camera frames for its 5,000th Martian day, February 2018. It was then on the slopes of Endeavour crater, more than a marathon's distance from where it landed.
       picked_by: claude
       selected: true
     - ref: nasa:PIA06779
