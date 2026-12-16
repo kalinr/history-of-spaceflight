@@ -3130,11 +3130,13 @@ A NASA instrument riding on India's first Moon mission found traces of water and
 
 After seven years, a fuel leak, two months of lost contact and the failure of every ion engine but parts of two, Hayabusa dropped its capsule over the Australian desert and burned up behind it like a shooting star. Inside were about 1,500 grains of the asteroid Itokawa.
 
+*What they wanted:* Asteroids are thought to preserve material from the time the solar system formed, so bringing a piece home could reveal how it began. Hayabusa was mainly a test of the technology a full sample return would need: ion engines for the long cruise, a camera system that could steer it to an asteroid on its own, a way to collect a sample in almost no gravity, and a capsule able to plunge straight back into Earth's air from deep space.
+
 - Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff.
 - With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran.
 - Just before the end, Hayabusa turned its camera back and sent a final picture of Earth.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/en/research/hayabusa/index.html)</sub>
 
 ### 8 December 2010 · United States · SpaceX / NASA COTS
 **SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit**
@@ -3178,11 +3180,13 @@ A military transport pilot with 1,680 flying hours, she flew with two crewmates 
 
 The landing looked crazy even to its designers: a hovering rocket stage winched the one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
 
+*What they wanted:* Curiosity's main job was to find out whether Mars ever had places where microbes could have lived. It carried two onboard chemistry labs to drill and analyze rock, soil and air. Gale Crater won the landing-site contest because its central mountain is built of layered rock that, seen from orbit, showed signs of water.
+
 - The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth.
 - An hour and a half before landing, JPL's director stepped outside, looked up at Mars and whispered that it was going to have a visitor.
 - Entry, descent and landing lead Adam Steltzner said he would be forever satisfied if this was the greatest thing he was ever given to do.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-lands-car-size-rover-beside-martian-mountain/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/universe/archive/un1208.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-lands-car-size-rover-beside-martian-mountain/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/universe/archive/un1208.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/) · [nae.edu](https://www.nae.edu/File.aspx?id=260487)</sub>
 
 ### 25 August 2012 · United States · NASA / JPL
 **Voyager 1 leaves the Sun's bubble and becomes the first human-made object in interstellar space**
@@ -3332,10 +3336,12 @@ Bigelow's soft-walled module, descended from its Genesis tests, became the first
 
 During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6 with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
 
+*What went wrong:* Falcon 9 stores helium for pressurizing its tanks in carbon-wrapped bottles that sit inside the liquid oxygen tank. Investigators found that the super-chilled oxygen could pool in buckles in a bottle's lining under the carbon wrap, and the helium was being loaded so cold it could even freeze the oxygen solid. When pressurized, the trapped oxygen was most likely ignited by friction or breaking fibers, and the bottle burst. From the first sign of trouble to the loss of the stage took 93 milliseconds.
+
 - Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed.
 - The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/)</sub>
 
 ### 27 September 2016 · United States · SpaceX
 **Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship**
@@ -3409,19 +3415,25 @@ The communications satellite gave Bangladesh its own broadcasting capacity in or
 
 The spacecraft was built to fly through the Sun's outer atmosphere, and became both the closest any object has come to the Sun and the fastest object people have ever made.
 
+*What they wanted:* Two questions had puzzled solar physicists for decades: why the Sun's thin outer atmosphere is millions of degrees, hundreds of times hotter than its surface, and how the solar wind gets heated and flung out so fast. Answering them meant going into the corona itself, close enough that the probe needed a heat shield to survive. It was named for Eugene Parker, who predicted the solar wind in 1958.
+
 - It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/) · [nasa.gov](https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/) · [nasa.gov](https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/) · [nae.edu](https://www.nae.edu/File.aspx?id=260487)</sub>
 
 ### 11 October 2018 · Russia · Roscosmos + United States · NASA
 **A Soyuz rocket fails two minutes after launch, and its crew rides the escape system home unhurt**
 
 One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, a reminder that the escape tower is there for a reason.
 
+*What they wanted:* Nick Hague and Aleksey Ovchinin were on their way to join the Expedition 57 crew on the International Space Station.
+
+*What went wrong:* During final assembly at Baikonur, the rod of a separation sensor on one booster was bent by almost 7 degrees. When the boosters dropped away, the damaged sensor never sent its signal, so a vent on that booster's nose didn't open to push it clear, and it struck the core stage's fuel tank. Investigators found the same kind of sensor failure had caused a Soyuz accident in 1986.
+
 - The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur.
 - Both men flew again on Soyuz MS-12 the following spring and reached the station.
 
-<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/) · [blogs.esa.int](https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/) · [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/) · [blogs.esa.int](https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/) · [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz-ms-10.html)</sub>
 
 ### 5 November 2018 · United States · NASA / Jet Propulsion Laboratory
 **Voyager 2 follows its twin out of the Sun's bubble and into interstellar space**
@@ -3446,10 +3458,16 @@ All 27 earlier Moon landings had been on the side that faces us, because the Moo
 
 A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.
 
+*What they wanted:* In 2010 three young engineers, Yariv Bash, Kfir Damari and Yonatan Winetraub, decided over beers to enter the Google Lunar X Prize. The prize expired unclaimed in 2018, but SpaceIL kept going, funded mostly by donors, with the aim of inspiring Israeli children the way Apollo had inspired Americans.
+
+*What went wrong:* During the descent one of the lander's motion sensors shut down. It had a backup, so on its own that wasn't fatal, but the command controllers sent to restart it set off a chain reaction that rebooted the computer and switched off the main engine. By the time the engine came back on, the lander was too low and too fast to stop.
+
+> “I want to get the younger generation excited about and interested in space.” — Morris Kahn, billionaire and SpaceIL's president, who gave its founders their first check  
+
 - Watching from the control room, Prime Minister Benjamin Netanyahu said: 'If at first you don't succeed, try again.'
 - Months later the founder of a foundation that had put a 'lunar library' aboard revealed he had secretly added thousands of dried tardigrades, without telling the mission team.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [cnbc.com](https://www.cnbc.com/2019/04/11/israeli-spacecraft-beresheet-falls-short-of-history-as-moon-landing-fails-in-final-moments.html) · [jta.org](https://www.jta.org/2019/04/11/israel/israeli-spacecraft-beresheet-crashes-during-lunar-landing) · [thespacereview.com](https://www.thespacereview.com/article/3783/1)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [cnbc.com](https://www.cnbc.com/2019/04/11/israeli-spacecraft-beresheet-falls-short-of-history-as-moon-landing-fails-in-final-moments.html) · [jta.org](https://www.jta.org/2019/04/11/israel/israeli-spacecraft-beresheet-crashes-during-lunar-landing) · [thespacereview.com](https://www.thespacereview.com/article/3783/1) · [scientificamerican.com](https://www.scientificamerican.com/article/israeli-spacecraft-fails-to-make-first-private-lunar-landing/) · [planetary.org](https://www.planetary.org/articles/software-command-doomed-beresheet) · [timesofisrael.com](https://www.timesofisrael.com/5-6-attempts-to-restart-israeli-moon-landers-engine-failed-investigation-finds/)</sub>
 
 ### 25 September 2019 · United Arab Emirates · Mohammed Bin Rashid Space Centre + Russia
 **Hazzaa Al Mansouri becomes the first Emirati in space**

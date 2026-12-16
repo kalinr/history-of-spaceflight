@@ -19,6 +19,13 @@
     engine but parts of two, Hayabusa dropped its capsule over the Australian desert and
     burned up behind it like a shooting star. Inside were about 1,500 grains of the
     asteroid Itokawa.
+  goal: >-
+    Asteroids are thought to preserve material from the time the solar system formed, so
+    bringing a piece home could reveal how it began. Hayabusa was mainly a test of the
+    technology a full sample return would need: ion engines for the long cruise, a
+    camera system that could steer it to an asteroid on its own, a way to collect a
+    sample in almost no gravity, and a capsule able to plunge straight back into Earth's
+    air from deep space.
   moments:
     - "Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff."
     - "With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran."
@@ -30,6 +37,10 @@
       url: https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf
     - title: JAXA, Hayabusa's engine turned our hopes into reality (interview with Kuninaka)
       url: https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html
+    - title: JAXA ISAS, Hayabusa
+      url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html
+    - title: JAXA ISAS Astromaterials Science Research Group, Hayabusa and Itokawa
+      url: https://curation.isas.jaxa.jp/en/research/hayabusa/index.html
   verified: true
   date_note: "Capsule released 7:51 p.m. JST, reentry 10:51 p.m. JST, 13 June 2010. Particles confirmed as Itokawa's on 16 Nov 2010."
   notes: >-
@@ -271,6 +282,11 @@
     The landing looked crazy even to its designers: a hovering rocket stage winched the
     one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity
     went on to find that Gale Crater once held a lake where microbes could have lived.
+  goal: >-
+    Curiosity's main job was to find out whether Mars ever had places where microbes
+    could have lived. It carried two onboard chemistry labs to drill and analyze rock,
+    soil and air. Gale Crater won the landing-site contest because its central mountain
+    is built of layered rock that, seen from orbit, showed signs of water.
   moments:
     - "The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth."
     - "An hour and a half before landing, JPL's director stepped outside, looked up at Mars and whispered that it was going to have a visitor."
@@ -282,6 +298,8 @@
       url: https://www.jpl.nasa.gov/universe/archive/un1208.pdf
     - title: NASA JPL, Curiosity's seven minutes of terror (video transcript, 2012)
       url: https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/
+    - title: National Academy of Engineering, The Bridge, Science and Engineering Collaboration in the Design and Operation of the Curiosity Mars Rover (Rob Manning and John Grotzinger)
+      url: https://www.nae.edu/File.aspx?id=260487
   verified: true
   date_note: "10:32 p.m. PDT on 5 Aug 2012 (6 Aug UTC)."
   notes: >-
@@ -822,6 +840,14 @@
   why_it_matters: >-
     During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6
     with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
+  cause: >-
+    Falcon 9 stores helium for pressurizing its tanks in carbon-wrapped bottles that sit
+    inside the liquid oxygen tank. Investigators found that the super-chilled oxygen
+    could pool in buckles in a bottle's lining under the carbon wrap, and the helium was
+    being loaded so cold it could even freeze the oxygen solid. When pressurized, the
+    trapped oxygen was most likely ignited by friction or breaking fibers, and the
+    bottle burst. From the first sign of trouble to the loss of the stage took 93
+    milliseconds.
   moments:
     - "Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed."
     - "The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited."
@@ -830,6 +856,10 @@
       url: https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261
     - title: NBC News, SpaceX explains September explosion (2017)
       url: https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421
+    - title: SpaceX, Anomaly Updates (archived by NASA Safety and Mission Assurance)
+      url: https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf
+    - title: Spaceflight Now, SpaceX failure probe complete (2017)
+      url: https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/
   verified: true
   notes: "No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source before mentioning."
 
@@ -1062,6 +1092,12 @@
   why_it_matters: >-
     The spacecraft was built to fly through the Sun's outer atmosphere, and became both the
     closest any object has come to the Sun and the fastest object people have ever made.
+  goal: >-
+    Two questions had puzzled solar physicists for decades: why the Sun's thin outer
+    atmosphere is millions of degrees, hundreds of times hotter than its surface, and
+    how the solar wind gets heated and flung out so fast. Answering them meant going
+    into the corona itself, close enough that the probe needed a heat shield to survive.
+    It was named for Eugene Parker, who predicted the solar wind in 1958.
   moments:
     - "It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off."
   sources:
@@ -1069,6 +1105,8 @@
       url: https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/
     - title: NASA, Eugene Parker watches the liftoff of the mission named in his honor
       url: https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/
+    - title: National Academy of Engineering, The Bridge, Parker Solar Probe, A 60-Year Journey to Reach a Star (Nicola Fox and Andrew Driesman)
+      url: https://www.nae.edu/File.aspx?id=260487
   verified: true
   notes: >-
     Parker was 91; his solar-wind theory was famously doubted at first (source both before
@@ -1092,6 +1130,15 @@
     One of the four strap-on boosters failed to separate cleanly and smashed into the core
     stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the
     Kazakh steppe, a reminder that the escape tower is there for a reason.
+  goal: >-
+    Nick Hague and Aleksey Ovchinin were on their way to join the Expedition 57 crew on
+    the International Space Station.
+  cause: >-
+    During final assembly at Baikonur, the rod of a separation sensor on one booster was
+    bent by almost 7 degrees. When the boosters dropped away, the damaged sensor never
+    sent its signal, so a vent on that booster's nose didn't open to push it clear, and
+    it struck the core stage's fuel tank. Investigators found the same kind of sensor
+    failure had caused a Soyuz accident in 1986.
   moments:
     - "The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur."
     - "Both men flew again on Soyuz MS-12 the following spring and reached the station."
@@ -1104,6 +1151,8 @@
       url: https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/
     - title: ESA, ESA expertise aids UAE spaceflight (2019; Hague and Ovchinin on Soyuz MS-12)
       url: https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight
+    - title: RussianSpaceWeb, Soyuz MS-10 makes emergency landing after a launch failure
+      url: https://www.russianspaceweb.com/soyuz-ms-10.html
   verified: true
   notes: >-
     Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);
@@ -1180,6 +1229,22 @@
     A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back
     a selfie 22 km above the surface before its main engine cut out. Israel became the
     seventh country to orbit the Moon, and no private group had ever got that close.
+  goal: >-
+    In 2010 three young engineers, Yariv Bash, Kfir Damari and Yonatan Winetraub,
+    decided over beers to enter the Google Lunar X Prize. The prize expired unclaimed in
+    2018, but SpaceIL kept going, funded mostly by donors, with the aim of inspiring
+    Israeli children the way Apollo had inspired Americans.
+  cause: >-
+    During the descent one of the lander's motion sensors shut down. It had a backup, so
+    on its own that wasn't fatal, but the command controllers sent to restart it set off
+    a chain reaction that rebooted the computer and switched off the main engine. By the
+    time the engine came back on, the lander was too low and too fast to stop.
+  quotes:
+    - text: "I want to get the younger generation excited about and interested in space."
+      speaker: Morris Kahn
+      context: billionaire and SpaceIL's president, who gave its founders their first check
+      source: Scientific American, Israeli Spacecraft Fails to Make First Private Lunar Landing (2019)
+      url: https://www.scientificamerican.com/article/israeli-spacecraft-fails-to-make-first-private-lunar-landing/
   moments:
     - "Watching from the control room, Prime Minister Benjamin Netanyahu said: 'If at first you don't succeed, try again.'"
     - "Months later the founder of a foundation that had put a 'lunar library' aboard revealed he had secretly added thousands of dried tardigrades, without telling the mission team."
@@ -1190,6 +1255,12 @@
       url: https://www.jta.org/2019/04/11/israel/israeli-spacecraft-beresheet-crashes-during-lunar-landing
     - title: The Space Review, The curious case of the transgressing tardigrades (2019)
       url: https://www.thespacereview.com/article/3783/1
+    - title: Scientific American, Israeli Spacecraft Fails to Make First Private Lunar Landing (2019)
+      url: https://www.scientificamerican.com/article/israeli-spacecraft-fails-to-make-first-private-lunar-landing/
+    - title: The Planetary Society, Software Command to Fix Faulty Sensor Doomed Beresheet (2019)
+      url: https://www.planetary.org/articles/software-command-doomed-beresheet
+    - title: "The Times of Israel, 5-6 attempts to restart Israeli moon lander's engine failed (2019)"
+      url: https://www.timesofisrael.com/5-6-attempts-to-restart-israeli-moon-landers-engine-failed-investigation-finds/
   verified: true
   notes: >-
     "Thousands" of tardigrades is from memory (Space Review doesn't give a count); trim to
