@@ -49,6 +49,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from build_text import as_date, fmt_date, load_events, load_yaml, validate
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
+from media import video_embed  # noqa: E402
 from selection import included, load_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -169,6 +170,16 @@ class Site:
             "source_page": item.get("source_page") or item.get("url"),
             "hero": bool(item.get("hero")),
         }
+        embed = video_embed(item) if view["kind"] == "video" else None
+        if embed:
+            # Videos play from their own host, not from a copy (Kalin, 2026-12-15).
+            kind, src = embed
+            w, h = item.get("width") or 4, item.get("height") or 3
+            view.update(kind="embed" if kind == "iframe" else "video", src=src, poster=None,
+                        ratio=f"{w} / {h}", width=item.get("width"), height=item.get("height"), local=False)
+            if count:
+                self.report["embedded"] = self.report.get("embedded", 0) + 1
+            return view
         made = self.manifest.get(f"{ev['id']}|{item['ref']}") or self.from_previous(ev["id"], item)
         img_dir = f"img/{ev['id']}/"
         if made and view["kind"] == "video":
@@ -190,6 +201,12 @@ class Site:
                 absolute=self.absolute(img_dir + files[large]),
                 width=sizes[small][0], height=sizes[small][1], local=True)
             self.report["local"] += count
+        elif view["kind"] == "image" and not is_file_url(item["url"]) and "gstatic.com/images" not in item["url"]:
+            # The link is a page about the picture (a Library of Congress item, say), not
+            # the file itself: nothing to show until the file's own URL is recorded.
+            if count:
+                self.report["linked"].append(f"{ev['id']}  {item['ref']}  (left out: a page, not an image file)")
+            return None
         elif view["kind"] == "image":
             # Not fetched (a host the build machine couldn't reach, or Commons throttling
             # it): link the file on its own host. For Commons, a standard-size thumbnail
@@ -296,7 +313,7 @@ class Site:
             "sources": ev["sources"], "verified": ev.get("verified"),
             "hero": hero,
             "gallery": [m for m in media if m["kind"] == "image" and m is not hero],
-            "films": [m for m in media if m["kind"] in ("video", "link")],
+            "films": [m for m in media if m["kind"] in ("video", "embed", "link")],
             "prologue": ev.get("prologue", False),
         }
 

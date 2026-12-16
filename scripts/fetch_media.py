@@ -46,6 +46,7 @@ import urllib.request
 from pathlib import Path
 
 from build_text import load_events
+from media import video_embed  # noqa: E402
 from media_lookup import _get
 from selection import included, load_outputs
 
@@ -268,6 +269,10 @@ def main():
         url, key = item["url"], f"{ev['id']}|{item['ref']}"
         if not is_file_url(url) and item.get("type") != "image":
             not_fetched.append((ev["id"], item["ref"], "a web page, not a file: linked instead"))
+            manifest.pop(key, None)
+            continue
+        if item.get("type") == "video" and video_embed(item) and not args.originals:
+            # Videos play from their own host on the web pages (Kalin, 2026-12-15).
             manifest.pop(key, None)
             continue
         name = item_name(item)

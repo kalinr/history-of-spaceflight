@@ -210,3 +210,10 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > yeah, go ahead.
 
 (Answering: move the two dog photos from Dezik and Tsygan to Belka and Strelka, unselect Hector's modern edit, caption the NASA logo photo as a later shot.)
+
+## 2026-12-15: Videos from their hosts, and how to split the work
+
+> I've added some more videos to the sheet you gave me. can you add those?
+> some of them are videos from archive.org or commons.wikimedia. how should we handle those? I'd kind of like to include them in full on the webpages but I'd rather not download them. can we rely on that site to keep them up if we just link the html to their hosted video and are we allowed to do that?
+>
+> In another chat we did the first build of the webpages and timeline and it went beautifully. shall i continue adding more links in this chat and updating the webpage outputs in the other chat? Let me know if there's any more efficient ways for us to work.

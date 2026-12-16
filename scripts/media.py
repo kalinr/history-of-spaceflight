@@ -178,3 +178,26 @@ def set_item_fields(text, event_id, ref, fields):
             item[k] = v
     lines[i:j] = render_item(item)
     return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- video on its host
+
+VIDEO_EXT = re.compile(r"\.(ogv|webm|mp4|mov|m4v|mpe?g)$", re.I)
+
+
+def video_embed(item):
+    """How a web page shows a video without a copy of its own (Kalin, 2026-12-15):
+    ("iframe", url) for the host's own player (Commons, the Internet Archive), ("video", url)
+    for a plain file to play in a <video> tag (NASA's MP4s), or None if neither fits.
+    Both hosts invite embedding; credit and license still go beside the player."""
+    import urllib.parse
+    url = item.get("url") or ""
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/\w/\w\w/([^/?#]+)$", url)
+    if m and VIDEO_EXT.search(m.group(1)):
+        return "iframe", f"https://commons.wikimedia.org/wiki/File:{m.group(1)}?embedplayer=yes"
+    m = re.match(r"https://archive\.org/(?:details|embed)/([^/?#]+)", url)
+    if m:
+        return "iframe", f"https://archive.org/embed/{m.group(1)}"
+    if "images-assets.nasa.gov/video/" in url and url.lower().endswith(".mp4"):
+        return "video", url
+    return None

@@ -1110,6 +1110,45 @@
     first privately financed satellite: AT&T paid for it and reimbursed NASA for the launch.
     A poll found it better known in Britain than Sputnik had been. It could relay for only
     about 18 minutes per pass.
+  media:
+    - ref: commons:Telstar 1 replica.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Telstar_1_replica.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg
+      credit: This file comes from Science Museum Collections , a website operated by Science Museum Group , a non-departmental public body in the UK. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 1151
+      height: 1287
+      caption: A Telstar 1 replica at the Science Museum, London.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:1962-07-12 A Day in History.ogv
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/80/1962-07-12_A_Day_in_History.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:1962-07-12_A_Day_in_History.ogv
+      credit: Production Company Universal Studios
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 400
+      height: 300
+      duration: 197
+      caption: Universal Newsreel on Telstar's first transatlantic pictures, July 1962.
+      note: "Kalin's pick from the image map. Also on the Internet Archive: https://archive.org/details/1962-07-12_A_Day_in_History"
+      selected: true
+    - ref: archive:1962-07-23_Kennedy_on_Telstar
+      type: video
+      subject: people
+      url: https://archive.org/details/1962-07-23_Kennedy_on_Telstar
+      source_page: https://archive.org/details/1962-07-23_Kennedy_on_Telstar
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      caption: "Universal Newsreel: Kennedy on Telstar, July 1962."
+      note: Kalin's pick from the image map. Size not checked (archive.org isn't reachable from the workspace).
+      selected: true
 
 - id: 1962-07-17-mercury-13-hearing
   date: 1962-07-17
@@ -1151,18 +1190,43 @@
       subject: people
       wanted: Jerrie Cobb training in the MASTIF spin rig at NASA's Lewis center, April 1960
       where: NASA Images, search "Jerrie Cobb" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/GRC-1960-C-53088/GRC-1960-C-53088~orig.jpg
+      source_page: https://images.nasa.gov/details/GRC-1960-C-53088
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 1536
+      caption: Jerrie Cobb prepares to ride the MASTIF spin rig at NASA's Lewis Research Center, 1960.
+      note: Kalin's pick from the image map (nasa:GRC-1960-C-53088).
+      selected: true
     - ref: wanted:hearing-day
       type: image
       subject: people
       wanted: Jerrie Cobb and Jane Hart at the hearing, July 1962
       where: Library of Congress Prints and Photographs; news agency photos (AP, UPI) would need permission
-      selected: false
+      url: https://www.loc.gov/item/98512125/
+      source_page: https://www.loc.gov/item/98512125/
+      credit: Library of Congress
+      license: unknown
+      license_note: Library of Congress item; check its Rights Advisory (loc.gov isn't reachable from the workspace)
+      caption: Jerrie Cobb and Jane Hart before the House subcommittee on the role of women in space, July 1962.
+      note: Kalin's pick from the image map (loc:98512125).
+      selected: true
     - ref: wanted:sts63-1995
       type: image
       subject: people
       wanted: Seven of the women at the February 1995 launch where Eileen Collins became the first woman to pilot a shuttle
       where: "NASA Images, search \"Jerrie Cobb\" (NASA, public domain): https://images.nasa.gov/search?q=Jerrie%20Cobb&page=1&media=image,video,audio&yearStart=1920&yearEnd=2026"
+      url: https://images-assets.nasa.gov/image/KSC-95PC-0277/KSC-95PC-0277~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-95PC-0277
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2058
+      caption: Seven of the women at Kennedy Space Center in February 1995, guests at the launch where Eileen Collins became the first woman to pilot a shuttle.
+      note: Kalin's pick from the image map (nasa:KSC-95PC-0277).
       hero: true
       selected: true
     - ref: wanted:mercury13-2019
@@ -1177,6 +1241,29 @@
       wanted: Wally Funk after her 2021 flight to space, at 82
       where: Blue Origin media (needs permission); Commons search "Wally Funk"
       selected: false
+    - ref: nasa:GRC-1960-C-53086
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/GRC-1960-C-53086/GRC-1960-C-53086~orig.jpg
+      source_page: https://images.nasa.gov/details/GRC-1960-C-53086
+      credit: NASA/GRC/ARDEN WILFONG
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6000
+      height: 4703
+      caption: Jerrie Cobb testing the gimbal rig in the Altitude Wind Tunnel at NASA's Lewis center, 1960.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: loc:98512129
+      type: image
+      subject: people
+      url: https://www.loc.gov/item/98512129/
+      source_page: https://www.loc.gov/item/98512129/
+      credit: Library of Congress
+      license: unknown
+      license_note: Library of Congress item; check its Rights Advisory (loc.gov isn't reachable from the workspace)
+      note: Kalin's pick from the image map. Not looked up yet; add a caption once we can see the item page.
+      selected: true
 
 - id: 1962-08-31-communications-satellite-act
   date: 1962-08-31
@@ -1227,6 +1314,47 @@
       url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
   verified: true
   notes: "The 2018 list had the quote but not who said it or where; fixed."
+  media:
+    - ref: nasa:s62-05616
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s62-05616/s62-05616~orig.jpg
+      source_page: https://images.nasa.gov/details/s62-05616
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4032
+      height: 2790
+      caption: Kennedy at the lectern in Rice Stadium, 12 September 1962.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:s67-19620
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s67-19620/s67-19620~orig.jpg
+      source_page: https://images.nasa.gov/details/s67-19620
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3237
+      height: 4104
+      caption: Kennedy speaks to a crowd of 35,000 in Rice University's football stadium.
+      note: Kalin's pick from the image map. Crowd shot.
+      selected: true
+    - ref: nasa:jsc2019m000363_We_Chose_The_Inspiration_of_Apollo_mp4_1_720
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/jsc2019m000363_We_Chose_The_Inspiration_of_Apollo_mp4_1_720/jsc2019m000363_We_Chose_The_Inspiration_of_Apollo_mp4_1_720~orig.mp4
+      source_page: https://images.nasa.gov/details/jsc2019m000363_We_Chose_The_Inspiration_of_Apollo_mp4_1_720
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      duration: 0:02:17
+      caption: "We Chose: NASA's 2019 film on how Kennedy's challenge inspired a generation."
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1962-09-29-alouette-1
   date: 1962-09-29
@@ -1249,6 +1377,46 @@
     - title: Canadian Space Agency, Canadian space milestones
       url: https://www.asc-csa.gc.ca/eng/about/milestones.asp
   verified: true
+  media:
+    - ref: commons:Affiche publicitaire.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/56/Affiche_publicitaire.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Affiche_publicitaire.jpg
+      credit: Vercasson.mathilde
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2548
+      height: 3299
+      caption: A poster about building Alouette 1 at the RCA Victor plant in Montreal, with machined parts from it (Musée des ondes Emile Berliner).
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Allouette International Satellite.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/72/Allouette_International_Satellite.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Allouette_International_Satellite.jpg
+      credit: Ryan Somma
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 2048
+      height: 1360
+      caption: Alouette 1 at the Smithsonian's Udvar-Hazy Center.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Alouette 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Alouette_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Alouette_1.jpg
+      credit: MONTE D. WRIGHT, Director, NASA History Office
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 268
+      height: 211
+      caption: Alouette 1.
+      note: Kalin's pick from the image map. Tiny (268×211).
+      selected: true
 
 - id: 1962-12-14-mariner-2-venus
   date: 1962-12-14
@@ -1270,6 +1438,46 @@
       url: https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/
   verified: true
   notes: "JPL designed and flew the mission in about a year; its twin, Mariner 1, was destroyed after launch."
+  media:
+    - ref: nasa:PIA04594
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA04594/PIA04594~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA04594
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1515
+      height: 1218
+      caption: An artist's view of Mariner 2, the first spacecraft to fly past another planet.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Diagram of Mariner 1.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Diagram_of_Mariner_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Diagram_of_Mariner_1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 789
+      height: 1107
+      caption: A diagram of Mariner 1 and 2, which were built alike.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Kennedy Receives Mariner 2 Model.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/Kennedy_Receives_Mariner_2_Model.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kennedy_Receives_Mariner_2_Model.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2832
+      height: 2206
+      caption: JPL director William Pickering presents a model of Mariner 2 to President Kennedy, with NASA's James Webb behind it.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1963-06-16-tereshkova-vostok-6
   date: 1963-06-16
@@ -1298,6 +1506,20 @@
     48 orbits, 70.8 hours, against 53 h 55 min for all six Mercury flights combined (NASA).
     Vostok 5 was up at the same time, and she and Valery Bykovsky talked by radio. The Soviet
     women's cosmonaut group was disbanded in 1969.
+  media:
+    - ref: commons:RIAN archive 612748 Valentina Tereshkova.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/RIAN_archive_612748_Valentina_Tereshkova.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg
+      credit: "RIA Novosti archive, image #612748 / Alexander Mokletsov / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license; restrictions: personality"
+      width: 1014
+      height: 1024
+      caption: Valentina Tereshkova.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1963-07-19-x15-walker-space
   date: 1963-07-19
@@ -1412,6 +1634,20 @@
     - title: NASA, Syncom Engineering Report, vol. II (TR R-252)
       url: https://hdl.handle.net/2060/19670015715
   verified: true
+  media:
+    - ref: nasa:8554680
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8554680/8554680~orig.jpg
+      source_page: https://images.nasa.gov/details/8554680
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2973
+      height: 3000
+      caption: Syncom IV-3 (Leasat 3) leaving the shuttle Discovery, 1985.
+      note: Kalin's pick from the image map. A later Syncom, deployed from the shuttle in 1985, not the Syncom 3 of 1964.
+      selected: true
 
 - id: 1964-10-12-voskhod-1
   date: 1964-10-12
@@ -1487,6 +1723,20 @@
       url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away
   verified: true
   notes: "Liters of sweat were recovered from his suit. Leonov was also an artist and later commanded the Soviet side of Apollo–Soyuz."
+  media:
+    - ref: commons:1980 CPA 5064.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/0/02/1980_CPA_5064.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1980_CPA_5064.jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 2649
+      height: 1711
+      caption: A 1980 Soviet souvenir sheet (catalog CPA 5064).
+      note: Kalin's pick from the image map. Check what it shows before captioning it more closely.
+      selected: true
 
 - id: 1965-03-23-gemini-3
   date: 1965-03-23
@@ -1535,6 +1785,72 @@
       url: https://www.nasa.gov/history/communications-satellites/
   verified: true
   notes: "INTELSAT, the international body that took ownership of the system, was formed in Aug 1964."
+  media:
+    - ref: commons:Delta D Intelsat1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Delta_D_Intelsat1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Delta_D_Intelsat1.jpg
+      credit: NASA (via Wikimedia Commons)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1796
+      height: 2266
+      caption: The Delta D rocket that launched Early Bird.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:INTELSAT I (Early Bird).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/INTELSAT_I_%28Early_Bird%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:INTELSAT_I_(Early_Bird).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA; restrictions: personality"
+      width: 3101
+      height: 2400
+      caption: Engineers Stanley Peterson and Ray Bowerman check out Early Bird before launch.
+      note: Kalin's pick from the image map. Team shot.
+      selected: true
+    - ref: commons:Olympic Game Communication Satellite Birds - GPN-2003-00018.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/58/Olympic_Game_Communication_Satellite_Birds_-_GPN-2003-00018.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Olympic_Game_Communication_Satellite_Birds_-_GPN-2003-00018.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2400
+      height: 3100
+      caption: Replicas of the flock of satellites that carried the 1968 Mexico City Olympics to Europe and Japan.
+      note: Kalin's pick from the image map. A later group of satellites, not Early Bird alone.
+      selected: true
+    - ref: commons:Romania-postage-stamp-early-bird 3304635617 o (32415849818).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Romania-postage-stamp-early-bird_3304635617_o_%2832415849818%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Romania-postage-stamp-early-bird_3304635617_o_(32415849818).jpg
+      credit: Elusive Muse
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-by-2.0, Cc-by-layout, PD-RO-exempt"
+      width: 1200
+      height: 1950
+      caption: A Romanian stamp showing Early Bird.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Intelsat1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0a/Intelsat1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Intelsat1.jpg
+      credit: NASA (via Wikimedia Commons)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 153
+      height: 210
+      caption: Early Bird.
+      note: Kalin's pick from the image map. Tiny (153×210).
+      selected: true
 
 - id: 1965-06-03-ed-white-first-american-spacewalk
   date: 1965-06-03
@@ -1581,6 +1897,59 @@
       url: https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/
   verified: true
   notes: "Flyby on the night of 14–15 July at 6,118 miles. Its photos covered about 1% of the planet, and by chance mostly its oldest, most cratered ground. The hand-colored image hangs at JPL."
+  media:
+    - ref: nasa:PIA01685
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA01685/PIA01685~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA01685
+      credit: NASA/JPL/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1001
+      height: 1454
+      caption: The same Martian crater seen by Mariner 4 in 1965 and by Mars Global Surveyor in 1999.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:PIA02980
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02980/PIA02980~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02980
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 479
+      height: 450
+      caption: Mars's Atlantis region, photographed by Mariner 4.
+      note: Kalin's pick from the image map. Small (479×450).
+      selected: true
+    - ref: nasa:GRC-1964-C-70182
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GRC-1964-C-70182/GRC-1964-C-70182~orig.jpg
+      source_page: https://images.nasa.gov/details/GRC-1964-C-70182
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 1536
+      caption: A model of the Mariner C spacecraft, the design of Mariner 4, shown at NASA's Lewis center in June 1964.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Mariner 3 and 4.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Mariner_3_and_4.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mariner_3_and_4.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 640
+      height: 380
+      caption: Mariner 3 or 4, the twin Mars probes.
+      note: Kalin's pick from the image map. Small (640×380).
+      selected: true
 
 - id: 1965-11-26-asterix
   date: 1965-11-26
@@ -1669,6 +2038,20 @@
       url: https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface
   verified: true
   notes: "Jodrell Bank, run by Sir Bernard Lovell, guessed the image proportions wrong, so its version looked jagged. Battery-powered, it lasted three days. Landed on Oceanus Procellarum."
+  media:
+    - ref: commons:Luna 9 Space Probe.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Luna_9_Space_Probe.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_9_Space_Probe.jpg
+      credit: Stolbovsky
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Russian Science Photo Competition, Russian Science Photo Competition 2022"
+      width: 3744
+      height: 5944
+      caption: Luna 9 at the Tsiolkovsky State Museum of the History of Cosmonautics, Kaluga.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1966-02-22-kosmos-110
   date: 1966-02-22
@@ -1783,6 +2166,20 @@
       url: https://science.nasa.gov/moon/missions/
   verified: true
   notes: "Corrects 2018 date (31 Mar was the launch)."
+  media:
+    - ref: commons:Luna 10 Musee du Bourget P1010504.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/93/Luna_10_Musee_du_Bourget_P1010504.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_10_Musee_du_Bourget_P1010504.JPG
+      credit: Pline
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 2814
+      height: 2087
+      caption: A Luna 10 mockup at the Musée de l'Air et de l'Espace, Le Bourget.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1966-06-02-surveyor-1
   date: 1966-06-02
@@ -1849,6 +2246,18 @@
       url: https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/
   verified: true
   notes: "Thread: fans got the first Space Shuttle named Enterprise (1976); Nichols's recruiting drive (1977–78); Mae Jemison (1992); William Shatner flew in 2021."
+  media:
+    - ref: nasa:201105250013HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201105250013HQ/201105250013HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201105250013HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Nichelle Nichols, Star Trek's Lieutenant Uhura, sings at NASA's Kennedy Center tribute to human spaceflight, 25 May 2011.
+      note: Kalin's pick from the image map. Size not read (the original is a TIFF).
+      selected: true
 
 - id: 1967-01-27-outer-space-treaty
   date: 1967-01-27
@@ -1895,6 +2304,46 @@
       url: https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/
   verified: true
   notes: "Launch Complex 34, 25 days before their planned launch. Flammable materials were cut back and suits redesigned afterward. Bondarenko died of the same oxygen-fire danger in 1961."
+  media:
+    - ref: nasa:KSC-20170127-PH_KLS01_0071
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-20170127-PH_KLS01_0071/KSC-20170127-PH_KLS01_0071~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20170127-PH_KLS01_0071
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6720
+      height: 4480
+      caption: Former astronaut Tom Stafford speaks at the opening of Kennedy Space Center's Apollo 1 tribute, 27 January 2017.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo 1 crew waiting to enter CM for altitude chamber test at KSC 10.18.66.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Apollo_1_crew_waiting_to_enter_CM_for_altitude_chamber_test_at_KSC_10.18.66.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_1_crew_waiting_to_enter_CM_for_altitude_chamber_test_at_KSC_10.18.66.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 985
+      height: 1253
+      caption: Grissom, White and Chaffee in the altitude chamber for their spacecraft's vacuum test, 18 October 1966.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo 1 – Exterior view of spacecraft after fire.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Apollo_1_%E2%80%93_Exterior_view_of_spacecraft_after_fire.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_1_%E2%80%93_Exterior_view_of_spacecraft_after_fire.jpg
+      credit: Kipp Teague
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 600
+      height: 860
+      caption: The Apollo 1 spacecraft after the fire that killed Grissom, White and Chaffee.
+      note: Kalin's pick from the image map. Shows the scene of their deaths; use with care.
+      selected: true
 
 - id: 1967-04-24-soyuz-1-komarov
   date: 1967-04-24

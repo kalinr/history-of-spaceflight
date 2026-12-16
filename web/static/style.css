@@ -219,6 +219,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .films { padding-top: 40px; }
 .film { margin: 0 0 28px; max-width: 900px; }
 .film video { width: 100%; background: var(--night); border-radius: 3px; }
+.film-frame { width: 100%; background: var(--night); border-radius: 3px; overflow: hidden; }
+.film-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .film figcaption { margin-top: 10px; font-size: 15px; }
 .film-link { display: inline-block; font: 500 17px/1 var(--sans); padding: 14px 18px; border: 2px solid var(--link); border-radius: 3px; text-decoration: none; }
 .film-link:hover { border-color: var(--flame); }

@@ -95,8 +95,10 @@
     <h2 id="film-h">Film</h2>
     {% for f in ev.films %}
     <figure class="film{% if not f.cleared %} not-cleared{% endif %}">
-      {% if f.kind == 'video' %}
-      <video controls preload="none" playsinline src="{{ f.src }}" poster="{{ f.poster }}"{% if f.width %} width="{{ f.width }}" height="{{ f.height }}"{% endif %}></video>
+      {% if f.kind == 'embed' %}
+      <div class="film-frame" style="aspect-ratio: {{ f.ratio }}"><iframe src="{{ f.src }}" title="{{ f.caption or 'Film' }}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+      {% elif f.kind == 'video' %}
+      <video controls preload="{{ 'none' if f.poster else 'metadata' }}" playsinline src="{{ f.src }}"{% if f.poster %} poster="{{ f.poster }}"{% endif %}{% if f.width %} width="{{ f.width }}" height="{{ f.height }}"{% endif %}></video>
       {% else %}
       <a class="film-link" href="{{ f.href }}">Watch on {{ f.host }}</a>
       {% endif %}

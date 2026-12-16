@@ -1000,3 +1000,43 @@
     probe swung back toward Earth. One crater seen in the first image was later named for
     Tsiolkovsky (a link back to the prologue). Image rights belong to Roscosmos and may not
     be public domain; check before use.
+  media:
+    - ref: commons:Luna 3 - Flickr - brewbooks.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Luna_3_-_Flickr_-_brewbooks.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_3_-_Flickr_-_brewbooks.jpg
+      credit: brewbooks from near Seattle, USA
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 2263
+      height: 2448
+      caption: Luna 3 on display in a Russian museum.
+      note: Kalin's pick from the image map. The Commons page doesn't say which museum.
+      selected: true
+    - ref: commons:Luna-3 phototelegraph system at Tsiolkovsky State Museum of the History of Cosmonautics.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/50/Luna-3_phototelegraph_system_at_Tsiolkovsky_State_Museum_of_the_History_of_Cosmonautics.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna-3_phototelegraph_system_at_Tsiolkovsky_State_Museum_of_the_History_of_Cosmonautics.jpg
+      credit: Yuriy Lapitskiy
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 2336
+      height: 3504
+      caption: A phototelegraph like the one Luna 3 used to send its pictures of the far side home (Tsiolkovsky State Museum of the History of Cosmonautics, Kaluga).
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Moscow Planetarium in October 1959.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/30/Moscow_Planetarium_in_October_1959.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Moscow_Planetarium_in_October_1959.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1240
+      height: 1901
+      caption: Visitors at the Moscow Planetarium listen to a lecture on the launch, October 1959.
+      note: Kalin's pick from the image map. Crowd shot (photo by A. Batanov).
+      selected: true
