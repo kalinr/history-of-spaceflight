@@ -41,10 +41,16 @@ nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px 
 nav.jump .scroll{display:flex;gap:6px;padding:9px 0;white-space:nowrap}
 nav.jump a{flex:none;text-decoration:none;font-size:14px;padding:6px 10px;border-radius:6px;border:1px solid var(--line)}
 nav.jump a.done{border-color:var(--acc);color:var(--acc)}
+.eras{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.eras[hidden]{display:none}
+.eras button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #4a515a;background:transparent;color:#eceef1;cursor:pointer;font-weight:600}
+.eras button[aria-pressed=true]{background:#eceef1;color:#0f1114;border-color:#eceef1}
+.eras button small{font-weight:400;opacity:.75;margin-left:6px}
 </style>
 <header class="top"><div class="wrap">
   <h1>__TITLE__</h1>
   <p>For each event, tap a link and browse. When something is right, copy its link (the file's page is best) and paste it in the box under the event, one per line, with a word or two after it if you like. Your links save as you go. When you've done some, tell me and I'll record the credits and licenses.</p>
+  <div class="eras" id="eras" role="group" aria-label="Era" hidden></div>
   <div class="stats">
     <div><b id="s-ev">0</b>events</div>
     <div><b id="s-links">0</b>places to look</div>
@@ -63,6 +69,7 @@ nav.jump a.done{border-color:var(--acc);color:var(--acc)}
 .look .who{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--line)}
 .moment{margin:8px 0 0;padding-left:12px;border-left:3px solid var(--acc);font-size:15px;color:var(--soft)}
+.hint{margin:10px 0 0;font-size:15px}
 .picked{margin:10px 0 0;font-size:14px;color:var(--soft)}
 .links{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
 .links a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;min-height:52px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none}
@@ -99,6 +106,10 @@ const timers = {};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe = u => /^https:\/\//.test(u) ? u : '#';
+const ERAS = DATA.eras && DATA.eras.length ? DATA.eras : [''];
+let era = ERAS[ERAS.length - 1];          // the newest era opens first
+try { const s = localStorage.getItem('image-map-era'); if (ERAS.includes(s)) era = s; } catch {}
+const shown = () => DATA.events.filter(ev => !ev.era || ERAS.length < 2 || ev.era === era);
 
 function count(l) {
   if (l.count == null) return '';
@@ -113,11 +124,20 @@ function lic(l) {
 
 function render() {
   $('#legend').innerHTML = DATA.sources.map(s => `<li><b>${esc(s.name)}</b>: ${esc(s.license)}.${s.good_for ? ` Good for ${esc(s.good_for.charAt(0).toLowerCase() + s.good_for.slice(1))}.` : ''}</li>`).join('');
-  $('#events').innerHTML = DATA.events.map(ev => `
+  if (ERAS.length > 1) {
+    const box = $('#eras');
+    box.hidden = false;
+    box.innerHTML = ERAS.map(e => {
+      const n = DATA.events.filter(ev => ev.era === e).length;
+      return `<button type="button" data-era="${esc(e)}" aria-pressed="${e === era}">${esc(e)}<small>${n} events</small></button>`;
+    }).join('');
+  }
+  $('#events').innerHTML = shown().map(ev => `
     <section class="ev" id="ev-${esc(ev.id)}">
       <div class="meta">${esc(ev.date)}</div>
       <h2>${esc(ev.title)}</h2>
       ${ev.people.length ? `<div class="look">Look for<div class="who">${ev.people.map(p => `<span class="chip">${esc(p)}</span>`).join('')}</div></div>` : ''}
+      ${ev.look_for ? `<p class="hint">${esc(ev.look_for)}</p>` : ''}
       ${ev.moments.map(m => `<p class="moment">${esc(m)}</p>`).join('')}
       ${ev.picked.length ? `<p class="picked">Already picked: ${ev.picked.map(esc).join(' · ')}</p>` : ''}
       <ul class="links">${ev.links.map(l => { const [t, c] = lic(l); return `<li><a href="${esc(safe(l.url))}" target="_blank" rel="noopener">
@@ -126,22 +146,33 @@ function render() {
       <div class="mine ${(finds[ev.id] || '').trim() ? 'has' : ''}"><label for="m-${esc(ev.id)}">Links you like</label>
         <textarea id="m-${esc(ev.id)}" data-ev="${esc(ev.id)}" placeholder="One link per line, a word after it if you like">${esc(finds[ev.id])}</textarea></div>
     </section>`).join('');
-  $('#jump').innerHTML = DATA.events.map(ev => `<a href="#ev-${esc(ev.id)}" data-ev="${esc(ev.id)}">${esc(ev.date.slice(0, 4))} ${esc(ev.short)}</a>`).join('');
+  $('#jump').innerHTML = shown().map(ev => `<a href="#ev-${esc(ev.id)}" data-ev="${esc(ev.id)}">${esc(ev.date.slice(0, 4))} ${esc(ev.short)}</a>`).join('');
   stats();
 }
 
 function stats() {
   let done = 0;
-  DATA.events.forEach(ev => {
+  const evs = shown();
+  evs.forEach(ev => {
     const has = !!(finds[ev.id] || '').trim();
     if (has) done++;
     const a = document.querySelector(`nav.jump a[data-ev="${CSS.escape(ev.id)}"]`);
     if (a) a.classList.toggle('done', has);
   });
-  $('#s-ev').textContent = DATA.events.length;
-  $('#s-links').textContent = DATA.events.reduce((n, ev) => n + ev.links.length, 0);
+  $('#s-ev').textContent = evs.length;
+  $('#s-links').textContent = evs.reduce((n, ev) => n + ev.links.length, 0);
   $('#s-done').textContent = done;
 }
+
+$('#eras').addEventListener('click', e => {
+  const b = e.target.closest('button[data-era]');
+  if (!b || b.dataset.era === era) return;
+  era = b.dataset.era;
+  try { localStorage.setItem('image-map-era', era); } catch {}
+  render();
+  const nav = $('nav.jump');
+  if (window.scrollY > nav.offsetTop) window.scrollTo({top: nav.offsetTop});
+});
 
 function status(t, bad) { const s = $('#status'); s.textContent = t; s.classList.toggle('bad', !!bad); }
 

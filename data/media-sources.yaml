@@ -6,7 +6,10 @@
 #          short: the event's name in the page's jump links
 #          nasa_years: [from, to] narrows a NASA search that's too broad ({y0} and {y1} in its URL;
 #            otherwise 1920 to this year, as the site's own searches do)
-#          extra: hand-picked pages, as {label, url, license}
+#          extra: hand-picked pages, as {label, url, license, free}
+#          look_for: a line for Kalin on what to look for (shots that matter, and which
+#            sources need permission)
+#          Any query can be a list, for two searches (or two Commons categories) in one source.
 
 sources:
   nasa:
@@ -68,6 +71,29 @@ sources:
     license: Text by the editors; photos are NASA's
     url: https://apollojournals.org/alsj/main.html
     good_for: The moonwalks minute by minute, with photos and video
+  # Added for the 1970s and 80s (2026-12-16)
+  flickr_free:
+    name: Flickr, free-to-use photos only
+    license: Filtered to no known copyright restrictions, US government works, CC0 and public domain
+    free: true
+    url: https://www.flickr.com/search/?text={q}&license=7%2C8%2C9%2C10
+    good_for: NASA's own Flickr accounts, museum archives in Flickr Commons (San Diego Air & Space Museum and others), old press prints
+  esa_mission:
+    name: ESA image library, by mission
+    license: ESA Standard Licence (educational and informational use, with credit) or CC BY-SA 3.0 IGO; each image page says
+    url: https://www.esa.int/ESA_Multimedia/Missions/{q}/(result_type)/images
+    good_for: European missions, including ESA's scans of its 1970s and 80s photo archive
+  esa_kw:
+    name: ESA image library, by keyword
+    license: ESA Standard Licence (educational and informational use, with credit) or CC BY-SA 3.0 IGO; each image page says
+    url: https://www.esa.int/ESA_Multimedia/Keywords/Description/{q}/(result_type)/images
+    good_for: Launchers and early ESA history
+  svs:
+    name: NASA Scientific Visualization Studio
+    license: Public domain (NASA); each page credits any outside data
+    free: true
+    url: https://svs.gsfc.nasa.gov/search/?search={q}
+    good_for: Maps and animations made from mission data (ozone, Landsat), many in 4K for the video
 
 events:
   1951-07-22-dezik-and-tsygan:
@@ -269,3 +295,325 @@ events:
     commons_cat: Apollo 12
     apollo_archive: Apollo 12
     alsj: Apollo 12
+
+  # ---- 1970s and 80s (added 2026-12-16) ----
+  1970-04-13-apollo-13:
+    nasa: Apollo 13
+    commons_cat: Apollo 13
+    apollo_archive: Apollo 13
+    flickr_free: Apollo 13
+    si: Apollo 13
+    look_for: Mission Control during the crisis, the improvised carbon dioxide filter, the crippled service module after the crew cast it off, the crew on the recovery ship
+    extra:
+      - label: Apollo 13 Flight Journal
+        url: https://apollojournals.org/afj/ap13fj/index.html
+        license: Text by the editors; photos are NASA's
+  1970-04-24-dong-fang-hong-1:
+    short: Dong Fang Hong 1
+    commons_cat: [Dong Fang Hong I, Long March 1]
+    flickr_free: Dong Fang Hong
+    look_for: Replicas of the satellite in Chinese museums, the Long March 1 rocket. Photos from Xinhua and other Chinese agencies need permission.
+  1970-09-20-luna-16-sample-return:
+    short: Luna 16
+    commons_cat: Luna 16
+    nssdca: 1970-072A
+    rian: Luna 16
+    flickr_free: Luna 16
+    look_for: The return capsule after it came down in Kazakhstan, the Moon soil itself, the lander in museums
+  1970-11-17-lunokhod-1:
+    short: Lunokhod 1
+    nasa: Lunokhod
+    commons_cat: Luna 17
+    commons: Lunokhod 1
+    rian: Lunokhod
+    flickr_free: Lunokhod
+    nssdca: 1970-095A
+    look_for: The rover's own panoramas, its drivers at their consoles on Earth, and the Lunar Reconnaissance Orbiter's 2010 photo of the rover and its tracks
+  1971-04-19-salyut-1:
+    short: Salyut 1
+    commons_cat: Salyut 1
+    rian: Salyut
+    flickr_free: Salyut 1
+    nssdca: 1971-032A
+    look_for: The station, and the Soyuz 11 crew on board in its TV pictures
+  1971-06-30-soyuz-11:
+    short: Soyuz 11
+    nasa: Fallen Astronaut
+    commons_cat: Soyuz 11
+    rian: [Soyuz-11, Dobrovolsky Volkov Patsayev]
+    look_for: The three men's portraits, the state funeral where Tom Stafford stood for the United States, and the Fallen Astronaut memorial Apollo 15 left on the Moon, whose plaque names them
+  1972-07-23-landsat-1:
+    short: Landsat 1
+    nasa: Landsat 1
+    commons_cat: [Landsat 1, Landsat images]
+    flickr_free: Landsat 1
+    svs: Landsat 1
+    look_for: The satellite being built, its first pictures (the Alaskan wildfire), and before-and-after pairs that show how the land has changed since 1972
+    extra:
+      - label: USGS EROS image gallery (Earth as Art and more)
+        url: https://www.usgs.gov/centers/eros/eros-image-gallery
+        license: Public domain (USGS and NASA)
+        free: true
+  1972-12-07-blue-marble:
+    short: Blue Marble
+    nasa: [AS17-148-22727, Apollo 17 Earth]
+    apollo_archive: Apollo 17
+    commons_cat: The Blue Marble
+    flickr_free: Apollo 17 Earth
+    look_for: The frame itself (AS17-148-22727) and the frames around it on the same roll, taken minutes apart
+  1972-12-14-apollo-17-last-moonwalk:
+    short: Apollo 17
+    nasa: Apollo 17
+    apollo_archive: Apollo 17
+    commons_cat: Apollo 17
+    flickr_free: Apollo 17
+    si: Apollo 17
+    look_for: Cernan and Schmitt at work (Schmitt at the split boulder), the rover, the first night launch
+    extra:
+      - label: Apollo 17 Lunar Surface Journal
+        url: https://apollojournals.org/alsj/a17/a17.html
+        license: Text by the editors; photos are NASA's
+      - label: Apollo 17 Image Library (every surface photo, by roll)
+        url: https://apollojournals.org/alsj/a17/images17.html
+        license: NASA photos are public domain; some scans and the text are the editors'
+  1973-12-04-pioneer-10-jupiter:
+    short: Pioneer 10 at Jupiter
+    nasa: Pioneer 10
+    commons_cat: Pioneer 10
+    flickr_free: Pioneer 10
+    si: Pioneer
+    nssdca: 1972-012A
+    look_for: Its Jupiter pictures, and the team at NASA Ames who flew it
+  1974-03-29-mariner-10-mercury:
+    short: Mariner 10
+    nasa: Mariner 10
+    commons_cat: Mariner 10
+    flickr_free: Mariner 10
+    nssdca: 1973-085A
+    look_for: Its Mercury mosaics and Venus clouds, and the JPL team
+  1975-04-19-aryabhata:
+    short: Aryabhata
+    commons_cat: Aryabhata (satellite)
+    commons: Aryabhata satellite
+    flickr_free: Aryabhata satellite
+    look_for: The satellite and the team that built it in Bangalore, the two-rupee note that pictured it, India's 1975 stamp
+    extra:
+      - label: ISRO, Aryabhata
+        url: https://www.isro.gov.in/aryabhata_1.html
+        license: ISRO's photos; its terms aren't stated, so ask ISRO
+  1975-05-30-esa-founded:
+    short: ESA founded
+    esa_kw: Historic Photo Archive
+    commons_cat: [European Space Agency, European Space Research Organisation]
+    commons: ESA Convention 1975
+    look_for: The signing of the ESA Convention in Paris on 30 May 1975, and the Brussels conference in April that agreed it
+    extra:
+      - label: ESA history image archive
+        url: https://www.esa.int/About_Us/ESA_history/History_image_archive
+        license: ESA Standard Licence; each image says
+  1975-07-17-apollo-soyuz-handshake:
+    short: Apollo–Soyuz
+    nasa: Apollo-Soyuz
+    commons_cat: Apollo–Soyuz Test Project
+    rian: Soyuz Apollo
+    flickr_free: Apollo-Soyuz
+    si: Apollo-Soyuz
+    look_for: The handshake in the hatch, the two crews training together in Houston and Star City, the shared meals in orbit
+  1976-07-20-viking-1:
+    nasa: Viking 1
+    commons_cat: Viking 1
+    flickr_free: Viking Mars lander
+    si: Viking lander
+    look_for: The first picture from the surface, the team at JPL watching it arrive, Carl Sagan beside a lander test model
+  1977-08-20-voyager-golden-record:
+    short: Golden Record
+    nasa: [Voyager Golden Record, Voyager launch 1977]
+    commons_cat: Voyager Golden Record
+    flickr_free: Voyager golden record
+    look_for: The record and its cover, the 1977 recording sessions, the record being fixed to the spacecraft, the two launches
+    extra:
+      - label: NASA, Images on the Golden Record
+        url: https://science.nasa.gov/mission/voyager/golden-record-contents/images/
+        license: Most pictures on the record belong to others (NASA's page says so); NASA/JPL photos of the record itself are public domain
+  1978-01-astronaut-class-of-1978:
+    short: Class of 1978
+    nasa: [astronaut group 8, 1978 astronaut candidates]
+    commons_cat: NASA Astronaut Group 8
+    flickr_free: astronaut class 1978
+    look_for: The 35 new astronauts together, the six women in training, Nichelle Nichols on her recruiting tour for NASA
+  1978-02-22-first-gps-satellite:
+    short: First GPS satellite
+    commons_cat: GPS satellites
+    commons: Navstar GPS Block I satellite
+    flickr_free: GPS Block I
+    si: GPS satellite
+    look_for: The Block I satellite, its Atlas launch from Vandenberg. US Air Force and Space Force photos are public domain.
+  1978-03-02-vladimir-remek:
+    short: Remek
+    commons_cat: [Vladimír Remek, Soyuz 28]
+    rian: Remek
+    flickr_free: Vladimír Remek
+    look_for: Remek and Gubarev in training and aboard Salyut 6, Czechoslovak stamps and front pages from that week
+  1979-09-01-pioneer-11-saturn:
+    short: Pioneer 11 at Saturn
+    nasa: Pioneer 11
+    commons_cat: Pioneer 11
+    flickr_free: Pioneer 11
+    nssdca: 1973-019A
+    look_for: Its Saturn pictures, and the Ames team at the encounter
+  1979-12-24-ariane-1:
+    short: Ariane 1
+    esa_kw: Ariane-1
+    commons_cat: Ariane 1
+    flickr_free: Ariane 1
+    look_for: The Christmas Eve launch from Kourou, the control room, the teams in French Guiana
+    extra:
+      - label: ESA, Thirty years of Ariane (historic photos)
+        url: https://www.esa.int/Enabling_Support/Operations/Thirty_years_of_Ariane_-_gallery
+        license: ESA Standard Licence; each image says
+  1980-07-18-rohini-slv3:
+    short: SLV-3 and Rohini
+    commons_cat: SLV-3
+    commons: SLV-3 Rohini
+    flickr_free: SLV-3 rocket
+    look_for: SLV-3 on the pad at Sriharikota, the rocket in museums, Kalam and Dhawan with the team, India's stamp of the launch
+    extra:
+      - label: ISRO, SLV-3E2
+        url: https://www.isro.gov.in/mission_SLV_3E2.html
+        license: ISRO's photos; its terms aren't stated, so ask ISRO
+  1980-09-28-cosmos-premieres:
+    short: Cosmos
+    nasa: Carl Sagan
+    commons_cat: Carl Sagan
+    flickr_free: Carl Sagan
+    loc: Carl Sagan
+    look_for: Sagan at JPL with the Viking and Voyager teams. Stills from the series belong to its producers and need permission.
+  1981-04-12-sts-1:
+    short: STS-1
+    nasa: STS-1
+    nasa_years: [1979, 1981]   # without it, STS-1 matches every STS-1xx mission
+    commons_cat: STS-1
+    flickr_free: STS-1 Columbia
+    si: Space Shuttle Columbia
+    look_for: Crowds watching the launch and the landing at Edwards, Young and Crippen walking out, Young walking round Columbia after landing
+  1982-09-10-cospas-sarsat-first-rescue:
+    short: First satellite rescue
+    nasa: SARSAT
+    commons_cat: Cospas-Sarsat
+    flickr_free: Cospas-Sarsat
+    look_for: The Cospas-1 satellite, the rescue in the mountains of British Columbia, the ground stations in Canada and the US
+    extra:
+      - label: NOAA SARSAT
+        url: https://www.sarsat.noaa.gov/
+        license: Public domain (NOAA)
+        free: true
+  1983-06-18-sally-ride:
+    short: Sally Ride
+    nasa: Sally Ride
+    commons_cat: [STS-7, Sally Ride]
+    flickr_free: Sally Ride
+    si: Sally Ride
+    loc: Sally Ride
+    look_for: Ride on the flight deck, the crew floating together, the "Ride, Sally Ride" crowds at the Cape
+  1983-08-30-guion-bluford:
+    short: Guion Bluford
+    nasa: Guion Bluford
+    commons_cat: [STS-8, Guion Bluford]
+    flickr_free: Guion Bluford
+    look_for: Bluford at work on board, the crew, the first night launch and night landing of a Shuttle
+  1984-01-25-reagan-space-station:
+    short: Reagan's space station
+    nasa: [Reagan State of the Union, Reagan space station]
+    commons_cat: [1984 State of the Union Address, Ronald Reagan in 1984]
+    flickr_free: Reagan space station
+    look_for: Reagan at the podium on 25 January 1984, and the station designs NASA drew that year (the "power tower"). White House photos are public domain.
+    extra:
+      - label: NASA, 40 years ago Reagan directs NASA to build a space station
+        url: https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/
+        license: NASA and White House photos, public domain
+  1984-02-07-mccandless-mmu:
+    short: McCandless and the MMU
+    nasa: Manned Maneuvering Unit
+    nasa_years: [1984, 1984]
+    commons_cat: [Manned Maneuvering Unit, STS-41-B]
+    flickr_free: Manned Maneuvering Unit
+    si: Manned Maneuvering Unit
+    look_for: The famous photo and the others from the same roll, Bob Stewart's flight later that day
+  1984-03-01-landsat-5:
+    short: Landsat 5
+    nasa: Landsat 5
+    commons_cat: Landsat 5
+    flickr_free: Landsat 5
+    svs: Landsat 5
+    look_for: Its 29 years of pictures, before-and-after pairs, the team at USGS EROS who kept it going
+    extra:
+      - label: USGS EROS image gallery (Earth as Art and more)
+        url: https://www.usgs.gov/centers/eros/eros-image-gallery
+        license: Public domain (USGS and NASA)
+        free: true
+  1984-07-25-savitskaya-spacewalk:
+    short: Savitskaya
+    commons_cat: [Svetlana Savitskaya, Soyuz T-12, Salyut 7]
+    rian: Savitskaya
+    flickr_free: Savitskaya
+    look_for: Savitskaya outside Salyut 7 with the welding tool, Savitskaya and Dzhanibekov in training
+  1984-08-30-sts-41d-charles-walker:
+    short: STS-41-D
+    nasa: STS-41D
+    commons_cat: STS-41-D
+    flickr_free: STS-41D
+    look_for: Walker at the McDonnell Douglas experiment in the middeck, the crew soaked after the pad abort, Discovery's first launch
+  1985-09-11-ice-comet:
+    short: ICE at a comet
+    nasa: ISEE-3
+    commons_cat: ISEE-3
+    commons: International Cometary Explorer
+    flickr_free: ISEE-3
+    nssdca: 1978-079A
+    look_for: The spacecraft, the Arecibo dish that listened for it, Robert Farquhar's looping route. In 2014 a volunteer team tried to bring it back (the ISEE-3 Reboot Project).
+  1986-01-28-challenger:
+    nasa: STS-51L
+    commons_cat: [STS-51-L, Space Shuttle Challenger disaster]
+    flickr_free: Challenger STS-51L
+    si: Challenger
+    look_for: Already started in the test batch. Still wanted, the crew in training, the Teacher in Space classroom lessons, the memorials.
+  1986-02-20-mir:
+    short: Mir
+    nasa: Mir space station
+    commons_cat: Mir
+    rian: Mir station
+    flickr_free: Mir space station
+    look_for: Kizim and Solovyov's first stay, their trip to Salyut 7 and back, Mir in orbit as Shuttle crews saw it in the 1990s
+  1986-03-14-giotto-halley:
+    short: Giotto and Halley
+    nasa: Comet Halley
+    commons_cat: [Giotto (spacecraft), Vega program, Comet Halley]
+    rian: Vega Halley
+    flickr_free: Halley 1986
+    esa_mission: Giotto
+    esa_kw: Halley
+    look_for: The nucleus picture, mission control in Darmstadt on encounter night, Giotto's fresco of the comet in Padua. Japan's Suisei and Sakigake pictures are JAXA's (ask JAXA).
+  1987-09-16-ozone-montreal-protocol:
+    short: Ozone hole
+    nasa: ozone hole
+    commons_cat: [Ozone depletion, Total Ozone Mapping Spectrometer, Montreal Protocol]
+    flickr_free: ozone hole
+    svs: ozone hole
+    look_for: The TOMS maps of the hole, the 1987 airborne campaign from Punta Arenas (the ER-2 and DC-8), the British Antarctic Survey team at Halley station (BAS photos need permission)
+    extra:
+      - label: NASA Ozone Watch
+        url: https://ozonewatch.gsfc.nasa.gov/
+        license: Public domain (NASA)
+        free: true
+  1988-09-19-ofeq-1:
+    short: Ofeq 1
+    commons_cat: Shavit (rocket)
+    commons: Ofeq satellite
+    flickr_free: Ofeq
+    look_for: The Shavit launch from Palmachim, the satellite. Photos from Israel Aerospace Industries and the Ministry of Defense need permission.
+  1989-08-25-voyager-2-neptune:
+    short: Voyager 2 at Neptune
+    nasa: Voyager Neptune
+    commons_cat: [Voyager 2, Neptune (planet)]
+    flickr_free: Voyager Neptune 1989
+    look_for: Neptune and Triton's geysers, the crowds and press at JPL on encounter night, Chuck Berry playing for the team

@@ -231,3 +231,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > What do I do to start the next section of image searching in the next chat?
 >
 > some of the transcript .html pages I added. in those cases, can we have those as links? Maybe we need to start a documents link handling. should I do that in another chat?
+
+## 2026-12-16: Image map for the 1970s and 80s
+
+> Pull kalinr/history-of-spaceflight and read CLAUDE.md and PLAN. Build the image map for the 1970s and 80s (PLAN, Phase 2, "The image map").
+>
+> also see if you can update any of the photos from flickr that you were having trouble downloading
