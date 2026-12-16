@@ -5,6 +5,7 @@ Download the selected media files and make web-sized copies of them.
     python3 scripts/fetch_media.py                     # every selected item in the web set
     python3 scripts/fetch_media.py --with-images       # only events that have a picked image (the Phase 3 test run)
     python3 scripts/fetch_media.py --ids 1958-01-31-explorer-1 1961-04-12-gagarin-vostok-1
+    python3 scripts/fetch_media.py --refs flickr:       # only items whose ref starts with this
 
 Image files never go in Git (PLAN, Phase 2): the YAML holds the link, credit and
 license, and this script rebuilds the local copies from those links, so a fork gets
@@ -257,6 +258,8 @@ def make_web_video(src, out_dir, name):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--ids", nargs="*", help="only these event ids")
+    parser.add_argument("--refs", nargs="*",
+                        help="only items whose ref starts with one of these (e.g. flickr: or nasa:AS12)")
     parser.add_argument("--with-images", action="store_true",
                         help="only events with at least one picked image (the Phase 3 test run)")
     parser.add_argument("--originals", action="store_true",
@@ -266,6 +269,8 @@ def main():
     manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     not_fetched = []
     for ev, item in selected_media(pick_events(args)):
+        if args.refs and not item["ref"].startswith(tuple(args.refs)):
+            continue
         url, key = item["url"], f"{ev['id']}|{item['ref']}"
         if not is_file_url(url) and item.get("type") != "image":
             not_fetched.append((ev["id"], item["ref"], "a web page, not a file: linked instead"))

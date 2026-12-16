@@ -3408,13 +3408,15 @@
     - ref: flickr:projectapolloarchive/48275159806
       type: image
       subject: craft
-      url: https://www.flickr.com/photos/projectapolloarchive/48275159806/
+      url: https://live.staticflickr.com/65535/48275159806_d758209b4e_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48275159806/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 639
       caption: Final checkout of Apollo 11's lunar module, April 1969 (NASA 69-HC-361).
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: nasa:S69-32370
       type: image
@@ -3432,57 +3434,67 @@
     - ref: flickr:projectapolloarchive/48259915532
       type: image
       subject: people
-      url: https://www.flickr.com/photos/projectapolloarchive/48259915532/
+      url: https://live.staticflickr.com/65535/48259915532_18d3bebc4f_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48259915532/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 669
+      height: 1024
       caption: Armstrong and Aldrin practice moving on the lunar surface in Houston, April 1969 (NASA 69-HC-409).
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: flickr:projectapolloarchive/48274971197
       type: image
       subject: craft
-      url: https://www.flickr.com/photos/projectapolloarchive/48274971197/
+      url: https://live.staticflickr.com/65535/48274971197_9985a2de65_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48274971197/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 790
       caption: Apollo 11's command and service module readied for the trip to the Vehicle Assembly Building, April 1969.
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: flickr:projectapolloarchive/48230363166
       type: image
       subject: craft
-      url: https://www.flickr.com/photos/projectapolloarchive/48230363166/
+      url: https://live.staticflickr.com/65535/48230363166_0d84f9a287_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48230363166/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 799
+      height: 1024
       caption: Apollo 11's Saturn V during rollout, 20 May 1969 (NASA 69-H-825).
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: flickr:projectapolloarchive/48257592861
       type: image
       subject: craft
-      url: https://www.flickr.com/photos/projectapolloarchive/48257592861/
+      url: https://live.staticflickr.com/65535/48257592861_7e0bd2424a_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48257592861/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 752
+      height: 1024
       caption: Apollo 11's Saturn V during rollout, 20 May 1969 (NASA 69-HC-617).
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: flickr:projectapolloarchive/48274635452
       type: image
       subject: craft
-      url: https://www.flickr.com/photos/projectapolloarchive/48274635452/
+      url: https://live.staticflickr.com/65535/48274635452_cc07f6e3cb_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48274635452/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 1009
       caption: Apollo 11 rolls out to Pad 39A at a mile an hour, 20 May 1969.
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: nasa:as11-36-5337
       type: image
@@ -3508,18 +3520,21 @@
       width: 3928
       height: 3944
       caption: Buzz Aldrin on the Moon, photographed by Neil Armstrong.
-      note: Kalin's pick from the image map.
+      note: Kalin's pick from the image map. Made the hero on 2026-12-16 so it stays the lead once the Flickr photos (listed earlier) show up; it was the lead before. Kalin can move it.
+      hero: true
       selected: true
     - ref: flickr:projectapolloarchive/48334860037
       type: image
       subject: people
-      url: https://www.flickr.com/photos/projectapolloarchive/48334860037/
+      url: https://live.staticflickr.com/65535/48334860037_9a141f7e0b_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/48334860037/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 767
       caption: Armstrong and Aldrin on the surface just after President Nixon's phone call, a frame from the lander's 16 mm camera.
-      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: commons:A New Look at the Apollo 11 Landing Site xUcYQ7slmRw.webm
       type: video
@@ -3576,11 +3591,14 @@
     distance of Surveyor 3, which had waited on the Moon for two and a half years.
   moments:
     - "Once the crisis passed, Pete Conrad radioed: \"I think we need to do a little more all-weather testing.\""
+    - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
   sources:
     - title: NASA, 55 Years Ago, Apollo 12 Makes a Pinpoint Landing on the Moon
       url: https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/
     - title: NASA, Apollo 12, The Pinpoint Mission
       url: https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/
+    - title: Apollo Lunar Surface Journal, Apollo 12 Image Library
+      url: https://apollojournals.org/alsj/a12/images12.html
   verified: true
   notes: "'I think we need to do a little more all-weather testing,' Conrad radioed. They brought Surveyor parts home for study."
   media:
@@ -3680,24 +3698,28 @@
     - ref: flickr:projectapolloarchive/21688694292
       type: image
       subject: space
-      url: https://www.flickr.com/photos/projectapolloarchive/21688694292/
+      url: https://live.staticflickr.com/5708/21688694292_cac2485326_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/21688694292/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
-      caption: Apollo 12 first moonwalk (AS12-46-6736).
-      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      width: 1024
+      height: 1024
+      caption: Alan Bean, a small figure out on the Ocean of Storms, sets up the solar wind experiment on the first moonwalk. Part of a panorama by Pete Conrad (AS12-46-6736).
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: flickr:projectapolloarchive/21513305939
       type: image
       subject: space
-      url: https://www.flickr.com/photos/projectapolloarchive/21513305939/
+      url: https://live.staticflickr.com/597/21513305939_18a657cdfc_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/21513305939/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
-      caption: Apollo 12 first moonwalk (AS12-46-6737).
-      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      width: 1024
+      height: 1024
+      caption: The flag, and the trail of footprints Bean left walking out to the solar wind experiment. The next frame of Conrad's panorama (AS12-46-6737).
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: nasa:AS12-47-6876
       type: image
@@ -3727,14 +3749,16 @@
       selected: true
     - ref: flickr:projectapolloarchive/21469415470
       type: image
-      subject: space
-      url: https://www.flickr.com/photos/projectapolloarchive/21469415470/
+      subject: people
+      url: https://live.staticflickr.com/611/21469415470_347dae8dc8_b.jpg
       source_page: https://www.flickr.com/photos/projectapolloarchive/21469415470/
       credit: "NASA (scan: Project Apollo Archive)"
       license: public-domain
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
-      caption: Apollo 12 second moonwalk (AS12-48-7071).
-      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      width: 1024
+      height: 1024
+      caption: Bean's photo of Conrad taking Bean's photo, second moonwalk, with the lander over Conrad's shoulder (AS12-48-7071).
+      note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: doc:apollojournals.org/alsj/main.html
       type: document

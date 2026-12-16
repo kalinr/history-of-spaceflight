@@ -815,8 +815,9 @@ With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a
 Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
 
 - Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
+- The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/) · [apollojournals.org](https://apollojournals.org/alsj/a12/images12.html)</sub>
 
 ### 23 December 1969 · Argentina · CNIE (today CONAE)
 **Argentina sends Juan the monkey to the edge of space and brings him home**
