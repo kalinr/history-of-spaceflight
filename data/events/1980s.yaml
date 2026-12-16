@@ -39,6 +39,35 @@
     44 died at the scene and 4 in hospital; 1989 reports said 50, later corrected to 48.
     First admitted when foreign journalists were invited to Plesetsk in September 1989. Too
     many victims to name here; look for a published list for the web page.
+  media:
+    - ref: commons:1980 Plesetsk launch pad disaster memorial in Mirny (1989 photo).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/1980_Plesetsk_launch_pad_disaster_memorial_in_Mirny_%281989_photo%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1980_Plesetsk_launch_pad_disaster_memorial_in_Mirny_(1989_photo).jpg
+      credit: Ssr
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3936
+      height: 2467
+      caption: The memorial in Mirny to those killed at Plesetsk on 18 March 1980, photographed in 1989, the year the disaster was finally made public.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Plesetsk launch site 3.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Plesetsk_launch_site_3.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Plesetsk_launch_site_3.jpg
+      credit: US gov
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NRO"
+      width: 2560
+      height: 4120
+      caption: "Plesetsk from an American spy satellite: one of its launch sites in 1967. The cosmodrome itself was a secret the Soviet Union didn't admit to until 1983."
+      picked_by: claude
+      selected: true
 
 - id: 1980-03-26-arianespace
   date: 1980-03-26
@@ -67,6 +96,13 @@
     CNES with European industry and banks, taking over Ariane production and sales from ESA,
     which kept development. CNES was the largest single shareholder (34%). First commercial
     Ariane launch: 23 May 1984 (OTA).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Early Ariane launches from Kourou, Arianespace's first offices at Évry
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Arianespace"
+      selected: false
 
 - id: 1980-07-18-rohini-slv3
   date: 1980-07-18
@@ -109,6 +145,13 @@
     ISRO calls India the sixth member of the space-faring club; counting the UK's 1971 launch
     of Prospero, India was the seventh nation to orbit a satellite on its own rocket. Settle
     the ordinal before using one.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: SLV-3 on the pad at Sriharikota, the rocket in museums, Kalam and Dhawan with the team, India's stamp of the launch
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SLV-3"
+      selected: false
 
 - id: 1980-07-23-pham-tuan
   date: 1980-07-23
@@ -206,6 +249,13 @@
       url: https://www.pbssocal.org/tv-talk/cosmos-a-look-at-the-old-on-the-eve-of-the-new
   verified: true
   notes: "The most-watched series on American public TV until Ken Burns's The Civil War (1990)."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Sagan at JPL with the Viking and Voyager teams. Stills from the series belong to its producers and need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Carl_Sagan ; NASA Images (public domain): https://images.nasa.gov/search?q=Carl%20Sagan"
+      selected: false
 
 - id: 1980-11-12-voyager-1-saturn
   date: 1980-11-12
@@ -516,6 +566,13 @@
     Venera 14 landed four days later, and Siddiqi's NASA chronicle Beyond Earth says its soil
     probe came down on an ejected lens cap and tested that instead; Don Mitchell thinks the
     probe may still have reached the rock. Use only with that caveat.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The color panoramas from the surface, the lander in museums
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_13"
+      selected: false
 
 - id: 1982-06-24-chretien
   date: 1982-06-24
@@ -577,6 +634,13 @@
       url: https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/
   verified: true
   notes: "Could merge into her 1984 spacewalk entry in the polish pass."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Savitskaya, the Soyuz T-7 crew, Salyut 7
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-7"
+      selected: false
 
 - id: 1982-09-09-conestoga-1
   date: 1982-09-09
@@ -623,6 +687,13 @@
     Settles the 2018 review's L76 question: this, not the 1992 Russian "Europe-America 500"
     flight, is usually called the first privately funded rocket to reach space. Matagorda
     Island, Texas. Sources give the peak as 160 to 195 miles.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The rocket on Matagorda Island, Deke Slayton with Space Services Inc
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Conestoga_%28rocket%29"
+      selected: false
 
 - id: 1982-09-10-cospas-sarsat-first-rescue
   date: 1982-09-10
@@ -671,6 +742,13 @@
     Founded by Canada, France, the United States and the Soviet Union. NOAA counted more than
     63,000 people rescued worldwide by September 2025. Cospas-Sarsat Day (10 Sept) now marks
     this rescue.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Cospas-1 satellite, the rescue in the mountains of British Columbia, the ground stations in Canada and the US
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Cospas-Sarsat ; NASA Images (public domain): https://images.nasa.gov/search?q=SARSAT"
+      selected: false
 
 - id: 1983-01-25-iras
   date: 1983-01-25
@@ -777,6 +855,13 @@
   notes: >-
     Neptune was then the outermost planet, because Pluto's orbit took it inside Neptune's
     until 1999. Pioneer 10's last signal came in January 2003 (see the 1973 entry).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The spacecraft, Ames controllers marking the crossing
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Pioneer+10+beyond+Neptune&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%201983"
+      selected: false
 
 - id: 1983-06-18-sally-ride
   date: 1983-06-18
@@ -985,6 +1070,13 @@
     Not a spaceflight. Included as a hard truth about what satellites were for in the Cold
     War, and what one person's judgment was worth; Kalin to decide. Same date as the Soyuz
     T-10-1 pad abort.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Stanislav_Petrov"
+      selected: false
 
 - id: 1983-09-26-soyuz-t-10-1-pad-abort
   date: 1983-09-26
@@ -1027,6 +1119,13 @@
     Still the only time a launch escape system has saved a crew from the pad. Titov flew
     again and spent a full year on Mir in 1987–88 (see 1988-12-21). G-forces were reported
     from 10 to 18 g.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Titov and Strekalov, the launch escape system on a Soyuz rocket
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-10-1"
+      selected: false
 
 - id: 1983-11-28-spacelab-1
   date: 1983-11-28
@@ -1469,6 +1568,13 @@
     - title: Gagarin Cosmonaut Training Center, "And again we were first!" (2014, in Russian)
       url: https://www.gctc.ru/main.php?id=2610
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Savitskaya outside Salyut 7 with the welding tool, Savitskaya and Dzhanibekov in training
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Svetlana_Savitskaya ; https://commons.wikimedia.org/wiki/Category:Soyuz_T-12 ; https://commons.wikimedia.org/wiki/Category:Salyut_7"
+      selected: false
 
 - id: 1984-08-30-sts-41d-charles-walker
   date: 1984-08-30
@@ -1745,6 +1851,13 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part2.pdf
   verified: true
   notes: "The station had been out of contact since February 1985. Dramatized in the 2017 Russian film Salyut-7."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Dzhanibekov and Savinykh, the station as they found it, Soyuz T-13
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Salyut_7"
+      selected: false
 
 - id: 1985-06-11-vega-balloons
   date: 1985-06-11
@@ -2523,6 +2636,13 @@
       url: https://russianspaceweb.com/phobos.html
   verified: true
   notes: "Its twin, Phobos 2, reached Mars orbit in January 1989 and failed in March 1989, short of its moon landing (NSSDCA). A light 'always test everything first' moment in the spirit of the 2018 list."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Phobos spacecraft, its sister Phobos 2's pictures of the moon Phobos
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Phobos_program"
+      selected: false
 
 - id: 1988-09-06-soyuz-tm-5-stranded
   date: 1988-09-06
@@ -2577,6 +2697,13 @@
       url: https://space.skyrocket.de/doc_sdat/ofeq-1.htm
   verified: true
   notes: "ESA's 'on this day' page says ninth; UPI and IAI list it eighth after the USSR, US, France, Japan, China, UK and India. Ofeq means 'horizon.' Expected to last weeks, it stayed up until January 1989."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Shavit launch from Palmachim, the satellite. Photos from Israel Aerospace Industries and the Ministry of Defense need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shavit_%28rocket%29"
+      selected: false
 
 - id: 1988-09-29-sts-26
   date: 1988-09-29
@@ -2720,6 +2847,13 @@
     The computer chose the odd approach because of a crosswind warning. Cancelled in 1993. The
     12 May 2002 roof collapse at Baikonur also killed about eight workers; consider an entry
     for them in era 7 (the fallen).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Buran on its Energia rocket, the landing at Baikonur, the shuttle's sad end in its hangar
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Buran_%28spacecraft%29"
+      selected: false
 
 - id: 1988-12-21-titov-manarov-year
   date: 1988-12-21
@@ -2753,6 +2887,13 @@
       url: https://www.thespacereview.com/article/4692/1
   verified: true
   notes: "Broke Yuri Romanenko's 326-day record, set on Mir in December 1987. Chrétien's spacewalk was 9 Dec 1988."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Titov and Manarov on Mir, their landing in Kazakhstan
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mir"
+      selected: false
 
 - id: 1989-08-25-voyager-2-neptune
   date: 1989-08-25

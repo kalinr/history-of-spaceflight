@@ -260,3 +260,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-16: Starter picks, 1960s
 
 > Okay go ahead with 60s batch. Do a pull first. I worked in another chat.
+
+## 2026-12-16: Starter picks, 1980s
+
+> Go ahead with the 80sfor now. Let me know when this chat gets too long and slow
