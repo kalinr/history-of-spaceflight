@@ -18,6 +18,12 @@
     became the first astronauts launched from the United States in nine years, on a
     spacecraft NASA bought as a service rather than owned. Ever since, crews have reached the
     station this way.
+  goal: >-
+    After the shuttle retired, NASA chose not to build its next crew ship itself. It
+    paid companies to design their own and then bought rides at a fixed price, freeing
+    its own money for the Moon. Demo-2 was SpaceX's final test: the first time
+    astronauts would fly Crew Dragon, check its life support, controls and thrusters in
+    orbit, and dock with the station, before NASA certified it for regular crew flights.
   moments:
     - "Once in orbit they named the capsule Endeavour, after the shuttle each of them had first flown."
     - "Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011."
@@ -29,6 +35,10 @@
       url: https://www.nasa.gov/news-release/nasa-astronauts-safely-splash-down-after-first-commercial-crew-flight-to-space-station/
     - title: NASA History, Flag Day 2020, one small American flag's incredible journey
       url: https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/
+    - title: NASA, Commercial Crew Program Overview
+      url: https://www.nasa.gov/humans-in-space/commercial-space/commercial-crew-program/commercial-crew-program-overview/
+    - title: NASA, DM-2 mission page
+      url: https://www.nasa.gov/specials/dm2/index.html
   verified: true
   notes: >-
     Launched 3:22 p.m. EDT 30 May; docked 31 May; splashed down 2 Aug 2020. "Ever since"
@@ -295,6 +305,10 @@
     For three days, four people with no government behind them circled Earth higher than the
     space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude
     as a child and went back to work there as a physician assistant.
+  goal: >-
+    Jared Isaacman, a payments-company founder and pilot, bought the flight and used it
+    to raise money for St. Jude Children's Research Hospital. It helped raise more than
+    $240 million.
   moments:
     - "Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis."
     - "Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft."
@@ -306,6 +320,8 @@
       url: https://www.fai.org/news/meet-crew-aboard-first-ever-all-civilian-spaceflight
     - title: Reuters, Profiles of first all-civilian space crew headed for orbit (2021)
       url: https://www.reuters.com/lifestyle/science/profiles-first-all-civilian-space-crew-headed-orbit-2021-09-15/
+    - title: Polaris Program, announcement of the Polaris Program (2022)
+      url: https://polarisprogram.com/polaris-program-will-undertake-a-series-of-pioneering-spacex-dragon-missions-demonstrating-new-technologies-and-culminating-in-the-first-human-spaceflight-on-starship/
   verified: true
   date_note: "Launched 8:02 p.m. EDT 15 Sept 2021 (16 Sept UTC); splashed down 18 Sept."
   notes: >-
@@ -362,6 +378,13 @@
     The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two
     weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from
     Earth. More than 300 parts had to work the first time, with no way to fix them.
+  goal: >-
+    Webb was built to see what Hubble couldn't: the first galaxies that formed after the
+    Big Bang, and stars and planets forming inside clouds of dust, both best seen in
+    infrared light. Infrared light is heat, so the telescope had to be colder than about
+    minus 223 °C to keep its own warmth from drowning out the signal. That is why it has
+    a sunshield the size of a tennis court and sits 1.5 million km from Earth, with the
+    Sun, Earth and Moon always on one side.
   moments:
     - "The Ariane 5 put Webb on its path so precisely that it barely needed to correct course, saving enough fuel to stretch its working life by years."
   sources:
@@ -371,6 +394,10 @@
       url: https://science.nasa.gov/mission/webb/fact-sheet/
     - title: NASA NTRS, Managing risk for the James Webb Space Telescope deployment mechanisms (2022)
       url: https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf
+    - title: "NASA Science, Webb's Sunshield"
+      url: https://science.nasa.gov/mission/webb/webbs-sunshield/
+    - title: NASA Science, How Does Webb Stay Cold?
+      url: https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-stay-cold/
   verified: true
   notes: >-
     Launched 7:20 a.m. EST. NASA counted 344 single-point failures and 178 release mechanisms.
@@ -483,6 +510,12 @@
     The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than
     any spacecraft built for people had gone. It splashed down 50 years to the day after
     Apollo 17 landed on the Moon.
+  goal: >-
+    Before anyone flew in Orion, NASA needed to know its heat shield could survive
+    coming home from the Moon at nearly 25,000 mph, far faster and hotter than a return
+    from Earth orbit, conditions no test facility on the ground can recreate. The flight
+    also tested the new rocket, the ground systems, the ship's engines, navigation and
+    communications in deep space, and the recovery at sea.
   moments:
     - "In the commander's seat sat a suited mannequin named, by public vote, Commander Moonikin Campos, after Arturo Campos, an engineer who helped save Apollo 13."
     - "The heat shield came back with chunks missing, an unexpected problem that had to be solved before people flew."
@@ -491,6 +524,8 @@
       url: https://www.nasa.gov/mission/artemis-i/
     - title: NASA, Splashdown! NASA's Orion returns to Earth after historic Moon mission (2022)
       url: https://www.nasa.gov/centers-and-facilities/hq/splashdown-nasas-orion-returns-to-earth-after-historic-moon-mission/
+    - title: NASA, Artemis I press kit
+      url: https://www.nasa.gov/artemis-i-press-kit/
   verified: true
   notes: >-
     ESA built Orion's service module. A Snoopy plush was the zero-g indicator. The 2018 review
@@ -510,6 +545,14 @@
     The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to
     separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing
     the tower as a win, and the design meant for the Moon and Mars was finally flying.
+  cause: >-
+    Propellant leaking in the booster's outer engine bays caught fire and set off
+    explosions there, which cut the flight computer's link to most of the engines and
+    the actuators that steer them. The rocket lost control and tumbled. Its
+    self-destruct system then took an unexpectedly long time to break it apart, which
+    the investigation blamed on shortcomings in how that system was designed and tested.
+    At liftoff the launch pad's foundation had also given way, throwing sand and debris
+    into the air. The FAA required 63 fixes.
   moments:
     - "Employees watching at headquarters cheered as it exploded. 'Everything after clearing the tower was icing on the cake,' the webcast host said."
   sources:
@@ -517,6 +560,12 @@
       url: https://www.space.com/spacex-starship-first-space-launch
     - title: AP News, SpaceX giant rocket explodes minutes after launch from Texas (2023)
       url: https://apnews.com/article/spacex-starship-launch-elon-musk-d9989401e2e07cdfc9753f352e44f6e2
+    - title: FAA, FAA Closes SpaceX Starship Mishap Investigation (2023)
+      url: https://www.faa.gov/newsroom/faa-closes-spacex-starship-mishap-investigation
+    - title: FAA, letter to SpaceX accepting the mishap report (7 September 2023)
+      url: https://www.faa.gov/media/70901
+    - title: Spaceflight Now, FAA concludes Starship mishap investigation (2023)
+      url: https://spaceflightnow.com/2023/09/08/faa-concludes-starship-mishap-investigation-63-corrective-actions-needed-before-second-flight/
   verified: true
   notes: >-
     The launch also pulverized the concrete under the pad and threw debris across the area,
@@ -692,6 +741,19 @@
     It was the first American landing on the Moon since Apollo 17 and the closest anyone had
     come to the south pole. Coming down too fast, it caught a foot and ended up on its side,
     propped on a rock, and still sent back its data.
+  cause: >-
+    The lander's laser rangefinders, which were to measure its height and speed, never
+    worked: a safety switch that keeps the lasers locked on the ground was never flipped
+    before launch. To save time and money, the company had skipped a test firing that
+    would have caught it. A last-minute software patch to use a NASA laser instrument
+    instead failed too, because of one setting in the software. Odysseus came down at
+    about three times its planned speed, drifting sideways, and broke a leg.
+  quotes:
+    - text: "That was a risk as a company that we acknowledged and took that risk."
+      speaker: Mike Hansen
+      context: Intuitive Machines' head of navigation systems, on skipping the laser test
+      source: Reuters, Moon lander Odysseus mission to be cut short after sideways touchdown (2024)
+      url: https://www.reuters.com/technology/space/moon-lander-odysseus-mission-expected-end-tuesday-morning-5-days-after-touchdown-2024-02-26/
   moments:
     - "In lunar orbit the team found its laser rangefinders dead: a safety switch had never been flipped before launch. In about 90 minutes they rewired the landing software to use a NASA experiment's lasers instead."
     - "The company's CEO called the discovery like a punch in the stomach."
@@ -702,6 +764,10 @@
       url: https://www.reuters.com/technology/space/moon-lander-described-alive-well-day-after-white-knuckle-lunar-touchdown-2024-02-23/
     - title: Intuitive Machines, Historic IM-1 mission success (2024)
       url: https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-historic-im-1-mission-success-american
+    - title: The Space Review, Lessons from the first CLPS lunar landing missions (Jeff Foust, 2024)
+      url: https://thespacereview.com/article/4765/1
+    - title: Reuters, Moon lander Odysseus mission to be cut short after sideways touchdown (2024)
+      url: https://www.reuters.com/technology/space/moon-lander-odysseus-mission-expected-end-tuesday-morning-5-days-after-touchdown-2024-02-26/
   verified: true
   notes: >-
     Landed near Malapert A, about 80 degrees south. Also flew art and student payloads. Its
@@ -755,6 +821,24 @@
     Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule
     too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their
     stay lasted 286 days, and they returned on a SpaceX Dragon.
+  goal: >-
+    This was Starliner's last test before NASA would certify it to carry crews
+    regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight
+    was planned for 8 to 14 days.
+  cause: >-
+    As Starliner approached the station, five thrusters shut themselves off. NASA's
+    investigation found that heat around the thrusters made Teflon seals in the oxidizer
+    valves swell and bulge into the flow, and let the oxidizer boil, starving the
+    thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the
+    oxidizer. The report also faulted gaps in testing and leadership and cultural
+    problems at NASA and Boeing. Engineers couldn't predict whether the thrusters would
+    hold up on the way home.
+  quotes:
+    - text: "A test flight, by nature, is neither safe, nor routine."
+      speaker: Bill Nelson
+      context: NASA administrator, announcing that the crew would come home on a Dragon
+      source: NASA, NASA Decides to Bring Starliner Spacecraft Back to Earth Without Crew (2024)
+      url: https://www.nasa.gov/news-release/nasa-decides-to-bring-starliner-spacecraft-back-to-earth-without-crew/
   moments:
     - "During docking, five thrusters shut themselves off and the capsule briefly lost full control of its movement. The crew and ground recovered four of them."
     - "Williams set the record for the most total spacewalking time by a woman, 62 hours."
@@ -765,6 +849,10 @@
       url: https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/
     - title: NASA, Program Investigation Team report on the Crew Flight Test (Nov 2025, released 2026)
       url: https://www.nasa.gov/wp-content/uploads/2026/02/nasa-report-with-redactions-021926.pdf
+    - title: NASA, NASA Decides to Bring Starliner Spacecraft Back to Earth Without Crew (2024)
+      url: https://www.nasa.gov/news-release/nasa-decides-to-bring-starliner-spacecraft-back-to-earth-without-crew/
+    - title: NASA, Commercial Crew Program Overview
+      url: https://www.nasa.gov/humans-in-space/commercial-space/commercial-crew-program/commercial-crew-program-overview/
   verified: true
   notes: >-
     Starliner landed empty at White Sands on 7 Sept 2024; the crew splashed down off Florida
@@ -817,6 +905,12 @@
     Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared
     Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in
     SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
+  goal: >-
+    Jared Isaacman's second flight was meant to push privately run spaceflight further:
+    to fly the highest Earth orbit ever, test SpaceX's new spacewalking suits as a step
+    toward suits for longer missions, try Starlink laser links from a crewed ship, and
+    run health research on radiation and decompression sickness. It also raised money
+    for St. Jude.
   quotes:
     - text: "From here, Earth sure looks like a perfect world."
       speaker: Jared Isaacman, during the spacewalk
@@ -830,6 +924,8 @@
       url: https://www.spacex.com/launches/polarisdawn/
     - title: AP News, SpaceX Polaris Dawn, tech billionaire returns after first private spacewalk (2024)
       url: https://apnews.com/article/spacex-private-spacewalk-polaris-dawn-e5635c75b15b2f298e426b4992bcde86
+    - title: Polaris Program, announcement of the Polaris Program (2022)
+      url: https://polarisprogram.com/polaris-program-will-undertake-a-series-of-pioneering-spacex-dragon-missions-demonstrating-new-technologies-and-culminating-in-the-first-human-spaceflight-on-starship/
   verified: true
   notes: >-
     Launched 10 Sept, spacewalk 12 Sept, splashdown 15 Sept 2024. The whole cabin was
@@ -1185,6 +1281,12 @@
     252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and
     Jeremy Hansen became the first woman, first Black astronaut and first non-American to make
     that trip.
+  goal: >-
+    Artemis II was a test flight with people aboard: to prove that Orion's life support
+    could keep a crew alive in deep space, and to practice what later landing missions
+    would need, from flying Orion by hand near its spent upper stage to emergency
+    procedures and sheltering from radiation. It flew a free-return loop, letting the
+    Moon's gravity swing it back toward Earth.
   quotes:
     - text: "And we would like to call it 'Carroll.'"
       speaker: Jeremy Hansen, proposing a crater name for Reid Wiseman's late wife
@@ -1204,6 +1306,8 @@
       url: https://apnews.com/article/artemis-apollo-nasa-moon-crater-names-26017ccb57b285e66d504852ed80900e
     - title: Reuters, Artemis II crew includes first woman, Black astronaut and Canadian ever flown to moon (2026)
       url: https://www.reuters.com/science/artemis-ii-crew-includes-first-woman-black-astronaut-canadian-ever-flown-moon-2026-04-02/
+    - title: NASA, Artemis II press kit
+      url: https://www.nasa.gov/artemis-ii-press-kit/
   verified: true
   date_note: "Launched 6:35 p.m. EDT on 1 April 2026; passed Apollo 13's record and flew by the Moon on 6 April; splashed down off San Diego on 10 April."
   notes: >-

@@ -3389,11 +3389,13 @@ Fifty-four years after the first spacewalk, two women went outside together to r
 
 From the same pad as the first and last shuttle flights, Bob Behnken and Doug Hurley became the first astronauts launched from the United States in nine years, on a spacecraft NASA bought as a service rather than owned. Ever since, crews have reached the station this way.
 
+*What they wanted:* After the shuttle retired, NASA chose not to build its next crew ship itself. It paid companies to design their own and then bought rides at a fixed price, freeing its own money for the Moon. Demo-2 was SpaceX's final test: the first time astronauts would fly Crew Dragon, check its life support, controls and thrusters in orbit, and dock with the station, before NASA certified it for regular crew flights.
+
 - Once in orbit they named the capsule Endeavour, after the shuttle each of them had first flown.
 - Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011.
 - Their splashdown in the Gulf of Mexico was the first for American astronauts since Apollo–Soyuz in 1975.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-safely-splash-down-after-first-commercial-crew-flight-to-space-station/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-astronauts-safely-splash-down-after-first-commercial-crew-flight-to-space-station/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/) · [nasa.gov](https://www.nasa.gov/humans-in-space/commercial-space/commercial-crew-program/commercial-crew-program-overview/) · [nasa.gov](https://www.nasa.gov/specials/dm2/index.html)</sub>
 
 ### 6 December 2020 · Japan · JAXA / ISAS
 **Hayabusa2 drops off a capsule of asteroid Ryugu, including rock from beneath its surface**
@@ -3479,11 +3481,13 @@ One of the Mercury 13 women who passed astronaut tests six decades earlier rode 
 
 For three days, four people with no government behind them circled Earth higher than the space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude as a child and went back to work there as a physician assistant.
 
+*What they wanted:* Jared Isaacman, a payments-company founder and pilot, bought the flight and used it to raise money for St. Jude Children's Research Hospital. It helped raise more than $240 million.
+
 - Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
 - The flight raised more than $250 million for St. Jude.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [stjude.org](https://www.stjude.org/get-involved/other-ways/inspiration4.html) · [fai.org](https://www.fai.org/news/meet-crew-aboard-first-ever-all-civilian-spaceflight) · [reuters.com](https://www.reuters.com/lifestyle/science/profiles-first-all-civilian-space-crew-headed-orbit-2021-09-15/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [stjude.org](https://www.stjude.org/get-involved/other-ways/inspiration4.html) · [fai.org](https://www.fai.org/news/meet-crew-aboard-first-ever-all-civilian-spaceflight) · [reuters.com](https://www.reuters.com/lifestyle/science/profiles-first-all-civilian-space-crew-headed-orbit-2021-09-15/) · [polarisprogram.com](https://polarisprogram.com/polaris-program-will-undertake-a-series-of-pioneering-spacex-dragon-missions-demonstrating-new-technologies-and-culminating-in-the-first-human-spaceflight-on-starship/)</sub>
 
 ### 13 October 2021 · United States · Blue Origin
 **William Shatner, Star Trek's Captain Kirk, flies to space at 90 and comes back shaken**
@@ -3502,9 +3506,11 @@ Fifty-five years after Star Trek first aired, its captain made the ten-minute tr
 
 The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from Earth. More than 300 parts had to work the first time, with no way to fix them.
 
+*What they wanted:* Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km from Earth, with the Sun, Earth and Moon always on one side.
+
 - The Ariane 5 put Webb on its path so precisely that it barely needed to correct course, saving enough fuel to stretch its working life by years.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/webb/deployment/) · [science.nasa.gov](https://science.nasa.gov/mission/webb/fact-sheet/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/webb/deployment/) · [science.nasa.gov](https://science.nasa.gov/mission/webb/fact-sheet/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf) · [science.nasa.gov](https://science.nasa.gov/mission/webb/webbs-sunshield/) · [science.nasa.gov](https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-stay-cold/)</sub>
 
 ### 21 June 2022 · South Korea
 **South Korea reaches orbit on a rocket entirely its own**
@@ -3539,19 +3545,23 @@ DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 
 
 The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.
 
+*What they wanted:* Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 25,000 mph, far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.
+
 - In the commander's seat sat a suited mannequin named, by public vote, Commander Moonikin Campos, after Arturo Campos, an engineer who helped save Apollo 13.
 - The heat shield came back with chunks missing, an unexpected problem that had to be solved before people flew.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/mission/artemis-i/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/hq/splashdown-nasas-orion-returns-to-earth-after-historic-moon-mission/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/mission/artemis-i/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/hq/splashdown-nasas-orion-returns-to-earth-after-historic-moon-mission/) · [nasa.gov](https://www.nasa.gov/artemis-i-press-kit/)</sub>
 
 ### 20 April 2023 · United States · SpaceX
 **SpaceX's Starship, the largest rocket ever built, flies for the first time and blows up**
 
 The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.
 
+*What went wrong:* Propellant leaking in the booster's outer engine bays caught fire and set off explosions there, which cut the flight computer's link to most of the engines and the actuators that steer them. The rocket lost control and tumbled. Its self-destruct system then took an unexpectedly long time to break it apart, which the investigation blamed on shortcomings in how that system was designed and tested. At liftoff the launch pad's foundation had also given way, throwing sand and debris into the air. The FAA required 63 fixes.
+
 - Employees watching at headquarters cheered as it exploded. 'Everything after clearing the tower was icing on the cake,' the webcast host said.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [space.com](https://www.space.com/spacex-starship-first-space-launch) · [apnews.com](https://apnews.com/article/spacex-starship-launch-elon-musk-d9989401e2e07cdfc9753f352e44f6e2)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [space.com](https://www.space.com/spacex-starship-first-space-launch) · [apnews.com](https://apnews.com/article/spacex-starship-launch-elon-musk-d9989401e2e07cdfc9753f352e44f6e2) · [faa.gov](https://www.faa.gov/newsroom/faa-closes-spacex-starship-mishap-investigation) · [faa.gov](https://www.faa.gov/media/70901) · [spaceflightnow.com](https://spaceflightnow.com/2023/09/08/faa-concludes-starship-mishap-investigation-63-corrective-actions-needed-before-second-flight/)</sub>
 
 ### 21 May 2023 · Saudi Arabia · Saudi Space Agency + United States · Axiom Space / SpaceX
 **Rayyanah Barnawi becomes the first Saudi woman in space**
@@ -3605,10 +3615,14 @@ Inside a capsule less than a meter wide, crystals of the antiviral drug ritonavi
 
 It was the first American landing on the Moon since Apollo 17 and the closest anyone had come to the south pole. Coming down too fast, it caught a foot and ended up on its side, propped on a rock, and still sent back its data.
 
+*What went wrong:* The lander's laser rangefinders, which were to measure its height and speed, never worked: a safety switch that keeps the lasers locked on the ground was never flipped before launch. To save time and money, the company had skipped a test firing that would have caught it. A last-minute software patch to use a NASA laser instrument instead failed too, because of one setting in the software. Odysseus came down at about three times its planned speed, drifting sideways, and broke a leg.
+
+> “That was a risk as a company that we acknowledged and took that risk.” — Mike Hansen, Intuitive Machines' head of navigation systems, on skipping the laser test  
+
 - In lunar orbit the team found its laser rangefinders dead: a safety switch had never been flipped before launch. In about 90 minutes they rewired the landing software to use a NASA experiment's lasers instead.
 - The company's CEO called the discovery like a punch in the stomach.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacenews.com](https://spacenews.com/im-1-lunar-lander-tipped-over-on-its-side/) · [reuters.com](https://www.reuters.com/technology/space/moon-lander-described-alive-well-day-after-white-knuckle-lunar-touchdown-2024-02-23/) · [investors.intuitivemachines.com](https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-historic-im-1-mission-success-american)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacenews.com](https://spacenews.com/im-1-lunar-lander-tipped-over-on-its-side/) · [reuters.com](https://www.reuters.com/technology/space/moon-lander-described-alive-well-day-after-white-knuckle-lunar-touchdown-2024-02-23/) · [investors.intuitivemachines.com](https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-historic-im-1-mission-success-american) · [thespacereview.com](https://thespacereview.com/article/4765/1) · [reuters.com](https://www.reuters.com/technology/space/moon-lander-odysseus-mission-expected-end-tuesday-morning-5-days-after-touchdown-2024-02-26/)</sub>
 
 ### 19 May 2024 · United States · Blue Origin
 **Ed Dwight, America's first Black astronaut candidate, finally flies to space at 90**
@@ -3626,10 +3640,16 @@ In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an
 
 Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their stay lasted 286 days, and they returned on a SpaceX Dragon.
 
+*What they wanted:* This was Starliner's last test before NASA would certify it to carry crews regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight was planned for 8 to 14 days.
+
+*What went wrong:* As Starliner approached the station, five thrusters shut themselves off. NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell and bulge into the flow, and let the oxidizer boil, starving the thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing. Engineers couldn't predict whether the thrusters would hold up on the way home.
+
+> “A test flight, by nature, is neither safe, nor routine.” — Bill Nelson, NASA administrator, announcing that the crew would come home on a Dragon  
+
 - During docking, five thrusters shut themselves off and the capsule briefly lost full control of its movement. The crew and ground recovered four of them.
 - Williams set the record for the most total spacewalking time by a woman, 62 hours.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/missions/station/commercial-crew/starliner-faq/) · [nasa.gov](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/02/nasa-report-with-redactions-021926.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/missions/station/commercial-crew/starliner-faq/) · [nasa.gov](https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/02/nasa-report-with-redactions-021926.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-decides-to-bring-starliner-spacecraft-back-to-earth-without-crew/) · [nasa.gov](https://www.nasa.gov/humans-in-space/commercial-space/commercial-crew-program/commercial-crew-program-overview/)</sub>
 
 ### 25 June 2024 · China · CNSA
 **China's Chang'e 6 brings home the first rocks from the far side of the Moon**
@@ -3646,11 +3666,13 @@ The lander drilled and scooped 1,935 grams from the rim of the Apollo basin insi
 
 Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
 
+*What they wanted:* Jared Isaacman's second flight was meant to push privately run spaceflight further: to fly the highest Earth orbit ever, test SpaceX's new spacewalking suits as a step toward suits for longer missions, try Starlink laser links from a crewed ship, and run health research on radiation and decompression sickness. It also raised money for St. Jude.
+
 > “From here, Earth sure looks like a perfect world.” — Jared Isaacman, during the spacewalk  
 
 - Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, Who gets to go · Sources: [polarisprogram.com](https://polarisprogram.com/dawn/) · [spacex.com](https://www.spacex.com/launches/polarisdawn/) · [apnews.com](https://apnews.com/article/spacex-private-spacewalk-polaris-dawn-e5635c75b15b2f298e426b4992bcde86)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone, Who gets to go · Sources: [polarisprogram.com](https://polarisprogram.com/dawn/) · [spacex.com](https://www.spacex.com/launches/polarisdawn/) · [apnews.com](https://apnews.com/article/spacex-private-spacewalk-polaris-dawn-e5635c75b15b2f298e426b4992bcde86) · [polarisprogram.com](https://polarisprogram.com/polaris-program-will-undertake-a-series-of-pioneering-spacex-dragon-missions-demonstrating-new-technologies-and-culminating-in-the-first-human-spaceflight-on-starship/)</sub>
 
 ### 13 October 2024 · United States · SpaceX
 **The launch tower catches a returning Starship booster in mid-air**
@@ -3741,13 +3763,15 @@ Seven years after a mountain-bike accident injured her spinal cord, the ESA engi
 
 The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
 
+*What they wanted:* Artemis II was a test flight with people aboard: to prove that Orion's life support could keep a crew alive in deep space, and to practice what later landing missions would need, from flying Orion by hand near its spent upper stage to emergency procedures and sheltering from radiation. It flew a free-return loop, letting the Moon's gravity swing it back toward Earth.
+
 > “And we would like to call it 'Carroll.'” — Jeremy Hansen, proposing a crater name for Reid Wiseman's late wife  
 
 - Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.
 - Their zero-gravity mascot, a plush figure named Rise, was picked from more than 2,600 designs sent in from around the world.
 - Passing behind the Moon, they watched it eclipse the Sun, the first people to use eclipse glasses at the Moon.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Looking back at Earth, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/) · [npr.org](https://www.npr.org/2026/04/07/nx-s1-5776440/artemis-moon-crater-carroll-wiseman) · [apnews.com](https://apnews.com/article/artemis-apollo-nasa-moon-crater-names-26017ccb57b285e66d504852ed80900e) · [reuters.com](https://www.reuters.com/science/artemis-ii-crew-includes-first-woman-black-astronaut-canadian-ever-flown-moon-2026-04-02/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, Looking back at Earth, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/) · [npr.org](https://www.npr.org/2026/04/07/nx-s1-5776440/artemis-moon-crater-carroll-wiseman) · [apnews.com](https://apnews.com/article/artemis-apollo-nasa-moon-crater-names-26017ccb57b285e66d504852ed80900e) · [reuters.com](https://www.reuters.com/science/artemis-ii-crew-includes-first-woman-black-astronaut-canadian-ever-flown-moon-2026-04-02/) · [nasa.gov](https://www.nasa.gov/artemis-ii-press-kit/)</sub>
 
 ### 10 July 2026 · China · CASC
 **China recovers a rocket booster for the first time, by flying it into a net at sea**
