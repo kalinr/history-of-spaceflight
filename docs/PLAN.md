@@ -36,7 +36,7 @@ Kalin keeps adding links in the image map (its `finds` collection). To bring the
 3. `python3 scripts/media_add.py spec.yaml --append`, then `build_text.py`, `fetch_media.py` and `build_web.py`. Commit the data and `outputs/web/`, push, and update the last sync time here.
 
 **Last sync:** finds updated up to 2026-12-16 05:35 UTC: every link in the 1950s–60s map is recorded (47 events with picked media). A copy of everything Kalin pasted is in `data/image-map-finds.json`.
-**Not reachable from the workspace yet:** archive.org, www.loc.gov, flickr.com (with live.staticflickr.com for its files) and apollojournals.org. Kalin can allow them in claude.ai's Settings → Capabilities, as he did for the other hosts. Until then, Internet Archive items go in without a size, Library of Congress items without a title or rights check, and Flickr photos (the Project Apollo Archive's) are recorded but left off the pages, because the build can't find their files.
+**Not reachable from the workspace yet** *(2026-12-16)*: www.flickr.com (Flickr's pages and its oEmbed lookup) and live.staticflickr.com (its files). archive.org and www.loc.gov work now. Until Flickr does, the ten Project Apollo Archive photos are recorded but left off the pages, because the build can't find their files. The two Library of Congress photos of Jerrie Cobb stay off too: outside the Library, LOC only offers 150 px previews of them.
 
 ### The image map: where it lives, and the next era
 
