@@ -1817,6 +1817,18 @@
     A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more
     time in orbit than every American astronaut before her combined. No other woman would
     fly for 19 years.
+  goal: >-
+    After Gagarin, Sergei Korolev wanted to fly a woman, and since Vostok flew itself,
+    she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and
+    landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly
+    convinced that America was about to fly a woman, which hurried the plan along.
+    Khrushchev made the final pick himself.
+  quotes:
+    - text: "A bird cannot fly with one wing only."
+      speaker: Valentina Tereshkova
+      context: on why spaceflight needs women
+      source: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
+      url: https://ntrs.nasa.gov/api/citations/20180002182/downloads/20180002182.pdf
   moments:
     - "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other."
   sources:
@@ -1824,6 +1836,8 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf
     - title: NASA StarChild, Valentina Tereshkova
       url: https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html
+    - title: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
+      url: https://ntrs.nasa.gov/api/citations/20180002182/downloads/20180002182.pdf
   verified: true
   notes: >-
     48 orbits, 70.8 hours, against 53 h 55 min for all six Mercury flights combined (NASA).
@@ -1859,6 +1873,19 @@
   why_it_matters: >-
     Walker rode a rocket plane out of the atmosphere and glided home to land like an airplane.
     A month later he did it again, the first person to fly to space twice.
+  goal: >-
+    The X-15 was never meant to be a spaceship. It was a flying laboratory, built to
+    find out what happens to an aircraft and its pilot at six times the speed of sound:
+    how hot the skin gets, how to steer where air is too thin for wings, and how to fly
+    back down into the atmosphere. Walker's altitude flights pushed it to the top of
+    that range, and what was learned fed into Mercury, Gemini, Apollo and the Space
+    Shuttle.
+  quotes:
+    - text: "We would have picked the wrong mission, the wrong structure, the wrong aerodynamic shapes, and the wrong propulsion."
+      speaker: John Becker
+      context: NACA engineer, on why the X-15 was built as a pure research plane rather than a prototype
+      source: NASA, X-15, Extending the Frontiers of Flight (Dennis Jenkins)
+      url: https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf
   moments:
     - "Only two of the X-15's 199 flights crossed 100 km, and Walker flew both."
     - "As a civilian, he never received astronaut wings in his lifetime. Decades later NASA presented them to his family."
@@ -1874,6 +1901,12 @@
       url: https://www.nasa.gov/news-release/x-15-space-pioneers-now-honored-as-astronauts/
     - title: NASA Armstrong, Remembers Pilots Who Lost Their Lives
       url: https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/
+    - title: NASA SP-4219, The X-15 Hypersonic Flight Research Program (W. D. Kay)
+      url: https://www.nasa.gov/history/SP-4219/Chapter6.html
+    - title: NASA, X-15, Hypersonic Research at the Edge of Space
+      url: https://www.nasa.gov/history/x15/
+    - title: NASA, X-15, Extending the Frontiers of Flight (Dennis Jenkins)
+      url: https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf
   verified: true
   notes: >-
     Added 2026-12-12. Flight 90 reached 106 km. Eight X-15 pilots passed the US 50-mile
@@ -1896,6 +1929,13 @@
     A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
     she was put down for an autopsy that, scientists later admitted, taught them nothing
     useful.
+  goal: >-
+    After Hector and two more rats, French researchers at CERMA wanted a larger animal
+    whose brain they could compare with existing lab results, and cats were then widely
+    used in French neuroscience. Fourteen female cats were trained in centrifuges and
+    noise chambers, with electrodes implanted to record their brain activity in flight.
+    To keep the team from getting attached, they had numbers instead of names; she was
+    C341.
   moments:
     - "Her capsule landed with her hanging upside down until a helicopter crew arrived."
     - "In 2019, more than 1,100 people crowdfunded a bronze statue of her."
@@ -1904,6 +1944,8 @@
       url: https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/
     - title: BBC Sky at Night Magazine, The story of Félicette, the first cat in space
       url: https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space
+    - title: "RFI, Félicette the French space cat, the world's only feline astronaut (2023)"
+      url: https://www.rfi.fr/en/france/20231015-felicette-the-french-space-cat-the-world-s-only-feline-astronaut
   verified: true
   notes: "Known only as C341 until the press nicknamed her. A bronze statue was unveiled at the International Space University in Strasbourg in Dec 2019, crowdfunded by more than 1,100 people."
 
@@ -1951,11 +1993,22 @@
     Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the
     opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much
     of the world's television.
+  goal: >-
+    In 1962, many experts thought a satellite parked 36,000 km up, turning with the
+    Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for
+    new work after the Air Force cancelled an interceptor program, designed a light
+    satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one
+    step further and sat over a single point on the equator, with a wideband channel for
+    television.
   sources:
     - title: NASA NSSDCA, Syncom 3
       url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A
     - title: NASA, Syncom Engineering Report, vol. II (TR R-252)
       url: https://hdl.handle.net/2060/19670015715
+    - title: NASA SP-4217, Beyond the Ionosphere, Chapter 6 (Syncom)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm
+    - title: NASA SP-4217, Beyond the Ionosphere, Chapter 9 (Hughes and Harold Rosen)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm
   verified: true
   media:
     - ref: nasa:8554680
@@ -2037,6 +2090,19 @@
     get back inside, so without telling the ground he bled off its air to squeeze through
     the hatch. Then the capsule came down far off course, and the crew spent a night in a
     forest surrounded by wolves.
+  goal: >-
+    Gemini was going to try a spacewalk, and the Soviet leadership wanted one first.
+    Soyuz wasn't ready, so engineers adapted the old Vostok capsule into Voskhod and
+    added an inflatable airlock, designed, built and tested in nine months, because the
+    capsule's electronics were cooled by cabin air and the whole cabin couldn't be
+    emptied. The aim was simply to prove a person could survive outside a spacecraft,
+    and to do it before the Americans.
+  quotes:
+    - text: "The silence struck me. I could hear my heart beating so clearly."
+      speaker: Alexei Leonov
+      context: remembering the spacewalk, decades later
+      source: Smithsonian, 'The Stars and Sun Are Everywhere', 50 Years of Spacewalks (2015)
+      url: https://www.smithsonianmag.com/smart-news/stars-and-sun-are-everywhere-50-years-spacewalks-180954620/
   moments:
     - "Liters of sweat were recovered from his suit afterward."
   sources:
@@ -2044,6 +2110,10 @@
       url: https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman
     - title: ESA, Alexei Leonov, the first spacewalker, passes away
       url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away
+    - title: NASA SP-4507, Walking to Olympus, An EVA Chronology
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf
+    - title: "Smithsonian, 'The Stars and Sun Are Everywhere', 50 Years of Spacewalks (2015)"
+      url: https://www.smithsonianmag.com/smart-news/stars-and-sun-are-everywhere-50-years-spacewalks-180954620/
   verified: true
   notes: "Liters of sweat were recovered from his suit. Leonov was also an artist and later commanded the Soviet side of Apollo–Soyuz."
   media:
@@ -2076,6 +2146,12 @@
     By firing thrusters to reshape their orbit, Grissom and Young proved a spacecraft could be
     steered, the skill every rendezvous and Moon landing would need. It was the last flight run
     from the Cape; after this, mission control moved to Houston.
+  goal: >-
+    Gemini existed to practice everything a Moon landing would need and Mercury couldn't
+    do: changing orbit, finding and docking with another spacecraft, working outside,
+    and staying up at least eight days, the length of a round trip to the Moon. Gemini 3
+    was the first crewed test of the new two-seat spacecraft, and Gus Grissom and John
+    Young's job was to show it could be flown, not just ridden.
   moments:
     - "Grissom named the capsule Molly Brown, after the musical The Unsinkable Molly Brown, a joke about his first capsule, which sank."
     - "Young pulled out a corned beef on rye that Wally Schirra had bought him. Grissom took a bite, then pocketed it to keep crumbs from drifting into the instruments."
@@ -2087,6 +2163,10 @@
       url: https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/
     - title: NASA, Gemini 3 Mission (image article)
       url: https://www.nasa.gov/image-article/gemini-3-mission/
+    - title: NASA, 55 Years Ago, The Spirit of 76, The First Rendezvous in Space
+      url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
+    - title: "NASA, Project Gemini, Apollo's Training Ground"
+      url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
   verified: true
   notes: "Added 2026-12-12. NASA calls Grissom the first person to enter space twice, but Joe Walker had crossed 100 km twice in the X-15 in 1963, so the claim isn't used. Referenced by the 1981 STS-1 entry's corned-beef moment."
 
@@ -2103,9 +2183,19 @@
   why_it_matters: >-
     Global satellite communication stopped being an experiment and became a service. By the
     end of the year it had carried 80 hours of television between continents.
+  goal: >-
+    Early Bird was the first satellite of Intelsat, a new international consortium set
+    up to run a single global system, managed by the American company Comsat. Its job
+    was to prove that a satellite hovering over the Atlantic could carry paying traffic
+    every day. Its 240 telephone circuits nearly matched all the undersea cables across
+    the Atlantic combined, at much lower cost.
   sources:
     - title: NASA, Communications Satellites, Making the Global Village Possible
       url: https://www.nasa.gov/history/communications-satellites/
+    - title: NASA SP-4217, Beyond the Ionosphere, Chapter 11 (Intelsat and Early Bird)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch11.htm
+    - title: ESA SP-1235, A History of the European Space Agency, Volume I
+      url: https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf
   verified: true
   notes: "INTELSAT, the international body that took ownership of the system, was formed in Aug 1964."
   media:
@@ -2190,9 +2280,32 @@
     His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether
     and twisting his body, and stayed out 23 minutes. Less than two years later he died in
     the Apollo 1 fire.
+  goal: >-
+    Spacewalking was one of the skills Gemini had to master for Apollo, and after Alexei
+    Leonov went first, Gemini 4's spacewalk became America's answer. White was to show
+    an astronaut could leave the capsule and move around outside, and to test a
+    hand-held "zip gun" that pushed him along with bursts of gas.
+  quotes:
+    - text: "It's the saddest moment of my life."
+      speaker: Ed White
+      context: after being told several times to get back inside
+      source: NASA SP-4507, Walking to Olympus, An EVA Chronology
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf
+      featured: true
+    - text: "I feel like a million dollars."
+      speaker: Ed White
+      context: just after floating out of the hatch
+      source: NASA, Gemini IV, Learning to Walk in Space
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/
   sources:
     - title: NASA, Gemini IV
       url: https://www.nasa.gov/mission/gemini-iv/
+    - title: NASA, Gemini IV, Learning to Walk in Space (2015)
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/
+    - title: Smithsonian National Air and Space Museum, Outside the Spacecraft
+      url: https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html
+    - title: NASA SP-4507, Walking to Olympus, An EVA Chronology
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf
   verified: true
   notes: "Even closing the hatch afterward was a struggle for both men. White's often-quoted reluctance to come back in needs a source before it's used."
 
@@ -2211,6 +2324,13 @@
     Too impatient to wait for the computers, JPL engineers colored the first image by hand
     from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert,
     ended a century of dreams about canals and Martians.
+  goal: >-
+    Into the 1960s, some scientists still thought Mars might have simple life, since its
+    dark patches seemed to change with the seasons. Mariner 4 was to take the first
+    close-up pictures, measure the space around the planet, and prove that a spacecraft
+    could work through an eight-month trip. After launch, engineers added an experiment
+    no one had planned: reading the thinness of the Martian air from how its radio
+    signal faded as it passed behind the planet.
   moments:
     - "The hand-colored picture was framed, presented to JPL's director, and still hangs at JPL."
   sources:
@@ -2218,6 +2338,8 @@
       url: https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/
     - title: NASA JPL, Advances in NASA Imaging Changed How World Sees Mars
       url: https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/
+    - title: NSSDCA, The Mariner Missions (Mariner 4)
+      url: https://nssdc.gsfc.nasa.gov/planetary/mars/mariner.html
   verified: true
   notes: "Flyby on the night of 14–15 July at 6,118 miles. Its photos covered about 1% of the planet, and by chance mostly its oldest, most cratered ground. The hand-colored image hangs at JPL."
   media:
@@ -2286,11 +2408,19 @@
   why_it_matters: >-
     Launched from the Algerian Sahara on a French rocket, a small satellite made France the
     third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+  goal: >-
+    President Charles de Gaulle wanted France to stand apart from both superpowers, with
+    its own nuclear deterrent and its own way into space. The Diamant rocket grew out of
+    the military ballistic-missile program, and Astérix carried no science at all: it
+    was a 42 kg test to prove the rocket could put something in orbit. Its "A" stood for
+    Armée.
   sources:
     - title: CNES, 60 years of history
       url: https://cnes.fr/en/history
     - title: CNES, Il y a 60 ans, l'avènement de la France spatiale avec Diamant et Astérix
       url: https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix
+    - title: ESA SP-1235, A History of the European Space Agency, Volume I
+      url: https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf
   verified: true
   notes: "A military test satellite whose antennas were damaged at launch, so it never transmitted; CNES tracked it by radar. Canada built a satellite earlier (1962) but launched it on an American rocket."
 
@@ -2308,11 +2438,33 @@
   why_it_matters: >-
     Two crewed ships found each other in orbit and flew in formation, the maneuver every
     Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+  goal: >-
+    NASA had chosen to land on the Moon by sending a lander down from lunar orbit and
+    meeting the mothership again afterward, so rendezvous had to work. Gemini 6 was to
+    chase an unpiloted Agena target, but the Agena blew up on its way to orbit. Gemini 7
+    became the target instead: Frank Borman and Jim Lovell were already flying two weeks
+    to prove a crew could last as long as a lunar mission, and Wally Schirra and Tom
+    Stafford went up to meet them.
+  quotes:
+    - text: "That was live, Seven, not taped."
+      speaker: Wally Schirra
+      context: after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells
+      source: NASA, 55 Years Ago, The Spirit of 76
+      url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
+    - text: "My gosh, there is a real bright star out there!"
+      speaker: Wally Schirra
+      context: on first spotting Gemini 7, 60 miles away
+      source: NASA, 55 Years Ago, The Spirit of 76
+      url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
   sources:
     - title: NASA, Project Gemini, Apollo's Training Ground
       url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
     - title: NASA, Project Gemini
       url: https://www.nasa.gov/gemini/
+    - title: NASA, 55 Years Ago, The Spirit of 76, The First Rendezvous in Space
+      url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
+    - title: NASA, Dual Gemini Flights Achieved Crucial Spaceflight Milestones
+      url: https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/
   verified: true
 
 - id: 1966-01-14-korolev-dies
@@ -2350,6 +2502,10 @@
     The first pictures from the surface of another world reached the West through a British
     radio telescope and a fax machine borrowed from a newspaper, which printed them before
     Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
+  goal: >-
+    Luna 9 was the Soviet Union's twelfth attempt at a soft landing on the Moon; the
+    eleven before it had all failed. The prize was being first to set something down
+    gently on another world and look around.
   moments:
     - "Jodrell Bank guessed the picture's proportions wrong, so the first version the world saw made the Moon look jagged."
   sources:
@@ -2359,6 +2515,8 @@
       url: https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/
     - title: Smithsonian National Air and Space Museum, The First Pictures from the Moon's Surface
       url: https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface
+    - title: NASA SP-2002-4524, Deep Space Chronicle (Asif Siddiqi)
+      url: https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf
   verified: true
   notes: "Jodrell Bank, run by Sir Bernard Lovell, guessed the image proportions wrong, so its version looked jagged. Battery-powered, it lasted three days. Landed on Oceanus Procellarum."
   media:
@@ -2463,11 +2621,33 @@
     Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly.
     Neil Armstrong cut loose and wrestled the capsule back under control, three years before
     he would land on the Moon.
+  goal: >-
+    Docking was the last big skill Apollo needed that hadn't been tried. Neil Armstrong
+    and David Scott were to dock with an unpiloted Agena target four times and Scott was
+    to make a long spacewalk, over three days.
+  cause: >-
+    One of Gemini's own thrusters, No. 8, had stuck on, most likely from a short
+    circuit, though the investigation never proved it. The crew first blamed the Agena
+    and undocked, which only made the lighter capsule spin faster. To stop it, Armstrong
+    used the thrusters meant for reentry, and the rules then required them to come home
+    at once.
+  quotes:
+    - text: "We have serious problems here. We're tumbling end over end."
+      speaker: David Scott
+      context: radioing a tracking ship as the capsule spun nearly once a second
+      source: NASA, 55 Years Ago, Gemini VIII, the First Docking in Space
+      url: https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/
   sources:
     - title: NASA, Project Gemini, Apollo's Training Ground
       url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
     - title: NASA, Project Gemini (incl. 55 Years Ago, Gemini VIII, the First Docking in Space)
       url: https://www.nasa.gov/gemini/
+    - title: NASA, 55 Years Ago, Gemini VIII, the First Docking in Space
+      url: https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/
+    - title: NASA, Gemini VIII mission page
+      url: https://www.nasa.gov/mission/gemini-viii/
+    - title: "NASA, Gemini's First Docking Turns to Wild Ride in Orbit"
+      url: https://www.nasa.gov/history/geminis-first-docking-turns-to-wild-ride-in-orbit/
   verified: true
 
 - id: 1966-04-03-luna-10
@@ -2484,9 +2664,18 @@
   why_it_matters: >-
     Eight and a half years after Sputnik, people had built a moon for the Moon: the first
     machine to circle another world.
+  goal: >-
+    Luna 10 was thrown together in a hurry from spare lander parts, partly to beat
+    America's Lunar Orbiter and partly to have something to celebrate at the 23rd
+    Communist Party Congress, under way in Moscow. The first attempt never left Earth
+    orbit; this was the backup.
+  moments:
+    - "It was rigged to play the Internationale live from lunar orbit for the Party Congress. When a note went missing the next morning, controllers played the previous night's rehearsal tape and called it live."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
+    - title: NASA SP-2002-4524, Deep Space Chronicle (Asif Siddiqi)
+      url: https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf
   verified: true
   notes: "Corrects 2018 date (31 Mar was the launch)."
   media:
@@ -2517,11 +2706,18 @@
   why_it_matters: >-
     Four months after Luna 9, an American robot set down gently too and began scouting the
     ground that astronauts would walk on.
+  goal: >-
+    Surveyor was built to prove that America could land softly on the Moon, and to find
+    out whether the ground would bear the weight of an Apollo lander. Besides its
+    pictures, it sent back the first American measurement of how firm the lunar surface
+    was.
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
     - title: Smithsonian National Air and Space Museum, The First Pictures from the Moon's Surface
       url: https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface
+    - title: NASA, U.S. Aeronautics and Space Activities 1966, Report to Congress
+      url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1966.pdf
   verified: true
 
 - id: 1966-08-23-lunar-orbiter-1-earth-from-moon
@@ -2538,11 +2734,18 @@
     From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar
     horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years
     later.
+  goal: >-
+    Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so
+    engineers could check them for boulders and craters. This one covered all nine
+    candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it
+    was an extra, squeezed in among the mapping shots.
   sources:
     - title: NASA, First View of Earth From Moon
       url: https://www.nasa.gov/image-article/first-view-of-earth-from-moon/
     - title: NASA Science, First View of Earth From the Moon and Oblique View of the Lunar Surface
       url: https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/
+    - title: NASA Science, Lunar Orbiter 1
+      url: https://science.nasa.gov/mission/lunar-orbiter-1/
   verified: true
   notes: "Received at NASA's tracking station near Madrid. The day–night line on Earth ran through Odessa, Istanbul and near Cape Town."
 

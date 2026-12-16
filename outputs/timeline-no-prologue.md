@@ -608,30 +608,40 @@ Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, con
 
 A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
 
+*What they wanted:* After Gagarin, Sergei Korolev wanted to fly a woman, and since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.
+
+> “A bird cannot fly with one wing only.” — Valentina Tereshkova, on why spaceflight needs women  
+
 - Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf) · [starchild.gsfc.nasa.gov](https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf) · [starchild.gsfc.nasa.gov](https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20180002182/downloads/20180002182.pdf)</sub>
 
 ### 19 July 1963 · United States · NASA / Air Force / North American Aviation
 **The X-15 rocket plane carries Joe Walker past 100 kilometers, the first time a winged craft reaches space**
 
 Walker rode a rocket plane out of the atmosphere and glided home to land like an airplane. A month later he did it again, the first person to fly to space twice.
 
+*What they wanted:* The X-15 was never meant to be a spaceship. It was a flying laboratory, built to find out what happens to an aircraft and its pilot at six times the speed of sound: how hot the skin gets, how to steer where air is too thin for wings, and how to fly back down into the atmosphere. Walker's altitude flights pushed it to the top of that range, and what was learned fed into Mercury, Gemini, Apollo and the Space Shuttle.
+
+> “We would have picked the wrong mission, the wrong structure, the wrong aerodynamic shapes, and the wrong propulsion.” — John Becker, NACA engineer, on why the X-15 was built as a pure research plane rather than a prototype  
+
 - Only two of the X-15's 199 flights crossed 100 km, and Walker flew both.
 - As a civilian, he never received astronaut wings in his lifetime. Decades later NASA presented them to his family.
 - He died in 1966 when his F-104 was caught in the wake of the giant XB-70 bomber during a formation flight.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/reference/x-15/) · [nasa.gov](https://www.nasa.gov/people/joseph-a-walker/) · [aftc.af.mil](https://www.aftc.af.mil/News/On-This-Day-in-Test-History/Article-Display-Test-History/Article/2232890/july-19-1963-north-american-x-15-flight-records/) · [nasa.gov](https://www.nasa.gov/news-release/x-15-space-pioneers-now-honored-as-astronauts/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/reference/x-15/) · [nasa.gov](https://www.nasa.gov/people/joseph-a-walker/) · [aftc.af.mil](https://www.aftc.af.mil/News/On-This-Day-in-Test-History/Article-Display-Test-History/Article/2232890/july-19-1963-north-american-x-15-flight-records/) · [nasa.gov](https://www.nasa.gov/news-release/x-15-space-pioneers-now-honored-as-astronauts/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter6.html) · [nasa.gov](https://www.nasa.gov/history/x15/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf)</sub>
 
 ### 18 October 1963 · France
 **Félicette becomes the only cat to fly to space and return**
 
 A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
 
+*What they wanted:* After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, they had numbers instead of names; she was C341.
+
 - Her capsule landed with her hanging upside down until a helicopter crew arrived.
 - In 2019, more than 1,100 people crowdfunded a bronze statue of her.
 
-<sub>Tier 4 PDF · Threads: The animals who went first, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space)</sub>
+<sub>Tier 4 PDF · Threads: The animals who went first, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space) · [rfi.fr](https://www.rfi.fr/en/france/20231015-felicette-the-french-space-cat-the-world-s-only-feline-astronaut)</sub>
 
 ### 31 July 1964 · United States · NASA / Jet Propulsion Laboratory
 **After six failures, Ranger 7 sends back the first close-up pictures of the Moon's surface**
@@ -648,7 +658,9 @@ In its last 15 minutes before crashing into the Moon, it radioed back more than 
 
 Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much of the world's television.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A) · [hdl.handle.net](https://hdl.handle.net/2060/19670015715)</sub>
+*What they wanted:* In 1962, many experts thought a satellite parked 36,000 km up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A) · [hdl.handle.net](https://hdl.handle.net/2060/19670015715) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm)</sub>
 
 ### 12 October 1964 · Soviet Union · OKB-1 (Sergei Korolev)
 **Voskhod 1 carries the first crew of three, including the first doctor in space *(unverified)***
@@ -671,57 +683,79 @@ A snow goose shattered his canopy as he came in to land near Houston, and both e
 
 Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't get back inside, so without telling the ground he bled off its air to squeeze through the hatch. Then the capsule came down far off course, and the crew spent a night in a forest surrounded by wolves.
 
+*What they wanted:* Gemini was going to try a spacewalk, and the Soviet leadership wanted one first. Soyuz wasn't ready, so engineers adapted the old Vostok capsule into Voskhod and added an inflatable airlock, designed, built and tested in nine months, because the capsule's electronics were cooled by cabin air and the whole cabin couldn't be emptied. The aim was simply to prove a person could survive outside a spacecraft, and to do it before the Americans.
+
+> “The silence struck me. I could hear my heart beating so clearly.” — Alexei Leonov, remembering the spacewalk, decades later  
+
 - Liters of sweat were recovered from his suit afterward.
 
-<sub>Tier 6 Book · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away)</sub>
+<sub>Tier 6 Book · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/who-we-are/history/alexei-leonov-the-artistic-spaceman) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/alexei-leonov-the-first-spacewalker-passes-away) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/stars-and-sun-are-everywhere-50-years-spacewalks-180954620/)</sub>
 
 ### 23 March 1965 · United States · NASA
 **Gemini 3 changes its orbit with two astronauts aboard, plus one smuggled corned beef sandwich**
 
 By firing thrusters to reshape their orbit, Grissom and Young proved a spacecraft could be steered, the skill every rendezvous and Moon landing would need. It was the last flight run from the Cape; after this, mission control moved to Houston.
 
+*What they wanted:* Gemini existed to practice everything a Moon landing would need and Mercury couldn't do: changing orbit, finding and docking with another spacecraft, working outside, and staying up at least eight days, the length of a round trip to the Moon. Gemini 3 was the first crewed test of the new two-seat spacecraft, and Gus Grissom and John Young's job was to show it could be flown, not just ridden.
+
 - Grissom named the capsule Molly Brown, after the musical The Unsinkable Molly Brown, a joke about his first capsule, which sank.
 - Young pulled out a corned beef on rye that Wally Schirra had bought him. Grissom took a bite, then pocketed it to keep crumbs from drifting into the instruments.
 - Congress was not amused, and from then on NASA made crews list everything they carried.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/) · [nasa.gov](https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/) · [nasa.gov](https://www.nasa.gov/image-article/gemini-3-mission/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-gemini-iii-americas-first-two-person-flight/) · [nasa.gov](https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/) · [nasa.gov](https://www.nasa.gov/image-article/gemini-3-mission/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/) · [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/)</sub>
 
 ### 6 April 1965 · United States · COMSAT / INTELSAT
 **Early Bird, the first commercial communications satellite, opens a permanent link across the Atlantic**
 
 Global satellite communication stopped being an experiment and became a service. By the end of the year it had carried 80 hours of television between continents.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/communications-satellites/)</sub>
+*What they wanted:* Early Bird was the first satellite of Intelsat, a new international consortium set up to run a single global system, managed by the American company Comsat. Its job was to prove that a satellite hovering over the Atlantic could carry paying traffic every day. Its 240 telephone circuits nearly matched all the undersea cables across the Atlantic combined, at much lower cost.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch11.htm) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf)</sub>
 
 ### 3 June 1965 · United States · NASA
 **Ed White becomes the first American to walk in space**
 
 His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether and twisting his body, and stayed out 23 minutes. Less than two years later he died in the Apollo 1 fire.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/)</sub>
+*What they wanted:* Spacewalking was one of the skills Gemini had to master for Apollo, and after Alexei Leonov went first, Gemini 4's spacewalk became America's answer. White was to show an astronaut could leave the capsule and move around outside, and to test a hand-held "zip gun" that pushed him along with bursts of gas.
+
+> “It's the saddest moment of my life.” — Ed White, after being told several times to get back inside  
+> “I feel like a million dollars.” — Ed White, just after floating out of the hatch  
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/) · [airandspace.si.edu](https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf)</sub>
 
 ### 14 July 1965 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 4 sends back the first close-up pictures of Mars**
 
 Too impatient to wait for the computers, JPL engineers colored the first image by hand from strips of printed numbers. What the pictures showed, a cratered, Moon-like desert, ended a century of dreams about canals and Martians.
 
+*What they wanted:* Into the 1960s, some scientists still thought Mars might have simple life, since its dark patches seemed to change with the seasons. Mariner 4 was to take the first close-up pictures, measure the space around the planet, and prove that a spacecraft could work through an eight-month trip. After launch, engineers added an experiment no one had planned: reading the thinness of the Martian air from how its radio signal faded as it passed behind the planet.
+
 - The hand-colored picture was framed, presented to JPL's director, and still hangs at JPL.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-mariner-4-first-to-explore-mars/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/advances-in-nasa-imaging-changed-how-world-sees-mars/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/mars/mariner.html)</sub>
 
 ### 26 November 1965 · France
 **France launches Astérix on its own rocket, becoming the third space power**
 
 Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix)</sub>
+*What they wanted:* President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42 kg test to prove the rocket could put something in orbit. Its "A" stood for Armée.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf)</sub>
 
 ### 15 December 1965 · United States · NASA
 **Gemini 6A and Gemini 7 make the first rendezvous in space**
 
 Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/)</sub>
+*What they wanted:* NASA had chosen to land on the Moon by sending a lander down from lunar orbit and meeting the mothership again afterward, so rendezvous had to work. Gemini 6 was to chase an unpiloted Agena target, but the Agena blew up on its way to orbit. Gemini 7 became the target instead: Frank Borman and Jim Lovell were already flying two weeks to prove a crew could last as long as a lunar mission, and Wally Schirra and Tom Stafford went up to meet them.
+
+> “That was live, Seven, not taped.” — Wally Schirra, after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells  
+> “My gosh, there is a real bright star out there!” — Wally Schirra, on first spotting Gemini 7, 60 miles away  
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/) · [nasa.gov](https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/)</sub>
 
 ### 14 January 1966 · Soviet Union
 **Sergei Korolev dies, and the world finally learns the Chief Designer's name**
@@ -735,9 +769,11 @@ The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era 
 
 The first pictures from the surface of another world reached the West through a British radio telescope and a fax machine borrowed from a newspaper, which printed them before Moscow did. They settled a real fear: the Moon's dust would hold up a spacecraft.
 
+*What they wanted:* Luna 9 was the Soviet Union's twelfth attempt at a soft landing on the Moon; the eleven before it had all failed. The prize was being first to set something down gently on another world and look around.
+
 - Jodrell Bank guessed the picture's proportions wrong, so the first version the world saw made the Moon look jagged.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/scooping-the-soviets-16255658/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf)</sub>
 
 ### 22 February 1966 · Soviet Union
 **Two dogs, Veterok and Ugolyok, spend 22 days in orbit**
@@ -768,28 +804,42 @@ Its radio had gone silent two weeks earlier, but the dead probe kept falling, an
 
 Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly. Neil Armstrong cut loose and wrestled the capsule back under control, three years before he would land on the Moon.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/)</sub>
+*What they wanted:* Docking was the last big skill Apollo needed that hadn't been tried. Neil Armstrong and David Scott were to dock with an unpiloted Agena target four times and Scott was to make a long spacewalk, over three days.
+
+*What went wrong:* One of Gemini's own thrusters, No. 8, had stuck on, most likely from a short circuit, though the investigation never proved it. The crew first blamed the Agena and undocked, which only made the lighter capsule spin faster. To stop it, Armstrong used the thrusters meant for reentry, and the rules then required them to come home at once.
+
+> “We have serious problems here. We're tumbling end over end.” — David Scott, radioing a tracking ship as the capsule spun nearly once a second  
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/) · [nasa.gov](https://www.nasa.gov/mission/gemini-viii/) · [nasa.gov](https://www.nasa.gov/history/geminis-first-docking-turns-to-wild-ride-in-orbit/)</sub>
 
 ### 3 April 1966 · Soviet Union
 **Luna 10 becomes the first spacecraft to orbit the Moon**
 
 Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/)</sub>
+*What they wanted:* Luna 10 was thrown together in a hurry from spare lander parts, partly to beat America's Lunar Orbiter and partly to have something to celebrate at the 23rd Communist Party Congress, under way in Moscow. The first attempt never left Earth orbit; this was the backup.
+
+- It was rigged to play the Internationale live from lunar orbit for the Party Congress. When a note went missing the next morning, controllers played the previous night's rehearsal tape and called it live.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf)</sub>
 
 ### 2 June 1966 · United States · NASA / Jet Propulsion Laboratory
 **Surveyor 1 makes America's first soft landing on the Moon**
 
 Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface)</sub>
+*What they wanted:* Surveyor was built to prove that America could land softly on the Moon, and to find out whether the ground would bear the weight of an Apollo lander. Besides its pictures, it sent back the first American measurement of how firm the lunar surface was.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1966.pdf)</sub>
 
 ### 23 August 1966 · United States · NASA
 **Lunar Orbiter 1 takes the first picture of Earth from the Moon**
 
 From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-view-of-earth-from-moon/) · [science.nasa.gov](https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/)</sub>
+*What they wanted:* Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so engineers could check them for boulders and craters. This one covered all nine candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it was an extra, squeezed in among the mapping shots.
+
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-view-of-earth-from-moon/) · [science.nasa.gov](https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/) · [science.nasa.gov](https://science.nasa.gov/mission/lunar-orbiter-1/)</sub>
 
 ### 8 September 1966 · United States · NBC / Desilu
 **Star Trek premieres**
