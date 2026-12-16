@@ -752,10 +752,12 @@ A former stray rode a French rocket 157 km up and parachuted home alive. Two mon
 
 In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
 
+*What they wanted:* No one knew what the Moon's surface looked like up close, and some scientists feared a deep layer of dust that would swallow any lander. JPL's Ranger was the answer: fly straight at the Moon and send back TV pictures right up to the moment of impact. Six Rangers had failed, the last because its cameras shorted out, and the whole program was riding on this one.
+
 - On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerves. JPL has passed around lucky peanuts at big mission moments ever since.
 - When someone forgot the peanuts for Cassini's first launch attempt in 1997, the launch was scrubbed for weather. They were on hand two days later, when it flew.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/ranger-7/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/ranger-7/) · [science.nasa.gov](https://science.nasa.gov/missions/what-are-jpls-lucky-peanuts/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/ranger-7/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/ranger-7/) · [science.nasa.gov](https://science.nasa.gov/missions/what-are-jpls-lucky-peanuts/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-ranger-7-photographs-the-moon/)</sub>
 
 ### 10 October 1964 · United States · NASA / Hughes Aircraft
 **Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific**
@@ -957,21 +959,35 @@ At the height of the Cold War, prime-time TV showed a crew with a Black woman of
 
 Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out of orbit, and that astronauts are "envoys of mankind." The same day, a fire on a Florida launch pad killed three of them.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space)</sub>
+*What they wanted:* Since 1957 the United States had pushed to keep nuclear weapons out of space. The Soviets at first tied any deal to removing American missile bases overseas, then dropped that demand after the 1963 test-ban treaty. Both sides wanted to stop a nuclear arms race in orbit before it started and to keep anyone from claiming the Moon, and the treaty borrowed its approach from the one that had kept Antarctica open and unarmed.
+
+> “The most important arms control development since the limited test ban treaty of 1963.” — President Lyndon B. Johnson, on the treaty  
+
+<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space) · [1997-2001.state.gov](https://1997-2001.state.gov/www/global/arms/treaties/space1.html) · [1997-2001.state.gov](https://1997-2001.state.gov/briefings/statements/970425a.html)</sub>
 
 ### 27 January 1967 · United States · NASA
 **Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire**
 
 In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds, and the inner hatch opened inward against the pressure. Every Apollo after them flew with a hatch that opened in three seconds.
 
-<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/)</sub>
+*What they wanted:* The "plugs-out" test was a full rehearsal of the countdown with the spacecraft running on its own power and every umbilical pulled, ending with the crew practicing a quick exit, a drill they had asked to add themselves. Because the rocket wasn't fueled, the test wasn't classed as hazardous.
+
+*What went wrong:* The review board never pinned down the exact spark, but the most likely source was an arc in wiring near the floor on Gus Grissom's side. Flammable materials sat close to the wires, in pure oxygen at more than sea-level pressure. And because the test wasn't considered dangerous, no fire, rescue or medical teams were standing by, and no one had planned for a fire inside the capsule.
+
+> “How are we going to get to the Moon if we can't talk between three buildings?” — Gus Grissom, frustrated by radio problems during the long test, about an hour before the fire  
+
+<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html)</sub>
 
 ### 24 April 1967 · Soviet Union
 **Vladimir Komarov becomes the first person to die during a spaceflight**
 
 His new spacecraft failed in orbit, and on the way home its parachutes tangled and never opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/)</sub>
+*What they wanted:* Soyuz 1 was meant to be half of a showpiece: Soyuz 2 would launch the next day with three cosmonauts and dock with Vladimir Komarov's ship, and two of them would spacewalk across to come home with him. It was timed for the anniversary of Lenin's birth and the May Day holiday, after two years with no Soviet crew in space. Notes from the period suggest Komarov himself pushed to fly crews instead of more unpiloted tests.
+
+*What went wrong:* Investigators concluded that the main parachute stuck in its container: when the lid blew off, the sudden pressure difference squeezed the container out of shape, and the small drogue chute couldn't pull the main one out. The reserve then tangled with the drogue, which was still attached. Earlier test capsules hadn't revealed the flaw. Stories of Komarov cursing the Kremlin over the radio as he fell have no credible source; with the parachute antenna never deployed, no one could have heard him.
+
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [thespacereview.com](https://thespacereview.com/article/3229/2)</sub>
 
 ### 5 October 1967 · United States · NASA
 **Astronaut C. C. Williams dies in a jet crash, and the crew he would have joined carries him to the Moon**
@@ -997,37 +1013,47 @@ For 93 minutes it radioed back what it felt as it sank through air of almost pur
 
 NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site miles away.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html)</sub>
+*What they wanted:* NASA's habit was to fly a new rocket one stage at a time. George Mueller, in charge of human spaceflight, ordered the first Saturn V flown complete, all three stages live and an Apollo spacecraft on top, to save about a year and hundreds of millions of dollars. Under a tightening budget, he saw no other way to reach the Moon by the end of the decade.
+
+> “It was a very bold move.” — James Webb, NASA Administrator, on the decision to fly the whole rocket at once  
+
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm)</sub>
 
 ### 10 November 1967 · United States · NASA
 **ATS-3 sends back the first color picture of the whole Earth that the public gets to see**
 
 From 36,000 km up, a weather satellite caught the whole planet in color, clouds swirling over the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a young activist who had asked why we'd never seen it.
 
+*What they wanted:* ATS-3 was a test bed parked 36,000 km up, carrying experiments in communications, navigation and weather watching. One was meteorologist Verner Suomi's spin-scan camera, which used the satellite's own rotation to sweep across the Earth line by line and build a color picture of the whole planet every 24 minutes.
+
 - In 1966 Stewart Brand made buttons asking, "Why haven't we seen a photograph of the whole Earth yet?" and mailed them to scientists and lawmakers.
 - A military satellite, DODGE, had taken a full-disk color image a few months earlier, but it wasn't released to the public.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/whole-earth-disk-iconic-image-space-age) · [journals.ametsoc.org](https://journals.ametsoc.org/view/journals/bams/49/2/1520-0477-49_2_75.xml) · [cambridge.org](https://www.cambridge.org/core/journals/bjhs-themes/article/space-is-the-place-extraplanetary-disorder-in-histories-of-science/F1DCF9D60367DB2E56D98485E0EA61A6) · [planetary.org](https://www.planetary.org/space-images/earth-from-ats-3)</sub>
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/whole-earth-disk-iconic-image-space-age) · [journals.ametsoc.org](https://journals.ametsoc.org/view/journals/bams/49/2/1520-0477-49_2_75.xml) · [cambridge.org](https://www.cambridge.org/core/journals/bjhs-themes/article/space-is-the-place-extraplanetary-disorder-in-histories-of-science/F1DCF9D60367DB2E56D98485E0EA61A6) · [planetary.org](https://www.planetary.org/space-images/earth-from-ats-3) · [library.ssec.wisc.edu](https://library.ssec.wisc.edu/digital-collections/research-history/ats-3-1967/) · [library.ssec.wisc.edu](https://library.ssec.wisc.edu/digital-collections/research-history/sscc-1966/)</sub>
 
 ### 15 November 1967 · United States · Air Force / NASA
 **Michael Adams dies when his X-15 breaks apart, the first American killed on a flight to space**
 
 On his first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
 
+*What went wrong:* An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system went into violent oscillations that tore it apart. That later study also found that three of the failures had shown warning signs on earlier flights.
+
 - It was the only death in the X-15's 199 flights.
 - In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory.
 - In 2004 a memorial was raised where his cockpit came down in the Mojave Desert.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/reference/x-15/) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [nasa.gov](https://www.nasa.gov/people-of-nasa/kennedy-space-centers-nasa-day-of-remembrance-honors-fallen-astronauts/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/reference/x-15/) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [nasa.gov](https://www.nasa.gov/people-of-nasa/kennedy-space-centers-nasa-day-of-remembrance-honors-fallen-astronauts/) · [nasa.gov](https://www.nasa.gov/history/x15/adams.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20190001985/downloads/20190001985.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf)</sub>
 
 ### 29 November 1967 · Australia · Weapons Research Establishment / University of Adelaide
 **Australia launches its first satellite, WRESAT, from the Woomera desert**
 
 A small team designed, built and launched it in just eleven months on a spare American rocket, making Australia one of the first nations to launch a satellite from its own soil. Then the government decided not to have a space program.
 
+*What they wanted:* When a joint U.S., British and Australian research program at Woomera finished with a Redstone rocket left over, Australian scientists asked to use it rather than ship it home. The Weapons Research Establishment and the University of Adelaide wanted to extend their upper-atmosphere research, measuring the sunlight that heats the air above 30 km, to better understand Southern Hemisphere weather and climate. It was also a chance to show Australia could build a satellite.
+
 - The first attempt, the day before, was called off when a tank that kept the satellite cool in the desert heat failed to drop away.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [dst.defence.gov.au](https://www.dst.defence.gov.au/innovation/wresat-%E2%80%94-weapons-research-establishment-satellite) · [space.gov.au](https://www.space.gov.au/australian-space-milestones) · [connect.adelaide.edu.au](https://connect.adelaide.edu.au/nodes/view/30300) · [naa.gov.au](https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/war/defence-equipment-and-weapons/launch-australias-first-satellite-documentary)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [dst.defence.gov.au](https://www.dst.defence.gov.au/innovation/wresat-%E2%80%94-weapons-research-establishment-satellite) · [space.gov.au](https://www.space.gov.au/australian-space-milestones) · [connect.adelaide.edu.au](https://connect.adelaide.edu.au/nodes/view/30300) · [naa.gov.au](https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/war/defence-equipment-and-weapons/launch-australias-first-satellite-documentary) · [space.southernfm.com.au](https://space.southernfm.com.au/images/WRESAT_booklet_Nov_1967.pdf) · [aso.gov.au](https://aso.gov.au/titles/sponsored-films/weapons-research-establishment/notes/)</sub>
 
 ### 8 December 1967 · United States · Air Force (Manned Orbiting Laboratory)
 **Robert Lawrence, America's first Black astronaut, dies in a training crash six months after his selection**
@@ -1059,44 +1085,60 @@ The first human in space died at 34, with his instructor Vladimir Seryogin, in b
 
 Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and still hungry.
 
+*What they wanted:* Zond was the Soviet ship meant to carry two cosmonauts around the Moon, ahead of the Americans. Zond 5 flew the whole route without a crew to rehearse exactly that mission, and its success showed Washington how close the Soviets were, just as NASA was deciding whether to send Apollo 8 to the Moon.
+
 - A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [archive.org](https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/) · [archive.org](https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A)</sub>
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [archive.org](https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/) · [archive.org](https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A) · [russianspaceweb.com](https://www.russianspaceweb.com/zond5.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/)</sub>
 
 ### 11 October 1968 · United States · NASA
 **Apollo 7, the first crewed Apollo flight**
 
 Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew sent the first live television of Americans in space.
 
+*What they wanted:* Apollo 7 was the shakedown cruise of the redesigned command and service module, ten days in Earth orbit. A great deal hung on it: NASA's managers had agreed to send Apollo 8 to the Moon only if Apollo 7 went well.
+
 - "She is riding like a dream," Wally Schirra radioed after liftoff.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_08a_Summary.htm)</sub>
 
 ### 24 December 1968 · United States · NASA
 **Apollo 8: the first humans to orbit the Moon see the Earth rise**
 
 Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
 
+*What they wanted:* Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft, proposed sending the command module alone to orbit the Moon instead, to keep the program on schedule and to practice navigating and communicating at lunar distance. Intelligence that the Soviets might fly cosmonauts around the Moon before the year was out added urgency.
+
+> “Oh, my god, look at that picture over there. Here's the Earth coming up.” — Bill Anders, spotting the Earthrise on the fourth orbit  
+> “The Earth from here is a grand oasis in the big vastness of space.” — Jim Lovell, in a television broadcast from lunar orbit  
+> “…the most important thing is that we discovered the Earth.” — Bill Anders, looking back on why they had gone  
+
 - On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit.
 
-<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/)</sub>
+<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/) · [artsandculture.google.com](https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en)</sub>
 
 ### 16 January 1969 · Soviet Union
 **Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other**
 
 For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov, left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
 
+*What they wanted:* Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.
+
 - The spacewalkers carried newspapers and letters for Shatalov, including papers with news of his own launch: the first space mail.
 - Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Yeliseyev freed it.
 
-<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/ga/articles/about-us/directorates/science/15-january) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19690007583/downloads/19690007583.pdf) · [russianspaceweb.com](https://russianspaceweb.com/soyuz4-soyuz5.html) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz4-soyuz5-eva.html)</sub>
+<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/ga/articles/about-us/directorates/science/15-january) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19690007583/downloads/19690007583.pdf) · [russianspaceweb.com](https://russianspaceweb.com/soyuz4-soyuz5.html) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz4-soyuz5-eva.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf)</sub>
 
 ### 21 February 1969 · Soviet Union
 **The Soviet N1 Moon rocket fails on its first flight**
 
 The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out, and it crashed about a minute after liftoff.
 
-<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html)</sub>
+*What they wanted:* The N1 was the rocket meant to carry Soviet cosmonauts to a Moon landing. Its first flight carried a simplified, uncrewed version of the lunar ship, which was to go into orbit around the Moon.
+
+*What went wrong:* Vibration tore small pipes off one engine, and leaking kerosene and hot gas started a fire in the tail. The fire burned through cables running next to those of KORD, the system meant to protect the rocket by shutting down any engine that misbehaved. Fooled by the electrical noise, KORD shut down every engine in the first stage at 69 seconds.
+
+<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf)</sub>
 
 ### 22 May 1969 · United States · NASA
 **Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing**
@@ -1114,7 +1156,11 @@ Stafford and Cernan flew everything but the touchdown, dropping to 47,400 feet o
 
 Seconds after liftoff the giant came back down, destroying its launch complex and any Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.
 
-<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html)</sub>
+*What they wanted:* The second N1 was to send an uncrewed ship into orbit around the Moon, a signal that the Soviets were close, with Apollo 11 already on its launch pad.
+
+*What went wrong:* A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
+
+<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/)</sub>
 
 ### 20 July 1969 · United States · NASA
 **Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon**
@@ -1123,23 +1169,26 @@ With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a
 
 *What they wanted:* On paper, Apollo was about exploring the Moon and building the skills and technology to work there. For President Kennedy, the point was to beat the Soviets. Eight days after Gagarin's flight he asked his advisers for any space program "in which we could win." In a recorded meeting in 1962 he told NASA's chief, James Webb, that he was "not that interested in space," and that only beating the Russians justified the cost.
 
-> “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong  
+> “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong *(Armstrong said he meant "one small step for a man"; the "a" is hard to hear on the recording.)*  
+> “Houston, Tranquility Base here. The Eagle has landed.” — Neil Armstrong, moments after touchdown  
 
 - When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
 - They left behind a patch honoring the Apollo 1 crew.
 - Aldrin summed up the view in two words: "magnificent desolation."
 
-<sub>Tier 6 Book · Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollomon/apollo1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/jfk-webbconv/pages/transcript.pdf) · [jfklibrary.org](https://www.jfklibrary.org/about-us/news-and-press/press-releases/jfk-library-releases-white-house-tape-on-space-race)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollomon/apollo1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/jfk-webbconv/pages/transcript.pdf) · [jfklibrary.org](https://www.jfklibrary.org/about-us/news-and-press/press-releases/jfk-library-releases-white-house-tape-on-space-race) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html)</sub>
 
 ### 19 November 1969 · United States · NASA
 **Apollo 12 survives two lightning strikes and lands beside a waiting robot**
 
 Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
 
+*What they wanted:* Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed, so Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
+
 - Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
 - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/) · [apollojournals.org](https://apollojournals.org/alsj/a12/images12.html)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/) · [apollojournals.org](https://apollojournals.org/alsj/a12/images12.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/)</sub>
 
 ### 23 December 1969 · Argentina · CNIE (today CONAE)
 **Argentina sends Juan the monkey to the edge of space and brings him home**

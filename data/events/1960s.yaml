@@ -1965,6 +1965,12 @@
     In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures
     up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were
     safe enough to land on.
+  goal: >-
+    No one knew what the Moon's surface looked like up close, and some scientists feared
+    a deep layer of dust that would swallow any lander. JPL's Ranger was the answer: fly
+    straight at the Moon and send back TV pictures right up to the moment of impact. Six
+    Rangers had failed, the last because its cameras shorted out, and the whole program
+    was riding on this one.
   moments:
     - "On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerves. JPL has passed around lucky peanuts at big mission moments ever since."
     - "When someone forgot the peanuts for Cassini's first launch attempt in 1997, the launch was scrubbed for weather. They were on hand two days later, when it flew."
@@ -1975,6 +1981,8 @@
       url: https://www.jpl.nasa.gov/missions/ranger-7/
     - title: NASA Science, What Are JPL's Lucky Peanuts?
       url: https://science.nasa.gov/missions/what-are-jpls-lucky-peanuts/
+    - title: NASA, 60 Years Ago, Ranger 7 Photographs the Moon
+      url: https://www.nasa.gov/history/60-years-ago-ranger-7-photographs-the-moon/
   verified: true
   notes: "Added 2026-12-12. NASA counts it the first success after 13 straight US lunar failures. Image count is 4,316 (NASA Science) or 4,308 (JPL)."
 
@@ -2799,11 +2807,28 @@
     Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out
     of orbit, and that astronauts are "envoys of mankind." The same day, a fire on a Florida
     launch pad killed three of them.
+  goal: >-
+    Since 1957 the United States had pushed to keep nuclear weapons out of space. The
+    Soviets at first tied any deal to removing American missile bases overseas, then
+    dropped that demand after the 1963 test-ban treaty. Both sides wanted to stop a
+    nuclear arms race in orbit before it started and to keep anyone from claiming the
+    Moon, and the treaty borrowed its approach from the one that had kept Antarctica
+    open and unarmed.
+  quotes:
+    - text: "The most important arms control development since the limited test ban treaty of 1963."
+      speaker: President Lyndon B. Johnson
+      context: on the treaty
+      source: U.S. Department of State, This Day in Diplomacy, The Outer Space Treaty
+      url: https://1997-2001.state.gov/briefings/statements/970425a.html
   sources:
     - title: U.S. Department of State, Outer Space Treaty
       url: https://www.state.gov/outer-space-treaty
     - title: United Nations, Outer Space
       url: https://www.un.org/en/global-issues/outer-space
+    - title: U.S. Department of State, Outer Space Treaty (background and text)
+      url: https://1997-2001.state.gov/www/global/arms/treaties/space1.html
+    - title: U.S. Department of State, This Day in Diplomacy, The Outer Space Treaty (1997)
+      url: https://1997-2001.state.gov/briefings/statements/970425a.html
   verified: true
   notes: "Opened for signature in Washington, London and Moscow; entered into force 10 Oct 1967. It still frames space law, including for private companies."
 
@@ -2823,11 +2848,34 @@
     In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds,
     and the inner hatch opened inward against the pressure. Every Apollo after them flew
     with a hatch that opened in three seconds.
+  goal: >-
+    The "plugs-out" test was a full rehearsal of the countdown with the spacecraft
+    running on its own power and every umbilical pulled, ending with the crew practicing
+    a quick exit, a drill they had asked to add themselves. Because the rocket wasn't
+    fueled, the test wasn't classed as hazardous.
+  cause: >-
+    The review board never pinned down the exact spark, but the most likely source was
+    an arc in wiring near the floor on Gus Grissom's side. Flammable materials sat close
+    to the wires, in pure oxygen at more than sea-level pressure. And because the test
+    wasn't considered dangerous, no fire, rescue or medical teams were standing by, and
+    no one had planned for a fire inside the capsule.
+  quotes:
+    - text: "How are we going to get to the Moon if we can't talk between three buildings?"
+      speaker: Gus Grissom
+      context: frustrated by radio problems during the long test, about an hour before the fire
+      source: NSSDCA, Apollo 1
+      url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html
   sources:
     - title: NASA, 55 Years Ago, The Apollo 1 Fire and its Aftermath
       url: https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/
     - title: NASA, 55 Years Ago, Tragedy on the Launch Pad
       url: https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/
+    - title: NASA, Report of the Apollo 204 Review Board
+      url: https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/
+    - title: NASA, Apollo 204 Review Board, Findings, Determinations and Recommendations
+      url: https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html
+    - title: NSSDCA, Apollo 1
+      url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html
   verified: true
   notes: "Launch Complex 34, 25 days before their planned launch. Flammable materials were cut back and suits redesigned afterward. Bondarenko died of the same oxygen-fire danger in 1961."
   media:
@@ -2885,11 +2933,30 @@
   why_it_matters: >-
     His new spacecraft failed in orbit, and on the way home its parachutes tangled and never
     opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
+  goal: >-
+    Soyuz 1 was meant to be half of a showpiece: Soyuz 2 would launch the next day with
+    three cosmonauts and dock with Vladimir Komarov's ship, and two of them would
+    spacewalk across to come home with him. It was timed for the anniversary of Lenin's
+    birth and the May Day holiday, after two years with no Soviet crew in space. Notes
+    from the period suggest Komarov himself pushed to fly crews instead of more
+    unpiloted tests.
+  cause: >-
+    Investigators concluded that the main parachute stuck in its container: when the lid
+    blew off, the sudden pressure difference squeezed the container out of shape, and
+    the small drogue chute couldn't pull the main one out. The reserve then tangled with
+    the drogue, which was still attached. Earlier test capsules hadn't revealed the
+    flaw. Stories of Komarov cursing the Kremlin over the radio as he fell have no
+    credible source; with the parachute antenna never deployed, no one could have heard
+    him.
   sources:
     - title: NASA Safety & Mission Assurance, Tragic Tangle (System Failure Case Study)
       url: https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf
     - title: Smithsonian Air & Space, The First Fatal Spaceflight (Anatoly Zak)
       url: https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/
+    - title: NASA SP-4225, Mir Hardware Heritage, Part 1
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
+    - title: The Space Review, Fifty years later, Soyuz-1 revisited, part 2 (Asif Siddiqi)
+      url: https://thespacereview.com/article/3229/2
   verified: true
   notes: "Don't use the popular story of Komarov cursing Soviet leaders over the radio; no credible recording exists, and the antenna that would have carried it was in the stuck parachute (Zak)."
   media:
@@ -3014,11 +3081,25 @@
     NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and
     it worked. The launch was one of the loudest sounds people have ever made, and it rattled
     the press site miles away.
+  goal: >-
+    NASA's habit was to fly a new rocket one stage at a time. George Mueller, in charge
+    of human spaceflight, ordered the first Saturn V flown complete, all three stages
+    live and an Apollo spacecraft on top, to save about a year and hundreds of millions
+    of dollars. Under a tightening budget, he saw no other way to reach the Moon by the
+    end of the decade.
+  quotes:
+    - text: "It was a very bold move."
+      speaker: James Webb
+      context: NASA Administrator, on the decision to fly the whole rocket at once
+      source: NASA SP-4206, Stages to Saturn, Chapter 12
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm
   sources:
     - title: NASA, 55 Years Ago, Apollo 4, the First Flight of the Saturn V
       url: https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/
     - title: NASA SP-350, Apollo Expeditions to the Moon, ch. 4
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
+    - title: NASA SP-4206, Stages to Saturn, Chapter 12 (All-up)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm
   verified: true
   notes: "First launch from Pad 39A. Its heat shield survived a return at lunar speed, 25,000 mph."
   media:
@@ -3158,6 +3239,11 @@
     From 36,000 km up, a weather satellite caught the whole planet in color, clouds swirling over
     the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a
     young activist who had asked why we'd never seen it.
+  goal: >-
+    ATS-3 was a test bed parked 36,000 km up, carrying experiments in communications,
+    navigation and weather watching. One was meteorologist Verner Suomi's spin-scan
+    camera, which used the satellite's own rotation to sweep across the Earth line by
+    line and build a color picture of the whole planet every 24 minutes.
   moments:
     - "In 1966 Stewart Brand made buttons asking, \"Why haven't we seen a photograph of the whole Earth yet?\" and mailed them to scientists and lawmakers."
     - "A military satellite, DODGE, had taken a full-disk color image a few months earlier, but it wasn't released to the public."
@@ -3170,6 +3256,10 @@
       url: https://www.cambridge.org/core/journals/bjhs-themes/article/space-is-the-place-extraplanetary-disorder-in-histories-of-science/F1DCF9D60367DB2E56D98485E0EA61A6
     - title: The Planetary Society, Earth from ATS-3
       url: https://www.planetary.org/space-images/earth-from-ats-3
+    - title: University of Wisconsin SSEC Library, ATS-3 (1967)
+      url: https://library.ssec.wisc.edu/digital-collections/research-history/ats-3-1967/
+    - title: University of Wisconsin SSEC Library, Spin-Scan Cloud Camera
+      url: https://library.ssec.wisc.edu/digital-collections/research-history/sscc-1966/
   verified: true
   notes: "Added 2026-12-12. ATS-3 launched 5 Nov 1967 into geostationary orbit over Brazil. Later Whole Earth Catalog covers used Apollo photos, which is why some accounts link the catalog to the 1972 Blue Marble."
 
@@ -3187,6 +3277,14 @@
   why_it_matters: >-
     On his first flight above 50 miles, the rocket plane went into a spin on the way down and
     broke apart. He was awarded astronaut wings after his death.
+  cause: >-
+    An experiment on the wing arced in the thin air, and the electrical disturbance
+    weakened the plane's controls and distracted Michael Adams. The accident board found
+    he let the X-15 drift far off its heading without noticing, through distraction, a
+    confusing display and possibly vertigo, though a later NASA study found no evidence
+    of vertigo. As the plane fell back into thicker air, its flight-control system went
+    into violent oscillations that tore it apart. That later study also found that three
+    of the failures had shown warning signs on earlier flights.
   moments:
     - "It was the only death in the X-15's 199 flights."
     - "In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory."
@@ -3200,6 +3298,12 @@
       url: https://www.amfcse.org/who-we-honor
     - title: NASA, Kennedy Space Center's NASA Day of Remembrance Honors Fallen Astronauts (2017)
       url: https://www.nasa.gov/people-of-nasa/kennedy-space-centers-nasa-day-of-remembrance-honors-fallen-astronauts/
+    - title: NASA, X-15 biography, Michael J. Adams
+      url: https://www.nasa.gov/history/x15/adams.html
+    - title: NASA, The X-15 3-65 Accident, An Aircraft Systems and Flight Control Perspective (Orr, 2019)
+      url: https://ntrs.nasa.gov/api/citations/20190001985/downloads/20190001985.pdf
+    - title: NASA, The Human Factors of an Early Space Accident, Flight 3-65 of the X-15
+      url: https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf
   verified: true
   notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo."
 
@@ -3218,6 +3322,13 @@
     A small team designed, built and launched it in just eleven months on a spare American rocket,
     making Australia one of the first nations to launch a satellite from its own soil. Then the
     government decided not to have a space program.
+  goal: >-
+    When a joint U.S., British and Australian research program at Woomera finished with
+    a Redstone rocket left over, Australian scientists asked to use it rather than ship
+    it home. The Weapons Research Establishment and the University of Adelaide wanted to
+    extend their upper-atmosphere research, measuring the sunlight that heats the air
+    above 30 km, to better understand Southern Hemisphere weather and climate. It was
+    also a chance to show Australia could build a satellite.
   moments:
     - "The first attempt, the day before, was called off when a tank that kept the satellite cool in the desert heat failed to drop away."
   sources:
@@ -3229,6 +3340,10 @@
       url: https://connect.adelaide.edu.au/nodes/view/30300
     - title: National Archives of Australia, Launch of Australia's first satellite (documentary)
       url: https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/war/defence-equipment-and-weapons/launch-australias-first-satellite-documentary
+    - title: Weapons Research Establishment, Project WRESAT booklet (November 1967)
+      url: https://space.southernfm.com.au/images/WRESAT_booklet_Nov_1967.pdf
+    - title: "Australian Screen Online, Project WRESAT (1967), curator's notes"
+      url: https://aso.gov.au/titles/sponsored-films/weapons-research-establishment/notes/
   verified: true
   notes: "Added 2026-12-12. Counting varies: Defence calls Australia the third country to build and launch its own satellite (after the USSR and US); the National Archives counts France and says fourth. France launched from Algeria, which is why some counts skip it."
 
@@ -3310,6 +3425,11 @@
     Two steppe tortoises, with fruit flies, mealworms and seeds, beat every human to the
     Moon and back. They splashed down in the Indian Ocean a tenth lighter, still active and
     still hungry.
+  goal: >-
+    Zond was the Soviet ship meant to carry two cosmonauts around the Moon, ahead of the
+    Americans. Zond 5 flew the whole route without a crew to rehearse exactly that
+    mission, and its success showed Washington how close the Soviets were, just as NASA
+    was deciding whether to send Apollo 8 to the Moon.
   moments:
     - "A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive."
   sources:
@@ -3317,6 +3437,10 @@
       url: https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/
     - title: NASA NSSDC (archived), Zond 5
       url: https://web.archive.org/web/20111017023310/http:/nssdc.gsfc.nasa.gov/nmc/spacecraftDisplay.do?id=1968-076A
+    - title: RussianSpaceWeb, Zond-5
+      url: https://www.russianspaceweb.com/zond5.html
+    - title: Smithsonian Air & Space, Why the Soviets Lost the Moon Race (Asif Siddiqi, 2019)
+      url: https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/
   verified: true
   notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came."
 
@@ -3335,11 +3459,19 @@
   why_it_matters: >-
     Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew
     sent the first live television of Americans in space.
+  goal: >-
+    Apollo 7 was the shakedown cruise of the redesigned command and service module, ten
+    days in Earth orbit. A great deal hung on it: NASA's managers had agreed to send
+    Apollo 8 to the Moon only if Apollo 7 went well.
   moments:
     - "\"She is riding like a dream,\" Wally Schirra radioed after liftoff."
   sources:
     - title: NASA, About Apollo 7, the First Crewed Apollo Space Mission
       url: https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/
+    - title: NASA, 50 Years Ago, Considered Changes to Apollo 8
+      url: https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/
+    - title: NASA SP-4029, Apollo by the Numbers, Apollo 8
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_08a_Summary.htm
   verified: true
   notes: "'She is riding like a dream,' Schirra reported. The decision to carry a TV camera was made just before the flight."
   media:
@@ -3527,6 +3659,30 @@
     Three men went to study the Moon and found themselves photographing home: a small blue
     Earth rising over a dead gray horizon. That picture is credited with helping spark the
     environmental movement.
+  goal: >-
+    Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander
+    wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft,
+    proposed sending the command module alone to orbit the Moon instead, to keep the
+    program on schedule and to practice navigating and communicating at lunar distance.
+    Intelligence that the Soviets might fly cosmonauts around the Moon before the year
+    was out added urgency.
+  quotes:
+    - text: "Oh, my god, look at that picture over there. Here's the Earth coming up."
+      speaker: Bill Anders
+      context: spotting the Earthrise on the fourth orbit
+      source: NASA, A Bold Step, Apollo 8 Sends First Human Flight Beyond Earth
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/
+      featured: true
+    - text: "The Earth from here is a grand oasis in the big vastness of space."
+      speaker: Jim Lovell
+      context: in a television broadcast from lunar orbit
+      source: NASA, A Bold Step, Apollo 8 Sends First Human Flight Beyond Earth
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/
+    - text: "…the most important thing is that we discovered the Earth."
+      speaker: Bill Anders
+      context: looking back on why they had gone
+      source: Google Arts & Culture, NASA, Astronaut Photography from Space Helped 'Discover the Earth'
+      url: https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en
   moments:
     - "On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit."
   sources:
@@ -3534,6 +3690,12 @@
       url: https://www.nasa.gov/mission/apollo-8/
     - title: NASA, This Week in NASA History, Apollo 8 Captures "Earthrise"
       url: https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/
+    - title: NASA, 50 Years Ago, Considered Changes to Apollo 8
+      url: https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/
+    - title: NASA, A Bold Step, Apollo 8 Sends First Human Flight Beyond Earth (2018)
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/
+    - title: "Google Arts & Culture, NASA, Astronaut Photography from Space Helped 'Discover the Earth'"
+      url: https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en
   verified: true
   notes: "First crewed Saturn V. On Christmas Eve the crew read from Genesis in a live broadcast. Anders took the photo while the spacecraft was turning."
   media:
@@ -3787,6 +3949,9 @@
   why_it_matters: >-
     For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov,
     left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
+  goal: >-
+    Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them
+    by spacewalk, steps the Soviet plan for landing on the Moon would need.
   moments:
     - "The spacewalkers carried newspapers and letters for Shatalov, including papers with news of his own launch: the first space mail."
     - "Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Yeliseyev freed it."
@@ -3799,6 +3964,8 @@
       url: https://russianspaceweb.com/soyuz4-soyuz5.html
     - title: RussianSpaceWeb, Cosmonauts transfer from Soyuz-5 to Soyuz-4
       url: https://www.russianspaceweb.com/soyuz4-soyuz5-eva.html
+    - title: NASA SP-4225, Mir Hardware Heritage, Part 1
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
   verified: true
   notes: "Added 2026-12-12. Volynov's service module failed to separate; he was injured on landing (broken teeth per most accounts). The detail that he walked to a farmhouse in deep cold is from Wikipedia only, so it isn't used."
 
@@ -3815,11 +3982,23 @@
   why_it_matters: >-
     The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out,
     and it crashed about a minute after liftoff.
+  goal: >-
+    The N1 was the rocket meant to carry Soviet cosmonauts to a Moon landing. Its first
+    flight carried a simplified, uncrewed version of the lunar ship, which was to go
+    into orbit around the Moon.
+  cause: >-
+    Vibration tore small pipes off one engine, and leaking kerosene and hot gas started
+    a fire in the tail. The fire burned through cables running next to those of KORD,
+    the system meant to protect the rocket by shutting down any engine that misbehaved.
+    Fooled by the electrical noise, KORD shut down every engine in the first stage at 69
+    seconds.
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
       url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
     - title: NASA Safety & Mission Assurance, N1 launch history
       url: https://sma.nasa.gov/LaunchVehicle/n1.html
+    - title: RussianSpaceWeb, N1 No. 3L launch (via NASA Safety Center)
+      url: https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf
   verified: true
   notes: "The 2018 list calls it 'almost successful', which is generous."
 
@@ -3867,11 +4046,25 @@
   why_it_matters: >-
     Seconds after liftoff the giant came back down, destroying its launch complex and any
     Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.
+  goal: >-
+    The second N1 was to send an uncrewed ship into orbit around the Moon, a signal that
+    the Soviets were close, with Apollo 11 already on its launch pad.
+  cause: >-
+    A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded,
+    cutting lines to its neighbors and starting a fire. The KORD system began shutting
+    engines down; with one still firing on one side, the rocket tilted and fell back
+    onto the pad. Engineers blamed a stray object sucked into the pump but could never
+    prove it. A pump that blew up on its own would have halted the whole program, so
+    "foreign object" became the standard explanation.
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
       url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
     - title: NASA Safety & Mission Assurance, N1 launch history
       url: https://sma.nasa.gov/LaunchVehicle/n1.html
+    - title: RussianSpaceWeb, The second launch of the N1 rocket (via NASA Safety Center)
+      url: https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf
+    - title: Smithsonian Air & Space, Why the Soviets Lost the Moon Race (Asif Siddiqi, 2019)
+      url: https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/
   verified: true
   notes: >-
     All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim of
@@ -3906,6 +4099,12 @@
     - text: "That's one small step for a man, one giant leap for mankind."
       speaker: Neil Armstrong
       source: Apollo 11, 20 July 1969
+      note: Armstrong said he meant "one small step for a man"; the "a" is hard to hear on the recording.
+    - text: "Houston, Tranquility Base here. The Eagle has landed."
+      speaker: Neil Armstrong
+      context: moments after touchdown
+      source: NASA, 50 Years Ago, One Small Step, One Giant Leap
+      url: https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/
   moments:
     - "When Eagle landed, Mission Control radioed back: \"You got a bunch of guys about to turn blue. We're breathing again.\""
     - "They left behind a patch honoring the Apollo 1 crew."
@@ -3921,6 +4120,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/jfk-webbconv/pages/transcript.pdf
     - title: JFK Library, JFK Library Releases White House Tape on Space Race (2001)
       url: https://www.jfklibrary.org/about-us/news-and-press/press-releases/jfk-library-releases-white-house-tape-on-space-race
+    - title: NASA, 50 Years Ago, One Small Step, One Giant Leap
+      url: https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/
+    - title: NSSDCA, Apollo 11, 30th Anniversary
+      url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html
   verified: true
   notes: "Michael Collins orbited alone in Columbia. They left a patch honoring the Apollo 1 crew. Aldrin called the view 'magnificent desolation.'"
   media:
@@ -4121,6 +4324,12 @@
     Lightning knocked out its electronics on the way up, until a young flight controller,
     John Aaron, remembered an obscure switch. Five days later the crew landed within walking
     distance of Surveyor 3, which had waited on the Moon for two and a half years.
+  goal: >-
+    Apollo 11 had come down several miles from its target. If later crews were to reach
+    the places geologists most wanted to see, NASA had to show it could land exactly
+    where it aimed, so Apollo 12 was sent to set down beside Surveyor 3, a robot lander
+    waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up
+    the first of Apollo's long-running science stations.
   moments:
     - "Once the crisis passed, Pete Conrad radioed: \"I think we need to do a little more all-weather testing.\""
     - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
@@ -4131,6 +4340,8 @@
       url: https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/
     - title: Apollo Lunar Surface Journal, Apollo 12 Image Library
       url: https://apollojournals.org/alsj/a12/images12.html
+    - title: NASA, 50 Years Ago, One Small Step, One Giant Leap
+      url: https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/
   verified: true
   notes: "'I think we need to do a little more all-weather testing,' Conrad radioed. They brought Surveyor parts home for study."
   media:
