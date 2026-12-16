@@ -142,6 +142,11 @@
     After a year circling Eros, the little orbiter was steered down to its surface at
     walking pace, and to everyone's amazement it kept talking. It was the first spacecraft
     to land on an asteroid.
+  goal: >-
+    NEAR was built to be the first spacecraft to orbit an asteroid: to circle Eros for a
+    year and measure its mass, makeup, minerals, shape and magnetism, so scientists
+    could learn what these leftovers from the birth of the planets are really like. The
+    landing was an unplanned bonus at the end.
   moments:
     - "Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros."
     - "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away."
@@ -152,6 +157,10 @@
       url: https://science.nasa.gov/solar-system/near-shoemakers-historic-landing-on-eros-exceeds-science-engineering-expectations/
     - title: JHU Applied Physics Laboratory, The end of an asteroidal adventure (2001)
       url: https://near.jhuapl.edu/news/pr/010228.htm
+    - title: NASA, Science Plan (2007), New Horizons and NEAR
+      url: https://science.nasa.gov/wp-content/uploads/2023/04/Science_Plan_07_0.pdf
+    - title: "Johns Hopkins APL Technical Digest, NEAR Shoemaker at Eros, Mission Director's Introduction (Robert Farquhar)"
+      url: https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V23-N01/23-01-Farquhar.pdf
   verified: true
   notes: >-
     Named for Gene Shoemaker (see 1999). First spacecraft to orbit an asteroid, 14 Feb 2000.
@@ -171,6 +180,18 @@
     After 86,000 orbits and 104 visitors from 13 countries and agencies, the first modular
     space station streaked across the evening sky over Fiji in glowing pieces and fell into
     the ocean, right on target.
+  goal: >-
+    Russia couldn't afford to keep Mir flying and also build its share of the
+    International Space Station, which was running far behind. A private company,
+    MirCorp, leased the station and paid for one last crew in 2000, but no more money
+    came. The aim then was to bring Mir down on purpose, while it could still be steered
+    into an empty stretch of the Pacific.
+  quotes:
+    - text: "We must discard it while we are still capable of controlling it."
+      speaker: Yuri Koptev
+      context: head of the Russian Space Agency
+      source: NASA SP-2009-4031, Astronautics and Aeronautics 2001-2005
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf
   moments:
     - "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'"
     - "Five former Mir residents flew to Fiji to watch their old home come down."
@@ -184,6 +205,10 @@
       url: https://www.nbcnews.com/id/wbna3077781
     - title: BBC News, Mir meets fiery end (2001)
       url: http://news.bbc.co.uk/2/hi/science/nature/1236899.stm
+    - title: NASA SP-2009-4030, Astronautics and Aeronautics 1996-2000
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4030.pdf
+    - title: NASA SP-2009-4031, Astronautics and Aeronautics 2001-2005
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf
   verified: true
   notes: >-
     The five in Fiji: Sergei Avdeyev, Yelena Kondakova, Musa Manarov, Vladimir Titov and Mir
@@ -360,6 +385,19 @@
     and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband,
     William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon
     died 16 minutes before landing.
+  goal: >-
+    STS-107 was a 16-day science flight, one of the last shuttle missions not going to
+    the space station. More than 70 scientists had experiments aboard, in fields from
+    biology to physics to Earth science, and the crew worked around the clock in two
+    shifts. Part of the point was to keep scientists in practice for research on the
+    station.
+  cause: >-
+    The investigation board put as much weight on NASA's organization as on the foam.
+    Pieces of foam had come off the tank on many earlier flights, and with each safe
+    landing managers came to see it as routine maintenance, not a danger. During the
+    flight, engineers asked three times for military cameras to photograph the wing;
+    managers turned the requests down. The board also pointed to years of tight budgets,
+    schedule pressure to finish the station, and a culture that discouraged dissent.
   moments:
     - "Engineers asked three times for spy-satellite photos of the wing during the flight, and managers turned them down. Rodney Rocha wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads."
     - "The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'"
@@ -377,6 +415,12 @@
       url: https://www.yadvashem.org/press-release/05-february-2003-07-55.html
     - title: National Library of Israel, Ilan Ramon's diary
       url: https://blog.nli.org.il/en/ilan_ramon_diary/
+    - title: Columbia Accident Investigation Board, Report, Volume I (2003)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf
+    - title: "Columbia Accident Investigation Board, Report, Chapter 2, Columbia's Final Flight"
+      url: https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%201/chapter2.pdf
+    - title: Columbia Accident Investigation Board, Report, Chapter 5
+      url: https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%202/chapter5.pdf
   verified: true
   notes: >-
     Strike at 81.9 s (CAIB). Over 4,000 searchers within a month. Rocha's unsent email and
@@ -397,6 +441,15 @@
     During launch preparations, one of the rocket's first-stage motors fired without warning
     while 21 engineers and technicians worked on the tower around it. It was the worst
     accident in the history of Brazil's launch center.
+  cause: >-
+    Investigators found strong signs that a detonator in the motor's igniter had fired
+    on its own, most likely from a static discharge inside it, though they couldn't
+    prove which cause. After the first VLS failed in 1997, when a mechanical safety
+    device kept a motor from lighting, those devices had been replaced with electronic
+    relays; a mechanical lock after the detonators could have prevented the disaster.
+    The report also found no formal risk management, too many people on the tower once
+    the igniters were connected, and a program worn down by years of thin funding and
+    low pay.
   moments:
     - "The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior."
     - "Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21."
@@ -410,6 +463,8 @@
       url: https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1
     - title: Agência Espacial Brasileira, 20 years since the Alcântara tragedy (in Portuguese)
       url: https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara
+    - title: INPE, Ministers present report on the VLS accident (2004, in Portuguese)
+      url: http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf
   verified: true
   notes: >-
     To confirm before the web page: launch was reportedly planned for 25 Aug, and the VLS
@@ -543,6 +598,18 @@
     Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went silent.
     Twelve years later a NASA orbiter found that it had landed after all, its solar panels
     only partly unfolded and covering its antenna.
+  goal: >-
+    Colin Pillinger's team at the Open University had studied Martian meteorites with
+    traces that might be organic matter. Testing them on Earth risked contamination, so
+    he wanted to test Mars itself: to analyze the ground, study the weather and look for
+    any sign of life, past or present.
+  cause: >-
+    No technical cause was ever pinned down. The inquiry found the project had been set
+    up to fail: treated as one of Mars Express's instruments instead of a spacecraft in
+    its own right, run by a university-led group without the experience, and started
+    without guaranteed money, counting on sponsors who never came. It said ESA should
+    not have approved it. The 2015 images showed it had landed but its solar panels
+    hadn't fully opened.
   moments:
     - "Pillinger enlisted the band Blur to write its call sign and Damien Hirst to paint its camera calibration chart."
     - "Live on television on Christmas morning, he kept insisting it was early days, while his wife Judith's face told the real story."
@@ -556,6 +623,12 @@
       url: https://www.jpl.nasa.gov/news/lost-2003-mars-lander-found-by-mars-reconnaissance-orbiter/
     - title: BBC News, What does Beagle 2 say about how to handle failure? (2015)
       url: https://www.bbc.com/news/science-environment-30842576
+    - title: UK House of Commons Science and Technology Committee, Twelfth Report (2004), Beagle 2
+      url: https://publications.parliament.uk/pa/cm200304/cmselect/cmsctech/711/71106.htm
+    - title: BBC News, Report scorns Beagle 2 decision (2005)
+      url: http://news.bbc.co.uk/2/hi/uk_news/4233799.stm
+    - title: ESA, Beagle 2, lessons learned and the way forward (2004)
+      url: https://www.esa.int/articles/about-us/directorates/science/mars-express/beagle-2-lessons-learned-and-the-way-forward
   verified: true
   notes: >-
     Released 19 Dec 2003. Mars Express itself entered orbit 25 Dec 2003 and became one of
@@ -578,6 +651,11 @@
     The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after
     agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009
     and went silent the next March.
+  goal: >-
+    The twin rovers were sent to read the history of water on Mars in its rocks. Each
+    landed at a site picked from orbit for signs that liquid water had once acted there,
+    with instruments to find minerals formed in water and judge whether those wet places
+    could ever have supported life.
   moments:
     - "Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'"
     - "She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries."
@@ -588,6 +666,10 @@
       url: https://www.planetary.org/articles/02-mer-update-opportunity-complete
     - title: NASA podcast, A Lifetime on Mars, the adventures of Spirit and Opportunity
       url: https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/
+    - title: NASA Science, Mars Exploration Rovers, Science Objectives
+      url: https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-objectives/
+    - title: NASA JPL, Mars Exploration Rover Launches press kit (2003)
+      url: https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf
   verified: true
   date_note: "3 Jan 2004 Pacific time (4 Jan UTC). Last contact 22 Mar 2010; NASA stopped trying in May 2011."
   notes: >-
@@ -811,6 +893,12 @@
     Commanded by Eileen Collins, Discovery flew after two and a half years of safety work, and
     a large piece of foam still broke off the tank at launch. The fleet was grounded again,
     and President Bush had already decided the shuttle would retire once the station was built.
+  goal: >-
+    Discovery's flight was a test of everything changed after Columbia: new cameras and
+    radar to watch the launch, a laser on a long boom to scan the wings, a backflip
+    under the space station so its crew could photograph the heat shield, and spacewalks
+    to try out repairs on damaged tiles carried up for the purpose. It also brought
+    supplies and a new gyroscope to the station.
   moments:
     - "Before docking, Collins flipped the shuttle end over end below the station so its crew could photograph the heat shield, a maneuver never done before."
     - "Steve Robinson rode the station's robotic arm under the shuttle and pulled two loose gap fillers out from between the tiles by hand."
@@ -844,6 +932,18 @@
     After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2
     caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found
     glycine in the samples, the first amino acid ever found in a comet.
+  goal: >-
+    Comets are thought to be among the best-preserved leftovers from the birth of the
+    solar system. Stardust was sent to fly through the dust around Comet Wild 2, which
+    had only recently been nudged inward by Jupiter and so was still fresh, catch grains
+    of it along with dust from between the stars, and bring them home for laboratories
+    to study.
+  quotes:
+    - text: "We believe that most of them are well-preserved remnants from the earliest days of star and planetary formation."
+      speaker: Wesley Huntress
+      context: NASA's head of space science, announcing the mission in 1995
+      source: NASA JPL, Comet Sample Return Mission Picked as Next Discovery Flight (1995)
+      url: https://www.jpl.nasa.gov/news/comet-sample-return-mission-picked-as-next-discovery-flight/
   moments:
     - "Volunteers who called themselves 'Dusters' scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system."
   sources:
@@ -855,6 +955,10 @@
       url: https://www.jpl.nasa.gov/news/stardust-discovers-potential-interstellar-space-particles/
     - title: Westphal et al., Evidence for interstellar origin of seven dust particles, Science (2014)
       url: https://www.science.org/doi/10.1126/science.1252496
+    - title: NASA JPL, Comet Sample Return Mission Picked as Next Discovery Flight (1995)
+      url: https://www.jpl.nasa.gov/news/comet-sample-return-mission-picked-as-next-discovery-flight/
+    - title: NASA Science, Stardust / Stardust NExT
+      url: https://science.nasa.gov/mission/stardust/
   verified: true
   notes: "Comet flyby 2 Jan 2004. Touchdown 2:10 a.m. Pacific (3:10 a.m. Mountain)."
 
@@ -873,6 +977,11 @@
     The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to
     the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and
     New Horizons flew on anyway.
+  goal: >-
+    New Horizons was built for the first look at Pluto and its moon Charon: to map their
+    geology and what their surfaces are made of, and to study Pluto's thin atmosphere
+    before it froze back onto the ground as Pluto moved farther from the Sun. After that
+    it would fly on into the Kuiper Belt.
   moments:
     - "Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him 'astronomer, teacher, punster, and friend.'"
     - "His widow, Patsy, said she thought of her husband as the rocket went up, because a part of him was on it."
@@ -883,6 +992,8 @@
       url: https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/
     - title: JHU Applied Physics Laboratory, Happy 100th birthday, Clyde Tombaugh (2006)
       url: https://www.jhuapl.edu/news/news-releases/060203-clyde-tombaugh-100th-birthday-new-horizons
+    - title: NASA, Science Plan (2007), New Horizons and NEAR
+      url: https://science.nasa.gov/wp-content/uploads/2023/04/Science_Plan_07_0.pdf
   verified: true
   notes: >-
     IAU vote: 24 Aug 2006 in Prague (date from memory; NASA source says only "August 2006").
@@ -1054,6 +1165,12 @@
     Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a
     chain-link fence when the tank exploded, and three more people were badly hurt. The company said
     nothing then known about the propellant had hinted at the danger.
+  cause: >-
+    The cause was never publicly reported. California's workplace safety agency cited
+    the company for failing to give workers effective information and training about the
+    hazards of nitrous oxide, which can break down explosively. Safety guidelines Scaled
+    published later suggest contamination combined with compression of the gas may have
+    set it off.
   moments:
     - "Founder Burt Rutan said it was the first injury in a test in the company's 25 years."
     - "The company redesigned the tank and promised to share what it learned with the rest of the young industry."
@@ -1066,6 +1183,10 @@
       url: https://www.nytimes.com/2008/02/09/us/09scaled.html
     - title: SpaceNews, Scaled Composites, Accident Investigation Update (2008)
       url: https://spacenews.com/scaled-composites-accident-investigation-update/
+    - title: U.S. Chemical Safety Board, Nitrous Oxide Explosion (case study background)
+      url: https://www.csb.gov/file.aspx?DocumentId=6022
+    - title: ISHN, Private rocketship builder cited following deadly explosion (2008)
+      url: https://www.ishn.com/articles/87352-private-rocketship-builder-cited-following-deadly-explosion-1-21
   verified: true
   notes: "Added 2026-12-12. Full names: Eric Dean Blackwell (38), Charles Glen May (45), Todd Ivens (33). Cal/OSHA fined the company $25,870, including for not properly training workers handling hazardous materials, but did not determine a cause."
 
@@ -1279,6 +1400,12 @@
   why_it_matters: >-
     Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench were gone
     four days later, turned straight to vapor. Salt couldn't do that; it had to be water ice.
+  goal: >-
+    NASA's strategy for Mars was to follow the water. Phoenix was sent to the far north,
+    where an orbiter had found ice just under the soil, to dig down to it, learn its
+    history, test whether the soil could ever support life, and watch the arctic
+    weather. It was built from a lander shelved when an earlier mission was cancelled,
+    with improved copies of instruments lost on Mars Polar Lander.
   moments:
     - "Principal investigator Peter Smith: 'It must be ice.'"
   sources:
@@ -1286,6 +1413,8 @@
       url: https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/
     - title: NASA JPL, NASA Phoenix Mars Lander confirms frozen water (2008)
       url: https://www.jpl.nasa.gov/news/nasa-phoenix-mars-lander-confirms-frozen-water/
+    - title: NASA, Phoenix Launch press kit (2007)
+      url: https://www.nasa.gov/wp-content/uploads/2015/03/181835main_phoenix-launch-presskit.pdf
   verified: true
   notes: >-
     Landed 25 May 2008; the trench was nicknamed "Dodo-Goldilocks." Ended in Nov 2008 when
@@ -1435,6 +1564,13 @@
     A working American communications satellite and a dead Russian one met at about 11.6 km
     a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how
     crowded low orbit had become.
+  cause: >-
+    Close approaches were predicted constantly, and almost never acted on; many
+    operators believed space was simply too big for a collision. Iridium's own analysis
+    did flag a pass of about 584 meters that day, but it didn't stand out among that
+    week's warnings, and there was no routine government screening that included the
+    satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In
+    the two years afterward, it made 41 avoidance maneuvers.
   sources:
     - title: NASA Orbital Debris Program, The collision of Iridium 33 and Cosmos 2251, the shape of things to come (2009)
       url: https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf
@@ -1442,6 +1578,10 @@
       url: https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf
     - title: Anz-Meador and Liou, Analysis and consequences of the Iridium 33–Cosmos 2251 collision (NASA)
       url: https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf
+    - title: National Academies, Limiting Future Collision Risk to Spacecraft (2011), Box 9.1
+      url: https://www.nationalacademies.org/read/13244/chapter/11
+    - title: "NASA, It's Not a Big Sky After All (AAS 09-369, 2009)"
+      url: https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf
   verified: true
 
 - id: 2009-03-06-kepler

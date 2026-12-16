@@ -2680,21 +2680,27 @@ Destiny became the station's main American science lab and grew its living space
 
 After a year circling Eros, the little orbiter was steered down to its surface at walking pace, and to everyone's amazement it kept talking. It was the first spacecraft to land on an asteroid.
 
+*What they wanted:* NEAR was built to be the first spacecraft to orbit an asteroid: to circle Eros for a year and measure its mass, makeup, minerals, shape and magnetism, so scientists could learn what these leftovers from the birth of the planets are really like. The landing was an unplanned bonus at the end.
+
 - Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros.
 - It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [near.jhuapl.edu](https://near.jhuapl.edu/news/pr/010212.htm) · [science.nasa.gov](https://science.nasa.gov/solar-system/near-shoemakers-historic-landing-on-eros-exceeds-science-engineering-expectations/) · [near.jhuapl.edu](https://near.jhuapl.edu/news/pr/010228.htm)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [near.jhuapl.edu](https://near.jhuapl.edu/news/pr/010212.htm) · [science.nasa.gov](https://science.nasa.gov/solar-system/near-shoemakers-historic-landing-on-eros-exceeds-science-engineering-expectations/) · [near.jhuapl.edu](https://near.jhuapl.edu/news/pr/010228.htm) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/04/Science_Plan_07_0.pdf) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V23-N01/23-01-Farquhar.pdf)</sub>
 
 ### 23 March 2001 · Russia · Russian Aviation and Space Agency
 **Russia brings Mir down into the South Pacific after 15 years in orbit**
 
 After 86,000 orbits and 104 visitors from 13 countries and agencies, the first modular space station streaked across the evening sky over Fiji in glowing pieces and fell into the ocean, right on target.
 
+*What they wanted:* Russia couldn't afford to keep Mir flying and also build its share of the International Space Station, which was running far behind. A private company, MirCorp, leased the station and paid for one last crew in 2000, but no more money came. The aim then was to bring Mir down on purpose, while it could still be steered into an empty stretch of the Pacific.
+
+> “We must discard it while we are still capable of controlling it.” — Yuri Koptev, head of the Russian Space Agency  
+
 - In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'
 - Five former Mir residents flew to Fiji to watch their old home come down.
 - Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [nytimes.com](https://www.nytimes.com/2001/03/24/world/russians-find-pride-and-regret-in-mir-s-splashdown.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077781) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1236899.stm)</sub>
+<sub>Tier 4 PDF · Threads: Rivals to partners, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [nytimes.com](https://www.nytimes.com/2001/03/24/world/russians-find-pride-and-regret-in-mir-s-splashdown.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077781) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1236899.stm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4030.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf)</sub>
 
 ### 28 April 2001 · United States · Space Adventures + Russia
 **Dennis Tito pays his own way to the space station, the first space tourist**
@@ -2741,24 +2747,30 @@ He carried the Chickasaw flag, a traditional flute and an eagle feather given to
 
 Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing, and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon died 16 minutes before landing.
 
+*What they wanted:* STS-107 was a 16-day science flight, one of the last shuttle missions not going to the space station. More than 70 scientists had experiments aboard, in fields from biology to physics to Earth science, and the crew worked around the clock in two shifts. Part of the point was to keep scientists in practice for research on the station.
+
+*What went wrong:* The investigation board put as much weight on NASA's organization as on the foam. Pieces of foam had come off the tank on many earlier flights, and with each safe landing managers came to see it as routine maintenance, not a danger. During the flight, engineers asked three times for military cameras to photograph the wing; managers turned the requests down. The board also pointed to years of tight budgets, schedule pressure to finish the station, and a culture that discouraged dissent.
+
 - Engineers asked three times for spy-satellite photos of the wing during the flight, and managers turned them down. Rodney Rocha wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads.
 - The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'
 - Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16.
 - Pages of Ramon's diary survived the fall to Earth.
 - Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-remembering-columbia-and-her-crew/) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077592) · [yadvashem.org](https://www.yadvashem.org/press-release/05-february-2003-07-55.html) · [blog.nli.org.il](https://blog.nli.org.il/en/ilan_ramon_diary/)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-remembering-columbia-and-her-crew/) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077592) · [yadvashem.org](https://www.yadvashem.org/press-release/05-february-2003-07-55.html) · [blog.nli.org.il](https://blog.nli.org.il/en/ilan_ramon_diary/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%201/chapter2.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%202/chapter5.pdf)</sub>
 
 ### 22 August 2003 · Brazil · Centro Técnico Aeroespacial
 **A Brazilian rocket ignites on the launch pad at Alcântara, killing 21 technicians**
 
 During launch preparations, one of the rocket's first-stage motors fired without warning while 21 engineers and technicians worked on the tower around it. It was the worst accident in the history of Brazil's launch center.
 
+*What went wrong:* Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove which cause. After the first VLS failed in 1997, when a mechanical safety device kept a motor from lighting, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.
+
 - The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
 - The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf)</sub>
 
 ### 15 October 2003 · China · China Manned Space Engineering
 **Yang Liwei becomes China's first astronaut, making China the third country to send a person into space**
@@ -2778,21 +2790,27 @@ A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined
 
 Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went silent. Twelve years later a NASA orbiter found that it had landed after all, its solar panels only partly unfolded and covering its antenna.
 
+*What they wanted:* Colin Pillinger's team at the Open University had studied Martian meteorites with traces that might be organic matter. Testing them on Earth risked contamination, so he wanted to test Mars itself: to analyze the ground, study the weather and look for any sign of life, past or present.
+
+*What went wrong:* No technical cause was ever pinned down. The inquiry found the project had been set up to fail: treated as one of Mars Express's instruments instead of a spacecraft in its own right, run by a university-led group without the experience, and started without guaranteed money, counting on sponsors who never came. It said ESA should not have approved it. The 2015 images showed it had landed but its solar panels hadn't fully opened.
+
 - Pillinger enlisted the band Blur to write its call sign and Damien Hirst to paint its camera calibration chart.
 - Live on television on Christmas morning, he kept insisting it was early days, while his wife Judith's face told the real story.
 - Pillinger died in May 2014, months before a former Mars Express engineer, Michael Croon, found Beagle 2 in the images.
 
-<sub>Tier 4 PDF · Threads: New worlds, Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/mars-express/beagle-2-lander-found-on-mars) · [gov.uk](https://www.gov.uk/government/news/uk-led-beagle-2-lander-found-on-mars) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/lost-2003-mars-lander-found-by-mars-reconnaissance-orbiter/) · [bbc.com](https://www.bbc.com/news/science-environment-30842576)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/mars-express/beagle-2-lander-found-on-mars) · [gov.uk](https://www.gov.uk/government/news/uk-led-beagle-2-lander-found-on-mars) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/lost-2003-mars-lander-found-by-mars-reconnaissance-orbiter/) · [bbc.com](https://www.bbc.com/news/science-environment-30842576) · [publications.parliament.uk](https://publications.parliament.uk/pa/cm200304/cmselect/cmsctech/711/71106.htm) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/uk_news/4233799.stm) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/mars-express/beagle-2-lessons-learned-and-the-way-forward)</sub>
 
 ### 3 January 2004 · United States · NASA / JPL
 **The Spirit rover lands on Mars for a 90-day mission and works for six years**
 
 The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.
 
+*What they wanted:* The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once acted there, with instruments to find minerals formed in water and judge whether those wet places could ever have supported life.
+
 - Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'
 - She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/) · [planetary.org](https://www.planetary.org/articles/02-mer-update-opportunity-complete) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/) · [planetary.org](https://www.planetary.org/articles/02-mer-update-opportunity-complete) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-objectives/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf)</sub>
 
 ### 24 January 2004 · United States · NASA / JPL
 **Opportunity lands on the other side of Mars for 90 days, and keeps going for nearly 15 years**
@@ -2859,6 +2877,8 @@ A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flas
 
 Commanded by Eileen Collins, Discovery flew after two and a half years of safety work, and a large piece of foam still broke off the tank at launch. The fleet was grounded again, and President Bush had already decided the shuttle would retire once the station was built.
 
+*What they wanted:* Discovery's flight was a test of everything changed after Columbia: new cameras and radar to watch the launch, a laser on a long boom to scan the wings, a backflip under the space station so its crew could photograph the heat shield, and spacewalks to try out repairs on damaged tiles carried up for the purpose. It also brought supplies and a new gyroscope to the station.
+
 - Before docking, Collins flipped the shuttle end over end below the station so its crew could photograph the heat shield, a maneuver never done before.
 - Steve Robinson rode the station's robotic arm under the shuttle and pulled two loose gap fillers out from between the tiles by hand.
 - From orbit Collins saw fires burning in Africa and rivers turned brown by soil eroding from cleared land in Madagascar.
@@ -2870,19 +2890,25 @@ Commanded by Eileen Collins, Discovery flew after two and a half years of safety
 
 After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.
 
+*What they wanted:* Comets are thought to be among the best-preserved leftovers from the birth of the solar system. Stardust was sent to fly through the dust around Comet Wild 2, which had only recently been nudged inward by Jupiter and so was still fresh, catch grains of it along with dust from between the stars, and bring them home for laboratories to study.
+
+> “We believe that most of them are well-preserved remnants from the earliest days of star and planetary formation.” — Wesley Huntress, NASA's head of space science, announcing the mission in 1995  
+
 - Volunteers who called themselves 'Dusters' scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system.
 
-<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-comet-tale-draws-to-a-successful-close-in-utah-desert/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-researchers-make-first-discovery-of-lifes-building-block-in-comet/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/stardust-discovers-potential-interstellar-space-particles/) · [science.org](https://www.science.org/doi/10.1126/science.1252496)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-comet-tale-draws-to-a-successful-close-in-utah-desert/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-researchers-make-first-discovery-of-lifes-building-block-in-comet/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/stardust-discovers-potential-interstellar-space-particles/) · [science.org](https://www.science.org/doi/10.1126/science.1252496) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/comet-sample-return-mission-picked-as-next-discovery-flight/) · [science.nasa.gov](https://science.nasa.gov/mission/stardust/)</sub>
 
 ### 19 January 2006 · United States · NASA / Johns Hopkins APL / Southwest Research Institute
 **New Horizons leaves for Pluto with its discoverer's ashes aboard, and seven months later Pluto is no longer a planet**
 
 The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and New Horizons flew on anyway.
 
+*What they wanted:* New Horizons was built for the first look at Pluto and its moon Charon: to map their geology and what their surfaces are made of, and to study Pluto's thin atmosphere before it froze back onto the ground as Pluto moved farther from the Sun. After that it would fly on into the Kuiper Belt.
+
 - Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him 'astronomer, teacher, punster, and friend.'
 - His widow, Patsy, said she thought of her husband as the rocket went up, because a part of him was on it.
 
-<sub>Tier 6 Book · Threads: New worlds, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-pluto-mission-launched-toward-new-horizons/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/) · [jhuapl.edu](https://www.jhuapl.edu/news/news-releases/060203-clyde-tombaugh-100th-birthday-new-horizons)</sub>
+<sub>Tier 6 Book · Threads: New worlds, The dreamers · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-pluto-mission-launched-toward-new-horizons/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-new-horizons-launched-to-pluto-and-beyond/) · [jhuapl.edu](https://www.jhuapl.edu/news/news-releases/060203-clyde-tombaugh-100th-birthday-new-horizons) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/04/Science_Plan_07_0.pdf)</sub>
 
 ### June 2006 · New Zealand · Rocket Lab
 **Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets**
@@ -2937,10 +2963,12 @@ The test shattered an old weather satellite at 850 km, high enough that thousand
 
 Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a chain-link fence when the tank exploded, and three more people were badly hurt. The company said nothing then known about the propellant had hinted at the danger.
 
+*What went wrong:* The cause was never publicly reported. California's workplace safety agency cited the company for failing to give workers effective information and training about the hazards of nitrous oxide, which can break down explosively. Safety guidelines Scaled published later suggest contamination combined with compression of the gas may have set it off.
+
 - Founder Burt Rutan said it was the first injury in a test in the company's 25 years.
 - The company redesigned the tank and promised to share what it learned with the rest of the young industry.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-2007-jul-28-me-mojave28-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-2008-jan-19-sci-rutan19-story.html) · [nytimes.com](https://www.nytimes.com/2008/02/09/us/09scaled.html) · [spacenews.com](https://spacenews.com/scaled-composites-accident-investigation-update/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-2007-jul-28-me-mojave28-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-2008-jan-19-sci-rutan19-story.html) · [nytimes.com](https://www.nytimes.com/2008/02/09/us/09scaled.html) · [spacenews.com](https://spacenews.com/scaled-composites-accident-investigation-update/) · [csb.gov](https://www.csb.gov/file.aspx?DocumentId=6022) · [ishn.com](https://www.ishn.com/articles/87352-private-rocketship-builder-cited-following-deadly-explosion-1-21)</sub>
 
 ### 8 August 2007 · United States · NASA
 **Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger**
@@ -3001,9 +3029,11 @@ With Kibo's storage module in place, the station held pieces from the United Sta
 
 Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench were gone four days later, turned straight to vapor. Salt couldn't do that; it had to be water ice.
 
+*What they wanted:* NASA's strategy for Mars was to follow the water. Phoenix was sent to the far north, where an orbiter had found ice just under the soil, to dig down to it, learn its history, test whether the soil could ever support life, and watch the arctic weather. It was built from a lander shelved when an earlier mission was cancelled, with improved copies of instruments lost on Mars Polar Lander.
+
 - Principal investigator Peter Smith: 'It must be ice.'
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-phoenix-mars-lander-confirms-frozen-water/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-phoenix-mars-lander-confirms-frozen-water/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/03/181835main_phoenix-launch-presskit.pdf)</sub>
 
 ### 27 September 2008 · China · China Manned Space Engineering
 **Zhai Zhigang makes China's first spacewalk**
@@ -3048,7 +3078,9 @@ Timed for the 30th anniversary of the Islamic revolution, it made Iran one of th
 
 A working American communications satellite and a dead Russian one met at about 11.6 km a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf) · [orbitaldebris.jsc.nasa.gov](https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf)</sub>
+*What went wrong:* Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf) · [orbitaldebris.jsc.nasa.gov](https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf) · [nationalacademies.org](https://www.nationalacademies.org/read/13244/chapter/11) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf)</sub>
 
 ### 6 March 2009 · United States · NASA Ames
 **NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars**
