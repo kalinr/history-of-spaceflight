@@ -37,11 +37,9 @@ def main():
                 continue
             out.append(f"**{ev['date']} · {ev['title']}** (`{ev['id']}`)")
             for m in wanted:
-                where = m.get("where", "")
-                links = URL.findall(where)
-                text = URL.sub("", where).strip().rstrip(":").strip()
-                link_md = " ".join(f"[search]({u})" for u in links)
-                out.append(f"- {m['wanted']}. {text} {link_md}".rstrip())
+                # each URL becomes a link in place, so "Commons: <url> ; ESA: <url>" keeps its labels
+                where = URL.sub(lambda u: f"[search]({u.group(0)})", m.get("where", "")).replace(" ; ", "; ")
+                out.append(f"- {m['wanted'].rstrip('.')}. {where}")
             out.append("")
     print("\n".join(out))
 

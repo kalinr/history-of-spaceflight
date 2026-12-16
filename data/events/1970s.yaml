@@ -20,6 +20,19 @@
       url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html
   verified: true
   notes: "'Fourth' follows from France being third (1965, CNES) and China fifth (1970, CNSA). Named for the peninsula of its launch site. Its signal faded after a day."
+  media:
+    - ref: wanted:satellite
+      type: image
+      subject: craft
+      wanted: Ohsumi, or the Lambda-4S rocket that launched it (the museum copy in Tokyo's National Museum of Nature and Science is on Commons)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Ohsumi+satellite&title=Special:MediaSearch&type=image ; JAXA's own photos need permission"
+      selected: false
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: The launch team of the University of Tokyo's Institute of Space and Aeronautical Science at Uchinoura
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lambda+4S+Uchinoura&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1970-04-13-apollo-13
   date: 1970-04-13
@@ -166,6 +179,53 @@
       url: https://www.cast.cn/english/news/4240
   verified: true
   notes: "24 April is now China's Space Day. Engineers tested the music endlessly, because an out-of-tune song from orbit would have been a political disaster."
+  media:
+    - ref: commons:DFH-1 Satellite.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1e/DFH-1_Satellite.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:DFH-1_Satellite.jpg
+      credit: Brücke-Osteuropa
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4320
+      height: 2432
+      caption: A replica of Dong Fang Hong 1, China's first satellite, at a space exhibition in Hohhot, Inner Mongolia.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Dongfanghong-1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b0/Dongfanghong-1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Dongfanghong-1.jpg
+      credit: Xinhua News Agency (新华社), 1970
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-CN, PD-China, PD-old-warning-text"
+      width: 1000
+      height: 646
+      caption: Dong Fang Hong 1, which played "The East Is Red" from orbit. 1970.
+      picked_by: claude
+      selected: true
+    - ref: commons:Changzheng-1 Rocket Model in Victoria Park, Hong Kong (2).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Changzheng-1_Rocket_Model_in_Victoria_Park%2C_Hong_Kong_%282%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Changzheng-1_Rocket_Model_in_Victoria_Park,_Hong_Kong_(2).jpg
+      credit: Ceeseven
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5520
+      height: 4140
+      caption: A model of the Long March 1 rocket that launched it, on show in Hong Kong in 2017.
+      picked_by: claude
+      selected: true
+    - ref: wanted:launch-team
+      type: image
+      subject: people
+      wanted: The launch team at Jiuquan, or crowds in China listening for the satellite's song
+      where: "Commons (licenses vary; Xinhua photos need permission): https://commons.wikimedia.org/w/index.php?search=Dong+Fang+Hong+1970&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1970-09-20-luna-16-sample-return
   date: 1970-09-20
@@ -187,6 +247,40 @@
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
+  media:
+    - ref: commons:Возвращаемый аппарат автоматической станции "Луна-16".jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3d/%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9_%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%22%D0%9B%D1%83%D0%BD%D0%B0-16%22.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9_%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%22%D0%9B%D1%83%D0%BD%D0%B0-16%22.jpg
+      credit: Bekhruzbek Ochilov
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1456
+      height: 2592
+      caption: Luna 16's return capsule, the small ball that carried 101 grams of Moon soil back to Earth, now in a museum.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Luna 16 landing on moon.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Luna_16_landing_on_moon.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_16_landing_on_moon.jpg
+      credit: Joris Wegner
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2560
+      height: 1440
+      caption: An artist's impression of Luna 16 landing on the Sea of Fertility.
+      picked_by: claude
+      selected: true
+    - ref: wanted:capsule-recovery
+      type: image
+      subject: people
+      wanted: The recovery team with the capsule in Kazakhstan, or scientists opening the sample
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Luna+16&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1970-11-17-lunokhod-1
   date: 1970-11-17
@@ -207,6 +301,61 @@
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
+  media:
+    - ref: commons:Lunokhod suspension system.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Lunokhod_suspension_system.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lunokhod_suspension_system.jpg
+      credit: Regnard
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 2304
+      height: 1728
+      caption: The wheels and suspension of a Lunokhod rover, the eight-wheeled machine that drove the Moon by remote control.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Lunokhod 1 - Control panel - Fragment B.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/41/Lunokhod_1_-_Control_panel_-_Fragment_B.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lunokhod_1_-_Control_panel_-_Fragment_B.jpg
+      credit: Vcarceler
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4288
+      height: 2848
+      caption: The control panel its drivers used on Earth, now in St Petersburg's Museum of Space and Missile Technology.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12967
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA12967/PIA12967~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12967
+      credit: NASA/GSFC/Arizona State University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 1000
+      caption: Luna 17, the lander that delivered Lunokhod 1, still sitting on the Sea of Rains, photographed by NASA's Lunar Reconnaissance Orbiter in 2010.
+      picked_by: claude
+      selected: true
+    - ref: wanted:whole-rover
+      type: image
+      subject: craft
+      wanted: A whole Lunokhod (the Lavochkin museum copy or another), and the rover's own panoramas
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lunokhod+museum&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:drivers
+      type: image
+      subject: people
+      wanted: The crews who drove it from the control center near Simferopol
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Lunokhod&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1970-12-12-uhuru
   date: 1970-12-12
@@ -234,6 +383,33 @@
       url: https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/uhuru
   verified: true
   notes: "Added 2026-12-12. Launched from the San Marco platform off the Kenyan coast near Mombasa. NASA's later Chandra X-ray Observatory descends from it. Who ran the launch (an Italian team) wasn't checked, so Italy isn't listed as an actor."
+  media:
+    - ref: commons:Explorer42.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Explorer42.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Explorer42.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 640
+      height: 790
+      caption: An artist's view of Uhuru in orbit, the first satellite built to map the sky in X-rays (also called Explorer 42 and SAS-A).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:townsend
+      type: image
+      subject: people
+      wanted: Marjorie Townsend, Uhuru's project manager, with the satellite (NASA photo, public domain)
+      where: "Commons search: https://commons.wikimedia.org/w/index.php?search=Marjorie+Townsend&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:san-marco
+      type: image
+      subject: place
+      wanted: The San Marco launch platform off the coast of Kenya, and its Italian and Kenyan crews
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=San+Marco+platform+Kenya&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1970-12-15-venera-7
   date: 1970-12-15
@@ -251,6 +427,40 @@
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
+  media:
+    - ref: commons:Venera-7.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/28/Venera-7.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Venera-7.jpg
+      credit: Stanislav Kozlovskiy
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout, Russian Science Photo Competition, Russian Science Photo Competition 2018"
+      width: 2896
+      height: 2880
+      caption: The Venera 7 descent capsule, built to survive Venus's heat and crushing air, at Moscow's VDNKh space pavilion.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Venera-7 spuskaemiy apparat.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Venera-7_spuskaemiy_apparat.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Venera-7_spuskaemiy_apparat.jpg
+      credit: Emerezhko
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: Another copy of the descent capsule on display.
+      picked_by: claude
+      selected: true
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: The Venera team, or the faint signal record that proved the capsule survived
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1971-02-05-apollo-14
   date: 1971-02-05
@@ -381,6 +591,41 @@
       url: https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/
   verified: true
   notes: "The 2018 list said 'our first space station', a phrasing worth keeping in the full entry. The crew boarded on 7 June 1971."
+  media:
+    - ref: commons:Gateway to space 2016, Budapest, Salyut model 2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/16/Gateway_to_space_2016%2C_Budapest%2C_Salyut_model_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gateway_to_space_2016,_Budapest,_Salyut_model_2.jpg
+      credit: Christo
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2592
+      height: 1944
+      caption: A model of a Salyut station at the Gateway to Space exhibition in Budapest, 2016.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Mir-35.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/70/Mir-35.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mir-35.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1015
+      height: 731
+      caption: Salyut 1 with a Soyuz arriving at its docking port, from NASA's history of the Soviet stations. 1995.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: wanted:station-photo
+      type: image
+      subject: craft
+      wanted: Salyut 1 itself (photos from Soyuz 10, or TV frames)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Salyut_1"
+      selected: false
 
 - id: 1971-06-30-soyuz-11
   date: 1971-06-30
@@ -406,6 +651,39 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf
   verified: true
   notes: "Often described as the only people to have died in space (above 100 km); confirm that wording with a source. Astronaut Tom Stafford represented the U.S. president at their state funeral."
+  media:
+    - ref: nasa:as15-88-11894
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/as15-88-11894/as15-88-11894~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-88-11894
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3904
+      height: 3894
+      caption: The plaque Apollo 15 left on the Moon a month later. It names Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev among the fallen. August 1971.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew
+      type: image
+      subject: people
+      wanted: Dobrovolsky, Volkov and Patsayev
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Soyuz-11&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:funeral
+      type: image
+      subject: people
+      wanted: The state funeral in Moscow, where Tom Stafford was a pallbearer for the United States
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+funeral+Soyuz-11&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:capsule
+      type: image
+      subject: craft
+      wanted: The Soyuz 11 descent module (it is kept at RKK Energia's museum)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_11"
+      selected: false
 
 - id: 1971-07-30-apollo-15
   date: 1971-07-30
@@ -533,6 +811,53 @@
       url: https://www.gov.uk/government/news/50-years-since-black-arrow-launched-the-uk-into-space
   verified: true
   notes: "Added 2026-12-12. Launched from Woomera, South Australia. Sixth nation to launch its own satellite (Science Museum). Named for the magician in The Tempest; the RAF says it was renamed from Puck after the cancellation, the Science Museum says the name was given once it reached orbit."
+  media:
+    - ref: commons:Prospero X-3 model 2012.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Prospero_X-3_model_2012.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Prospero_X-3_model_2012.JPG
+      credit: Geni
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0,3.0,2.5,2.0,1.0, Cc-by-sa-all, Cc-by-sa-layout, GFDL"
+      width: 3360
+      height: 3152
+      caption: The flight spare of Prospero, the first satellite Britain launched on a rocket of its own, in London's Science Museum.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Black Arrow 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/06/Black_Arrow_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Black_Arrow_1.jpg
+      credit: Oxyman
+      license: CC-BY-2.5
+      license_note: "Commons: CC BY 2.5; templates: CC-Layout, Cc-by-2.5, Cc-by-layout, Cc-by-sa-3.0-migrated, GFDL"
+      width: 3648
+      height: 2736
+      caption: A Black Arrow rocket at the Science Museum. Britain had already cancelled the program when the last one flew.
+      picked_by: claude
+      selected: true
+    - ref: commons:Black Arrow 1st stage engine.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Black_Arrow_1st_stage_engine.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Black_Arrow_1st_stage_engine.jpg
+      credit: Steve Jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2904
+      height: 3516
+      caption: "Black Arrow's first stage: eight small engines burning kerosene and hydrogen peroxide."
+      picked_by: claude
+      selected: true
+    - ref: wanted:woomera-team
+      type: image
+      subject: people
+      wanted: The launch team at Woomera, South Australia, in October 1971
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Black+Arrow+Woomera&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1971-11-14-mariner-9
   date: 1971-11-14
@@ -631,6 +956,66 @@
       url: https://science.nasa.gov/mission/viking-1/
   verified: true
   notes: "Its sister, Mars 2, crashed days earlier (27 Nov 1971), the first object to reach Mars's surface (NASA firsts list)."
+  media:
+    - ref: commons:Sonda Mars 3 A74168720240329.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/88/Sonda_Mars_3_A74168720240329.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sonda_Mars_3_A74168720240329.jpg
+      credit: Rjcastillo
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3600
+      height: 3012
+      caption: A model of the Mars 3 probe.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Mars 3 surface transmission.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/8/87/Mars_3_surface_transmission.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mars_3_surface_transmission.jpg
+      credit: Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt-autocam, PD-URAA-Simul"
+      width: 600
+      height: 800
+      caption: "All that came back: the start of a picture Mars 3 sent from the surface before it fell silent. 2 December 1971."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA16920
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA16920/PIA16920~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA16920
+      credit: NASA/JPL-Caltech/Univ. of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3505
+      height: 1786
+      caption: What may be Mars 3's parachute, heat shield and lander, spotted in NASA Mars Reconnaissance Orbiter pictures in 2013.
+      picked_by: claude
+      selected: true
+    - ref: commons:PrOP-M.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/25/PrOP-M.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:PrOP-M.jpg
+      credit: Joris Wegner
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3000
+      height: 2000
+      caption: A rendering of PrOP-M, the small walking rover Mars 3 carried. It never got the chance to move.
+      picked_by: claude
+      selected: true
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: The Lavochkin team, or controllers waiting for the signal
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Mars-3&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1972-03-02-pioneer-10-plaque
   date: 1972-03-02
@@ -655,6 +1040,67 @@
       url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
   verified: true
   notes: "Fastest object ever launched at the time; passed the Moon's orbit in 11 hours. Last signal 23 Jan 2003 from 7.6 billion miles. It's heading toward Aldebaran, about two million years away."
+  media:
+    - ref: commons:Pioneer10-plaque.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Pioneer10-plaque.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pioneer10-plaque.jpg
+      credit: Designed by Carl Sagan and Frank Drake . Artwork prepared by Linda Salzman Sagan . Photograph by NASA Ames Research Center (NASA-ARC)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2891
+      height: 2290
+      caption: "The gold-anodized plaque bolted to Pioneer 10: a man and a woman, the spacecraft's outline for scale, and a map that locates the Sun by 14 pulsars. Designed by Carl Sagan and Frank Drake and drawn by Linda Salzman Sagan."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Pioneer F Plaque Symbology (9457918847).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/85/Pioneer_F_Plaque_Symbology_%289457918847%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pioneer_F_Plaque_Symbology_(9457918847).jpg
+      credit: NASA on The Commons
+      license: no-known-restrictions
+      license_note: "Commons: No restrictions"
+      width: 3002
+      height: 2394
+      caption: The plaque's drawing, the version NASA released at launch. February 1972.
+      picked_by: claude
+      selected: true
+    - ref: commons:Pioneer 10 Construction.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/Pioneer_10_Construction.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pioneer_10_Construction.jpg
+      credit: NASA Ames Research Center
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2316
+      height: 3000
+      caption: Pioneer 10 under construction. December 1971.
+      picked_by: claude
+      selected: true
+    - ref: commons:Centaur pio10.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Centaur_pio10.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Centaur_pio10.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2376
+      height: 3000
+      caption: The Atlas-Centaur that launched Pioneer 10. March 1972.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: wanted:plaque-makers
+      type: image
+      subject: people
+      wanted: Carl Sagan, Frank Drake and Linda Salzman Sagan with the plaque
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%20plaque%20Sagan"
+      selected: false
 
 - id: 1972-07-15-pioneer-10-asteroid-belt
   date: 1972-07-15
@@ -1250,6 +1696,19 @@
       url: https://www.americaspace.com/2013/09/29/creeping-and-unpleasant-the-near-space-experience-of-soyuz-18a/
   verified: true
   notes: "Added 2026-12-12. The flight lasted about 21 minutes and reached about 192 km. Landing near Aleysk in the Altai region of Siberia, well inside the USSR. The bonus story comes from Encyclopedia Astronautica as reproduced by NASA SMA."
+  media:
+    - ref: wanted:crew
+      type: image
+      subject: people
+      wanted: Vasily Lazarev and Oleg Makarov
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Lazarev+Makarov&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:capsule-or-rocket
+      type: image
+      subject: craft
+      wanted: The descent capsule after it came down in the Altai mountains, or a Soyuz rocket of the time
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+18a&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1975-04-19-aryabhata
   date: 1975-04-19
@@ -1270,6 +1729,34 @@
     - title: ISRO U R Rao Satellite Centre, Aryabhata
       url: https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp
   verified: true
+  media:
+    - ref: commons:Почтовая марка СССР "Сотрудничество в космосе СССР и Индии".jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%B0%D1%80%D0%BA%D0%B0_%D0%A1%D0%A1%D0%A1%D0%A0_%22%D0%A1%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%B2_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81%D0%B5_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%B8_%D0%98%D0%BD%D0%B4%D0%B8%D0%B8%22.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%B0%D1%80%D0%BA%D0%B0_%D0%A1%D0%A1%D0%A1%D0%A0_%22%D0%A1%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%B2_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81%D0%B5_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%B8_%D0%98%D0%BD%D0%B4%D0%B8%D0%B8%22.jpg
+      credit: Vsatinet
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1317
+      height: 1914
+      caption: A Soviet stamp marking space cooperation with India, showing Aryabhata, which a Soviet rocket carried to orbit.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:satellite
+      type: image
+      subject: craft
+      wanted: Aryabhata itself (ISRO's photos, or the replica in Bengaluru's museum)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Aryabhata+satellite&title=Special:MediaSearch&type=image ; ISRO's terms need checking"
+      selected: false
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: U. R. Rao and the team that built it in sheds in Peenya, Bangalore
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=U+R+Rao+Aryabhata&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1975-05-30-esa-founded
   date: 1975-05-30
@@ -1289,6 +1776,19 @@
       url: https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention
   verified: true
   notes: "Belgium, Denmark, France, West Germany, Italy, the Netherlands, Spain, Sweden, Switzerland and the UK; Ireland signed on 31 Dec 1975. Merged the earlier ESRO and ELDO. Entered into force 30 Oct 1980."
+  media:
+    - ref: wanted:founding
+      type: image
+      subject: people
+      wanted: The meeting in Paris where the convention was signed, 30 May 1975, or ESA's first headquarters
+      where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Images ; Commons: https://commons.wikimedia.org/w/index.php?search=ESA+convention+1975&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:early-missions
+      type: image
+      subject: craft
+      wanted: ESA's first projects (COS-B, Spacelab, Ariane) from its archive, to stand for the new agency
+      where: "ESA image library: https://www.esa.int/ESA_Multimedia/Keywords/Description/ESA_history/(result_type)/images"
+      selected: false
 
 - id: 1975-07-17-apollo-soyuz-handshake
   date: 1975-07-17
@@ -1408,6 +1908,41 @@
       url: https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/
   verified: true
   notes: "NASA's 'Deep Space Robotic Firsts' page credits Venera 10 with the first surface photos on 22 Oct 1975, but Venera 10 landed 25 Oct; NSSDCA and Siddiqi credit Venera 9. One camera cover stuck, so only half the panorama came back."
+  media:
+    - ref: commons:Foto de Venera 9.png
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Foto_de_Venera_9.png
+      source_page: https://commons.wikimedia.org/wiki/File:Foto_de_Venera_9.png
+      credit: Ted Stryk
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt-autocam, PD-URAA-Simul"
+      width: 1600
+      height: 335
+      caption: "The first photograph from the surface of another planet: flat rocks around Venera 9 on Venus, from the Soviet data as processed by Ted Stryk. 22 October 1975."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Surfaces of Mars and Venus (4089158361).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/7/77/Surfaces_of_Mars_and_Venus_%284089158361%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Surfaces_of_Mars_and_Venus_(4089158361).jpg
+      credit: Lunar and Planetary Institute from Houston, TX, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2185
+      height: 2740
+      caption: Venus from the Venera landers beside Mars from the Viking landers, compared by the Lunar and Planetary Institute.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: wanted:lander
+      type: image
+      subject: craft
+      wanted: The Venera 9 lander (a museum copy) or the orbiter that relayed its picture
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Venera+9&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1976-07-20-viking-1
   date: 1976-07-20
@@ -1680,6 +2215,34 @@
       url: https://www.russianspaceweb.com/progress.html
   verified: true
   notes: "Added 2026-12-12. NASA's article has a typo giving the launch as 20 Feb; RussianSpaceWeb and NASA's own lead paragraph give 20 Jan. Its supplies let Romanenko and Grechko finish a then-record 96-day flight."
+  media:
+    - ref: commons:ISS Progress cargo spacecraft.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/ISS_Progress_cargo_spacecraft.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ISS_Progress_cargo_spacecraft.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1680
+      height: 2208
+      caption: A later Progress cargo ship approaching the International Space Station. The design that first flew in 1978 still does the same job.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:progress-1
+      type: image
+      subject: craft
+      wanted: Progress 1 itself, or Salyut 6 with a Progress docked
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Progress+1+Salyut+6&title=Special:MediaSearch&type=image ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Progress&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:unloading
+      type: image
+      subject: people
+      wanted: Romanenko and Grechko unloading the first cargo ship on Salyut 6
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Salyut-6&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1978-02-22-first-gps-satellite
   date: 1978-02-22
@@ -1701,6 +2264,19 @@
       url: https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use
   verified: true
   notes: "For years civilians got a deliberately degraded signal ('selective availability'). When it opened up fully is a candidate event for era 7."
+  media:
+    - ref: wanted:block-i
+      type: image
+      subject: craft
+      wanted: A GPS Block I (Navstar) satellite, or its Atlas launch from Vandenberg (US Air Force photos are public domain)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=GPS+Block+I&title=Special:MediaSearch&type=image ; Flickr, free licenses: https://www.flickr.com/search/?text=GPS%20Block%20I&license=7%2C8%2C9%2C10"
+      selected: false
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: Bradford Parkinson and the Navstar program team in the 1970s
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bradford+Parkinson+GPS&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1978-03-02-vladimir-remek
   date: 1978-03-02
@@ -1723,6 +2299,47 @@
     - title: ESA, European astronauts in space
       url: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space
   verified: true
+  media:
+    - ref: commons:Reentry Capsule of Soyuz 28.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/45/Reentry_Capsule_of_Soyuz_28.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Reentry_Capsule_of_Soyuz_28.JPG
+      credit: Oldsoft
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 2048
+      height: 1536
+      caption: The Soyuz 28 capsule that brought Remek and Aleksei Gubarev home, now at the Kbely aviation museum in Prague.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Sojus 28 (Kbely).JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Sojus_28_%28Kbely%29.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Sojus_28_(Kbely).JPG
+      credit: Smolik
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 4896
+      height: 3672
+      caption: The Soyuz 28 capsule at Kbely, from another side.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: wanted:remek
+      type: image
+      subject: people
+      wanted: Remek with Gubarev, in training or on board Salyut 6
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Remek&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:prague
+      type: image
+      subject: people
+      wanted: The welcome in Czechoslovakia after the flight
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Remek+1978&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1978-08-26-sigmund-jahn
   date: 1978-08-26
@@ -1849,6 +2466,27 @@
       url: https://airandspace.si.edu/stories/editorial/skylab-falling
   verified: true
   notes: "'The surprise is over... Skylab is on the planet Earth' (flight director Charles Harlan). The popular story that Esperance fined NASA for littering needs a source before it's used."
+  media:
+    - ref: nasa:sl4-143-4706
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~orig.jpg
+      source_page: https://images.nasa.gov/details/sl4-143-4706
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3856
+      height: 3870
+      caption: The last close look at Skylab, taken by its third and final crew as they left. 8 February 1974. The empty station fell five years later.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:debris
+      type: image
+      subject: place
+      wanted: Skylab debris in the Esperance Museum, Western Australia, or the town's famous litter fine
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Esperance&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1979-09-01-pioneer-11-saturn
   date: 1979-09-01
@@ -1922,3 +2560,70 @@
       url: https://www.esa.int/media/launch-of-the-first-ariane
   verified: true
   notes: "Arianespace, the company created to sell these launches, followed on 26 Mar 1980 (2018 L67, era 5)."
+  media:
+    - ref: commons:Full-Size Mock-up of Ariane 1 at the Musée de l'air et de l'espace, Le Bourget, France (53443043848).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Full-Size_Mock-up_of_Ariane_1_at_the_Mus%C3%A9e_de_l%27air_et_de_l%27espace%2C_Le_Bourget%2C_France_%2853443043848%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Full-Size_Mock-up_of_Ariane_1_at_the_Mus%C3%A9e_de_l%27air_et_de_l%27espace,_Le_Bourget,_France_(53443043848).jpg
+      credit: Alan Wilson from Peterborough, Cambs, UK
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 3535
+      height: 5303
+      caption: A full-size Ariane 1 at the Musée de l'Air et de l'Espace, Le Bourget.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Space Expo (Noordwijk) 20180811 original engine part of Ariane I met four Viking 2 engines.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/74/Space_Expo_%28Noordwijk%29_20180811_original_engine_part_of_Ariane_I_met_four_Viking_2_engines.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Space_Expo_(Noordwijk)_20180811_original_engine_part_of_Ariane_I_met_four_Viking_2_engines.jpg
+      credit: Otter
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0,3.0,2.5,2.0,1.0, Cc-by-sa-layout, GFDL"
+      width: 3249
+      height: 5000
+      caption: A real Ariane 1 engine section at Space Expo in Noordwijk, the Netherlands.
+      picked_by: claude
+      selected: true
+    - ref: commons:Ariane 1 cone at Cite de l'espace.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/db/Ariane_1_cone_at_Cite_de_l%27espace.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ariane_1_cone_at_Cite_de_l%27espace.jpg
+      credit: Photograph by Mike Peel ( www.mikepeel.net ).
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2592
+      height: 3888
+      caption: An Ariane 1 equipment bay and cone at the Cité de l'Espace in Toulouse.
+      note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
+      picked_by: claude
+      selected: true
+    - ref: commons:Panorama in the Musée de l'Air et de l'Espace - Ariane Rockets.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/Panorama_in_the_Mus%C3%A9e_de_l%27Air_et_de_l%27Espace_-_Ariane_Rockets.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Panorama_in_the_Mus%C3%A9e_de_l%27Air_et_de_l%27Espace_-_Ariane_Rockets.jpg
+      credit: DiscoA340
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 6428
+      height: 3122
+      caption: Ariane 1 beside its far bigger descendant Ariane 5 at Le Bourget.
+      picked_by: claude
+      selected: true
+    - ref: wanted:first-launch
+      type: image
+      subject: craft
+      wanted: The first launch from Kourou, French Guiana, on Christmas Eve 1979
+      where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Keywords/Description/Ariane_1/(result_type)/images"
+      selected: false
+    - ref: wanted:kourou-team
+      type: image
+      subject: people
+      wanted: The launch team in the Jupiter control room at Kourou
+      where: "ESA image library: https://www.esa.int/ESA_Multimedia/Images"
+      selected: false

@@ -237,3 +237,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Pull kalinr/history-of-spaceflight and read CLAUDE.md and PLAN. Build the image map for the 1970s and 80s (PLAN, Phase 2, "The image map").
 >
 > also see if you can update any of the photos from flickr that you were having trouble downloading
+
+## 2026-12-16: Starter picks (1970s pilot)
+
+> I was thinking we should experiment again with having you pick images like we tried the first round. I went back to that and found they were actually some of the same images that I picked manually. So I was thinking maybe we could do some more rounds of that, especially now that you have access to more image locations, and get the events filled out with some starter images and then I can go through and add more images and the people images through our manual system. I also liked how you gave me search terms for the people images.
+> Maybe there's a way to make it faster and use fewer tokens for you? Were you actually looking at the images themselves or just the text descriptions?
+> Also, I thought we decided that the images would not be stored in the repo, but now they are in the outputs folder. did we change our minds about that? Am I likely to hit my upper github limits if we keep doing that?
+
+> Yeah, that would be awesome. thanks so much :) lets see how that works
