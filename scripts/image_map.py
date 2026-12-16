@@ -3,8 +3,9 @@
 Build the image map: for each event, links into the collections most likely to have its
 pictures, so Kalin can browse and paste back the ones he likes (PLAN, Phase 2).
 
-    python3 scripts/image_map.py out.json --years 1950 1969           # tier 6 events in those years
-    python3 scripts/image_map.py out.json --years 1970 1979 --tier 6
+    python3 scripts/image_map.py build/image-map/data.json --years 1950 1969 \
+        --html outputs/image-map/index.html --title "Image map: 1950s and 60s"
+    python3 scripts/image_map.py build/image-map/data.json --years 1970 1989 --html ...  # the next era
 
 Reads data/media-sources.yaml (collections and per-event queries) and the events. Checks
 what it can before sending Kalin anywhere: NASA searches get their hit count from the
@@ -13,8 +14,10 @@ API call (a missing category becomes a Commons search for the same words; a foun
 shows its file count). The other collections can't be checked from the workspace, so
 their links are search URLs in each site's own format.
 
-The output JSON feeds the image map page (a claude.ai artifact). Picks come back from the
-page's database as pasted links, one event at a time.
+The output JSON feeds the image map page; --html also writes the page itself from
+web/image-map/template.html. The page is published as a claude.ai artifact with a `db`
+capability, where Kalin's pasted links are saved (collection `finds`, one document per
+event). PLAN, Phase 2, "The image map", says how to publish it again or start a new one.
 """
 
 import argparse
@@ -28,6 +31,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_text import DATA, as_date, load_events  # noqa: E402
+ROOT = DATA.parent
 from media_lookup import _commons, nasa_search  # noqa: E402
 from media_review import short_label  # noqa: E402
 
@@ -112,9 +116,19 @@ def main():
     ap.add_argument("--years", nargs=2, type=int)
     ap.add_argument("--tier", type=int, default=6)
     ap.add_argument("--ids", nargs="*", default=[])
+    ap.add_argument("--html", help="also write the page here")
+    ap.add_argument("--title", default="Image map")
     a = ap.parse_args()
     data = build(a.years, a.tier, set(a.ids))
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    if a.html:
+        tpl = (ROOT / "web" / "image-map" / "template.html").read_text(encoding="utf-8")
+        blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")   # safe inside <script>
+        page = tpl.replace("__TITLE__", a.title.replace("&", "&amp;").replace("<", "&lt;")).replace("__DATA__", blob)
+        Path(a.html).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.html).write_text(page, encoding="utf-8")
+        print(f"wrote {a.html}")
     n = sum(len(e["links"]) for e in data["events"])
     print(f"wrote {a.out}: {len(data['events'])} events, {n} links")
 

@@ -10,7 +10,7 @@ Shared helpers for each event's `media` list (SCHEMA.md, "Media items").
 import json
 import re
 
-TYPES = {"image", "video", "audio"}
+TYPES = {"image", "video", "audio", "document"}  # document: a page to read (a transcript, a journal), linked
 SUBJECTS = {"people", "craft", "earth", "space", "place", "other"}
 LICENSE_RE = re.compile(
     r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|"
@@ -55,7 +55,10 @@ def validate_media(ev, where):
         has_url, has_wanted = bool(m.get("url")), bool(m.get("wanted"))
         if not has_url and not has_wanted:
             problems.append(f"{at}: needs a url, or a wanted description")
-        if has_url:
+        if has_url and m.get("type") == "document":
+            if not m.get("credit"):
+                problems.append(f"{at}: missing credit (who publishes the page)")
+        elif has_url:
             for field in ("credit", "license", "source_page"):  # width/height can wait when a host can't be reached
                 if not m.get(field):
                     problems.append(f"{at}: missing {field}")

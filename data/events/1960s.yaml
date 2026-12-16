@@ -2366,6 +2366,59 @@
       url: https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/
   verified: true
   notes: "Don't use the popular story of Komarov cursing Soviet leaders over the radio; no credible recording exists, and the antenna that would have carried it was in the stuck parachute (Zak)."
+  media:
+    - ref: commons:Владимир Комаров.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2.jpg
+      credit: Mil.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1041
+      height: 1428
+      caption: Vladimir Komarov.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Памятник дважды герою Советского Союза, летчику-космонавту СССР В.М. Комарову.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%B3%D0%B5%D1%80%D0%BE%D1%8E_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0%2C_%D0%BB%D0%B5%D1%82%D1%87%D0%B8%D0%BA%D1%83-%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D1%83_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%92.%D0%9C._%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D1%83.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%B3%D0%B5%D1%80%D0%BE%D1%8E_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0,_%D0%BB%D0%B5%D1%82%D1%87%D0%B8%D0%BA%D1%83-%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D1%83_%D0%A1%D0%A1%D0%A1%D0%A0_%D0%92.%D0%9C._%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D1%83.jpg
+      credit: Погорелов П. А.
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2736
+      height: 3648
+      caption: The monument to Komarov in Karabutak, Kazakhstan.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Первый Обелиск В.М. Комарову.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d1/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%9E%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_%D0%92.%D0%9C._%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D1%83.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%9E%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_%D0%92.%D0%9C._%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D1%83.jpg
+      credit: Игорь Лисецкий
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 414
+      height: 651
+      caption: The first obelisk at the place where Komarov died, near Orsk.
+      note: Kalin's pick from the image map. Small (414×651).
+      selected: true
+    - ref: commons:RIAN archive 888102 Soviet cosmonauts (1) (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f2/RIAN_archive_888102_Soviet_cosmonauts_%281%29_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_888102_Soviet_cosmonauts_(1)_(cropped).jpg
+      credit: "RIA Novosti archive, image #888102 / Alexander Mokletsov / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 205
+      height: 216
+      caption: Komarov, cropped from a group photo of the Soviet cosmonauts.
+      note: Kalin's pick from the image map. Tiny (205×216).
+      selected: true
 
 - id: 1967-10-05-cc-williams
   date: 1967-10-05
@@ -2442,6 +2495,127 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
   verified: true
   notes: "First launch from Pad 39A. Its heat shield survived a return at lunar speed, 25,000 mph."
+  media:
+    - ref: nasa:S67-50903
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S67-50903/S67-50903~orig.jpg
+      source_page: https://images.nasa.gov/details/S67-50903
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1387
+      height: 3000
+      caption: Apollo 4, the first Saturn V, lifts off on 9 November 1967.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as4-01-410
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as4-01-410/as4-01-410~orig.jpg
+      source_page: https://images.nasa.gov/details/as4-01-410
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4095
+      caption: Brazil, the Atlantic, West Africa and Antarctica, photographed by Apollo 4's automatic camera.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6761216
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6761216/6761216~orig.jpg
+      source_page: https://images.nasa.gov/details/6761216
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2055
+      height: 3000
+      caption: A tracking camera's view of the first Saturn V climbing away.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S67-50531
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S67-50531/S67-50531~orig.jpg
+      source_page: https://images.nasa.gov/details/S67-50531
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2343
+      height: 3000
+      caption: Apollo 4 on Pad 39A before dawn.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:6754387
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6754387/6754387~orig.jpg
+      source_page: https://images.nasa.gov/details/6754387
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2302
+      height: 3000
+      caption: The first Saturn V in the Vehicle Assembly Building.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:The Apollo 4 Mission 1967 NASA.webm
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/The_Apollo_4_Mission_1967_NASA.webm
+      source_page: https://commons.wikimedia.org/wiki/File:The_Apollo_4_Mission_1967_NASA.webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 643
+      height: 483
+      duration: 742
+      caption: NASA's film of the Apollo 4 mission.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo 4 separation of interstage ring.webm
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Apollo_4_separation_of_interstage_ring.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_4_separation_of_interstage_ring.webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1450
+      height: 1080
+      duration: 38
+      caption: "Onboard film: the interstage ring falls away from the Saturn V."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Separation of Rocket Stages During Apollo 4.webm
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/28/Separation_of_Rocket_Stages_During_Apollo_4.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Separation_of_Rocket_Stages_During_Apollo_4.webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1920
+      height: 1080
+      duration: 181
+      caption: "Onboard film: the Saturn V's stages separate."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:S67-49423.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/S67-49423.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:S67-49423.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3000
+      height: 3000
+      caption: Apollo 4's command module is lifted aboard USS Bennington after splashdown.
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1967-11-10-ats-3-whole-earth
   date: 1967-11-10
@@ -2642,6 +2816,173 @@
       url: https://www.nasa.gov/missions/apollo/about-apollo-7-the-first-crewed-apollo-space-mission/
   verified: true
   notes: "'She is riding like a dream,' Schirra reported. The decision to carry a TV camera was made just before the flight."
+  media:
+    - ref: nasa:as07-07-1825
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as07-07-1825/as07-07-1825~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-07-1825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5250
+      height: 5250
+      caption: Clouds seen from Apollo 7.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as07-04-1582
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as07-04-1582/as07-04-1582~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-04-1582
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4144
+      height: 4182
+      caption: Wally Schirra, Apollo 7's commander, in flight.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as07-04-1584
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as07-04-1584/as07-04-1584~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-04-1584
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4176
+      height: 4176
+      caption: Walt Cunningham in flight.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as07-04-1583
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as07-04-1583/as07-04-1583~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-04-1583
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4205
+      height: 4205
+      caption: Donn Eisele in flight.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S68-49539
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-49539/S68-49539~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-49539
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4009
+      height: 2607
+      caption: Navy frogmen attach a flotation collar to Apollo 7's capsule.
+      note: Kalin's pick from the image map. Team shot.
+      selected: true
+    - ref: nasa:S68-26668
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S68-26668/S68-26668~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-26668
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8351
+      height: 6630
+      caption: The Apollo 7 emblem.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S68-49301
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-49301/S68-49301~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-49301
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4068
+      height: 2682
+      caption: Mission Control on the first day of Apollo 7.
+      note: Kalin's pick from the image map. Team shot.
+      selected: true
+    - ref: nasa:as07-06-1718
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as07-06-1718/as07-06-1718~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-06-1718
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4102
+      height: 4146
+      caption: Sudan, where the White and Blue Nile meet, seen from Apollo 7.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as07-07-1877
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as07-07-1877/as07-07-1877~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-07-1877
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4126
+      height: 4126
+      caption: Hurricane Gladys in the Gulf of Mexico, seen from Apollo 7.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as07-03-1538
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as07-03-1538/as07-03-1538~orig.jpg
+      source_page: https://images.nasa.gov/details/as07-03-1538
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4078
+      height: 4152
+      caption: The spent Saturn IVB stage, photographed from Apollo 7 during rendezvous practice.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo 7 Manned Space Flight Film Report 1967.webm
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Apollo_7_Manned_Space_Flight_Film_Report_1967.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_7_Manned_Space_Flight_Film_Report_1967.webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 678
+      height: 442
+      duration: 793
+      caption: NASA's film report on Apollo 7.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:The Flight of Apollo 7 (1968).webm
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Flight_of_Apollo_7_%281968%29.webm
+      source_page: https://commons.wikimedia.org/wiki/File:The_Flight_of_Apollo_7_(1968).webm
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 720
+      height: 480
+      duration: 866
+      caption: The Flight of Apollo 7, NASA's 1968 film.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: doc:apollojournals.org/afj/ap07fj/index.html
+      type: document
+      subject: other
+      url: https://www.apollojournals.org/afj/ap07fj/index.html
+      credit: Apollo Flight Journal (ed. W. David Woods)
+      caption: "The Apollo 7 Flight Journal: the flight minute by minute, with what was said"
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1968-12-24-apollo-8-earthrise
   date: 1968-12-24
@@ -2815,6 +3156,96 @@
       wanted: Jim Lovell at the navigation station during the flight
       where: NASA Images, search "Lovell Apollo VIII" (NASA, public domain)
       selected: false
+    - ref: nasa:as08-13-2320
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/as08-13-2320/as08-13-2320~orig.jpg
+      source_page: https://images.nasa.gov/details/as08-13-2320
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4084
+      height: 4084
+      caption: The far side of the Moon from Apollo 8.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520~orig.mp4
+      source_page: https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520
+      credit: NASA
+      license: unknown
+      license_note: On NASA's site, but part of it is a CBS News special report, which CBS owns
+      width: 720
+      height: 486
+      duration: "1:33:55"
+      caption: "Compilation film: CBS's special report on Apollo 8, and the Apollo 12 crew leaving the White Room."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:NHQ201812110002
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201812110002/NHQ201812110002~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201812110002
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3045
+      height: 4212
+      caption: Jim Lovell with his Apollo 8 flight plan at the Smithsonian's 50th anniversary celebration, 2018.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:Earthrise - A Conversation with Apollo 8 Astronaut Bill Anders (Official NASA Video)
+      type: video
+      subject: people
+      url: https://images-assets.nasa.gov/video/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20(Official%20NASA%20Video)/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20(Official%20NASA%20Video)~orig.mp4
+      source_page: https://images.nasa.gov/details/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20%28Official%20NASA%20Video%29
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1080
+      duration: 0:06:14
+      caption: "Earthrise: Bill Anders talks about taking the photograph (NASA video)."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo 8's Christmas Eve 1968 Message.webm
+      type: video
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/21/Apollo_8%27s_Christmas_Eve_1968_Message.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_8%27s_Christmas_Eve_1968_Message.webm
+      credit: NASA Video
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 720
+      height: 480
+      duration: 121
+      caption: The crew's Christmas Eve broadcast from lunar orbit.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:Apollo8Launch.ogv
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/17/Apollo8Launch.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo8Launch.ogv
+      credit: Unknown author Unknown author
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 320
+      height: 240
+      duration: 230
+      caption: Apollo 8's launch.
+      note: Kalin's pick from the image map. Tiny (320×240).
+      selected: true
+    - ref: doc:apollojournals.org/afj/index.html
+      type: document
+      subject: other
+      url: https://www.apollojournals.org/afj/index.html
+      credit: Apollo Flight Journal (ed. W. David Woods)
+      caption: "The Apollo Flight Journal: every Apollo flight minute by minute, with what was said"
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1969-01-16-soyuz-4-5
   date: 1969-01-16
@@ -2953,6 +3384,172 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html
   verified: true
   notes: "Michael Collins orbited alone in Columbia. They left a patch honoring the Apollo 1 crew. Aldrin called the view 'magnificent desolation.'"
+  media:
+    - ref: nasa:S69-34875
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S69-34875/S69-34875~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-34875
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5744
+      height: 5744
+      caption: The Apollo 11 emblem.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/48275159806
+      type: image
+      subject: craft
+      url: https://www.flickr.com/photos/projectapolloarchive/48275159806/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48275159806/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Final checkout of Apollo 11's lunar module, April 1969 (NASA 69-HC-361).
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: nasa:S69-32370
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S69-32370/S69-32370~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-32370
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3680
+      height: 4702
+      caption: Apollo 11's command and service modules being moved for mating, April 1969.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/48259915532
+      type: image
+      subject: people
+      url: https://www.flickr.com/photos/projectapolloarchive/48259915532/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48259915532/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Armstrong and Aldrin practice moving on the lunar surface in Houston, April 1969 (NASA 69-HC-409).
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: flickr:projectapolloarchive/48274971197
+      type: image
+      subject: craft
+      url: https://www.flickr.com/photos/projectapolloarchive/48274971197/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48274971197/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 11's command and service module readied for the trip to the Vehicle Assembly Building, April 1969.
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: flickr:projectapolloarchive/48230363166
+      type: image
+      subject: craft
+      url: https://www.flickr.com/photos/projectapolloarchive/48230363166/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48230363166/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 11's Saturn V during rollout, 20 May 1969 (NASA 69-H-825).
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: flickr:projectapolloarchive/48257592861
+      type: image
+      subject: craft
+      url: https://www.flickr.com/photos/projectapolloarchive/48257592861/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48257592861/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 11's Saturn V during rollout, 20 May 1969 (NASA 69-HC-617).
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: flickr:projectapolloarchive/48274635452
+      type: image
+      subject: craft
+      url: https://www.flickr.com/photos/projectapolloarchive/48274635452/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48274635452/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 11 rolls out to Pad 39A at a mile an hour, 20 May 1969.
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: nasa:as11-36-5337
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as11-36-5337/as11-36-5337~orig.jpg
+      source_page: https://images.nasa.gov/details/as11-36-5337
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4240
+      height: 4240
+      caption: Earth from Apollo 11, about 56,000 miles out.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as11-40-5873
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as11-40-5873/as11-40-5873~orig.jpg
+      source_page: https://images.nasa.gov/details/as11-40-5873
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3928
+      height: 3944
+      caption: Buzz Aldrin on the Moon, photographed by Neil Armstrong.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/48334860037
+      type: image
+      subject: people
+      url: https://www.flickr.com/photos/projectapolloarchive/48334860037/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/48334860037/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Armstrong and Aldrin on the surface just after President Nixon's phone call, a frame from the lander's 16 mm camera.
+      note: Kalin's pick from the image map. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: commons:A New Look at the Apollo 11 Landing Site xUcYQ7slmRw.webm
+      type: video
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b2/A_New_Look_at_the_Apollo_11_Landing_Site_xUcYQ7slmRw.webm
+      source_page: https://commons.wikimedia.org/wiki/File:A_New_Look_at_the_Apollo_11_Landing_Site_xUcYQ7slmRw.webm
+      credit: NASA Goddard
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1280
+      height: 720
+      duration: 72
+      caption: A New Look at the Apollo 11 Landing Site (NASA, from Lunar Reconnaissance Orbiter data).
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: commons:AP11 FINAL APPROACH.ogv
+      type: video
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/1/19/AP11_FINAL_APPROACH.ogv
+      source_page: https://commons.wikimedia.org/wiki/File:AP11_FINAL_APPROACH.ogv
+      credit: René and Jonathan Cantin / Apollo Lunar Surface Journal
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 320
+      height: 240
+      duration: 270
+      caption: The 16 mm film of Apollo 11's final approach and landing.
+      note: Kalin's pick from the image map. Tiny (320×240).
+      selected: true
+    - ref: doc:apollojournals.org/alsj/main.html
+      type: document
+      subject: other
+      url: https://apollojournals.org/alsj/main.html
+      credit: Apollo Lunar Surface Journal (founded by Eric M. Jones)
+      caption: "The Apollo Lunar Surface Journal: every moonwalk minute by minute, with what was said"
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1969-11-19-apollo-12
   date: 1969-11-19
@@ -2979,6 +3576,167 @@
       url: https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/
   verified: true
   notes: "'I think we need to do a little more all-weather testing,' Conrad radioed. They brought Surveyor parts home for study."
+  media:
+    - ref: nasa:as12-46-6728
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as12-46-6728/as12-46-6728~orig.jpg
+      source_page: https://images.nasa.gov/details/as12-46-6728
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 10590
+      height: 10590
+      caption: Alan Bean climbs down the lunar module's ladder.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S69-52336
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S69-52336/S69-52336~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-52336
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3598
+      height: 3667
+      caption: The Apollo 12 emblem.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S69-38992
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-38992/S69-38992~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-38992
+      credit: NASA/1996-98 AccuSoft Inc., All right
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4534
+      height: 5638
+      caption: "The Apollo 12 crew: Pete Conrad, Dick Gordon and Alan Bean."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:NHQ_2019_1114_Apollo 12 - The Pinpoint Mission
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/NHQ_2019_1114_Apollo%2012%20-%20The%20Pinpoint%20Mission/NHQ_2019_1114_Apollo%2012%20-%20The%20Pinpoint%20Mission~orig.mp4
+      source_page: https://images.nasa.gov/details/NHQ_2019_1114_Apollo%2012%20-%20The%20Pinpoint%20Mission
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1080
+      duration: 0:03:05
+      caption: "Apollo 12: The Pinpoint Mission (NASA video)."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520~orig.mp4
+      source_page: https://images.nasa.gov/details/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520
+      credit: NASA
+      license: unknown
+      license_note: On NASA's site, but part of it is a CBS News special report, which CBS owns
+      width: 720
+      height: 486
+      duration: "1:33:55"
+      caption: "Compilation film: CBS's special report on Apollo 8, and the Apollo 12 crew leaving the White Room."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as12-46-6825
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/as12-46-6825/as12-46-6825~orig.jpg
+      source_page: https://images.nasa.gov/details/as12-46-6825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4036
+      height: 3954
+      caption: A lunar rock, small crater and mound, photographed on the first moonwalk.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as12-46-6726
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as12-46-6726/as12-46-6726~orig.jpg
+      source_page: https://images.nasa.gov/details/as12-46-6726
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3892
+      height: 3874
+      caption: Alan Bean starts down the ladder.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/21688694292
+      type: image
+      subject: space
+      url: https://www.flickr.com/photos/projectapolloarchive/21688694292/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21688694292/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 12 first moonwalk (AS12-46-6736).
+      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: flickr:projectapolloarchive/21513305939
+      type: image
+      subject: space
+      url: https://www.flickr.com/photos/projectapolloarchive/21513305939/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21513305939/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 12 first moonwalk (AS12-46-6737).
+      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: nasa:AS12-47-6876
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/AS12-47-6876/AS12-47-6876~orig.jpg
+      source_page: https://images.nasa.gov/details/AS12-47-6876
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5295
+      height: 5295
+      caption: The crater Copernicus, looking northeast from Apollo 12.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as12-47-6897
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as12-47-6897/as12-47-6897~orig.jpg
+      source_page: https://images.nasa.gov/details/as12-47-6897
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Pete Conrad beside the flag.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/21469415470
+      type: image
+      subject: space
+      url: https://www.flickr.com/photos/projectapolloarchive/21469415470/
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21469415470/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      caption: Apollo 12 second moonwalk (AS12-48-7071).
+      note: Kalin's pick from the image map. Check what it shows before captioning it more closely. Not shown on the pages until flickr.com is allowed, so the build can find the file.
+      selected: true
+    - ref: doc:apollojournals.org/alsj/main.html
+      type: document
+      subject: other
+      url: https://apollojournals.org/alsj/main.html
+      credit: Apollo Lunar Surface Journal (founded by Eric M. Jones)
+      caption: "The Apollo Lunar Surface Journal: every moonwalk minute by minute, with what was said"
+      note: Kalin's pick from the image map.
+      selected: true
 
 - id: 1969-12-23-juan-the-monkey
   date: 1969-12-23

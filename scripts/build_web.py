@@ -152,6 +152,13 @@ class Site:
 
     def media_view(self, ev, item, depth):
         """What a template needs to show one media item, or None if it's left out."""
+        if item.get("type") == "document":
+            # A page to read (a transcript, a mission journal): always a link, since linking
+            # to a page needs no license (Kalin, 2026-12-16).
+            host = urlparse(item["url"]).netloc.removeprefix("www.")
+            return {"kind": "document", "href": item["url"], "host": host,
+                    "caption": smart_quotes(item.get("caption") or host), "credit": item.get("credit") or "",
+                    "hero": False}
         lic = item.get("license")
         cleared = lic not in NOT_CLEARED
         count = depth == 1          # event_view runs at three depths; count each item once
@@ -317,6 +324,7 @@ class Site:
             "hero": hero,
             "gallery": [m for m in media if m["kind"] == "image" and m is not hero],
             "films": [m for m in media if m["kind"] in ("video", "embed", "link")],
+            "docs": [m for m in media if m["kind"] == "document"],
             "prologue": ev.get("prologue", False),
         }
 

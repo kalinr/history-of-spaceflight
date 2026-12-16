@@ -35,8 +35,19 @@ Kalin keeps adding links in the image map (its `finds` collection). To bring the
 2. `python3 scripts/finds_to_spec.py finds.json > spec.yaml`. It looks everything up, skips search pages and links already recorded, and drafts captions from the sources' titles. Rewrite the captions in our own words, check subjects and what each picture really shows, and where a link fills an existing `wanted:` item, fill that item instead of adding a new one.
 3. `python3 scripts/media_add.py spec.yaml --append`, then `build_text.py`, `fetch_media.py` and `build_web.py`. Commit the data and `outputs/web/`, push, and update the last sync time here.
 
-**Last sync:** finds updated up to 2026-12-16 04:09 UTC *(41 events with picked media)*.
-**Not reachable from the workspace yet:** archive.org and www.loc.gov (Kalin can allow them in claude.ai's Settings → Capabilities, as he did for the other hosts). Until then, Internet Archive items go in without a size and Library of Congress items without a title or rights check.
+**Last sync:** finds updated up to 2026-12-16 05:35 UTC: every link in the 1950s–60s map is recorded (47 events with picked media). A copy of everything Kalin pasted is in `data/image-map-finds.json`.
+**Not reachable from the workspace yet:** archive.org, www.loc.gov, flickr.com (with live.staticflickr.com for its files) and apollojournals.org. Kalin can allow them in claude.ai's Settings → Capabilities, as he did for the other hosts. Until then, Internet Archive items go in without a size, Library of Congress items without a title or rights check, and Flickr photos (the Project Apollo Archive's) are recorded but left off the pages, because the build can't find their files.
+
+### The image map: where it lives, and the next era
+
+- **The page** is a claude.ai artifact in Kalin's account: https://claude.ai/artifact/JyotLsT7aPbhxkGbLmh1pF (slug `9199e702-774c-471b-a2a4-c4e57c249d94`). It and the links saved in it stay there whatever happens to a chat; any chat can open it, read its `finds` collection and republish it with the artifact tools.
+- **Everything needed to rebuild it is in the repo:** the collections and each event's searches in `data/media-sources.yaml`, the page in `web/image-map/template.html`, the builder `scripts/image_map.py`, the last built page in `outputs/image-map/index.html`, and the pasted links in `data/image-map-finds.json`.
+- **To start the next era** (Kalin, in a new chat): *"Pull kalinr/history-of-spaceflight and read CLAUDE.md and PLAN. Build the image map for the 1970s and 80s (PLAN, Phase 2, 'The image map')."* Claude then:
+  1. Adds an `events:` entry to `data/media-sources.yaml` for each tier 6 event in those years, with the searches that fit (and any new collections, such as ESA's or JAXA's, under `sources:`).
+  2. Runs `python3 scripts/image_map.py build/image-map/data.json --years 1970 1989 --html outputs/image-map/index.html --title "Image map: 1970s and 80s"`, which checks the NASA searches and Commons categories.
+  3. Republishes the same artifact with `publish_files` (`as: index.html`, `mode: patch`, `base_version` from `get_artifact`). Its database and `db` capability carry over, so links already saved stay saved. If the artifact is ever gone, publish the page as a new artifact and declare `{"db": {"rules": [{"path": "", "read": "admin", "write": "owner"}]}}` with `declare_capabilities`, then record the new link here.
+  4. Commits the YAML and `outputs/image-map/`, and tells Kalin the map is ready. Links he pastes come in through "Syncing from the image map" above.
+- **Pages to read** (mission journals, transcripts, reports) pasted into the map become `type: document` items, which the web pages list under "Read more" as links. Linking needs no license, so they're never left out (*Kalin, 2026-12-16*).
 - [ ] **Phase 3: Web experience.** One page per event plus timeline navigation, served as plain static pages at www.kalinflash.com/spaceflight/
   - [x] Hosting decided: a static folder uploaded by FTP, next to WordPress *(Kalin, 2026-12-14; see "Test run" below)*
   - [x] Test run built: `fetch_media.py` + `build_web.py`, 26 events, private preview (https://claude.ai/artifact/Tm9o9aFkXj8bsyFqr4rJky, private to Kalin; slug d8b7c065-c495-47ec-bef1-522ad781a0d2) *(2026-12-14)*

@@ -221,3 +221,13 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-15: Build every event, pictures or not
 
 > I updated some stuff in another chat, so do a pull. it's all images. can you update the timeline and web output so that all events get created even if they don't yet have images?
+
+## 2026-12-16: Closing the image map chat
+
+> Okay you said this chat is long so let's close it out, but first, i added more photos to finish out this sheet.
+>
+> Now, all of these sites that you sent me to for each event, can you record all of those into the repo if they aren't already there? It appears this image map thing is only in this chat. is that true? I'd like to be able to bring it back in another chat. ideally have it live in the repo so I could bring it back months from now if I needed.
+>
+> What do I do to start the next section of image searching in the next chat?
+>
+> some of the transcript .html pages I added. in those cases, can we have those as links? Maybe we need to start a documents link handling. should I do that in another chat?

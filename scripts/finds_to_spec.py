@@ -16,8 +16,10 @@ source's own title and a guessed subject, with the source's description as a com
 above it, so Claude only has to rewrite the captions in our own words and check the
 subjects before applying it. Everything is marked as Kalin's pick (selected: true).
 
-Links to sites that aren't NASA, Commons, the Internet Archive or the Library of Congress
-become `web:` items with `license: unknown` (see SCHEMA.md).
+Links to pages to read (mission journals, transcripts, reports: `.html` pages and known
+document sites) become `type: document` items, which the web pages show as links. Flickr
+photo pages become `flickr:` items (Flickr's oEmbed gives the file when flickr.com can be
+reached). Links to other sites become `web:` items with `license: unknown` (see SCHEMA.md).
 """
 
 import argparse
@@ -63,7 +65,57 @@ def classify(u):
     m = re.match(r"https://www\.loc\.gov/(?:item|pictures/item)/([\w-]+)", u)
     if m:
         return "loc", m.group(1)
+    m = re.match(r"https://(?:www\.)?flickr\.com/photos/([^/]+)/(\d+)", u)
+    if m:
+        return "flickr", f"https://www.flickr.com/photos/{m.group(1)}/{m.group(2)}/"
+    if DOC_HOSTS.search(u) or re.search(r"\.(s?html?|php|aspx?|pdf)(?:[?#].*)?$", u, re.I):
+        return "document", u
     return "web", u
+
+
+# Pages to read rather than pictures: mission journals, transcripts, reports.
+DOC_HOSTS = re.compile(r"https?://(?:www\.)?(apollojournals\.org|history\.nasa\.gov|hq\.nasa\.gov/office/pao/History|"
+                       r"jfklibrary\.org|govinfo\.gov|babel\.hathitrust\.org)/", re.I)
+DOC_NAMES = {"apollojournals.org/afj": "Apollo Flight Journal (ed. W. David Woods)",
+             "apollojournals.org/alsj": "Apollo Lunar Surface Journal (founded by Eric M. Jones)"}
+
+
+def document_item(url):
+    host = urllib.parse.urlparse(url).netloc.removeprefix("www.")
+    credit = next((v for k, v in DOC_NAMES.items() if k in url), host)
+    title = ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            m = re.search(rb"<title[^>]*>(.*?)</title>", r.read(200000), re.I | re.S)
+            title = re.sub(r"\s+", " ", m.group(1).decode("utf-8", "replace")).strip() if m else ""
+    except Exception:
+        pass
+    ref = "doc:" + re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
+    return {"ref": ref, "type": "document", "url": url, "credit": credit,
+            "_title": title or credit, "_description": "" if title else "(page not reachable; title is a guess)"}
+
+
+def flickr_item(page):
+    """A Flickr photo page. Flickr's oEmbed gives the file and its title when the host can be
+    reached; otherwise the page is recorded and the web build leaves it out until it can."""
+    user, pid = re.search(r"/photos/([^/]+)/(\d+)", page).groups()
+    paa = user == "projectapolloarchive"
+    base = {"ref": f"flickr:{user}/{pid}", "type": "image", "url": page, "source_page": page,
+            "credit": "NASA (scan: Project Apollo Archive)" if paa else f"{user} (Flickr)",
+            "license": "public-domain" if paa else "unknown",
+            "license_note": ("NASA photo; the Project Apollo Archive marks its scans public domain" if paa
+                             else "Flickr photo; check its license on the page"),
+            "_title": "", "_description": ""}
+    try:
+        d = get_json("https://www.flickr.com/services/oembed/?format=json&url=" + urllib.parse.quote(page, safe=""))
+        if d.get("url"):
+            base.update(url=d["url"], width=int(d.get("width") or 0) or None, height=int(d.get("height") or 0) or None)
+            base["note_size"] = "size is Flickr's large copy"
+        base["_title"] = d.get("title", "")
+    except Exception as e:
+        base["_description"] = f"(not looked up: {str(e)[:60]}; the build leaves it out until the file URL is known)"
+    return base
 
 
 def get_json(url):
@@ -174,7 +226,10 @@ def main():
                 print(f"# {ev_id}: skipped {u[:80]} ({val})", file=sys.stderr)
                 continue
             ref = {"nasa": f"nasa:{val}", "commons": f"commons:{val}", "archive": f"archive:{val}",
-                   "loc": f"loc:{val}"}.get(kind)
+                   "loc": f"loc:{val}",
+                   "flickr": "flickr:" + "/".join(re.search(r"/photos/([^/]+)/(\d+)", val).groups()) if kind == "flickr" else None,
+                   "document": "doc:" + re.sub(r"^https?://(www\.)?", "", val).rstrip("/") if kind == "document" else None,
+                   }.get(kind)
             if (ref and ref in existing[ev_id]) or u.strip() in existing[ev_id] or (ref or u) in seen:
                 continue
             seen.add(ref or u)
@@ -196,6 +251,11 @@ def main():
                 e = archive_item(val)
             elif kind == "loc":
                 e = loc_item(val)
+            elif kind == "flickr":
+                e = flickr_item(val)
+                e.pop("note_size", None)
+            elif kind == "document":
+                e = document_item(val)
             else:
                 e = web_item(u)
             if e.get("_error"):
@@ -204,10 +264,17 @@ def main():
             cache[e["ref"]] = e
             text = f"{e.get('_title', '')} {e.get('_description', '')}"
             subject = "other" if e.get("type") != "image" else ("people" if PEOPLE_WORDS.search(text) else "craft")
+            if e.get("type") == "document":
+                rows.append({"ref": e["ref"], "type": "document", "subject": "other", "url": e["url"],
+                             "credit": e["credit"], "caption": e["_title"], "selected": True,
+                             "note": "Kalin's pick from the image map.",
+                             "_comment": f"document | {e['_title']} {e.get('_description', '')}"})
+                cache[e["ref"]] = e
+                continue
             row = {"ref": e["ref"], "subject": subject, "caption": draft_caption(e),
                    "note": "Kalin's pick from the image map.", "selected": True,
-                   "_comment": f"{e.get('type')} {e.get('width')}x{e.get('height')} {e.get('license')} | "
-                               f"{e.get('_title', '')[:80]} | {re.sub(chr(10), ' ', e.get('_description', ''))[:300]}"}
+                   "_comment": re.sub(r"\s+", " ", f"{e.get('type')} {e.get('width')}x{e.get('height')} {e.get('license')} | "
+                                      f"{e.get('_title', '')[:80]} | {e.get('_description', '')[:300]}")}
             if not e["ref"].startswith(("nasa:", "commons:")):  # media_add can't look these up: carry every field
                 row.update({k: v for k, v in e.items() if not k.startswith("_") and k not in row})
             rows.append(row)

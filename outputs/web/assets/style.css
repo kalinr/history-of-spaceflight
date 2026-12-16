@@ -191,7 +191,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .quote footer { font: 15px/1.4 var(--sans); color: var(--muted); margin-top: 10px; }
 
 .moments { margin-top: 40px; }
-.moments h2, .gallery-band h2, .films h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
+.moments h2, .gallery-band h2, .films h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
 .moments ul { list-style: none; margin: 0; padding: 0; }
 .moments li { position: relative; padding: 0 0 0 30px; margin: 0 0 18px; max-width: 64ch; }
 .moments li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--limb); }
@@ -230,6 +230,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .film-link { display: inline-block; font: 500 17px/1 var(--sans); padding: 14px 18px; border: 2px solid var(--link); border-radius: 3px; text-decoration: none; }
 .film-link:hover { border-color: var(--flame); }
 
+.docs { padding-top: 32px; }
+.docs ul { list-style: none; margin: 0; padding: 0; }
+.docs li { margin: 0 0 10px; font-size: 17px; }
+.docs .credit { display: block; font-size: 14px; }
 .sources { padding-top: 24px; font-size: 15px; }
 .sources ol { margin: 0; padding-left: 1.4em; }
 .sources li { margin-bottom: 6px; }

@@ -111,6 +111,17 @@
   </section>
   {% endif %}
 
+  {% if ev.docs %}
+  <section class="wrap docs" aria-labelledby="docs-h">
+    <h2 id="docs-h">Read more</h2>
+    <ul>
+      {% for d in ev.docs %}
+      <li><a href="{{ d.href }}">{{ d.caption }}</a>{% if d.credit %} <span class="credit">{{ d.credit }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <section class="wrap sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
     <ol>

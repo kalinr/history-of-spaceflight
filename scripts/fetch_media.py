@@ -271,6 +271,8 @@ def main():
             not_fetched.append((ev["id"], item["ref"], "a web page, not a file: linked instead"))
             manifest.pop(key, None)
             continue
+        if item.get("type") == "document":
+            continue   # pages to read are linked, never downloaded
         if item.get("type") == "video" and video_embed(item) and not args.originals:
             # Videos play from their own host on the web pages (Kalin, 2026-12-15).
             manifest.pop(key, None)
