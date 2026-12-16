@@ -181,6 +181,13 @@
     - title: CBS Sacramento / AP, SpaceX test rocket's secret payload, wheel of cheese (2010)
       url: https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Falcon 9 launch from Cape Canaveral on 8 December 2010, and the Dragon capsule bobbing in the Pacific after splashdown. NASA's library only has a mock-up of the capsule shown to reporters in 2011. SpaceX's photos on Commons are mostly CC0
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_COTS_Demo_Flight_1"
+      selected: false
 
 - id: 2011-07-21-last-shuttle-flight
   date: 2011-07-21
@@ -215,6 +222,80 @@
     Corrects the 2018 wording ("134th"): STS-135 was the 135th and final shuttle mission. "The
     only way ... was a Russian Soyuz" holds for crews; cargo also flew on Russian, European,
     Japanese and (from 2012) commercial ships.
+  media:
+    - ref: nasa:sts135-s-251
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts135-s-251/sts135-s-251~orig.jpg
+      source_page: https://images.nasa.gov/details/sts135-s-251
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2000
+      caption: Atlantis lands at Kennedy Space Center before dawn on 21 July 2011, lit by the runway's xenon lights, the last landing of the shuttle program.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:201107210003HQ
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/201107210003HQ/201107210003HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201107210003HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5469
+      height: 3645
+      caption: Paint on the runway marks where Atlantis's main wheels stopped rolling on 21 July 2011, the spot where 30 years of shuttle flights ended.
+      picked_by: claude
+      selected: true
+    - ref: nasa:201107210050HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201107210050HQ/201107210050HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201107210050HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5777
+      height: 3851
+      caption: Ground crews at work around Atlantis on the runway after sunrise, 21 July 2011.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:201107080061HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201107080061HQ/201107080061HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201107080061HQ
+      credit: NASA/Jerry Ross
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3347
+      height: 2227
+      caption: Crowds along the road, seen through the windshield of the Astrovan as it carries the last shuttle crew to the launch pad, 8 July 2011.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:sts135-crew
+      type: image
+      subject: people
+      wanted: Chris Ferguson, Doug Hurley, Sandra Magnus and Rex Walheim, the last shuttle crew, beside Atlantis on the runway after landing
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-135%20crew"
+      selected: false
+    - ref: wanted:sts135-flag
+      type: image
+      subject: other
+      wanted: The small US flag from the first shuttle flight, left on the station's hatch by the STS-135 crew, and Doug Hurley collecting it in 2020
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-135%20flag"
+      selected: false
+    - ref: wanted:sts135-spectators
+      type: image
+      subject: people
+      wanted: The crowds on the Space Coast's beaches and causeways watching the last launch on 8 July 2011, and the workers who lined the runway to greet Atlantis
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-135%20spectators"
+      selected: false
 
 - id: 2012-05-25-dragon-reaches-iss
   date: 2012-05-25
@@ -242,6 +323,72 @@
       url: https://www.planetary.org/articles/dragon-makes-history-berths
   verified: true
   notes: "Launched 22 May 2012; captured 9:56 a.m. EDT and berthed 12:02 p.m. on 25 May."
+  media:
+    - ref: nasa:iss031e070943
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss031e070943/iss031e070943~orig.jpg
+      source_page: https://images.nasa.gov/details/iss031e070943
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo taken from the station; the description names SpaceX only as Dragon's maker
+      width: 4256
+      height: 2832
+      caption: Dragon approaches the space station above the Namib Desert on Namibia's Atlantic coast, 25 May 2012.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss031e071143
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss031e071143/iss031e071143~orig.jpg
+      source_page: https://images.nasa.gov/details/iss031e071143
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo taken from the station; the description names SpaceX only as Dragon's maker
+      width: 4288
+      height: 2848
+      caption: Dragon holds below the station, waiting to be caught by the robotic arm, 25 May 2012.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss031e071522
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss031e071522/iss031e071522~orig.jpg
+      source_page: https://images.nasa.gov/details/iss031e071522
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo taken from the station; the description names SpaceX only as Dragon's maker
+      width: 4288
+      height: 2848
+      caption: Seen through the cupola's windows, Dragon almost disappears against the clouds as it approaches, 25 May 2012.
+      picked_by: claude
+      selected: true
+    - ref: nasa:2012-2946
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/2012-2946/2012-2946~orig.jpg
+      source_page: https://images.nasa.gov/details/2012-2946
+      credit: NASA/Rick Wetherington, Tim Powers, Tim Terry
+      license: public-domain
+      license_note: NASA photo from a Kennedy tracking camera; its metadata asserts no copyright and names SpaceX only as the rocket's maker
+      width: 1996
+      height: 3000
+      caption: A Falcon 9 lifts Dragon off from Cape Canaveral before dawn on 22 May 2012.
+      picked_by: claude
+      selected: true
+    - ref: wanted:pettit-kuipers
+      type: image
+      subject: people
+      wanted: Don Pettit and André Kuipers at the robotic arm controls as they caught Dragon, and opening its hatch the next day
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pettit%20Kuipers%20Dragon"
+      selected: false
+    - ref: wanted:dragon-controllers
+      type: image
+      subject: people
+      wanted: The controllers in Houston and at SpaceX in Hawthorne at the moment of capture
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=SpaceX%20Dragon%20capture%202012"
+      selected: false
 
 - id: 2012-06-16-liu-yang
   date: 2012-06-16
@@ -306,6 +453,68 @@
     The "ancient lake" finding (announced 2013, from the Yellowknife Bay mudstone) needs its
     own NASA source before publishing; candidate: JPL release "NASA rover finds conditions
     once suited for ancient life on Mars" (12 Mar 2013). Still driving in 2026.
+  media:
+    - ref: nasa:PIA19808
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA19808/PIA19808~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA19808
+      credit: NASA/JPL-Caltech/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4841
+      height: 2949
+      caption: Curiosity's low-angle self-portrait at the "Buckskin" drilling site on Mount Sharp, August 2015, stitched from frames taken by the camera on its arm.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA15978
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA15978/PIA15978~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA15978
+      credit: NASA/JPL-Caltech/Univ. of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 911
+      height: 601
+      caption: NASA's Mars Reconnaissance Orbiter catches Curiosity hanging under its parachute (in the box) on the way down, 5 August 2012 (6 August UTC).
+      note: "Small (911 px): HiRISE's own release; the descent was only a few pixels across"
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA14839
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA14839/PIA14839~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA14839
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2500
+      height: 1406
+      caption: An artist's view of the sky crane lowering Curiosity on its cables (2011).
+      note: Artist's concept
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA16010
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA16010/PIA16010~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA16010
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1024
+      caption: One of the first pictures from Curiosity's navigation cameras, with the shadow of its newly raised mast on the floor of Gale Crater, August 2012.
+      picked_by: claude
+      selected: true
+    - ref: wanted:msl-edl-team
+      type: image
+      subject: people
+      wanted: The entry, descent and landing team in JPL's control room erupting at touchdown, Adam Steltzner and Al Chen among them
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Mars%20Science%20Laboratory%20landing%20JPL"
+      selected: false
 
 - id: 2012-08-25-voyager-1-interstellar
   date: 2012-08-25
@@ -337,6 +546,68 @@
       url: https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/
   verified: true
   date_note: "Crossing dated 25 Aug 2012; announced 12 Sept 2013 after the plasma data came in."
+  media:
+    - ref: nasa:PIA17462
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17462/PIA17462~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17462
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8192
+      height: 4610
+      caption: An artist's view of Voyager 1 entering interstellar space, the thin plasma between the stars (2013).
+      note: Artist's concept
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17045
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA17045/PIA17045~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17045
+      credit: NASA/JPL-Caltech/University of Iowa
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      caption: The sound of interstellar space. Voyager 1's plasma wave instrument picked up the dense plasma around it vibrating in late 2012 and again in spring 2013, the evidence that it had crossed over.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17046
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA17046/PIA17046~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17046
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5432
+      height: 3025
+      caption: Where Voyager 1 had got to by 2013, on a scale that grows tenfold at each step. It is past the heliosphere's edge but still far inside the Oort Cloud of comets.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17048
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17048/PIA17048~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17048
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      caption: An artist's view of the twins in 2013, one Voyager outside the Sun's bubble and the other still inside it.
+      note: Artist's concept
+      picked_by: claude
+      selected: true
+    - ref: wanted:voyager1-announcement
+      type: image
+      subject: people
+      wanted: Ed Stone and Don Gurnett at the announcement on 12 September 2013, with a copy of the Golden Record
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%20in%20Interstellar%20Space"
+      selected: false
 
 - id: 2012-12-12-north-korea-satellite
   date: 2012-12-12
@@ -360,6 +631,13 @@
       url: https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683
   verified: true
   notes: "Added 2026-12-12. Whether the satellite ever worked was never established. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Unha-3 on its pad at Sohae, shown to foreign reporters in April 2012, and the celebrations in Pyongyang. KCNA and news agency photos need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Kwangmyongsong-3_Unit_2"
+      selected: false
 
 - id: 2013-05-12-hadfield-space-oddity
   date: 2013-05-12
@@ -389,6 +667,66 @@
     Viewed more than 75 million times (speaker biography; find a neutral count). Posted 12 May
     2013, the day before he left the station. "Most public astronaut" paraphrases the
     Guardian's framing; soften if challenged.
+  media:
+    - ref: nasa:201305140010HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/201305140010HQ/201305140010HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201305140010HQ
+      credit: NASA/Carla Cioffi
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 4328
+      height: 3123
+      caption: The Soyuz TMA-07M capsule bringing Chris Hadfield home kicks up dust as it lands in Kazakhstan on 14 May 2013, local time, two days after his "Space Oddity" video went online.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:201305140001HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/201305140001HQ/201305140001HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201305140001HQ
+      credit: NASA/Carla Cioffi
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3794
+      height: 2850
+      caption: The capsule under its main parachute above the steppe, 14 May 2013.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss035e013954
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss035e013954/iss035e013954~orig.jpg
+      source_page: https://images.nasa.gov/details/iss035e013954
+      credit: NASA/Chris Hadfield
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: The station's cupola, its seven-windowed lookout on Earth, photographed by Hadfield himself from a window of the Russian segment during Expedition 35, April 2013.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss035e012534
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/iss035e012534/iss035e012534~orig.jpg
+      source_page: https://images.nasa.gov/details/iss035e012534
+      credit: NASA/Chris Hadfield
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4256
+      height: 2832
+      caption: Earth at night from the space station, 27 March 2013, during Hadfield's time as commander.
+      picked_by: claude
+      selected: true
+    - ref: wanted:hadfield-guitar
+      type: image
+      subject: people
+      wanted: Hadfield with his guitar, a still from the "Space Oddity" video or one of NASA's photos of him playing in the cupola
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Hadfield%20guitar"
+      selected: false
 
 - id: 2013-07-19-day-the-earth-smiled
   date: 2013-07-19
@@ -420,6 +758,59 @@
     The 2018 review asked for this as a headline; it echoes the Pale Blue Dot (1990). Earth
     frames taken 21:27–21:42 UTC. NASA's MESSENGER photographed Earth from Mercury the same
     day (source needed).
+  media:
+    - ref: nasa:PIA17172
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17172/PIA17172~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17172
+      credit: NASA/JPL-Caltech/SSI
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 9000
+      height: 3500
+      caption: Cassini's mosaic of Saturn backlit by the Sun, with its rings, seven of its moons and, in the background, Earth as a single pale dot. Taken on 19 July 2013 and released that November.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17171
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17171/PIA17171~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17171
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 838
+      height: 958
+      caption: The first frame released, three days later. Earth and the Moon are specks of light beneath Saturn's rings, 19 July 2013.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17170
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA17170/PIA17170~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17170
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 941
+      height: 826
+      caption: Earth and the Moon from about 1.44 billion kilometers away, magnified. The brighter dot is Earth, 19 July 2013.
+      picked_by: claude
+      selected: true
+    - ref: wanted:wave-at-saturn
+      type: image
+      subject: people
+      wanted: People waving at Saturn on 19 July 2013, at JPL and around the world, such as the students at the US Space & Rocket Center in Huntsville in NASA's photos 1300581 and 1300583. Photos sent in by the public keep their owners' rights
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=1300583"
+      selected: false
+    - ref: wanted:porco
+      type: image
+      subject: people
+      wanted: Carolyn Porco, the imaging team leader who asked the world to step outside and smile
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Carolyn%20Porco"
+      selected: false
 
 - id: 2013-12-14-change-3-yutu
   date: 2013-12-14
@@ -458,6 +849,27 @@
   notes: >-
     Aimed for Sinus Iridum (the Bay of Rainbows), landed just east of it in Mare Imbrium.
     Yutu survived the night and kept working in a limited way.
+  media:
+    - ref: nasa:02_m1147290066lr_m130C5A1B
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/02_m1147290066lr_m130C5A1B/02_m1147290066lr_m130C5A1B~orig.jpg
+      source_page: https://images.nasa.gov/details/02_m1147290066lr_m130C5A1B
+      credit: NASA/GSFC/Arizona State University
+      license: public-domain
+      license_note: LRO camera (LROC) image in NASA's library with no restrictions listed; credit line as the description gives it
+      width: 1100
+      height: 1100
+      caption: Chang'e 3's lander in the Sea of Rains (left) and Chang'e 4's on the far side (right), seen from NASA's Lunar Reconnaissance Orbiter. The large arrows mark the landers and the small ones their rovers (released 2019).
+      note: A small comparison picture, a starter until the Commons pass finds pictures from the surface
+      picked_by: claude
+      selected: true
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Yutu on the surface seen from the lander, and the lander seen from Yutu (CNSA and the Chinese Academy of Sciences; check terms), and LRO's own December 2013 pictures of the landing site on Arizona State's LROC site
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_3"
+      selected: false
 
 - id: 2014-09-24-mangalyaan
   date: 2014-09-24
@@ -499,6 +911,13 @@
   notes: >-
     Launched 5 Nov 2013. Planned for six months; contact lost in 2022 (source needed). The
     2018 review listed it for this decade.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: MOM's first full picture of Mars, the PSLV launch from Sriharikota, and the control room in Bangalore at orbit insertion. ISRO photos need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mars_Orbiter_Mission"
+      selected: false
 
 - id: 2014-10-31-spaceshiptwo-crash
   date: 2014-10-31
@@ -542,6 +961,13 @@
   notes: >-
     NTSB probable cause: Scaled Composites' failure to protect against a single human error.
     The VSS Unity date (13 Dec 2018) needs its own source.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: SpaceShipTwo under its carrier plane WhiteKnightTwo, and the NTSB's photos of the wreckage (US government, public domain)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:VSS_Enterprise"
+      selected: false
 
 - id: 2014-11-12-philae-comet-landing
   date: 2014-11-12
@@ -574,6 +1000,59 @@
   notes: >-
     Rosetta arrived 6 Aug 2014. "Washing-machine-sized" is a common description; source it.
     The 2018 review asked for this as a headline.
+  media:
+    - ref: nasa:PIA21068
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA21068/PIA21068~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21068
+      credit: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA
+      license: CC-BY-SA-4.0
+      license_note: Rosetta OSIRIS camera image (NASA/JPL's copy, PIA21068). ESA released all OSIRIS images under CC BY-SA 4.0 in June 2018 ('Rosetta image archive complete'); credit as given
+      width: 2048
+      height: 2048
+      caption: Comet 67P/Churyumov-Gerasimenko from 23 km away on 29 September 2016, the day before Rosetta followed Philae down to its surface.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA18873
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA18873/PIA18873~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18873
+      credit: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA
+      license: CC-BY-SA-4.0
+      license_note: Rosetta OSIRIS camera image (NASA/JPL's copy, PIA18873). ESA released all OSIRIS images under CC BY-SA 4.0 in June 2018 ('Rosetta image archive complete'); credit as given
+      width: 1891
+      height: 904
+      caption: Rosetta's parting shot of Philae drifting down toward the comet after separating, 12 November 2014.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA18875
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA18875/PIA18875~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18875
+      credit: ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA
+      license: CC-BY-SA-4.0
+      license_note: Rosetta OSIRIS camera image (NASA/JPL's copy, PIA18875). ESA released all OSIRIS images under CC BY-SA 4.0 in June 2018 ('Rosetta image archive complete'); credit as given
+      width: 2048
+      height: 2048
+      caption: The cross marks where Philae first touched the comet, on a Rosetta picture taken two months before, on 14 September 2014. From there it bounced away into the shadows.
+      picked_by: claude
+      selected: true
+    - ref: wanted:philae-found
+      type: image
+      subject: craft
+      wanted: Rosetta's September 2016 pictures that finally found Philae wedged in its dark crack (OSIRIS, CC BY-SA 4.0), and Philae's own pictures from the surface (CIVA; license to check)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Philae_(spacecraft)"
+      selected: false
+    - ref: wanted:esoc-room
+      type: image
+      subject: people
+      wanted: The room at ESA's control center in Darmstadt when the touchdown signal came in, Stephan Ulamec and the lander team
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Philae+landing+ESOC&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2015-07-14-new-horizons-pluto
   date: 2015-07-14
@@ -605,6 +1084,67 @@
     "Expected a dead ball of ice" paraphrases the general surprise; Nature says geologists had
     few expectations. Closes the 2006 launch entry. New Horizons later flew past Arrokoth
     (1 Jan 2019).
+  media:
+    - ref: nasa:PIA19952
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA19952/PIA19952~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA19952
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5000
+      height: 5000
+      caption: Pluto in enhanced color from New Horizons, 14 July 2015, with the bright heart of Tombaugh Regio. The colors are stretched to show differences in the surface.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA19708
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA19708/PIA19708~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA19708
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1024
+      caption: The last and sharpest picture New Horizons sent home before its closest approach, taken on 13 July 2015, the one that showed everyone Pluto's heart.
+      note: 1024 px, web only; PIA19952 is the book-size Pluto
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA19948
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA19948/PIA19948~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA19948
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3420
+      height: 1461
+      caption: Looking back 15 minutes after closest approach, New Horizons caught ice mountains and frozen plains under layers of haze at sunset, 14 July 2015.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21590
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA21590/PIA21590~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21590
+      credit: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3200
+      height: 1800
+      caption: Pluto's atmosphere glows blue in sunlight as New Horizons speeds away, 14 July 2015.
+      picked_by: claude
+      selected: true
+    - ref: wanted:nh-phone-home
+      type: image
+      subject: people
+      wanted: Alice Bowman and the team at the Johns Hopkins Applied Physics Laboratory when the "phone home" signal arrived on the night of 14 July 2015, and Alan Stern
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=New%20Horizons%20Pluto%20flyby%20APL"
+      selected: false
 
 - id: 2015-08-10-space-lettuce
   date: 2015-08-10
@@ -633,6 +1173,66 @@
   notes: >-
     Variety: 'Outredgeous.' The first crop was sent back to Earth in 2014 for safety tests.
     The 2018 review listed it for this decade.
+  media:
+    - ref: nasa:KSC-20150809-PH-NAS01_0013
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-20150809-PH-NAS01_0013/KSC-20150809-PH-NAS01_0013~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20150809-PH-NAS01_0013
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: The red romaine ready for harvest in the Veggie chamber aboard the station, on its 32nd day, 9 August 2015.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20150726-PH-NAS01_0014
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-20150726-PH-NAS01_0014/KSC-20150726-PH-NAS01_0014~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20150726-PH-NAS01_0014
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: The lettuce at 18 days under Veggie's red and blue lights, July 2015.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20150720-PH-NAS01_0005
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-20150720-PH-NAS01_0005/KSC-20150720-PH-NAS01_0005~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20150720-PH-NAS01_0005
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: Seedlings in their plant pillows on day 12, July 2015. Scott Kelly had started the crop on 8 July.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20150727-PH-NAS01_0007
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20150727-PH-NAS01_0007/KSC-20150727-PH-NAS01_0007~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20150727-PH-NAS01_0007
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2448
+      height: 3264
+      caption: A matching Veggie unit at Kennedy Space Center grew the same lettuce on the ground at the same time, for comparison (day 18, July 2015).
+      picked_by: claude
+      selected: true
+    - ref: wanted:lettuce-tasting
+      type: image
+      subject: people
+      wanted: Scott Kelly, Kjell Lindgren and Kimiya Yui harvesting and tasting the lettuce on 10 August 2015
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Veg-01%20plant%20harvest"
+      selected: false
 
 - id: 2015-11-23-new-shepard-lands
   date: 2015-11-23
@@ -662,6 +1262,13 @@
     Merges 2018 L114 (first test flight, 29 Apr 2015, booster lost), L117 (reflight 22 Jan
     2016) and L118 (third flight, 2 Apr 2016); logged in cuts.md. Suborbital: a much easier
     landing than an orbital booster's, which matters for the next entry.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The booster landing on its pad in West Texas and the capsule under its parachutes. Blue Origin photos need permission unless released freely
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
+      selected: false
 
 - id: 2015-12-21-falcon-9-lands
   date: 2015-12-21
@@ -797,6 +1404,73 @@
   notes: >-
     Mark Kelly later became a US senator (not needed here). Kelly and Kornienko came home on
     Soyuz TMA-18M.
+  media:
+    - ref: nasa:201503280008HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/201503280008HQ/201503280008HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201503280008HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3460
+      height: 3885
+      caption: The Soyuz TMA-16M carrying Scott Kelly, Mikhail Kornienko and Gennady Padalka lifts off from Baikonur on 28 March 2015, local time, the start of the year in space.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:201503280004HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201503280004HQ/201503280004HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201503280004HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 4906
+      height: 2965
+      caption: Photographers stand silhouetted against the launch at Baikonur, 28 March 2015.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss044e012986
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/iss044e012986/iss044e012986~orig.jpg
+      source_page: https://images.nasa.gov/details/iss044e012986
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: An aurora over Earth, photographed by Scott Kelly from the station on 13 July 2015.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss044e022804
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/iss044e022804/iss044e022804~orig.jpg
+      source_page: https://images.nasa.gov/details/iss044e022804
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: The Caspian Sea at night, photographed by Scott Kelly from the station in July 2015.
+      picked_by: claude
+      selected: true
+    - ref: wanted:kelly-twins
+      type: image
+      subject: people
+      wanted: Scott and Mark Kelly together, the identical twins at the heart of the study
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Scott%20Kelly%20Mark%20Kelly"
+      selected: false
+    - ref: wanted:kelly-landing
+      type: image
+      subject: people
+      wanted: Scott Kelly and Mikhail Kornienko just out of the capsule after landing in Kazakhstan on 2 March 2016, local time (NASA/Bill Ingalls; may be only on NASA HQ's Flickr)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Scott%20Kelly%20landing"
+      selected: false
 
 - id: 2016-04-16-beam
   date: 2016-04-16
@@ -823,6 +1497,53 @@
   verified: true
   date_note: "Launched 8 Apr 2016 (the 2018 date); attached 16 Apr; expanded 28 May; first entered 6 June."
   notes: "The first expansion attempt, on 26 May, stalled (source needed). Extended to the end of the station's life in 2018."
+  media:
+    - ref: nasa:iss047e061107
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss047e061107/iss047e061107~orig.jpg
+      source_page: https://images.nasa.gov/details/iss047e061107
+      credit: NASA/Tim Kopra
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: BEAM, still packed flat, held by the station's robotic arm on 16 April 2016, the day it was attached.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss051e010468
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss051e010468/iss051e010468~orig.jpg
+      source_page: https://images.nasa.gov/details/iss051e010468
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 2768
+      caption: BEAM fully expanded on the Tranquility module, seen by an outside camera on 16 April 2017, a year after it arrived.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss068e055469
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss068e055469/iss068e055469~orig.jpg
+      source_page: https://images.nasa.gov/details/iss068e055469
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3712
+      height: 5568
+      caption: BEAM (center) still attached in February 2023, almost seven years into a two-year test, with the cupola below it.
+      picked_by: claude
+      selected: true
+    - ref: wanted:beam-inside
+      type: image
+      subject: people
+      wanted: The first time an astronaut floated inside BEAM, on 6 June 2016, and the crews who later used it as a storage room
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=BEAM%20ingress"
+      selected: false
 
 - id: 2016-09-01-amos-6-explosion
   date: 2016-09-01
@@ -862,6 +1583,13 @@
       url: https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/
   verified: true
   notes: "No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source before mentioning."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The fireball at Space Launch Complex 40 (local and news photographers; need permission) and the Amos-6 satellite
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:AMOS-6"
+      selected: false
 
 - id: 2016-09-27-musk-mars-plan
   date: 2016-09-27
@@ -892,6 +1620,13 @@
     Merges 2018 L126 ("SpaceX scales back plans for BFR," 29 Sept 2017), reframed as the design
     becoming Starship, per the 2018 review; logged in cuts.md. The dates promised (cargo to
     Mars 2022, crew 2024) didn't happen; Starship's own flights are in the 2020s.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: SpaceX's renders of the Interplanetary Transport System (many released CC0) and the hall in Guadalajara where it was unveiled
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Interplanetary_Transport_System"
+      selected: false
 
 - id: 2017-03-30-falcon-9-reflight
   date: 2017-03-30
@@ -925,6 +1660,13 @@
     Merges 2018 L124 (3 June 2017: first reflown Dragon capsule, on CRS-11, and the 100th
     launch from pad 39A); logged in cuts.md. Source L124 before using it as a moment. The
     2018 review noted L125 was out of order in the original list.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The SES-10 launch, the reused booster back on the drone ship, and the crowd at SpaceX in Hawthorne
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SES-10"
+      selected: false
 
 - id: 2017-05-25-electron-first-launch
   date: 2017-05-25
@@ -957,6 +1699,13 @@
     The 2018 wording called it a "$6 million" rocket; price not checked. The second flight
     secretly carried the "Humanity Star," a reflective sphere astronomers criticized as light
     pollution (source needed).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Launch Complex 1 on the Mahia Peninsula and the first launch, "It's a Test". Rocket Lab's Flickr photos are CC BY-NC
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Electron_(rocket)"
+      selected: false
 
 - id: 2017-09-15-cassini-grand-finale
   date: 2017-09-15
@@ -991,6 +1740,68 @@
   notes: >-
     Loss of signal 11:55:46 UTC. The 2018 review asked for this as a headline. Enceladus's
     plumes from a hidden ocean (2005 onward) could be their own entry.
+  media:
+    - ref: nasa:PIA17218
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17218/PIA17218~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17218
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6000
+      height: 2500
+      caption: Cassini's farewell mosaic of Saturn and its rings, made from 80 pictures taken on 13 September 2017, two days before its plunge.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21345
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA21345/PIA21345~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21345
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3545
+      height: 1834
+      caption: One of Cassini's last looks at Saturn and its main rings from a distance, released in September 2017.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21439
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA21439/PIA21439~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21439
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1266
+      caption: An artist's view of Cassini diving through the gap between Saturn and its innermost rings, one of the 22 dives of its Grand Finale (2017).
+      note: Artist's concept
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21895
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA21895/PIA21895~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21895
+      credit: NASA/JPL-Caltech/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 505
+      height: 508
+      caption: Cassini's last picture, looking toward the spot on Saturn's night side where it would enter the atmosphere the next day, 14 September 2017.
+      note: "Small (505 px): the camera's last frame as released"
+      picked_by: claude
+      selected: true
+    - ref: wanted:cassini-loss-of-signal
+      type: image
+      subject: people
+      wanted: JPL's control room at loss of signal on 15 September 2017, with Earl Maize calling the end and Julie Webster wiping away tears
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cassini%20End%20of%20Mission"
+      selected: false
 
 - id: 2018-02-06-falcon-heavy
   date: 2018-02-06
@@ -1018,6 +1829,72 @@
     - title: The Guardian, Falcon Heavy, world's most powerful rocket, launches (2018)
       url: https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates
   verified: true
+  media:
+    - ref: nasa:KSC-20180206-PH_KLS02_0180
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_KLS02_0180/KSC-20180206-PH_KLS02_0180~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_KLS02_0180
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by a Kennedy photographer; the description names SpaceX only as the rocket's maker and the pad's tenant
+      width: 4480
+      height: 6720
+      caption: Falcon Heavy lifts off from Launch Complex 39A at Kennedy Space Center on 6 February 2018, all 27 of its engines firing.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20180206-PH_KLS02_0253
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_KLS02_0253/KSC-20180206-PH_KLS02_0253~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_KLS02_0253
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by a Kennedy photographer; the description names SpaceX only as the rocket's maker and the pad's tenant
+      width: 4372
+      height: 6558
+      caption: The two side boosters come back to land side by side at Cape Canaveral minutes after the launch, 6 February 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20180206-PH_KLS02_0199
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_KLS02_0199/KSC-20180206-PH_KLS02_0199~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_KLS02_0199
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by a Kennedy photographer; the description names SpaceX only as the rocket's maker and the pad's tenant
+      width: 4480
+      height: 6720
+      caption: Falcon Heavy climbing, its three cores side by side, 6 February 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20180206-PH_FWM02_0190
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_FWM02_0190/KSC-20180206-PH_FWM02_0190~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_FWM02_0190
+      credit: NASA/Frank Michaux
+      license: public-domain
+      license_note: NASA photo by a Kennedy photographer; the description names SpaceX only as the rocket's maker and the pad's tenant
+      width: 5472
+      height: 3648
+      caption: The launch seen from beyond the Vehicle Assembly Building, where Saturn Vs and shuttles were once stacked, 6 February 2018.
+      picked_by: claude
+      selected: true
+    - ref: wanted:starman
+      type: image
+      subject: craft
+      wanted: SpaceX's pictures of Starman at the wheel of the Roadster, with Earth behind (SpaceX released them CC0)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starman+Roadster&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:fh-crowds
+      type: image
+      subject: people
+      wanted: The crowds on the Space Coast's beaches and causeways watching the first launch, and SpaceX employees cheering the twin landing
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Falcon%20Heavy%20spectators"
+      selected: false
 
 - id: 2018-02-22-starlink
   date: 2018-02-22
@@ -1052,6 +1929,13 @@
     by the mid-2020s, from memory). Musk said the name came from the novel The Fault in Our
     Stars. Musk first said helping billions of people was the greater
     good, then asked his team to make the satellites less reflective.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The first 60 satellites stacked before launch, the train of lights crossing the night sky, and astronomers' pictures streaked by satellites (NOIRLab/CTIO, CC BY 4.0)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Starlink"
+      selected: false
 
 - id: 2018-05-11-bangabandhu-1
   date: 2018-05-11
@@ -1077,6 +1961,13 @@
     Launched 4:14 p.m. EDT 11 May 2018 (SpaceX). Wikipedia says Bangladesh became the 57th
     country to operate its own satellite, and that the satellite was renamed Bangladesh
     Satellite-1 after the 2024 change of government; find primary sources. No human moment.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The first Block 5 launch carrying Bangabandhu-1, and people in Bangladesh watching it
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Bangabandhu-1"
+      selected: false
 
 - id: 2018-08-12-parker-solar-probe
   date: 2018-08-12
@@ -1112,6 +2003,66 @@
     Parker was 91; his solar-wind theory was famously doubted at first (source both before
     adding). Record approach 24 Dec 2024 at about 6.1
     million km, up to 692,000 km/h (source the 2024 pass). Parker died 15 Mar 2022.
+  media:
+    - ref: nasa:NHQ201808120017
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201808120017/NHQ201808120017~orig.TIF
+      source_page: https://images.nasa.gov/details/NHQ201808120017
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4224
+      height: 3214
+      caption: A Delta IV Heavy launches Parker Solar Probe from Cape Canaveral before dawn on 12 August 2018.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201808120009
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201808120009/NHQ201808120009~orig.TIF
+      source_page: https://images.nasa.gov/details/NHQ201808120009
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2019
+      height: 2019
+      caption: The rocket's three cores climbing into the dark, 12 August 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20180419-PH_KLS01_0009
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0009/KSC-20180419-PH_KLS01_0009~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180419-PH_KLS01_0009
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4480
+      height: 6720
+      caption: The probe with its antennas unfolded for a test at the Astrotech plant in Titusville, Florida, 19 April 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201808100003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201808100003/NHQ201808100003~orig.TIF
+      source_page: https://images.nasa.gov/details/NHQ201808100003
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4374
+      height: 3599
+      caption: The Delta IV Heavy on its pad at Launch Complex 37 after the service tower rolled back, 10 August 2018.
+      picked_by: claude
+      selected: true
+    - ref: wanted:eugene-parker
+      type: image
+      subject: people
+      wanted: Eugene Parker, then 91, watching the launch named for him, and with the spacecraft before launch
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Eugene%20Parker"
+      selected: false
 
 - id: 2018-10-11-soyuz-ms-10-abort
   date: 2018-10-11
@@ -1157,6 +2108,67 @@
   notes: >-
     Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);
     source before saying so. MS-12 launched 14 Mar 2019 (from memory).
+  media:
+    - ref: nasa:NHQ201810110066
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201810110066/NHQ201810110066~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201810110066
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3160
+      height: 2821
+      caption: Soyuz MS-10 lifts off from Baikonur with Nick Hague and Aleksey Ovchinin aboard, 11 October 2018.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201810110018
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201810110018/NHQ201810110018~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201810110018
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 4160
+      height: 2773
+      caption: High over the steppe, about two minutes after launch, the rocket's first stage came apart, and the escape system pulled the crew's capsule clear, 11 October 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201810110016
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201810110016/NHQ201810110016~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201810110016
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3083
+      height: 3526
+      caption: A long exposure traces the rocket's climb, 11 October 2018.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201810110014
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201810110014/NHQ201810110014~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201810110014
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3626
+      height: 3220
+      caption: Photographers watch the launch from the steppe at Baikonur, 11 October 2018.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:ms10-crew
+      type: image
+      subject: people
+      wanted: Nick Hague and Aleksey Ovchinin back with their families at Baikonur after the abort, and the rescue teams who reached them
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2057%20Hague%20Ovchinin"
+      selected: false
 
 - id: 2018-11-05-voyager-2-interstellar
   date: 2018-11-05
@@ -1184,6 +2196,54 @@
       url: https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210
   verified: true
   notes: "Added 2026-12-12. About 18 billion km from Earth at the crossing; signals took about 16.5 hours. NASA notes neither Voyager has left the solar system."
+  media:
+    - ref: nasa:PIA22835
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA22835/PIA22835~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA22835
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1080
+      caption: An artist's view of both Voyagers outside the heliosphere, the Sun's bubble of solar wind, released 10 December 2018.
+      note: Artist's concept
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA22924
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA22924/PIA22924~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA22924
+      credit: NASA/JPL-Caltech/GSFC
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3840
+      height: 2160
+      caption: Voyager 2's cosmic ray readings in late 2018. Particles from inside the Sun's bubble dropped away as particles from the galaxy rose, the sign it had crossed.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA22921
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA22921/PIA22921~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA22921
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1080
+      caption: Where Voyager 2 had got to by 2018, on a scale that grows tenfold at each step. It is past the heliopause but still far inside the Oort Cloud.
+      picked_by: claude
+      selected: true
+    - ref: wanted:voyager2-announcement
+      type: image
+      subject: people
+      wanted: Ed Stone and John Richardson at the announcement on 10 December 2018
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%202%20interstellar"
+      selected: false
 
 - id: 2019-01-03-change-4-far-side
   date: 2019-01-03
@@ -1213,6 +2273,27 @@
   notes: >-
     Touchdown 10:26 a.m. Beijing time. Queqiao launched May 2018. Yutu-2 became the
     longest-working lunar rover (source needed); it hasn't moved since March 2024.
+  media:
+    - ref: nasa:01_m1303619844lr_closC5A1C
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/01_m1303619844lr_closC5A1C/01_m1303619844lr_closC5A1C~orig.jpg
+      source_page: https://images.nasa.gov/details/01_m1303619844lr_closC5A1C
+      credit: NASA/GSFC/Arizona State University
+      license: public-domain
+      license_note: LRO camera (LROC) image in NASA's library with no restrictions listed; credit line as the description gives it
+      width: 1100
+      height: 1100
+      caption: Chang'e 4's lander (large arrow) and the Yutu-2 rover (small arrow) on the floor of Von Kármán crater on the Moon's far side, seen from NASA's Lunar Reconnaissance Orbiter (released February 2019).
+      note: A small orbital picture, a starter until the Commons pass finds pictures from the surface
+      picked_by: claude
+      selected: true
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Yutu-2 and its tracks, the lander seen by the rover, the first far-side panoramas (CNSA/CLEP; check terms), and the cotton sprout inside the lander's canister
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_4"
+      selected: false
 
 - id: 2019-04-11-beresheet
   date: 2019-04-11
@@ -1265,6 +2346,13 @@
   notes: >-
     "Thousands" of tardigrades is from memory (Space Review doesn't give a count); trim to
     "tardigrades" if unsourced. Beresheet means Genesis. Major donor Morris Kahn gave $40M.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Beresheet's selfie with Israel's flag 22 km above the Moon and the control room in Yehud (SpaceIL; need permission), and LRO's picture of the impact site (NASA/GSFC/Arizona State, on the LROC site)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Beresheet"
+      selected: false
 
 - id: 2019-09-25-hazzaa-al-mansouri
   date: 2019-09-25

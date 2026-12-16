@@ -1310,3 +1310,153 @@ events:
     nasa: [Moon Mineralogy Mapper water, Chandrayaan-1]
     commons_cat: Chandrayaan-1
     look_for: The water maps of the Moon, Chandrayaan-1, the ISRO and NASA teams. ISRO photos need permission.
+  # ---- 2010s (added 2026-12-16 for the starter picks; tier 3+ events) ----
+  # As for the 2000s: NASA searches were run for the starter sheets (events with no
+  # `nasa` line had no NASA hits); the Commons categories are first guesses, not checked yet.
+  2010-06-13-hayabusa-returns:
+    short: Hayabusa
+    nasa: [Hayabusa reentry]
+    commons_cat: Hayabusa
+    look_for: Itokawa up close, the reentry seen from NASA's DC-8, the capsule on the Woomera ground, the JAXA team at Sagamihara. JAXA photos need permission.
+  2010-12-08-dragon-first-orbit:
+    short: First Dragon
+    nasa: [SpaceX Dragon 2010, COTS demonstration]
+    commons_cat: SpaceX COTS Demo Flight 1
+    look_for: The launch from Cape Canaveral, the capsule bobbing in the Pacific after splashdown, the wheel of cheese. SpaceX's photos on Commons are mostly CC0.
+  2011-07-21-last-shuttle-flight:
+    short: Last shuttle
+    nasa: [STS-135 Atlantis landing, Atlantis final landing, STS-135]
+    commons_cat: STS-135
+    look_for: Atlantis landing in the dark at Kennedy, the crowds on the causeways at the launch, the workers who met Atlantis on the runway, the flag left on the station's hatch
+  2012-05-25-dragon-reaches-iss:
+    short: Dragon at the station
+    nasa: [Dragon Canadarm2 2012, SpaceX COTS 2 launch]
+    commons_cat: SpaceX COTS Demo Flight 2
+    look_for: Dragon in the arm's grip, the night launch, the controllers in Houston and Hawthorne at capture, Don Pettit and André Kuipers at the arm controls
+  2012-08-05-curiosity-lands:
+    short: Curiosity
+    nasa: [Curiosity landing, Curiosity sky crane, Curiosity self-portrait]
+    commons_cat: Curiosity (rover)
+    look_for: Curiosity under its parachute seen by HiRISE, its first pictures, the JPL room erupting at touchdown, the self-portraits on Mount Sharp
+  2012-08-25-voyager-1-interstellar:
+    short: Voyager 1 out
+    nasa: [Voyager 1 interstellar, Voyager interstellar space]
+    commons_cat: Voyager 1
+    look_for: The artist's views of the heliosphere, the plasma "violin string" data, Ed Stone and Don Gurnett at the 2013 announcement
+  2012-12-12-north-korea-satellite:
+    short: North Korea's satellite
+    commons_cat: Kwangmyongsong-3 Unit 2
+    look_for: The Unha-3 on its pad at Sohae (shown to foreign reporters in April 2012), the celebrations in Pyongyang. KCNA and news agency photos need permission.
+  2013-05-12-hadfield-space-oddity:
+    short: Space Oddity
+    nasa: [Expedition 35 Earth, Expedition 35 Soyuz landing]
+    commons_cat: Expedition 35
+    look_for: Hadfield with his guitar in the cupola (NASA and CSA), his Earth photos, the landing in Kazakhstan two days after the video
+  2013-07-19-day-the-earth-smiled:
+    short: The Day the Earth Smiled
+    nasa: [Day the Earth Smiled, Saturn Earth Cassini wave]
+    commons_cat: The Day the Earth Smiled
+    look_for: The Saturn mosaic, Earth and the Moon as dots, people waving at Saturn (the public's photos keep their owners' rights), Carolyn Porco
+  2013-12-14-change-3-yutu:
+    short: Chang'e 3
+    commons_cat: Chang'e 3
+    look_for: Yutu on the surface seen from the lander and the lander seen from Yutu (CNSA and the Chinese Academy of Sciences; check terms), LRO's picture of the lander from orbit (NASA/GSFC/Arizona State)
+  2014-09-24-mangalyaan:
+    short: Mangalyaan
+    commons_cat: Mars Orbiter Mission
+    look_for: The control room in Bangalore at orbit insertion, the PSLV launch, MOM's first full-disc picture of Mars. ISRO photos need permission.
+  2014-10-31-spaceshiptwo-crash:
+    short: SpaceShipTwo crash
+    commons_cat: VSS Enterprise
+    look_for: SpaceShipTwo under WhiteKnightTwo, the NTSB's photos of the wreckage (US government, public domain), Michael Alsbury
+  2014-11-12-philae-comet-landing:
+    short: Philae
+    nasa: [Philae, Rosetta comet 67P]
+    commons_cat: Philae (spacecraft)
+    look_for: Rosetta's farewell picture of Philae, Philae's first view of the surface, the comet, the room at ESOC in Darmstadt. Most ESA Rosetta images are CC BY-SA 3.0 IGO.
+  2015-07-14-new-horizons-pluto:
+    short: Pluto
+    nasa: [Pluto heart, New Horizons Pluto flyby, Pluto New Horizons July 2015]
+    commons_cat: New Horizons
+    look_for: Pluto in color with its heart, the ice mountains and plains, Charon, the APL team at the "phone home" signal
+  2015-08-10-space-lettuce:
+    short: Space lettuce
+    nasa: [red romaine lettuce ISS, Veg-01]
+    commons_cat: Vegetable Production System
+    look_for: The red romaine glowing under the Veggie lights, the crew tasting it
+  2015-11-23-new-shepard-lands:
+    short: New Shepard
+    commons_cat: New Shepard
+    look_for: The booster landing on its pad in West Texas, the capsule under its parachutes. Blue Origin photos need permission unless released freely.
+  2015-12-21-falcon-9-lands:
+    short: Falcon 9 lands
+    commons_cat: Falcon 9 Flight 20
+    look_for: The booster coming down at Landing Zone 1, the employees cheering in Hawthorne. SpaceX's photos on Commons are mostly CC0.
+  2016-03-01-scott-kelly-year-in-space:
+    short: Year in space
+    nasa: [Expedition 43 Launch, Kelly Earth observation, Expedition 45 Earth]
+    commons_cat: ISS year-long mission
+    look_for: Scott and Mark Kelly together, the March 2016 landing in Kazakhstan, Kelly's Earth photos
+  2016-04-16-beam:
+    short: BEAM
+    nasa: [BEAM expandable module, Bigelow Expandable Activity Module]
+    commons_cat: Bigelow Expandable Activity Module
+    look_for: BEAM folded and then expanded on the station, the first time inside
+  2016-09-01-amos-6-explosion:
+    short: Amos-6
+    commons_cat: AMOS-6
+    look_for: The fireball at Space Launch Complex 40 (news and local photographers, need permission), the satellite
+  2016-09-27-musk-mars-plan:
+    short: Musk's Mars plan
+    commons_cat: Interplanetary Transport System
+    look_for: SpaceX's renders of the ship (many released CC0), the hall in Guadalajara
+  2017-03-30-falcon-9-reflight:
+    short: Reflight
+    commons_cat: SES-10
+    look_for: The launch, the booster back on the drone ship, the crowd in Hawthorne
+  2017-05-25-electron-first-launch:
+    short: Electron
+    commons_cat: Electron (rocket)
+    look_for: Launch Complex 1 on the Mahia Peninsula, the first launch. Rocket Lab's Flickr photos are CC BY-NC.
+  2017-09-15-cassini-grand-finale:
+    short: Cassini's end
+    nasa: [Cassini End of Mission, Cassini Grand Finale, Cassini Saturn final]
+    commons_cat: Cassini–Huygens
+    look_for: The last picture of the impact site, the JPL room at loss of signal, Saturn's rings from inside the gap
+  2018-02-06-falcon-heavy:
+    short: Falcon Heavy
+    nasa: [Falcon Heavy Demo Flight, Falcon Heavy]
+    commons_cat: Falcon Heavy test flight
+    look_for: The liftoff, the two boosters landing side by side, Starman with Earth behind (SpaceX, CC0), the crowds on the Space Coast
+  2018-02-22-starlink:
+    short: Starlink
+    commons_cat: Starlink
+    look_for: The first 60 satellites stacked, the train of lights over the night sky, astronomers' streaked pictures (NOIRLab/CTIO, CC BY 4.0)
+  2018-05-11-bangabandhu-1:
+    short: Bangabandhu-1
+    commons_cat: Bangabandhu-1
+    look_for: The first Block 5 launch, people in Bangladesh watching
+  2018-08-12-parker-solar-probe:
+    short: Parker Solar Probe
+    nasa: [Parker Solar Probe launch, Parker Solar Probe]
+    commons_cat: Parker Solar Probe
+    look_for: The night launch on a Delta IV Heavy, Eugene Parker with the spacecraft and at the launch, the heat shield
+  2018-10-11-soyuz-ms-10-abort:
+    short: Soyuz MS-10
+    nasa: [Soyuz MS-10 launch, Expedition 57 launch]
+    commons_cat: Soyuz MS-10
+    look_for: The launch and the booster failure seen from the ground, Nick Hague and Aleksey Ovchinin back with their families at Baikonur
+  2018-11-05-voyager-2-interstellar:
+    short: Voyager 2 out
+    nasa: [Voyager 2 interstellar, Voyager 2 heliopause]
+    commons_cat: Voyager 2
+    look_for: The artist's views of the two Voyagers outside the heliosphere, the plasma data, the team at the December 2018 announcement
+  2019-01-03-change-4-far-side:
+    short: Chang'e 4
+    nasa: [Change 4 LRO]
+    commons_cat: Chang'e 4
+    look_for: Yutu-2 and its tracks, the lander seen by the rover (CNSA/CLEP; check terms), the sprouting cotton seed, LRO's views of the lander from orbit
+  2019-04-11-beresheet:
+    short: Beresheet
+    commons_cat: Beresheet
+    look_for: The selfie with Israel's flag 22 km above the Moon and the control room in Yehud (SpaceIL, need permission), LRO's picture of the impact site (NASA/GSFC/Arizona State)
