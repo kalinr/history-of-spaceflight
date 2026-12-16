@@ -817,8 +817,11 @@
       credit: Universal Newsreels
       license: public-domain
       license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
-      caption: Universal Newsreel on Kennedy's tour of the space centers, September 1962.
-      note: Kalin's pick from the image map. From the same week as the Rice speech, so it may fit that event better. Size not checked.
+      width: 640
+      height: 480
+      duration: 225
+      caption: "Universal Newsreel: on a tour of the space centers, Kennedy calls for a U.S. lead in space, September 1962."
+      note: Kalin's pick from the image map. From the same week as the Rice speech, so it may fit that event better.
       selected: true
 
 - id: 1961-07-21-grissom-liberty-bell-7
@@ -1146,8 +1149,11 @@
       credit: Universal Newsreels
       license: public-domain
       license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
-      caption: "Universal Newsreel: Kennedy on Telstar, July 1962."
-      note: Kalin's pick from the image map. Size not checked (archive.org isn't reachable from the workspace).
+      width: 640
+      height: 480
+      duration: 77
+      caption: "Universal Newsreel: Europe watches a Kennedy news conference live over Telstar, July 1962."
+      note: Kalin's pick from the image map.
       selected: true
 
 - id: 1962-07-17-mercury-13-hearing
@@ -1209,9 +1215,9 @@
       source_page: https://www.loc.gov/item/98512125/
       credit: Library of Congress
       license: unknown
-      license_note: Library of Congress item; check its Rights Advisory (loc.gov isn't reachable from the workspace)
+      license_note: "Library of Congress rights advisory: \"Publication may be restricted\" (New York World-Telegram & Sun collection; probably a wire-service photo, so it may need permission)"
       caption: Jerrie Cobb and Jane Hart before the House subcommittee on the role of women in space, July 1962.
-      note: Kalin's pick from the image map (loc:98512125).
+      note: Kalin's pick from the image map (loc:98512125). Outside the Library, the Library of Congress only offers a 150 px preview of this one; the full image needs a download on site or a copy from LOC Duplication Services. Not on the pages until then.
       selected: true
     - ref: wanted:sts63-1995
       type: image
@@ -1261,8 +1267,9 @@
       source_page: https://www.loc.gov/item/98512129/
       credit: Library of Congress
       license: unknown
-      license_note: Library of Congress item; check its Rights Advisory (loc.gov isn't reachable from the workspace)
-      note: Kalin's pick from the image map. Not looked up yet; add a caption once we can see the item page.
+      license_note: "Library of Congress rights advisory: \"No information on creator or on reproduction rights found with the image\""
+      caption: Jerrie Cobb in U.S. Air Force flight gear.
+      note: Kalin's pick from the image map. Outside the Library, the Library of Congress only offers a 150 px preview of this one; the full image needs a download on site or a copy from LOC Duplication Services. Not on the pages until then.
       selected: true
 
 - id: 1962-08-31-communications-satellite-act
