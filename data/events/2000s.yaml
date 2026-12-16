@@ -30,6 +30,66 @@
       url: https://www.jpl.nasa.gov/news/pictures-from-the-real-edge-nasa-posts-us-topography-data/
   verified: true
   notes: "Added 2026-12-12. Covered about 80 percent of Earth's land, between 60°N and 56°S. Germany and Italy were partners (JPL, 2002)."
+  media:
+    - ref: nasa:PIA03377
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA03377/PIA03377~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03377
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 9600
+      height: 7240
+      caption: North America's land shaped by its heights, from the Shuttle Radar Topography Mission's data (released 2003). Colors run from green lowlands to white peaks.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s99e5546
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s99e5546/s99e5546~orig.jpg
+      source_page: https://images.nasa.gov/details/s99e5546
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 700
+      height: 467
+      caption: The radar antenna at the end of its 60-meter mast, sticking out from Endeavour's payload bay, 16 February 2000. The crew worked in two shifts to keep it mapping around the clock.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02727
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA02727/PIA02727~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02727
+      credit: NASA/JPL/NIMA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1430
+      height: 1152
+      caption: Honolulu and Oahu in 3-D, with a Landsat picture draped over SRTM's heights, 2000.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC00pp0219
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC00pp0219/KSC00pp0219~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC00pp0219
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2003
+      height: 2537
+      caption: Endeavour lifts off on the mapping mission, framed by plants at the edge of the launch area, 11 February 2000.
+      picked_by: claude
+      selected: true
+    - ref: wanted:srtm-crew
+      type: image
+      subject: people
+      wanted: The crew of six at work in shifts, with Gerhard Thiele of Germany and Mamoru Mohri of Japan
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-99%20crew"
+      selected: false
 
 - id: 2000-09-08-blue-origin-founded
   date: 2000-09-08
@@ -60,6 +120,13 @@
     Registered at first under another name (Blue Operations LLC, per Engadget). Its first test
     flight, of the Goddard vehicle, was 13 Nov 2006, with no announcement. A primary-source
     record of the founding date (Washington state filing) would be better than Engadget.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Blue Origin's early test vehicles (Charon in 2005, Goddard in 2006) and its first shop in Kent, Washington. Company photos need permission unless released freely
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Blue_Origin"
+      selected: false
 
 - id: 2000-11-02-expedition-1
   date: 2000-11-02
@@ -99,6 +166,66 @@
     The 2018 review asked for this to be the headline of the decade. Krikalev again: the "last
     Soviet citizen" (1992) and the first crew to enter the ISS (1998). Shepherd is the
     spelling NASA uses.
+  media:
+    - ref: nasa:s97e5104
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s97e5104/s97e5104~orig.jpg
+      source_page: https://images.nasa.gov/details/s97e5104
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 700
+      height: 467
+      caption: The station over a cloudy Earth on 9 December 2000, with its first long-term crew aboard and the big new solar wings Endeavour had just delivered.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0202506
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0202506/0202506~orig.jpg
+      source_page: https://images.nasa.gov/details/0202506
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1968
+      caption: The Soyuz rocket for the first crew rolls out to the pad through fog at Baikonur, October 2000.
+      picked_by: claude
+      selected: true
+    - ref: nasa:0202505
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0202505/0202505~orig.jpg
+      source_page: https://images.nasa.gov/details/0202505
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1968
+      caption: The Soyuz TM-31 rocket stands on the pad at Baikonur before launching Expedition 1 on 31 October 2000.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s97e5112
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s97e5112/s97e5112~orig.jpg
+      source_page: https://images.nasa.gov/details/s97e5112
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 700
+      height: 479
+      caption: The station as Endeavour flew around it after undocking, 9 December 2000. People have lived aboard without a break since 2 November.
+      picked_by: claude
+      selected: true
+    - ref: wanted:expedition1-crew
+      type: image
+      subject: people
+      wanted: Bill Shepherd, Yuri Gidzenko and Sergei Krikalev entering the station on 2 November 2000, and the crew at work aboard (Shepherd asked to call the station Alpha)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%201%20crew"
+      selected: false
 
 - id: 2001-02-10-destiny-lab
   date: 2001-02-10
@@ -125,6 +252,66 @@
       url: https://www.nasa.gov/mission/sts-98/
   verified: true
   date_note: "Launched 7 Feb 2001 (the 2018 date); attached to the station 10 Feb."
+  media:
+    - ref: nasa:0102503
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0102503/0102503~orig.jpg
+      source_page: https://images.nasa.gov/details/0102503
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names Boeing only as the station's prime contractor"
+      width: 3000
+      height: 3000
+      caption: The station with its new laboratory over Chile, photographed from Atlantis as it left in February 2001.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0102497
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0102497/0102497~orig.jpg
+      source_page: https://images.nasa.gov/details/0102497
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names Boeing only as the station's prime contractor"
+      width: 3000
+      height: 1972
+      caption: The shuttle's arm lifts Destiny out of Atlantis's cargo bay, photographed by spacewalker Tom Jones, February 2001.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s98e5113
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s98e5113/s98e5113~orig.jpg
+      source_page: https://images.nasa.gov/details/s98e5113
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 700
+      height: 462
+      caption: Inside Destiny on 11 February 2001, the day the two crews opened it, before most of its racks were filled.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9808607
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9808607/9808607~orig.jpg
+      source_page: https://images.nasa.gov/details/9808607
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2298
+      caption: Destiny at NASA's Marshall center in Huntsville, being readied for shipment to Florida, 1998.
+      picked_by: claude
+      selected: true
+    - ref: wanted:destiny-crew
+      type: image
+      subject: people
+      wanted: The STS-98 and Expedition 1 crews opening Destiny together, and the first experiments inside
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-98%20Destiny%20crew"
+      selected: false
 
 - id: 2001-02-12-near-shoemaker-eros
   date: 2001-02-12
@@ -165,6 +352,67 @@
   notes: >-
     Named for Gene Shoemaker (see 1999). First spacecraft to orbit an asteroid, 14 Feb 2000.
     Touchdown speed 1.5–1.8 m/s. Last data 28 Feb 2001.
+  media:
+    - ref: nasa:PIA02923
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02923/PIA02923~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02923
+      credit: NASA/JPL/JHUAPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 760
+      height: 838
+      caption: Eros, about 33 kilometers long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA03148
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA03148/PIA03148~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03148
+      credit: NASA/JPL/JHUAPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 492
+      height: 392
+      caption: The last picture NEAR Shoemaker sent on the way down, from about 120 meters up. The streaks at the bottom are where the signal broke off as it touched down, 12 February 2001.
+      note: "Only 492 px, so web only; kept because it is the last picture NEAR sent."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA03147
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA03147/PIA03147~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03147
+      credit: NASA/JPL/JHUAPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 492
+      height: 392
+      caption: Boulders on Eros from 250 meters, one of the final pictures of the descent, 12 February 2001.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9701595
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9701595/9701595~orig.jpg
+      source_page: https://images.nasa.gov/details/9701595
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 792
+      height: 1000
+      caption: NEAR's launch on a Delta II from Cape Canaveral, 17 February 1996, the first mission of NASA's low-cost Discovery program.
+      picked_by: claude
+      selected: true
+    - ref: wanted:near-team
+      type: image
+      subject: people
+      wanted: The Johns Hopkins Applied Physics Laboratory team who improvised the landing, cheering when the signal kept coming after touchdown
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=NEAR%20Shoemaker%20APL"
+      selected: false
 
 - id: 2001-03-23-mir-deorbited
   date: 2001-03-23
@@ -213,6 +461,53 @@
   notes: >-
     The five in Fiji: Sergei Avdeyev, Yelena Kondakova, Musa Manarov, Vladimir Titov and Mir
     designer Leonid Gorshkov. Russia had bought $200 million in insurance against damage.
+  media:
+    - ref: nasa:sts091-707-090
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts091-707-090/sts091-707-090~orig.jpg
+      source_page: https://images.nasa.gov/details/sts091-707-090
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5196
+      height: 5360
+      caption: Mir above the Earth during the last shuttle visit, June 1998, three years before Russia brought it down.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:sts076-705-019
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts076-705-019/sts076-705-019~orig.jpg
+      source_page: https://images.nasa.gov/details/sts076-705-019
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3287
+      height: 3219
+      caption: Mir against black space as Atlantis approached for the third shuttle docking, 23 March 1996.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9613543
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9613543/9613543~orig.jpg
+      source_page: https://images.nasa.gov/details/9613543
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2009
+      height: 3000
+      caption: Mir as Atlantis approached on the second docking mission, November 1995, the station's busiest years.
+      picked_by: claude
+      selected: true
+    - ref: wanted:mir-reentry
+      type: image
+      subject: people
+      wanted: Mir breaking up in streaks of light over Fiji on 23 March 2001 (news agency photos, need permission), and the controllers at the Russian mission control center in Korolyov on the last day
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mir ; Commons: https://commons.wikimedia.org/w/index.php?search=Mir+reentry+2001&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2001-04-28-dennis-tito
   date: 2001-04-28
@@ -247,6 +542,13 @@
     Landed 6 May 2001. NASA's position: not opposed in principle, but his training wouldn't be
     complete during a critical assembly period. His fare was reportedly close to 15% of the
     Russian agency's annual budget (BBC).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Tito in training at Star City and aboard the station, the Soyuz TM-32 launch
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_TM-32"
+      selected: false
 
 - id: 2001-09-11-culbertson-9-11
   date: 2001-09-11
@@ -309,6 +611,13 @@
     is its registration with the State of California. The Russian trips were for "Mars Oasis,"
     a plan to land a small greenhouse on Mars. "Reusable rockets routine" rests on later
     entries (2015 onward); tie to them in the 2010s batch.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: SpaceX's first factory in El Segundo, early Merlin engine tests at McGregor, Texas. SpaceX put many of its photos in the public domain (CC0) on Flickr in 2015
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX"
+      selected: false
 
 - id: 2002-04-25-mark-shuttleworth
   date: 2002-04-25
@@ -426,6 +735,80 @@
     Strike at 81.9 s (CAIB). Over 4,000 searchers within a month. Rocha's unsent email and
     the imaging requests: CAIB ch. 6. Chawla (1997 entry) and Ramon link to earlier and later
     events. Laurel Clark was a Navy flight surgeon from Racine, Wisconsin.
+  media:
+    - ref: nasa:0300307
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0300307/0300307~orig.jpg
+      source_page: https://images.nasa.gov/details/0300307
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2222
+      caption: Columbia lifts off on its last flight under a clear sky, 16 January 2003. A piece of foam broke off the fuel tank 82 seconds later and struck its left wing.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0301002
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/0301002/0301002~orig.jpg
+      source_page: https://images.nasa.gov/details/0301002
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2042
+      caption: A sunrise photographed from Columbia's cabin during the 16-day research flight, January 2003.
+      picked_by: claude
+      selected: true
+    - ref: nasa:0300314
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0300314/0300314~orig.jpg
+      source_page: https://images.nasa.gov/details/0300314
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1951
+      height: 3000
+      caption: Columbia's tail and its Spacehab research module, photographed by the crew in orbit, January 2003.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-03pd2609
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-03pd2609/KSC-03pd2609~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-03pd2609
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1955
+      caption: The Columbia reconstruction team at Kennedy Space Center in September 2003, as more than 83,000 recovered pieces were moved into permanent storage in the Vehicle Assembly Building.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20190423-PH_KLS01_0013
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-20190423-PH_KLS01_0013/KSC-20190423-PH_KLS01_0013~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20190423-PH_KLS01_0013
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4480
+      height: 6720
+      caption: Nine items recovered after the accident, displayed at Kennedy Space Center in 2019.
+      picked_by: claude
+      selected: true
+    - ref: wanted:columbia-crew
+      type: image
+      subject: people
+      wanted: The crew of seven (Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon), the searchers in East Texas and Louisiana, and the memorials
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-107%20crew"
+      selected: false
 
 - id: 2003-08-22-alcantara-vls
   date: 2003-08-22
@@ -470,6 +853,13 @@
     To confirm before the web page: launch was reportedly planned for 25 Aug, and the VLS
     program was later cancelled. Cause: most likely an electrostatic discharge set off the detonator of
     booster A; the report also faults the absence of a mechanical safety device.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The VLS-1 rocket, the Alcântara launch center, the memorial to the 21 technicians who died
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:VLS-1"
+      selected: false
 
 - id: 2003-10-15-yang-liwei
   date: 2003-10-15
@@ -634,6 +1024,13 @@
     Released 19 Dec 2003. Mars Express itself entered orbit 25 Dec 2003 and became one of
     Europe's longest-running missions; possible separate entry. Beagle 2 team members George
     Fraser and David Barnes also died in 2014.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The lander, Colin Pillinger and the team, and the 2015 HiRISE pictures that found it on the surface with its petals partly open
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Beagle_2"
+      selected: false
 
 - id: 2004-01-03-spirit-lands
   date: 2004-01-03
@@ -675,6 +1072,66 @@
   notes: >-
     Corrects the 2018 wording ("continues working 5 years"): about six years. Collis's essay
     quoted across two moments to keep each quote short.
+  media:
+    - ref: nasa:PIA03274
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA03274/PIA03274~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03274
+      credit: NASA/JPL-Caltech/Cornell
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 9706
+      height: 3399
+      caption: Rippled sand in Gusev crater, a panorama Spirit took around New Year 2006, two years into a mission planned for 90 days.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA05040
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA05040/PIA05040~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA05040
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 900
+      height: 900
+      caption: Spirit still sitting on its lander, a week after landing, as it unfolded its suspension to stand up, January 2004.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA05248
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA05248/PIA05248~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA05248
+      credit: NASA/JPL/Malin Space Science Systems
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2666
+      height: 1999
+      caption: Spirit's landing area in Gusev crater, photographed from orbit by Mars Global Surveyor, January 2004.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12002
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA12002/PIA12002~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12002
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1024
+      caption: Spirit slipping in soft ground in April 2009. It stuck fast at a spot the team called Troy, and went silent in 2010.
+      picked_by: claude
+      selected: true
+    - ref: wanted:spirit-team
+      type: image
+      subject: people
+      wanted: The rover team at JPL on landing night, 3 January 2004, and Steve Squyres, the mission's principal scientist
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Spirit%20landing%20JPL%20team"
+      selected: false
 
 - id: 2004-01-24-opportunity-lands
   date: 2004-01-24
@@ -711,6 +1168,64 @@
     Corrects the 2018 wording ("still in operation after 14 years"). Drove 28.06 miles (45.16
     km), a record for driving on another world. The battery line is a myth the 2018 review
     flagged: the moment is there to set it straight.
+  media:
+    - ref: nasa:PIA06739
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA06739/PIA06739~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA06739
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "NASA/JPL image; the description's \"courtesy\" refers to the Sun casting the shadow, not to an outside rights holder"
+      width: 1024
+      height: 1024
+      caption: Opportunity's own shadow stretched across the slope of Endurance crater, August 2004, six months into its 90-day mission.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA22222
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA22222/PIA22222~orig.tif
+      source_page: https://images.nasa.gov/details/PIA22222
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Opportunity's first selfie, pieced together from microscope-camera frames for its 5,000th Martian day, February 2018. It was then on the slopes of Endeavour crater, a marathon's distance from where it landed.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA06779
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA06779/PIA06779~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA06779
+      credit: NASA/JPL/Cornell/USGS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 819
+      height: 819
+      caption: Mineral grains under Opportunity's microscope camera, August 2004. Small spheres like these, which the team called blueberries, formed in water.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA18404
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA18404/PIA18404~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18404
+      credit: NASA/JPL-Caltech/MSSS/NMMNHS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2420
+      height: 1838
+      caption: Opportunity's route from its landing in Eagle crater (upper left) to the rim of Endeavour crater, passing 40 kilometers of driving in July 2014.
+      picked_by: claude
+      selected: true
+    - ref: wanted:opportunity-team
+      type: image
+      subject: people
+      wanted: The rover team on landing night, 24 January 2004, and on 13 February 2019, when they sent their last calls and played Billie Holiday's "I'll Be Seeing You"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Opportunity%20rover%20team"
+      selected: false
 
 - id: 2004-06-30-cassini-saturn
   date: 2004-06-30
@@ -743,6 +1258,66 @@
       url: https://carolynporco.substack.com/p/remembering-cassini-in-orbit
   verified: true
   date_note: "Orbit confirmed at 9:12 p.m. Pacific time on 30 June 2004 (1 July UTC)."
+  media:
+    - ref: nasa:PIA05389
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA05389/PIA05389~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA05389
+      credit: NASA/JPL/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1024
+      caption: Saturn in natural color from Cassini on 27 March 2004, the last time the whole planet and its rings fit in its narrow-angle camera's view before arrival.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA03883
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA03883/PIA03883~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03883
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 14400
+      height: 9600
+      caption: An artist's view of Cassini firing its main engine to slow into orbit after crossing the ring plane, as it did on 30 June 2004 (US time).
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA06061
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA06061/PIA06061~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA06061
+      credit: NASA/JPL/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 750
+      height: 919
+      caption: Cassini's path through a gap in the rings, drawn onto a picture it took 27 days before arrival, June 2004. The labels mark three of Saturn's moons.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA05391
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA05391/PIA05391~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA05391
+      credit: NASA/JPL/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 646
+      height: 562
+      caption: Bands of cloud on Saturn coming into view as Cassini closed in, May 2004.
+      picked_by: claude
+      selected: true
+    - ref: wanted:cassini-arrival-team
+      type: image
+      subject: people
+      wanted: The Cassini team at JPL on arrival night, 30 June 2004, waiting for the engine burn to end, and Carolyn Porco's imaging team
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cassini%20Saturn%20orbit%20insertion%20JPL"
+      selected: false
 
 - id: 2004-10-04-spaceshipone
   date: 2004-10-04
@@ -779,6 +1354,13 @@
     Corrects the 2018 wording ("first manned reusable orbital vehicle"): SpaceShipOne was
     suborbital. Its technology was licensed to Virgin Galactic. Closes the loop on the 1996
     X Prize entry. The sign was made by libertarian spectators, per Rutan.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: SpaceShipOne under White Knight, the flights over Mojave, the crowds, Mike Melvill standing on the craft after his first flight
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceShipOne"
+      selected: false
 
 - id: 2004-12-23-commercial-space-launch-amendments
   date: 2004-12-23
@@ -807,6 +1389,13 @@
     last eight years and has been extended repeatedly; the current code lets the FAA
     propose broader rules starting 1 Jan 2028. No human moment; candidate for a cut or a
     merge into SpaceShipOne.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: other
+      wanted: The signing of the law, the Mojave Air and Space Port
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mojave_Air_and_Space_Port"
+      selected: false
 
 - id: 2005-01-14-huygens-titan
   date: 2005-01-14
@@ -844,6 +1433,68 @@
     Landed 11:38 UTC after a 2 h 28 min descent. The 2018 review asked for this as a headline.
     The crème brûlée line was John Zarnecki's; later read as hitting a pebble. The channels are thought
     to be carved by liquid methane; add an ESA results source before saying so.
+  media:
+    - ref: nasa:PIA07232
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA07232/PIA07232~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA07232
+      credit: NASA/JPL/ESA/University of Arizona
+      license: public-domain
+      license_note: "Huygens camera (DISR) picture, made by the University of Arizona team for NASA and ESA; NASA lists it without restrictions. ESA publishes it too, so credit ESA/NASA/JPL/University of Arizona"
+      width: 546
+      height: 693
+      caption: The surface of Titan from Huygens after it landed on 14 January 2005, with rounded pebbles of water ice about 15 centimeters across. The color is reconstructed from the probe's measurements.
+      note: "Only 693 px, so web only; kept because it is the view from the surface of Titan."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA08118
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA08118/PIA08118~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA08118
+      credit: ESA/NASA/JPL/University of Arizona
+      license: public-domain
+      license_note: "Huygens camera (DISR) picture, made by the University of Arizona team for NASA and ESA; NASA lists it without restrictions. ESA publishes it too, so credit ESA/NASA/JPL/University of Arizona"
+      width: 516
+      height: 387
+      caption: Titan's hills and channels as Huygens saw them during its two-and-a-half-hour fall through the haze, 14 January 2005, shown as a 3-D view.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA08113
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA08113/PIA08113~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA08113
+      credit: ESA/NASA/JPL/University of Arizona
+      license: public-domain
+      license_note: "Huygens camera (DISR) picture, made by the University of Arizona team for NASA and ESA; NASA lists it without restrictions. ESA publishes it too, so credit ESA/NASA/JPL/University of Arizona"
+      width: 14997
+      height: 10830
+      caption: Huygens's whole view of Titan from 10 kilometers up, flattened into one map, 14 January 2005.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-97pc729
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-97pc729/KSC-97pc729~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-97pc729
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names ESA only as Huygens's builder"
+      width: 2400
+      height: 1920
+      caption: A worker sews insulation onto Huygens's heat shield at Kennedy Space Center in April 1997, eight years before it carried the probe down to Titan.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:huygens-esoc
+      type: image
+      subject: people
+      wanted: The ESA team in Darmstadt when the probe's carrier signal was picked up by the Green Bank radio telescope, and the scientists seeing the first pictures
+      where: "ESA (often CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Search?SearchText=Huygens+ESOC ; Commons: https://commons.wikimedia.org/wiki/Category:Huygens_(spacecraft)"
+      selected: false
 
 - id: 2005-07-04-deep-impact
   date: 2005-07-04
@@ -874,6 +1525,53 @@
     "Send Your Name to a Comet" page before using). The court ruled against the astrologer
     on 9 Aug 2005. A NASA engineer compared the impact's effect on the comet's orbit to a
     mosquito hitting an airliner.
+  media:
+    - ref: nasa:PIA02137
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02137/PIA02137~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02137
+      credit: NASA/JPL-Caltech/UMD
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 900
+      height: 900
+      caption: Comet Tempel 1 lit up 67 seconds after Deep Impact's probe hit it, seen from the mother spacecraft, 4 July 2005.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02135
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02135/PIA02135~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02135
+      credit: NASA/JPL-Caltech/UMD
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 616
+      height: 458
+      caption: One of the impactor's last views of the surface, seconds before it struck, 4 July 2005.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA13856
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA13856/PIA13856~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA13856
+      credit: NASA/JPL-Caltech/University of Maryland/Cornell
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1565
+      height: 1252
+      caption: The impact site seen before (left) and in 2011 (right), when the Stardust spacecraft flew past and found a crater about 150 meters wide where the probe hit.
+      picked_by: claude
+      selected: true
+    - ref: wanted:deep-impact-team
+      type: image
+      subject: people
+      wanted: The team at JPL and the University of Maryland on the night of 3–4 July 2005, and the disc with 625,000 names that rode on the impactor
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Deep%20Impact%20team"
+      selected: false
 
 - id: 2005-07-26-return-to-flight
   date: 2005-07-26
@@ -915,6 +1613,66 @@
     Bush's Vision for Space Exploration (14 Jan 2004) set the 2010 retirement, along with a
     return to the Moon by 2020 that didn't happen (so no separate entry; see Decision 4). The
     fleet next flew in July 2006. Soichi Noguchi did three spacewalks.
+  media:
+    - ref: nasa:STS114-S-024
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/STS114-S-024/STS114-S-024~orig.jpg
+      source_page: https://images.nasa.gov/details/STS114-S-024
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1995
+      caption: Discovery lifts off on 26 July 2005, the first shuttle flight in two and a half years after Columbia was lost.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss011e11258
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss011e11258/iss011e11258~orig.jpg
+      source_page: https://images.nasa.gov/details/iss011e11258
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names JAXA only because a JAXA astronaut was on the crew"
+      width: 3008
+      height: 2016
+      caption: Discovery flips end over end below the space station on 28 July 2005 so the station crew could photograph its heat shield, a check added after Columbia.
+      picked_by: claude
+      selected: true
+    - ref: nasa:0501011
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0501011/0501011~orig.jpg
+      source_page: https://images.nasa.gov/details/0501011
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names JAXA only because a JAXA astronaut was on the crew"
+      width: 3032
+      height: 2064
+      caption: Discovery's underside during the third spacewalk, 3 August 2005, when Steve Robinson rode the station's arm beneath the shuttle to pull out two strips of filler sticking out between the tiles.
+      picked_by: claude
+      selected: true
+    - ref: nasa:05pd1891
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/05pd1891/05pd1891~orig.jpg
+      source_page: https://images.nasa.gov/details/05pd1891
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: "NASA photo; the description names Boeing only as the carrier aircraft's maker"
+      width: 3000
+      height: 1993
+      caption: Discovery comes home to Kennedy Space Center on the back of a 747 on 21 August 2005, after bad weather sent its landing to California.
+      picked_by: claude
+      selected: true
+    - ref: wanted:sts114-crew-robinson
+      type: image
+      subject: people
+      wanted: Eileen Collins and her crew, Steve Robinson holding the gap filler he pulled out, and the launch-day crowds and controllers
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-114%20Robinson%20gap%20filler"
+      selected: false
 
 - id: 2006-01-15-stardust-returns
   date: 2006-01-15
@@ -961,6 +1719,66 @@
       url: https://science.nasa.gov/mission/stardust/
   verified: true
   notes: "Comet flyby 2 Jan 2004. Touchdown 2:10 a.m. Pacific (3:10 a.m. Mountain)."
+  media:
+    - ref: nasa:PIA05578
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA05578/PIA05578~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA05578
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 2400
+      caption: Comet Wild 2, about five kilometers across, with jets of dust streaming off it, from Stardust's flyby on 2 January 2004. Some of that dust came home in the capsule two years later.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA06285
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA06285/PIA06285~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA06285
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1159
+      height: 1172
+      caption: Wild 2's pitted surface in Stardust's closest short-exposure picture, 2 January 2004.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02188
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02188/PIA02188~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02188
+      credit: NASA/JPL-Caltech/University of Washington
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 720
+      height: 515
+      caption: Tracks left in Stardust's aerogel collector by two comet grains, which slowed and stopped inside it, 2006.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-98pc1870
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-98pc1870/KSC-98pc1870~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1870
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names Boeing only as the rocket's builder"
+      width: 2617
+      height: 1734
+      caption: The aerogel collector grid unfolded from the sample capsule in a glove box at Kennedy Space Center, December 1998.
+      picked_by: claude
+      selected: true
+    - ref: wanted:stardust-capsule-utah
+      type: image
+      subject: craft
+      wanted: The capsule lying on the ground at the Utah Test and Training Range on 15 January 2006, the recovery team, and the Stardust@home volunteers who searched the aerogel for grains from their own computers
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Stardust%20capsule ; Commons: https://commons.wikimedia.org/wiki/Category:Stardust_(spacecraft)"
+      selected: false
 
 - id: 2006-01-19-new-horizons-pluto
   date: 2006-01-19
@@ -998,6 +1816,53 @@
   notes: >-
     IAU vote: 24 Aug 2006 in Prague (date from memory; NASA source says only "August 2006").
     The Pluto flyby (14 Jul 2015) belongs in the 2010s as a likely tier 5 (tier 1 on the old 1–3 scale).
+  media:
+    - ref: nasa:KSC-06pd0107
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-06pd0107/KSC-06pd0107~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-06pd0107
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names Lockheed Martin only as the rocket's builder"
+      width: 3000
+      height: 1968
+      caption: New Horizons climbs away from Cape Canaveral on an Atlas V, 19 January 2006, the fastest launch ever from Earth. It passed the Moon's orbit in nine hours.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-06pd0076
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-06pd0076/KSC-06pd0076~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-06pd0076
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1993
+      height: 3000
+      caption: The Atlas V with New Horizons on top rolls out to its pad at Cape Canaveral, January 2006.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-05pd2580
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-05pd2580/KSC-05pd2580~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-05pd2580
+      credit: NASA
+      license: public-domain
+      license_note: "NASA photo; the description names Boeing only as the upper stage's builder"
+      width: 1993
+      height: 3000
+      caption: New Horizons, about the size of a grand piano, is lifted onto its upper stage at Kennedy Space Center, December 2005.
+      picked_by: claude
+      selected: true
+    - ref: wanted:tombaugh-ashes
+      type: image
+      subject: people
+      wanted: Clyde Tombaugh's family at the launch, the small container of his ashes fixed to the spacecraft, and Alan Stern and the APL team
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=New%20Horizons%20launch%20Tombaugh ; Commons: https://commons.wikimedia.org/wiki/Category:New_Horizons"
+      selected: false
 
 - id: 2006-06-rocket-lab-founded
   date: 2006-06-01
@@ -1028,6 +1893,13 @@
     The 2018 date (30 June 2006) is unconfirmed; Rocket Lab says June 2006, so month precision.
     The New Zealand Companies Office record (company 1835428) would settle the day. Ātea-1
     sounding rocket: 30 Nov 2009, Great Mercury Island.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Peter Beck, the early Ātea sounding rockets. Rocket Lab's Flickr photos are CC BY-NC
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Rocket_Lab"
+      selected: false
 
 - id: 2006-07-12-genesis-i
   date: 2006-07-12
@@ -1062,6 +1934,13 @@
     idea descends from NASA's cancelled TransHab design (not yet sourced). Bigelow's BEAM
     module was attached to the ISS in 2016 (2010s batch). Bigelow made his fortune in hotels
     (Budget Suites of America); source before using.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Genesis I in orbit from its own cameras, the Dnepr launch, Bigelow's plant in Las Vegas
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Genesis_I"
+      selected: false
 
 - id: 2006-08-18-cots
   date: 2006-08-18
@@ -1093,6 +1972,13 @@
     Corrects the 2018 wording ("Kistler Aerospace"): Rocketplane Kistler. SpaceX $278M, RpK
     $207M; Orbital Sciences replaced RpK in Feb 2008. "Later carried astronauts" refers to
     Commercial Crew (2010s).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: The 2006 announcement, and NASA's 2013 panel celebrating COTS (NASA has photos, all of people); the first Dragon and Cygnus cargo ships appear on their own events
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=COTS%20Initiative%20Panel"
+      selected: false
 
 - id: 2006-09-18-anousheh-ansari
   date: 2006-09-18
@@ -1150,6 +2036,13 @@
     About 2,600–2,700 large tracked fragments by 2008; NASA estimated at least 150,000 pieces
     1 cm and larger. China had accepted international debris guidelines in 2002. Pairs with
     the 2009 Iridium–Cosmos collision; consider merging the two into one debris entry.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: space
+      wanted: Maps of the Fengyun-1C debris cloud, a satellite of the same type. NASA's image library had nothing that fit
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:2007_Chinese_anti-satellite_missile_test"
+      selected: false
 
 - id: 2007-07-26-scaled-composites-explosion
   date: 2007-07-26
@@ -1189,6 +2082,13 @@
       url: https://www.ishn.com/articles/87352-private-rocketship-builder-cited-following-deadly-explosion-1-21
   verified: true
   notes: "Added 2026-12-12. Full names: Eric Dean Blackwell (38), Charles Glen May (45), Todd Ivens (33). Cal/OSHA fined the company $25,870, including for not properly training workers handling hazardous materials, but did not determine a cause."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: The three workers who died (Eric Blackwell, Todd Ivens, Glenn May) and the Mojave test site
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Scaled_Composites"
+      selected: false
 
 - id: 2007-08-08-barbara-morgan
   date: 2007-08-08
@@ -1275,6 +2175,13 @@
     Entered lunar orbit 5–7 Nov 2007; first image 26 Nov 2007; full lunar map Nov 2008;
     crashed into the Moon on purpose 1 Mar 2009. Named for the moon goddess of Chinese legend
     (common knowledge; source before using).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The launch from Xichang, Chang'e 1's first picture of the Moon. CNSA photos need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang%27e_1"
+      selected: false
 
 - id: 2007-11-07-kaguya-earthrise
   date: 2007-11-07
@@ -1299,6 +2206,13 @@
       url: https://www.isas.jaxa.jp/e/topics/2007/1113.shtml
   verified: true
   notes: "Kaguya launched 14 Sept 2007. Footage taken 7 Nov, released 13 Nov 2007 (JST)."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: earth
+      wanted: The high-definition earthrise frames (JAXA and NHK, need permission)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SELENE"
+      selected: false
 
 - id: 2008-02-11-columbus-lab
   date: 2008-02-11
@@ -1327,6 +2241,53 @@
     Needs a human moment. Run from the Columbus Control Centre in Oberpfaffenhofen, Germany
     (source needed). Candidate for merging with Kibo into
     one "the station becomes truly international" entry.
+  media:
+    - ref: nasa:s122e006274
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s122e006274/s122e006274~orig.jpg
+      source_page: https://images.nasa.gov/details/s122e006274
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2008
+      height: 3032
+      caption: Europe's Columbus laboratory in Atlantis's payload bay above Earth's horizon, 8 February 2008, three days before it was attached to the station.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s122e006316
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s122e006316/s122e006316~orig.jpg
+      source_page: https://images.nasa.gov/details/s122e006316
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Columbus in the back of Atlantis's bay over a blue and white Earth, 8 February 2008.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s119e006669
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s119e006669/s119e006669~orig.jpg
+      source_page: https://images.nasa.gov/details/s119e006669
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2929
+      caption: Columbus on the side of the station, with the starboard truss and solar wings beyond it, photographed from Discovery in March 2009.
+      picked_by: claude
+      selected: true
+    - ref: wanted:columbus-people
+      type: image
+      subject: people
+      wanted: Hans Schlegel and Léopold Eyharts working in Columbus, and the Columbus Control Centre at Oberpfaffenhofen in Germany
+      where: "ESA (often CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Search?SearchText=Columbus+2008 ; NASA Images (public domain): https://images.nasa.gov/search?q=Schlegel%20Columbus"
+      selected: false
 
 - id: 2008-03-14-kibo
   date: 2008-03-14
@@ -1359,6 +2320,53 @@
   notes: >-
     "Kibo means hope" is common knowledge; add a JAXA source. The main Kibo lab arrived on
     STS-124 (June 2008) and the exposed facility on STS-127 (July 2009).
+  media:
+    - ref: nasa:s123e005641
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s123e005641/s123e005641~orig.jpg
+      source_page: https://images.nasa.gov/details/s123e005641
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: The first piece of Japan's Kibo laboratory, its storage module, in Endeavour's payload bay above Earth's horizon, 13 March 2008.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s123e005051
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s123e005051/s123e005051~orig.jpg
+      source_page: https://images.nasa.gov/details/s123e005051
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Kibo's storage module in Endeavour's bay during the flight to the station, March 2008.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-07PD-0735
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-07PD-0735/KSC-07PD-0735~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-07PD-0735
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3008
+      height: 2000
+      caption: Station modules waiting at Kennedy Space Center in March 2007, among them the Japanese Experiment Module that would become Kibo's main laboratory.
+      picked_by: claude
+      selected: true
+    - ref: wanted:kibo-doi
+      type: image
+      subject: people
+      wanted: Takao Doi opening Kibo's first module in March 2008, the full laboratory with its outdoor platform after 2009, and JAXA's control room at Tsukuba
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Takao%20Doi%20Kibo ; JAXA (needs permission): https://iss.jaxa.jp/en/"
+      selected: false
 
 - id: 2008-05-12-neuroarm
   date: 2008-05-12
@@ -1420,6 +2428,66 @@
     Landed 25 May 2008; the trench was nicknamed "Dodo-Goldilocks." Ended in Nov 2008 when
     winter darkness cut its solar power. Phoenix's first-person Twitter account was an early
     social-media first; unsourced, so left out.
+  media:
+    - ref: nasa:PIA10910
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA10910/PIA10910~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA10910
+      credit: NASA/JPL-Caltech/University of Arizona/Texas A&M University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 512
+      height: 1024
+      caption: Bright lumps of ice at the bottom left of the trench called Dodo-Goldilocks, dug by Phoenix's arm, 15 June 2008.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA10906
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA10906/PIA10906~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA10906
+      credit: NASA/JPL-Caltech/University of Arizona/Texas A&M University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 512
+      height: 1024
+      caption: Four days later the lumps were gone, turned straight from ice to vapor. That was how the team knew they were water ice, not salt. June 2008.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12338
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA12338/PIA12338~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12338
+      credit: NASA/JPL-Caltech/University of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2238
+      height: 826
+      caption: Phoenix surrounded by dry-ice frost in the Martian arctic winter, seen from orbit by Mars Reconnaissance Orbiter in 2009, long after it fell silent.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-07PD-1097
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-07PD-1097/KSC-07PD-1097~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-07PD-1097
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3008
+      height: 2000
+      caption: The Phoenix lander folded into its backshell at Kennedy Space Center in May 2007, before its August launch.
+      picked_by: claude
+      selected: true
+    - ref: wanted:phoenix-team
+      type: image
+      subject: people
+      wanted: The University of Arizona team in Tucson as the ice pictures came in, and Phoenix hanging under its parachute as Mars Reconnaissance Orbiter saw it on 25 May 2008
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Phoenix%20parachute%20HiRISE"
+      selected: false
 
 - id: 2008-09-27-shenzhou-7-spacewalk
   date: 2008-09-27
@@ -1448,6 +2516,13 @@
       url: https://zqb.cyol.com/content/2008-09/28/content_2376946.htm
   verified: true
   notes: "Spacewalk lasted 19 min 35 s (China Youth Daily). Liu Boming wore a Russian Orlan suit."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Zhai Zhigang outside with the flag, the launch. Chinese official photos need permission
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou_7"
+      selected: false
 
 - id: 2008-09-28-falcon-1-orbit
   date: 2008-09-28
@@ -1493,6 +2568,13 @@
     book. The dummy was nicknamed RatSat (same source). Musk's line to the factory floor,
     "fourth time's the charm," is in the launch webcast. Launched from Omelek Island,
     Kwajalein Atoll.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The launch from Omelek in the Kwajalein Atoll, the SpaceX team watching in Hawthorne, the dummy payload Ratsat
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Falcon_1"
+      selected: false
 
 - id: 2008-12-23-crs-contract
   date: 2008-12-23
@@ -1523,6 +2605,13 @@
   notes: >-
     Orbital: $1.9B for eight flights. Two days later Tesla's investors also came through
     (60 Minutes). Musk reportedly changed his password to "ilovenasa" (Isaacson), unchecked.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The first Dragon cargo ship the contract paid for (October 2012); the 2012 Dragon pictures are on its own event
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_CRS-1"
+      selected: false
 
 - id: 2009-02-03-iran-omid
   date: 2009-02-03
@@ -1548,6 +2637,13 @@
       url: https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid
   verified: true
   notes: "Added 2026-12-12. Often counted as the ninth nation to launch its own satellite; that count wasn't checked here."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Safir rocket launch, the satellite
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Omid_(satellite)"
+      selected: false
 
 - id: 2009-02-10-iridium-cosmos-collision
   date: 2009-02-10
@@ -1583,6 +2679,13 @@
     - title: "NASA, It's Not a Big Sky After All (AAS 09-369, 2009)"
       url: https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: space
+      wanted: Maps of the debris clouds, an Iridium satellite. NASA's image library had nothing that fit
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:2009_satellite_collision"
+      selected: false
 
 - id: 2009-03-06-kepler
   date: 2009-03-06
@@ -1613,6 +2716,66 @@
   notes: >-
     Launched 6 Mar 2009 US time (7 Mar UTC). Fewer than 400 exoplanets known at launch.
     Retired 30 Oct 2018. Its original name was FRESIP.
+  media:
+    - ref: nasa:PIA11188
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA11188/PIA11188~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA11188
+      credit: NASA/JPL-Caltech/Ball Aerospace
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2136
+      height: 3216
+      caption: Kepler in a clean room at Ball Aerospace in Boulder, Colorado, September 2008, months before it left to stare at one patch of sky for years.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA11824
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA11824/PIA11824~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA11824
+      credit: NASA/Ames/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1463
+      height: 900
+      caption: An artist's view of Kepler in its orbit around the Sun, released for its launch on 6 March 2009.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-2009-1129
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-2009-1129/KSC-2009-1129~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-2009-1129
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2008
+      height: 3000
+      caption: Workers test Kepler's solar panels with lights at Cape Canaveral, January 2009.
+      picked_by: claude
+      selected: true
+    - ref: nasa:ACD18-0204-002
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ACD18-0204-002/ACD18-0204-002~orig.jpg
+      source_page: https://images.nasa.gov/details/ACD18-0204-002
+      credit: NASA/Wendy Stenzel
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6400
+      height: 3600
+      caption: An artist's night sky in which nearly every star has planets, made in 2018 when Kepler ran out of fuel. Its count showed there are more planets in our galaxy than stars.
+      picked_by: claude
+      selected: true
+    - ref: wanted:kepler-borucki
+      type: image
+      subject: people
+      wanted: William Borucki, who pushed for the mission for two decades before NASA approved it, and the Kepler team at Ames; the Delta II night launch on 6 March 2009
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Borucki%20Kepler"
+      selected: false
 
 - id: 2009-05-11-hubble-final-servicing
   date: 2009-05-11
@@ -1644,6 +2807,66 @@
   notes: >-
     Massimino's handrail spacewalk was 17 May 2009. The Spaceman link is an unofficial copy of
     the book; cite the book itself on the web page. Tweet: "From orbit: Launch was awesome!!"
+  media:
+    - ref: nasa:s125e006948
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s125e006948/s125e006948~orig.jpg
+      source_page: https://images.nasa.gov/details/s125e006948
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2098
+      caption: Hubble catching the sunlight as Atlantis closed in for the last servicing mission, 13 May 2009.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s125e006670
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s125e006670/s125e006670~orig.jpg
+      source_page: https://images.nasa.gov/details/s125e006670
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1993
+      caption: Hubble framed in one of Atlantis's windows during the approach, 13 May 2009.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s125e006672
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s125e006672/s125e006672~orig.jpg
+      source_page: https://images.nasa.gov/details/s125e006672
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1993
+      caption: Hubble over a cloudy Earth through a fish-eye lens as Atlantis drew near, 13 May 2009.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s125e006955
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s125e006955/s125e006955~orig.jpg
+      source_page: https://images.nasa.gov/details/s125e006955
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2098
+      caption: Hubble up close during the rendezvous, 13 May 2009. Over five spacewalks the crew added two new instruments and repaired two more that had failed.
+      picked_by: claude
+      selected: true
+    - ref: wanted:sm4-spacewalkers
+      type: image
+      subject: people
+      wanted: Mike Massimino wrestling with the stuck handrail bolt, the spacewalkers at work, the last look at Hubble as Atlantis left on 19 May, and President Obama's call to the crew
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-125%20spacewalk%20Hubble"
+      selected: false
 
 - id: 2009-05-20-iss-recycled-water
   date: 2009-05-20
@@ -1674,6 +2897,53 @@
     - title: Phys.org / NASA, NASA gives space station crew 'go' to drink recycled water (2009)
       url: https://phys.org/news/2009-05-nasa-space-station-crew-recycled.html
   verified: true
+  media:
+    - ref: nasa:0100909
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0100909/0100909~orig.jpg
+      source_page: https://images.nasa.gov/details/0100909
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2059
+      caption: Racks of the water recovery system under test at NASA's Marshall center in Huntsville, 2001. Versions of these went to the station in November 2008.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0005602
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0005602/0005602~orig.jpg
+      source_page: https://images.nasa.gov/details/0005602
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1911
+      height: 3000
+      caption: A water recovery rack being built at Marshall, 2000.
+      picked_by: claude
+      selected: true
+    - ref: nasa:0102168
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/0102168/0102168~orig.jpg
+      source_page: https://images.nasa.gov/details/0102168
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2297
+      caption: How the station recycles its water, NASA's diagram from 2000. Urine, sweat and moisture from the crew's breath are cleaned back into drinking water.
+      picked_by: claude
+      selected: true
+    - ref: wanted:water-toast
+      type: image
+      subject: people
+      wanted: The Expedition 19 crew raising drink pouches of recycled water in a toast on 20 May 2009, and Mike Fincke and Sandra Magnus installing the system in November 2008
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2019%20recycled%20water"
+      selected: false
 
 - id: 2009-09-24-water-on-the-moon
   date: 2009-09-24
@@ -1710,3 +2980,64 @@
     (1999 flyby) and Deep Impact/EPOXI data. NASA's LCROSS impact (9 Oct 2009) then found
     water ice in a shadowed crater (announced 13 Nov 2009): possible separate entry. The
     "40 years" is from the Science abstract.
+  media:
+    - ref: nasa:PIA12226
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA12226/PIA12226~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12226
+      credit: ISRO/NASA/JPL-Caltech/USGS/Brown Univ.
+      license: public-domain
+      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      width: 630
+      height: 390
+      caption: A fresh crater on the Moon in infrared light (left) and with the signature of water marked in blue (right), from NASA's Moon Mineralogy Mapper on India's Chandrayaan-1, released 24 September 2009.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12237
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA12237/PIA12237~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12237
+      credit: ISRO/NASA/JPL-Caltech/Brown Univ./USGS
+      license: public-domain
+      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      width: 1950
+      height: 1950
+      caption: The Moon in reflected infrared light from the Moon Mineralogy Mapper on Chandrayaan-1, 2009. The water signal was strongest toward the poles. The black stripes are gaps between the mapping passes.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12158
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA12158/PIA12158~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12158
+      credit: NASA/JPL/Brown
+      license: public-domain
+      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      width: 1709
+      height: 669
+      caption: Earth from lunar orbit, taken by the Moon Mineralogy Mapper aboard Chandrayaan-1, July 2009. Australia is at lower center.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12231
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA12231/PIA12231~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12231
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 800
+      height: 531
+      caption: Engineers at JPL with the Moon Mineralogy Mapper, the NASA instrument that flew on India's first Moon mission, during its construction.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:chandrayaan-launch-team
+      type: image
+      subject: people
+      wanted: Chandrayaan-1's launch on a PSLV from Sriharikota on 22 October 2008 (NASA's copy, KSC-08pd3405, is probably ISRO's photo; ask ISRO), the ISRO team, and Carle Pieters and the press conference of 24 September 2009
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=water%20molecules%20on%20moon%20press%20conference ; ISRO (needs permission): https://www.isro.gov.in/"
+      selected: false

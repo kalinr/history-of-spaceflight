@@ -1131,3 +1131,182 @@ events:
     short: Shenzhou 1
     commons_cat: Shenzhou 1
     look_for: The Long March 2F launch from Jiuquan, the capsule after landing. Chinese official photos need permission.
+  # ---- 2000s (added 2026-12-16 for the starter picks; tier 3+ events) ----
+  # As for the 1990s: NASA searches were run for the starter sheets; the Commons
+  # categories are first guesses, not checked yet.
+  2000-02-11-srtm:
+    short: SRTM
+    nasa: [SRTM Shuttle Radar Topography Mission, STS-99 Endeavour]
+    commons_cat: Shuttle Radar Topography Mission
+    look_for: The 60-meter mast sticking out of Endeavour's bay, the elevation maps, the crew working in shifts around the clock
+  2000-09-08-blue-origin-founded:
+    short: Blue Origin
+    commons_cat: Blue Origin
+    look_for: Blue Origin's early test vehicles (Charon, Goddard) and the Kent, Washington shop. Company photos need permission unless released freely.
+  2000-11-02-expedition-1:
+    short: Expedition 1
+    nasa: [Expedition 1 ISS, Soyuz TM-31]
+    commons_cat: Expedition 1
+    look_for: The station as it was in 2000, the Soyuz launch from Baikonur, Shepherd, Gidzenko and Krikalev opening the hatch
+  2001-02-10-destiny-lab:
+    short: Destiny
+    nasa: [STS-98 Destiny, Destiny laboratory module]
+    commons_cat: Destiny (ISS module)
+    look_for: Destiny being moved into place by the arm, the empty lab inside, the crew opening it
+  2001-02-12-near-shoemaker-eros:
+    short: NEAR at Eros
+    nasa: [NEAR Shoemaker Eros, asteroid Eros NEAR]
+    commons_cat: NEAR Shoemaker
+    look_for: Eros up close, the last pictures on the way down, the APL team who improvised the landing
+  2001-03-23-mir-deorbited:
+    short: Mir's end
+    nasa: [STS-91 Mir, Mir space station Earth]
+    commons_cat: Mir
+    look_for: Mir in its last years, the fiery breakup seen from Fiji, the Moscow control room on the last day
+  2001-04-28-dennis-tito:
+    short: Dennis Tito
+    commons_cat: Soyuz TM-32
+    look_for: Tito in training and aboard the station, the Soyuz TM-32 launch
+  2002-03-14-spacex-founded:
+    short: SpaceX
+    commons_cat: SpaceX
+    look_for: SpaceX's first El Segundo factory, early Merlin engine tests at McGregor. SpaceX later put many of its photos into the public domain (Flickr, CC0).
+  2003-02-01-columbia:
+    short: Columbia
+    nasa: [STS-107 Columbia, Columbia debris reconstruction]
+    commons_cat: Space Shuttle Columbia disaster
+    look_for: The crew of seven, the launch, the debris hangar at Kennedy, the memorials and the searchers in Texas and Louisiana
+  2003-08-22-alcantara-vls:
+    short: Alcântara VLS
+    commons_cat: VLS-1
+    look_for: The VLS rocket, the Alcântara launch center, the memorial to the 21 technicians
+  2003-12-25-beagle-2:
+    short: Beagle 2
+    commons_cat: Beagle 2
+    look_for: The lander, Colin Pillinger, the 2015 HiRISE pictures that found it on the surface
+  2004-01-03-spirit-lands:
+    short: Spirit
+    nasa: [Spirit rover Gusev, Mars Exploration Rover Spirit]
+    commons_cat: Spirit rover
+    look_for: Spirit's panoramas, its tracks, the team at JPL on landing night, Spirit stuck in the sand
+  2004-01-24-opportunity-lands:
+    short: Opportunity
+    nasa: [Opportunity rover Meridiani, Opportunity Eagle crater]
+    commons_cat: Opportunity rover
+    look_for: Eagle crater and the blueberries, the rover's tracks over the years, the team at JPL
+  2004-06-30-cassini-saturn:
+    short: Cassini at Saturn
+    nasa: [Cassini Saturn orbit insertion, Cassini Saturn rings]
+    commons_cat: Cassini–Huygens
+    look_for: Saturn and its rings, the arrival night at JPL, the first close-up views of the rings
+  2004-10-04-spaceshipone:
+    short: SpaceShipOne
+    commons_cat: SpaceShipOne
+    look_for: SpaceShipOne under White Knight, the flights over Mojave, the crowds, Mike Melvill on top of the craft with a sign
+  2004-12-23-commercial-space-launch-amendments:
+    short: 2004 launch law
+    look_for: The signing, the Mojave Air and Space Port
+  2005-01-14-huygens-titan:
+    short: Huygens on Titan
+    nasa: [Huygens Titan surface, Huygens descent Titan]
+    commons_cat: Huygens (spacecraft)
+    look_for: The surface picture, the descent mosaic, the ESA team in Darmstadt when the signal came in
+  2005-07-04-deep-impact:
+    short: Deep Impact
+    nasa: [Deep Impact Tempel 1, Deep Impact impactor]
+    commons_cat: Deep Impact (spacecraft)
+    look_for: The impact flash, the comet's nucleus, the team at JPL, the names on the impactor's disc
+  2005-07-26-return-to-flight:
+    short: Return to flight
+    nasa: [STS-114 Discovery, STS-114 launch]
+    commons_cat: STS-114
+    look_for: The launch, Discovery's backflip for inspection, Steve Robinson pulling gap fillers from under the shuttle
+  2006-01-15-stardust-returns:
+    short: Stardust returns
+    nasa: [Stardust capsule Utah, Stardust Wild 2]
+    commons_cat: Stardust (spacecraft)
+    look_for: The capsule on the Utah ground, the comet Wild 2, the aerogel with dust tracks, the volunteers who searched it at home (Stardust@home)
+  2006-01-19-new-horizons-pluto:
+    short: New Horizons launch
+    nasa: [New Horizons launch, New Horizons spacecraft]
+    commons_cat: New Horizons
+    look_for: The launch, the spacecraft, Clyde Tombaugh's ashes, the team at APL
+  2006-06-rocket-lab-founded:
+    short: Rocket Lab
+    commons_cat: Rocket Lab
+    look_for: Peter Beck, the early Ātea sounding rockets. Rocket Lab's Flickr photos are CC BY-NC.
+  2006-07-12-genesis-i:
+    short: Genesis I
+    commons_cat: Genesis I
+    look_for: Genesis I in orbit (its own cameras), the launch on a Dnepr rocket, Bigelow's plant in Las Vegas
+  2006-08-18-cots:
+    short: COTS
+    look_for: The 2006 announcement, the first Dragon and Cygnus cargo ships that came out of it
+  2007-01-11-china-asat-test:
+    short: China ASAT test
+    commons_cat: 2007 Chinese anti-satellite missile test
+    look_for: Debris maps of the Fengyun-1C cloud, the satellite type
+  2007-07-26-scaled-composites-explosion:
+    short: Scaled Composites explosion
+    look_for: The three workers who died (Eric Blackwell, Todd Ivens, Glenn May), the Mojave test site
+  2007-10-24-change-1:
+    short: Chang'e 1
+    commons_cat: Chang'e 1
+    look_for: The launch from Xichang, Chang'e 1's first Moon picture. CNSA photos need permission.
+  2007-11-07-kaguya-earthrise:
+    short: Kaguya earthrise
+    commons_cat: SELENE
+    look_for: The HD earthrise frames (JAXA and NHK, need permission)
+  2008-02-11-columbus-lab:
+    short: Columbus
+    nasa: [STS-122 Columbus, Columbus laboratory]
+    commons_cat: Columbus (ISS module)
+    look_for: Columbus on the arm, Hans Schlegel and Léopold Eyharts, the control center at Oberpfaffenhofen
+  2008-03-14-kibo:
+    short: Kibo
+    nasa: [STS-123 Kibo, Japanese Experiment Logistics Module]
+    commons_cat: Kibo (ISS module)
+    look_for: The first Kibo piece being installed, Takao Doi opening it, the later laboratory and its outdoor platform
+  2008-06-19-phoenix-ice:
+    short: Phoenix ice
+    nasa: [Phoenix Mars Lander ice, Phoenix Mars Lander]
+    commons_cat: Phoenix (spacecraft)
+    look_for: The before-and-after pictures of the ice chunks in the trench "Dodo-Goldilocks", the lander under its parachute, the Arizona team
+  2008-09-27-shenzhou-7-spacewalk:
+    short: Shenzhou 7
+    commons_cat: Shenzhou 7
+    look_for: Zhai Zhigang outside with the flag, the launch. Chinese official photos need permission.
+  2008-09-28-falcon-1-orbit:
+    short: Falcon 1
+    commons_cat: Falcon 1
+    look_for: The launch from Omelek, the SpaceX team watching in Hawthorne, the dummy payload Ratsat
+  2008-12-23-crs-contract:
+    short: Cargo contract
+    look_for: The first Dragon cargo ship (2012) that the contract paid for
+  2009-02-03-iran-omid:
+    short: Omid
+    commons_cat: Omid (satellite)
+    look_for: The Safir launch, the satellite
+  2009-02-10-iridium-cosmos-collision:
+    short: Satellite collision
+    commons_cat: 2009 satellite collision
+    look_for: Debris maps, an Iridium satellite
+  2009-03-06-kepler:
+    short: Kepler
+    nasa: [Kepler launch, Kepler spacecraft]
+    commons_cat: Kepler (spacecraft)
+    look_for: The launch, the spacecraft, the patch of sky it stared at, Bill Borucki
+  2009-05-11-hubble-final-servicing:
+    short: Hubble's last service
+    nasa: [STS-125 Hubble, STS-125]
+    commons_cat: STS-125
+    look_for: Hubble on the arm, the spacewalkers, Mike Massimino fighting the stuck handrail bolt, the last look as Atlantis left
+  2009-05-20-iss-recycled-water:
+    short: Recycled water
+    nasa: [Water Recovery System ISS, urine processor ISS]
+    look_for: The water recovery racks, the toast with pouches of recycled water
+  2009-09-24-water-on-the-moon:
+    short: Water on the Moon
+    nasa: [Moon Mineralogy Mapper water, Chandrayaan-1]
+    commons_cat: Chandrayaan-1
+    look_for: The water maps of the Moon, Chandrayaan-1, the ISRO and NASA teams. ISRO photos need permission.
