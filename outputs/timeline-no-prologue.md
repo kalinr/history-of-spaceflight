@@ -1521,9 +1521,11 @@ After an engine shutdown at zero and a week of delays, Europe's rocket rose from
 
 Two hours before launch, a Vostok rocket blew up on the pad and burned the launch crew, most of them young soldiers. Pravda reported that the launch had been a success.
 
+*What went wrong:* The rocket's hydrogen peroxide filters were supposed to be made with pure tin solder, which doesn't react with the peroxide. The factory had switched to a tin-lead solder that was easier to work with, and lead makes hydrogen peroxide break down violently. As the peroxide was loaded, it began to decompose in the lines, and the rocket exploded. It took veterans of the cosmodrome almost 16 years to prove it and clear the crew.
+
 - The official inquiry blamed one of the crew, many of whom had died in the fire. They were cleared in 1996, and the likely culprit turned out to be the rocket's fuel filters.
 
-<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm) · [kpi.ua](https://kpi.ua/en/15-03-27)</sub>
 
 ### 26 March 1980 · France · Arianespace
 **Arianespace, the world's first commercial launch company, is founded**
@@ -1537,9 +1539,11 @@ Owned by France's space agency together with European companies and banks, it so
 
 A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3 rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul Kalam, later became India's president.
 
+*What they wanted:* Vikram Sarabhai, the founder of India's space program, saw satellites as a way to tackle real problems at home: communications, weather, mapping resources. The Satellite Launch Vehicle project was meant to give India its own way to put such satellites up, and in building it ISRO learned rocket design, solid propellants, guidance and launch operations from scratch.
+
 - After the 1979 failure, ISRO chairman Satish Dhawan faced the reporters himself and took the blame. After the 1980 success he sent Kalam out to take the credit, a lesson Kalam retold for the rest of his life.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [isro.gov.in](https://www.isro.gov.in/mission_SLV_3E2.html) · [isro.gov.in](https://www.isro.gov.in/SLV.html) · [presidentofindia.nic.in](https://presidentofindia.nic.in/dr-apj-abdul-kalam/speeches/laying-foundation-stone-isro-training-complex-and-presentation) · [presidentofindia.gov.in](https://www.presidentofindia.gov.in/dr-apj-abdul-kalam/speeches/address-students-satish-dhawan-space-centre-shar)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [isro.gov.in](https://www.isro.gov.in/mission_SLV_3E2.html) · [isro.gov.in](https://www.isro.gov.in/SLV.html) · [presidentofindia.nic.in](https://presidentofindia.nic.in/dr-apj-abdul-kalam/speeches/laying-foundation-stone-isro-training-complex-and-presentation) · [presidentofindia.gov.in](https://www.presidentofindia.gov.in/dr-apj-abdul-kalam/speeches/address-students-satish-dhawan-space-centre-shar) · [vssc.gov.in](https://www.vssc.gov.in/SLV3.html) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/genesis.html)</sub>
 
 ### 23 July 1980 · Vietnam + Soviet Union · Interkosmos
 **Phạm Tuân of Vietnam becomes the first person from Asia in space**
@@ -1575,15 +1579,21 @@ Thirteen hours on everything from the Library of Alexandria to the death of star
 
 To get a close look at Titan, the only moon with a thick atmosphere, the team gave up every other planet: the flyby flung Voyager 1 out of the plane of the planets for good. It found an orange smog hiding Titan's surface, and rings made of thousands of ringlets.
 
+*What they wanted:* Voyager began as the Grand Tour, a plan to use a rare lining-up of the outer planets, once in 175 years, to visit all of them. In December 1971 it lost out to the Space Shuttle in a shrinking budget, and NASA replaced it with a cheaper mission to Jupiter and Saturn. The engineers kept the Grand Tour launch dates, though, and quietly built spacecraft that could last long enough to go further.
+
+> “We understood at the time the enormous potential of this mission.” — Bradford Smith, leader of Voyager's imaging team  
+
 - Because Voyager 1's look at Titan went perfectly, Voyager 2 didn't need to try again, and stayed free to go on to Uranus and Neptune.
 - Ed Stone sketched the strange braided F ring in his notebook and wrote no explanation beside it. Nobody had one yet.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/saturn-then-and-now-30-years-since-voyager-visit/) · [science.nasa.gov](https://science.nasa.gov/solar-system/40-years-on-remembering-voyagers-legacy-at-saturn/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/saturn-then-and-now-30-years-since-voyager-visit/) · [science.nasa.gov](https://science.nasa.gov/solar-system/40-years-on-remembering-voyagers-legacy-at-saturn/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html)</sub>
 
 ### 19 March 1981 · United States · NASA / Rockwell International
 **Three technicians die preparing Columbia for the first Space Shuttle flight**
 
 After a countdown rehearsal, workers stepped into the shuttle's engine compartment without knowing it was still filled with pure nitrogen, and passed out within a few breaths. John Bjornstad died that day and Forrest Cole on April 1; Nick Mullon died of his injuries in 1995.
+
+*What went wrong:* Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the engine compartment during the test was kept on longer than planned. The change was written up without saying how long it would last and marked as no added hazard, so it skipped safety review. When the astronauts left the cockpit, controllers reopened the pad for normal work; the few who knew the purge was still on didn't know a crew was heading into the compartment. The board also found no rescue or breathing equipment close by.
 
 - Coworkers who rushed in to drag them out collapsed too.
 - Three weeks later, John Young and Bob Crippen honored them from orbit: "They believed in the space program, and it meant a lot to them."
@@ -1595,11 +1605,13 @@ After a countdown rehearsal, workers stepped into the shuttle's engine compartme
 
 Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
 
+*What they wanted:* NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
+
 - Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?"
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
 - Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-space-shuttle-columbia-returns-home/) · [nasa.gov](https://www.nasa.gov/history/sts-1-astronaut-bob-crippen-remembers-the-ride-of-his-life/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-space-shuttle-columbia-returns-home/) · [nasa.gov](https://www.nasa.gov/history/sts-1-astronaut-bob-crippen-remembers-the-ride-of-his-life/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-001-press-kit.pdf) · [nasa.gov](https://www.nasa.gov/mission/sts-1/) · [russianspaceweb.com](https://www.russianspaceweb.com/buran.html)</sub>
 
 ### 1 March 1982 · Soviet Union · Lavochkin design bureau
 **Venera 13 sends the first color pictures from the surface of Venus**
@@ -1613,35 +1625,45 @@ In heat hot enough to melt lead and pressure like the deep sea, it drilled into 
 
 Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
 
+*What they wanted:* In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
+
 - The men already aboard the station welcomed her with a gift: an apron.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nytimes.com](https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html) · [space.com](https://www.space.com/svetlana-savitskaya-biography)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nytimes.com](https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html) · [space.com](https://www.space.com/svetlana-savitskaya-biography) · [americaspace.com](https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/)</sub>
 
 ### 9 September 1982 · United States · Space Services Inc. of America
 **Conestoga I becomes the first privately funded rocket to reach space**
 
 Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
 
+*What they wanted:* Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that wanted their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
+
+> “You can't do this at a government launch site.” — Lee Scherer, former director of Kennedy Space Center, toasting the launch with champagne  
+
 - Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [wired.com](https://www.wired.com/2009/09/dayintech0909privaterocket/) · [celestis.com](https://www.celestis.com/about/conestoga-1/) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [wired.com](https://www.wired.com/2009/09/dayintech0909privaterocket/) · [celestis.com](https://www.celestis.com/about/conestoga-1/) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf)</sub>
 
 ### 10 September 1982 · Canada + Soviet Union + United States + France
 **A Soviet satellite helps save three men from a plane crash in Canada, the first satellite-aided rescue**
 
 A Soviet satellite switched on only days earlier heard a crashed plane's distress beacon in the mountains of British Columbia, and a Canadian ground station pinned down the spot. The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
 
+*What they wanted:* In 1972 a plane carrying two U.S. congressmen vanished in Alaska and was never found. Congress then required planes to carry crash beacons, but a beacon could only be heard by another aircraft flying close enough. NASA engineers saw that a satellite passing overhead could hear beacons anywhere, ships' too. The United States, Canada and France built one system, the Soviet Union a matching one, and in 1979 the four agreed to join them.
+
 - The three men had been flying their own search for a pilot lost weeks earlier, the son of one of them.
 - Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Rivals to partners · Sources: [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/Bul24_Eng_small.pdf) · [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/bul25%20v%2021102013.pdf) · [cospas-sarsat.int](http://cospas-sarsat.int/images/stories/media/Documents/CospasSarsat_quietsuccessstory.pdf) · [nesdis.noaa.gov](https://www.nesdis.noaa.gov/news/global-search-and-rescue-day-will-recognize-international-effort-save-people-distress)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth, Rivals to partners · Sources: [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/Bul24_Eng_small.pdf) · [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/bul25%20v%2021102013.pdf) · [cospas-sarsat.int](http://cospas-sarsat.int/images/stories/media/Documents/CospasSarsat_quietsuccessstory.pdf) · [nesdis.noaa.gov](https://www.nesdis.noaa.gov/news/global-search-and-rescue-day-will-recognize-international-effort-save-people-distress) · [sarsat.noaa.gov](https://www.sarsat.noaa.gov/history-of-the-sarsat-program/) · [cospas-sarsat.int](https://cospas-sarsat.int/en/about-us/about-the-programme)</sub>
 
 ### 25 January 1983 · United States · NASA / Jet Propulsion Laboratory + Netherlands + United Kingdom
 **IRAS maps the sky in infrared and finds dust circling the star Vega**
 
 Checking a bright star they were using only to calibrate the telescope, scientists found a ring of solid material around it: the first direct look at the stuff planets are made from, around a star other than the Sun.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/)</sub>
+*What they wanted:* Earth's air blocks most infrared light, the glow of cool and dust-hidden things. IRAS, built by the United States, the Netherlands and Britain, was meant to make the first full catalog of the infrared sky, scanning almost all of it with a telescope chilled by liquid helium so its own warmth wouldn't drown out the stars.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf)</sub>
 
 ### 13 June 1983 · United States · NASA (Ames Research Center)
 **Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind**
@@ -1680,15 +1702,26 @@ A high school counselor had told him to learn a trade instead of going to colleg
 
 Sunlight glinting off high clouds looked to the new satellite system like five missile launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war with five missiles, and reported a malfunction instead of an attack.
 
+*What they wanted:* The Oko satellites were built to spot American missile launches the moment they happened, by the heat of their exhaust, so Soviet leaders would have time to respond. The system had only entered service in December 1982, and Petrov had been told repeatedly that an American attack would come as one massive strike.
+
+*What went wrong:* Sunlight, a satellite and the American missile fields lined up so that glare off high clouds looked like rocket plumes. An investigation reportedly found the software had mishandled the signal in those difficult lighting conditions. How close the world came is debated: Pavel Podvig, who studies Soviet nuclear forces, argues that commanders higher up would probably have recognized the alarm as false anyway.
+
+> “When people start a war, they don't start it with only five missiles.” — Stanislav Petrov, on why he reported a malfunction  
+> “If I had sent my report up the chain of command, nobody would have said a word against it.” — Stanislav Petrov, speaking to the BBC 30 years later  
+
 - "I felt like I was sitting on a hot frying pan," he said of the minutes when he couldn't move.
 - Instead of thanks he got a reprimand, for mistakes in his logbook, and he kept the story to himself for ten years.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-europe-24280831) · [armscontrol.org](https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77) · [armscontrol.ru](https://www.armscontrol.ru/start/publications/petrov.htm)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-europe-24280831) · [armscontrol.org](https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77) · [armscontrol.ru](https://www.armscontrol.ru/start/publications/petrov.htm) · [russianspaceweb.com](https://russianspaceweb.com/oko.html) · [pbs.org](https://www.pbs.org/wgbh/nova/military/nuclear-false-alarms.html) · [russianforces.org](https://russianforces.org/podvig/Podvig-False_alarms_and_incidents-2025.pdf)</sub>
 
 ### 26 September 1983 · Soviet Union
 **Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad**
 
 A minute before launch, a fire at the base of the rocket burned through the cables that should have fired the escape system. Two officers had to send the command by radio within five seconds of each other; they made it with a second to spare, moments before the rocket blew up.
+
+*What they wanted:* Vladimir Titov and Gennady Strekalov were heading to Salyut 7 to help the crew aboard add new solar panels on spacewalks, and then stay for three months.
+
+*What went wrong:* About 90 seconds before launch, a faulty valve let pressurized nitrogen into an empty fuel pump on one of the strap-on boosters. With no fuel to slow it, the pump's turbine spun far past its limits and broke apart, spilling kerosene that caught fire.
 
 - When rescuers reached the capsule, the cosmonauts' first request was for a cigarette.
 - The Soviet Union said nothing for about a month before confirming that the crew had survived.
@@ -1700,14 +1733,20 @@ A minute before launch, a fire at the base of the rocket burned through the cabl
 
 Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the US, Canada and Japan.
 
+*What they wanted:* In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
+
 - In his spare time Owen Garriott called ham radio operators around the world on a handheld radio built by volunteer hams at a Motorola plant, the first amateur radio from space.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/spacelab-1-factsheet) · [nasa.gov](https://www.nasa.gov/mission/sts-9/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-009-press-kit.pdf) · [csmonitor.com](https://www.csmonitor.com/1983/1201/120122.html) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/spacelab-1-factsheet) · [nasa.gov](https://www.nasa.gov/mission/sts-9/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-009-press-kit.pdf) · [csmonitor.com](https://www.csmonitor.com/1983/1201/120122.html) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on) · [esa.int](https://www.esa.int/articles/how-we-made-spacelab)</sub>
 
 ### 25 January 1984 · United States · NASA
 **President Reagan directs NASA to build a permanently crewed space station "within a decade"**
 
 He told NASA to invite America's friends to help. It took 14 years and many redesigns before the first piece flew, and by then the partners included Russia: the station had become the International Space Station.
+
+*What they wanted:* Reagan sold the station as a place for research and for making metals and medicines that could only be made in space, and as something to share: inviting other nations in would, he said, strengthen peace and build prosperity.
+
+> “We can follow our dreams to distant stars, living and working in space for peaceful, economic, and scientific gain.” — Ronald Reagan, State of the Union address  
 
 <sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984)</sub>
 
@@ -1716,10 +1755,12 @@ He told NASA to invite America's friends to help. It took 14 years and many rede
 
 With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
 
+*What they wanted:* The jetpack flights were a rehearsal. Two months later, astronauts planned to fly out on the same backpacks to catch the broken Solar Max satellite and repair it, so this crew tested the equipment and the techniques first.
+
 - To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, "but it's a heck of a big leap for me." He had been the capcom talking to Armstrong on the Moon.
 - His visor was down against the Sun, so no face shows in the famous photo. He liked that: anyone could imagine themselves inside.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41b-the-first-flight-of-the-manned-maneuvering-unit/) · [nasa.gov](https://www.nasa.gov/history/photos-from-sts-41b/) · [nasa.gov](https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41b-the-first-flight-of-the-manned-maneuvering-unit/) · [nasa.gov](https://www.nasa.gov/history/photos-from-sts-41b/) · [nasa.gov](https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-41b-press-kit.pdf)</sub>
 
 ### 1 March 1984 · United States · NASA / NOAA / USGS
 **Landsat 5 launches and goes on to watch the Earth for nearly 29 years**
@@ -1746,6 +1787,8 @@ On a live link watched across India, Prime Minister Indira Gandhi asked him how 
 
 The first try to grab it failed and set it tumbling, so the crew backed off while ground controllers calmed it down. On the second try the robot arm caught it, and a spacewalk later the sun-watching satellite was back at work.
 
+*What they wanted:* Solar Max had been built to be serviced by Shuttle astronauts. Months after its 1980 launch, fuses in its pointing system failed, leaving only three of its seven instruments useful while it waited in a slow spin. The crew was to catch it, replace the broken module and set it free again, or, if the repair failed, bring it home.
+
 - Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
 - The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
 
@@ -1766,10 +1809,12 @@ Outside Salyut 7 she spent three and a half hours cutting, welding and soldering
 
 McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 105 feet long.
 
+*What they wanted:* McDonnell Douglas had built a machine that used electric fields to separate biological materials, aiming to make very pure medicines in weightlessness, where the process works better than on the ground. After test runs on earlier flights, the company wanted to purify enough of its secret protein for clinical studies, and sent its own engineer to run it.
+
 - On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: "Gee, I thought we'd be a little higher at main engine cutoff."
 - Nobody could see the hydrogen fire burning at the back of the orbiter. The pad's water spray drenched the crew on their way out.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41d-first-flight-of-space-shuttle-discovery/) · [nasa.gov](https://www.nasa.gov/history/sts-41d-and-the-first-space-shuttle-launch-pad-abort/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-41d-press-kit.pdf)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41d-first-flight-of-space-shuttle-discovery/) · [nasa.gov](https://www.nasa.gov/history/sts-41d-and-the-first-space-shuttle-launch-pad-abort/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-41d-press-kit.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1983.pdf)</sub>
 
 ### 5 October 1984 · Canada + United States · NASA
 **Marc Garneau becomes the first Canadian in space**
@@ -1800,6 +1845,8 @@ Two years earlier, the little Conestoga rocket had needed permission from 18 fed
 
 Left in useless orbits by faulty rocket motors, the two satellites were caught by spacewalkers on jetpacks, wrestled into the cargo bay by hand when a fitting didn't match, and flown back to Earth. Both were refurbished and launched again in 1990.
 
+*What they wanted:* The two satellites were healthy, just in the wrong orbits. NASA planned to send astronauts on jetpacks to dock with each one using a probe nicknamed the stinger, then have the robot arm stow them in the cargo bay for the trip home. Weeks beforehand, controllers lowered the satellites' orbits and slowed their spin from 50 turns a minute to one.
+
 - Dale Gardner posed above the recovered satellites holding a "For Sale" sign.
 - Anna Fisher, who ran the robot arm, was the first mother to fly in space.
 - Lloyd's of London, which had insured the satellites, gave the crew its medal for meritorious salvage.
@@ -1811,11 +1858,15 @@ Left in useless orbits by faulty rocket motors, the two satellites were caught b
 
 Salyut 7 had lost all power and gone silent, so Vladimir Dzhanibekov had to dock with it by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired the drained batteries one by one until the station came back to life, after power engineers had said it couldn't be done.
 
+*What they wanted:* The Soviet press had announced that Salyut 7 was finished and flying on automatic. By the end of March 1985, though, officials decided to try to save it, which meant the first docking ever with a dead station.
+
+*What went wrong:* Dzhanibekov traced it to a failed sensor in the system that pointed the solar panels, which stopped the batteries from recharging. A problem with the telemetry radio kept controllers from seeing it, so the station drained its batteries, shut down and went silent.
+
 - Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold.
 - Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong.
 - They kept the wall heaters off until the frost had gone, so meltwater wouldn't seep into the electronics.
 
-<sub>Tier 4 PDF · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860012092/downloads/19860012092.pdf) · [astronomy.com](https://www.astronomy.com/space-exploration/the-forgotten-rescue-of-the-salyut-7-space-station/) · [spacefacts.de](https://spacefacts.de/mission/english/soyuz-t13.htm) · [latimes.com](https://www.latimes.com/archives/la-xpm-1985-08-06-mn-4741-story.html)</sub>
+<sub>Tier 4 PDF · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860012092/downloads/19860012092.pdf) · [astronomy.com](https://www.astronomy.com/space-exploration/the-forgotten-rescue-of-the-salyut-7-space-station/) · [spacefacts.de](https://spacefacts.de/mission/english/soyuz-t13.htm) · [latimes.com](https://www.latimes.com/archives/la-xpm-1985-08-06-mn-4741-story.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part2.pdf)</sub>
 
 ### 11 June 1985 · Soviet Union + France · CNES
 **The first balloons on another planet drift through the clouds of Venus, tracked from around the world**
@@ -1839,6 +1890,8 @@ The youngest aboard at 28, he flew with Americans and a Frenchman to launch a sa
 **A NASA probe flies through a comet's tail, the first visit to a comet**
 
 Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.
+
+*What they wanted:* ISEE-3 had finished its job watching the solar wind and then surveyed Earth's magnetic tail. Rather than leave it there, NASA agreed in 1982 to Robert Farquhar's plan to send it to a comet, which would make it the first spacecraft to reach one, half a year before the international fleet bound for Halley.
 
 - The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day.
 
@@ -1874,10 +1927,12 @@ He arrived in Connecticut from Costa Rica at 18 with $50 and no English, failed 
 
 Eight years after launch it found ten new moons, a magnetic field knocked sideways, and a small moon, Miranda, that looks as if it was shattered and put back together. Four days later Challenger was lost, and the news from Uranus was all but forgotten.
 
+*What they wanted:* Officially Voyager 2 was a Jupiter and Saturn mission; Uranus was only a possible extension if things went well. They did, and its path past Saturn was chosen for one reason: to bend its course toward Uranus.
+
 - The new moons were named for characters from Shakespeare, among them Puck, Juliet, Ophelia and Desdemona.
 - It was the first planetary encounter for a young engineer, Suzanne Dodd, who later became Voyager's project manager.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-mission-celebrates-30-years-since-uranus/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-2/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-mission-celebrates-30-years-since-uranus/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-2/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19810022513/downloads/19810022513.pdf)</sub>
 
 ### 28 January 1986 · United States · NASA
 **Challenger breaks apart 73 seconds after launch, killing all seven aboard**
@@ -1911,19 +1966,23 @@ In a televised hearing, the physicist squeezed a sliver of the seal's rubber in 
 
 Its name means both "peace" and "world." Built up module by module over ten years, it outlived the country that launched it, hosted more than a hundred people from a dozen countries, and taught former rivals to live together in orbit before the ISS.
 
+*What they wanted:* Mir was built to learn what it takes for people to live in space permanently. Instead of launching a whole station at once, the Soviets launched a core with living quarters and six docking ports, so laboratory modules could be added one at a time and cargo ships could keep it supplied.
+
 - Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-launch-of-mir-space-stations-first-module/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/mir/mir.htm) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [russianspaceweb.com](https://russianspaceweb.com/mir.html)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-launch-of-mir-space-stations-first-module/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/mir/mir.htm) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [russianspaceweb.com](https://russianspaceweb.com/mir.html) · [esa.int](https://www.esa.int/fr/articles/news-media/news/mir-faqs-facts-and-history)</sub>
 
 ### 14 March 1986 · European Space Agency + Soviet Union + Japan
 **An international fleet meets Halley's Comet, and Giotto sees its heart**
 
 When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.
 
+*What they wanted:* Halley's Comet comes back only every 75 years or so. Europe's first deep-space mission was sent to get as close as it could, photograph a comet's solid core for the first time, and measure the ice, gas and dust it gives off. No one expected it to survive the dust.
+
 - Seconds before closest approach, a grain of dust sent Giotto spinning and the screens in mission control went blank. Then, to everyone's amazement, bursts of data began to come through.
 - The probe was named for the painter Giotto di Bondone, who saw Halley's Comet in 1301 and painted it as the Star of Bethlehem.
 
-<sub>Tier 6 Book · Threads: New worlds, Rivals to partners · Sources: [sci.esa.int](https://sci.esa.int/web/giotto/-/48529-esa-remembers-the-night-of-the-comet) · [esa.int](https://www.esa.int/missions/about-us/directorates/science/giotto-overview) · [esa.int](https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esoc/giotto-esa-s-first-deep-space-mission-25-years-ago) · [esa.int](https://www.esa.int/media/giotto-approaching-comet-halley)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Rivals to partners · Sources: [sci.esa.int](https://sci.esa.int/web/giotto/-/48529-esa-remembers-the-night-of-the-comet) · [esa.int](https://www.esa.int/missions/about-us/directorates/science/giotto-overview) · [esa.int](https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esoc/giotto-esa-s-first-deep-space-mission-25-years-ago) · [esa.int](https://www.esa.int/media/giotto-approaching-comet-halley) · [sci.esa.int](https://sci.esa.int/web/giotto/-/47355-fact-sheet)</sub>
 
 ### 16 September 1987 · United States · NASA (Nimbus 7 TOMS) + United Kingdom · British Antarctic Survey
 **With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it**
@@ -1941,9 +2000,13 @@ British scientists measuring from the ground in Antarctica found the ozone layer
 
 A command typed at a different control center lacked a single letter, and the spacecraft's computer read it as an order to switch off its thrusters. With its solar panels turned away from the Sun, it "froze to death," in the words of the head of the institute that ran the mission.
 
+*What they wanted:* The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.
+
+*What went wrong:* The command was meant to switch on an instrument. With one character missing, it instead started a test routine from ground checks, still in the probe's permanent memory because there hadn't been time to remove it, which ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
+
 - A Soviet scientist summed it up with a Russian proverb: measure seven times before you cut.
 
-<sub>Tier 4 PDF · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/phobos.html) · [upi.com](https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/) · [newyorker.com](https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i)</sub>
+<sub>Tier 4 PDF · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/phobos.html) · [upi.com](https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/) · [newyorker.com](https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [russianspaceweb.com](https://russianspaceweb.com/phobos.html)</sub>
 
 ### 6 September 1988 · Afghanistan + Soviet Union · Interkosmos
 **The first Afghan in space is stranded in orbit for a day when his capsule won't come home**
@@ -1966,15 +2029,21 @@ It made Israel the eighth nation to reach orbit on its own rocket. Israel launch
 
 More than a million people crowded the beaches, and the country held its breath as the shuttle climbed past the point where Challenger had been lost. In orbit, each of the five veterans spoke in turn to remember the seven.
 
+*What they wanted:* The flight had two jobs. One was to prove the redesigned boosters, whose joints, nozzle and ignition had been reworked after Challenger. The other was to deliver a tracking and data relay satellite, a replacement for the one lost with Challenger.
+
 - Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard.
 - Commander Rick Hauck ended the tribute by telling the lost crew, "we have resumed the journey that we promised to continue for you."
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-26-returns-shuttle-to-flight/) · [planetary.org](https://www.planetary.org/articles/20130702-patriotic-return-to-space) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-26-returns-shuttle-to-flight/) · [planetary.org](https://www.planetary.org/articles/20130702-patriotic-return-to-space) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://nasa.gov/wp-content/uploads/2023/05/sts-026r-press-kit.pdf)</sub>
 
 ### 15 November 1988 · Soviet Union · NPO Energia / NPO Molniya
 **The Soviet shuttle Buran flies to orbit and lands itself with no one aboard**
 
 After two orbits, its computer flew it home through gusty winds and set it down within a few meters of the runway's center line, the first spaceplane to land entirely on autopilot. It never flew again; the money ran out, and in 2002 its hangar roof collapsed on it.
+
+*What they wanted:* Soviet military planners didn't believe NASA's cost estimates for the Shuttle, so they assumed it had another purpose, and saw it first as a possible carrier for nuclear weapons. In 1976 the government ordered a matching system. What Buran itself would do was never settled; ideas ranged from military missions to building the next space station.
+
+> “Naturally we assumed it would be used to deliver nuclear weapons.” — Alexander Bashilov, engineer, later head of the Molniya company that built Buran  
 
 - On final approach the computer swung into a sharp, unexpected turn. Some in mission control thought it was out of control, and a failure announcement was already being drafted, until it lined up and landed perfectly.
 - Watching it come out of the clouds, cosmonaut Sergei Krikalev, a pilot himself, admitted to feeling a little jealous.

@@ -14,6 +14,13 @@
   why_it_matters: >-
     Two hours before launch, a Vostok rocket blew up on the pad and burned the launch crew,
     most of them young soldiers. Pravda reported that the launch had been a success.
+  cause: >-
+    The rocket's hydrogen peroxide filters were supposed to be made with pure tin
+    solder, which doesn't react with the peroxide. The factory had switched to a
+    tin-lead solder that was easier to work with, and lead makes hydrogen peroxide break
+    down violently. As the peroxide was loaded, it began to decompose in the lines, and
+    the rocket exploded. It took veterans of the cosmodrome almost 16 years to prove it
+    and clear the crew.
   moments:
     - "The official inquiry blamed one of the crew, many of whom had died in the fire. They were cleared in 1996, and the likely culprit turned out to be the rocket's fuel filters."
   sources:
@@ -25,6 +32,8 @@
       url: http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm
     - title: GlobalSecurity.org, Plesetsk chronology
       url: https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm
+    - title: Igor Sikorsky Kyiv Polytechnic Institute, Rocket crash at the Plesetsk
+      url: https://kpi.ua/en/15-03-27
   verified: true
   notes: >-
     44 died at the scene and 4 in hospital; 1989 reports said 50, later corrected to 48.
@@ -74,6 +83,12 @@
     A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3
     rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul
     Kalam, later became India's president.
+  goal: >-
+    Vikram Sarabhai, the founder of India's space program, saw satellites as a way to
+    tackle real problems at home: communications, weather, mapping resources. The
+    Satellite Launch Vehicle project was meant to give India its own way to put such
+    satellites up, and in building it ISRO learned rocket design, solid propellants,
+    guidance and launch operations from scratch.
   moments:
     - "After the 1979 failure, ISRO chairman Satish Dhawan faced the reporters himself and took the blame. After the 1980 success he sent Kalam out to take the credit, a lesson Kalam retold for the rest of his life."
   sources:
@@ -85,6 +100,10 @@
       url: https://presidentofindia.nic.in/dr-apj-abdul-kalam/speeches/laying-foundation-stone-isro-training-complex-and-presentation
     - title: President of India, Kalam address to students at Sriharikota (2003)
       url: https://www.presidentofindia.gov.in/dr-apj-abdul-kalam/speeches/address-students-satish-dhawan-space-centre-shar
+    - title: ISRO Vikram Sarabhai Space Centre, SLV3
+      url: https://www.vssc.gov.in/SLV3.html
+    - title: ISRO, Genesis
+      url: https://www.isro.gov.in/ISRO_EN/genesis.html
   verified: true
   notes: >-
     ISRO calls India the sixth member of the space-faring club; counting the UK's 1971 launch
@@ -203,6 +222,18 @@
     To get a close look at Titan, the only moon with a thick atmosphere, the team gave up
     every other planet: the flyby flung Voyager 1 out of the plane of the planets for good. It
     found an orange smog hiding Titan's surface, and rings made of thousands of ringlets.
+  goal: >-
+    Voyager began as the Grand Tour, a plan to use a rare lining-up of the outer
+    planets, once in 175 years, to visit all of them. In December 1971 it lost out to
+    the Space Shuttle in a shrinking budget, and NASA replaced it with a cheaper mission
+    to Jupiter and Saturn. The engineers kept the Grand Tour launch dates, though, and
+    quietly built spacecraft that could last long enough to go further.
+  quotes:
+    - text: "We understood at the time the enormous potential of this mission."
+      speaker: Bradford Smith
+      context: leader of Voyager's imaging team
+      source: NASA SP-4219, Voyager, The Grand Tour of Big Science (Andrew Butrica)
+      url: https://www.nasa.gov/history/SP-4219/Chapter11.html
   moments:
     - "Because Voyager 1's look at Titan went perfectly, Voyager 2 didn't need to try again, and stayed free to go on to Uranus and Neptune."
     - "Ed Stone sketched the strange braided F ring in his notebook and wrote no explanation beside it. Nobody had one yet."
@@ -213,6 +244,8 @@
       url: https://www.jpl.nasa.gov/news/saturn-then-and-now-30-years-since-voyager-visit/
     - title: NASA Science, 40 Years On, Remembering Voyager's Legacy at Saturn
       url: https://science.nasa.gov/solar-system/40-years-on-remembering-voyagers-legacy-at-saturn/
+    - title: NASA SP-4219, Voyager, The Grand Tour of Big Science (Andrew Butrica)
+      url: https://www.nasa.gov/history/SP-4219/Chapter11.html
   verified: true
   notes: "Voyager 2 passed Saturn on 25 Aug 1981 and went on to Uranus (1986) and Neptune (1989)."
 
@@ -232,6 +265,14 @@
     without knowing it was still filled with pure nitrogen, and passed out within a few
     breaths. John Bjornstad died that day and Forrest Cole on April 1; Nick Mullon died of
     his injuries in 1995.
+  cause: >-
+    Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the
+    engine compartment during the test was kept on longer than planned. The change was
+    written up without saying how long it would last and marked as no added hazard, so
+    it skipped safety review. When the astronauts left the cockpit, controllers reopened
+    the pad for normal work; the few who knew the purge was still on didn't know a crew
+    was heading into the compartment. The board also found no rescue or breathing
+    equipment close by.
   moments:
     - "Coworkers who rushed in to drag them out collapsed too."
     - "Three weeks later, John Young and Bob Crippen honored them from orbit: \"They believed in the space program, and it meant a lot to them.\""
@@ -267,6 +308,12 @@
     Twenty years to the day after Gagarin, two men rode a winged spaceship on the first
     launch of a rocket that had never flown, something no crew has done since. Two days later
     it glided onto a desert lakebed like an airplane, ready to fly again.
+  goal: >-
+    NASA expected the reusable Shuttle to replace most of America's rockets and make
+    launches cheaper and routine. STS-1 was the first of four test flights, and its
+    basic aim was simple: show that Columbia could get its crew to orbit and bring them
+    safely home. The flight plan was kept gentle to spare the vehicle, while sensors
+    recorded how the whole stack and the heat tiles behaved.
   moments:
     - "Rolling to a stop, Young asked mission control, \"Do I have to take it up to the hangar, Joe?\""
     - "Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965."
@@ -280,6 +327,12 @@
       url: https://www.nasa.gov/history/sts-1-astronaut-bob-crippen-remembers-the-ride-of-his-life/
     - title: Smithsonian Air & Space, White Elephant (2003)
       url: https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/
+    - title: NASA, STS-1 press kit (1981)
+      url: https://www.nasa.gov/wp-content/uploads/2023/05/sts-001-press-kit.pdf
+    - title: NASA, STS-1
+      url: https://www.nasa.gov/mission/sts-1/
+    - title: RussianSpaceWeb, Buran reusable shuttle
+      url: https://www.russianspaceweb.com/buran.html
   verified: true
   notes: >-
     About 600,000 people watched the launch. Columbia lost 16 heat tiles and 148 were
@@ -357,6 +410,11 @@
   why_it_matters: >-
     Nineteen years passed between the first woman in space and the second, a Soviet test
     pilot who flew ten months before America's first.
+  goal: >-
+    In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was
+    on the crew of a Soviet flight set for August. Historian Ben Evans writes that
+    beating the Americans by flying another woman first was the mission's main point;
+    she also ran experiments on how her body adapted to weightlessness.
   moments:
     - "The men already aboard the station welcomed her with a gift: an apron."
   sources:
@@ -366,6 +424,8 @@
       url: https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html
     - title: Space.com, Svetlana Savitskaya, second woman in space
       url: https://www.space.com/svetlana-savitskaya-biography
+    - title: AmericaSpace, A Cog in a Political Machine, The Career of Svetlana Savitskaya (Ben Evans, 2012)
+      url: https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/
   verified: true
   notes: "Could merge into her 1984 spacewalk entry in the polish pass."
 
@@ -384,6 +444,18 @@
     Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch,
     it carried 40 pounds of water into space. Running the countdown was Mercury astronaut
     Deke Slayton.
+  goal: >-
+    Space Services Inc., a two-year-old Houston company run by real-estate developer
+    David Hannah, wanted to sell cheap rides to companies that wanted their own
+    satellites up without the government's help. Conestoga I was a test: after an
+    earlier rocket blew up in 1981, the plan was an orbital flight within two years and
+    then a commercial business.
+  quotes:
+    - text: "You can't do this at a government launch site."
+      speaker: Lee Scherer
+      context: former director of Kennedy Space Center, toasting the launch with champagne
+      source: NASA SP-4025, Astronautics and Aeronautics 1979-1984
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
   moments:
     - "Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch."
   sources:
@@ -395,6 +467,8 @@
       url: https://www.celestis.com/about/conestoga-1/
     - title: FAA, How the FAA Helped Commercial Spaceflight Take Off
       url: https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off
+    - title: NASA SP-4025, Astronautics and Aeronautics 1979-1984
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
   verified: true
   notes: >-
     Settles the 2018 review's L76 question: this, not the 1992 Russian "Europe-America 500"
@@ -420,6 +494,13 @@
     in the mountains of British Columbia, and a Canadian ground station pinned down the spot.
     The system that began that day, run jointly by Cold War rivals, has since helped rescue
     more than 60,000 people.
+  goal: >-
+    In 1972 a plane carrying two U.S. congressmen vanished in Alaska and was never
+    found. Congress then required planes to carry crash beacons, but a beacon could only
+    be heard by another aircraft flying close enough. NASA engineers saw that a
+    satellite passing overhead could hear beacons anywhere, ships' too. The United
+    States, Canada and France built one system, the Soviet Union a matching one, and in
+    1979 the four agreed to join them.
   moments:
     - "The three men had been flying their own search for a pilot lost weeks earlier, the son of one of them."
     - "Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day."
@@ -432,6 +513,10 @@
       url: http://cospas-sarsat.int/images/stories/media/Documents/CospasSarsat_quietsuccessstory.pdf
     - title: NOAA NESDIS, Global Search and Rescue Day (2025)
       url: https://www.nesdis.noaa.gov/news/global-search-and-rescue-day-will-recognize-international-effort-save-people-distress
+    - title: NOAA, History of the SARSAT program
+      url: https://www.sarsat.noaa.gov/history-of-the-sarsat-program/
+    - title: International Cospas-Sarsat, About the Programme
+      url: https://cospas-sarsat.int/en/about-us/about-the-programme
   verified: true
   notes: >-
     Founded by Canada, France, the United States and the Soviet Union. NOAA counted more than
@@ -455,11 +540,18 @@
     Checking a bright star they were using only to calibrate the telescope, scientists found a
     ring of solid material around it: the first direct look at the stuff planets are made from,
     around a star other than the Sun.
+  goal: >-
+    Earth's air blocks most infrared light, the glow of cool and dust-hidden things.
+    IRAS, built by the United States, the Netherlands and Britain, was meant to make the
+    first full catalog of the infrared sky, scanning almost all of it with a telescope
+    chilled by liquid helium so its own warmth wouldn't drown out the stars.
   sources:
     - title: NASA JPL, Infrared Astronomical Satellite
       url: https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/
     - title: NASA JPL, IRAS Discovers New Phenomena (1983)
       url: https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/
+    - title: NASA SP-4025, Astronautics and Aeronautics 1979-1984
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
   verified: true
 
 - id: 1983-06-13-pioneer-10-beyond-neptune
@@ -570,6 +662,29 @@
     Sunlight glinting off high clouds looked to the new satellite system like five missile
     launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war
     with five missiles, and reported a malfunction instead of an attack.
+  goal: >-
+    The Oko satellites were built to spot American missile launches the moment they
+    happened, by the heat of their exhaust, so Soviet leaders would have time to
+    respond. The system had only entered service in December 1982, and Petrov had been
+    told repeatedly that an American attack would come as one massive strike.
+  cause: >-
+    Sunlight, a satellite and the American missile fields lined up so that glare off
+    high clouds looked like rocket plumes. An investigation reportedly found the
+    software had mishandled the signal in those difficult lighting conditions. How close
+    the world came is debated: Pavel Podvig, who studies Soviet nuclear forces, argues
+    that commanders higher up would probably have recognized the alarm as false anyway.
+  quotes:
+    - text: "When people start a war, they don't start it with only five missiles."
+      speaker: Stanislav Petrov
+      context: on why he reported a malfunction
+      source: PBS NOVA, False Alarms in the Nuclear Age (Geoffrey Forden, 2001)
+      url: https://www.pbs.org/wgbh/nova/military/nuclear-false-alarms.html
+      featured: true
+    - text: "If I had sent my report up the chain of command, nobody would have said a word against it."
+      speaker: Stanislav Petrov
+      context: speaking to the BBC 30 years later
+      source: BBC News, Stanislav Petrov, The man who may have saved the world (2013)
+      url: https://www.bbc.com/news/world-europe-24280831
   moments:
     - "\"I felt like I was sitting on a hot frying pan,\" he said of the minutes when he couldn't move."
     - "Instead of thanks he got a reprimand, for mistakes in his logbook, and he kept the story to himself for ten years."
@@ -580,6 +695,12 @@
       url: https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77
     - title: Forden, Podvig and Postol, False alarm, nuclear danger, IEEE Spectrum (2000)
       url: https://www.armscontrol.ru/start/publications/petrov.htm
+    - title: RussianSpaceWeb, Oko early-warning satellite
+      url: https://russianspaceweb.com/oko.html
+    - title: PBS NOVA, False Alarms in the Nuclear Age (Geoffrey Forden, 2001)
+      url: https://www.pbs.org/wgbh/nova/military/nuclear-false-alarms.html
+    - title: Pavel Podvig, False alarms and incidents in the Soviet early-warning system (2025)
+      url: https://russianforces.org/podvig/Podvig-False_alarms_and_incidents-2025.pdf
   verified: true
   notes: >-
     Not a spaceflight. Included as a hard truth about what satellites were for in the Cold
@@ -602,6 +723,14 @@
     should have fired the escape system. Two officers had to send the command by radio within
     five seconds of each other; they made it with a second to spare, moments before the
     rocket blew up.
+  goal: >-
+    Vladimir Titov and Gennady Strekalov were heading to Salyut 7 to help the crew
+    aboard add new solar panels on spacewalks, and then stay for three months.
+  cause: >-
+    About 90 seconds before launch, a faulty valve let pressurized nitrogen into an
+    empty fuel pump on one of the strap-on boosters. With no fuel to slow it, the pump's
+    turbine spun far past its limits and broke apart, spilling kerosene that caught
+    fire.
   moments:
     - "When rescuers reached the capsule, the cosmonauts' first request was for a cigarette."
     - "The Soviet Union said nothing for about a month before confirming that the crew had survived."
@@ -637,6 +766,12 @@
     Merbold became the first person from outside the United States to fly on an American
     spacecraft. Working around the clock in shifts, six people ran more than 70 experiments
     for scientists in Europe, the US, Canada and Japan.
+  goal: >-
+    In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European
+    astronauts would fly with it. Earlier space science had squeezed experiments into
+    craft built mainly for travel. Spacelab was the first spacecraft designed from the
+    start for work in orbit, a shirt-sleeves lab that could be fitted out differently
+    for each flight.
   moments:
     - "In his spare time Owen Garriott called ham radio operators around the world on a handheld radio built by volunteer hams at a Motorola plant, the first amateur radio from space."
   sources:
@@ -650,6 +785,8 @@
       url: https://www.csmonitor.com/1983/1201/120122.html
     - title: ESA, Spacelab-1, 40 years on
       url: https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on
+    - title: ESA, How we made Spacelab (2023)
+      url: https://www.esa.int/articles/how-we-made-spacelab
   verified: true
   notes: >-
     First six-person crew. King Hussein of Jordan and Senator Barry Goldwater, both hams, were
@@ -670,6 +807,17 @@
     He told NASA to invite America's friends to help. It took 14 years and many redesigns
     before the first piece flew, and by then the partners included Russia: the station had
     become the International Space Station.
+  goal: >-
+    Reagan sold the station as a place for research and for making metals and medicines
+    that could only be made in space, and as something to share: inviting other nations
+    in would, he said, strengthen peace and build prosperity.
+  quotes:
+    - text: "We can follow our dreams to distant stars, living and working in space for peaceful, economic, and scientific gain."
+      speaker: Ronald Reagan
+      context: State of the Union address
+      source: NASA, President Reagan's Statement on the International Space Station
+      url: https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/
+      featured: true
   sources:
     - title: NASA History, President Reagan's Statement on the International Space Station
       url: https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/
@@ -695,6 +843,10 @@
     With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320
     feet out over the blue Earth. The photo of him alone in the black became one of NASA's
     most requested images.
+  goal: >-
+    The jetpack flights were a rehearsal. Two months later, astronauts planned to fly
+    out on the same backpacks to catch the broken Solar Max satellite and repair it, so
+    this crew tested the equipment and the techniques first.
   moments:
     - "To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, \"but it's a heck of a big leap for me.\" He had been the capcom talking to Armstrong on the Moon."
     - "His visor was down against the Sun, so no face shows in the famous photo. He liked that: anyone could imagine themselves inside."
@@ -705,6 +857,8 @@
       url: https://www.nasa.gov/history/photos-from-sts-41b/
     - title: NASA, Astronaut Bruce McCandless Performs the First Untethered Spacewalk
       url: https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/
+    - title: NASA, STS-41B press kit (1984)
+      url: https://www.nasa.gov/wp-content/uploads/2023/05/sts-41b-press-kit.pdf
   verified: true
   notes: "Ron McNair, later lost on Challenger, flew on this mission and played his saxophone in orbit."
 
@@ -785,6 +939,11 @@
     The first try to grab it failed and set it tumbling, so the crew backed off while ground
     controllers calmed it down. On the second try the robot arm caught it, and a spacewalk
     later the sun-watching satellite was back at work.
+  goal: >-
+    Solar Max had been built to be serviced by Shuttle astronauts. Months after its 1980
+    launch, fuses in its pointing system failed, leaving only three of its seven
+    instruments useful while it waited in a slow spin. The crew was to catch it, replace
+    the broken module and set it free again, or, if the repair failed, bring it home.
   moments:
     - "Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why."
     - "The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading \"Ace Satellite Repair Co.\""
@@ -837,6 +996,12 @@
     McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology
     experiment, the first person to go to space for a private business. Judith Resnik, the
     second American woman in space, unfurled a test solar array 105 feet long.
+  goal: >-
+    McDonnell Douglas had built a machine that used electric fields to separate
+    biological materials, aiming to make very pure medicines in weightlessness, where
+    the process works better than on the ground. After test runs on earlier flights, the
+    company wanted to purify enough of its secret protein for clinical studies, and sent
+    its own engineer to run it.
   moments:
     - "On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: \"Gee, I thought we'd be a little higher at main engine cutoff.\""
     - "Nobody could see the hydrogen fire burning at the back of the orbiter. The pad's water spray drenched the crew on their way out."
@@ -847,6 +1012,8 @@
       url: https://www.nasa.gov/history/sts-41d-and-the-first-space-shuttle-launch-pad-abort/
     - title: NASA, STS-41D Press Kit (1984)
       url: https://www.nasa.gov/wp-content/uploads/2023/05/sts-41d-press-kit.pdf
+    - title: NASA, Aeronautics and Space Report of the President, 1983
+      url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1983.pdf
   verified: true
   notes: "The pad abort was 26 June 1984. Walker's experiment was a continuous-flow electrophoresis system for purifying biological materials."
 
@@ -948,6 +1115,12 @@
     Left in useless orbits by faulty rocket motors, the two satellites were caught by
     spacewalkers on jetpacks, wrestled into the cargo bay by hand when a fitting didn't
     match, and flown back to Earth. Both were refurbished and launched again in 1990.
+  goal: >-
+    The two satellites were healthy, just in the wrong orbits. NASA planned to send
+    astronauts on jetpacks to dock with each one using a probe nicknamed the stinger,
+    then have the robot arm stow them in the cargo bay for the trip home. Weeks
+    beforehand, controllers lowered the satellites' orbits and slowed their spin from 50
+    turns a minute to one.
   moments:
     - "Dale Gardner posed above the recovered satellites holding a \"For Sale\" sign."
     - "Anna Fisher, who ran the robot arm, was the first mother to fly in space."
@@ -976,6 +1149,15 @@
     by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired
     the drained batteries one by one until the station came back to life, after power
     engineers had said it couldn't be done.
+  goal: >-
+    The Soviet press had announced that Salyut 7 was finished and flying on automatic.
+    By the end of March 1985, though, officials decided to try to save it, which meant
+    the first docking ever with a dead station.
+  cause: >-
+    Dzhanibekov traced it to a failed sensor in the system that pointed the solar
+    panels, which stopped the batteries from recharging. A problem with the telemetry
+    radio kept controllers from seeing it, so the station drained its batteries, shut
+    down and went silent.
   moments:
     - "Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold."
     - "Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong."
@@ -989,6 +1171,8 @@
       url: https://spacefacts.de/mission/english/soyuz-t13.htm
     - title: Los Angeles Times, Pravda Says Cosmonauts Revived 'Dead' Salyut 7 (1985)
       url: https://www.latimes.com/archives/la-xpm-1985-08-06-mn-4741-story.html
+    - title: NASA SP-4225, Mir Hardware Heritage, Part 2
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part2.pdf
   verified: true
   notes: "The station had been out of contact since February 1985. Dramatized in the 2017 Russian film Salyut-7."
 
@@ -1068,6 +1252,11 @@
     Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the
     last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the
     tail about 50 times farther from Earth than it had been built to talk from.
+  goal: >-
+    ISEE-3 had finished its job watching the solar wind and then surveyed Earth's
+    magnetic tail. Rather than leave it there, NASA agreed in 1982 to Robert Farquhar's
+    plan to send it to a comet, which would make it the first spacecraft to reach one,
+    half a year before the international fleet bound for Halley.
   moments:
     - "The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day."
   sources:
@@ -1174,6 +1363,10 @@
     Eight years after launch it found ten new moons, a magnetic field knocked sideways, and a
     small moon, Miranda, that looks as if it was shattered and put back together. Four days
     later Challenger was lost, and the news from Uranus was all but forgotten.
+  goal: >-
+    Officially Voyager 2 was a Jupiter and Saturn mission; Uranus was only a possible
+    extension if things went well. They did, and its path past Saturn was chosen for one
+    reason: to bend its course toward Uranus.
   moments:
     - "The new moons were named for characters from Shakespeare, among them Puck, Juliet, Ophelia and Desdemona."
     - "It was the first planetary encounter for a young engineer, Suzanne Dodd, who later became Voyager's project manager."
@@ -1184,6 +1377,10 @@
       url: https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/
     - title: NASA Science, Voyager 2
       url: https://science.nasa.gov/mission/voyager/voyager-2/
+    - title: NASA SP-4219, Voyager, The Grand Tour of Big Science (Andrew Butrica)
+      url: https://www.nasa.gov/history/SP-4219/Chapter11.html
+    - title: NASA, Voyager 2 Encounter with Saturn press kit (1981)
+      url: https://ntrs.nasa.gov/api/citations/19810022513/downloads/19810022513.pdf
   verified: true
   notes: "Sources give 10 or 11 new moons. Only 5.5 hours of close study, because of the planet's tilt."
 
@@ -1443,6 +1640,11 @@
     Its name means both "peace" and "world." Built up module by module over ten years, it
     outlived the country that launched it, hosted more than a hundred people from a dozen
     countries, and taught former rivals to live together in orbit before the ISS.
+  goal: >-
+    Mir was built to learn what it takes for people to live in space permanently.
+    Instead of launching a whole station at once, the Soviets launched a core with
+    living quarters and six docking ports, so laboratory modules could be added one at a
+    time and cargo ships could keep it supplied.
   moments:
     - "Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar."
   sources:
@@ -1454,6 +1656,8 @@
       url: https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/
     - title: RussianSpaceWeb, Mir space station
       url: https://russianspaceweb.com/mir.html
+    - title: ESA, Mir FAQs, Facts and history (2001)
+      url: https://www.esa.int/fr/articles/news-media/news/mir-faqs-facts-and-history
   verified: true
   notes: "Visitor counts differ: 104 people (NASA 2021, RussianSpaceWeb) or 125 (NASA SP-4225, counting repeat visits?). Deorbited 23 March 2001 (era 7)."
 
@@ -1474,6 +1678,11 @@
     When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as
     pathfinders so Giotto could aim within 600 km of the nucleus. It found a black,
     potato-shaped core, darker than coal, spraying jets of gas and dust.
+  goal: >-
+    Halley's Comet comes back only every 75 years or so. Europe's first deep-space
+    mission was sent to get as close as it could, photograph a comet's solid core for
+    the first time, and measure the ice, gas and dust it gives off. No one expected it
+    to survive the dust.
   moments:
     - "Seconds before closest approach, a grain of dust sent Giotto spinning and the screens in mission control went blank. Then, to everyone's amazement, bursts of data began to come through."
     - "The probe was named for the painter Giotto di Bondone, who saw Halley's Comet in 1301 and painted it as the Star of Bethlehem."
@@ -1486,6 +1695,8 @@
       url: https://www.esa.int/articles/about-us/meet-us/sites-and-establishments/esa-esoc/giotto-esa-s-first-deep-space-mission-25-years-ago
     - title: ESA, Giotto approaching Comet Halley
       url: https://www.esa.int/media/giotto-approaching-comet-halley
+    - title: ESA Science & Technology, Giotto fact sheet
+      url: https://sci.esa.int/web/giotto/-/47355-fact-sheet
   verified: true
   notes: "Japan's Sakigake (January 1985) was its first probe beyond Earth orbit. Giotto was revived in 1990 and flew past a second comet in 1992."
 
@@ -1546,6 +1757,18 @@
     spacecraft's computer read it as an order to switch off its thrusters. With its solar
     panels turned away from the Sun, it "froze to death," in the words of the head of the
     institute that ran the mission.
+  goal: >-
+    The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars
+    and then skim within about 50 meters of its moon Phobos, vaporizing bits of its
+    surface with a laser to learn what it's made of, and drop a lander anchored by a
+    harpoon.
+  cause: >-
+    The command was meant to switch on an instrument. With one character missing, it
+    instead started a test routine from ground checks, still in the probe's permanent
+    memory because there hadn't been time to remove it, which ended by switching off
+    attitude control. The command was never run through the usual check first, because
+    the test equipment wasn't working that day, and the probe had no protection against
+    such an error.
   moments:
     - "A Soviet scientist summed it up with a Russian proverb: measure seven times before you cut."
   sources:
@@ -1555,6 +1778,10 @@
       url: https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/
     - title: The New Yorker, The Planetary Community (1990)
       url: https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i
+    - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi)
+      url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: RussianSpaceWeb, Phobos (Fobos) spacecraft
+      url: https://russianspaceweb.com/phobos.html
   verified: true
   notes: "Its twin, Phobos 2, reached Mars orbit in January 1989 and failed in March 1989, short of its moon landing (NSSDCA). A light 'always test everything first' moment in the spirit of the 2018 list."
 
@@ -1628,6 +1855,10 @@
     More than a million people crowded the beaches, and the country held its breath as the
     shuttle climbed past the point where Challenger had been lost. In orbit, each of the five
     veterans spoke in turn to remember the seven.
+  goal: >-
+    The flight had two jobs. One was to prove the redesigned boosters, whose joints,
+    nozzle and ignition had been reworked after Challenger. The other was to deliver a
+    tracking and data relay satellite, a replacement for the one lost with Challenger.
   moments:
     - "Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard."
     - "Commander Rick Hauck ended the tribute by telling the lost crew, \"we have resumed the journey that we promised to continue for you.\""
@@ -1640,6 +1871,8 @@
       url: https://www.planetary.org/articles/20130702-patriotic-return-to-space
     - title: NASA, 35 Years Ago, Remembering Challenger and Her Crew
       url: https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/
+    - title: NASA, STS-26 press kit (1988)
+      url: https://nasa.gov/wp-content/uploads/2023/05/sts-026r-press-kit.pdf
   verified: true
   notes: "The first crew since Apollo 11 made up entirely of veterans. Crowd estimates vary (250,000 to over a million)."
 
@@ -1659,6 +1892,18 @@
     few meters of the runway's center line, the first spaceplane to land entirely on
     autopilot. It never flew again; the money ran out, and in 2002 its hangar roof collapsed
     on it.
+  goal: >-
+    Soviet military planners didn't believe NASA's cost estimates for the Shuttle, so
+    they assumed it had another purpose, and saw it first as a possible carrier for
+    nuclear weapons. In 1976 the government ordered a matching system. What Buran itself
+    would do was never settled; ideas ranged from military missions to building the next
+    space station.
+  quotes:
+    - text: "Naturally we assumed it would be used to deliver nuclear weapons."
+      speaker: Alexander Bashilov
+      context: engineer, later head of the Molniya company that built Buran
+      source: Smithsonian Air & Space, White Elephant (Tom Harpole, 2003)
+      url: https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/
   moments:
     - "On final approach the computer swung into a sharp, unexpected turn. Some in mission control thought it was out of control, and a failure announcement was already being drafted, until it lined up and landed perfectly."
     - "Watching it come out of the clouds, cosmonaut Sergei Krikalev, a pilot himself, admitted to feeling a little jealous."
