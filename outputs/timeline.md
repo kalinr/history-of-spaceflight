@@ -1206,73 +1206,104 @@ A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km u
 
 After four straight failures and harsh public criticism, a university team's fifth try put a 24-kilogram satellite into orbit.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/no082/02.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html)</sub>
+*What they wanted:* Japan's space science grew out of a university: Hideo Itokawa's team at the University of Tokyo, which had started with pencil-sized rockets in 1955. Barred after the war from guidance technology that could serve weapons, and with far less money than the superpowers, the team let gravity bend the rocket's path and steered only its final stage, a method called a gravity turn. The satellite itself carried little more than thermometers and accelerometers; the point was to prove the method.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/no082/02.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/japan_s_history/detail/challenge.shtml) · [u-tokyo.ac.jp](https://www.u-tokyo.ac.jp/en/whyutokyo/hongo_hi_009.html)</sub>
 
 ### 13 April 1970 · United States · NASA
 **"Houston, we've had a problem": Apollo 13 fights its way home**
 
 Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
 
+*What they wanted:* Apollo 13 was to be the third Moon landing, in the hilly Fra Mauro highlands. After the explosion, the goal became simply getting Jim Lovell, Jack Swigert and Fred Haise home alive; Fra Mauro went to Apollo 14.
+
+*What went wrong:* The tank's heater switches were rated for the spacecraft's 28 volts, but a 1965 change let ground equipment run them at 65. No one caught the mismatch. Before launch, when the tank wouldn't empty normally, technicians ran its heaters for eight hours; the switches welded shut, temperatures likely reached 1,000 °F, and the wires' Teflon insulation was badly damaged. The gauge only read up to 85 °F, so nobody knew. In flight, a routine stir of the tank sparked the fire.
+
+> “Ah, Houston, we've had a problem here. We've had a Main B Bus Undervolt.” — Jim Lovell, repeating Swigert's first call, seconds after the bang *(Often misquoted as "Houston, we have a problem," a line written for the 1995 film. Gene Kranz's "Failure is not an option" came from the film too.)*  
+
 - The lunar module was built to keep two men alive for two days. It kept three alive for four.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) · [nasa.gov](https://www.nasa.gov/history/houston-weve-had-a-problem/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/) · [nasa.gov](https://www.nasa.gov/history/houston-weve-had-a-problem/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19700076776/downloads/19700076776.pdf) · [apnews.com](https://apnews.com/article/c17fd5526198f00139b097452206bc77)</sub>
 
 ### 24 April 1970 · China
 **China's first satellite, Dong Fang Hong 1, plays "The East Is Red" from orbit**
 
 Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made China the fifth nation to reach orbit on its own, and crowds filled the streets to hear its song on the radio. It is still circling the Earth.
 
-- Zhu Jin, later director of the Beijing Planetarium, turned five the day it launched, and he still looks for it through his telescope.
+*What they wanted:* In 1958 Mao Zedong declared that China would make satellites too. The scientists' first design was meant to be a real research tool, but in the turmoil of the Cultural Revolution the plan was stripped down to four requirements summed up in a slogan: get it up, track it, let people see it, let them hear it. A shiny ring on the rocket's last stage made the orbit visible to the naked eye, and the satellite played the opening of "The East Is Red," relayed to every radio in China.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, Machines that outlived their missions · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6480475/content.html) · [cast.cn](https://www.cast.cn/english/news/4240)</sub>
+> “We too shall make satellites.” — Mao Zedong, in May 1958, months after Sputnik  
+
+- Zhu Jin, later director of the Beijing Planetarium, turned five the day it launched, and he still looks for it through his telescope.
+- The first recording of the song sounded out of tune. A master craftsman at a Shanghai harmonica factory showed the engineers how to add harmonics so it played sweetly.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone, Machines that outlived their missions · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6480475/content.html) · [cast.cn](https://www.cast.cn/english/news/4240) · [amacad.org](https://www.amacad.org/sites/default/files/publication/downloads/spaceChina.pdf) · [xinhuanet.com](https://www.xinhuanet.com/english/2020-04/24/c_139005013.htm)</sub>
 
 ### 20 September 1970 · Soviet Union
 **Luna 16 brings Moon soil home with no one aboard**
 
 A robot landed, drilled into the Moon and launched its sample back to Earth, proof that machines could bring home pieces of other worlds.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* After Apollo 8 orbited the Moon, Soviet leaders turned to robots as a cheaper way to keep competing, and as a way to present their lunar program as science rather than a race. Luna 15, a sample-return attempt timed to upstage Apollo 11, had crashed. Luna 16 came after five failed tries.
+
+> “If you don't send anything, you're just defeated.” — Alexander Basilevsky, Soviet geologist, on why robotic samples still mattered after Apollo  
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf)</sub>
 
 ### 17 November 1970 · Soviet Union
 **Lunokhod 1 begins driving on the Moon**
 
 Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* Lunokhod was first conceived in the early 1960s as part of the Soviet plan to land cosmonauts on the Moon. With the crewed landing in limbo, the rover became a stand-in for human explorers. A five-person team of drivers steered it from Earth, coping with a five-second delay on every command.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/)</sub>
 
 ### 12 December 1970 · United States · NASA
 **Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole**
 
 It was named Uhuru, Swahili for "freedom," to thank Kenya, whose seventh anniversary of independence fell on launch day. Its map of 339 X-ray sources revealed neutron stars, hot gas between galaxies, and the first black hole candidate, Cygnus X-1.
 
+*What they wanted:* Earth's air blocks X-rays, so astronomers had only caught glimpses of the X-ray sky from rockets that flew for a few minutes. Uhuru was built to make the first map of the whole X-ray sky, 10 to 100 times more sensitive than the rockets. It was launched from Italy's San Marco platform off the coast of Kenya into an orbit close to the equator.
+
 - Its project manager, Marjorie Townsend, had been the first woman to earn an engineering degree from George Washington University.
 
-<sub>Tier 4 PDF · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/uhuru.html) · [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/technology/uhuru.html) · [cfa.harvard.edu](https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/uhuru)</sub>
+<sub>Tier 4 PDF · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/uhuru.html) · [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/technology/uhuru.html) · [cfa.harvard.edu](https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/uhuru) · [arxiv.org](https://arxiv.org/html/2307.06652v1)</sub>
 
 ### 15 December 1970 · Soviet Union
 **Venera 7 lands on Venus and sends a signal from the surface**
 
 A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* The goal was the first landing that a probe could survive on Venus. After the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C.
+
+- Its signal seemed to stop at landing. Only after computers processed the recording did scientists find 23 minutes of faint data from the surface; the capsule had probably tipped onto its side.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf)</sub>
 
 ### 5 February 1971 · United States · NASA
 **Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls**
 
 America's first astronaut had been grounded by an inner-ear disorder until experimental surgery fixed it, and he became the only Mercury astronaut to walk on the Moon. Orbiting overhead, Stuart Roosa, a former smoke jumper, carried hundreds of tree seeds.
 
+*What they wanted:* Apollo 14 went to Fra Mauro, the highland site Apollo 13 never reached, to explore and sample the area, set up a station of science experiments and photograph sites for future landings.
+
+> “As far as we were concerned, our only problem was the amount of time allotted for the excursion.” — Alan Shepard, from orbit, on why he and Edgar Mitchell turned back short of Cone Crater's rim  
+
 - Shepard swung a six-iron head fixed to a sample-tool handle. "That looked like a slice to me, Al," said Fred Haise in mission control.
 - Roosa's seeds burst out of their bags in a vacuum chamber after landing, but most still grew. The Moon trees were planted across the country for the 1976 bicentennial, one of them at the White House.
 - At 47, Shepard was the oldest person ever to walk on the Moon.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_14a_Summary.htm) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-14/apollo-14-demonstrated-spaceflight-challenges-are-solvable/) · [nasa.gov](https://www.nasa.gov/history/moon-trees/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_14a_Summary.htm) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-14/apollo-14-demonstrated-spaceflight-challenges-are-solvable/) · [nasa.gov](https://www.nasa.gov/history/moon-trees/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf)</sub>
 
 ### 19 April 1971 · Soviet Union
 **Salyut 1, humanity's first space station**
 
 For the first time people had somewhere to live in orbit, not just a capsule to ride. Its first crew stayed more than three weeks, and Viktor Patsayev became the first person to celebrate a birthday in space.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/)</sub>
+*What they wanted:* After losing the Moon race, a group of Soviet engineers including Konstantin Feoktistov and Boris Chertok proposed a quick, cheap space station that could beat America's Skylab into orbit. They took the empty hull of a secret military station, Almaz, and filled it with proven parts from the Soyuz spacecraft. Approved in February 1970, it flew 14 months later.
+
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/) · [russianspaceweb.com](https://www.russianspaceweb.com/salyut1-origin.html)</sub>
 
 ### 30 June 1971 · Soviet Union
 **The Soyuz 11 crew die on the way home from the first space station**
@@ -1292,44 +1323,59 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 
 Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
 
+*What they wanted:* Apollo 15 was the first of the longer "J" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them miles from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
+
 > “Man must explore. And this is exploration at its greatest.” — David Scott, stepping onto the Moon  
+> “We expect this little buggy to work just fine on the moon.” — Dave Scott, showing the rover to reporters before the flight  
 
 - Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted.
 
-<sub>Tier 4 PDF · Threads: The fallen, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-15-on-the-moon-at-hadley-apennine/) · [science.nasa.gov](https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-15-on-the-moon-at-hadley-apennine/) · [science.nasa.gov](https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf)</sub>
 
 ### 28 October 1971 · United Kingdom · Royal Aircraft Establishment
 **Britain launches Prospero on its own Black Arrow rocket, three months after cancelling the program**
 
 The team was already in the Australian desert with the rocket when the government gave up on it, and they flew it anyway. Britain became the only country to build a working satellite launcher and then abandon it, and Prospero is still in orbit.
 
+*What they wanted:* Britain's government decided that keeping its own small launcher took too large a share of the space budget, when the same satellites could ride American rockets. But the last Black Arrow and its satellite were already in Australia, and the money for that year was still there, so the team was allowed one final try.
+
+> “There was a determination to get on and finish the job.” — Richard Tremayne-Smith, who helped build Prospero  
+
 - News of the launch took two days to reach Britain, and it didn't make the front pages.
 - Prospero isn't expected to fall back to Earth until the 2070s.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/pictures-black-arrow-rocket) · [collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co40258/x3-british-satellite-prospero) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/uk_news/magazine/3388535.stm) · [gov.uk](https://www.gov.uk/government/news/50-years-since-black-arrow-launched-the-uk-into-space)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/pictures-black-arrow-rocket) · [collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co40258/x3-british-satellite-prospero) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/uk_news/magazine/3388535.stm) · [gov.uk](https://www.gov.uk/government/news/50-years-since-black-arrow-launched-the-uk-into-space) · [hansard.parliament.uk](https://hansard.parliament.uk/Commons/1971-07-29/debates/7a5b7413-e7b6-4192-bf92-5780a7586700/NationalSpaceTechnologyProgramme) · [journal.sciencemuseum.ac.uk](https://journal.sciencemuseum.ac.uk/article/black-arrow-r4-the-object-behind-the-screen/)</sub>
 
 ### 14 November 1971 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 9 becomes the first spacecraft to orbit another planet**
 
 Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/)</sub>
 
 ### 2 December 1971 · Soviet Union
 **Mars 3 lands on Mars, then falls silent within seconds**
 
 It survived the fall to the surface, the first machine to do so, and then its signal vanished. A truly working landing on Mars would take five more years.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/)</sub>
+*What they wanted:* Mars 3 and its twin, Mars 2, each carried an orbiter to study the planet and a lander to make the first soft landing on Mars. Both arrived during a dust storm that covered the whole planet.
+
+*What went wrong:* No one knows. The lander set down intact and began sending a picture, which stopped after about 15 to 20 seconds and showed only gray. Controllers guessed that electrical discharges in the dust storm had shorted its instruments.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ### 2 March 1972 · United States · NASA
 **Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it**
 
 Built for 21 months, it called home for nearly 31 years. It carries a plaque showing a man, a woman and a map back to our Sun, drawn in case anyone, someday, finds it.
 
+*What they wanted:* Pioneer 10 was built to be the first spacecraft beyond Mars: through the asteroid belt to Jupiter, and then, because Jupiter's gravity would fling it out, the first object headed out of the solar system. The plaque was a journalist's idea. Eric Burgess, seeing the spacecraft in a test chamber, thought humanity's first emissary to the stars should carry a message; he and Richard Hoagland took it to Carl Sagan, who designed it with Frank Drake, and Linda Salzman Sagan drew it.
+
 - It is drifting toward the star Aldebaran and should pass it in about two million years.
 
-<sub>Tier 4 PDF · Threads: Machines that outlived their missions, The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/)</sub>
+<sub>Tier 4 PDF · Threads: Machines that outlived their missions, The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf)</sub>
 
 ### 15 July 1972 · United States · NASA
 **Pioneer 10 enters the asteroid belt**
@@ -1343,7 +1389,11 @@ Nobody knew whether the belt was a minefield that would shred any spacecraft. Se
 
 Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1)</sub>
+*What they wanted:* The pictures of Earth from Gemini astronauts convinced William Pecora, director of the U.S. Geological Survey, that satellites could keep track of the planet's land and resources. In 1966 his boss, Interior Secretary Stewart Udall, announced a plan to gather facts about Earth's natural resources from orbit, at a time when NASA was focused on the Moon. Congress backed it, and NASA built the satellite.
+
+> “Our ability to survive will depend in large part on critical assessment of all the earth's resources.” — William Pecora, Under Secretary of the Interior, in a 1971 speech on Earth-surveying satellites  
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1) · [usgs.gov](https://www.usgs.gov/news/idea-worked-a-vision-observe-earth-benefit-all) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf)</sub>
 
 ### 7 December 1972 · United States · NASA
 **The Blue Marble, the whole Earth in one photograph**
@@ -1357,79 +1407,103 @@ On the way to the Moon, the last Apollo crew photographed the entire sunlit Eart
 
 A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the last person to leave its surface, promising to come back.
 
+*What they wanted:* With the program ending, the last Moon landing went to Taurus-Littrow, a valley where scientists expected both very old rock from the surrounding mountains and young volcanic material, to fill gaps in the Moon's history. The crew trained on monthly geology field trips and planned three long drives in the last lunar rover.
+
 > “We leave as we came and, God willing, as we shall return, with peace and hope for all mankind.” — Eugene Cernan  
 
 - Stepping off the ladder days earlier, Cernan had dedicated Apollo 17's first step "to all those who made it possible."
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-nasa-selects-landing-site-for-apollo-17/)</sub>
 
 ### 14 May 1973 · United States · NASA
 **Skylab, America's first space station, reaches orbit badly damaged**
 
 During launch its sun shield tore away, one solar wing was ripped off and the other jammed. With the inside heating toward unlivable, the crew's flight was postponed while engineers scrambled for a fix.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/)</sub>
+*What they wanted:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. Three crews were to stay 28, 56 and 56 days.
+
+*What went wrong:* About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf)</sub>
 
 ### 25 May 1973 · United States · NASA
 **Skylab 2: "We can fix anything"**
 
 Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out through an airlock and saved the station. Skylab went on to host three crews studying the Sun, the Earth and the human body.
 
+*What they wanted:* The first crew's mission changed before launch from moving in to saving the station. With the inside heating toward unlivable without its sunshield, Pete Conrad, Joe Kerwin and Paul Weitz flew up with improvised shades and tools to cover the workshop and free the jammed solar wing, so the science could go ahead.
+
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [nasa.gov](https://www.nasa.gov/history/skylab-americas-first-space-station/)</sub>
 
 ### 4 December 1973 · United States · NASA
 **Pioneer 10 makes the first flyby of Jupiter**
 
 The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/)</sub>
+*What they wanted:* Jupiter's radiation belts were estimated at up to a million times stronger than Earth's, strong enough to cripple a spacecraft that came too close. Pioneer 10 was sent to measure them, along with the planet's magnetic field, its heat and its moons, and to take the first close-up pictures. Learning what Jupiter's radiation could do was as important as anything it saw.
+
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/)</sub>
 
 ### 29 March 1974 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 10 reaches Mercury by slingshotting past Venus**
 
 To reach the innermost planet it borrowed Venus's gravity on the way, the first time a spacecraft used one world to fling itself to another.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* Reaching Mercury directly would have needed a much bigger rocket. Using Venus's gravity to bend its path, Mariner 10 could study both planets on one trip. Giuseppe "Bepi" Colombo of the University of Padua then worked out that it could be put on an orbit that brought it back past Mercury every 176 days, so one spacecraft flew by three times.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-mariner-10-first-to-explore-mercury/)</sub>
 
 ### 5 April 1975 · Soviet Union
 **A rocket fails under two cosmonauts on the way to orbit, the first time a crewed launch is aborted in flight**
 
 Their capsule was flung back to Earth under more than 20 g, landed on a snowy mountainside and rolled toward a cliff until its parachute snagged on bushes. Makarov flew again; Lazarev, injured, never did.
 
+*What they wanted:* Vasily Lazarev and Oleg Makarov were on their way to the Salyut 4 space station as its second crew.
+
+*What went wrong:* As the second stage shut down, a relay in the rocket's control system sent an early command to release some of the latches holding the stages together. When the third stage's engine lit, the remaining latches broke, the stages parted violently, and the rocket rolled out of control, triggering the escape system. The relay was redesigned in a hurry.
+
 - Afraid they had come down in China, then hostile to the Soviet Union, they reportedly burned secret papers. Local people who spoke Russian found them.
 - Both men were at first denied their spaceflight bonus and had to appeal all the way to Brezhnev.
 
-<sub>Tier 4 PDF · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/soyuz-18-1.pdf) · [americaspace.com](https://www.americaspace.com/2013/09/29/creeping-and-unpleasant-the-near-space-experience-of-soyuz-18a/)</sub>
+<sub>Tier 4 PDF · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/soyuz-18-1.pdf) · [americaspace.com](https://www.americaspace.com/2013/09/29/creeping-and-unpleasant-the-near-space-experience-of-soyuz-18a/) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz18-1.html)</sub>
 
 ### 19 April 1975 · India · ISRO (launched by the Soviet Union)
 **India launches Aryabhata, its first satellite**
 
 Designed and built entirely in India and named for a famous astronomer of ancient India, it rode a Soviet rocket into orbit. For two decades its picture was printed on the two-rupee note.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp)</sub>
+*What they wanted:* The Indian Space Research Organisation's first aim was to learn to build satellites at home: to design one, operate it in orbit, track it and set up the factories and test rooms for more. In 1972 the Soviet Academy of Sciences agreed to launch an Indian-built satellite, and about 200 engineers and scientists built it in a new center at Peenya, outside Bangalore. Three science experiments went along.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp) · [ias.ac.in](https://www.ias.ac.in/article/fulltext/sadh/001/02/0117-0133) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/aryabhata_1.html)</sub>
 
 ### 30 May 1975 · European Space Agency
 **Ten European nations create the European Space Agency**
 
 Thirty years after a war that tore Europe apart, ten of its nations agreed to explore space as one.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/about-us/who-we-are/governance/the-esa-convention) · [historicalarchives.esa.int](https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention)</sub>
+*What they wanted:* Europe had two space organizations: ESRO, which built science satellites well, and ELDO, whose Europa rocket kept failing. A 1973 package deal gave each big country what it wanted (a launcher led by France, Spacelab led by Germany, a maritime satellite led by Britain) on condition that all joined in, and folded both bodies into one agency, with optional programs so countries could back the projects they cared about.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/about-us/who-we-are/governance/the-esa-convention) · [historicalarchives.esa.int](https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention) · [esa.int](https://www.esa.int/about-us/who-we-are/history) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane)</sub>
 
 ### 17 July 1975 · United States · NASA + Soviet Union
 **Apollo and Soyuz dock in orbit, and rivals shake hands**
 
 Eighteen years after Sputnik started the race, American and Soviet crews docked and shook hands through an open hatch. Waiting on the Soviet side was Alexei Leonov, the first spacewalker; on the American side, Deke Slayton, a Mercury Seven astronaut flying at last after years grounded by a heart condition.
 
+*What they wanted:* The space treaties of 1967 and 1968 had committed both countries to rescue each other's crews, but their spacecraft couldn't connect. In the détente of the early 1970s, Nixon and Kosygin signed an agreement in 1972 to design a common docking system and test it with an Apollo and a Soyuz. Engineers also had to bridge two different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
+
 - Reaching orbit, first-time flier Vance Brand called out "We're in orbit!" in Russian.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/) · [nasa.gov](https://www.nasa.gov/history/astp/overview.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-united-states-and-the-soviet-union-sign-a-space-cooperation-agreement/)</sub>
 
 ### 22 October 1975 · Soviet Union · Lavochkin design bureau
 **Venera 9 sends the first photograph from the surface of another planet**
 
 It lasted 53 minutes on the scorching surface of Venus, long enough to show flat rocks under light like a cloudy day on Earth. Its orbiter became the first spacecraft to circle Venus.
+
+*What they wanted:* Venera 9 began a new, much heavier generation of Soviet Venus probes, launched on the Proton rocket. Its lander was built to brake in the thick air and photograph the surface; its mothership was to become the first spacecraft to orbit Venus and relay the lander's signal.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html) · [archive.org](https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/)</sub>
 
@@ -1438,9 +1512,11 @@ It lasted 53 minutes on the scorching surface of Venus, long enough to show flat
 
 Seven years to the day after Apollo 11, a robot set down on Mars and within minutes sent back a picture of its own footpad on the rocky ground. Its experiments tested the soil for life and found no clear answer, a question that still drives Mars exploration.
 
+*What they wanted:* Mariner 9 had shown a Mars with giant volcanoes and what looked like dry riverbeds. Viking was sent to land, photograph the surface up close, study the air and soil, and ask directly whether anything lived there, with a small biology lab of experiments that fed nutrients to soil samples and watched for signs of metabolism. Its orbiter first spent a month hunting for a safe landing spot.
+
 - The landing was planned for 4 July 1976, America's bicentennial, but the chosen site looked too rough.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-viking-1-and-2-off-to-mars/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/viking.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/)</sub>
 
 ### 20 August 1977 · United States · NASA / Jet Propulsion Laboratory
 **The Voyagers launch, carrying a golden record of life on Earth**
@@ -1456,12 +1532,18 @@ Each carries greetings in 55 languages, music from many cultures and the sounds 
 
 After Star Trek's Nichelle Nichols toured the country urging women and minorities to apply, the "Thirty-Five New Guys" were anything but. Among them were Sally Ride, Guion Bluford, Judith Resnik, Ronald McNair and Ellison Onizuka.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/1978-astronaut-class/) · [nasa.gov](https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/)</sub>
+*What they wanted:* The Space Shuttle needed a new kind of astronaut, the mission specialist: scientists, engineers and doctors who didn't have to be test pilots. The White House and NASA wanted the astronaut corps to look like America, and the Shuttle's size rules were widened to fit smaller women and larger men. In February 1977, of about 1,500 applicants so far, only some 75 were women and 30 were from minorities, so NASA hired Nichelle Nichols's company to recruit.
+
+> “We didn't want to become 'the girl astronauts,' distinct and separate from the guys.” — Kathryn Sullivan, one of the six women in the class  
+
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/1978-astronaut-class/) · [nasa.gov](https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/) · [nationalacademies.org](https://www.nationalacademies.org/read/13227/chapter/3) · [woman-in-motion.com](https://woman-in-motion.com/wp-content/uploads/2019/03/WIM-Final-NASA-Report-Execitive-Summary.pdf) · [nasa.gov](https://www.nasa.gov/history/the-class-of-1978-and-the-flats/)</sub>
 
 ### 22 January 1978 · Soviet Union · TsKBEM (today RKK Energia)
 **Progress 1, the first robot cargo ship, docks with a space station**
 
 It brought food, mail and equipment, refilled the station's fuel and air, then left loaded with trash to burn up in the atmosphere. Long stays in orbit have relied on cargo ships ever since, and Progress still supplies the International Space Station.
+
+*What they wanted:* Two lessons led to Progress. A Salyut station had been lost in 1973 when a stuck thruster drained its fuel, and longer crew stays would need food, air and fuel brought up regularly. Engineers built it from Soyuz parts, swapping the crew capsule for tanks, and the new Salyut 6 had a second docking port so a cargo ship could arrive while a crew was aboard.
 
 - The cosmonauts unpacked the personal mail, newspapers and fresh fruit first.
 
@@ -1472,14 +1554,18 @@ It brought food, mail and equipment, refilled the station's fuel and air, then l
 
 A military navigation satellite was the first of a constellation that now guides ships, planes, farm tractors, hikers and anyone with a phone.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use)</sub>
+*What they wanted:* The U.S. Navy, Air Force and Army each had their own satellite navigation projects. Over Labor Day weekend in 1973, a small group led by Air Force Colonel Bradford Parkinson met in an empty Pentagon and combined the best of them into one system, with atomic clocks in orbit, meant for locating ships and aiming weapons. This first satellite was a prototype, one of a handful launched to prove the idea at a test range in Arizona. Civilian use was offered from the start, but not guaranteed.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps/gps-begins) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps) · [gps.gov](https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf)</sub>
 
 ### 2 March 1978 · Czechoslovakia + Soviet Union · Interkosmos
 **Vladimír Remek becomes the first person in space from neither superpower**
 
 A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space)</sub>
+*What they wanted:* Since 1967 the Soviet Interkosmos program had flown experiments from allied countries on Soviet satellites. In 1978 it began flying their citizens too: a guest cosmonaut from each partner country, flying with a Soviet commander. Remek, a Czechoslovak pilot, went first, with Alexei Gubarev.
+
+<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf)</sub>
 
 ### 26 August 1978 · East Germany + Soviet Union · Interkosmos
 **Sigmund Jähn of East Germany becomes the first German in space**
@@ -1504,23 +1590,33 @@ On a quiet Friday afternoon, after the reporters had gone home, navigation engin
 
 With the Space Shuttle years late to rescue it, America's first space station came down in a streak of fire, its sonic booms rolling over the Australian outback. No one was hurt, and pieces now sit in a museum in Esperance.
 
-- "The surprise is over," flight director Charles Harlan told reporters. "Skylab is on the planet Earth."
+*What went wrong:* Skylab was expected to last until about 1983, when an early Space Shuttle could carry up a rocket to boost it higher. But the Sun turned more active than predicted, heating and thickening the upper air and dragging the station down faster, while Shuttle delays pushed the rescue flight past the station's last months. In December 1978 NASA gave up and worked on aiming the fall away from cities.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/skylab-falling)</sub>
+> “The surprise is over. No more suspense. Skylab is on the planet Earth.” — Charles Harlan, Skylab flight director, at the news conference afterward  
+
+- A San Francisco newspaper offered $10,000 for the first piece of Skylab. Stan Thornton, a 17-year-old from Esperance, bagged up charred bits from his backyard and caught the next plane, with no passport and only a shaving kit. He got the prize.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/skylab-falling) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch19.htm)</sub>
 
 ### 1 September 1979 · United States · NASA
 **Pioneer 11 makes the first flyby of Saturn**
 
 For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/)</sub>
+*What they wanted:* Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn, managers had a choice: a risky, more exciting dive inside the rings, or a safer pass just outside them on the path Voyager 2 would need to reach Uranus and Neptune. They chose to scout the road for Voyager.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
 
 ### 24 December 1979 · European Space Agency
 **Ariane 1 lifts off, giving Europe its own way to space**
 
 After an engine shutdown at zero and a week of delays, Europe's rocket rose from French Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane)</sub>
+*What they wanted:* After the Europa rocket failed, France insisted Europe needed its own launcher, and offered to pay for most of it. The deciding argument came from America: the U.S. would launch European communications satellites only if they served Europe alone, which would have kept Europe out of the global market. Ariane was meant to end that dependence.
+
+> “The conditions they set for launching European satellites were totally unacceptable.” — Charles Hanin, Belgian science minister at the time  
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane)</sub>
 
 ## 1980s
 
