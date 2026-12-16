@@ -301,25 +301,36 @@ For all of human history, people had seen only one face of the Moon. Luna 3 loop
 
 A 95-pound probe went into orbit around the Sun between Earth and Venus, made the first map of the faint magnetic field stretching between the planets, and called home from a record 22.5 million miles away.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-5/) · [archive.org](https://web.archive.org/web/20070921142508/http:/nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1960-001A)</sub>
+*What they wanted:* Pioneer 5 was as much a test as a science mission: it was meant to show that a probe could be tracked and heard across tens of millions of miles, using the first digital radio system on an American spacecraft. It had first been meant for Venus. To reach the space between Earth and Venus, it was launched backward against Earth's motion around the Sun, so that it would fall inward.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-5/) · [archive.org](https://web.archive.org/web/20070921142508/http:/nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1960-001A) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1960.pdf)</sub>
 
 ### 1 April 1960 · United States · NASA
 **TIROS-1, the first weather satellite, sends back pictures of Earth's clouds**
 
 The first weather satellite sent back television pictures of clouds and the spiral shapes of great storms. That was the beginning of the forecasts that now give people days of warning before a hurricane reaches the coast.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/) · [nasa.gov](https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/)</sub>
+*What they wanted:* TIROS was a test of one question: could TV cameras in orbit tell weather forecasters anything useful? Meteorologists had long wished they could see whole storm systems from above and spot hurricanes days before they reached land. The project began in 1958 at ARPA, the Pentagon's research agency, and moved to NASA in 1959, with RCA building the satellite and the Weather Bureau reading the pictures.
+
+> “If it were possible for a person to rise by plane or rocket to a height where he could see the entire country from the Atlantic to the Pacific...” — U.S. Weather Bureau, the opening of a 1952 pamphlet on forecasting, imagining the view  
+> “A marvelous development.” — President Dwight D. Eisenhower, shown the first pictures about five hours after launch  
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/) · [nasa.gov](https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/) · [science.nasa.gov](https://science.nasa.gov/mission/tiros/) · [library.oarcloud.noaa.gov](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/TIROS/TL798M4U531971.pdf) · [vlab.noaa.gov](https://vlab.noaa.gov/web/nws-heritage/-/tiros-i-tv-weather-eye-in-space)</sub>
 
 ### 13 April 1960 · United States · Navy / Johns Hopkins Applied Physics Laboratory
 **Transit 1B, the first navigation satellite, lets ships find where they are from space**
 
 Two scientists listening to Sputnik's beeps out of curiosity realized they could work out its orbit from the shift in pitch. A colleague turned the idea around: if you knew the satellite's orbit, the pitch could tell you where you were, and satellite navigation was born.
 
+*What they wanted:* The Navy needed Transit for a new kind of weapon: Polaris submarines that would fire nuclear missiles from under the sea. A missile could be aimed no better than the submarine knew its own position, and surfacing to take star sightings gave a submarine away. With Transit, a sub could raise a small antenna, get a fix in minutes and stay hidden.
+
+> “We said, 'Well, that ought to work. We think we've been doing it.'” — William Guier, on the day Frank McClure closed his office door and asked whether the Sputnik trick could be turned around  
+
 - They started with a borrowed radio and Guier's home tape recorder.
 - Of everyone tracking Sputnik that October, they were the only ones paying attention to its Doppler shift.
 - Transit guided Navy ships for about 40 years and paved the way for GPS.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V02-N01/02-01-Guier.pdf) · [usni.org](https://www.usni.org/magazines/proceedings/1960/december/navigating-man-made-stars) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V29-N03/29-03-Henderson.pdf)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V02-N01/02-01-Guier.pdf) · [usni.org](https://www.usni.org/magazines/proceedings/1960/december/navigating-man-made-stars) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/content/techdigest/pdf/V29-N03/29-03-Henderson.pdf) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V19-N01/19-01-Danchik.pdf) · [jhuapl.edu](https://www.jhuapl.edu/sites/default/files/2024-09/Transit-to-Tomorrow-eBook.pdf)</sub>
 
 ### 11 August 1960 · United States · Air Force / CIA (Corona program)
 **The first object ever brought back from orbit, and a week later the first spy-satellite film is caught in midair**
@@ -340,19 +351,29 @@ Hidden behind a cover story about science, America's first spy satellite photogr
 
 A silvery Mylar balloon as wide as a ten-story building is tall reflected phone calls and radio signals from one side of the country to the other, and people could step outside at night and watch it glide across the sky.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/) · [nasa.gov](https://www.nasa.gov/image-article/50-years-of-communications-space/)</sub>
+*What they wanted:* Echo began as an experiment on how big, light structures behaved in orbit. Bell Labs engineers John Pierce and Rudolf Kompfner saw that a giant shiny balloon could also be a mirror in the sky, and proposed bouncing phone calls and radio off it between distant stations: the first test of whether satellites could carry communications at all.
+
+<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/) · [nasa.gov](https://www.nasa.gov/image-article/50-years-of-communications-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch5.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm)</sub>
 
 ### 19 August 1960 · Soviet Union · OKB-1 (Sergei Korolev)
 **Belka and Strelka spend a day in orbit and come home alive**
 
 Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive. A puppy from Strelka's later litter was given to President Kennedy's family.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html)</sub>
 
 ### 24 October 1960 · Soviet Union · Strategic Missile Forces (R-16 program)
 **A rocket explodes on the pad at Baikonur, killing more than 90 people, and the disaster is kept secret for decades**
 
 Rushing to launch a new missile in time for a national holiday, about 250 people kept working around a fully fueled rocket until it fired on the pad. Families of the dead were told to say their loved ones had died in a plane crash, and the truth stayed hidden for almost 30 years.
+
+*What they wanted:* The R-16 was Mikhail Yangel's new intercontinental missile, meant to be the Soviet answer to America's Atlas. Its first launch had been planned for 1961, but Marshal Mitrofan Nedelin, commander of the missile forces, wanted it to fly in time for the 7 November anniversary of the Revolution, and calls kept coming from Moscow asking when it would go.
+
+*What went wrong:* When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.
+
+> “All guilty had been punished already.” — Leonid Brezhnev, heading the government commission, telling the base staff no one would be punished  
 
 - Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years.
 
@@ -363,14 +384,18 @@ Rushing to launch a new missile in time for a national holiday, about 250 people
 
 A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* Ham's flight was the last test before NASA would put a person on the same rocket and capsule. Doctors wanted to know whether a primate could keep doing a task, pulling levers when lights flashed, through launch, weightlessness and reentry. Engineers wanted to check the capsule's new life support, its landing bag and its automatic abort system.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nlsp.nasa.gov](https://nlsp.nasa.gov/search/data/details/IDP-LSDA_MISSION-0000000000000230?dataType=MISSIONS) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)</sub>
 
 ### 22 February 1961 · France
 **France sends Hector the rat to space, its first living passenger**
 
 A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara and was recovered in good health. Later that year France founded its space agency, CNES.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales)</sub>
+*What they wanted:* France was building its own space program and, like the superpowers, started with animals. Doctors at CERMA, the French military's aviation-medicine center, wired electrodes into rats' brains to see whether a mind stayed alert in weightlessness. Hector rode a Véronique sounding rocket from the Hammaguir range in the Algerian Sahara to find out.
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales) · [defnat.com](https://www.defnat.com/article/release/22754) · [marc.mistral.free.fr](http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf)</sub>
 
 ### 23 March 1961 · Soviet Union
 **Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight**
@@ -386,53 +411,72 @@ The youngest of the first cosmonauts, 24 years old, died after a fire swept thro
 
 A 27-year-old pilot became the first person to leave the Earth, circling it once in 108 minutes. He came down by parachute into a farm field, where he told a frightened woman and a girl not to be afraid; he was a friend who had just come from space.
 
+*What they wanted:* The Soviet Union wanted a man in orbit before America's Mercury astronauts, chosen two years earlier, could get there. No one knew whether a person could think clearly in weightlessness, and Khrushchev himself asked whether the cosmonaut would stay stable, so Vostok was built to fly itself. Its manual controls were locked, with the code in a sealed envelope for an emergency; two people quietly told Gagarin the code before launch anyway.
+
 > “Poyekhali! (Let's go!)” — Yuri Gagarin, at liftoff  
 
 - Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1) · [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [newscientist.com](https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1) · [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [newscientist.com](https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/) · [web.mit.edu](https://web.mit.edu/slava/homepage/articles/Gerovitch-Human-Machine-Issues.pdf)</sub>
 
 ### 5 May 1961 · United States · NASA
 **Alan Shepard becomes the first American in space**
 
 Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's answer a human face. Twenty days later, President Kennedy asked the country to aim for the Moon.
 
+*What they wanted:* Freedom 7 was a short, careful test of America's capsule: a hop up and back down on a Redstone rocket, too weak to reach orbit, while the bigger Atlas was still blowing up regularly. Shepard was to show that a pilot could steer the capsule himself, which he did, and to test firing the retrorockets that orbital flights would need to come home.
+
+> “Why don't you fix your little problem and light this candle?” — Alan Shepard, reportedly, to controllers during hours of delays on the pad *(Made famous by Tom Wolfe's The Right Stuff; the Smithsonian calls it alleged.)*  
+
 - Katherine Johnson worked his flight backward: tell her when and where you wanted the capsule to come down, she said, and she would tell you when to launch.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [science.nasa.gov](https://science.nasa.gov/people/katherine-johnson/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [science.nasa.gov](https://science.nasa.gov/people/katherine-johnson/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-american-space-flight-alan-b-shepard)</sub>
 
 ### 25 May 1961 · United States
 **President Kennedy asks Congress to commit to landing a man on the Moon within the decade**
 
 America's entire experience of human spaceflight was one 15-minute hop, and a president bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled again.
 
+*What they wanted:* Kennedy wanted a goal America could win. Within about a week in April 1961 the Soviets had put Gagarin in orbit, and the CIA-backed invasion of Cuba at the Bay of Pigs had collapsed. Vice President Johnson's review came back with advice from NASA's James Webb and Defense Secretary Robert McNamara: a crewed Moon landing was America's best chance of beating the Soviets.
+
 > “…before this decade is out, of landing a man on the Moon and returning him safely to the Earth.” — President John F. Kennedy, address to Congress  
+> “If somebody could just tell me how to catch up.” — President John F. Kennedy, to his advisers two nights after Gagarin's flight  
 
 - Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had "a sporting chance."
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [nasa.gov](https://www.nasa.gov/image-article/an-audacious-vision-realized/)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [nasa.gov](https://www.nasa.gov/image-article/an-audacious-vision-realized/) · [nasa.gov](https://www.nasa.gov/history/the-decision-to-go-to-the-moon/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/JFK-Webbconv/pages/garber-jfk.pdf)</sub>
 
 ### 21 July 1961 · United States · NASA
 **Gus Grissom's Liberty Bell 7 sinks after splashdown**
 
 The flight went perfectly; the ending nearly didn't. Minutes after splashdown the capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/project-mercury/)</sub>
+*What they wanted:* Gus Grissom's flight was meant to repeat Shepard's and prove it hadn't been a fluke before NASA moved on to orbit. His capsule had three upgrades: a redesigned control panel, a real window, and a new explosive hatch the astronaut could blow open to get out fast.
+
+*What went wrong:* As Grissom waited for the helicopter, the new hatch blew off and water poured in. A review board found he had not set it off, but with the capsule on the ocean floor, engineers had nothing to examine. Grissom spent weeks trying to make it happen again in other capsules and never could.
+
+> “I was just laying there minding my own business when, POW, the hatch went.” — Gus Grissom, at the press conference after the flight  
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/project-mercury/) · [nasa.gov](https://www.nasa.gov/history/mercury-seven-astronaut-biographies/)</sub>
 
 ### 6 August 1961 · Soviet Union · OKB-1 (Sergei Korolev)
 **Gherman Titov spends a full day in orbit**
 
 Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
 
+*What they wanted:* Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Korolev argued that the paths over the ground left no good landing zone in European Russia between the third orbit and a full day later, so the leap to a day would have to come sooner or later, and a day in orbit would show a person could live through a whole cycle of waking and sleeping. The official goals: study long weightlessness, test manual control, and observe and film the Earth.
+
 - Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
 - Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
 
-<sub>Tier 4 PDF · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/)</sub>
+<sub>Tier 4 PDF · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/) · [russianspaceweb.com](https://www.russianspaceweb.com/vostok2.html)</sub>
 
 ### 29 November 1961 · United States · NASA
 **Enos the chimpanzee orbits the Earth, clearing the way for John Glenn**
 
 When a lever broke, it shocked him dozens of times even for right answers, and he kept doing the task exactly as trained. He died of dysentery a year later, and no one knows what became of his body.
+
+*What they wanted:* Enos's flight was NASA's dress rehearsal for John Glenn: the same rocket, capsule and three-orbit plan, flown first with a chimpanzee. Doctors still worried about hours of weightlessness, and engineers wanted one more test of the cabin's life support after problems on the previous unpiloted flight.
 
 - After splashdown he waited three hours in his box, then broke free of his straps and tore off his sensors. Once out, he calmed down and ate fresh fruit.
 - NASA wasn't very frank with reporters about what he had been through.
@@ -444,31 +488,41 @@ When a lever broke, it shocked him dozens of times even for right answers, and h
 
 Ham radio operators built it in their basements and garages for less than $70 and hitched a ride on an Air Force rocket. More than 570 listeners in 28 countries reported hearing it.
 
+*What they wanted:* A group of West Coast radio amateurs calling themselves Project OSCAR wanted to prove that hobbyists could put their own satellite in orbit. Its beacon let hams everywhere measure how radio signals passed through the ionosphere. The Air Force gave it a ride on a Discoverer launch, the cover name for the secret Corona spy satellites.
+
 - It was pushed away from the rocket by a $1.15 spring from Sears.
 - They chose to send HI in Morse code instead of a call sign, because hams everywhere know it as a friendly greeting.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [airandspace.si.edu](https://airandspace.si.edu/collection-objects/communications-satellite-oscar-i/nasm_A19640011000) · [amsat.org](https://www.amsat.org/amsat-history/) · [arrl.org](https://www.arrl.org/news/50th-anniversary-of-oscar-1) · [arrl.org](https://www.arrl.org/files/file/Technology/Bilsing.pdf)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [airandspace.si.edu](https://airandspace.si.edu/collection-objects/communications-satellite-oscar-i/nasm_A19640011000) · [amsat.org](https://www.amsat.org/amsat-history/) · [arrl.org](https://www.arrl.org/news/50th-anniversary-of-oscar-1) · [arrl.org](https://www.arrl.org/files/file/Technology/Bilsing.pdf) · [cia.gov](https://www.cia.gov/legacy/museum/exhibit/corona-americas-first-imaging-satellite-program)</sub>
 
 ### 20 February 1962 · United States · NASA
 **John Glenn becomes the first American to orbit the Earth**
 
 Before he would fly, Glenn asked for one person to check the computer's math by hand: Katherine Johnson, a Black mathematician at Langley. "If she says they're good," he said, "then I'm ready to go."
 
+*What they wanted:* Gagarin and Titov had already orbited, and America still had to show it could put a man in orbit and bring him home. The plan: three orbits, about five hours, to see how a pilot and the Mercury capsule held up together, and to get the astronaut's own verdict on whether the spacecraft was fit for the job.
+
+> “It was as if the spacecraft were moving through a field of fireflies.” — John Glenn, on the glowing specks outside his window at sunrise, later found to be frost from the capsule  
+
 - President Kennedy watched the launch on live television along with millions of other Americans.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/) · [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/) · [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19620007576/downloads/19620007576.pdf) · [nasa.gov](https://www.nasa.gov/mission/mercury-atlas-6-friendship-7/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-003A)</sub>
 
 ### 7 March 1962 · United States · NASA
 **OSO-1, the first orbiting solar observatory**
 
 Above the atmosphere that shields us, a spinning satellite measured the ultraviolet, X-rays and gamma rays pouring off our star, the start of watching the Sun's storms from space.
 
-<sub>Tier 4 PDF · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html)</sub>
+*What they wanted:* OSO-1 was the first of a series meant to watch the Sun through a full solar cycle from above the air, which blocks the ultraviolet light, X-rays and gamma rays that solar storms give off. Its base spun to keep it steady, while a fan-shaped "sail" carrying the instruments stayed pointed at the Sun.
+
+<sub>Tier 4 PDF · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-006A)</sub>
 
 ### 26 April 1962 · United Kingdom + United States · NASA
 **Britain's Ariel 1, the first satellite built by two nations, is crippled by an American nuclear test in space**
 
 Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth space with radiation and wrecked its power supply. Several other satellites were damaged too, and even NASA hadn't been told the test was coming.
+
+*What they wanted:* In 1959 the United States offered to launch experiments built by scientists from other countries, and Britain was the first to take up the offer. British scientists built six instruments to study the ionosphere, the electrified layer of air that bounces radio signals around the world but goes haywire when the Sun flares. NASA built the satellite and launched it.
 
 - Prime Minister Harold Macmillan named it for the sprite in Shakespeare's The Tempest.
 - Ken Pounds, a young scientist on the team, remembered their X-ray counts suddenly going off the scale, then a puzzling call from NASA asking if they had "seen anything strange lately."
@@ -480,51 +534,74 @@ Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific fill
 
 Hours after launch, live pictures of an American flag flickered onto screens in France. For the first time, people could watch events on another continent as they happened.
 
+*What they wanted:* AT&T built Telstar and paid NASA to launch it, making it the first satellite paid for by a private company. Its Bell Labs engineers wanted to show that an active satellite, one that picked up signals, amplified them and sent them back down, could carry telephone calls and television across an ocean.
+
 - A poll found Telstar better known in Britain than Sputnik had been.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/) · [memorial.bellsystem.com](https://memorial.bellsystem.com/telstar.html)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/) · [memorial.bellsystem.com](https://memorial.bellsystem.com/telstar.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4402/ch2.htm)</sub>
 
 ### 17 July 1962 · United States
 **Women who passed the astronaut medical tests take their case to Congress, and lose**
 
 Thirteen pilots had passed the same exams as the Mercury Seven, but NASA required military jet test pilots, a job closed to women. It would be 16 more years before NASA picked a woman astronaut.
 
+*What they wanted:* Jerrie Cobb and Jane Hart weren't asking for special treatment. They asked Congress to let women who had passed the same medical tests as the Mercury Seven train as astronauts, and to accept equivalent flying experience in place of military jet test piloting, a job no woman was allowed to do. The hearings looked at sex discrimination two years before the Civil Rights Act of 1964 made it illegal.
+
+> “We seek, only, a place in our Nation's space future without discrimination.” — Jerrie Cobb, testifying to the House subcommittee  
+> “A woman in space today is no more preposterous than a woman in a field hospital 100 years ago.” — Jane Hart, in her opening statement  
+> “The fact that women are not in this field is a fact of our social order.” — John Glenn, testifying the next day against changing the rules  
+
 - The oldest, Jane Hart, was a 41-year-old mother of eight; the youngest, Wally Funk, was a 23-year-old flight instructor.
 - Two of the women had quit their jobs to attend the next round of tests, which was cancelled by telegram days before it began.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/lovelaces-woman-in-space-program/) · [blogs.loc.gov](https://blogs.loc.gov/inside_adams/2019/10/mercury13/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/lovelaces-woman-in-space-program/) · [blogs.loc.gov](https://blogs.loc.gov/inside_adams/2019/10/mercury13/) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/meet-american-women-who-trained-space-1960s-180963704/) · [si.edu](https://www.si.edu/sidedoor/right-stuff-wrong-sex) · [airandspace.si.edu](https://airandspace.si.edu/support/wall-of-honor/geraldyn-m-cobb) · [daily.jstor.org](https://daily.jstor.org/how-the-mercury-13-fought-to-get-women-in-space/)</sub>
 
 ### 31 August 1962 · United States
 **Kennedy signs the Communications Satellite Act**
 
 The law committed the United States to a global satellite network and created a company to run it, an early step toward space as a place of business and toward the satellites that now carry the world's calls and broadcasts.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/)</sub>
+*What they wanted:* President Kennedy wanted one global satellite network, open to every country, poor ones included, and run as a business rather than by the government. Congress split three ways: one bill would have handed it to the phone companies, led by AT&T; Senator Estes Kefauver wanted the government to own it. The law took the middle road, creating a new private company, Comsat, with shares open to the public.
+
+> “Its purpose is to establish a commercial communications system, utilizing space satellites which will serve our needs and those of other countries and contribute to world peace and understanding.” — President John F. Kennedy, signing the act  
+
+<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf)</sub>
 
 ### 12 September 1962 · United States
 **"We choose to go to the Moon": Kennedy at Rice University**
 
 In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it was hard. He also asked whether space would become a sea of peace or a new theater of war.
 
+*What they wanted:* Sixteen months after asking Congress for the Moon, Kennedy was on a two-day tour of NASA's new centers, checking the progress and recommitting the country to the goal. Houston was home to the brand-new Manned Spacecraft Center, and a football stadium full of students and schoolchildren was the place to explain, in plain words, why the Moon.
+
 > “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.” — President John F. Kennedy  
+> “We set sail on this new ocean because there is new knowledge to be gained.” — President John F. Kennedy, earlier in the same speech  
 
 - In the middle of the speech, Kennedy worked in a football joke: "Why does Rice play Texas?"
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/)</sub>
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/image-article/president-john-f-kennedy-rice-university/) · [nasa.gov](https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-president-kennedy-reaffirms-moon-landing-goal-in-rice-university-speech/)</sub>
 
 ### 29 September 1962 · Canada · Defence Research Telecommunications Establishment (launched by NASA)
 **Canada's Alouette 1 makes it the third nation to build its own satellite**
 
 A team with no experience building spacecraft made one designed to last a year. It worked for ten, mapping the electrified upper air that carries long-distance radio.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/satellites/alouette.asp) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/about/milestones.asp)</sub>
+*What they wanted:* Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km it was almost unknown, so Canadian scientists proposed a "topside sounder" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/satellites/alouette.asp) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/about/milestones.asp) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19880006813/downloads/19880006813.pdf)</sub>
 
 ### 14 December 1962 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 2 flies past Venus, the first successful visit to another planet**
 
 Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, confirming a young Carl Sagan's prediction of a runaway greenhouse effect.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/)</sub>
+*What they wanted:* NASA wanted to reach another planet before the Soviet Union, which had already tried twice for Venus. When the bigger rocket JPL had planned on was delayed, engineers had less than a year to turn a Ranger Moon probe into a Venus probe a third the size. Its twin, Mariner 1, had been destroyed minutes after launch when its rocket veered off course, so Mariner 2 was the only chance that year.
+
+> “…there will never be another first mission to Venus.” — Jack James, JPL's project manager for Mariner 2, looking back  
+
+- Mariner 1 was lost to a missing bar over one symbol in its guidance equations. It's often called a missing hyphen; it wasn't.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-mariner-1-launch-attempt-to-venus/)</sub>
 
 ### 16 June 1963 · Soviet Union
 **Valentina Tereshkova becomes the first woman in space**
