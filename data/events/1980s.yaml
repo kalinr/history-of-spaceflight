@@ -248,6 +248,66 @@
       url: https://www.nasa.gov/history/SP-4219/Chapter11.html
   verified: true
   notes: "Voyager 2 passed Saturn on 25 Aug 1981 and went on to Uranus (1986) and Neptune (1989)."
+  media:
+    - ref: nasa:PIA00024
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA00024/PIA00024~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00024
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 971
+      height: 855
+      caption: Saturn with its moons Tethys and Dione, from Voyager 1 on the way in. 3 November 1980.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:8109363
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/8109363/8109363~orig.jpg
+      source_page: https://images.nasa.gov/details/8109363
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 759
+      caption: Saturn and its moons, a montage of Voyager 1 pictures. 1980.
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1980-AC80-7007
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1980-AC80-7007/ARC-1980-AC80-7007~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1980-AC80-7007
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: "Titan, Saturn's largest moon, hidden under orange haze: the reason Voyager 1 couldn't see its surface. October 1980."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00028
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA00028/PIA00028~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00028
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1200
+      height: 1180
+      caption: The cratered moon Dione, from Voyager 1.
+      picked_by: claude
+      selected: true
+    - ref: wanted:jpl-team
+      type: image
+      subject: people
+      wanted: The imaging team at JPL as the Saturn pictures came in
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%20Saturn%20JPL%201980"
+      selected: false
 
 - id: 1981-03-19-columbia-technicians
   date: 1981-03-19
@@ -290,6 +350,40 @@
     The first deaths in launch-pad operations since Apollo 1. Engineers had extended the
     nitrogen purge to hunt for a leak; the change skipped safety review and the pad crews
     weren't told.
+  media:
+    - ref: nasa:S81-28974
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S81-28974/S81-28974~orig.jpg
+      source_page: https://images.nasa.gov/details/S81-28974
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4648
+      height: 3684
+      caption: Columbia on Pad 39A at dawn in March 1981, the month of the accident in its aft compartment.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:80pc0743
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/80pc0743/80pc0743~orig.jpg
+      source_page: https://images.nasa.gov/details/80pc0743
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2527
+      height: 1995
+      caption: Columbia arrives at the pad for the first time. 29 December 1980.
+      picked_by: claude
+      selected: true
+    - ref: wanted:technicians
+      type: image
+      subject: people
+      wanted: John Bjornstad, Forrest Cole and Nick Mullon, or the memorial to them
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Columbia+1981+nitrogen+accident&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1981-04-12-sts-1
   date: 1981-04-12
@@ -339,6 +433,61 @@
     damaged. The "never flown with a crew before" claim is from Smithsonian Air & Space
     (2003); recheck against Starship before publishing. Columbia flew again on STS-2 in
     November 1981, the first reuse of a crewed orbital spacecraft (verify date and wording).
+  media:
+    - ref: nasa:S81-30503
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S81-30503/S81-30503~orig.jpg
+      source_page: https://images.nasa.gov/details/S81-30503
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3106
+      height: 3936
+      caption: Columbia lifts off on the first Space Shuttle flight, six years after Americans last flew in space. 12 April 1981.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S81-30498
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S81-30498/S81-30498~orig.jpg
+      source_page: https://images.nasa.gov/details/S81-30498
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6084
+      height: 6084
+      caption: The first shuttle clears the tower. 12 April 1981.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S81-30734
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S81-30734/S81-30734~orig.jpg
+      source_page: https://images.nasa.gov/details/S81-30734
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3972
+      height: 3972
+      caption: Columbia's rear wheels touch down on Rogers Dry Lake at Edwards Air Force Base. 14 April 1981.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s81-31913
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s81-31913/s81-31913~orig.jpg
+      source_page: https://images.nasa.gov/details/s81-31913
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5740
+      height: 5549
+      caption: Ground crews servicing Columbia on the lakebed after landing. 14 April 1981.
+      note: Team shot
+      picked_by: claude
+      selected: true
 
 - id: 1982-03-01-venera-13
   date: 1982-03-01
@@ -553,6 +702,53 @@
     - title: NASA SP-4025, Astronautics and Aeronautics 1979-1984
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
   verified: true
+  media:
+    - ref: nasa:PIA12335
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA12335/PIA12335~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12335
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1200
+      height: 601
+      caption: The whole sky in infrared, assembled from six months of IRAS data. The bright band is the Milky Way.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1983-AC83-0768-4
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1983-AC83-0768-4/ARC-1983-AC83-0768-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1983-AC83-0768-4
+      credit: NASA/IRAS Imagery
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: An artist's view of the ring of dust IRAS found around the star Vega, a hint that other stars might form planets. 1983.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26271
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA26271/PIA26271~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26271
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1200
+      height: 675
+      caption: The star-forming clouds of Rho Ophiuchi, imaged by IRAS in 1983.
+      picked_by: claude
+      selected: true
+    - ref: wanted:satellite
+      type: image
+      subject: craft
+      wanted: The IRAS satellite itself, built by the Netherlands, Britain and the United States
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=IRAS%20satellite ; Commons: https://commons.wikimedia.org/wiki/Category:IRAS"
+      selected: false
 
 - id: 1983-06-13-pioneer-10-beyond-neptune
   date: 1983-06-13
@@ -616,6 +812,47 @@
   notes: >-
     Crowd estimates run from 250,000 (UPI) to 500,000 (NASA). Twenty years and two days after
     Tereshkova. First release and retrieval of a satellite with the shuttle's Canadian arm.
+  media:
+    - ref: nasa:s07-32-1667
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s07-32-1667/s07-32-1667~orig.jpg
+      source_page: https://images.nasa.gov/details/s07-32-1667
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3912
+      height: 3912
+      caption: "Challenger over the clouds, photographed from a German satellite the crew had released: the first full picture of a shuttle in orbit. June 1983."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S83-35702
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S83-35702/S83-35702~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-35702
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1922
+      height: 4095
+      caption: STS-7 lifts off with Sally Ride aboard. 18 June 1983.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S83-35620
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S83-35620/S83-35620~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-35620
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6907
+      height: 6850
+      caption: STS-7 climbing above the clouds, seen from a chase plane. 18 June 1983.
+      picked_by: claude
+      selected: true
 
 - id: 1983-08-30-guion-bluford
   date: 1983-08-30
@@ -645,6 +882,48 @@
       url: https://www.airandspace.si.edu/stories/editorial/quietly-soaring-history-first-african-american-space
   verified: true
   notes: "At 54, crewmate William Thornton became the oldest person to fly in space up to then."
+  media:
+    - ref: nasa:S83-40811
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S83-40811/S83-40811~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-40811
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4523
+      height: 4523
+      caption: STS-8 lifts off in the dark, the first night launch of a shuttle, carrying Guion Bluford. 30 August 1983.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s83-39513
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s83-39513/s83-39513~orig.jpg
+      source_page: https://images.nasa.gov/details/s83-39513
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4080
+      height: 4158
+      caption: The night launch from closer in. 30 August 1983.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S83-39265
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S83-39265/S83-39265~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-39265
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3969
+      height: 2592
+      caption: Mission Control during the STS-8 launch. 30 August 1983.
+      note: Team shot
+      picked_by: claude
+      selected: true
 
 - id: 1983-09-26-petrov-false-alarm
   date: 1983-09-26
@@ -791,6 +1070,53 @@
   notes: >-
     First six-person crew. King Hussein of Jordan and Senator Barry Goldwater, both hams, were
     expected to try to reach Garriott; confirm they did before saying so.
+  media:
+    - ref: nasa:8439892
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8439892/8439892~orig.jpg
+      source_page: https://images.nasa.gov/details/8439892
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 934
+      caption: Spacelab 1, Europe's laboratory, in Columbia's payload bay over Earth. 28 November–8 December 1983.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:8438476
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8438476/8438476~orig.jpg
+      source_page: https://images.nasa.gov/details/8438476
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2351
+      caption: The Spacelab 1 module and its access tunnel going into Columbia's cargo bay at Kennedy. 1983.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8438475
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8438475/8438475~orig.jpg
+      source_page: https://images.nasa.gov/details/8438475
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1140
+      height: 887
+      caption: The module and its pallet of instruments, ready for installation. 1983.
+      picked_by: claude
+      selected: true
+    - ref: wanted:science-crew
+      type: image
+      subject: people
+      wanted: Ulf Merbold, Europe's first astronaut on a NASA flight, and Byron Lichtenberg at work in the lab
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-9%20Merbold"
+      selected: false
 
 - id: 1984-01-25-reagan-space-station
   date: 1984-01-25
@@ -827,6 +1153,53 @@
       url: https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984
   verified: true
   notes: "Named Space Station Freedom in July 1988. Russia joined in 1993; first module launched November 1998; first crew November 2000."
+  media:
+    - ref: nasa:9801776
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9801776/9801776~orig.jpg
+      source_page: https://images.nasa.gov/details/9801776
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1140
+      height: 893
+      caption: The 'dual keel' station NASA designed in answer to Reagan's directive. Artist's concept, 1986.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:8562087
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8562087/8562087~orig.jpg
+      source_page: https://images.nasa.gov/details/8562087
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 692
+      caption: A full-size mockup of a station module, built by Boeing at Marshall. 1985.
+      picked_by: claude
+      selected: true
+    - ref: nasa:0102172
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0102172/0102172~orig.jpg
+      source_page: https://images.nasa.gov/details/0102172
+      credit: NASA
+      license: public-domain
+      license_note: NASA artwork; the description names ESA only as a partner in the station
+      width: 3000
+      height: 2142
+      caption: Space Station Freedom as planned in 1989. It became the International Space Station, whose first crew moved in in 2000.
+      picked_by: claude
+      selected: true
+    - ref: wanted:speech
+      type: image
+      subject: people
+      wanted: Reagan delivering the 1984 State of the Union
+      where: "Reagan Library (public domain White House photos): https://www.reaganlibrary.gov/ ; Commons: https://commons.wikimedia.org/w/index.php?search=Reagan+State+of+the+Union+1984&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1984-02-07-mccandless-mmu
   date: 1984-02-07
@@ -861,6 +1234,40 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/05/sts-41b-press-kit.pdf
   verified: true
   notes: "Ron McNair, later lost on Challenger, flew on this mission and played his saxophone in orbit."
+  media:
+    - ref: nasa:S84-27031
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S84-27031/S84-27031~orig.jpg
+      source_page: https://images.nasa.gov/details/S84-27031
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8025
+      height: 8025
+      caption: Bruce McCandless, a speck over the Earth at his farthest from Challenger, about 100 meters out on the first untethered spacewalk. 7 February 1984.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S84-27022
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S84-27022/S84-27022~orig.jpg
+      source_page: https://images.nasa.gov/details/S84-27022
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2602
+      height: 3985
+      caption: Challenger, photographed by a camera on McCandless's jet backpack as he flew free. 7 February 1984.
+      picked_by: claude
+      selected: true
+    - ref: wanted:mccandless-close
+      type: image
+      subject: people
+      wanted: The famous close view of McCandless in the backpack over Earth (S84-27017)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=McCandless%20MMU"
+      selected: false
 
 - id: 1984-03-01-landsat-5
   date: 1984-03-01
@@ -890,6 +1297,40 @@
       url: https://www.guinnessworldrecords.com/world-records/longest-operating-earth-observation-satellite
   verified: true
   notes: "Image counts vary by source (2.5 million to 3.8 million scenes). Extra fuel meant for shuttle repair visits that never came kept it flying."
+  media:
+    - ref: nasa:GSFC_20171208_Archive_e001700
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001700/GSFC_20171208_Archive_e001700~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e001700
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 980
+      height: 1112
+      caption: Las Vegas spreading across the desert, in two false-color Landsat 5 pictures a quarter-century apart.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e001239
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001239/GSFC_20171208_Archive_e001239~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e001239
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5559
+      height: 3706
+      caption: Vancouver and the Fraser River delta, from Landsat 5's Thematic Mapper in its 27th year. September 2011.
+      picked_by: claude
+      selected: true
+    - ref: wanted:satellite
+      type: image
+      subject: craft
+      wanted: Landsat 5 itself, or its Delta launch from Vandenberg
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Landsat%205%20satellite ; USGS: https://www.usgs.gov/landsat-missions/landsat-5"
+      selected: false
 
 - id: 1984-04-03-rakesh-sharma
   date: 1984-04-03
@@ -954,6 +1395,54 @@
       url: https://appel.nasa.gov/2022/02/07/this-month-in-nasa-history-solar-maximum-mission/
   verified: true
   notes: "Pilot Dick Scobee would command Challenger's last flight."
+  media:
+    - ref: nasa:8898999
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8898999/8898999~orig.jpg
+      source_page: https://images.nasa.gov/details/8898999
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2339
+      caption: Solar Max, crippled since 1980, as Challenger's crew closed in to rescue it. April 1984.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:41c-34-1380
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/41c-34-1380/41c-34-1380~orig.jpg
+      source_page: https://images.nasa.gov/details/41c-34-1380
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4410
+      height: 4410
+      caption: George Nelson, flying a jet backpack, reaches the tumbling satellite. His first attempt to grab it failed. April 1984.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8334118
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8334118/8334118~orig.jpg
+      source_page: https://images.nasa.gov/details/8334118
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 674
+      height: 1024
+      caption: Rehearsing the repair underwater in Marshall's Neutral Buoyancy Simulator. 1983.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:repair
+      type: image
+      subject: people
+      wanted: James van Hoften and Nelson repairing the satellite in the payload bay
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-41C%20Solar%20Max%20repair"
+      selected: false
 
 - id: 1984-07-25-savitskaya-spacewalk
   date: 1984-07-25
@@ -1016,6 +1505,53 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1983.pdf
   verified: true
   notes: "The pad abort was 26 June 1984. Walker's experiment was a continuous-flow electrophoresis system for purifying biological materials."
+  media:
+    - ref: nasa:KSC-84P-0174
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-84P-0174/KSC-84P-0174~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-84P-0174
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Discovery, new and stacked for its first flight. May 1984.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S84-35325
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S84-35325/S84-35325~orig.jpg
+      source_page: https://images.nasa.gov/details/S84-35325
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4912
+      height: 3895
+      caption: Discovery's main engines fire on the pad in a test before the flight. 2 June 1984.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8442984
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/8442984/8442984~orig.jpg
+      source_page: https://images.nasa.gov/details/8442984
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2978
+      caption: The STS-41D emblem, with a ghost ship for the vessels Discovery was named after, and Charles Walker's name among the crew.
+      picked_by: claude
+      selected: true
+    - ref: wanted:walker
+      type: image
+      subject: people
+      wanted: Charles Walker of McDonnell Douglas at work with his company's experiment on board
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-41D%20Walker"
+      selected: false
 
 - id: 1984-10-05-marc-garneau
   date: 1984-10-05
@@ -1098,6 +1634,13 @@
     Transportation licensing for private launches; NASA's own outsourcing of cargo and crew
     came much later. The office moved to the FAA in 1995. For years few U.S. companies used
     it, because the subsidized shuttle undercut them (FAA).
+  media:
+    - ref: wanted:first-licensed
+      type: image
+      subject: craft
+      wanted: Conestoga or another of the first licensed commercial launches, or the signing
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Conestoga_(rocket) ; NASA Images: https://images.nasa.gov/search?q=commercial%20launch%201980s"
+      selected: false
 
 - id: 1984-11-14-satellite-salvage
   date: 1984-11-14
@@ -1133,6 +1676,33 @@
     - title: Smithsonian National Air and Space Museum, Remembering Dale Allan Gardner
       url: https://airandspace.si.edu/stories/editorial/remembering-dale-allan-gardner
   verified: true
+  media:
+    - ref: nasa:8448980
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/8448980/8448980~orig.jpg
+      source_page: https://images.nasa.gov/details/8448980
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2455
+      caption: "The STS-51A emblem: Discovery as a soaring eagle. 1984."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:for-sale
+      type: image
+      subject: people
+      wanted: Dale Gardner holding the 'For Sale' sign, with Joe Allen and the captured satellite (NASA 8451228 or 8451229)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-51A%20For%20Sale"
+      selected: false
+    - ref: wanted:allen-mmu
+      type: image
+      subject: people
+      wanted: Joe Allen flying the jet backpack to the Palapa B2 satellite
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-51A%20Allen%20MMU"
+      selected: false
 
 - id: 1985-06-08-salyut-7-rescue
   date: 1985-06-08
@@ -1270,6 +1840,19 @@
       url: https://www.ion.org/awards/2001-Tycho-Brahe-Farquhar.cfm
   verified: true
   notes: "ICE also observed Halley in 1986. In 2014 a citizen-science team briefly took control of it again (candidate for era 8)."
+  media:
+    - ref: wanted:spacecraft
+      type: image
+      subject: craft
+      wanted: ISEE-3/ICE, the spacecraft rerouted to the comet, or Comet Giacobini-Zinner
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=ISEE-3 ; Commons: https://commons.wikimedia.org/wiki/Category:International_Cometary_Explorer"
+      selected: false
+    - ref: wanted:farquhar
+      type: image
+      subject: people
+      wanted: Robert Farquhar, who worked out the route
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Farquhar"
+      selected: false
 
 - id: 1985-11-21-vasyutin-illness
   date: 1985-11-21
@@ -1383,6 +1966,66 @@
       url: https://ntrs.nasa.gov/api/citations/19810022513/downloads/19810022513.pdf
   verified: true
   notes: "Sources give 10 or 11 new moons. Only 5.5 hours of close study, because of the planet's tilt."
+  media:
+    - ref: nasa:PIA18182
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA18182/PIA18182~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18182
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1720
+      height: 1720
+      caption: "Uranus as Voyager 2 saw it: an almost featureless blue-green ball. January 1986."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA18185
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA18185/PIA18185~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18185
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 571
+      height: 574
+      caption: Miranda, a small moon with a jumbled, patchwork surface. 24 January 1986.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA01361
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA01361/PIA01361~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA01361
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2537
+      height: 800
+      caption: Uranus's five largest moons, from Oberon to Miranda, shown to scale.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA01391
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA01391/PIA01391~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA01391
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 1000
+      caption: A last sliver of Uranus as Voyager 2 headed on toward Neptune.
+      picked_by: claude
+      selected: true
+    - ref: wanted:team
+      type: image
+      subject: people
+      wanted: The Voyager team at JPL during the Uranus encounter, days before Challenger was lost
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%20Uranus%20JPL%201986"
+      selected: false
 
 - id: 1986-01-28-challenger
   date: 1986-01-28
@@ -1660,6 +2303,47 @@
       url: https://www.esa.int/fr/articles/news-media/news/mir-faqs-facts-and-history
   verified: true
   notes: "Visitor counts differ: 104 people (NASA 2021, RussianSpaceWeb) or 125 (NASA SP-4225, counting repeat visits?). Deorbited 23 March 2001 (era 7)."
+  media:
+    - ref: nasa:sts063-708-095
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts063-708-095/sts063-708-095~orig.jpg
+      source_page: https://images.nasa.gov/details/sts063-708-095
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4110
+      height: 4142
+      caption: Mir over the clouds, photographed from Discovery in 1995. The core launched in 1986 had become a complex of modules.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:sts071-744-030
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts071-744-030/sts071-744-030~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-744-030
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4006
+      height: 4000
+      caption: Mir against the Earth's horizon, seen from Atlantis as it came in to dock. 29 June 1995.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s79e5216
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s79e5216/s79e5216~orig.jpg
+      source_page: https://images.nasa.gov/details/s79e5216
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: A Soyuz docked at Mir, seen from Atlantis. 21 September 1996.
+      picked_by: claude
+      selected: true
 
 - id: 1986-03-14-giotto-halley
   date: 1986-03-14
@@ -1699,6 +2383,40 @@
       url: https://sci.esa.int/web/giotto/-/47355-fact-sheet
   verified: true
   notes: "Japan's Sakigake (January 1985) was its first probe beyond Earth orbit. Giotto was revived in 1990 and flew past a second comet in 1992."
+  media:
+    - ref: nasa:PIA17485
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17485/PIA17485~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17485
+      credit: NASA/ESA/Giotto Project
+      license: unknown
+      license_note: Taken by Giotto's Halley Multicolour Camera (team at the Max Planck Institute, now MPS, with ESA). NASA's library lists it without restrictions, but the camera team or ESA may hold rights
+      width: 1836
+      height: 961
+      caption: "The heart of Halley's Comet: Giotto's view of the dark, potato-shaped nucleus spraying jets of dust. 14 March 1986."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1986-AC86-0720-4
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1986-AC86-0720-4/ARC-1986-AC86-0720-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1986-AC86-0720-4
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Halley's Comet photographed from NASA's Kuiper Airborne Observatory on an expedition to New Zealand, with a camera built for a South Carolina school project. 1986.
+      picked_by: claude
+      selected: true
+    - ref: wanted:fleet
+      type: image
+      subject: craft
+      wanted: Giotto itself, and the rest of the 'Halley Armada' (Vega 1 and 2, Suisei, Sakigake)
+      where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Missions/Giotto/(result_type)/images ; Commons: https://commons.wikimedia.org/wiki/Category:Giotto_(spacecraft)"
+      selected: false
 
 - id: 1987-09-16-ozone-montreal-protocol
   date: 1987-09-16
@@ -1739,6 +2457,27 @@
     "Most successful" is Kofi Annan's description (quoted by NASA). First signed by 24 nations
     (NASA EO; NASA 2020 says 27 agreed that day); 197 parties today. A satellite-era gift to
     Earth: the instrument mapped the problem, the treaty fixed it.
+  media:
+    - ref: nasa:GSFC_20171208_Archive_e002226
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002226/GSFC_20171208_Archive_e002226~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002226
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 716
+      height: 716
+      caption: The Antarctic ozone hole (purple and blue) on 10 September 2009. The chemicals the Montreal Protocol phased out linger for decades, so the hole still opens every southern spring.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:toms-1980s
+      type: image
+      subject: earth
+      wanted: The first satellite maps of the hole from Nimbus 7's TOMS instrument in the mid-1980s
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=TOMS%20ozone%201985 ; NASA Earth Observatory: https://earthobservatory.nasa.gov/world-of-change/Ozone"
+      selected: false
 
 - id: 1988-09-02-phobos-1-lost
   date: 1988-09-02
@@ -1875,6 +2614,66 @@
       url: https://nasa.gov/wp-content/uploads/2023/05/sts-026r-press-kit.pdf
   verified: true
   notes: "The first crew since Apollo 11 made up entirely of veterans. Crowd estimates vary (250,000 to over a million)."
+  media:
+    - ref: nasa:EC88-0197-1
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/EC88-0197-1/EC88-0197-1~orig.jpg
+      source_page: https://images.nasa.gov/details/EC88-0197-1
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5100
+      height: 4000
+      caption: Discovery lifts off on STS-26, the first shuttle flight since Challenger. 29 September 1988.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-388C-3957-10
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-388C-3957-10/KSC-388C-3957-10~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-388C-3957-10
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2100
+      caption: The press site filling up the day before the launch. 28 September 1988.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s26-46-048
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/s26-46-048/s26-46-048~orig.jpg
+      source_page: https://images.nasa.gov/details/s26-46-048
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4194
+      height: 4218
+      caption: Sunrise over Earth behind Discovery's tail. October 1988.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s26-s-120
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s26-s-120/s26-s-120~orig.jpg
+      source_page: https://images.nasa.gov/details/s26-s-120
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5814
+      height: 3983
+      caption: Discovery glides in to land at Edwards Air Force Base. 3 October 1988.
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew-tribute
+      type: image
+      subject: people
+      wanted: The crew walking out, and their on-orbit tribute to the Challenger seven
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-26%20crew"
+      selected: false
 
 - id: 1988-11-15-buran
   date: 1988-11-15
@@ -1984,3 +2783,44 @@
       url: https://www.nasa.gov/solar-system/30-years-ago-voyager-2s-historic-neptune-flyby/
   verified: true
   notes: "Triton's surface was the coldest Voyager measured, about -235 °C. Six new moons and four rings. Pale Blue Dot (Feb 1990) follows in era 6."
+  media:
+    - ref: nasa:PIA02210
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02210/PIA02210~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02210
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 1000
+      caption: Neptune and its Great Dark Spot, from Voyager 2 on the way in. 14 August 1989.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02215
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02215/PIA02215~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02215
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 800
+      height: 600
+      caption: Neptune and its moon Triton as two crescents, three days after closest approach, as Voyager 2 left the planets behind. August 1989.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA01493
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA01493/PIA01493~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA01493
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1469
+      height: 1160
+      caption: Neptune's rings, whose outermost clumps into strange arcs. August 1989.
+      picked_by: claude
+      selected: true
