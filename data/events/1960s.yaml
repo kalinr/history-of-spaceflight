@@ -30,6 +30,13 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1960.pdf
   verified: true
   notes: "2018 called it the 'first solar probe'; Luna 1 reached solar orbit first (Jan 1959). Pioneer 5's first was mapping interplanetary space. Originally meant for Venus."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The spacecraft with its paddle panels, the Thor-Able launch, the Jodrell Bank dish that tracked it
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Pioneer_5 ; NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%205"
+      selected: false
 
 - id: 1960-04-01-tiros-1
   date: 1960-04-01
@@ -287,6 +294,65 @@
     first voice communication by satellite (by Eisenhower). That's a live relay, different
     from SCORE's recorded broadcast in 1958; word both carefully. The "ten-story building"
     comparison is ours (100 ft is roughly ten stories).
+  media:
+    - ref: nasa:LRC-1958-B701_P-03469
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/LRC-1958-B701_P-03469/LRC-1958-B701_P-03469~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1958-B701_P-03469
+      credit: NASA/NACA, Taub
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: A 100-foot Echo balloon inflated in a hangar during tests at Langley. 1958.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21114
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA21114/PIA21114~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21114
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1600
+      height: 1272
+      caption: Echo 1's first pass, streaking over the Goldstone antenna in California that bounced the first messages off it. August 1960.
+      picked_by: claude
+      selected: true
+    - ref: nasa:LRC-1960-B701_P-04069
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-1960-B701_P-04069/LRC-1960-B701_P-04069~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1960-B701_P-04069
+      credit: NASA, Taub and Cross
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2989
+      height: 3774
+      caption: Langley technicians folding the thin Mylar balloon to fit inside its launch canister. May 1960.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:LRC-1960-B701_P-04045
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/LRC-1960-B701_P-04045/LRC-1960-B701_P-04045~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1960-B701_P-04045
+      credit: NASA, Taub
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3832
+      height: 2567
+      caption: The canister that carried the folded balloon into orbit, during packing tests at Langley. May 1960.
+      picked_by: claude
+      selected: true
+    - ref: wanted:watchers
+      type: image
+      subject: people
+      wanted: People watching Echo cross the night sky, or the engineers who built it
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Echo%201%20satellite"
+      selected: false
 
 - id: 1960-08-19-belka-and-strelka
   date: 1960-08-19
@@ -478,6 +544,61 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm
   verified: true
   notes: "The flight went higher and faster than planned (157 miles) and landed 422 miles downrange. His name comes from Holloman Aero Med."
+  media:
+    - ref: nasa:S63-18198
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S63-18198/S63-18198~orig.jpg
+      source_page: https://images.nasa.gov/details/S63-18198
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2366
+      caption: Ham, offered an apple after his recovery from the Atlantic. 31 January 1961.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S62-01698
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S62-01698/S62-01698~orig.jpg
+      source_page: https://images.nasa.gov/details/S62-01698
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2220
+      height: 3000
+      caption: Ham in his flight couch after the trip. 31 January 1961.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s63-22731
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s63-22731/s63-22731~orig.jpg
+      source_page: https://images.nasa.gov/details/s63-22731
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3560
+      height: 4512
+      caption: Mercury-Redstone 2 lifts off with Ham aboard. 31 January 1961.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S61-00199
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S61-00199/S61-00199~orig.jpg
+      source_page: https://images.nasa.gov/details/S61-00199
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2348
+      caption: Sailors on USS Donner take Ham out of the capsule. 31 January 1961.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
 
 - id: 1961-02-22-hector-the-rat
   date: 1961-02-22
@@ -573,6 +694,13 @@
     plate. First revealed by Yaroslav Golovanov in Izvestia in April 1986, who reported
     that Bondarenko kept saying it was his own fault. The same oxygen-fire danger would
     kill the Apollo 1 crew in 1967.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Bondarenko with the first cosmonaut group; his name kept secret until 1986
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Valentin_Bondarenko"
+      selected: false
 
 - id: 1961-04-12-gagarin-vostok-1
   date: 1961-04-12
@@ -1017,6 +1145,72 @@
       url: https://www.nasa.gov/history/mercury-seven-astronaut-biographies/
   verified: true
   notes: "Popular details (the hatch blowing early, his suit filling with water, the capsule raised from the seafloor in 1999) need a source before they go in the full entry."
+  media:
+    - ref: nasa:6116424
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6116424/6116424~orig.jpg
+      source_page: https://images.nasa.gov/details/6116424
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2391
+      caption: A Marine helicopter tries to lift the flooding Liberty Bell 7 while Grissom struggles in the water. The capsule sank. 21 July 1961.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S61-02821
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S61-02821/S61-02821~orig.jpg
+      source_page: https://images.nasa.gov/details/S61-02821
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2321
+      caption: The helicopter drops its line to the capsule. 21 July 1961.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s61-03248
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s61-03248/s61-03248~orig.jpg
+      source_page: https://images.nasa.gov/details/s61-03248
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3699
+      height: 4699
+      caption: Mercury-Redstone 4 lifts off with Grissom aboard. 21 July 1961.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S62-01287
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/S62-01287/S62-01287~orig.jpg
+      source_page: https://images.nasa.gov/details/S62-01287
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2918
+      height: 3000
+      caption: Earth from Liberty Bell 7's window during the 15-minute flight. 21 July 1961.
+      picked_by: claude
+      selected: true
+    - ref: wanted:grissom
+      type: image
+      subject: people
+      wanted: Grissom in his suit before the flight, or being pulled from the water
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Grissom%20Mercury"
+      selected: false
+    - ref: wanted:recovered-1999
+      type: image
+      subject: craft
+      wanted: Liberty Bell 7 raised from the seafloor in 1999, now at the Cosmosphere in Kansas
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Liberty_Bell_7"
+      selected: false
 
 - id: 1961-08-06-titov-vostok-2
   date: 1961-08-06
@@ -1052,6 +1246,13 @@
       url: https://www.russianspaceweb.com/vostok2.html
   verified: true
   notes: "25 h 18 min. He woke to find his arms floating above him, tucked them under his belts, and overslept by 35 minutes. The Soviet press admitted only 'unpleasant feelings'."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Titov, his film of Earth from orbit
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Vostok_2"
+      selected: false
 
 - id: 1961-11-29-enos-orbit
   date: 1961-11-29
@@ -1083,6 +1284,27 @@
       url: https://airandspace.si.edu/collection-objects/capsule-mercury-ma-5/nasm_A19680242000
   verified: true
   notes: "Added 2026-12-12. Brought down after two orbits instead of three because of a failed thruster and overheating. Some accounts give 76 shocks; the Smithsonian says dozens."
+  media:
+    - ref: nasa:s62-08310
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s62-08310/s62-08310~orig.jpg
+      source_page: https://images.nasa.gov/details/s62-08310
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3257
+      height: 4095
+      caption: Mercury-Atlas 5 lifts off with Enos aboard. 29 November 1961.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:enos
+      type: image
+      subject: other
+      wanted: Enos in his couch or after recovery
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=chimpanzee%20Enos ; Commons: https://commons.wikimedia.org/wiki/Category:Enos_(chimpanzee)"
+      selected: false
 
 - id: 1961-12-12-oscar-1
   date: 1961-12-12
@@ -1273,6 +1495,13 @@
       url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-006A
   verified: true
   notes: "Transmitted until Aug 1963."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The spinning observatory, its solar images
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:OSO_1 ; NASA Images (public domain): https://images.nasa.gov/search?q=OSO-1"
+      selected: false
 
 - id: 1962-04-26-ariel-1
   date: 1962-04-26
@@ -1310,6 +1539,13 @@
       url: https://airandspace.si.edu/collection-objects/ariel-1-satellite/nasm_A19751410000
   verified: true
   notes: "Added 2026-12-12. The test was Starfish Prime, 9 July 1962, over Johnston Island. Ariel 1 limped on sporadically until November 1964. Telstar launched the day after the test, into the new radiation belt."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The satellite at Goddard, British and American teams
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ariel_1 ; NASA Images (public domain): https://images.nasa.gov/search?q=Ariel%201%20satellite"
+      selected: false
 
 - id: 1962-07-10-telstar
   date: 1962-07-10
@@ -1572,6 +1808,13 @@
     - title: NASA, U.S. Aeronautics and Space Activities 1962, Report to Congress
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The signing, Early Bird (COMSAT's first satellite)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Intelsat_I ; NASA Images (public domain): https://images.nasa.gov/search?q=Early%20Bird%20satellite"
+      selected: false
 
 - id: 1962-09-12-kennedy-rice-speech
   date: 1962-09-12
@@ -1913,6 +2156,13 @@
     astronaut line; only Walker passed 100 km. NASA's Gemini 3 history calls Grissom the
     first person to enter space twice (1965), but by the 100 km line Walker did it first;
     the Gemini 3 entry avoids the claim.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The X-15 under the B-52's wing, Joe Walker with the plane
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:North_American_X-15 ; NASA Images (public domain): https://images.nasa.gov/search?q=X-15%20launch%20from%20B-52"
+      selected: false
 
 - id: 1963-10-18-felicette
   date: 1963-10-18
@@ -1948,6 +2198,13 @@
       url: https://www.rfi.fr/en/france/20231015-felicette-the-french-space-cat-the-world-s-only-feline-astronaut
   verified: true
   notes: "Known only as C341 until the press nicknamed her. A bronze statue was unveiled at the International Space University in Strasbourg in Dec 2019, crowdfunded by more than 1,100 people."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: other
+      wanted: Félicette before the flight, her statue at the International Space University in Strasbourg
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:F%C3%A9licette"
+      selected: false
 
 - id: 1964-07-31-ranger-7
   date: 1964-07-31
@@ -1985,6 +2242,67 @@
       url: https://www.nasa.gov/history/60-years-ago-ranger-7-photographs-the-moon/
   verified: true
   notes: "Added 2026-12-12. NASA counts it the first success after 13 straight US lunar failures. Image count is 4,316 (NASA Science) or 4,308 (JPL)."
+  media:
+    - ref: nasa:PIA02975
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02975/PIA02975~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02975
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 720
+      height: 707
+      caption: Ranger 7's first picture of the Moon, the first taken by an American spacecraft, about 17 minutes before it crashed as planned. 31 July 1964.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02974
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02974/PIA02974~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02974
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 685
+      height: 720
+      caption: Guericke crater, seen by Ranger 7 on its way down. 31 July 1964.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA23520
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA23520/PIA23520~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA23520
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1820
+      height: 2280
+      caption: Engineers with Ranger 7 at JPL, after six Ranger failures. 10 December 1963.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201811260005
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/NHQ201811260005/NHQ201811260005~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201811260005
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4818
+      height: 3638
+      caption: JPL's lucky peanuts, a tradition said to date from Ranger 7's success, waiting in mission control for the InSight Mars landing. 26 November 2018.
+      picked_by: claude
+      selected: true
+    - ref: wanted:jpl-team
+      type: image
+      subject: people
+      wanted: The Ranger 7 team celebrating at JPL
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ranger%207%20JPL"
+      selected: false
 
 - id: 1964-10-10-syncom-3-tokyo-olympics
   date: 1964-10-10
@@ -2053,6 +2371,13 @@
       url: https://en.wikipedia.org/wiki/Voskhod_1
   verified: false
   notes: "Needs an authoritative source (RussianSpaceWeb, NASA, or ESA) before it counts as verified. Feoktistov, a Vostok designer, was the only Soviet spacecraft designer ever to fly."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: The three crew without spacesuits
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Voskhod_1"
+      selected: false
 
 - id: 1964-10-31-theodore-freeman
   date: 1964-10-31
@@ -2080,6 +2405,40 @@
       url: https://science.time.com/2013/02/01/nasas-astronaut-day-of-remembrance/slide/ted-freeman/
   verified: true
   notes: "Added 2026-12-12. Age 34; selected in NASA's third astronaut group (Oct 1963). Named on the Space Mirror Memorial."
+  media:
+    - ref: nasa:ED06-0072-4
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ED06-0072-4/ED06-0072-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ED06-0072-4
+      credit: NASA/Jim Ross
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2234
+      caption: A NASA T-38 Talon, the kind of jet trainer astronauts flew. Freeman's was brought down by a goose. Photographed in 2006.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20180125-PH_KLS01_0204
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-20180125-PH_KLS01_0204/KSC-20180125-PH_KLS01_0204~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180125-PH_KLS01_0204
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5616
+      height: 3744
+      caption: Flowers at the Space Mirror Memorial, which carries the names of astronauts who died in training, Freeman's among them. January 2018.
+      picked_by: claude
+      selected: true
+    - ref: wanted:freeman
+      type: image
+      subject: people
+      wanted: Theodore Freeman, selected with the third astronaut group in 1963
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Theodore%20Freeman"
+      selected: false
 
 - id: 1965-03-18-leonov-first-spacewalk
   date: 1965-03-18
@@ -2177,6 +2536,67 @@
       url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
   verified: true
   notes: "Added 2026-12-12. NASA calls Grissom the first person to enter space twice, but Joe Walker had crossed 100 km twice in the X-15 in 1963, so the claim isn't used. Referenced by the 1981 STS-1 entry's corned-beef moment."
+  media:
+    - ref: nasa:s65-18740
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/s65-18740/s65-18740~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-18740
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4092
+      height: 4086
+      caption: Northern Mexico from Molly Brown on its second orbit, photographed by John Young. 23 March 1965.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S65-21520
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-21520/S65-21520~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-21520
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1355
+      caption: Gemini 3, the first crewed Gemini, lifts off. 23 March 1965.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S65-19229
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-19229/S65-19229~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-19229
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2373
+      caption: Molly Brown in the Atlantic, with two helicopters from USS Intrepid overhead. 23 March 1965.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s65-18200
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-18200/s65-18200~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-18200
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3750
+      height: 2468
+      caption: The new Mission Control Center in Houston during the flight. 23 March 1965.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew
+      type: image
+      subject: people
+      wanted: Grissom and Young, and the corned beef sandwich story
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%203%20Grissom%20Young"
+      selected: false
 
 - id: 1965-04-06-early-bird
   date: 1965-04-06
@@ -2316,6 +2736,53 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf
   verified: true
   notes: "Even closing the hatch afterward was a struggle for both men. White's often-quoted reluctance to come back in needs a source before it's used."
+  media:
+    - ref: nasa:s65-27331
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s65-27331/s65-27331~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-27331
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4554
+      height: 3642
+      caption: The hand-held maneuvering gun White used to steer himself on the first American spacewalk.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S65-29639
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-29639/S65-29639~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-29639
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2964
+      height: 3000
+      caption: Gemini 4 lifts off. 3 June 1965.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s65-34776
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/s65-34776/s65-34776~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-34776
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6000
+      height: 5622
+      caption: The Nile delta and the Middle East from Gemini 4. June 1965.
+      picked_by: claude
+      selected: true
+    - ref: wanted:white-eva
+      type: image
+      subject: people
+      wanted: White floating over Earth, photographed by McDivitt (S65-30431 and the others from that roll)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ed%20White%20spacewalk"
+      selected: false
 
 - id: 1965-07-14-mariner-4-mars
   date: 1965-07-14
@@ -2431,6 +2898,13 @@
       url: https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf
   verified: true
   notes: "A military test satellite whose antennas were damaged at launch, so it never transmitted; CNES tracked it by radar. Canada built a satellite earlier (1962) but launched it on an American rocket."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Diamant rocket at Hammaguir in Algeria, the satellite
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ast%C3%A9rix_%28satellite%29 ; https://commons.wikimedia.org/wiki/Category:Diamant_%28rocket%29"
+      selected: false
 
 - id: 1965-12-15-gemini-6a-7-rendezvous
   date: 1965-12-15
@@ -2474,6 +2948,66 @@
     - title: NASA, Dual Gemini Flights Achieved Crucial Spaceflight Milestones
       url: https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/
   verified: true
+  media:
+    - ref: nasa:S65-63220
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-63220/S65-63220~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-63220
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Gemini 7 over Earth, photographed from Gemini 6A during the first rendezvous in space. 15 December 1965.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S65-63171
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-63171/S65-63171~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-63171
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Gemini 7 seen from Gemini 6A. 15 December 1965.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S65-63194
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-63194/S65-63194~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-63194
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2981
+      caption: Gemini 7 through Gemini 6A's hatch window. 15 December 1965.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s65-61653
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/s65-61653/s65-61653~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-61653
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4432
+      height: 3403
+      caption: Two weeks of food for Gemini 7's two crewmen, tied up in order before stowage. December 1965.
+      picked_by: claude
+      selected: true
+    - ref: wanted:crews
+      type: image
+      subject: people
+      wanted: Schirra and Stafford, Borman and Lovell, and the 'Jingle Bells' harmonica and bells (now at the Smithsonian)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%206%20crew ; Smithsonian: https://airandspace.si.edu/search-results?edan_q=gemini%20harmonica"
+      selected: false
 
 - id: 1966-01-14-korolev-dies
   date: 1966-01-14
@@ -2495,6 +3029,13 @@
       url: https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/
   verified: true
   notes: "Born 12 Jan 1907; arrested in 1938 after a colleague denounced him. Luna 9 landed two weeks after his death, the last big Soviet first for a long time (ESA)."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Korolev, his funeral, his house-museum in Moscow
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolev"
+      selected: false
 
 - id: 1966-02-03-luna-9
   date: 1966-02-03
@@ -2565,6 +3106,13 @@
       url: https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog
   verified: true
   notes: "Corrects 2018 date (16 Mar was the landing). The flight tested life support for long crewed missions."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: other
+      wanted: The two dogs after landing
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Veterok_and_Ugolyok ; https://commons.wikimedia.org/wiki/Category:Kosmos_110"
+      selected: false
 
 - id: 1966-02-28-see-and-bassett
   date: 1966-02-28
@@ -2592,6 +3140,27 @@
       url: https://www.amfcse.org/who-we-honor
   verified: true
   notes: "Added 2026-12-12. See was 38, Bassett 34. Bassett was to make a two-hour spacewalk with a rocket backpack on Gemini 9 (NASA). Both buried at Arlington."
+  media:
+    - ref: nasa:s66-37972
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s66-37972/s66-37972~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-37972
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4453
+      height: 4476
+      caption: "The target See and Bassett would have chased. Their backups, Tom Stafford and Gene Cernan, flew Gemini 9 in their place and found its nose shroud stuck half open: an 'angry alligator.' 3 June 1966."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:see-bassett
+      type: image
+      subject: people
+      wanted: Elliot See and Charles Bassett, the Gemini 9 prime crew
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%209%20prime%20crew"
+      selected: false
 
 - id: 1966-03-01-venera-3
   date: 1966-03-01
@@ -2612,6 +3181,13 @@
     - title: NASA History, Beyond Earth (Siddiqi, SP-2018-4041)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The spacecraft, the pennant it carried
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_3"
+      selected: false
 
 - id: 1966-03-16-gemini-8-first-docking
   date: 1966-03-16
@@ -2657,6 +3233,66 @@
     - title: "NASA, Gemini's First Docking Turns to Wild Ride in Orbit"
       url: https://www.nasa.gov/history/geminis-first-docking-turns-to-wild-ride-in-orbit/
   verified: true
+  media:
+    - ref: nasa:S66-25782
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S66-25782/S66-25782~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-25782
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: The Agena target, seen from Gemini 8 just before the first docking in space. 16 March 1966.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S66-25781
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S66-25781/S66-25781~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-25781
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2880
+      caption: Closing in on the Agena. 16 March 1966.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S66-24482
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S66-24482/S66-24482~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-24482
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: The Agena lifts off on an Atlas about 100 minutes before Gemini 8. 16 March 1966.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S66-18616
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S66-18616/S66-18616~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-18616
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1379
+      height: 3000
+      caption: Gemini 8 lifts off with Neil Armstrong and David Scott. 16 March 1966.
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew
+      type: image
+      subject: people
+      wanted: Armstrong and Scott after the emergency splashdown in the Pacific
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%208%20recovery"
+      selected: false
 
 - id: 1966-04-03-luna-10
   date: 1966-04-03
@@ -2727,6 +3363,47 @@
     - title: NASA, U.S. Aeronautics and Space Activities 1966, Report to Congress
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1966.pdf
   verified: true
+  media:
+    - ref: nasa:PIA02976
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA02976/PIA02976~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02976
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2579
+      height: 2563
+      caption: Surveyor 1's own shadow on the Moon, in the late lunar afternoon. June 1966.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:LRC-1967-B701_P-04028
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/LRC-1967-B701_P-04028/LRC-1967-B701_P-04028~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1967-B701_P-04028
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3539
+      height: 3400
+      caption: Surveyor 1 as a small bright spot in a crater, photographed from orbit by Lunar Orbiter 3. 1967.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA12910
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA12910/PIA12910~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA12910
+      credit: NASA/GSFC/Arizona State University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 1000
+      caption: Surveyor 1, still sitting in the Ocean of Storms, seen by the Lunar Reconnaissance Orbiter. 2009.
+      picked_by: claude
+      selected: true
 
 - id: 1966-08-23-lunar-orbiter-1-earth-from-moon
   date: 1966-08-23
@@ -2756,6 +3433,34 @@
       url: https://science.nasa.gov/mission/lunar-orbiter-1/
   verified: true
   notes: "Received at NASA's tracking station near Madrid. The day–night line on Earth ran through Odessa, Istanbul and near Cape Town."
+  media:
+    - ref: nasa:LRC-1966-B701_P-07825
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/LRC-1966-B701_P-07825/LRC-1966-B701_P-07825~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1966-B701_P-07825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4250
+      height: 3376
+      caption: The first picture of Earth from the Moon, taken by Lunar Orbiter 1. 23 August 1966.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e000496
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000496/GSFC_20171208_Archive_e000496~orig.png
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000496
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 952
+      height: 952
+      caption: The same kind of view in color, from the Lunar Reconnaissance Orbiter half a century later. Released December 2015.
+      picked_by: claude
+      selected: true
 
 - id: 1966-09-08-star-trek-premieres
   date: 1966-09-08
@@ -2831,6 +3536,13 @@
       url: https://1997-2001.state.gov/briefings/statements/970425a.html
   verified: true
   notes: "Opened for signature in Washington, London and Moscow; entered into force 10 Oct 1967. It still frames space law, including for private companies."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: The signing in Washington, London and Moscow; the treaty text
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Outer_Space_Treaty"
+      selected: false
 
 - id: 1967-01-27-apollo-1-fire
   date: 1967-01-27
@@ -3041,6 +3753,27 @@
       url: https://www.amfcse.org/who-we-honor
   verified: true
   notes: "Added 2026-12-12. Bean's own account says Williams was returning to Houston from the Cape; NASA says he was traveling to visit his parents in Mobile. NASA's version is used."
+  media:
+    - ref: nasa:S69-52336
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S69-52336/S69-52336~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-52336
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3598
+      height: 3667
+      caption: The Apollo 12 emblem. Its four stars are for the three crew and for Williams, who would have flown with them. 1969.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:williams
+      type: image
+      subject: people
+      wanted: Clifton C. Williams
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Clifton%20Williams%20astronaut"
+      selected: false
 
 - id: 1967-10-18-venera-4
   date: 1967-10-18
@@ -3065,6 +3798,13 @@
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
   verified: true
   notes: "The Soviets first claimed it transmitted all the way to the surface; later analysis showed it failed about 28 km up."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The descent capsule in museums
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_4"
+      selected: false
 
 - id: 1967-11-09-apollo-4
   date: 1967-11-09
@@ -3262,6 +4002,13 @@
       url: https://library.ssec.wisc.edu/digital-collections/research-history/sscc-1966/
   verified: true
   notes: "Added 2026-12-12. ATS-3 launched 5 Nov 1967 into geostationary orbit over Brazil. Later Whole Earth Catalog covers used Apollo photos, which is why some accounts link the catalog to the 1972 Blue Marble."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The full-disk Earth picture, the satellite
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:ATS-3 ; NASA Images (public domain): https://images.nasa.gov/search?q=ATS-3%20Earth"
+      selected: false
 
 - id: 1967-11-15-michael-adams-x15
   date: 1967-11-15
@@ -3306,6 +4053,13 @@
       url: https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf
   verified: true
   notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Adams, the X-15-3 airplane, his memorial near Randsburg
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:North_American_X-15 ; NASA Images (public domain): https://images.nasa.gov/search?q=X-15%20ship%203"
+      selected: false
 
 - id: 1967-11-29-wresat
   date: 1967-11-29
@@ -3346,6 +4100,13 @@
       url: https://aso.gov.au/titles/sponsored-films/weapons-research-establishment/notes/
   verified: true
   notes: "Added 2026-12-12. Counting varies: Defence calls Australia the third country to build and launch its own satellite (after the USSR and US); the National Archives counts France and says fourth. France launched from Algeria, which is why some counts skip it."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Redstone-based Sparta rocket at Woomera, the satellite, the small team
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:WRESAT"
+      selected: false
 
 - id: 1967-12-08-robert-lawrence
   date: 1967-12-08
@@ -3372,6 +4133,27 @@
       url: https://www.amfcse.org/who-we-honor
   verified: true
   notes: "Added 2026-12-12. Selected 30 June 1967. He was the instructor in the back seat; his ejection seat parachute failed (Space Mirror listing). The Air Force recognized him as an astronaut after a 1997 request from the Astronauts Memorial Foundation."
+  media:
+    - ref: nasa:KSC-20171208-PH_KLS01_0363
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-20171208-PH_KLS01_0363/KSC-20171208-PH_KLS01_0363~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20171208-PH_KLS01_0363
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4480
+      height: 6720
+      caption: A wreath at the Space Mirror Memorial after a tribute to Lawrence on the 50th anniversary of his death. His name was added to the memorial in 1997. 8 December 2017.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:lawrence
+      type: image
+      subject: people
+      wanted: Robert Lawrence (Air Force photos are public domain)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Robert+Henry+Lawrence+Jr.&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1968-01-22-apollo-5
   date: 1968-01-22
@@ -3391,6 +4173,48 @@
     - title: NASA SP-350, Apollo Expeditions to the Moon, ch. 4
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
   verified: true
+  media:
+    - ref: nasa:S68-19460
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S68-19460/S68-19460~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-19460
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5783
+      height: 5843
+      caption: Apollo 5 lifts off at dusk on a Saturn IB, carrying the first lunar module to fly. 22 January 1968.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:6862616
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6862616/6862616~orig.jpg
+      source_page: https://images.nasa.gov/details/6862616
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2238
+      height: 3000
+      caption: The Saturn IB on Launch Complex 37 before the flight. January 1968.
+      picked_by: claude
+      selected: true
+    - ref: nasa:6762210
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6762210/6762210~orig.jpg
+      source_page: https://images.nasa.gov/details/6762210
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2347
+      height: 3000
+      caption: Workers at Kennedy hoist the adapter that held the lunar module during assembly. November 1967.
+      note: Team shot
+      picked_by: claude
+      selected: true
 
 - id: 1968-03-27-gagarin-dies
   date: 1968-03-27
@@ -3409,6 +4233,13 @@
     - title: NASA, Remembering Yuri Gagarin 50 Years Later
       url: https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/
   verified: true
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: Gagarin, his funeral, the crash-site memorial
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Yuri_Gagarin_memorial_%28Novoselovo%29"
+      selected: false
 
 - id: 1968-09-18-zond-5
   date: 1968-09-18
@@ -3443,6 +4274,13 @@
       url: https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/
   verified: true
   notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Zond 5's Earth picture, the capsule in the Indian Ocean
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Zond_5 ; NASA Images (public domain): https://images.nasa.gov/search?q=Zond%205"
+      selected: false
 
 - id: 1968-10-11-apollo-7
   date: 1968-10-11
@@ -3968,6 +4806,13 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
   verified: true
   notes: "Added 2026-12-12. Volynov's service module failed to separate; he was injured on landing (broken teeth per most accounts). The detail that he walked to a farmhouse in deep cold is from Wikipedia only, so it isn't used."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: people
+      wanted: The crews, the docked spacecraft (drawings or models)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_4 ; https://commons.wikimedia.org/wiki/Category:Soyuz_5"
+      selected: false
 
 - id: 1969-02-21-n1-first-launch
   date: 1969-02-21
@@ -4001,6 +4846,13 @@
       url: https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf
   verified: true
   notes: "The 2018 list calls it 'almost successful', which is generous."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The N1 on its pad, the engines, its remains
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:N1_%28rocket%29 ; NASA Images (public domain): https://images.nasa.gov/search?q=N1%20Soviet%20Moon%20rocket"
+      selected: false
 
 - id: 1969-05-22-apollo-10
   date: 1969-05-22
@@ -4032,6 +4884,59 @@
       url: https://www.nasa.gov/history/50-years-ago-apollo-10-to-sort-out-the-unknowns/
   verified: true
   notes: "Added 2026-12-12. The speed figure is Guinness's; the mission report gives 24,816 mph (SP-4029). Snoopy's ascent stage was sent into orbit around the Sun. Also the first color TV from space (NASA). Not claimed as a standing record, since Artemis II's reentry speed wasn't checked."
+  media:
+    - ref: nasa:as10-34-5026
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as10-34-5026/as10-34-5026~orig.jpg
+      source_page: https://images.nasa.gov/details/as10-34-5026
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4095
+      caption: Earth from Apollo 10, about 100,000 miles out, with Europe and Africa in view. May 1969.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S69-27915
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S69-27915/S69-27915~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-27915
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3243
+      height: 4681
+      caption: Apollo 10's Saturn V rolls out to the pad. 11 March 1969.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S69-34476
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/S69-34476/S69-34476~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-34476
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4872
+      height: 3632
+      caption: Craters near the Sea of Fertility, from Apollo 10's color TV. 21 May 1969.
+      picked_by: claude
+      selected: true
+    - ref: wanted:snoopy
+      type: image
+      subject: craft
+      wanted: Snoopy, the lunar module, coming back to the command module Charlie Brown (AS10-34-5087)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2010%20lunar%20module"
+      selected: false
+    - ref: wanted:crew
+      type: image
+      subject: people
+      wanted: Stafford, Young and Cernan
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2010%20crew"
+      selected: false
 
 - id: 1969-07-03-n1-explodes-on-pad
   date: 1969-07-03
@@ -4070,6 +4975,13 @@
     All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim of
     "largest non-nuclear explosion ever" is often repeated but unverified here, so it stays
     out until it's sourced.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The wrecked pad (American spy satellite photos), the N1 on the pad before
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:N1_%28rocket%29"
+      selected: false
 
 - id: 1969-07-20-apollo-11-moon-landing
   date: 1969-07-20
@@ -4537,3 +5449,10 @@
       url: https://www.museoespacial.org/chicos-en-orbita/
   verified: true
   notes: "About 90 km is just below the 100 km line, so 'the edge of space' is the honest phrasing. Launched from Chamical, La Rioja. Juan lived about two more years at the Córdoba zoo."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: other
+      wanted: Juan, the Rigel rocket, the Argentine team
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Juan_%28monkey%29"
+      selected: false

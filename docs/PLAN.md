@@ -30,7 +30,9 @@
   - [ ] Image maps for the 1990s onward
   - [x] **Starter picks** *(Kalin, 2026-12-16)*: Claude fills events with 3–5 starter images from contact sheets, so every page has pictures early; Kalin then adds more, and the people photos, through the image map. See "Starter picks" below.
   - [x] Starter picks, 1970s pilot: 99 starter images on 33 of the 38 web events that had none (69 of them book-size, 3,000 px or more), and 53 wanted shots listed with search links in `docs/notes/people-to-find-1970s.md`. Five events have wanted shots only: Ohsumi, the astronaut class of 1978 (all people), Soyuz 18a, ESA's founding and the first GPS satellite. 22 Commons picks aren't local copies yet (see Findings), and 9 picks carry a `note` saying they were chosen from their title, unseen *(2026-12-16)*
-  - [ ] Starter picks for the other decades (the 1960s' tier 4 events, then the 1980s onward)
+  - [x] Starter picks, 1960s (NASA-covered events): 48 starter images on 17 of the 41 web events that had none (40 of them book-size), Mercury through Apollo 10, plus the astronauts who died in training (the jets, the Space Mirror Memorial, Apollo 12's fourth star for C. C. Williams). People shots and the rest are in `docs/notes/people-to-find-1960s.md` *(2026-12-16)*
+  - [ ] Starter picks, 1960s, the 24 events that need Commons (Soviet, French, British, Australian and Argentine events, the X-15 flights, OSO-1, Pioneer 5, ATS-3, Félicette, the Outer Space Treaty). Each has a `wanted: ...` item (ref `wanted:starter`) with the Commons category or search to look in. Commons answered every request with a 60-second "429" for half an hour, so the pass was stopped; rerun `starter_sheets.py --decade 1960s --no-search` when Commons is responsive (it skips events that already have pictures)
+  - [ ] Starter picks for the 1980s onward
 
 ### Syncing from the image map
 

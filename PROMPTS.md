@@ -256,3 +256,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 
 > Okay, do you want to go ahead and do that in this chat? those looked all pretty good to me. the only thing was for Sputnik, I'm not sure who "he" and "his" is.
 > Also, I was thinking maybe we should add a "quotes" section as well? What do you think about that? so that quotes are handled consistently and I think if we went looking for quotes for these events, even if they're from random commentators on the ground, we might find some interesting stuff
+
+## 2026-12-16: Starter picks, 1960s
+
+> Okay go ahead with 60s batch. Do a pull first. I worked in another chat.
