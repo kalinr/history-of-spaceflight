@@ -217,3 +217,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > some of them are videos from archive.org or commons.wikimedia. how should we handle those? I'd kind of like to include them in full on the webpages but I'd rather not download them. can we rely on that site to keep them up if we just link the html to their hosted video and are we allowed to do that?
 >
 > In another chat we did the first build of the webpages and timeline and it went beautifully. shall i continue adding more links in this chat and updating the webpage outputs in the other chat? Let me know if there's any more efficient ways for us to work.
+
+## 2026-12-15: Build every event, pictures or not
+
+> I updated some stuff in another chat, so do a pull. it's all images. can you update the timeline and web output so that all events get created even if they don't yet have images?

@@ -107,11 +107,12 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 
 /* the year strip: one slot per year, bar height = events that year */
 .years { margin-top: clamp(28px, 4vw, 44px); padding-bottom: 30px; }
-.years ol { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; height: 72px; gap: 2px; border-bottom: 1px solid rgba(255,255,255,.35); }
-.years li { flex: 1 1 0; height: 100%; position: relative; display: flex; align-items: flex-end; }
-.years a { display: block; width: 100%; height: max(14%, var(--h)); background: rgba(255,255,255,.82); border-radius: 2px 2px 0 0; }
+.years ol { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; height: 72px; border-bottom: 1px solid rgba(255,255,255,.35); }
+/* no fixed gap between slots: 80+ years must fit a phone, so each bar takes 70% of its slot */
+.years li { flex: 1 1 0; height: 100%; position: relative; display: flex; align-items: flex-end; justify-content: center; }
+.years a { display: block; width: 70%; height: max(14%, var(--h)); background: rgba(255,255,255,.82); border-radius: 2px 2px 0 0; }
 .years a:hover, .years a:focus-visible { background: var(--flame); }
-.years .empty { width: 100%; height: 4px; background: rgba(255,255,255,.18); }
+.years .empty { width: 70%; height: 4px; background: rgba(255,255,255,.18); }
 .years .label { position: absolute; top: 100%; left: 0; margin-top: 6px; font: 500 13px/1 var(--sans); color: var(--on-band-soft); white-space: nowrap; }
 .years li.decade-start::before { content: ""; position: absolute; left: -1px; bottom: -6px; height: 6px; border-left: 1px solid rgba(255,255,255,.5); }
 @media (max-width: 600px) { .years .label { font-size: 11px; } .years li.decade-start:nth-of-type(20n+11) .label { display: none; } }
@@ -127,6 +128,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 
 .timeline { padding-top: 8px; }
 .decade h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: var(--limb); padding: 48px 0 12px; }
+.decade .span { margin: -4px 0 8px; color: var(--muted); max-width: 60ch; }
 :root[data-theme=dark] .decade h2 { color: #8fa9f5; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .decade h2 { color: #8fa9f5; } }
 
@@ -137,6 +139,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .row .dot::after { content: ""; position: absolute; left: 4px; top: 4px; width: 14px; height: 14px; border-radius: 50%; background: var(--dust); border: 3px solid var(--limb); }
 .row:target .dot::after, .row:hover .dot::after { background: var(--flame); border-color: var(--flame); }
 .row .body { grid-area: body; }
+.row.no-thumb { grid-template-areas: "dot when when" "dot body body"; }
 .row h3 { font-size: clamp(20px, 2.2vw, 24px); font-weight: 600; margin: 4px 0 6px; }
 .row h3 a { color: var(--ink); text-decoration: none; }
 .row h3 a:hover { text-decoration: underline; text-decoration-color: var(--flame); }
@@ -149,6 +152,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   .row .dot::before { left: 13px; }
   .row .dot::after { left: 7px; top: 9px; }
   .row .thumb img { aspect-ratio: 4 / 3; }
+  .row.no-thumb { grid-template-areas: "when dot body body"; }
 }
 
 /* who did it */
@@ -168,6 +172,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .date-note { font: 15px/1.4 var(--sans); color: var(--on-band-soft); margin: 6px 0 0; }
 .event-head h1 { font-size: clamp(32px, 4.2vw, 54px); line-height: 1.05; max-width: 22ch; margin: 16px 0 18px; }
 .event-head .actors { color: var(--on-band-soft); font-size: 16px; }
+.no-pic h1 { max-width: 30ch; }   /* no picture beside it: let the title use the width */
 .event-head .flag { box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
 .head-pic .pic { margin: 0; }
 .head-pic .frame { width: fit-content; max-width: 100%; margin-inline: auto; }

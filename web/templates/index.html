@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% import "_macros.html" as ui %}
+{% import "_macros.html" as ui with context %}
 {% block body_class %}home{% endblock %}
 {% block og_image %}{% if cover %}<meta property="og:image" content="{{ cover.image.absolute }}">{% endif %}{% endblock %}
 {% block main %}

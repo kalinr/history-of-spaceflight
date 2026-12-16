@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% import "_macros.html" as ui %}
+{% import "_macros.html" as ui with context %}
 {% block title %}{{ thread.name }} | {{ site.title }}{% endblock %}
 {% block description %}{{ thread.description }}{% endblock %}
 {% block og_title %}{{ thread.name }}{% endblock %}

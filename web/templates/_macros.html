@@ -32,7 +32,7 @@
 {% endmacro %}
 
 {% macro row(ev, anchor=true, first_of_year=false) %}
-<article class="row"{% if first_of_year %} id="y{{ ev.year }}"{% endif %}>
+<article class="row{% if not ev.hero %} no-thumb{% endif %}"{% if first_of_year %} id="y{{ ev.year }}"{% endif %}>
   <time class="when" datetime="{{ ev.iso }}">{{ ev.date }}</time>
   <div class="dot" aria-hidden="true"></div>
   <div class="body">
@@ -53,6 +53,7 @@
 {% for decade, evs in decades %}
   <section class="decade" id="d{{ decade }}" aria-labelledby="h{{ decade }}">
     <h2 id="h{{ decade }}">{{ decade }}</h2>
+    {% if decade == 'Prologue' %}<p class="span">{{ evs[0].year }} to {{ evs[-1].year }}. {{ site.prologue_intro }}</p>{% endif %}
     {% for ev in evs %}
     {{ row(ev, first_of_year=(loop.first or evs[loop.index0 - 1].year != ev.year)) }}
     {% endfor %}

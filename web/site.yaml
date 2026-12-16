@@ -11,6 +11,9 @@ lang: en
 # used for the canonical URL, social previews and the sitemap.
 base_url: https://www.kalinflash.com/spaceflight/
 
+# One line under the Prologue heading (events before 1945), after its year span.
+prologue_intro: Novels, equations, the first rockets and the war that came before.
+
 # The timeline's cover picture: this event's hero image.
 cover_event: 1968-12-24-apollo-8-earthrise
 

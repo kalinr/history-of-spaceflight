@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% import "_macros.html" as ui %}
+{% import "_macros.html" as ui with context %}
 {% block title %}{{ ev.title }} ({{ ev.date }}) | {{ site.title }}{% endblock %}
 {% block description %}{{ ev.why | striptags | truncate(158, killwords=False, end='…') }}{% endblock %}
 {% block og_title %}{{ ev.title }}{% endblock %}

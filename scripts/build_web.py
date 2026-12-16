@@ -300,7 +300,10 @@ class Site:
             "id": ev["id"], "url": self.link(depth, ev["id"] + "/"),
             "absolute": self.absolute(ev["id"] + "/"),
             "date": fmt_date(ev), "iso": d.isoformat(), "year": d.year,
-            "decade": f"{d.year // 10 * 10}s", "date_note": ev.get("date_note"),
+            # Prologue events (before 1945, back to 1865) share one section instead of
+            # spreading the timeline across empty decades.
+            "decade": "Prologue" if ev.get("prologue") else f"{d.year // 10 * 10}s",
+            "date_note": ev.get("date_note"),
             "title": smart_quotes(ev["title"]),
             "why": smart_quotes(ev["why_it_matters"]),
             "summary": [smart_quotes(p) for p in str(ev.get("summary") or "").split("\n\n") if p.strip()],
@@ -409,9 +412,13 @@ class Site:
     def year_strip(self, views):
         """One bar per year from the first event to the last: height = events that year.
         Years with events link to the first of them; the rest are empty slots, so the
-        strip shows the real shape of time (the quiet years too)."""
+        strip shows the real shape of time (the quiet years too). The prologue isn't in
+        the strip: it would stretch it back to 1865 for eight events. The decade bar
+        links to it instead."""
         counts = {}
         for v in views:
+            if v["decade"] == "Prologue":
+                continue
             counts.setdefault(v["year"], 0)
             counts[v["year"]] += 1
         if not counts:

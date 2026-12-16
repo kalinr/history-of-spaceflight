@@ -33,7 +33,7 @@ Kalin keeps adding links in the image map (its `finds` collection). To bring the
 
 1. `git pull`. Read the map's database with the artifact tools (`db_list`, slug `9199e702-774c-471b-a2a4-c4e57c249d94`, collection `finds`) and keep only the events whose `updatedAt` is after the last sync below. Save them as JSON: `{"<event id>": "<links>"}`.
 2. `python3 scripts/finds_to_spec.py finds.json > spec.yaml`. It looks everything up, skips search pages and links already recorded, and drafts captions from the sources' titles. Rewrite the captions in our own words, check subjects and what each picture really shows, and where a link fills an existing `wanted:` item, fill that item instead of adding a new one.
-3. `python3 scripts/media_add.py spec.yaml --append`, then `build_text.py`, `fetch_media.py --with-images` and `build_web.py --with-images`. Commit the data and `outputs/web/`, push, and update the last sync time here.
+3. `python3 scripts/media_add.py spec.yaml --append`, then `build_text.py`, `fetch_media.py` and `build_web.py`. Commit the data and `outputs/web/`, push, and update the last sync time here.
 
 **Last sync:** finds updated up to 2026-12-16 04:09 UTC *(41 events with picked media)*.
 **Not reachable from the workspace yet:** archive.org and www.loc.gov (Kalin can allow them in claude.ai's Settings → Capabilities, as he did for the other hosts). Until then, Internet Archive items go in without a size and Library of Congress items without a title or rights check.
@@ -41,7 +41,8 @@ Kalin keeps adding links in the image map (its `finds` collection). To bring the
   - [x] Hosting decided: a static folder uploaded by FTP, next to WordPress *(Kalin, 2026-12-14; see "Test run" below)*
   - [x] Test run built: `fetch_media.py` + `build_web.py`, 26 events, private preview (https://claude.ai/artifact/Tm9o9aFkXj8bsyFqr4rJky, private to Kalin; slug d8b7c065-c495-47ec-bef1-522ad781a0d2) *(2026-12-14)*
   - [ ] Kalin uploads the test build to /spaceflight/ and reacts to the design
-  - [ ] `summary` paragraphs for the web and PDF, then the full build (all 328 web events)
+  - [x] Full build: every web event gets a page, pictures or not (328 events, 341 pages; 41 with pictures so far) *(Kalin, 2026-12-15)*. Prologue events (1865 to 1944) share one "Prologue" section instead of stretching the year strip back to 1865.
+  - [ ] `summary` paragraphs for the web and PDF
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*

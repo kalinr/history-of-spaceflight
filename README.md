@@ -44,11 +44,11 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 
 Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. The first editorial review has set each event's tier (6 book … 1 tweets, 0 not used). Phase 2, images and video, has started with a test batch of eight events. See [`docs/PLAN.md`](docs/PLAN.md).
 
-Phase 3, the web pages, has a test build of the 26 events with picked images, headed for www.kalinflash.com/spaceflight/.
+Phase 3, the web pages: all 328 web events are built in `outputs/web/`, 41 of them with pictures so far, headed for www.kalinflash.com/spaceflight/.
 
 To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
 
-To rebuild the web pages: `python3 scripts/fetch_media.py --with-images` (only needed for newly picked images), then `python3 scripts/build_web.py --with-images` (needs PyYAML, Jinja2 and Pillow, plus ffmpeg for video). The pages land in [`outputs/web/`](outputs/web/), which is committed: upload its contents to any web host (Kalin's site serves them at www.kalinflash.com/spaceflight/). Drop `--with-images` to build every web event. `--draft` writes a private preview to the gitignored `build/web-draft/` that also shows images whose license isn't cleared yet; drafts never go in the repo.
+To rebuild the web pages: `python3 scripts/fetch_media.py` (only needed for newly picked images), then `python3 scripts/build_web.py` (needs PyYAML, Jinja2 and Pillow, plus ffmpeg for video). The pages land in [`outputs/web/`](outputs/web/), which is committed: upload its contents to any web host (Kalin's site serves them at www.kalinflash.com/spaceflight/). It builds a page for every web event, whether or not it has pictures yet (`--with-images` limits it to the ones that do). `--draft` writes a private preview to the gitignored `build/web-draft/` that also shows images whose license isn't cleared yet; drafts never go in the repo.
 
 ## License
 
