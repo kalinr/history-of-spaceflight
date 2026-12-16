@@ -204,3 +204,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-15: Hosts allowed for unknown-license images
 
 > Okay, I've added those listed websites so you can go ahead and download the images
+
+## 2026-12-15: Fix the four mismatched pictures
+
+> yeah, go ahead.
+
+(Answering: move the two dog photos from Dezik and Tsygan to Belka and Strelka, unselect Hector's modern edit, caption the NASA logo photo as a later shot.)

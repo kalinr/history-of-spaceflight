@@ -99,26 +99,6 @@
       caption: Tsygan in Moscow in 1957. After his flight he spent the rest of his life at the home of Anatoly Blagonravov, who had chaired the launch commission.
       note: Claude's find (mos.ru, CC BY 4.0), not picked yet. The crew, not hardware.
       selected: false
-    - ref: web:esdaw-4705424
-      type: image
-      subject: other
-      url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/4705424.jpeg?936
-      source_page: https://www.esdaw.eu/
-      credit: Unknown (found on esdaw.eu)
-      license: unknown
-      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: "Kalin's pick from the image map. Checked 2026-12-15 (936x806): this is the well-known photo of Oleg Gazenko holding up Strelka and Belka at the press conference after their August 1960 flight (Smithsonian Air & Space, 'Belka and Strelka: Space Celebrities'), so it belongs with 1960-08-19-belka-and-strelka, not Dezik and Tsygan."
-      selected: true
-    - ref: web:esdaw-2925283
-      type: image
-      subject: other
-      url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/2925283.jpg?330
-      source_page: https://www.esdaw.eu/
-      credit: Unknown (found on esdaw.eu)
-      license: unknown
-      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: "Kalin's pick from the image map. Checked 2026-12-15: small (329x226), and it looks like the familiar TASS portrait of Belka and Strelka from 1960 (one white dog, one with dark patches), not Dezik and Tsygan. Confirm before keeping it here."
-      selected: true
 
 - id: 1955-03-09-disney-man-in-space
   date: 1955-03-09
@@ -681,7 +661,8 @@
       credit: Unknown (found on a Future plc site such as Space.com)
       license: unknown
       license_note: Future plc's sites credit each photo on the article page (often NASA or Getty); find that article to learn the source
-      note: "Kalin's pick from the image map. Checked 2026-12-15: a worker on a lift repainting the NASA 'meatball' logo on a building, a modern photo (the logo itself dates from 1959). Needs a caption saying so, or readers will take it for 1958."
+      caption: A worker on a lift touches up NASA's "meatball" logo on the side of a building. A later photo, not one from 1958.
+      note: "Kalin's pick from the image map. Checked 2026-12-15: a modern photo of the logo being touched up, so the caption says it isn't from 1958 (Kalin, 2026-12-15). Where and when it was taken is still unknown."
       selected: true
 
 - id: 1958-12-13-gordo

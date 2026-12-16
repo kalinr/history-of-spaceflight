@@ -284,6 +284,27 @@
       caption: Belka and Strelka at work (Memorial Museum of Cosmonautics collection).
       note: Kalin's pick from the image map. The crew, not hardware.
       selected: true
+    - ref: web:esdaw-4705424
+      type: image
+      subject: other
+      url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/4705424.jpeg?936
+      source_page: https://www.esdaw.eu/
+      credit: Unknown (found on esdaw.eu)
+      license: unknown
+      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
+      caption: Oleg Gazenko, one of the scientists behind the flight, holds up Belka and Strelka at the press conference after they came home, August 1960.
+      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951). Moved here 2026-12-15 (Kalin): it's the well-known photo of Oleg Gazenko holding up the two dogs at the post-flight press conference (Smithsonian Air & Space, 'Belka and Strelka: Space Celebrities', https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/). 936x806."
+      selected: true
+    - ref: web:esdaw-2925283
+      type: image
+      subject: other
+      url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/2925283.jpg?330
+      source_page: https://www.esdaw.eu/
+      credit: Unknown (found on esdaw.eu)
+      license: unknown
+      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
+      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951). Moved here 2026-12-15 (Kalin). Confirmed: the same two dogs in the same sitting as the mos.ru photo 'Belka and Strelka after returning from space' (CC BY 4.0), so it's a near-duplicate of a licensed pick. Small (329x226): web only."
+      selected: true
 
 - id: 1960-10-24-nedelin-disaster
   date: 1960-10-24
@@ -388,8 +409,8 @@
       credit: Unknown (used as a SoundCloud profile picture)
       license: unknown
       license_note: A copy used as an avatar; trace the original
-      note: "Kalin's pick from the image map. Checked 2026-12-15: not a 1961 photo but a modern edit. Hector sits at a present-day flight-simulator yoke and control panel in front of a starfield. Caption it as an illustration or replace it; the real photos of Hector are the restricted Getty and AFP picks."
-      selected: true
+      note: "Kalin's pick from the image map, unselected 2026-12-15 (Kalin): not a 1961 photo but a modern edit. Hector sits at a present-day flight-simulator yoke and control panel in front of a starfield. The real photos of Hector are the restricted Getty and AFP picks."
+      selected: false
     - ref: web:getty-866674254
       type: image
       subject: other
