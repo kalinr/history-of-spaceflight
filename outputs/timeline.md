@@ -21,32 +21,46 @@ Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could 
 
 A self-taught schoolteacher in provincial Russia proved with pencil and paper that rockets could carry people off the Earth, decades before anyone could build one.
 
-> “Earth is the cradle of humanity, but one cannot live in the cradle forever.” — Konstantin Tsiolkovsky
+*What they wanted:* Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's future lay in spreading through the solar system, living in settlements in space powered by sunlight, an idea shaped by the Moscow philosopher Nikolai Fedorov, who taught that people would one day have to leave Earth. Jules Verne's novels turned that belief into a practical question: how fast would a ship have to go to escape Earth's gravity, and how could it get that fast?
+
+> “Earth is the cradle of humanity, but one cannot live in the cradle forever.” — Konstantin Tsiolkovsky  
+> “This is the question that tormented me all my life.” — Konstantin Tsiolkovsky, on how a ship could reach the speed to leave Earth, writing in 1926  
 
 - His great work came out in 1903, the same year the Wright brothers first flew.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/sputnik/kon.html) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [esa.int](https://www.esa.int/articles/konstantin-tsiolkovsky)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/sputnik/kon.html) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [esa.int](https://www.esa.int/articles/konstantin-tsiolkovsky) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/konstantin-tsiolkovsky-slept-here-32294363/) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf)</sub>
 
 ### 1923 · Germany
 **Hermann Oberth publishes "The Rocket into Interplanetary Space"**
 
 His university rejected the work as too speculative, so he turned it into a book. It showed that liquid-fueled rockets could carry people to space, and it set off the rocket clubs where a teenage Wernher von Braun got his start.
 
+*What they wanted:* Oberth had been designing rockets since his school days, and in 1917 he offered the German War Ministry a long-range rocket, which it turned down. His thesis set out to prove, with mathematics, that a rocket could escape Earth's gravity and carry people with it.
+
+> “I had already proof that one can reach the moon.” — Hermann Oberth, recalling, in 1987, how he felt on first hearing of Goddard's work  
+
 - Oberth reached his conclusions without drawing on Tsiolkovsky or Goddard. Three men in three countries had found the same road to space on their own.
 - In 1930 he demonstrated a liquid-fuel rocket engine in Berlin. Standing near him in the photograph is an 18-year-old Wernher von Braun.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies) · [dlr.de](https://www.dlr.de/en/dlr/about-us/history-of-dlr/timeline-of-important-events)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies) · [dlr.de](https://www.dlr.de/en/dlr/about-us/history-of-dlr/timeline-of-important-events) · [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/hermann-j-oberth/) · [si.edu](https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf)</sub>
 
 ### 16 March 1926 · United States
 **Robert Goddard launches the world's first liquid-fueled rocket**
 
 It flew for two and a half seconds and landed in a snowy cabbage patch, but this hop by a professor the newspapers had mocked was the first flight of the kind of rocket that would one day carry people to the Moon.
 
+*What they wanted:* In 1899, at 17, Goddard climbed a cherry tree to trim it and came down with a purpose: to build a device that might one day rise to Mars. He marked that date as his "Anniversary Day" for the rest of his life. His first practical aim was humbler. In the paper that won him Smithsonian funding, he proposed rockets to carry weather instruments higher than balloons could go, and only near the end suggested that one might even reach the Moon.
+
+> “It has often proved true that the dream of yesterday is the hope of today and the reality of tomorrow.” — Robert Goddard, high school graduation speech, 1904  
+> “I was a different boy when I descended the tree from when I ascended.” — Robert Goddard, remembering the afternoon of 19 October 1899, in 1927  
+> “Every vision is a joke until the first man accomplishes it.” — Robert Goddard, answering a reporter after newspapers mocked his Moon rocket idea, 1920  
+> “Tree destroyed. Must go on alone.” — Robert Goddard, in his diary, after the cherry tree fell in a 1938 storm  
+
 - His wife, Esther, photographed and filmed much of his work.
 - The next day he wrote that the rocket rose as if it said, "I've been here long enough; I think I'll be going somewhere else."
 - In 1920 the New York Times scoffed that a rocket couldn't work in a vacuum. On 17 July 1969, the day after Apollo 11 launched, it printed a correction.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/goddard/from-cabbages-to-craters-nasa-marks-one-century-of-modern-rocketry/)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/goddard/from-cabbages-to-craters-nasa-marks-one-century-of-modern-rocketry/) · [nasa.gov](https://www.nasa.gov/dr-robert-h-goddard-american-rocketry-pioneer/) · [nasa.gov](https://www.nasa.gov/history/the-human-desire-for-exploration-leads-to-discovery/) · [clarku.edu](https://www.clarku.edu/news/2019/10/19/oct-19-1899-robert-goddards-anniversary-day/) · [archive.org](https://web.archive.org/web/20091103060910/http:/www.clarku.edu/research/archives/goddard/faqs.cfm)</sub>
 
 ### 15 October 1929 · Germany · UFA
 **Fritz Lang's film "Woman in the Moon" invents the launch countdown**
@@ -63,11 +77,16 @@ To build suspense before his movie rocket lifted off, Lang counted backward to z
 
 Young enthusiasts raced their rocket to a forest outside Moscow in a rented truck before its liquid oxygen boiled away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.
 
+*What they wanted:* GIRD's members, mostly young engineers and students, wanted to build engines for rocket planes and, in the end, to fly to other planets. Their founder, Friedrich Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense society, was so thin that members joked GIRD stood for "Group of Engineers Working for Nothing." The GIRD-09 was their first test of whether one of their engines could fly.
+
+> “Forward to Mars!” — Friedrich Tsander, his rallying cry to the GIRD team  
+
 - The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: "Examination passed."
 - Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team.
 - The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier.
+- Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies) · [interfas.univ-tlse2.fr](https://interfas.univ-tlse2.fr/nacelles/816?lang=en) · [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/group-study-reactive-motion-gird-gruppa-izucheniya-reaktivnogo-dvizheniya) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets.html)</sub>
 
 ### 27 June 1938 · Soviet Union
 **Sergei Korolev is arrested in Stalin's purges and sent to the Gulag**
@@ -85,7 +104,9 @@ Denounced by a colleague, the engineer who would one day launch Sputnik and Gaga
 
 Humanity's first touch of space came from a weapon built partly by concentration-camp prisoners, and more people died building the V-2 than were killed by it. The space age began in that shadow, and this story should never forget it.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor) · [astronomy.com](https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space)</sub>
+*What they wanted:* The rocket was a weapon, built to drop a ton of explosives on cities 200 miles away, and the German army paid for it for that reason. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor) · [astronomy.com](https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space) · [si.edu](https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf)</sub>
 
 ## 1940s
 
@@ -93,6 +114,10 @@ Humanity's first touch of space came from a weapon built partly by concentration
 **Wernher von Braun's rocket team surrenders to the U.S. Army**
 
 The engineers behind the V-2 came to America through Project Paperclip with their Nazi records kept quiet. It was an uncomfortable bargain, and the American space program grew from it.
+
+*What they wanted:* With Soviet troops closing in, von Braun's team chose to surrender to the Americans, betting it gave them the best chance to keep working on rockets. The U.S. Army wanted them for its weapons programs, and wanted to keep their knowledge from the Soviet Union, which was gathering German rocket experts of its own. Their arrival in Texas was kept secret, partly because officials feared Americans wouldn't welcome former enemies.
+
+> “…weapons of greater power and greater range than any other nation can produce.” — Lt. Col. Harold Turner, first commander of White Sands Proving Ground, on what the Army's rocket program was for  
 
 - His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident.
 
@@ -103,17 +128,21 @@ The engineers behind the V-2 came to America through Project Paperclip with thei
 
 A captured weapon became a flying laboratory, and for the first time scientists sent instruments up past the edge of space simply to learn what was there.
 
-<sub>Tier 4 PDF · Sources: [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/) · [archive.org](https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm)</sub>
+*What they wanted:* The Army fired its captured V-2s to learn how to build and handle big missiles of its own. Scientists saw a chance: each warhead had room for a ton of instruments. A volunteer group that called itself the V-2 Upper Atmosphere Panel filled that space with detectors for cosmic rays, the Sun's ultraviolet light and the thin air at the edge of space, things no one had been able to measure from that high.
+
+<sub>Tier 4 PDF · Sources: [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/) · [archive.org](https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv5.pdf) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf)</sub>
 
 ### 24 October 1946 · United States · Army / Johns Hopkins Applied Physics Laboratory
 **The first photographs of Earth from space**
 
 For the first time, people saw their own world from above the sky: grainy frames from a film camera 65 miles up, showing the curve of the Earth against the black of space.
 
+*What they wanted:* The camera wasn't there to take pictures of Earth for their own sake. Engineers needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed to know which way their instruments had pointed, so the photos were mainly a way to track the rocket. Clyde Holliday, the Johns Hopkins engineer who built the camera, saw more in them.
+
 - Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists "jumping up and down like kids" when they found the film intact.
 - The camera's designer, Clyde Holliday, wrote that the pictures showed for the first time how Earth would look to visitors arriving from another planet.
 
-<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-first-photo-from-space-13721411/)</sub>
+<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-first-photo-from-space-13721411/) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf)</sub>
 
 ### 20 February 1947 · United States · Army / Harvard / Naval Research Laboratory
 **Fruit flies become the first animals sent to space and brought back alive**
@@ -127,16 +156,24 @@ The first living things to cross into space were insects in a canister with some
 
 Firing a second rocket from the top of the first more than doubled the old altitude record. Staging is the trick every launch to orbit still depends on.
 
+*What they wanted:* Project Bumper tested an idea Robert Goddard had patented back in 1914: stack one rocket on another, and light the second when the first is already flying fast. The Army wanted to learn how to separate two stages at high speed and start an engine in thin air, and to fly higher and faster than anything before. The four Bumper flights before this one ended early or failed, one with an upper stage that blew up just before separation.
+
 - Radar tracked the flight, but it took more than a year to find the smashed wreckage in the New Mexico desert.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/75-years-ago-first-launch-of-a-two-stage-rocket/) · [nasa.gov](https://www.nasa.gov/image-article/first-human-made-object-enter-space/) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/6/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/75-years-ago-first-launch-of-a-two-stage-rocket/) · [nasa.gov](https://www.nasa.gov/image-article/first-human-made-object-enter-space/) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/6/) · [archive.org](https://web.archive.org/web/20080110163113/http:/www.wsmr.army.mil/pao/FactSheets/bump.htm) · [nasa.gov](https://www.nasa.gov/dr-robert-h-goddard-american-rocketry-pioneer/)</sub>
 
 ### 14 June 1949 · United States · Air Force Aeromedical Laboratory
 **Albert II becomes the first monkey in space**
 
 A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground. He was one of many animals whose lives were spent finding out whether a body like ours could survive the trip.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* Air Force doctors James Henry and David Simons wanted to know whether a living body could survive what a spaceflight would throw at it: the push of launch, cosmic radiation, and weightlessness, which no mammal had felt. Simons, a space fan since childhood, hoped to fly one day himself. The first Albert had died in his cramped capsule, probably before liftoff, so Albert II rode in a roomier one with better instruments.
+
+*What went wrong:* Albert II survived the flight itself: his heartbeat and breathing were recorded all the way, with no sign of serious harm. Then the parachute meant to lower his capsule failed, as it had for the first Albert.
+
+> “Only by actually performing the experiment can one prove or disprove the validity of the hypothesis.” — Capt. David Simons, Air Force project engineer, on why the animal flights were needed  
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/)</sub>
 
 ## 1950s
 
@@ -178,7 +215,7 @@ Before any satellite had flown, a Disney TV special mixed animation with real en
 
 A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 
-*What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort. His leaders backed it as a show of Soviet science that might also have military uses. His real target was the Americans, who had announced in 1955 that they would launch a satellite during the IGY. When his big scientific satellite fell behind schedule, he built the simplest one that could reach orbit and send a signal, to make sure he got there first.
+*What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during the IGY. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
 
 - Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
 
@@ -244,7 +281,7 @@ Gordo died when his capsule's flotation failed and it sank in the Atlantic, but 
 
 The world's first communications satellite played a recorded message from President Eisenhower, so the first human voice ever to come down from orbit carried a wish for peace to all of humanity.
 
-> “Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere.” — President Dwight D. Eisenhower
+> “Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere.” — President Dwight D. Eisenhower  
 
 - Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled.
 
@@ -388,7 +425,7 @@ The youngest of the first cosmonauts, 24 years old, died after a fire swept thro
 
 A 27-year-old pilot became the first person to leave the Earth, circling it once in 108 minutes. He came down by parachute into a farm field, where he told a frightened woman and a girl not to be afraid; he was a friend who had just come from space.
 
-> “Poyekhali! (Let's go!)” — Yuri Gagarin, at liftoff
+> “Poyekhali! (Let's go!)” — Yuri Gagarin, at liftoff  
 
 - Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
 
@@ -408,7 +445,7 @@ Fifteen minutes in a cramped capsule, 23 days behind Gagarin, gave America's ans
 
 America's entire experience of human spaceflight was one 15-minute hop, and a president bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled again.
 
-> “…before this decade is out, of landing a man on the Moon and returning him safely to the Earth.” — President John F. Kennedy, address to Congress
+> “…before this decade is out, of landing a man on the Moon and returning him safely to the Earth.” — President John F. Kennedy, address to Congress  
 
 - Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had "a sporting chance."
 
@@ -508,7 +545,7 @@ The law committed the United States to a global satellite network and created a 
 
 In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it was hard. He also asked whether space would become a sea of peace or a new theater of war.
 
-> “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.” — President John F. Kennedy
+> “We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.” — President John F. Kennedy  
 
 - In the middle of the speech, Kennedy worked in a football joke: "Why does Rice play Texas?"
 
@@ -894,7 +931,7 @@ With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a
 
 *What they wanted:* On paper, Apollo was about exploring the Moon and building the skills and technology to work there. For President Kennedy, the point was to beat the Soviets. Eight days after Gagarin's flight he asked his advisers for any space program "in which we could win." In a recorded meeting in 1962 he told NASA's chief, James Webb, that he was "not that interested in space," and that only beating the Russians justified the cost.
 
-> “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong
+> “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong  
 
 - When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
 - They left behind a patch honoring the Apollo 1 crew.
@@ -1014,7 +1051,7 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 
 Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
 
-> “Man must explore. And this is exploration at its greatest.” — David Scott, stepping onto the Moon
+> “Man must explore. And this is exploration at its greatest.” — David Scott, stepping onto the Moon  
 
 - Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted.
 
@@ -1079,7 +1116,7 @@ On the way to the Moon, the last Apollo crew photographed the entire sunlit Eart
 
 A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the last person to leave its surface, promising to come back.
 
-> “We leave as we came and, God willing, as we shall return, with peace and hope for all mankind.” — Eugene Cernan
+> “We leave as we came and, God willing, as we shall return, with peace and hope for all mankind.” — Eugene Cernan  
 
 - Stepping off the ladder days earlier, Cernan had dedicated Apollo 17's first step "to all those who made it possible."
 
@@ -1559,7 +1596,7 @@ Dropped off on the way to Halley's Comet, two small balloons rode Venus's winds 
 
 The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite for the Arab world. Over the week, he said, the crew went from pointing out their own countries to their continents to the whole Earth.
 
-> “By the fifth day we were aware of only one Earth.” — Sultan bin Salman Al Saud
+> “By the fifth day we were aware of only one Earth.” — Sultan bin Salman Al Saud  
 
 - Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
 
@@ -1750,7 +1787,7 @@ The first lunar probe from any country since 1976, Hiten swung past the Moon aga
 
 Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl Sagan, who had pushed for the picture for years, turned it into one of the most quoted reflections on what our planet is.
 
-> “That's here. That's home. That's us.” — Carl Sagan
+> “That's here. That's home. That's us.” — Carl Sagan  
 
 - Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.
 - The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun.
@@ -1873,7 +1910,7 @@ An engineer and co-inventor on optics patents, she flew on Discovery to study ho
 
 In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like a pair of glasses, and a new main camera. The first sharp images turned a national joke into a scientific triumph.
 
-> “It's fixed beyond our wildest expectations.” — Ed Weiler, Hubble chief scientist
+> “It's fixed beyond our wildest expectations.” — Ed Weiler, Hubble chief scientist  
 
 - Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird.
 - Some of the correcting mirrors were the size of a nickel.
@@ -1898,7 +1935,7 @@ Over six days, 21 fragments of Comet Shoemaker–Levy 9 plunged into Jupiter whi
 
 More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 37 feet of Mir, a rehearsal for docking.
 
-> “We are one. We are human.” — Alexander Viktorenko, Mir commander, answering Discovery
+> “We are one. We are human.” — Alexander Viktorenko, Mir commander, answering Discovery  
 
 - The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.
 - With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.
@@ -1986,7 +2023,7 @@ Modeled on the prize Charles Lindbergh won for flying the Atlantic, the X Prize 
 
 David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock that might have been left by bacteria. Most scientists came to doubt it, but the claim revived the search for life on Mars.
 
-> “Today, rock 84001 speaks to us across all those billions of years” — President Bill Clinton
+> “Today, rock 84001 speaks to us across all those billions of years” — President Bill Clinton  
 
 - Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993.
 
@@ -2026,7 +2063,7 @@ A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized c
 
 Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on a TV screen, when it smashed into the Spektr module and air began to hiss out. Sasha Lazutkin and Michael Foale cut cables and sealed the hatch, saving the station.
 
-> “Michael, get in the escape ship!” — Aleksandr Lazutkin, as the Progress closed in
+> “Michael, get in the escape ship!” — Aleksandr Lazutkin, as the Progress closed in  
 
 - Lazutkin said the approaching Progress looked like a shark.
 - With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars.
@@ -2147,7 +2184,7 @@ Ground software reported thruster force in English units while the navigators as
 
 *What went wrong:* Investigators named the units mix-up as the root cause, but found eight contributing ones. The navigators didn't know the spacecraft well, their team was too small, and the ground software hadn't been tested end to end. An extra engine burn to raise the orbit was discussed shortly before arrival but never made. Mistakes happen on every project, the board wrote; on this one, the checks meant to catch them weren't there.
 
-> “The problem here was not the error” — Ed Weiler, NASA associate administrator for space science
+> “The problem here was not the error” — Ed Weiler, NASA associate administrator for space science  
 
 - The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.
 - Ten weeks later its sister craft, Mars Polar Lander, was lost too.
@@ -2295,7 +2332,7 @@ During launch preparations, one of the rocket's first-stage motors fired without
 
 A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
 
-> “I thought I was going to die.” — Yang Liwei, on 26 seconds of violent shaking during launch
+> “I thought I was going to die.” — Yang Liwei, on 26 seconds of violent shaking during launch  
 
 - He learned he had been chosen over the two other finalists only the night before launch, and went to sleep at 8 p.m.
 - In orbit he held up two small flags, China's and the United Nations'.
@@ -2562,7 +2599,7 @@ After three failures and with almost no money left, SpaceX launched from a tiny 
 
 NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had never flown, and a second contract from Orbital Sciences. It saved SpaceX.
 
-> “I couldn't even hold the phone, I just blurted out, 'I love you guys!'” — Elon Musk, on NASA's call
+> “I couldn't even hold the phone, I just blurted out, 'I love you guys!'” — Elon Musk, on NASA's call  
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [space.com](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) · [archive.org](https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223)</sub>
 
@@ -2687,7 +2724,7 @@ The landing looked crazy even to its designers: a hovering rocket stage winched 
 
 Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 
-> “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist
+> “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist  
 
 - Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer.
 - Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
@@ -2724,7 +2761,7 @@ Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale
 
 China became the third country to soft-land on the Moon, the first landing there by anyone since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the rover's voice made millions care about a machine.
 
-> “Goodnight, Earth. Goodnight, humanity.” — The unofficial "Yutu" account on Weibo
+> “Goodnight, Earth. Goodnight, humanity.” — The unofficial "Yutu" account on Weibo  
 
 - Even China's state news agency reported the breakdown in the rover's voice: its masters were up all night trying to fix it, their eyes as red as a rabbit's.
 - The farewell was written by space fans outside the program, not by the space agency.
@@ -3052,7 +3089,7 @@ No country had tried to put an orbiter, lander and rover on Mars in its first mi
 
 One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch student, becoming the oldest person yet to reach space.
 
-> “I want to go again, fast.” — Wally Funk, after landing
+> “I want to go again, fast.” — Wally Funk, after landing  
 
 - The same flight carried the youngest person to fly in space, Oliver Daemen, 18, the first paying customer.
 
@@ -3074,7 +3111,7 @@ For three days, four people with no government behind them circled Earth higher 
 
 Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the edge of space. He stepped out quiet while others popped champagne, and then tried to tell Bezos what he had seen.
 
-> “This air, which is keeping us alive, is thinner than your skin.” — William Shatner, moments after landing
+> “This air, which is keeping us alive, is thinner than your skin.” — William Shatner, moments after landing  
 
 - He described punching through the blue 'comforter' of the sky into blackness and wondering whether that was what death is like.
 - He told Bezos it was the most profound experience he could imagine, and that he hoped he never recovered from it.
@@ -3102,7 +3139,7 @@ Eight months after the first Nuri fell short, the second carried satellites up f
 
 In 12.5 hours of exposure, Webb went deeper than Hubble's deep fields had in weeks, showing galaxies whose light left them when the universe was less than a billion years old. The patch of sky was about the size of a grain of sand held at arm's length.
 
-> “Personally, I went and had an ugly cry.” — Jane Rigby, Webb operations project scientist, on the first sharp images
+> “Personally, I went and had an ugly cry.” — Jane Rigby, Webb operations project scientist, on the first sharp images  
 
 - The first person to see the deep field was Klaus Pontoppidan, alone in his basement. He spent about two hours just staring at it.
 - When the image team saw it together, the room went quiet for a long time.
@@ -3168,7 +3205,7 @@ About 122 grams of a carbon-rich asteroid came home, more than twice the goal. I
 
 Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters up, and SLIM settled with its solar panels facing away from the Sun.
 
-> “Land wherever you want, rather than where you are able to.” — Shinichiro Sakai, SLIM project manager
+> “Land wherever you want, rather than where you are able to.” — Shinichiro Sakai, SLIM project manager  
 
 - Two tiny rovers hopped off just before touchdown. One, a tennis-ball-sized robot co-built by a toy company, split open, crawled across the dust and sent home the photo of SLIM standing on its head.
 - When the sunlight swung around, SLIM woke up and kept working. It survived three freezing lunar nights it was never built to live through.
@@ -3199,7 +3236,7 @@ It was the first American landing on the Moon since Apollo 17 and the closest an
 
 In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an Air Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black history, and 60 years later made the trip, then the oldest person to reach space.
 
-> “I thought I didn't need it in my life. But I lied.” — Ed Dwight, after landing
+> “I thought I didn't need it in my life. But I lied.” — Ed Dwight, after landing  
 
 - He said the fan mail had never stopped since 1964, and flying was a way to answer it.
 
@@ -3230,7 +3267,7 @@ The lander drilled and scooped 1,935 grams from the rim of the Apollo basin insi
 
 Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
 
-> “From here, Earth sure looks like a perfect world.” — Jared Isaacman, during the spacewalk
+> “From here, Earth sure looks like a perfect world.” — Jared Isaacman, during the spacewalk  
 
 - Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.
 
@@ -3325,7 +3362,7 @@ Seven years after a mountain-bike accident injured her spinal cord, the ESA engi
 
 The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
 
-> “And we would like to call it 'Carroll.'” — Jeremy Hansen, proposing a crater name for Reid Wiseman's late wife
+> “And we would like to call it 'Carroll.'” — Jeremy Hansen, proposing a crater name for Reid Wiseman's late wife  
 
 - Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.
 - Their zero-gravity mascot, a plush figure named Rise, was picked from more than 2,600 designs sent in from around the world.
@@ -3356,7 +3393,7 @@ Roman sees as sharply as Hubble across a field at least 100 times larger, and in
 
 Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back through reentry and was plucked out of the air by the same arms that catch its booster. Both halves of the largest rocket ever flown had now been caught, though not yet on one flight.
 
-> “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast
+> “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast  
 
 - Employees went outside to watch it drop through the clouds, and the webcast played 'Baby Come Back' as it settled into the arms.
 - The booster, meant to be caught first, ran low on fuel, diverted to the Gulf and blew up over the water.
@@ -3368,7 +3405,7 @@ Six weeks after Starship first reached orbit, the ship circled Earth 14 times, f
 
 After 49 years of travel, Voyager 1 is so far away that its radio signal, moving at the speed of light, takes a full day to reach us, about 16.1 billion miles. It still carries the Golden Record, a message for whoever might someday find it.
 
-> “Voyager 1 will become humanity's silent ambassador to the stars.” — Suzanne Dodd, Voyager project manager
+> “Voyager 1 will become humanity's silent ambassador to the stars.” — Suzanne Dodd, Voyager project manager  
 
 - The probe crossed the mark during a glitch: no science data had come down for four days. Engineers confirmed the milestone from its bare carrier signal and the math of its path.
 - To keep it going, engineers had swapped three devices aboard for lower-power ones earlier that year, a risky fix to stretch a 50-year-old nuclear battery.
@@ -3389,7 +3426,7 @@ Nine planetary flybys and years of electric thrust slowed the spacecraft enough 
 
 Four years after DART slammed into Dimorphos, Hera found the impact had flattened one whole face of the little asteroid into a stadium-sized crater and left it tumbling. Knowing what a push does is what could make deflection a tool rather than a stunt.
 
-> “Much to our surprise the answer turns out to be all three at once!” — Patrick Michel, Hera principal investigator, on whether DART left a crater, reshaped the asteroid or changed nothing
+> “Much to our surprise the answer turns out to be all three at once!” — Patrick Michel, Hera principal investigator, on whether DART left a crater, reshaped the asteroid or changed nothing  
 
 - Mission manager Ian Carnelli unveiled the first close-ups in the dinosaur hall of Berlin's natural history museum, as a reminder of what an asteroid once did to life on Earth.
 

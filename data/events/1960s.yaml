@@ -486,10 +486,10 @@
     A 27-year-old pilot became the first person to leave the Earth, circling it once in
     108 minutes. He came down by parachute into a farm field, where he told a frightened
     woman and a girl not to be afraid; he was a friend who had just come from space.
-  quote:
-    text: "Poyekhali! (Let's go!)"
-    speaker: Yuri Gagarin, at liftoff
-    source: Vostok 1 communications
+  quotes:
+    - text: "Poyekhali! (Let's go!)"
+      speaker: Yuri Gagarin, at liftoff
+      source: Vostok 1 communications
   moments:
     - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
   sources:
@@ -779,10 +779,10 @@
     America's entire experience of human spaceflight was one 15-minute hop, and a president
     bet the nation on the Moon anyway. NASA's budget nearly doubled that year, then doubled
     again.
-  quote:
-    text: "…before this decade is out, of landing a man on the Moon and returning him safely to the Earth."
-    speaker: President John F. Kennedy, address to Congress
-    source: U.S. government work
+  quotes:
+    - text: "…before this decade is out, of landing a man on the Moon and returning him safely to the Earth."
+      speaker: President John F. Kennedy, address to Congress
+      source: U.S. government work
   moments:
     - "Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had \"a sporting chance.\""
   sources:
@@ -1319,10 +1319,10 @@
     In a Houston football stadium, before 35,000 people, Kennedy gave the reason: because it
     was hard. He also asked whether space would become a sea of peace or a new theater of
     war.
-  quote:
-    text: "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard."
-    speaker: President John F. Kennedy
-    source: Rice University, 12 Sept 1962 (U.S. government work)
+  quotes:
+    - text: "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard."
+      speaker: President John F. Kennedy
+      source: Rice University, 12 Sept 1962 (U.S. government work)
   moments:
     - "In the middle of the speech, Kennedy worked in a football joke: \"Why does Rice play Texas?\""
   sources:
@@ -3394,10 +3394,10 @@
     could win." In a recorded meeting in 1962 he told NASA's chief, James Webb, that he
     was "not that interested in space," and that only beating the Russians justified the
     cost.
-  quote:
-    text: "That's one small step for a man, one giant leap for mankind."
-    speaker: Neil Armstrong
-    source: Apollo 11, 20 July 1969
+  quotes:
+    - text: "That's one small step for a man, one giant leap for mankind."
+      speaker: Neil Armstrong
+      source: Apollo 11, 20 July 1969
   moments:
     - "When Eagle landed, Mission Control radioed back: \"You got a bunch of guys about to turn blue. We're breathing again.\""
     - "They left behind a patch honoring the Apollo 1 crew."

@@ -303,10 +303,10 @@
   why_it_matters: >-
     Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying
     the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
-  quote:
-    text: "'Are we there yet?' Yes, we are."
-    speaker: Ed Stone, Voyager project scientist
-    source: NASA JPL (2013)
+  quotes:
+    - text: "'Are we there yet?' Yes, we are."
+      speaker: Ed Stone, Voyager project scientist
+      source: NASA JPL (2013)
   moments:
     - "Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer."
     - "Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations."
@@ -417,10 +417,10 @@
     China became the third country to soft-land on the Moon, the first landing there by anyone
     since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the
     rover's voice made millions care about a machine.
-  quote:
-    text: "Goodnight, Earth. Goodnight, humanity."
-    speaker: The unofficial "Yutu" account on Weibo
-    source: The Planetary Society (2014)
+  quotes:
+    - text: "Goodnight, Earth. Goodnight, humanity."
+      speaker: The unofficial "Yutu" account on Weibo
+      source: The Planetary Society (2014)
   moments:
     - "Even China's state news agency reported the breakdown in the rover's voice: its masters were up all night trying to fix it, their eyes as red as a rabbit's."
     - "The farewell was written by space fans outside the program, not by the space agency."

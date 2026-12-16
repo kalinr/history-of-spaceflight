@@ -45,10 +45,22 @@
   why_it_matters: >-
     A self-taught schoolteacher in provincial Russia proved with pencil and paper that
     rockets could carry people off the Earth, decades before anyone could build one.
-  quote:
-    text: "Earth is the cradle of humanity, but one cannot live in the cradle forever."
-    speaker: Konstantin Tsiolkovsky
-    source: letter, 1911 (as quoted by ESA)
+  goal: >-
+    Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's
+    future lay in spreading through the solar system, living in settlements in space
+    powered by sunlight, an idea shaped by the Moscow philosopher Nikolai Fedorov, who
+    taught that people would one day have to leave Earth. Jules Verne's novels turned
+    that belief into a practical question: how fast would a ship have to go to escape
+    Earth's gravity, and how could it get that fast?
+  quotes:
+    - text: "Earth is the cradle of humanity, but one cannot live in the cradle forever."
+      speaker: Konstantin Tsiolkovsky
+      source: letter, 1911 (as quoted by ESA)
+    - text: "This is the question that tormented me all my life."
+      speaker: Konstantin Tsiolkovsky
+      context: on how a ship could reach the speed to leave Earth, writing in 1926
+      source: Tsiolkovsky, Works on Rocket Technology (NASA technical translation)
+      url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf
   moments:
     - "His great work came out in 1903, the same year the Wright brothers first flew."
   sources:
@@ -58,6 +70,10 @@
       url: https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf
     - title: ESA, Konstantin Tsiolkovsky
       url: https://www.esa.int/articles/konstantin-tsiolkovsky
+    - title: Smithsonian Air & Space, Konstantin Tsiolkovsky Slept Here (Anatoly Zak, 2002)
+      url: https://www.smithsonianmag.com/air-space-magazine/konstantin-tsiolkovsky-slept-here-32294363/
+    - title: Tsiolkovsky, Works on Rocket Technology (NASA technical translation)
+      url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf
   verified: true
   notes: "His 1903 work was published the same year the Wright brothers first flew."
 
@@ -76,6 +92,17 @@
     His university rejected the work as too speculative, so he turned it into a book. It
     showed that liquid-fueled rockets could carry people to space, and it set off the
     rocket clubs where a teenage Wernher von Braun got his start.
+  goal: >-
+    Oberth had been designing rockets since his school days, and in 1917 he offered the
+    German War Ministry a long-range rocket, which it turned down. His thesis set out to
+    prove, with mathematics, that a rocket could escape Earth's gravity and carry people
+    with it.
+  quotes:
+    - text: "I had already proof that one can reach the moon."
+      speaker: Hermann Oberth
+      context: recalling, in 1987, how he felt on first hearing of Goddard's work
+      source: Smithsonian National Air and Space Museum, Peenemünde Interviews Project
+      url: https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf
   moments:
     - "Oberth reached his conclusions without drawing on Tsiolkovsky or Goddard. Three men in three countries had found the same road to space on their own."
     - "In 1930 he demonstrated a liquid-fuel rocket engine in Berlin. Standing near him in the photograph is an 18-year-old Wernher von Braun."
@@ -86,6 +113,10 @@
       url: https://airandspace.si.edu/stories/editorial/early-rocket-societies
     - title: DLR, History of space research in Germany (timeline)
       url: https://www.dlr.de/en/dlr/about-us/history-of-dlr/timeline-of-important-events
+    - title: New Mexico Museum of Space History, Hermann J. Oberth
+      url: https://www.nmspacemuseum.dca.nm.gov/inductee/hermann-j-oberth/
+    - title: Smithsonian National Air and Space Museum, Peenemünde Interviews Project, Hermann Oberth (1987)
+      url: https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf
   verified: true
   notes: "Added 2026-12-12. Oberth was born in Transylvania (then Austria-Hungary, later Romania) and later took German citizenship; the book was published in Germany."
 
@@ -104,6 +135,34 @@
     It flew for two and a half seconds and landed in a snowy cabbage patch, but this
     hop by a professor the newspapers had mocked was the first flight of the kind of
     rocket that would one day carry people to the Moon.
+  goal: >-
+    In 1899, at 17, Goddard climbed a cherry tree to trim it and came down with a
+    purpose: to build a device that might one day rise to Mars. He marked that date as
+    his "Anniversary Day" for the rest of his life. His first practical aim was humbler.
+    In the paper that won him Smithsonian funding, he proposed rockets to carry weather
+    instruments higher than balloons could go, and only near the end suggested that one
+    might even reach the Moon.
+  quotes:
+    - text: "It has often proved true that the dream of yesterday is the hope of today and the reality of tomorrow."
+      speaker: Robert Goddard
+      context: high school graduation speech, 1904
+      source: NASA, The Human Desire for Exploration Leads to Discovery
+      url: https://www.nasa.gov/history/the-human-desire-for-exploration-leads-to-discovery/
+    - text: "I was a different boy when I descended the tree from when I ascended."
+      speaker: Robert Goddard
+      context: remembering the afternoon of 19 October 1899, in 1927
+      source: Clark University, Robert Goddard's 'Anniversary Day'
+      url: https://www.clarku.edu/news/2019/10/19/oct-19-1899-robert-goddards-anniversary-day/
+    - text: "Every vision is a joke until the first man accomplishes it."
+      speaker: Robert Goddard
+      context: answering a reporter after newspapers mocked his Moon rocket idea, 1920
+      source: Clark University Archives, FAQs about Robert H. Goddard
+      url: https://web.archive.org/web/20091103060910/http:/www.clarku.edu/research/archives/goddard/faqs.cfm
+    - text: "Tree destroyed. Must go on alone."
+      speaker: Robert Goddard
+      context: in his diary, after the cherry tree fell in a 1938 storm
+      source: Clark University, Robert Goddard's 'Anniversary Day'
+      url: https://www.clarku.edu/news/2019/10/19/oct-19-1899-robert-goddards-anniversary-day/
   moments:
     - "His wife, Esther, photographed and filmed much of his work."
     - "The next day he wrote that the rocket rose as if it said, \"I've been here long enough; I think I'll be going somewhere else.\""
@@ -113,6 +172,14 @@
       url: https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/
     - title: NASA, From Cabbages to Countdowns, NASA Marks 100 Years of Modern Rocketry
       url: https://www.nasa.gov/centers-and-facilities/goddard/from-cabbages-to-craters-nasa-marks-one-century-of-modern-rocketry/
+    - title: NASA, Dr. Robert H. Goddard, American Rocketry Pioneer
+      url: https://www.nasa.gov/dr-robert-h-goddard-american-rocketry-pioneer/
+    - title: NASA, The Human Desire for Exploration Leads to Discovery
+      url: https://www.nasa.gov/history/the-human-desire-for-exploration-leads-to-discovery/
+    - title: "Clark University, Robert Goddard's 'Anniversary Day' (2019)"
+      url: https://www.clarku.edu/news/2019/10/19/oct-19-1899-robert-goddards-anniversary-day/
+    - title: Clark University Archives, FAQs about Robert H. Goddard (archived)
+      url: https://web.archive.org/web/20091103060910/http:/www.clarku.edu/research/archives/goddard/faqs.cfm
   verified: true
   notes: >-
     Rose 41 ft, landed 184 ft away, at his relative "Aunt Effie" Ward's farm in Auburn,
@@ -167,15 +234,35 @@
     Young enthusiasts raced their rocket to a forest outside Moscow in a rented truck before
     its liquid oxygen boiled away, and it climbed about 400 meters. Twenty-four years later
     their leader, Sergei Korolev, launched Sputnik.
+  goal: >-
+    GIRD's members, mostly young engineers and students, wanted to build engines for
+    rocket planes and, in the end, to fly to other planets. Their founder, Friedrich
+    Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense
+    society, was so thin that members joked GIRD stood for "Group of Engineers Working
+    for Nothing." The GIRD-09 was their first test of whether one of their engines could
+    fly.
+  quotes:
+    - text: "Forward to Mars!"
+      speaker: Friedrich Tsander
+      context: his rallying cry to the GIRD team
+      source: Rudolph Biérent, A Philosophical Insight of Soviet Space Conquest (Nacelles)
+      url: https://interfas.univ-tlse2.fr/nacelles/816?lang=en
   moments:
     - "The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: \"Examination passed.\""
     - "Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team."
     - "The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier."
+    - "Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars."
   sources:
     - title: Smithsonian Air & Space, The Man Behind the Curtain (Asif Siddiqi, 2007)
       url: https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/
     - title: Smithsonian National Air and Space Museum, Early Rocket Societies
       url: https://airandspace.si.edu/stories/editorial/early-rocket-societies
+    - title: Rudolph Biérent, A Philosophical Insight of Soviet Space Conquest (Nacelles)
+      url: https://interfas.univ-tlse2.fr/nacelles/816?lang=en
+    - title: Smithsonian, Pioneers of Flight, Group for the Study of Reactive Motion (GIRD)
+      url: https://pioneersofflight.si.edu/content/group-study-reactive-motion-gird-gruppa-izucheniya-reaktivnogo-dvizheniya
+    - title: RussianSpaceWeb, Rocketry (GIRD and RNII)
+      url: https://www.russianspaceweb.com/rockets.html
   verified: true
   notes: "Added 2026-12-12. Height given as about 1,300 ft. Seven years after Goddard's first liquid-fueled rocket."
 
@@ -230,6 +317,13 @@
     Humanity's first touch of space came from a weapon built partly by concentration-camp
     prisoners, and more people died building the V-2 than were killed by it. The space
     age began in that shadow, and this story should never forget it.
+  goal: >-
+    The rocket was a weapon, built to drop a ton of explosives on cities 200 miles away,
+    and the German army paid for it for that reason. Its technical director, Wernher von
+    Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying
+    the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a
+    series of test rockets fired straight up from a small Baltic island, partly to study
+    how the missile heated up as it fell back through the air.
   sources:
     - title: Smithsonian National Air and Space Museum, "Wonder Weapons" and Slave Labor (Michael Neufeld)
       url: https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor
@@ -237,6 +331,8 @@
       url: https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/
     - title: Guinness World Records, First man-made object to enter space
       url: https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space
+    - title: Smithsonian National Air and Space Museum, Peenemünde Interviews Project, Hermann Oberth (1987)
+      url: https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf
   verified: true
   notes: >-
     Launched from Greifswalder Oie off Peenemünde; peak altitude about 175 km. Nobody

@@ -717,10 +717,10 @@
     Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down
     a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans
     and Soviets side by side.
-  quote:
-    text: "Man must explore. And this is exploration at its greatest."
-    speaker: David Scott, stepping onto the Moon
-    source: Apollo 15, 31 July 1971
+  quotes:
+    - text: "Man must explore. And this is exploration at its greatest."
+      speaker: David Scott, stepping onto the Moon
+      source: Apollo 15, 31 July 1971
   moments:
     - "Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted."
   sources:
@@ -1317,10 +1317,10 @@
   why_it_matters: >-
     A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the
     last person to leave its surface, promising to come back.
-  quote:
-    text: "We leave as we came and, God willing, as we shall return, with peace and hope for all mankind."
-    speaker: Eugene Cernan
-    source: Apollo 17, 14 Dec 1972
+  quotes:
+    - text: "We leave as we came and, God willing, as we shall return, with peace and hope for all mankind."
+      speaker: Eugene Cernan
+      source: Apollo 17, 14 Dec 1972
   moments:
     - "Stepping off the ladder days earlier, Cernan had dedicated Apollo 17's first step \"to all those who made it possible.\""
   sources:

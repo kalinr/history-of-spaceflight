@@ -64,8 +64,8 @@
 
       {% if ev.quote %}
       <blockquote class="quote">
-        <p>{{ ev.quote.text | sq }}</p>
-        <footer>{{ ev.quote.speaker }}{% if ev.quote.source %}, <cite>{{ ev.quote.source }}</cite>{% endif %}</footer>
+        <p>{{ ev.quote.text }}</p>
+        <footer>{{ ui.quote_credit(ev.quote) }}</footer>
       </blockquote>
       {% endif %}
 
@@ -77,6 +77,17 @@
         </ul>
       </section>
       {% endif %}
+      {%- if ev.voices %}
+      <section class="voices" aria-labelledby="voices-h">
+        <h2 id="voices-h">Voices</h2>
+        {% for q in ev.voices %}
+        <blockquote>
+          <p>{{ q.text }}</p>
+          <footer>{{ ui.quote_credit(q) }}</footer>
+        </blockquote>
+        {% endfor %}
+      </section>
+      {%- endif %}
     </div>
 
     <aside class="facts" aria-label="Facts">

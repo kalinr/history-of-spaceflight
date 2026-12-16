@@ -1035,10 +1035,10 @@
     The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite
     for the Arab world. Over the week, he said, the crew went from pointing out their own
     countries to their continents to the whole Earth.
-  quote:
-    text: "By the fifth day we were aware of only one Earth."
-    speaker: Sultan bin Salman Al Saud
-    source: The Home Planet (1988)
+  quotes:
+    - text: "By the fifth day we were aware of only one Earth."
+      speaker: Sultan bin Salman Al Saud
+      source: The Home Planet (1988)
   moments:
     - "Among the guests watching the launch was Star Trek's creator, Gene Roddenberry."
   sources:

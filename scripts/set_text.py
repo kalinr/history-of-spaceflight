@@ -10,6 +10,15 @@ The spec maps event ids to the fields to set:
       goal: >-
         Officially, Sputnik was ...
       cause: ...                    # optional; losses and failures only
+      quotes:                       # optional; added to the event's quotes unless the same text is there
+        - text: "We're breathing again."
+          speaker: Charlie Duke
+          context: capcom, just after the landing
+          source: NASA, Apollo 11 transcript
+          url: https://...          # must also be one of the event's sources (list it under sources)
+          featured: true            # optional: the pull quote on the page
+      moments:                      # optional; new human moments, appended to the event's list
+        - "Short of silver for solder, members melted down their own spoons."
       sources:                      # optional; added to the event's sources unless the URL is there already
         - title: NASA, Korolev, Sputnik, and the International Geophysical Year
           url: https://www.nasa.gov/history/sputnik/siddiqi.html
@@ -18,9 +27,11 @@ Why a script instead of loading and dumping the YAML: a dump would reformat ever
 (quotes, line wrapping, key order), and the diffs would bury the real change. This edits
 only the lines it owns. Prose fields go right after `why_it_matters` (in the order goal,
 cause, summary, whatever is already there), and an existing field of the same name is
-replaced in place. Run build_text.py afterwards; it validates the result.
+replaced in place. Quotes go after the prose fields and before moments; new ones are appended
+to an existing list. Run build_text.py afterwards; it validates the result.
 """
 import argparse
+import json
 import re
 import sys
 import textwrap
@@ -59,7 +70,52 @@ def field_span(block, key):
     return None
 
 
-def edit_event(block, fields, sources):
+QUOTE_ORDER = ["text", "speaker", "context", "source", "url", "note", "featured"]
+
+
+def scalar(text, force_quotes=False):
+    """Plain YAML when that's safe (as the hand-written data does), else double-quoted."""
+    if not force_quotes:
+        dumped = yaml.safe_dump(text, allow_unicode=True, width=100000).strip()
+        if dumped.endswith("\n..."):
+            dumped = dumped[:-4].strip()
+        if dumped == text:
+            return text
+    return json.dumps(text, ensure_ascii=False)
+
+
+def quote_lines(q):
+    out = []
+    for key in QUOTE_ORDER:
+        if q.get(key) in (None, ""):
+            continue
+        value = "true" if q[key] is True else scalar(str(q[key]), force_quotes=(key == "text"))
+        out.append(("    - " if not out else "      ") + f"{key}: {value}")
+    return out
+
+
+def add_quotes(block, quotes):
+    span = field_span(block, "quotes")
+    if span:
+        have = {m.group(1) for line in block[span[0]:span[1]]
+                if (m := re.match(r'\s+(?:- )?text:\s*"?(.*?)"?\s*$', line))}
+        if any(q.get("featured") for q in quotes):
+            # A new featured quote takes over; drop the old flag.
+            block[span[0]:span[1]] = [l for l in block[span[0]:span[1]] if l.strip() != "featured: true"]
+            span = field_span(block, "quotes")
+        new = [l for q in quotes if json.loads(json.dumps(q["text"])) not in have for l in quote_lines(q)]
+        block[span[1]:span[1]] = new
+        return len([q for q in quotes if q["text"] not in have])
+    anchor = field_span(block, "why_it_matters")
+    for key in PROSE:
+        span = field_span(block, key)
+        if span:
+            anchor = span
+    block[anchor[1]:anchor[1]] = ["  quotes:"] + [l for q in quotes for l in quote_lines(q)]
+    return len(quotes)
+
+
+def edit_event(block, fields, sources, quotes=(), moments=()):
     changed = []
     for key in PROSE:
         if key not in fields:
@@ -79,6 +135,28 @@ def edit_event(block, fields, sources):
                 anchor = span
         block[anchor[1]:anchor[1]] = new
         changed.append(key)
+
+    if quotes:
+        n = add_quotes(block, quotes)
+        if n:
+            changed.append(f"+{n} quotes")
+
+    if moments:
+        span = field_span(block, "moments")
+        lines = ["    - " + json.dumps(m, ensure_ascii=False) for m in moments]
+        if span:
+            have = "\n".join(block[span[0]:span[1]])
+            lines = [l for l, m in zip(lines, moments) if json.dumps(m, ensure_ascii=False) not in have]
+            block[span[1]:span[1]] = lines
+        else:
+            anchor = field_span(block, "quotes") or field_span(block, "why_it_matters")
+            for key in PROSE:
+                span = field_span(block, key)
+                if span and span[1] > anchor[1]:
+                    anchor = span
+            block[anchor[1]:anchor[1]] = ["  moments:"] + lines
+        if lines:
+            changed.append(f"+{len(lines)} moments")
 
     if sources:
         span = field_span(block, "sources")
@@ -115,10 +193,11 @@ def main():
             if ev_id in todo:
                 entry = todo.pop(ev_id) or {}
                 fields = {k: v for k, v in entry.items() if k in PROSE}
-                unknown = set(entry) - set(PROSE) - {"sources"}
+                unknown = set(entry) - set(PROSE) - {"sources", "quotes", "moments"}
                 if unknown:
                     sys.exit(f"{ev_id}: unknown keys {sorted(unknown)}")
-                changed = edit_event(block, fields, entry.get("sources") or [])
+                changed = edit_event(block, fields, entry.get("sources") or [], entry.get("quotes") or [],
+                                     entry.get("moments") or [])
                 if changed:
                     touched = True
                     print(f"{path.name}: {ev_id}: {', '.join(changed)}")

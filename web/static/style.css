@@ -189,6 +189,14 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .quote { margin: 36px 0; padding: 0; max-width: 60ch; }
 .quote p { font: italic 400 clamp(24px, 2.8vw, 32px)/1.3 var(--serif); margin: 0; }
 .quote footer { font: 15px/1.4 var(--sans); color: var(--muted); margin-top: 10px; }
+.quote-note { display: block; font-style: italic; margin-top: 4px; }
+.voices { margin-top: 40px; }
+.voices h2 { font-size: 22px; margin-bottom: 14px; }
+.voices blockquote { margin: 0 0 22px; padding: 0 0 0 18px; border-left: 3px solid var(--limb); max-width: 60ch; }
+:root[data-theme=dark] .voices blockquote { border-color: #8fa9f5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .voices blockquote { border-color: #8fa9f5; } }
+.voices blockquote p { font: italic 400 clamp(18px, 1.9vw, 21px)/1.45 var(--serif); margin: 0; }
+.voices footer { font: 15px/1.4 var(--sans); color: var(--muted); margin-top: 6px; }
 
 .story-part { margin-top: 36px; }
 .story-part p { margin: 0; max-width: 64ch; }

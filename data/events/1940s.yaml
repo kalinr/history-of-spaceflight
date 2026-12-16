@@ -15,6 +15,19 @@
     The engineers behind the V-2 came to America through Project Paperclip with their
     Nazi records kept quiet. It was an uncomfortable bargain, and the American space
     program grew from it.
+  goal: >-
+    With Soviet troops closing in, von Braun's team chose to surrender to the Americans,
+    betting it gave them the best chance to keep working on rockets. The U.S. Army
+    wanted them for its weapons programs, and wanted to keep their knowledge from the
+    Soviet Union, which was gathering German rocket experts of its own. Their arrival in
+    Texas was kept secret, partly because officials feared Americans wouldn't welcome
+    former enemies.
+  quotes:
+    - text: "…weapons of greater power and greater range than any other nation can produce."
+      speaker: Lt. Col. Harold Turner
+      context: first commander of White Sands Proving Ground, on what the Army's rocket program was for
+      source: White Sands Missile Range Museum, Operation Paperclip at Fort Bliss
+      url: https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/
   moments:
     - "His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident."
   sources:
@@ -45,11 +58,21 @@
   why_it_matters: >-
     A captured weapon became a flying laboratory, and for the first time scientists sent
     instruments up past the edge of space simply to learn what was there.
+  goal: >-
+    The Army fired its captured V-2s to learn how to build and handle big missiles of
+    its own. Scientists saw a chance: each warhead had room for a ton of instruments. A
+    volunteer group that called itself the V-2 Upper Atmosphere Panel filled that space
+    with detectors for cosmic rays, the Sun's ultraviolet light and the thin air at the
+    edge of space, things no one had been able to measure from that high.
   sources:
     - title: White Sands Missile Range Museum, The V-2 Program, Operation Backfire to the Hermes Project
       url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/
     - title: White Sands Missile Range, V-2 firing table (archived)
       url: https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm
+    - title: NASA SP-4407, Exploring the Unknown, Volume V (V-2 Upper Atmosphere Panel)
+      url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv5.pdf
+    - title: Johns Hopkins APL Technical Digest, High Altitude Research at the Applied Physics Laboratory in the 1940s
+      url: https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf
   verified: true
   notes: >-
     Reached 70 miles (about 113 km) carrying a cosmic-radiation experiment from Johns
@@ -70,6 +93,12 @@
   why_it_matters: >-
     For the first time, people saw their own world from above the sky: grainy frames from
     a film camera 65 miles up, showing the curve of the Earth against the black of space.
+  goal: >-
+    The camera wasn't there to take pictures of Earth for their own sake. Engineers
+    needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed
+    to know which way their instruments had pointed, so the photos were mainly a way to
+    track the rocket. Clyde Holliday, the Johns Hopkins engineer who built the camera,
+    saw more in them.
   moments:
     - "Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists \"jumping up and down like kids\" when they found the film intact."
     - "The camera's designer, Clyde Holliday, wrote that the pictures showed for the first time how Earth would look to visitors arriving from another planet."
@@ -78,6 +107,8 @@
       url: https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/
     - title: Smithsonian Air & Space, The First Photo From Space
       url: https://www.smithsonianmag.com/air-space-magazine/the-first-photo-from-space-13721411/
+    - title: Johns Hopkins APL Technical Digest, High Altitude Research at the Applied Physics Laboratory in the 1940s
+      url: https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf
   verified: true
   notes: >-
     The camera was smashed on impact, but the film survived in a steel cassette. Fred Rulli,
@@ -120,6 +151,13 @@
   why_it_matters: >-
     Firing a second rocket from the top of the first more than doubled the old altitude
     record. Staging is the trick every launch to orbit still depends on.
+  goal: >-
+    Project Bumper tested an idea Robert Goddard had patented back in 1914: stack one
+    rocket on another, and light the second when the first is already flying fast. The
+    Army wanted to learn how to separate two stages at high speed and start an engine in
+    thin air, and to fly higher and faster than anything before. The four Bumper flights
+    before this one ended early or failed, one with an upper stage that blew up just
+    before separation.
   moments:
     - "Radar tracked the flight, but it took more than a year to find the smashed wreckage in the New Mexico desert."
   sources:
@@ -129,6 +167,10 @@
       url: https://www.nasa.gov/image-article/first-human-made-object-enter-space/
     - title: White Sands Missile Range Museum, The V-2 Program, Operation Backfire to the Hermes Project
       url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/6/
+    - title: White Sands Missile Range, Bumper fact sheet (archived)
+      url: https://web.archive.org/web/20080110163113/http:/www.wsmr.army.mil/pao/FactSheets/bump.htm
+    - title: NASA, Dr. Robert H. Goddard, American Rocketry Pioneer
+      url: https://www.nasa.gov/dr-robert-h-goddard-american-rocketry-pioneer/
   verified: true
   notes: >-
     Added 2026-12-12. NASA's image caption calls it the "first human-made object to enter
@@ -151,9 +193,30 @@
     A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground.
     He was one of many animals whose lives were spent finding out whether a body like
     ours could survive the trip.
+  goal: >-
+    Air Force doctors James Henry and David Simons wanted to know whether a living body
+    could survive what a spaceflight would throw at it: the push of launch, cosmic
+    radiation, and weightlessness, which no mammal had felt. Simons, a space fan since
+    childhood, hoped to fly one day himself. The first Albert had died in his cramped
+    capsule, probably before liftoff, so Albert II rode in a roomier one with better
+    instruments.
+  cause: >-
+    Albert II survived the flight itself: his heartbeat and breathing were recorded all
+    the way, with no sign of serious harm. Then the parachute meant to lower his capsule
+    failed, as it had for the first Albert.
+  quotes:
+    - text: "Only by actually performing the experiment can one prove or disprove the validity of the hypothesis."
+      speaker: Capt. David Simons
+      context: Air Force project engineer, on why the animal flights were needed
+      source: NASA History, History of Research in Space Biology and Biodynamics (1958)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+    - title: NASA History, History of Research in Space Biology and Biodynamics, Part 1 (1958)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
+    - title: White Sands Missile Range Museum, The V-2 Program (Blossom Project)
+      url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/
   verified: true
   notes: >-
     Corrects 2018 L11, which called Gordo (1958) the first monkey in space. NASA's history

@@ -61,3 +61,10 @@
 {% endfor %}
 </div>
 {% endmacro %}
+
+{# Who said it, in what role or moment, and where it's from (linked when there's a url). #}
+{% macro quote_credit(q) -%}
+{{ q.speaker }}{% if q.context %}, {{ q.context }}{% endif %}
+{%- if q.source or q.url %}. <cite>{% if q.url %}<a href="{{ q.url }}">{{ q.source or 'Source' }}</a>{% else %}{{ q.source }}{% endif %}</cite>{% endif %}
+{%- if q.note %}<span class="quote-note">{{ q.note }}</span>{% endif %}
+{%- endmacro %}

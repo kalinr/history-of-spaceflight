@@ -238,11 +238,12 @@
     started the race that would carry people to the Moon.
   goal: >-
     Officially, Sputnik was the Soviet Union's part in the International Geophysical
-    Year, a worldwide science effort. His leaders backed it as a show of Soviet science
-    that might also have military uses. His real target was the Americans, who had
-    announced in 1955 that they would launch a satellite during the IGY. When his big
-    scientific satellite fell behind schedule, he built the simplest one that could
-    reach orbit and send a signal, to make sure he got there first.
+    Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet
+    science that might also have military uses. Its chief designer, Sergei Korolev, was
+    racing the Americans, who had announced in 1955 that they would launch a satellite
+    during the IGY. When his big scientific satellite fell behind schedule, Korolev
+    built the simplest one that could reach orbit and send a signal, to make sure he got
+    there first.
   moments:
     - "Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage."
   sources:
@@ -729,10 +730,10 @@
     The world's first communications satellite played a recorded message from President
     Eisenhower, so the first human voice ever to come down from orbit carried a wish for
     peace to all of humanity.
-  quote:
-    text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
-    speaker: President Dwight D. Eisenhower
-    source: SCORE broadcast, 19 Dec 1958 (U.S. government work)
+  quotes:
+    - text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
+      speaker: President Dwight D. Eisenhower
+      source: SCORE broadcast, 19 Dec 1958 (U.S. government work)
   moments:
     - "Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled."
   sources:

@@ -251,3 +251,8 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I like your idea of the 'moments' section in the webpages. What do you think about adding a 'why' section? Like each event would have maybe one to four sentences explaining what the people wanted to accomplish with the mission... and with accidents, maybe what caused it? do you have thoughts on this idea?
 
 > Awesome, yeah, that all sounds good to me. the other chat is finished so you can go ahead with the test pass
+
+## 2026-12-16: Full pass, and quotes
+
+> Okay, do you want to go ahead and do that in this chat? those looked all pretty good to me. the only thing was for Sputnik, I'm not sure who "he" and "his" is.
+> Also, I was thinking maybe we should add a "quotes" section as well? What do you think about that? so that quotes are handled consistently and I think if we went looking for quotes for these events, even if they're from random commentators on the ground, we might find some interesting stuff

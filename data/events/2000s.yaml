@@ -431,10 +431,10 @@
   why_it_matters: >-
     A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
     Soviet Union and the United States as the only nations to launch people on their own.
-  quote:
-    text: "I thought I was going to die."
-    speaker: Yang Liwei, on 26 seconds of violent shaking during launch
-    source: Xinhua, via CNSA (2018)
+  quotes:
+    - text: "I thought I was going to die."
+      speaker: Yang Liwei, on 26 seconds of violent shaking during launch
+      source: Xinhua, via CNSA (2018)
   moments:
     - "He learned he had been chosen over the two other finalists only the night before launch, and went to sleep at 8 p.m."
     - "In orbit he held up two small flags, China's and the United Nations'."
@@ -1379,10 +1379,10 @@
   why_it_matters: >-
     NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had
     never flown, and a second contract from Orbital Sciences. It saved SpaceX.
-  quote:
-    text: "I couldn't even hold the phone, I just blurted out, 'I love you guys!'"
-    speaker: Elon Musk, on NASA's call
-    source: CBS 60 Minutes (2014), via Space.com
+  quotes:
+    - text: "I couldn't even hold the phone, I just blurted out, 'I love you guys!'"
+      speaker: Elon Musk, on NASA's call
+      source: CBS 60 Minutes (2014), via Space.com
   sources:
     - title: Space.com, Why SpaceX's Elon Musk says 2008 was his 'worst year' ever (2014)
       url: https://www.space.com/25355-elon-musk-60-minutes-interview.html

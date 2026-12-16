@@ -47,10 +47,10 @@
     Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl
     Sagan, who had pushed for the picture for years, turned it into one of the most quoted
     reflections on what our planet is.
-  quote:
-    text: "That's here. That's home. That's us."
-    speaker: Carl Sagan
-    source: Pale Blue Dot (1994)
+  quotes:
+    - text: "That's here. That's home. That's us."
+      speaker: Carl Sagan
+      source: Pale Blue Dot (1994)
   moments:
     - "Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed."
     - "The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun."
@@ -437,10 +437,10 @@
     In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like
     a pair of glasses, and a new main camera. The first sharp images turned a national joke
     into a scientific triumph.
-  quote:
-    text: "It's fixed beyond our wildest expectations."
-    speaker: Ed Weiler, Hubble chief scientist
-    source: NASA, Hubble Celebrates 30th Anniversary of Servicing Mission 1
+  quotes:
+    - text: "It's fixed beyond our wildest expectations."
+      speaker: Ed Weiler, Hubble chief scientist
+      source: NASA, Hubble Celebrates 30th Anniversary of Servicing Mission 1
   moments:
     - "Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird."
     - "Some of the correcting mirrors were the size of a nickel."
@@ -508,10 +508,10 @@
     More than 30 years after a group of women pilots passed astronaut tests and were never
     allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within
     37 feet of Mir, a rehearsal for docking.
-  quote:
-    text: "We are one. We are human."
-    speaker: Alexander Viktorenko, Mir commander, answering Discovery
-    source: NASA, 30 Years Ago, STS-63
+  quotes:
+    - text: "We are one. We are human."
+      speaker: Alexander Viktorenko, Mir commander, answering Discovery
+      source: NASA, 30 Years Ago, STS-63
   moments:
     - "The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman."
     - "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too."
@@ -795,10 +795,10 @@
     David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock
     that might have been left by bacteria. Most scientists came to doubt it, but the claim
     revived the search for life on Mars.
-  quote:
-    text: "Today, rock 84001 speaks to us across all those billions of years"
-    speaker: President Bill Clinton
-    source: NASA news release 96-160 (1996)
+  quotes:
+    - text: "Today, rock 84001 speaks to us across all those billions of years"
+      speaker: President Bill Clinton
+      source: NASA news release 96-160 (1996)
   moments:
     - "Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993."
   sources:
@@ -916,10 +916,10 @@
     Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on a TV
     screen, when it smashed into the Spektr module and air began to hiss out. Sasha Lazutkin
     and Michael Foale cut cables and sealed the hatch, saving the station.
-  quote:
-    text: "Michael, get in the escape ship!"
-    speaker: Aleksandr Lazutkin, as the Progress closed in
-    source: NASA SP-4225, Shuttle-Mir history
+  quotes:
+    - text: "Michael, get in the escape ship!"
+      speaker: Aleksandr Lazutkin, as the Progress closed in
+      source: NASA SP-4225, Shuttle-Mir history
   moments:
     - "Lazutkin said the approaching Progress looked like a shark."
     - "With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars."
@@ -1270,10 +1270,10 @@
     the ground software hadn't been tested end to end. An extra engine burn to raise the
     orbit was discussed shortly before arrival but never made. Mistakes happen on every
     project, the board wrote; on this one, the checks meant to catch them weren't there.
-  quote:
-    text: "The problem here was not the error"
-    speaker: Ed Weiler, NASA associate administrator for space science
-    source: NASA JPL, Mars Climate Orbiter team finds likely cause of loss (1999)
+  quotes:
+    - text: "The problem here was not the error"
+      speaker: Ed Weiler, NASA associate administrator for space science
+      source: NASA JPL, Mars Climate Orbiter team finds likely cause of loss (1999)
   moments:
     - "The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km."
     - "Ten weeks later its sister craft, Mars Polar Lander, was lost too."

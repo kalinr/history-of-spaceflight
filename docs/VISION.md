@@ -60,11 +60,24 @@ Two optional fields, `goal` and `cause`, 1-4 sentences each. Intent is one of th
 - **Credit motives to the people who stated them** ("Kennedy told...", "ISRO said plainly..."), backed by a source. No mind-reading.
 - **Skip it where it doesn't fit:** culture entries, ideas and papers, most founding dates. Leave the field out rather than pad it.
 
+**Both sections stand on their own.** They may appear without the title or the other sections (a PDF page, a tweet, a video caption), so name each person on first mention, even if the title already does.
+
 **`cause`: what went wrong (losses and failures only).**
 - **Go past the immediate trigger to what investigators found behind it:** the decisions, the pressure, the warning that went nowhere. Challenger's cause is the O-ring; the Rogers Commission's finding is a joint known to be flawed since 1977 and a habit of treating damage as normal.
 - **Stick to official investigations** (Rogers, CAIB, NTSB, mishap boards) and say plainly when accounts differ or the cause is unknown (Laika's overheating, some Soviet-era accidents).
 - **Don't repeat `why_it_matters`.** Many loss entries already name the trigger there; the cause section adds what's behind it. When the full pass reaches an event, check the two side by side.
 - **No blame without a finding.** Name a person's mistake only as investigators described it, with the system that let it happen.
+
+## Voices
+
+*(Kalin, 2026-12-16: "if we went looking for quotes for these events, even if they're from random commentators on the ground, we might find some interesting stuff")*
+
+The `quotes` list holds what people said: the crew, mission controllers, engineers, families, reporters, someone in the crowd. One is featured as the page's pull quote; the rest appear under "Voices".
+- **Look beyond the famous line.** NASA's oral histories and mission transcripts are full of controllers, engineers and families, and they're public domain.
+- **Trace every quote to a real source**, and give the speaker and the moment (`context`). Famous lines are where myths live: if a quote is usually misremembered, use the real wording and say so in `note`.
+- **Keep them short.** Under 15 words when the source is a book, a news story or any other copyrighted text; take no more than one quote from each such source per event. Longer is fine from public-domain records (NASA and other U.S. government transcripts, reports and speeches) and from anything published before 1929.
+- **A quote goes in one place.** If a line is already part of a moment, don't repeat it in `quotes`.
+- No quote is better than a weak one. Not every event needs one.
 
 ## Threads
 

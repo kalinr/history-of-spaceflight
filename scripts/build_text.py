@@ -93,6 +93,7 @@ def validate(events, actors, threads, outputs):
         moments = ev.get("moments", [])
         if not isinstance(moments, list) or not all(isinstance(m, str) and m.strip() for m in moments):
             problems.append(f"{where}: moments must be a list of non-empty strings")
+        problems += validate_quotes(ev, where)
         # Optional prose: what they set out to do, and for losses and failures, what went wrong.
         for field in ("goal", "cause", "summary"):
             if field in ev and not (isinstance(ev[field], str) and ev[field].strip()):
@@ -105,6 +106,46 @@ def validate(events, actors, threads, outputs):
         if bool(ev.get("prologue")) != (ev.get("_file") == "prologue.yaml"):
             problems.append(f"{where}: prologue flag doesn't match file")
     return problems
+
+
+QUOTE_KEYS = {"text", "speaker", "context", "source", "url", "note", "featured"}
+
+
+def validate_quotes(ev, where):
+    """`quotes` is a list of {text, speaker, source or url, [context, note, featured]}."""
+    problems = []
+    if "quote" in ev:
+        problems.append(f"{where}: 'quote' is now a list called 'quotes' (see SCHEMA.md)")
+    quotes = ev.get("quotes")
+    if quotes is None:
+        return problems
+    if not isinstance(quotes, list) or not quotes:
+        return problems + [f"{where}: quotes must be a non-empty list (leave it out instead)"]
+    source_urls = {s.get("url") for s in ev.get("sources") or []}
+    for i, q in enumerate(quotes, 1):
+        if not isinstance(q, dict):
+            problems.append(f"{where}: quote {i} must be a mapping")
+            continue
+        for key in ("text", "speaker"):
+            if not (isinstance(q.get(key), str) and q[key].strip()):
+                problems.append(f"{where}: quote {i} needs '{key}'")
+        if not (q.get("source") or q.get("url")):
+            problems.append(f"{where}: quote {i} needs a 'source' or 'url'")
+        if q.get("url") and q["url"] not in source_urls:
+            problems.append(f"{where}: quote {i}'s url isn't in the event's sources")
+        extra = set(q) - QUOTE_KEYS
+        if extra:
+            problems.append(f"{where}: quote {i} has unknown keys {sorted(extra)}")
+    if sum(bool(q.get("featured")) for q in quotes if isinstance(q, dict)) > 1:
+        problems.append(f"{where}: only one quote can be featured")
+    return problems
+
+
+def ordered_quotes(ev):
+    """The featured quote (or the first one) leads; the rest keep their order."""
+    quotes = list(ev.get("quotes") or [])
+    lead = next((q for q in quotes if q.get("featured")), quotes[0] if quotes else None)
+    return ([lead] + [q for q in quotes if q is not lead]) if lead else []
 
 
 # ---------------------------------------------------------------- formatting
@@ -191,9 +232,13 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
         for field, label in (("goal", "What they wanted"), ("cause", "What went wrong")):
             if ev.get(field):
                 lines += ["", f"*{label}:* " + " ".join(ev[field].split())]
-        if ev.get("quote"):
-            q = ev["quote"]
-            lines += ["", f"> “{q['text']}” — {q['speaker']}"]
+        if ev.get("quotes"):
+            # Voices: the featured (pull) quote first, then the rest.
+            lines.append("")
+            for q in ordered_quotes(ev):
+                who = q["speaker"] + (f", {q['context']}" if q.get("context") else "")
+                note = f" *({q['note']})*" if q.get("note") else ""
+                lines.append(f"> “{q['text']}” — {who}{note}  ")
         if ev.get("moments"):
             # Human moments: short, sourced details that make the event land.
             lines.append("")

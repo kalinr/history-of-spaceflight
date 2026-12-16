@@ -46,7 +46,7 @@ from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from build_text import as_date, fmt_date, load_events, load_yaml, validate
+from build_text import as_date, fmt_date, load_events, load_yaml, ordered_quotes, validate
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
@@ -298,6 +298,13 @@ class Site:
             views.append({"name": info.get("name", a["country"]), "org": a.get("org"), "flag": flag})
         return views
 
+    def quote_view(self, q, ev):
+        if not q:
+            return None
+        return {"text": smart_quotes(q["text"]), "speaker": q["speaker"],
+                "context": smart_quotes(q.get("context") or ""), "source": q.get("source") or "",
+                "url": q.get("url"), "note": smart_quotes(q.get("note") or "")}
+
     def event_view(self, ev, depth):
         media = [v for v in (self.media_view(ev, m, depth) for m in ev.get("media") or []
                              if m.get("selected") and m.get("url")) if v]
@@ -318,7 +325,9 @@ class Site:
             "goal": smart_quotes(ev["goal"]) if ev.get("goal") else None,
             "cause": smart_quotes(ev["cause"]) if ev.get("cause") else None,
             "moments": [smart_quotes(m) for m in ev.get("moments") or []],
-            "quote": ev.get("quote"),
+            # The featured quote becomes the pull quote; the rest are listed under "Voices".
+            "quote": self.quote_view((ordered_quotes(ev) or [None])[0], ev),
+            "voices": [self.quote_view(q, ev) for q in ordered_quotes(ev)[1:]],
             "actors": self.actor_views(ev, depth),
             "craft": ev.get("craft"), "people": ev.get("people") or [],
             "threads": [{"id": t, "name": self.threads[t]["name"],
