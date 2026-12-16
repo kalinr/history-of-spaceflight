@@ -182,7 +182,11 @@ A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the grou
 
 On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/) · [patrick.spaceforce.mil](https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf)</sub>
+*What they wanted:* White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
+
+- The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/) · [patrick.spaceforce.mil](https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf) · [ccspacemuseum.org](https://ccspacemuseum.org/wp-content/uploads/histories/6555.pdf) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf)</sub>
 
 ### 31 August 1950 · United States
 **A mouse is filmed in weightlessness during a V-2 flight**
@@ -196,19 +200,27 @@ A camera watched a mouse during its flight so scientists could see how a living 
 
 Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.
 
+*What they wanted:* Sergei Korolev's team needed to know whether a living body could survive a rocket ride before they designed a cabin for a person, so they flew animals first, two at a time to compare how each coped. They picked dogs over monkeys, which they judged too nervous and fragile: dogs' bodies had been studied in detail since Pavlov, and street dogs were hardy and calm. They picked females because the waste-collection gear was easier to fit.
+
+> “We selected dogs as biological objects because their physiology is very well studied.” — Vladimir Yazdovsky, the doctor who led the dog program, looking back  
+
 - Korolev was devastated when Dezik died on her next flight.
 - When a dog named Bobik ran off before a later launch, the team found a stray near the canteen and named her ZIB, the Russian initials for "Substitute for Missing Dog Bobik."
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets_dogs.html)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets_dogs.html) · [cambridge.org](https://www.cambridge.org/core/journals/bjhs-themes/article/what-the-dogs-did-animal-agency-in-the-soviet-manned-space-flight-programme/12AACC1131EE4DDDDF7FDED0B68341E7)</sub>
 
 ### 9 March 1955 · United States · Walt Disney Productions
 **Disney's "Man in Space" shows American families how people could really go to space**
 
 Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
 
+*What they wanted:* Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series and had no old films to fill them, so he asked animator Ward Kimball for "science-factual" programs about the future. Wernher von Braun had his own reason to sign on: he was struggling to convince the military to build big rockets, and television reached far more people than his magazine articles had.
+
+> “Disney has close to 100,000,000 Americans believing.” — Scholer Bangs, Los Angeles Herald & Express, reviewing the show in 1955  
+
 - When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57) · [waltdisney.org](https://www.waltdisney.org/blog/disney-space)</sub>
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57) · [waltdisney.org](https://www.waltdisney.org/blog/disney-space) · [waltdisney.org](https://www.waltdisney.org/blog/well-ward-theyre-following-our-script) · [d23.com](https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/)</sub>
 
 ### 4 October 1957 · Soviet Union · OKB-1 (Sergei Korolev)
 **Sputnik 1, the first artificial satellite, orbits the Earth**
@@ -217,9 +229,14 @@ A polished metal ball about two feet across, beeping as it crossed the sky every
 
 *What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during the IGY. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
 
-- Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
+> “Now, somehow, in some new way, the sky seemed almost alien.” — Lyndon B. Johnson, Senate Majority Leader, remembering the night at his Texas ranch  
+> “They have put one small ball in the air.” — President Dwight D. Eisenhower, at his press conference five days later, trying to calm the country  
+> “There is a vague feeling that we have stepped into a new era.” — A Newsweek correspondent in Denver, wiring his editors about how people there were taking the news  
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) · [nasa.gov](https://www.nasa.gov/history/sputnik/sputorig.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/siddiqi.html)</sub>
+- Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
+- Bars across the U.S. advertised "Sputnik cocktails": one third vodka, two thirds sour grapes.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) · [nasa.gov](https://www.nasa.gov/history/sputnik/sputorig.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/siddiqi.html) · [nasa.gov](https://www.nasa.gov/history/monograph10/onesmlbl.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/chap11.html)</sub>
 
 ### 3 November 1957 · Soviet Union · OKB-1 (Sergei Korolev)
 **Laika becomes the first animal to orbit the Earth, on a one-way trip**
@@ -230,108 +247,156 @@ Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had 
 
 *What went wrong:* Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
 
+> “I wanted to do something nice for the dog.” — Vladimir Yazdovsky, one of her keepers, who took her home to his family shortly before the launch  
+> “The more time passes, the more I'm sorry about it.” — Oleg Gazenko, one of the scientists who chose and trained her, after the Soviet Union fell  
+
 - Her real name was Kudryavka, "Little Curly."
 
-<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/history/sputnik/harford.html) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/history/sputnik/harford.html) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/) · [rferl.org](https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html)</sub>
 
 ### 6 December 1957 · United States · Naval Research Laboratory (Project Vanguard)
 **America's first attempt to launch a satellite explodes on the pad**
 
 The first American answer to Sputnik rose about four feet, fell back and exploded. Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try harder.
 
-- The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian.
+*What they wanted:* Vanguard was meant to be the calm, scientific face of America in space. Eisenhower's government picked the Navy's research rocket over the Army's missile-based plan partly because it wasn't a weapon, and its small satellite was to measure the shape of the Earth and test solar cells for the International Geophysical Year. TV3 was only the first test of the full rocket, but after two Sputniks it was pushed into the spotlight as America's answer, with thousands watching.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/) · [airandspace.si.edu](https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster)</sub>
+*What went wrong:* The two companies behind the rocket couldn't agree. Martin, which built the tanks, blamed low fuel-tank pressure that let flames from the engine back into the fuel system; General Electric, which built the engine, blamed a loose fuel line, perhaps from workers using the lines as ladders. With no time for a feud, the project accepted Martin's version and raised the minimum tank pressure by 30 percent. The engine started cleanly in its next 14 firings.
+
+> “Most humiliating.” — Senator Lyndon B. Johnson, on the day's failure  
+
+- The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian.
+- At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like aid from the Soviet program for backward nations.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/) · [airandspace.si.edu](https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html)</sub>
 
 ### 31 January 1958 · United States · Army / Jet Propulsion Laboratory
 **Explorer 1, America's first satellite, discovers the Van Allen radiation belts**
 
 America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
 
+*What they wanted:* The government had chosen the Navy's Vanguard to launch America's first satellite, but after Sputnik, Wernher von Braun told the new Defense Secretary that his Army team could do it within 60 days of a go-ahead. When Vanguard blew up on the pad, the job went to the Army and JPL: put something American in orbit, fast. James Van Allen of the University of Iowa had designed his cosmic-ray detector to fit either rocket, so real science rode along.
+
+> “The longest 8 minutes I've ever spent in my life.” — William Pickering, JPL's director, on waiting at the Pentagon for the first signal from orbit  
+> “Make it 90 days, Wernher.” — Maj. Gen. John Medaris, the Army missile chief, cutting in when von Braun promised a satellite in 60  
+> “We have firmly established our foothold in space. We will never give it up.” — Wernher von Braun, after the satellite was confirmed in orbit  
+
 - When the tracking signal confirmed orbit, JPL's Frank Goddard said simply: "We've got the bird."
 - JPL had quietly built a backup satellite "just in case," which is how it was ready to launch 84 days after the go-ahead.
 
-<sub>Tier 6 Book · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/) · [nasa.gov](https://www.nasa.gov/history/story-of-explorer-1/)</sub>
+<sub>Tier 6 Book · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/) · [nasa.gov](https://www.nasa.gov/history/story-of-explorer-1/) · [science.nasa.gov](https://science.nasa.gov/mission/explorer-1/about/) · [nasa.gov](https://www.nasa.gov/history/americas-first-satellite-established-foothold-in-space/)</sub>
 
 ### 17 March 1958 · United States · Naval Research Laboratory (Project Vanguard)
 **Vanguard 1, the first solar-powered satellite and now the oldest object in orbit**
 
 A six-inch sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/image-article/vanguard-satellite-1958/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/2515444/vanguard-i-celebrates-its-59th-anniversary-in-space/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/3332003/nrl-achieves-65-year-milestone-in-space-satellite-exploration)</sub>
+*What they wanted:* Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds, a "grapefruit" in their own nickname, to give an untried rocket a better chance of reaching orbit.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/image-article/vanguard-satellite-1958/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/2515444/vanguard-i-celebrates-its-59th-anniversary-in-space/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/3332003/nrl-achieves-65-year-milestone-in-space-satellite-exploration) · [nasa.gov](https://www.nasa.gov/history/sputnik/chapter8.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html)</sub>
 
 ### 29 July 1958 · United States · NASA
 **President Eisenhower signs the law creating NASA, a civilian space agency**
 
 Instead of handing space to the military, the United States built a civilian agency for exploration and peaceful research, open about its work in a way its rival was not.
 
+*What they wanted:* Dwight Eisenhower, a former general, chose to put space in civilian hands. He wanted the world to see that America meant outer space for peaceful science, and he wanted scientists at home and abroad to cooperate freely, which military secrecy would make hard. He was also tired of the Army, Navy and Air Force running rival rocket programs. Missions tied to weapons stayed with the military.
+
+> “…outer space be devoted to peaceful and scientific purposes.” — President Dwight D. Eisenhower, asking Congress for a civilian space agency, 2 April 1958  
+> “We didn't have any enemies on the moon!” — President Dwight D. Eisenhower, as the minutes of a White House meeting in early 1958 recorded him, preferring a good missile to a Moon shot  
+
 - Eilene Galloway, a congressional analyst who helped shape the law, said the hearings turned space from a defense problem into something that "meant that we could hope for peace."
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/) · [nasa.gov](https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/) · [nasa.gov](https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/) · [presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/special-message-the-congress-relative-space-science-and-exploration) · [nasa.gov](https://www.nasa.gov/history/monograph10/nasabrth.html/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-eisenhower-proposes-nasa-to-congress/)</sub>
 
 ### 13 December 1958 · United States · Army
 **Gordo the squirrel monkey is lost at sea after a flight 600 miles up**
 
 Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his heartbeat and breathing, radioed down during the flight, told doctors that a person could survive the same trip.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* The Army was testing its Jupiter missile, built to carry a warhead 1,500 miles, and the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel monkey and radio down his heartbeat and breathing through launch, about eight minutes of weightlessness and a fiery reentry.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [history.redstone.army.mil](https://history.redstone.army.mil/space-pioneer.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
 
 ### 19 December 1958 · United States · Army Signal Corps / Air Force
 **The first human voice from space, a Christmas wish for peace**
 
 The world's first communications satellite played a recorded message from President Eisenhower, so the first human voice ever to come down from orbit carried a wish for peace to all of humanity.
 
+*What they wanted:* ARPA, the Pentagon's new research agency, used the Air Force's new Atlas missile to put the whole rocket, more than four tons, into orbit, carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.
+
 > “Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere.” — President Dwight D. Eisenhower  
+> “We just happened to be the ones that did the first one.” — John Cittadino, a Signal Corps engineer, looking back  
 
 - Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [loc.gov](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Eisenhower-Atlas-Satellite-Message.pdf) · [archive.org](https://web.archive.org/web/20070624221727/http:/www.narmc.amedd.army.mil/patterson/score.htm)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [loc.gov](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Eisenhower-Atlas-Satellite-Message.pdf) · [archive.org](https://web.archive.org/web/20070624221727/http:/www.narmc.amedd.army.mil/patterson/score.htm) · [army.mil](https://www.army.mil/article/37602/early_signal_corps_satellite_programs_remembered) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1958.pdf)</sub>
 
 ### 2 January 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 1 becomes the first spacecraft to escape Earth's gravity**
 
 Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the first human-made object to break free of Earth's gravity and the first to orbit the Sun.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+*What they wanted:* The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.
+
+*What went wrong:* An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 kilometers and on into orbit around the Sun.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [russianspaceweb.com](https://www.russianspaceweb.com/luna1.html)</sub>
 
 ### 9 April 1959 · United States · NASA
 **NASA introduces the Mercury Seven, America's first astronauts**
 
 Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for. Asked whether they expected to come back, every one raised a hand; John Glenn raised both.
 
+*What they wanted:* Project Mercury's aims were simple to state: put a man in orbit, find out whether he could work there, and bring him and his capsule home safely. No one knew what kind of person was right for the job. With President Eisenhower's agreement, NASA chose from military test pilots, people used to the newest and most dangerous aircraft, which also made the search far simpler.
+
+> “We have gone about as far as we can on this globe.” — Deke Slayton, answering a reporter's question about why they volunteered, at the press conference  
+> “…it probably would be the nearest to Heaven I will ever get and I wanted to make the most of it.” — John Glenn, repeating, as a joke, what he'd told someone else about why he signed up  
+
 - Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/40thmerc7/presscon.pdf) · [nasa.gov](https://www.nasa.gov/history/project-mercury-overview-objectives-and-guidelines/) · [nasa.gov](https://www.nasa.gov/history/project-mercury-overview-astronaut-selection/)</sub>
 
 ### 28 May 1959 · United States · Army
 **Able and Baker, two monkeys, fly 300 miles up and come home alive**
 
 Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered unharmed. Able died days later during surgery to remove an electrode; Baker lived to the age of 27.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* The flight tested the Army's Jupiter nose cone, and whether engineers could build a capsule that kept living passengers safe through launch, weightlessness and reentry. Riding along with the two monkeys were seeds, fruit-fly pupae, sea urchin sperm and human blood, to see what the trip did to living cells.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [achh.army.mil](https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
 
 ### 14 August 1959 · United States · NASA
 **Explorer 6 takes the first picture of Earth from orbit**
 
 From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the Pacific, the first picture of our planet taken from orbit and the start of a long line of satellites watching over it.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nga.gov](https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite) · [svs.gsfc.nasa.gov](https://svs.gsfc.nasa.gov/14831/)</sub>
+*What they wanted:* Explorer 6 was built to study the newly found radiation belts, Earth's magnetic field and the dust of space, from the most stretched-out orbit any satellite had flown. Four "paddlewheel" solar panels powered its 14 experiments. The camera was a trial of scanning a picture line by line from a spinning satellite, a first try at what the TIROS weather satellite would do much better a year later.
+
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nga.gov](https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite) · [svs.gsfc.nasa.gov](https://svs.gsfc.nasa.gov/14831/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1959.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
 
 ### 13 September 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 2 becomes the first human-made object to reach the Moon**
 
 Less than two years after the first satellite, something made by human hands touched another world for the first time, when the probe Luna 2 crashed into the Moon.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html)</sub>
+*What they wanted:* This time Korolev's team was aiming to hit the Moon, and to leave proof of who had got there: two small metal balls covered in Soviet emblems. Its instruments also checked whether the Moon had a magnetic field or radiation belts like Earth's. They found neither.
+
+- A few days later, on his only visit to the United States, Khrushchev gave Eisenhower a replica of the emblem ball. It's now at the Eisenhower Presidential Library in Abilene, Kansas.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ### 7 October 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 3 sends back the first pictures of the far side of the Moon**
 
 For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
 
-- One of the craters in its first picture was later named for Tsiolkovsky.
+*What they wanted:* Luna 3 had one job: photograph the side of the Moon no one had ever seen. It carried a two-lens camera, a tiny darkroom that developed, fixed and dried the film on board, and a scanner that turned each picture into a radio signal, like a fax. Its path was planned so that every picture would include some of the familiar near side, for reference.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html) · [archive.org](https://web.archive.org/web/20130226011215/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1959-008A)</sub>
+- One of the craters in its first picture was later named for Tsiolkovsky.
+- Its film came from an American spy balloon that had drifted over the Soviet Union. Soviet engineers found it stood up to heat and radiation and put it to use.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html) · [archive.org](https://web.archive.org/web/20130226011215/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1959-008A) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ## 1960s
 
