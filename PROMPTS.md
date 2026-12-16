@@ -245,3 +245,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Also, I thought we decided that the images would not be stored in the repo, but now they are in the outputs folder. did we change our minds about that? Am I likely to hit my upper github limits if we keep doing that?
 
 > Yeah, that would be awesome. thanks so much :) lets see how that works
+
+## 2026-12-16: "What they wanted" and "What went wrong" (test pass)
+
+> I like your idea of the 'moments' section in the webpages. What do you think about adding a 'why' section? Like each event would have maybe one to four sentences explaining what the people wanted to accomplish with the mission... and with accidents, maybe what caused it? do you have thoughts on this idea?
+
+> Awesome, yeah, that all sounds good to me. the other chat is finished so you can go ahead with the test pass

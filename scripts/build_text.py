@@ -93,6 +93,10 @@ def validate(events, actors, threads, outputs):
         moments = ev.get("moments", [])
         if not isinstance(moments, list) or not all(isinstance(m, str) and m.strip() for m in moments):
             problems.append(f"{where}: moments must be a list of non-empty strings")
+        # Optional prose: what they set out to do, and for losses and failures, what went wrong.
+        for field in ("goal", "cause", "summary"):
+            if field in ev and not (isinstance(ev[field], str) and ev[field].strip()):
+                problems.append(f"{where}: {field} must be non-empty text (leave it out instead)")
         if ev.get("verified") not in (True, False, "disputed"):
             problems.append(f"{where}: verified must be true, false or disputed")
         problems += validate_event(ev, outputs, where)
@@ -183,6 +187,10 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
         lines.append(f"**{title}**")
         lines.append("")
         lines.append(" ".join(ev["why_it_matters"].split()))
+        # Goal and cause get a label each, so they read as separate from why_it_matters.
+        for field, label in (("goal", "What they wanted"), ("cause", "What went wrong")):
+            if ev.get(field):
+                lines += ["", f"*{label}:* " + " ".join(ev[field].split())]
         if ev.get("quote"):
             q = ev["quote"]
             lines += ["", f"> “{q['text']}” — {q['speaker']}"]

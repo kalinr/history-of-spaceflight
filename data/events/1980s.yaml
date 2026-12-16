@@ -1204,6 +1204,20 @@
     and children watching in classrooms saw the shuttle carrying America's first teacher in
     space vanish in a cloud. Engineers had warned the night before that the cold could do
     exactly this, and were overruled.
+  goal: >-
+    The crew was to launch a NASA communications satellite and release a small
+    observatory to study Halley's Comet. Christa McAuliffe was aboard for Reagan's
+    Teacher in Space project, with two live lessons planned from orbit, one of them on
+    why we explore space. NASA also badly wanted to show that the shuttle was as routine
+    and economical as promised, and was aiming for 24 flights a year by 1990.
+  cause: >-
+    The Rogers Commission traced the disaster back to 1977, when tests showed the
+    booster joints opening under pressure instead of sealing tighter. NASA and the
+    contractor, Morton Thiokol, never redesigned the joint. As burned O-rings kept
+    coming back from flights that landed safely, they came to treat the damage as
+    normal, which commissioner Richard Feynman likened to Russian roulette. Six waivers
+    of a launch restriction on the joints stayed with middle managers, so the officials
+    who approved the launch never knew about them.
   moments:
     - "Christa McAuliffe, chosen from more than 11,000 teachers, wrote on her application: \"I watched the Space Age being born and I would like to participate.\""
     - "The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch."
@@ -1222,6 +1236,16 @@
       url: https://www.nasa.gov/history/rogersrep/v4part7.htm
     - title: Jean-Michel Jarre, Rendez-Vous (1986)
       url: https://jeanmicheljarre.com/music/rendez-vous
+    - title: Rogers Commission Report, Volume 1, Chapter V, The Contributing Cause of the Accident
+      url: https://www.nasa.gov/history/rogersrep/v1ch5.htm
+    - title: Rogers Commission Report, Volume 1, Chapter VI, An Accident Rooted in History
+      url: https://www.nasa.gov/history/rogersrep/v1ch6.htm
+    - title: Rogers Commission Report, Volume 1, Chapter VIII, Pressures on the System
+      url: https://www.nasa.gov/history/rogersrep/v1ch8.htm
+    - title: Rogers Commission Report, Volume 1 (full text, mission 51-L payloads)
+      url: https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf
+    - title: NASA, 40 Years Ago, President Reagan Announces Teacher in Space Project
+      url: https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/
   verified: true
   notes: >-
     The 2018 entry named all seven; kept. It was 36 °F at launch, 15 degrees colder than any

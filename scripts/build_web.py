@@ -314,6 +314,9 @@ class Site:
             "title": smart_quotes(ev["title"]),
             "why": smart_quotes(ev["why_it_matters"]),
             "summary": [smart_quotes(p) for p in str(ev.get("summary") or "").split("\n\n") if p.strip()],
+            # What they set out to do, and (losses and failures) what went wrong. Both optional.
+            "goal": smart_quotes(ev["goal"]) if ev.get("goal") else None,
+            "cause": smart_quotes(ev["cause"]) if ev.get("cause") else None,
             "moments": [smart_quotes(m) for m in ev.get("moments") or []],
             "quote": ev.get("quote"),
             "actors": self.actor_views(ev, depth),

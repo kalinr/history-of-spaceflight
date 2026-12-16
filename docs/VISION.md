@@ -49,6 +49,23 @@ They go in the event's `moments` field: short, in our own words, with any quote 
 
 Aim for at least one moment on every event that makes the PDF (tier 4 and up). `notes` stays internal: corrections, open questions and things to verify.
 
+## What they wanted, and what went wrong
+
+*(Kalin, 2026-12-16: "one to four sentences explaining what the people wanted to accomplish with the mission... and with accidents, maybe what caused it?")*
+
+Two optional fields, `goal` and `cause`, 1-4 sentences each. Intent is one of the most human parts of the story, so it fits the theme.
+
+**`goal`: what they set out to do, at the time.** Not what it meant afterwards (that's `why_it_matters`).
+- **Give the public reason and the real one when they differ.** Corona was announced as a biology program; Sputnik was IGY science and a race to beat Vanguard; Kennedy told Webb he was "not that interested in space." Where the two match, don't invent tension.
+- **Credit motives to the people who stated them** ("Kennedy told...", "ISRO said plainly..."), backed by a source. No mind-reading.
+- **Skip it where it doesn't fit:** culture entries, ideas and papers, most founding dates. Leave the field out rather than pad it.
+
+**`cause`: what went wrong (losses and failures only).**
+- **Go past the immediate trigger to what investigators found behind it:** the decisions, the pressure, the warning that went nowhere. Challenger's cause is the O-ring; the Rogers Commission's finding is a joint known to be flawed since 1977 and a habit of treating damage as normal.
+- **Stick to official investigations** (Rogers, CAIB, NTSB, mishap boards) and say plainly when accounts differ or the cause is unknown (Laika's overheating, some Soviet-era accidents).
+- **Don't repeat `why_it_matters`.** Many loss entries already name the trigger there; the cause section adds what's behind it. When the full pass reaches an event, check the two side by side.
+- **No blame without a finding.** Name a person's mistake only as investigators described it, with the system that let it happen.
+
 ## Threads
 
 Threads are stories that run across decades and tie entries together. They give the web version a second way to navigate besides chronology, and they give the music video its emotional arcs. A starting set:

@@ -1336,6 +1336,14 @@
     After three failures and with almost no money left, SpaceX launched from a tiny island in
     the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would
     have ended the company.
+  goal: >-
+    Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded
+    mission to land a small greenhouse on Mars. American rockets cost $65 million
+    apiece, and used Russian missiles were cheap only because they had already been
+    built. He decided the real barrier to Mars was the price of rockets, and set out to
+    cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the
+    first step: a small rocket for small satellites at about $7 million a launch, around
+    a quarter of the going rate.
   moments:
     - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
     - "The payload was a 364-pound aluminum stand-in built by SpaceX, because no customer would fly on the fourth attempt."
@@ -1346,6 +1354,10 @@
       url: https://www.space.com/25355-elon-musk-60-minutes-interview.html
     - title: Business Insider, Elon Musk unveils rocket ship design (2019)
       url: https://www.businessinsider.com/elon-musk-starship-mars-rocket-update-mars-colonization-texas-2019-9
+    - title: "Wired, Elon Musk's Mission to Mars (Chris Anderson, 2012)"
+      url: https://www.wired.com/story/elon-musks-mission-to-mars/
+    - title: Wired, Fast, Cheap Ride to Earth Orbit (2003)
+      url: https://www.wired.com/2003/12/fast-cheap-ride-to-earth-orbit/
   verified: true
   notes: >-
     "No customer would fly" is from Eric Berger's Liftoff via an unofficial archive; check the

@@ -456,6 +456,13 @@
     After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet,
     India's $74 million orbiter was circling Mars. No country had ever got there on its first
     attempt, and no Asian country had got there at all.
+  goal: >-
+    ISRO said plainly that the main goal was technological: to show India could build a
+    spacecraft that would survive ten months in deep space, put itself into orbit around
+    Mars and handle trouble on its own. Five small instruments went along, including one
+    to search for methane, a possible sign of life. Once the decision was made, ISRO had
+    only months to catch the 2013 launch window, because missing it meant waiting more
+    than two years.
   moments:
     - "Many of the scientists cheering in the Bangalore control room were women, and young."
     - "The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one."
@@ -466,6 +473,10 @@
       url: https://www.reuters.com/article/world/india-triumphs-in-maiden-mars-mission-sets-record-in-space-race-idUSKCN0HJ064/
     - title: New York Times, On a shoestring, India sends orbiter to Mars on its first try (2014)
       url: https://www.nytimes.com/2014/09/25/world/asia/on-a-shoestring-india-sends-orbiter-to-mars.html
+    - title: ISRO, Mars Orbiter Mission
+      url: https://www.isro.gov.in/ISRO_EN/MOM.html
+    - title: ISRO, Mars Orbiter Mission, Mission Objectives
+      url: https://www.isro.gov.in/mission_objective_C25.html
   verified: true
   notes: >-
     Launched 5 Nov 2013. Planned for six months; contact lost in 2022 (source needed). The
@@ -487,6 +498,18 @@
     Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too
     early, and air loads swung it open and tore the craft apart over the Mojave Desert.
     Investigators blamed the company for a design in which one human slip could be fatal.
+  goal: >-
+    Virgin Galactic planned to fly members of the public on short trips above the
+    atmosphere, and Scaled Composites was building and testing the spacecraft for it.
+    This was SpaceShipTwo's fourth powered flight and the first with a new nylon-based
+    rocket fuel, planned to burn almost twice as long as any flight before.
+  cause: >-
+    The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock
+    couldn't doom the ship on the way down. The copilot unlocked it at Mach 0.82, under
+    time pressure and heavy vibration. Scaled's safety analysis had assumed trained
+    pilots would never make that mistake, so nothing in the design prevented it or
+    warned against it. The FAA had waived the rules on human-error hazards three times
+    without checking that the safeguards worked.
   moments:
     - "Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself."
     - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018."
@@ -495,6 +518,8 @@
       url: https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf
     - title: SpacePolicyOnline, NTSB, Scaled's failure to protect against human error led to loss of SpaceShipTwo
       url: https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/
+    - title: NTSB, SpaceShipTwo board meeting, Human Factors and Organizational Issues (2015)
+      url: https://www.ntsb.gov/news/events/Documents/2015_spaceship2_BMG_HumanPerformancePresentation.pdf
   verified: true
   notes: >-
     NTSB probable cause: Scaled Composites' failure to protect against a single human error.

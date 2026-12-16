@@ -190,8 +190,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .quote p { font: italic 400 clamp(24px, 2.8vw, 32px)/1.3 var(--serif); margin: 0; }
 .quote footer { font: 15px/1.4 var(--sans); color: var(--muted); margin-top: 10px; }
 
+.story-part { margin-top: 36px; }
+.story-part p { margin: 0; max-width: 64ch; }
 .moments { margin-top: 40px; }
-.moments h2, .gallery-band h2, .films h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
+.story-part h2, .moments h2, .gallery-band h2, .films h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
 .moments ul { list-style: none; margin: 0; padding: 0; }
 .moments li { position: relative; padding: 0 0 0 30px; margin: 0 0 18px; max-width: 64ch; }
 .moments li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--limb); }

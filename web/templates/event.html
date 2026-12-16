@@ -49,6 +49,18 @@
       {% if ev.verified == 'disputed' %}
       <p class="disputed">Sources disagree on part of this story; see the sources below.</p>
       {% endif %}
+      {%- if ev.goal %}
+      <section class="story-part goal" aria-labelledby="goal-h">
+        <h2 id="goal-h">What they wanted</h2>
+        <p>{{ ev.goal }}</p>
+      </section>
+      {%- endif %}
+      {%- if ev.cause %}
+      <section class="story-part cause" aria-labelledby="cause-h">
+        <h2 id="cause-h">What went wrong</h2>
+        <p>{{ ev.cause }}</p>
+      </section>
+      {%- endif %}
 
       {% if ev.quote %}
       <blockquote class="quote">

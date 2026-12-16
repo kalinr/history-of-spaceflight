@@ -642,6 +642,19 @@
     space in under a minute. Recovery crews opened the hatch to find all three still strapped
     in their seats. Since then, every cosmonaut has worn a pressure suit for launch and
     landing.
+  goal: >-
+    Salyut, the world's first space station, had been in orbit since April, and the
+    first crew sent to it couldn't get inside. Dobrovolsky, Volkov and Patsayev were to
+    be the first people to live aboard one. Their job was to learn how the body copes
+    with weeks of weightlessness, and to work the station's telescopes and Earth
+    cameras.
+  cause: >-
+    The explosive bolts that split the spacecraft apart fired all at once instead of in
+    sequence, and the official investigation concluded that the shock, together with
+    flaws in how the valve had been assembled, forced it open. The valve sat under a
+    seat, where the crew couldn't close it in time, and nothing warned them it had
+    opened. Behind it all was a design choice: the capsule could carry three people only
+    if they left their pressure suits behind.
   moments:
     - "At their state funeral, American astronaut Tom Stafford represented the President of the United States."
   sources:
@@ -649,6 +662,8 @@
       url: https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/
     - title: NASA OCHMO, Decompression Incidents, Launch, Entry & Abort Suits (technical brief)
       url: https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf
+    - title: RussianSpaceWeb, Soyuz-11 crew lost at landing (Anatoly Zak)
+      url: https://www.russianspaceweb.com/soyuz11-accident.html
   verified: true
   notes: "Often described as the only people to have died in space (above 100 km); confirm that wording with a source. Astronaut Tom Stafford represented the U.S. president at their state funeral."
   media:
@@ -2065,11 +2080,25 @@
     Each carries greetings in 55 languages, music from many cultures and the sounds of surf,
     wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said
     launching it said something very hopeful about life on this planet.
+  goal: >-
+    Once every 175 years the outer planets line up so that one spacecraft can swing from
+    each to the next, and the next lineup was due in the late 1970s. NASA cancelled the
+    full "Grand Tour" as too expensive and paid for Jupiter and Saturn only. JPL's
+    engineers kept Voyager 2's path open to Uranus and Neptune anyway, and quietly built
+    it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a
+    message for anyone who might find the craft, one that Sagan and Ann Druyan hoped
+    would still "speak for us" a billion years from now.
   sources:
     - title: NASA Science, Golden Record Contents
       url: https://science.nasa.gov/mission/voyager/golden-record-contents/
     - title: NASA JPL, Five Things About NASA's Voyager Mission
       url: https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/
+    - title: NASA JPL, 45 Years Ago, Voyager 2 Begins Its Epic Journey (2022)
+      url: https://www.jpl.nasa.gov/news/45-years-ago-voyager-2-begins-its-epic-journey-to-the-outer-planets-and-beyond/
+    - title: NASA SP-4219, Voyager, The Grand Tour of Big Science (Andrew Butrica)
+      url: https://www.nasa.gov/history/SP-4219/Chapter11.html
+    - title: NASA JPL, Voyager Set to Enter Interstellar Space (2011)
+      url: https://www.jpl.nasa.gov/news/voyager-set-to-enter-interstellar-space/
   verified: true
   notes: "Between them the Voyagers explored all four giant planets. Voyager 1 is the most distant human-made object. Check their current operating status before stating it."
   media:

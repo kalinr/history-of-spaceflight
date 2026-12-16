@@ -236,6 +236,13 @@
     A polished metal ball about two feet across, beeping as it crossed the sky every hour
     and a half, told anyone on Earth with a radio that the space age had begun. It also
     started the race that would carry people to the Moon.
+  goal: >-
+    Officially, Sputnik was the Soviet Union's part in the International Geophysical
+    Year, a worldwide science effort. His leaders backed it as a show of Soviet science
+    that might also have military uses. His real target was the Americans, who had
+    announced in 1955 that they would launch a satellite during the IGY. When his big
+    scientific satellite fell behind schedule, he built the simplest one that could
+    reach orbit and send a signal, to make sure he got there first.
   moments:
     - "Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage."
   sources:
@@ -243,6 +250,8 @@
       url: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
     - title: NASA, Sputnik and the Origins of the Space Age
       url: https://www.nasa.gov/history/sputnik/sputorig.html
+    - title: NASA, Korolev, Sputnik, and the International Geophysical Year (Asif Siddiqi)
+      url: https://www.nasa.gov/history/sputnik/siddiqi.html
   verified: true
   notes: >-
     Launched as the Soviet contribution to the International Geophysical Year, a 67-nation
@@ -357,6 +366,17 @@
     Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
     to bring her home. She died of overheating within hours, a truth that stayed hidden
     for 45 years.
+  goal: >-
+    A month after Sputnik, Khrushchev asked Korolev for something new in orbit in time
+    for the 40th anniversary of the Revolution on 7 November. The engineers had about
+    four weeks and often worked without blueprints. A dog would answer the question no
+    one could test on the ground: could a living body survive launch and weightlessness?
+    There was no time to build a way to bring her home.
+  cause: >-
+    Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system
+    had been designed in weeks, for a short flight. Accounts differ on what overwhelmed
+    it: the craft staying fastened to the rocket's spent core stage, insulation torn
+    away at launch, or an orbit that kept it in almost constant sunlight.
   moments:
     - "Her real name was Kudryavka, \"Little Curly.\""
   sources:
@@ -366,6 +386,12 @@
       url: https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+    - title: "NASA, Korolev's Triple Play, Sputniks 1, 2, and 3 (James Harford)"
+      url: https://www.nasa.gov/history/sputnik/harford.html
+    - title: Smithsonian, The Sad, Sad Story of Laika, the Space Dog (2018)
+      url: https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/
+    - title: NASA, 60 Years Ago, The First Animal in Orbit
+      url: https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/
   verified: true
   notes: >-
     Corrects 2018 ("dies in orbit as planned"). Her real name was Kudryavka ("Little Curly").

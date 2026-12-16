@@ -87,6 +87,19 @@
     Discovery's crew set a telescope the size of a school bus above the blur of Earth's air.
     Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and
     Hubble became a national joke.
+  goal: >-
+    In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air
+    that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost
+    30 years. He hoped it would help measure the size of the universe, but predicted its
+    greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter mirror
+    promised pictures ten times sharper than the best from the ground.
+  cause: >-
+    Perkin-Elmer, the company that polished the mirror, checked its shape with a single
+    test instrument, and a lens inside that instrument was out of place. Two other tests
+    at the time showed the error, but both were dismissed as the faulty ones. The
+    investigation board also faulted NASA for accepting a plan that rested on one test,
+    and found that cost and schedule pressure kept the warning signs from the people
+    qualified to read them.
   moments:
     - "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place."
     - "Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released."
@@ -100,6 +113,12 @@
       url: https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/
     - title: NASA Science, Hubble's Comeback Story
       url: https://science.nasa.gov/mission/hubble/impacts-and-benefits/comeback-story/
+    - title: NASA, Not Yet Imagined, A Study of Hubble Space Telescope Operations (Christopher Gainor)
+      url: https://science.nasa.gov/wp-content/uploads/2023/04/not_yet_imagined_tagged.pdf
+    - title: ESA/Hubble, History, How Hubble Came About
+      url: https://esahubble.org/about/history/
+    - title: NASA, The Hubble Space Telescope Optical Systems Failure Report (1990)
+      url: https://ntrs.nasa.gov/citations/19910003124
   verified: true
   date_note: "Launched 24 Apr 1990; released from the shuttle 25 Apr. The flaw was announced 27 June 1990."
   notes: >-
@@ -1239,6 +1258,18 @@
     Ground software reported thruster force in English units while the navigators assumed
     metric, so small errors piled up for months and the spacecraft flew far too low into the
     Martian atmosphere. Navigators had noticed the drift but raised it only informally.
+  goal: >-
+    Mars Climate Orbiter was to be the first weather satellite at another planet,
+    watching dust storms, clouds and water vapor day by day and looking for signs of how
+    the Martian climate had changed. It was also meant to relay messages from Mars Polar
+    Lander, due to touch down that December. Both belonged to NASA's "faster, better,
+    cheaper" push for smaller, cheaper missions.
+  cause: >-
+    Investigators named the units mix-up as the root cause, but found eight contributing
+    ones. The navigators didn't know the spacecraft well, their team was too small, and
+    the ground software hadn't been tested end to end. An extra engine burn to raise the
+    orbit was discussed shortly before arrival but never made. Mistakes happen on every
+    project, the board wrote; on this one, the checks meant to catch them weren't there.
   quote:
     text: "The problem here was not the error"
     speaker: Ed Weiler, NASA associate administrator for space science
@@ -1253,6 +1284,10 @@
       url: https://llis.nasa.gov/lesson/641
     - title: NASA, Mars Climate Orbiter Mishap Investigation Board report
       url: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+    - title: NSSDCA, Mars Climate Orbiter
+      url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A
+    - title: Science, A System Fails at Mars, a Spacecraft Is Lost (1999)
+      url: https://www.science.org/doi/10.1126/science.286.5444.1457
   verified: true
   notes: >-
     Weiler's full point: people make errors; the failure was in the checks that should have

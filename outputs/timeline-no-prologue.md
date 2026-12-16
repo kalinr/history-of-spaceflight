@@ -95,18 +95,24 @@ Before any satellite had flown, a Disney TV special mixed animation with real en
 
 A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 
+*What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort. His leaders backed it as a show of Soviet science that might also have military uses. His real target was the Americans, who had announced in 1955 that they would launch a satellite during the IGY. When his big scientific satellite fell behind schedule, he built the simplest one that could reach orbit and send a signal, to make sure he got there first.
+
 - Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) · [nasa.gov](https://www.nasa.gov/history/sputnik/sputorig.html)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/) · [nasa.gov](https://www.nasa.gov/history/sputnik/sputorig.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/siddiqi.html)</sub>
 
 ### 3 November 1957 · Soviet Union · OKB-1 (Sergei Korolev)
 **Laika becomes the first animal to orbit the Earth, on a one-way trip**
 
 Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way to bring her home. She died of overheating within hours, a truth that stayed hidden for 45 years.
 
+*What they wanted:* A month after Sputnik, Khrushchev asked Korolev for something new in orbit in time for the 40th anniversary of the Revolution on 7 November. The engineers had about four weeks and often worked without blueprints. A dog would answer the question no one could test on the ground: could a living body survive launch and weightlessness? There was no time to build a way to bring her home.
+
+*What went wrong:* Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
+
 - Her real name was Kudryavka, "Little Curly."
 
-<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/history/sputnik/harford.html) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/)</sub>
 
 ### 6 December 1957 · United States · Naval Research Laboratory (Project Vanguard)
 **America's first attempt to launch a satellite explodes on the pad**
@@ -239,12 +245,14 @@ Two scientists listening to Sputnik's beeps out of curiosity realized they could
 
 Hidden behind a cover story about science, America's first spy satellite photographed more of the Soviet Union in one mission than every U-2 flight combined. It showed the Soviets were far behind in long-range missiles, and its successors made arms-control treaties possible.
 
+*What they wanted:* Washington didn't know how many long-range missiles and bombers the Soviets had, and its estimates leaned toward the worst. U-2 spy planes had seen only slivers of the country, and the flights stopped after one was shot down in May 1960. Corona was built to photograph the whole Soviet Union from orbit. To hide it, the government announced Discoverer, a science program whose capsules would supposedly bring mice and monkeys home from space.
+
 - An Air Force colonel who hadn't been told the secret took charge of the first capsule and broke it open on the flight home to see what was inside. It was nearly empty.
 - Eisenhower showed the capsule off at the White House. It ended up in the Smithsonian.
 - Captain Harold Mitchell's crew snagged the falling film capsule with gear trailing from their plane on the third pass.
 - The very first picture was of a Soviet bomber base about 400 miles from Nome, Alaska.
 
-<sub>Tier 6 Book · Threads: Hard truths · Sources: [airandspace.si.edu](https://airandspace.si.edu/collection-objects/discoverer-13/nasm_A19610100000) · [nro.gov](https://www.nro.gov/Portals/65/documents/history/csnr/corona/The%20CORONA%20Story.pdf) · [cia.gov](https://www.cia.gov/legacy/museum/artifact/corona-film/) · [nationalmuseum.af.mil](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198108/discoverer-xiv/)</sub>
+<sub>Tier 6 Book · Threads: Hard truths · Sources: [airandspace.si.edu](https://airandspace.si.edu/collection-objects/discoverer-13/nasm_A19610100000) · [nro.gov](https://www.nro.gov/Portals/65/documents/history/csnr/corona/The%20CORONA%20Story.pdf) · [cia.gov](https://www.cia.gov/legacy/museum/artifact/corona-film/) · [nationalmuseum.af.mil](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198108/discoverer-xiv/) · [cia.gov](https://www.cia.gov/legacy/museum/exhibit/corona-americas-first-imaging-satellite-program) · [nro.gov](https://www.nro.gov/Portals/135/documents/history/csnr/corona/Intel_Revolution_Web.pdf)</sub>
 
 ### 12 August 1960 · United States · NASA
 **Echo 1, a 100-foot balloon, bounces voices across the continent**
@@ -801,13 +809,15 @@ Seconds after liftoff the giant came back down, destroying its launch complex an
 
 With alarms sounding and about 30 seconds of fuel left, Armstrong steered past a field of boulders and set Eagle down. Hours later more than half a billion people watched him step onto another world, beside a plaque that read "We came in peace for all mankind."
 
+*What they wanted:* On paper, Apollo was about exploring the Moon and building the skills and technology to work there. For President Kennedy, the point was to beat the Soviets. Eight days after Gagarin's flight he asked his advisers for any space program "in which we could win." In a recorded meeting in 1962 he told NASA's chief, James Webb, that he was "not that interested in space," and that only beating the Russians justified the cost.
+
 > “That's one small step for a man, one giant leap for mankind.” — Neil Armstrong
 
 - When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
 - They left behind a patch honoring the Apollo 1 crew.
 - Aldrin summed up the view in two words: "magnificent desolation."
 
-<sub>Tier 6 Book · Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11ov.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollomon/apollo1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/jfk-webbconv/pages/transcript.pdf) · [jfklibrary.org](https://www.jfklibrary.org/about-us/news-and-press/press-releases/jfk-library-releases-white-house-tape-on-space-race)</sub>
 
 ### 19 November 1969 · United States · NASA
 **Apollo 12 survives two lightning strikes and lands beside a waiting robot**
@@ -908,9 +918,13 @@ For the first time people had somewhere to live in orbit, not just a capsule to 
 
 Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find all three still strapped in their seats. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 
+*What they wanted:* Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Dobrovolsky, Volkov and Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
+
+*What went wrong:* The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
+
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 
-<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf)</sub>
+<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz11-accident.html)</sub>
 
 ### 30 July 1971 · United States · NASA
 **Apollo 15 brings the first car to the Moon, and a memorial to the fallen**
@@ -1072,7 +1086,9 @@ Seven years to the day after Apollo 11, a robot set down on Mars and within minu
 
 Each carries greetings in 55 languages, music from many cultures and the sounds of surf, wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said launching it said something very hopeful about life on this planet.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions, The dreamers, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/)</sub>
+*What they wanted:* Once every 175 years the outer planets line up so that one spacecraft can swing from each to the next, and the next lineup was due in the late 1970s. NASA cancelled the full "Grand Tour" as too expensive and paid for Jupiter and Saturn only. JPL's engineers kept Voyager 2's path open to Uranus and Neptune anyway, and quietly built it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a message for anyone who might find the craft, one that Sagan and Ann Druyan hoped would still "speak for us" a billion years from now.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions, The dreamers, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/45-years-ago-voyager-2-begins-its-epic-journey-to-the-outer-planets-and-beyond/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-set-to-enter-interstellar-space/)</sub>
 
 ### January 1978 · United States · NASA
 **NASA picks its first women, African American and Asian American astronauts**
@@ -1515,12 +1531,16 @@ Eight years after launch it found ten new moons, a magnetic field knocked sidewa
 
 On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle carrying America's first teacher in space vanish in a cloud. Engineers had warned the night before that the cold could do exactly this, and were overruled.
 
+*What they wanted:* The crew was to launch a NASA communications satellite and release a small observatory to study Halley's Comet. Christa McAuliffe was aboard for Reagan's Teacher in Space project, with two live lessons planned from orbit, one of them on why we explore space. NASA also badly wanted to show that the shuttle was as routine and economical as promised, and was aiming for 24 flights a year by 1990.
+
+*What went wrong:* The Rogers Commission traced the disaster back to 1977, when tests showed the booster joints opening under pressure instead of sealing tighter. NASA and the contractor, Morton Thiokol, never redesigned the joint. As burned O-rings kept coming back from flights that landed safely, they came to treat the damage as normal, which commissioner Richard Feynman likened to Russian roulette. Six waivers of a launch restriction on the joints stayed with middle managers, so the officials who approved the launch never knew about them.
+
 - Christa McAuliffe, chosen from more than 11,000 teachers, wrote on her application: "I watched the Space Age being born and I would like to participate."
 - The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch.
 - Ron McNair had rehearsed a saxophone piece by Jean-Michel Jarre to play in orbit, the first music to be recorded in space. Jarre called it "Ron's Piece."
 - That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch5.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch6.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch8.htm) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/)</sub>
 
 ### 11 February 1986 · United States · Rogers Commission
 **Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong**
@@ -1661,11 +1681,15 @@ Earth fills less than a single pixel, a speck caught in a band of scattered sunl
 
 Discovery's crew set a telescope the size of a school bus above the blur of Earth's air. Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and Hubble became a national joke.
 
+*What they wanted:* In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost 30 years. He hoped it would help measure the size of the universe, but predicted its greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter mirror promised pictures ten times sharper than the best from the ground.
+
+*What went wrong:* Perkin-Elmer, the company that polished the mirror, checked its shape with a single test instrument, and a lens inside that instrument was out of place. Two other tests at the time showed the error, but both were dismissed as the faulty ones. The investigation board also faulted NASA for accepting a plan that rested on one test, and found that cost and schedule pressure kept the warning signs from the people qualified to read them.
+
 - The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place.
 - Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released.
 - The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'
 
-<sub>Tier 6 Book · Threads: Hard truths, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/impacts-and-benefits/comeback-story/)</sub>
+<sub>Tier 6 Book · Threads: Hard truths, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-history-timeline-full-text/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/impacts-and-benefits/comeback-story/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/04/not_yet_imagined_tagged.pdf) · [esahubble.org](https://esahubble.org/about/history/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19910003124)</sub>
 
 ### 10 August 1990 · United States · NASA / JPL
 **Magellan reaches Venus and maps almost the whole planet through its clouds by radar**
@@ -2036,12 +2060,16 @@ The geologist who trained the Apollo astronauts had longed to go to the Moon him
 
 Ground software reported thruster force in English units while the navigators assumed metric, so small errors piled up for months and the spacecraft flew far too low into the Martian atmosphere. Navigators had noticed the drift but raised it only informally.
 
+*What they wanted:* Mars Climate Orbiter was to be the first weather satellite at another planet, watching dust storms, clouds and water vapor day by day and looking for signs of how the Martian climate had changed. It was also meant to relay messages from Mars Polar Lander, due to touch down that December. Both belonged to NASA's "faster, better, cheaper" push for smaller, cheaper missions.
+
+*What went wrong:* Investigators named the units mix-up as the root cause, but found eight contributing ones. The navigators didn't know the spacecraft well, their team was too small, and the ground software hadn't been tested end to end. An extra engine burn to raise the orbit was discussed shortly before arrival but never made. Mistakes happen on every project, the board wrote; on this one, the checks meant to catch them weren't there.
+
 > “The problem here was not the error” — Ed Weiler, NASA associate administrator for space science
 
 - The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.
 - Ten weeks later its sister craft, Mars Polar Lander, was lost too.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/) · [llis.nasa.gov](https://llis.nasa.gov/lesson/641) · [llis.nasa.gov](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/) · [llis.nasa.gov](https://llis.nasa.gov/lesson/641) · [llis.nasa.gov](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A) · [science.org](https://www.science.org/doi/10.1126/science.286.5444.1457)</sub>
 
 ### 20 November 1999 · China · China Manned Space Engineering
 **China flies its first Shenzhou spacecraft, uncrewed, on a 21-hour test**
@@ -2439,10 +2467,12 @@ Wearing a Chinese-made suit, Zhai floated out of the orbital module for about 20
 
 After three failures and with almost no money left, SpaceX launched from a tiny island in the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would have ended the company.
 
+*What they wanted:* Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded mission to land a small greenhouse on Mars. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.
+
 - Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
 - The payload was a 364-pound aluminum stand-in built by SpaceX, because no customer would fly on the fourth attempt.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [archive.org](https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php) · [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [businessinsider.com](https://www.businessinsider.com/elon-musk-starship-mars-rocket-update-mars-colonization-texas-2019-9)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [archive.org](https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php) · [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [businessinsider.com](https://www.businessinsider.com/elon-musk-starship-mars-rocket-update-mars-colonization-texas-2019-9) · [wired.com](https://www.wired.com/story/elon-musks-mission-to-mars/) · [wired.com](https://www.wired.com/2003/12/fast-cheap-ride-to-earth-orbit/)</sub>
 
 ### 23 December 2008 · United States · NASA / SpaceX
 **NASA awards SpaceX $1.6 billion to fly cargo to the space station, days before the company would have run out of money**
@@ -2623,20 +2653,26 @@ China became the third country to soft-land on the Moon, the first landing there
 
 After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet, India's $74 million orbiter was circling Mars. No country had ever got there on its first attempt, and no Asian country had got there at all.
 
+*What they wanted:* ISRO said plainly that the main goal was technological: to show India could build a spacecraft that would survive ten months in deep space, put itself into orbit around Mars and handle trouble on its own. Five small instruments went along, including one to search for methane, a possible sign of life. Once the decision was made, ISRO had only months to catch the 2013 launch window, because missing it meant waiting more than two years.
+
 - Many of the scientists cheering in the Bangalore control room were women, and young.
 - The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone, New worlds · Sources: [bbc.com](https://www.bbc.com/news/science-environment-28268186) · [reuters.com](https://www.reuters.com/article/world/india-triumphs-in-maiden-mars-mission-sets-record-in-space-race-idUSKCN0HJ064/) · [nytimes.com](https://www.nytimes.com/2014/09/25/world/asia/on-a-shoestring-india-sends-orbiter-to-mars.html)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone, New worlds · Sources: [bbc.com](https://www.bbc.com/news/science-environment-28268186) · [reuters.com](https://www.reuters.com/article/world/india-triumphs-in-maiden-mars-mission-sets-record-in-space-race-idUSKCN0HJ064/) · [nytimes.com](https://www.nytimes.com/2014/09/25/world/asia/on-a-shoestring-india-sends-orbiter-to-mars.html) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/MOM.html) · [isro.gov.in](https://www.isro.gov.in/mission_objective_C25.html)</sub>
 
 ### 31 October 2014 · United States · Scaled Composites / Virgin Galactic
 **Virgin Galactic's SpaceShipTwo breaks apart on a test flight, killing copilot Michael Alsbury**
 
 Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too early, and air loads swung it open and tore the craft apart over the Mojave Desert. Investigators blamed the company for a design in which one human slip could be fatal.
 
+*What they wanted:* Virgin Galactic planned to fly members of the public on short trips above the atmosphere, and Scaled Composites was building and testing the spacecraft for it. This was SpaceShipTwo's fourth powered flight and the first with a new nylon-based rocket fuel, planned to burn almost twice as long as any flight before.
+
+*What went wrong:* The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock couldn't doom the ship on the way down. The copilot unlocked it at Mach 0.82, under time pressure and heavy vibration. Scaled's safety analysis had assumed trained pilots would never make that mistake, so nothing in the design prevented it or warned against it. The FAA had waived the rules on human-error hazards three times without checking that the safeguards worked.
+
 - Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
 - Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths, Opening space to everyone · Sources: [ntsb.gov](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf) · [spacepolicyonline.com](https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths, Opening space to everyone · Sources: [ntsb.gov](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf) · [spacepolicyonline.com](https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/) · [ntsb.gov](https://www.ntsb.gov/news/events/Documents/2015_spaceship2_BMG_HumanPerformancePresentation.pdf)</sub>
 
 ### 12 November 2014 · European Space Agency + Germany · DLR (German Aerospace Center)
 **Europe's Philae lands on a comet, bounces, and keeps working where it falls**

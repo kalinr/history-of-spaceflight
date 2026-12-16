@@ -71,6 +71,8 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [x] Test run built: `fetch_media.py` + `build_web.py`, 26 events, private preview (https://claude.ai/artifact/Tm9o9aFkXj8bsyFqr4rJky, private to Kalin; slug d8b7c065-c495-47ec-bef1-522ad781a0d2) *(2026-12-14)*
   - [ ] Kalin uploads the test build to /spaceflight/ and reacts to the design
   - [x] Full build: every web event gets a page, pictures or not (328 events, 341 pages; 41 with pictures so far) *(Kalin, 2026-12-15)*. Prologue events (1865 to 1944) share one "Prologue" section instead of stretching the year strip back to 1865.
+  - [x] **"What they wanted" and "What went wrong"** *(Kalin, 2026-12-16)*: optional `goal` and `cause` fields, 1-4 sentences each (SCHEMA; writing rules in VISION). Test pass on 12 mixed events, 6 with a cause: Sputnik 1, Laika, Corona, Apollo 11, Soyuz 11, the Voyager record, Challenger, Hubble, Mars Climate Orbiter, Falcon 1, Mangalyaan and SpaceShipTwo. Written with `scripts/set_text.py`. Shown on the web pages after the lead sentence, and as labeled lines in the text timeline. Waiting on Kalin's reaction before the full pass.
+  - [ ] `goal` for the rest of the web events (and `cause` for the other losses and failures, about 30), in the same pass as `summary`, since the research overlaps. Found in the test: many loss entries' `why_it_matters` already names the trigger (Challenger, Soyuz 11, Mars Climate Orbiter, SpaceShipTwo), so `cause` goes deeper; in the full pass, decide per event whether `why_it_matters` should shift toward what the loss meant.
   - [ ] `summary` paragraphs for the web and PDF
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)

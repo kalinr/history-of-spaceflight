@@ -26,6 +26,10 @@ One structured data source feeds every output: the text timeline, the web pages,
   outputs: {}                          # optional, rare per-output exceptions, e.g. {video: drop}; see below
   why_it_matters: >-
     One sentence: what this meant for humanity.
+  goal: >-                             # optional: what the people behind it set out to do, 1-4 sentences
+    The stated aim, and the real motive where they differ. See VISION.md, "What they wanted".
+  cause: >-                            # optional, losses and failures only: what went wrong, 1-4 sentences
+    What investigators found, beyond the immediate trigger. See VISION.md, "What went wrong".
   summary: ""                          # (Phase 3) one or two paragraphs for the page and PDF
   quote: null                          # optional short quote, with speaker and source
   moments:                             # human moments: short, vivid, sourced details (see VISION.md)
@@ -39,6 +43,8 @@ One structured data source feeds every output: the text timeline, the web pages,
   notes: "Corrected from 2018 list: ..."  # internal only: corrections, open questions, things to verify (never shown)
   media: []                            # (Phase 2)
 ```
+
+`goal` and `cause` are optional, and are left out (not left empty) where they don't fit. They appear on the web pages under "What they wanted" and "What went wrong", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `summary`) into the event files from a short spec, without reformatting anything else, and adds any new sources (*added 2026-12-16*).
 
 ## Choosing what each output includes
 
