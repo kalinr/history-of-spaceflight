@@ -16,6 +16,12 @@
     The first lunar probe from any country since 1976, Hiten swung past the Moon again and
     again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed
     onto the lunar surface in 1993.
+  goal: >-
+    Hiten was a test flight for Japan's future trips to the Moon and planets. Its job
+    was to try out the techniques: precise orbit control, efficient data links, swinging
+    past the Moon to change course, and aerobraking, dipping into Earth's upper air to
+    slow down without fuel. It also released a tiny orbiter near the Moon and counted
+    cosmic dust for a German university.
   moments:
     - "Hiten is named for a flying, music-playing angel from Buddhist art."
     - "The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun."
@@ -141,6 +147,11 @@
     Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan
     imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also
     tested aerobraking, a fuel-saving trick later used at Mars.
+  goal: >-
+    The Soviet Venera 15 and 16 orbiters had mapped part of Venus by radar. Magellan was
+    sent to map most of the planet at about ten times sharper detail, and to track its
+    gravity, so geologists could study the whole surface for the first time and work out
+    how it formed.
   moments:
     - "Magellan returned more data than all of NASA's earlier planetary missions put together."
     - "For its last experiment, engineers set its solar panels at angles like the sails of a windmill to measure the air as it fell into Venus."
@@ -151,6 +162,10 @@
       url: https://nssdc.gsfc.nasa.gov/planetary/magellan.html
     - title: NASA JPL, Magellan Scientists Discuss Venus Findings (1994)
       url: https://www.jpl.nasa.gov/news/magellan-scientists-discuss-venus-findings-and-future-explorations/
+    - title: NASA, Flight Project Data Book (1993), Magellan
+      url: https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf
+    - title: NASA JPL, Magellan
+      url: https://www.jpl.nasa.gov/missions/magellan/
   verified: true
   notes: >-
     Launched 4 May 1989 from shuttle Atlantis (STS-30), the first planetary probe launched
@@ -305,6 +320,11 @@
     COBE found the afterglow of the Big Bang uneven by about ten parts per million, the seeds
     of every galaxy, ours included. Stephen Hawking called it the most important discovery
     of the century, if not of all time.
+  goal: >-
+    If the universe began in a hot, dense state, its leftover glow should have a very
+    particular spectrum, and it must carry slight unevenness, the seeds that later grew
+    into galaxies and clusters. COBE was built to measure both, from above the
+    atmosphere, and to look for the faint combined light of the very first stars.
   moments:
     - "When John Mather first showed COBE's measurement of the afterglow in January 1990, more than a thousand astronomers rose in a standing ovation he hadn't seen coming."
     - "The team sat on the ripple result for months, afraid of becoming the next cold fusion."
@@ -316,6 +336,10 @@
       url: https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html
     - title: NASA Imagine the Universe, COBE scientists win the Nobel Prize (2006)
       url: https://imagine.gsfc.nasa.gov/news/03oct06.html
+    - title: NASA Science, COBE science
+      url: https://science.nasa.gov/mission/cobe/science/
+    - title: NASA, Flight Project Data Book (1993), COBE
+      url: https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf
   verified: true
   notes: >-
     Launched 18 Nov 1989. The anisotropy result was announced at the American Physical
@@ -437,6 +461,11 @@
     In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like
     a pair of glasses, and a new main camera. The first sharp images turned a national joke
     into a scientific triumph.
+  goal: >-
+    Hubble had been designed to be repaired in orbit, and this was the first chance.
+    Besides putting in the corrective optics, the crew had to replace the solar panels,
+    which flexed as they warmed and cooled and made the telescope jitter, and swap out
+    gyroscopes, three of the six having failed.
   quotes:
     - text: "It's fixed beyond our wildest expectations."
       speaker: Ed Weiler, Hubble chief scientist
@@ -453,6 +482,8 @@
       url: https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/
     - title: NASA SP-4219, Chapter 16
       url: https://www.nasa.gov/history/SP-4219/Chapter16.html
+    - title: NASA Science, Hubble Servicing Mission 1
+      url: https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/
   verified: true
   date_note: "Launched 2 Dec 1993; first corrected image 18 Dec; shown to the public 13 Jan 1994."
   notes: >-
@@ -576,6 +607,12 @@
     Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dezhurov shook
     hands in the hatch. For the first time ten people were aboard one spacecraft, and the
     joined ships were the heaviest ever put in orbit.
+  goal: >-
+    The Shuttle-Mir flights were practice for the International Space Station. NASA's
+    aims were to learn to work with Russia as a real partner, to try out hardware and
+    procedures before building the new station, to give American astronauts experience
+    of months in orbit (none had lived in space for long since Skylab), and to do
+    research along the way.
   moments:
     - "It was the 100th American human spaceflight launch."
     - "Gibson flew Atlantis in to within about an inch of its target point."
@@ -587,6 +624,8 @@
       url: https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm
     - title: NASA, STS-71
       url: https://www.nasa.gov/mission/sts-71/
+    - title: "NASA SP-4225, History's Highest Stage, Shuttle-Mir Goals"
+      url: https://www.nasa.gov/history/SP-4225/hhs/hhs.htm
   verified: true
   notes: >-
     Combined mass about half a million pounds. Thagard launched on Soyuz TM-21, 14 Mar 1995.
@@ -641,6 +680,11 @@
     The first spacecraft to orbit a giant planet did its work through a small backup antenna
     after its main dish failed to open. Clever data compression still saved about 70% of the
     planned science.
+  goal: >-
+    Galileo was sent to study Jupiter for years instead of hours: its atmosphere, its
+    four big moons and its huge magnetic field. A probe was to fall into the clouds and
+    measure them directly for at least an hour, while the orbiter made repeated close
+    passes of Io, Europa, Ganymede and Callisto.
   moments:
     - "The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays."
     - "Engineers pulsed its motors more than 13,000 times trying to shake it loose."
@@ -650,6 +694,10 @@
       url: https://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf
     - title: NASA, July 1995, Galileo Reached Jupiter
       url: https://www.nasa.gov/image-article/july-1995-galileo-reached-jupiter/
+    - title: NASA Science, Galileo
+      url: https://science.nasa.gov/mission/galileo/
+    - title: NASA, Flight Project Data Book (1993), Galileo
+      url: https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf
   verified: true
   notes: >-
     Launched 18 Oct 1989 from shuttle Atlantis. Antenna failed to deploy 11 Apr 1991. Germany
@@ -702,6 +750,13 @@
     The first Long March 3B tipped over and hit the ground 22 seconds after liftoff, near a
     village outside the Xichang launch center. China reported six dead and 57 injured; outside
     estimates run far higher and have never been confirmed.
+  cause: >-
+    A tiny bond between gold and aluminum wires in a power module of the rocket's
+    guidance platform had deteriorated, cutting current to one of the platform's motors,
+    so the rocket lost its sense of direction moments after liftoff. Chinese engineers
+    first blamed a different part. An outside review committee set up by the satellite's
+    American builder pointed them to the right one, help that a U.S. congressional
+    investigation later examined as a possible transfer of rocket know-how.
   moments:
     - "The village, Mayelin, later disappeared from the map. There is no memorial."
     - "Two of the dead named afterward were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen."
@@ -712,6 +767,8 @@
       url: https://www.thespacereview.com/article/2323/1
     - title: The Space Review, The Long March 3B failure (part 2)
       url: https://www.thespacereview.com/article/2326/1
+    - title: "U.S. House Select Committee, U.S. National Security and the People's Republic of China (1999), Chapter 6"
+      url: https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html
   verified: disputed
   notes: >-
     Disputed: the death toll. Official figure 6 dead, 57 injured, 80+ houses damaged.
@@ -861,6 +918,12 @@
   why_it_matters: >-
     An oxygen-generating canister burst into flame with six people aboard, filling the station
     with smoke and cutting off the way to one of the two Soyuz escape ships.
+  cause: >-
+    When the crew grew to six, Mir topped up its oxygen by burning canisters of a
+    chemical that gives off oxygen. They had been used more than 2,500 times without
+    trouble. The damaged unit was too burned to tell much, but after two years of study
+    investigators judged the most likely cause was a scrap of latex glove left in the
+    canister when it was made.
   moments:
     - "Valery Korzun fought the flames while American Jerry Linenger held on to him."
   sources:
@@ -916,10 +979,21 @@
     Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on a TV
     screen, when it smashed into the Spektr module and air began to hiss out. Sasha Lazutkin
     and Michael Foale cut cables and sealed the hatch, saving the station.
+  cause: >-
+    The crew was testing a manual way of docking cargo ships, which Russia hoped would
+    let it stop buying an expensive automatic system. Tsibliev was steering from a TV
+    picture, with no readings from the navigation system on how far away the Progress
+    was or how fast it was closing. Michael Foale later said money pressures were partly
+    to blame.
   quotes:
     - text: "Michael, get in the escape ship!"
       speaker: Aleksandr Lazutkin, as the Progress closed in
       source: NASA SP-4225, Shuttle-Mir history
+    - text: "We have a set-up here that was not worked out completely."
+      speaker: Vasily Tsibliev
+      context: answering reporters from Mir a few weeks later
+      source: NASA SP-4225, Mir-23 interviews
+      url: https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm
   moments:
     - "Lazutkin said the approaching Progress looked like a shark."
     - "With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars."
@@ -931,6 +1005,10 @@
       url: https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm
     - title: NASA SP-4225, Michael Foale oral history
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf
+    - title: NASA SP-4225, Mir-23 interviews
+      url: https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm
+    - title: NASA SP-4225, Mir-24 weekly reports
+      url: https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir24/wr.htm
   verified: true
 
 - id: 1997-07-04-mars-pathfinder
@@ -948,6 +1026,18 @@
     Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little
     six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi,
     and kept going 12 times longer than planned.
+  goal: >-
+    Pathfinder was one of the first missions in NASA's new Discovery program: small,
+    fast, and built under a strict cost cap. Its main job was to prove a cheap way to
+    land on Mars, falling straight in with a parachute, small rockets and airbags.
+    Sojourner rode along as a technology experiment, to show that a rover could carry
+    instruments to the rocks.
+  quotes:
+    - text: "This is a new way of landing a spacecraft on a planet."
+      speaker: Brian Muirhead
+      context: Pathfinder's flight system manager, before landing
+      source: NASA, Mars Pathfinder landing press kit (1997)
+      url: https://mars.nasa.gov/internal_resources/816/
   moments:
     - "Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom."
     - "The lander was renamed the Carl Sagan Memorial Station; Sagan had died months before."
@@ -961,6 +1051,10 @@
       url: https://www.nasa.gov/pathfinder-20/
     - title: NASA Science, Mars Pathfinder
       url: https://science.nasa.gov/mission/mars-pathfinder/
+    - title: NASA, Mars Pathfinder landing press kit (1997)
+      url: https://mars.nasa.gov/internal_resources/816/
+    - title: NASA PDS, Mars Pathfinder Mission Description
+      url: https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm
   verified: true
   notes: >-
     Spelling: JPL's 1995 release says Ambroise; NASA's 2021 history piece says Ambrose.
@@ -983,6 +1077,11 @@
   why_it_matters: >-
     The American, European and Italian mission would orbit Saturn for 13 years and land a
     probe on its moon Titan. Aboard was a disc of signatures sent by people in 81 countries.
+  goal: >-
+    Cassini was built to study the whole Saturn system up close for years: the planet's
+    weather and interior, the rings, the icy moons and the magnetic field. Its European
+    probe, Huygens, was to parachute through the haze of Titan, the only moon with a
+    thick atmosphere, and find out what lay underneath.
   moments:
     - "The disc also carries the signatures of Jean-Dominique Cassini and Christiaan Huygens, copied from letters they wrote in the 1680s and 1690."
     - "Volunteers spent a year and a half scanning the postcards and letters by hand."
@@ -993,6 +1092,8 @@
       url: https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/
     - title: NASA JPL, Cassini-Huygens
       url: https://www.jpl.nasa.gov/missions/cassini-huygens/
+    - title: NASA Science, Cassini, About the Mission
+      url: https://science.nasa.gov/mission/cassini/about-the-mission/
   verified: true
   notes: >-
     Arrival at Saturn: 30 June 2004 (US date). Huygens landed on Titan Jan 2005. Ended with
@@ -1308,6 +1409,12 @@
     Seven years after China approved a three-step plan to fly people, build a space lab and
     then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in
     Inner Mongolia the next morning.
+  goal: >-
+    The first flight tested the new Long March 2F rocket and the capsule's most critical
+    skills, above all coming home: separating its modules, turning and braking, steering
+    through reentry and landing. Project leaders had promised a first uncrewed flight by
+    1999. Their target was a ship as good as Russia's Soyuz, able to carry three people
+    for a week, and later to dock with a space lab.
   moments:
     - "President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'"
   sources:
@@ -1317,6 +1424,10 @@
       url: https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html
     - title: China Manned Space, Shenzhou 1 overview (in Chinese)
       url: https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html
+    - title: China Manned Space, Shenzhou I
+      url: https://en.cmse.gov.cn/missions/shenzhoui/
+    - title: China Manned Space, Li Jinai, An unforgettable moment in history (2008, in Chinese)
+      url: https://www.cmse.gov.cn/fxrw/szwh/qsjl_195/200809/t20080920_23588.html
   verified: true
   notes: >-
     Program code-named 921, approved 21 Sept 1992. Launched 06:30 Beijing time 20 Nov; landed

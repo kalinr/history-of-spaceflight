@@ -2079,6 +2079,8 @@ Twelve years after launch, with its pictures taking four hours to reach home, it
 
 The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
 
+*What they wanted:* Hiten was a test flight for Japan's future trips to the Moon and planets. Its job was to try out the techniques: precise orbit control, efficient data links, swinging past the Moon to change course, and aerobraking, dipping into Earth's upper air to slow down without fuel. It also released a tiny orbiter near the Moon and counted cosmic dust for a German university.
+
 - Hiten is named for a flying, music-playing angel from Buddhist art.
 - The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun.
 
@@ -2118,10 +2120,12 @@ Discovery's crew set a telescope the size of a school bus above the blur of Eart
 
 Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.
 
+*What they wanted:* The Soviet Venera 15 and 16 orbiters had mapped part of Venus by radar. Magellan was sent to map most of the planet at about ten times sharper detail, and to track its gravity, so geologists could study the whole surface for the first time and work out how it formed.
+
 - Magellan returned more data than all of NASA's earlier planetary missions put together.
 - For its last experiment, engineers set its solar panels at angles like the sails of a windmill to measure the air as it fell into Venus.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/magellan/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/magellan.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/magellan-scientists-discuss-venus-findings-and-future-explorations/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/magellan/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/magellan.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/magellan-scientists-discuss-venus-findings-and-future-explorations/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/magellan/)</sub>
 
 ### 2 December 1990 · Japan · Tokyo Broadcasting System + Soviet Union
 **A Japanese TV reporter flies to Mir on a seat his network bought, the first journalist in space**
@@ -2170,11 +2174,13 @@ He launched as a Soviet citizen in May 1991 and agreed to stay on when his relie
 
 COBE found the afterglow of the Big Bang uneven by about ten parts per million, the seeds of every galaxy, ours included. Stephen Hawking called it the most important discovery of the century, if not of all time.
 
+*What they wanted:* If the universe began in a hot, dense state, its leftover glow should have a very particular spectrum, and it must carry slight unevenness, the seeds that later grew into galaxies and clusters. COBE was built to measure both, from above the atmosphere, and to look for the faint combined light of the very first stars.
+
 - When John Mather first showed COBE's measurement of the afterglow in January 1990, more than a thousand astronomers rose in a standing ovation he hadn't seen coming.
 - The team sat on the ripple result for months, afraid of becoming the next cold fusion.
 - George Smoot told reporters that seeing the ripples was like seeing the face of God.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf) · [www3.nasa.gov](https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/03oct06.html)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf) · [www3.nasa.gov](https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/03oct06.html) · [science.nasa.gov](https://science.nasa.gov/mission/cobe/science/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf)</sub>
 
 ### 12 September 1992 · United States · NASA + Japan · NASDA
 **Mae Jemison becomes the first African American woman in space**
@@ -2212,6 +2218,8 @@ An engineer and co-inventor on optics patents, she flew on Discovery to study ho
 
 In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective optics, like a pair of glasses, and a new main camera. The first sharp images turned a national joke into a scientific triumph.
 
+*What they wanted:* Hubble had been designed to be repaired in orbit, and this was the first chance. Besides putting in the corrective optics, the crew had to replace the solar panels, which flexed as they warmed and cooled and made the telescope jitter, and swap out gyroscopes, three of the six having failed.
+
 > “It's fixed beyond our wildest expectations.” — Ed Weiler, Hubble chief scientist  
 
 - Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird.
@@ -2219,7 +2227,7 @@ In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective opt
 - At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in.
 - In January 1994 Senator Mikulski, once Hubble's harshest critic, showed off the new pictures, declared the trouble with Hubble over, and had NASA's chief hold up her chart.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter16.html)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter16.html) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/)</sub>
 
 ### 16 July 1994 · United States · NASA
 **Pieces of a broken comet slam into Jupiter, and the world watches**
@@ -2261,11 +2269,13 @@ A doctor who volunteered to prove a human body could survive the trip to Mars, h
 
 Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dezhurov shook hands in the hatch. For the first time ten people were aboard one spacecraft, and the joined ships were the heaviest ever put in orbit.
 
+*What they wanted:* The Shuttle-Mir flights were practice for the International Space Station. NASA's aims were to learn to work with Russia as a real partner, to try out hardware and procedures before building the new station, to give American astronauts experience of months in orbit (none had lived in space for long since Skylab), and to do research along the way.
+
 - It was the 100th American human spaceflight launch.
 - Gibson flew Atlantis in to within about an inch of its target point.
 - Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm) · [nasa.gov](https://www.nasa.gov/mission/sts-71/)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm) · [nasa.gov](https://www.nasa.gov/mission/sts-71/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/hhs/hhs.htm)</sub>
 
 ### 6 October 1995 · Switzerland · Geneva Observatory + France · Haute-Provence Observatory
 **Astronomers announce the first planet found orbiting a star like the Sun**
@@ -2283,11 +2293,13 @@ Michel Mayor and his student Didier Queloz found a giant planet whipping around 
 
 The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70% of the planned science.
 
+*What they wanted:* Galileo was sent to study Jupiter for years instead of hours: its atmosphere, its four big moons and its huge magnetic field. A probe was to fall into the clouds and measure them directly for at least an hour, while the orbiter made repeated close passes of Io, Europa, Ganymede and Callisto.
+
 - The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays.
 - Engineers pulsed its motors more than 13,000 times trying to shake it loose.
 - The probe hit Jupiter's atmosphere at about 106,000 mph and braked at forces up to 230 times Earth's gravity.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf) · [nasa.gov](https://www.nasa.gov/image-article/july-1995-galileo-reached-jupiter/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf) · [nasa.gov](https://www.nasa.gov/image-article/july-1995-galileo-reached-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/galileo/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf)</sub>
 
 ### 15 January 1996 · United States · NASA / Space Telescope Science Institute
 **Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies**
@@ -2304,10 +2316,12 @@ Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's le
 
 The first Long March 3B tipped over and hit the ground 22 seconds after liftoff, near a village outside the Xichang launch center. China reported six dead and 57 injured; outside estimates run far higher and have never been confirmed.
 
+*What went wrong:* A tiny bond between gold and aluminum wires in a power module of the rocket's guidance platform had deteriorated, cutting current to one of the platform's motors, so the rocket lost its sense of direction moments after liftoff. Chinese engineers first blamed a different part. An outside review committee set up by the satellite's American builder pointed them to the right one, help that a U.S. congressional investigation later examined as a possible transfer of rocket know-how.
+
 - The village, Mayelin, later disappeared from the map. There is no memorial.
 - Two of the dead named afterward were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 
-<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1) · [govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html)</sub>
 
 ### 18 May 1996 · United States · X Prize Foundation
 **A $10 million prize is offered for the first private spaceship**
@@ -2346,6 +2360,8 @@ A biochemist, she spent 188 days in space, the longest of any American or any wo
 
 An oxygen-generating canister burst into flame with six people aboard, filling the station with smoke and cutting off the way to one of the two Soyuz escape ships.
 
+*What went wrong:* When the crew grew to six, Mir topped up its oxygen by burning canisters of a chemical that gives off oxygen. They had been used more than 2,500 times without trouble. The damaged unit was too burned to tell much, but after two years of study investigators judged the most likely cause was a scrap of latex glove left in the canister when it was made.
+
 - Valery Korzun fought the flames while American Jerry Linenger held on to him.
 
 <sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-fire-aboard-space-station-mir/)</sub>
@@ -2365,34 +2381,43 @@ A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized c
 
 Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on a TV screen, when it smashed into the Spektr module and air began to hiss out. Sasha Lazutkin and Michael Foale cut cables and sealed the hatch, saving the station.
 
+*What went wrong:* The crew was testing a manual way of docking cargo ships, which Russia hoped would let it stop buying an expensive automatic system. Tsibliev was steering from a TV picture, with no readings from the navigation system on how far away the Progress was or how fast it was closing. Michael Foale later said money pressures were partly to blame.
+
 > “Michael, get in the escape ship!” — Aleksandr Lazutkin, as the Progress closed in  
+> “We have a set-up here that was not worked out completely.” — Vasily Tsibliev, answering reporters from Mir a few weeks later  
 
 - Lazutkin said the approaching Progress looked like a shark.
 - With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars.
 - Shannon Lucid's books, left behind for later crews, were sealed inside Spektr.
 
-<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir24/wr.htm)</sub>
 
 ### 4 July 1997 · United States · NASA / JPL
 **Mars Pathfinder bounces onto Mars on airbags and sends out the first rover**
 
 Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.
 
+*What they wanted:* Pathfinder was one of the first missions in NASA's new Discovery program: small, fast, and built under a strict cost cap. Its main job was to prove a cheap way to land on Mars, falling straight in with a parachute, small rockets and airbags. Sojourner rode along as a technology experiment, to show that a rover could carry instruments to the rocks.
+
+> “This is a new way of landing a spacecraft on a planet.” — Brian Muirhead, Pathfinder's flight system manager, before landing  
+
 - Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom.
 - The lander was renamed the Carl Sagan Memorial Station; Sagan had died months before.
 - On 7 July the mission's websites logged about 80 million hits, a record for the young web.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/) · [mars.nasa.gov](https://mars.nasa.gov/internal_resources/816/) · [pds.nasa.gov](https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm)</sub>
 
 ### 15 October 1997 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini and its Huygens probe launch for Saturn, carrying 616,400 signatures from Earth**
 
 The American, European and Italian mission would orbit Saturn for 13 years and land a probe on its moon Titan. Aboard was a disc of signatures sent by people in 81 countries.
 
+*What they wanted:* Cassini was built to study the whole Saturn system up close for years: the planet's weather and interior, the rings, the icy moons and the magnetic field. Its European probe, Huygens, was to parachute through the haze of Titan, the only moon with a thick atmosphere, and find out what lay underneath.
+
 - The disc also carries the signatures of Jean-Dominique Cassini and Christiaan Huygens, copied from letters they wrote in the 1680s and 1690.
 - Volunteers spent a year and a half scanning the postcards and letters by hand.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/) · [nasa.gov](https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/cassini-huygens/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/) · [nasa.gov](https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/cassini-huygens/) · [science.nasa.gov](https://science.nasa.gov/mission/cassini/about-the-mission/)</sub>
 
 ### 19 November 1997 · United States · NASA
 **Kalpana Chawla becomes the first Indian-born woman in space**
@@ -2498,9 +2523,11 @@ Ground software reported thruster force in English units while the navigators as
 
 Seven years after China approved a three-step plan to fly people, build a space lab and then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in Inner Mongolia the next morning.
 
+*What they wanted:* The first flight tested the new Long March 2F rocket and the capsule's most critical skills, above all coming home: separating its modules, turning and braking, steering through reentry and landing. Project leaders had promised a first uncrewed flight by 1999. Their target was a ship as good as Russia's Soyuz, able to carry three people for a week, and later to dock with a space lab.
+
 - President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html) · [en.cmse.gov.cn](https://en.cmse.gov.cn/missions/shenzhoui/) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szwh/qsjl_195/200809/t20080920_23588.html)</sub>
 
 ## 2000s
 
