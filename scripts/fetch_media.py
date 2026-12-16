@@ -36,6 +36,7 @@ say) are skipped too: the page links to them.
 """
 
 import argparse
+import gzip
 import json
 import re
 import subprocess
@@ -166,6 +167,10 @@ def download(url, dest):
         data = _get(url, raw=True, timeout=180, tries=1)
     except Exception as e:  # unreachable host, 403, 404, 429 ...
         return f"{type(e).__name__}: {e}"[:160]
+    if data[:2] == b"\x1f\x8b":
+        # Some servers gzip the response whether or not it was asked for, and urllib
+        # doesn't unpack it. No image or video format starts with these two bytes.
+        data = gzip.decompress(data)
     tmp = dest.with_suffix(dest.suffix + ".part")
     tmp.write_bytes(data)
     tmp.rename(dest)

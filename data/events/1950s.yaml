@@ -107,7 +107,7 @@
       credit: Unknown (found on esdaw.eu)
       license: unknown
       license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: Kalin's pick from the image map. Size not checked (site not reachable from the workspace).
+      note: "Kalin's pick from the image map. Checked 2026-12-15 (936x806): this is the well-known photo of Oleg Gazenko holding up Strelka and Belka at the press conference after their August 1960 flight (Smithsonian Air & Space, 'Belka and Strelka: Space Celebrities'), so it belongs with 1960-08-19-belka-and-strelka, not Dezik and Tsygan."
       selected: true
     - ref: web:esdaw-2925283
       type: image
@@ -117,7 +117,7 @@
       credit: Unknown (found on esdaw.eu)
       license: unknown
       license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: Kalin's pick from the image map. Size not checked.
+      note: "Kalin's pick from the image map. Checked 2026-12-15: small (329x226), and it looks like the familiar TASS portrait of Belka and Strelka from 1960 (one white dog, one with dark patches), not Dezik and Tsygan. Confirm before keeping it here."
       selected: true
 
 - id: 1955-03-09-disney-man-in-space
@@ -681,7 +681,7 @@
       credit: Unknown (found on a Future plc site such as Space.com)
       license: unknown
       license_note: Future plc's sites credit each photo on the article page (often NASA or Getty); find that article to learn the source
-      note: Kalin's pick from the image map. Size not checked.
+      note: "Kalin's pick from the image map. Checked 2026-12-15: a worker on a lift repainting the NASA 'meatball' logo on a building, a modern photo (the logo itself dates from 1959). Needs a caption saying so, or readers will take it for 1958."
       selected: true
 
 - id: 1958-12-13-gordo

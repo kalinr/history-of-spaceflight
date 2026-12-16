@@ -200,3 +200,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > also, I opened this locally and the main page looks great but when I click on each link to go to the event's html page, it shows an index page. If I click on the index.html page it then works. I assume that won't be an issue on the actual web because web browsers automatically go to the index but my local machine doesn't?
 >
 > Is there any way I can get you to bring in the unknown licensed pictures the way you do all the other ones but just tag them as having a licensing issue, even if that tag is displayed in the page?
+
+## 2026-12-15: Hosts allowed for unknown-license images
+
+> Okay, I've added those listed websites so you can go ahead and download the images
