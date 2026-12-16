@@ -97,6 +97,8 @@ media:
     selected: false
 ```
 
+`picked_by: claude` marks a starter pick Claude chose from a contact sheet (PLAN, Phase 2, "Starter picks"), so Kalin can tell them from his own picks and swap them freely; items without it were picked by Kalin.
+
 Every item has a `url` or a `wanted`. A `document` needs only `url`, `credit` and `caption`: it's a link, so it has no size and needs no license. `ref` prefixes: `nasa:`, `commons:`, `svs:`, `archive:` (Internet Archive), `loc:` (Library of Congress), `flickr:` (a Flickr photo page), `doc:` (a page to read: a mission journal, a transcript), `nasa-web:` (a file on nasa.gov), `web:` (any other site), `wanted:`. `width` and `height` can be left out when the workspace can't reach the file's host; the PDF and book builds will need them. When Kalin picks a photo for a `wanted` item, it keeps its `ref` and gains `url`, `source_page`, `credit`, `license` and the size.
 
 **Licenses** (checked by `build_text.py`): `public-domain`, `CC0`, `no-known-restrictions` (Flickr Commons), `CC-BY-<version>`, `CC-BY-SA-<version>`, with `-NC` or `-ND` and `-IGO` where they apply (`CC-BY-SA-3.0-IGO`, `CC-BY-NC-2.0`), `unknown` when the source or license hasn't been found yet (shown with a "License unknown" tag; public web pages include them only while `show_unknown_licenses` is on, see PLAN, Phase 3), and `restricted` for anything that needs permission (JAXA, news agencies, most company and Soviet-era footage). Any license that fits Kalin's non-commercial use is fine, NC included; pick the best image, not the freest. Record each license exactly, so a build (or a fork) can filter by it, and put the reason and any doubt in `license_note`. `restricted` items need permission before use; `where` or `license_note` says who to ask.

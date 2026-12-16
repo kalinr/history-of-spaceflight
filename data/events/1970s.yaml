@@ -48,6 +48,100 @@
       url: https://www.nasa.gov/history/houston-weve-had-a-problem/
   verified: true
   notes: "Corrects 2018 ('rescued three days later'). The lunar module was built for two men for two days and kept three alive for four. Ed Smylie's team designed the scrubber fix using only copies of items on board."
+  media:
+    - ref: nasa:as13-59-8500
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as13-59-8500/as13-59-8500~orig.jpg
+      source_page: https://images.nasa.gov/details/as13-59-8500
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3972
+      height: 3886
+      caption: The crippled service module, cast off just before re-entry, with a whole side panel blown away by the oxygen tank explosion. 17 April 1970.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:AS13-59-8562
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/AS13-59-8562/AS13-59-8562~orig.jpg
+      source_page: https://images.nasa.gov/details/AS13-59-8562
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4078
+      height: 4062
+      caption: Aquarius, the lunar module that served as the crew's lifeboat, drifting away after they let it go. 17 April 1970.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s70-35368
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s70-35368/s70-35368~orig.jpg
+      source_page: https://images.nasa.gov/details/s70-35368
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5728
+      height: 3687
+      caption: Mission Control during the last day of the emergency return. 16 April 1970.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:S70-35638
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S70-35638/S70-35638~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-35638
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2752
+      height: 4069
+      caption: Odyssey comes down safely in the South Pacific, four miles from the recovery ship. 17 April 1970.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S70-15530
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-15530/S70-15530~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-15530
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3886
+      height: 4098
+      caption: Sailors on USS Iwo Jima hoist the command module aboard. 17 April 1970.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:as13-60-8588
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as13-60-8588/as13-60-8588~orig.jpg
+      source_page: https://images.nasa.gov/details/as13-60-8588
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4095
+      caption: Earth from Apollo 13 on the way home.
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew-on-iwo-jima
+      type: image
+      subject: people
+      wanted: Lovell, Swigert and Haise on the deck of USS Iwo Jima after recovery
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2013%20crew%20Iwo%20Jima"
+      selected: false
+    - ref: wanted:kranz-console
+      type: image
+      subject: people
+      wanted: Flight director Gene Kranz at his console during the crisis
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Kranz%20Apollo%2013"
+      selected: false
 
 - id: 1970-04-24-dong-fang-hong-1
   date: 1970-04-24
@@ -187,6 +281,85 @@
       url: https://www.nasa.gov/history/moon-trees/
   verified: true
   notes: "Added 2026-12-12. Grounded in 1964 by Ménière's disease; surgery in 1969; restored to flight status in May 1969. Seed count is given as 400 to 500 (NASA, 2021) or possibly 2,000 or more (NASA Moon Trees page), hence 'hundreds'."
+  media:
+    - ref: nasa:as14-66-09277
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as14-66-09277/as14-66-09277~orig.jpg
+      source_page: https://images.nasa.gov/details/as14-66-09277
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3892
+      height: 3892
+      caption: Antares, the lunar module, on the Fra Mauro highlands during the first moonwalk. 5 February 1971.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s71-18395
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s71-18395/s71-18395~orig.jpg
+      source_page: https://images.nasa.gov/details/s71-18395
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3156
+      height: 4062
+      caption: Apollo 14 lifts off from Kennedy Space Center. 31 January 1971.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as14-66-09293
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/as14-66-09293/as14-66-09293~orig.jpg
+      source_page: https://images.nasa.gov/details/as14-66-09293
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3918
+      height: 3918
+      caption: The Fra Mauro landing site, looking west, with an astronaut's shadow in the foreground. 5 February 1971.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as14-67-09361
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as14-67-09361/as14-67-09361~orig.jpg
+      source_page: https://images.nasa.gov/details/as14-67-09361
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3921
+      height: 3927
+      caption: Experiments the crew set up on the surface, with the lunar module in the distance. 5 February 1971.
+      picked_by: claude
+      selected: true
+    - ref: nasa:jsc2026e396708
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/jsc2026e396708/jsc2026e396708~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2026e396708
+      credit: James Blair - NASA - JSC
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5307
+      height: 7961
+      caption: A second-generation Moon tree at Johnson Space Center, descended from seeds Stuart Roosa carried around the Moon on Apollo 14. Dedicated by the Artemis II crew in June 2026.
+      picked_by: claude
+      selected: true
+    - ref: wanted:shepard-golf
+      type: image
+      subject: people
+      wanted: Shepard on the surface (the golf shot was only filmed on TV; a frame or a surface photo of him)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2014%20Shepard"
+      selected: false
+    - ref: wanted:crew-portrait
+      type: image
+      subject: people
+      wanted: Shepard, Roosa and Mitchell together
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2014%20crew"
+      selected: false
 
 - id: 1971-04-19-salyut-1
   date: 1971-04-19
@@ -264,6 +437,72 @@
       url: https://science.nasa.gov/resource/memorial-to-fallen-astronauts-on-the-moon
   verified: true
   notes: "The memorial wasn't mentioned publicly until the post-flight press conference. Scott also dropped a hammer and a feather to show Galileo was right. A new focus on science, as the 2018 list noted."
+  media:
+    - ref: nasa:7022585
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/7022585/7022585~orig.jpg
+      source_page: https://images.nasa.gov/details/7022585
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as the rover's builder
+      width: 3000
+      height: 2645
+      caption: The first Lunar Roving Vehicle, parked at Hadley-Apennine. Summer 1971.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:9250827
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9250827/9250827~orig.jpg
+      source_page: https://images.nasa.gov/details/9250827
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as the rover's builder
+      width: 2210
+      height: 3000
+      caption: Apollo 15 lifts off. 26 July 1971.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as15-88-11894
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/as15-88-11894/as15-88-11894~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-88-11894
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3904
+      height: 3894
+      caption: "Fallen Astronaut: the small aluminum figure and plaque the crew left at Hadley, naming 14 astronauts and cosmonauts who had died. 1 August 1971."
+      picked_by: claude
+      selected: true
+    - ref: nasa:as15-87-11849
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/as15-87-11849/as15-87-11849~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-87-11849
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4056
+      height: 3976
+      caption: Mount Hadley in full sunlight, photographed from the landing site. July 1971.
+      picked_by: claude
+      selected: true
+    - ref: wanted:scott-irwin-rover
+      type: image
+      subject: people
+      wanted: Scott or Irwin at work with the rover (AS15-86-11603 is the famous one of Irwin)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2015%20Irwin%20rover"
+      selected: false
+    - ref: wanted:crew-portrait
+      type: image
+      subject: people
+      wanted: Scott, Worden and Irwin together
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2015%20crew"
+      selected: false
 
 - id: 1971-10-28-prospero-black-arrow
   date: 1971-10-28
@@ -313,6 +552,66 @@
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
   notes: "Popular details (arriving during a global dust storm, revealing Olympus Mons and Valles Marineris) are true to memory but need a source for the full entry."
+  media:
+    - ref: nasa:PIA02999
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02999/PIA02999~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02999
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5360
+      height: 4419
+      caption: Olympus Mons rising above the planet-wide dust storm that greeted Mariner 9.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02995
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02995/PIA02995~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02995
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5484
+      height: 4461
+      caption: "Mars on approach, nearly blank under the dust, with one dark spot: the summit of Olympus Mons (then called Nix Olympica)."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02998
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02998/PIA02998~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02998
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7278
+      height: 3159
+      caption: The great canyon system, later named Valles Marineris for the spacecraft, emerging as the dust cleared.
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1985-AC85-0760-4
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1985-AC85-0760-4/ARC-1985-AC85-0760-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1985-AC85-0760-4
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 3072
+      caption: Craters and dry channels on Mars, from Mariner 9's pictures.
+      picked_by: claude
+      selected: true
+    - ref: wanted:jpl-team
+      type: image
+      subject: people
+      wanted: The Mariner 9 team at JPL, or the imaging team looking at the first pictures
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Mariner%209%20JPL"
+      selected: false
 
 - id: 1971-12-02-mars-3
   date: 1971-12-02
@@ -378,6 +677,35 @@
     - title: NASA Science, Pioneer 10
       url: https://science.nasa.gov/mission/pioneer-10/
   verified: true
+  media:
+    - ref: nasa:ARC-1972-AC72-2135
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1972-AC72-2135/ARC-1972-AC72-2135~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1972-AC72-2135
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 10 being readied at Cape Kennedy, its plaque visible on the frame. February 1972.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1972-AC72-2134
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1972-AC72-2134/ARC-1972-AC72-2134~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1972-AC72-2134
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 10 after delivery to Cape Kennedy from TRW, with the team around it. February 1972.
+      note: Team shot
+      picked_by: claude
+      selected: true
 
 - id: 1972-07-23-landsat-1
   date: 1972-07-23
@@ -400,6 +728,40 @@
       url: https://www.usgs.gov/landsat-missions/landsat-1
   verified: true
   notes: "Designed for one year, it worked nearly six. After the 1972 'Great Grain Robbery' wheat crisis, the government turned to Landsat to track crops worldwide."
+  media:
+    - ref: nasa:ARC-1972-AC78-1116
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/ARC-1972-AC78-1116/ARC-1972-AC78-1116~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1972-AC78-1116
+      credit: NASA/ERTS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 3072
+      caption: "The San Francisco Bay Area seen by ERTS-1, later renamed Landsat 1, in false color: vegetation shows red. October 1972."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02988
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA02988/PIA02988~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02988
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3739
+      height: 3795
+      caption: Los Angeles and its surroundings in an early Landsat picture.
+      picked_by: claude
+      selected: true
+    - ref: wanted:satellite
+      type: image
+      subject: craft
+      wanted: The ERTS-1 satellite itself, or its Delta launch
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=ERTS ; Commons: https://commons.wikimedia.org/wiki/Category:Landsat_1"
+      selected: false
 
 - id: 1972-12-07-blue-marble
   date: 1972-12-07
@@ -423,6 +785,60 @@
       url: https://www.nasa.gov/image-article/apollo-17-blue-marble/
   verified: true
   notes: "First time an Apollo trajectory allowed a photo of the south polar ice cap. Photo AS17-148-22727."
+  media:
+    - ref: commons:The Earth seen from Apollo 17.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+      credit: NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3000
+      height: 3002
+      caption: "The Blue Marble: the whole sunlit Earth, from Africa to Antarctica, photographed by the Apollo 17 crew on the way to the Moon. 7 December 1972."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:as17-148-22717
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as17-148-22717/as17-148-22717~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-148-22717
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3017
+      caption: Africa and Madagascar, from the same roll of film. 7 December 1972.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as17-148-22718
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as17-148-22718/as17-148-22718~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-148-22718
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4096
+      height: 4096
+      caption: Saudi Arabia and northeast Africa, from Apollo 17 on its way to the Moon. December 1972.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as17-152-23274
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as17-152-23274/as17-152-23274~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-152-23274
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4093
+      caption: A crescent Earth rising over the Moon's horizon, from Apollo 17 in lunar orbit. December 1972.
+      picked_by: claude
+      selected: true
 
 - id: 1972-12-14-apollo-17-last-moonwalk
   date: 1972-12-14
@@ -453,6 +869,72 @@
       url: https://www.nasa.gov/missions/apollo/apollo-17/apollo-17-at-50-a-historians-look-back-at-apollo-and-to-the-future-of-the-artemis-generation/
   verified: true
   notes: "They drove 22 miles and brought back 254 lb of samples. As of the 2020s no one has walked on the Moon since; check against 2026 events (Artemis) before saying so."
+  media:
+    - ref: nasa:AS17-140-21493
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/AS17-140-21493/AS17-140-21493~orig.jpg
+      source_page: https://images.nasa.gov/details/AS17-140-21493
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4078
+      height: 3998
+      caption: The rover beside a huge split boulder in the Taurus-Littrow valley during the last moonwalk. 13 December 1972.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:as17-134-20513
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as17-134-20513/as17-134-20513~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-134-20513
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3044
+      height: 3000
+      caption: The lunar module Challenger and the flag, in one of the last photographs taken on the Moon's surface. December 1972.
+      picked_by: claude
+      selected: true
+    - ref: nasa:as17-152-23272
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as17-152-23272/as17-152-23272~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-152-23272
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Earth rising over the Moon, from Apollo 17 in lunar orbit. December 1972.
+      picked_by: claude
+      selected: true
+    - ref: nasa:7004739
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/7004739/7004739~orig.jpg
+      source_page: https://images.nasa.gov/details/7004739
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2314
+      height: 3000
+      caption: Apollo 17 on the pad by moonlight, before the only night launch of the program. December 1972.
+      picked_by: claude
+      selected: true
+    - ref: wanted:schmitt-boulder
+      type: image
+      subject: people
+      wanted: Schmitt at the split boulder (AS17-140-21496) or Cernan on the rover
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2017%20Schmitt%20boulder"
+      selected: false
+    - ref: wanted:cernan-last-words
+      type: image
+      subject: people
+      wanted: Cernan, the last to step off the Moon
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cernan%20Apollo%2017"
+      selected: false
 
 - id: 1973-05-14-skylab-launch
   date: 1973-05-14
@@ -473,6 +955,47 @@
     - title: NASA, 50 Years Ago, Skylab 2, The "We Fix Anything" Crew
       url: https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/
   verified: true
+  media:
+    - ref: nasa:S73-26913
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S73-26913/S73-26913~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-26913
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3905
+      height: 3932
+      caption: Skylab lifts off on the last Saturn V to fly. 14 May 1973.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0100552
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0100552/0100552~orig.jpg
+      source_page: https://images.nasa.gov/details/0100552
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2373
+      caption: "What the launch did: the micrometeoroid shield torn away, photographed by the first crew when they arrived. May 1973."
+      picked_by: claude
+      selected: true
+    - ref: nasa:S73-25654
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S73-25654/S73-25654~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-25654
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3922
+      height: 3072
+      caption: A double exposure comparing the Skylab Saturn V with the smaller Saturn IB that would carry its crews. 7 May 1973.
+      picked_by: claude
+      selected: true
 
 - id: 1973-05-25-skylab-2-rescue
   date: 1973-05-25
@@ -499,6 +1022,67 @@
       url: https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/
   verified: true
   notes: "Joseph Kerwin was the first American physician in space (verify). They later freed the jammed solar wing on a spacewalk."
+  media:
+    - ref: nasa:sl2-07-651
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sl2-07-651/sl2-07-651~orig.jpg
+      source_page: https://images.nasa.gov/details/sl2-07-651
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4312
+      height: 4504
+      caption: "Skylab as the first crew left it: the gold parasol shading the workshop and the one solar wing they freed. 22 June 1973."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:s73-26401
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s73-26401/s73-26401~orig.jpg
+      source_page: https://images.nasa.gov/details/s73-26401
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4477
+      height: 4567
+      caption: The parasol sunshade, improvised in days, being checked out at Johnson Space Center before the launch. 23 May 1973.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:7041151
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/7041151/7041151~orig.jpg
+      source_page: https://images.nasa.gov/details/7041151
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 900
+      height: 1155
+      caption: The Saturn IB carrying the rescue crew lifts off. 25 May 1973.
+      picked_by: claude
+      selected: true
+    - ref: nasa:7042380
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/7042380/7042380~orig.jpg
+      source_page: https://images.nasa.gov/details/7042380
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2868
+      height: 3000
+      caption: Skylab in orbit with the parasol deployed, photographed before the crew headed home. June 1973.
+      picked_by: claude
+      selected: true
+    - ref: wanted:crew-at-work
+      type: image
+      subject: people
+      wanted: Conrad, Kerwin and Weitz at work on board, or the spacewalk to free the solar wing
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Skylab%202%20crew"
+      selected: false
 
 - id: 1973-12-04-pioneer-10-jupiter
   date: 1973-12-04
@@ -521,6 +1105,53 @@
       url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
   verified: true
   notes: "Corrects 2018 date (6 Nov 1973); closest approach was 4 Dec UTC (3 Dec in U.S. time). 'Continues communicating for 30 years' is right: last signal Jan 2003."
+  media:
+    - ref: nasa:ARC-1973-AC73-4247
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1973-AC73-4247/ARC-1973-AC73-4247~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1973-AC73-4247
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 10 passing Jupiter, painted by Rick Guidice. 1973.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1973-AC73-9279
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1973-AC73-9279/ARC-1973-AC73-9279~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1973-AC73-9279
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 3072
+      caption: Ganymede, Jupiter's largest moon, as Pioneer 10 saw it.
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1973-AC73-9019
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1973-AC73-9019/ARC-1973-AC73-9019~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1973-AC73-9019
+      credit: NASA/TRW
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 3072
+      caption: A Pioneer spacecraft in final assembly at TRW in Redondo Beach, California.
+      picked_by: claude
+      selected: true
+    - ref: wanted:ames-team
+      type: image
+      subject: people
+      wanted: The Pioneer team at NASA Ames during the Jupiter encounter (Charles Hall, the project manager)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%20Ames"
+      selected: false
 
 - id: 1974-03-29-mariner-10-mercury
   date: 1974-03-29
@@ -540,6 +1171,60 @@
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
   notes: "Venus flyby 5 Feb 1974; first spacecraft to visit two planets."
+  media:
+    - ref: nasa:PIA03101
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA03101/PIA03101~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03101
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2743
+      height: 2086
+      caption: Mercury's southern hemisphere, from Mariner 10.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA23791
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA23791
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2245
+      height: 1096
+      caption: Venus, whose gravity bent Mariner 10's path toward Mercury, as the spacecraft sped away. February 1974.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02441
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA02441/PIA02441~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02441
+      credit: NASA/JPL/Northwestern University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 922
+      height: 749
+      caption: Earth and the Moon, photographed by Mariner 10 soon after launch. November 1973.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00066
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA00066/PIA00066~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00066
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 9999
+      height: 4000
+      caption: A mosaic of Mercury's cratered northern half.
+      picked_by: claude
+      selected: true
 
 - id: 1975-04-05-soyuz-18a-abort
   date: 1975-04-05
@@ -635,6 +1320,72 @@
       url: https://www.nasa.gov/history/40thmerc7/
   verified: true
   notes: "The last flight of an Apollo spacecraft and of the Saturn IB, as the 2018 list notes. Vance Brand announced reaching orbit in Russian."
+  media:
+    - ref: nasa:ast-01-056
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ast-01-056/ast-01-056~orig.jpg
+      source_page: https://images.nasa.gov/details/ast-01-056
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4128
+      height: 4096
+      caption: Soyuz 19 in orbit, photographed from Apollo. July 1975.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:AST-32-2695
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/AST-32-2695/AST-32-2695~orig.jpg
+      source_page: https://images.nasa.gov/details/AST-32-2695
+      credit: NASA
+      license: unknown
+      license_note: Taken by the Soyuz crew and given to NASA in the mission's photo exchange (NASA's description says so). NASA distributes it, but the Soviet side may hold rights
+      width: 4170
+      height: 4158
+      caption: Apollo and its docking module, photographed from Soyuz. July 1975.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S73-02395
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S73-02395/S73-02395~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-02395
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6164
+      height: 4255
+      caption: An artist's concept of the two spacecraft about to dock. 1973.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S74-17843
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S74-17843/S74-17843~orig.jpg
+      source_page: https://images.nasa.gov/details/S74-17843
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7066
+      height: 7066
+      caption: The mission emblem, with the names in English and Russian.
+      picked_by: claude
+      selected: true
+    - ref: wanted:handshake
+      type: image
+      subject: people
+      wanted: Stafford and Leonov shaking hands through the hatch
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%20Soyuz%20handshake"
+      selected: false
+    - ref: wanted:joint-crew
+      type: image
+      subject: people
+      wanted: The five crew members together on board or in training
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%20Soyuz%20crew ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Soyuz-Apollo&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1975-10-22-venera-9
   date: 1975-10-22
@@ -681,6 +1432,66 @@
       url: https://www.nasa.gov/history/45-years-ago-viking-1-touches-down-on-mars/
   verified: true
   notes: "Planned for 4 July, the U.S. bicentennial, but delayed to find a safer site. Built for 90 days, the lander worked until Nov 1982."
+  media:
+    - ref: nasa:PIA00563
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA00563/PIA00563~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00563
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 563
+      height: 512
+      caption: The first color picture from the surface of Mars, taken by Viking 1 the day after landing. 21 July 1976.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00565
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA00565/PIA00565~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00565
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 207
+      height: 512
+      caption: The lander's US flag, with Chryse Planitia behind it.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00392
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA00392/PIA00392~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00392
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 355
+      height: 489
+      caption: Viking 1's weather boom, with the dunes of Chryse Planitia beyond.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9141929
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9141929/9141929~orig.jpg
+      source_page: https://images.nasa.gov/details/9141929
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1466
+      height: 3000
+      caption: The Titan III-Centaur carrying Viking 1 lifts off. 20 August 1975.
+      picked_by: claude
+      selected: true
+    - ref: wanted:jpl-first-picture
+      type: image
+      subject: people
+      wanted: The Viking team at JPL watching the first picture come in
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Viking%201%20JPL%20team"
+      selected: false
 
 - id: 1976-09-17-shuttle-enterprise-named
   date: 1976-09-17
@@ -726,6 +1537,80 @@
       url: https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/
   verified: true
   notes: "Between them the Voyagers explored all four giant planets. Voyager 1 is the most distant human-made object. Check their current operating status before stating it."
+  media:
+    - ref: nasa:PIA21741
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA21741/PIA21741~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21741
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1760
+      height: 2227
+      caption: Voyager 1's Golden Record being prepared for installation. 1977.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA14113
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA14113/PIA14113~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA14113
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 981
+      height: 552
+      caption: "The Golden Record: a gold-plated copper phonograph record of sounds and images from Earth, one on each Voyager."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21740
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA21740/PIA21740~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21740
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2256
+      height: 1792
+      caption: Engineers fasten the cover over Voyager 1's record. 1977.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21744
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA21744/PIA21744~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21744
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1821
+      height: 2316
+      caption: Voyager 2 lifts off first. 20 August 1977.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21747
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA21747/PIA21747~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21747
+      credit: NASA/JPL-Caltech/KSC
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1833
+      height: 2304
+      caption: Voyager 1 follows. 5 September 1977.
+      picked_by: claude
+      selected: true
+    - ref: wanted:record-team
+      type: image
+      subject: people
+      wanted: Carl Sagan, Ann Druyan, Frank Drake or Linda Salzman Sagan, who chose what went on the record
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Golden%20Record%20Sagan ; Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Golden+Record+committee&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1978-01-astronaut-class-of-1978
   date: 1978-01-01
@@ -750,6 +1635,25 @@
       url: https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/
   verified: true
   notes: "NASA's first new astronaut group since 1969, closing the door left shut at the 1962 Mercury 13 hearing. Resnik, McNair and Onizuka would die on Challenger in 1986."
+  media:
+    - ref: wanted:group-photo
+      type: image
+      subject: people
+      wanted: The 35 new astronaut candidates together, January 1978
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=astronaut%20candidates%201978"
+      selected: false
+    - ref: wanted:six-women
+      type: image
+      subject: people
+      wanted: The six women of the class (Fisher, Lucid, Resnik, Ride, Seddon, Sullivan) together
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=first%20six%20women%20astronauts"
+      selected: false
+    - ref: wanted:bluford-onizuka
+      type: image
+      subject: people
+      wanted: Guion Bluford, Fred Gregory, Ron McNair and Ellison Onizuka
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bluford%20McNair%20Gregory"
+      selected: false
 
 - id: 1978-01-22-progress-1
   date: 1978-01-22
@@ -873,6 +1777,53 @@
       url: https://science.nasa.gov/people/ed-stone/
   verified: true
   notes: "Project scientist Ed Stone called it his favorite Voyager memory. Io turned out to have about ten times Earth's volcanic activity."
+  media:
+    - ref: nasa:PIA00023
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA00023/PIA00023~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00023
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 1000
+      caption: Io, mottled with sulfur and lava, from Voyager 1. 4 March 1979.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1979-A79-7099
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1979-A79-7099/ARC-1979-A79-7099~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1979-A79-7099
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 3072
+      caption: A plume on Io's limb, from Voyager 2's 'volcano watch' four months later. July 1979.
+      picked_by: claude
+      selected: true
+    - ref: nasa:7994970
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/7994970/7994970~orig.jpg
+      source_page: https://images.nasa.gov/details/7994970
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1000
+      height: 942
+      caption: Jupiter from Voyager 1, on its approach. 1979.
+      picked_by: claude
+      selected: true
+    - ref: wanted:morabito
+      type: image
+      subject: people
+      wanted: Linda Morabito, the JPL navigation engineer who spotted the first plume
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Linda%20Morabito"
+      selected: false
 
 - id: 1979-07-11-skylab-falls
   date: 1979-07-11
@@ -917,6 +1868,40 @@
       url: https://science.nasa.gov/deep-space-exploration/
   verified: true
   notes: "Kalin asked specifically for 'first pictures of Saturn' moments; find Pioneer 11's best images and a source on what it found for the full entry. Voyager 1 followed in Nov 1980."
+  media:
+    - ref: nasa:ARC-2000-80-HC-251
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-2000-80-HC-251/ARC-2000-80-HC-251~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-2000-80-HC-251
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 11 approaching Saturn, painted by Wilson Hurley.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:9139575
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9139575/9139575~orig.jpg
+      source_page: https://images.nasa.gov/details/9139575
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2281
+      caption: Pioneer 11 lifts off on an Atlas-Centaur, bound first for Jupiter. 5 April 1973.
+      picked_by: claude
+      selected: true
+    - ref: wanted:saturn-image
+      type: image
+      subject: space
+      wanted: Pioneer 11's own picture of Saturn and its rings (1979)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2011%20Saturn%201979"
+      selected: false
 
 - id: 1979-12-24-ariane-1
   date: 1979-12-24

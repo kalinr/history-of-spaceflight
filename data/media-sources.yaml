@@ -344,7 +344,7 @@ events:
     look_for: The three men's portraits, the state funeral where Tom Stafford stood for the United States, and the Fallen Astronaut memorial Apollo 15 left on the Moon, whose plaque names them
   1972-07-23-landsat-1:
     short: Landsat 1
-    nasa: Landsat 1
+    nasa: [ERTS-1, Landsat 1, ERTS satellite]
     commons_cat: [Landsat 1, Landsat images]
     flickr_free: Landsat 1
     svs: Landsat 1
@@ -442,6 +442,7 @@ events:
     flickr_free: astronaut class 1978
     look_for: The 35 new astronauts together, the six women in training, Nichelle Nichols on her recruiting tour for NASA
   1978-02-22-first-gps-satellite:
+    nasa: Navstar GPS satellite
     short: First GPS satellite
     commons_cat: GPS satellites
     commons: Navstar GPS Block I satellite
@@ -617,3 +618,88 @@ events:
     commons_cat: [Voyager 2, Neptune (planet)]
     flickr_free: Voyager Neptune 1989
     look_for: Neptune and Triton's geysers, the crowds and press at JPL on encounter night, Chuck Berry playing for the team
+  # Tier 4 events of the 1970s, added for the starter picks (2026-12-16). Not on the
+  # image map (it shows tier 6), but starter_sheets.py reads the same searches.
+  1970-02-11-ohsumi:
+    short: Ohsumi
+    commons: [Ohsumi satellite, Lambda 4S rocket]
+    look_for: The Lambda-4S rocket at Uchinoura, the satellite. JAXA's own photos need permission.
+  1970-12-12-uhuru:
+    short: Uhuru
+    nasa: Uhuru X-ray satellite
+    commons_cat: Uhuru (satellite)
+    look_for: The satellite, the launch from the San Marco platform off Kenya, the Italian and Kenyan launch crews
+  1970-12-15-venera-7:
+    short: Venera 7
+    commons_cat: Venera 7
+    commons: Venera 7 lander
+    look_for: The lander in museums, the Venera team in Moscow
+  1971-02-05-apollo-14:
+    short: Apollo 14
+    nasa: Apollo 14
+    commons_cat: Apollo 14
+    look_for: Shepard's golf shot, the handcart, the Fra Mauro landscape, the crew
+  1971-07-30-apollo-15:
+    short: Apollo 15
+    nasa: [Apollo 15, Apollo 15 Lunar Roving Vehicle, Fallen Astronaut]
+    commons_cat: Apollo 15
+    look_for: The first rover, Hadley Rille, the Fallen Astronaut memorial and its plaque, the crew
+  1971-10-28-prospero-black-arrow:
+    short: Prospero
+    commons_cat: [Black Arrow, Prospero (satellite)]
+    look_for: Black Arrow at Woomera, the Prospero spare in the Science Museum, the launch team
+  1971-11-14-mariner-9:
+    short: Mariner 9
+    nasa: Mariner 9
+    commons_cat: Mariner 9
+    look_for: The global dust storm, Olympus Mons poking through it, Valles Marineris, the JPL team
+  1971-12-02-mars-3:
+    short: Mars 3
+    nasa: Mars 3
+    commons_cat: Mars 3
+    look_for: The lander in museums, its one partial picture
+  1972-03-02-pioneer-10-plaque:
+    short: Pioneer plaque
+    nasa: Pioneer 10 plaque
+    commons_cat: [Pioneer plaque, Pioneer 10]
+    look_for: The plaque itself, the launch, Carl Sagan, Frank Drake and Linda Salzman Sagan who made it
+  1972-07-15-pioneer-10-asteroid-belt:
+    short: Pioneer 10 in the asteroid belt
+    nasa: Pioneer 10
+    commons_cat: Pioneer 10
+    look_for: The spacecraft, the asteroid belt (artwork or diagrams), the Ames team
+  1973-05-14-skylab-launch:
+    short: Skylab launch
+    nasa: [Skylab 1 launch, Skylab workshop damage]
+    commons_cat: Skylab 1
+    look_for: The Saturn V launch, the damaged workshop with its missing shield and stuck solar wing
+  1973-05-25-skylab-2-rescue:
+    short: Skylab 2
+    nasa: [Skylab 2, Skylab parasol sunshade]
+    commons_cat: Skylab 2
+    look_for: The parasol sunshade, the freed solar wing, the station after the repair, the crew at work
+  1975-04-05-soyuz-18a-abort:
+    short: Soyuz 18a
+    commons: [Soyuz 18a, Soyuz 18a capsule]
+    rian: Soyuz 18
+    look_for: Lazarev and Makarov, the capsule after landing in the Altai mountains
+  1975-10-22-venera-9:
+    short: Venera 9
+    nasa: Venera 9
+    commons_cat: Venera 9
+    look_for: The first panorama from the surface of Venus, the lander in museums
+  1978-01-22-progress-1:
+    short: Progress 1
+    commons_cat: Salyut 6
+    commons: Progress cargo spacecraft
+    look_for: The Progress ship, Salyut 6, the crew unloading it
+  1979-03-09-io-volcanoes:
+    short: Io's volcanoes
+    nasa: [Io volcano Voyager, Io Voyager 1]
+    commons_cat: Io (moon)
+    look_for: The Loki plume on the limb, Io's colored surface, Linda Morabito who spotted the plume
+  1979-07-11-skylab-falls:
+    short: Skylab falls
+    nasa: [Skylab reentry, Skylab debris]
+    commons: Skylab debris Esperance
+    look_for: The debris in the Esperance museum, the last photos of the empty station
