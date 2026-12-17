@@ -2132,6 +2132,7 @@
   moments:
     - "The dashboard screen read 'Don't Panic,' the car's stereo looped Bowie's 'Space Oddity,' and a circuit board said 'Made on Earth by humans.'"
     - "Musk called the twin landings so ridiculous and impossible. The center booster missed its drone ship and hit the ocean."
+    - "Lori Garver, NASA's former deputy administrator, said a SpaceX vice president told her at the launch that the company had offered the payload slot free to NASA and the Air Force, and found no takers. The Air Force said it had received no official offer."
   sources:
     - title: CBC News, SpaceX's 'Starman' misses Mars orbit, heads to asteroid belt (2018)
       url: https://www.cbc.ca/news/science/spacex-starman-1.4524624
@@ -2143,6 +2144,8 @@
       url: https://www.cbsnews.com/news/elon-musk-giddy-ahead-of-spacexs-historic-falcon-heavy-launch/
     - title: Spaceflight Now, First Falcon Heavy launch blends SpaceX style, raw power and the unknown (2018)
       url: https://spaceflightnow.com/2018/02/05/first-falcon-heavy-launch-blends-spacex-style-raw-power-and-the-unknown/
+    - title: "Business Insider, Elon Musk's Tesla Roadster was the backup payload for Falcon Heavy (2018)"
+      url: https://www.businessinsider.com/starman-tesla-backup-payload-spacex-musk-nasa-2018-2
   verified: true
   media:
     - ref: nasa:KSC-20180206-PH_KLS02_0180

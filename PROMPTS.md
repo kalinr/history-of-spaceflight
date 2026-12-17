@@ -322,3 +322,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > with the worth a look and things to decide stuff, are you recording those questions somewhere? I have mostly just been skimming over them
 
 > sure, go ahead (to gathering them into one file, with a short "Needs Kalin" part)
+
+## 2026-12-17: Answers to the open questions
+
+> unconfirmed reports: I think it's okay to keep everything, even in the book. We're clearly labeling anything we aren't certain about so I think it's okay
+> Xichang: exception seems reasonable
+> moments pass: yeah, I was thinking Id do that soon in another chat?
+> goals for 31 events: not sure what you mean. Do we have events that show in text but not in web? I thought I didn't actually mark anything as a 1
+> the last couple items I think we'll have to settle later

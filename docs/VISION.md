@@ -22,7 +22,7 @@ Everything in this project (the text timeline, the web pages, the PDF, the music
 
 **Why it matters back home.** Weather forecasting, GPS, search and rescue, medicine developed in orbit, climate monitoring. These connect a reader's everyday life to all of this.
 
-**Truth over legend.** Every fact needs a source. No myths (NASA didn't invent Tang or Velcro; Opportunity's "last words" were a journalist's paraphrase; Armstrong never said "Good luck, Mr. Gorsky"). If something is disputed, say it's disputed.
+**Truth over legend.** Every fact needs a source. No myths (NASA didn't invent Tang or Velcro; Opportunity's "last words" were a journalist's paraphrase; Armstrong never said "Good luck, Mr. Gorsky"). If something is disputed, say it's disputed. **Unconfirmed reports can stay, even in the book,** as long as they're labeled: say who reported it ("according to…", "reportedly"), give any denial, and never state it as fact (*Kalin, 2026-12-17*).
 
 **A light touch is welcome.** The 2018 list had wry humor ("always test everything first"). Humor is human. Use it sparingly, and never about losses.
 
@@ -56,7 +56,7 @@ Aim for at least one moment on every event that makes the PDF (tier 4 and up). `
 The `teaser` is the line under the title on the timeline and the lead on each page, so it's the most-read text in the project.
 - **The single most interesting thing about the event**: the motive, a failure, a quote, the ingenuity that saved them, a side note. Often it's still what the event meant; then it stays as it is.
 - **One or two sentences.** Never repeats the title (see "Voice").
-- **Losses keep the names.** When people died, the teaser names them, whatever else it says.
+- **Losses keep the names.** When people died, the teaser names them, whatever else it says. The exception is a loss whose victims were never named, such as Xichang in 1996 (*Kalin, 2026-12-17*).
 - **Nothing is dropped.** When a teaser is replaced, its old text moves, in its own words where possible: to `meaning` if it says what the event meant, to `moments` if it's a human detail, or into the `goal` if it's the motive. Never just delete it. The same goes for every later change to a teaser.
 - **A moment promoted to the teaser moves there** instead of being copied, so the page doesn't say it twice. Any detail the teaser leaves out stays behind as a shorter moment (Luna 2's replica, now in Abilene). *(Kalin, 2026-12-16: "that all sounds good to me" to the test batch and its rules.)*
 

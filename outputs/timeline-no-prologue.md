@@ -2483,7 +2483,7 @@ The first Long March 3B tipped over and hit the ground 22 seconds after liftoff,
 *What went wrong:* A tiny bond between gold and aluminum wires in a power module of the rocket's guidance platform had deteriorated, cutting current to one of the platform's motors, so the rocket lost its sense of direction moments after liftoff. Chinese engineers first blamed a different part. An outside review committee set up by the satellite's American builder pointed them to the right one, help that a U.S. congressional investigation later examined as a possible transfer of rocket know-how.
 
 - The village, Mayelin, later disappeared from the map. There is no memorial.
-- Two of the dead named afterward were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
+- According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 
 <sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1) · [govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html)</sub>
 
@@ -3605,8 +3605,9 @@ The most powerful rocket flying at the time carried Elon Musk's own red Tesla Ro
 
 - The dashboard screen read 'Don't Panic,' the car's stereo looped Bowie's 'Space Oddity,' and a circuit board said 'Made on Earth by humans.'
 - Musk called the twin landings so ridiculous and impossible. The center booster missed its drone ship and hit the ocean.
+- Lori Garver, NASA's former deputy administrator, said a SpaceX vice president told her at the launch that the company had offered the payload slot free to NASA and the Air Force, and found no takers. The Air Force said it had received no official offer.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-starman-1.4524624) · [theguardian.com](https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates) · [theverge.com](https://www.theverge.com/2017/12/22/16811944/elon-musk-spacex-tesla-roadster-mars-falcon-heavy) · [cbsnews.com](https://www.cbsnews.com/news/elon-musk-giddy-ahead-of-spacexs-historic-falcon-heavy-launch/) · [spaceflightnow.com](https://spaceflightnow.com/2018/02/05/first-falcon-heavy-launch-blends-spacex-style-raw-power-and-the-unknown/)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-starman-1.4524624) · [theguardian.com](https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates) · [theverge.com](https://www.theverge.com/2017/12/22/16811944/elon-musk-spacex-tesla-roadster-mars-falcon-heavy) · [cbsnews.com](https://www.cbsnews.com/news/elon-musk-giddy-ahead-of-spacexs-historic-falcon-heavy-launch/) · [spaceflightnow.com](https://spaceflightnow.com/2018/02/05/first-falcon-heavy-launch-blends-spacex-style-raw-power-and-the-unknown/) · [businessinsider.com](https://www.businessinsider.com/starman-tesla-backup-payload-spacex-musk-nasa-2018-2)</sub>
 
 ### 22 February 2018 · United States · SpaceX
 **SpaceX launches its first Starlink test satellites, the start of a constellation that would fill the sky**
@@ -4133,7 +4134,7 @@ A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 
 
 The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
 
-*What went wrong:* Before launch, the service cabin is rolled into a shelter beneath the pad and locked in place. That day it was not properly secured, and as the rocket rose, the difference in pressure between the exhaust-filled space under the rocket and the cabin's shelter pulled it out and threw it into the trench. In January 2026 Igor Barmin, head of Roscosmos's ground infrastructure division, blamed human error by the pad crew and said several of them were under criminal investigation.
+*What went wrong:* Before launch, the service cabin is rolled into a shelter beneath the pad and locked in place. That day it was not properly secured, and as the rocket rose, the difference in pressure between the exhaust-filled space under the rocket and the cabin's shelter pulled it out and threw it into the trench. In January 2026 Igor Barmin, head of Roscosmos's ground infrastructure division, blamed human error by the pad crew and said several of them were under criminal investigation. Unconfirmed reports from Baikonur, published by RussianSpaceWeb, say the crew tried as many as five times to lock the cabin before being ordered off the pad, and that the launch went ahead anyway, perhaps so as not to disappoint officials and some 3,000 paying visitors.
 
 - The replacement came from spare service cabins left over from refurbishment plans in the 1970s. More than 150 workers modified and installed one in under two months.
 
