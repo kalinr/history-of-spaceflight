@@ -394,11 +394,15 @@ Rushing to launch a new missile in time for a national holiday, about 250 people
 ### 31 January 1961 · United States · NASA
 **Ham the chimpanzee flies a Mercury capsule and splashes down safely**
 
-A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
+Officially he was just No. 65 until he came home alive, because NASA didn't want the public growing attached to a chimpanzee who might die. Once a veterinarian on the recovery ship pronounced him healthy, he was given the name Ham.
 
 *What they wanted:* Ham's flight was the last test before NASA would put a person on the same rocket and capsule. Doctors wanted to know whether a primate could keep doing a task, pulling levers when lights flashed, through launch, weightlessness and reentry. Engineers wanted to check the capsule's new life support, its landing bag and its automatic abort system.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nlsp.nasa.gov](https://nlsp.nasa.gov/search/data/details/IDP-LSDA_MISSION-0000000000000230?dataType=MISSIONS) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm)</sub>
+*Why it mattered:* A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
+
+- Back at the Cape, flashbulbs and crowding reporters upset him. When a handler led him toward a capsule again for TV pictures, it took three men to calm him.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nlsp.nasa.gov](https://nlsp.nasa.gov/search/data/details/IDP-LSDA_MISSION-0000000000000230?dataType=MISSIONS) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm) · [time.com](https://time.com/archive/6809774/science-the-nearest-thing/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp)</sub>
 
 ### 22 February 1961 · France
 **France sends Hector the rat to space, its first living passenger**
@@ -476,11 +480,12 @@ The flight went perfectly; the ending nearly didn't. Minutes after splashdown th
 ### 6 August 1961 · Soviet Union · OKB-1 (Sergei Korolev)
 **Gherman Titov spends a full day in orbit**
 
-Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
+Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
 
 *What they wanted:* Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Korolev argued that the paths over the ground left no good landing zone in European Russia between the third orbit and a full day later, so the leap to a day would have to come sooner or later, and a day in orbit would show a person could live through a whole cycle of waking and sleeping. The official goals: study long weightlessness, test manual control, and observe and film the Earth.
 
-- Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
+*Why it mattered:* Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
+
 - Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
 
 <sub>Tier 4 PDF · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/vostok-2-mission.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-astronaut-glenn-meets-cosmonaut-titov/) · [russianspaceweb.com](https://www.russianspaceweb.com/vostok2.html)</sub>
@@ -660,11 +665,12 @@ A former stray rode a French rocket 157 km up and parachuted home alive. Two mon
 ### 31 July 1964 · United States · NASA / Jet Propulsion Laboratory
 **After six failures, Ranger 7 sends back the first close-up pictures of the Moon's surface**
 
-In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
+On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerves. JPL has passed around lucky peanuts at big mission moments ever since.
 
 *What they wanted:* No one knew what the Moon's surface looked like up close, and some scientists feared a deep layer of dust that would swallow any lander. JPL's Ranger was the answer: fly straight at the Moon and send back TV pictures right up to the moment of impact. Six Rangers had failed, the last because its cameras shorted out, and the whole program was riding on this one.
 
-- On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerves. JPL has passed around lucky peanuts at big mission moments ever since.
+*Why it mattered:* In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
+
 - When someone forgot the peanuts for Cassini's first launch attempt in 1997, the launch was scrubbed for weather. They were on hand two days later, when it flew.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/ranger-7/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/ranger-7/) · [science.nasa.gov](https://science.nasa.gov/missions/what-are-jpls-lucky-peanuts/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-ranger-7-photographs-the-moon/)</sub>
@@ -679,11 +685,16 @@ Hanging over one spot of the Pacific, turning with the Earth, it let Americans w
 <sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A) · [hdl.handle.net](https://hdl.handle.net/2060/19670015715) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm)</sub>
 
 ### 12 October 1964 · Soviet Union · OKB-1 (Sergei Korolev)
-**Voskhod 1 carries the first crew of three, including the first doctor in space *(unverified)***
+**Voskhod 1 carries the first crew of three, including the first doctor in space**
 
 To beat America to a multi-person crew, three men were squeezed into a capsule built for one, with no room for spacesuits or ejection seats. It was a political stunt with real risk, and it flew the first engineer and the first physician into space.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Hard truths · Sources: [en.wikipedia.org](https://en.wikipedia.org/wiki/Voskhod_1)</sub>
+*What they wanted:* Word reached Nikita Khrushchev that America was building the two-seat Gemini and the three-seat Apollo, while the Soviets' own multi-seat Soyuz plainly wouldn't be ready in 1964. He told Sergei Korolev to adapt the one-seat Vostok to carry three cosmonauts at once, a quick win that pushed Soyuz further back. Korolev insisted the crew not be three pilots: beside test pilot Vladimir Komarov flew a doctor, Boris Yegorov, to study how the body coped, and an engineer, Konstantin Feoktistov, to show that engineers could fly a spacecraft as well as pilots could.
+
+- Korolev offered Feoktistov, one of Vostok's designers, a deal: find a way to fit three people in, and Korolev would push to put an engineer on the crew. Feoktistov found a way, and flew in it himself.
+- Khrushchev, on vacation by the Black Sea, spoke with the crew in orbit and said he looked forward to seeing them soon. By the time they landed, he had been removed from power.
+
+<sub>Tier 4 PDF · Threads: Who gets to go, Hard truths · Sources: [en.wikipedia.org](https://en.wikipedia.org/wiki/Voskhod_1) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/04/636007main_rocketspeoplevolume3-ebook.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/voskhod-origin.html) · [russianspaceweb.com](https://russianspaceweb.com/voskhod.html)</sub>
 
 ### 31 October 1964 · United States · NASA
 **Theodore Freeman becomes the first NASA astronaut to die, when a goose strikes his jet**
@@ -755,18 +766,22 @@ Too impatient to wait for the computers, JPL engineers colored the first image b
 ### 26 November 1965 · France
 **France launches Astérix on its own rocket, becoming the third space power**
 
-Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+Its antennas were damaged at launch, so France's first satellite never sent a single signal. It didn't matter: CNES's ground stations tracked it by radar, and its only job had been to get there.
 
 *What they wanted:* President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42 kg test to prove the rocket could put something in orbit. Its "A" stood for Armée.
+
+*Why it mattered:* Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf)</sub>
 
 ### 15 December 1965 · United States · NASA
 **Gemini 6A and Gemini 7 make the first rendezvous in space**
 
-Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+Three days earlier, Gemini 6A's engines had lit and shut down on the pad, and its clock said they had lifted off. The rules said eject; Wally Schirra felt no motion and stayed put: "I knew we hadn't gone anywhere."
 
 *What they wanted:* NASA had chosen to land on the Moon by sending a lander down from lunar orbit and meeting the mothership again afterward, so rendezvous had to work. Gemini 6 was to chase an unpiloted Agena target, but the Agena blew up on its way to orbit. Gemini 7 became the target instead: Frank Borman and Jim Lovell were already flying two weeks to prove a crew could last as long as a lunar mission, and Wally Schirra and Tom Stafford went up to meet them.
+
+*Why it mattered:* Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
 
 > “That was live, Seven, not taped.” — Wally Schirra, after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells  
 > “My gosh, there is a real bright star out there!” — Wally Schirra, on first spotting Gemini 7, 60 miles away  
@@ -777,6 +792,8 @@ Two crewed ships found each other in orbit and flew in formation, the maneuver e
 **Sergei Korolev dies, and the world finally learns the Chief Designer's name**
 
 The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary told the world who he was.
+
+*What they wanted:* When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the N1. The rocket had been held up by his feud with the engine designer Valentin Glushko, whose testimony, ESA's history says, had led to Korolev's arrest in 1938, and it was approved only in 1964, three years after Kennedy's challenge.
 
 <sub>Tier 4 PDF · Threads: Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/)</sub>
 
@@ -796,6 +813,8 @@ The first pictures from the surface of another world reached the West through a 
 
 They came home thin, exhausted and losing clumps of fur to radiation, then fully recovered and later had healthy puppies. It's still the longest any dog has spent in space.
 
+*What they wanted:* Kosmos 110 was a modified Voskhod, the capsule that had carried three cosmonauts, sent into a high orbit that passed through Earth's inner radiation belt. According to the flight program Roscosmos declassified in 2021, the aim was to learn what three weeks in orbit, through that radiation, would do to living things, and to test life support for the long crewed missions to come. Bacteria, plant seeds and yeast flew along with the dogs.
+
 <sub>Tier 4 PDF · Threads: The animals who went first · Sources: [tass.com](https://tass.com/science/1266591) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog)</sub>
 
 ### 28 February 1966 · United States · NASA
@@ -813,7 +832,9 @@ Coming in to land in rain, snow and fog at St. Louis, their T-38 clipped the roo
 
 Its radio had gone silent two weeks earlier, but the dead probe kept falling, and its lander struck Venus. It was the first human-made object to touch another planet.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+*What they wanted:* After a string of Soviet failures, America's Mariner 2 had flown past Venus first, in 1962. For the 1965 launch window, Sergei Korolev's design bureau re-equipped spacecraft left over from its Mars attempts and sent a pair: Venera 2 to photograph Venus as it flew by, and Venera 3 to drop a capsule by parachute and radio back the temperature, pressure and makeup of the air on the way down. The capsule also carried a metal pennant with the Soviet coat of arms, meant to be left on the planet's surface.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [aps.org](https://www.aps.org/apsnews/2023/02/object-impacts-another-planet)</sub>
 
 ### 16 March 1966 · United States · NASA
 **Gemini 8 makes the first docking in space, then nearly spins out of control**
@@ -831,22 +852,26 @@ Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wil
 ### 3 April 1966 · Soviet Union
 **Luna 10 becomes the first spacecraft to orbit the Moon**
 
-Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
+It was rigged to play the Internationale live from lunar orbit for the Communist Party Congress in Moscow. When a note went missing the next morning, controllers played the previous night's rehearsal tape and called it live.
 
 *What they wanted:* Luna 10 was thrown together in a hurry from spare lander parts, partly to beat America's Lunar Orbiter and partly to have something to celebrate at the 23rd Communist Party Congress, under way in Moscow. The first attempt never left Earth orbit; this was the backup.
 
-- It was rigged to play the Internationale live from lunar orbit for the Party Congress. When a note went missing the next morning, controllers played the previous night's rehearsal tape and called it live.
+*Why it mattered:* Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf)</sub>
 
 ### 2 June 1966 · United States · NASA / Jet Propulsion Laboratory
 **Surveyor 1 makes America's first soft landing on the Moon**
 
-Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
+Its camera team gave it a 10 to 15 percent chance of success. Half an hour before touchdown, a TV network told JPL's director that the landing was going out live around the world.
 
 *What they wanted:* Surveyor was built to prove that America could land softly on the Moon, and to find out whether the ground would bear the weight of an Apollo lander. Besides its pictures, it sent back the first American measurement of how firm the lunar surface was.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1966.pdf)</sub>
+*Why it mattered:* Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
+
+- Its first picture was programmed in advance to show one of its own footpads, in case it was the only one that ever came back. The pad sat on firm ground, not deep dust.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/first-pictures-moons-surface) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1966.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/fifty-years-of-moon-dust-surveyor-1-was-a-pathfinder-for-apollo/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-5-4.html)</sub>
 
 ### 23 August 1966 · United States · NASA
 **Lunar Orbiter 1 takes the first picture of Earth from the Moon**
@@ -918,9 +943,11 @@ A mechanical failure brought down his T-38 near Tallahassee while he was flying 
 
 For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data ever sent from inside another planet's atmosphere.
 
+*What they wanted:* Venera 2 and 3 had both gone silent from overheating before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so Venera 4 was built for one job: deliver a capsule into the atmosphere. Its orders were to sink as deep as its heat shield and hull allowed, try to land if it survived, and keep transmitting the whole way. Scientists had raised their estimates for the surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to match.
+
 - Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [laspace.ru](https://www.laspace.ru/en/activities/projects/venera-4/)</sub>
 
 ### 9 November 1967 · United States · NASA
 **Apollo 4, the first flight of the Saturn V Moon rocket**
@@ -949,6 +976,8 @@ From 36,000 km up, a weather satellite caught the whole planet in color, clouds 
 **Michael Adams dies when his X-15 breaks apart, the first American killed on a flight to space**
 
 On his first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
+
+*What they wanted:* Flight 3-65 was a high-altitude research flight with a crowded schedule: eight science objectives, from measuring the Sun's spectrum above the atmosphere and the ultraviolet glow of the X-15's own exhaust to collecting micrometeorites and testing an insulating material proposed for the Saturn Moon rocket. Near the top of the climb, Michael Adams was to rock the wings so an onboard camera could scan the horizon, then hold the plane steady so the solar instrument pointed at the Sun.
 
 *What went wrong:* An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system went into violent oscillations that tore it apart. That later study also found that three of the failures had shown warning signs on earlier flights.
 
@@ -983,16 +1012,22 @@ A test pilot with a doctorate in chemistry, he was teaching the steep, engine-of
 ### 22 January 1968 · United States · NASA / Grumman
 **Apollo 5, the first test flight of the lunar module**
 
-The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
+It rode into orbit on the Saturn IB that was to have carried Gus Grissom, Ed White and Roger Chaffee, undamaged by the fire that killed them. When the lander's computer cut its engine after four seconds, Gene Kranz's flight controllers took over and fired it from Houston.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html)</sub>
+*What they wanted:* Before NASA would let astronauts fly the lunar module, Grumman's first flight unit had to prove itself in Earth orbit with no one aboard. Apollo 5 was to rehearse a landing's key engine firings: the descent engine at changing thrust, as if coming down to the Moon, then a "fire-in-the-hole" abort, lighting the ascent engine while still attached to the descent stage, the escape a crew would need if a landing went wrong. Since it would never land, it flew without legs.
+
+*Why it mattered:* The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-first-test-flight-of-the-apollo-lunar-module/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/)</sub>
 
 ### 27 March 1968 · Soviet Union
 **Yuri Gagarin dies in a training jet crash**
 
 The first human in space died at 34, with his instructor Vladimir Seryogin, in bad weather on a routine flight. Crews still visit his resting place in the Kremlin wall before they launch.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/)</sub>
+*What went wrong:* A government commission concluded in secret in 1968, in findings Russia made public in 2011, that the pilots most likely swerved sharply to avoid a weather balloon, or less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in poor weather. The same decree listed failures behind the crash: the weather-scout plane landed only a minute before they took off, when the rules called for 30 to 50 minutes; the airfield's only radar altimeter had been broken since the previous November; no one plotted their flight on a map; and the jet carried drop tanks the training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a different account: an Su-15 fighter flying far below its assigned altitude passed close enough to flip the MiG into a spin. The pilot he blamed has never been named.
+
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [phys.org](https://phys.org/news/2011-04-sharp-plane-manoeuvre-gagarin-death.html) · [kosmonavtika.com](http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf) · [bbc.com](https://www.bbc.com/news/science-environment-22940068)</sub>
 
 ### 18 September 1968 · Soviet Union
 **Zond 5 carries the first living things around the Moon and home**
@@ -1061,6 +1096,8 @@ The Soviet answer to the Saturn V had 30 engines in its first stage. A fire brok
 
 Stafford and Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, the three became the fastest humans ever, at 24,791 miles an hour.
 
+*What they wanted:* Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all the unknowns" standing between NASA and a Moon landing. It was meant to fly every part of a landing mission except the touchdown: the whole Apollo spacecraft carried to the Moon, the lunar module undocked and flown down over the site chosen for Apollo 11, then back up to rejoin John Young in the command module.
+
 - "We is down among 'em, Charlie," Cernan radioed as Snoopy skimmed the surface.
 - A switch left in the wrong position sent Snoopy into a sudden spin until Stafford took manual control.
 - When the lunar module was pulled free of the rocket, Stafford announced, "Snoopy's coming out of the doghouse."
@@ -1110,6 +1147,8 @@ Lightning knocked out its electronics on the way up, until a young flight contro
 **Argentina sends Juan the monkey to the edge of space and brings him home**
 
 A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and came back safe. Argentina became the fourth country to launch a living creature and recover it.
+
+*What they wanted:* Juan flew in the BIO project, part of Argentina's aerospace research program, run by its space research commission, CNIE, with the Argentine Air Force and championed by the aeronautical engineer Aldo Zeoli. Its aim was to study what a suborbital flight does to a living body, following the animal flights of the United States and the Soviet Union. He rode sedated but conscious in a pressurized capsule named Amanecer ("Dawn"), with oxygen for about 20 minutes.
 
 - He lived about two more years at the Córdoba zoo.
 
