@@ -44,7 +44,7 @@
   craft: V-2
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 4
+  tier: 2
   teaser: >-
     The photographs showed a mouse that kept its coordination but no longer cared which
     way was up: it was "as much at ease when inverted as when upright." It did not
@@ -61,8 +61,11 @@
     - title: NASA, History of Research in Space Biology and Biodynamics, Part I (Air Force Missile Development Center, 1958)
       url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
   verified: true
-  notes: "2018 list says the rocket disintegrated after a parachute failure; NASA's history confirms only that the mouse did not survive impact."
-
+  notes: >-
+    2018 list says the rocket disintegrated after a parachute failure; NASA's history
+    confirms only that the mouse did not survive impact. Moved off the web to tier 2 in
+    the tier audit, 2026-12-17 (Kalin): Fruit flies, Albert II and the dogs cover the
+    early animal flights.
 - id: 1951-07-22-dezik-and-tsygan
   date: 1951-07-22
   date_note: "Most sources give 22 July 1951; NASA's 1998 history gives 15 Aug 1951."
@@ -883,7 +886,7 @@
   people: [Gordo]
   categories: [animals, loss]
   threads: [animals-who-went-first]
-  tier: 4
+  tier: 2
   teaser: >-
     Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his
     heartbeat and breathing, radioed down during the flight, told doctors that a person
@@ -901,8 +904,10 @@
     - title: NASA, Astronautics and Aeronautics chronology of space biology missions (NTRS)
       url: https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf
   verified: true
-  notes: "Corrects 2018, which called him the first monkey in space; that was Albert II in 1949."
-
+  notes: >-
+    Corrects 2018, which called him the first monkey in space; that was Albert II in
+    1949. Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): Able and
+    Baker came home alive months later and make the same point.
 - id: 1958-12-19-score-eisenhower-christmas-message
   date: 1958-12-19
   date_note: "SCORE launched 18 Dec 1958; the message played on its second orbit, 19 Dec."

@@ -9,6 +9,18 @@ Claude went through all 31 tier 2 events and all 174 at tier 4 (tier 6 is the bo
 - **Promoted events need the usual web work:** a goal (none of the tier 2 events has one), a moment check, and starter images.
 - **Still open:** the other 1980–81 Interkosmos firsts (Farkas, Gürragchaa, Prunariu) aren't in the data. Under the new rule they'd go in at tier 1, if Kalin wants them.
 
+## Result (applied 2026-12-17)
+
+Kalin set the tiers in the sheet himself rather than ticking OK?, and put everything leaving the web at **tier 2**, not 1: it stays in the text timeline and the tweets. VISION's rule says so now.
+
+- **Up to the web (16):** every suggestion but one, the four "maybe" events included. SOHO lost and found stayed at tier 2 (asked Kalin whether he meant to).
+- **Off the web, to tier 2 (21):** all the firm cuts, 8 of the 9 "maybe" cuts and 7 merges.
+- **Kept on the web:** two of the laws (the Communications Satellite Act and the 1984 Commercial Space Launch Act) and Bumper 5. The 14 tier 2 events marked for tier 1 simply stay at 2.
+- **Merges done** (Kalin agreed to all of them): the first N1 into the second, Pioneer 10's belt crossing into its Jupiter flyby, Skylab's launch into the Skylab 2 rescue (retitled), the 2004 Amendments into SpaceShipOne, COTS into the CRS contract, Kibo into Columbus (one entry, retitled, with Kibo's teaser leading) and Voyager 2's crossing into Voyager 1's. Each partner took the merged event's main lines as `meaning`, with its moments and sources; Skylab 2 also took the launch's `cause`. Both sides have a `notes` line.
+- **The web is now 323 events** (153 at tier 6, 170 at tier 4); 36 events are at tier 2.
+- **Pages to delete on the server:** `build_web.py` removed these 21 folders from `outputs/web/`, but an FTP upload won't delete them from kalinflash.com: `1946-05-10-v2-cosmic-radiation`, `1950-08-31-first-mouse`, `1958-12-13-gordo`, `1960-03-11-pioneer-5`, `1962-03-07-oso-1`, `1968-01-22-apollo-5`, `1969-02-21-n1-first-launch`, `1969-12-23-juan-the-monkey`, `1972-07-15-pioneer-10-asteroid-belt`, `1973-05-14-skylab-launch`, `1980-03-26-arianespace`, `1997-10-15-cassini-launch`, `1999-11-20-shenzhou-1`, `2001-02-10-destiny-lab`, `2004-12-23-commercial-space-launch-amendments`, `2006-08-18-cots`, `2007-10-24-change-1`, `2007-11-07-kaguya-earthrise`, `2008-03-14-kibo`, `2016-09-01-amos-6-explosion`, `2018-11-05-voyager-2-interstellar`. The Argentine flag (`assets/flags/ar.svg`) went too.
+- **Next:** the 16 promoted events need goals (teaser and goal pass) and starter images.
+
 ## Applying the sheet
 
 1. Read the sheet: Tier, Claude suggests, OK?, the exception columns and Your comments, by header name (the ID column is now R).

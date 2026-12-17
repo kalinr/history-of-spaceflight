@@ -54,7 +54,7 @@
   craft: V-2 No. 3
   categories: [science, first]
   threads: []
-  tier: 4
+  tier: 2
   teaser: >-
     A captured weapon became a flying laboratory, and for the first time scientists sent
     instruments up past the edge of space simply to learn what was there.
@@ -77,8 +77,9 @@
   notes: >-
     Reached 70 miles (about 113 km) carrying a cosmic-radiation experiment from Johns
     Hopkins APL. An attempt on 16 Apr 1946 failed. The rocket came down intact and the
-    instruments were destroyed; ways to recover instruments came on later flights.
-
+    instruments were destroyed; ways to recover instruments came on later flights. Moved
+    off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): The October 1946 V-2
+    photos already show a captured weapon turned to science.
 - id: 1946-10-24-first-photo-of-earth-from-space
   date: 1946-10-24
   title: The first photographs of Earth from space

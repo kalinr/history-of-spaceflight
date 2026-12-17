@@ -18,7 +18,7 @@ Everything in this project (the text timeline, the web pages, the PDF, the music
 
 **The whole world, not just two superpowers.** Every nation's first belongs in the data, along with international partnerships and private and nonprofit efforts. The ISS was built by former rivals.
 
-**Not every first makes the web.** A first for every country, group and kind of task would swamp the timeline, so a first earns a web page (tier 4) when it opens space to a very large part of humanity (the first woman, the first person from a continent, the first of African descent) or when its story would catch a reader's attention. A first that only adds one more country or group goes to tier 1, the tweets, where an "on this day" post suits it. Use tier 1 rather than 0 for these, since tier 0 drops the tweet too (*Kalin, 2026-12-17*).
+**Not every first makes the web.** A first for every country, group and kind of task would swamp the timeline, so a first earns a web page (tier 4) when it opens space to a very large part of humanity (the first woman, the first person from a continent, the first of African descent) or when its story would catch a reader's attention. A first that only adds one more country or group stays at tier 2, in the text timeline and the tweets, where an "on this day" post suits it. Don't cut such firsts to 0, which drops the tweet too (*Kalin, 2026-12-17*).
 
 **Wonder.** The images that changed how we see ourselves get prominence: Earthrise, Blue Marble, the Pale Blue Dot, the Deep Field, "The Day the Earth Smiled," JWST's first light.
 

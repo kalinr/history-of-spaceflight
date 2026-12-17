@@ -545,7 +545,7 @@
   people: [Helen Sharman, Anatoly Artsebarsky, Sergei Krikalev]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   teaser: >-
     She heard "Astronaut wanted. No experience necessary" on her car radio and was chosen from
     about 13,000 applicants. When the private British funding fell through, a Soviet-owned
@@ -1737,7 +1737,7 @@
   people: [David McKay, Everett Gibson, Kathie Thomas-Keprta, Richard Zare, Roberta Score]
   categories: [science]
   threads: [new-worlds]
-  tier: 2
+  tier: 4
   teaser: >-
     David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock
     that might have been left by bacteria. Most scientists came to doubt it, but the claim
@@ -2117,7 +2117,7 @@
   craft: Cassini–Huygens on a Titan IVB/Centaur
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 4
+  tier: 2
   teaser: >-
     Aboard was a disc of signatures sent by people in 81 countries, and two much older
     ones: Jean-Dominique Cassini's, copied from a letter of 1690, and Christiaan
@@ -2150,9 +2150,11 @@
       url: https://science.nasa.gov/mission/cassini/about-the-mission/
   verified: true
   notes: >-
-    Arrival at Saturn: 30 June 2004 (US date). Huygens landed on Titan Jan 2005. Ended with
-    a plunge into Saturn, 15 Sept 2017. The launch drew protests over its plutonium power
-    source; worth a sourced line later.
+    Arrival at Saturn: 30 June 2004 (US date). Huygens landed on Titan Jan 2005. Ended
+    with a plunge into Saturn, 15 Sept 2017. The launch drew protests over its plutonium
+    power source; worth a sourced line later. Moved off the web to tier 2 in the tier
+    audit, 2026-12-17 (Kalin): Cassini has four other web events; the signatures could
+    move to its Saturn arrival.
   media:
     - ref: nasa:KSC-97PC1545
       type: image
@@ -2952,7 +2954,7 @@
   craft: Long March 2F / Shenzhou 1
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 2
   teaser: >-
     With no time to build a proper flight model by the 1999 deadline, its designers
     refitted the spacecraft they had built for electrical tests on the ground and flew
@@ -2990,9 +2992,10 @@
       url: https://www.cast.cn/news/6595
   verified: true
   notes: >-
-    Program code-named 921, approved 21 Sept 1992. Launched 06:30 Beijing time 20 Nov; landed
-    03:41 on 21 Nov. Translation of Shenzhou is the common English rendering, not from the
-    CNSA source.
+    Program code-named 921, approved 21 Sept 1992. Launched 06:30 Beijing time 20 Nov;
+    landed 03:41 on 21 Nov. Translation of Shenzhou is the common English rendering, not
+    from the CNSA source. Moved off the web to tier 2 in the tier audit, 2026-12-17
+    (Kalin): an uncrewed test; Yang Liwei (2003) is the milestone.
   media:
     - ref: wanted:starter
       type: image

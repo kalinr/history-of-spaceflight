@@ -136,7 +136,7 @@ A captured weapon became a flying laboratory, and for the first time scientists 
 
 *What they wanted:* The Army fired its captured V-2s to learn how to build and handle big missiles of its own. Scientists saw a chance: each warhead had room for a ton of instruments. A volunteer group that called itself the V-2 Upper Atmosphere Panel filled that space with detectors for cosmic rays, the Sun's ultraviolet light and the thin air at the edge of space, things no one had been able to measure from that high.
 
-<sub>Tier 4 PDF · Sources: [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/) · [archive.org](https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv5.pdf) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf)</sub>
+<sub>Tier 2 Text · Sources: [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/4/) · [archive.org](https://web.archive.org/web/20080125175018/http:/www.wsmr.army.mil/pao/FactSheets/V2/v-2tab.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv5.pdf) · [secwww.jhuapl.edu](https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V06-N01/06-01-Fraser.pdf)</sub>
 
 ### 24 October 1946 · United States · Army / Johns Hopkins Applied Physics Laboratory
 **The first photographs of Earth from space**
@@ -203,7 +203,7 @@ The photographs showed a mouse that kept its coordination but no longer cared wh
 
 *What they wanted:* The Air Force's Aero Medical Laboratory, under James Henry, had flown anesthetized monkeys on four V-2s to see whether a body could survive the trip. This time the question was weightlessness itself. They sent a mouse, awake, with a camera photographing it at fixed intervals, so scientists could see how a conscious animal reacted as gravity faded.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm)</sub>
+<sub>Tier 2 Text · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm)</sub>
 
 ### 22 July 1951 · Soviet Union · OKB-1 (Sergei Korolev)
 **Dezik and Tsygan, the first dogs to fly to space, come home alive**
@@ -327,7 +327,7 @@ Gordo died when his capsule's flotation failed and it sank in the Atlantic, but 
 
 *What they wanted:* The Army was testing its Jupiter missile, built to carry a warhead 1,500 miles, and the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel monkey and radio down his heartbeat and breathing through launch, about eight minutes of weightlessness and a fiery reentry.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [history.redstone.army.mil](https://history.redstone.army.mil/space-pioneer.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
+<sub>Tier 2 Text · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [history.redstone.army.mil](https://history.redstone.army.mil/space-pioneer.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
 
 ### 19 December 1958 · United States · Army Signal Corps / Air Force
 **The first human voice from space, a Christmas wish for peace**
@@ -423,7 +423,7 @@ A 95-pound probe went into orbit around the Sun between Earth and Venus, made th
 
 *What they wanted:* Pioneer 5 was as much a test as a science mission: it was meant to show that a probe could be tracked and heard across tens of millions of miles, using the first digital radio system on an American spacecraft. It had first been meant for Venus. To reach the space between Earth and Venus, it was launched backward against Earth's motion around the Sun, so that it would fall inward.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-5/) · [archive.org](https://web.archive.org/web/20070921142508/http:/nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1960-001A) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1960.pdf)</sub>
+<sub>Tier 2 Text · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-5/) · [archive.org](https://web.archive.org/web/20070921142508/http:/nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1960-001A) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1960.pdf)</sub>
 
 ### 1 April 1960 · United States · NASA
 **TIROS-1, the first weather satellite, sends back pictures of Earth's clouds**
@@ -644,7 +644,7 @@ Above the atmosphere that shields us, a spinning satellite measured the ultravio
 
 *What they wanted:* OSO-1 was the first of a series meant to watch the Sun through a full solar cycle from above the air, which blocks the ultraviolet light, X-rays and gamma rays that solar storms give off. Its base spun to keep it steady, while a fan-shaped "sail" carrying the instruments stayed pointed at the Sun.
 
-<sub>Tier 4 PDF · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-006A)</sub>
+<sub>Tier 2 Text · Sources: [heasarc.gsfc.nasa.gov](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/oso1.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-006A)</sub>
 
 ### 26 April 1962 · United Kingdom + United States · NASA
 **Britain's Ariel 1, the first satellite built by two nations, is crippled by an American nuclear test in space**
@@ -1128,7 +1128,7 @@ It rode into orbit on the Saturn IB that was to have carried Gus Grissom, Ed Whi
 
 *Why it mattered:* The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-first-test-flight-of-the-apollo-lunar-module/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/)</sub>
+<sub>Tier 2 Text · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-first-test-flight-of-the-apollo-lunar-module/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/)</sub>
 
 ### 27 March 1968 · Soviet Union
 **Yuri Gagarin dies in a training jet crash**
@@ -1199,7 +1199,7 @@ The Soviet answer to the Saturn V had 30 engines in its first stage. A fire brok
 
 *What went wrong:* Vibration tore small pipes off one engine, and leaking kerosene and hot gas started a fire in the tail. The fire burned through cables running next to those of KORD, the system meant to protect the rocket by shutting down any engine that misbehaved. Fooled by the electrical noise, KORD shut down every engine in the first stage at 69 seconds.
 
-<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf)</sub>
+<sub>Tier 2 Text · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf)</sub>
 
 ### 22 May 1969 · United States · NASA
 **Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing**
@@ -1223,7 +1223,9 @@ Seconds after liftoff the giant came back down, destroying its launch complex an
 
 *What went wrong:* A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
 
-<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/)</sub>
+*Why it mattered:* It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
+
+<sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf)</sub>
 
 ### 20 July 1969 · United States · NASA
 **Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon**
@@ -1262,7 +1264,7 @@ A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km u
 
 - He lived about two more years at the Córdoba zoo.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [argentinaspace.com](https://www.argentinaspace.com/en/mono-juan) · [museoespacial.org](https://www.museoespacial.org/chicos-en-orbita/)</sub>
+<sub>Tier 2 Text · Threads: The animals who went first · Sources: [argentinaspace.com](https://www.argentinaspace.com/en/mono-juan) · [museoespacial.org](https://www.museoespacial.org/chicos-en-orbita/)</sub>
 
 ## 1970s
 
@@ -1462,7 +1464,7 @@ Nobody knew whether the belt was a minefield that would shred any spacecraft. Se
 
 *What they wanted:* NASA's Ames Research Center flew the two Pioneers partly as pathfinders for the Voyagers, to learn whether a spacecraft could get through the asteroid belt at all. Some astronomers thought billions of years of collisions had filled it with countless particles, from grains of dust upward, a serious danger to anything flying through. To find out, Pioneer 10 carried four small telescopes that watched for sunlight glinting off passing particles, and panels of gas-filled cells on the back of its dish antenna that leaked whenever something punched through.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
+<sub>Tier 2 Text · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
 
 ### 23 July 1972 · United States · NASA / USGS
 **Landsat 1 begins watching over Earth's land**
@@ -1510,18 +1512,22 @@ During launch its sun shield tore away, one solar wing was ripped off and the ot
 
 *What went wrong:* About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf)</sub>
+<sub>Tier 2 Text · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf)</sub>
 
 ### 25 May 1973 · United States · NASA
-**Skylab 2: "We can fix anything"**
+**Skylab, America's first space station, is crippled at launch, and the "We Fix Anything" crew saves it**
 
 Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out through an airlock and saved the station. Skylab went on to host three crews studying the Sun, the Earth and the human body.
 
 *What they wanted:* The first crew's mission changed before launch from moving in to saving the station. With the inside heating toward unlivable without its sunshield, Pete Conrad, Joe Kerwin and Paul Weitz flew up with improvised shades and tools to cover the workshop and free the jammed solar wing, so the science could go ahead.
 
+*What went wrong:* About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
+
+*Why it mattered:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973 with its sun shield torn away, one solar wing ripped off and the other jammed, and the crew's flight was postponed while engineers scrambled for a fix.
+
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [nasa.gov](https://www.nasa.gov/history/skylab-americas-first-space-station/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/skylab-2-we-can-fix-anything/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/) · [nasa.gov](https://www.nasa.gov/history/skylab-americas-first-space-station/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf)</sub>
 
 ### 4 December 1973 · United States · NASA
 **Pioneer 10 makes the first flyby of Jupiter**
@@ -1530,11 +1536,11 @@ After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and 
 
 *What they wanted:* Jupiter's radiation belts were estimated at up to a million times stronger than Earth's, strong enough to cripple a spacecraft that came too close. Pioneer 10 was sent to measure them, along with the planet's magnetic field, its heat and its moons, and to take the first close-up pictures. Learning what Jupiter's radiation could do was as important as anything it saw.
 
-*Why it mattered:* The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+*Why it mattered:* Getting there meant the first crossing of the asteroid belt, which some astronomers feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10 spent seven months in it and came out untouched, opening the way to the outer planets. The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
 
 > “We can say that we sent Pioneer 10 off to tweak a dragon's tail, and it did that and more. It gave it a really good yank and … it managed to survive.” — Robert Kraemer, NASA Headquarters, during the Jupiter encounter  
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
 
 ### 29 March 1974 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 10 reaches Mercury by slingshotting past Venus**
@@ -1739,7 +1745,7 @@ Owned by France's space agency together with European companies and banks, it so
 
 *What they wanted:* After Ariane's first launch in December 1979, someone had to build and sell it, and ESA's member governments couldn't agree how. France's Hubert Curien proposed a company under French law, owned by CNES and the firms that built the rocket, that would take no direct subsidies, live on its sales, and set its own prices for outside customers. Behind it lay the reason Europe had built Ariane at all: a way into space of its own, after terms for launching European satellites on American rockets that Belgian science minister Charles Hanin called "totally unacceptable." Richard Barnes, who negotiated those launches for NASA, later argued that the American conditions had been milder than Europe remembered.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v2web.pdf) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/11/nltr23-1.pdf)</sub>
+<sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v2web.pdf) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/11/nltr23-1.pdf)</sub>
 
 ### 18 July 1980 · India · ISRO
 **India puts a satellite in orbit on a rocket of its own**
@@ -1760,7 +1766,7 @@ A farmer's son who grew up tending buffalo flew to a space station five years af
 - He and his backup trained in parallel and were never told their scores. He learned he would fly only three days before launch.
 - Looking down, he picked out Vietnam by the S-shaped curve of its coastline.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [e.vnexpress.net](https://e.vnexpress.net/news/news/home-isn-t-just-vietnam-it-s-earth-asia-s-1st-astronaut-recalls-historic-journey-3752597.html) · [vovworld.vn](https://vovworld.vn/sunday-show/pham-tuan-vietnams-journey-into-space-2464591.vov5) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/asia-pacific/3189768.stm) · [vietnamjournal.ru](https://vietnamjournal.ru/2618-9453/article/view/87023)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [e.vnexpress.net](https://e.vnexpress.net/news/news/home-isn-t-just-vietnam-it-s-earth-asia-s-1st-astronaut-recalls-historic-journey-3752597.html) · [vovworld.vn](https://vovworld.vn/sunday-show/pham-tuan-vietnams-journey-into-space-2464591.vov5) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/asia-pacific/3189768.stm) · [vietnamjournal.ru](https://vietnamjournal.ru/2618-9453/article/view/87023)</sub>
 
 ### 18 September 1980 · Cuba + Soviet Union · Interkosmos
 **Arnaldo Tamayo Méndez of Cuba becomes the first person from Latin America, and the first of African descent, in space**
@@ -1769,7 +1775,7 @@ Orphaned as a small child, he was shining shoes by 13 and grew up watching warpl
 
 - For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [blackpast.org](https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/) · [contraloria.gob.cu](https://www.contraloria.gob.cu/en/noticias/glorious-84-years-first-cuban-cosmonaut-arnaldo-tamayo) · [cambridge.org](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/black-in-space-arnaldo-tamayo-and-the-cuban-cosmic-revolution/4B1D250F90C2B85C82D8FE8C1107768E) · [repository.si.edu](https://repository.si.edu/bitstream/handle/10088/99397/Lewis_Cathleen_S_-20181220-Lewis_Final_edited.pdf?sequence=1)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [blackpast.org](https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/) · [contraloria.gob.cu](https://www.contraloria.gob.cu/en/noticias/glorious-84-years-first-cuban-cosmonaut-arnaldo-tamayo) · [cambridge.org](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/black-in-space-arnaldo-tamayo-and-the-cuban-cosmic-revolution/4B1D250F90C2B85C82D8FE8C1107768E) · [repository.si.edu](https://repository.si.edu/bitstream/handle/10088/99397/Lewis_Cathleen_S_-20181220-Lewis_Final_edited.pdf?sequence=1)</sub>
 
 ### 28 September 1980 · United States · PBS / KCET
 **Carl Sagan's Cosmos premieres on public television**
@@ -2005,7 +2011,7 @@ On a live link watched across India, Prime Minister Indira Gandhi asked him how 
 - He said there was nothing boastful in it: he had recited the poem every school morning after the national anthem, and India really did look that beautiful.
 - Another Indian citizen would not go to space for 41 years.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/)</sub>
 
 ### 11 April 1984 · United States · NASA
 **Astronauts catch a crippled satellite and repair it in orbit**
@@ -2114,7 +2120,7 @@ The youngest aboard at 28, he flew with Americans and a Frenchman to launch a sa
 
 - Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-51g/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-51g-press-kit.pdf) · [arabnews.com](https://www.arabnews.com/SaudiInSpace) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-10-28-vw-241-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-51g/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-51g-press-kit.pdf) · [arabnews.com](https://www.arabnews.com/SaudiInSpace) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-10-28-vw-241-story.html)</sub>
 
 ### 11 September 1985 · United States · NASA (Goddard Space Flight Center)
 **A NASA probe flies through a comet's tail, the first visit to a comet**
@@ -2143,7 +2149,7 @@ He flew to launch Mexico's second communications satellite, and asked for tortil
 
 - Two days after launch, the crew ate the first Thanksgiving dinner aboard a space shuttle.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/thanksgiving-celebrations-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-61b-press-kit.pdf) · [airandspace.si.edu](https://airandspace.si.edu/multimedia-gallery/image/cropped-velajpg)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/thanksgiving-celebrations-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-61b-press-kit.pdf) · [airandspace.si.edu](https://airandspace.si.edu/multimedia-gallery/image/cropped-velajpg)</sub>
 
 ### 12 January 1986 · United States · NASA
 **Franklin Chang-Díaz becomes the first Hispanic American astronaut in space**
@@ -2189,7 +2195,7 @@ In a televised hearing, the physicist squeezed a sliver of the seal's rubber in 
 - Feynman bought the clamp that morning, waiting in the snow for a Washington hardware store to open.
 - Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
 
-<sub>Tier 2 Text · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/rogersrep/v2appf.htm) · [doi.org](https://doi.org/10.1063/1.881143) · [popularmechanics.com](https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/rogersrep/v2appf.htm) · [doi.org](https://doi.org/10.1063/1.881143) · [popularmechanics.com](https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/)</sub>
 
 ### 20 February 1986 · Soviet Union
 **The Soviet Union launches the core of Mir, the first modular space station**
@@ -2247,7 +2253,7 @@ Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir
 
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-07-mn-1542-story.html) · [deseret.com](https://www.deseret.com/1988/9/7/18777593/2-cosmonauts-float-to-a-safe-landing/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-09-mn-1940-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-07-mn-1542-story.html) · [deseret.com](https://www.deseret.com/1988/9/7/18777593/2-cosmonauts-float-to-a-safe-landing/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-09-mn-1940-story.html)</sub>
 
 ### 19 September 1988 · Israel · Israel Space Agency / Israel Aircraft Industries
 **Israel launches its first satellite, Ofeq 1**
@@ -2408,7 +2414,7 @@ She heard "Astronaut wanted. No experience necessary" on her car radio and was c
 - When the hatch opened after landing, the first thing she noticed was the air: fresh, and full of the smell of flowers.
 - When some batteries failed after docking, cosmonaut Viktor Afanasyev just shrugged: they had thought that might happen.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno)</sub>
 
 ### 25 March 1992 · Soviet Union + Russia
 **Sergei Krikalev lands after ten months on Mir, having left Earth from a country that no longer exists**
@@ -2619,7 +2625,7 @@ David McKay's team reported tiny wormlike shapes and chemical traces in a Martia
 
 - Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993.
 
-<sub>Tier 2 Text · Threads: New worlds · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/1996/96-160.txt) · [sciencefocus.com](https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/1996/96-160.txt) · [sciencefocus.com](https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf)</sub>
 
 ### 26 September 1996 · United States · NASA + Russia
 **Shannon Lucid comes home after six months on Mir, an American record**
@@ -2697,7 +2703,7 @@ Aboard was a disc of signatures sent by people in 81 countries, and two much old
 - Volunteers spent a year and a half scanning the postcards and letters by hand.
 - Families, whole schools and hundreds of classes signed. Some people sent their pets' paw prints, and one father sent the signature of his daughter, who had died at 15.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/) · [nasa.gov](https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/cassini-huygens/) · [science.nasa.gov](https://science.nasa.gov/mission/cassini/about-the-mission/)</sub>
+<sub>Tier 2 Text · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/) · [nasa.gov](https://www.nasa.gov/image-article/cassini-processing-launch-gallery-11/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/cassini-huygens/) · [science.nasa.gov](https://science.nasa.gov/mission/cassini/about-the-mission/)</sub>
 
 ### 19 November 1997 · United States · NASA
 **Kalpana Chawla becomes the first Indian-born woman in space**
@@ -2826,7 +2832,7 @@ With no time to build a proper flight model by the 1999 deadline, its designers 
 - President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'
 - Its 1,200-square-meter parachute had to be sewn without a single flaw, and one seamstress could make only one a year.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html) · [en.cmse.gov.cn](https://en.cmse.gov.cn/missions/shenzhoui/) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szwh/qsjl_195/200809/t20080920_23588.html) · [cmse.gov.cn](https://www.cmse.gov.cn/art/2019/11/19/art_19_33516.html) · [cmse.gov.cn](https://www.cmse.gov.cn/xwzx/zhxw/201911/t20191120_22640.html) · [cast.cn](https://www.cast.cn/news/6595)</sub>
+<sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758968/n6758972/c6798632/content.html) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szyh/rwjj_205/200809/t20080910_23656.html) · [en.cmse.gov.cn](https://en.cmse.gov.cn/missions/shenzhoui/) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szwh/qsjl_195/200809/t20080920_23588.html) · [cmse.gov.cn](https://www.cmse.gov.cn/art/2019/11/19/art_19_33516.html) · [cmse.gov.cn](https://www.cmse.gov.cn/xwzx/zhxw/201911/t20191120_22640.html) · [cast.cn](https://www.cast.cn/news/6595)</sub>
 
 ## 2000s
 
@@ -2882,7 +2888,7 @@ As Bob Curbeam hooked up the new lab's cooling lines, frozen ammonia leaked onto
 
 - Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/mission/sts-98/)</sub>
+<sub>Tier 2 Text · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/mission/sts-98/)</sub>
 
 ### 12 February 2001 · United States · NASA / Johns Hopkins Applied Physics Laboratory
 **NEAR Shoemaker lands on the asteroid Eros, though it was never built to land**
@@ -2946,7 +2952,7 @@ The second space tourist, a 28-year-old South African internet entrepreneur, fle
 - Asked from orbit whether the money should have gone to people in need, he said he wanted to show African children that dreams can come true.
 - One of his experiments grew crystals of HIV proteins, in the hope of better drugs.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Opening space to everyone · Sources: [theguardian.com](https://www.theguardian.com/science/2002/apr/25/spaceexploration) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1959369.stm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-space-flight-participants/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [theguardian.com](https://www.theguardian.com/science/2002/apr/25/spaceexploration) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1959369.stm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-space-flight-participants/)</sub>
 
 ### 23 November 2002 · United States · NASA
 **John Herrington, an enrolled member of the Chickasaw Nation, becomes the first Native American in space**
@@ -2955,7 +2961,7 @@ He carried the Chickasaw flag, a traditional flute and an eagle feather given to
 
 - Twenty years later, Nicole Aunapu Mann, of the Wailacki of the Round Valley Indian Tribes, commanded SpaceX's Crew-5 and became NASA's first Indigenous woman in space.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-113/) · [nasa.gov](https://www.nasa.gov/image-article/john-herrington-first-native-american-space/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-113/) · [nasa.gov](https://www.nasa.gov/image-article/john-herrington-first-native-american-space/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/)</sub>
 
 ### 1 February 2003 · United States · NASA + Israel
 **Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven**
@@ -3066,12 +3072,14 @@ A small company in the Mojave Desert flew a pilot past the edge of space on 21 J
 
 *What they wanted:* Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12; he believed affordable space travel would come from a small company with a business reason to make it, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Their target was the Ansari X Prize, which required reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, and with it the chance to show that a small private team could fly people to space cheaply and safely.
 
+*Why it mattered:* Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
+
 - At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
 - Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'
 - Burt Rutan said the team had worked in secret for two years; the government didn't know it was running a human spaceflight program.
 - Seconds after the rocket lit on the June flight, SpaceShipOne rolled unexpectedly to the right. Mike Melvill nearly shut the engine down, then switched to the backup controls and wrestled it back on course.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [scaled.com](https://scaled.com/2024/06/21/twenty-years-spaceshipone/) · [avpreservation.si.edu](https://avpreservation.si.edu/object/nasm_A20050459000) · [space.com](https://www.space.com/spaceshipone-first-private-spaceflight-20-year-anniversary) · [xprize.org](https://www.xprize.org/competitions/ansari) · [cbsnews.com](https://www.cbsnews.com/news/the-new-space-race/) · [newyorker.com](https://www.newyorker.com/news/postscript/paul-allen-the-quiet-space-baron) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/in-the-museum-sweet-success-11889222/)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [scaled.com](https://scaled.com/2024/06/21/twenty-years-spaceshipone/) · [avpreservation.si.edu](https://avpreservation.si.edu/object/nasm_A20050459000) · [space.com](https://www.space.com/spaceshipone-first-private-spaceflight-20-year-anniversary) · [xprize.org](https://www.xprize.org/competitions/ansari) · [cbsnews.com](https://www.cbsnews.com/news/the-new-space-race/) · [newyorker.com](https://www.newyorker.com/news/postscript/paul-allen-the-quiet-space-baron) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/in-the-museum-sweet-success-11889222/) · [congress.gov](https://www.congress.gov/bill/108th-congress/house-bill/5382) · [congress.gov](https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf) · [uscode.house.gov](https://uscode.house.gov/us/usc/119-124/t51/s50905/)</sub>
 
 ### 23 December 2004 · United States · Congress / FAA
 **A new US law opens the door to paying passengers on private rockets**
@@ -3080,7 +3088,7 @@ The Commercial Space Launch Amendments Act let companies fly paying passengers a
 
 *What they wanted:* Congress passed the act, signed months after SpaceShipOne's flights, "to promote the development of the emerging commercial human space flight industry." It declared that "the goal of safely opening space to the American people and their private commercial, scientific, and cultural enterprises" should guide federal space policy. Rules for human spaceflight, it said, should grow with the industry, so that they neither stifled new technology nor exposed crews and passengers to avoidable risks.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [congress.gov](https://www.congress.gov/bill/108th-congress/house-bill/5382) · [congress.gov](https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf) · [uscode.house.gov](https://uscode.house.gov/us/usc/119-124/t51/s50905/)</sub>
+<sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [congress.gov](https://www.congress.gov/bill/108th-congress/house-bill/5382) · [congress.gov](https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf) · [uscode.house.gov](https://uscode.house.gov/us/usc/119-124/t51/s50905/)</sub>
 
 ### 14 January 2005 · European Space Agency + United States · NASA / JPL + Italy · Italian Space Agency
 **Europe's Huygens probe lands on Titan, the most distant landing ever made**
@@ -3181,7 +3189,7 @@ Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed
 - SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
 - Rocketplane Kistler couldn't raise its share of private money and was dropped in 2007. Its investors balked because NASA couldn't promise to buy the service afterward.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/2006/aug/HQ_06295_COTS_phase_1.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/2016/08/sp-2014-617.pdf) · [oig.nasa.gov](https://oig.nasa.gov/wp-content/uploads/2024/02/ig-13-016.pdf)</sub>
+<sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/2006/aug/HQ_06295_COTS_phase_1.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/2016/08/sp-2014-617.pdf) · [oig.nasa.gov](https://oig.nasa.gov/wp-content/uploads/2024/02/ig-13-016.pdf)</sub>
 
 ### 18 September 2006 · United States + Russia
 **Anousheh Ansari becomes the first woman to pay her own way to space, and the first Iranian-born person in orbit**
@@ -3192,7 +3200,7 @@ A telecom entrepreneur who had emigrated from Iran at 16, and whose family had s
 - She wrote that space smelled like a burnt almond cookie.
 - Saying goodbye to Star City, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/5355022.stm) · [theguardian.com](https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms) · [archive.org](https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/) · [xprize.org](https://www.xprize.org/competitions/ansari)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/5355022.stm) · [theguardian.com](https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms) · [archive.org](https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/) · [xprize.org](https://www.xprize.org/competitions/ansari)</sub>
 
 ### 11 January 2007 · China
 **China destroys one of its own satellites with a missile, creating the worst debris cloud in history**
@@ -3223,7 +3231,7 @@ The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her class
 - She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
 - She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
 
-<sub>Tier 2 Text · Threads: Who gets to go, The fallen · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/morganbr-9-22-11.pdf) · [latimes.com](https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, The fallen · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/morganbr-9-22-11.pdf) · [latimes.com](https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html)</sub>
 
 ### 10 October 2007 · Malaysia · ANGKASA (National Space Agency) + Russia
 **Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit**
@@ -3233,7 +3241,7 @@ How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to su
 - The answer for prayer: face Mecca if you can, Earth if you can't, and any direction if even that's impossible.
 - Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [islam.gov.my](https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf) · [reuters.com](https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/) · [nytimes.com](https://www.nytimes.com/2007/12/09/magazine/09interstellar.html) · [theguardian.com](https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [islam.gov.my](https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf) · [reuters.com](https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/) · [nytimes.com](https://www.nytimes.com/2007/12/09/magazine/09interstellar.html) · [theguardian.com](https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration)</sub>
 
 ### 24 October 2007 · China · CNSA
 **China sends its first probe to the Moon, Chang'e 1**
@@ -3244,7 +3252,7 @@ China's first lunar orbiter mapped the whole Moon, the first step of a three-ste
 
 - Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song 'Ode to the Motherland' from lunar orbit.
 
-<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html) · [archive.org](https://web.archive.org/web/20121123044233/http:/www.cnsa.gov.cn/n615708/n620172/n677078/n751578/132087.html) · [news.cntv.cn](http://news.cntv.cn/special/change2/change1/index.shtml) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758824/n6759009/n6759040/n6759287/c6795802/content.html) · [archive.org](https://web.archive.org/web/20111019040220/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=2007-051A)</sub>
+<sub>Tier 2 Text · Threads: New worlds, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html) · [archive.org](https://web.archive.org/web/20121123044233/http:/www.cnsa.gov.cn/n615708/n620172/n677078/n751578/132087.html) · [news.cntv.cn](http://news.cntv.cn/special/change2/change1/index.shtml) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758824/n6759009/n6759040/n6759287/c6795802/content.html) · [archive.org](https://web.archive.org/web/20111019040220/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=2007-051A)</sub>
 
 ### 7 November 2007 · Japan · JAXA / NHK
 **Japan's Kaguya films Earth rising over the Moon in high definition**
@@ -3255,18 +3263,22 @@ Thirty-nine years after Apollo 8's Earthrise, a Japanese lunar orbiter carrying 
 
 - In one clip Australia appears upside down, because the camera was looking from over the Moon's south pole.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2007/11/20071113_kaguya_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2007/1113.shtml) · [kaguya.jaxa.jp](https://www.kaguya.jaxa.jp/en/about/about_sat_e.htm) · [jaxa.jp](https://www.jaxa.jp/projects/sas/selene/index_j.html) · [jaxa.jp](https://www.jaxa.jp/press/nasda/2001/selene_011107_j.html)</sub>
+<sub>Tier 2 Text · Threads: Looking back at Earth · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2007/11/20071113_kaguya_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2007/1113.shtml) · [kaguya.jaxa.jp](https://www.kaguya.jaxa.jp/en/about/about_sat_e.htm) · [jaxa.jp](https://www.jaxa.jp/projects/sas/selene/index_j.html) · [jaxa.jp](https://www.jaxa.jp/press/nasda/2001/selene_011107_j.html)</sub>
 
 ### 11 February 2008 · European Space Agency + United States · NASA
-**Europe's Columbus laboratory joins the space station**
+**Europe's Columbus and Japan's Kibo laboratories join the space station, five weeks apart**
 
-Columbus gave Europe its own permanent research laboratory in orbit. A French astronaut, Léopold Eyharts, stayed aboard to bring it to life.
+Within five weeks, Europe's Columbus laboratory and the first piece of Japan's Kibo were attached, and the station held pieces from the United States, Russia, Canada, Europe and Japan. Kibo means "hope," a name chosen from 20,227 suggestions sent in by the public.
 
 *What they wanted:* Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; Europe's earlier experiments on the shuttle's Spacelab had been short-term. Inside, it held racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.
 
-- Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside.
+*Why it mattered:* Columbus gave Europe its own permanent research laboratory in orbit, and a French astronaut, Léopold Eyharts, stayed aboard to bring it to life. Kibo was Japan's first facility built for people in space, a laboratory where experiments could run far longer than the week or two of a shuttle flight.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/215905main-sts123-press-kit-b.pdf) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/columbus-to-launch-today) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/schlegel-to-help-coordinate-first-spacewalk) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/203212main-sts122-presskit2.pdf) · [historicalarchives.esa.int](https://historicalarchives.esa.int/spacelabs-40th-anniversary-and-its-legacy-station-newsletter)</sub>
+- Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside.
+- Takao Doi installed Kibo's first piece himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled.
+- One of the 132 people who had suggested the name Kibo, Naoki Suzuki, said he chose it in the hope that this beautiful word would become a common word of space in the 21st century.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/215905main-sts123-press-kit-b.pdf) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/columbus-to-launch-today) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/schlegel-to-help-coordinate-first-spacewalk) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/203212main-sts122-presskit2.pdf) · [historicalarchives.esa.int](https://historicalarchives.esa.int/spacelabs-40th-anniversary-and-its-legacy-station-newsletter) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html) · [nasa.gov](https://www.nasa.gov/mission/sts-123/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/about/) · [global.jaxa.jp](https://global.jaxa.jp/article/special/kibo/tanaka01_e.html) · [iss.jaxa.jp](https://iss.jaxa.jp/topics/1999/issevent_0424.html)</sub>
 
 ### 14 March 2008 · Japan · JAXA + United States · NASA
 **The first piece of Japan's Kibo laboratory is attached to the space station**
@@ -3278,7 +3290,7 @@ Kibo means "hope" in Japanese, a name chosen from 20,227 suggestions sent in by 
 - Takao Doi installed it himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled.
 - One of the 132 people who had suggested the name, Naoki Suzuki, said he chose it in the hope that this beautiful word would become a common word of space in the 21st century.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html) · [nasa.gov](https://www.nasa.gov/mission/sts-123/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/about/) · [global.jaxa.jp](https://global.jaxa.jp/article/special/kibo/tanaka01_e.html) · [iss.jaxa.jp](https://iss.jaxa.jp/topics/1999/issevent_0424.html)</sub>
+<sub>Tier 2 Text · Threads: Rivals to partners · Sources: [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html) · [nasa.gov](https://www.nasa.gov/mission/sts-123/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/about/) · [global.jaxa.jp](https://global.jaxa.jp/article/special/kibo/tanaka01_e.html) · [iss.jaxa.jp](https://iss.jaxa.jp/topics/1999/issevent_0424.html)</sub>
 
 ### 19 June 2008 · United States · NASA / University of Arizona
 **Phoenix digs into Mars and watches chunks of ice vanish**
@@ -3322,9 +3334,13 @@ NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon cap
 
 *What they wanted:* NASA was to retire the shuttle in 2010, once the station was built, and the cargo ships of its partners couldn't carry everything the station would need: the Government Accountability Office counted a shortfall of 40 metric tons between 2010 and 2015. NASA had meant to buy deliveries only after the COTS companies had proved their ships, but its planners found that waiting would leave the station without them for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons, and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
 
+*Why it mattered:* The contract grew out of a bet NASA made in 2006, when it began paying companies fixed sums for reaching milestones as they built their own cargo ships, acting more like an investor than a customer. The same model later carried astronauts.
+
 > “I couldn't even hold the phone, I just blurted out, 'I love you guys!'” — Elon Musk, on NASA's call  
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [space.com](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) · [archive.org](https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/09/sp-2014-617-1.pdf) · [gao.gov](https://www.gao.gov/assets/a291016.html) · [spacenews.com](https://spacenews.com/nasa-awards-space-station-commercial-resupply-services-contracts-to-spacex-and-orbital/)</sub>
+- SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [space.com](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) · [archive.org](https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/09/sp-2014-617-1.pdf) · [gao.gov](https://www.gao.gov/assets/a291016.html) · [spacenews.com](https://spacenews.com/nasa-awards-space-station-commercial-resupply-services-contracts-to-spacex-and-orbital/) · [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/2006/aug/HQ_06295_COTS_phase_1.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/2016/08/sp-2014-617.pdf)</sub>
 
 ### 3 February 2009 · Iran · Iranian Space Agency
 **Iran puts its first homemade satellite, Omid ("Hope"), in orbit**
@@ -3475,12 +3491,15 @@ Thirty-five years after launch, about 18 billion kilometers out, the spacecraft 
 
 *What they wanted:* Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, leaving no other world within reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles in the space between the stars.
 
+*Why it mattered:* Voyager 2 crossed in 2018, in a different place, still carrying the working plasma instrument Voyager 1 had lost in 1980. That gave humanity its first direct measurements of the matter between the stars.
+
 > “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist  
 
 - Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer.
 - Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
+- "Working on Voyager makes me feel like an explorer," said John Richardson, whose MIT group built the plasma instrument in the 1970s.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/10/Voyager_Exhibit-1.pdf)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/10/Voyager_Exhibit-1.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/) · [news.mit.edu](https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210)</sub>
 
 ### 12 December 2012 · North Korea
 **North Korea puts its first satellite in orbit, on a rocket the world calls a missile test**
@@ -3656,7 +3675,7 @@ During fueling for a routine engine test, the rocket blew apart and took Israel'
 - Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed.
 - The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2016/09/falcon-9-explodes-amos-6-static-fire/) · [spacenews.com](https://spacenews.com/facebook-and-eutelsat-lease-ka-band-capacity-to-help-connect-africa/) · [spaceflightnow.com](https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/)</sub>
+<sub>Tier 2 Text · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2016/09/falcon-9-explodes-amos-6-static-fire/) · [spacenews.com](https://spacenews.com/facebook-and-eutelsat-lease-ka-band-capacity-to-help-connect-africa/) · [spaceflightnow.com](https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/)</sub>
 
 ### 27 September 2016 · United States · SpaceX
 **Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship**
@@ -3778,7 +3797,7 @@ Forty-one years after launch, it still carried something Voyager 1 lost in 1980,
 
 - "Working on Voyager makes me feel like an explorer," said John Richardson, whose MIT group built the plasma instrument in the 1970s.
 
-<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/) · [news.mit.edu](https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/)</sub>
+<sub>Tier 2 Text · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/) · [news.mit.edu](https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/)</sub>
 
 ### 3 January 2019 · China · CNSA
 **China's Chang'e 4 makes the first landing on the far side of the Moon**
@@ -3822,7 +3841,7 @@ Fifty-four years after the first spacewalk, two women went outside together to r
 - The first attempt, planned for March with Anne McClain, was called off because only one spacesuit torso in the right size was ready.
 - Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
 
-<sub>Tier 2 Text · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade)</sub>
 
 ## 2020s
 
@@ -4116,7 +4135,7 @@ In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an
 
 - He said the fan mail had never stopped since 1964, and flying was a way to answer it.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Hard truths · Sources: [cbsnews.com](https://www.cbsnews.com/news/first-black-astronaut-candidate-now-90-finally-reaches-space/) · [apnews.com](https://apnews.com/article/ed-dwight-blue-origin-jeff-bezos-9fb11af587996ba6833f2b19e9aee68f) · [upi.com](https://www.upi.com/Science_News/2024/05/19/blue-origin-launch-ed-dwight/3091716136477/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Hard truths · Sources: [cbsnews.com](https://www.cbsnews.com/news/first-black-astronaut-candidate-now-90-finally-reaches-space/) · [apnews.com](https://apnews.com/article/ed-dwight-blue-origin-jeff-bezos-9fb11af587996ba6833f2b19e9aee68f) · [upi.com](https://www.upi.com/Science_News/2024/05/19/blue-origin-launch-ed-dwight/3091716136477/)</sub>
 
 ### 5 June 2024 · United States · NASA / Boeing
 **Boeing's Starliner carries its first crew to the station, and comes home without them**

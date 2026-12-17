@@ -281,7 +281,7 @@
   people: [Marsha Ivins, Robert Curbeam, Thomas Jones, Kenneth Cockrell, Mark Polansky]
   categories: [infrastructure, science]
   threads: [rivals-to-partners]
-  tier: 4
+  tier: 2
   teaser: >-
     As Bob Curbeam hooked up the new lab's cooling lines, frozen ammonia leaked onto his
     spacesuit. He stood in the sunlight for half an hour to bake the crystals off, and
@@ -299,6 +299,9 @@
     41%, the start of the ISS as a working research facility.
   moments:
     - "Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station."
+  notes: >-
+    Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): one more station
+    module; Zarya, Unity, Columbus and Kibo show the assembly.
   sources:
     - title: NASA History, Space Station 20th, STS-98 Delivers Destiny
       url: https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/
@@ -704,7 +707,7 @@
   people: [Mark Shuttleworth, Yuri Gidzenko, Roberto Vittori]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   teaser: >-
     The second space tourist, a 28-year-old South African internet entrepreneur, flew
     experiments designed by South African universities. Nelson Mandela called him the
@@ -732,7 +735,7 @@
   people: [John Herrington, Nicole Aunapu Mann]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 2
+  tier: 4
   teaser: >-
     He carried the Chickasaw flag, a traditional flute and an eagle feather given to him by tribal
     elders, and made three spacewalks to help build the station. He wanted something with him that
@@ -1468,6 +1471,11 @@
     X Prize, which required reaching 100 kilometers twice within two weeks in a reusable
     craft carrying the weight of three people, and with it the chance to show that a
     small private team could fly people to space cheaply and safely.
+  meaning: >-
+    Congress took notice. That December a new law let companies fly paying passengers as
+    long as they warned them in writing that the government had not certified the
+    vehicle as safe, and it held off most passenger-safety rules for a "learning period"
+    that has been extended ever since.
   moments:
     - "At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit."
     - "Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'"
@@ -1488,12 +1496,20 @@
       url: https://www.newyorker.com/news/postscript/paul-allen-the-quiet-space-baron
     - title: Air & Space/Smithsonian, Sweet Success (2006)
       url: https://www.smithsonianmag.com/air-space-magazine/in-the-museum-sweet-success-11889222/
+    - title: Congress.gov, H.R.5382, Commercial Space Launch Amendments Act of 2004
+      url: https://www.congress.gov/bill/108th-congress/house-bill/5382
+    - title: Public Law 108-492 (full text)
+      url: https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf
+    - title: 51 U.S.C. 50905, current text
+      url: https://uscode.house.gov/us/usc/119-124/t51/s50905/
   verified: true
   date_note: "First private spaceflight 21 June 2004 (Melvill); prize flights 29 Sept (Melvill) and 4 Oct 2004 (Binnie)."
   notes: >-
-    Corrects the 2018 wording ("first manned reusable orbital vehicle"): SpaceShipOne was
-    suborbital. Its technology was licensed to Virgin Galactic. Closes the loop on the 1996
-    X Prize entry. The sign was made by libertarian spectators, per Rutan.
+    Corrects the 2018 wording ("first manned reusable orbital vehicle"): SpaceShipOne
+    was suborbital. Its technology was licensed to Virgin Galactic. Closes the loop on
+    the 1996 X Prize entry. The sign was made by libertarian spectators, per Rutan. Took
+    in `2004-12-23-commercial-space-launch-amendments` (now tier 2) in the tier audit,
+    2026-12-17 (Kalin): the law is SpaceShipOne's `meaning`.
   media:
     - ref: wanted:starter
       type: image
@@ -1511,7 +1527,7 @@
       org: Congress / FAA
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 2
   teaser: >-
     The Commercial Space Launch Amendments Act let companies fly paying passengers as long
     as they warned them in writing that the government had not certified the vehicle as safe.
@@ -1532,10 +1548,12 @@
       url: https://uscode.house.gov/us/usc/119-124/t51/s50905/
   verified: true
   notes: >-
-    Corrects the 2018 date (30 Dec): signed 23 Dec 2004. The learning period was meant to
-    last eight years and has been extended repeatedly; the current code lets the FAA
+    Corrects the 2018 date (30 Dec): signed 23 Dec 2004. The learning period was meant
+    to last eight years and has been extended repeatedly; the current code lets the FAA
     propose broader rules starting 1 Jan 2028. No human moment; candidate for a cut or a
-    merge into SpaceShipOne.
+    merge into SpaceShipOne. Merged into `2004-10-04-spaceshipone` in the tier audit,
+    2026-12-17 (Kalin), and moved off the web to tier 2: the law is SpaceShipOne's
+    `meaning`.
   media:
     - ref: wanted:starter
       type: image
@@ -2148,7 +2166,7 @@
   people: [Michael Griffin, Alan Lindenmoyer, Scott Horowitz]
   categories: [policy, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 2
   teaser: >-
     Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed amounts
     for reaching milestones, acting more like an investor than a customer. The model later
@@ -2174,9 +2192,11 @@
       url: https://oig.nasa.gov/wp-content/uploads/2024/02/ig-13-016.pdf
   verified: true
   notes: >-
-    Corrects the 2018 wording ("Kistler Aerospace"): Rocketplane Kistler. SpaceX $278M, RpK
-    $207M; Orbital Sciences replaced RpK in Feb 2008. "Later carried astronauts" refers to
-    Commercial Crew (2010s).
+    Corrects the 2018 wording ("Kistler Aerospace"): Rocketplane Kistler. SpaceX $278M,
+    RpK $207M; Orbital Sciences replaced RpK in Feb 2008. "Later carried astronauts"
+    refers to Commercial Crew (2010s). Merged into `2008-12-23-crs-contract` in the tier
+    audit, 2026-12-17 (Kalin), and moved off the web to tier 2: the milestone model is
+    the contract's `meaning`, and Shotwell's moment is there too.
   media:
     - ref: wanted:starter
       type: image
@@ -2195,7 +2215,7 @@
   people: [Anousheh Ansari, Mikhail Tyurin, Michael Lopez-Alegria]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 2
+  tier: 4
   teaser: >-
     A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored
     the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons.
@@ -2319,7 +2339,7 @@
   people: [Barbara Morgan, Christa McAuliffe]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, the-fallen]
-  tier: 2
+  tier: 4
   teaser: >-
     The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after
     the disaster, and became NASA's first educator astronaut. In orbit she finally taught the
@@ -2347,7 +2367,7 @@
   people: [Sheikh Muszaphar Shukor]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 2
+  tier: 4
   teaser: >-
     How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises
     a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there
@@ -2376,7 +2396,7 @@
   craft: Long March 3A / Chang'e 1
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 4
+  tier: 2
   teaser: >-
     China's first lunar orbiter mapped the whole Moon, the first step of a three-step plan to
     orbit, then land, then bring samples home.
@@ -2405,8 +2425,10 @@
   verified: true
   notes: >-
     Entered lunar orbit 5–7 Nov 2007; first image 26 Nov 2007; full lunar map Nov 2008;
-    crashed into the Moon on purpose 1 Mar 2009. Named for the moon goddess of Chinese legend
-    (common knowledge; source before using).
+    crashed into the Moon on purpose 1 Mar 2009. Named for the moon goddess of Chinese
+    legend (common knowledge; source before using). Moved off the web to tier 2 in the
+    tier audit, 2026-12-17 (Kalin): China's Moon program has four more web events; this
+    one has no hook.
   media:
     - ref: wanted:starter
       type: image
@@ -2424,7 +2446,7 @@
   craft: Kaguya (SELENE)
   categories: [earth-observation, culture]
   threads: [looking-back-at-earth]
-  tier: 4
+  tier: 2
   teaser: >-
     Thirty-nine years after Apollo 8's Earthrise, a Japanese lunar orbiter carrying an NHK
     television camera recorded the first high-definition video of Earth rising and setting
@@ -2451,7 +2473,10 @@
     - title: NASDA, Carrying a camera on SELENE (2001, in Japanese)
       url: https://www.jaxa.jp/press/nasda/2001/selene_011107_j.html
   verified: true
-  notes: "Kaguya launched 14 Sept 2007. Footage taken 7 Nov, released 13 Nov 2007 (JST)."
+  notes: >-
+    Kaguya launched 14 Sept 2007. Footage taken 7 Nov, released 13 Nov 2007 (JST). Moved
+    off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): An HD remake of Apollo
+    8's Earthrise.
   media:
     - ref: wanted:starter
       type: image
@@ -2463,7 +2488,7 @@
 - id: 2008-02-11-columbus-lab
   date: 2008-02-11
   from_2018: L103
-  title: Europe's Columbus laboratory joins the space station
+  title: "Europe's Columbus and Japan's Kibo laboratories join the space station, five weeks apart"
   actors:
     - country: ESA
     - country: US
@@ -2474,8 +2499,10 @@
   threads: [rivals-to-partners]
   tier: 6
   teaser: >-
-    Columbus gave Europe its own permanent research laboratory in orbit. A French astronaut,
-    Léopold Eyharts, stayed aboard to bring it to life.
+    Within five weeks, Europe's Columbus laboratory and the first piece of Japan's Kibo
+    were attached, and the station held pieces from the United States, Russia, Canada,
+    Europe and Japan. Kibo means "hope," a name chosen from 20,227 suggestions sent in
+    by the public.
   goal: >-
     Columbus was the cornerstone of Europe's share in the space station and its first
     laboratory for long-term research in orbit; Europe's earlier experiments on the
@@ -2485,8 +2512,15 @@
     near Munich. With it, ESA said, Europe would become an essential partner in running
     the station. It had been due to fly in 2004, but the loss of Columbia grounded the
     shuttles.
+  meaning: >-
+    Columbus gave Europe its own permanent research laboratory in orbit, and a French
+    astronaut, Léopold Eyharts, stayed aboard to bring it to life. Kibo was Japan's
+    first facility built for people in space, a laboratory where experiments could run
+    far longer than the week or two of a shuttle flight.
   moments:
     - "Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside."
+    - "Takao Doi installed Kibo's first piece himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled."
+    - "One of the 132 people who had suggested the name Kibo, Naoki Suzuki, said he chose it in the hope that this beautiful word would become a common word of space in the 21st century."
   sources:
     - title: ESA, ISS science and system operations status report 61 (Columbus anniversary)
       url: https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22
@@ -2500,12 +2534,26 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/05/203212main-sts122-presskit2.pdf
     - title: "ESA Archives, Spacelab's 40th anniversary and its legacy in the On Station newsletter (2023)"
       url: https://historicalarchives.esa.int/spacelabs-40th-anniversary-and-its-legacy-station-newsletter
+    - title: JAXA, STS-123 mission (1J/A)
+      url: https://iss.jaxa.jp/en/kibo/mission/1ja/
+    - title: JAXA, Flight Day 4, ELM-PS installed
+      url: https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html
+    - title: NASA, STS-123
+      url: https://www.nasa.gov/mission/sts-123/
+    - title: JAXA, About Kibo
+      url: https://iss.jaxa.jp/en/kibo/about/
+    - title: "JAXA, Kibo, Japan's first human space facility (interview)"
+      url: https://global.jaxa.jp/article/special/kibo/tanaka01_e.html
+    - title: "NASDA, Launch! International Space Station public event, the module's name announced (1999, in Japanese)"
+      url: https://iss.jaxa.jp/topics/1999/issevent_0424.html
   verified: true
   date_note: "Launched 7 Feb 2008 (the 2018 date); attached 11 Feb at 22:44 CET; first entered 12 Feb."
   notes: >-
-    Its human moment and its control center at Oberpfaffenhofen were sourced in the 2000s
-    teaser batch. Candidate for merging with Kibo into
-    one "the station becomes truly international" entry.
+    Its human moment and its control center at Oberpfaffenhofen were sourced in the
+    2000s teaser batch. Took in `2008-03-14-kibo` (now tier 2) in the tier audit,
+    2026-12-17 (Kalin): one entry now covers the station becoming truly international:
+    Kibo's teaser leads it, and its moments and sources moved too. Kibo's own note:
+    "Kibo means hope" is common knowledge; add a JAXA source.
   media:
     - ref: nasa:s122e006274
       type: image
@@ -2567,7 +2615,7 @@
   people: [Takao Doi]
   categories: [infrastructure]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 2
   teaser: >-
     Kibo means "hope" in Japanese, a name chosen from 20,227 suggestions sent in by the
     public. With Kibo's storage module in place, the station held pieces from the United
@@ -2600,8 +2648,11 @@
   verified: true
   date_note: "Launched 11 Mar 2008 (the 2018 date); module installed 14 Mar (JST)."
   notes: >-
-    "Kibo means hope" is common knowledge; add a JAXA source. The main Kibo lab arrived on
-    STS-124 (June 2008) and the exposed facility on STS-127 (July 2009).
+    "Kibo means hope" is common knowledge; add a JAXA source. The main Kibo lab arrived
+    on STS-124 (June 2008) and the exposed facility on STS-127 (July 2009). Merged into
+    `2008-02-11-columbus-lab` in the tier audit, 2026-12-17 (Kalin), and moved off the
+    web to tier 2: one entry now covers the station becoming truly international: Kibo's
+    teaser leads it, and its moments and sources moved too.
   media:
     - ref: nasa:s123e005641
       type: image
@@ -2897,10 +2948,16 @@
     them for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's
     head of space operations. Each contract called for at least 20 metric tons, and
     SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
+  meaning: >-
+    The contract grew out of a bet NASA made in 2006, when it began paying companies
+    fixed sums for reaching milestones as they built their own cargo ships, acting more
+    like an investor than a customer. The same model later carried astronauts.
   quotes:
     - text: "I couldn't even hold the phone, I just blurted out, 'I love you guys!'"
       speaker: Elon Musk, on NASA's call
       source: CBS 60 Minutes (2014), via Space.com
+  moments:
+    - "SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running."
   sources:
     - title: Space.com, Why SpaceX's Elon Musk says 2008 was his 'worst year' ever (2014)
       url: https://www.space.com/25355-elon-musk-60-minutes-interview.html
@@ -2914,10 +2971,17 @@
       url: https://www.gao.gov/assets/a291016.html
     - title: SpaceNews, NASA awards space station commercial resupply services contracts (2008)
       url: https://spacenews.com/nasa-awards-space-station-commercial-resupply-services-contracts-to-spacex-and-orbital/
+    - title: NASA news release, NASA selects crew and cargo transportation to orbit partners (2006)
+      url: https://www3.nasa.gov/home/hqnews/2006/aug/HQ_06295_COTS_phase_1.html
+    - title: NASA SP-2014-617, Commercial Orbital Transportation Services (2014)
+      url: https://nasa.gov/wp-content/uploads/2016/08/sp-2014-617.pdf
   verified: true
   notes: >-
     Orbital: $1.9B for eight flights. Two days later Tesla's investors also came through
-    (60 Minutes). Musk reportedly changed his password to "ilovenasa" (Isaacson), unchecked.
+    (60 Minutes). Musk reportedly changed his password to "ilovenasa" (Isaacson),
+    unchecked. Took in `2006-08-18-cots` (now tier 2) in the tier audit, 2026-12-17
+    (Kalin): the milestone model is the contract's `meaning`, and Shotwell's moment is
+    there too.
   media:
     - ref: wanted:starter
       type: image

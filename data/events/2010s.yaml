@@ -581,6 +581,10 @@
     and search for the heliopause, the boundary where the solar wind gives way to
     interstellar space. Crossing it would let them make the first direct measurements of
     the magnetic fields and particles in the space between the stars.
+  meaning: >-
+    Voyager 2 crossed in 2018, in a different place, still carrying the working plasma
+    instrument Voyager 1 had lost in 1980. That gave humanity its first direct
+    measurements of the matter between the stars.
   quotes:
     - text: "'Are we there yet?' Yes, we are."
       speaker: Ed Stone, Voyager project scientist
@@ -588,6 +592,11 @@
   moments:
     - "Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer."
     - "Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations."
+    - "\"Working on Voyager makes me feel like an explorer,\" said John Richardson, whose MIT group built the plasma instrument in the 1970s."
+  notes: >-
+    Took in `2018-11-05-voyager-2-interstellar` (now tier 2) in the tier audit,
+    2026-12-17 (Kalin): the plasma instrument is in Voyager 1's `meaning`, and
+    Richardson's moment is there too.
   sources:
     - title: NASA JPL, NASA spacecraft embarks on historic journey into interstellar space (2013)
       url: https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/
@@ -601,6 +610,10 @@
       url: https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/
     - title: NASA Science, Voyager exhibit (interstellar mission panel)
       url: https://science.nasa.gov/wp-content/uploads/2023/10/Voyager_Exhibit-1.pdf
+    - title: "NASA, NASA's Voyager 2 Probe Enters Interstellar Space (release, 2018)"
+      url: https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/
+    - title: MIT News, 3 Questions, MIT goes interstellar with Voyager 2 (2018)
+      url: https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210
   verified: true
   date_note: "Crossing dated 25 Aug 2012; announced 12 Sept 2013 after the plasma data came in."
   media:
@@ -1789,7 +1802,7 @@
   craft: Falcon 9 / Amos-6
   categories: [failure]
   threads: [hard-truths]
-  tier: 4
+  tier: 2
   teaser: >-
     During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6
     with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
@@ -1829,7 +1842,10 @@
     - title: Spaceflight Now, SpaceX rocket and Israeli satellite destroyed in launch pad explosion (2016)
       url: https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/
   verified: true
-  notes: "No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source before mentioning."
+  notes: >-
+    No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source
+    before mentioning. Moved off the web to tier 2 in the tier audit, 2026-12-17
+    (Kalin): a pad explosion with no one hurt, in a long run of SpaceX events.
   media:
     - ref: wanted:starter
       type: image
@@ -2533,7 +2549,7 @@
   people: [Ed Stone, John Richardson]
   categories: [science]
   threads: [machines-that-outlived-their-missions]
-  tier: 4
+  tier: 2
   teaser: >-
     Forty-one years after launch, it still carried something Voyager 1 lost in 1980, a working plasma
     instrument. That gave humanity its first direct measurements of the matter between the stars.
@@ -2559,7 +2575,12 @@
     - title: NASA Science, Voyager interstellar mission
       url: https://science.nasa.gov/mission/voyager/interstellar-mission/
   verified: true
-  notes: "Added 2026-12-12. About 18 billion km from Earth at the crossing; signals took about 16.5 hours. NASA notes neither Voyager has left the solar system."
+  notes: >-
+    Added 2026-12-12. About 18 billion km from Earth at the crossing; signals took about
+    16.5 hours. NASA notes neither Voyager has left the solar system. Merged into
+    `2012-08-25-voyager-1-interstellar` in the tier audit, 2026-12-17 (Kalin), and moved
+    off the web to tier 2: the plasma instrument is in Voyager 1's `meaning`, and
+    Richardson's moment is there too.
   media:
     - ref: nasa:PIA22835
       type: image
@@ -2764,7 +2785,7 @@
   people: [Christina Koch, Jessica Meir, Anne McClain]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 2
+  tier: 4
   teaser: >-
     Fifty-four years after the first spacewalk, two women went outside together to replace a
     broken battery charger, the first time men weren't part of the job. Both came from the

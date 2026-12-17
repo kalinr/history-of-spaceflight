@@ -10,7 +10,7 @@
   craft: Pioneer 5
   categories: [science]
   threads: [new-worlds]
-  tier: 4
+  tier: 2
   teaser: >-
     A 95-pound probe went into orbit around the Sun between Earth and Venus, made the first
     map of the faint magnetic field stretching between the planets, and called home from a
@@ -29,7 +29,11 @@
     - title: NASA, U.S. Aeronautics and Space Activities, Report to Congress (1960)
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1960.pdf
   verified: true
-  notes: "2018 called it the 'first solar probe'; Luna 1 reached solar orbit first (Jan 1959). Pioneer 5's first was mapping interplanetary space. Originally meant for Venus."
+  notes: >-
+    2018 called it the 'first solar probe'; Luna 1 reached solar orbit first (Jan 1959).
+    Pioneer 5's first was mapping interplanetary space. Originally meant for Venus.
+    Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): A science first
+    without a hook.
   media:
     - ref: wanted:starter
       type: image
@@ -1502,7 +1506,7 @@
   craft: OSO-1
   categories: [science]
   threads: []
-  tier: 4
+  tier: 2
   teaser: >-
     Above the atmosphere that shields us, a spinning satellite measured the ultraviolet,
     X-rays and gamma rays pouring off our star, the start of watching the Sun's storms
@@ -1518,7 +1522,9 @@
     - title: NSSDCA, OSO 1
       url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-006A
   verified: true
-  notes: "Transmitted until Aug 1963."
+  notes: >-
+    Transmitted until Aug 1963. Moved off the web to tier 2 in the tier audit,
+    2026-12-17 (Kalin): A science first without a hook; SOHO and Parker carry the Sun.
   media:
     - ref: wanted:starter
       type: image
@@ -4288,7 +4294,7 @@
   craft: Lunar Module 1 (uncrewed)
   categories: [first]
   threads: []
-  tier: 4
+  tier: 2
   teaser: >-
     It rode into orbit on the Saturn IB that was to have carried Gus Grissom, Ed White
     and Roger Chaffee, undamaged by the fire that killed them. When the lander's
@@ -4304,6 +4310,9 @@
   meaning: >-
     The spidery craft that would land on the Moon flew for the first time, with no one
     aboard. Despite a glitch, NASA decided the next one would carry people.
+  notes: >-
+    Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): an uncrewed test
+    between Apollo 4 and Apollo 7.
   sources:
     - title: NASA SP-350, Apollo Expeditions to the Moon, ch. 4
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
@@ -4985,7 +4994,7 @@
   craft: N1
   categories: [failure]
   threads: []
-  tier: 4
+  tier: 2
   teaser: >-
     The Soviet answer to the Saturn V had 30 engines in its first stage. A fire broke out,
     and it crashed about a minute after liftoff.
@@ -5007,7 +5016,10 @@
     - title: RussianSpaceWeb, N1 No. 3L launch (via NASA Safety Center)
       url: https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf
   verified: true
-  notes: "The 2018 list calls it 'almost successful', which is generous."
+  notes: >-
+    The 2018 list calls it 'almost successful', which is generous. Merged into
+    `1969-07-03-n1-explodes-on-pad` in the tier audit, 2026-12-17 (Kalin), and moved off
+    the web to tier 2: its story is in the second launch's `meaning`.
   media:
     - ref: wanted:starter
       type: image
@@ -5129,6 +5141,11 @@
     onto the pad. Engineers blamed a stray object sucked into the pump but could never
     prove it. A pump that blew up on its own would have halted the whole program, so
     "foreign object" became the standard explanation.
+  meaning: >-
+    It was the N1's second failure in five months. In February the first one, with 30
+    engines in its first stage, had crashed about a minute after liftoff, when a fire in
+    its tail fooled the safety system into shutting every engine down. All four N1
+    launches failed, and the program was cancelled in 1974.
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
       url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
@@ -5138,11 +5155,14 @@
       url: https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf
     - title: Smithsonian Air & Space, Why the Soviets Lost the Moon Race (Asif Siddiqi, 2019)
       url: https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/
+    - title: RussianSpaceWeb, N1 No. 3L launch (via NASA Safety Center)
+      url: https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf
   verified: true
   notes: >-
-    All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim of
-    "largest non-nuclear explosion ever" is often repeated but unverified here, so it stays
-    out until it's sourced.
+    All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim
+    of "largest non-nuclear explosion ever" is often repeated but unverified here, so it
+    stays out until it's sourced. Took in `1969-02-21-n1-first-launch` (now tier 2) in
+    the tier audit, 2026-12-17 (Kalin): its story is in the second launch's `meaning`.
   media:
     - ref: wanted:starter
       type: image
@@ -5603,7 +5623,7 @@
   people: [Juan, Aldo Zeoli]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 4
+  tier: 2
   teaser: >-
     A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and
     came back safe. Argentina became the fourth country to launch a living creature and
@@ -5623,7 +5643,11 @@
     - title: Museo Argentino del Espacio, Conocé al Mono Juan
       url: https://www.museoespacial.org/chicos-en-orbita/
   verified: true
-  notes: "About 90 km is just below the 100 km line, so 'the edge of space' is the honest phrasing. Launched from Chamical, La Rioja. Juan lived about two more years at the Córdoba zoo."
+  notes: >-
+    About 90 km is just below the 100 km line, so 'the edge of space' is the honest
+    phrasing. Launched from Chamical, La Rioja. Juan lived about two more years at the
+    Córdoba zoo. Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): a
+    national first without much story.
   media:
     - ref: wanted:starter
       type: image

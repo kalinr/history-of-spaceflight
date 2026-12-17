@@ -1328,7 +1328,7 @@
   craft: Pioneer 10
   categories: [first]
   threads: [new-worlds]
-  tier: 4
+  tier: 2
   teaser: >-
     Nobody knew whether the belt was a minefield that would shred any spacecraft. Seven
     months later Pioneer 10 came out the other side untouched, opening the way to the outer
@@ -1341,6 +1341,10 @@
     through. To find out, Pioneer 10 carried four small telescopes that watched for
     sunlight glinting off passing particles, and panels of gas-filled cells on the back
     of its dish antenna that leaked whenever something punched through.
+  notes: >-
+    Merged into `1973-12-04-pioneer-10-jupiter` in the tier audit, 2026-12-17 (Kalin),
+    and moved off the web to tier 2: the belt crossing opens the Jupiter flyby's
+    `meaning`.
   sources:
     - title: NASA, 45 Years Ago, Pioneer 10 First to Explore Jupiter
       url: https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/
@@ -1663,7 +1667,7 @@
   craft: Skylab (on a modified Saturn V)
   categories: [human-spaceflight]
   threads: []
-  tier: 4
+  tier: 2
   teaser: >-
     During launch its sun shield tore away, one solar wing was ripped off and the other
     jammed. With the inside heating toward unlivable, the crew's flight was postponed while
@@ -1680,6 +1684,10 @@
     fit tight to the hull, but in practice it was loose and hard to fit, and gaps let
     air in. No single engineer was responsible for it, and the people working on
     aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
+  notes: >-
+    Merged into `1973-05-25-skylab-2-rescue` in the tier audit, 2026-12-17 (Kalin), and
+    moved off the web to tier 2: its `cause` and what Skylab was for are on the rescue,
+    now retitled.
   sources:
     - title: NASA, 50 Years Ago, Skylab 2, The "We Fix Anything" Crew
       url: https://www.nasa.gov/history/50-years-ago-skylab-2-the-we-fix-anything-crew/
@@ -1733,7 +1741,7 @@
 - id: 1973-05-25-skylab-2-rescue
   date: 1973-05-25
   from_2018: L63
-  title: 'Skylab 2: "We can fix anything"'
+  title: "Skylab, America's first space station, is crippled at launch, and the \"We Fix Anything\" crew saves it"
   actors:
     - country: US
       org: NASA
@@ -1751,6 +1759,19 @@
     With the inside heating toward unlivable without its sunshield, Pete Conrad, Joe
     Kerwin and Paul Weitz flew up with improvised shades and tools to cover the workshop
     and free the jammed solar wing, so the science could go ahead.
+  cause: >-
+    About a minute after launch, air got under the meteoroid shield and tore it off, and
+    the debris ripped loose one solar wing and jammed the other. The investigation board
+    found the shield had never been designed for the loads of launch: it was meant to
+    fit tight to the hull, but in practice it was loose and hard to fit, and gaps let
+    air in. No single engineer was responsible for it, and the people working on
+    aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
+  meaning: >-
+    Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a
+    laboratory, to find out how people cope with months in space, watch the Sun, survey
+    Earth and try making materials in weightlessness. It reached orbit on 14 May 1973
+    with its sun shield torn away, one solar wing ripped off and the other jammed, and
+    the crew's flight was postponed while engineers scrambled for a fix.
   moments:
     - "While they assembled the sunshade, the crew kept retreating into their command module to escape the heat."
   sources:
@@ -1762,8 +1783,14 @@
       url: https://www.nasa.gov/history/50-years-ago-the-launch-of-skylab-americas-first-space-station/
     - title: "NASA, Skylab, America's First Space Station"
       url: https://www.nasa.gov/history/skylab-americas-first-space-station/
+    - title: NASA Investigation Board, The Initial Flight Anomalies of Skylab 1 (1973)
+      url: https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf
   verified: true
-  notes: "Joseph Kerwin was the first American physician in space (verify). They later freed the jammed solar wing on a spacewalk."
+  notes: >-
+    Joseph Kerwin was the first American physician in space (verify). They later freed
+    the jammed solar wing on a spacewalk. Took in `1973-05-14-skylab-launch` (now tier
+    2) in the tier audit, 2026-12-17 (Kalin): its `cause` and what Skylab was for are on
+    the rescue, now retitled.
   media:
     - ref: nasa:sl2-07-651
       type: image
@@ -1848,6 +1875,11 @@
     moons, and to take the first close-up pictures. Learning what Jupiter's radiation
     could do was as important as anything it saw.
   meaning: >-
+    Getting there meant the first crossing of the asteroid belt, which some astronomers
+    feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10
+    spent seven months in it and came out untouched, opening the way to the outer
+    planets.
+
     The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and
     in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the
     planets.
@@ -1870,8 +1902,14 @@
       url: https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf
     - title: NASA, Pioneer Odyssey (SP-349, 1977)
       url: https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf
+    - title: NASA, 40 Years Ago, Pioneer 11 First to Explore Saturn
+      url: https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/
   verified: true
-  notes: "Corrects 2018 date (6 Nov 1973); closest approach was 4 Dec UTC (3 Dec in U.S. time). 'Continues communicating for 30 years' is right: last signal Jan 2003."
+  notes: >-
+    Corrects 2018 date (6 Nov 1973); closest approach was 4 Dec UTC (3 Dec in U.S.
+    time). 'Continues communicating for 30 years' is right: last signal Jan 2003. Took
+    in `1972-07-15-pioneer-10-asteroid-belt` (now tier 2) in the tier audit, 2026-12-17
+    (Kalin): the belt crossing opens the Jupiter flyby's `meaning`.
   media:
     - ref: nasa:ARC-1973-AC73-4247
       type: image
