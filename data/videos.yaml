@@ -1,0 +1,96 @@
+# YouTube videos for each event page's "Watch" row (Kalin, 2026-12-17).
+# Keyed by event id; fields and rules in docs/SCHEMA.md, "Videos to watch".
+# Checked by scripts/videos.py (and build_text.py); shown by build_web.py.
+#
+# To add one: on YouTube, Share > (tick "Start at" if it should start partway) > Copy,
+# and paste the link as `url`. Add the title, the channel and a one-line caption in our
+# own voice saying why it's worth watching (VISION, "Videos to watch").
+#
+# Sample batch (2026-12-17): three events, picked by Claude with the Exa search
+# connector, to try the layout. Nobody has watched these all the way through yet.
+
+1967-01-27-apollo-1-fire:
+  - url: https://www.youtube.com/watch?v=FvA7N_j_8os
+    title: Apollo's Flammable Oxygen Atmosphere Explained
+    channel: The Vintage Space
+    caption: Why NASA chose a pure-oxygen cabin to save weight, over its contractor's objections.
+    published: 2019-04-13
+    picked_by: claude
+    note: >-
+      Amy Shira Teitel's companion article (Discover, 13 April 2019) covers the same
+      ground with sources. Length not recorded (YouTube isn't reachable from Claude's
+      workspace).
+  - url: https://www.youtube.com/watch?v=55Jas5HrzcQ&t=343s
+    title: "Apollo Program: Tragedy and Triumph (All Parts)"
+    channel: Epic History
+    caption: Four minutes on the test that went wrong, and why the crew couldn't get out.
+    end: "9:31"
+    duration: "54:08"
+    published: 2021-07-20
+    picked_by: claude
+    note: >-
+      Start (5:43) and end (9:31) are the video's own chapter marks ("Apollo 1: the
+      first crew" to "The first flight"). The rest of the video covers Apollo 7 to 17,
+      so later Apollo events can use other chapters of it.
+
+1961-04-12-gagarin-vostok-1:
+  - url: https://www.youtube.com/watch?v=KANuFlelQ5k
+    title: "Yuri Gagarin: The first man in space - BBC News"
+    channel: BBC News
+    caption: She was five, out planting potatoes, when the first man back from space came down in the fields.
+    duration: "3:17"
+    published: 2021-04-12
+    kind: interview
+    picked_by: claude
+    note: >-
+      Filmed for the 60th anniversary at the park built where Gagarin landed. The
+      caption follows the BBC's transcript.
+  - url: https://www.youtube.com/watch?v=Toh3CvGqVBE
+    title: "Yuri Gagarin: First Man In Space | Chasing the Moon | American Experience | PBS"
+    channel: PBS American Experience
+    caption: A clip from Chasing the Moon on the flight and on how America took the news.
+    published: 2019-04-15
+    picked_by: claude
+    note: >-
+      Not watched: found by title only. Check that the clip covers the flight and the
+      American reaction, and fix the caption to match. Length not recorded.
+
+2024-10-13-starship-booster-catch:
+  - url: https://www.youtube.com/watch?v=Ysx4t7ICO58
+    title: How SpaceX Landed A Rocket... Without Landing Legs. Catching a Giant Rocket With Giant Chopsticks
+    channel: Scott Manley
+    caption: The catch frame by frame, including why the booster aims to miss the tower until the last few seconds.
+    duration: "21:02"
+    published: 2024-10-13
+    picked_by: claude
+    note: Posted the same day. The catch itself is in the first half; a start time could skip the intro.
+  - url: https://www.youtube.com/watch?v=hI9HQfCAw64
+    title: Starship | Fifth Flight Test
+    channel: SpaceX
+    caption: SpaceX's own three-minute cut, with the flight controllers' calls as the tower closes on the booster.
+    duration: "3:28"
+    published: 2024-11-06
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=ub6HdADut50
+    title: How SpaceX Caught Super Heavy | Explained
+    channel: RyanHansenSpace
+    caption: "Posted two days before the attempt, when nobody knew if it would work: every system that had to work together."
+    duration: "31:20"
+    published: 2024-10-11
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=TfHL3B_NDFg
+    title: "Replay: Spacex Starship Flight 5! Booster Catch!"
+    channel: What About It!?
+    caption: The live stream from Starbase at the moment of the catch.
+    duration: "5:59:07"
+    published: 2024-10-13
+    kind: footage
+    picked_by: claude
+    selected: false
+    note: >-
+      Needs a start time before it can show: a six-hour stream, and the catch is about
+      7 minutes after liftoff. Find liftoff in the stream, then Share > Start at a few
+      seconds before the catch, and paste that link as `url`. Video id found through a
+      mirror site, so check the link opens the right stream. Ellie in Space's "SpaceX
+      Starship BOOSTER CATCH LIVE" (2:20:52) would work the same way.

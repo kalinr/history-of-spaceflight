@@ -30,6 +30,7 @@ import yaml
 
 from media import validate_media
 from selection import TIERS, included, load_outputs, tier_label, validate_event, validate_outputs
+from videos import check_videos, load_videos
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -274,6 +275,7 @@ def main():
     events = load_events()
 
     problems = validate_outputs(outputs) + validate(events, actors, threads, outputs)
+    problems += check_videos(load_videos(), {ev["id"] for ev in events})   # data/videos.yaml
     if args.output and args.output not in outputs:
         problems.append(f"--output: unknown output {args.output!r} (choose from {', '.join(outputs)})")
     if problems:

@@ -131,6 +131,28 @@ The VISION rule of "as many people as spacecraft" is checked by counting `subjec
 - `scripts/media_add.py spec.yaml` writes an event's candidates from a short spec (ref, subject, caption, note), filling in the rest from the APIs. It replaces the listed events' whole `media` lists.
 - `scripts/media_review.py export` builds the review page's data and thumbnails; `apply` writes Kalin's picks (`hero`, `selected`, filled-in wanted items) back into the YAML.
 
+## Videos to watch *(Phase 3, 2026-12-17)*
+
+YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, keyed by event id, not in the event's `media`. They're links to someone else's video, not media we keep or license, so they need none of the media fields; and in their own file, a chat picking videos never touches the lines a chat picking images is editing.
+
+```yaml
+1967-01-27-apollo-1-fire:
+  - url: https://www.youtube.com/watch?v=55Jas5HrzcQ&t=343s   # any YouTube link (watch, youtu.be, shorts, live, embed)
+    title: "Apollo Program: Tragedy and Triumph (All Parts)"   # the video's own title
+    channel: Epic History
+    caption: Four minutes on the test that went wrong, and why the crew couldn't get out.   # ours (VISION)
+    start: "5:43"        # optional; otherwise read from the link's t= (YouTube's Share > Start at)
+    end: "9:31"          # optional: the player stops here
+    duration: "54:08"    # optional: the whole video's length (shown on the card when there's no start)
+    published: 2021-07-20
+    kind: explainer      # explainer (default) | footage | interview (shown on the card unless explainer)
+    picked_by: claude    # optional, as for images
+    note: Start and end are the video's own chapter marks.   # for Kalin; not shown
+    selected: false      # optional: keep a candidate without showing it
+```
+
+`url`, `title` and `channel` are required; every entry should have a `caption`. Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
+
 ## Actor codes
 
 - Countries: `USSR` (until Dec 1991), `RU`, `US`, `FR`, `UK`, `DE` (Nazi Germany for 1944 V-2 entries, labeled as such), `CN`, `JP`, `IN`, `IL`, `AE`, `AR`, `CA`, and so on.

@@ -124,6 +124,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [ ] **Moments pass, with the voices hunt** *(Kalin, 2026-12-17: he'll start it in a separate chat)*. 59 events at tier 4 and up have no moment (after the tier audit) (listed in `docs/notes/open-questions.md`, "Gaps"); VISION aims for one on every PDF event. Do those first, a decade at a time, looking for bystander voices too (see "Next, if wanted" above). Prompt: *"Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and do the moments pass with the voices hunt (PLAN, Phase 3), one decade at a time, starting with the events that have no moment."*
   - [ ] `summary` paragraphs for the web and PDF
   - [x] **Report-a-problem link** on every page *(Kalin, 2026-12-17; see "Setting the site apart" in Phase 3)*. In `outputs/web/` from the next build.
+  - [ ] **Watch row: YouTube videos** *(Kalin, 2026-12-17)*: built and tried on three events (Apollo 1, Gagarin, the booster catch; 7 videos). Next: Kalin chooses pop-out or inline, then picks for more events. See Phase 3, "Watch row".
   - [ ] **Cause and effect**: `led_to` links between events *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
   - [ ] **Free poster, data download and a "Use this" page** *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
 - [ ] **Phase 4: Printable PDF.** One event per page
@@ -253,6 +254,27 @@ Kalin found SpaceSnaps (spacesnaps.com), the closest thing to this project onlin
   - **The data as a download**: `events.json` and `events.csv`, written from the YAML on every build and linked from the footer and the "Use this" page, so anyone can make their own timeline, app, lesson or poster.
   - A **"Use this" page**: what's free to reuse and how (the text is CC0; each image keeps its own license, credited beside it), with starting points for teachers (the one-page-per-event PDF as handouts or flashcards), builders (the data, forking the repo) and translators.
 - **Video link** *(parked; Kalin, 2026-12-17: web first)*: each event page could link to its moment in the *Icarus* video, and the video's description back to the pages.
+
+### Watch row: YouTube videos *(Kalin, 2026-12-17)*
+
+Kalin asked for YouTube videos on any event that has a decent one (The Vintage Space for the older events, What About It!?, Scott Manley and Ellie in Space for the newer ones, including a timestamp inside a longer video), without them taking much room. Rules for picking them are in VISION, "Videos to watch"; the file is described in SCHEMA, "Videos to watch".
+
+**What's built** *(2026-12-17)*: a dark **Watch** row under Pictures, one row high however many videos (more than three scroll sideways), with cards about the size of the gallery's pictures: thumbnail, a "from 5:43" or length badge, our caption, then channel, year and kind. The facts box says "Watch: 3 videos below" with a jump link. Each card is a plain link to YouTube, so it works with no JavaScript, and nothing from YouTube but the thumbnails loads until someone clicks (fast pages, no YouTube cookies). With JavaScript, a click plays it on the page in YouTube's no-cookie player, from the chosen start and stopping at the chosen end, in one of two ways:
+- **popout** (the default in `web/site.yaml`, `video_player`): a player over the page, with previous/next (arrow keys too), "Open on YouTube" and Close (Esc or a click outside also close it);
+- **inline**: a player opens above the row, and the cards stay below it to pick another.
+
+Any page tries the other with `?player=inline` or `?player=popout` on its address. Code: `scripts/videos.py` (reading and checking the file), the Watch section in `web/templates/event.html`, the `.watch-*` styles in `web/static/style.css`, part 4 of `web/static/site.js`.
+
+**Seeing it work:** YouTube's player won't play in a page opened straight from disk (it needs to know which site it's on), so there the cards just open YouTube. To try the players, serve the folder: `python3 -m http.server -d outputs/web 8000`, then open http://localhost:8000/1967-01-27-apollo-1-fire/ (or upload the three pages). YouTube is blocked from Claude's workspace, so Claude tested the layout and both players with the thumbnails and the player missing.
+
+**The sample** (`data/videos.yaml`): Apollo 1 (The Vintage Space on the pure-oxygen cabin; Epic History's chapter on the fire, 5:43 to 9:31 of a 54-minute video), Gagarin (BBC News: the woman who saw him land as a five-year-old; a PBS *Chasing the Moon* clip, not yet checked) and the booster catch (Scott Manley, SpaceX's own cut, RyanHansenSpace's explainer from two days before). What About It!?'s six-hour live stream is in the file as `selected: false` until it has a start time at the catch. Found with the Exa connector, which returns a video's title, length, chapters and often its transcript.
+
+**Next:**
+- [ ] Kalin tries both players and picks one (open questions, "Needs Kalin").
+- [ ] Kalin watches the sample, fixes captions and times, and drops what doesn't earn its place.
+- [ ] Picks for more events, a decade at a time, with Exa: chapters give start times; without chapters, Claude gives a best guess from the transcript and marks it to check. For live streams, Kalin copies a link with "Start at" from YouTube's Share button and pastes it as `url`. Prompt: *"Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and pick YouTube videos for the <decade> events (PLAN, Phase 3, "Watch row")."*
+- [ ] Dead videos: videos get deleted, go private or stop allowing embedding. Allowing www.youtube.com in Settings → Capabilities would let Claude check every link (YouTube's oEmbed answers with an error for those); otherwise a small script Kalin runs now and then.
+- [ ] Later, for the PDF and the book: one QR code per page to the event's web page, where the videos are, rather than one per video.
 
 ## Phase 4: Printable PDF
 

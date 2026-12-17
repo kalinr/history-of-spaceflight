@@ -362,3 +362,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Starter images for the prologue, the 1940s and the skipped Commons events
 
 > can you go through the events that don't have any images and start filling in starter images? maybe start with the prologue and 1940s, maybe try the commons pages again on some of the russian ones we skipped. Feel free to break the work into chunks.
+
+## 2026-12-17: YouTube videos on event pages
+
+> I'm thinking we should add a youtube videos section to any event where we can find a decent youtube video. Like I know vintagespace did specific episodes on some of the older events and there might be a specific timestamp in another youtube video that discusses it. I'd love to be able to get some whatAboutIt or scott manley or ellie in space videos in there for some of the newer events.
+> The only issue is I don't want it taking up a ton of space, even if they're at the bottom. But i also want it to be clear that they are right there ready to watch. Maybe we can just make them the same size as the images at the bottom, but kind of separated, or a pop-out section of some kind. what are your deisign ideas?
+
+> Okay, the other chat is done. can you go ahead and build out the youtube sample? I'm not sure if I'll like the B setup but I'd like to see it working and decide.
+

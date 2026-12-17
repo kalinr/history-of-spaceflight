@@ -32,3 +32,9 @@ show_unknown_licenses: true
 # true keeps search engines out (a robots noindex tag on every page). On for the test
 # run, so a half-built version doesn't get indexed; set to false at launch.
 noindex: true
+
+# How a video in an event page's Watch row plays when it's clicked (Kalin, 2026-12-17):
+# popout (a player over the page) or inline (a player that opens above the row). Any page
+# can try the other with ?player=inline or ?player=popout on its address. Without
+# JavaScript, or opened straight from disk, the cards just open YouTube.
+video_player: popout

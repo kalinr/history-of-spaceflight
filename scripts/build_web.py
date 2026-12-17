@@ -51,6 +51,7 @@ from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commo
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
 from selection import included, load_outputs
+from videos import check_videos, load_videos, video_views
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -122,6 +123,9 @@ class Site:
         outputs = load_outputs()
         events = load_events()
         problems = validate(events, self.actors, self.threads, outputs)
+        # YouTube videos for each page's Watch row (data/videos.yaml, Kalin 2026-12-17).
+        self.videos = load_videos()
+        problems += check_videos(self.videos, {ev["id"] for ev in events})
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
 
@@ -339,6 +343,8 @@ class Site:
             "gallery": [m for m in media if m["kind"] == "image" and m is not hero],
             "films": [m for m in media if m["kind"] in ("video", "embed", "link")],
             "docs": [m for m in media if m["kind"] == "document"],
+            # Explainers and footage on YouTube: the Watch row, under Pictures.
+            "videos": video_views(self.videos.get(ev["id"])),
             "prologue": ev.get("prologue", False),
         }
 

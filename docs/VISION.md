@@ -97,6 +97,17 @@ The `quotes` list holds what people said: the crew, mission controllers, enginee
 - **A quote goes in one place.** If a line is already part of a moment, don't repeat it in `quotes`.
 - No quote is better than a weak one. Not every event needs one.
 
+## Videos to watch
+
+*(Kalin, 2026-12-17: "add a youtube videos section to any event where we can find a decent youtube video")*
+
+Each event page can end with a short **Watch** row of YouTube videos: people explaining the event (The Vintage Space, Scott Manley, What About It!?, Ellie in Space, Everyday Astronaut, Curious Droid...), footage, and interviews with people who were there.
+- **Few and good.** One to three per event; none is better than a weak one. Prefer creators who know the subject and cite their sources (Amy Shira Teitel publishes hers).
+- **Point at the moment.** For a long video, start (and if it helps, end) at the part about this event. A two-hour documentary can serve several events, each with its own start.
+- **The caption is ours**: one line in this project's voice saying why it's worth watching, not the video's title. The title and the channel are on the card too, so the creator gets the credit.
+- **Watch it before it's final.** Claude can find videos and read their descriptions, chapters and transcripts, but can't watch them; a video picked by Claude is `picked_by: claude` until Kalin has seen it.
+- Videos aren't a source. A fact on the page still needs a source in `sources`.
+
 ## Threads
 
 Threads are stories that run across decades and tie entries together. They give the web version a second way to navigate besides chronology, and they give the music video its emotional arcs. A starting set:

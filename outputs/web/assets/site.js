@@ -58,3 +58,134 @@
     else img.addEventListener("error", () => missing(img), { once: true });
   }
 }
+
+{
+  // 4. The Watch row (data/videos.yaml): YouTube videos picked for an event.
+  //    Every card is a plain link to YouTube, so the row works with no script, and nothing
+  //    from YouTube but the thumbnails loads until a reader clicks. With the script, a
+  //    click plays the video on the page, in YouTube's no-cookie player, starting (and
+  //    stopping) at the moment picked for the event. Two ways to show it: "popout", a
+  //    player over the page, or "inline", a player that opens above the row. web/site.yaml
+  //    (video_player) picks one; ?player=inline or ?player=popout tries the other.
+  //    Opened straight from disk (file://), YouTube's player refuses to play (it wants to
+  //    know which site it's on), so there the cards stay plain links. Ctrl/Cmd-click and
+  //    middle-click also keep their usual meaning: open YouTube in a new tab.
+  const band = document.querySelector(".watch-band");
+  const cards = band ? [...band.querySelectorAll(".watch-card[data-yt]")] : [];
+  // A thumbnail that can't load (YouTube blocked here, say) leaves a plain tile with the
+  // play button instead of a broken-image icon.
+  for (const img of document.querySelectorAll(".watch-thumb img")) {
+    const hide = () => img.parentElement.classList.add("no-thumb");
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) hide();
+    else img.addEventListener("error", hide, { once: true });
+  }
+  if (cards.length && location.protocol !== "file:") {
+    const asked = new URLSearchParams(location.search).get("player");
+    const mode = asked === "inline" || asked === "popout" ? asked : (band.dataset.player || "popout");
+
+    const el = (tag, cls, text) => {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text) e.textContent = text;
+      return e;
+    };
+
+    // One player, built once: the screen, then a bar with what's playing, the
+    // previous/next buttons, a link out to YouTube and Close.
+    const player = el("div", "watch-player");
+    const screen = el("div", "watch-screen");
+    const bar = el("div", "watch-bar");
+    const now = el("p", "watch-now");
+    const nowCaption = el("span", "c"), nowMeta = el("span", "m");
+    now.append(nowCaption, nowMeta);
+    const nav = el("div", "watch-nav");
+    const prev = el("button", "", "\u2039"), next = el("button", "", "\u203a"), count = el("span");
+    prev.type = next.type = "button";
+    prev.setAttribute("aria-label", "Previous video");
+    next.setAttribute("aria-label", "Next video");
+    nav.append(prev, count, next);
+    nav.hidden = cards.length < 2;
+    const out = el("a", "", "Open on YouTube");
+    out.target = "_blank";
+    out.rel = "noopener";
+    const close = el("button", "", "Close");
+    close.type = "button";
+    bar.append(now, nav, out, close);
+    player.append(screen, bar);
+
+    let dialog = null;
+    if (mode === "popout") {
+      dialog = el("dialog", "watch-dialog");
+      dialog.setAttribute("aria-label", "Video player");
+      dialog.append(player);
+      document.body.append(dialog);
+    } else {
+      player.hidden = true;
+      player.setAttribute("aria-label", "Video player");
+      player.setAttribute("role", "region");
+      band.querySelector(".watch-row").before(player);
+    }
+
+    let current = -1;
+    const embed = card => {
+      const q = new URLSearchParams({ autoplay: "1", rel: "0", playsinline: "1" });
+      if (card.dataset.start) q.set("start", card.dataset.start);
+      if (card.dataset.end) q.set("end", card.dataset.end);
+      const f = el("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${card.dataset.yt}?${q}`;
+      f.title = card.dataset.title || "Video";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin";   // YouTube needs to see the site
+      return f;
+    };
+
+    const show = i => {
+      current = (i + cards.length) % cards.length;
+      const card = cards[current];
+      screen.replaceChildren(embed(card));
+      nowCaption.textContent = card.querySelector(".watch-caption").textContent;
+      nowMeta.textContent = `${card.dataset.title} \u00b7 ${card.querySelector(".watch-meta").textContent}`;
+      count.textContent = `${current + 1} of ${cards.length}`;
+      out.href = card.href;
+      cards.forEach((c, n) => (n === current ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
+      if (dialog) {
+        if (!dialog.open) dialog.showModal();
+        close.focus();
+      } else {
+        player.hidden = false;
+        player.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    };
+
+    const stop = () => {
+      screen.replaceChildren();            // removing the player stops the sound
+      cards.forEach(c => c.removeAttribute("aria-current"));
+      const card = cards[current];
+      current = -1;
+      if (card) card.focus({ preventScroll: true });
+    };
+
+    cards.forEach((card, i) => card.addEventListener("click", e => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      show(i);
+    }));
+    prev.addEventListener("click", () => show(current - 1));
+    next.addEventListener("click", () => show(current + 1));
+
+    if (dialog) {
+      close.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("close", stop);                 // Close, Esc, or a click outside
+      dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+      dialog.addEventListener("keydown", e => {
+        if (cards.length > 1 && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+          e.preventDefault();
+          show(current + (e.key === "ArrowLeft" ? -1 : 1));
+        }
+      });
+    } else {
+      close.addEventListener("click", () => { player.hidden = true; stop(); });
+    }
+  }
+}

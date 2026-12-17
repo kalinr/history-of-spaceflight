@@ -104,6 +104,10 @@
         <dt>Threads</dt>
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
         {% endif %}
+        {% if ev.videos %}
+        <dt>Watch</dt>
+        <dd><a class="to-watch" href="#watch"><span class="mini-play" aria-hidden="true"></span>{{ ev.videos | length }} video{{ 's' if ev.videos | length > 1 }} below</a></dd>
+        {% endif %}
       </dl>
     </aside>
   </div>
@@ -119,6 +123,30 @@
   </section>
   {% endif %}
 
+  {% if ev.videos %}
+  {#- The Watch row (data/videos.yaml): explainers and footage on YouTube. Each card is a
+      plain link to YouTube, so it works with no script; site.js plays it on the page
+      instead, in a pop-out or above the row (site.yaml video_player). No YouTube code or
+      cookies load until a reader clicks: the thumbnails are plain images. -#}
+  <section class="watch-band" id="watch" aria-labelledby="watch-h" data-player="{{ site.video_player or 'popout' }}">
+    <div class="wrap">
+      <h2 id="watch-h">Watch</h2>
+      <p class="watch-note">Picked for this event. Videos play from YouTube.</p>
+      <ul class="watch-row">
+        {% for v in ev.videos %}
+        <li>
+          <a class="watch-card" href="{{ v.watch }}" target="_blank" rel="noopener" title="{{ v.title }} ({{ v.channel }})"
+             data-yt="{{ v.id }}" data-title="{{ v.title }}"{% if v.start %} data-start="{{ v.start }}"{% endif %}{% if v.end %} data-end="{{ v.end }}"{% endif %}>
+            <span class="watch-thumb"><img src="{{ v.thumb }}" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="watch-play" aria-hidden="true"></span>{% if v.badge %}<span class="watch-badge">{{ v.badge }}</span>{% endif %}</span>
+            <span class="watch-caption">{{ v.caption or v.title }}</span>
+            <span class="watch-meta">{{ v.meta }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
   {% if ev.films %}
   <section class="wrap films" aria-labelledby="film-h">
     <h2 id="film-h">Film</h2>

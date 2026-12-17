@@ -240,6 +240,61 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .film-link { display: inline-block; font: 500 17px/1 var(--sans); padding: 14px 18px; border: 2px solid var(--link); border-radius: 3px; text-decoration: none; }
 .film-link:hover { border-color: var(--flame); }
 
+/* the Watch row: YouTube explainers and footage (data/videos.yaml). One row on the night
+   side, however many videos; more than three scroll sideways. Cards are links to YouTube;
+   site.js plays them on the page in a pop-out (dialog) or above the row. */
+.watch-band { background: var(--night); color: #fff; padding-block: 34px 30px; margin-top: 40px; }
+.watch-band h2 { font-size: 22px; color: #fff; }
+.watch-note { font: 14px/1.4 var(--sans); color: #a9b2c6; margin: 6px 0 18px; }
+.watch-row { list-style: none; margin: 0 -6px; padding: 6px 6px 10px; scroll-padding-inline: 6px; display: grid; grid-auto-flow: column;
+  grid-auto-columns: minmax(250px, calc((100% - 56px) / 3)); gap: 28px; overflow-x: auto;
+  scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #3a4560 transparent; }
+.watch-row > li { scroll-snap-align: start; }
+@media (max-width: 700px) { .watch-row { grid-auto-columns: 80%; gap: 16px; } }
+.watch-card { display: block; color: #fff; text-decoration: none; }
+.watch-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #1c2438; border-radius: 3px; overflow: hidden; }
+.watch-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.watch-thumb.no-thumb img { display: none; }   /* thumbnail didn't load: keep the plain tile */
+.watch-play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+  border-radius: 50%; background: rgba(11, 17, 32, .72); border: 2px solid #fff; transition: background .15s, border-color .15s, transform .15s; }
+.watch-play::before { content: ""; position: absolute; left: 21px; top: 16px;
+  border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff; }
+.watch-card:hover .watch-play, .watch-card:focus-visible .watch-play { background: var(--flame); border-color: var(--flame); transform: scale(1.06); }
+.watch-badge { position: absolute; right: 8px; bottom: 8px; background: rgba(0, 0, 0, .8); border-radius: 2px;
+  padding: 4px 6px; font: 500 13px/1 var(--sans); font-variant-numeric: tabular-nums; }
+.watch-caption { display: block; margin-top: 10px; font-size: 16px; line-height: 1.4; }
+.watch-card:hover .watch-caption { text-decoration: underline; text-decoration-color: var(--flame); text-underline-offset: .18em; }
+.watch-meta { display: block; margin-top: 4px; font: 13px/1.45 var(--sans); color: #a9b2c6; }
+.watch-card[aria-current] .watch-thumb { outline: 3px solid var(--flame); outline-offset: 3px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .watch-band { border-block: 1px solid var(--rule); } }
+:root[data-theme=dark] .watch-band { border-block: 1px solid var(--rule); }
+
+/* the facts box points down to the row */
+.to-watch { display: inline-flex; align-items: center; gap: 8px; font-family: var(--sans); font-weight: 500; }
+.mini-play { position: relative; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--flame); }
+.mini-play::before { content: ""; position: absolute; left: 8px; top: 6px;
+  border-style: solid; border-width: 5px 0 5px 8px; border-color: transparent transparent transparent #fff; }
+
+/* the player: one block, used in the pop-out and above the row */
+.watch-player { color: #fff; }
+.watch-band .watch-player { max-width: 960px; margin: 0 0 26px; }
+.watch-screen { aspect-ratio: 16 / 9; background: #000; border-radius: 3px; overflow: hidden; }
+.watch-screen iframe { display: block; width: 100%; height: 100%; border: 0; }
+.watch-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 12px; font: 15px/1.4 var(--sans); }
+.watch-now { flex: 1 1 320px; margin: 0; }
+.watch-now .c { display: block; font: 17px/1.4 var(--serif); }
+.watch-now .m { display: block; font-size: 13px; color: #a9b2c6; margin-top: 2px; }
+.watch-bar a { color: #c9d6ff; }
+.watch-nav { display: flex; align-items: center; gap: 6px; color: #a9b2c6; font-variant-numeric: tabular-nums; }
+.watch-bar button { font: 500 15px/1 var(--sans); color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 3px; padding: 8px 12px; cursor: pointer; }
+.watch-bar button:hover { border-color: var(--flame); background: rgba(232, 71, 29, .18); }
+.watch-dialog { padding: 14px 14px 16px; border: 1px solid #29344f; border-radius: 6px; background: var(--night); color: #fff;
+  overflow: visible; max-width: none; max-height: none; width: min(1128px, 96vw, calc((100vh - 190px) * 16 / 9 + 28px)); }
+@media (max-width: 600px) { .watch-dialog { padding: 10px 10px 12px; } }
+.watch-dialog::backdrop { background: rgba(5, 8, 16, .96); }
+html:has(.watch-dialog[open]) { overflow: hidden; }
+
 .docs { padding-top: 32px; }
 .docs ul { list-style: none; margin: 0; padding: 0; }
 .docs li { margin: 0 0 10px; font-size: 17px; }
