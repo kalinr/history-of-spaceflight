@@ -24,8 +24,8 @@ Counts are videos on each channel's Videos tab on 2026-12-17.
 | [Scott Manley](https://www.youtube.com/@scottmanley) | 2,932 | Engineering explanations of specific flights, old and new (Soyuz 1, Gemini 9, Surveyor, Corona, Apollo 12's lightning, comsats). Most of the channel is games and weekly news; about 200 videos are history. |
 | [Curious Droid](https://www.youtube.com/@CuriousDroid) | 269 | Cold War space and engineering history: Sputnik, Telstar, Leonov, the N1, spy satellites, nuclear tests in space, Skylab, Salyut 7, Buran, Columbia. |
 | [Everyday Astronaut](https://www.youtube.com/@EverydayAstronaut) | 237 | Rocket explainers, mostly modern; a few on history (Gemini ejection seats, Starship vs N1, the Soviet engine family tree). |
-| [What About It!?](https://www.youtube.com/@WhatAboutIt) | 697 | Starship and SpaceX news from 2019 on. Nothing before the 2010s; keep for the 2020s. |
-| [Ellie in Space](https://www.youtube.com/@ellieinspace) | 832 | SpaceX and Starlink news from about 2020; one history video (Ham). Keep for the 2020s. |
+| [What About It!?](https://www.youtube.com/@WhatAboutIt) | 697 | Starship and SpaceX news from 2019 on, mostly weekly previews. Its after-the-flight videos serve Starship events (the first flight, the ship catch); newer ones have chapters. |
+| [Ellie in Space](https://www.youtube.com/@ellieinspace) | 832 | SpaceX and Starlink news from about 2020, and long conversations with people who flew or built things (Doug Hurley, a Webb engineer); one history video (Ham). Used from 2010 on. |
 | NASA (NASA, NASA Video, NASA JPL, NASA Goddard, NASA Marshall, NASA Solar System, NASA Kennedy) | thousands | Not listed whole: searched per event. Anniversary films ("NASA 60th", "Apollo 50th") and the Goddard Earthrise reconstruction. |
 | ESA | thousands | Not needed before the 1970s; search per event. |
 
@@ -61,9 +61,23 @@ Spares from the catalog channels, not shown, if a pick doesn't hold up:
 | Apollo 11 | The Vintage Space, [Hal Laning: The Man You Didn't Know Saved Apollo 11](https://youtu.be/LELUXyVDOKk), [NASA's Plan for a Failed Apollo 11](https://youtu.be/JynthLlEIUU); Scott Manley, [Neil Armstrong's First Steps Back On Earth](https://youtu.be/kNxL502F4ig); Ellie in Space, [Let's tour the USS Hornet](https://youtu.be/muMyVhIhHzw) | 8:54; 3:09; 13:39; 10:41 | c. 2019; c. 2014; c. 2018; c. 2022 |
 | Apollo 12 | The Vintage Space, [Why Tuna Really Mattered on Apollo 12](https://youtu.be/-WuRZ_6Lul4), [Apollo 12's Camera and Bean's Law](https://youtu.be/4DLEzUCaZ8k) | 6:09; 3:12 | c. 2016; c. 2014 |
 
-## Later decades: what the catalog channels have
+## The 1970s and 1980s *(2026-12-17)*
 
-Matched by title only, for the next batches. Years are approximate (from YouTube's "N years ago"). Check each against the event before picking, and search YouTube for the rest.
+All 81 web events were searched. **65 have videos (110, at most three each)**, plus a third Telstar video from Scott Manley for the 1960s. Nothing worth showing turned up for 16: Ohsumi, Uhuru, Vladimír Remek, Io's volcanoes, the Columbia technicians (1981), the first COSPAS-SARSAT rescue, IRAS, Pioneer 10 passing Neptune's orbit, the Solar Max repair, Savitskaya's spacewalk, Neri Vela, the ozone hole and the Montreal Protocol, Phobos 1, Soyuz TM-5 stranded, and Titov and Manarov's year; Savitskaya's 1982 flight has only a Soviet documentary, kept unselected.
+
+## The 1990s and 2000s *(2026-12-17)*
+
+All 73 web events were searched. **65 have videos (96)**; National Geographic's Cassini film moved from the 2004 arrival to the 2017 Grand Finale. Nothing worth showing for 8: Galileo finding life on Earth, COBE, the Europe–America 500 gift capsule, Polyakov's 437 days, the Mir fire, Blue Origin's founding, the Scaled Composites explosion and water on the Moon (2009). The Falcon 1 webcast recording is kept unselected.
+
+## The 2010s and 2020s *(2026-12-17)*
+
+Every one of the 31 events in the 2010s and the 43 in the 2020s has videos: 54 in the 2010s, 92 in the 2020s (the booster catch's three from the sample included). The field is different here: agencies and companies post their own short films the day of the event (NASA, JPL, ESA, SpaceX, Blue Origin, Rocket Lab, Firefly, Varda), SciNews and VideoFromSpace post the footage, and Scott Manley explains nearly every one within a day or two. So most events got one piece of footage and one explainer. Brand-new events (late 2026) have only news clips and agency footage so far; worth another look in a few months.
+
+Searching tips for these decades: YouTube's search returns many live-stream recordings for recent launches (marked "Streamed"); skip them. For Chinese missions, SciNews, CGTN and New China TV have the footage; for India, the best clips of ISRO's broadcasts are small uploads.
+
+## Later decades: what the catalog channels had
+
+Matched by title only, before the batches above; most were used. Years are approximate (from YouTube's "N years ago"). Check each against the event before picking, and search YouTube for the rest.
 
 **The Vintage Space**
 - Apollo 13 (1970): [An Absurdly Deep Dive into Apollo 13](https://youtu.be/gQUHVYYHTb0) (2:20:56, 2025), [How Quickly Did the Crew of Apollo 13 Know They'd Lost the Moon?](https://youtu.be/BuN0SXJ0Tj8), [How Did NASA Know to Use the Lunar Module as a Lifeboat?](https://youtu.be/UHQjQmYiJCo), [Gimbal Lock and Apollo 13](https://youtu.be/OmCzZ-D8Wdk), [What did NASA Change After the Apollo 13 Disaster?](https://youtu.be/Ehw60sLgBzM)

@@ -3105,13 +3105,6 @@
     duration: "17:23"
     published: 2017-09-14
     picked_by: claude
-  - url: https://www.youtube.com/watch?v=68vxYRAony8
-    title: "Crashing Into Saturn: This Cassini Mission Is the Most Epic Yet | Short Film Showcase"
-    channel: "National Geographic"
-    caption: "A short film about the mission's end, when Cassini dove into the planet it had studied."
-    duration: "3:55"
-    published: 2017-05-04
-    picked_by: claude
 
 2004-10-04-spaceshipone:
   - url: https://www.youtube.com/watch?v=6nHG1ENcnBI
@@ -3411,6 +3404,948 @@
 
 2009-09-24-water-on-the-moon: []   # nothing found (2026-12-17)
 
+2010-06-13-hayabusa-returns:
+  - url: https://www.youtube.com/watch?v=QfHLrR3178c
+    title: "The Crazy Story Of Japan's First Asteroid Mission - Hayabusa Survived Using Expensive Rocket Fuel"
+    channel: "Scott Manley"
+    caption: "Everything that went wrong on the way to the asteroid and back, and the improvising that got the capsule home anyway."
+    duration: "13:58"
+    published: 2023-11-13
+    picked_by: claude
+
+2010-12-08-dragon-first-orbit:
+  - url: https://www.youtube.com/watch?v=YornOyhRYQ4
+    title: "The First Dragon Mission Flew A Wheel Of Cheese and Operated On a Printed PDF!"
+    channel: "Ellie in Space"
+    caption: "The secret cheese, and other stories from SpaceX's first trip to orbit and back."
+    duration: "20:08"
+    published: 2025-05-14
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
+2011-07-21-last-shuttle-flight:
+  - url: https://www.youtube.com/watch?v=gyr5TqE3t5Q
+    title: "STS-135 Space shuttle Atlantis landing for the final time. Closeup view from the runway"
+    channel: "Matthew Travis"
+    caption: "Atlantis comes in for the last time, filmed from beside the runway in the dark."
+    duration: "1:34"
+    published: 2011-07-21
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=CIlEMWYXduw
+    title: "STS-135 The final Landing of the Space Shuttle"
+    channel: "Spaceflight101"
+    caption: "The last landing through to wheel stop, from NASA's coverage."
+    duration: "7:49"
+    published: 2011-07-21
+    kind: footage
+    picked_by: claude
+    note: "An upload of NASA TV; not checked for the commander's words on the runway."
+
+2012-05-25-dragon-reaches-iss:
+  - url: https://www.youtube.com/watch?v=KuiZShEoIgk
+    title: "SpaceX Dragon - International Space Station - Capture & Berthing - May 25, 2012"
+    channel: "Spaceflight101"
+    caption: "The station's arm reaches out and catches the first commercial ship, as it happened."
+    duration: "9:35"
+    published: 2012-05-26
+    kind: footage
+    picked_by: claude
+    note: "An upload of NASA TV; not checked for Pettit's \"dragon by the tail.\""
+  - url: https://www.youtube.com/watch?v=GQgDviNnYi8
+    title: "SpaceX Dragon and ISS Share Berth For First Time | Video"
+    channel: "VideoFromSpace"
+    caption: "Under a minute: Dragon tucked against the station, seen from outside."
+    duration: "0:43"
+    published: 2012-05-25
+    kind: footage
+    picked_by: claude
+
+2012-08-05-curiosity-lands:
+  - url: https://www.youtube.com/watch?v=Ki_Af_o9Q9s
+    title: "7 Minutes of Terror: The Challenges of Getting to Mars"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "The engineers explain, before the landing, why every step of it had to work the first time with nobody at the controls."
+    duration: "5:08"
+    published: 2012-06-22
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=N9hXqzkH7YA
+    title: "Curiosity Has Landed"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "The landing night at JPL, when the room found out it had worked."
+    duration: "2:31"
+    published: 2012-08-06
+    kind: footage
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
+2012-08-25-voyager-1-interstellar:
+  - url: https://www.youtube.com/watch?v=L4hf8HyP0LI
+    title: "Voyager Reaches Interstellar Space"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "NASA's short explainer on how the team worked out that Voyager 1 had crossed over."
+    duration: "2:09"
+    published: 2013-09-12
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=LIAZWb9_si4
+    title: "Voyager Captures Sounds of Interstellar Space"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "The ringing plasma that gave the crossing away, turned into sound."
+    duration: "1:01"
+    published: 2013-09-06
+    picked_by: claude
+
+2012-12-12-north-korea-satellite:
+  - url: https://www.youtube.com/watch?v=AoHZfQret-c
+    title: "RAW: First video of long-range rocket launch in North Korea"
+    channel: "BNO News"
+    caption: "The first video released of the launch."
+    duration: "1:12"
+    published: 2012-12-13
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=lwunZ4DWXc8
+    title: "Backgrounder on the North Korea rocket programme"
+    channel: "Al Jazeera English"
+    caption: "A two-minute background on the rocket program, from launch day."
+    duration: "2:18"
+    published: 2012-12-12
+    picked_by: claude
+
+2013-05-12-hadfield-space-oddity:
+  - url: https://www.youtube.com/watch?v=pDyl6I6ESSw
+    title: "Space Oddity"
+    channel: "Chris Hadfield"
+    caption: "The video itself, filmed aboard the station."
+    duration: "5:30"
+    published: 2020-03-22
+    kind: footage
+    picked_by: claude
+    note: "On Hadfield's own channel since 2020; the 2013 original was taken down when its one-year song license ran out."
+  - url: https://www.youtube.com/watch?v=3MG7Tix686w
+    title: "Astronaut Chris Hadfield's \"Space Oddity\" Video Almost Didn't Happen | CONAN on TBS"
+    channel: "Team Coco"
+    caption: "Hadfield tells Conan O'Brien how close the video came to never being made."
+    duration: "3:54"
+    published: 2016-11-09
+    kind: interview
+    picked_by: claude
+
+2013-07-19-day-the-earth-smiled:
+  - url: https://www.youtube.com/watch?v=wnerSPCszGQ
+    title: "Smile! Earth And Saturn Together In July Photo-Op | Video"
+    channel: "VideoFromSpace"
+    caption: "The invitation, posted weeks ahead: when to look toward Saturn, and why to smile."
+    duration: "2:32"
+    published: 2013-07-01
+    picked_by: claude
+
+2013-12-14-change-3-yutu:
+  - url: https://www.youtube.com/watch?v=sKYrAM3EJh8
+    title: "CHANG'E 3 Chinese Moon landing -  Real Speed (2013/12/14)"
+    channel: "Retro Space HD"
+    caption: "The lander's own camera, at real speed, from hovering to touchdown in the Sea of Rains."
+    duration: "6:42"
+    published: 2018-11-05
+    kind: footage
+    picked_by: claude
+
+2014-09-24-mangalyaan:
+  - url: https://www.youtube.com/watch?v=LW4PLbguuE8
+    title: "What Did India’s Mars Orbiter Mission See On Mars? | MOM Mangalyaan ISRO"
+    channel: "Astrum"
+    caption: "The cheap orbiter's pictures of Mars, and what they showed."
+    duration: "11:13"
+    published: 2019-08-24
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=MPcmxVnzcsI
+    title: "India's spacecraft Mangalyaan reaches Mars on first attempt"
+    channel: "euronews"
+    caption: "Under a minute of the news as it broke."
+    duration: "0:54"
+    published: 2014-09-24
+    picked_by: claude
+
+2014-10-31-spaceshiptwo-crash:
+  - url: https://www.youtube.com/watch?v=EutrSLBIQY4
+    title: "SpaceShipTwo Pilot Who Died Moved Braking Lever"
+    channel: "Newsy Science"
+    caption: "The first finding from investigators, days after the crash: the feather was unlocked too soon."
+    duration: "2:06"
+    published: 2014-11-04
+    picked_by: claude
+
+2014-11-12-philae-comet-landing:
+  - url: https://www.youtube.com/watch?v=MWxijOjmn-g
+    title: "How we landed on a comet 300 million miles away"
+    channel: "Vox"
+    caption: "A short explainer on how hard it was to land on a comet, and what happened when Philae bounced."
+    duration: "3:04"
+    published: 2014-11-12
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=PzPvFDeWhko
+    title: "Philae Lands On Comet! - Mission Control Celebrates | Video"
+    channel: "VideoFromSpace"
+    caption: "ESA's control room the moment the touchdown signal came in."
+    duration: "2:14"
+    published: 2014-11-12
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=4GXh30HpGXc
+    title: "What does it take to land on a comet?"
+    channel: "Curious Droid"
+    caption: "The whole Rosetta and Philae story at length, from launch to the last sighting in a crack."
+    duration: "17:33"
+    published: 2019-05-29
+    picked_by: claude
+
+2015-07-14-new-horizons-pluto:
+  - url: https://www.youtube.com/watch?v=iZHh3r-2erE
+    title: "The New Horizons crew sees a high-resolution photo of Pluto for the very first time | Mashable"
+    channel: "Mashable"
+    caption: "The team, in under a minute, seeing Pluto up close for the first time."
+    duration: "0:55"
+    published: 2015-07-14
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=EPUAlH8clfw
+    title: "NASA Says Pluto Flyby Is Historic First"
+    channel: "Associated Press"
+    caption: "The news on flyby day."
+    duration: "1:16"
+    published: 2015-07-14
+    picked_by: claude
+
+2015-08-10-space-lettuce:
+  - url: https://www.youtube.com/watch?v=RqtAK-FBtXU
+    title: "Space in 4K - First Lettuce Grown and Eaten in Space"
+    channel: "NASA Johnson"
+    caption: "The crew harvest, toast and taste the station's first home-grown lettuce."
+    duration: "3:23"
+    published: 2015-08-13
+    kind: footage
+    picked_by: claude
+
+2015-11-23-new-shepard-lands:
+  - url: https://www.youtube.com/watch?v=9pillaOxGCo
+    title: "Historic Rocket Landing"
+    channel: "Blue Origin"
+    caption: "Blue Origin's own film of the flight and the slow touchdown on the pad."
+    duration: "3:14"
+    published: 2015-11-24
+    kind: footage
+    picked_by: claude
+
+2015-12-21-falcon-9-lands:
+  - url: https://www.youtube.com/watch?v=ANv5UfZsvZQ
+    title: "\"The Falcon has landed\" | Recap of Falcon 9 launch and landing"
+    channel: "SpaceX"
+    caption: "SpaceX's recap of the first landing, with the crowd at headquarters."
+    duration: "3:37"
+    published: 2016-01-12
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=brE21SBO2j8
+    title: "SpaceX Makes History | MARS"
+    channel: "National Geographic"
+    caption: "A segment from National Geographic's Mars series on the night the booster came back."
+    duration: "3:55"
+    published: 2016-12-19
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
+2016-03-01-scott-kelly-year-in-space:
+  - url: https://www.youtube.com/watch?v=EFYRDSiSXzc
+    title: "NASA's Twin Space Experiment Explained | WIRED"
+    channel: "WIRED"
+    caption: "What comparing Scott with his twin Mark showed about a year in space."
+    duration: "8:07"
+    published: 2019-04-18
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=JTM167uNgNM
+    title: "Twin Brothers Mark & Scott Kelly Reflect on Being Astronauts Together"
+    channel: "NowThis Impact"
+    caption: "The two brothers together, on being astronauts and being each other's control group."
+    duration: "4:18"
+    published: 2023-05-06
+    kind: interview
+    picked_by: claude
+
+2016-04-16-beam:
+  - url: https://www.youtube.com/watch?v=ewyEVkOAxKQ
+    title: "BEAM expanded to full size and pressurized"
+    channel: "SciNews"
+    caption: "The soft-walled room slowly filling out on the side of the station."
+    duration: "5:47"
+    published: 2016-05-28
+    kind: footage
+    picked_by: claude
+
+2016-09-27-musk-mars-plan:
+  - url: https://www.youtube.com/watch?v=0qo78R_yYFA
+    title: "SpaceX Interplanetary Transport System"
+    channel: "SpaceX"
+    caption: "The animation Musk showed in Mexico: launch, refueling in orbit and the flight to Mars."
+    duration: "4:21"
+    published: 2016-09-27
+    kind: footage
+    picked_by: claude
+
+2017-03-30-falcon-9-reflight:
+  - url: https://www.youtube.com/watch?v=sJki4pTfJMo
+    title: "Why SpaceX reusing a rocket is a really big deal! Behind the scenes of the first reflown rocket!"
+    channel: "Everyday Astronaut"
+    caption: "At the launch site for the first reflight, and why it mattered."
+    duration: "5:44"
+    published: 2017-04-05
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Y4dYbd_LYv0
+    title: "A History Of Reused Spacecraft"
+    channel: "Scott Manley"
+    caption: "Reuse before this flight, from the shuttle back to earlier tries."
+    duration: "9:57"
+    published: 2017-06-01
+    picked_by: claude
+
+2017-05-25-electron-first-launch:
+  - url: https://www.youtube.com/watch?v=VA_8HPsua0c
+    title: "It's a Test - Launch Day Video"
+    channel: "Rocket Lab"
+    caption: "Rocket Lab's own film of the first launch from the Mahia Peninsula."
+    duration: "1:59"
+    published: 2017-05-25
+    kind: footage
+    picked_by: claude
+
+2017-09-15-cassini-grand-finale:
+  - url: https://www.youtube.com/watch?v=kBfFSMAK-V0
+    title: "Farewell to Saturn: Highlights from the End of NASA's Cassini Mission"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "Highlights from the last day, as the signal stopped."
+    duration: "2:41"
+    published: 2017-09-15
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=xrGAQCq9BMU
+    title: "NASA at Saturn: Cassini's Grand Finale"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "JPL's preview of the last 22 orbits, diving between the planet and its rings."
+    duration: "3:40"
+    published: 2017-04-04
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=68vxYRAony8
+    title: "Crashing Into Saturn: This Cassini Mission Is the Most Epic Yet | Short Film Showcase"
+    channel: "National Geographic"
+    caption: "A short film about the mission's end, when Cassini dove into the planet it had studied."
+    duration: "3:55"
+    published: 2017-05-04
+    picked_by: claude
+
+2018-02-06-falcon-heavy:
+  - url: https://www.youtube.com/watch?v=A0FZIwabctw
+    title: "Falcon Heavy & Starman"
+    channel: "SpaceX"
+    caption: "The launch, the side boosters landing side by side, and Starman with Earth behind him."
+    duration: "1:53"
+    published: 2018-03-10
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=1cMBwJdniQY
+    title: "Falcon Heavy - Starman is now Waiting In The Sky"
+    channel: "Scott Manley"
+    caption: "The day after: how the flight went, and where the car is headed."
+    duration: "9:42"
+    published: 2018-02-07
+    picked_by: claude
+
+2018-02-22-starlink:
+  - url: https://www.youtube.com/watch?v=ytUygPqjXEc
+    title: "SpaceX Starlink Satellites Spotted Over Netherlands"
+    channel: "VideoFromSpace"
+    caption: "The first 60 satellites crossing the night sky in a line, filmed by amateur tracker Marco Langbroek the day after launch."
+    duration: "0:39"
+    published: 2019-05-24
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=S4MblZpDums
+    title: "Will SpaceX Starlink Have Too Many Satellites in Orbit?"
+    channel: "Curious Droid"
+    caption: "What thousands of satellites mean for astronomers and for crowded orbits."
+    duration: "17:16"
+    published: 2025-03-28
+    picked_by: claude
+
+2018-05-11-bangabandhu-1:
+  - url: https://www.youtube.com/watch?v=IBEH4t05AvM
+    title: "Falcon 9 Block 5 first launch & landing"
+    channel: "SciNews"
+    caption: "The launch that carried Bangabandhu-1, the first flight of the Falcon 9 version that flies over and over."
+    duration: "9:40"
+    published: 2018-05-11
+    kind: footage
+    picked_by: claude
+    note: "Nothing found from Bangladesh itself on an established channel; the celebrations are only in small uploads."
+
+2018-08-12-parker-solar-probe:
+  - url: https://www.youtube.com/watch?v=50eruw-In5w
+    title: "UChicago’s Eugene Parker watches launch of NASA’s Parker Solar Probe"
+    channel: "The University of Chicago"
+    caption: "A minute with Eugene Parker as the probe named for him lifts off."
+    duration: "0:59"
+    published: 2018-08-12
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Os4J4e1zde8
+    title: "Parker Solar Probe - The Fastest, Hottest Space Probe Ever"
+    channel: "Scott Manley"
+    caption: "How the probe survives so close to the Sun, two days before launch."
+    duration: "8:58"
+    published: 2018-08-10
+    picked_by: claude
+
+2018-10-11-soyuz-ms-10-abort:
+  - url: https://www.youtube.com/watch?v=h1bCikeXFcA
+    title: "Soyuz MS-10 onboard camera view"
+    channel: "SciNews"
+    caption: "The cabin camera as the crew are shaken by the failure."
+    duration: "2:27"
+    published: 2018-11-01
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=QMUJ004Dr8Q
+    title: "Soyuz MS-10 Failure - Updates & Answers To Your Questions"
+    channel: "Scott Manley"
+    caption: "What went wrong and how the escape system saved the crew, a day later."
+    duration: "10:09"
+    published: 2018-10-12
+    picked_by: claude
+
+2019-01-03-change-4-far-side:
+  - url: https://www.youtube.com/watch?v=jyjyf4ANGIo
+    title: "Footage: Chang’e-4 making soft landing on the Moon’s far side"
+    channel: "CGTN"
+    caption: "The lander's view coming down into Von Kármán crater."
+    duration: "3:11"
+    published: 2019-01-11
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=1ZmYX5nVwLc
+    title: "Yutu-2 rolls across the Moon"
+    channel: "The Planetary Society"
+    caption: "Under a minute: the rover's first tracks on the far side."
+    duration: "0:57"
+    published: 2019-01-14
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=unEbg_dt3DM
+    title: "Chang'e 4 Lunar Landing In Detail"
+    channel: "Scott Manley"
+    caption: "How the relay satellite and the landing worked, frame by frame."
+    duration: "7:10"
+    published: 2019-01-12
+    picked_by: claude
+
+2019-04-11-beresheet:
+  - url: https://www.youtube.com/watch?v=0PUjA6sekB4
+    title: "First Privately Funded Lunar Landing Mission - 'Beresheet'"
+    channel: "Scott Manley"
+    caption: "The little lander and its long, looping route to the Moon, at launch."
+    duration: "8:47"
+    published: 2019-02-21
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=790zs3Lk99o
+    title: "Israel spacecraft crashes in attempt to reach moon"
+    channel: "AP Archive"
+    caption: "The control room as the signal is lost."
+    duration: "2:11"
+    published: 2019-04-16
+    kind: footage
+    picked_by: claude
+
+2019-10-18-all-woman-spacewalk:
+  - url: https://www.youtube.com/watch?v=cNnvYACgwrE
+    title: "First All-Woman Spacewalk"
+    channel: "NASA"
+    caption: "NASA's two-minute look at Koch and Meir's spacewalk."
+    duration: "2:04"
+    published: 2019-10-19
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=JrtG218J_38
+    title: "Astronauts who participated in first all-female spacewalk in history speak"
+    channel: "Global News"
+    caption: "Koch and Meir talk about it from the station afterward."
+    duration: "2:05"
+    published: 2019-10-21
+    kind: interview
+    picked_by: claude
+
+2020-05-30-crew-dragon-demo-2:
+  - url: https://www.youtube.com/watch?v=9PZd1jFCVSQ
+    title: "NASA, SpaceX Complete History-Making Demo-2 Mission"
+    channel: "NASA's Kennedy Space Center"
+    caption: "The whole mission, launch to splashdown, in three and a half minutes."
+    duration: "3:30"
+    published: 2020-08-11
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=-LEpfT3ZShc
+    title: "Flying with SpaceX astronaut Doug Hurley"
+    channel: "Ellie in Space"
+    caption: "A long conversation with Hurley, who flew both the last shuttle and the first crewed Dragon."
+    duration: "27:26"
+    published: 2024-02-27
+    kind: interview
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
+2020-12-06-hayabusa2-returns:
+  - url: https://www.youtube.com/watch?v=6XxAwEFHHSs
+    title: "Japanese space capsule carrying asteroid samples lands in Australia"
+    channel: "Global News"
+    caption: "The capsule's return over the Australian desert."
+    duration: "2:29"
+    published: 2020-12-06
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=KnSrRKJCIgM
+    title: "The Real Story About JAXA's Mission to Asteroid Ryugu"
+    channel: "Astrum"
+    caption: "The whole mission, from the crater it blasted to what the samples showed."
+    duration: "18:51"
+    published: 2025-07-03
+    picked_by: claude
+
+2020-12-16-change-5:
+  - url: https://www.youtube.com/watch?v=lwLPzU8H3HI
+    title: "Chang'e 5 Spacecraft Lands on The Moon and Returns Moon Rocks To Orbit"
+    channel: "Scott Manley"
+    caption: "The landing, the scooping and the launch off the Moon, as it happened."
+    duration: "8:59"
+    published: 2020-12-07
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=xMet268iaKc
+    title: "How China's Chang'e-5 spacecraft will collect, return moon samples"
+    channel: "New China TV"
+    caption: "An animation, from China's state news agency, of the four-part relay home."
+    duration: "4:32"
+    published: 2020-11-23
+    picked_by: claude
+
+2021-02-09-hope-mars:
+  - url: https://www.youtube.com/watch?v=TmXfKaTePD4
+    title: "Hope Mars Mission Orbit Insertion"
+    channel: "SciNews"
+    caption: "The night Hope fired its engine and stayed at Mars."
+    duration: "3:19"
+    published: 2021-02-09
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=n351j86kyUo
+    title: "UAE Mars mission: All you want to know about Hope Probe’s orbital insertion"
+    channel: "Gulf News"
+    caption: "A short explainer from the UAE on what the probe had to do to stay at Mars."
+    duration: "3:37"
+    published: 2021-02-07
+    picked_by: claude
+
+2021-02-18-perseverance-lands:
+  - url: https://www.youtube.com/watch?v=4czjS9h4Fpg
+    title: "Perseverance Rover’s Descent and Touchdown on Mars (Official NASA Video)"
+    channel: "NASA"
+    caption: "The first video ever taken of a landing on Mars, from the parachute opening to the dust at touchdown."
+    duration: "3:25"
+    published: 2021-02-22
+    kind: footage
+    picked_by: claude
+
+2021-04-19-ingenuity-first-flight:
+  - url: https://www.youtube.com/watch?v=wMnOo2zcjXA
+    title: "First Video of NASA’s Ingenuity Mars Helicopter in Flight, Includes Takeoff and Landing (High-Res)"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "The first flight, filmed by Perseverance from a safe distance."
+    duration: "0:57"
+    published: 2021-04-19
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=i1ocqYOjG2c
+    title: "Ingenuity’s First Flight Confirmed by Mission Control"
+    channel: "SciNews"
+    caption: "The team at JPL the moment the data came back."
+    duration: "5:03"
+    published: 2021-04-19
+    kind: footage
+    picked_by: claude
+
+2021-04-29-tiangong-tianhe:
+  - url: https://www.youtube.com/watch?v=iEiKtSZwZZo
+    title: "Tianhe Core Module Mission 2021"
+    channel: "CGTN"
+    caption: "A minute on the first module's launch."
+    duration: "1:00"
+    published: 2022-11-21
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=MrdW9Q-7JIY
+    title: "China's space station nears completion as Mengtian lab module completes docking"
+    channel: "CGTN"
+    caption: "The last module arriving in 2022, making the station whole."
+    duration: "1:43"
+    published: 2022-11-01
+    kind: footage
+    picked_by: claude
+
+2021-05-14-zhurong-mars:
+  - url: https://www.youtube.com/watch?v=WoLpn0IkLu4
+    title: "China releases footage from its Mars rover"
+    channel: "Guardian News"
+    caption: "The landing, the rover driving off and its family photo with the lander."
+    duration: "1:12"
+    published: 2021-06-27
+    kind: footage
+    picked_by: claude
+    note: "Title-only pick; the family photo is likely but not checked."
+  - url: https://www.youtube.com/watch?v=aSSs6FfBlgY
+    title: "China's Mars Rover Zhurong Has Completed Its Primary Mission, Reaches New Milestone"
+    channel: "Scott Manley"
+    caption: "What Zhurong did in its first three months, and how it compares."
+    duration: "11:23"
+    published: 2021-08-24
+    picked_by: claude
+
+2021-07-20-wally-funk:
+  - url: https://www.youtube.com/watch?v=_Lf5GmqQHhA
+    title: "Wally Funk and the Mercury 13 – the women who would be astronauts"
+    channel: "BBC Sky at Night Magazine"
+    caption: "The Mercury 13 story, told before Funk finally flew."
+    duration: "16:42"
+    published: 2021-07-01
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=L8oZ7vtlnYo
+    title: "Texas town honors astronaut Wally Funk after her triumphant journey into space"
+    channel: "CBS Evening News"
+    caption: "Funk's hometown welcomes her back."
+    duration: "2:57"
+    published: 2021-08-07
+    picked_by: claude
+
+2021-09-15-inspiration4:
+  - url: https://www.youtube.com/watch?v=NjfdvXDvCMw
+    title: "Inspiration4: SpaceX Launches First All-Civilian Crew Into Orbit | TIME"
+    channel: "TIME"
+    caption: "A minute of the launch of the first crew with no professional astronaut aboard."
+    duration: "1:15"
+    published: 2021-09-17
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=_T-exE-DRRo
+    title: "Inspiration4 crew opens Dragon's cupola for the first time"
+    channel: "Inspiration4"
+    caption: "The four of them pulling back the cover on the big window for the first time."
+    duration: "1:29"
+    published: 2021-09-22
+    kind: footage
+    picked_by: claude
+
+2021-10-13-shatner:
+  - url: https://www.youtube.com/watch?v=OTfQVMH5SuI
+    title: "'The Most Profound Experience': William Shatner Speaks After Blue Origin Spaceflight"
+    channel: "NBC News"
+    caption: "Shatner, just out of the capsule, trying to put it into words."
+    duration: "4:40"
+    published: 2021-10-13
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NSNXBvpLb9o
+    title: "'The most profound experience I can imagine': Emotional William Shatner recounts space trip"
+    channel: "CNN"
+    caption: "The longer version, with Bezos beside him."
+    duration: "10:33"
+    published: 2021-10-13
+    kind: interview
+    picked_by: claude
+
+2021-12-25-jwst-launch:
+  - url: https://www.youtube.com/watch?v=B-JJm-bSH5k
+    title: "Blastoff! James Webb Space Telescope launches on Christmas"
+    channel: "VideoFromSpace"
+    caption: "The launch on Christmas morning, through the telescope drifting free of the rocket."
+    duration: "10:01"
+    published: 2021-12-25
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=RzGLKQ7_KZQ
+    title: "James Webb Space Telescope Deployment Sequence (Nominal)"
+    channel: "James Webb Space Telescope (JWST)"
+    caption: "Animated: every fold and unfold that had to work on the way out."
+    duration: "1:47"
+    published: 2021-11-12
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=EMHq5DYNpH0
+    title: "James Webb Engineer describes building & launching world's largest telescope"
+    channel: "Ellie in Space"
+    caption: "An hour with one of the engineers who built it, weeks after launch."
+    duration: "1:01:13"
+    published: 2022-01-17
+    kind: interview
+    picked_by: claude
+    note: "The engineer's name isn't in the title; not checked."
+
+2022-06-21-nuri:
+  - url: https://www.youtube.com/watch?v=Z_V0RQcdfJE
+    title: "From glitch to glory: Arirang's on-site coverage of Nuri space rocket launch"
+    channel: "Arirang News"
+    caption: "Korea's English-language news channel, reporting from the launch site."
+    duration: "4:28"
+    published: 2022-06-24
+    picked_by: claude
+
+2022-07-12-jwst-first-images:
+  - url: https://www.youtube.com/watch?v=1C_zuHf6lP4
+    title: "Highlights: First Images from the James Webb Space Telescope (Official NASA Video)"
+    channel: "NASA"
+    caption: "The first pictures, shown to the world one by one."
+    duration: "3:21"
+    published: 2022-07-13
+    picked_by: claude
+
+2022-09-26-dart:
+  - url: https://www.youtube.com/watch?v=N-OvnVdZP_8
+    title: "DART Impact"
+    channel: "Johns Hopkins Applied Physics Laboratory"
+    caption: "The last seconds of DART's camera, closing on Dimorphos until the picture stops."
+    duration: "0:39"
+    published: 2022-09-26
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=rJImkzXd7OQ
+    title: "Whoa! See DART asteroid impact aftermath in cubesat flyby"
+    channel: "VideoFromSpace"
+    caption: "What the Italian cubesat saw as it flew past the plume."
+    duration: "1:38"
+    published: 2022-10-11
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=na1mlZj025c
+    title: "Killer Asteroids Beware: DART Mission Finale Shows Spectacular Results"
+    channel: "Scott Manley"
+    caption: "How much the orbit changed, and why that was more than expected."
+    duration: "8:54"
+    published: 2022-10-13
+    picked_by: claude
+
+2022-11-16-artemis-i:
+  - url: https://www.youtube.com/watch?v=jrDv0OdMt5s
+    title: "NASA’s Artemis I Moon Mission: Launch to Splashdown Highlights"
+    channel: "NASA"
+    caption: "The whole flight in two minutes."
+    duration: "2:03"
+    published: 2023-04-27
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=7GmR5mfD2wE
+    title: "The BRIGHTEST Rocket Launch In History - SLS Launches Artemis 1"
+    channel: "Scott Manley"
+    caption: "The night launch, and what came next for Orion."
+    duration: "10:12"
+    published: 2022-11-16
+    picked_by: claude
+
+2023-04-20-starship-first-flight:
+  - url: https://www.youtube.com/watch?v=_krgcofiM6M
+    title: "Starship | First Integrated Flight Test"
+    channel: "SpaceX"
+    caption: "SpaceX's own two minutes of the first flight, tumble and all."
+    duration: "2:10"
+    published: 2023-05-26
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NCYSVmSPM7E
+    title: "Starship Test Flight 1 // 4K Slow Mo Supercut w/ Tracking and Incredible Audio"
+    channel: "Everyday Astronaut"
+    caption: "The launch from close up, in slow motion with the sound."
+    duration: "15:12"
+    published: 2023-04-27
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=kPZ5jBQX-po
+    title: "Uncovering The Mystery Behind Elon Musk's Wild SpaceX Starship Launch!"
+    channel: "What about it!?"
+    caption: "Six days later: how the first flight went, what broke, and what it meant for the next one."
+    duration: "23:27"
+    published: 2023-04-26
+    picked_by: claude
+    note: "Title and description only; it also covers that week's Falcon Heavy and JUICE launches."
+
+2023-08-23-chandrayaan-3:
+  - url: https://www.youtube.com/watch?v=RrRYBSJAME0
+    title: "Last 3 + min live India's successful Chandrayaan-3 Moon landing, ISRO mission control on 23-8-2023."
+    channel: "South Asia Times - SAT"
+    caption: "The last minutes of the landing in ISRO's control room."
+    duration: "3:22"
+    published: 2023-08-24
+    kind: footage
+    picked_by: claude
+    note: "A small channel's clip of ISRO's broadcast; ISRO's own video is a live-stream recording."
+  - url: https://www.youtube.com/watch?v=howp3hl5Zag
+    title: "Chandrayaan 3 - After The Landing What Happens Next?"
+    channel: "Scott Manley"
+    caption: "The landing, and what the lander and its rover set out to do."
+    duration: "9:10"
+    published: 2023-08-27
+    picked_by: claude
+
+2023-09-24-osiris-rex-sample:
+  - url: https://www.youtube.com/watch?v=mQPDltZXdOo
+    title: "Touchdown! OSIRIS-REx capsule lands in Utah with asteroid samples"
+    channel: "VideoFromSpace"
+    caption: "The capsule coming down and being picked up in the desert."
+    duration: "11:41"
+    published: 2023-09-24
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NUXee8fNqUY
+    title: "Watch: NASA Osiris-REx Mission Brings Home Samples From Asteroid Bennu | WSJ News"
+    channel: "WSJ News"
+    caption: "A one-minute version."
+    duration: "1:04"
+    published: 2023-09-24
+    picked_by: claude
+
+2024-01-19-slim-moon:
+  - url: https://www.youtube.com/watch?v=1ZBLMkrmQI8
+    title: "How Japan Pulled Off the Most Precise Moon Landing Ever | Moon Sniper SLIM"
+    channel: "Astrum"
+    caption: "How the Moon Sniper landed on target, on its nose."
+    duration: "15:09"
+    published: 2024-09-30
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=7bFiJvbKyPs
+    title: "Japan Finally Reveals What Happened To Their Lunar Lander! And It Really Did Surprise me!"
+    channel: "Scott Manley"
+    caption: "The days after, when the toy-sized rover's photo showed SLIM upside down."
+    duration: "14:20"
+    published: 2024-01-25
+    picked_by: claude
+
+2024-02-21-varda-w1:
+  - url: https://www.youtube.com/watch?v=qw4DseiPu7E
+    title: "Varda Capsule Reentry - Five Minutes from LEO to Earth"
+    channel: "Varda Space Industries"
+    caption: "The capsule's own camera from orbit to the Utah desert."
+    duration: "5:45"
+    published: 2024-02-28
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=wino5cF0W6g
+    title: "W-1: How to Reenter a Space Capsule and Make History"
+    channel: "Varda Space Industries"
+    caption: "The company on what it took, including the months waiting for permission to land."
+    duration: "8:26"
+    published: 2024-12-20
+    picked_by: claude
+
+2024-02-22-odysseus-im-1:
+  - url: https://www.youtube.com/watch?v=Ntl6ebAL8XI
+    title: "Odysseus Lunar Lander Makes History, Then Tips Over | VOANews"
+    channel: "Voice of America"
+    caption: "The landing, and the news that it had tipped onto its side."
+    duration: "2:38"
+    published: 2024-02-29
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=yqmiXNqiMXI
+    title: "Intuitive Machines almost lost moon lander because somebody forgot to flip a switch before launch"
+    channel: "Ellie in Space"
+    caption: "The safety switch left unflipped, and the scramble in lunar orbit to land without it."
+    duration: "31:43"
+    published: 2024-03-02
+    picked_by: claude
+
+2024-05-19-ed-dwight:
+  - url: https://www.youtube.com/watch?v=QAfj-kUAmNM
+    title: "Ed Dwight NS-25"
+    channel: "Blue Origin"
+    caption: "Blue Origin's own film of Dwight's flight."
+    duration: "2:19"
+    published: 2024-05-19
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NsexKh6zZ5U
+    title: "90-year-old Ed Dwight's post-Blue Origin launch reaction - \"Life changing experience!\""
+    channel: "VideoFromSpace"
+    caption: "Dwight just after landing, at 90."
+    duration: "5:35"
+    published: 2024-05-21
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=aKliCDFmbtA
+    title: "Ed Dwight, the African American Astronaut who Never Flew"
+    channel: "The Vintage Space"
+    caption: "The story of 1963, made nine years before he finally flew."
+    duration: "3:45"
+    published: 2015-10-28
+    picked_by: claude
+
+2024-06-05-starliner-crew-flight-test:
+  - url: https://www.youtube.com/watch?v=5xOgXbNizAI
+    title: "NASA's newly returned astronauts say they would fly on Boeing's Starliner capsule again"
+    channel: "AP Archive"
+    caption: "Wilmore and Williams, back after nine months, on whether they'd fly it again."
+    duration: "3:21"
+    published: 2025-04-05
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=L96asfTvJ_A
+    title: "Explaining Why NASA's Starliner Report Is So Bad"
+    channel: "Scott Manley"
+    caption: "NASA's investigation report, and what it said went wrong."
+    duration: "42:33"
+    published: 2026-02-21
+    picked_by: claude
+
+2024-06-25-change-6-far-side-samples:
+  - url: https://www.youtube.com/watch?v=KRtdMTUTkt4
+    title: "Chang’e-6 landing (Onboard Camera View)"
+    channel: "SciNews"
+    caption: "The landing on the far side, from the lander's camera."
+    duration: "1:14"
+    published: 2024-06-01
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=CmMhOhVMwDQ
+    title: "Chang’e-6 docking and sample transfer"
+    channel: "SciNews"
+    caption: "The handoff in lunar orbit, when the samples moved to the ship going home."
+    duration: "1:24"
+    published: 2024-06-06
+    kind: footage
+    picked_by: claude
+
+2024-09-12-polaris-dawn:
+  - url: https://www.youtube.com/watch?v=MaJmUUtr2SI
+    title: "Polaris Dawn"
+    channel: "SpaceX"
+    caption: "SpaceX's own film of the mission."
+    duration: "3:01"
+    published: 2024-10-26
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Jd2ZcpirFew
+    title: "SpaceX Polaris Dawn spacewalk! See the first-ever private egress from crew"
+    channel: "VideoFromSpace"
+    caption: "The spacewalk, cut down to nine minutes."
+    duration: "9:10"
+    published: 2024-09-12
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=lbfh1oPtCvY
+    title: "What people don't understand about the Polaris Dawn Spacewalk..."
+    channel: "Ellie in Space"
+    caption: "Ellie in Space on what most coverage of the spacewalk missed."
+    duration: "12:33"
+    published: 2024-09-12
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
 2024-10-13-starship-booster-catch:
   - url: https://www.youtube.com/watch?v=Ysx4t7ICO58
     title: How SpaceX Landed A Rocket... Without Landing Legs. Catching a Giant Rocket With Giant Chopsticks
@@ -3435,3 +4370,313 @@
     duration: "31:20"
     published: 2024-10-11
     picked_by: claude
+
+2024-10-14-europa-clipper:
+  - url: https://www.youtube.com/watch?v=uUpEEU7pplg
+    title: "NASA’s Europa Clipper Mission Launches From Kennedy Space Center (Highlights)"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "A minute and a half of the launch."
+    duration: "1:27"
+    published: 2024-10-14
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=QYieX09IgXw
+    title: "SpaceX Ditched an Entire Falcon Heavy To Launch NASA's Massive Probe To Europa!"
+    channel: "Scott Manley"
+    caption: "Why the probe needed every bit of the rocket, and the long road to Jupiter."
+    duration: "26:24"
+    published: 2024-10-20
+    picked_by: claude
+
+2025-03-02-blue-ghost:
+  - url: https://www.youtube.com/watch?v=NpHhEybJdxg
+    title: "Moon Landing - Blue Ghost Makes History"
+    channel: "Firefly Aerospace"
+    caption: "Firefly's own film of the descent and the control room at touchdown."
+    duration: "2:49"
+    published: 2025-03-04
+    kind: footage
+    picked_by: claude
+    note: "Title-only pick; the control room is likely but not checked."
+  - url: https://www.youtube.com/watch?v=xWkyvcj93Oo
+    title: "Blue Ghost's Landing Video Reveals Exactly Where It Landed On The Moon"
+    channel: "Scott Manley"
+    caption: "The landing video, matched frame by frame against maps of Mare Crisium."
+    duration: "9:59"
+    published: 2025-03-04
+    picked_by: claude
+
+2025-04-01-fram2-polar-orbit:
+  - url: https://www.youtube.com/watch?v=tCSYBSM9xzc
+    title: "I Called Astronauts Inside SpaceX's Dragon Capsule In Polar Orbit! (FRAM2)"
+    channel: "Everyday Astronaut"
+    caption: "Tim Dodd talks to the crew while they're still over the poles."
+    duration: "20:31"
+    published: 2025-05-03
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=RbIWDchwam4
+    title: "Fram2 Astronauts Experience Historic Mission in Polar Orbit"
+    channel: "Ellie in Space"
+    caption: "The mission and its crew, the week it flew."
+    duration: "7:48"
+    published: 2025-04-05
+    picked_by: claude
+    note: "Title-only pick; not checked inside."
+
+2025-11-13-new-glenn-landing:
+  - url: https://www.youtube.com/watch?v=lVvURVG_b10
+    title: "New Glenn-2 Launch Recap"
+    channel: "Blue Origin"
+    caption: "Blue Origin's own two minutes, from liftoff to the booster on the ship."
+    duration: "2:08"
+    published: 2025-11-15
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=88pe8FBe5Ik
+    title: "Watch Blue Origin land their massive New Glenn booster!"
+    channel: "Everyday Astronaut"
+    caption: "The landing on its own, in a minute and a half."
+    duration: "1:27"
+    published: 2025-11-13
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=XAYYWjvXgaM
+    title: "Blue Origin Literally NAIL The Landing Of Their New Rocket"
+    channel: "Scott Manley"
+    caption: "The flight, the landing and what it means for a second company landing big boosters."
+    duration: "16:00"
+    published: 2025-11-14
+    picked_by: claude
+
+2025-11-25-shenzhou-22-emergency-launch:
+  - url: https://www.youtube.com/watch?v=hNw4kOTJ9c8
+    title: "China launches Shenzhou-22 for first emergency mission"
+    channel: "South China Morning Post"
+    caption: "The empty ship going up to bring the stranded crew a ride home."
+    duration: "1:53"
+    published: 2025-11-24
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Ho2JBIW1Tmc
+    title: "Shenzhou-20 Crew Detail Discovery of Cracks on Return Capsule Viewport"
+    channel: "CCTV+ China Space Station"
+    caption: "The Shenzhou-20 crew describe finding the crack in their window."
+    duration: "1:49"
+    published: 2026-02-17
+    kind: interview
+    picked_by: claude
+    note: "A state media channel with few views; not checked whether it is in English."
+
+2025-11-27-baikonur-pad-damage:
+  - url: https://www.youtube.com/watch?v=swfovE3jReY
+    title: "Soyuz MS-28 launch"
+    channel: "SciNews"
+    caption: "The launch that went perfectly, and wrecked the pad behind it."
+    duration: "5:29"
+    published: 2025-11-27
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=OuBXXtX2jEQ
+    title: "Russia’s Human Spaceflight Halted After Baikonur Damage | WION Podcast"
+    channel: "WION"
+    caption: "A short news explainer from India's WION on what the damage meant for Russia's crew flights."
+    duration: "3:25"
+    published: 2025-12-02
+    picked_by: claude
+    note: "A news channel's short piece; the field is thin."
+
+2025-12-20-michaela-benthaus:
+  - url: https://www.youtube.com/watch?v=pZB588UFz7U
+    title: "NS-37: Michaela (Michi) Benthaus"
+    channel: "Blue Origin"
+    caption: "Blue Origin's own film of Benthaus and her flight."
+    duration: "3:11"
+    published: 2025-12-18
+    picked_by: claude
+    note: "Posted two days before the flight, so probably about her rather than the flight itself."
+  - url: https://www.youtube.com/watch?v=JJYCXBoL-3M
+    title: "Blue Origin launches 1st wheelchair user into space"
+    channel: "ABC News"
+    caption: "The flight and Benthaus afterward."
+    duration: "5:05"
+    published: 2025-12-23
+    picked_by: claude
+
+2026-04-01-artemis-ii:
+  - url: https://www.youtube.com/watch?v=_eeZQw9PBc0
+    title: "Artemis II Launches Astronauts to the Moon (Official NASA Recap)"
+    channel: "NASA"
+    caption: "The launch, in NASA's own recap."
+    duration: "2:24"
+    published: 2026-04-02
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=IfRqrrBbT-Y
+    title: "Artemis II Moon Mission Complete!"
+    channel: "NASA"
+    caption: "The trip around the Moon and home, in three and a half minutes."
+    duration: "3:33"
+    published: 2026-04-12
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=3MZ5BRGzLXc
+    title: "Artemis II: Was it Everything I Expected?"
+    channel: "Scott Manley"
+    caption: "Scott Manley's long look at the flight a few days in."
+    duration: "40:49"
+    published: 2026-04-04
+    picked_by: claude
+
+2026-07-10-long-march-10b-net-catch:
+  - url: https://www.youtube.com/watch?v=Zt1V9UWhuKk
+    title: "China lands reusable rocket for first time ever in net-like system"
+    channel: "VideoFromSpace"
+    caption: "The stage flying into the net, in a minute."
+    duration: "1:08"
+    published: 2026-07-10
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=v-sPFQm-MVE
+    title: "China Catches Rocket Using Giant Net"
+    channel: "Scott Manley"
+    caption: "How the net catch works, and how it compares with landing legs and tower arms."
+    duration: "10:43"
+    published: 2026-07-11
+    picked_by: claude
+
+2026-08-30-roman-telescope:
+  - url: https://www.youtube.com/watch?v=ZFuPaTrr_i8
+    title: "NASA’s Nancy Grace Roman Space Telescope Launches!"
+    channel: "NASA Goddard"
+    caption: "The launch, from the center that built it."
+    duration: "2:59"
+    published: 2026-09-10
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=nUlUa2zJXh4
+    title: "Why NASA's new Roman Space Telescope is a huge deal"
+    channel: "Everyday Astronaut"
+    caption: "What a Hubble-sharp view a hundred times wider will be able to find."
+    duration: "12:49"
+    published: 2026-08-28
+    picked_by: claude
+
+2026-11-14-starship-ship-catch:
+  - url: https://www.youtube.com/watch?v=A6-zruZTfOA
+    title: "Historic Catch! SpaceX Starship Captured by Launch Tower After Reentry"
+    channel: "VideoFromSpace"
+    caption: "The ship coming back from orbit and into the tower's arms."
+    duration: "11:06"
+    published: 2026-11-14
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=uwGBBAv8PBI
+    title: "SpaceX Finally Catch A Starship!!!!"
+    channel: "Scott Manley"
+    caption: "Scott Manley on the catch, the day after."
+    duration: "24:46"
+    published: 2026-11-15
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=a6FhNg7XhXE
+    title: "Why SpaceX Lost The Booster But Caught The Ship"
+    channel: "What about it!?"
+    caption: "The whole flight minute by minute, from the lost booster to the ten seconds that decided the catch."
+    duration: "22:30"
+    published: 2026-11-15
+    picked_by: claude
+    note: "Has chapters; the catch is in \"The Ten Seconds That Decided Everything\" from 15:31."
+  - url: https://www.youtube.com/watch?v=POrMxoZbXVI
+    title: "SpaceX MAKES HISTORY Catching Starship! Elon Musk Reveals Why Booster Catch Was ABORTED"
+    channel: "Ellie in Space"
+    caption: "The same flight, and why the booster wasn't caught too."
+    duration: "12:40"
+    published: 2026-11-14
+    picked_by: claude
+    selected: false
+    note: "A spare: What About It!? covers the same ground with chapters. Title-only pick; not checked inside."
+
+2026-11-18-voyager-1-light-day:
+  - url: https://www.youtube.com/watch?v=8x0cvU5DmPY
+    title: "NASA's Voyager 1 reaches one light-day from Earth"
+    channel: "Global News"
+    caption: "The milestone in two minutes."
+    duration: "1:59"
+    published: 2026-11-18
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=p0K7u3B_8rY
+    title: "The First Interstellar Software Update - The Insane Hack That Saved Voyager 1"
+    channel: "Scott Manley"
+    caption: "How the team keeps a 1970s spacecraft running from almost a light-day away."
+    duration: "37:56"
+    published: 2025-05-17
+    picked_by: claude
+
+2026-11-21-bepicolombo-mercury:
+  - url: https://www.youtube.com/watch?v=IHPz5mKYnHQ
+    title: "BepiColombo now has two spacecraft at Mercury"
+    channel: "European Space Agency, ESA"
+    caption: "ESA on the arrival, and the two orbiters going their separate ways."
+    duration: "3:15"
+    published: 2026-12-10
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=1Sj9cjwFhQY
+    title: "Why Does it take BepiColombo 7 Years To Get To Mercury?"
+    channel: "Scott Manley"
+    caption: "Why it is so hard to slow down enough to stay at Mercury, from launch week in 2018."
+    duration: "7:43"
+    published: 2018-10-20
+    picked_by: claude
+
+2026-11-25-hera-dimorphos:
+  - url: https://www.youtube.com/watch?v=yPUISYM0kag
+    title: "Hera arrival at Didymos binary asteroids: from 270 280 km to 52 km away"
+    channel: "European Space Agency, ESA"
+    caption: "Hera's view closing in on the pair of asteroids."
+    duration: "1:07"
+    published: 2026-11-25
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Cbn0CIfQFrs
+    title: "Hera sees Dimorphos orbiting Didymos from the north"
+    channel: "European Space Agency, ESA"
+    caption: "Twenty seconds of the small moon circling the big one."
+    duration: "0:23"
+    published: 2026-11-25
+    kind: footage
+    picked_by: claude
+
+2026-11-25-shenzhou-24-pakistan:
+  - url: https://www.youtube.com/watch?v=pm3BEOspQSw
+    title: "Shenzhou-24 launches with Pakistani as 1st foreign astronaut"
+    channel: "Reuters"
+    caption: "The launch, with Pakistan's first astronaut aboard."
+    duration: "2:04"
+    published: 2026-11-24
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=rNQ5bGXj2Mg
+    title: "Pakistan's first astronaut joins China's space mission to Tiangong station"
+    channel: "Al Jazeera English"
+    caption: "Al Jazeera's report on the first foreign visitor to China's station."
+    duration: "2:09"
+    published: 2026-11-26
+    picked_by: claude
+
+2026-12-05-tianwen-2-kamooalewa:
+  - url: https://www.youtube.com/watch?v=TkHWfO1IOng
+    title: "Tianwen-2 samples asteroid Kamoʻoalewa (2016 HO3)"
+    channel: "SciNews"
+    caption: "The sampling, from the probe's own cameras."
+    duration: "2:21"
+    published: 2026-12-05
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=r4udCVh2lFY
+    title: "China's Tianwen-2 probe conducts first asteroid sampling"
+    channel: "New China TV"
+    caption: "A minute from China's state news agency."
+    duration: "1:02"
+    published: 2026-12-05
+    picked_by: claude
+
