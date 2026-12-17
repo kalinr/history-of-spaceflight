@@ -308,3 +308,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Teaser and goal pass, the 2000s
 
 > Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and continue the teaser and goal pass (PLAN, Phase 3) with the 2000s.
+
+## 2026-12-17: Teaser and goal pass, the 2010s
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and continue the teaser and goal pass (PLAN, Phase 3) with the 2010s.

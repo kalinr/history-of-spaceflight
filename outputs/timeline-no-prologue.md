@@ -3303,32 +3303,40 @@ After seven years, a fuel leak, two months of lost contact and the failure of ev
 ### 8 December 2010 · United States · SpaceX / NASA COTS
 **SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit**
 
-Dragon circled the planet twice and splashed down in the Pacific, a feat only six government space agencies had managed before. It was the first test flight under NASA's commercial cargo program.
+Dragon carried a "humorous secret payload" that Elon Musk would reveal only if the flight worked: a wheel of Le Brouère cheese, a tribute to Monty Python's cheese shop sketch. It circled the planet twice and splashed down in the Pacific, a feat only six government space agencies had managed before.
 
-- Musk teased a 'humorous secret payload' he would reveal only if the flight worked. It was a wheel of Le Brouère cheese, a tribute to Monty Python's cheese shop sketch.
+*What they wanted:* It was the first test flight under NASA's commercial cargo program. Before Dragon could go anywhere near the space station, SpaceX had to prove that it worked in orbit: its thrusters, guidance, power, radio links, heat shield and parachutes, most of them flying for the first time, and a return from orbit that no company had ever attempted. For this first test, the company said, the main aim was simply to collect as much data as possible. Dragon and the Falcon 9's first stage were also designed to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight tenfold.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [collectspace.com](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cheese/) · [cbsnews.com](https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/)</sub>
+- The cheese rode in a canister marked Top Secret, decorated with the poster of the 1984 spoof film of that name, not the government kind.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [collectspace.com](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cheese/) · [cbsnews.com](https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cots1_presskit.pdf)</sub>
 
 ### 21 July 2011 · United States · NASA
 **Atlantis lands for the last time, ending 30 years of space shuttle flights**
 
-The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
+Before leaving, the last crew hung a small American flag on the station's hatch, one that had flown on the first shuttle mission, to wait for the next crew launched from US soil. It waited nine years, until Atlantis's pilot, Doug Hurley, floated back through that hatch on SpaceX's Crew Dragon to take it home.
 
-- They left a small American flag on the station's hatch, one that had flown on the first shuttle mission. It was to stay until the next crew launched from US soil came to take it home.
-- Nine years later, Doug Hurley, Atlantis's pilot, floated through that hatch on SpaceX's Crew Dragon and collected it.
+*What they wanted:* Atlantis's main job was to stock the space station with spare parts, food and other supplies for more than a year, carried up in the Raffaello cargo module, before the shuttles retired. It also delivered an experiment to test whether robots could refuel satellites in orbit, and brought home a failed cooling pump so engineers could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the crew to four: if Atlantis were damaged, Russian Soyuz ships could bring them home one at a time, a wait that could have kept the last of them on the station for nearly a year.
+
+*Why it mattered:* The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
+
 - On the runway Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.
+- Told that the rescue plan could leave him on the station for nearly a year, Hurley called it a bonus: nine months of training for a year in space.
+- The flag didn't stay on the hatch. Crews moved it to a wall to free the space, then into a storage bag that drifted off to another module, until an inventory found it in 2018. Its new label said only a crew launching from Kennedy could remove it.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/space-shuttle/sts-135/sts-135-the-final-voyage/) · [nasa.gov](https://www.nasa.gov/history/10-years-ago-sts-135-the-space-shuttles-grand-finale/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/missions/space-shuttle/sts-135/sts-135-the-final-voyage/) · [nasa.gov](https://www.nasa.gov/history/10-years-ago-sts-135-the-space-shuttles-grand-finale/) · [nasa.gov](https://www.nasa.gov/history/flag-day-2020-one-small-american-flags-incredible-journey/) · [nasa.gov](https://www.nasa.gov/mission/sts-135/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-sets-launch-date-for-final-space-shuttle-mission/) · [spacenews.com](https://spacenews.com/bringing-sts-135-astronauts-home-soyuz-would-take-nearly-year/)</sub>
 
 ### 25 May 2012 · United States · SpaceX / NASA
 **Dragon becomes the first commercial spacecraft to reach the space station**
 
 Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the station and was caught by its robotic arm. Supply runs to orbit were becoming something NASA could buy.
 
+*What they wanted:* The flight combined two test missions that NASA and SpaceX had agreed on, which Dragon had to pass before regular cargo runs could begin. First it had to show, from a safe distance, that its GPS navigation, its radio link with the station and its ability to abort all worked, flying 2.5 kilometers beneath the station; only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Because it was a test, its 460 kilograms of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kilograms back to Earth.
+
 - Grabbing it with the arm, Don Pettit radioed: 'looks like we've got us a dragon by the tail.'
 - He joked that the simulation had gone really well, and they were ready to do it for real.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [cbsnews.com](https://www.cbsnews.com/network/news/space/home/spacenews/files/spacex_cots2_berthing.html) · [planetary.org](https://www.planetary.org/articles/dragon-makes-history-berths)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [cbsnews.com](https://www.cbsnews.com/network/news/space/home/spacenews/files/spacex_cots2_berthing.html) · [planetary.org](https://www.planetary.org/articles/dragon-makes-history-berths) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/06/649910main_cots2_presskit_051412.pdf)</sub>
 
 ### 16 June 2012 · China · China Manned Space Engineering
 **Liu Yang becomes the first Chinese woman in space, on China's first crewed docking**
@@ -3355,49 +3363,63 @@ The landing looked crazy even to its designers: a hovering rocket stage winched 
 
 Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 
+*What they wanted:* Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, leaving no other world within reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles in the space between the stars.
+
 > “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist  
 
 - Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing 'like a violin string' and gave the answer.
 - Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/questions-and-answers-with-dr-ed-stone/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/10/Voyager_Exhibit-1.pdf)</sub>
 
 ### 12 December 2012 · North Korea
 **North Korea puts its first satellite in orbit, on a rocket the world calls a missile test**
 
 After claiming orbits in 1998 and 2009 that no one could ever detect, it finally succeeded, and NORAD confirmed an object in orbit. People danced in the snow in Pyongyang while the UN Security Council condemned the launch as a banned missile test.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683)</sub>
+*What they wanted:* North Korea said Kwangmyongsong-3 was an Earth-observation satellite, to watch forests and natural disasters, help plan crop planting and forecast the weather, and to broadcast hymns to its late leaders Kim Il Sung and Kim Jong Il; it called the launch its right to peaceful activity in space. It came eight months after the same kind of rocket failed in April, and about a year after Kim Jong Il's death. The United States, South Korea and Japan called it a disguised test of long-range missile technology, which UN resolutions banned for North Korea after its nuclear tests, because a rocket that can reach orbit uses much the same technology as an intercontinental missile.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683) · [38north.org](https://www.38north.org/2012/09/nhansen091212/) · [csis.org](https://www.csis.org/analysis/north-koreas-second-rocket-launch-2012) · [armscontrol.org](https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context)</sub>
 
 ### 12 May 2013 · Canada · Canadian Space Agency
 **Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch**
 
-On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
+Hadfield was reluctant to sing a song in which the astronaut dies, so his son Evan rewrote the words to let him live. Bowie called the result possibly the most poignant version of the song ever created.
 
-- Bowie called it possibly the most poignant version of the song ever created.
+*What they wanted:* Chris Hadfield, the first Canadian to command the space station, wanted to share the experience of spaceflight, which he said was far too good to keep to himself; his son Evan, who ran his social media without pay, said the point was to get people interested, since in a democracy a space program needs public support. After people online kept asking for "Space Oddity," Hadfield recorded it one Saturday, with two musician friends on the ground adding the instruments and permission from Bowie's publisher arranged with the Canadian Space Agency. He hoped it would show where space exploration really stands, with humans living and working in orbit: "science fiction come to life."
 
-<sub>Tier 4 PDF · Threads: The dreamers, Looking back at Earth · Sources: [theguardian.com](https://www.theguardian.com/science/2013/may/13/chris-hadfield-international-space-station) · [cahf.ca](https://cahf.ca/wp-content/uploads/2023/01/C.-Hadfield-Biography-April-2022.pdf)</sub>
+*Why it mattered:* On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
+
+- Three years before the flight, the family talked over dinner about how he could reach people from orbit. Evan's brother suggested Twitter, and Evan set it up and taught his father to use it.
+
+<sub>Tier 4 PDF · Threads: The dreamers, Looking back at Earth · Sources: [theguardian.com](https://www.theguardian.com/science/2013/may/13/chris-hadfield-international-space-station) · [cahf.ca](https://cahf.ca/wp-content/uploads/2023/01/C.-Hadfield-Biography-April-2022.pdf) · [npr.org](https://www.npr.org/2013/11/01/242356999/chris-hadfields-lessons-from-life-in-orbit) · [cbc.ca](https://www.cbc.ca/news/science/how-chris-hadfield-turned-earthlings-on-to-space-1.1331694) · [cbc.ca](https://www.cbc.ca/news/canada/saskatchewan/evan-hadfield-explains-why-astronaut-father-tweets-went-viral-1.3781190) · [archive.org](https://web.archive.org/web/20141103234848/http://chrishadfield.ca/space-oddity/)</sub>
 
 ### 19 July 2013 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini photographs Earth from Saturn while people around the world wave back**
 
 Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale dot beneath the rings, with the Moon beside it. For the first time, the people being photographed from that far away knew it was happening.
 
+*What they wanted:* Cassini's cameras can't look near the Sun without damage, so its imaging team, led by Carolyn Porco, searched the rest of the mission's flight plan for a time when Saturn would hide the Sun and nothing would block the view of Earth. From Saturn's shadow, the rings lit from behind show their finest dust, such as the E ring fed by the geysers of Enceladus, so scientists wanted a new backlit mosaic of the whole system. It would also catch Earth in natural color, as human eyes would see it, and Porco wanted to repeat a 2006 view of Earth among the rings "only better," this time as an event for everyone on the planet.
+
+> “This time, I wanted to turn the entire event into an opportunity for everyone around the globe to savor the uniqueness of our planet and the preciousness of the life on it.” — Carolyn Porco, Cassini imaging team lead, a month before the picture  
+
 - Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia17172-the-day-the-earth-smiled/) · [thedaytheearthsmiled.com](https://thedaytheearthsmiled.com/info.php)</sub>
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia17172-the-day-the-earth-smiled/) · [thedaytheearthsmiled.com](https://thedaytheearthsmiled.com/info.php) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/cassini-probe-to-take-photo-of-earth-from-deep-space/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-cassini-spacecraft-provides-new-view-of-saturn-and-earth/)</sub>
 
 ### 14 December 2013 · China · CNSA
 **China lands on the Moon with Chang'e 3 and its rover, Yutu, the Jade Rabbit**
 
 China became the third country to soft-land on the Moon, the first landing there by anyone since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the rover's voice made millions care about a machine.
 
+*What they wanted:* Chang'e 3 was the second step of China's lunar program, after orbiting the Moon and before bringing samples home, and its engineering goal was China's first soft landing on another world: a lander and rover that could set down on their own, drive across the surface and survive the two-week lunar night. Its scientists summed up their aims as studying the Moon, watching the sky and looking at Earth. The rover was to map the rocks, soil and buried layers around the landing site, partly with a ground-penetrating radar, the lander carried an ultraviolet telescope for long stretches of astronomy, and a camera was to photograph the cloud of charged gas around Earth from the outside.
+
 > “Goodnight, Earth. Goodnight, humanity.” — The unofficial "Yutu" account on Weibo  
 
 - Even China's state news agency reported the breakdown in the rover's voice: its masters were up all night trying to fix it, their eyes as red as a rabbit's.
 - The farewell was written by space fans outside the program, not by the space agency.
 
-<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [sciencenews.org](https://www.sciencenews.org/blog/science-ticker/chinas-change-3-craft-lands-moon) · [bbc.com](https://www.bbc.com/news/science-environment-25356603) · [planetary.org](https://www.planetary.org/articles/behind-the-scenes-story-of-yutu) · [cnn.com](https://www.cnn.com/2014/01/27/world/asia/china-jade-rabbit-moon-rover-goodnight) · [theguardian.com](https://www.theguardian.com/science/2014/jan/27/china-lunar-rover-jade-rabbit-breakdown-moon)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [sciencenews.org](https://www.sciencenews.org/blog/science-ticker/chinas-change-3-craft-lands-moon) · [bbc.com](https://www.bbc.com/news/science-environment-25356603) · [planetary.org](https://www.planetary.org/articles/behind-the-scenes-story-of-yutu) · [cnn.com](https://www.cnn.com/2014/01/27/world/asia/china-jade-rabbit-moon-rover-goodnight) · [theguardian.com](https://www.theguardian.com/science/2014/jan/27/china-lunar-rover-jade-rabbit-breakdown-moon) · [old2022.bulletin.cas.cn](http://old2022.bulletin.cas.cn/publish_article/2017/1/20170112.htm) · [doi.org](https://doi.org/10.11728/cjss2014.02.219)</sub>
 
 ### 24 September 2014 · India · ISRO
 **India reaches Mars orbit on its first try, for less than the cost of the film Gravity**
@@ -3445,136 +3467,171 @@ After ten years and 500 million kilometers, the washing-machine-sized lander tou
 
 Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
 
+*What they wanted:* When New Horizons launched in January 2006, Pluto was the last of the nine planets known at the start of the space age that no spacecraft had visited, and the U.S. National Academy of Sciences had ranked a mission to it and the Kuiper Belt beyond among its top priorities. Icy worlds like Pluto are leftovers from the building of the planets, so a close look could show how the outer solar system formed. NASA required the mission to map the geology and surface makeup of Pluto and its large moon Charon, and to measure Pluto's thin atmosphere and how fast it escapes to space; afterward the spacecraft was to fly on into the Kuiper Belt.
+
 - New Horizons stayed silent for 22 hours while it gathered data. When the 'phone home' signal finally came, mission operations manager Alice Bowman reported: 'We have a healthy spacecraft.'
 - The heart was nicknamed Tombaugh Regio, after Pluto's discoverer, whose ashes rode past it.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [pluto.jhuapl.edu](https://www.pluto.jhuapl.edu/News-Center/Pluto-Perspective/20200713_An-Unforgettable-Flyby.php) · [nature.com](https://www.nature.com/articles/nature.2015.17986) · [science.org](https://www.science.org/content/article/updated-plutos-icy-face-revealed-spacecraft-phones-home)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [pluto.jhuapl.edu](https://www.pluto.jhuapl.edu/News-Center/Pluto-Perspective/20200713_An-Unforgettable-Flyby.php) · [nature.com](https://www.nature.com/articles/nature.2015.17986) · [science.org](https://www.science.org/content/article/updated-plutos-icy-face-revealed-spacecraft-phones-home) · [newhorizons.jhuapl.edu](https://newhorizons.jhuapl.edu/Pluto/Why-Pluto.php) · [pluto.jhuapl.edu](https://pluto.jhuapl.edu/News-Center/Resources/Press-Kits/NHPlutoFlybyPressKitJuly2015.pdf)</sub>
 
 ### 10 August 2015 · United States · NASA + Japan · JAXA
 **Astronauts eat the first lettuce grown on the space station**
 
 The crew clinked red romaine leaves together in a toast and ate them with oil and vinegar, a small first step toward crews that grow their own food on the way to Mars.
 
+*What they wanted:* Veggie, a small plant chamber lit by red, blue and green LEDs, was a first test of growing food on the space station, a step toward crews who can feed themselves far beyond the reach of supply ships. NASA's Veggie scientists, Gioia Massa and Ray Wheeler, hoped fresh produce would add nutrients, perhaps even some protection against radiation, and lift the crew's mood, since tending something green, "a little piece of Earth," could ease the strain of long missions. Half of this crop was frozen and sent home for study.
+
+> “If we're ever going to go to Mars someday, we're going to have to have a spacecraft that is much more self-sustainable with regards to its food supply.” — Scott Kelly, after the harvest  
+
 - Scott Kelly's verdict: tastes good, kind of like arugula. They saved some for two cosmonauts who were out on a spacewalk.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [abcnews.com](https://abcnews.com/Technology/lettuce-feast-astronauts-taste-veggies-harvested-space/story?id=32990693) · [nytimes.com](https://www.nytimes.com/video/science/space/100000003846257/astronauts-eat-lettuce-grown-in-space.html)</sub>
+<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [abcnews.com](https://abcnews.com/Technology/lettuce-feast-astronauts-taste-veggies-harvested-space/story?id=32990693) · [nytimes.com](https://www.nytimes.com/video/science/space/100000003846257/astronauts-eat-lettuce-grown-in-space.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/05/spmsep15_0.pdf)</sub>
 
 ### 23 November 2015 · United States · Blue Origin
 **Blue Origin's New Shepard flies to space and lands upright, and then does it again with the same rocket**
 
 The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.
 
+*What they wanted:* New Shepard, named for Alan Shepard, the first American in space, was built to carry six paying passengers past 100 kilometers for a few minutes of weightlessness and the view through the largest windows ever flown in space. Jeff Bezos said the deeper aim was reuse: spaceflight is expensive because rockets are thrown away after one flight, and full reuse, which he called the Holy Grail of rocketry, was the key to millions of people living and working in space. He chose landing upright on rocket power because it scales up well to the very large boosters that vision would need, and Blue Origin's planned orbital rocket was to use the same design for its first stage.
+
 - Bezos announced that Blue Origin now owned 'the rarest of beasts, a used rocket.'
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/blue-origin-makes-historic-rocket-landing) · [blueorigin.com](https://www.blueorigin.com/news/launch-land-repeat)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/blue-origin-makes-historic-rocket-landing) · [blueorigin.com](https://www.blueorigin.com/news/launch-land-repeat) · [spaceflightnow.com](https://spaceflightnow.com/2015/11/24/qa-with-jeff-bezos-founder-of-blue-origin/)</sub>
 
 ### 21 December 2015 · United States · SpaceX
 **A Falcon 9 booster comes back from launching satellites and lands upright at Cape Canaveral**
 
 After delivering 11 satellites toward orbit, the 15-story first stage flew back and touched down on a giant X near the launch pad. It was the first time an orbital-class booster had returned intact, and the beginning of the end of throwaway rockets.
 
+*What they wanted:* This was SpaceX's first launch since June 2015, when a Falcon 9 broke apart carrying a Dragon to the space station, and its main job was to put 11 Orbcomm satellites, which relay messages and track ships for businesses, into orbit on an upgraded, more powerful rocket. Landing the first stage, on land for the first time, at a pad built on an old Cape Canaveral launch site, was a secondary objective. Elon Musk's reason was cost: a Falcon 9 cost about $60 million to build but only about $200,000 to fuel, so flying boosters again could in time cut costs by a factor of 100 or more, which he called vital to his goal of a city on Mars.
+
 - At SpaceX headquarters, employees packed outside mission control erupted, chanting 'USA! USA!'
 - The first try, in January 2015, crashed onto a drone ship at sea. Musk's verdict: close, but no cigar.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-launch-1.3374541) · [telegraph.co.uk](https://www.telegraph.co.uk/news/science/space/12062912/SpaceX-succeeds-in-historic-in-rocket-launch-and-landing-live.html) · [nbcnews.com](https://www.nbcnews.com/science/space/close-no-cigar-spacex-launches-falcon-9-rocket-misses-landing-n283401)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-launch-1.3374541) · [telegraph.co.uk](https://www.telegraph.co.uk/news/science/space/12062912/SpaceX-succeeds-in-historic-in-rocket-launch-and-landing-live.html) · [nbcnews.com](https://www.nbcnews.com/science/space/close-no-cigar-spacex-launches-falcon-9-rocket-misses-landing-n283401) · [spaceflightnow.com](https://spaceflightnow.com/2015/12/22/round-trip-rocket-flight-gives-spacex-a-trifecta-of-successes/) · [spaceflightnow.com](https://spaceflightnow.com/2015/12/22/qa-with-elon-musk-after-spacexs-first-rocket-landing/) · [spacenews.com](https://spacenews.com/spacex-planning-sunday-falcon-9-launch-after-test/)</sub>
 
 ### 1 March 2016 · United States · NASA + Russia
 **Scott Kelly returns from almost a year in space, while his identical twin served as the control**
 
 Scott Kelly and Mikhail Kornienko spent 340 days on the station to learn what a Mars-length trip does to a body. Because Scott has an identical twin, Mark, who stayed on Earth, NASA could compare the two almost gene by gene.
 
+*What they wanted:* NASA and Roscosmos, Russia's space agency, wanted to learn how the human body reacts and adapts to nearly a year in space, twice the usual station stay, as a step toward missions to Mars lasting about two and a half years. Scott Kelly and Mikhail Kornienko took part in studies of their vision, sleep, immune systems and fitness, and of the fluids that shift toward the head in weightlessness, and in tests of how well they could do simple tasks right after landing, as a crew arriving on Mars would have to. NASA also hoped the results would help people on Earth, such as patients recovering from long bed rest.
+
 - In space, Scott's telomeres, the protective caps on his chromosomes, grew longer. Within 48 hours of landing they began shrinking back.
 - About 91% of the gene-expression changes went back to normal after he returned.
+- The Twins Study began almost as an afterthought. Walking off a stage with NASA's chief scientist, John Charles, Kelly reminded him that his twin brother was an astronaut too, and asked what NASA was going to do about that.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/) · [science.org](https://www.science.org/doi/10.1126/science.aau8650)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/) · [science.org](https://www.science.org/doi/10.1126/science.aau8650) · [nasa.gov](https://www.nasa.gov/news-release/year-in-space-starts-for-one-american-and-one-russian/) · [nasa.gov](https://www.nasa.gov/one-year-mission-key-messages/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20160008931) · [nasa.gov](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/twins-study/)</sub>
 
 ### 16 April 2016 · United States · NASA / Bigelow Aerospace
 **An inflatable room is attached to the space station and blown up to full size**
 
 Bigelow's soft-walled module, descended from its Genesis tests, became the first expandable habitat people could go inside. Meant to last two years, it was still attached years later, used as a closet.
 
+*What they wanted:* Expandable modules launch packed tight and swell to full size in orbit, so they take up less room on a rocket than rigid ones, and NASA was weighing them as homes for crews on long journeys toward Mars. Under a $17.8 million contract with Bigelow Aerospace, BEAM was a two-year test: would it expand safely and hold its air, and how would it handle radiation, temperature swings and debris compared with the station's aluminum modules? Crew members were to go inside only a few times a year, for a few hours at a time, to collect its data.
+
 - Expanding it took more than seven hours and 25 short bursts of air.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/) · [techport.nasa.gov](https://techport.nasa.gov/projects/11692)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/) · [techport.nasa.gov](https://techport.nasa.gov/projects/11692) · [nasa.gov](https://www.nasa.gov/news-release/nasa-to-test-bigelow-expandable-module-on-space-station/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/06/2016-march-beam-factsheet-508.pdf)</sub>
 
 ### 1 September 2016 · United States · SpaceX + Israel · Spacecom
 **A Falcon 9 explodes on the pad, destroying a satellite meant to bring internet to Africa**
 
 During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6 with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
 
+*What they wanted:* Amos-6, built by Israel Aerospace Industries for the Israeli operator Spacecom, was to replace an aging satellite and carry television and data across Europe, the Middle East and Africa for about 15 years. Facebook and the French operator Eutelsat had leased its Ka-band capacity for five years, for Facebook's Internet.org plan to bring broadband to 14 countries in sub-Saharan Africa beyond the reach of phone and cable networks; Mark Zuckerberg said it would connect millions of people. The test that morning was a routine "static fire," a rehearsal of the countdown ending in a three-second firing of the engines, two days before launch.
+
 *What went wrong:* Falcon 9 stores helium for pressurizing its tanks in carbon-wrapped bottles that sit inside the liquid oxygen tank. Investigators found that the super-chilled oxygen could pool in buckles in a bottle's lining under the carbon wrap, and the helium was being loaded so cold it could even freeze the oxygen solid. When pressurized, the trapped oxygen was most likely ignited by friction or breaking fibers, and the bottle burst. From the first sign of trouble to the loss of the stage took 93 milliseconds.
 
 - Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed.
 - The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2016/09/falcon-9-explodes-amos-6-static-fire/) · [spacenews.com](https://spacenews.com/facebook-and-eutelsat-lease-ka-band-capacity-to-help-connect-africa/) · [spaceflightnow.com](https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/)</sub>
 
 ### 27 September 2016 · United States · SpaceX
 **Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship**
 
 At a congress in Mexico, Musk described a rocket with 42 engines and ships carrying 100 people each to found a million-person city on Mars. A year later he shrank it and called it BFR; in 2018 it was renamed Starship.
 
+*What they wanted:* Elon Musk said he wanted to make Mars seem possible, something that could happen in our lifetime. History, he argued, would split two ways: humanity stays on Earth until some eventual extinction event, or becomes "a multi-planetary species" with a self-sustaining city on Mars. That meant cutting the cost of the trip from an optimistic $10 billion a person, Apollo-style, to about the median price of an American house, roughly $200,000, mostly through ships and rockets that could be fully reused, refilled with propellant in orbit and fueled again on Mars.
+
 - Asked how he would pay for it, Musk joked in 2017 that they had considered a Kickstarter and collecting underpants.
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [space.com](https://www.space.com/38313-elon-musk-spacex-fly-people-to-mars-2024.html) · [spacenews.com](https://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/) · [space.com](https://www.space.com/42499-spacex-bfr-mars-spaceship-name-change.html)</sub>
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [space.com](https://www.space.com/38313-elon-musk-spacex-fly-people-to-mars-2024.html) · [spacenews.com](https://spacenews.com/musk-unveils-revised-version-of-giant-interplanetary-launch-system/) · [space.com](https://www.space.com/42499-spacex-bfr-mars-spaceship-name-change.html) · [doi.org](https://doi.org/10.1089/space.2017.29009.emu)</sub>
 
 ### 30 March 2017 · United States · SpaceX + Luxembourg · SES
 **SpaceX launches a used rocket booster, and lands it again**
 
 The booster that had launched a station cargo run a year earlier flew a satellite to high orbit and landed on a drone ship again, the first orbital-class rocket ever reflown. Musk compared it to the difference between throwing away an airliner after every flight and flying it again.
 
+*What they wanted:* The booster had launched a Dragon cargo ship to the space station in April 2016 and landed at sea; after months of inspection and refurbishment, SpaceX wanted to prove it could fly again, a step toward the "full and rapid reusability" Elon Musk said was needed to open up access to space. SES, a satellite operator based in Luxembourg, agreed in August 2016 to put SES-10, a satellite to carry television across Latin America and the Caribbean, on the used rocket. SES hoped reuse would bring not only cheaper launches but more rockets to choose from; SES-10 had already waited six months for a ride.
+
 - Luxembourg's SES volunteered to go first. Its technology chief said someone had to, and it wasn't just about the discount.
 - Musk, at a loss for words on the webcast, said it had taken 15 years to get there.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, Machines that outlived their missions · Sources: [theverge.com](https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing) · [spacex.com](https://www.spacex.com/launches/ses10)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone, Machines that outlived their missions · Sources: [theverge.com](https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing) · [spacex.com](https://www.spacex.com/launches/ses10) · [spaceflightnow.com](https://spaceflightnow.com/2017/03/29/spacex-ready-to-put-rocket-reuse-vision-to-the-test/) · [bbc.com](https://www.bbc.com/news/science-environment-39437407) · [archive.org](https://web.archive.org/web/20160830220903/http://www.ses.com/4233325/news/2016/22407810)</sub>
 
 ### 25 May 2017 · New Zealand · Rocket Lab
 **Rocket Lab's small Electron rocket flies for the first time, from New Zealand**
 
 Built around 3D-printed engines whose fuel pumps are driven by batteries and electric motors, Electron reached space on its first try and orbit on its second, in January 2018. Cheap, dedicated rides for small satellites were now a business.
 
+*What they wanted:* Small satellites, such as the CubeSats companies were launching to photograph Earth every day or to track weather and ships, usually had to ride along with bigger ones, going when and where the main customer chose. Rocket Lab's Electron was meant to give them rides of their own, at $4.9 million a flight and eventually as often as twice a week, from the company's private launch site on New Zealand's Mahia Peninsula. This first of three test flights carried no satellite, only instruments recording more than 20,000 channels of data; Peter Beck, Rocket Lab's founder, said the priority was to gather enough data and experience to start flying customers.
+
 - The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had left one box unticked on ground equipment. Beck called it an incorrect tick box.
 - The second flight was named 'Still Testing.'
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [rocketlabcorp.com](https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2018/01/rocket-lab-second-electron-launch/) · [theverge.com](https://www.theverge.com/2018/1/21/16915996/rocket-lab-electron-orbit-still-testing-small-satellites-success)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [rocketlabcorp.com](https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2018/01/rocket-lab-second-electron-launch/) · [theverge.com](https://www.theverge.com/2018/1/21/16915996/rocket-lab-electron-orbit-still-testing-small-satellites-success) · [spaceflightnow.com](https://spaceflightnow.com/2017/05/20/small-satellite-launcher-set-for-first-orbital-test-flight/) · [spaceflightnow.com](https://spaceflightnow.com/2017/05/25/maiden-flight-of-rocket-labs-small-satellite-launcher-reaches-space/)</sub>
 
 ### 15 September 2017 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini dives into Saturn on purpose, to protect moons that might hold life**
 
 Low on fuel after 13 years at Saturn, Cassini was steered into the planet so it could never crash into Enceladus or Titan, moons it had shown might be habitable. It sent back data until the moment the atmosphere tore it apart.
 
+*What they wanted:* After 13 years at Saturn, Cassini was nearly out of the fuel it needed to steer, and NASA wanted to make sure it could never crash into Enceladus or Titan and carry hardy Earth microbes to moons that might be habitable. The plan, set in 2010, ended the mission with 22 dives through the unexplored gap between the planet and its rings, too risky to try earlier. Scientists hoped to map Saturn's gravity and magnetic field to learn how it is built inside and how long its day is, to weigh the rings to help work out their age, and to sample Saturn's upper atmosphere directly as the spacecraft fell in.
+
 - Project manager Earl Maize told the room the signal was gone, 'and within the next 45 seconds so will be the spacecraft.'
 - A sequencing team leader said that its last pass of Titan, which bent its path toward Saturn, was 'the lethal injection.'
 - Spacecraft operations chief Julie Webster, who had refused to think of Cassini as a living thing, was the one who took off her glasses to wipe away tears.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/final-moments-in-cassini-mission-control/) · [science.nasa.gov](https://science.nasa.gov/missions/cassini/cassinis-family-takes-the-plunge/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/farewell-to-saturn-highlights-from-the-end-of-nasas-cassini-mission/)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions, New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/final-moments-in-cassini-mission-control/) · [science.nasa.gov](https://science.nasa.gov/missions/cassini/cassinis-family-takes-the-plunge/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/videos/farewell-to-saturn-highlights-from-the-end-of-nasas-cassini-mission/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf) · [science.nasa.gov](https://science.nasa.gov/mission/cassini/grand-finale/overview/)</sub>
 
 ### 6 February 2018 · United States · SpaceX
 **Falcon Heavy's first launch sends a car toward Mars, and two boosters land side by side**
 
 The most powerful rocket flying at the time carried Elon Musk's own red Tesla Roadster, with a dummy astronaut called Starman at the wheel, into an orbit reaching past Mars. Its two side boosters came back and touched down on neighboring pads at almost the same instant.
 
+*What they wanted:* SpaceX built Falcon Heavy, three Falcon 9 first stages side by side, to lift satellites and spacecraft too heavy for a Falcon 9, for NASA, the U.S. military and commercial customers, carrying more to orbit than any rocket since the Saturn V. Elon Musk gave this first test flight a 50 to 70 percent chance of full success, so it carried no valuable satellite. Test flights usually carry concrete or steel blocks, but Musk wanted "the silliest thing we can imagine" and chose his own Tesla Roadster, just for fun, he said, and to get the public excited; he also wanted to learn what it takes to fly a huge booster with so many engines, as a step toward his Mars rocket.
+
 - The dashboard screen read 'Don't Panic,' the car's stereo looped Bowie's 'Space Oddity,' and a circuit board said 'Made on Earth by humans.'
 - Musk called the twin landings so ridiculous and impossible. The center booster missed its drone ship and hit the ocean.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-starman-1.4524624) · [theguardian.com](https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone, The dreamers · Sources: [cbc.ca](https://www.cbc.ca/news/science/spacex-starman-1.4524624) · [theguardian.com](https://www.theguardian.com/science/live/2018/feb/06/spacex-falcon-heavy-launch-elon-musk-live-updates) · [theverge.com](https://www.theverge.com/2017/12/22/16811944/elon-musk-spacex-tesla-roadster-mars-falcon-heavy) · [cbsnews.com](https://www.cbsnews.com/news/elon-musk-giddy-ahead-of-spacexs-historic-falcon-heavy-launch/) · [spaceflightnow.com](https://spaceflightnow.com/2018/02/05/first-falcon-heavy-launch-blends-spacex-style-raw-power-and-the-unknown/)</sub>
 
 ### 22 February 2018 · United States · SpaceX
 **SpaceX launches its first Starlink test satellites, the start of a constellation that would fill the sky**
 
 Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019 and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned that the bright, moving dots could threaten their view of the universe.
 
+*What they wanted:* Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through user dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money to help pay for a city on Mars, he said. The two test satellites, Tintin A and B, were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
+
 - Days after the first 60 launched, an amateur satellite tracker filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [spacenews.com](https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/) · [technologyreview.com](https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/) · [iau.org](https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx) · [space.com](https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [spacenews.com](https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/) · [technologyreview.com](https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/) · [iau.org](https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx) · [space.com](https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html) · [geekwire.com](https://www.geekwire.com/2015/elon-musk-plans-get-mars-via-seattle-spacex-founder-said-private-event/) · [spacenews.com](https://spacenews.com/spacex-opening-seattle-plant-to-build-4000-broadband-satellites/) · [seattletimes.com](https://www.seattletimes.com/business/spacex-launch-brings-elon-musks-broadband-internet-satellite-plan-closer-to-reality/)</sub>
 
 ### 11 May 2018 · Bangladesh + United States · SpaceX
 **Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters**
 
-The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
+People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida, and as the rocket climbed, many began singing the national anthem.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/bangabandhusatellite1)</sub>
+*What they wanted:* Bangladesh was paying foreign satellite operators about $14 million a year for the capacity its satellite TV channels and other services used. Bangabandhu-1, named for Sheikh Mujibur Rahman, the country's founding leader, was to bring that home, carry TV and internet to remote places, from the haor wetlands and hill districts to the coast and the sea, and keep communications going in natural disasters when other networks fail. The government also planned to rent out half of its 40 transponders to neighboring countries.
+
+*Why it mattered:* The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
+
+- At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/bangabandhusatellite1) · [dhakatribune.com](https://www.dhakatribune.com/bangladesh/145386/bangabandhu-1-on-its-way-to-orbit) · [thedailystar.net](https://www.thedailystar.net/science/bangladesh-first-commercial-satellite-bangabandhu-1-open-doors-huge-opportunities-1575277) · [spacenews.com](https://spacenews.com/spacex-launches-bangladeshi-satellite-on-debut-block-5-falcon-9-mission/)</sub>
 
 ### 12 August 2018 · United States · NASA / Johns Hopkins APL
 **NASA launches a probe to touch the Sun, with the scientist it is named for watching**
@@ -3606,18 +3663,22 @@ One of the four strap-on boosters failed to separate cleanly and smashed into th
 
 Forty-one years after launch, it still carried something Voyager 1 lost in 1980, a working plasma instrument. That gave humanity its first direct measurements of the matter between the stars.
 
+*What they wanted:* Voyager 2 was also funded only for Jupiter and Saturn, but its path kept a route open to Uranus and Neptune, and NASA extended the mission to fly the longer tour. After Neptune in 1989 it headed south, below the plane of the planets, so in the Voyager Interstellar Mission it would reach the Sun's boundary in a different place from its twin. Scientists wanted a second crossing to compare, this time with a working plasma instrument, which measures the speed, density and temperature of the solar wind and could show it stopping.
+
 - "Working on Voyager makes me feel like an explorer," said John Richardson, whose MIT group built the plasma instrument in the 1970s.
 
-<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/) · [news.mit.edu](https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210)</sub>
+<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-2-probe-enters-interstellar-space/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/) · [news.mit.edu](https://news.mit.edu/2018/3q-mit-going-interstellar-voyager-plasma-1210) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/fact-sheet/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/)</sub>
 
 ### 3 January 2019 · China · CNSA
 **China's Chang'e 4 makes the first landing on the far side of the Moon**
 
 All 27 earlier Moon landings had been on the side that faces us, because the Moon blocks radio contact with the far side. China first parked a relay satellite beyond the Moon, then set a lander and rover down in Von Kármán crater.
 
+*What they wanted:* Chang'e 4 was built as an identical backup for Chang'e 3, and when that mission succeeded, China's planners sent it where no one had landed: the far side, which never faces Earth. Li Chunlai of the National Astronomical Observatories said it promised "unique and original science" and a chance to build China's deep-space abilities. Its target, the South Pole–Aitken basin, is the Moon's largest, deepest and oldest impact scar and may have exposed rock from the mantle, and the far side, shielded from Earth's radio noise, is an ideal place to listen to the sky at low radio frequencies.
+
 - A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it.
 
-<sub>Tier 6 Book · Threads: New worlds, Opening space to everyone · Sources: [science.org](https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home) · [xinhuanet.com](http://www.xinhuanet.com/english/2019-01/15/c%5F137745505.htm) · [planetary.org](https://www.planetary.org/space-missions/change-4)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Opening space to everyone · Sources: [science.org](https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home) · [xinhuanet.com](http://www.xinhuanet.com/english/2019-01/15/c%5F137745505.htm) · [planetary.org](https://www.planetary.org/space-missions/change-4) · [science.org](https://www.science.org/content/article/china-sets-out-far-side-moon)</sub>
 
 ### 11 April 2019 · Israel · SpaceIL / Israel Aerospace Industries
 **Israel's privately funded Beresheet lander crashes on the Moon**
