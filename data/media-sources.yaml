@@ -108,6 +108,82 @@ sources:
     good_for: Spotting strong shots fast, especially crowds and people, from a curated set of about 5,500 pictures
 
 events:
+  1865-verne-from-the-earth-to-the-moon:
+    short: Verne
+    commons_cat: [De La Terre à la Lune, Around the Moon]
+    commons: De la Terre à la Lune gravure
+    look_for: The 1865 and 1872 engravings (de Montaut, Bayard, Neuville) are public domain; Verne's portrait is a people shot
+  1903-tsiolkovsky-rocket-equation:
+    short: Tsiolkovsky
+    nasa: Tsiolkovsky rocket
+    commons_cat: [Konstantin Tsiolkovsky, Tsiolkovsky State Museum of the History of Cosmonautics]
+    commons: Tsiolkovsky house museum Kaluga
+    look_for: His Kaluga house and workshop, his own rocket drawings and manuscripts; portraits are people shots
+  1923-oberth-rocket-into-interplanetary-space:
+    short: Oberth
+    nasa: Oberth
+    commons_cat: [Hermann Oberth, Hermann-Oberth-Raumfahrt-Museum (Feucht)]
+    commons: Die Rakete zu den Planetenräumen
+    look_for: The 1923 book, the Kegeldüse motor (1930), the Feucht museum; Oberth himself is a people shot
+  1926-03-16-goddard-first-liquid-rocket:
+    short: Goddard
+    nasa: [Robert Goddard rocket, Goddard 1926]
+    commons_cat: [Robert Goddard, Goddard Rocket Launching Site]
+    look_for: The 1926 rocket in its launch frame, the Auburn launch site marker; the famous photo with Goddard beside the rocket is a people shot
+  1929-10-15-frau-im-mond-countdown:
+    short: Woman in the Moon
+    commons_cat: Frau im Mond
+    commons: Frau im Mond 1929
+    look_for: Stills of the rocket and the launch scene, the poster; US public domain since 2025 (published 1929), but check German rights before the book
+  1933-08-17-gird-09:
+    short: GIRD-09
+    commons_cat: [GIRD, Monument to GIRD-09 rocket]
+    commons: GIRD-09 rocket
+    look_for: The rocket, its replica in museums, the monument at Nakhabino; the GIRD team photos are people shots
+  1938-06-27-korolev-arrested:
+    short: Korolev arrested
+    commons_cat: [Maldyak, Butyrka Prison, Kolyma River, R504 Kolyma Federal Highway (Russia)]
+    commons: Kolyma Gulag camp ruins
+    look_for: Kolyma and its camps, Butyrka prison, the Maldyak gold mine where he worked; his NKVD photo and later portraits are people shots
+  1944-06-20-mw-18014-first-object-in-space:
+    short: MW 18014
+    nasa: V-2 rocket
+    nasa_years: [1940, 1952]
+    commons_cat: [Prüfstand VII, Mittelwerk interior (1943–1945), Mittelbau-Dora memorial site - tunnel system]
+    commons: V-2 Peenemünde launch 1943
+    look_for: Peenemünde launches, and the Mittelwerk tunnels where prisoners built the V-2 (avoid the photos of the dead)
+  1945-05-02-von-braun-surrenders:
+    short: Von Braun surrenders
+    nasa: [Origin of Marshall Space Flight Center, V-2 White Sands]
+    commons_cat: [Mittelwerk interior (1943–1945), V-2 (sounding rockets)]
+    commons: captured V-2 1945
+    look_for: The V-2s US troops found in the Mittelwerk, the parts shipped to White Sands; the surrender photo (von Braun with his arm in a cast) is a people shot
+  1946-10-24-first-photo-of-earth-from-space:
+    short: First photo from space
+    commons_cat: A-4 13
+    commons: first photo from space V-2 1946
+    look_for: The frames from V-2 No. 13 (US Army, public domain), the launch at White Sands
+  1947-02-20-fruit-flies:
+    short: Fruit flies
+    commons_cat: [Blossom Project, V-2 (sounding rockets)]
+    commons: V-2 Blossom capsule
+    look_for: The Blossom capsule and its parachute, the V-2 launch at White Sands
+  1949-02-24-bumper-5:
+    short: Bumper 5
+    nasa: [Bumper V-2, V-2 White Sands]
+    commons_cat: Bumper Project
+    commons: Bumper WAC White Sands
+    look_for: Bumper at White Sands in 1949 (the Cape Canaveral photos are Bumper 8, July 1950)
+  1949-06-14-albert-ii:
+    short: Albert II
+    commons_cat: [A-4 47, Monkeys in space exploration]
+    commons: V-2 monkey Albert
+    look_for: The V-2 that carried him, and the monkey flights at White Sands; animals are fine for starter picks
+  1950-07-24-first-launch-cape-canaveral:
+    short: First Cape launch
+    nasa: [Bumper Cape Canaveral 1950, Bumper 8]
+    commons_cat: Bumper 8
+    look_for: Bumper 8 on the pad and lifting off, the tarpaper blockhouse, the crowd of photographers
   1951-07-22-dezik-and-tsygan:
     short: Dezik and Tsygan
     commons: Dezik Tsygan dogs
@@ -127,6 +203,14 @@ events:
     commons_cat: Laika
     rian: Laika
     newsreels: Sputnik dog
+  1957-12-06-vanguard-tv3-explodes:
+    short: Vanguard TV3
+    nasa: Vanguard
+    nasa_years: [1957, 1958]
+    commons_cat: Vanguard TV3
+    commons: Vanguard TV3 explosion 1957
+    newsreels: Vanguard explodes
+    look_for: The rocket collapsing in flames on the pad (Navy and newsreel footage), the satellite beeping in the weeds; newspaper headlines ("Flopnik") need permission
   1958-01-31-explorer-1:
     nasa: Explorer 1
     nasa_years: [1957, 1959]
@@ -157,6 +241,17 @@ events:
     commons_cat: Mercury Seven
     newsreels: astronauts 1959
     loc: Mercury astronauts
+  1959-05-28-able-and-baker:
+    short: Able and Baker
+    nasa: [Jupiter AM-18, Able Baker]
+    commons_cat: Able and Baker
+    look_for: The monkeys in their couches before launch, the Jupiter launch, Baker after recovery; Able's preserved body is at the Smithsonian
+  1959-08-14-explorer-6-first-photo-from-orbit:
+    short: Explorer 6
+    nasa: [Explorer VI, Explorer 6]
+    nasa_years: [1959, 1960]
+    commons_cat: Explorer 6
+    look_for: The satellite with its four paddle-wheel solar panels, and its crude first picture of Earth from orbit (NASA, public domain)
   1959-09-13-luna-2-impacts-moon:
     commons_cat: Luna 2
     nssdca: 1959-014A

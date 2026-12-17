@@ -34,6 +34,54 @@
       url: https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf
   verified: true
   notes: "The upper stage separated but failed to ignite. Since then the Eastern Range has seen thousands of launches."
+  media:
+    - ref: nasa:66p-0631
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/66p-0631/66p-0631~orig.jpg
+      source_page: https://images.nasa.gov/details/66p-0631
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2310
+      caption: Bumper 8 lifts off from Launch Complex 3, the first rocket ever launched from Cape Canaveral, with photographers and their tripods lined up in front. 24 July 1950.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:6759315
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/6759315/6759315~orig.jpg
+      source_page: https://images.nasa.gov/details/6759315
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1134
+      height: 872
+      caption: Bumper 8, a captured V-2 with a small WAC Corporal rocket on its nose, waiting between its service towers before the launch. July 1950.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC00pp0970
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC00pp0970/KSC00pp0970~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC00pp0970
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1746
+      height: 2670
+      caption: A model of Bumper 8 climbs over the crowd at the 50th-anniversary ceremony for the first Cape launch. 24 July 2000.
+      note: Crowd shot.
+      picked_by: claude
+      selected: true
+    - ref: wanted:launch-crew
+      type: image
+      subject: people
+      wanted: The Bumper 8 launch crew at the Cape in 1950, in or beside the tarpaper blockhouse; NASA also has photos of the surviving crew with a model at the 2000 anniversary
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bumper%208"
+      selected: false
 
 - id: 1950-08-31-first-mouse
   date: 1950-08-31
@@ -557,6 +605,53 @@
       url: https://www.nasa.gov/history/sputnik/appendix.html
   verified: true
   notes: "The tiny six-inch satellite was thrown clear of the fireball and is on display at the Smithsonian."
+  media:
+    - ref: commons:Vanguard rocket explodes.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/62/Vanguard_rocket_explodes.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vanguard_rocket_explodes.jpg
+      credit: U.S. Navy
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, Fallback, PD-USGov-Military-Navy"
+      width: 2400
+      height: 3000
+      caption: Vanguard TV3 explodes on its pad at Cape Canaveral, moments after rising about four feet. 6 December 1957.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Vanguard TV3.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Vanguard_TV3.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vanguard_TV3.jpg
+      credit: Audin at English Wikipedia
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-user-at-project, PD-user-en"
+      width: 1228
+      height: 1118
+      caption: The grapefruit-sized satellite, dented but thrown clear of the fireball, on display at the National Air and Space Museum.
+      picked_by: claude
+      selected: true
+    - ref: commons:Vanguard rocket on launch pad.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Vanguard_rocket_on_launch_pad.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vanguard_rocket_on_launch_pad.jpg
+      credit: U.S. Navy
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, Fallback, PD-USGov-Military-Navy"
+      width: 2143
+      height: 3000
+      caption: Another Vanguard in a static test at the Cape, as the Navy tried again. Released January 1958.
+      picked_by: claude
+      selected: true
+    - ref: wanted:vanguard-crowd
+      type: image
+      subject: people
+      wanted: The Vanguard team in the blockhouse, or crowds and reporters watching the launch (newsreels; newspaper headlines like "Flopnik" need permission)
+      where: "Internet Archive, Universal Newsreels (public domain): https://archive.org/search?query=Vanguard+AND+collection%3Auniversal_newsreels ; Commons: https://commons.wikimedia.org/w/index.php?search=Vanguard+1957&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1958-01-31-explorer-1
   date: 1958-01-31
@@ -1195,6 +1290,66 @@
     Yorick (Sept 1951, about 72 km) was billed at the time as the first monkey to live
     through a space flight, but that was below today's 100 km line. Able was an
     American-born rhesus monkey; Baker was a South American squirrel monkey.
+  media:
+    - ref: nasa:5909761
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/5909761/5909761~orig.jpg
+      source_page: https://images.nasa.gov/details/5909761
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2304
+      height: 3000
+      caption: The Jupiter missile that carried Able and Baker, lit up on its Cape Canaveral pad before launch. 28 May 1959.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:5900220
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/5900220/5900220~orig.jpg
+      source_page: https://images.nasa.gov/details/5900220
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2318
+      caption: The monkeys' capsule, ready to go into the Jupiter's nose cone for a test before the flight. 18 May 1959.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8005458
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/8005458/8005458~orig.jpg
+      source_page: https://images.nasa.gov/details/8005458
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2226
+      caption: Able, the rhesus monkey, after the Navy recovered the nose cone from the Atlantic. She died days later, during surgery to remove an electrode. May 1959.
+      picked_by: claude
+      selected: true
+    - ref: nasa:5909731
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/5909731/5909731~orig.jpg
+      source_page: https://images.nasa.gov/details/5909731
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2274
+      caption: Baker, the squirrel monkey, posing on a model of the Jupiter the day after the flight. 29 May 1959.
+      picked_by: claude
+      selected: true
+    - ref: wanted:miss-baker-visitors
+      type: image
+      subject: people
+      wanted: Visitors with Miss Baker at the U.S. Space and Rocket Center in Huntsville, where she lived until 1984 (NASA has one, 0301420, with children's faces, so it's left for Kalin)
+      where: "NASA Images (public domain): https://images.nasa.gov/details/0301420"
+      selected: false
 
 - id: 1959-08-14-explorer-6-first-photo-from-orbit
   date: 1959-08-14
@@ -1229,6 +1384,61 @@
       url: https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf
   verified: true
   notes: "Corrects 2018 date (7 Aug was the launch). The signal was received at South Point, Hawaii, while the satellite passed over Mexico."
+  media:
+    - ref: commons:First satellite photo - Explorer VI.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/First_satellite_photo_-_Explorer_VI.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_satellite_photo_-_Explorer_VI.jpg
+      credit: NASA, Explorer VI satellite
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2212
+      height: 3016
+      caption: The first picture of Earth taken from orbit, a crude scan of sunlit clouds over the central Pacific from about 27,000 km up. 14 August 1959.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Explanatory Image of the First Explorer VI Picture of Earth - GPN-2002-000201.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/d/db/Explanatory_Image_of_the_First_Explorer_VI_Picture_of_Earth_-_GPN-2002-000201.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Explanatory_Image_of_the_First_Explorer_VI_Picture_of_Earth_-_GPN-2002-000201.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2300
+      height: 3003
+      caption: NASA's key to the picture, with the cloud cover from weather charts drawn onto a globe to show what Explorer 6 saw. 1959.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9141922
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9141922/9141922~orig.jpg
+      source_page: https://images.nasa.gov/details/9141922
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1975
+      height: 3000
+      caption: A Thor-Able rocket launches Explorer 6 from Cape Canaveral. August 1959.
+      picked_by: claude
+      selected: true
+    - ref: commons:Amerikaanse aardsatelliet Explorer in Amsterdam, Molewieksatelliet met zonnebatt, Bestanddeelnr 911-3072.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/Amerikaanse_aardsatelliet_Explorer_in_Amsterdam%2C_Molewieksatelliet_met_zonnebatt%2C_Bestanddeelnr_911-3072.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Amerikaanse_aardsatelliet_Explorer_in_Amsterdam,_Molewieksatelliet_met_zonnebatt,_Bestanddeelnr_911-3072.jpg
+      credit: Joop van Bilsen for Anefo Anefo
+      license: CC0
+      license_note: "Commons: CC0"
+      width: 3444
+      height: 2746
+      caption: Visitors in Amsterdam looking over a display copy of the "paddle-wheel" satellite and its solar panels. June 1960.
+      note: Crowd shot.
+      picked_by: claude
+      selected: true
 
 - id: 1959-09-13-luna-2-impacts-moon
   date: 1959-09-13

@@ -26,8 +26,10 @@ The spec maps event ids to the candidates Claude picked, with only what needs ju
 
 Each listed event's whole `media` list is replaced, so a spec is the full candidate list
 for its events, unless --append is given: then the spec's items are added to the event's
-media (an item with the same ref is replaced). `selected` starts false unless the spec
-says otherwise; the review page sets it (media_review.py).
+media (an item with the same ref is replaced), and an item given as `{ref: ..., drop: true}`
+removes the event's item with that ref (for example a `wanted:starter` placeholder once
+starter picks have filled it). `selected` starts false unless the spec says otherwise;
+the review page sets it (media_review.py).
 Spec files are scratch: the YAML in data/events is the record.
 """
 
@@ -88,9 +90,13 @@ def main():
         current = {e["id"]: e.get("media") or [] for p in DATA.glob("*.yaml")
                    for e in (yaml.safe_load(p.read_text(encoding="utf-8")) or [])}
         for event_id, rows in resolved.items():
-            new = {r["ref"]: r for r in rows}
-            kept = [new.pop(m["ref"]) if m["ref"] in new else m for m in current.get(event_id, [])]
+            drop = {r["ref"] for r in rows if r.get("drop")}
+            new = {r["ref"]: r for r in rows if not r.get("drop")}
+            kept = [new.pop(m["ref"]) if m["ref"] in new else m for m in current.get(event_id, [])
+                    if m["ref"] not in drop]
             resolved[event_id] = kept + list(new.values())
+    else:
+        resolved = {k: [r for r in rows if not r.get("drop")] for k, rows in resolved.items()}
     for event_id, rows in resolved.items():
         path = next((p for p, t in files.items() if f"\n- id: {event_id}\n" in "\n" + t), None)
         if path is None:

@@ -358,3 +358,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Video link: good idea but lets not worry about the video for now. I think we should get everything solid in web before thinking about that.
 > give away what they sell: good ideas. can we add that stuff to the plans as well?
 > Show your work: Yes, I was wondering about the best way to invite users to submit bugs about the page. Should it just be a link to the github new issue page or should we build something more complex? Can you link to the github new issue page and have it populate some of the text so we know which page the user was on for example?
+
+## 2026-12-17: Starter images for the prologue, the 1940s and the skipped Commons events
+
+> can you go through the events that don't have any images and start filling in starter images? maybe start with the prologue and 1940s, maybe try the commons pages again on some of the russian ones we skipped. Feel free to break the work into chunks.

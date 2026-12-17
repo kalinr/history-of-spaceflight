@@ -43,6 +43,60 @@
     went out to find American troops on 2 May 1945; von Braun was photographed in custody
     the next day with his arm in a cast from a car accident. Von Braun had been a Nazi
     Party member and SS officer; about 125 of the team went to Fort Bliss, Texas.
+  media:
+    - ref: nasa:9131496
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9131496/9131496~orig.jpg
+      source_page: https://images.nasa.gov/details/9131496
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2290
+      height: 3000
+      caption: A captured V-2 climbs away from White Sands, New Mexico, launched by the German team now working for the U.S. Army. 1946.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:V-weapons in Mittelwerk 03.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/58/V-weapons_in_Mittelwerk_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:V-weapons_in_Mittelwerk_03.jpg
+      credit: Unknown author Unknown author
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1649
+      height: 1200
+      caption: V-2 engine parts left in the Mittelwerk tunnels, as the Americans found them after the factory was overrun. 1945.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9248166
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9248166/9248166~orig.jpg
+      source_page: https://images.nasa.gov/details/9248166
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 819
+      height: 1200
+      caption: A V-2 hoisted into a static test stand at White Sands, where the German engineers kept testing their rockets for the U.S. Army.
+      note: The NASA copy is 1200 px tall, so web and PDF only; NASA dates it 1947.
+      picked_by: claude
+      selected: true
+    - ref: wanted:surrender
+      type: image
+      subject: people
+      wanted: Wernher von Braun, his arm in a cast, with Magnus von Braun, Walter Dornberger and others just after surrendering to the U.S. 44th Infantry Division, 2–3 May 1945 (U.S. Army photo, public domain)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=von+Braun+surrender+1945&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:fort-bliss-team
+      type: image
+      subject: people
+      wanted: The German rocket team's group photo at Fort Bliss, Texas, in 1946 (104 men, von Braun among them)
+      where: "Commons (public domain): https://commons.wikimedia.org/wiki/File:Project_Paperclip_Team_at_Fort_Bliss.jpg ; NASA Images: https://images.nasa.gov/details/8915531"
+      selected: false
 
 - id: 1946-05-10-v2-cosmic-radiation
   date: 1946-05-10
@@ -115,6 +169,60 @@
     The camera was smashed on impact, but the film survived in a steel cassette. Fred Rulli,
     a 19-year-old soldier on the recovery team, remembered the scientists jumping up and
     down like kids when they found it intact. Clyde Holliday of APL built the camera.
+  media:
+    - ref: commons:First photo from space.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5b/First_photo_from_space.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg
+      credit: U.S. Army
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Army"
+      width: 2048
+      height: 1619
+      caption: One of the first photographs of Earth from space, taken by a film camera on a captured V-2 about 105 km (65 miles) above New Mexico. 24 October 1946.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Small Steps Panorama.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Small_Steps_Panorama.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Small_Steps_Panorama.jpg
+      credit: Johns Hopkins Applied Physics Laboratory
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1680
+      height: 1050
+      caption: Five months later, frames from another V-2 camera were pieced together into a panorama of the American Southwest from more than 100 miles up. 7 March 1947.
+      picked_by: claude
+      selected: true
+    - ref: wanted:v2-13-launch
+      type: image
+      subject: craft
+      wanted: V-2 No. 13 launching from White Sands on 24 October 1946, or the camera and the steel cassette that saved the film
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:A-4_13 ; White Sands Missile Range Museum"
+      selected: false
+    - ref: wanted:holliday
+      type: image
+      subject: people
+      wanted: Clyde Holliday of the Johns Hopkins Applied Physics Laboratory, who built the camera, or the recovery team with the film
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Clyde+Holliday+V-2+camera&title=Special:MediaSearch&type=image ; Johns Hopkins APL"
+      selected: false
+    - ref: commons:First photograph of Earth from space 24 October 1946.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e7/First_photograph_of_Earth_from_space_24_October_1946.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_photograph_of_Earth_from_space_24_October_1946.jpg
+      credit: White Sands Missile Range / Applied Physics Laboratory
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1440
+      height: 1138
+      caption: The same frame as the lead picture, in a smaller scan credited to White Sands Missile Range and the Applied Physics Laboratory. 24 October 1946.
+      note: Same frame as the lead picture, so left unselected; kept for its credit line.
+      picked_by: claude
+      selected: false
 
 - id: 1947-02-20-fruit-flies
   date: 1947-02-20
@@ -145,6 +253,41 @@
       url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/
   verified: true
   notes: "Reached about 109 km; the canister parachuted down and was recovered. Harvard found no detectable radiation changes in the flies or seeds."
+  media:
+    - ref: commons:White Sands Missile Range, V-2 Rocket Facilities, Near Headquarters Area, White Sands vicinity (Dona Ana County, New Mexico).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9c/White_Sands_Missile_Range%2C_V-2_Rocket_Facilities%2C_Near_Headquarters_Area%2C_White_Sands_vicinity_%28Dona_Ana_County%2C_New_Mexico%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:White_Sands_Missile_Range,_V-2_Rocket_Facilities,_Near_Headquarters_Area,_White_Sands_vicinity_(Dona_Ana_County,_New_Mexico).jpg
+      credit: Thomas Moore, Photographer
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NPS, PD-USGov-NPS-HAER"
+      width: 4660
+      height: 3655
+      caption: The steel gantry at White Sands, New Mexico, where captured V-2s like the one that carried the fruit flies were readied for launch. Photographed for the Historic American Engineering Record in 1984.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:V2 in White Sands.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bb/V2_in_White_Sands.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:V2_in_White_Sands.jpg
+      credit: Unknown author Unknown author
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 715
+      height: 1024
+      caption: A captured V-2 standing in its gantry at White Sands, the kind of rocket that carried the flies. Late 1940s.
+      note: Commons gives no source or date for this photo (uploaded 2004, tagged public domain); 1024 px tall, so web and PDF only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:blossom-capsule
+      type: image
+      subject: craft
+      wanted: The Blossom capsule that carried the flies and seeds, ejected from the V-2 and brought down by parachute, or its recovery in the desert
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Blossom+capsule+V-2&title=Special:MediaSearch&type=image ; NASA history, Animals in Space: https://history.nasa.gov/animals.html"
+      selected: false
 
 - id: 1949-02-24-bumper-5
   date: 1949-02-24
@@ -185,6 +328,55 @@
     space", which conflicts with the 1944 V-2 MW 18014 (about 175 km), so this entry claims
     only the altitude record and staging. Top speed 5,150 mph. The often-repeated idea that
     "WAC" stood for Women's Army Corps is disputed, so it isn't used.
+  media:
+    - ref: commons:Bumper.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Bumper.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bumper.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 755
+      height: 1257
+      caption: Bumper 5 lifts off from White Sands, the V-2 carrying a WAC Corporal that would climb to 393 km. 24 February 1949.
+      note: 1257 px tall, so web and PDF only. "Bumper WAC - GPN-2003-00062.jpg" on Commons is the same NASA picture.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Bumper wac 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/29/Bumper_wac_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bumper_wac_01.jpg
+      credit: USGov-Military-Army
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Army"
+      width: 576
+      height: 720
+      caption: Bumper 5 on its launch stand at White Sands, the small WAC Corporal sitting on the V-2's nose. February 1949.
+      note: Small (720 px tall), so web only.
+      picked_by: claude
+      selected: true
+    - ref: commons:WAC Corporal missile testing at White Sands Proving Ground, New Mexico 293 365.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7f/WAC_Corporal_missile_testing_at_White_Sands_Proving_Ground%2C_New_Mexico_293_365.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:WAC_Corporal_missile_testing_at_White_Sands_Proving_Ground,_New_Mexico_293_365.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1280
+      height: 983
+      caption: JPL's WAC Corporal being tested at White Sands in 1945, four years before it flew as Bumper's upper stage. October 1945.
+      picked_by: claude
+      selected: true
+    - ref: wanted:bumper-team
+      type: image
+      subject: people
+      wanted: The Bumper team (JPL and the German group at White Sands), or the 1950 search party that found the wreckage
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bumper%20WAC ; JPL history"
+      selected: false
 
 - id: 1949-06-14-albert-ii
   date: 1949-06-14
@@ -231,3 +423,39 @@
     describes Albert I's flight (11 June 1948) as a space launch, but that flight is
     generally reported to have stayed below 100 km, which is why Albert II is credited as
     the first. Verify Albert I's altitude if we ever feature him.
+  media:
+    - ref: commons:Albert II V2 launch.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/80/Albert_II_V2_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Albert_II_V2_launch.jpg
+      credit: Air Research and Development Command
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 384
+      height: 480
+      caption: V-2 No. 47 lifts off from White Sands with Albert II in its nose. 14 June 1949.
+      note: Tiny (480 px tall), the only photo of this launch found so far; web only.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Albert I monkey.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_I_monkey.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Albert_I_monkey.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 636
+      height: 515
+      caption: The first Albert before his flight a year earlier. Cramped in his capsule, he probably died before launch, so Albert II was given more room.
+      note: Small (636 px wide), so web only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:albert-ii-capsule
+      type: image
+      subject: other
+      wanted: Albert II being fitted into his capsule, or James Henry and David Simons with the monkeys at Holloman and White Sands
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Albert+monkey+V-2&title=Special:MediaSearch&type=image ; NASA history, Animals in Space: https://history.nasa.gov/animals.html"
+      selected: false

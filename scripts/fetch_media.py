@@ -37,12 +37,14 @@ say) are skipped too: the page links to them.
 """
 
 import argparse
+import hashlib
 import gzip
 import json
 import re
 import subprocess
 import sys
 import urllib.parse
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -97,9 +99,22 @@ def item_name(item):
     ref = item["ref"]
     prefix, _, rest = ref.partition(":")
     rest = FILE_EXT.sub("", urllib.parse.unquote(rest))
-    slug = re.sub(r"[^a-z0-9]+", "-", rest.lower()).strip("-")[:60].strip("-")
+    rest = "".join(CYRILLIC.get(c, c) for c in rest.lower())
+    rest = "".join(c for c in unicodedata.normalize("NFKD", rest) if not unicodedata.combining(c))
+    slug = re.sub(r"[^a-z0-9]+", "-", rest).strip("-")[:60].strip("-")
+    if not slug or any(ord(c) > 127 and c.isalnum() for c in rest):
+        # Names in other scripts (Arabic, Chinese) leave little or nothing, and two such
+        # files in one event would overwrite each other, so add a short hash of the ref.
+        digest = hashlib.sha1(ref.encode("utf-8")).hexdigest()[:8]
+        return f"{prefix}-{slug}-{digest}" if slug and prefix not in ("nasa", "svs") else f"{prefix}-{slug or digest}"
     # Keep the host prefix where the rest is just a number, so 'nasa-5800245' stays recognizable.
     return f"{prefix}-{slug}" if prefix in ("nasa", "svs") or slug.isdigit() else slug
+
+
+# Russian file names on Commons, spelled in Latin letters for the file name.
+CYRILLIC = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюяіїєў",
+                    "a b v g d e yo zh z i y k l m n o p r s t u f kh ts ch sh shch - y - e yu ya i yi ye w".split()))
+CYRILLIC.update({"ъ": "", "ь": ""})
 
 
 def file_ext(url):
