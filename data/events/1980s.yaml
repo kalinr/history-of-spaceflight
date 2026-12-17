@@ -219,6 +219,41 @@
     Also the first citizen of a developing nation in space (Sasges). As a MiG-21 pilot in
     December 1972 he shot down an American B-52 over Vietnam, which made him a national hero;
     that's part of his story but not of this entry's point.
+  media:
+    - ref: commons:Memorial Museum of Space Exploration (Мемориальный музей космонавтики) (5585775907).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Memorial_Museum_of_Space_Exploration_%28%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8%29_%285585775907%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Memorial_Museum_of_Space_Exploration_(%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8)_(5585775907).jpg
+      credit: Mikhail (Vokabre) Shcherbakov from Moscow, Russia
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 2816
+      height: 2112
+      caption: The real Soyuz 37 capsule at the Memorial Museum of Cosmonautics in Moscow. It carried Phạm Tuân and Viktor Gorbatko up to the Salyut 6 station; they came home in the older Soyuz 36 and left theirs for the station's crew. 2011.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:"Союз-37".jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/27/%22%D0%A1%D0%BE%D1%8E%D0%B7-37%22.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%22%D0%A1%D0%BE%D1%8E%D0%B7-37%22.jpg
+      credit: Bekhruzbek Ochilov
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1456
+      height: 2592
+      caption: Another view of the Soyuz 37 capsule on display. 2015.
+      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      picked_by: claude
+      selected: true
+    - ref: wanted:pham-tuan
+      type: image
+      subject: people
+      wanted: Phạm Tuân in his flight suit, or with his commander Viktor Gorbatko (both on Commons, CC BY 2.0 and CC BY 3.0)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_37 ; https://commons.wikimedia.org/w/index.php?search=Ph%E1%BA%A1m+Tu%C3%A2n&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1980-09-18-tamayo-mendez
   date: 1980-09-18
@@ -270,6 +305,66 @@
     Same year, other Interkosmos firsts not given their own entries: Bertalan Farkas (Hungary,
     May 1980), and in 1981 Jügderdemidiin Gürragchaa (Mongolia) and Dumitru Prunariu
     (Romania). Candidates if Kalin wants every nation's first.
+  media:
+    - ref: commons:Alteriĝa kapsulo de Salut-6 en la provinca muzeo de Guantanamo.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/99/Alteri%C4%9Da_kapsulo_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Alteri%C4%9Da_kapsulo_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo.jpg
+      credit: RG72
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2592
+      height: 4608
+      caption: The Soyuz landing capsule from the Cuban flight, in the provincial museum of Guantánamo, Tamayo Méndez's home province. 2016.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Simboloj de flugo de Salut-6 en la provinca muzeo de Guantanamo.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/82/Simboloj_de_flugo_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Simboloj_de_flugo_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo.jpg
+      credit: RG72
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4608
+      height: 2592
+      caption: The emblems of the joint Soviet-Cuban flight, with the two countries' flags, on show in the same museum.
+      picked_by: claude
+      selected: true
+    - ref: commons:Aĵoj de kosmonaŭtoj de Salut-6 en la provinca muzeo de Guantanamo 03.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/A%C4%B5oj_de_kosmona%C5%ADtoj_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:A%C4%B5oj_de_kosmona%C5%ADtoj_de_Salut-6_en_la_provinca_muzeo_de_Guantanamo_03.jpg
+      credit: RG72
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4608
+      height: 2592
+      caption: Gloves and other gear the cosmonauts used, in the Guantánamo museum.
+      picked_by: claude
+      selected: true
+    - ref: commons:Ŝildo sur la podio de la eksa monumento de alteriĝa kapsulo de kosmoŝipo "Saljut-6" (Guantanamo).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/0/00/%C5%9Cildo_sur_la_podio_de_la_eksa_monumento_de_alteri%C4%9Da_kapsulo_de_kosmo%C5%9Dipo_%22Saljut-6%22_%28Guantanamo%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%C5%9Cildo_sur_la_podio_de_la_eksa_monumento_de_alteri%C4%9Da_kapsulo_de_kosmo%C5%9Dipo_%22Saljut-6%22_(Guantanamo).jpg
+      credit: RG72
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4608
+      height: 2592
+      caption: "\"Joint flight Cuba–USSR\": the plaque from the monument where the capsule once stood outdoors in Guantánamo."
+      picked_by: claude
+      selected: true
+    - ref: wanted:tamayo
+      type: image
+      subject: people
+      wanted: Tamayo Méndez in his flight suit, or with his commander Yuri Romanenko
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Arnaldo_Tamayo_M%C3%A9ndez"
+      selected: false
 
 - id: 1980-09-28-cosmos-premieres
   date: 1980-09-28
@@ -632,11 +727,59 @@
     probe came down on an ejected lens cap and tested that instead; Don Mitchell thinks the
     probe may still have reached the rock. Use only with that caveat.
   media:
-    - ref: wanted:starter
+    - ref: commons:Surface of Venus from Venera 13.jpg
       type: image
-      subject: craft
-      wanted: The color panoramas from the surface, the lander in museums
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_13"
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/7/74/Surface_of_Venus_from_Venera_13.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Surface_of_Venus_from_Venera_13.jpg
+      credit: Lunar and Planetary Institute from Houston, TX, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2048
+      height: 553
+      caption: Venera 13's view of the surface of Venus, flat slabs of rock running out to the horizon, with part of the lander in the foreground. 1 March 1982.
+      note: The black-and-white version prepared for NASA by the Lunar and Planetary Institute; the lander's pictures were in color, and a full-color version would make a better lead.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:USSR Venera 13 1982 - Venus ground recolorized.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/3/39/USSR_Venera_13_1982_-_Venus_ground_recolorized.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:USSR_Venera_13_1982_-_Venus_ground_recolorized.jpg
+      credit: Venera 13
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt-autocam, PD-USGov-NASA"
+      width: 958
+      height: 196
+      caption: Part of the same view in color, closer to what the lander saw under Venus's orange sky.
+      note: Small (958 px wide), so web only. Commons calls it "recolorized"; check how it was made before the book.
+      picked_by: claude
+      selected: true
+    - ref: commons:1982 CPA 5278.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/57/1982_CPA_5278.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1982_CPA_5278.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1414
+      height: 1926
+      caption: The Soviet stamp issued in 1982 to celebrate Venera 13 and 14.
+      picked_by: claude
+      selected: true
+    - ref: wanted:venera-13-color
+      type: image
+      subject: space
+      wanted: A full-color version of the panoramas (Don P. Mitchell's reprocessing of the original data is the best known; check his terms) and a museum copy of the lander
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_13 ; Don P. Mitchell, The Soviet Exploration of Venus: http://mentallandscape.com/C_CatalogVenus.htm"
+      selected: false
+    - ref: wanted:venera-13-team
+      type: image
+      subject: people
+      wanted: The scientists at the Space Research Institute (IKI) or the control center as the first color pictures came in
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1982-06-24-chretien
@@ -1226,11 +1369,64 @@
     again and spent a full year on Mir in 1987–88 (see 1988-12-21). G-forces were reported
     from 10 to 18 g.
   media:
-    - ref: wanted:starter
+    - ref: nasa:NHQ201704170032
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ201704170032/NHQ201704170032~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201704170032
+      credit: NASA/Aubrey Gemignani
+      license: public-domain
+      license_note: NASA photo (Aubrey Gemignani); "Roscosmos" in the metadata only names the commander's agency
+      width: 3168
+      height: 4759
+      caption: The escape tower, the needle at the nose of a Soyuz, as the rocket is raised at Baikonur. Fired by radio command, a tower like this pulled Titov and Strekalov's capsule clear of their burning rocket. April 2017.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S75-32339
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S75-32339/S75-32339~orig.jpg
+      source_page: https://images.nasa.gov/details/S75-32339
+      credit: NASA
+      license: unknown
+      license_note: NASA hosts it, but its caption credits the USSR Academy of Sciences, so it isn't a NASA photo; Soviet-era rights unclear
+      width: 4182
+      height: 4170
+      caption: A Soyuz on its pad at Baikonur in the 1970s, the escape tower at its very top. January 1974.
+      picked_by: claude
+      selected: true
+    - ref: nasa:nhq201610140006
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/nhq201610140006/nhq201610140006~orig.jpg
+      source_page: https://images.nasa.gov/details/nhq201610140006
+      credit: NASA/Victor Zelentsov
+      license: public-domain
+      license_note: NASA photo (Victor Zelentsov, photographing for NASA); "Roscosmos" in the metadata only names the crew's agency
+      width: 3893
+      height: 5839
+      caption: A Soyuz escape tower waiting to be fitted at Baikonur. Its solid rocket motors can yank the crew's cabin away from a failing rocket in a fraction of a second. October 2016.
+      picked_by: claude
+      selected: true
+    - ref: nasa:200903230013HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/200903230013HQ/200903230013HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200903230013HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4008
+      height: 2706
+      caption: The escape tower, the Soyuz spacecraft and the third stage being moved into place for assembly at Baikonur. March 2009.
+      picked_by: claude
+      selected: true
+    - ref: wanted:titov-strekalov
       type: image
       subject: people
-      wanted: Titov and Strekalov, the launch escape system on a Soyuz rocket
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-10-1"
+      wanted: Vladimir Titov and Gennady Strekalov, the crew the escape tower saved
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Strekalov&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1983-11-28-spacelab-1
@@ -1596,6 +1792,53 @@
       url: https://ntrs.nasa.gov/api/citations/19850012916/downloads/19850012916.pdf
   verified: true
   notes: "The line is from Muhammad Iqbal's 1904 poem. Shubhanshu Shukla flew on Axiom-4 in June 2025."
+  media:
+    - ref: commons:Soyuz-T-10-6.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/72/Soyuz-T-10-6.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz-T-10-6.JPG
+      credit: Wiki-uk
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 3024
+      height: 2016
+      caption: The Soyuz T-10 capsule that brought Rakesh Sharma home, now at the Nehru Planetarium in New Delhi.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz-T-10-3.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Soyuz-T-10-3.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz-T-10-3.JPG
+      credit: Wiki-uk
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 2016
+      height: 3024
+      caption: The capsule's scorched heat shield, still marked "CCCP USSR".
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz-T-10-7.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Soyuz-T-10-7.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz-T-10-7.JPG
+      credit: Wiki-uk
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 3024
+      height: 2016
+      caption: The capsule's open hatch, through which the crew climbed out on the steppe of Kazakhstan.
+      picked_by: claude
+      selected: true
+    - ref: wanted:rakesh-sharma
+      type: image
+      subject: people
+      wanted: Rakesh Sharma in training or in orbit, or Indira Gandhi on the live call with the crew
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Rakesh_Sharma ; Press Information Bureau of India archive"
+      selected: false
 
 - id: 1984-04-11-solar-max-repair
   date: 1984-04-11
@@ -1713,11 +1956,39 @@
       url: https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: commons:Savitskaya welding.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Savitskaya_welding.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Savitskaya_welding.jpg
+      credit: Espace Lollini
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-author-FlickrPDM"
+      width: 3500
+      height: 3156
+      caption: Savitskaya at work outside Salyut 7 with the experimental hand tool, cutting, welding and soldering metal plates. 25 July 1984.
+      note: Commons has it as public domain through its Flickr uploader, "Espace Lollini", with no original source; it may be a painting based on the event rather than a photo. Check before the book.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Сквер Светланы Савицкой и Миг-17 (Вязьма).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/0/08/%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D1%8B_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%9C%D0%B8%D0%B3-17_%28%D0%92%D1%8F%D0%B7%D1%8C%D0%BC%D0%B0%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D1%8B_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%9C%D0%B8%D0%B3-17_(%D0%92%D1%8F%D0%B7%D1%8C%D0%BC%D0%B0).jpg
+      credit: Sagivrash
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 9248
+      height: 6936
+      caption: A small park named for Svetlana Savitskaya in Vyazma, west of Moscow, with a MiG-17 jet on a pedestal, a nod to her years as a record-setting test pilot. 2022.
+      picked_by: claude
+      selected: true
+    - ref: wanted:savitskaya-spacewalk
       type: image
       subject: people
-      wanted: Savitskaya outside Salyut 7 with the welding tool, Savitskaya and Dzhanibekov in training
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Svetlana_Savitskaya ; https://commons.wikimedia.org/wiki/Category:Soyuz_T-12 ; https://commons.wikimedia.org/wiki/Category:Salyut_7"
+      wanted: Savitskaya in her Orlan suit with the welding tool, or with her commander Vladimir Dzhanibekov, who went out with her
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Savitskaya&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Svetlana_Savitskaya"
       selected: false
 
 - id: 1984-08-30-sts-41d-charles-walker
@@ -2004,11 +2275,45 @@
   verified: true
   notes: "The station had been out of contact since February 1985. Dramatized in the 2017 Russian film Salyut-7."
   media:
-    - ref: wanted:starter
+    - ref: commons:Model of Salyut-7 with two Soyuz spacecrafts.JPEG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Model_of_Salyut-7_with_two_Soyuz_spacecrafts.JPEG
+      source_page: https://commons.wikimedia.org/wiki/File:Model_of_Salyut-7_with_two_Soyuz_spacecrafts.JPEG
+      credit: Don S. Montgomery, USN (Ret.)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military"
+      width: 3000
+      height: 1980
+      caption: A model of Salyut 7 with a Soyuz docked at the front and a Progress cargo ship at the back, outside a pavilion at Moscow's exhibition of economic achievements, three months after the rescue. September 1985.
+      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Model of a Soyuz spacecraft, 1985.JPEG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b4/Model_of_a_Soyuz_spacecraft%2C_1985.JPEG
+      source_page: https://commons.wikimedia.org/wiki/File:Model_of_a_Soyuz_spacecraft,_1985.JPEG
+      credit: Don S. Montgomery, U.S. Navy (Ret.)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov-Military-Navy"
+      width: 3000
+      height: 1979
+      caption: The same display's Soyuz, shown docking with the station, much as Dzhanibekov had to fly it in by hand to a station that couldn't answer. September 1985.
+      picked_by: claude
+      selected: true
+    - ref: wanted:salyut-7-rescuers
       type: image
       subject: people
-      wanted: Dzhanibekov and Savinykh, the station as they found it, Soyuz T-13
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Salyut_7"
+      wanted: Vladimir Dzhanibekov and Viktor Savinykh, ideally inside the frozen station in their winter hats, or Savinykh with his book about the rescue
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Dzhanibekov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-13"
+      selected: false
+    - ref: wanted:salyut-7-tank
+      type: image
+      subject: craft
+      wanted: The fuel tank from Salyut 7 that fell in Argentina when the station came down in 1991 (Steve Jurvetson's CC BY 2.0 photo shows it held by two people)
+      where: "Commons: https://commons.wikimedia.org/wiki/File:Two_meteorites_from_Argentina_%E2%80%94_one_from_the_asteroid_belt_and_one_from_a_Russian_Space_Station_(16116906896).jpg"
       selected: false
 
 - id: 1985-06-11-vega-balloons
@@ -2835,11 +3140,51 @@
   verified: true
   notes: "Its twin, Phobos 2, reached Mars orbit in January 1989 and failed in March 1989, short of its moon landing (NSSDCA). A light 'always test everything first' moment in the spirit of the 2018 list."
   media:
-    - ref: wanted:starter
+    - ref: commons:3F9A5780 (36484519894).jpg
       type: image
       subject: craft
-      wanted: The Phobos spacecraft, its sister Phobos 2's pictures of the moon Phobos
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Phobos_program"
+      url: https://upload.wikimedia.org/wikipedia/commons/6/62/3F9A5780_%2836484519894%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:3F9A5780_(36484519894).jpg
+      credit: Музей Космонавтики from Россия
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4886
+      height: 3054
+      caption: A model of the Phobos spacecraft at the Museum of Cosmonautics in Moscow, with its spherical tanks below and solar panels spread wide. 2017.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Wikitrip to MAI museum 2016-02-02 079.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/Wikitrip_to_MAI_museum_2016-02-02_079.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Wikitrip_to_MAI_museum_2016-02-02_079.JPG
+      credit: Krassotkin
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3384
+      height: 1900
+      caption: A computer board from the Phobos probes, built in 1985, at the Moscow Aviation Institute's museum. A command one letter short sent Phobos 1's computer the wrong way.
+      picked_by: claude
+      selected: true
+    - ref: commons:Phobos (model).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/27/Phobos_%28model%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Phobos_(model).jpg
+      credit: Галин Владимир Петрович at Russian Wikipedia
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-user-at-project, PD-user-ru"
+      width: 3264
+      height: 2448
+      caption: Another Phobos model, at the Polytechnic Museum in Moscow. 2010.
+      picked_by: claude
+      selected: true
+    - ref: wanted:phobos-2-moon
+      type: image
+      subject: space
+      wanted: Phobos 2's close-up pictures of the moon Phobos (1989), and the mission team at the Space Research Institute (IKI) in Moscow
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Phobos_program ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1988-059A"
       selected: false
 
 - id: 1988-09-06-soyuz-tm-5-stranded
@@ -3108,11 +3453,57 @@
     12 May 2002 roof collapse at Baikonur also killed about eight workers; consider an entry
     for them in era 7 (the fallen).
   media:
-    - ref: wanted:starter
+    - ref: commons:Buran rear view on An-225 (Le Bourget 1989).JPEG
       type: image
       subject: craft
-      wanted: Buran on its Energia rocket, the landing at Baikonur, the shuttle's sad end in its hangar
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Buran_%28spacecraft%29"
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b2/Buran_rear_view_on_An-225_%28Le_Bourget_1989%29.JPEG
+      source_page: https://commons.wikimedia.org/wiki/File:Buran_rear_view_on_An-225_(Le_Bourget_1989).JPEG
+      credit: MASTER SGT. DAVE CASEY
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military"
+      width: 1970
+      height: 2990
+      caption: Buran riding on the giant An-225 Mriya at the Paris Air Show, seven months after its only flight. June 1989.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Космодром Байконур, ракета Энергия в ангаре.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4d/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%B4%D1%80%D0%BE%D0%BC_%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80%2C_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%B0_%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8F_%D0%B2_%D0%B0%D0%BD%D0%B3%D0%B0%D1%80%D0%B5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%B4%D1%80%D0%BE%D0%BC_%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80,_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%B0_%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8F_%D0%B2_%D0%B0%D0%BD%D0%B3%D0%B0%D1%80%D0%B5.jpg
+      credit: Nikolai Bulykin
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2802
+      height: 4982
+      caption: An Energia rocket, the kind that launched Buran, still standing in a test hangar at Baikonur decades after the program ended. 2026.
+      picked_by: claude
+      selected: true
+    - ref: commons:Villeurbanne - Campus de la Doua - Bibliothèque universitaire Sciences Lyon 1 - L'espace, une nouvelle frontière - Tuile thermique de la navette russe Bouran.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Villeurbanne_-_Campus_de_la_Doua_-_Biblioth%C3%A8que_universitaire_Sciences_Lyon_1_-_L%27espace%2C_une_nouvelle_fronti%C3%A8re_-_Tuile_thermique_de_la_navette_russe_Bouran.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Villeurbanne_-_Campus_de_la_Doua_-_Biblioth%C3%A8que_universitaire_Sciences_Lyon_1_-_L%27espace,_une_nouvelle_fronti%C3%A8re_-_Tuile_thermique_de_la_navette_russe_Bouran.jpg
+      credit: Romainbehar
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3024
+      height: 4032
+      caption: One of Buran's silica heat-shield tiles, in a collection shown at a university library in Villeurbanne, France. 2022.
+      picked_by: claude
+      selected: true
+    - ref: wanted:buran-flight
+      type: image
+      subject: craft
+      wanted: Buran on its Energia at the pad, its landing at Baikonur on 15 November 1988, or the shuttle in the wreckage after its hangar roof fell in 2002
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Buran_(spacecraft) ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Buran&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:buran-control
+      type: image
+      subject: people
+      wanted: Mission control in Moscow or Baikonur watching the automatic landing
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Buran+1988&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1988-12-21-titov-manarov-year
@@ -3156,11 +3547,52 @@
   verified: true
   notes: "Broke Yuri Romanenko's 326-day record, set on Mir in December 1987. Chrétien's spacewalk was 9 Dec 1988."
   media:
-    - ref: wanted:starter
+    - ref: commons:STS-76 Mir Space Station survey - Base Block, Kvant and Kvant-2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fb/STS-76_Mir_Space_Station_survey_-_Base_Block%2C_Kvant_and_Kvant-2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS-76_Mir_Space_Station_survey_-_Base_Block,_Kvant_and_Kvant-2.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA-AP"
+      width: 5314
+      height: 5255
+      caption: Mir's core block, where Titov and Manarov lived for a year, with the Kvant module they shared it with. Seen from the shuttle Atlantis in 1996, after more modules had been added.
+      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Станция "Мир" (15214036355).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d6/%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%22%D0%9C%D0%B8%D1%80%22_%2815214036355%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%22%D0%9C%D0%B8%D1%80%22_(15214036355).jpg
+      credit: Музей Космонавтики from Россия
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2958
+      height: 1972
+      caption: A copy of Mir's main control post at the Museum of Cosmonautics in Moscow, the corner of the station the two men knew best. 2014.
+      picked_by: claude
+      selected: true
+    - ref: commons:Computer History Museum (3014148912).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/37/Computer_History_Museum_%283014148912%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Computer_History_Museum_(3014148912).jpg
+      credit: Marcin Wichary from San Francisco, Calif.
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3888
+      height: 2588
+      caption: A block of Mir's onboard computer, now at the Computer History Museum in California. 2008.
+      picked_by: claude
+      selected: true
+    - ref: wanted:titov-manarov
       type: image
       subject: people
-      wanted: Titov and Manarov on Mir, their landing in Kazakhstan
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mir"
+      wanted: Titov and Manarov on Mir, or carried from their capsule after landing in Kazakhstan on 21 December 1988
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Manarov&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1989-08-25-voyager-2-neptune

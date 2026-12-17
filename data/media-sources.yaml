@@ -589,6 +589,12 @@ events:
       - label: ISRO, SLV-3E2
         url: https://www.isro.gov.in/mission_SLV_3E2.html
         license: ISRO's photos; its terms aren't stated, so ask ISRO
+  1980-07-23-pham-tuan:
+    commons_cat: Soyuz 37
+    short: Pham Tuan
+  1980-09-18-tamayo-mendez:
+    commons_cat: Soyuz 38
+    short: Tamayo Méndez
   1980-09-28-cosmos-premieres:
     short: Cosmos
     nasa: Carl Sagan
@@ -659,9 +665,12 @@ events:
         url: https://www.usgs.gov/centers/eros/eros-image-gallery
         license: Public domain (USGS and NASA)
         free: true
+  1984-04-03-rakesh-sharma:
+    commons_cat: [Soyuz T-10 at Nehru Planetarium, Soyuz T-11]
+    short: Rakesh Sharma
   1984-07-25-savitskaya-spacewalk:
     short: Savitskaya
-    commons_cat: [Svetlana Savitskaya, Soyuz T-12, Salyut 7]
+    commons_cat: [Soyuz T-12, Salyut 7]
     rian: Savitskaya
     flickr_free: Savitskaya
     look_for: Savitskaya outside Salyut 7 with the welding tool, Savitskaya and Dzhanibekov in training
@@ -713,6 +722,9 @@ events:
         url: https://ozonewatch.gsfc.nasa.gov/
         license: Public domain (NASA)
         free: true
+  1988-09-06-soyuz-tm-5-stranded:
+    commons_cat: [Soyuz TM-5, Soyuz TM-6]
+    short: Soyuz TM-5
   1988-09-19-ofeq-1:
     short: Ofeq 1
     commons_cat: Shavit (rocket)
@@ -1039,8 +1051,9 @@ events:
     look_for: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
   1983-09-26-soyuz-t-10-1-pad-abort:
     short: Soyuz T-10-1
-    commons_cat: Soyuz T-10-1
+    commons_cat: [Launch escape systems]
     look_for: Titov and Strekalov, the launch escape system on a Soyuz rocket
+    nasa: [Soyuz launch escape, Soyuz rollout escape tower]
   1983-11-28-spacelab-1:
     short: Spacelab 1
     nasa: [Spacelab 1, STS-9 Spacelab]
@@ -1059,7 +1072,7 @@ events:
     look_for: Dale Gardner holding the "For Sale" sign, Joe Allen holding a satellite over his head
   1985-06-08-salyut-7-rescue:
     short: Salyut 7 rescue
-    commons_cat: Salyut 7
+    commons_cat: [Soyuz T-13, Salyut 7]
     look_for: Dzhanibekov and Savinykh, the station as they found it, Soyuz T-13
   1986-01-24-voyager-2-uranus:
     short: Voyager 2 at Uranus
@@ -1075,11 +1088,11 @@ events:
     look_for: The launch, crowds watching, the crew's tribute to Challenger
   1988-11-15-buran:
     short: Buran
-    commons_cat: Buran (spacecraft)
+    commons_cat: [Buran (spacecraft), Energia (rocket)]
     look_for: Buran on its Energia rocket, the landing at Baikonur, the shuttle's sad end in its hangar
   1988-12-21-titov-manarov-year:
     short: Titov and Manarov
-    commons_cat: Mir
+    commons_cat: [Mir, Kvant-1]
     look_for: Titov and Manarov on Mir, their landing in Kazakhstan
   # ---- 1990s (added 2026-12-16 for the starter picks; tier 3+ events) ----
   # NASA searches were run for the starter sheets. The Commons categories are first
