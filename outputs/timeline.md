@@ -2833,40 +2833,54 @@ With no time to build a proper flight model by the 1999 deadline, its designers 
 ### 11 February 2000 · United States · NASA / National Imagery and Mapping Agency + Germany + Italy
 **In eleven days, Endeavour maps the height of nearly all the land on Earth**
 
-Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of humanity lives. The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
+When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of humanity lives.
+
+*What they wanted:* The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with the German and Italian space agencies supplying a second radar, and its aim was elevation maps of most of the world's land 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.
+
+*Why it mattered:* The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
 
 - Its project manager predicted its maps would be among the most useful data any science mission had ever produced, for everyone from earthquake researchers to city planners.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth, Looking back at Earth · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/shuttle-radar-topography-mission-srtm/) · [earthdata.nasa.gov](https://www.earthdata.nasa.gov/data/instruments/srtm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/pictures-from-the-real-edge-nasa-posts-us-topography-data/)</sub>
+<sub>Tier 4 PDF · Threads: Gifts to Earth, Looking back at Earth · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/shuttle-radar-topography-mission-srtm/) · [earthdata.nasa.gov](https://www.earthdata.nasa.gov/data/instruments/srtm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/pictures-from-the-real-edge-nasa-posts-us-topography-data/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/flight-097-sts-099-press-kit.pdf)</sub>
 
 ### 8 September 2000 · United States · Blue Origin
 **Jeff Bezos founds Blue Origin, and keeps it secret for years**
 
-The Amazon founder set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.
+Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to build orbiting colonies for two or three million people, and in the end move everyone off Earth and leave it as a national park. "The whole idea is to preserve the earth," he said.
+
+*What they wanted:* Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He has said he was obsessed with space from the age of five, when he watched Neil Armstrong walk on the Moon, and that the first step is much cheaper access to space, through rockets that can be reused again and again. His reason, as he explained in 2016, is to save Earth rather than leave it: in time, he argues, humanity's growing need for energy will outstrip the planet, so heavy industry should move to space, and the company's name refers to Earth as our "blue origin."
 
 - Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets.
+- The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [engadget.com](https://www.engadget.com/blue-origin-celebrates-its-20th-anniversary-163055108.html) · [nytimes.com](https://www.nytimes.com/2007/01/09/science/space/09rock.html) · [nytimes.com](https://www.nytimes.com/2016/03/09/science/space/jeff-bezos-lifts-veil-on-his-rocket-company-blue-origin.html)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [engadget.com](https://www.engadget.com/blue-origin-celebrates-its-20th-anniversary-163055108.html) · [nytimes.com](https://www.nytimes.com/2007/01/09/science/space/09rock.html) · [nytimes.com](https://www.nytimes.com/2016/03/09/science/space/jeff-bezos-lifts-veil-on-his-rocket-company-blue-origin.html) · [miamiherald.com](https://www.miamiherald.com/news/local/community/miami-dade/article252873673.html) · [geekwire.com](https://www.geekwire.com/2016/interview-jeff-bezos/) · [blueorigin.com](https://www.blueorigin.com/about-blue)</sub>
 
 ### 2 November 2000 · United States · NASA + Russia · Russian Aviation and Space Agency
 **The first crew moves into the International Space Station, and humans have lived in space ever since**
 
 Sergei Krikalev floated into the dark Zvezda module and switched on the lights, with Yuri Gidzenko and Bill Shepherd behind him. Since that day there has always been someone living off the Earth.
 
+*What they wanted:* Bill Shepherd, Yuri Gidzenko and Sergei Krikalev were to bring the bare station to life over about four months. Their main jobs were to install and switch on its life-support and communication systems, and to help three visiting shuttle crews keep building it, then hand it over to the next crew, Expedition 2.
+
+> “As the most 'forward deployed' citizens of the planet at this moment, We, the first expedition crew aboard Space Station Alpha, send our holiday greetings to Earth.” — Bill Shepherd, Yuri Gidzenko and Sergei Krikalev, the opening of the crew's Christmas message to the ground, December 2000  
+
 - Less than two hours after arriving, Shepherd surprised NASA's chief on live TV by asking to use the radio call sign Alpha. Dan Goldin, taken aback, approved it for the mission.
 - Russian officials disliked Alpha because it implied the station was the first. To them, Mir was. They had suggested Beta, or Mir 2.
 - On the toilet hung a sign left by the last shuttle crew: 'Sanitized for your safety and health by the crew of STS-106.'
 - The first jobs were turning on the hot water dispenser, for a warm drink, and the toilet.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/image-article/looking-back-international-space-station-start-of-expedition-1/) · [upi.com](https://www.upi.com/Archives/2000/11/02/Astronauts-give-space-station-new-name/7438973141200/) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/999675.stm)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/image-article/looking-back-international-space-station-start-of-expedition-1/) · [upi.com](https://www.upi.com/Archives/2000/11/02/Astronauts-give-space-station-new-name/7438973141200/) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/999675.stm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/)</sub>
 
 ### 10 February 2001 · United States · NASA
 **The American laboratory Destiny is added to the space station**
 
-Destiny became the station's main American science lab and grew its living space by 41%, the start of the ISS as a working research facility.
+As Bob Curbeam hooked up the new lab's cooling lines, frozen ammonia leaked onto his spacesuit. He stood in the sunlight for half an hour to bake the crystals off, and his crewmates in the shuttle's cabin wore oxygen masks for about 20 minutes as a precaution.
+
+*What they wanted:* Atlantis's main job was to deliver Destiny, the American laboratory, which had been under construction since 1995. Destiny was to be the center of NASA's research on the station, with room for 13 research racks and 10 for the station's own systems, and a window of optical quality pointing down at Earth. It went up with only five of the system racks, for power, cooling and fresh air, because the shuttle couldn't carry more weight; the rest followed on later flights.
+
+*Why it mattered:* Destiny became the station's main American science lab and grew its living space by 41%, the start of the ISS as a working research facility.
 
 - Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station.
-- When a cooling line leaked ammonia crystals onto Bob Curbeam's suit, he stood in the sunlight for half an hour to bake them off before going back inside.
 
 <sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-98-delivers-destiny-to-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/mission/sts-98/)</sub>
 
@@ -2901,6 +2915,8 @@ After 86,000 orbits and 104 visitors from 13 countries and agencies, the first m
 **Dennis Tito pays his own way to the space station, the first space tourist**
 
 A 60-year-old financier who had once been a JPL engineer paid Russia a reported $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a ticket to space was something a private person could buy.
+
+*What they wanted:* Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he decided it was "now or never" and signed with MirCorp for a trip to Mir; when Russia decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz to the new space station instead. For Russia's space agency the fare was a great deal of money: the BBC reported it was close to 15 percent of the agency's yearly budget.
 
 - Floating through the hatch, grinning, he announced: 'I love space!'
 - He agreed to pay for anything he broke, and not to enter the American part of the station without an escort.
@@ -2963,13 +2979,15 @@ Foam that broke off the fuel tank 82 seconds after launch punched a hole in the 
 
 During launch preparations, one of the rocket's first-stage motors fired without warning while 21 engineers and technicians worked on the tower around it. It was the worst accident in the history of Brazil's launch center.
 
+*What they wanted:* The VLS-1, the goal of a program begun in 1980, was meant to give Brazil the ability to put satellites in orbit on a rocket of its own design. Its first two flights had failed, in 1997 when one first-stage motor didn't ignite and in 1999 when the second stage exploded, so this third attempt, Operation São Luís, was to qualify the rocket at last. It was to carry two small satellites, INPE's SATEC, with a GPS receiver to confirm the orbit reached, and UNOSAT, built at the Universidade do Norte do Paraná to broadcast audio signals, and to prove the Alcântara center ready for orbital launches.
+
 *What went wrong:* Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove which cause. After the first VLS failed in 1997, when a mechanical safety device kept a motor from lighting, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.
 
 - The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
 - The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls1) · [gov.br](https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/transporte-espacial/vls-1)</sub>
 
 ### 15 October 2003 · China · China Manned Space Engineering
 **Yang Liwei becomes China's first astronaut, making China the third country to send a person into space**
@@ -3020,16 +3038,20 @@ The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home
 
 Spirit's twin rolled to a stop inside a small crater, an interplanetary hole in one, right beside bedrock that showed liquid water had once soaked the ground. It went on to drive more than a marathon across Mars.
 
+*What they wanted:* Opportunity was sent to look for a different kind of evidence of water from its twin. Spirit went to Gusev Crater, which looked like an old crater lake fed by a riverbed; Opportunity went to Meridiani Planum, on the other side of Mars, where instruments in orbit had found a large deposit of gray hematite, a mineral that usually forms in water. Like Spirit, it was to work as a robotic field geologist, reading the planet's past in its rocks.
+
 - In June 2018 a planet-wide dust storm blacked out the sky over the solar-powered rover. Engineers sent more than a thousand commands over eight months, and never heard from it again.
 - As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing 'I'll Be Seeing You.'
 - Opportunity never said 'my battery is low and it's getting dark.' A reporter's loose translation of its last data went viral as if it had.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/six-things-to-know-about-nasas-opportunity-mars-rover/) · [blogs.nasa.gov](https://blogs.nasa.gov/drthomasz/2019/02/15/science-a-deeply-emotional-affair/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-36-1-Spring-2019.pdf) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/six-things-to-know-about-nasas-opportunity-mars-rover/) · [blogs.nasa.gov](https://blogs.nasa.gov/drthomasz/2019/02/15/science-a-deeply-emotional-affair/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-36-1-Spring-2019.pdf) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf)</sub>
 
 ### 30 June 2004 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini threads a gap in Saturn's rings and becomes the first spacecraft to orbit Saturn**
 
 After seven years in flight, Cassini rose through a gap between two of Saturn's rings, fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups showed ripples in the rings like waves on a pond.
+
+*What they wanted:* Cassini's arrival began a four-year study of Saturn, its rings and its 31 known moons, with 52 planned close passes by seven of them, most by the haze-covered moon Titan. Scientists saw the rings and moons as a working model of the disc of gas and dust around the young Sun that formed the planets, so learning how they pull on each other could show how each planet evolved. The first measurements, taken during the arrival itself, were the closest ever made of Saturn, and its gravity and magnetic fields could reveal what lies inside it.
 
 - Dust grains pinging off the spacecraft as it crossed the ring plane, about 700 a second, sounded on its radio instrument like hail on a tin roof.
 - Imaging team leader Carolyn Porco, who had worked on the mission for 14 years, called the first ring images mind-boggling.
@@ -3042,16 +3064,21 @@ After seven years in flight, Cassini rose through a gap between two of Saturn's 
 
 A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004, then did it twice in five days that autumn to win the $10 million prize. No government had paid for any of it.
 
+*What they wanted:* Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12; he believed affordable space travel would come from a small company with a business reason to make it, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Their target was the Ansari X Prize, which required reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, and with it the chance to show that a small private team could fly people to space cheaply and safely.
+
 - At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
 - Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'
 - Burt Rutan said the team had worked in secret for two years; the government didn't know it was running a human spaceflight program.
+- Seconds after the rocket lit on the June flight, SpaceShipOne rolled unexpectedly to the right. Mike Melvill nearly shut the engine down, then switched to the backup controls and wrestled it back on course.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [scaled.com](https://scaled.com/2024/06/21/twenty-years-spaceshipone/) · [avpreservation.si.edu](https://avpreservation.si.edu/object/nasm_A20050459000) · [space.com](https://www.space.com/spaceshipone-first-private-spaceflight-20-year-anniversary) · [xprize.org](https://www.xprize.org/competitions/ansari)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [scaled.com](https://scaled.com/2024/06/21/twenty-years-spaceshipone/) · [avpreservation.si.edu](https://avpreservation.si.edu/object/nasm_A20050459000) · [space.com](https://www.space.com/spaceshipone-first-private-spaceflight-20-year-anniversary) · [xprize.org](https://www.xprize.org/competitions/ansari) · [cbsnews.com](https://www.cbsnews.com/news/the-new-space-race/) · [newyorker.com](https://www.newyorker.com/news/postscript/paul-allen-the-quiet-space-baron) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/in-the-museum-sweet-success-11889222/)</sub>
 
 ### 23 December 2004 · United States · Congress / FAA
 **A new US law opens the door to paying passengers on private rockets**
 
 The Commercial Space Launch Amendments Act let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe. It also barred most passenger-safety rules for a "learning period."
+
+*What they wanted:* Congress passed the act, signed months after SpaceShipOne's flights, "to promote the development of the emerging commercial human space flight industry." It declared that "the goal of safely opening space to the American people and their private commercial, scientific, and cultural enterprises" should guide federal space policy. Rules for human spaceflight, it said, should grow with the industry, so that they neither stifled new technology nor exposed crews and passengers to avoidable risks.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [congress.gov](https://www.congress.gov/bill/108th-congress/house-bill/5382) · [congress.gov](https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf) · [uscode.house.gov](https://uscode.house.gov/us/usc/119-124/t51/s50905/)</sub>
 
@@ -3060,20 +3087,25 @@ The Commercial Space Launch Amendments Act let companies fly paying passengers a
 
 After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon, among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed what looked like drainage channels and a shoreline.
 
+*What they wanted:* Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours, and ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.
+
 - In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
 - On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
 - One scientist compared the surface to crème brûlée, a crust over something softer.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [spectrum.ieee.org](https://spectrum.ieee.org/titan-calling) · [spectrum.ieee.org](https://spectrum.ieee.org/huygens-probe-delivers-data-from-saturnian-moon) · [archives.esac.esa.int](https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/HUYGENS_HK/HP-SSA-HK-2-3-V1.0/DOCUMENT/PUBLICATIONS/HUYGENS_OVERVIEW_NATURE2005.PDF) · [bbc.co.uk](https://www.bbc.co.uk/news/resources/idt-sh/cassini_huygens_saturn)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [spectrum.ieee.org](https://spectrum.ieee.org/titan-calling) · [spectrum.ieee.org](https://spectrum.ieee.org/huygens-probe-delivers-data-from-saturnian-moon) · [archives.esac.esa.int](https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/HUYGENS_HK/HP-SSA-HK-2-3-V1.0/DOCUMENT/PUBLICATIONS/HUYGENS_OVERVIEW_NATURE2005.PDF) · [bbc.co.uk](https://www.bbc.co.uk/news/resources/idt-sh/cassini_huygens_saturn) · [sci.esa.int](https://sci.esa.int/web/cassini-huygens/-/31902-the-huygens-probe) · [sci.esa.int](https://sci.esa.int/web/cassini-huygens/-/31193-instruments) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/science/cassini-huygens/esa-to-search-for-life-but-not-as-we-know-it)</sub>
 
 ### 4 July 2005 · United States · NASA / JPL
 **NASA's Deep Impact fires a probe into a comet to see what's inside**
 
 A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flash, the first attempt to see beneath a comet's surface. The comet turned out to be a fluffy ball of dust weaker than powder snow, rich in carbon compounds.
 
-- A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out.
+*What they wanted:* Comets are frozen leftovers from the birth of the solar system 4.6 billion years ago, but no one knew whether the material on their surfaces was the same as what lay inside. The team, led by Michael A'Hearn of the University of Maryland, wanted to find out by blasting a crater somewhere between the size of a house and the size of the Roman Colosseum, then comparing the fresh material from inside with the old surface. They hoped it would show what comets are made of and how they formed, and whether comet impacts helped set the stage for life on the early Earth.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649423.stm) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649987.stm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/deep-impact/)</sub>
+- A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out.
+- A mini CD carrying 625,000 names, sent in through NASA's 'Send Your Name to a Comet' campaign, rode on the impactor and was vaporized with it.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649423.stm) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649987.stm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/deep-impact/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/deep-impact-encounter.pdf) · [science.nasa.gov](https://science.nasa.gov/mission/deep-impact-epoxi/)</sub>
 
 ### 26 July 2005 · United States · NASA + Japan · JAXA
 **The shuttle flies again after Columbia, already scheduled for retirement**
@@ -3118,6 +3150,8 @@ The fastest spacecraft ever launched passed the Moon's orbit in nine hours on it
 
 A self-taught engineer from Invercargill who never went to university set out to launch small satellites cheaply. In 2009 Rocket Lab became the first private company in the Southern Hemisphere to reach space.
 
+*What they wanted:* Peter Beck founded Rocket Lab in Auckland as a center for advanced space systems, and its first work was engines and sounding rockets. One of its founding principles, he said later, was that making space accessible would take an orbital rocket that could be built in large numbers and sold at prices no one else could match. That rocket became Electron, announced in 2014 to give small satellites frequent launches of their own, to the orbits they needed.
+
 - Beck learned his trade as an apprentice toolmaker at the appliance maker Fisher & Paykel.
 - One of his first investors was a Christchurch entrepreneur who had legally changed his name to Mark Rocket.
 
@@ -3126,10 +3160,14 @@ A self-taught engineer from Invercargill who never went to university set out to
 ### 12 July 2006 · United States · Bigelow Aerospace + Russia · ISC Kosmotras
 **Bigelow Aerospace's Genesis I unfolds in orbit, the first private test of an inflatable space habitat**
 
-Robert Bigelow's company launched a one-third-scale module that expanded like a balloon once in orbit. Genesis II followed in 2007, and both kept working for over two years.
+Robert Bigelow's prototype space habitats rode to orbit on converted Soviet nuclear missiles, fired from a silo at an active Russian missile base, because American rockets were too expensive.
 
-- Both rode to orbit on converted Soviet nuclear missiles, launched from an active Russian missile base, because American rockets were too expensive.
+*What they wanted:* Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, modules launched packed tight and inflated in orbit. Genesis I was the first test of the idea in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing in orbit, and Bigelow wanted the benefits of space development to come "not just for the privileged few, but for all of humanity."
+
+*Why it mattered:* Robert Bigelow's company launched a one-third-scale module that expanded like a balloon once in orbit. Genesis II followed in 2007, and both kept working for over two years.
+
 - Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class.
+- Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft.
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [bigelowaerospace.com](https://bigelowaerospace.com/pages/genesis/) · [space.com](https://www.space.com/2618-exclusive-bigelow-orbital-module-launched-space.html) · [space.com](https://www.space.com/4007-bigelow-orbital-module-launches-space.html)</sub>
 
@@ -3137,6 +3175,8 @@ Robert Bigelow's company launched a one-third-scale module that expanded like a 
 **NASA hires private companies to build cargo ships for the space station**
 
 Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed amounts for reaching milestones, acting more like an investor than a customer. The model later carried astronauts too.
+
+*What they wanted:* Michael Griffin, NASA's administrator, set aside a fixed $500 million to help companies build ships to carry cargo, and perhaps crews, to the space station after the shuttle retired in 2010, freeing NASA to aim for the Moon and Mars. He had run In-Q-Tel, the CIA's venture capital fund, and had seen limited government investment in private projects work. The promise, as Griffin put it, was that once the companies had learned to build their rockets and spacecraft, "they could have the Space Station cargo market." NASA also hoped to grow an American launch industry that could compete for business around the world.
 
 - SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
 - Rocketplane Kistler couldn't raise its share of private money and was dropped in 2007. Its investors balked because NASA couldn't promise to buy the service afterward.
@@ -3159,7 +3199,9 @@ A telecom entrepreneur who had emigrated from Iran at 16, and whose family had s
 
 The test shattered an old weather satellite at 850 km, high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf)</sub>
+*What they wanted:* China gave no warning and no explanation; 12 days later its foreign ministry said the "experiment" was not aimed at any country and that China opposed weapons in space. It was the fourth known test of the missile and the first to destroy a satellite, confirming an anti-satellite program the Pentagon had been reporting since 1998. Chinese military officers and analysts justified it as a counter to American dominance in space and America's dependence on satellites, and some said it was meant to push the United States into talks on banning space weapons. Two American researchers who later spoke with Chinese officials found that the United States had weighed less in the decision than American commentators assumed.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf) · [everycrsreport.com](https://www.everycrsreport.com/reports/RS22652.html) · [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/10736700802117346)</sub>
 
 ### 26 July 2007 · United States · Scaled Composites
 **An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert**
@@ -3198,34 +3240,45 @@ How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to su
 
 China's first lunar orbiter mapped the whole Moon, the first step of a three-step plan to orbit, then land, then bring samples home.
 
+*What they wanted:* Chang'e 1 opened China's lunar program, studied for years at the urging of the cosmochemist Ouyang Ziyuan and approved in 2004, which was to orbit the Moon, then land, then bring samples home. Its engineers' aims, as the deputy chief designer Long Lehao summed them up, were to get there, stay in orbit and send the data home. Its scientists wanted a 3D map of the whole Moon to help choose landing sites, maps of 14 elements where the United States had mapped five, the first microwave measurements of how deep the lunar soil is, partly to estimate how much helium-3, a possible fusion fuel, it holds, and readings of the space between Earth and Moon.
+
 - Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song 'Ode to the Motherland' from lunar orbit.
 
-<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html) · [archive.org](https://web.archive.org/web/20121123044233/http:/www.cnsa.gov.cn/n615708/n620172/n677078/n751578/132087.html) · [news.cntv.cn](http://news.cntv.cn/special/change2/change1/index.shtml)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html) · [archive.org](https://web.archive.org/web/20121123044233/http:/www.cnsa.gov.cn/n615708/n620172/n677078/n751578/132087.html) · [news.cntv.cn](http://news.cntv.cn/special/change2/change1/index.shtml) · [cnsa.gov.cn](https://www.cnsa.gov.cn/n6758824/n6759009/n6759040/n6759287/c6795802/content.html) · [archive.org](https://web.archive.org/web/20111019040220/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=2007-051A)</sub>
 
 ### 7 November 2007 · Japan · JAXA / NHK
 **Japan's Kaguya films Earth rising over the Moon in high definition**
 
 Thirty-nine years after Apollo 8's Earthrise, a Japanese lunar orbiter carrying an NHK television camera recorded the first high-definition video of Earth rising and setting over the lunar horizon.
 
+*What they wanted:* SELENE, nicknamed Kaguya, was Japan's first large lunar explorer, which JAXA called the largest full-scale exploration of the Moon since Apollo. Its question was how the Moon formed and how it has changed, and its 14 instruments set out to map the surface's elements and minerals, its heights, the layers beneath it and its gravity, including on the far side. NHK, Japan's public broadcaster, asked to add a high-definition camera at its own expense, and JAXA agreed because pictures such as an Earthrise over the Moon would draw the public's interest in space and science.
+
 - In one clip Australia appears upside down, because the camera was looking from over the Moon's south pole.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2007/11/20071113_kaguya_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2007/1113.shtml)</sub>
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2007/11/20071113_kaguya_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2007/1113.shtml) · [kaguya.jaxa.jp](https://www.kaguya.jaxa.jp/en/about/about_sat_e.htm) · [jaxa.jp](https://www.jaxa.jp/projects/sas/selene/index_j.html) · [jaxa.jp](https://www.jaxa.jp/press/nasda/2001/selene_011107_j.html)</sub>
 
 ### 11 February 2008 · European Space Agency + United States · NASA
 **Europe's Columbus laboratory joins the space station**
 
 Columbus gave Europe its own permanent research laboratory in orbit. A French astronaut, Léopold Eyharts, stayed aboard to bring it to life.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/215905main-sts123-press-kit-b.pdf)</sub>
+*What they wanted:* Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; Europe's earlier experiments on the shuttle's Spacelab had been short-term. Inside, it held racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.
+
+- Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/es/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/esa-iss-science-system-operations-status-report-61increment-22) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/215905main-sts123-press-kit-b.pdf) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/columbus-to-launch-today) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/columbus/schlegel-to-help-coordinate-first-spacewalk) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/203212main-sts122-presskit2.pdf) · [historicalarchives.esa.int](https://historicalarchives.esa.int/spacelabs-40th-anniversary-and-its-legacy-station-newsletter)</sub>
 
 ### 14 March 2008 · Japan · JAXA + United States · NASA
 **The first piece of Japan's Kibo laboratory is attached to the space station**
 
-With Kibo's storage module in place, the station held pieces from the United States, Russia, Canada, Europe and Japan.
+Kibo means "hope" in Japanese, a name chosen from 20,227 suggestions sent in by the public. With Kibo's storage module in place, the station held pieces from the United States, Russia, Canada, Europe and Japan.
+
+*What they wanted:* Kibo was Japan's first facility built for people in space, and JAXA's main contribution to the station. Japan wanted a laboratory of its own where experiments could run far longer than the week or two of a shuttle flight: on crystal growth for new materials and medicines, on how plants sense gravity, and on the bone and muscle loss of long stays, with an outside platform for X-ray astronomy and Earth observation. Building and running it would also keep Japan's space technology advancing, and JAXA planned cultural uses too, such as a chain of poems about the universe, Earth and life written by people aged 8 to 98.
 
 - Takao Doi installed it himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled.
+- One of the 132 people who had suggested the name, Naoki Suzuki, said he chose it in the hope that this beautiful word would become a common word of space in the 21st century.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html) · [nasa.gov](https://www.nasa.gov/mission/sts-123/)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/mission/1ja/1ja_news/fd4_jlp_inst.html) · [nasa.gov](https://www.nasa.gov/mission/sts-123/) · [iss.jaxa.jp](https://iss.jaxa.jp/en/kibo/about/) · [global.jaxa.jp](https://global.jaxa.jp/article/special/kibo/tanaka01_e.html) · [iss.jaxa.jp](https://iss.jaxa.jp/topics/1999/issevent_0424.html)</sub>
 
 ### 19 June 2008 · United States · NASA / University of Arizona
 **Phoenix digs into Mars and watches chunks of ice vanish**
@@ -3243,10 +3296,12 @@ Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench we
 
 Wearing a Chinese-made suit, Zhai floated out of the orbital module for about 20 minutes and waved China's flag, making China the third country to carry out a spacewalk on its own.
 
+*What they wanted:* Shenzhou 7 opened the second step of China's human spaceflight program, and its main purpose was the first Chinese spacewalk, to learn and prove the techniques of working outside a spacecraft. Doing that after only two crewed flights was a big leap, said the program's spokesman, Wang Zhaoyao: it took an airlock, suits for outside work and new ground training, and this was the first Shenzhou to carry a full crew of three. Zhai Zhigang was to bring in samples of lubricants and solar-cell materials that had ridden outside, and afterward the ship would release a small satellite to photograph it and test a link through China's first data-relay satellite.
+
 - The hatch fought him. Viewers heard him breathing hard as it opened a crack, closed again, and finally gave way.
 - Moments after he climbed out, a fire alarm sounded from the module he had just left. It was a faulty sensor; with the module open to space, there was no air to burn.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480694/content.html) · [china.org.cn](http://www.china.org.cn/china/shenzhouVII_spacewalk/2008-09/27/content_16547908.htm) · [zqb.cyol.com](https://zqb.cyol.com/content/2008-09/28/content_2376946.htm)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480694/content.html) · [china.org.cn](http://www.china.org.cn/china/shenzhouVII_spacewalk/2008-09/27/content_16547908.htm) · [zqb.cyol.com](https://zqb.cyol.com/content/2008-09/28/content_2376946.htm) · [en.cmse.gov.cn](https://en.cmse.gov.cn/missions/shenzhouvii/) · [cmse.gov.cn](https://www.cmse.gov.cn/art/2008/9/25/art_1385_22557.html) · [xinhuanet.com](http://www.xinhuanet.com/tech/s7/zhibo/wzzb.htm)</sub>
 
 ### 28 September 2008 · United States · SpaceX
 **On its fourth try, SpaceX's Falcon 1 reaches orbit, the first privately developed liquid-fueled rocket to do it**
@@ -3265,14 +3320,18 @@ After three failures and with almost no money left, SpaceX launched from a tiny 
 
 NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had never flown, and a second contract from Orbital Sciences. It saved SpaceX.
 
+*What they wanted:* NASA was to retire the shuttle in 2010, once the station was built, and the cargo ships of its partners couldn't carry everything the station would need: the Government Accountability Office counted a shortfall of 40 metric tons between 2010 and 2015. NASA had meant to buy deliveries only after the COTS companies had proved their ships, but its planners found that waiting would leave the station without them for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons, and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
+
 > “I couldn't even hold the phone, I just blurted out, 'I love you guys!'” — Elon Musk, on NASA's call  
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [space.com](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) · [archive.org](https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [space.com](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) · [archive.org](https://web.archive.org/web/20090721083827/www.spacex.com/press.php?page=20081223) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/09/sp-2014-617-1.pdf) · [gao.gov](https://www.gao.gov/assets/a291016.html) · [spacenews.com](https://spacenews.com/nasa-awards-space-station-commercial-resupply-services-contracts-to-spacex-and-orbital/)</sub>
 
 ### 3 February 2009 · Iran · Iranian Space Agency
 **Iran puts its first homemade satellite, Omid ("Hope"), in orbit**
 
 Timed for the 30th anniversary of the Islamic revolution, it made Iran one of the few countries able to reach orbit on its own rocket. Western governments warned that the same technology could carry missiles.
+
+*What they wanted:* Iran's state television said Omid was for telecommunications and research, and called it an achievement of Iranian scientists working under international sanctions. Iran's first satellite, Sina-1, had gone up on a Russian rocket in 2005; this time the satellite and its Safir rocket were both Iran's own. President Mahmoud Ahmadinejad said Iran had "officially achieved a presence in space," and the foreign minister, Manouchehr Mottaki, insisted the program was purely peaceful and met the country's needs.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/7866357.stm) · [reuters.com](https://www.reuters.com/article/world/-iran-launches-first-own-satellite-idUSTRE5121X7/) · [theguardian.com](https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid)</sub>
 
@@ -3290,6 +3349,8 @@ A working American communications satellite and a dead Russian one met at about 
 
 Staring at 150,000 stars for tiny dips in their light, Kepler found more than 2,600 planets, many in the zone where liquid water could pool. Its data showed there are more planets than stars in our galaxy.
 
+*What they wanted:* Kepler was built to find planets the size of Earth around other stars, especially in the zone where liquid water could exist, and from what it found to estimate how many of the Milky Way's billions of stars have such planets. NASA saw it as a step toward one of humanity's oldest questions, whether we are alone in the universe.
+
 - William Borucki's proposal was rejected four times starting in 1992. It was selected in 2001, 17 years after he first wrote about the idea.
 - Carl Sagan was one of the team members who suggested renaming the mission for Johannes Kepler.
 
@@ -3299,6 +3360,8 @@ Staring at 150,000 stars for tiny dips in their light, Kepler found more than 2,
 **Astronauts service Hubble for the last time, leaving it better than ever**
 
 In five spacewalks the crew installed a new camera, repaired two instruments never meant to be fixed in space, and took out the corrective optics added in 1993. Hubble was still working more than 15 years later.
+
+*What they wanted:* After Columbia, NASA's administrator, Sean O'Keefe, cancelled the last servicing flight, even though three of Hubble's six gyroscopes had failed and one of its main instruments, the STIS spectrograph, broke down in 2004; engineers began designing a robot to do the work instead. In 2006 his successor, Michael Griffin, restored the mission, with a second shuttle and crew ready to launch to the rescue if Atlantis was damaged. The crew was to install two new instruments, replace worn-out parts such as gyroscopes and a fine guidance sensor, and repair STIS and the Advanced Camera for Surveys, which had also failed. Scientists hoped it would give Hubble about five more years.
 
 - Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe.
 - After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly.
@@ -3311,6 +3374,10 @@ In five spacewalks the crew installed a new camera, repaired two instruments nev
 
 The station's new system boiled and filtered urine, sweat and breath into drinking water, so a crew could live far from Earth without shipping up all its water. The technology had already helped purify water after the 2004 Asian tsunami.
 
+*What they wanted:* The Water Recovery System, which reclaims water from urine and from moisture in the station's air, was built so the station could support crews of six, twice the usual three, from the end of May 2009, and so less water would have to be launched once the shuttle retired. NASA's Kirk Shireman said it also tested a technology people would need for long missions to the Moon and Mars.
+
+> “This has been the stuff of science fiction. Everybody's talked about recycling water in a closed loop system, but nobody's ever done it before.” — Mike Barratt, flight engineer, as the crew toasted the first recycled water, 20 May 2009  
+
 - Their water bags carried joke labels: drink when real water is over 200 miles away.
 - Don Pettit toasted from Houston with yesterday's coffee, and Mike Barratt replied that they'd be drinking yesterday's coffee up there often, and happily.
 
@@ -3321,10 +3388,12 @@ The station's new system boiled and filtered urine, sweat and breath into drinki
 
 A NASA instrument riding on India's first Moon mission found traces of water and hydroxyl bound into the lunar soil, after a search lasting 40 years. That water could one day help supply people living there.
 
+*What they wanted:* Chandrayaan-1, announced by Prime Minister Atal Bihari Vajpayee in his Independence Day speech in 2003, was India's first mission beyond Earth orbit. ISRO wanted to learn more about how the Moon formed and changed, to push India's technology beyond the orbits of its communication satellites, and to give young planetary scientists a challenge, and it carried instruments from other countries, including two from NASA. One of them, the Moon Mineralogy Mapper, built by Brown University and JPL, was to map the Moon's minerals in detail, and its range reached the wavelengths where even small amounts of water or hydroxyl show up clearly; the other, Mini-SAR, was to look for ice in the dark craters at the poles.
+
 - Chandrayaan-1's impact probe crashed near the south pole in November 2008 carrying the Indian flag. ISRO said its instrument had sensed water on the way down, months before the announcement.
 - As the lead scientist put it, this wasn't lakes or puddles but molecules mixed into the top millimeters of rock and dust.
 
-<sub>Tier 6 Book · Threads: New worlds, Opening space to everyone · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-lunar-surface/) · [science.org](https://www.science.org/doi/10.1126/science.1178658) · [thehindu.com](https://www.thehindu.com/sci-tech/science/MIP-detected-water-on-Moon-way-back-in-June-ISRO-Chairman/article16883362.ece) · [science.nasa.gov](https://science.nasa.gov/mission/chandrayaan-1/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Opening space to everyone · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-instruments-reveal-water-molecules-on-lunar-surface/) · [science.org](https://www.science.org/doi/10.1126/science.1178658) · [thehindu.com](https://www.thehindu.com/sci-tech/science/MIP-detected-water-on-Moon-way-back-in-June-ISRO-Chairman/article16883362.ece) · [science.nasa.gov](https://science.nasa.gov/mission/chandrayaan-1/) · [isro.gov.in](https://www.isro.gov.in/Chandrayaan-1_science.html) · [isro.gov.in](https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%286%29.pdf) · [science.org](https://www.science.org/content/article/india-okays-moon-mission)</sub>
 
 ## 2010s
 
