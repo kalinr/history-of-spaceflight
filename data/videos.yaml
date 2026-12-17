@@ -2535,6 +2535,882 @@
     published: 2009-04-10
     picked_by: claude
 
+1990-01-24-hiten:
+  - url: https://www.youtube.com/watch?v=PQkDlEnNeZo
+    title: "Hiten/Hagoromo | End of Mission Episode 4"
+    channel: "Pressure-Fed Astronaut"
+    caption: "A deep dive into Japan's little lunar probe and the long, looping route that got it there."
+    duration: "54:26"
+    published: 2023-07-31
+    picked_by: claude
+    note: "A small channel's long episode; the best of a thin field."
+
+1990-02-14-pale-blue-dot:
+  - url: https://www.youtube.com/watch?v=wupToqz1e2g
+    title: "Carl Sagan - Pale Blue Dot"
+    channel: "carlsagandotcom"
+    caption: "Carl Sagan reading his own words about the picture, over the picture."
+    duration: "3:31"
+    published: 2009-03-24
+    picked_by: claude
+
+1990-04-24-hubble-launch:
+  - url: https://www.youtube.com/watch?v=mu2K7BXhACE
+    title: "NASA's $50 Million Hubble Mistake"
+    channel: "Primal Space"
+    caption: "An animated look at how a mirror ground to the wrong shape left Hubble short-sighted."
+    duration: "8:24"
+    published: 2021-04-24
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=OqZ68VYMRgE
+    title: "Hubble Trouble - How did the Space Telescope Mirror End Up Flawed ?"
+    channel: "Curious Droid"
+    caption: "The test instrument that was set up wrong, and the warnings no one followed up."
+    duration: "7:51"
+    published: 2017-08-03
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Lo43Gq_Xe1M
+    title: "NASA’s Incredible Discovery Machine: The Story of the Hubble Space Telescope"
+    channel: "NASA Goddard"
+    caption: "NASA's own hour on Hubble, from the launch to thirty years of discoveries."
+    duration: "51:16"
+    published: 2020-04-16
+    picked_by: claude
+
+1990-08-10-magellan-venus:
+  - url: https://www.youtube.com/watch?v=K-mxLydV2kg
+    title: "You've Never Seen Venus Like This Before | NASA Magellan"
+    channel: "Astrum"
+    caption: "Magellan's radar maps of Venus, shown and explained at length."
+    duration: "20:09"
+    published: 2025-06-05
+    picked_by: claude
+
+1990-12-02-akiyama:
+  - url: https://www.youtube.com/watch?v=s3lTfIyh_Es
+    title: "The Japanese Astronaut Who Hated Space: Akiyama Toyohiro"
+    channel: "Unseen Japan"
+    caption: "The TV reporter who flew to Mir for his network, and didn't much enjoy it."
+    duration: "24:44"
+    published: 2024-09-12
+    picked_by: claude
+
+1990-12-08-galileo-finds-life-on-earth: []   # only new, likely AI-made channels (2026-12-17)
+
+1991-05-18-helen-sharman:
+  - url: https://www.youtube.com/watch?v=PwPW5KYCw6E
+    title: "Who Was Britain's First Astronaut? | Meeting Dr Helen Sharman"
+    channel: "Science Museum"
+    caption: "The Science Museum meets the chemist who answered a radio ad and flew to Mir."
+    duration: "12:42"
+    published: 2025-10-16
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Ha9NSGebyFU
+    title: "Helen Sharman on Becoming the First British Astronaut"
+    channel: "Quiz a Whiz with the RSE"
+    caption: "Sharman in her own words, for the Royal Society of Edinburgh."
+    duration: "4:13"
+    published: 2016-12-09
+    kind: interview
+    picked_by: claude
+
+1992-03-25-krikalev-returns:
+  - url: https://www.youtube.com/watch?v=Os7cdumIPzo
+    title: "The Last Cosmonaut"
+    channel: "Dark Space"
+    caption: "The man who left the Soviet Union for Mir and came home to a different country."
+    duration: "12:56"
+    published: 2023-08-02
+    picked_by: claude
+
+1992-04-23-cobe-ripples: []   # only new, likely AI-made channels (2026-12-17)
+
+1992-09-12-mae-jemison:
+  - url: https://www.youtube.com/watch?v=B0vGDfuWhfI
+    title: "Mae Jemison: I Wanted To Go Into Space"
+    channel: "NOVA's Secret Life of Scientists and Engineers"
+    caption: "Jemison on the girl who always assumed she'd go to space."
+    duration: "2:25"
+    published: 2014-07-31
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=EgOaIKshbIU
+    title: "Mae C. Jemison - Astronaut | Mini Bio | BIO"
+    channel: "Biography"
+    caption: "A short life of the doctor, engineer and dancer who became the first African American woman in space."
+    duration: "2:29"
+    published: 2012-01-09
+    picked_by: claude
+
+1992-11-16-europe-america-500: []   # nothing found (2026-12-17)
+
+1993-12-02-hubble-repaired:
+  - url: https://www.youtube.com/watch?v=2X0Hghl3SYk
+    title: "Hubble’s Servicing Mission 1"
+    channel: "NASA Goddard"
+    caption: "NASA's look back at the five spacewalks that gave Hubble its glasses."
+    duration: "5:16"
+    published: 2020-12-02
+    picked_by: claude
+
+1994-07-16-shoemaker-levy-9:
+  - url: https://www.youtube.com/watch?v=KGm7JdQEHpI
+    title: "Shoemaker-Levy 9: Interplanetary Impact"
+    channel: "NASA Goddard"
+    caption: "NASA on the week a broken comet hit Jupiter and left scars bigger than Earth."
+    duration: "4:08"
+    published: 2024-07-16
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=wWUx2MnwqlA
+    title: "Aftermath of the Biggest Explosion Ever Caught on Camera | Shoemaker-Levy 9"
+    channel: "Astrum"
+    caption: "The impacts, and what astronomers learned from them."
+    duration: "11:37"
+    published: 2022-10-24
+    picked_by: claude
+
+1995-02-03-sts63-collins-pilot:
+  - url: https://www.youtube.com/watch?v=9PAD9GD7KlA
+    title: "Eileen Collins reflects on her career as pioneering NASA astronaut (Full Video)"
+    channel: "Beyond the Fame with Jason Fraley"
+    caption: "Collins looks back on her career, from the first woman to pilot a shuttle to the first to command one."
+    duration: "16:31"
+    published: 2026-06-13
+    kind: interview
+    picked_by: claude
+    note: "A small channel run by a radio journalist; the interview is real, the view count is low."
+
+1995-03-22-polyakov-437-days: []   # only new, likely AI-made channels (2026-12-17)
+
+1995-06-29-shuttle-mir-docking:
+  - url: https://www.youtube.com/watch?v=sGfOpkfT8bM
+    title: "Docking of the Atlantis STS-71 with the Mir Space Station, June 29, 1995."
+    channel: "Cosmosphere"
+    caption: "NASA's film of the docking, from the shuttle's approach to the open hatch."
+    duration: "32:51"
+    published: 2023-05-16
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=oqqJJm-G2EM
+    title: "Space/Russia/USA - Shuttle Atlantis docks with Mir"
+    channel: "AP Archive"
+    caption: "The AP's report from the day."
+    duration: "3:24"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+
+1995-10-06-51-pegasi-b:
+  - url: https://www.youtube.com/watch?v=CBvrn0Ki714
+    title: "Nobel Winners Michel Mayor and Didier Queloz Talk About 51 Peg b Discovery"
+    channel: "NASA Solar System"
+    caption: "The two discoverers on the night they realized what they'd found."
+    duration: "1:27"
+    published: 2019-10-08
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=Udjxfdydo_Q
+    title: "The discovery of the first exoplanet"
+    channel: "NCCR PlanetS"
+    caption: "The Swiss research center's account of the discovery and the doubts it met."
+    duration: "5:05"
+    published: 2016-02-05
+    picked_by: claude
+
+1995-12-07-galileo-jupiter:
+  - url: https://www.youtube.com/watch?v=_49DHe7wtv0
+    title: "The Probe That Entered Jupiter"
+    channel: "Hoog"
+    caption: "The probe's fall into Jupiter's clouds, animated and explained."
+    duration: "16:58"
+    published: 2026-02-20
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=qDzY_aCz3Ak
+    title: "NASA's Galileo Mission to Jupiter"
+    channel: "The Vintage Space"
+    caption: "A minute on the mission that reached Jupiter with a jammed main antenna."
+    duration: "1:13"
+    published: 2013-10-08
+    picked_by: claude
+
+1996-01-15-hubble-deep-field:
+  - url: https://www.youtube.com/watch?v=95Tc0Rk2cNg
+    title: "The 1995 Hubble photo that changed astronomy"
+    channel: "Vox"
+    caption: "Why pointing Hubble at an empty patch of sky was a gamble, and what it showed."
+    duration: "5:27"
+    published: 2016-09-21
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=2_64uPLOvOA
+    title: "The image that changed our view of the Universe forever | BBC Global"
+    channel: "BBC Global"
+    caption: "The BBC on the picture, with the astronomers who argued for it."
+    duration: "7:19"
+    published: 2025-04-05
+    picked_by: claude
+
+1996-02-15-xichang-long-march-crash:
+  - url: https://www.youtube.com/watch?v=qh8UYkbE55k
+    title: "The Untold Story of the Intelsat 708 Accident"
+    channel: "Dongfang Hour"
+    caption: "A specialist in China's space program on the crash, the cover-up, and what changed afterwards."
+    duration: "13:50"
+    published: 2023-10-30
+    picked_by: claude
+
+1996-05-18-x-prize:
+  - url: https://www.youtube.com/watch?v=MzypEAMkZI8
+    title: "NASA Was about to Eat Itself — Then Private Enterprise Stepped In | Julian Guthrie"
+    channel: "Big Think"
+    caption: "Julian Guthrie, who wrote the X Prize's history, on why Peter Diamandis offered it."
+    duration: "4:53"
+    published: 2016-10-12
+    kind: interview
+    picked_by: claude
+
+1996-08-07-alh84001:
+  - url: https://www.youtube.com/watch?v=pHhZQWAtWyQ
+    title: "Pres. Clinton's Remarks on the Possible Discovery of Life on Mars (1996)"
+    channel: "clintonlibrary42"
+    caption: "The President's announcement on the White House lawn."
+    duration: "9:58"
+    published: 2015-07-02
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=2Box8dkz6cQ
+    title: "NASA's Most Controversial Rock"
+    channel: "SciShow"
+    caption: "What the scientists saw in the meteorite, and why most of their colleagues weren't convinced."
+    duration: "12:12"
+    published: 2025-03-18
+    picked_by: claude
+
+1997-02-24-mir-fire: []   # only new, likely AI-made channels (2026-12-17)
+
+1997-06-25-mir-collision:
+  - url: https://www.youtube.com/watch?v=feplKyucGkU
+    title: "Space Station Collision - Mir Crash with Progress Supply Vessel"
+    channel: "Curious Droid"
+    caption: "How a manual docking test went wrong and punched a hole in Mir."
+    duration: "9:15"
+    published: 2017-09-27
+    picked_by: claude
+
+1997-07-04-mars-pathfinder:
+  - url: https://www.youtube.com/watch?v=zA3qZR_T-S8
+    title: "Sojourner, the Little Rover that Could"
+    channel: "The Vintage Space"
+    caption: "The microwave-sized rover that proved wheels could work on Mars."
+    duration: "4:00"
+    published: 2015-09-12
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=5CGvzAIoAaw
+    title: "The Pathfinder that Saved Mark Watney"
+    channel: "The Vintage Space"
+    caption: "The real lander behind The Martian, and how it bounced in on airbags."
+    duration: "3:18"
+    published: 2015-09-08
+    picked_by: claude
+
+1998-06-25-soho-lost-and-found:
+  - url: https://www.youtube.com/watch?v=k06c_87A74o
+    title: "How Engineers Brought The SOHO Spacecraft Back To Life... for 25 Years."
+    channel: "Scott Manley"
+    caption: "How a lost spacecraft was found with a radio telescope and nursed back to work."
+    duration: "15:57"
+    published: 2021-02-12
+    picked_by: claude
+
+1998-10-29-john-glenn-sts95:
+  - url: https://www.youtube.com/watch?v=qwN3XZEfj5U
+    title: "John Glenn Returns to Space - 1998 | Today In History | 29 Oct 17"
+    channel: "AP Archive"
+    caption: "The AP's film of the launch, 36 years after Friendship 7."
+    duration: "3:15"
+    published: 2017-10-28
+    kind: footage
+    picked_by: claude
+
+1998-11-20-zarya:
+  - url: https://www.youtube.com/watch?v=7dkBcbfWV44
+    title: "Zarya - the first module of the International Space Station"
+    channel: "SciNews"
+    caption: "The first piece of the station, being built and launched."
+    duration: "2:21"
+    published: 2018-11-20
+    kind: footage
+    picked_by: claude
+
+1998-12-04-unity-sts88:
+  - url: https://www.youtube.com/watch?v=3Bqaa8n6bKY
+    title: "STS-88 First ISS Assembly Mission - Full Mission, HD, Shuttle, Zarya, Space Station, AI upscale"
+    channel: "Retro Space HD"
+    caption: "The whole first assembly flight in NASA's film, with chapters."
+    duration: "1:12:30"
+    published: 2022-06-03
+    kind: footage
+    picked_by: claude
+
+1999-05-17-seti-at-home:
+  - url: https://www.youtube.com/watch?v=Gt07R_amRT8
+    title: "SETI@Home Has Finally Been Completed After 27 Years, Here's What Was Found"
+    channel: "Anton Petrov"
+    caption: "What millions of home computers turned up, now the search is finished."
+    duration: "14:12"
+    published: 2026-01-20
+    picked_by: claude
+
+1999-07-23-chandra-collins:
+  - url: https://www.youtube.com/watch?v=BHNRPkR0LHk
+    title: "Launching Chandra: Narrated by Commanding Astronaut Eileen Collins"
+    channel: "Center for Astrophysics"
+    caption: "Eileen Collins narrates the launch she commanded."
+    duration: "2:45"
+    published: 2021-04-12
+    kind: interview
+    picked_by: claude
+
+1999-07-31-shoemaker-ashes-moon:
+  - url: https://www.youtube.com/watch?v=0QCthIUsguU
+    title: "How a Man's Ashes Made it to the Moon"
+    channel: "Great Big Story"
+    caption: "How the geologist who trained the Apollo crews but never flew ended up on the Moon."
+    duration: "3:35"
+    published: 2019-02-09
+    picked_by: claude
+
+1999-09-23-mars-climate-orbiter:
+  - url: https://www.youtube.com/watch?v=lcYkOh4nweE
+    title: "How Did NASA Lose a Mars Space Probe Because of Maths?"
+    channel: "Curious Droid"
+    caption: "The pound-seconds and newton-seconds that sent a spacecraft into Mars's atmosphere."
+    duration: "7:42"
+    published: 2017-10-13
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=u4r0yrF_Wa0
+    title: "Metric VS Imperial // The REAL reason NASA lost a 327 Million Dollar Mission to Mars"
+    channel: "Everyday Astronaut"
+    caption: "Tim Dodd on the units mix-up, and why it was more than one mistake."
+    duration: "18:38"
+    published: 2020-05-14
+    picked_by: claude
+
+2000-02-11-srtm:
+  - url: https://www.youtube.com/watch?v=ykxPx9KPoFs
+    title: "USA: SPACE SHUTTLE ENDEAVOUR EARTH MAPPING MISSION"
+    channel: "AP Archive"
+    caption: "The AP's report on the shuttle with a 60-meter mast, mapping the Earth."
+    duration: "3:21"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+
+2000-09-08-blue-origin-founded: []   # nothing found on the founding itself (2026-12-17)
+
+2000-11-02-expedition-1:
+  - url: https://www.youtube.com/watch?v=8RYJ4Jw-MWY
+    title: "Expedition 1 Cosmonaut Remembers Stay on ISS"
+    channel: "NASA Video Collection"
+    caption: "A member of the first crew remembers moving into the station."
+    duration: "16:34"
+    published: 2017-03-29
+    kind: interview
+    picked_by: claude
+    note: "The title doesn't say which cosmonaut (Gidzenko or Krikalev); check and name him in the caption."
+
+2001-02-12-near-shoemaker-eros:
+  - url: https://www.youtube.com/watch?v=4bWn_DgmNqc
+    title: "NEAR Descent to Eros"
+    channel: "NASA Solar System"
+    caption: "The last pictures NEAR took as it came down onto Eros."
+    duration: "1:04"
+    published: 2010-11-09
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=xBJmY-X9tSU
+    title: "SPACE/USA: NEAR SPACECRAFT LANDS ON EROS ASTEROID"
+    channel: "AP Archive"
+    caption: "The AP's report from the control room."
+    duration: "2:40"
+    published: 2015-07-23
+    kind: footage
+    picked_by: claude
+
+2001-03-23-mir-deorbited:
+  - url: https://www.youtube.com/watch?v=iT2xmO23LtU
+    title: "How Mir was De-Orbited in 2001"
+    channel: "The Space Archive"
+    caption: "How a 135-tonne station was steered down into the South Pacific."
+    duration: "5:00"
+    published: 2019-12-03
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=h902KJb0cfE
+    title: "Mir Space Station Re-Entry And Burnup Over The Pacific Ocean"
+    channel: "Matthew Travis"
+    caption: "Mir breaking up in the sky over the Pacific."
+    duration: "0:35"
+    published: 2013-07-27
+    kind: footage
+    picked_by: claude
+
+2001-04-28-dennis-tito:
+  - url: https://www.youtube.com/watch?v=mKAIL8DDemg
+    title: "Space tourist Dennis Tito speaks about his trip"
+    channel: "AP Archive"
+    caption: "Tito, just back, on the trip he paid for himself."
+    duration: "3:01"
+    published: 2015-07-21
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=-4764UhDc1g
+    title: "Space tourist Dennis Tito reflects on looking back at Earth from space..."
+    channel: "Miles O'Brien"
+    caption: "Tito, years later, to Miles O'Brien on looking back at Earth."
+    duration: "1:15"
+    published: 2011-04-25
+    kind: interview
+    picked_by: claude
+
+2002-03-14-spacex-founded:
+  - url: https://www.youtube.com/watch?v=KILA2QrGp_c
+    title: "Elon Musk's Most Important Engineer in SPACEX  History: Tom Mueller"
+    channel: "Ellie in Space"
+    caption: "The engine builder Musk found in a garage, and the early days of SpaceX."
+    duration: "24:31"
+    published: 2024-01-21
+    picked_by: claude
+
+2002-04-25-mark-shuttleworth:
+  - url: https://www.youtube.com/watch?v=gBnNfideO5A
+    title: "Training of SAfrican-born space tourist"
+    channel: "AP Archive"
+    caption: "The AP's film of Shuttleworth training in Russia."
+    duration: "1:18"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+
+2002-11-23-john-herrington:
+  - url: https://www.youtube.com/watch?v=K7-vZHEVFNI
+    title: "The story of John Herrington, the 1st Native American in space"
+    channel: "PBS NewsHour"
+    caption: "Herrington on growing up Chickasaw and flying to space."
+    duration: "3:13"
+    published: 2023-11-12
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=DEVF5nGMs9A
+    title: "John Herrington, First Enrolled Native American in Space"
+    channel: "Chickasaw TV"
+    caption: "His own nation's tribute."
+    duration: "3:24"
+    published: 2025-02-05
+    picked_by: claude
+
+2003-02-01-columbia:
+  - url: https://www.youtube.com/watch?v=vmi_NeVRx1s
+    title: "Reconstructing The Columbia Space Shuttle Disaster - Learning Lessons From The Largest Crash Site"
+    channel: "Scott Manley"
+    caption: "The search across Texas and Louisiana, and how the pieces told investigators what happened."
+    duration: "18:07"
+    published: 2023-02-01
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=lfgJATkRjgs
+    title: "Could the Crew of Columbia Have Been Rescued?"
+    channel: "Curious Droid"
+    caption: "The rescue plan NASA drew up afterwards, and whether it could have worked."
+    duration: "14:40"
+    published: 2020-10-30
+    picked_by: claude
+
+2003-08-22-alcantara-vls:
+  - url: https://www.youtube.com/watch?v=BfHPvBjYLr4
+    title: "21 Killed in Seconds: The Alcântara VLS Disaster"
+    channel: "Plainly Difficult"
+    caption: "How a rocket ignited on its pad while the team worked around it."
+    duration: "11:18"
+    published: 2026-03-21
+    picked_by: claude
+
+2003-10-15-yang-liwei:
+  - url: https://www.youtube.com/watch?v=tIviKg4Mduw
+    title: "Yang Liwei: China's first astronaut in space"
+    channel: "CGTN"
+    caption: "China's state broadcaster on its first astronaut."
+    duration: "1:08"
+    published: 2016-10-15
+    picked_by: claude
+
+2003-12-25-beagle-2:
+  - url: https://www.youtube.com/watch?v=TFCurOcD0VA
+    title: "We've Found the Long Lost Beagle 2 Lander!"
+    channel: "The Vintage Space"
+    caption: "Eleven years later, the lander turned up in pictures from orbit, half-unfolded."
+    duration: "2:44"
+    published: 2015-01-20
+    picked_by: claude
+
+2004-01-03-spirit-lands:
+  - url: https://www.youtube.com/watch?v=ccr-TfIATFw
+    title: "NASA lands Spirit probe on Mars, first signal to Earth"
+    channel: "AP Archive"
+    caption: "The control room as Spirit's first signal came in."
+    duration: "4:23"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=8sHRwBKBiMY
+    title: "Relive NASA's Spirit and Opportunity rovers landing on Mars on 20th anniversary"
+    channel: "VideoFromSpace"
+    caption: "The two landings, twenty years on."
+    duration: "1:03"
+    published: 2024-01-24
+    picked_by: claude
+
+2004-01-24-opportunity-lands:
+  - url: https://www.youtube.com/watch?v=1Ll-VHYxWXU
+    title: "Opportunity: NASA Rover Completes Mars Mission"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "JPL's farewell to the rover built for 90 days that drove for fifteen years."
+    duration: "3:52"
+    published: 2019-02-13
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=CubXtcQLma0
+    title: "Opportunity Rover On Mars (2004 - 2019)"
+    channel: "SciNews"
+    caption: "Fifteen years of Opportunity's own pictures in six minutes."
+    duration: "6:02"
+    published: 2019-02-13
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=TS7S8T8vExM
+    title: "The Truth Behind Opportunity's Last Message and It's Final Days On Mars"
+    channel: "Scott Manley"
+    caption: "What Opportunity really sent last, and what the dust storm did to it."
+    duration: "12:24"
+    published: 2019-02-26
+    picked_by: claude
+
+2004-06-30-cassini-saturn:
+  - url: https://www.youtube.com/watch?v=s8sNsmkXb8M
+    title: "Cassini Saturn Arrival"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "JPL's short film of the arrival, through a gap in the rings."
+    duration: "1:08"
+    published: 2014-06-25
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=3ubr151wrHQ
+    title: "Looking Back On The Cassini-Huygens Mission to Saturn"
+    channel: "Scott Manley"
+    caption: "Thirteen years at Saturn, looked back on as the mission ended."
+    duration: "17:23"
+    published: 2017-09-14
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=68vxYRAony8
+    title: "Crashing Into Saturn: This Cassini Mission Is the Most Epic Yet | Short Film Showcase"
+    channel: "National Geographic"
+    caption: "A short film about the mission's end, when Cassini dove into the planet it had studied."
+    duration: "3:55"
+    published: 2017-05-04
+    picked_by: claude
+
+2004-10-04-spaceshipone:
+  - url: https://www.youtube.com/watch?v=6nHG1ENcnBI
+    title: "2004 Oct 4:  SpaceShipOne X-PRIZE Flight 2 -- Highlights"
+    channel: "RocketCamByEcliptic"
+    caption: "The prize-winning flight from the cameras on the spaceship itself."
+    duration: "8:40"
+    published: 2011-08-16
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=LXNkUNP75-Q
+    title: "SpaceShip One X-Prize Flight #1 Launch Mike Melvill"
+    channel: "Matthew Travis"
+    caption: "The first of the two prize flights, with Mike Melvill at the controls."
+    duration: "10:00"
+    published: 2009-12-03
+    kind: footage
+    picked_by: claude
+
+2005-01-14-huygens-titan:
+  - url: https://www.youtube.com/watch?v=svmGxFaGILY
+    title: "Huygens's descent to Titan's surface"
+    channel: "ESA Space Science Hub"
+    caption: "Huygens's own pictures, stitched into the fall through Titan's haze to the ground."
+    duration: "4:41"
+    published: 2017-01-06
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=msiLWxDayuA
+    title: "Titan Touchdown"
+    channel: "NASA Jet Propulsion Laboratory"
+    caption: "JPL's short version of the descent."
+    duration: "2:28"
+    published: 2017-01-11
+    picked_by: claude
+
+2005-07-04-deep-impact:
+  - url: https://www.youtube.com/watch?v=62ViFp5R_CE
+    title: "Comet Tempel 1 Encounter"
+    channel: "NASA Video"
+    caption: "Twenty seconds of the impactor's own camera, closing on the comet."
+    duration: "0:20"
+    published: 2013-05-19
+    kind: footage
+    picked_by: claude
+
+2005-07-26-return-to-flight:
+  - url: https://www.youtube.com/watch?v=JcZpc9TaLEQ
+    title: "07.26.2005: STS-114 Return to Flight1"
+    channel: "issmania"
+    caption: "NASA's footage of the launch that ended a two-and-a-half-year grounding."
+    duration: "9:55"
+    published: 2008-07-25
+    kind: footage
+    picked_by: claude
+
+2006-01-15-stardust-returns:
+  - url: https://www.youtube.com/watch?v=E6iRN5qLiUE
+    title: "Update on landing of NASA space capsule carrying comet dust"
+    channel: "AP Archive"
+    caption: "The AP's report as the capsule came down in the Utah desert."
+    duration: "3:04"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+
+2006-01-19-new-horizons-pluto:
+  - url: https://www.youtube.com/watch?v=fRgsI6_CzMw
+    title: "NASA's New Horizons Launches On Mission to Pluto"
+    channel: "NASA New Horizons"
+    caption: "The launch, the fastest any spacecraft has left Earth."
+    duration: "5:45"
+    published: 2015-01-14
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=M8dR0b0vyes
+    title: "Going to Pluto with New Horizons"
+    channel: "The Vintage Space"
+    caption: "What the mission set out to do, posted months before the flyby."
+    duration: "3:31"
+    published: 2015-04-28
+    picked_by: claude
+
+2006-06-rocket-lab-founded:
+  - url: https://www.youtube.com/watch?v=kgy1ffI6aA4
+    title: "The Full Story of Rocket Lab | The End to End Space Company"
+    channel: "Mottbox"
+    caption: "From Peter Beck's workshop in New Zealand to an orbital launch company."
+    duration: "10:18"
+    published: 2024-07-01
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=U0YatmhPhFM
+    title: "Inside Rocket Lab's effort to outpace larger space rivals"
+    channel: "PBS NewsHour"
+    caption: "PBS inside the company Beck built."
+    duration: "9:24"
+    published: 2025-12-30
+    picked_by: claude
+
+2006-07-12-genesis-i:
+  - url: https://www.youtube.com/watch?v=W293uJh10M8
+    title: "Genesis I Sails Above Earth"
+    channel: "BigelowAerospace"
+    caption: "Eleven seconds from Genesis I's own camera, with the Earth turning below."
+    duration: "0:11"
+    published: 2007-02-12
+    kind: footage
+    picked_by: claude
+
+2006-09-18-anousheh-ansari:
+  - url: https://www.youtube.com/watch?v=OJ320f51JI4
+    title: "Aero-TV: Anousheh Ansari - The Woman Behind the Prize"
+    channel: "Aero-News Network"
+    caption: "Ansari, who funded the X Prize and then flew herself, in her own words."
+    duration: "8:43"
+    published: 2010-06-10
+    kind: interview
+    picked_by: claude
+
+2007-01-11-china-asat-test:
+  - url: https://www.youtube.com/watch?v=6gNVZBLcezs
+    title: "2007 - Chinese anti-satellite missile test"
+    channel: "Ansys Government Initiatives (AGI)"
+    caption: "An animation of the intercept and the debris cloud it made."
+    duration: "1:34"
+    published: 2011-09-22
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=XTJ8HQWLzR8
+    title: "China's Anti-Satellite Weapon Test - Debris Orbit | Animation"
+    channel: "VideoFromSpace"
+    caption: "The debris spreading into a shell around the Earth."
+    duration: "1:31"
+    published: 2013-03-08
+    picked_by: claude
+
+2007-07-26-scaled-composites-explosion: []   # nothing found (2026-12-17)
+
+2007-08-08-barbara-morgan:
+  - url: https://www.youtube.com/watch?v=S4FUjSgeoJ8
+    title: "Teacher in Space: Idaho's Barbara Morgan"
+    channel: "KTVB"
+    caption: "Her hometown station's documentary on the 21-year wait."
+    duration: "23:37"
+    published: 2023-02-24
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=m2v9oV-uc7c
+    title: "Eye To Eye: Barbara Morgan (CBS News)"
+    channel: "CBS"
+    caption: "CBS, the week before her launch."
+    duration: "2:45"
+    published: 2007-07-20
+    kind: interview
+    picked_by: claude
+
+2007-10-10-muszaphar-shukor:
+  - url: https://www.youtube.com/watch?v=hIxVpsXvlv4
+    title: "Meet Malaysia's First Astronaut"
+    channel: "Journeyman Pictures"
+    caption: "A report on the surgeon chosen to fly, and the questions his flight raised."
+    duration: "9:23"
+    published: 2016-06-20
+    picked_by: claude
+
+2008-02-11-columbus-lab:
+  - url: https://www.youtube.com/watch?v=xPKmeTGyZQA
+    title: "Columbus installed!! STS-122"
+    channel: "NASA2007"
+    caption: "NASA's footage of Europe's laboratory going onto the station."
+    duration: "3:08"
+    published: 2008-02-11
+    kind: footage
+    picked_by: claude
+
+2008-06-19-phoenix-ice:
+  - url: https://www.youtube.com/watch?v=6gftxoeH4QA
+    title: "[NASA TV] Phoenix Mars Mission: Entry, Descent and Landing"
+    channel: "NewsRevue"
+    caption: "The landing as JPL's control room lived it."
+    duration: "5:07"
+    published: 2008-05-21
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=TJVBU89ZCqw
+    title: "Phoenix rover confirms find of water on Mars"
+    channel: "AP Archive"
+    caption: "The announcement that the vanishing chunks were ice."
+    duration: "2:36"
+    published: 2015-07-21
+    kind: footage
+    picked_by: claude
+
+2008-09-27-shenzhou-7-spacewalk:
+  - url: https://www.youtube.com/watch?v=9PAkbT4kTpI
+    title: "Chinese astronaut makes nation's first spacewalk"
+    channel: "LunarTV1"
+    caption: "Zhai Zhigang outside, waving China's flag."
+    duration: "9:50"
+    published: 2008-09-27
+    kind: footage
+    picked_by: claude
+
+2008-09-28-falcon-1-orbit:
+  - url: https://www.youtube.com/watch?v=mq2hymWPN1I
+    title: "Falcon 1, Flight 4"
+    channel: "SpaceX"
+    caption: "SpaceX's own film of the fourth try, after three failures."
+    duration: "2:32"
+    published: 2023-11-10
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=8FQhtMrUQlE
+    title: "SpaceX reaches orbit with Falcon 1 - Flight 4 (full video including Elon Musk statement)"
+    channel: "Spacevidcast"
+    caption: "The full webcast and Musk speaking to his employees afterwards."
+    duration: "43:08"
+    published: 2008-09-28
+    kind: footage
+    picked_by: claude
+    selected: false
+    note: "A recording of the webcast; Kalin's no-live-streams rule is about long streams, and this one is the launch plus Musk's short statement. Kept unselected for that reason."
+
+2008-12-23-crs-contract:
+  - url: https://www.youtube.com/watch?v=kgpbwJAp8II
+    title: "NASA's COTS (Commercial Orbital Transportation Services) Program Highlights, 2005-2013"
+    channel: "Matthew Travis"
+    caption: "NASA's own summary of the program that paid companies to fly cargo."
+    duration: "4:19"
+    published: 2014-06-06
+    picked_by: claude
+
+2009-02-03-iran-omid:
+  - url: https://www.youtube.com/watch?v=a-Im3NF7xNU
+    title: "Raw Video: Iran Launches Its First Satellite"
+    channel: "Associated Press"
+    caption: "The launch, as Iranian television showed it."
+    duration: "0:54"
+    published: 2009-02-03
+    kind: footage
+    picked_by: claude
+
+2009-02-10-iridium-cosmos-collision:
+  - url: https://www.youtube.com/watch?v=BiHY5dR5Jsg
+    title: "2009 Iridium-Cosmos Satellite Collision"
+    channel: "Ansys Government Initiatives (AGI)"
+    caption: "An animation of the two orbits meeting over Siberia."
+    duration: "0:58"
+    published: 2020-01-28
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=hRn4DdHNv2U
+    title: "Kessler Syndrome Part 1 - Iridium 33 + Cosmos 2251 = Boom"
+    channel: "Eager Space"
+    caption: "The crash, and why it made the threat of runaway space junk real."
+    duration: "15:13"
+    published: 2026-04-01
+    picked_by: claude
+
+2009-03-06-kepler:
+  - url: https://www.youtube.com/watch?v=3yij1rJOefM
+    title: "The Legacy of NASA's Kepler Space Telescope: More Planets Than Stars"
+    channel: "NASA's Ames Research Center"
+    caption: "NASA on what Kepler's count of planets means."
+    duration: "4:36"
+    published: 2018-10-30
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=p0z6mezSu_g
+    title: "The Kepler Space Telescope"
+    channel: "Scott Manley"
+    caption: "How Kepler found planets by watching stars dim."
+    duration: "10:06"
+    published: 2015-07-29
+    picked_by: claude
+
+2009-05-11-hubble-final-servicing:
+  - url: https://www.youtube.com/watch?v=5P1Z9YKI_Tw
+    title: "STS-125 (last Hubble mission) - Post-Flight Presentation, Wide-angle Corrected, Color Corrected"
+    channel: "Retro Space HD"
+    caption: "The crew's own film of the last repairs, narrated after they got home."
+    duration: "20:36"
+    published: 2024-02-15
+    kind: footage
+    picked_by: claude
+
+2009-05-20-iss-recycled-water:
+  - url: https://www.youtube.com/watch?v=BCjH3k5gODI
+    title: "Water Recycling on the ISS"
+    channel: "Canadian Space Agency"
+    caption: "Chris Hadfield shows how yesterday's coffee becomes today's coffee."
+    duration: "1:53"
+    published: 2013-04-26
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=I-Rc-kS9HPQ
+    title: "NASA ScienceCasts: Water Recovery on the Space Station"
+    channel: "NASA Science"
+    caption: "How the station got to recovering 98 percent of its water."
+    duration: "1:35"
+    published: 2023-06-20
+    picked_by: claude
+
+2009-09-24-water-on-the-moon: []   # nothing found (2026-12-17)
+
 2024-10-13-starship-booster-catch:
   - url: https://www.youtube.com/watch?v=Ysx4t7ICO58
     title: How SpaceX Landed A Rocket... Without Landing Legs. Catching a Giant Rocket With Giant Chopsticks
