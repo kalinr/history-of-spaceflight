@@ -13,15 +13,20 @@
   threads: [opening-space-to-everyone, new-worlds]
   tier: 4
   teaser: >-
-    The first lunar probe from any country since 1976, Hiten swung past the Moon again and
-    again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed
-    onto the lunar surface in 1993.
+    Hiten wasn't built to orbit the Moon and didn't carry the fuel to get there the
+    usual way. After its little orbiter's radio failed, Edward Belbruno and James Miller
+    of JPL proposed a long, looping route on which the Sun's gravity did most of the
+    work, and Japan's engineers flew Hiten to the Moon on the fuel it had.
   goal: >-
     Hiten was a test flight for Japan's future trips to the Moon and planets. Its job
     was to try out the techniques: precise orbit control, efficient data links, swinging
     past the Moon to change course, and aerobraking, dipping into Earth's upper air to
     slow down without fuel. It also released a tiny orbiter near the Moon and counted
     cosmic dust for a German university.
+  meaning: >-
+    The first lunar probe from any country since 1976, Hiten swung past the Moon again
+    and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally
+    crashed onto the lunar surface in 1993.
   moments:
     - "Hiten is named for a flying, music-playing angel from Buddhist art."
     - "The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun."
@@ -32,6 +37,10 @@
       url: https://science.nasa.gov/mission/hiten-hagoromo/
     - title: NASA Solar System Exploration (archived), Hiten-Hagoromo
       url: https://web.archive.org/web/20130126122842/http:/solarsystem.nasa.gov/missions/profile.cfm?MCode=Hiten
+    - title: NASA JPL, DESCANSO, Low-Energy Lunar Trajectory Design (Parker and Anderson, 2013)
+      url: https://descanso.jpl.nasa.gov/monograph/series12/LunarTraj--Overall.pdf
+    - title: NASA Technical Reports Server, Belbruno and Miller, Sun-perturbed Earth-to-Moon transfers with ballistic capture (1993)
+      url: https://ntrs.nasa.gov/citations/19930057901
   verified: true
   notes: >-
     Japan was the third nation (after the USSR and US) to achieve a lunar flyby, orbit and
@@ -385,10 +394,20 @@
     Tokyo Broadcasting System paid the Soviet Union a reported $12 million to send its reporter
     Toyohiro Akiyama to Mir and broadcast the trip at home. He was also the first Japanese
     person in space.
+  goal: >-
+    Tokyo Broadcasting System bought the seat from Glavkosmos, the Soviet space agency,
+    to mark the network's 40th anniversary and win viewers, and it broadcast live from
+    orbit every night. Toyohiro Akiyama, its former Washington bureau chief and a
+    lifelong believer in the power of live television, wanted to be the first journalist
+    to report live from space. Glavkosmos wanted hard currency, which no Soviet
+    newspaper could pay: "the main thing is to have the partner pay," said its chief
+    engineer, Nikolai Semyonov.
   moments:
     - "A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: 'To smoke.'"
     - "Space sickness hit him hard in his first days aboard."
     - "Home again, he described himself as a bundle of appetites, starting with beer and cigarettes."
+    - "Soviet space reporters were furious that the first journalist in space would be a foreigner whose network could pay in dollars, and asked to fly one of their own first."
+    - "Looking down at Earth, he said, set him thinking about the most basic human activity, eating. In 1995 he left TBS to farm in the mountains of Fukushima, until the 2011 nuclear disaster contaminated his mushrooms and forced him out."
   sources:
     - title: UPI, Soviets launch Japanese reporter (1990)
       url: https://www.upi.com/Archives/1990/12/02/Soviets-launch-Japanese-reporter/9130660114000/
@@ -396,6 +415,10 @@
       url: https://www.latimes.com/archives/la-xpm-1990-12-11-mn-6334-story.html
     - title: New York Times, Toyohiro Akiyama obituary (2026)
       url: https://www.nytimes.com/2026/09/10/world/asia/toyohiro-akiyama-dead.html
+    - title: UPI, Soviet reporters irked at flight of Japanese journalist (1989)
+      url: https://www.upi.com/Archives/1989/03/30/Soviet-reporters-irked-at-flight-of-Japanese-journalist/7874607237200/
+    - title: The Japan Times, Toyohiro Akiyama, cautionary tales from one not afraid to risk all (2013)
+      url: https://www.japantimes.co.jp/life/2013/08/03/people/toyohiro-akiyama-cautionary-tales-from-one-not-afraid-to-risk-all/
   verified: true
   notes: >-
     Figures vary: about $12M is the most cited price for the seat; some reports put TBS's total
@@ -427,11 +450,25 @@
     shouldn't last without something making it, a green pigment covering the land and radio
     signals no natural process produces. It became the control experiment for every search
     for life on another world.
+  goal: >-
+    Galileo was passing Earth only to borrow speed: after the Challenger disaster its
+    powerful upper stage was banned from the shuttle, so it had to loop past Venus and
+    twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens
+    would conclude if Galileo's data were sent to them instead, and persuaded NASA to
+    turn its instruments on Earth as if it were an unknown world. They wanted to test
+    whether the signs scientists planned to look for on other planets would actually
+    reveal life on the one planet known to have it.
   sources:
     - title: Sagan et al., A search for life on Earth from the Galileo spacecraft, Nature 365 (1993)
       url: https://www.nature.com/articles/365715a0
     - title: NASA Technical Reports Server, A search for life on Earth from the Galileo spacecraft
       url: https://ntrs.nasa.gov/citations/20040112275
+    - title: NASA SP-2007-4231, Mission to Jupiter, A History of the Galileo Project (Michael Meltzer)
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf
+    - title: NASA JPL, Galileo Earth Flyby (1990)
+      url: https://www.jpl.nasa.gov/news/galileo-earth-flyby/
+    - title: "Nature, editorial, Carl Sagan's audacious search for life on Earth has lessons for science today (2023)"
+      url: https://www.nature.com/articles/d41586-023-03240-x
   verified: true
   notes: >-
     Closest approach was 8 Dec 1990; the paper says only "December 1990," so month precision
@@ -547,11 +584,18 @@
     He launched as a Soviet citizen in May 1991 and agreed to stay on when his relief flight
     was cut. While he circled Earth, the Soviet Union broke up, his hometown of Leningrad
     became St. Petersburg, and his capsule came down in a newly independent Kazakhstan.
+  goal: >-
+    Sergei Krikalev, a flight engineer making his second trip to Mir, launched in May
+    1991 with commander Anatoly Artsebarsky for a stay of about five months. Their main
+    jobs were six spacewalks over the summer, for experiments, repairs and upgrades, and
+    keeping the station running between visitors, starting with Helen Sharman, the first
+    Briton in space, who flew up with them and stayed about a week.
   moments:
     - "The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed."
     - "His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself."
     - "Ham radio operators around the world chatted with him as he passed overhead."
     - "The Los Angeles Times called him the Rip Van Winkle of the Space Age."
+    - "Helen Sharman said he felt he was coming home whenever he boarded Mir. He and his crewmates spent their spare moments at the window, looking for places they knew."
   sources:
     - title: ESA, Sergei Konstantinovich Krikalev
       url: https://www.esa.int/articles/sergei-konstantinovich-krikalev
@@ -661,6 +705,13 @@
   teaser: >-
     A physician and engineer who had applied after the Challenger disaster, Jemison opened her
     shifts aboard Endeavour with Uhura's line from Star Trek: "Hailing frequencies open."
+  goal: >-
+    Spacelab-J was a joint mission with Japan's space agency, NASDA: 44 experiments in
+    materials science and life sciences, run around the clock in two shifts, on subjects
+    from the crew themselves to koi carp, chicken embryos, fruit flies and frog eggs.
+    Mae Jemison, a physician and science mission specialist, ran experiments on space
+    motion sickness, bone loss, and whether frog eggs could be fertilized and develop in
+    weightlessness. Space travel had been her dream since she was a girl in Chicago.
   moments:
     - "She carried a photo of Bessie Coleman, the first African American woman to earn a pilot's license, and a flag of the Organization of African Unity."
     - "LeVar Burton invited her onto Star Trek: The Next Generation, and she played a lieutenant in a 1993 episode."
@@ -753,11 +804,23 @@
   threads: [rivals-to-partners, opening-space-to-everyone]
   tier: 6
   teaser: >-
-    A year after the Soviet Union fell, a Russian citizens' foundation paid for a spy-satellite
-    capsule to circle Earth for a week loaded with gifts and messages for Americans. It was
-    Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
+    Russians dreamed of a normal breakfast with plenty of eggs, said Gennady Alferenko,
+    but what the country had now was "more rockets than eggs." So, a year after the
+    Soviet Union fell, his citizens' foundation sent a spy-satellite capsule around the
+    Earth for a week, loaded with gifts and messages for Americans.
+  goal: >-
+    Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said
+    the flight was meant to show that private Russian citizens could pull off something
+    this big in the new Russia, to win business for missile and space factories losing
+    their state orders, and to encourage Russians to think big after seven decades of
+    communism. Private investors paid, renting the launch site and a navy ship to fetch
+    the capsule. The flight's name marked 500 years since Columbus reached the Americas.
+    Ilya Baskin, a businessman who backed it, said the real conversion it aimed at was
+    not of industry but of people.
+  meaning: >-
+    It was Russia's first commercial spacecraft and the first Russian spacecraft
+    recovered at sea.
   moments:
-    - "Its organizer explained why a rocket was available for a goodwill stunt: Russia now had 'more rockets than eggs.'"
     - "A Russian navy ship, the Marshal Krylov, fished the capsule out of the Pacific and carried it into Seattle. It now sits in the Museum of Flight."
   sources:
     - title: The Museum of Flight archives, Resurs-500 collection
@@ -933,6 +996,15 @@
     newly repaired Hubble and the Galileo spacecraft watched. Seeing a planet get hit made
     "planetary defense" a serious idea, and Congress soon told NASA to find the big asteroids
     that could hit Earth.
+  goal: >-
+    With more than a year's warning, astronomers set out to do something no one had
+    done: watch two bodies in the solar system collide as it happened. Craters
+    everywhere showed that impacts shape worlds, and scientists had only recently
+    confirmed that Earth's own Chicxulub crater was made by one; here was a chance to
+    see what an impact does to a planet. Comet researchers, Jupiter experts and
+    astronomers came together, as NASA's Kelly Fast later recalled, to work out how to
+    observe it, and lined up telescopes around the world, the Hubble Space Telescope and
+    the Galileo, Voyager 2 and Ulysses spacecraft.
   moments:
     - "Heidi Hammel, who led the Hubble imaging team, said the first picture hit her like a punch in the gut: astonishment, then elation. She barely slept that week."
     - "Carolyn and Gene Shoemaker and David Levy found the comet in March 1993, already torn into a string of pieces."
@@ -1026,6 +1098,15 @@
     More than 30 years after a group of women pilots passed astronaut tests and were never
     allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within
     37 feet of Mir, a rehearsal for docking.
+  goal: >-
+    STS-63 was a dress rehearsal for docking with Mir: Discovery was to fly up close to
+    the Russian station, hold there and back away, testing the approach, the radio links
+    and the procedures the docking flights would need. The crew also ran 20 experiments
+    in a Spacehab module, flew the SPARTAN-204 ultraviolet telescope on its own for two
+    days and tested spacesuit changes on a spacewalk. Eileen Collins, the pilot, set her
+    sights on the shuttle when NASA's first astronaut class with women visited her Air
+    Force base in 1978: "I wanted to be part of our nation's space program," she said.
+    "It's the greatest adventure on this planet, or off the planet, for that matter."
   quotes:
     - text: "We are one. We are human."
       speaker: Alexander Viktorenko, Mir commander, answering Discovery
@@ -1044,6 +1125,8 @@
       url: https://www.nasa.gov/centers-and-facilities/johnson/30-years-ago-sts-63-first-shuttle-and-mir-rendezvous-mission/
     - title: NASA, Former Astronaut Eileen Collins
       url: https://www.nasa.gov/former-astronaut-eileen-collins/
+    - title: "NASA, Eileen Collins, NASA's First Female Shuttle Commander (2003)"
+      url: https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-nasas-first-female-shuttle-commander/
   verified: true
   notes: >-
     "Mercury 13" is a later nickname; the women were never part of NASA's program. Russian
@@ -1109,6 +1192,13 @@
   teaser: >-
     A doctor who volunteered to prove a human body could survive the trip to Mars, he lived on
     Mir for more than 14 months. Then he walked from the capsule to a chair to show he could.
+  goal: >-
+    Valeri Polyakov, a physician who had turned to space medicine after the first doctor
+    flew in 1964, volunteered for the record stay to show that the human body could
+    survive weightlessness long enough for a trip to Mars. On Mir he ran medical and
+    physiological studies, on himself and on the crews who came and went, some of them
+    for Austrian, German, French and American programs, while psychologists tracked his
+    own mental performance through the flight.
   moments:
     - "Norman Thagard, who reached Mir as the stay was ending, said Polyakov looked like he could wrestle a bear."
     - "Climbing out, he reportedly told an old friend: 'We can fly to Mars.'"
@@ -1289,10 +1379,20 @@
     Michel Mayor and his student Didier Queloz found a giant planet whipping around the star
     51 Pegasi every four days, closer than any theory said a planet like that could be. Thousands
     of other worlds have been found since.
+  goal: >-
+    In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague
+    Antoine Duquennoy began watching 142 Sun-like stars near the Sun with ELODIE, a new
+    spectrograph that could catch a star wobbling by just 10 to 15 meters per second.
+    Mayor wanted to carry his long study of double stars down to the smallest
+    companions: brown dwarfs, failed stars too small to shine by fusion, which no one
+    had yet found, or giant planets. He said he had no idea what they would find.
+    Earlier searches had come up empty, and a planet like Jupiter was expected to take
+    ten years or more to circle its star.
   moments:
     - "When the strange wobble first showed up, Queloz, still a PhD student, thought their instrument was broken."
     - "Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one."
     - "Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics."
+    - "Two months into the survey, in June 1994, Antoine Duquennoy was killed in a car accident, and Mayor and Queloz carried on as a team of two."
   sources:
     - title: Nobel Prize, Popular information, Physics 2019
       url: https://www.nobelprize.org/prizes/physics/2019/popular-information/
@@ -1300,6 +1400,8 @@
       url: https://www.nobelprize.org/uploads/2019/10/queloz-lecture.pdf
     - title: NASA Science, Nobel winners changed our understanding with exoplanet discovery
       url: https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/
+    - title: Michel Mayor, Nobel lecture (2019)
+      url: https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf
   verified: true
   notes: >-
     Corrects the 2018 wording ("first planet around another star"): Aleksander Wolszczan and
@@ -1509,6 +1611,12 @@
     The first Long March 3B tipped over and hit the ground 22 seconds after liftoff, near a
     village outside the Xichang launch center. China reported six dead and 57 injured; outside
     estimates run far higher and have never been confirmed.
+  goal: >-
+    The launch was the first commercial flight of the Long March 3B, the largest rocket
+    China had yet built, sold abroad by the state company China Great Wall Industry
+    Corporation. It was to put Intelsat 708, a communications satellite built in the
+    United States by Space Systems/Loral, into orbit for Intelsat, the world's largest
+    commercial satellite operator.
   cause: >-
     A tiny bond between gold and aluminum wires in a power module of the rocket's
     guidance platform had deteriorated, cutting current to one of the platform's motors,
@@ -1556,6 +1664,13 @@
     Modeled on the prize Charles Lindbergh won for flying the Atlantic, the X Prize was
     announced under the Gateway Arch in St. Louis for the first private team to reach space
     twice in two weeks. Its founder didn't have the $10 million yet.
+  goal: >-
+    Peter Diamandis had wanted to go to space since he was six, and studied medicine as
+    his way there, but NASA didn't take him. Reading how a $25,000 prize had spurred
+    Charles Lindbergh across the Atlantic, he decided a prize could kick-start private
+    spaceflight, and with it his own trip. His foundation's stated aim was to change
+    what the public expected: Lindbergh's flight had convinced people that anyone could
+    fly, and the X Prize was meant to do the same for space.
   moments:
     - "Peter Diamandis got the idea from a copy of Lindbergh's The Spirit of St. Louis, given to him by a friend to nudge him to finish his pilot's license."
     - "Lindbergh's grandson Erik stood on stage with Buzz Aldrin and a crowd of astronauts."
@@ -2002,16 +2117,26 @@
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 4
   teaser: >-
-    The American, European and Italian mission would orbit Saturn for 13 years and land a
-    probe on its moon Titan. Aboard was a disc of signatures sent by people in 81 countries.
+    Aboard was a disc of signatures sent by people in 81 countries, and two much older
+    ones: Jean-Dominique Cassini's, copied from a letter of 1690, and Christiaan
+    Huygens's, from a letter he sent Cassini in 1684.
   goal: >-
     Cassini was built to study the whole Saturn system up close for years: the planet's
     weather and interior, the rings, the icy moons and the magnetic field. Its European
     probe, Huygens, was to parachute through the haze of Titan, the only moon with a
     thick atmosphere, and find out what lay underneath.
+  meaning: >-
+    The American, European and Italian mission would orbit Saturn for 13 years and land
+    a probe on its moon Titan.
+  quotes:
+    - text: "Some of us dream of venturing into the cosmos. Sending our signatures can substitute for making the journey ourselves."
+      speaker: Charley Kohlhase
+      context: Cassini's science and mission design manager, who oversaw the signature disc, 1997
+      source: NASA JPL, Signatures from Earth board spacecraft to Saturn (1997)
+      url: https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/
   moments:
-    - "The disc also carries the signatures of Jean-Dominique Cassini and Christiaan Huygens, copied from letters they wrote in the 1680s and 1690."
     - "Volunteers spent a year and a half scanning the postcards and letters by hand."
+    - "Families, whole schools and hundreds of classes signed. Some people sent their pets' paw prints, and one father sent the signature of his daughter, who had died at 15."
   sources:
     - title: NASA JPL, Signatures from Earth board spacecraft to Saturn (1997)
       url: https://www.jpl.nasa.gov/news/signatures-from-earth-board-spacecraft-to-saturn/
@@ -2157,6 +2282,15 @@
   teaser: >-
     Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery
     as a test subject for research on aging, then the oldest person ever to fly in space.
+  goal: >-
+    John Glenn, grounded by NASA after his 1962 flight for fear of losing a national
+    hero, had always dreamed of going back. As a senator, he noticed that what
+    spaceflight does to the body resembles aging, and lobbied NASA's administrator,
+    Daniel Goldin, to fly him as a test subject. Goldin agreed if Glenn passed the same
+    physicals as other astronauts and the flight carried peer-reviewed science, and NASA
+    and the National Institute on Aging built a program around him to study bone and
+    muscle loss, balance, sleep and the immune system, among more than 80 experiments on
+    the flight.
   moments:
     - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn,' on NASA TV. The crew couldn't hear him."
     - "The same crew included Pedro Duque, the first Spaniard in space, and Japan's Chiaki Mukai on her second flight."
@@ -2246,16 +2380,43 @@
   threads: [rivals-to-partners]
   tier: 6
   teaser: >-
-    A Russian Proton rocket lifted the first module of a station built by the two old rivals
-    together. President Reagan had proposed an American station in 1984; President Clinton
-    invited Russia aboard in 1993.
+    Built in Moscow and launched on a Russian rocket, the first piece of the station was
+    paid for by the United States. Doug Drewry, NASA's manager for the module, was proud
+    to see the NASA logo beside Russia's on a Russian rocket, the first time that had
+    ever been done.
+  goal: >-
+    Zarya was to keep the bare station alive on its own, steering it, powering it and
+    keeping it in touch with the ground until Russia's living quarters, the service
+    module, arrived. President Reagan had proposed an American station in 1984;
+    President Clinton invited Russia aboard in 1993, to save money and draw on Russian
+    experience, but mainly, in the Congressional Research Service's reading, for reasons
+    of foreign policy: civilian work for Russia's rocket builders, and a reason to stop
+    selling missile technology abroad. "Instead of building weapons in space," Clinton
+    said in his 1994 State of the Union address, "Russian scientists will help us to
+    build the international space station."
+  meaning: >-
+    A Russian Proton rocket lifted the first module of a station built by the two old
+    rivals together.
   moments:
     - "Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own."
+    - "Bob Cabana, who would fly up to meet Zarya two weeks later, had his whole shuttle crew over to his house to watch it launch. Once it was up, he said, they knew they had a mission."
   sources:
     - title: NASA History, 20 Years Ago, Space Station Construction Begins
       url: https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/
     - title: NASA History, 25 Years Ago, NASA and Partners Begin Space Station Assembly
       url: https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/
+    - title: NASA, Zarya Module
+      url: https://www.nasa.gov/international-space-station/zarya-module/
+    - title: NASA, Houston We Have a Podcast, episode 72, The International Space Station Begins, part 1 (Doug Drewry, 2018)
+      url: https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-international-space-station-begins-part-1/
+    - title: NASA, Rocket Ranch, episode 6, Starting Up the Space Station (Bob Cabana, 2018)
+      url: https://www.nasa.gov/podcasts/welcome-to-rocket-ranch/episode-6-starting-up-the-space-station/
+    - title: NASA KSC, Spaceport News, 20 November 1998
+      url: https://www3.nasa.gov/centers/kennedy/pdf/67363main_nov20.pdf
+    - title: "Congressional Research Service, NASA's Space Station Program, Evolution and Current Status (testimony, 2001)"
+      url: https://www.nasa.gov/wp-content/uploads/2024/05/iss-testimony-april-4-2001.pdf
+    - title: Clinton Digital Library, A Space for Diplomacy, Partnering with Russia
+      url: https://clinton.presidentiallibraries.us/exhibits/show/space4diplomacy/space4diplomacy-partnering
   verified: true
   notes: >-
     Still wants a real human moment (a person, not hardware). Candidates: the launch-day
@@ -2326,9 +2487,16 @@
     Built thousands of miles apart and never fitted together on Earth, the two modules locked
     together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by
     side, so that no one could claim to be first.
+  goal: >-
+    Endeavour's crew, led by Bob Cabana, was to start building the station: carry up
+    Unity, the first American-built piece, a connecting node for modules still to come,
+    and join it to Zarya. Spacewalkers Jerry Ross and James Newman were to wire the two
+    together so power from Zarya's solar panels could reach Unity, and fit the antennas
+    that would let Mission Control in Houston command the station through it.
   moments:
     - "Cabana said an international crew should enter as an international crew."
     - "Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle."
+    - "Inside, Cabana wrote the station's first logbook entry, and the whole crew signed it. The line he remembered best: \"From small beginnings, great things come.\""
   sources:
     - title: NASA History, 20 Years Ago, STS-88 Adds Unity to ISS
       url: https://www.nasa.gov/history/20-years-ago-sts-88-adds-unity-to-iss/
@@ -2336,6 +2504,8 @@
       url: https://www.nasa.gov/mission/sts-88/
     - title: NASA, NASA Celebrates 20th Anniversary of Historic Space Station Mission
       url: https://www.nasa.gov/humans-in-space/nasa-celebrates-20th-anniversary-of-historic-space-station-mission/
+    - title: NASA, Rocket Ranch, episode 6, Starting Up the Space Station (Bob Cabana, 2018)
+      url: https://www.nasa.gov/podcasts/welcome-to-rocket-ranch/episode-6-starting-up-the-space-station/
   verified: true
   media:
     - ref: nasa:sts088-719-071
@@ -2412,6 +2582,15 @@
     A free screensaver sifted radio data from the Arecibo telescope whenever a computer sat
     idle. The team hoped for 50,000 volunteers and had a million within months; more than
     5 million people took part over 21 years.
+  goal: >-
+    In 1995 David Gedye, a former computer science student at Berkeley, thought of
+    harnessing the unused power of the world's desktop computers to search for signals
+    from other civilizations. With David Anderson, a specialist in distributed
+    computing, Dan Werthimer, whose SERENDIP project was already listening at Arecibo,
+    and the astronomer Woody Sullivan, he worked out how to link home computers over the
+    internet into a virtual supercomputer that could analyze Arecibo's recordings. It
+    also let anyone take part in a search that might, just possibly, find life
+    elsewhere.
   moments:
     - "Within months of launch, the volunteers together were running about twice as fast as the best supercomputer of the day."
     - "No alien signal turned up, but in 2025 the team was rechecking its 100 best candidates with China's giant FAST telescope."
@@ -2452,6 +2631,14 @@
     Columbia carried the heaviest payload any shuttle ever launched: Chandra, an X-ray
     telescope named for astrophysicist Subrahmanyan Chandrasekhar. Built for five years, it
     was still working more than 25 years later.
+  goal: >-
+    Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory,
+    the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's
+    air absorbs the X-rays given off by black holes and exploding stars, so astronomers
+    had wanted a powerful X-ray telescope in space since the 1970s; Chandra, the third
+    of NASA's four Great Observatories, was built to take X-ray pictures 25 times
+    sharper than any before and help explain the origin, evolution and fate of the
+    universe.
   moments:
     - "Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'"
     - "Collins invited women who had flown in World War II and members of the Mercury 13 to her launches."
@@ -2549,6 +2736,15 @@
     The geologist who trained the Apollo astronauts had longed to go to the Moon himself but
     was ruled out on medical grounds. When the spacecraft ended its mission in a crater near
     the lunar south pole, a capsule of his ashes went with it.
+  goal: >-
+    Lunar Prospector, a $63 million mission in NASA's low-cost Discovery program, was
+    sent to map what the Moon is made of, chart its gravity and magnetic fields, and
+    look for ice in the permanently dark craters at its poles. Its last act, with its
+    fuel nearly gone, was a controlled crash into one of those craters near the south
+    pole, in the hope of blasting out water vapor that Hubble and telescopes on Earth
+    might see; NASA put the odds below one in ten. Carolyn Porco, Gene Shoemaker's
+    former student, had the idea the day after he died in 1997 to give him the Moon as
+    his final resting place, his last chance to get there.
   moments:
     - "He once said that not going to the Moon to hit it with his own hammer was the biggest disappointment of his life."
     - "Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: 'cut him out in little stars.'"
@@ -2562,6 +2758,10 @@
       url: https://ciclops.org/public/tribute.html
     - title: National Academy of Sciences, Eugene M. Shoemaker biographical memoir
       url: https://www.nasonline.org/wp-content/uploads/2024/06/shoemaker-eugene.pdf
+    - title: NASA Science, Lunar Prospector
+      url: https://science.nasa.gov/mission/lunar-prospector/
+    - title: NASA release 99-85, Creative impact experiment to mark end of Lunar Prospector (1999)
+      url: https://science.nasa.gov/solar-system/moon/creative-impact-experiment-to-mark-end-of-lunar-prospector/
   verified: true
   notes: >-
     Shoemaker (co-discoverer of Comet Shoemaker–Levy 9) died in a car crash in Australia in
@@ -2752,17 +2952,23 @@
   threads: [opening-space-to-everyone]
   tier: 4
   teaser: >-
-    Seven years after China approved a three-step plan to fly people, build a space lab and
-    then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in
-    Inner Mongolia the next morning.
+    With no time to build a proper flight model by the 1999 deadline, its designers
+    refitted the spacecraft they had built for electrical tests on the ground and flew
+    that. "Human spaceflight puts lives at stake," said its chief designer, Qi Faren,
+    "but it also takes a little daring."
   goal: >-
     The first flight tested the new Long March 2F rocket and the capsule's most critical
     skills, above all coming home: separating its modules, turning and braking, steering
     through reentry and landing. Project leaders had promised a first uncrewed flight by
     1999. Their target was a ship as good as Russia's Soyuz, able to carry three people
     for a week, and later to dock with a space lab.
+  meaning: >-
+    Seven years after China approved a three-step plan to fly people, build a space lab
+    and then a station, the first Shenzhou capsule launched from Jiuquan and landed
+    safely in Inner Mongolia the next morning.
   moments:
     - "President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'"
+    - "Its 1,200-square-meter parachute had to be sewn without a single flaw, and one seamstress could make only one a year."
   sources:
     - title: CNSA, Shenzhou I spaceship
       url: https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html
@@ -2774,6 +2980,12 @@
       url: https://en.cmse.gov.cn/missions/shenzhoui/
     - title: China Manned Space, Li Jinai, An unforgettable moment in history (2008, in Chinese)
       url: https://www.cmse.gov.cn/fxrw/szwh/qsjl_195/200809/t20080920_23588.html
+    - title: China Manned Space, Stars and seas, Shenzhou leads the way (2019, in Chinese)
+      url: https://www.cmse.gov.cn/art/2019/11/19/art_19_33516.html
+    - title: China Manned Space, Qi Faren, an unforgettable bond with Shenzhou (2019, in Chinese)
+      url: https://www.cmse.gov.cn/xwzx/zhxw/201911/t20191120_22640.html
+    - title: "China Academy of Space Technology, Chief designers recall China's human spaceflight firsts (2019, in Chinese)"
+      url: https://www.cast.cn/news/6595
   verified: true
   notes: >-
     Program code-named 921, approved 21 Sept 1992. Launched 06:30 Beijing time 20 Nov; landed
