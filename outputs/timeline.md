@@ -1313,16 +1313,25 @@ A robot landed, drilled into the Moon and launched its sample back to Earth, pro
 
 > “If you don't send anything, you're just defeated.” — Alexander Basilevsky, Soviet geologist, on why robotic samples still mattered after Apollo  
 
+- The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams of their returned samples.
+
 <sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf)</sub>
 
 ### 17 November 1970 · Soviet Union
 **Lunokhod 1 begins driving on the Moon**
 
-Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+Mission managers measured success in meters driven, which looked good in Pravda. When the geologist Alexander Basilevsky asked to stop for panoramas of some interesting rocks, the chief designer's deputies told him: "Sasha, it is Lunokhod, not Lunostop."
 
 *What they wanted:* Lunokhod was first conceived in the early 1960s as part of the Soviet plan to land cosmonauts on the Moon. With the crewed landing in limbo, the rover became a stand-in for human explorers. A five-person team of drivers steered it from Earth, coping with a five-second delay on every command.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/)</sub>
+*Why it mattered:* Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+
+> “It's got a lot to say after almost 40 years of silence.” — Tom Murphy, UC San Diego physicist, after his team's first laser echo from the rover's reflector in April 2010  
+
+- Its drivers and their crewmates were picked from the military's missile-defense corps, and some assumed they were training to be cosmonauts until they learned what the job was. The Soviet Union didn't credit them publicly until 1990.
+- Unseen since 1971, it was spotted in 2010 by NASA's Lunar Reconnaissance Orbiter. Scientists in New Mexico then bounced a laser off its French-built reflector, and the echo was so strong that the team leader first thought his detector was acting up.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/) · [archive.org](https://web.archive.org/web/20121025052203/http:/ucsdnews.ucsd.edu/newsrel/science/04-26SovietReflector.asp) · [archive.org](https://web.archive.org/web/20100703142850/https:/science.nasa.gov/science-news/science-at-nasa/2010/03jun_oldrover/)</sub>
 
 ### 12 December 1970 · United States · NASA
 **Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole**
@@ -1338,11 +1347,11 @@ It was named Uhuru, Swahili for "freedom," to thank Kenya, whose seventh anniver
 ### 15 December 1970 · Soviet Union
 **Venera 7 lands on Venus and sends a signal from the surface**
 
-A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+Its signal seemed to stop at landing. Only when computers processed the recording did scientists find 23 minutes of faint data from the surface of Venus, sent by a capsule that had probably tipped onto its side.
 
 *What they wanted:* The goal was the first landing that a probe could survive on Venus. After the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C.
 
-- Its signal seemed to stop at landing. Only after computers processed the recording did scientists find 23 minutes of faint data from the surface; the capsule had probably tipped onto its side.
+*Why it mattered:* A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf)</sub>
 
@@ -1373,11 +1382,13 @@ For the first time people had somewhere to live in orbit, not just a capsule to 
 ### 30 June 1971 · Soviet Union
 **The Soyuz 11 crew die on the way home from the first space station**
 
-Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find all three still strapped in their seats. Since then, every cosmonaut has worn a pressure suit for launch and landing.
+Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev still strapped in their seats.
 
-*What they wanted:* Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Dobrovolsky, Volkov and Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
+*What they wanted:* Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
 
 *What went wrong:* The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
+
+*Why it mattered:* Since then, every cosmonaut has worn a pressure suit for launch and landing.
 
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 
@@ -1414,9 +1425,11 @@ The team was already in the Australian desert with the rocket when the governmen
 ### 14 November 1971 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 9 becomes the first spacecraft to orbit another planet**
 
-Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.
 
 *What they wanted:* Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
+
+*Why it mattered:* Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/)</sub>
 
@@ -1447,7 +1460,9 @@ Built for 21 months, it called home for nearly 31 years. It carries a plaque sho
 
 Nobody knew whether the belt was a minefield that would shred any spacecraft. Seven months later Pioneer 10 came out the other side untouched, opening the way to the outer planets.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/)</sub>
+*What they wanted:* NASA's Ames Research Center flew the two Pioneers partly as pathfinders for the Voyagers, to learn whether a spacecraft could get through the asteroid belt at all. Some astronomers thought billions of years of collisions had filled it with countless particles, from grains of dust upward, a serious danger to anything flying through. To find out, Pioneer 10 carried four small telescopes that watched for sunlight glinting off passing particles, and panels of gas-filled cells on the back of its dish antenna that leaked whenever something punched through.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
 
 ### 23 July 1972 · United States · NASA / USGS
 **Landsat 1 begins watching over Earth's land**
@@ -1511,11 +1526,15 @@ Three astronauts flew up with a sunshade built partly from fishing rods, pushed 
 ### 4 December 1973 · United States · NASA
 **Pioneer 10 makes the first flyby of Jupiter**
 
-The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and out of touch. When its signal returned, its camera built up a thin crescent one bright spot at a time: sunrise on Jupiter, and proof that it had survived.
 
 *What they wanted:* Jupiter's radiation belts were estimated at up to a million times stronger than Earth's, strong enough to cripple a spacecraft that came too close. Pioneer 10 was sent to measure them, along with the planet's magnetic field, its heat and its moons, and to take the first close-up pictures. Learning what Jupiter's radiation could do was as important as anything it saw.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/)</sub>
+*Why it mattered:* The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+
+> “We can say that we sent Pioneer 10 off to tweak a dragon's tail, and it did that and more. It gave it a really good yank and … it managed to survive.” — Robert Kraemer, NASA Headquarters, during the Jupiter encounter  
+
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf)</sub>
 
 ### 29 March 1974 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 10 reaches Mercury by slingshotting past Venus**
@@ -1632,11 +1651,15 @@ A military navigation satellite was the first of a constellation that now guides
 ### 2 March 1978 · Czechoslovakia + Soviet Union · Interkosmos
 **Vladimír Remek becomes the first person in space from neither superpower**
 
-A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+He flew less than ten years after Soviet tanks crushed the Prague Spring, and some saw his seat as a peace offering to Czechoslovakia. Remek disagreed: his country, he said, had earned it as one of the strongest partners in Interkosmos.
 
 *What they wanted:* Since 1967 the Soviet Interkosmos program had flown experiments from allied countries on Soviet satellites. In 1978 it began flying their citizens too: a guest cosmonaut from each partner country, flying with a Soviet commander. Remek, a Czechoslovak pilot, went first, with Alexei Gubarev.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf)</sub>
+*Why it mattered:* A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+
+- When the power supply for one of the Czechoslovak experiments failed, Remek and the station crew built a new one from spare batteries and sewed it a cover like a sock.
+
+<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf) · [english.radio.cz](https://english.radio.cz/first-non-superpower-astronaut-remek-says-both-sides-used-space-exploration-8598510) · [lidovky.cz](https://www.lidovky.cz/domov/vylet-10-let-po-invazi.A080301_000016_ln_noviny_sko)</sub>
 
 ### 26 August 1978 · East Germany + Soviet Union · Interkosmos
 **Sigmund Jähn of East Germany becomes the first German in space**
@@ -1650,16 +1673,21 @@ A printer's apprentice turned fighter pilot, he became an instant celebrity in b
 ### 9 March 1979 · United States · NASA / Jet Propulsion Laboratory
 **Voyager 1 reveals erupting volcanoes on Jupiter's moon Io**
 
-On a quiet Friday afternoon, after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
+On a quiet Friday, the day after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
+
+*What they wanted:* Voyager 1 had come to Jupiter for science, but this find came out of navigation. Linda Morabito's job was to pin down where the spacecraft and Jupiter's moons really were, by measuring the moons against background stars in pictures taken for the purpose. The frame of Io was one of four shot looking back after the flyby, low-priority work to refine the moons' orbits, and she was stretching its contrast to bring out a faint star. A week earlier, Stanton Peale, Patrick Cassen and Ray Reynolds had predicted in Science that tidal heating had probably melted much of Io, and that the signs might show in Voyager's pictures.
 
 - Project scientist Ed Stone later called it his favorite memory of the whole Voyager mission.
+- That day at lunch, her fellow navigator Steve Synnott had happened to sit with people discussing the paper that predicted a volcanic Io.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/) · [science.nasa.gov](https://science.nasa.gov/people/ed-stone/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/) · [science.nasa.gov](https://science.nasa.gov/people/ed-stone/) · [arxiv.org](https://arxiv.org/abs/1211.2554)</sub>
 
 ### 11 July 1979 · United States · NASA
 **Skylab falls back to Earth over Western Australia**
 
 With the Space Shuttle years late to rescue it, America's first space station came down in a streak of fire, its sonic booms rolling over the Australian outback. No one was hurt, and pieces now sit in a museum in Esperance.
+
+*What they wanted:* In 1978 a small team of flight controllers woke Skylab after four years asleep, to hold it in the attitude with the least drag and keep it up until a Shuttle could come. When that hope ended, their aim became keeping its fall away from people. With no engine to steer by, they could only change how much drag slowed it, so they picked a final orbit that crossed mostly ocean, and on the last day set the station into a slow tumble to aim its breakup at the Indian Ocean southeast of Africa.
 
 *What went wrong:* Skylab was expected to last until about 1983, when an early Space Shuttle could carry up a rocket to boost it higher. But the Sun turned more active than predicted, heating and thickening the upper air and dragging the station down faster, while Shuttle delays pushed the rescue flight past the station's last months. In December 1978 NASA gave up and worked on aiming the fall away from cities.
 
@@ -1672,11 +1700,13 @@ With the Space Shuttle years late to rescue it, America's first space station ca
 ### 1 September 1979 · United States · NASA
 **Pioneer 11 makes the first flyby of Saturn**
 
-For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no one knew were there, and very nearly flew into one of them.
 
 *What they wanted:* Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn, managers had a choice: a risky, more exciting dive inside the rings, or a safer pass just outside them on the path Voyager 2 would need to reach Uranus and Neptune. They chose to scout the road for Voyager.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
+*Why it mattered:* For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/) · [science.nasa.gov](https://science.nasa.gov/resource/pioneer-11-at-saturn/)</sub>
 
 ### 24 December 1979 · European Space Agency
 **Ariane 1 lifts off, giving Europe its own way to space**

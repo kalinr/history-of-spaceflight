@@ -136,3 +136,76 @@ Also added:
 **Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing** (`1969-05-22-apollo-10`): Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all the unknowns" standing between NASA and a Moon landing. It was meant to fly every part of a landing mission except the touchdown: the whole Apollo spacecraft carried to the Moon, the lunar module undocked and flown down over the site chosen for Apollo 11, then back up to rejoin John Young in the command module.
 
 **Argentina sends Juan the monkey to the edge of space and brings him home** (`1969-12-23-juan-the-monkey`): Juan flew in the BIO project, part of Argentina's aerospace research program, run by its space research commission, CNIE, with the Argentine Air Force and championed by the aeronautical engineer Aldo Zeoli. Its aim was to study what a suborbital flight does to a living body, following the animal flights of the United States and the Soviet Union. He rode sedated but conscious in a pressurized capsule named Amanecer ("Dawn"), with oxygen for about 20 minutes.
+
+## The 1970s
+
+38 web events (the Blue Marble, from the test batch, is counted but not repeated): 6 new teasers, 2 corrected teasers, 3 new goals. Every web event in the decade now has a goal.
+
+Corrected rather than replaced:
+- **Soyuz 11** didn't name the dead in its teaser, and its title doesn't either, so the teaser now names Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev (VISION: losses keep the names). Its third sentence, on pressure suits, moved to `meaning` to keep the teaser at two sentences. Its goal gained the crew's first names (VISION: name each person on first mention); that's the only existing goal changed in this batch, on purpose.
+- **Io's volcanoes**: the teaser said Linda Morabito noticed the plume on "a quiet Friday afternoon." Her own account (arXiv, 2012) has her spotting it before lunch; the quiet afternoon in Ed Stone's account is when he was called in to see it. The teaser now says "a quiet Friday, the day after the reporters had gone home," which fits both. Explained in the event's `notes`.
+
+One moment moved into a teaser (Venera 7's signal found in the recording; it was the event's only moment). Every other new line rests on new sources, listed below, or on sources the event already had.
+
+Also added:
+- **Moments:** Luna 16 (the 1971 three-gram sample swap with NASA), Lunokhod 1 (its crews from the missile-defense corps, uncredited until 1990; the 2010 laser echo from its reflector), Vladimír Remek (the battery pack the crew rebuilt and sewed a sock-like cover for), Io (Steve Synnott's lunch that day with people discussing the paper that predicted a volcanic Io).
+- **Quotes:** Robert Kraemer on Pioneer 10 tweaking "a dragon's tail" (NASA SP-446, public domain), Tom Murphy on Lunokhod 1's reflector after "almost 40 years of silence."
+- **New sources:** NASA SP-446 (Pioneer 10's belt crossing and Jupiter), Pioneer Odyssey (Jupiter), NASA's Pioneer 11 anniversary article (belt crossing), NASA Science's "Pioneer 11 at Saturn," UC San Diego's and NASA Science's 2010 pieces on Lunokhod 1's reflector, Radio Prague (2008) and Lidovky.cz (2008, in Czech) for Remek, Morabito's historical review for Io.
+- **Mariner 9's note** said the dust storm and the volcanoes needed a source; NASA's 50th-anniversary article, already listed, covers them, so the note now says only Valles Marineris still needs one.
+
+### New teasers
+
+**Lunokhod 1 begins driving on the Moon** (`1970-11-17-lunokhod-1`)
+
+- Old: Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+- New: Mission managers measured success in meters driven, which looked good in Pravda. When the geologist Alexander Basilevsky asked to stop for panoramas of some interesting rocks, the chief designer's deputies told him: "Sasha, it is Lunokhod, not Lunostop."
+- Why it mattered: Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+
+**Venera 7 lands on Venus and sends a signal from the surface** (`1970-12-15-venera-7`)
+
+- Old: A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+- New: Its signal seemed to stop at landing. Only when computers processed the recording did scientists find 23 minutes of faint data from the surface of Venus, sent by a capsule that had probably tipped onto its side.
+- Why it mattered: A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+
+**The Soyuz 11 crew die on the way home from the first space station** (`1971-06-30-soyuz-11`)
+
+- Old: Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find all three still strapped in their seats. Since then, every cosmonaut has worn a pressure suit for launch and landing.
+- New: Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev still strapped in their seats.
+- Why it mattered: Since then, every cosmonaut has worn a pressure suit for launch and landing.
+
+**Mariner 9 becomes the first spacecraft to orbit another planet** (`1971-11-14-mariner-9`)
+
+- Old: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+- New: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.
+- Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+
+**Pioneer 10 makes the first flyby of Jupiter** (`1973-12-04-pioneer-10-jupiter`)
+
+- Old: The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+- New: After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and out of touch. When its signal returned, its camera built up a thin crescent one bright spot at a time: sunrise on Jupiter, and proof that it had survived.
+- Why it mattered: The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+
+**Vladimír Remek becomes the first person in space from neither superpower** (`1978-03-02-vladimir-remek`)
+
+- Old: A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+- New: He flew less than ten years after Soviet tanks crushed the Prague Spring, and some saw his seat as a peace offering to Czechoslovakia. Remek disagreed: his country, he said, had earned it as one of the strongest partners in Interkosmos.
+- Why it mattered: A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+
+**Voyager 1 reveals erupting volcanoes on Jupiter's moon Io** (`1979-03-09-io-volcanoes`)
+
+- Old: On a quiet Friday afternoon, after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
+- New: On a quiet Friday, the day after the reporters had gone home, navigation engineer Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever seen beyond Earth.
+
+**Pioneer 11 makes the first flyby of Saturn** (`1979-09-01-pioneer-11-saturn`)
+
+- Old: For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+- New: Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no one knew were there, and very nearly flew into one of them.
+- Why it mattered: For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+
+### New goals
+
+**Pioneer 10 enters the asteroid belt** (`1972-07-15-pioneer-10-asteroid-belt`): NASA's Ames Research Center flew the two Pioneers partly as pathfinders for the Voyagers, to learn whether a spacecraft could get through the asteroid belt at all. Some astronomers thought billions of years of collisions had filled it with countless particles, from grains of dust upward, a serious danger to anything flying through. To find out, Pioneer 10 carried four small telescopes that watched for sunlight glinting off passing particles, and panels of gas-filled cells on the back of its dish antenna that leaked whenever something punched through.
+
+**Voyager 1 reveals erupting volcanoes on Jupiter's moon Io** (`1979-03-09-io-volcanoes`): Voyager 1 had come to Jupiter for science, but this find came out of navigation. Linda Morabito's job was to pin down where the spacecraft and Jupiter's moons really were, by measuring the moons against background stars in pictures taken for the purpose. The frame of Io was one of four shot looking back after the flyby, low-priority work to refine the moons' orbits, and she was stretching its contrast to bring out a faint star. A week earlier, Stanton Peale, Patrick Cassen and Ray Reynolds had predicted in Science that tidal heating had probably melted much of Io, and that the signs might show in Voyager's pictures.
+
+**Skylab falls back to Earth over Western Australia** (`1979-07-11-skylab-falls`): In 1978 a small team of flight controllers woke Skylab after four years asleep, to hold it in the attitude with the least drag and keep it up until a Shuttle could come. When that hope ended, their aim became keeping its fall away from people. With no engine to steer by, they could only change how much drag slowed it, so they picked a final orbit that crossed mostly ocean, and on the last day set the station into a slow tumble to aim its breakup at the Indian Ocean southeast of Africa.
