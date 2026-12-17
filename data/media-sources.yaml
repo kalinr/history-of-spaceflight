@@ -1460,3 +1460,192 @@ events:
     short: Beresheet
     commons_cat: Beresheet
     look_for: The selfie with Israel's flag 22 km above the Moon and the control room in Yehud (SpaceIL, need permission), LRO's picture of the impact site (NASA/GSFC/Arizona State)
+  # ---- 2020s (added 2026-12-16 for the starter picks; tier 3+ events) ----
+  # NASA searches were run for the starter sheets (events with no `nasa` line had no useful NASA
+  # hits). Commons categories checked 2026-12-16, except Perseverance and Ingenuity (guesses);
+  # Varda and the November 2026 Starship flight have none yet. New Shepard flights share the general category.
+  2020-05-30-crew-dragon-demo-2:
+    short: Demo-2
+    nasa: [Demo-2 launch, SpaceX Demo-2]
+    commons_cat: SpaceX Demo-2
+    look_for: The launch from Pad 39A, Endeavour arriving at the station, the splashdown in the Gulf of Mexico, Behnken's and Hurley's families watching, the crowds on the beaches
+  2020-12-06-hayabusa2-returns:
+    short: Hayabusa2
+    commons_cat: Hayabusa2
+    look_for: Ryugu from close up, the touchdown photos, the capsule's fireball over Australia and the capsule at Woomera, the black grains in their dish (JAXA; check terms)
+  2020-12-16-change-5:
+    short: Chang'e 5
+    commons_cat: Chang'e 5
+    look_for: The lander with its cloth flag on the surface, the ascent stage lifting off, the capsule in the snow in Inner Mongolia, the samples (CNSA/CLEP; check terms)
+  2021-02-09-hope-mars:
+    short: Hope
+    commons_cat: Emirates Mars Mission
+    look_for: Hope's first picture of Mars with Olympus Mons, the H-IIA launch from Tanegashima, the control room in Dubai at orbit insertion (MBRSC; check terms)
+  2021-02-18-perseverance-lands:
+    short: Perseverance
+    nasa: [Perseverance landing, Perseverance selfie, Perseverance rover]
+    commons_cat: Perseverance rover
+    look_for: The rover dangling under the sky crane seen from above, the parachute's coded pattern, the JPL room at touchdown, Jezero's delta
+  2021-04-19-ingenuity-first-flight:
+    short: Ingenuity
+    nasa: [Ingenuity first flight, Ingenuity helicopter, Ingenuity flight Mars]
+    commons_cat: Ingenuity helicopter
+    look_for: Ingenuity's shadow on the ground from its first flight, Perseverance's pictures of it hovering, the team reacting at JPL, the swatch of Wright Flyer fabric it carried
+  2021-04-29-tiangong-tianhe:
+    short: Tiangong
+    commons_cat: Tianhe Core Module
+    look_for: The Long March 5B launch from Wenchang, the finished T-shaped station seen from a departing Shenzhou, the first crew inside (CMSA; check terms)
+  2021-05-14-zhurong-mars:
+    short: Zhurong
+    nasa: [Zhurong]
+    commons_cat: Zhurong rover
+    look_for: The selfie of Zhurong beside its lander, taken by a camera it dropped; HiRISE's view of the rover and lander from orbit (NASA/JPL-Caltech/University of Arizona)
+  2021-07-20-wally-funk:
+    short: Wally Funk
+    commons_cat: New Shepard
+    look_for: New Shepard lifting off from West Texas, the capsule under its parachutes, Wally Funk stepping out with her arms up (Blue Origin photos need permission)
+  2021-09-15-inspiration4:
+    short: Inspiration4
+    commons_cat: Inspiration4
+    look_for: The night launch from Pad 39A, Earth through the Dragon's dome window, the crew floating together, Hayley Arceneaux at St. Jude
+  2021-10-13-shatner:
+    short: Shatner
+    commons_cat: New Shepard
+    look_for: The launch, the capsule landing in the desert, Shatner talking to Bezos just after stepping out
+  2021-12-25-jwst-launch:
+    short: Webb launch
+    nasa: [James Webb Space Telescope launch, Webb Ariane 5, Webb golden mirror]
+    commons_cat: Ariane 5 flight VA256
+    look_for: The Ariane 5 launch from Kourou, the last look at Webb drifting away from the rocket's upper stage, the golden mirror in the clean room, the control room in Baltimore
+  2022-06-21-nuri:
+    short: Nuri
+    commons_cat: KSLV-II
+    look_for: The launch from Naro Space Center in Goheung, the rocket on its pad (KARI; check terms), people watching along the coast
+  2022-07-12-jwst-first-images:
+    short: Webb's first pictures
+    nasa: [SMACS 0723, Cosmic Cliffs Carina, Southern Ring Nebula, Webb first images]
+    commons_cat: Webb's First Deep Field
+    look_for: The deep field, the Cosmic Cliffs, Stephan's Quintet, the Southern Ring, people watching the reveal at Goddard and the White House
+  2022-09-26-dart:
+    short: DART
+    nasa: [DART impact, Dimorphos]
+    commons_cat: Double Asteroid Redirection Test
+    look_for: DART's last full picture of Dimorphos, LICIACube's view of the plume, the APL control room at impact, Hubble's and Webb's pictures of the debris tail
+  2022-11-16-artemis-i:
+    short: Artemis I
+    nasa: [Artemis I launch, Artemis I Orion Moon, Artemis I splashdown]
+    commons_cat: Artemis 1
+    look_for: The night launch, Orion's selfies with the Moon and Earth, the splashdown off Baja California, the crowds on the Space Coast
+  2023-04-20-starship-first-flight:
+    short: Starship flies
+    commons_cat: SpaceX Starship integrated flight test 1
+    look_for: The liftoff from Starbase, the tumbling stack, the crater under the pad, the crowds on South Padre Island
+  2023-08-23-chandrayaan-3:
+    short: Chandrayaan-3
+    commons_cat: Chandrayaan-3
+    look_for: Vikram on the surface photographed by Pragyan, the control room in Bengaluru at touchdown, the LVM3 launch, LRO's picture of the lander (NASA/GSFC/Arizona State)
+  2023-09-24-osiris-rex-sample:
+    short: OSIRIS-REx sample
+    nasa: [OSIRIS-REx sample return capsule, OSIRIS-REx Bennu sample]
+    commons_cat: OSIRIS-REx
+    look_for: The capsule on the Utah desert, the recovery team, the open canister with black dust, Dante Lauretta, Bennu from orbit
+  2024-01-19-slim-moon:
+    short: SLIM
+    commons_cat: Smart Lander for Investigating Moon
+    look_for: The picture from the tiny LEV-2 rover of SLIM upside down on its nose (JAXA/Tomy/Sony/Doshisha University), the H-IIA launch
+  2024-02-21-varda-w1:
+    short: Varda W-1
+    look_for: The capsule on the Utah range after landing, the crystals (Varda; need permission)
+  2024-02-22-odysseus-im-1:
+    short: Odysseus
+    nasa: [Intuitive Machines IM-1, Odysseus lander]
+    commons_cat: IM-1
+    look_for: Odysseus's pictures on the way down and on its side on the surface (Intuitive Machines; check terms), the launch, the control room in Houston
+  2024-06-05-starliner-crew-flight-test:
+    short: Starliner
+    nasa: [Crew Flight Test Launch, Starliner docked station 2024, Starliner undocking]
+    commons_cat: Boeing Crew Flight Test
+    look_for: The Atlas V launch, Starliner docked at the station, the empty capsule landing at White Sands, Wilmore and Williams coming home on Crew-9
+  2024-06-25-change-6-far-side-samples:
+    short: Chang'e 6
+    commons_cat: Chang'e 6
+    look_for: The lander's flag of carved basalt on the far side, the ascent stage launching, the capsule in Inner Mongolia, the grey and black far-side samples (CNSA; check terms)
+  2024-09-12-polaris-dawn:
+    short: Polaris Dawn
+    commons_cat: Polaris Dawn
+    look_for: Isaacman and Gillis halfway out of the hatch above Earth, the launch, the crew in their suits (Polaris Program and SpaceX; check terms)
+  2024-10-13-starship-booster-catch:
+    short: Booster catch
+    commons_cat: SpaceX Starship integrated flight test 5
+    look_for: The booster held in the tower's arms, the crowds on South Padre Island, SpaceX's control room cheering
+  2024-10-14-europa-clipper:
+    short: Europa Clipper
+    nasa: [Europa Clipper launch, Europa Clipper vault plate, Europa Clipper]
+    commons_cat: Europa Clipper
+    look_for: The Falcon Heavy launch, the vault plate with Ada Limón's poem and the "water" wave patterns, the spacecraft in the clean room, Limón reading at the launch
+  2025-03-02-blue-ghost:
+    short: Blue Ghost
+    nasa: [Blue Ghost Mission 1, Blue Ghost lander]
+    commons_cat: Blue Ghost Mission 1
+    look_for: The lander's pictures of its own shadow on Mare Crisium, Earth eclipsing the Sun, the sunset glow (Firefly; check terms), the launch
+  2025-04-01-fram2-polar-orbit:
+    short: Fram2
+    commons_cat: Fram2
+    look_for: The crew's pictures of the poles through the dome, the launch, the four of them together
+  2025-11-13-new-glenn-landing:
+    short: New Glenn lands
+    nasa: [ESCAPADE launch]
+    commons_cat: New Glenn
+    look_for: The booster standing on the ship Jacklyn after landing, the launch carrying ESCAPADE, Blue Origin's staff watching
+  2025-11-25-shenzhou-22-emergency-launch:
+    short: Shenzhou-22
+    commons_cat: Shenzhou-22
+    look_for: The cracked window, the empty Shenzhou-22 launch from Jiuquan, the crew landing in the older capsule (CMSA; check terms)
+  2025-11-27-baikonur-pad-damage:
+    short: Baikonur pad
+    nasa: [Expedition 74 launch]
+    commons_cat: Soyuz MS-28
+    look_for: The Soyuz MS-28 launch (NASA/Bill Ingalls), the damaged service platform in the flame trench, the repair work (Roscosmos; need permission)
+  2025-12-20-michaela-benthaus:
+    short: Michaela Benthaus
+    commons_cat: New Shepard
+    look_for: Michaela Benthaus floating in the capsule, the launch, the elevator up the tower (ESA and Blue Origin; check terms)
+  2026-04-01-artemis-ii:
+    short: Artemis II
+    nasa: [Artemis II launch, Artemis II far side Moon, Artemis II lunar flyby, Artemis II splashdown]
+    commons_cat: Artemis 2
+    look_for: The launch, the crew's pictures of the far side and the Earthset, the crew together in Orion, the splashdown off San Diego, the families
+  2026-07-10-long-march-10b-net-catch:
+    short: Net catch
+    commons_cat: Long March 10
+    look_for: The booster hanging in the net on its ship, the launch from Wenchang (CASC; check terms)
+  2026-08-30-roman-telescope:
+    short: Roman
+    nasa: [Roman launch, Roman Space Telescope launch, Roman telescope first images]
+    commons_cat: Nancy Grace Roman Space Telescope
+    look_for: The Falcon Heavy launch, the telescope in the clean room, the billion-pixel Carina Nebula, Nancy Grace Roman herself
+  2026-11-14-starship-ship-catch:
+    short: Ship catch
+    commons: [Starship ship catch]
+    look_for: The ship held in the tower's arms, the reentry glow, the crowds at Starbase
+  2026-11-18-voyager-1-light-day:
+    short: One light-day
+    nasa: [Voyager 1 light day]
+    commons_cat: Voyager 1
+    look_for: The Deep Space Network dish that heard the signal, Suzanne Dodd and the team at JPL, the Golden Record
+  2026-11-21-bepicolombo-mercury:
+    short: BepiColombo
+    commons_cat: BepiColombo
+    look_for: Its selfies with Mercury from the flybys (ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO), the control room at ESOC
+  2026-11-25-hera-dimorphos:
+    short: Hera
+    commons_cat: Hera (spacecraft)
+    look_for: Hera's pictures of the flattened face of Dimorphos and of Didymos, the team at ESOC (ESA, mostly CC BY-SA 3.0 IGO)
+  2026-11-25-shenzhou-24-pakistan:
+    short: Shenzhou-24
+    commons_cat: Shenzhou-24
+    look_for: The launch from Jiuquan, Muhammad Zeeshan Ali in training and aboard Tiangong (CMSA; check terms)
+  2026-12-05-tianwen-2-kamooalewa:
+    short: Tianwen-2
+    commons_cat: Tianwen-2
+    look_for: Tianwen-2's pictures of Kamoʻoalewa, the Long March 3B launch (CNSA; check terms)

@@ -277,3 +277,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Starter picks for the 2010's, NASA-covered events first.
 > git pull, read CLAUDE.md and PLAN, Phase 2, "Starter picks".
 > Run starter_sheets.py --decade 2010s --nasa-only, pick 3–5 per event. Skip Commons this time.
+
+## 2026-12-16: Starter picks, 2020s
+
+> Can you go ahead and finish out the 2020s?

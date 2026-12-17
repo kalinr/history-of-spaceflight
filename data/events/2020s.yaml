@@ -45,6 +45,80 @@
     is true for US crews through 2026, alongside Soyuz seat swaps; Boeing's Starliner flew a
     crew only once (2024). Their sons' toy dinosaur rode along as the zero-g indicator
     (source needed).
+  media:
+    - ref: nasa:NHQ202005300044
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202005300044/NHQ202005300044~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ202005300044
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the spacecraft's maker
+      width: 3648
+      height: 4358
+      caption: A Falcon 9 launches Bob Behnken and Doug Hurley in the Crew Dragon from Launch Complex 39A on 30 May 2020, the first astronauts to leave from the United States since 2011.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202005300063
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202005300063/NHQ202005300063~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ202005300063
+      credit: NASA/Bill Ingalls & Joel Kowsky
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the spacecraft's maker
+      width: 5837
+      height: 3673
+      caption: The Demo-2 launch seen from among the trees at Kennedy Space Center, 30 May 2020.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202005300031
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202005300031/NHQ202005300031~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ202005300031
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the spacecraft's maker
+      width: 3275
+      height: 3411
+      caption: NASA and SpaceX launch teams in the firing room at Kennedy watch the liftoff, 30 May 2020.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202008020016
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202008020016/NHQ202008020016~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ202008020016
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the spacecraft's maker
+      width: 2686
+      height: 2188
+      caption: Endeavour comes down under its four parachutes in the Gulf of Mexico off Pensacola, Florida, 2 August 2020.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202008020036
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202008020036/NHQ202008020036~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ202008020036
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the spacecraft's maker
+      width: 3116
+      height: 3671
+      caption: Recovery teams reach the scorched capsule after splashdown, 2 August 2020.
+      picked_by: claude
+      selected: true
+    - ref: wanted:behnken-hurley
+      type: image
+      subject: people
+      wanted: Bob Behnken and Doug Hurley walking out to the launch, aboard the station, and back with their families after splashdown
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Behnken%20Hurley%20Demo-2"
+      selected: false
 
 - id: 2020-12-06-hayabusa2-returns
   date: 2020-12-06
@@ -76,6 +150,41 @@
   notes: >-
     Second touchdown with subsurface sampling: 11 July 2019. Goal was 0.1 g, so roughly 54
     times. Ryugu samples later showed amino acids and water-bearing minerals (source needed).
+  media:
+    - ref: commons:Earth seen by Hayabusa2.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Earth_seen_by_Hayabusa2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Earth_seen_by_Hayabusa2.jpg
+      credit: ISAS/JAXA
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1024
+      height: 1024
+      caption: Earth in true color, seen by Hayabusa2's camera during a flyby on its long round trip.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Estrack support to Hayabusa-2 (17366993282).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Estrack_support_to_Hayabusa-2_%2817366993282%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Estrack_support_to_Hayabusa-2_(17366993282).jpg
+      credit: ESA_events
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (ESA's Flickr); the description gives ESA's own terms as CC BY-SA 3.0 IGO"
+      width: 3216
+      height: 2136
+      caption: Engineers of ESA's tracking network at ESOC in Darmstadt, Germany, who helped follow Hayabusa2 for JAXA.
+      note: "Team shot. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:starter
+      type: image
+      subject: space
+      wanted: Ryugu up close, the touchdown pictures, the capsule's fireball over Australia, the capsule on the Woomera ground and the black grains in their dish (JAXA, many CC BY 4.0)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Ryugu+Hayabusa2&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2020-12-16-change-5
   date: 2020-12-16
@@ -107,6 +216,55 @@
     The previous samples were the Soviet Luna 24's in 1976 (see 1970s file). The flag fabric
     came from Xu Weilin's team at Wuhan Textile University (China Daily). Lead-lead age
     2,030 million years; previous youngest dated lunar basalt about 2.8-2.9 billion.
+  media:
+    - ref: commons:Returner and Main Parachute of Chang'e 5.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Returner_and_Main_Parachute_of_Chang%27e_5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Returner_and_Main_Parachute_of_Chang%27e_5.jpg
+      credit: 纳瓦拉的亨利
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3968
+      height: 2240
+      caption: Chang'e 5's return capsule and its main parachute on display at the National Museum of China, March 2021.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Landepunkt Chang’e 5.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Landepunkt_Chang%E2%80%99e_5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Landepunkt_Chang%E2%80%99e_5.jpg
+      credit: NASA / LRO_LROC_TEAM
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2657
+      height: 2359
+      caption: Chang'e 5's landing site (black circle) on a map made from NASA's Lunar Reconnaissance Orbiter mosaic, with nearby features named.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Chang'e-5 mockup at ZHAL 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Chang%27e-5_mockup_at_ZHAL_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e-5_mockup_at_ZHAL_02.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1800
+      height: 2400
+      caption: A full-size model of the complete Chang'e 5 spacecraft at Zhuhai Aerospace Land (2024).
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:change5-surface
+      type: image
+      subject: craft
+      wanted: The lander on the surface with its cloth flag, the ascent stage lifting off, the capsule in the snow of Inner Mongolia, the samples (CNSA/CLEP; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_5"
+      selected: false
 
 - id: 2021-02-09-hope-mars
   date: 2021-02-09
@@ -137,6 +295,48 @@
   notes: >-
     Launched 19 July 2020 on a Japanese H-IIA. Fifth to reach Mars after the US, USSR, ESA and
     India. Built with the University of Colorado, Arizona State and UC Berkeley.
+  media:
+    - ref: commons:المركبة الفضائية العربية الإماراتية (الأمل).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/07/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9_%28%D8%A7%D9%84%D8%A3%D9%85%D9%84%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9_(%D8%A7%D9%84%D8%A3%D9%85%D9%84).jpg
+      credit: Mohammed msx
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 900
+      height: 675
+      caption: The Hope probe arriving in Japan from Dubai on an Antonov cargo plane in late April 2020, ahead of its launch from Tanegashima.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Emirates Mars Mission mockup at IAC 2021 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/78/Emirates_Mars_Mission_mockup_at_IAC_2021_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Emirates_Mars_Mission_mockup_at_IAC_2021_01.jpg
+      credit: BugWarp
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1840
+      height: 3984
+      caption: A model of the Hope orbiter at the International Astronautical Congress in Dubai, October 2021.
+      note: Model
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:hope-mars-images
+      type: image
+      subject: space
+      wanted: Hope's first picture of Mars with Olympus Mons, its global views of the atmosphere, the H-IIA launch (MBRSC; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Emirates_Mars_Mission"
+      selected: false
+    - ref: wanted:al-amiri
+      type: image
+      subject: people
+      wanted: Sarah Al Amiri and the young Emirati team in the control room in Dubai at orbit insertion
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Sarah+Al+Amiri&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2021-02-18-perseverance-lands
   date: 2021-02-18
@@ -166,6 +366,79 @@
   notes: >-
     The Mars Sample Return mission to collect the tubes was in serious budget trouble by
     2024–26 (source in the 2020s research before saying more). The 2018 review listed it.
+  media:
+    - ref: nasa:PIA24428
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA24428/PIA24428~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24428
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA/JPL-Caltech image; the description names ESA only as a partner in the later sample-return plan
+      width: 2048
+      height: 1536
+      caption: Perseverance hangs on cables below the descent stage seconds before touchdown in Jezero Crater, 18 February 2021, in a picture from a camera on the descent stage.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24270
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA24270/PIA24270~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24270
+      credit: NASA/JPL-Caltech/University of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2121
+      height: 1196
+      caption: NASA's Mars Reconnaissance Orbiter catches the descent stage and rover falling under their parachute toward Jezero Crater, with the ancient river delta at left, 18 February 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24431
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA24431/PIA24431~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24431
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 1024
+      caption: The parachute seen from below during the descent. Its orange and white panels spell out "Dare Mighty Things" and the coordinates of JPL in binary code, a secret the team let the public decode.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24430
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24430
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA/JPL-Caltech image; the description names ESA only as a partner in the later sample-return plan
+      width: 1280
+      height: 960
+      caption: Perseverance's first high-resolution color picture of Jezero Crater, from a hazard camera on its underside, February 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26344
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA26344/PIA26344~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26344
+      credit: NASA/JPL-Caltech/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 10502
+      height: 7458
+      caption: Perseverance's selfie beside the arrowhead-shaped rock "Cheyava Falls", whose markings may bear on whether Mars was once home to microbes, 23 July 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:percy-landing-team
+      type: image
+      subject: people
+      wanted: Swati Mohan calling out the landing and the JPL team at touchdown, Allen Chen among them
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=NASA%20Perseverance%20Rover%20Lands"
+      selected: false
 
 - id: 2021-04-19-ingenuity-first-flight
   date: 2021-04-19
@@ -199,6 +472,68 @@
   notes: >-
     First flight lasted 39.1 seconds. Over the mission it flew more than 14 times farther than
     planned and logged more than two hours aloft (NASA, 2024).
+  media:
+    - ref: nasa:PIA24542
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA24542/PIA24542~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24542
+      credit: NASA/JPL-Caltech/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 12341
+      height: 9076
+      caption: Perseverance's selfie with Ingenuity, about 4 meters away, on 6 April 2021, two weeks before the first flight.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24584
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA24584/PIA24584~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24584
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA/JPL-Caltech image; the description names ESA only as a partner in the later sample-return plan
+      width: 640
+      height: 480
+      caption: Ingenuity's own first picture from the air, its shadow on the ground of Mars, 19 April 2021.
+      note: Small (640 px), the navigation camera's own frame
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24550
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA24550/PIA24550~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24550
+      credit: NASA/JPL-Caltech/ASU/MSSS
+      license: public-domain
+      license_note: NASA/JPL-Caltech image; the description names ESA only as a partner in the later sample-return plan
+      width: 1607
+      height: 1195
+      caption: Perseverance's Mastcam-Z cameras watch Ingenuity on the day of the first flight, 19 April 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24499
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA24499/PIA24499~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24499
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA/JPL-Caltech image; the description names ESA only as a partner in the later sample-return plan
+      width: 2400
+      height: 1600
+      caption: The Ingenuity team at JPL reacts as data arrives showing the first flight worked, 19 April 2021.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:ingenuity-team
+      type: image
+      subject: people
+      wanted: MiMi Aung, Bob Balaram and Håvard Grip with the helicopter; the swatch of Wright Flyer fabric it carried
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ingenuity%20team"
+      selected: false
 
 - id: 2021-04-29-tiangong-tianhe
   date: 2021-04-29
@@ -228,6 +563,55 @@
     "Kept out" refers to US law barring NASA cooperation with China (the 2011 Wolf Amendment);
     source before publishing. The Long March 5B core stage fell back uncontrolled after
     launch, drawing criticism (source needed).
+  media:
+    - ref: commons:Launch of Tianhe Core Module.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/69/Launch_of_Tianhe_Core_Module.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Launch_of_Tianhe_Core_Module.jpg
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1920
+      height: 1080
+      caption: A Long March 5B launches the Tianhe core module from Wenchang, 29 April 2021, the first piece of China's station.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Tianhe CSS as seen from M.B Gonnet 01.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/7/78/Tianhe_CSS_as_seen_from_M.B_Gonnet_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tianhe_CSS_as_seen_from_M.B_Gonnet_01.jpg
+      credit: BugWarp
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 6000
+      height: 4000
+      caption: The young station, then only the Tianhe module, crossing the night sky over Manuel B. Gonnet, near La Plata, Argentina, August 2021.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Tianhe core module interior at NMC 03.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f5/Tianhe_core_module_interior_at_NMC_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tianhe_core_module_interior_at_NMC_03.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 1600
+      height: 2400
+      caption: The kitchen inside a full-size model of the Tianhe module at the National Museum of China (2023).
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:tiangong-complete
+      type: image
+      subject: craft
+      wanted: The finished T-shaped station seen from a departing Shenzhou, and the first crew inside (CMSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Tiangong_space_station"
+      selected: false
 
 - id: 2021-05-14-zhurong-mars
   date: 2021-05-14
@@ -255,6 +639,41 @@
     Tianwen means "questions to heaven." Landed on Utopia Planitia, near Viking 2's site;
     planned for three months, worked about a year before a winter hibernation it never woke
     from (source needed before adding). Selfie released 11 June 2021.
+  media:
+    - ref: nasa:PIA24914
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA24914/PIA24914~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24914
+      credit: NASA/JPL-Caltech/University of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2880
+      height: 1800
+      caption: The kind of ground south of Zhurong's landing site in Utopia Planitia, a crater among wind-blown ridges, seen by NASA's Mars Reconnaissance Orbiter (released September 2021).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Mars Global Remote Sensing Orbiter and Small Rover at IAC Bremen 2018 05.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/36/Mars_Global_Remote_Sensing_Orbiter_and_Small_Rover_at_IAC_Bremen_2018_05.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mars_Global_Remote_Sensing_Orbiter_and_Small_Rover_at_IAC_Bremen_2018_05.jpg
+      credit: Pablo de León
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 4032
+      height: 3024
+      caption: A model of Tianwen-1's orbiter with the rover that became Zhurong, at the International Astronautical Congress in Bremen, 2018.
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:zhurong-selfie
+      type: image
+      subject: craft
+      wanted: Zhurong's selfie beside its lander, taken by a camera it dropped on the ground, and its first pictures from the surface (CNSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Zhurong_rover"
+      selected: false
 
 - id: 2021-07-20-wally-funk
   date: 2021-07-20
@@ -289,6 +708,19 @@
     Nine days earlier (11 July 2021) Richard Branson flew on Virgin Galactic's VSS Unity
     (source needed). Funk was among the seven Mercury 13 women Eileen Collins invited to STS-63
     in 1995. Funk died in 2025 (from memory; verify before adding).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: New Shepard lifting off from West Texas on 20 July 2021 and the capsule under its parachutes (Blue Origin photos need permission)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
+      selected: false
+    - ref: wanted:wally-funk
+      type: image
+      subject: people
+      wanted: Wally Funk stepping out of the capsule with her arms up, and with Jeff and Mark Bezos and Oliver Daemen; Funk in the 1960s at her Mercury 13 tests
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Wally+Funk&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2021-09-15-inspiration4
   date: 2021-09-15
@@ -328,6 +760,56 @@
     "Metal rods in her leg" is from memory (St. Jude says limb-saving surgery; FAI says she
     flew with a prosthetic); reword to match a source. Isaacman later commanded Polaris Dawn
     (2024) and became NASA administrator (verify for the 2025 entries).
+  media:
+    - ref: commons:Inspiration4 (2002855385).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/85/Inspiration4_%282002855385%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Inspiration4_(2002855385).jpg
+      credit: Airman 1st Class Thomas Sjoberg
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 3766
+      height: 2506
+      caption: A Falcon 9 launches the Inspiration4 crew from Kennedy Space Center on the evening of 15 September 2021.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:MOC supports Inspiration4 (2002855380).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5a/MOC_supports_Inspiration4_%282002855380%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MOC_supports_Inspiration4_(2002855380).jpg
+      credit: Tech. Sgt. James Hodgman
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force"
+      width: 8256
+      height: 5504
+      caption: Space Force range operators at Cape Canaveral support the Inspiration4 launch, 15 September 2021.
+      note: Team shot
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Inspiration4 ARC at St Jude.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/6/68/Inspiration4_ARC_at_St_Jude.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Inspiration4_ARC_at_St_Jude.jpg
+      credit: Dclemens1971
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2048
+      height: 1536
+      caption: The Inspiration4 Advanced Research Center at St. Jude Children's Research Hospital in Memphis, named for the flight that raised money for the hospital.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:inspiration4-crew
+      type: image
+      subject: people
+      wanted: Jared Isaacman, Hayley Arceneaux, Sian Proctor and Chris Sembroski together, and floating at the Dragon's dome window
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Inspiration4"
+      selected: false
 
 - id: 2021-10-13-shatner
   date: 2021-10-13
@@ -360,6 +842,19 @@
   notes: >-
     Closes the Star Trek thread from 1966 (the 2018 review asked for this). Oldest person in
     space at the time. Star Trek premiered 8 Sept 1966, so 55 years.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: New Shepard's launch on 13 October 2021 and the capsule landing in the desert (Blue Origin photos need permission)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
+      selected: false
+    - ref: wanted:shatner
+      type: image
+      subject: people
+      wanted: William Shatner talking to Jeff Bezos just after stepping out of the capsule
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shatner+Blue+Origin&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2021-12-25-jwst-launch
   date: 2021-12-25
@@ -403,6 +898,66 @@
     Launched 7:20 a.m. EST. NASA counted 344 single-point failures and 178 release mechanisms.
     The NTRS paper says Webb has fuel for nearly 20 years; "by years" in the moment is
     deliberately loose.
+  media:
+    - ref: nasa:NHQ202112250022
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202112250022/NHQ202112250022~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202112250022
+      credit: NASA/Chris Gunn
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6448
+      height: 8060
+      caption: An Ariane 5 lifts Webb off from Europe's Spaceport in Kourou, French Guiana, on Christmas morning, 25 December 2021.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202112250008
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202112250008/NHQ202112250008~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202112250008
+      credit: NASA/Chris Gunn
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2891
+      height: 3658
+      caption: The launch rising over water near the spaceport, 25 December 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202112230020
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202112230020/NHQ202112230020~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202112230020
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4762
+      height: 4972
+      caption: The Ariane 5 with Webb inside, on its pad two days before launch, 23 December 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e000368
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000368/GSFC_20171208_Archive_e000368~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000368
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1500
+      height: 1309
+      caption: Webb's golden primary mirror seen from above at Goddard Space Flight Center during testing, with the arms of its secondary mirror folded for launch.
+      picked_by: claude
+      selected: true
+    - ref: wanted:webb-drifting
+      type: image
+      subject: craft
+      wanted: The last view of Webb drifting away from the Ariane's upper stage (Arianespace/ESA video), and the control room in Baltimore as the sunshield and mirror unfolded
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ariane_5_flight_VA256"
+      selected: false
 
 - id: 2022-06-21-nuri
   date: 2022-06-21
@@ -422,6 +977,13 @@
       url: https://www.bbc.co.uk/news/av/world-asia-61886555
   verified: true
   notes: "Added 2026-12-12. Only one source so far; add the Korea Aerospace Research Institute's account in the polish pass. The earlier Naro rocket (2013) used a Russian first stage, from memory, unverified."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: Nuri launching from Naro Space Center in Goheung on 21 June 2022, and on its pad (KARI; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:KSLV-II"
+      selected: false
 
 - id: 2022-07-12-jwst-first-images
   date: 2022-07-12
@@ -463,6 +1025,67 @@
     Echoes the Hubble Deep Field (1996). Rigby's line was about the first focused engineering
     images earlier in 2022, not the deep field itself. Also good: Eric Smith said the pictures
     made him feel powerful, not small (Space.com).
+  media:
+    - ref: nasa:webb_first_deep_field
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/webb_first_deep_field/webb_first_deep_field~orig.png
+      source_page: https://images.nasa.gov/details/webb_first_deep_field
+      credit: NASA, ESA, CSA, STScI
+      license: public-domain
+      license_note: Webb release image credited NASA, ESA, CSA and STScI. STScI asserts no copyright on the images it releases (ESA's copies are CC BY 4.0); Lockheed Martin is named only as a builder of NIRCam
+      width: 1960
+      height: 2000
+      caption: Webb's First Deep Field, thousands of galaxies around and behind the cluster SMACS 0723, some bent and stretched by its gravity, released 11 July 2022.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:carina_nebula
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~orig.png
+      source_page: https://images.nasa.gov/details/carina_nebula
+      credit: NASA, ESA, CSA, STScI
+      license: public-domain
+      license_note: Webb release image credited NASA, ESA, CSA and STScI. STScI asserts no copyright on the images it releases (ESA's copies are CC BY 4.0); Lockheed Martin is named only as a builder of NIRCam
+      width: 2000
+      height: 1158
+      caption: The "Cosmic Cliffs", the edge of a young star-forming region in the Carina Nebula, in infrared from Webb's NIRCam camera, 12 July 2022.
+      picked_by: claude
+      selected: true
+    - ref: nasa:southern_ring_nebula
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/southern_ring_nebula/southern_ring_nebula~orig.png
+      source_page: https://images.nasa.gov/details/southern_ring_nebula
+      credit: NASA, ESA, CSA, STScI
+      license: public-domain
+      license_note: Webb release image credited NASA, ESA, CSA and STScI. STScI asserts no copyright on the images it releases (ESA's copies are CC BY 4.0); Lockheed Martin is named only as a builder of NIRCam
+      width: 2000
+      height: 928
+      caption: The Southern Ring Nebula, gas thrown off by a dying star, in near-infrared (left) and mid-infrared (right), 12 July 2022.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202207120010
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202207120010/NHQ202207120010~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202207120010
+      credit: NASA/Taylor Mickal
+      license: public-domain
+      license_note: NASA photo; the description names ESA only as a Webb partner
+      width: 5745
+      height: 3830
+      caption: Guests and reporters at Goddard Space Flight Center watch the Carina picture appear on screen, 12 July 2022.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:stephans-quintet
+      type: image
+      subject: space
+      wanted: Stephan's Quintet, the fourth of the first pictures, and the first deep field unveiled at the White House on 11 July 2022
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Webb%20first%20images"
+      selected: false
 
 - id: 2022-09-26-dart
   date: 2022-09-26
@@ -494,6 +1117,69 @@
     Neither asteroid threatened Earth. Closes the thread opened by Shoemaker–Levy 9 (1994).
     "Moved a world" paraphrases NASA's "first time purposely changing the motion of a
     celestial object."
+  media:
+    - ref: nasa:PIA25329
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA25329/PIA25329~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA25329
+      credit: NASA/Johns Hopkins APL/Steve Gribben
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5333
+      height: 3000
+      caption: An artist's view of DART closing in on Dimorphos, the small moon of the asteroid Didymos (2022).
+      note: Artist's concept
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:LRC-2022-0926-H1_P_DART-000397
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-2022-0926-H1_P_DART-000397/LRC-2022-0926-H1_P_DART-000397~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-2022-0926-H1_P_DART-000397
+      credit: NASA, Dave C. Bowman
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6720
+      height: 4480
+      caption: The DART team at the Johns Hopkins Applied Physics Laboratory watches the spacecraft's last pictures arrive, 26 September 2022.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:LRC-2022-0926-H1_P_DART-000401
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-2022-0926-H1_P_DART-000401/LRC-2022-0926-H1_P_DART-000401~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-2022-0926-H1_P_DART-000401
+      credit: NASA, Dave C. Bowman
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6720
+      height: 4480
+      caption: The DART command team at the Applied Physics Laboratory during the impact, 26 September 2022.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202111230020
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202111230020/NHQ202111230020~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202111230020
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 2665
+      height: 2110
+      caption: A Falcon 9 launches DART from Vandenberg Space Force Base in California on the night of 23 November 2021, ten months before the crash.
+      picked_by: claude
+      selected: true
+    - ref: wanted:dart-last-images
+      type: image
+      subject: space
+      wanted: DART's last full picture of Dimorphos, and the Italian LICIACube's views of the plume (NASA/APL and ASI), and Nancy Chabot at the impact
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Double_Asteroid_Redirection_Test"
+      selected: false
 
 - id: 2022-11-16-artemis-i
   date: 2022-11-16
@@ -530,6 +1216,66 @@
   notes: >-
     ESA built Orion's service module. A Snoopy plush was the zero-g indicator. The 2018 review
     listed it for 2022.
+  media:
+    - ref: nasa:NHQ202211160208
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202211160208/NHQ202211160208~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202211160208
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2421
+      height: 2387
+      caption: The first Space Launch System rocket lifts off from Launch Complex 39B with Orion, 16 November 2022.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:art001e000673
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/art001e000673/art001e000673~orig.jpg
+      source_page: https://images.nasa.gov/details/art001e000673
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4000
+      height: 3000
+      caption: Orion on 28 November 2022, at its farthest from Earth, 268,563 miles away, with the Moon and a small Earth behind it.
+      picked_by: claude
+      selected: true
+    - ref: nasa:art001e001999
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/art001e001999/art001e001999~orig.jpg
+      source_page: https://images.nasa.gov/details/art001e001999
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4000
+      height: 3000
+      caption: The Moon looms larger as Orion heads for its return flyby, 4 December 2022, seen by a camera outside the capsule.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20221211-PH-JMB01-0003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20221211-PH-JMB01-0003/KSC-20221211-PH-JMB01-0003~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20221211-PH-JMB01-0003
+      credit: NASA/James M. Blair
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1537
+      height: 2091
+      caption: Orion floats in the Pacific after splashdown on 11 December 2022, 50 years to the day after Apollo 17 landed on the Moon, with the USS Portland waiting.
+      picked_by: claude
+      selected: true
+    - ref: wanted:moonikin
+      type: image
+      subject: other
+      wanted: Commander Moonikin Campos, the suited mannequin that rode in the commander's seat, and Snoopy, the plush toy that floated as the zero-g indicator
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Moonikin"
+      selected: false
 
 - id: 2023-04-20-starship-first-flight
   date: 2023-04-20
@@ -571,6 +1317,41 @@
     The launch also pulverized the concrete under the pad and threw debris across the area,
     drawing FAA and environmental scrutiny (source needed). Later flights: booster catch (Oct
     2024) and beyond, below.
+  media:
+    - ref: commons:StarshipLaunch.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/StarshipLaunch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:StarshipLaunch.jpg
+      credit: Osunpokeh
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1000
+      height: 2000
+      caption: Starship lifts off from Boca Chica, Texas, on its first integrated flight test, 20 April 2023.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Fondage Ejecta from the First Integrated Starship Launch (54079411213).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Fondage_Ejecta_from_the_First_Integrated_Starship_Launch_%2854079411213%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fondage_Ejecta_from_the_First_Integrated_Starship_Launch_(54079411213).jpg
+      credit: jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2578
+      height: 2861
+      caption: Chunks of the launch pad's concrete flung out by the first launch, which had no water deluge to protect the pad.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:starship-ift1
+      type: image
+      subject: craft
+      wanted: The stack tumbling before it was destroyed, the crater under the pad, and the crowds on South Padre Island
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_Starship_integrated_flight_test_1"
+      selected: false
 
 - id: 2023-05-21-rayyanah-barnawi
   date: 2023-05-21
@@ -629,6 +1410,56 @@
   notes: >-
     Landed 6:04 p.m. IST. Chandrayaan-2's Vikram crashed on 7 Sept 2019. Links back to
     Chandrayaan-1's discovery of lunar water (2009).
+  media:
+    - ref: commons:People Observing Live Telecast Of The Chandrayaan-3 Mission Soft-landing Successfully On The Moon By The ISRO - BITM - Kolkata 20230823 162244.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/People_Observing_Live_Telecast_Of_The_Chandrayaan-3_Mission_Soft-landing_Successfully_On_The_Moon_By_The_ISRO_-_BITM_-_Kolkata_20230823_162244.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:People_Observing_Live_Telecast_Of_The_Chandrayaan-3_Mission_Soft-landing_Successfully_On_The_Moon_By_The_ISRO_-_BITM_-_Kolkata_20230823_162244.jpg
+      credit: Biswarup Ganguly
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0; templates: Cc-by-3.0, Cc-by-layout"
+      width: 4160
+      height: 3120
+      caption: People at the Birla Industrial and Technological Museum in Kolkata watch the live broadcast of Chandrayaan-3's landing, 23 August 2023.
+      note: "Crowd shot. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:VIKRAM&PRAGYANMODEL.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dc/VIKRAM%26PRAGYANMODEL.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:VIKRAM%26PRAGYANMODEL.jpg
+      credit: 4-RAZOR 01
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3264
+      height: 1836
+      caption: A model of the Vikram lander and the Pragyan rover (2024).
+      note: Model
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:9th Bengaluru Space Expo 2026, Bangalore International Exhibition Centre 182.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/db/9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_182.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_182.jpg
+      credit: Gpkp
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4080
+      height: 3072
+      caption: A model of Chandrayaan-3 (left) beside the NISAR satellite at the Bengaluru Space Expo, September 2026.
+      note: Model
+      picked_by: claude
+      selected: true
+    - ref: wanted:chandrayaan3-surface
+      type: image
+      subject: craft
+      wanted: Vikram on the surface photographed by Pragyan, the LVM3 launch, and the control room in Bengaluru at touchdown (ISRO; need permission)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chandrayaan-3"
+      selected: false
 
 - id: 2023-09-24-osiris-rex-sample
   date: 2023-09-24
@@ -659,6 +1490,66 @@
     121.6 g total; requirement 60 g. The drogue parachute opened late but the main worked.
     Lauretta's "time capsule" line is a candidate quote. Spacecraft continues as OSIRIS-APEX
     to the asteroid Apophis (2029).
+  media:
+    - ref: nasa:NHQ202309240003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202309240003/NHQ202309240003~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202309240003
+      credit: NASA/Keegan Barber
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5392
+      height: 3592
+      caption: The OSIRIS-REx capsule on the Utah desert just after touching down, 24 September 2023.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202309240012
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202309240012/NHQ202309240012~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202309240012
+      credit: NASA/Keegan Barber
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: The capsule slung under a helicopter on its way to a clean room, 24 September 2023.
+      picked_by: claude
+      selected: true
+    - ref: nasa:jsc2024e023024
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/jsc2024e023024/jsc2024e023024~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2024e023024
+      credit: NASA/Erika Blumenfeld & Joseph Aebers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8736
+      height: 11648
+      caption: When curators at Johnson Space Center lifted the canister's lid, they found the sampler head inside and a coating of fine black dust from Bennu, September 2023.
+      picked_by: claude
+      selected: true
+    - ref: nasa:jsc2024e023025
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/jsc2024e023025/jsc2024e023025~orig.tif
+      source_page: https://images.nasa.gov/details/jsc2024e023025
+      credit: NASA/Erika Blumenfeld & Joseph Aebersold
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 11648
+      height: 8736
+      caption: One of the trays of Bennu rock and dust, with a centimeter scale, October 2023.
+      picked_by: claude
+      selected: true
+    - ref: wanted:orex-recovery
+      type: image
+      subject: people
+      wanted: Dante Lauretta and the recovery team with the capsule on the desert, and the team at Johnson opening the canister
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=OSIRIS-REx%20Sample%20Return"
+      selected: false
 
 - id: 2024-01-19-slim-moon
   date: 2024-01-19
@@ -697,6 +1588,70 @@
   notes: >-
     The ball rover is LEV-2/SORA-Q, built with Takara Tomy, Sony and Doshisha University;
     LEV-1 relayed its photo home. Sakai's full sentence opens "We proved that you can..."
+  media:
+    - ref: commons:SLIM at Expo2025 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/SLIM_at_Expo2025_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SLIM_at_Expo2025_01.jpg
+      credit: Artem.G
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 4080
+      height: 3072
+      caption: A model of SLIM at Expo 2025 in Osaka.
+      note: Model
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SLIM-LEV1-LEV2-JAXA-SagamiharaCampus-AdvancedFacilityForSpaceExploration-SpaceExplorationField.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8d/SLIM-LEV1-LEV2-JAXA-SagamiharaCampus-AdvancedFacilityForSpaceExploration-SpaceExplorationField.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SLIM-LEV1-LEV2-JAXA-SagamiharaCampus-AdvancedFacilityForSpaceExploration-SpaceExplorationField.jpg
+      credit: テレストレラッソ
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2680
+      height: 1787
+      caption: Life-size models of SLIM (right) and its two tiny rovers, LEV-1 (center) and LEV-2 (left), at JAXA's Sagamihara campus, November 2024.
+      note: Model
+      picked_by: claude
+      selected: true
+    - ref: commons:Sora-Q at Expo2025 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/Sora-Q_at_Expo2025_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sora-Q_at_Expo2025_01.jpg
+      credit: Artem.G
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 8160
+      height: 6144
+      caption: SORA-Q, the palm-sized transforming rover that took the picture of SLIM lying on its nose, at Expo 2025.
+      note: Model
+      picked_by: claude
+      selected: true
+    - ref: commons:SLIM landing site.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cd/SLIM_landing_site.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SLIM_landing_site.jpg
+      credit: NASA, PM3
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 4048
+      height: 3036
+      caption: SLIM's landing site near Shioli crater, circled on a photo taken from lunar orbit by Apollo 16 in 1972.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:slim-on-nose
+      type: image
+      subject: craft
+      wanted: LEV-2's picture of SLIM upside down on its nose (JAXA/Tomy/Sony/Doshisha University; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Smart_Lander_for_Investigating_Moon"
+      selected: false
 
 - id: 2024-02-21-varda-w1
   date: 2024-02-21
@@ -725,6 +1680,13 @@
       url: https://rocketlabcorp.com/updates/rocket-lab-successfully-returns-spacecraft-capsule-to-earth-brings-back-pharmaceuticals-made-in-space/
   verified: true
   notes: "Added 2026-12-12. Launched June 2023 on SpaceX Transporter-8. Varda calls it the first orbital drug processing outside a government-run space station. Ritonavir treats HIV."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The W-1 capsule on the Utah range after landing, and the crystals it grew (Varda; need permission)
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Varda+capsule&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2024-02-22-odysseus-im-1
   date: 2024-02-22
@@ -772,6 +1734,53 @@
   notes: >-
     Landed near Malapert A, about 80 degrees south. Also flew art and student payloads. Its
     successor IM-2 also tipped over (March 2025; source needed). The 2018 review listed it.
+  media:
+    - ref: nasa:KSC-20240215-PH-KLS01_0085
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20240215-PH-KLS01_0085/KSC-20240215-PH-KLS01_0085~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20240215-PH-KLS01_0085
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 4480
+      height: 6720
+      caption: A Falcon 9 launches Intuitive Machines' Odysseus lander from Launch Pad 39A at 1:05 a.m. on 15 February 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20240215-PH-KLS01_0020
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20240215-PH-KLS01_0020/KSC-20240215-PH-KLS01_0020~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20240215-PH-KLS01_0020
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 6720
+      height: 4480
+      caption: The launch from across the water at Kennedy, 15 February 2024.
+      picked_by: claude
+      selected: true
+    - ref: nasa:IM_00309
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/IM_00309/IM_00309~orig.jpg
+      source_page: https://images.nasa.gov/details/IM_00309
+      credit: NASA/Intuitive Machines
+      license: unknown
+      license_note: Credited NASA/Intuitive Machines in NASA's library; whether the company keeps rights isn't stated, so it shows with the License unknown tag
+      width: 5288
+      height: 3160
+      caption: The Nova-C lander that became Odysseus, before launch, 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:odysseus-surface
+      type: image
+      subject: craft
+      wanted: Odysseus's own pictures on the way down and lying on its side on the surface (Intuitive Machines; check terms), and LRO's view of it from orbit
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:IM-1"
+      selected: false
 
 - id: 2024-05-19-ed-dwight
   date: 2024-05-19
@@ -859,6 +1868,66 @@
     on 18 Mar 2025. NASA's investigation cited hardware failures and "leadership missteps and
     cultural breakdowns." Kept out of politics on purpose; the return became a political
     story in early 2025.
+  media:
+    - ref: nasa:iss071e182991
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss071e182991/iss071e182991~orig.jpg
+      source_page: https://images.nasa.gov/details/iss071e182991
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as Starliner's maker
+      width: 3024
+      height: 4032
+      caption: Starliner docked to the station's Harmony module above Egypt's Mediterranean coast, 13 June 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202406050021
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202406050021/NHQ202406050021~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202406050021
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as Starliner's maker
+      width: 5474
+      height: 3649
+      caption: An Atlas V launches Starliner with Butch Wilmore and Suni Williams from Cape Canaveral, 5 June 2024.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss071e170983
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss071e170983/iss071e170983~orig.jpg
+      source_page: https://images.nasa.gov/details/iss071e170983
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as Starliner's maker
+      width: 4928
+      height: 2768
+      caption: Starliner approaches the station over the South Pacific for its autonomous docking, 6 June 2024.
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss071e612604
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss071e612604/iss071e612604~orig.jpg
+      source_page: https://images.nasa.gov/details/iss071e612604
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo; the description names Boeing only as Starliner's maker
+      width: 4928
+      height: 2768
+      caption: Starliner backs away from the station on 6 September 2024 with no one aboard. It landed at White Sands, New Mexico, less than six hours later.
+      picked_by: claude
+      selected: true
+    - ref: wanted:wilmore-williams
+      type: image
+      subject: people
+      wanted: Butch Wilmore and Suni Williams aboard the station, and coming home on Crew-9 on 18 March 2025
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Crew-9%20splashdown"
+      selected: false
 
 - id: 2024-06-25-change-6-far-side-samples
   date: 2024-06-25
@@ -889,6 +1958,55 @@
     Landed 2 June 2024 in the South Pole-Aitken basin; capsule landed 2:07 p.m. Beijing time
     on 25 June. SCIO describes the flag as a new basalt fiber material; basalt fiber is made by
     melting and spinning basalt rock.
+  media:
+    - ref: commons:Lunar soil sample collected by Chang'e 6 display on Expo 2025.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Lunar_soil_sample_collected_by_Chang%27e_6_display_on_Expo_2025.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lunar_soil_sample_collected_by_Chang%27e_6_display_on_Expo_2025.jpg
+      credit: Nat4Eben
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4028
+      height: 3024
+      caption: Soil from the Moon's far side, brought home by Chang'e 6, on show in China's pavilion at Expo 2025 in Osaka.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:First Look- Chang'e 6 (LROC1374).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/3/39/First_Look-_Chang%27e_6_%28LROC1374%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_Look-_Chang%27e_6_(LROC1374).jpg
+      credit: NASA/GSFC/Arizona State University
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1100
+      height: 1064
+      caption: The Chang'e 6 landing region in the Apollo basin, in a color mosaic from NASA's Lunar Reconnaissance Orbiter camera, June 2024.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Chang'e 6 mockup at IAC 2024 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/34/Chang%27e_6_mockup_at_IAC_2024_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e_6_mockup_at_IAC_2024_02.jpg
+      credit: BugWarp
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1840
+      height: 3984
+      caption: A model of Chang'e 6 at the International Astronautical Congress in Milan, October 2024.
+      note: Model
+      picked_by: claude
+      selected: true
+    - ref: wanted:change6-surface
+      type: image
+      subject: craft
+      wanted: The lander on the far side with its flag of carved basalt, the ascent stage lifting off, the capsule in Inner Mongolia (CNSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_6"
+      selected: false
 
 - id: 2024-09-12-polaris-dawn
   date: 2024-09-12
@@ -931,6 +2049,19 @@
     Launched 10 Sept, spacewalk 12 Sept, splashdown 15 Sept 2024. The whole cabin was
     depressurized for the spacewalk. The 2018 review listed it. Isaacman later became NASA
     Administrator (he is quoted in that role in NASA's April 2026 Artemis II release).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The Falcon 9 launch on 10 September 2024 and Dragon above Earth with its hatch open (Polaris Program and SpaceX; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Polaris_Dawn"
+      selected: false
+    - ref: wanted:polaris-eva
+      type: image
+      subject: people
+      wanted: Jared Isaacman and Sarah Gillis halfway out of the hatch above Earth, and the four crew in their suits
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Polaris_Dawn"
+      selected: false
 
 - id: 2024-10-13-starship-booster-catch
   date: 2024-10-13
@@ -960,6 +2091,66 @@
     The host was Kate Tice. Musk called it "science fiction without the fiction part" (AP). The
     ship splashed down in the Indian Ocean as planned. Super Heavy was caught again on later
     flights; the upper stage was first caught in Nov 2026 (see that entry).
+  media:
+    - ref: commons:Starship Booster Landing on Mechzilla (54064036815).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Starship_Booster_Landing_on_Mechzilla_%2854064036815%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starship_Booster_Landing_on_Mechzilla_(54064036815).jpg
+      credit: Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2974
+      height: 3335
+      caption: The tower's arms catch the Super Heavy booster on Starship's fifth flight test, 13 October 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Liftoff of SpaceX IFT-5 (54064037095).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Liftoff_of_SpaceX_IFT-5_%2854064037095%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Liftoff_of_SpaceX_IFT-5_(54064037095).jpg
+      credit: Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3648
+      height: 4180
+      caption: Liftoff of the fifth flight test from Starbase, 13 October 2024.
+      picked_by: claude
+      selected: true
+    - ref: commons:Starship5-booster-return-sequence.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Starship5-booster-return-sequence.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starship5-booster-return-sequence.jpg
+      credit: Bech , BugWarp , Huntster , Prospectprospekt , Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5570
+      height: 2481
+      caption: The booster's return in a sequence of photos, from landing burn to catch, 13 October 2024.
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceX Starship Booster Back at its Perch IFT-5.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/97/SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg
+      credit: Steve Jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2921
+      height: 3099
+      caption: The booster held in the tower after the catch, 13 October 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:booster-catch-crowds
+      type: image
+      subject: people
+      wanted: The crowds on South Padre Island and SpaceX's control room cheering the catch, with Kate Tice on the webcast
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_Starship_integrated_flight_test_5"
+      selected: false
 
 - id: 2024-10-14-europa-clipper
   date: 2024-10-14
@@ -989,6 +2180,67 @@
   notes: >-
     Echoes the Pioneer plaque and the Golden Record. Earth flyby planned Dec 2026; check
     whether it happened before publishing. Don't quote the poem (copyright).
+  media:
+    - ref: nasa:KSC-20241014-PH-AJN01_0022
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20241014-PH-AJN01_0022/KSC-20241014-PH-AJN01_0022~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20241014-PH-AJN01_0022
+      credit: NASA/Amber Jean Notvest
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 4480
+      height: 6720
+      caption: A Falcon Heavy launches Europa Clipper from Launch Complex 39A at 12:06 p.m. on 14 October 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26062
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA26062/PIA26062~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26062
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8272
+      height: 6200
+      caption: One side of the tantalum plate that seals Europa Clipper's electronics vault, engraved with Ada Limón's handwritten "In Praise of Mystery", the Drake Equation and a bottle for a chip of 2.6 million names.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26063
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA26063/PIA26063~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26063
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7661
+      height: 5742
+      caption: The plate's other side, the sound waves of the word "water" in 103 languages radiating from the American Sign Language sign for water.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26422
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA26422/PIA26422~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26422
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8272
+      height: 6200
+      caption: The mission team in JPL's Mission Support Area celebrates the launch, 14 October 2024.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:ada-limon
+      type: image
+      subject: people
+      wanted: Ada Limón at the launch, reading "In Praise of Mystery"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ada%20Lim%C3%B3n"
+      selected: false
 
 - id: 2025-03-02-blue-ghost
   date: 2025-03-02
@@ -1017,6 +2269,53 @@
   notes: >-
     Mission nicknamed "Ghost Riders in the Sky." Landed 3:34 a.m. EST. Ended 16 March 2025,
     several hours into the lunar night, after sending home 119 GB of data.
+  media:
+    - ref: nasa:KSC-20250115-PH-FMX01_0004
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20250115-PH-FMX01_0004/KSC-20250115-PH-FMX01_0004~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20250115-PH-FMX01_0004
+      credit: NASA/Frank Michaux
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 8192
+      height: 5464
+      caption: The Falcon 9 carrying Firefly's Blue Ghost leaves a golden streak after its 1:11 a.m. launch from Kennedy on 15 January 2025, six weeks before the landing.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20250114-PH-KLS01_0014
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20250114-PH-KLS01_0014/KSC-20250114-PH-KLS01_0014~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20250114-PH-KLS01_0014
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 4480
+      height: 6720
+      caption: The Falcon 9 with Blue Ghost on Launch Complex 39A the day before launch, 14 January 2025.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20250112-PH-SPX01_0003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20250112-PH-SPX01_0003/KSC-20250112-PH-SPX01_0003~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20250112-PH-SPX01_0003
+      credit: NASA/SpaceX
+      license: unknown
+      license_note: Credited NASA/SpaceX in NASA's library; SpaceX's share of the rights isn't stated, so it shows with the License unknown tag
+      width: 2048
+      height: 1152
+      caption: Blue Ghost inside the rocket's fairing before launch, January 2025.
+      picked_by: claude
+      selected: true
+    - ref: wanted:blue-ghost-surface
+      type: image
+      subject: craft
+      wanted: Blue Ghost's pictures from Mare Crisium, its shadow, Earth eclipsing the Sun and the sunset glow (Firefly; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Blue_Ghost_Mission_1"
+      selected: false
 
 - id: 2025-04-01-fram2-polar-orbit
   date: 2025-04-01
@@ -1048,6 +2347,19 @@
   notes: >-
     The previous highest-inclination crewed flight was Tereshkova's Vostok 6 (1963, 65 degrees).
     The name presumably honors the polar ship Fram (Nansen, Amundsen); not yet sourced.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: earth
+      wanted: The crew's pictures of the poles through the Dragon's dome window, and the launch on 31 March 2025
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Fram2"
+      selected: false
+    - ref: wanted:fram2-crew
+      type: image
+      subject: people
+      wanted: Chun Wang, Jannicke Mikkelsen, Rabea Rogge and Eric Philips together
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Fram2+crew&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2025-06-25-axiom-4
   date: 2025-06-25
@@ -1137,6 +2449,47 @@
     First launch 16 Jan 2025 reached orbit but lost its booster. Ship: Jacklyn, named for
     Bezos's mother. (Jacklyn naming is from memory; source before using.) ESCAPADE waited in a
     loiter orbit and left for Mars after Earth flybys on 7 and 9 Nov 2026.
+  media:
+    - ref: nasa:KSC-20251113-PH-BLU01_0009
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0009/KSC-20251113-PH-BLU01_0009~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20251113-PH-BLU01_0009
+      credit: NASA/Blue Origin
+      license: unknown
+      license_note: Blue Origin's photo, credited NASA/Blue Origin in NASA's library; no license is stated, so it shows with the License unknown tag
+      width: 1920
+      height: 1080
+      caption: New Glenn's first stage stands on its landing ship in the Atlantic after coming back for the first time, 13 November 2025.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20251113-PH-BLU01_0008
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20251113-PH-BLU01_0008
+      credit: NASA/Blue Origin
+      license: unknown
+      license_note: Blue Origin's photo, credited NASA/Blue Origin in NASA's library; no license is stated, so it shows with the License unknown tag
+      width: 1667
+      height: 2500
+      caption: New Glenn climbs past the Cape Canaveral Lighthouse carrying NASA's twin ESCAPADE probes toward Mars, 13 November 2025.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20251113-PH-BLU01_0003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0003/KSC-20251113-PH-BLU01_0003~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20251113-PH-BLU01_0003
+      credit: NASA/Blue Origin
+      license: unknown
+      license_note: Blue Origin's photo, credited NASA/Blue Origin in NASA's library; no license is stated, so it shows with the License unknown tag
+      width: 1639
+      height: 2048
+      caption: The launch from Launch Complex 36 seen from the air, 13 November 2025.
+      picked_by: claude
+      selected: true
 
 - id: 2025-11-25-shenzhou-22-emergency-launch
   date: 2025-11-25
@@ -1166,6 +2519,13 @@
     Original return date 5 Nov; crew landed on Shenzhou-21 on 14 Nov 2025. The standby rocket
     and capsule were already waiting at Jiuquan. Shenzhou-22 also carried tools to patch the
     cracked window. Crew names not yet added (source needed).
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The empty Shenzhou-22 launching from Jiuquan, the cracked window of Shenzhou-20, and the crew landing in the older capsule (CMSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou-22"
+      selected: false
 
 - id: 2025-11-27-baikonur-pad-damage
   date: 2025-11-27
@@ -1194,6 +2554,67 @@
     (Sergey Kud-Sverchkov, Sergei Mikayev, NASA's Chris Williams) reached the ISS safely. First
     launch after repairs: Progress MS-33, 22 March 2026. Site 1 (Gagarin's Start) was retired
     in 2019.
+  media:
+    - ref: nasa:NHQ202511270063
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202511270063/NHQ202511270063~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202511270063
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3919
+      height: 4482
+      caption: Soyuz MS-28 lifts off from Site 31 at Baikonur with Chris Williams, Sergey Kud-Sverchkov and Sergei Mikaev, 27 November 2025. The flight went perfectly; the pad under it was wrecked.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202511270067
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/NHQ202511270067/NHQ202511270067~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202511270067
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 4718
+      height: 3132
+      caption: Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 17-tonne service platform into the flame trench below.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202511270068
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202511270068/NHQ202511270068~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202511270068
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 5144
+      height: 3415
+      caption: The Soyuz climbs away from the pad, 27 November 2025.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202511270005
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202511270005/NHQ202511270005~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202511270005
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 6889
+      height: 4794
+      caption: Photographers watch the launch from the steppe at Baikonur, 27 November 2025.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:site31-damage
+      type: image
+      subject: place
+      wanted: The damaged service platform in the flame trench at Site 31, and the repair crews (Roscosmos; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_MS-28"
+      selected: false
 
 - id: 2025-12-20-michaela-benthaus
   date: 2025-12-20
@@ -1224,6 +2645,19 @@
       url: https://www.cnn.com/2025/12/20/science/blue-origin-koenigsmann-benthaus-wheelchair
   verified: true
   notes: "Added 2026-12-12. Suborbital, from West Texas. She was 33 (CNN). Blue Origin says New Shepard has also flown people who are hard of hearing, have limited mobility or limb differences, or are legally blind."
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: New Shepard's launch on 20 December 2025, and the tower elevator that took Benthaus to the capsule (Blue Origin and ESA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
+      selected: false
+    - ref: wanted:benthaus
+      type: image
+      subject: people
+      wanted: Michaela Benthaus floating in the capsule, and before the flight
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Michaela+Benthaus&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2026-01-15-crew-11-medical-return
   date: 2026-01-15
@@ -1314,6 +2748,72 @@
     Closest approach 4,067 miles above the surface; 695,081 miles flown in total. The crater
     names still need International Astronomical Union approval. Also first direct call between
     a deep-space crew and the ISS. Orion's service module is European-built (ESA); add ESA as an actor once sourced.
+  media:
+    - ref: nasa:art002e021278
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/art002e021278/art002e021278~orig.jpg
+      source_page: https://images.nasa.gov/details/art002e021278
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Earthset. The Artemis II crew photographed Earth slipping behind the Moon's edge as they passed behind the far side on 6 April 2026, echoing Apollo 8's Earthrise.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:SLS_MAF_20260401_ArtemisIILaunch_03
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~orig.JPG
+      source_page: https://images.nasa.gov/details/SLS_MAF_20260401_ArtemisIILaunch_03
+      credit: NASA/Michael DeMocker
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 2730
+      caption: Artemis II lifts off from Launch Complex 39B at 6:35 p.m. on 1 April 2026, with four people aboard.
+      picked_by: claude
+      selected: true
+    - ref: nasa:art002e019914
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/art002e019914/art002e019914~orig.jpg
+      source_page: https://images.nasa.gov/details/art002e019914
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: The Moon's southwestern edge, with the Orientale basin, photographed by the crew during the seven-hour flyby, 6 April 2026.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20260410-PH-JNV01_0001
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20260410-PH-JNV01_0001/KSC-20260410-PH-JNV01_0001~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20260410-PH-JNV01_0001
+      credit: NASA/Josh Valcarcel
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3819
+      height: 5092
+      caption: Orion's parachutes open above the Pacific near San Diego before splashdown, 10 April 2026.
+      picked_by: claude
+      selected: true
+    - ref: wanted:artemis2-crew
+      type: image
+      subject: people
+      wanted: Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen together aboard Orion and at the windows, and being helped out of the capsule after splashdown
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20crew"
+      selected: false
+    - ref: wanted:artemis2-families
+      type: image
+      subject: people
+      wanted: The crowds and the crew's families at the launch, and Mission Control in Houston during the flyby
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20launch%20spectators"
+      selected: false
 
 - id: 2026-07-10-long-march-10b-net-catch
   date: 2026-07-10
@@ -1342,6 +2842,42 @@
   notes: >-
     Launched from the Hainan commercial site at 12:15 p.m. local time. Zhuque-3 (LandSpace)
     recovered a booster on 18 Aug 2026 (Wikipedia; source before adding).
+  media:
+    - ref: commons:Long March 10 mockup - NMC.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/Long_March_10_mockup_-_NMC.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Long_March_10_mockup_-_NMC.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4000
+      height: 6000
+      caption: A model of the Long March 10 rocket at the National Museum of China (2023).
+      note: Model
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Long March rocket mockups at ZHAL.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/03/Long_March_rocket_mockups_at_ZHAL.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Long_March_rocket_mockups_at_ZHAL.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2400
+      height: 1600
+      caption: Models of China's Long March rockets at Zhuhai Aerospace Land, with the Long March 10 at far right (2024).
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:lm10b-net
+      type: image
+      subject: craft
+      wanted: The booster hanging in the net on its recovery ship, and the launch from Wenchang (CASC; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Long_March_10"
+      selected: false
 
 - id: 2026-08-30-roman-telescope
   date: 2026-08-30
@@ -1369,6 +2905,66 @@
     First images unveiled 7 Dec 2026 at the AGU meeting; the largest has more than 10 billion
     pixels, and a Milky Way core mosaic holds 300 million stars. Roman (1925-2018). The
     telescope reused a mirror donated by a US intelligence agency (from memory; source first).
+  media:
+    - ref: nasa:NHQ202608300017
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202608300017/NHQ202608300017~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202608300017
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 3583
+      height: 2511
+      caption: A Falcon Heavy launches the Nancy Grace Roman Space Telescope from Launch Complex 39A at 7:26 a.m. on 30 August 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ20260830_admin_0002
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ20260830_admin_0002/NHQ20260830_admin_0002~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ20260830_admin_0002
+      credit: NASA/John Kraus
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 5198
+      height: 3465
+      caption: The rocket crosses the face of the Sun during the launch, 30 August 2026.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202608300009
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ202608300009/NHQ202608300009~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202608300009
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 5142
+      height: 3124
+      caption: A Falcon Heavy side booster comes back to land at Landing Zone 2, 30 August 2026.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20260825-PH-SER01_0002
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20260825-PH-SER01_0002/KSC-20260825-PH-SER01_0002~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20260825-PH-SER01_0002
+      credit: NASA/Sydney Rohde (Rocz)
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 8256
+      height: 5504
+      caption: Roman, sealed in its fairing, rolls at night from the processing building to the SpaceX hangar at Pad 39A, 25 August 2026.
+      picked_by: claude
+      selected: true
+    - ref: wanted:roman-first-images
+      type: image
+      subject: space
+      wanted: Roman's first pictures from December 2026, above all the billion-pixel Carina Nebula, and Nancy Grace Roman herself, NASA's first chief astronomer
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Nancy%20Grace%20Roman"
+      selected: false
 
 - id: 2026-11-14-starship-ship-catch
   date: 2026-11-14
@@ -1404,6 +3000,13 @@
     Flight 14 (28 Sept 2026) was the first to reach orbit. "Largest rocket ever flown" is
     widely stated (BBC: 124 m tall). Orbital propellant transfer, needed for the Moon lander,
     has not yet been shown.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The ship held in the tower's arms after coming back from orbit, the reentry glow, the crowds at Starbase
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+ship+catch&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2026-11-18-voyager-1-light-day
   date: 2026-11-18
@@ -1438,6 +3041,68 @@
     Bookends Voyager 1's launch (1977), Pale Blue Dot (1990) and interstellar crossing (2012).
     Both Voyagers lose about 4 watts a year; the 50th launch anniversaries are in summer 2027.
     Check whether the data problem was fixed before publishing.
+  media:
+    - ref: nasa:NHQ202611170012
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/NHQ202611170012/NHQ202611170012~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202611170012
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4965
+      height: 4663
+      caption: The Empire State Building lit gold, the color of Voyager's record, as Voyager 1 neared one light-day from Earth, New York, 17 November 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202611170014
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/NHQ202611170014/NHQ202611170014~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202611170014
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4727
+      height: 7071
+      caption: The gold tower seen from Brooklyn, 17 November 2026.
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ202611170011
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202611170011/NHQ202611170011~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202611170011
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 3975
+      caption: Visitors at SUMMIT One Vanderbilt look out at the gold Empire State Building, 17 November 2026.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA21839
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA21839/PIA21839~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA21839
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      caption: An artist's view of one of the Voyagers in deep space (2017).
+      note: Artist's concept
+      picked_by: claude
+      selected: true
+    - ref: wanted:voyager-light-day-team
+      type: image
+      subject: people
+      wanted: Suzanne Dodd and the Voyager team at JPL when the signal came in, and the Deep Space Network dish that heard it
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%201%20light-day"
+      selected: false
 
 - id: 2026-11-21-bepicolombo-mercury
   date: 2026-11-21
@@ -1466,6 +3131,70 @@
     Launched Oct 2018. The burn reached about 77% of its planned speed change. Orbiters to
     separate 9-10 Dec 2026; science begins April 2027. Named for Giuseppe "Bepi" Colombo
     (from memory). Voice-loop line is from ESA (government source).
+  media:
+    - ref: commons:The BepiColombo spacecraft during Mercury orbit insertion ESA402725.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/The_BepiColombo_spacecraft_during_Mercury_orbit_insertion_ESA402725.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_BepiColombo_spacecraft_during_Mercury_orbit_insertion_ESA402725.jpg
+      credit: ESA, CC BY-SA 3.0 IGO
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 6000
+      height: 3372
+      caption: An artist's view of BepiColombo's stacked spacecraft entering orbit around Mercury on 21 November 2026.
+      note: Artist's concept
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:BepiColombo’s fourth Mercury flyby ESA501140.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/BepiColombo%E2%80%99s_fourth_Mercury_flyby_ESA501140.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BepiColombo%E2%80%99s_fourth_Mercury_flyby_ESA501140.jpg
+      credit: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 7500
+      height: 1875
+      caption: Mercury seen by BepiColombo's monitoring cameras during a flyby on 4 September 2024, two years before it could stay.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:BepiColombo stack ESA380728.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/01/BepiColombo_stack_ESA380728.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BepiColombo_stack_ESA380728.jpg
+      credit: ESA–C. Carreau
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 4690
+      height: 3124
+      caption: The complete BepiColombo stack at ESA's test centre, 5 July 2017, with the European and Japanese orbiters stacked on the transfer module.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:BepiColombo's MPO firing its thrusters ESA402724.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1d/BepiColombo%27s_MPO_firing_its_thrusters_ESA402724.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BepiColombo%27s_MPO_firing_its_thrusters_ESA402724.jpg
+      credit: ESA, CC BY-SA 3.0 IGO
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 6000
+      height: 3372
+      caption: An artist's view of the European orbiter firing its thrusters as BepiColombo neared Mercury's south pole on 21 November 2026.
+      note: "Artist's concept. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:bepi-esoc
+      type: image
+      subject: people
+      wanted: The control room at ESA's ESOC in Darmstadt at orbit insertion
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:BepiColombo"
+      selected: false
 
 - id: 2026-11-25-hera-dimorphos
   date: 2026-11-25
@@ -1499,6 +3228,55 @@
   notes: >-
     Hundreds of small boulders now orbit the pair. CubeSats Milani and Juventas to deploy
     January 2027 (names from memory). Pairs with DART (2022).
+  media:
+    - ref: commons:Hera HyperScout H image of Didymos asteroid.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/2/28/Hera_HyperScout_H_image_of_Didymos_asteroid.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hera_HyperScout_H_image_of_Didymos_asteroid.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo"
+      width: 4800
+      height: 2700
+      caption: Didymos from 28.5 km away in a 25-color image from Hera's HyperScout H camera, 6 November 2026.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Hera Didymos Approach.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Hera_Didymos_Approach.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hera_Didymos_Approach.jpg
+      credit: ESA Operations
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo"
+      width: 1020
+      height: 1020
+      caption: Hera's first close-up of the Didymos pair, November 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Hera spies a half-hidden asteroid moonlet.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Hera_spies_a_half-hidden_asteroid_moonlet.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hera_spies_a_half-hidden_asteroid_moonlet.jpg
+      credit: ESA Operations
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo"
+      width: 1020
+      height: 1020
+      caption: Dimorphos, the moonlet DART struck, peeks out from behind Didymos in an early preview from 56 km away, released 12 November 2026.
+      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:hera-crater
+      type: image
+      subject: space
+      wanted: Hera's pictures of the flattened face of Dimorphos and its stadium-sized crater, unveiled on 25 November 2026, and the team at ESOC with Patrick Michel and Ian Carnelli (ESA, mostly CC BY-SA 3.0 IGO)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Hera_(spacecraft)"
+      selected: false
 
 - id: 2026-11-25-shenzhou-24-pakistan
   date: 2026-11-25
@@ -1530,6 +3308,27 @@
     The Soviet guest-cosmonaut (Interkosmos) flights are in the 1970s-80s files. Ali returns on
     Shenzhou-23; Zhu Yangzhu stays for China's first year-long mission. Namira Salim flew
     suborbital on Virgin Galactic in 2023, so Ali is the first Pakistani in orbit (source needed).
+  media:
+    - ref: commons:东风4B与神舟二十四号任务.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4d/%E4%B8%9C%E9%A3%8E4B%E4%B8%8E%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E4%BB%BB%E5%8A%A1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E9%A3%8E4B%E4%B8%8E%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E4%BB%BB%E5%8A%A1.jpg
+      credit: 西伯利亚挖土豆
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 3000
+      height: 4060
+      caption: A DF4B diesel locomotive at dawn at the Jiuquan launch center, with the Long March 2F that would carry Shenzhou-24 behind it, November 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:zeeshan-ali
+      type: image
+      subject: people
+      wanted: Muhammad Zeeshan Ali in training and aboard Tiangong with Tang Hongbo and Wu Yi, and the launch from Jiuquan (CMSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou-24"
+      selected: false
 
 - id: 2026-12-05-tianwen-2-kamooalewa
   date: 2026-12-05
@@ -1559,3 +3358,38 @@
     Launched 29 May 2025; arrived July 2026 (CGTN says 1 July; other reports say 4 July). Leaves
     for Earth April 2027 (CGTN); capsule landing date not yet sourced. Afterward the spacecraft
     heads for comet 311P.
+  media:
+    - ref: commons:Tianwen-2 mockup 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/46/Tianwen-2_mockup_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tianwen-2_mockup_01.jpg
+      credit: 玉衡
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2400
+      height: 1800
+      caption: A full-size model of Tianwen-2 at Airshow China in Zhuhai, 2026.
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: commons:Tianwen-2 mockup 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Tianwen-2_mockup_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tianwen-2_mockup_02.jpg
+      credit: 玉衡
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1800
+      height: 2400
+      caption: The Tianwen-2 model from another side, Airshow China, 2026.
+      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      picked_by: claude
+      selected: false
+    - ref: wanted:kamooalewa
+      type: image
+      subject: space
+      wanted: Tianwen-2's pictures of Kamoʻoalewa and the Long March 3B launch (CNSA; check terms)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Tianwen-2"
+      selected: false
