@@ -296,3 +296,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > not sure if you already know to Rename the field to `teaser`
 > I'm not sure where the meaning to humanity statement should go. that's part of why I don't want you to lose anything in the pass. I'm hoping the meaning to humanity can be kind of baked into everything, particularly the what they wanted section, but I'm open to ideas.
 > do try the test batch of about 15 so I can see how it's going
+
+## 2026-12-17: Teaser and goal pass, the 1980s
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and continue the teaser and goal pass (PLAN, Phase 3) with the 1980s

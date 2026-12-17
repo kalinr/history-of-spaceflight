@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-351 events · generated 2026-12-16 from `data/events/` · this file is generated, so edit the data, not this file.
+351 events · generated 2026-12-17 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -1627,7 +1627,9 @@ Two hours before launch, a Vostok rocket blew up on the pad and burned the launc
 
 Owned by France's space agency together with European companies and banks, it sold rides on Ariane to customers around the world, and ended America's monopoly on commercial launches.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF)</sub>
+*What they wanted:* After Ariane's first launch in December 1979, someone had to build and sell it, and ESA's member governments couldn't agree how. France's Hubert Curien proposed a company under French law, owned by CNES and the firms that built the rocket, that would take no direct subsidies, live on its sales, and set its own prices for outside customers. Behind it lay the reason Europe had built Ariane at all: a way into space of its own, after terms for launching European satellites on American rockets that Belgian science minister Charles Hanin called "totally unacceptable." Richard Barnes, who negotiated those launches for NASA, later argued that the American conditions had been milder than Europe remembered.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v2web.pdf) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/11/nltr23-1.pdf)</sub>
 
 ### 18 July 1980 · India · ISRO
 **India puts a satellite in orbit on a rocket of its own**
@@ -1662,9 +1664,12 @@ Orphaned as a small child, he was shining shoes by 13 and grew up watching warpl
 ### 28 September 1980 · United States · PBS / KCET
 **Carl Sagan's Cosmos premieres on public television**
 
-Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+A porter at Washington's Union Station once refused a tip from Carl Sagan, telling him, "You gave me the universe."
 
-- A porter at Washington's Union Station once refused a tip from Sagan, telling him, "You gave me the universe."
+*What they wanted:* KCET, the public television station in Los Angeles, wanted a major series that would make science popular and easier to teach, and its programmers chose Carl Sagan after watching him explain the universe on The Tonight Show. Sagan, who wrote it with Ann Druyan and others, told a television critic he hoped to astonish his viewers. He also used it to warn: much of the last episode, "Who Speaks for Earth?", is about the danger of nuclear war.
+
+*Why it mattered:* Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+
 - "Billions and billions" became his catchphrase, though he never actually said it on the show.
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [pbssocal.org](https://www.pbssocal.org/kcet-50th-anniversary/september-1980-carl-sagans-cosmos-a-personal-journey-airs) · [paleycenter.org](https://www.paleycenter.org/collection/item?item=T%3A13722) · [smithsonianmag.com](https://www.smithsonianmag.com/science-nature/why-carl-sagan-truly-irreplaceable-180949818/) · [pbssocal.org](https://www.pbssocal.org/tv-talk/cosmos-a-look-at-the-old-on-the-eve-of-the-new)</sub>
@@ -1713,18 +1718,22 @@ Twenty years to the day after Gagarin, two men rode a winged spaceship on the fi
 
 In heat hot enough to melt lead and pressure like the deep sea, it drilled into the ground and photographed orange rocks under an orange sky. Built to last 32 minutes, it kept talking for 127.
 
+*What they wanted:* Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
+
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [archive.org](https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html) · [archive.org](https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/)</sub>
 
 ### 19 August 1982 · Soviet Union
 **Svetlana Savitskaya becomes the second woman in space**
 
-Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+The two men already aboard Salyut 7 welcomed her with an apron, and Valentin Lebedev told her to start on the housework. Svetlana Savitskaya, a record-setting test pilot, answered that housekeeping chores "are the responsibility of the host cosmonauts!"
 
 *What they wanted:* In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
 
-- The men already aboard the station welcomed her with a gift: an apron.
+*Why it mattered:* Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nytimes.com](https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html) · [space.com](https://www.space.com/svetlana-savitskaya-biography) · [americaspace.com](https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/)</sub>
+- Looking back, she said her first flight had a job to do: silence the people who said space was no work for a woman.
+
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nytimes.com](https://www.nytimes.com/1982/08/29/world/an-apron-for-soviet-woman-in-space.html) · [space.com](https://www.space.com/svetlana-savitskaya-biography) · [americaspace.com](https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/) · [gctc.ru](https://www.gctc.ru/main.php?id=2610)</sub>
 
 ### 9 September 1982 · United States · Space Services Inc. of America
 **Conestoga I becomes the first privately funded rocket to reach space**
@@ -1742,11 +1751,12 @@ Built from spare parts, paid for by 57 investors and launched from a Texas cattl
 ### 10 September 1982 · Canada + Soviet Union + United States + France
 **A Soviet satellite helps save three men from a plane crash in Canada, the first satellite-aided rescue**
 
-A Soviet satellite switched on only days earlier heard a crashed plane's distress beacon in the mountains of British Columbia, and a Canadian ground station pinned down the spot. The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+The three men went down in the mountains of British Columbia while searching on their own for a missing pilot, the son of one of them, after an official search had been called off. A Soviet satellite switched on only days earlier heard their crash beacon, and a Canadian ground station pinned down the spot.
 
 *What they wanted:* In 1972 a plane carrying two U.S. congressmen vanished in Alaska and was never found. Congress then required planes to carry crash beacons, but a beacon could only be heard by another aircraft flying close enough. NASA engineers saw that a satellite passing overhead could hear beacons anywhere, ships' too. The United States, Canada and France built one system, the Soviet Union a matching one, and in 1979 the four agreed to join them.
 
-- The three men had been flying their own search for a pilot lost weeks earlier, the son of one of them.
+*Why it mattered:* The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+
 - Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day.
 
 <sub>Tier 6 Book · Threads: Gifts to Earth, Rivals to partners · Sources: [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/Bul24_Eng_small.pdf) · [cospas-sarsat.int](http://www.cospas-sarsat.int/images/stories/SystemDocs/Current/bul25%20v%2021102013.pdf) · [cospas-sarsat.int](http://cospas-sarsat.int/images/stories/media/Documents/CospasSarsat_quietsuccessstory.pdf) · [nesdis.noaa.gov](https://www.nesdis.noaa.gov/news/global-search-and-rescue-day-will-recognize-international-effort-save-people-distress) · [sarsat.noaa.gov](https://www.sarsat.noaa.gov/history-of-the-sarsat-program/) · [cospas-sarsat.int](https://cospas-sarsat.int/en/about-us/about-the-programme)</sub>
@@ -1764,6 +1774,10 @@ Checking a bright star they were using only to calibrate the telescope, scientis
 **Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind**
 
 Built to last 21 months, it was eleven years out and still calling home on a transmitter about as strong as a Christmas-tree light. NASA expected it to outlast the Earth.
+
+*What they wanted:* Pioneer 10's main mission, the flyby of Jupiter, had ended in December 1973. NASA's Ames Research Center kept tracking it to answer new questions: where the Sun's influence finally ends, at a boundary called the heliopause; whether an unseen tenth planet or dark star, long suspected from wobbles in the orbits of Uranus and Neptune, was tugging on its path; and whether its radio signal could pick up gravitational waves from colliding galaxies or black holes. NASA hoped to keep listening for another ten years.
+
+> “Every time a Deep Space Network receiver locks onto Pioneer, it's like an athlete setting a record.” — Catherine McGhan, Pioneer mission operations manager, June 1983  
 
 - At Ames Research Center, people applauded as a model on the wall was moved past a red line marking Neptune's orbit, hours before the signal could confirm it.
 - A longtime team member compared it to driving across the state line into Oregon: nothing actually changes, but it still feels like something.
@@ -1787,6 +1801,8 @@ Reporters had asked whether she cried when things went wrong in training; she sp
 **Guion Bluford becomes the first African American in space**
 
 A high school counselor had told him to learn a trade instead of going to college. After 144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first night launch into a rainy Florida sky and released a weather satellite for India.
+
+*What they wanted:* STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, and the orbit it needed meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load, checked the new relay-satellite link that the Spacelab flight would rely on, and served as test subjects for physician William Thornton, who was studying the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
 
 - He'd hoped someone else would go first, figuring the number two spot would be more fun.
 - Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford.
@@ -1864,10 +1880,12 @@ With nothing connecting him to the spacecraft, he flew a jetpack he had helped d
 
 Designed for three years, it sent home millions of images of forests, farms, cities and disasters while the world's population grew from under 5 billion to more than 7 billion. Guinness lists it as the longest-operating Earth-observation satellite.
 
+*What they wanted:* Landsat 5 began as Landsat D-prime, an identical spare for Landsat 4, kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA launched the spare about a year early, with those faults fixed, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also carried extra fuel, so that a Space Shuttle crew could one day reach it for repairs.
+
 - When its solar panel drive jammed in 2005, engineers tilted the whole satellite toward the Sun on every orbit to keep its batteries charged.
 - In 2012, with its main camera dead, they switched on an instrument that had been off for 17 years. It worked.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Machines that outlived their missions, Looking back at Earth · Sources: [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-5) · [science.nasa.gov](https://science.nasa.gov/mission/landsat-5/) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/historic-landsat-5-mission-ends/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/longest-operating-earth-observation-satellite)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth, Machines that outlived their missions, Looking back at Earth · Sources: [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-5) · [science.nasa.gov](https://science.nasa.gov/mission/landsat-5/) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/historic-landsat-5-mission-ends/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/longest-operating-earth-observation-satellite) · [landsat.gsfc.nasa.gov](https://landsat.gsfc.nasa.gov/satellites/landsat-5/) · [nasa.gov](https://nasa.gov/wp-content/uploads/2024/01/presrep1984.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19900009927/downloads/19900009927.pdf)</sub>
 
 ### 3 April 1984 · India · Indian Air Force + Soviet Union · Interkosmos
 **Rakesh Sharma becomes the first Indian in space**
@@ -1896,10 +1914,13 @@ The first try to grab it failed and set it tumbling, so the crew backed off whil
 
 Outside Salyut 7 she spent three and a half hours cutting, welding and soldering metal with an experimental hand tool. On the same trip she became the first woman to fly to space twice.
 
+*What they wanted:* The spacewalk's main experiment was a new hand tool from the Paton Welding Institute in Kyiv for cutting, welding and soldering metal outside the station. Svetlana Savitskaya said the walk also had a political job. After her first flight she had suggested a Soviet woman's spacewalk to Valentin Glushko, the program's chief, who put the idea off; once the Americans planned one for a woman, she was told to join the crew, because "we must be first."
+
 - The Soviets assigned her to the spacewalk less than a month after NASA named Kathy Sullivan to one. Sullivan and Sally Ride had predicted exactly that.
 - Asked thirty years later how she felt that day, she said there were no special emotions: what mattered was doing the job without mistakes.
+- While she trained, colleagues asked why a woman needed to weld in orbit at all, and warned she might burn a suit or the station. "After my space flight," she said, "everyone had to shut up!"
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nasa.gov](https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space/) · [gctc.ru](https://www.gctc.ru/main.php?id=2610)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nmspacemuseum.dca.nm.gov](https://www.nmspacemuseum.dca.nm.gov/inductee/svetlana-y-savitskaya/) · [nasa.gov](https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space/) · [gctc.ru](https://www.gctc.ru/main.php?id=2610) · [americaspace.com](https://www.americaspace.com/2012/02/10/a-cog-in-a-political-machine-the-career-of-svetlana-savitskaya/)</sub>
 
 ### 30 August 1984 · United States · NASA / McDonnell Douglas
 **Discovery's first flight carries the first person to fly for a private company**
@@ -2036,7 +2057,7 @@ Eight years after launch it found ten new moons, a magnetic field knocked sidewa
 ### 28 January 1986 · United States · NASA
 **Challenger breaks apart 73 seconds after launch, killing all seven aboard**
 
-On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle carrying America's first teacher in space vanish in a cloud. Engineers had warned the night before that the cold could do exactly this, and were overruled.
+On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle vanish in a cloud with its crew: Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis and Christa McAuliffe, who was to be America's first teacher in space. Engineers had warned the night before that the cold could do exactly this, and were overruled.
 
 *What they wanted:* The crew was to launch a NASA communications satellite and release a small observatory to study Halley's Comet. Christa McAuliffe was aboard for Reagan's Teacher in Space project, with two live lessons planned from orbit, one of them on why we explore space. NASA also badly wanted to show that the shuttle was as routine and economical as promised, and was aiming for 24 flights a year by 1990.
 
@@ -2088,11 +2109,13 @@ When America pulled out, Europe went ahead anyway, and two Soviet probes flew in
 
 British scientists measuring from the ground in Antarctica found the ozone layer thinning each spring, and NASA's satellite maps then showed the hole was as big as the continent. The Montreal Protocol that followed, now ratified by every country, has been called the most successful international agreement ever.
 
+*What they wanted:* The treaty's signers set out to protect the ozone layer, and with it people's skin and eyes from the Sun's ultraviolet light, before the measurements that would pin the hole on CFCs were in. Its text called its measures precautionary: it froze the main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to eliminate them as the science developed, with a review of the evidence at least every four years so the limits could be tightened. Later meetings tightened them into a ban.
+
 - A popular story says NASA's computers threw the low readings out as errors. The satellite team says the values were flagged, not discarded, and that they were already checking them when the British paper came out.
 - Before publishing, Jonathan Shanklin wrote to the satellite data center asking whether it saw the same low values. He never got an answer.
 - On the day the treaty was signed, NASA's Susan Strahan and colleagues in Chile were looking at the airborne measurements that would tie the hole to chlorine from CFCs.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [ozonewatch.gsfc.nasa.gov](https://ozonewatch.gsfc.nasa.gov/facts/history_SH.html) · [science.nasa.gov](https://science.nasa.gov/earth/earth-observatory/watching-the-ozone-hole-before-and-after-the-montreal-protocol-79198/) · [nasa.gov](https://www.nasa.gov/earth-and-climate/nasa-data-aids-ozone-holes-journey-to-recovery/) · [archive.org](https://web.archive.org/web/20090306131834/http:/www.nas.nasa.gov/About/Education/Ozone/history.html) · [acd-ext.gsfc.nasa.gov](https://acd-ext.gsfc.nasa.gov/People/Stolarski/history_files/465034a.pdf)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [ozonewatch.gsfc.nasa.gov](https://ozonewatch.gsfc.nasa.gov/facts/history_SH.html) · [science.nasa.gov](https://science.nasa.gov/earth/earth-observatory/watching-the-ozone-hole-before-and-after-the-montreal-protocol-79198/) · [nasa.gov](https://www.nasa.gov/earth-and-climate/nasa-data-aids-ozone-holes-journey-to-recovery/) · [archive.org](https://web.archive.org/web/20090306131834/http:/www.nas.nasa.gov/About/Education/Ozone/history.html) · [acd-ext.gsfc.nasa.gov](https://acd-ext.gsfc.nasa.gov/People/Stolarski/history_files/465034a.pdf) · [ozone.unep.org](https://ozone.unep.org/system/files/documents/1987_Montreal-Protocol_Final-Act.E.pdf) · [ozone.unep.org](https://ozone.unep.org/sites/default/files/Success_in_the_making_2012.pdf)</sub>
 
 ### 2 September 1988 · Soviet Union · Space Research Institute (IKI) / Lavochkin
 **Phobos 1 is lost on the way to Mars because one letter was missing from a command**
@@ -2119,9 +2142,16 @@ Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir
 ### 19 September 1988 · Israel · Israel Space Agency / Israel Aircraft Industries
 **Israel launches its first satellite, Ofeq 1**
 
-It made Israel the eighth nation to reach orbit on its own rocket. Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 343 pounds.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm)</sub>
+*What they wanted:* Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links in space. Officials denied it was a spy satellite, but the program was headed there: an article in the CIA's journal traces Israel's wish for its own eyes in orbit to the 1973 war, when the United States didn't provide the satellite intelligence Israel asked for, and the Israeli Air Force says the 1979 peace with Egypt added a need to watch the Sinai without flying over it. Ofeq 3, launched in 1995, was the first to carry a camera. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
+
+*Why it mattered:* It made Israel the eighth nation to reach orbit on its own rocket.
+
+- Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+- Its builders first called it Oz, Hebrew for courage, because sending a satellite into space at all felt so bold.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm) · [iaf.org.il](https://www.iaf.org.il/9613-56241-he/IAF.aspx) · [cia.gov](https://www.cia.gov/resources/csi/static/israel-quest-satellite-intelligence.pdf) · [timesofisrael.com](https://www.timesofisrael.com/30-years-later-israel-declassifies-footage-of-its-first-satellite-launch/)</sub>
 
 ### 29 September 1988 · United States · NASA
 **Discovery returns Americans to space, 32 months after Challenger**
@@ -2154,16 +2184,20 @@ After two orbits, its computer flew it home through gusty winds and set it down 
 
 They lived aboard Mir for a whole year, a stay Soviet officials saw as a step toward flying to Mars. Back on the ground, Titov said, the hardest part was trying to "convince the doctors that we are still healthy."
 
+*What they wanted:* Vladimir Titov and Musa Manarov were sent up to stay a full year, longer than anyone had before; a doctor, Valery Polyakov, joined them for the final months to monitor their health. Meanwhile they were to keep the station running, adding new solar panels on a spacewalk, photographing galaxies in ultraviolet light with Kvant's Glazar telescope, and hosting visiting crews from Bulgaria, Afghanistan and France.
+
 - Five years earlier, Titov had been pulled off an exploding rocket by its escape tower.
 - Soviet tradition kept the families away from the landing site; their wives waited at Star City.
 - Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the US and USSR. He called it the best month of his life.
 
-<sub>Tier 4 PDF · Sources: [upi.com](https://www.upi.com/Archives/1988/12/21/Two-Soviet-cosmonauts-who-spent-a-record-366-days/6625598683600/) · [upi.com](https://www.upi.com/Archives/1988/12/23/Cosmonauts-take-long-walks-after-year-in-space/2163598856400/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/07/mirfinal.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/mir_1988.html) · [thespacereview.com](https://www.thespacereview.com/article/4692/1)</sub>
+<sub>Tier 4 PDF · Sources: [upi.com](https://www.upi.com/Archives/1988/12/21/Two-Soviet-cosmonauts-who-spent-a-record-366-days/6625598683600/) · [upi.com](https://www.upi.com/Archives/1988/12/23/Cosmonauts-take-long-walks-after-year-in-space/2163598856400/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/07/mirfinal.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/mir_1988.html) · [thespacereview.com](https://www.thespacereview.com/article/4692/1) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirheritage.pdf)</sub>
 
 ### 25 August 1989 · United States · NASA / Jet Propulsion Laboratory
 **Voyager 2 reaches Neptune, completing the first tour of all four giant planets**
 
 Twelve years after launch, with its pictures taking four hours to reach home, it showed a deep-blue world with a great dark storm and a frozen moon, Triton, shooting geysers into its thin sky. No spacecraft has been back since.
+
+*What they wanted:* At the last planet of its tour, the team wanted the closest look they could get at Neptune and its largest moon, Triton, and adjusted Voyager 2's course and speed during the encounter to fly near both. Neptune gets about a thousandth of the sunlight Earth does, so engineers programmed the thrusters to turn the spacecraft as it sped past, holding the camera on its target for long exposures, and the Deep Space Network enlarged its biggest dishes and enlisted radio telescopes in Australia and New Mexico to catch the faint signal. The team also wanted the public along, with daily press conferences and an all-night broadcast at closest approach.
 
 - That night Chuck Berry played at JPL's celebration. His "Johnny B. Goode" is the only rock song on the Golden Record.
 - A radio scientist said he felt as if he were standing in the bow of one of Captain Cook's ships, sailing where no one had been.

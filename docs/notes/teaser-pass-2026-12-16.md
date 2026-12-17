@@ -209,3 +209,74 @@ Also added:
 **Voyager 1 reveals erupting volcanoes on Jupiter's moon Io** (`1979-03-09-io-volcanoes`): Voyager 1 had come to Jupiter for science, but this find came out of navigation. Linda Morabito's job was to pin down where the spacecraft and Jupiter's moons really were, by measuring the moons against background stars in pictures taken for the purpose. The frame of Io was one of four shot looking back after the flyby, low-priority work to refine the moons' orbits, and she was stretching its contrast to bring out a faint star. A week earlier, Stanton Peale, Patrick Cassen and Ray Reynolds had predicted in Science that tidal heating had probably melted much of Io, and that the signs might show in Voyager's pictures.
 
 **Skylab falls back to Earth over Western Australia** (`1979-07-11-skylab-falls`): In 1978 a small team of flight controllers woke Skylab after four years asleep, to hold it in the attitude with the least drag and keep it up until a Shuttle could come. When that hope ended, their aim became keeping its fall away from people. With no engine to steer by, they could only change how much drag slowed it, so they picked a final orbit that crossed mostly ocean, and on the last day set the station into a slow tumble to aim its breakup at the Indian Ocean southeast of Africa.
+
+## The 1980s
+
+39 web events (Sally Ride and the 1984 launch law, from the test batch, are counted but not repeated): 4 new teasers, 1 corrected teaser, 11 new goals. Every web event in the decade now has a goal except the two accidents, the Plesetsk explosion and the Columbia technicians, whose only "goal" would be a routine launch or a countdown rehearsal (VISION: accidents may go without). Arianespace, Venera 13 and Ofeq 1, on the "still to fill" list from the goal pass, are filled.
+
+Corrected rather than replaced:
+- **Challenger** didn't name the seven in its teaser, and its title doesn't either, so the teaser now names Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis and Christa McAuliffe. Every word of the old teaser is still there; "the shuttle carrying America's first teacher in space" became "Christa McAuliffe, who was to be America's first teacher in space."
+
+Three moments moved into teasers (Cosmos's porter, Savitskaya's apron, the COSPAS-SARSAT crash victims' search for a son), and one old teaser sentence moved to `moments` (Ofeq 1's westward launches, which also explain why Israel built light satellites).
+
+Also added:
+- **Moments:** Savitskaya in 1982 (looking back, her first flight's job was to silence those who said space was no work for a woman; Gagarin Center, 2014) and in 1984 (colleagues questioning why a woman needed to weld in orbit; "After my space flight, everyone had to shut up!", Ben Evans); Ofeq 1 (first called Oz, "courage," because the venture felt so bold).
+- **Quote:** Catherine McGhan, Pioneer 10's mission operations manager, comparing each contact to an athlete setting a record (NASA release 83-91, public domain).
+- **New sources:** ESA's *A History of the European Space Agency*, vol. II, ESA's "The origins of Ariane" and Richard Barnes's NASA History paper on the Symphonie negotiations (Arianespace); NASA Landsat Science, the 1984 *Aeronautics and Space Report of the President* and NASA TM-102924 (Landsat 5's early launch); the 1987 Montreal Protocol's Final Act and UNEP's *Success in the making* (ozone); the Israeli Air Force's history of the satellite program, the CIA's *Studies in Intelligence* article and the Times of Israel (Ofeq 1); NASA's *Mir Hardware Heritage* (Titov and Manarov); Ben Evans's AmericaSpace history and the Gagarin Center interview, now on both Savitskaya events.
+- **Translated quotes:** Haim Eshed's line in Ofeq 1's teaser comes from a Hebrew interview on the Israeli Air Force's site, and Savitskaya's "we must be first" from a Russian one on the Gagarin Center's; both are our translations.
+
+### New teasers
+
+**Carl Sagan's Cosmos premieres on public television** (`1980-09-28-cosmos-premieres`)
+
+- Old: Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+- New: A porter at Washington's Union Station once refused a tip from Carl Sagan, telling him, "You gave me the universe."
+- Why it mattered: Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+
+**Svetlana Savitskaya becomes the second woman in space** (`1982-08-19-savitskaya-second-woman`)
+
+- Old: Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+- New: The two men already aboard Salyut 7 welcomed her with an apron, and Valentin Lebedev told her to start on the housework. Svetlana Savitskaya, a record-setting test pilot, answered that housekeeping chores "are the responsibility of the host cosmonauts!"
+- Why it mattered: Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+
+**A Soviet satellite helps save three men from a plane crash in Canada, the first satellite-aided rescue** (`1982-09-10-cospas-sarsat-first-rescue`)
+
+- Old: A Soviet satellite switched on only days earlier heard a crashed plane's distress beacon in the mountains of British Columbia, and a Canadian ground station pinned down the spot. The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+- New: The three men went down in the mountains of British Columbia while searching on their own for a missing pilot, the son of one of them, after an official search had been called off. A Soviet satellite switched on only days earlier heard their crash beacon, and a Canadian ground station pinned down the spot.
+- Why it mattered: The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+
+**Challenger breaks apart 73 seconds after launch, killing all seven aboard** (`1986-01-28-challenger`)
+
+- Old: On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle carrying America's first teacher in space vanish in a cloud. Engineers had warned the night before that the cold could do exactly this, and were overruled.
+- New: On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle vanish in a cloud with its crew: Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis and Christa McAuliffe, who was to be America's first teacher in space. Engineers had warned the night before that the cold could do exactly this, and were overruled.
+
+**Israel launches its first satellite, Ofeq 1** (`1988-09-19-ofeq-1`)
+
+- Old: It made Israel the eighth nation to reach orbit on its own rocket. Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+- New: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 343 pounds.
+- Why it mattered: It made Israel the eighth nation to reach orbit on its own rocket.
+- Moved to moments: Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+
+### New goals
+
+**Arianespace, the world's first commercial launch company, is founded** (`1980-03-26-arianespace`): After Ariane's first launch in December 1979, someone had to build and sell it, and ESA's member governments couldn't agree how. France's Hubert Curien proposed a company under French law, owned by CNES and the firms that built the rocket, that would take no direct subsidies, live on its sales, and set its own prices for outside customers. Behind it lay the reason Europe had built Ariane at all: a way into space of its own, after terms for launching European satellites on American rockets that Belgian science minister Charles Hanin called "totally unacceptable." Richard Barnes, who negotiated those launches for NASA, later argued that the American conditions had been milder than Europe remembered.
+
+**Carl Sagan's Cosmos premieres on public television** (`1980-09-28-cosmos-premieres`): KCET, the public television station in Los Angeles, wanted a major series that would make science popular and easier to teach, and its programmers chose Carl Sagan after watching him explain the universe on The Tonight Show. Sagan, who wrote it with Ann Druyan and others, told a television critic he hoped to astonish his viewers. He also used it to warn: much of the last episode, "Who Speaks for Earth?", is about the danger of nuclear war.
+
+**Venera 13 sends the first color pictures from the surface of Venus** (`1982-03-01-venera-13`): Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
+
+**Pioneer 10 passes Neptune's orbit** (`1983-06-13-pioneer-10-beyond-neptune`): Pioneer 10's main mission, the flyby of Jupiter, had ended in December 1973. NASA's Ames Research Center kept tracking it to answer new questions: where the Sun's influence finally ends, at a boundary called the heliopause; whether an unseen tenth planet or dark star, long suspected from wobbles in the orbits of Uranus and Neptune, was tugging on its path; and whether its radio signal could pick up gravitational waves from colliding galaxies or black holes. NASA hoped to keep listening for another ten years.
+
+**Guion Bluford becomes the first African American in space** (`1983-08-30-guion-bluford`): STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, and the orbit it needed meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load, checked the new relay-satellite link that the Spacelab flight would rely on, and served as test subjects for physician William Thornton, who was studying the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
+
+**Landsat 5 launches** (`1984-03-01-landsat-5`): Landsat 5 began as Landsat D-prime, an identical spare for Landsat 4, kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA launched the spare about a year early, with those faults fixed, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also carried extra fuel, so that a Space Shuttle crew could one day reach it for repairs.
+
+**Svetlana Savitskaya becomes the first woman to walk in space** (`1984-07-25-savitskaya-spacewalk`): The spacewalk's main experiment was a new hand tool from the Paton Welding Institute in Kyiv for cutting, welding and soldering metal outside the station. Svetlana Savitskaya said the walk also had a political job. After her first flight she had suggested a Soviet woman's spacewalk to Valentin Glushko, the program's chief, who put the idea off; once the Americans planned one for a woman, she was told to join the crew, because "we must be first."
+
+**With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it** (`1987-09-16-ozone-montreal-protocol`): The treaty's signers set out to protect the ozone layer, and with it people's skin and eyes from the Sun's ultraviolet light, before the measurements that would pin the hole on CFCs were in. Its text called its measures precautionary: it froze the main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to eliminate them as the science developed, with a review of the evidence at least every four years so the limits could be tightened. Later meetings tightened them into a ban.
+
+**Israel launches its first satellite, Ofeq 1** (`1988-09-19-ofeq-1`): Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links in space. Officials denied it was a spy satellite, but the program was headed there: an article in the CIA's journal traces Israel's wish for its own eyes in orbit to the 1973 war, when the United States didn't provide the satellite intelligence Israel asked for, and the Israeli Air Force says the 1979 peace with Egypt added a need to watch the Sinai without flying over it. Ofeq 3, launched in 1995, was the first to carry a camera. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
+
+**Vladimir Titov and Musa Manarov come home after the first full year in space** (`1988-12-21-titov-manarov-year`): Vladimir Titov and Musa Manarov were sent up to stay a full year, longer than anyone had before; a doctor, Valery Polyakov, joined them for the final months to monitor their health. Meanwhile they were to keep the station running, adding new solar panels on a spacewalk, photographing galaxies in ultraviolet light with Kvant's Glazar telescope, and hosting visiting crews from Bulgaria, Afghanistan and France.
+
+**Voyager 2 reaches Neptune** (`1989-08-25-voyager-2-neptune`): At the last planet of its tour, the team wanted the closest look they could get at Neptune and its largest moon, Triton, and adjusted Voyager 2's course and speed during the encounter to fly near both. Neptune gets about a thousandth of the sunlight Earth does, so engineers programmed the thrusters to turn the spacecraft as it sped past, holding the camera on its target for long exposures, and the Deep Space Network enlarged its biggest dishes and enlisted radio telescopes in Australia and New Mexico to catch the faint signal. The team also wanted the public along, with daily press conferences and an all-night broadcast at closest approach.
