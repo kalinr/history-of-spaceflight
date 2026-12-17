@@ -125,6 +125,19 @@ Each needs a source before it's used, or comes out.
 - [ ] `2026-11-25-shenzhou-24-pakistan`: Namira Salim's 2023 suborbital flight, which makes Ali the first Pakistani in orbit.
 - [ ] `2026-12-05-tianwen-2-kamooalewa`: the capsule's landing date.
 
+### Image checks from the starter picks *(2026-12-17)*
+
+Each is also in the item's `note`. None blocks the web pages; settle them before the book.
+
+- [ ] `1984-07-25-savitskaya-spacewalk`: the lead picture ("Savitskaya welding") is public domain on Commons only through its Flickr uploader, "Espace Lollini", with no original source, and may be a painting rather than a photo.
+- [ ] `1969-07-03-n1-explodes-on-pad`: Commons credits the 1967 photo of the N1 test model on its pad to the National Reconnaissance Office, but it looks like a Soviet ground photo.
+- [ ] `1944-06-20-mw-18014-first-object-in-space`: the Mittelwerk engine-hall photo (1944) is tagged public domain on Commons with no named source.
+- [ ] `1947-02-20-fruit-flies`: "V2 in White Sands" has no source or date on Commons.
+- [ ] `1929-10-15-frau-im-mond-countdown`: the film still is credited to Horst von Harbou (died 1953), so it should be public domain in Germany too; confirm.
+- [ ] `1982-03-01-venera-13`: the small color strip is "recolorized"; find out how, or replace it with a full-color panorama whose terms allow use (Don P. Mitchell's reprocessing is the best known).
+- [ ] `1983-09-26-soyuz-t-10-1-pad-abort`: the 1974 Baikonur pad photo on NASA's site is credited to the USSR Academy of Sciences, so it's `unknown`.
+- [ ] Picks chosen from their descriptions because Commons wouldn't send thumbnails (each `note` says "Chosen unseen"): Voskhod 1's capsule, the Salyut 7 model, Mir from STS-76, the KH-8 photo of the N1, the second Soyuz 37 view, the 1866 Columbiad plate. Look at them once they're fetched.
+
 ## Gaps
 
 - [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.
