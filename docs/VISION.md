@@ -16,7 +16,9 @@ Everything in this project (the text timeline, the web pages, the PDF, the music
 
 **Honor the cost.** Name every person who died. Acknowledge the animals who went first, plainly, without glossing over it and without milking it. The space age grew out of weapons and rivalry, and the V-2 was built with forced labor. Say so briefly and honestly. Part of the story is how people turned those beginnings into a way of seeing our whole planet.
 
-**The whole world, not just two superpowers.** Every nation's first, international partnerships, private and nonprofit efforts. The ISS was built by former rivals.
+**The whole world, not just two superpowers.** Every nation's first belongs in the data, along with international partnerships and private and nonprofit efforts. The ISS was built by former rivals.
+
+**Not every first makes the web.** A first for every country, group and kind of task would swamp the timeline, so a first earns a web page (tier 4) when it opens space to a very large part of humanity (the first woman, the first person from a continent, the first of African descent) or when its story would catch a reader's attention. A first that only adds one more country or group goes to tier 1, the tweets, where an "on this day" post suits it. Use tier 1 rather than 0 for these, since tier 0 drops the tweet too (*Kalin, 2026-12-17*).
 
 **Wonder.** The images that changed how we see ourselves get prominence: Earthrise, Blue Marble, the Pale Blue Dot, the Deep Field, "The Day the Earth Smiled," JWST's first light.
 

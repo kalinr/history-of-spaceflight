@@ -330,3 +330,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > moments pass: yeah, I was thinking Id do that soon in another chat?
 > goals for 31 events: not sure what you mean. Do we have events that show in text but not in web? I thought I didn't actually mark anything as a 1
 > the last couple items I think we'll have to settle later
+
+## 2026-12-17: Which firsts make the web
+
+> oh yeah, that's right, I forgot web is the third category. My reasoning in not including those were that they just weren't significant enough, though we could re-examine that. I felt like when we start making an event for every time someone of a particular race, gender or nationality gets to do something new, we're just going to have an unmanageable number of events because there's a lot of different things to do in space and an even larger number of races, genders and nationalities. so we have to cut it off somewhere. But the firsts are still important. We can't cut first woman in space obviously, so the question is where do we stop. I think that should be partly determined by how interesting the event is and how likely it is to catch reader's attention. But maybe we should audit those items at tier 2. Maybe some of them are interesting enough to bring into the web. And maybe the ones that are left we should just cut down to 0. Maybe a few web items should be cut as well. what do you think?
+
+> okay sure, that all sounds like good calls. go ahead and do it if this chat isn't too long already (to the audit of the tier 2 and tier 4 events, with suggestions in the review sheet, and cuts going to tier 1 rather than 0)
