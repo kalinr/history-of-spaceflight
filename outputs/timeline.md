@@ -11,10 +11,12 @@
 
 Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really be done, all drew inspiration from Verne. His giant cannon would have crushed its passengers, but the dream outlived the physics.
 
+*What they wanted:* Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers while teaching them science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher, and the book gives the speed needed to escape Earth's gravity.
+
 - Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad.
 - He correctly guessed that his travelers would float weightless on the way.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [loc.gov](https://www.loc.gov/item/2021666982/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/) · [library.si.edu](https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf)</sub>
 
 ### 1903 · Russian Empire
 **Konstantin Tsiolkovsky works out the mathematics of reaching space**
@@ -346,9 +348,11 @@ Aimed at the Moon, it missed by a few thousand kilometers and kept going. It bec
 ### 9 April 1959 · United States · NASA
 **NASA introduces the Mercury Seven, America's first astronauts**
 
-Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for. Asked whether they expected to come back, every one raised a hand; John Glenn raised both.
+Asked whether they expected to come back, every one of the seven raised a hand. John Glenn raised both.
 
 *What they wanted:* Project Mercury's aims were simple to state: put a man in orbit, find out whether he could work there, and bring him and his capsule home safely. No one knew what kind of person was right for the job. With President Eisenhower's agreement, NASA chose from military test pilots, people used to the newest and most dangerous aircraft, which also made the search far simpler.
+
+*Why it mattered:* Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for.
 
 > “We have gone about as far as we can on this globe.” — Deke Slayton, answering a reporter's question about why they volunteered, at the press conference  
 > “…it probably would be the nearest to Heaven I will ever get and I wanted to make the most of it.” — John Glenn, repeating, as a joke, what he'd told someone else about why he signed up  
@@ -462,9 +466,11 @@ A silvery Mylar balloon as wide as a ten-story building is tall reflected phone 
 ### 19 August 1960 · Soviet Union · OKB-1 (Sergei Korolev)
 **Belka and Strelka spend a day in orbit and come home alive**
 
-Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive. A puppy from Strelka's later litter was given to President Kennedy's family.
+One of Strelka's puppies later became a Cold War gift to President Kennedy's children.
 
 *What they wanted:* This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
+
+*Why it mattered:* Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive.
 
 <sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html)</sub>
 
@@ -505,6 +511,8 @@ A white rat named Hector rode a French rocket about 150 km up from the Algerian 
 **Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight**
 
 The youngest of the first cosmonauts, 24 years old, died after a fire swept through the oxygen-rich test chamber where he was training. His name was kept secret for 25 years.
+
+*What went wrong:* At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich air, Valentin Bondarenko cleaned the spots where medical sensors had been attached with alcohol-soaked cotton and tossed it aside without looking. It landed on an electric hot plate, and in that much oxygen the fire filled the small chamber at once and caught his training suit. The doctor on duty saw it through a porthole but couldn't open the hatch until the pressure was bled off, which took several minutes. James Oberg, who spent years uncovering hidden Soviet accidents, argues that the secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1 crew in 1967.
 
 - Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame.
 
@@ -950,9 +958,13 @@ From 380,000 km away, a robot camera caught a thin crescent Earth hanging over t
 ### 8 September 1966 · United States · NBC / Desilu
 **Star Trek premieres**
 
-At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+Nichelle Nichols meant to quit after the first season, until Martin Luther King Jr. introduced himself as her biggest fan and told her she couldn't. Seeing her on the bridge, he said, showed people what they were fighting for.
 
-<sub>Tier 6 Book · Threads: The dreamers, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/)</sub>
+*What they wanted:* Gene Roddenberry pitched the show to NBC as a "Wagon Train to the stars," a western set in space. Underneath, he wanted a way past TV's censors: a story about religion, politics or Vietnam might get on the air, he said, if it happened on another planet. He also wanted what Nichelle Nichols called a crew of equals, men and women of every race, though NBC made him drop the woman who was second-in-command in the first pilot.
+
+*Why it mattered:* At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+
+<sub>Tier 6 Book · Threads: The dreamers, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/) · [nasa.gov](https://www.nasa.gov/news-release/science-fictions-most-famous-comm-officer-visits-goddard/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/oral-history-star-trek-180958779/) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/q-a-nichelle-nichols-aka-lt-uhura-and-nasa-180943982/)</sub>
 
 ### 27 January 1967 · United States + Soviet Union + United Kingdom
 **The Outer Space Treaty declares space the province of all humankind**
@@ -1105,9 +1117,11 @@ Twenty-one months after the fire, Apollo flew with people aboard, and from orbit
 ### 24 December 1968 · United States · NASA
 **Apollo 8: the first humans to orbit the Moon see the Earth rise**
 
-Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
+The famous picture wasn't in the flight plan. "Hey, don't take that, it's not scheduled," one of the crew joked, as Bill Anders called for a roll of color film and Jim Lovell scrambled to find one.
 
 *What they wanted:* Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft, proposed sending the command module alone to orbit the Moon instead, to keep the program on schedule and to practice navigating and communicating at lunar distance. Intelligence that the Soviets might fly cosmonauts around the Moon before the year was out added urgency.
+
+*Why it mattered:* Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
 
 > “Oh, my god, look at that picture over there. Here's the Earth coming up.” — Bill Anders, spotting the Earthrise on the fourth orbit  
 > “The Earth from here is a grand oasis in the big vastness of space.” — Jim Lovell, in a television broadcast from lunar orbit  
@@ -1115,7 +1129,7 @@ Three men went to study the Moon and found themselves photographing home: a smal
 
 - On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit.
 
-<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/) · [artsandculture.google.com](https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en)</sub>
+<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/apollo-8/) · [nasa.gov](https://www.nasa.gov/image-article/this-week-nasa-history-apollo-8-captures-earthrise-dec-24-1968/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-considered-changes-to-apollo-8/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/) · [artsandculture.google.com](https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en) · [science.nasa.gov](https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/)</sub>
 
 ### 16 January 1969 · Soviet Union
 **Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other**
@@ -1398,9 +1412,15 @@ Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was 
 ### 7 December 1972 · United States · NASA
 **The Blue Marble, the whole Earth in one photograph**
 
-On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
+As the crew saw it, Antarctica was at the top. NASA turned the picture north-up before releasing it, and that's the version the world knows.
 
-<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/blue-marble-view-from-apollo-17/) · [nasa.gov](https://www.nasa.gov/image-article/apollo-17-blue-marble/)</sub>
+*What they wanted:* The crew's job was the Moon. Apollo 17, the last landing of the program and the first with a scientist aboard, the geologist Harrison Schmitt, was bound for the Taurus-Littrow valley, chosen because it might hold rocks both older and younger than any brought home before. The picture came on the way out: with the Sun behind them, Eugene Cernan, Ronald Evans and Schmitt could see the whole planet lit, and for the first time an Apollo path let a crew photograph the south polar ice cap.
+
+*Why it mattered:* On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
+
+- No one can say for sure which of the three took it. Later analysis points to Harrison Schmitt.
+
+<sub>Tier 6 Book · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/blue-marble-view-from-apollo-17/) · [nasa.gov](https://www.nasa.gov/image-article/apollo-17-blue-marble/) · [nasa.gov](https://www.nasa.gov/mission/apollo-17/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/whole-earth-disk-iconic-image-space-age) · [doi.org](https://doi.org/10.5194/gh-70-27-2015)</sub>
 
 ### 14 December 1972 · United States · NASA
 **Apollo 17: the last people to walk on the Moon**
@@ -1784,11 +1804,13 @@ Built to last 21 months, it was eleven years out and still calling home on a tra
 
 Reporters had asked whether she cried when things went wrong in training; she spent the mission running the robot arm and launching satellites. Hundreds of thousands of people gathered at the Cape, under signs reading "Ride, Sally Ride."
 
+*What they wanted:* STS-7 was to launch two communications satellites, for Canada and Indonesia, and to test the shuttle's Canadian-built robot arm by letting a German-built satellite go and catching it again, which no one had done before. Sally Ride, John Fabian and Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to include women and people of color. Physician Norman Thagard was added to study space sickness, under commander Robert Crippen.
+
 - Reaching orbit, she radioed: "Ever been to Disneyland? That was definitely an E ticket."
 - NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half.
 - She looked forward to a time when a woman going to space wasn't news: "It'll be a wonderful day when this isn't news."
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-7-and-the-flight-of-sally-ride/) · [upi.com](https://www.upi.com/Archives/1983/06/18/The-shuttle-Challenger-flawlessly-rocketed-Sally-Ride-into-history/5066424756800/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/11/ridesk-10-22-02.pdf) · [pbs.org](https://www.pbs.org/video/blank-blank-ride/) · [newsweek.com](https://www.newsweek.com/sally-ride-dies-1983-newsweek-profile-space-pioneer-207036)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-7-and-the-flight-of-sally-ride/) · [upi.com](https://www.upi.com/Archives/1983/06/18/The-shuttle-Challenger-flawlessly-rocketed-Sally-Ride-into-history/5066424756800/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/11/ridesk-10-22-02.pdf) · [pbs.org](https://www.pbs.org/video/blank-blank-ride/) · [newsweek.com](https://www.newsweek.com/sally-ride-dies-1983-newsweek-profile-space-pioneer-207036) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/)</sub>
 
 ### 30 August 1983 · United States · NASA
 **Guion Bluford becomes the first African American in space**
@@ -1941,6 +1963,8 @@ Her spacesuit never fit her properly, but she decided the first American woman's
 **The Commercial Space Launch Act lets private companies launch rockets under one license**
 
 Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
+
+*What they wanted:* President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast)</sub>
 
@@ -2195,6 +2219,8 @@ The first lunar probe from any country since 1976, Hiten swung past the Moon aga
 
 Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl Sagan, who had pushed for the picture for years, turned it into one of the most quoted reflections on what our planet is.
 
+*What they wanted:* Carl Sagan, a member of the Voyager imaging team, first proposed in 1981 turning a camera back toward Earth. He knew it would show almost nothing, and that was the point: he and others on the team wanted people to see how tiny and fragile their world is. The team turned the idea down several times, because engineering resources were stretched and pointing so near the Sun could damage the camera. It took eight years and six requests before NASA's administrator, Richard Truly, agreed, once Voyager 2 had flown past its last planet.
+
 > “That's here. That's home. That's us.” — Carl Sagan  
 
 - Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.
@@ -2202,7 +2228,7 @@ Earth fills less than a single pixel, a speck caught in a band of scattered sunl
 - Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good.
 - Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable.
 
-<sub>Tier 6 Book · Threads: Looking back at Earth, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/earth/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-celebrates-20-year-old-valentine-to-solar-system/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia23645-pale-blue-dot-revisited/)</sub>
+<sub>Tier 6 Book · Threads: Looking back at Earth, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/earth/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-celebrates-20-year-old-valentine-to-solar-system/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia23645-pale-blue-dot-revisited/) · [loc.gov](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/pale-blue-dot.pdf)</sub>
 
 ### 24 April 1990 · United States · NASA + European Space Agency
 **The Hubble Space Telescope reaches orbit, and two months later NASA admits its mirror is flawed**
@@ -2409,6 +2435,8 @@ The first spacecraft to orbit a giant planet did its work through a small backup
 **Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies**
 
 Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length, Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions of years ago. There is no empty sky.
+
+*What they wanted:* Robert Williams, director of the Space Telescope Science Institute, wanted to look as far out, and so as far back in time, as Hubble could, at galaxies too faint for any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that Hubble would find no galaxies the ground couldn't. Williams used the share of telescope time he controlled as director and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and clear of bright stars, where Hubble could stare without interruption.
 
 - Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.
 - Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
@@ -2716,12 +2744,16 @@ A 60-year-old financier who had once been a JPL engineer paid Russia a reported 
 ### 14 March 2002 · United States · SpaceX
 **Elon Musk founds SpaceX to make rockets cheaper**
 
-After Russian rocket makers raised their price on him, an internet millionaire decided he could build launchers for a fraction of the going rate. SpaceX went on to make reusable rockets routine.
+SpaceX began as a plan to grow plants on Mars. When the Russians raised the price of a rocket to carry his greenhouse there, Elon Musk decided he could build launchers himself, for a fraction of the going rate.
+
+*What they wanted:* Elon Musk, who had made his money with Zip2 and PayPal, first wanted to land a small greenhouse on Mars: a picture of green plants on red ground, he hoped, would get the public excited about going there. Launch cost was the obstacle, so he changed the goal to making it "technically and financially possible" to extend life to Mars, starting with rockets designed for low cost and, in time, reuse. SpaceX still gives its mission as making humanity multiplanetary.
+
+*Why it mattered:* SpaceX went on to make reusable rockets routine.
 
 - On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, 'I think we can build a rocket ourselves.'
 - He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [sec.gov](https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm) · [esquire.com](https://www.esquire.com/news-politics/a16681/elon-musk-interview-1212/) · [bloomberg.com](https://www.bloomberg.com/graphics/2015-elon-musk-spacex/)</sub>
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [sec.gov](https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm) · [esquire.com](https://www.esquire.com/news-politics/a16681/elon-musk-interview-1212/) · [bloomberg.com](https://www.bloomberg.com/graphics/2015-elon-musk-spacex/) · [archive.org](https://web.archive.org/web/20170223012225/http:/spectrum.ieee.org/aerospace/space-flight/risky-business) · [spacex.com](https://www.spacex.com/mission/)</sub>
 
 ### 25 April 2002 · South Africa + Russia
 **Mark Shuttleworth becomes the first African in space**
@@ -2775,7 +2807,11 @@ During launch preparations, one of the rocket's first-stage motors fired without
 ### 15 October 2003 · China · China Manned Space Engineering
 **Yang Liwei becomes China's first astronaut, making China the third country to send a person into space**
 
-A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
+Before launch, Yang Liwei offered to teach his wife, Zhang Yumei, how to set the alarm clock, a job that was always his. She refused: he could do it himself when he got back.
+
+*What they wanted:* Shenzhou 5 was the first step of a three-step plan China's leaders approved in September 1992 as Project 921: first a crewed spacecraft, then spacewalks, docking and a small space lab, and finally a permanent space station. The officials who drew up the plan that summer listed what it was for: national strength, scientific progress, a new generation of engineers, international prestige and national pride. The flight itself, with Yang Liwei aboard, was to test the cabin with a person inside and gather data on how a taikonaut lived and stayed safe in orbit.
+
+*Why it mattered:* A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
 
 > “I thought I was going to die.” — Yang Liwei, on 26 seconds of violent shaking during launch  
 
@@ -2783,7 +2819,7 @@ A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined
 - In orbit he held up two small flags, China's and the United Nations'.
 - He phoned his wife, Zhang Yumei, to say it looked splendid up there. She didn't sleep that night, and wept when the parachute opened.
 
-<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6799621/content.html) · [en.people.cn](https://en.people.cn/200310/15/eng20031015_126095.shtml) · [china.org.cn](http://www.china.org.cn/english/2003/Oct/77818.htm)</sub>
+<sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c6799621/content.html) · [en.people.cn](https://en.people.cn/200310/15/eng20031015_126095.shtml) · [china.org.cn](http://www.china.org.cn/english/2003/Oct/77818.htm) · [en.cmse.gov.cn](https://en.cmse.gov.cn/aboutcms/) · [cmse.gov.cn](https://www.cmse.gov.cn/fxrw/szlh/jnbd/200809/t20080920_23380.html) · [cmse.gov.cn](https://www.cmse.gov.cn/xwzx/zhxw/201908/t20190823_22606.html)</sub>
 
 ### 25 December 2003 · United Kingdom · Open University and partners + European Space Agency
 **Britain's Beagle 2 lands on Mars on Christmas Day and is never heard from, until it is found in 2015**
@@ -3268,11 +3304,15 @@ Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "fea
 
 After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80% of its planned science before its battery died.
 
+*What they wanted:* The European Space Agency sent Rosetta and its lander Philae to meet a comet, travel with it around the Sun and land on it, none of which any mission had done. Comets are leftovers from the birth of the Solar System 4.6 billion years ago and have barely changed since, so scientists hoped to read that early history in Comet 67P's ice and dust. They also wanted to know whether comets brought Earth some of its water, and perhaps the ingredients of life.
+
+*What went wrong:* The night before landing, controllers found that Philae's active descent system, a thruster meant to press it down at touchdown so it wouldn't rebound, couldn't be switched on. ESA sent it anyway, counting on harpoons and ice screws in its three feet. The touchdown was right on target, but the harpoons didn't fire, and in the comet's faint gravity Philae lifted off again, touching down four times before it came to rest in a shadowed spot later named Abydos.
+
 - Sensors in its feet made the first recording of a human-made object touching a comet.
 - Philae woke briefly in June 2015, then went silent. Rosetta finally spotted it, wedged in a dark crack, less than a month before the orbiter's own mission ended.
 - Rosetta finished by landing on the comet itself on 30 September 2016.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived) · [sci.esa.int](https://sci.esa.int/web/rosetta/-/56826-rosetta-and-philae-one-year-since-landing-on-a-comet) · [blogs.esa.int](https://blogs.esa.int/rosetta/2016/09/05/philae-found/)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived) · [sci.esa.int](https://sci.esa.int/web/rosetta/-/56826-rosetta-and-philae-one-year-since-landing-on-a-comet) · [blogs.esa.int](https://blogs.esa.int/rosetta/2016/09/05/philae-found/) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/rosetta/more-about-rosetta) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/rosetta/why-study-comets)</sub>
 
 ### 14 July 2015 · United States · NASA / Johns Hopkins APL / Southwest Research Institute
 **New Horizons flies past Pluto and finds a world with a heart**
@@ -3544,6 +3584,8 @@ Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to s
 **NASA's Ingenuity helicopter makes the first powered flight on another planet**
 
 In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
+
+*What they wanted:* Ingenuity carried no science instruments. It was a technology test by MiMi Aung's team at JPL, meant to show whether a helicopter could fly at all in air with about 1 percent of Earth's surface pressure, and whether future Mars missions could add a view from above. NASA gave it a 30-sol test window for up to five flights, flown on its own, because radio signals take too long to steer it from Earth.
 
 - Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, 'and here it is.'
 - It carried a small swatch of fabric from the original Wright Flyer, and the patch of ground it flew from was named Wright Brothers Field.

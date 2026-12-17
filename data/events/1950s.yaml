@@ -1034,15 +1034,17 @@
   threads: [who-gets-to-go]
   tier: 6
   teaser: >-
-    Seven test pilots became national heroes before any of them had flown, giving the
-    public human faces to cheer for. Asked whether they expected to come back, every one
-    raised a hand; John Glenn raised both.
+    Asked whether they expected to come back, every one of the seven raised a hand. John
+    Glenn raised both.
   goal: >-
     Project Mercury's aims were simple to state: put a man in orbit, find out whether he
     could work there, and bring him and his capsule home safely. No one knew what kind
     of person was right for the job. With President Eisenhower's agreement, NASA chose
     from military test pilots, people used to the newest and most dangerous aircraft,
     which also made the search far simpler.
+  meaning: >-
+    Seven test pilots became national heroes before any of them had flown, giving the
+    public human faces to cheer for.
   quotes:
     - text: "We have gone about as far as we can on this globe."
       speaker: Deke Slayton

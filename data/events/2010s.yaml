@@ -985,6 +985,20 @@
     After ten years and 500 million kilometers, the washing-machine-sized lander touched down
     on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It
     still finished 80% of its planned science before its battery died.
+  goal: >-
+    The European Space Agency sent Rosetta and its lander Philae to meet a comet, travel
+    with it around the Sun and land on it, none of which any mission had done. Comets
+    are leftovers from the birth of the Solar System 4.6 billion years ago and have
+    barely changed since, so scientists hoped to read that early history in Comet 67P's
+    ice and dust. They also wanted to know whether comets brought Earth some of its
+    water, and perhaps the ingredients of life.
+  cause: >-
+    The night before landing, controllers found that Philae's active descent system, a
+    thruster meant to press it down at touchdown so it wouldn't rebound, couldn't be
+    switched on. ESA sent it anyway, counting on harpoons and ice screws in its three
+    feet. The touchdown was right on target, but the harpoons didn't fire, and in the
+    comet's faint gravity Philae lifted off again, touching down four times before it
+    came to rest in a shadowed spot later named Abydos.
   moments:
     - "Sensors in its feet made the first recording of a human-made object touching a comet."
     - "Philae woke briefly in June 2015, then went silent. Rosetta finally spotted it, wedged in a dark crack, less than a month before the orbiter's own mission ended."
@@ -996,6 +1010,10 @@
       url: https://sci.esa.int/web/rosetta/-/56826-rosetta-and-philae-one-year-since-landing-on-a-comet
     - title: ESA Rosetta blog, Philae found! (2016)
       url: https://blogs.esa.int/rosetta/2016/09/05/philae-found/
+    - title: ESA, More about Rosetta (2014)
+      url: https://www.esa.int/articles/about-us/directorates/science/rosetta/more-about-rosetta
+    - title: ESA, Why study comets? (2004)
+      url: https://www.esa.int/articles/about-us/directorates/science/rosetta/why-study-comets
   verified: true
   notes: >-
     Rosetta arrived 6 Aug 2014. "Washing-machine-sized" is a common description; source it.

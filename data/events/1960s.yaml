@@ -367,15 +367,17 @@
   threads: [animals-who-went-first]
   tier: 6
   teaser: >-
-    Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
-    day in a prototype of the capsule Gagarin would fly, and they came home alive. A puppy
-    from Strelka's later litter was given to President Kennedy's family.
+    One of Strelka's puppies later became a Cold War gift to President Kennedy's
+    children.
   goal: >-
     This was a dress rehearsal for a human flight: a prototype of the Vostok capsule,
     flown to show that its life support, its return from orbit, and the ejection and
     parachute landing all worked with living passengers aboard. The first try, three
     weeks earlier, had ended when the rocket exploded, killing the dogs Bars and
     Lisichka.
+  meaning: >-
+    Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
+    day in a prototype of the capsule Gagarin would fly, and they came home alive.
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -681,6 +683,16 @@
     The youngest of the first cosmonauts, 24 years old, died after a fire swept through
     the oxygen-rich test chamber where he was training. His name was kept secret for 25
     years.
+  cause: >-
+    At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich
+    air, Valentin Bondarenko cleaned the spots where medical sensors had been attached
+    with alcohol-soaked cotton and tossed it aside without looking. It landed on an
+    electric hot plate, and in that much oxygen the fire filled the small chamber at
+    once and caught his training suit. The doctor on duty saw it through a porthole but
+    couldn't open the hatch until the pressure was bled off, which took several minutes.
+    James Oberg, who spent years uncovering hidden Soviet accidents, argues that the
+    secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1
+    crew in 1967.
   moments:
     - "Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame."
   sources:
@@ -3474,15 +3486,32 @@
   threads: [dreamers, who-gets-to-go]
   tier: 6
   teaser: >-
-    At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an
-    Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A
-    decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women
-    and minority astronauts.
+    Nichelle Nichols meant to quit after the first season, until Martin Luther King Jr.
+    introduced himself as her biggest fan and told her she couldn't. Seeing her on the
+    bridge, he said, showed people what they were fighting for.
+  goal: >-
+    Gene Roddenberry pitched the show to NBC as a "Wagon Train to the stars," a western
+    set in space. Underneath, he wanted a way past TV's censors: a story about religion,
+    politics or Vietnam might get on the air, he said, if it happened on another planet.
+    He also wanted what Nichelle Nichols called a crew of equals, men and women of every
+    race, though NBC made him drop the woman who was second-in-command in the first
+    pilot.
+  meaning: >-
+    At the height of the Cold War, prime-time TV showed a crew with a Black woman
+    officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy
+    together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit
+    its first women and minority astronauts.
   sources:
     - title: NASA, 55 Years Ago, Star Trek Debuts, Begins an Enduring Relationship with NASA
       url: https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/
     - title: Smithsonian Air & Space, Starship Enterprise, The Extended Mission
       url: https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/
+    - title: "NASA Goddard, Science-Fiction's Most Famous Comm. Officer Visits Goddard (2012)"
+      url: https://www.nasa.gov/news-release/science-fictions-most-famous-comm-officer-visits-goddard/
+    - title: Smithsonian Magazine, An Oral History of Star Trek (2016)
+      url: https://www.smithsonianmag.com/arts-culture/oral-history-star-trek-180958779/
+    - title: Smithsonian Magazine, How Nichelle Nichols Launched Real-Time Opportunities for Women in Space (2011)
+      url: https://www.smithsonianmag.com/smithsonian-institution/q-a-nichelle-nichols-aka-lt-uhura-and-nasa-180943982/
   verified: true
   notes: "Thread: fans got the first Space Shuttle named Enterprise (1976); Nichols's recruiting drive (1977–78); Mae Jemison (1992); William Shatner flew in 2021."
   media:
@@ -4494,9 +4523,9 @@
   threads: [looking-back-at-earth]
   tier: 6
   teaser: >-
-    Three men went to study the Moon and found themselves photographing home: a small blue
-    Earth rising over a dead gray horizon. That picture is credited with helping spark the
-    environmental movement.
+    The famous picture wasn't in the flight plan. "Hey, don't take that, it's not
+    scheduled," one of the crew joked, as Bill Anders called for a roll of color film
+    and Jim Lovell scrambled to find one.
   goal: >-
     Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander
     wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft,
@@ -4504,6 +4533,10 @@
     program on schedule and to practice navigating and communicating at lunar distance.
     Intelligence that the Soviets might fly cosmonauts around the Moon before the year
     was out added urgency.
+  meaning: >-
+    Three men went to study the Moon and found themselves photographing home: a small
+    blue Earth rising over a dead gray horizon. That picture is credited with helping
+    spark the environmental movement.
   quotes:
     - text: "Oh, my god, look at that picture over there. Here's the Earth coming up."
       speaker: Bill Anders
@@ -4534,6 +4567,8 @@
       url: https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/
     - title: "Google Arts & Culture, NASA, Astronaut Photography from Space Helped 'Discover the Earth'"
       url: https://artsandculture.google.com/story/astronaut-photography-from-space-helped-discover-the-earth-nasa/xQXRXlK3svY6KQ?hl=en
+    - title: "NASA Science, The Story Behind Apollo 8's Famous Earthrise Photo (2018, with the onboard recording)"
+      url: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/
   verified: true
   notes: "First crewed Saturn V. On Christmas Eve the crew read from Genesis in a live broadcast. Anders took the photo while the spacecraft was turning."
   media:

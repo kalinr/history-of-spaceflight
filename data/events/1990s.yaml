@@ -60,6 +60,14 @@
     Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl
     Sagan, who had pushed for the picture for years, turned it into one of the most quoted
     reflections on what our planet is.
+  goal: >-
+    Carl Sagan, a member of the Voyager imaging team, first proposed in 1981 turning a
+    camera back toward Earth. He knew it would show almost nothing, and that was the
+    point: he and others on the team wanted people to see how tiny and fragile their
+    world is. The team turned the idea down several times, because engineering resources
+    were stretched and pointing so near the Sun could damage the camera. It took eight
+    years and six requests before NASA's administrator, Richard Truly, agreed, once
+    Voyager 2 had flown past its last planet.
   quotes:
     - text: "That's here. That's home. That's us."
       speaker: Carl Sagan
@@ -78,6 +86,8 @@
       url: https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/
     - title: NASA JPL, PIA23645 Pale Blue Dot Revisited
       url: https://www.jpl.nasa.gov/images/pia23645-pale-blue-dot-revisited/
+    - title: "Library of Congress, National Recording Registry, \"Pale Blue Dot\", Carl Sagan (1994), essay by William Poundstone"
+      url: https://www.loc.gov/static/programs/national-recording-preservation-board/documents/pale-blue-dot.pdf
   verified: true
   notes: >-
     Part of the 60-frame "family portrait" of the solar system. Earth frames at 04:48 GMT,
@@ -1437,6 +1447,15 @@
     Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length,
     Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions
     of years ago. There is no empty sky.
+  goal: >-
+    Robert Williams, director of the Space Telescope Science Institute, wanted to look
+    as far out, and so as far back in time, as Hubble could, at galaxies too faint for
+    any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall,
+    had argued in 1990 that Hubble would find no galaxies the ground couldn't. Williams
+    used the share of telescope time he controlled as director and released the pictures
+    to everyone at once, skipping the usual proposals and waiting period. His team spent
+    nearly a year choosing a dark patch of sky, away from the Milky Way and clear of
+    bright stars, where Hubble could stare without interruption.
   moments:
     - "Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble."
     - "Looking at the result, Williams said he wondered whether they were somehow seeing their own origins."

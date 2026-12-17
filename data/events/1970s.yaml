@@ -1426,14 +1426,32 @@
   threads: [looking-back-at-earth]
   tier: 6
   teaser: >-
-    On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from
-    the Mediterranean to the Antarctic ice. It became one of the most widely known pictures
-    ever taken.
+    As the crew saw it, Antarctica was at the top. NASA turned the picture north-up
+    before releasing it, and that's the version the world knows.
+  goal: >-
+    The crew's job was the Moon. Apollo 17, the last landing of the program and the
+    first with a scientist aboard, the geologist Harrison Schmitt, was bound for the
+    Taurus-Littrow valley, chosen because it might hold rocks both older and younger
+    than any brought home before. The picture came on the way out: with the Sun behind
+    them, Eugene Cernan, Ronald Evans and Schmitt could see the whole planet lit, and
+    for the first time an Apollo path let a crew photograph the south polar ice cap.
+  meaning: >-
+    On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth,
+    from the Mediterranean to the Antarctic ice. It became one of the most widely known
+    pictures ever taken.
+  moments:
+    - "No one can say for sure which of the three took it. Later analysis points to Harrison Schmitt."
   sources:
     - title: NASA, The Blue Marble, The View From Apollo 17
       url: https://www.nasa.gov/image-article/blue-marble-view-from-apollo-17/
     - title: NASA, Apollo 17, Blue Marble
       url: https://www.nasa.gov/image-article/apollo-17-blue-marble/
+    - title: NASA, Apollo 17
+      url: https://www.nasa.gov/mission/apollo-17/
+    - title: Smithsonian National Air and Space Museum, The Whole Earth Disk, An Iconic Image of the Space Age (2009)
+      url: https://airandspace.si.edu/stories/editorial/whole-earth-disk-iconic-image-space-age
+    - title: Gillet, AS17-148-22727, Face à la Terre, Geographica Helvetica (2015, in French)
+      url: https://doi.org/10.5194/gh-70-27-2015
   verified: true
   notes: "First time an Apollo trajectory allowed a photo of the south polar ice cap. Photo AS17-148-22727."
   media:

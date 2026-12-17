@@ -592,9 +592,18 @@
   threads: [opening-space-to-everyone]
   tier: 6
   teaser: >-
-    After Russian rocket makers raised their price on him, an internet millionaire decided
-    he could build launchers for a fraction of the going rate. SpaceX went on to make
-    reusable rockets routine.
+    SpaceX began as a plan to grow plants on Mars. When the Russians raised the price of
+    a rocket to carry his greenhouse there, Elon Musk decided he could build launchers
+    himself, for a fraction of the going rate.
+  goal: >-
+    Elon Musk, who had made his money with Zip2 and PayPal, first wanted to land a small
+    greenhouse on Mars: a picture of green plants on red ground, he hoped, would get the
+    public excited about going there. Launch cost was the obstacle, so he changed the
+    goal to making it "technically and financially possible" to extend life to Mars,
+    starting with rockets designed for low cost and, in time, reuse. SpaceX still gives
+    its mission as making humanity multiplanetary.
+  meaning: >-
+    SpaceX went on to make reusable rockets routine.
   moments:
     - "On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, 'I think we can build a rocket ourselves.'"
     - "He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry."
@@ -605,6 +614,10 @@
       url: https://www.esquire.com/news-politics/a16681/elon-musk-interview-1212/
     - title: Bloomberg, Elon Musk's space dream almost killed Tesla (2015)
       url: https://www.bloomberg.com/graphics/2015-elon-musk-spacex/
+    - title: IEEE Spectrum, Elon Musk, Risky Business (2009, archived)
+      url: https://web.archive.org/web/20170223012225/http:/spectrum.ieee.org/aerospace/space-flight/risky-business
+    - title: SpaceX, Mission
+      url: https://www.spacex.com/mission/
   verified: true
   notes: >-
     Date: incorporated in Delaware 14 Mar 2002 (SpaceX's own S-1). The 2018 date, 6 May 2002,
@@ -874,8 +887,21 @@
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 6
   teaser: >-
+    Before launch, Yang Liwei offered to teach his wife, Zhang Yumei, how to set the
+    alarm clock, a job that was always his. She refused: he could do it himself when he
+    got back.
+  goal: >-
+    Shenzhou 5 was the first step of a three-step plan China's leaders approved in
+    September 1992 as Project 921: first a crewed spacecraft, then spacewalks, docking
+    and a small space lab, and finally a permanent space station. The officials who drew
+    up the plan that summer listed what it was for: national strength, scientific
+    progress, a new generation of engineers, international prestige and national pride.
+    The flight itself, with Yang Liwei aboard, was to test the cabin with a person
+    inside and gather data on how a taikonaut lived and stayed safe in orbit.
+  meaning: >-
     A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
-    Soviet Union and the United States as the only nations to launch people on their own.
+    Soviet Union and the United States as the only nations to launch people on their
+    own.
   quotes:
     - text: "I thought I was going to die."
       speaker: Yang Liwei, on 26 seconds of violent shaking during launch
@@ -891,6 +917,12 @@
       url: https://en.people.cn/200310/15/eng20031015_126095.shtml
     - title: China.org.cn, Memorable 21 hours in outer space (2003)
       url: http://www.china.org.cn/english/2003/Oct/77818.htm
+    - title: China Manned Space, About CMS (the three-step strategy)
+      url: https://en.cmse.gov.cn/aboutcms/
+    - title: China Manned Space / Xinhua, Shenzhou sets sail from Zhongnanhai (2008, in Chinese)
+      url: https://www.cmse.gov.cn/fxrw/szlh/jnbd/200809/t20080920_23380.html
+    - title: "China Manned Space / CCTV, Chief designers on China's crewed spaceflight firsts (2019, in Chinese)"
+      url: https://www.cmse.gov.cn/xwzx/zhxw/201908/t20190823_22606.html
   verified: true
   notes: >-
     The shaking was a low-frequency resonance at 30–40 km altitude, fixed on later flights.

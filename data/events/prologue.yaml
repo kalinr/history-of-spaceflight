@@ -16,6 +16,13 @@
     Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really
     be done, all drew inspiration from Verne. His giant cannon would have crushed its
     passengers, but the dream outlived the physics.
+  goal: >-
+    Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories
+    that would entertain young readers while teaching them science. Hetzel announced
+    that the series would sum up everything modern science knew about geography,
+    geology, physics and astronomy. To make a Moon shot believable, Verne consulted his
+    cousin Henri Garcet, a mathematics teacher, and the book gives the speed needed to
+    escape Earth's gravity.
   moments:
     - "Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad."
     - "He correctly guessed that his travelers would float weightless on the way."
@@ -24,6 +31,12 @@
       url: https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight
     - title: NASA, Rockets Educator Guide, A Pictorial History of Rockets
       url: https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf
+    - title: Library of Congress, From the Earth to the Moon (1868 Hetzel edition)
+      url: https://www.loc.gov/item/2021666982/
+    - title: Smithsonian Magazine, Prescient and Accounted For (2005)
+      url: https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/
+    - title: Smithsonian Libraries, Rosalind Williams, Engineering Romance in Late Nineteenth-Century Literature (Dibner Lecture, 2012)
+      url: https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf
   verified: true
   notes: >-
     Added 2026-12-12 in the gap-filling pass. Year precision only; the exact publication
