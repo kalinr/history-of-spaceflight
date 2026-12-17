@@ -375,3 +375,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I guess I don't have python installed but that's okay. (...) They look good as-is so I think I can just test the inline playing once I upload to my website.
 > I'm thinking we shouldn't include livestreams, especially with something like the booster catch, there are usually videos made after the fact that show summaries and highlights much better than a livestream.
 
+
+## 2026-12-17: Video catalog and the first decades of videos
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, build the video catalog, then pick YouTube videos for the prologue through the 1960s (PLAN, Phase 3, "Watch row").
