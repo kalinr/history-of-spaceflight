@@ -29,7 +29,7 @@ from pathlib import Path
 from build_text import DATA, as_date, fmt_actors, load_events, load_yaml
 from selection import EXCEPTION_VALUES, TIERS, load_outputs, short_name, tier_label
 
-HEADERS = ["Date", "Title", "Tier", "Why it matters", "Who", "Your comments"]
+HEADERS = ["Date", "Title", "Tier", "Teaser", "Who", "Your comments"]
 TRAILING = ["Threads", "Decade", "ID"]
 
 
@@ -95,7 +95,7 @@ def export(path):
         exceptions = ev.get("outputs") or {}
         ws.append(
             [date_text(ev), ev["title"], tier_label(ev["tier"], outputs),
-             " ".join(ev["why_it_matters"].split()), fmt_actors(ev, actors, emoji=False), None]
+             " ".join(ev["teaser"].split()), fmt_actors(ev, actors, emoji=False), None]
             + [exceptions.get(o) for o in out_names]
             + [", ".join(threads[t]["name"] for t in ev.get("threads") or []), decade(ev), ev["id"]]
         )

@@ -183,7 +183,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .event-grid { display: grid; gap: 32px; padding-block: clamp(32px, 5vw, 56px) 8px; }
 @media (min-width: 980px) { .event-grid { grid-template-columns: minmax(0, 68ch) minmax(0, 1fr); gap: 72px; } }
 .story > p { margin: 0 0 1em; max-width: 68ch; }
-.story .why { font-size: clamp(21px, 2.3vw, 25px); line-height: 1.45; }
+.story .teaser { font-size: clamp(21px, 2.3vw, 25px); line-height: 1.45; }
 .disputed { font: 15px/1.5 var(--sans); color: var(--muted); }
 
 .quote { margin: 36px 0; padding: 0; max-width: 60ch; }

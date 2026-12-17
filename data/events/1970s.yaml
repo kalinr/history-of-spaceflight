@@ -10,7 +10,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     After four straight failures and harsh public criticism, a university team's fifth try
     put a 24-kilogram satellite into orbit.
   goal: >-
@@ -58,7 +58,7 @@
   categories: [human-spaceflight]
   threads: []
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing
     became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix
     improvised from plastic bags, cardboard and duct tape, the crew made it back four days
@@ -202,7 +202,7 @@
   categories: [first]
   threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made
     China the fifth nation to reach orbit on its own, and crowds filled the streets to hear
     its song on the radio. It is still circling the Earth.
@@ -292,7 +292,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A robot landed, drilled into the Moon and launched its sample back to Earth, proof that
     machines could bring home pieces of other worlds.
   goal: >-
@@ -361,7 +361,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam
     another world, the forerunner of every rover since.
   goal: >-
@@ -446,7 +446,7 @@
   categories: [first, science]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     It was named Uhuru, Swahili for "freedom," to thank Kenya, whose seventh anniversary of
     independence fell on launch day. Its map of 339 X-ray sources revealed neutron stars, hot gas
     between galaxies, and the first black hole candidate, Cygnus X-1.
@@ -506,7 +506,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A capsule hardened against Venus's crushing heat parachuted down and kept transmitting
     after it hit the ground: the first message ever sent from the surface of another planet.
   goal: >-
@@ -568,7 +568,7 @@
   categories: [human-spaceflight]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     America's first astronaut had been grounded by an inner-ear disorder until experimental surgery
     fixed it, and he became the only Mercury astronaut to walk on the Moon. Orbiting overhead, Stuart
     Roosa, a former smoke jumper, carried hundreds of tree seeds.
@@ -688,7 +688,7 @@
   categories: [first, human-spaceflight]
   threads: []
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     For the first time people had somewhere to live in orbit, not just a capsule to ride.
     Its first crew stayed more than three weeks, and Viktor Patsayev became the first person
     to celebrate a birthday in space.
@@ -751,7 +751,7 @@
   categories: [loss]
   threads: [the-fallen]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into
     space in under a minute. Recovery crews opened the hatch to find all three still strapped
     in their seats. Since then, every cosmonaut has worn a pressure suit for launch and
@@ -827,7 +827,7 @@
   categories: [human-spaceflight, science]
   threads: [the-fallen, rivals-to-partners]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down
     a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans
     and Soviets side by side.
@@ -935,7 +935,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The team was already in the Australian desert with the rocket when the government gave up on it,
     and they flew it anyway. Britain became the only country to build a working satellite launcher and
     then abandon it, and Prospero is still in orbit.
@@ -1026,7 +1026,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Mars stopped being a world glimpsed in quick flybys and became a place under steady
     watch.
   goal: >-
@@ -1114,7 +1114,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     It survived the fall to the surface, the first machine to do so, and then its signal
     vanished. A truly working landing on Mars would take five more years.
   goal: >-
@@ -1204,7 +1204,7 @@
   categories: [science]
   threads: [machines-that-outlived-their-missions, dreamers]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Built for 21 months, it called home for nearly 31 years. It carries a plaque showing a
     man, a woman and a map back to our Sun, drawn in case anyone, someday, finds it.
   goal: >-
@@ -1300,7 +1300,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Nobody knew whether the belt was a minefield that would shred any spacecraft. Seven
     months later Pioneer 10 came out the other side untouched, opening the way to the outer
     planets.
@@ -1350,7 +1350,7 @@
   categories: [first, earth-observation]
   threads: [gifts-to-earth, looking-back-at-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still
     burning. Its successors have watched the planet's land without a break ever since,
     tracking crops, forests, cities and disasters.
@@ -1425,7 +1425,7 @@
   categories: [earth-observation]
   threads: [looking-back-at-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from
     the Mediterranean to the Antarctic ice. It became one of the most widely known pictures
     ever taken.
@@ -1504,7 +1504,7 @@
   categories: [human-spaceflight, science]
   threads: []
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A geologist finally walked on the Moon, and then Gene Cernan climbed the ladder as the
     last person to leave its surface, promising to come back.
   goal: >-
@@ -1605,7 +1605,7 @@
   categories: [human-spaceflight]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     During launch its sun shield tore away, one solar wing was ripped off and the other
     jammed. With the inside heating toward unlivable, the crew's flight was postponed while
     engineers scrambled for a fix.
@@ -1683,7 +1683,7 @@
   categories: [human-spaceflight]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out
     through an airlock and saved the station. Skylab went on to host three crews studying
     the Sun, the Earth and the human body.
@@ -1778,7 +1778,7 @@
   categories: [first]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in
     1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
   goal: >-
@@ -1856,7 +1856,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     To reach the innermost planet it borrowed Venus's gravity on the way, the first time a
     spacecraft used one world to fling itself to another.
   goal: >-
@@ -1937,7 +1937,7 @@
   categories: [failure, human-spaceflight]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Their capsule was flung back to Earth under more than 20 g, landed on a snowy mountainside and
     rolled toward a cliff until its parachute snagged on bushes. Makarov flew again; Lazarev, injured,
     never did.
@@ -1987,7 +1987,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Designed and built entirely in India and named for a famous astronomer of ancient India,
     it rode a Soviet rocket into orbit. For two decades its picture was printed on the
     two-rupee note.
@@ -2042,7 +2042,7 @@
   categories: [policy]
   threads: [rivals-to-partners]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Thirty years after a war that tore Europe apart, ten of its nations agreed to explore
     space as one.
   goal: >-
@@ -2091,7 +2091,7 @@
   categories: [first, human-spaceflight]
   threads: [rivals-to-partners]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Eighteen years after Sputnik started the race, American and Soviet crews docked and
     shook hands through an open hatch. Waiting on the Soviet side was Alexei Leonov, the
     first spacewalker; on the American side, Deke Slayton, a Mercury Seven astronaut flying
@@ -2194,7 +2194,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     It lasted 53 minutes on the scorching surface of Venus, long enough to show flat rocks
     under light like a cloudy day on Earth. Its orbiter became the first spacecraft to
     circle Venus.
@@ -2256,7 +2256,7 @@
   categories: [first]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Seven years to the day after Apollo 11, a robot set down on Mars and within minutes sent
     back a picture of its own footpad on the rocky ground. Its experiments tested the soil
     for life and found no clear answer, a question that still drives Mars exploration.
@@ -2353,7 +2353,7 @@
   categories: [culture]
   threads: [dreamers]
   tier: 0
-  why_it_matters: >-
+  teaser: >-
     NASA planned to call it Constitution. A letter-writing campaign by fans changed the
     President's mind, and the first orbiter rolled out bearing the name of a fictional
     starship.
@@ -2375,7 +2375,7 @@
   categories: [science, culture]
   threads: [machines-that-outlived-their-missions, dreamers, new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Each carries greetings in 55 languages, music from many cultures and the sounds of surf,
     wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said
     launching it said something very hopeful about life on this planet.
@@ -2487,7 +2487,7 @@
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After Star Trek's Nichelle Nichols toured the country urging women and minorities to
     apply, the "Thirty-Five New Guys" were anything but. Among them were Sally Ride, Guion
     Bluford, Judith Resnik, Ronald McNair and Ellison Onizuka.
@@ -2549,7 +2549,7 @@
   categories: [first, infrastructure]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     It brought food, mail and equipment, refilled the station's fuel and air, then left loaded with
     trash to burn up in the atmosphere. Long stays in orbit have relied on cargo ships ever since, and Progress still
     supplies the International Space Station.
@@ -2607,7 +2607,7 @@
   categories: [first]
   threads: [gifts-to-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A military navigation satellite was the first of a constellation that now guides ships,
     planes, farm tractors, hikers and anyone with a phone.
   goal: >-
@@ -2658,7 +2658,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A Czechoslovak pilot flew to a Soviet space station, the first person to go to space
     who was neither American nor Soviet. Within months, Poland and East Germany followed.
   goal: >-
@@ -2728,7 +2728,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, rivals-to-partners]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     A printer's apprentice turned fighter pilot, he became an instant celebrity in both East and West
     Germany. After the Wall fell, the former East German cosmonaut helped train astronauts from reunified
     Germany and the rest of Europe for their flights to Mir.
@@ -2756,7 +2756,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     On a quiet Friday afternoon, after the reporters had gone home, navigation engineer
     Linda Morabito noticed a plume rising off the edge of Io: the first active volcano ever
     seen beyond Earth.
@@ -2828,7 +2828,7 @@
   categories: [human-spaceflight]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     With the Space Shuttle years late to rescue it, America's first space station came down
     in a streak of fire, its sonic booms rolling over the Australian outback. No one was
     hurt, and pieces now sit in a museum in Esperance.
@@ -2889,7 +2889,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer
     11 swept past and showed it to us up close.
   goal: >-
@@ -2949,7 +2949,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After an engine shutdown at zero and a week of delays, Europe's rocket rose from French
     Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.
   goal: >-

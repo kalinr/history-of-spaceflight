@@ -13,7 +13,7 @@
   categories: [first, human-spaceflight, turning-point]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     From the same pad as the first and last shuttle flights, Bob Behnken and Doug Hurley
     became the first astronauts launched from the United States in nine years, on a
     spacecraft NASA bought as a service rather than owned. Ever since, crews have reached the
@@ -131,7 +131,7 @@
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small
     crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times
     its goal. Then it flew on toward another asteroid.
@@ -196,7 +196,7 @@
   categories: [science, first]
   threads: [new-worlds, opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back
     to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became
     the third country to return lunar samples, after the United States and the Soviet Union.
@@ -277,7 +277,7 @@
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A country with no space agency and no planetary scientists when it set the goal in 2014
     built a Mars orbiter in six years, with US university partners, and got it there on the
     first try. It mapped the whole Martian atmosphere and shared the data freely.
@@ -349,7 +349,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to seal up
     Martian rock samples for a future mission to bring home. A small helicopter rode under its
     belly.
@@ -451,7 +451,7 @@
   categories: [first]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered
     and landed, 117 years after the Wright brothers' first flight. Built for five test hops in
     a month, it flew 72 times over nearly three years.
@@ -545,7 +545,7 @@
   categories: [infrastructure, human-spaceflight]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Kept out of the International Space Station, China built its own. The Tianhe core went up
     in April 2021, its first crew arrived in June, and by late 2022 the T-shaped, three-module
     station was complete and permanently staffed.
@@ -623,7 +623,7 @@
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     No country had tried to put an orbiter, lander and rover on Mars in its first mission.
     Tianwen-1 did all three, and China became only the second country to land and operate a
     rover on Mars.
@@ -686,7 +686,7 @@
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue
     Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch
     student, becoming the oldest person yet to reach space.
@@ -733,7 +733,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     For three days, four people with no government behind them circled Earth higher than the
     space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude
     as a child and went back to work there as a physician assistant.
@@ -822,7 +822,7 @@
   categories: [culture, human-spaceflight]
   threads: [dreamers, looking-back-at-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the
     edge of space. He stepped out quiet while others popped champagne, and then tried to tell
     Bezos what he had seen.
@@ -869,7 +869,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two
     weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from
     Earth. More than 300 parts had to work the first time, with no way to fix them.
@@ -968,7 +968,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the
     country's south coast. South Korea joined the short list of nations that can put satellites in
     orbit with homegrown rockets.
@@ -999,7 +999,7 @@
   categories: [science]
   threads: [new-worlds, looking-back-at-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     In 12.5 hours of exposure, Webb went deeper than Hubble's deep fields had in weeks,
     showing galaxies whose light left them when the universe was less than a billion years
     old. The patch of sky was about the size of a grain of sand held at arm's length.
@@ -1100,7 +1100,7 @@
   categories: [first, science]
   threads: [gifts-to-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500
     km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For
     the first time, people had deliberately moved a world.
@@ -1192,7 +1192,7 @@
   categories: [human-spaceflight]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than
     any spacecraft built for people had gone. It splashed down 50 years to the day after
     Apollo 17 landed on the Moon.
@@ -1287,7 +1287,7 @@
   categories: [failure, first]
   threads: [opening-space-to-everyone, dreamers]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to
     separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing
     the tower as a win, and the design meant for the Moon and Mars was finally flying.
@@ -1366,7 +1366,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     A cancer stem-cell researcher, she spent her days on the space station studying breast cancer and
     stem cells. She flew 38 years after Saudi Arabia's Sultan bin Salman became the first Arab in space.
   sources:
@@ -1390,7 +1390,7 @@
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Days after Russia's Luna 25 crashed trying for the same region, the Vikram lander set down
     near the lunar south pole, where water ice is thought to wait in the shadows. India became
     the fourth country to soft-land on the Moon, and the first that far south.
@@ -1472,7 +1472,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025
     scientists reported 14 of the 20 amino acids life uses and all five of the bases that
     spell out genes, in a rock that never held life.
@@ -1561,7 +1561,7 @@
   categories: [first, science]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Japan became the fifth country to soft-land on the Moon, and proved a landing could be
     aimed to within a few meters. An engine nozzle broke off 50 meters up, and SLIM settled
     with its solar panels facing away from the Sun.
@@ -1663,7 +1663,7 @@
   categories: [science]
   threads: [gifts-to-earth, opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Inside a capsule less than a meter wide, crystals of the antiviral drug ritonavir formed in
     weightlessness, where molecules settle differently than on the ground. It was a first step toward
     making medicines in small orbiting factories, not only on a government space station.
@@ -1699,7 +1699,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     It was the first American landing on the Moon since Apollo 17 and the closest anyone had
     come to the south pole. Coming down too fast, it caught a foot and ended up on its side,
     propped on a rock, and still sent back its data.
@@ -1793,7 +1793,7 @@
   categories: [human-spaceflight]
   threads: [who-gets-to-go, hard-truths]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an Air
     Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black
     history, and 60 years later made the trip, then the oldest person to reach space.
@@ -1826,7 +1826,7 @@
   categories: [human-spaceflight, failure]
   threads: [hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule
     too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their
     stay lasted 286 days, and they returned on a SpaceX Dragon.
@@ -1939,7 +1939,7 @@
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the
     Moon's largest, oldest crater, then launched them off the far side, out of direct radio
     contact, for a 53-day round trip. No one had sampled that side before.
@@ -2019,7 +2019,7 @@
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone, who-gets-to-go]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared
     Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in
     SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
@@ -2074,7 +2074,7 @@
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     About seven minutes after launch, the Super Heavy booster flew back to its pad, hovered
     beside the tower, and was grabbed by two giant mechanical arms, on the first try. A rocket
     no longer needed legs, a ship or a runway to come home.
@@ -2163,7 +2163,7 @@
   categories: [science, culture]
   threads: [new-worlds, dreamers]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     NASA's largest planetary spacecraft set off on a 1.8-billion-mile trip to study whether the
     ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada
     Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
@@ -2252,7 +2252,7 @@
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The lander touched down upright within its 100-meter target in Mare Crisium and ran all
     ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and
     the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.
@@ -2328,7 +2328,7 @@
   categories: [first, human-spaceflight]
   threads: [looking-back-at-earth, opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Every crew before had stayed within 65 degrees of the equator; this private flight circled
     pole to pole for nearly four days under a domed window. Its crew of four came from Malta,
     Norway, Germany and Australia, and none were professional astronauts.
@@ -2375,7 +2375,7 @@
   categories: [human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     Shubhanshu Shukla became the first Indian aboard the space station and the first Indian in
     space since Rakesh Sharma in 1984. Poland's Sławosz Uznański-Wiśniewski and Hungary's
     Tibor Kapu were their nations' first in space since 1978 and 1980.
@@ -2405,7 +2405,7 @@
   categories: [infrastructure, human-spaceflight]
   threads: [rivals-to-partners, who-gets-to-go]
   tier: 0
-  why_it_matters: >-
+  teaser: >-
     Since the first crew floated in on 2 November 2000, there has not been a single day without
     humans in space. More than 290 people from 26 countries have lived or visited there, built by
     two former rivals and their partners.
@@ -2431,7 +2431,7 @@
   categories: [infrastructure]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After reaching orbit on its first try in January, the giant rocket sent NASA's twin
     ESCAPADE probes on their way to Mars and set its first stage down on a ship in the
     Atlantic. A second company could now land orbital boosters.
@@ -2501,7 +2501,7 @@
   categories: [human-spaceflight, failure]
   threads: [hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 capsule, so
     its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride.
     Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.
@@ -2537,7 +2537,7 @@
   categories: [infrastructure, failure]
   threads: [hard-truths, machines-that-outlived-their-missions]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked
     down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to
     the station. It took until March 2026 to fly again.
@@ -2628,7 +2628,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Seven years after a mountain-bike accident injured her spinal cord, the ESA engineer left her
     wheelchair behind and floated above the Kármán line. The capsule flies itself, and the launch tower
     has an elevator.
@@ -2674,7 +2674,7 @@
   categories: [human-spaceflight]
   threads: [hard-truths]
   tier: 0
-  why_it_matters: >-
+  teaser: >-
     After astronaut Mike Fincke had a medical event aboard the station, NASA ended Crew-11's
     mission early so he could get medical imaging the station doesn't have. It was the first
     time an American mission had been cut short for a crew member's health.
@@ -2710,7 +2710,7 @@
   categories: [human-spaceflight, first, turning-point]
   threads: [who-gets-to-go, looking-back-at-earth, dreamers]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The first people to fly to the Moon since 1972 swung around its far side and reached
     252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and
     Jeremy Hansen became the first woman, first Black astronaut and first non-American to make
@@ -2825,7 +2825,7 @@
   categories: [first, infrastructure]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     On the rocket's first flight, the spent first stage flew back six minutes after separating
     and hooked itself onto a giant cross-shaped net on a ship, hanging there unharmed. China
     became the second country to bring an orbital booster home.
@@ -2889,7 +2889,7 @@
   categories: [science]
   threads: [new-worlds, dreamers]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Roman sees as sharply as Hubble across a field at least 100 times larger, and in December
     its first images showed why: a billion-pixel view of the Carina Nebula took 9 hours instead
     of a month. Its data goes public as soon as it is processed.
@@ -2976,7 +2976,7 @@
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back
     through reentry and was plucked out of the air by the same arms that catch its booster.
     Both halves of the largest rocket ever flown had now been caught, though not yet on one flight.
@@ -3019,7 +3019,7 @@
   categories: [science]
   threads: [machines-that-outlived-their-missions, dreamers]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     After 49 years of travel, Voyager 1 is so far away that its radio signal, moving at the speed
     of light, takes a full day to reach us, about 16.1 billion miles. It still carries the Golden
     Record, a message for whoever might someday find it.
@@ -3115,7 +3115,7 @@
   categories: [science]
   threads: [new-worlds, rivals-to-partners]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Nine planetary flybys and years of electric thrust slowed the spacecraft enough to be
     caught by the Sun's nearest planet, the first time a weak gravitational capture was used
     at another planet. It carries two orbiters, one European and one Japanese.
@@ -3208,7 +3208,7 @@
   categories: [science]
   threads: [gifts-to-earth]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Four years after DART slammed into Dimorphos, Hera found the impact had flattened one whole
     face of the little asteroid into a stadium-sized crater and left it tumbling. Knowing what
     a push does is what could make deflection a tool rather than a stunt.
@@ -3290,7 +3290,7 @@
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Since China's first crewed flight in 2003, every one of its astronauts had been Chinese.
     Muhammad Zeeshan Ali flew to Tiangong as a payload specialist, opening China's station to
     other countries much as Soviet Soyuz flights once carried guest cosmonauts.
@@ -3340,7 +3340,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun, became the
     smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon
     by the impact that made the crater Giordano Bruno; the samples it brings home could tell.

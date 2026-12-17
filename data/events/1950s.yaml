@@ -10,7 +10,7 @@
   categories: [infrastructure]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     On a remote stretch of Florida coast with a single new launch pad, the place that
     would one day send people to the Moon fired its first rocket.
   goal: >-
@@ -44,7 +44,7 @@
   categories: [animals]
   threads: [animals-who-went-first]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A camera watched a mouse during its flight so scientists could see how a living animal
     handled weightlessness. It did not survive the landing.
   sources:
@@ -66,7 +66,7 @@
   categories: [first, animals]
   threads: [animals-who-went-first]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
     home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist
     and lived out her life as a family pet.
@@ -138,7 +138,7 @@
   categories: [culture]
   threads: [dreamers]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Before any satellite had flown, a Disney TV special mixed animation with real
     engineering to show how humans might travel to space. It helped turn science fiction
     into something the public expected to happen.
@@ -249,7 +249,7 @@
   categories: [first]
   threads: [machines-that-outlived-their-missions]
   tier: 0
-  why_it_matters: >-
+  teaser: >-
     Built to throw a nuclear warhead across the world, Sergei Korolev's R-7 instead became
     humanity's ride to orbit. It launched Sputnik and Yuri Gagarin, and its descendants
     still carry people to space as the Soyuz rocket.
@@ -276,7 +276,7 @@
   categories: [first]
   threads: [rivals-to-partners]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A polished metal ball about two feet across, beeping as it crossed the sky every hour
     and a half, told anyone on Earth with a radio that the space age had begun. It also
     started the race that would carry people to the Moon.
@@ -429,7 +429,7 @@
   categories: [first, animals, loss]
   threads: [animals-who-went-first, hard-truths]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
     to bring her home. She died of overheating within hours, a truth that stayed hidden
     for 45 years.
@@ -505,7 +505,7 @@
   categories: [failure]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The first American answer to Sputnik rose about four feet, fell back and exploded.
     Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try
     harder.
@@ -556,7 +556,7 @@
   categories: [first, science]
   threads: []
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     America's first satellite carried a simple radiation counter, and it found something
     nobody expected: belts of charged particles trapped around the Earth by its magnetic
     field. It was the first scientific discovery of the space age.
@@ -693,7 +693,7 @@
   categories: [first, science]
   threads: [machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A six-inch sphere covered in solar cells is still circling the Earth more than 65 years
     later, the oldest human-made object in orbit. Along the way it showed that our planet
     is slightly pear-shaped.
@@ -783,7 +783,7 @@
   categories: [policy]
   threads: []
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Instead of handing space to the military, the United States built a civilian agency
     for exploration and peaceful research, open about its work in a way its rival was not.
   goal: >-
@@ -871,7 +871,7 @@
   categories: [animals, loss]
   threads: [animals-who-went-first]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his
     heartbeat and breathing, radioed down during the flight, told doctors that a person
     could survive the same trip.
@@ -902,7 +902,7 @@
   categories: [first, communications]
   threads: [gifts-to-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The world's first communications satellite played a recorded message from President
     Eisenhower, so the first human voice ever to come down from orbit carried a wish for
     peace to all of humanity.
@@ -945,7 +945,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the
     first human-made object to break free of Earth's gravity and the first to orbit the Sun.
   goal: >-
@@ -1033,7 +1033,7 @@
   categories: [human-spaceflight]
   threads: [who-gets-to-go]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Seven test pilots became national heroes before any of them had flown, giving the
     public human faces to cheer for. Asked whether they expected to come back, every one
     raised a hand; John Glenn raised both.
@@ -1153,7 +1153,7 @@
   categories: [animals]
   threads: [animals-who-went-first]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered
     unharmed. Able died days later during surgery to remove an electrode; Baker lived to
     the age of 27.
@@ -1188,7 +1188,7 @@
   categories: [first, earth-observation]
   threads: [looking-back-at-earth]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the
     Pacific, the first picture of our planet taken from orbit and the start of a long line
     of satellites watching over it.
@@ -1222,7 +1222,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Less than two years after the first satellite, something made by human hands touched
     another world for the first time, when the probe Luna 2 crashed into the Moon.
   goal: >-
@@ -1269,7 +1269,7 @@
   categories: [first]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     For all of human history, people had seen only one face of the Moon. Luna 3 looped
     behind it and sent home grainy pictures of the hidden side, a rugged landscape
     strikingly different from the one we know.

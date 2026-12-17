@@ -14,7 +14,7 @@
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After seven years, a fuel leak, two months of lost contact and the failure of every ion
     engine but parts of two, Hayabusa dropped its capsule over the Australian desert and
     burned up behind it like a shooting star. Inside were about 1,500 grains of the
@@ -167,7 +167,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Dragon circled the planet twice and splashed down in the Pacific, a feat only six
     government space agencies had managed before. It was the first test flight under NASA's
     commercial cargo program.
@@ -201,7 +201,7 @@
   categories: [human-spaceflight, turning-point]
   threads: [machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The final crew, just four veterans, stocked the space station with a year of supplies
     and glided home before dawn. For the next nine years, the only way for anyone to reach
     the station was a Russian Soyuz.
@@ -309,7 +309,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the
     station and was caught by its robotic arm. Supply runs to orbit were becoming something
     NASA could buy.
@@ -401,7 +401,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     A military transport pilot with 1,680 flying hours, she flew with two crewmates to
     China's first small space lab, Tiangong-1, on the country's first crewed docking
     mission.
@@ -425,7 +425,7 @@
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The landing looked crazy even to its designers: a hovering rocket stage winched the
     one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity
     went on to find that Gale Crater once held a lake where microbes could have lived.
@@ -527,7 +527,7 @@
   categories: [first, science]
   threads: [machines-that-outlived-their-missions, new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying
     the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
   quotes:
@@ -618,7 +618,7 @@
   categories: [first]
   threads: [hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     After claiming orbits in 1998 and 2009 that no one could ever detect, it finally succeeded, and
     NORAD confirmed an object in orbit. People danced in the snow in Pyongyang while the UN Security
     Council condemned the launch as a banned missile test.
@@ -650,7 +650,7 @@
   categories: [culture]
   threads: [dreamers, looking-back-at-earth]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     On his last days as the station's first Canadian commander, Hadfield floated through the
     modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of
     tweeted photos and kitchen experiments had already made him the most public astronaut
@@ -742,7 +742,7 @@
   categories: [earth-observation, culture]
   threads: [looking-back-at-earth]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale dot
     beneath the rings, with the Moon beside it. For the first time, the people being
     photographed from that far away knew it was happening.
@@ -822,7 +822,7 @@
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     China became the third country to soft-land on the Moon, the first landing there by anyone
     since 1976, and the Jade Rabbit rolled off onto a volcanic plain in the Sea of Rains. When it broke down weeks later, a fan account speaking in the
     rover's voice made millions care about a machine.
@@ -882,7 +882,7 @@
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet,
     India's $74 million orbiter was circling Mars. No country had ever got there on its first
     attempt, and no Asian country had got there at all.
@@ -931,7 +931,7 @@
   categories: [loss, failure]
   threads: [the-fallen, hard-truths, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too
     early, and air loads swung it open and tore the craft apart over the Mojave Desert.
     Investigators blamed the company for a design in which one human slip could be fatal.
@@ -981,7 +981,7 @@
   categories: [first, science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After ten years and 500 million kilometers, the washing-machine-sized lander touched down
     on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It
     still finished 80% of its planned science before its battery died.
@@ -1065,7 +1065,7 @@
   categories: [first, science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and
     revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain
     with no craters at all. Scientists had expected a dead ball of ice.
@@ -1159,7 +1159,7 @@
   categories: [science]
   threads: [gifts-to-earth]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The crew clinked red romaine leaves together in a toast and ate them with oil and
     vinegar, a small first step toward crews that grow their own food on the way to Mars.
   moments:
@@ -1246,7 +1246,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set
     down on its pad at walking pace, the first rocket to reach space and land vertically. In
     January 2016 the same booster flew again.
@@ -1282,7 +1282,7 @@
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     After delivering 11 satellites toward orbit, the 15-story first stage flew back and
     touched down on a giant X near the launch pad. It was the first time an orbital-class
     booster had returned intact, and the beginning of the end of throwaway rockets.
@@ -1387,7 +1387,7 @@
   categories: [human-spaceflight, science]
   threads: [who-gets-to-go]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Scott Kelly and Mikhail Kornienko spent 340 days on the station to learn what a Mars-length
     trip does to a body. Because Scott has an identical twin, Mark, who stayed on Earth, NASA
     could compare the two almost gene by gene.
@@ -1483,7 +1483,7 @@
   categories: [infrastructure, first]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Bigelow's soft-walled module, descended from its Genesis tests, became the first
     expandable habitat people could go inside. Meant to last two years, it was still attached
     years later, used as a closet.
@@ -1558,7 +1558,7 @@
   categories: [failure]
   threads: [hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     During fueling for a routine engine test, the rocket blew apart and took Israel's Amos-6
     with it, a satellite Facebook had leased to connect people in sub-Saharan Africa.
   cause: >-
@@ -1602,7 +1602,7 @@
   categories: [idea, culture]
   threads: [dreamers]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     At a congress in Mexico, Musk described a rocket with 42 engines and ships carrying 100
     people each to found a million-person city on Mars. A year later he shrank it and called
     it BFR; in 2018 it was renamed Starship.
@@ -1642,7 +1642,7 @@
   categories: [first, turning-point]
   threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The booster that had launched a station cargo run a year earlier flew a satellite to
     high orbit and landed on a drone ship again, the first orbital-class rocket ever
     reflown. Musk compared it to the difference between throwing away an airliner after
@@ -1680,7 +1680,7 @@
   categories: [first]
   threads: [opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Built around 3D-printed engines whose fuel pumps are driven by batteries and electric
     motors, Electron reached space on its first try and orbit on its second, in January 2018.
     Cheap, dedicated rides for small satellites were now a business.
@@ -1721,7 +1721,7 @@
   categories: [science]
   threads: [machines-that-outlived-their-missions, new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     Low on fuel after 13 years at Saturn, Cassini was steered into the planet so it could
     never crash into Enceladus or Titan, moons it had shown might be habitable. It sent back
     data until the moment the atmosphere tore it apart.
@@ -1815,7 +1815,7 @@
   categories: [first, culture]
   threads: [opening-space-to-everyone, dreamers]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The most powerful rocket flying at the time carried Elon Musk's own red Tesla Roadster,
     with a dummy astronaut called Starman at the wheel, into an orbit reaching past Mars.
     Its two side boosters came back and touched down on neighboring pads at almost the same
@@ -1907,7 +1907,7 @@
   categories: [communications, turning-point]
   threads: [opening-space-to-everyone, hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019
     and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned
     that the bright, moving dots could threaten their view of the universe.
@@ -1949,7 +1949,7 @@
   categories: [first, communications]
   threads: [opening-space-to-everyone]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its
     rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work
     between flights.
@@ -1980,7 +1980,7 @@
   categories: [science]
   threads: [new-worlds]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     The spacecraft was built to fly through the Sun's outer atmosphere, and became both the
     closest any object has come to the Sun and the fastest object people have ever made.
   goal: >-
@@ -2077,7 +2077,7 @@
   categories: [human-spaceflight, failure]
   threads: [hard-truths, rivals-to-partners]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     One of the four strap-on boosters failed to separate cleanly and smashed into the core
     stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the
     Kazakh steppe, a reminder that the escape tower is there for a reason.
@@ -2182,7 +2182,7 @@
   categories: [science]
   threads: [machines-that-outlived-their-missions]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Forty-one years after launch, it still carried something Voyager 1 lost in 1980, a working plasma
     instrument. That gave humanity its first direct measurements of the matter between the stars.
   moments:
@@ -2256,7 +2256,7 @@
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     All 27 earlier Moon landings had been on the side that faces us, because the Moon blocks
     radio contact with the far side. China first parked a relay satellite beyond the Moon,
     then set a lander and rover down in Von Kármán crater.
@@ -2306,7 +2306,7 @@
   categories: [failure, first]
   threads: [opening-space-to-everyone, hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back
     a selfie 22 km above the surface before its main engine cut out. Israel became the
     seventh country to orbit the Moon, and no private group had ever got that close.
@@ -2366,7 +2366,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     A military pilot spent eight days on the station, the opening step of a space program
     that would send an orbiter to Mars within two years.
   sources:
@@ -2390,7 +2390,7 @@
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
   tier: 2
-  why_it_matters: >-
+  teaser: >-
     Fifty-four years after the first spacewalk, two women went outside together to replace a
     broken battery charger, the first time men weren't part of the job. Both came from the
     2013 astronaut class, the first with equal numbers of women and men.

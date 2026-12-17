@@ -125,7 +125,7 @@ def export(out, ids, from_tier, has_media, flags=None):
         rows.append({
             "id": ev["id"], "date": str(ev["date"]), "title": ev["title"], "tier": ev.get("tier"),
             "short": short_label(ev),
-            "why": ev.get("why_it_matters", ""), "people": ev.get("people", []),
+            "why": ev.get("teaser", ""), "people": ev.get("people", []),
             "flag": flags.get(ev["id"], ""), "media": media,
         })
     (out / "data.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -8,7 +8,7 @@ Everything in this project (the text timeline, the web pages, the PDF, the music
 
 1. **What happened**, in plain words.
 2. **Who did it:** the nation or organization (shown as a flag or badge), and the named people where we know them.
-3. **Why it matters to humanity.** One sentence in the text version, one or two paragraphs on the web and in the PDF. Not "the first X-class booster to achieve Y." Instead: what changed for us, how we saw ourselves, who got to dream afterwards.
+3. **Why it matters to humanity.** Not "the first X-class booster to achieve Y." Instead: what changed for us, how we saw ourselves, who got to dream afterwards. It lives in the teaser when that's the most interesting thing about the event, and in `meaning` when the teaser is a different hook (see "Teasers"). The `goal` carries it too: what people hoped this would do for people. One or two paragraphs on the web and in the PDF, later, in `summary`.
 
 ## Principles
 
@@ -45,27 +45,42 @@ These details are the heart of the project. Some examples:
 - a child who watched and grew up to fly
 - what happened to the animal afterward
 
-They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into `why_it_matters`. The rest appear as bullets in the text, captions and pull quotes on the web and in the PDF, and on-screen text in the video.
+They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into the teaser. The rest appear as bullets in the text, captions and pull quotes on the web and in the PDF, and on-screen text in the video.
 
 Aim for at least one moment on every event that makes the PDF (tier 4 and up). `notes` stays internal: corrections, open questions and things to verify.
+
+## Teasers
+
+*(Kalin, 2026-12-16: "whatever is most interesting, whatever will capture the reader's attention about that event. so it could be the why, it could be a failure, it could be a quote, or the ingenuity that saved them, even some side-note.")*
+
+The `teaser` is the line under the title on the timeline and the lead on each page, so it's the most-read text in the project.
+- **The single most interesting thing about the event**: the motive, a failure, a quote, the ingenuity that saved them, a side note. Often it's still what the event meant; then it stays as it is.
+- **One or two sentences.** Never repeats the title (see "Voice").
+- **Losses keep the names.** When people died, the teaser names them, whatever else it says.
+- **Nothing is dropped.** When a teaser is replaced, its old text moves, in its own words where possible: to `meaning` if it says what the event meant, to `moments` if it's a human detail, or into the `goal` if it's the motive. Never just delete it. The same goes for every later change to a teaser.
+
+**`meaning`** holds what the event meant for people (one or two sentences) when the teaser is a different hook. It's shown under "Why it mattered", after "What they wanted" and "What went wrong". Leave it out when the teaser already says it.
 
 ## What they wanted, and what went wrong
 
 *(Kalin, 2026-12-16: "one to four sentences explaining what the people wanted to accomplish with the mission... and with accidents, maybe what caused it?")*
 
-Two optional fields, `goal` and `cause`, 1-4 sentences each. Intent is one of the most human parts of the story, so it fits the theme.
+Two fields, `goal` and `cause`, 1-4 sentences each. Intent is one of the most human parts of the story, so it fits the theme.
 
-**`goal`: what they set out to do, at the time.** Not what it meant afterwards (that's `why_it_matters`).
+**`goal`: what they set out to do, at the time.** Not what it meant afterwards (that's the teaser or `meaning`). *(Kalin, 2026-12-16: nearly required for every web event, "with the exception of maybe a few of the accidents.")*
 - **Give the public reason and the real one when they differ.** Corona was announced as a biology program; Sputnik was IGY science and a race to beat Vanguard; Kennedy told Webb he was "not that interested in space." Where the two match, don't invent tension.
 - **Credit motives to the people who stated them** ("Kennedy told...", "ISRO said plainly..."), backed by a source. No mind-reading.
-- **Skip it where it doesn't fit:** culture entries, ideas and papers, most founding dates. Leave the field out rather than pad it.
+- **Culture, ideas, policy and companies have one too:** Roddenberry's vision for Star Trek, a company's stated mission, what a law was meant to do, what a publisher wanted from a novel, what scientists were looking for when they found something else. For a photograph, the mission's goal and how the picture came about.
+- **Bake in the human aspiration** where the people behind it stated one: what they hoped it would do for people (Sagan wanted us to see how fragile Earth is; Roddenberry wanted a crew of equals). Still credited, still sourced.
+- **Accidents may go without** when the only "goal" would be routine training or a test (a training fire, a crash on a ferry flight). Give them a `cause` instead.
+- **A goal may repeat a little of the teaser,** but must stand on its own, since the teaser can change.
 
 **Both sections stand on their own.** They may appear without the title or the other sections (a PDF page, a tweet, a video caption), so name each person on first mention, even if the title already does.
 
 **`cause`: what went wrong (losses and failures only).**
 - **Go past the immediate trigger to what investigators found behind it:** the decisions, the pressure, the warning that went nowhere. Challenger's cause is the O-ring; the Rogers Commission's finding is a joint known to be flawed since 1977 and a habit of treating damage as normal.
 - **Stick to official investigations** (Rogers, CAIB, NTSB, mishap boards) and say plainly when accounts differ or the cause is unknown (Laika's overheating, some Soviet-era accidents).
-- **Don't repeat `why_it_matters`.** Many loss entries already name the trigger there; the cause section adds what's behind it. When the full pass reaches an event, check the two side by side.
+- **Don't repeat the teaser.** Many loss entries already name the trigger there; the cause section adds what's behind it. Check the two side by side.
 - **No blame without a finding.** Name a person's mistake only as investigators described it, with the system that let it happen.
 
 ## Voices
@@ -101,7 +116,7 @@ Threads are stories that run across decades and tie entries together. They give 
 Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika's capsule had no way home" lands harder than "a tragic sacrifice." Write for a curious 14-year-old and a retired engineer at the same time.
 
 **Kalin's feedback on the first draft (2026-12-12):** cleaner, more dramatic, less redundant. In practice:
-- **`why_it_matters` never repeats the title.** The title says what happened. The sentence says what it *meant*, or gives the human detail that makes it land.
+- **The teaser never repeats the title.** The title says what happened. The teaser gives the detail that makes a reader want more: what it meant, or the human moment that makes it land.
 - **Lead with the strongest image or fact.** Cut warm-up clauses ("For the first time, …", "In a first, …").
 - **One idea per sentence; two sentences max.** If it needs more, it goes in `summary` later.
 - **Drama comes from specifics and stakes,** not adjectives: who was at risk, what was unknown, what it cost.

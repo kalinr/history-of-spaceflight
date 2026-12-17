@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write prose fields (goal, cause, summary) into data/events/*.yaml from a spec, and add sources.
+"""Write prose fields (teaser, goal, cause, meaning, summary) into data/events/*.yaml from a spec, and add sources.
 
     python3 scripts/set_text.py spec.yaml            # write
     python3 scripts/set_text.py spec.yaml --dry-run  # show what would change
@@ -7,9 +7,12 @@
 The spec maps event ids to the fields to set:
 
     1957-10-04-sputnik-1:
+      teaser: >-                    # optional; replaces the teaser (move the old text to meaning or moments, never drop it)
+        One or two sentences: the most interesting thing about the event.
       goal: >-
         Officially, Sputnik was ...
       cause: ...                    # optional; losses and failures only
+      meaning: ...                  # optional; what the event meant, when the teaser is a different hook
       quotes:                       # optional; added to the event's quotes unless the same text is there
         - text: "We're breathing again."
           speaker: Charlie Duke
@@ -25,8 +28,8 @@ The spec maps event ids to the fields to set:
 
 Why a script instead of loading and dumping the YAML: a dump would reformat every file
 (quotes, line wrapping, key order), and the diffs would bury the real change. This edits
-only the lines it owns. Prose fields go right after `why_it_matters` (in the order goal,
-cause, summary, whatever is already there), and an existing field of the same name is
+only the lines it owns. Prose fields go right after `teaser` (in the order goal, cause,
+meaning, summary, whatever is already there), and an existing field of the same name is
 replaced in place. Quotes go after the prose fields and before moments; new ones are appended
 to an existing list. Run build_text.py afterwards; it validates the result.
 """
@@ -41,7 +44,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 EVENTS = ROOT / "data" / "events"
-PROSE = ["goal", "cause", "summary"]   # order they appear in, after why_it_matters
+PROSE = ["teaser", "goal", "cause", "meaning", "summary"]   # the order they appear in
 WIDTH = 92                             # matches the wrapping already in the files
 
 
@@ -106,7 +109,7 @@ def add_quotes(block, quotes):
         new = [l for q in quotes if json.loads(json.dumps(q["text"])) not in have for l in quote_lines(q)]
         block[span[1]:span[1]] = new
         return len([q for q in quotes if q["text"] not in have])
-    anchor = field_span(block, "why_it_matters")
+    anchor = field_span(block, "teaser")
     for key in PROSE:
         span = field_span(block, key)
         if span:
@@ -127,8 +130,8 @@ def edit_event(block, fields, sources, quotes=(), moments=()):
                 block[span[0]:span[1]] = new
                 changed.append(key)
             continue
-        # Insert after why_it_matters and after any prose field that comes before this one.
-        anchor = field_span(block, "why_it_matters")
+        # Insert after the teaser and after any prose field that comes before this one.
+        anchor = field_span(block, "teaser")
         for earlier in PROSE[:PROSE.index(key)]:
             span = field_span(block, earlier)
             if span:
@@ -149,7 +152,7 @@ def edit_event(block, fields, sources, quotes=(), moments=()):
             lines = [l for l, m in zip(lines, moments) if json.dumps(m, ensure_ascii=False) not in have]
             block[span[1]:span[1]] = lines
         else:
-            anchor = field_span(block, "quotes") or field_span(block, "why_it_matters")
+            anchor = field_span(block, "quotes") or field_span(block, "teaser")
             for key in PROSE:
                 span = field_span(block, key)
                 if span and span[1] > anchor[1]:

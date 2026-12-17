@@ -287,3 +287,12 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I think I'd like to have the "what they wanted" section to be almost mandatory with the exception of maybe a few of the accidents.
 > I think what we have displayed as the 'why' currently, which is also the text shown in the timeline itself, i think that should become the teaser, basically whatever is most interesting, whatever will capture the reader's attention about that event. so it could be the why, it could be a failure, it could be a quote, or the ingenuity that saved them, even some side-note, or whatever. so I think it's okay, maybe just a little, to repeat in the "what they wanted" section that was in the teaser.
 > [...] You would basically go through each event, make sure it has a "what they wanted"--even in cases like star trek, gene roddenberry did have a reason and vision and companies have mission statements and stuff too. And you would also update the 'why' section to be the most interesting statement about the event (many of them would not change I'm guessing)
+
+## 2026-12-16: Teaser and goal pass, test batch
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and start the teaser and goal pass (PLAN, Phase 3), with the test batch first.
+>
+> make sure you don't lose any content when you do the pass
+> not sure if you already know to Rename the field to `teaser`
+> I'm not sure where the meaning to humanity statement should go. that's part of why I don't want you to lose anything in the pass. I'm hoping the meaning to humanity can be kind of baked into everything, particularly the what they wanted section, but I'm open to ideas.
+> do try the test batch of about 15 so I can see how it's going

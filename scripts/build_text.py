@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "outputs"
 
-REQUIRED = ["id", "date", "title", "actors", "tier", "why_it_matters", "sources", "verified"]
+REQUIRED = ["id", "date", "title", "actors", "tier", "teaser", "sources", "verified"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 
@@ -227,9 +227,10 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
             title += " *(disputed)*"
         lines.append(f"**{title}**")
         lines.append("")
-        lines.append(" ".join(ev["why_it_matters"].split()))
-        # Goal and cause get a label each, so they read as separate from why_it_matters.
-        for field, label in (("goal", "What they wanted"), ("cause", "What went wrong")):
+        lines.append(" ".join(ev["teaser"].split()))
+        # Goal, cause and meaning get a label each, so they read as separate from the teaser.
+        for field, label in (("goal", "What they wanted"), ("cause", "What went wrong"),
+                             ("meaning", "Why it mattered")):
             if ev.get(field):
                 lines += ["", f"*{label}:* " + " ".join(ev[field].split())]
         if ev.get("quotes"):

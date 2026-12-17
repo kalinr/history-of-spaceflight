@@ -319,11 +319,13 @@ class Site:
             "decade": "Prologue" if ev.get("prologue") else f"{d.year // 10 * 10}s",
             "date_note": ev.get("date_note"),
             "title": smart_quotes(ev["title"]),
-            "why": smart_quotes(ev["why_it_matters"]),
+            "teaser": smart_quotes(ev["teaser"]),
             "summary": [smart_quotes(p) for p in str(ev.get("summary") or "").split("\n\n") if p.strip()],
             # What they set out to do, and (losses and failures) what went wrong. Both optional.
             "goal": smart_quotes(ev["goal"]) if ev.get("goal") else None,
             "cause": smart_quotes(ev["cause"]) if ev.get("cause") else None,
+            # What it meant: kept when the teaser is a hook rather than the event's significance.
+            "meaning": smart_quotes(ev["meaning"]) if ev.get("meaning") else None,
             "moments": [smart_quotes(m) for m in ev.get("moments") or []],
             # The featured quote becomes the pull quote; the rest are listed under "Voices".
             "quote": self.quote_view((ordered_quotes(ev) or [None])[0], ev),

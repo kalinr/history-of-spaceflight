@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% import "_macros.html" as ui with context %}
 {% block title %}{{ ev.title }} ({{ ev.date }}) | {{ site.title }}{% endblock %}
-{% block description %}{{ ev.why | striptags | truncate(158, killwords=False, end='…') }}{% endblock %}
+{% block description %}{{ ev.teaser | striptags | truncate(158, killwords=False, end='…') }}{% endblock %}
 {% block og_title %}{{ ev.title }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block og_image %}{% if ev.hero and ev.hero.cleared and ev.hero.absolute %}<meta property="og:image" content="{{ ev.hero.absolute }}">{% endif %}{% endblock %}
@@ -11,7 +11,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": ev.title,
-  "description": ev.why,
+  "description": ev.teaser,
   "about": {"@type": "Thing", "name": ev.craft or ev.title},
   "temporalCoverage": ev.iso,
   "image": ([ev.hero.absolute] if ev.hero and ev.hero.cleared and ev.hero.absolute else []),
@@ -44,7 +44,7 @@
 
   <div class="wrap event-grid">
     <div class="story">
-      <p class="why">{{ ev.why }}</p>
+      <p class="teaser">{{ ev.teaser }}</p>
       {% for para in ev.summary %}<p>{{ para }}</p>{% endfor %}
       {% if ev.verified == 'disputed' %}
       <p class="disputed">Sources disagree on part of this story; see the sources below.</p>
@@ -59,6 +59,12 @@
       <section class="story-part cause" aria-labelledby="cause-h">
         <h2 id="cause-h">What went wrong</h2>
         <p>{{ ev.cause }}</p>
+      </section>
+      {%- endif %}
+      {%- if ev.meaning %}
+      <section class="story-part meaning" aria-labelledby="meaning-h">
+        <h2 id="meaning-h">Why it mattered</h2>
+        <p>{{ ev.meaning }}</p>
       </section>
       {%- endif %}
 

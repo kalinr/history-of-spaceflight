@@ -24,12 +24,14 @@ One structured data source feeds every output: the text timeline, the web pages,
   threads: [who-gets-to-go]            # see VISION.md
   tier: 6                              # 0-6: where it appears (6 book ... 1 tweets, 0 nowhere); see below
   outputs: {}                          # optional, rare per-output exceptions, e.g. {video: drop}; see below
-  why_it_matters: >-
-    One sentence: what this meant for humanity.
-  goal: >-                             # optional: what the people behind it set out to do, 1-4 sentences
+  teaser: >-                           # required: the line under the title on the timeline, and the lead on the page
+    One or two sentences: the most interesting thing about the event. See VISION.md, "Teasers".
+  goal: >-                             # nearly required on web events: what the people behind it set out to do, 1-4 sentences
     The stated aim, and the real motive where they differ. See VISION.md, "What they wanted".
   cause: >-                            # optional, losses and failures only: what went wrong, 1-4 sentences
     What investigators found, beyond the immediate trigger. See VISION.md, "What went wrong".
+  meaning: >-                          # optional: what it meant for people, 1-2 sentences, when the teaser is a different hook
+    Often the old teaser's text. See VISION.md, "Teasers".
   summary: ""                          # (Phase 3) one or two paragraphs for the page and PDF
   quotes:                              # optional: what people said, at the time or about it (see VISION.md, "Voices")
     - text: "Poyekhali! (Let's go!)"
@@ -53,7 +55,9 @@ One structured data source feeds every output: the text timeline, the web pages,
 
 **Quotes** *(changed 2026-12-16: the single `quote` became the `quotes` list)*: the featured one (or the first) is the big pull quote on the web page, and the rest are listed under "Voices". The text timeline lists them all. `build_text.py` checks each has `text`, `speaker` and a `source` or `url`, and that any `url` is also in `sources`.
 
-`goal` and `cause` are optional, and are left out (not left empty) where they don't fit. They appear on the web pages under "What they wanted" and "What went wrong", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
+`goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it mattered", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
+
+*(Changed 2026-12-16: `why_it_matters` was renamed `teaser`, because it's now whatever hooks a reader, not necessarily the event's significance (Kalin). Where the significance is no longer in the teaser, it goes in the new `meaning` field.)*
 
 ## Choosing what each output includes
 

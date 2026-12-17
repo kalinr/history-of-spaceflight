@@ -11,7 +11,7 @@
   categories: [turning-point]
   threads: [hard-truths]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The engineers behind the V-2 came to America through Project Paperclip with their
     Nazi records kept quiet. It was an uncomfortable bargain, and the American space
     program grew from it.
@@ -55,7 +55,7 @@
   categories: [science, first]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     A captured weapon became a flying laboratory, and for the first time scientists sent
     instruments up past the edge of space simply to learn what was there.
   goal: >-
@@ -90,7 +90,7 @@
   categories: [first, earth-observation]
   threads: [looking-back-at-earth]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     For the first time, people saw their own world from above the sky: grainy frames from
     a film camera 65 miles up, showing the curve of the Earth against the black of space.
   goal: >-
@@ -126,7 +126,7 @@
   categories: [first, animals]
   threads: [animals-who-went-first]
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     The first living things to cross into space were insects in a canister with some
     seeds, sent to find out whether the radiation up there would harm a living body, and
     they came back alive.
@@ -148,7 +148,7 @@
   categories: [first]
   threads: []
   tier: 4
-  why_it_matters: >-
+  teaser: >-
     Firing a second rocket from the top of the first more than doubled the old altitude
     record. Staging is the trick every launch to orbit still depends on.
   goal: >-
@@ -189,7 +189,7 @@
   categories: [first, animals]
   threads: [animals-who-went-first]
   tier: 6
-  why_it_matters: >-
+  teaser: >-
     A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground.
     He was one of many animals whose lives were spent finding out whether a body like
     ours could survive the trip.

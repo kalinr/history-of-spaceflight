@@ -38,7 +38,7 @@
   <div class="body">
     <h3><a href="{{ ev.url }}">{{ ev.title }}</a></h3>
     {{ actors(ev.actors) }}
-    <p>{{ ev.why }}</p>
+    <p>{{ ev.teaser }}</p>
   </div>
   {% if ev.hero %}
   <a class="thumb{% if not ev.hero.cleared %} not-cleared{% endif %}" href="{{ ev.url }}" tabindex="-1" aria-hidden="true">
