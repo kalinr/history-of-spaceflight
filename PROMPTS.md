@@ -348,3 +348,13 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Goals for the promoted events
 
 > Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and do the teaser and goal pass for the events promoted in the tier audit (PLAN, Phase 3).
+
+## 2026-12-17: SpaceSnaps, and setting the site apart
+
+> Yeah, spacesnaps is surprisingly close to what we're doing. (…) Maybe we could look at that as a helper as we try to source images or info? (…) I don't like how they are monetizing it by selling prints and I like how ours is open source. I also don't like how wordy theirs is. I feel think our wording has more impact, and I want to improve that a little more in much later passes. but what other ways could we differentiate this project from spacesnaps?
+
+> I have another chat adding images to events that are missing them, so make your best call on how to handle that to avoid merge conflicts
+> yeah, I would like you to add spaceSnaps. I like the cause and effect idea. can we add that to our plan?
+> Video link: good idea but lets not worry about the video for now. I think we should get everything solid in web before thinking about that.
+> give away what they sell: good ideas. can we add that stuff to the plans as well?
+> Show your work: Yes, I was wondering about the best way to invite users to submit bugs about the page. Should it just be a link to the github new issue page or should we build something more complex? Can you link to the github new issue page and have it populate some of the text so we know which page the user was on for example?

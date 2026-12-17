@@ -67,6 +67,7 @@ Kalin keeps adding links in the image map (its `finds` collection). To bring the
   3. Republishes the same artifact with `publish_files` (`as: index.html`, `mode: patch`, `base_version` from `get_artifact`). Its database and `db` capability carry over, so links already saved stay saved. If the artifact is ever gone, publish the page as a new artifact and declare `{"db": {"rules": [{"path": "", "read": "admin", "write": "owner"}]}}` with `declare_capabilities`, then record the new link here.
   4. Commits the YAML and `outputs/image-map/`, and tells Kalin the map is ready. Links he pastes come in through "Syncing from the image map" above. Before republishing, check that the live page still matches the last committed one (`list_files` gives its sha256).
 - **Pages to read** (mission journals, transcripts, reports) pasted into the map become `type: document` items, which the web pages list under "Read more" as links. Linking needs no license, so they're never left out (*Kalin, 2026-12-16*).
+- **SpaceSnaps** *(Kalin, 2026-12-17)*: every event on the map links to a search on spacesnaps.com (the `spacesnaps` source in `data/media-sources.yaml`, marked `every_event: true`, so it's searched by the event's short name, or by an event's own `spacesnaps` query if one is added). It's a **finder only**: its picture pages credit just "NASA", with no photo ID or link to the original, and its terms claim its restorations and writing as its own work. So never take a file or a sentence from it: find the same picture in NASA's library or on Commons and paste that. `finds_to_spec.py` skips spacesnaps.com links with a note saying so. Its "People of the Space Age" section and the crowd and bystander shots on its mission pages are the most useful part for us. The live map got the links by patching the built page in place, without re-checking the other searches; a full `image_map.py` build adds them the same way.
 
 ### Starter picks *(2026-12-16)*
 
@@ -117,6 +118,9 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [x] **Tier audit** *(Kalin, 2026-12-17)*: the 31 tier 2 events were text-only on purpose, as firsts that didn't seem significant enough; Kalin asked for an audit by how interesting each event is and how likely it is to catch a reader, with the rule now in VISION ("Not every first makes the web"). Claude went through every tier 2 and tier 4 event: 55 suggestions (17 up to the web, 38 down to tier 1, the tweets, 9 of them merges) went into the review sheet's new Claude suggests, Why and OK? columns. Kalin set the tiers himself and it was applied the same day: 17 events up to the web (SOHO a little later), 21 off it to tier 2 (he'd rather not use tier 1), 7 merges done. The web is now 324 events. Details in `docs/notes/tier-audit-2026-12-17.md`.
   - [ ] **Moments pass, with the voices hunt** *(Kalin, 2026-12-17: he'll start it in a separate chat)*. 59 events at tier 4 and up have no moment (after the tier audit) (listed in `docs/notes/open-questions.md`, "Gaps"); VISION aims for one on every PDF event. Do those first, a decade at a time, looking for bystander voices too (see "Next, if wanted" above). Prompt: *"Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and do the moments pass with the voices hunt (PLAN, Phase 3), one decade at a time, starting with the events that have no moment."*
   - [ ] `summary` paragraphs for the web and PDF
+  - [x] **Report-a-problem link** on every page *(Kalin, 2026-12-17; see "Setting the site apart" in Phase 3)*. In `outputs/web/` from the next build.
+  - [ ] **Cause and effect**: `led_to` links between events *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
+  - [ ] **Free poster, data download and a "Use this" page** *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
@@ -233,6 +237,18 @@ Kalin wants a test run in a fresh chat: build test web pages for the events that
 - The private preview can't show images from other sites (the artifact viewer blocks them), so the uncleared ones appear there as "can't be shown here" boxes. A draft built with `--draft --explicit-index` and opened from disk shows everything.
 - Pages show `why_it_matters`, the quote, moments, pictures, film and sources. `summary` (one or two paragraphs) is still empty for every event; that's the next writing job if Kalin wants the longer pages.
 
+### Setting the site apart *(Kalin, 2026-12-17)*
+
+Kalin found SpaceSnaps (spacesnaps.com), the closest thing to this project online: an independent illustrated timeline with mission and people pages, built around a print shop (about 5,500 pictures, prints from $39, puzzles and gift sets). He wants ours to stay clearly different: open (CC0) and free rather than a shop, tighter and more striking wording (a later pass), and the ideas below. Get the web solid before any of the video ideas (*Kalin, 2026-12-17*).
+
+- **Report-a-problem link** *(done 2026-12-17)*: under Sources on every event page and in every page's footer, "Report it" opens a new GitHub issue on the "Problem on a page" form (`.github/ISSUE_TEMPLATE/page-problem.yml`) with the page's address and title filled in (`report_url()` in `build_web.py`; the query keys are the form's field ids, so keep `page` as it is). Readers need a free GitHub account; a no-account route (an email address or a form service) can come later if reports don't arrive. The form gives issues the `from-site` label once Kalin creates that label in the repo (Issues → Labels → New label); until then GitHub just skips it. In `outputs/web/` from the next `build_web.py` run: it wasn't rebuilt the day it was added, because another chat was adding images and both would have committed every page.
+- **Cause and effect** *(planned)*: a `led_to` list on each event naming the later events it made possible (event ids, each with a short line on how), shown on its page as "What it led to", with the reverse, "What made it possible", worked out by the build. It turns the list into a web of consequences, closer to VISION's "what it meant" than anything a reference site does. Steps: add the field to SCHEMA and the validator (ids must exist, links point forward in time, no self-links); a test batch of about 15 events from different eras for Kalin to react to, like the teaser test batch; then a pass decade by decade. Keep links few and strong (one to three per event), each backed by a source that makes the connection.
+- **Give away what they sell** *(planned)*:
+  - A **free printable poster** of the whole timeline: one large PDF (24 × 36 in and A1) that any print shop can print, built from the data like everything else. Probably the tier 6 set, with a picture per era.
+  - **The data as a download**: `events.json` and `events.csv`, written from the YAML on every build and linked from the footer and the "Use this" page, so anyone can make their own timeline, app, lesson or poster.
+  - A **"Use this" page**: what's free to reuse and how (the text is CC0; each image keeps its own license, credited beside it), with starting points for teachers (the one-page-per-event PDF as handouts or flashcards), builders (the data, forking the repo) and translators.
+- **Video link** *(parked; Kalin, 2026-12-17: web first)*: each event page could link to its moment in the *Icarus* video, and the video's description back to the pages.
+
 ## Phase 4: Printable PDF
 
 - The same HTML with print styles, rendered by headless Chromium. One event per page.
@@ -244,11 +260,13 @@ Kalin wants a test run in a fresh chat: build test web pages for the events that
 - Map the structure of *Icarus* (quiet builds, peaks, release) onto the eras and threads. For example, the fallen during a quiet passage and the Moon landing at a peak.
 - The song runs 14:40. Generate a storyboard (timestamps → events → shots) from the data, then assemble it from stills (slow pans and zooms) and archival clips.
 - **Licensing:** Kalin is handling the music. Archival footage still needs license checks, though NASA footage is mostly public domain.
+- *Parked idea (2026-12-17):* link each event page to its moment in the video. See Phase 3, "Setting the site apart".
 
 ## Phase 6: Print book
 
 - The most selective version: its size is set by the `book` rule in `data/outputs.yaml` plus per-event exceptions.
 - Likely shares layout and print styles with the PDF (Phase 4). Trim size, page count and printing service are to be decided.
+- **Image licenses** *(2026-12-17)*: the site and PDF accept NC licenses, but a book that's sold, even at cost, is a gray area under them, and "License unknown" images can't go in at all. Open question in `docs/notes/open-questions.md`; Claude's suggestion is public domain, CC0, CC BY and CC BY-SA only (plus written permissions).
 
 ## Phase 7: Tweet series
 

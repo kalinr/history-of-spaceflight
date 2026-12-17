@@ -21,6 +21,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] **Web pages** *(moved from PLAN; later)*: after seeing the pages, do you want the one-or-two-paragraph `summary` on every page, or are the teaser, "What they wanted" and the moments enough?
 - [ ] **PDF vs print book** *(moved from PLAN; later)*: is the PDF the complete printable version and the book the curated one, or are they the same selection?
 - [ ] **Tweets** *(moved from PLAN; later)*: post on anniversaries, in chronological order, or a mix?
+- [ ] **Non-commercial images in the print book** *(2026-12-17)*: the project takes NC-licensed images, which is fine for the free site and PDF, but a book that's sold, even at cost, is a gray area under NC licenses, and "License unknown" images can't go in it at all. *Suggestion: the book uses only public-domain, CC0, CC BY and CC BY-SA images (plus anything with written permission), and the book build flags the rest so they can be swapped. Decide before the book layout starts.*
 
 ## Fact checks before the book
 
