@@ -281,3 +281,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-16: Starter picks, 2020s
 
 > Can you go ahead and finish out the 2020s?
+
+## 2026-12-16: Teasers, and a goal for every event
+
+> I think I'd like to have the "what they wanted" section to be almost mandatory with the exception of maybe a few of the accidents.
+> I think what we have displayed as the 'why' currently, which is also the text shown in the timeline itself, i think that should become the teaser, basically whatever is most interesting, whatever will capture the reader's attention about that event. so it could be the why, it could be a failure, it could be a quote, or the ingenuity that saved them, even some side-note, or whatever. so I think it's okay, maybe just a little, to repeat in the "what they wanted" section that was in the teaser.
+> [...] You would basically go through each event, make sure it has a "what they wanted"--even in cases like star trek, gene roddenberry did have a reason and vision and companies have mission statements and stuff too. And you would also update the 'why' section to be the most interesting statement about the event (many of them would not change I'm guessing)
