@@ -2613,7 +2613,7 @@ A chain of operator mistakes sent the observatory spinning out of control, until
 - The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear.
 - When all three of its gyroscopes later failed, engineers wrote new software so it could fly without them, a first for a spacecraft of its kind.
 
-<sub>Tier 2 Text · Threads: Machines that outlived their missions · Sources: [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1998-soho-is-pointing-at-the-sun-again) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/newsroom/oldesapr/press35.html) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/)</sub>
+<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1998-soho-is-pointing-at-the-sun-again) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/newsroom/oldesapr/press35.html) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/)</sub>
 
 ### 29 October 1998 · United States · NASA + European Space Agency + Japan · NASDA
 **John Glenn flies to space again, at 77**

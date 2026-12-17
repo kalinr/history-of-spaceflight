@@ -2250,7 +2250,7 @@
   craft: SOHO
   categories: [science]
   threads: [machines-that-outlived-their-missions]
-  tier: 2
+  tier: 4
   teaser: >-
     A chain of operator mistakes sent the observatory spinning out of control, until the giant
     Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen
@@ -2267,8 +2267,9 @@
       url: https://soho.nascom.nasa.gov/operations/Recovery/
   verified: true
   date_note: "Contact lost 25 June 1998 (one ESA release says 24 June); found 23 July; back in full operation mid-November."
-  notes: "Launched 2 Dec 1995. Still operating decades later; it has found thousands of comets."
-
+  notes: >-
+    Launched 2 Dec 1995. Still operating decades later; it has found thousands of
+    comets. Moved up to the web in the tier audit, 2026-12-17 (Kalin).
 - id: 1998-10-29-john-glenn-sts95
   date: 1998-10-29
   title: John Glenn flies to space again, at 77

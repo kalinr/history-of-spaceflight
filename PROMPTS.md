@@ -342,3 +342,5 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I ignored the ok buttons and just set the tiers. there was a couple laws and a couple other items I think are still good to leave in the web. the rest I think I agreed with
 > all the times you suggested merging, I agree with. you can go ahead and do those.
 > I'm not gonna set anything to a 1.
+
+> Okay, I updated the sun watching soho one to a 4. (…) I still have not yet uploaded anything to my website. Will do that once we have most of the pictures filled out.
