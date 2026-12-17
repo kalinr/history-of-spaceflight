@@ -783,6 +783,14 @@
     kind: footage
     picked_by: claude
     note: The network broadcast of 23 July, two weeks after the first test pictures the event is dated by.
+  - url: https://www.youtube.com/watch?v=_8gfVF2yLUs
+    title: "How The First TV Satellite Changed The World - Communications Satellites Part 2"
+    channel: Scott Manley
+    caption: "Scott Manley on Telstar: how it was built, what it carried, and the radiation that killed it."
+    duration: "16:28"
+    published: 2023-09-29
+    picked_by: claude
+    note: "Found in the 1970s catalog pass. Telstar's failure to radiation from Starfish Prime is well known; check that the video covers it."
 
 1962-07-17-mercury-13-hearing:
   - url: https://www.youtube.com/watch?v=6zcbEODdSqA
@@ -1527,6 +1535,1004 @@
     duration: "4:06"
     published: 2025-07-17
     kind: footage
+    picked_by: claude
+
+1970-02-11-ohsumi: []   # only a Japanese-language clip and new, likely AI-made channels (2026-12-17)
+
+1970-04-13-apollo-13:
+  - url: https://www.youtube.com/watch?v=MdvoA-sjs0A
+    title: "Apollo 13: ‘Houston, We’ve Had a Problem’"
+    channel: "NASA"
+    caption: "NASA's own seven minutes on the explosion, the lifeboat and the long way home."
+    duration: "7:00"
+    published: 2020-04-13
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=gQUHVYYHTb0
+    title: "An Absurdly Deep Dive into Apollo 13"
+    channel: "The Vintage Space"
+    caption: "Amy Shira Teitel's deep dive, cued to the moment the lunar module became a lifeboat."
+    start: "49:07"
+    duration: "2:20:56"
+    published: 2026-01-03
+    picked_by: claude
+    note: "Start is the video's chapter mark (\"Becoming a Lifeboat\"); the explosion itself is late in the chapter before, \"We are GO for the Moon\" (9:52)."
+  - url: https://www.youtube.com/watch?v=eO19LTJZM6c
+    title: "What Caused The Explosion That Crippled Apollo 13?"
+    channel: "Scott Manley"
+    caption: "The chain of small mistakes, years apart, that set up the oxygen tank to fail."
+    duration: "12:18"
+    published: 2020-04-07
+    picked_by: claude
+
+1970-04-24-dong-fang-hong-1:
+  - url: https://www.youtube.com/watch?v=M_g_La6os90
+    title: "1970 CHINA'S FIRST SPACE SATELLITE LAUNCH 东方红一号"
+    channel: "REVOLUTIONARY FORCE"
+    caption: "Chinese film of the launch."
+    duration: "6:32"
+    published: 2017-05-22
+    kind: footage
+    picked_by: claude
+    note: "Period film; the narration is probably in Chinese."
+  - url: https://www.youtube.com/watch?v=vDBrG6f99Zg
+    title: "Dong Fang Hong I (First Chinese satelite/Primer satélite chino): Broadcast/Transmisión"
+    channel: "Joaquin2123"
+    caption: "The satellite's broadcast itself: \"The East Is Red,\" played from orbit."
+    duration: "2:54"
+    published: 2020-01-15
+    kind: footage
+    picked_by: claude
+
+1970-09-20-luna-16-sample-return:
+  - url: https://www.youtube.com/watch?v=XllxJfxPg68
+    title: "Luna 16, 50th Anniversary"
+    channel: "New Mexico Museum of Space History"
+    caption: "A museum's short history of the robot that scooped up Moon soil and flew it home."
+    duration: "4:20"
+    published: 2020-09-16
+    picked_by: claude
+
+1970-11-17-lunokhod-1:
+  - url: https://www.youtube.com/watch?v=kNGS1LFzw-I
+    title: "Secret Soviet Lunar Rovers and Extra Terrestrial Cars - Lunokhod, Mars Rovers"
+    channel: "Curious Droid"
+    caption: "The remote-controlled rover, and the crew on Earth who drove it."
+    duration: "9:44"
+    published: 2017-07-10
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=itumFtAY1C8
+    title: "The Soviets Also Landed on the Moon - Lunokhod 1: The First Tire Tracks in Space"
+    channel: "Dark Space"
+    caption: "Another telling of the eleven months Lunokhod spent driving on the Moon."
+    duration: "9:03"
+    published: 2025-01-31
+    picked_by: claude
+
+1970-12-12-uhuru: []   # nothing found (2026-12-17)
+
+1970-12-15-venera-7:
+  - url: https://www.youtube.com/watch?v=rMGUA77z80E
+    title: "Surviving Venus in the 1970s"
+    channel: "Primal Space"
+    caption: "An animated look at how Venera 7 hit the surface hard and still got a faint signal out."
+    start: "3:41"
+    end: "5:19"
+    duration: "8:42"
+    published: 2024-01-25
+    picked_by: claude
+    note: "Start and end are the video's chapter marks (\"What Happened to Venera 7?\")."
+
+1971-02-05-apollo-14:
+  - url: https://www.youtube.com/watch?v=t_jYOubJmfM
+    title: "Alan Shepard Hits A Golf Ball on the Moon"
+    channel: "NASA Video"
+    caption: "The swing itself, one-handed in a pressure suit."
+    duration: "1:10"
+    published: 2013-05-19
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=wSSmNUl9Snw
+    title: "The Computer Hack That Saved Apollo 14"
+    channel: "Scott Manley"
+    caption: "How a programmer on the ground rewrote the landing routine in hours when a bad switch threatened an abort."
+    duration: "11:22"
+    published: 2017-08-31
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=fAAZYYsOxO8
+    title: "The Moon Trees That Flew To The Moon On Apollo 14"
+    channel: "Scott Manley"
+    caption: "The seeds that orbited the Moon with Stuart Roosa and grew into trees across America."
+    duration: "12:34"
+    published: 2019-10-25
+    picked_by: claude
+
+1971-04-19-salyut-1:
+  - url: https://www.youtube.com/watch?v=Ju6rmFm1_9M
+    title: "50 Years Ago The First Space Station Launched - Salyut 1"
+    channel: "Scott Manley"
+    caption: "How the first station was built in a hurry, and what went wrong with it."
+    duration: "14:49"
+    published: 2021-05-18
+    picked_by: claude
+
+1971-06-30-soyuz-11:
+  - url: https://www.youtube.com/watch?v=CyjvGGFC3zg
+    title: "Only Three People Have Died in Space"
+    channel: "The Vintage Space"
+    caption: "What happened in Soyuz 11's last minutes, and why its crew are still the only people to die in space."
+    duration: "9:02"
+    published: 2017-08-16
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=hWUJi4uhreg
+    title: "Salyut 1 Onboard Films - Soyuz 11 Crew - Restored footage, Soviet Space Station, Silent, 1973"
+    channel: "Retro Space HD"
+    caption: "Silent film the crew shot aboard Salyut 1, alive and at work in the weeks before they died."
+    duration: "8:47"
+    published: 2023-08-24
+    kind: footage
+    picked_by: claude
+
+1971-07-30-apollo-15:
+  - url: https://www.youtube.com/watch?v=oYEgdZ3iEKA
+    title: "Apollo 15 Hammer-Feather Drop"
+    channel: "NASA Solar System"
+    caption: "Dave Scott drops a hammer and a falcon feather, and Galileo turns out to be right."
+    duration: "1:23"
+    published: 2015-07-20
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=refX-SHBYac
+    title: "How NASA Took Cars to the Moon"
+    channel: "The Vintage Space"
+    caption: "How the lunar rover was folded into the lander and driven across the Moon."
+    duration: "3:52"
+    published: 2017-05-29
+    picked_by: claude
+
+1971-10-28-prospero-black-arrow:
+  - url: https://www.youtube.com/watch?v=FKRkFwc9234
+    title: "The Black Arrow & Britain's Rocket Program"
+    channel: "Scott Manley"
+    caption: "How Britain built its own small rocket, reached orbit once, and gave it up."
+    duration: "12:47"
+    published: 2020-03-05
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=FHBGAyIU8Hw
+    title: "Black Arrow : The Lipstick Rocket - A Very British Space Program"
+    channel: "Curious Droid"
+    caption: "Another look at the program, from the Isle of Wight test stands to Woomera."
+    duration: "11:40"
+    published: 2017-10-07
+    picked_by: claude
+
+1971-11-14-mariner-9:
+  - url: https://www.youtube.com/watch?v=yhv5V_8RPiI
+    title: "CARL SAGAN  MARS THE SEARCH BEGINS   NASA MARINER & VIKING MISSIONS  48614"
+    channel: "PeriscopeFilm"
+    caption: "A NASA film of the 1970s featuring Carl Sagan, on the Mariner and Viking missions to Mars."
+    duration: "29:00"
+    published: 2016-11-21
+    kind: footage
+    picked_by: claude
+    note: "Not watched; picked from its title. It covers Viking as well."
+  - url: https://www.youtube.com/watch?v=SPV7x0JViao
+    title: "Mariner 9 Launches - 1971 | Today In History | 30 May 17"
+    channel: "AP Archive"
+    caption: "The AP's film of the launch."
+    duration: "2:16"
+    published: 2017-05-30
+    kind: footage
+    picked_by: claude
+
+1971-12-02-mars-3:
+  - url: https://www.youtube.com/watch?v=ZLxnC-u6HlA
+    title: "Prop M: The Soviet Mars Rovers"
+    channel: "The Vintage Space"
+    caption: "The little rover on skis that Mars 3 carried, and never got to use."
+    duration: "3:51"
+    published: 2017-07-19
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=xltW2G60GCs
+    title: "The Soviet's Secret Mars Landing (declassified)"
+    channel: "The Space Race"
+    caption: "The first landing on Mars, and the few seconds of signal before it went quiet."
+    duration: "13:52"
+    published: 2024-04-06
+    picked_by: claude
+
+1972-03-02-pioneer-10-plaque:
+  - url: https://www.youtube.com/watch?v=xSmIwygR5DQ
+    title: "Our Message to the Cosmos"
+    channel: "Smithsonian National Air and Space Museum"
+    caption: "The Smithsonian on the messages we have sent beyond the solar system."
+    duration: "1:34"
+    published: 2016-12-16
+    picked_by: claude
+    note: "Picked by its title; check that it covers the Pioneer plaque and not only Voyager's record."
+
+1972-07-23-landsat-1:
+  - url: https://www.youtube.com/watch?v=M_263U_ovkQ
+    title: "Landsat Earth observation satellites - A brief history"
+    channel: "VideoFromSpace"
+    caption: "Fifty years of Landsat in five minutes, starting with the satellite that was first called ERTS."
+    duration: "4:46"
+    published: 2021-09-27
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=PujwzXGj28c
+    title: "Earth Resources Technology Satellite (Landsat 1), NASA, 1973, ERTS, Documentary, Environment, Full"
+    channel: "Retro Space HD"
+    caption: "NASA's own 1973 film on what the new satellite could see."
+    duration: "27:31"
+    published: 2022-05-21
+    kind: footage
+    picked_by: claude
+
+1972-12-07-blue-marble:
+  - url: https://www.youtube.com/watch?v=g7t36737CzI
+    title: "7th December 1972: The Blue Marble photograph taken of the whole Earth"
+    channel: "HistoryPod"
+    caption: "A short account of the picture and the crew that took it."
+    duration: "2:36"
+    published: 2018-12-06
+    picked_by: claude
+    note: "A small \"on this day\" channel; nothing better turned up."
+
+1972-12-14-apollo-17-last-moonwalk:
+  - url: https://www.youtube.com/watch?v=XhvliTtzQXY
+    title: "The 50th Anniversary of Apollo 17"
+    channel: "NASA Goddard"
+    caption: "NASA's look back at the last Moon landing, fifty years on."
+    duration: "10:23"
+    published: 2022-12-05
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=uKexFyfhwkg
+    title: "Gene Cernan's closing statements, Apollo 17 leaves the Moon"
+    channel: "Zulu Delta Aviation"
+    caption: "Cernan's last words on the Moon, as he climbs the ladder."
+    duration: "1:21"
+    published: 2017-01-16
+    kind: footage
+    picked_by: claude
+
+1973-05-25-skylab-2-rescue:
+  - url: https://www.youtube.com/watch?v=OIpNjgf88ik
+    title: "SKYLAB - SPACE STATION I (1973) - NASA documentary"
+    channel: "Retro Space HD"
+    caption: "NASA's 1973 film of the station that was crippled at launch and the crew who fixed it."
+    duration: "28:07"
+    published: 2017-09-25
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=680S6UbCT_w
+    title: "SkyLab - Maybe the Most Important Space Programs So Far."
+    channel: "Curious Droid"
+    caption: "The whole Skylab story, from a converted rocket stage to the repairs that saved it."
+    duration: "16:44"
+    published: 2021-08-31
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=ZAjsxXED0SQ
+    title: "Meet Skylab, America's First Space Station"
+    channel: "The Vintage Space"
+    caption: "Four minutes on America's first space station."
+    duration: "4:08"
+    published: 2015-08-20
+    picked_by: claude
+
+1973-12-04-pioneer-10-jupiter:
+  - url: https://www.youtube.com/watch?v=apuQh1Vve3I
+    title: "Pioneer 10: Our First View into Outer Planets"
+    channel: "SciShow Space"
+    caption: "How Pioneer 10 crossed the asteroid belt and survived Jupiter's radiation."
+    duration: "5:30"
+    published: 2022-03-01
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=P1iGf8_RPHc
+    title: "Pioneer 10 Meets Jupiter - It Happened in Space #24"
+    channel: "Scientific American Space Lab"
+    caption: "Two minutes on the first visit to Jupiter."
+    duration: "2:06"
+    published: 2014-12-16
+    picked_by: claude
+
+1974-03-29-mariner-10-mercury:
+  - url: https://www.youtube.com/watch?v=7zXjwxxyV2I
+    title: "The Mariner 10 Mission"
+    channel: "Smithsonian National Air and Space Museum"
+    caption: "The Smithsonian on the first trip to Mercury, by way of Venus."
+    duration: "2:12"
+    published: 2013-03-29
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=sVRhYL8UPPQ
+    title: "What Did Mariner 10 See During Its Historic Journey To Venus and Mercury? (4K UHD)"
+    channel: "V101 SPACE"
+    caption: "Mariner 10's pictures of Venus and Mercury, restored and shown at length."
+    duration: "10:07"
+    published: 2019-12-05
+    picked_by: claude
+
+1975-04-05-soyuz-18a-abort:
+  - url: https://www.youtube.com/watch?v=lujvlukHAqU
+    title: "How a Soviet Suborbital Spaceflight Nearly Killed Its Crew - Soyuz 18a"
+    channel: "Scott Manley"
+    caption: "The failed staging, the brutal reentry, and the crew's fear of landing in China."
+    duration: "11:41"
+    published: 2022-01-12
+    picked_by: claude
+
+1975-04-19-aryabhata:
+  - url: https://www.youtube.com/watch?v=4pmfdv-jI_c
+    title: "Remembering India’s First Satellite, Aryabhata"
+    channel: "Scroll.in"
+    caption: "A short look back at the satellite India built and the Soviet Union launched."
+    duration: "2:09"
+    published: 2018-04-18
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=J1IT3RR-S_M
+    title: "April 19, 1975: India launched its first satellite 'Aryabhatta'"
+    channel: "DD India"
+    caption: "India's public broadcaster on the launch."
+    duration: "1:44"
+    published: 2026-04-18
+    picked_by: claude
+
+1975-05-30-esa-founded:
+  - url: https://www.youtube.com/watch?v=wqX6wlR8_-c
+    title: "ESA at 50: a  journey through space and the future of exploration • RFI English"
+    channel: "RFI English"
+    caption: "Radio France Internationale on fifty years of Europe's space agency."
+    duration: "8:11"
+    published: 2025-01-22
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=fk7fDynl898
+    title: "The European Space Agency explained"
+    channel: "European Space Agency, ESA"
+    caption: "ESA's own two minutes on what it is and who runs it."
+    duration: "2:17"
+    published: 2025-11-22
+    picked_by: claude
+
+1975-07-17-apollo-soyuz-handshake:
+  - url: https://www.youtube.com/watch?v=LeA4dYZ_0no
+    title: "Apollo-Soyuz Docking and Handshake | July 17, 1975"
+    channel: "Manned Space"
+    caption: "The docking and the handshake through the hatch."
+    duration: "1:34"
+    published: 2023-07-16
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=es7Br9kJBbo
+    title: "Apollo-Soyuz Docking: July 17, 1975"
+    channel: "NASA Video"
+    caption: "NASA's short clip of the two ships coming together."
+    duration: "0:35"
+    published: 2013-05-19
+    kind: footage
+    picked_by: claude
+
+1975-10-22-venera-9:
+  - url: https://www.youtube.com/watch?v=Nf7GRinP4gc
+    title: "The Surface of Venus - Our Only Images"
+    channel: "The Planetary Society"
+    caption: "Every picture ever taken on the surface of Venus, in ninety seconds."
+    duration: "1:27"
+    published: 2023-04-04
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=tBA966jHnh4
+    title: "Yes, We've Seen the Surface of Venus"
+    channel: "The Vintage Space"
+    caption: "How the Venera landers lasted long enough to take pictures."
+    duration: "3:27"
+    published: 2015-01-06
+    picked_by: claude
+
+1976-07-20-viking-1:
+  - url: https://www.youtube.com/watch?v=zeApJ2nuYmY
+    title: "Viking First Views of Mars"
+    channel: "SpaceRip"
+    caption: "The first pictures from the surface of Mars, as they came in."
+    duration: "2:51"
+    published: 2010-08-20
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=JPAyg7-p9oM
+    title: "NASA VIKING PROGRAM  PIONEERING MARS LANDER  HISTORIC FILM 48584"
+    channel: "PeriscopeFilm"
+    caption: "NASA's own film of the Viking program."
+    duration: "28:18"
+    published: 2016-11-04
+    kind: footage
+    picked_by: claude
+
+1977-08-20-voyager-golden-record:
+  - url: https://www.youtube.com/watch?v=gvJpWlPiVBY
+    title: "Expert Voices: Ann Druyan and Cassandra Hatton on the Master Recording for the Voyager Golden Record"
+    channel: "Sotheby's"
+    caption: "Ann Druyan, the record's creative director, on how it was made."
+    duration: "6:55"
+    published: 2023-07-21
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=iVysAQVPCAY
+    title: "Carl Sagan on the Voyager Golden record – SOUNDS OF EARTH at the Museum of Portable Sound"
+    channel: "Museum of Portable Sound"
+    caption: "Carl Sagan in his own words on why the record went."
+    duration: "1:31"
+    published: 2018-07-12
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NPEEQm7bzcI
+    title: "Project Voyager: to the Giant Planets"
+    channel: "The Vintage Space"
+    caption: "How the Voyagers came about, and the planetary alignment that made the tour possible."
+    duration: "15:47"
+    published: 2015-01-10
+    picked_by: claude
+
+1978-01-astronaut-class-of-1978:
+  - url: https://www.youtube.com/watch?v=oL7-aPsbgh4
+    title: "NASA Astronaut Group 8 Presentation - January 1978, Chris Kraft, Ride, Bluford, Onizuka, Resnik"
+    channel: "Retro Space HD"
+    caption: "The new class introduced to the press, women and men of color among them for the first time."
+    duration: "12:03"
+    published: 2023-10-26
+    kind: footage
+    picked_by: claude
+
+1978-01-22-progress-1:
+  - url: https://www.youtube.com/watch?v=43ROvZcuClM
+    title: "Russia’s PROGRESS cargo spacecraft: Resupplying space stations since 1978 | SpaceByte"
+    channel: "Orbital Velocity"
+    caption: "How a Soyuz without seats became the robot freighter that has kept stations supplied ever since."
+    duration: "6:51"
+    published: 2020-08-14
+    picked_by: claude
+
+1978-02-22-first-gps-satellite:
+  - url: https://www.youtube.com/watch?v=eiyAp1wr3Vs
+    title: "Could We Live Without GPS?"
+    channel: "Curious Droid"
+    caption: "Where GPS came from, and how much of daily life now leans on it."
+    duration: "13:58"
+    published: 2019-12-30
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=qJ7ZAUjsycY
+    title: "How GPS Works, And How It Got Better Than The Designers Ever Imagined"
+    channel: "Scott Manley"
+    caption: "How the system works, and how it outgrew its designers' hopes."
+    duration: "27:19"
+    published: 2023-08-31
+    picked_by: claude
+
+1978-03-02-vladimir-remek: []   # nothing in English (2026-12-17)
+
+1979-03-09-io-volcanoes: []   # only new, likely AI-made channels (2026-12-17)
+
+1979-07-11-skylab-falls:
+  - url: https://www.youtube.com/watch?v=Dk8XcnZ9C0o
+    title: "Here's How NASA Didn't Save Skylab"
+    channel: "The Vintage Space"
+    caption: "The shuttle mission that was meant to boost Skylab, and why it came too late."
+    duration: "2:55"
+    published: 2015-08-28
+    picked_by: claude
+
+1979-09-01-pioneer-11-saturn:
+  - url: https://www.youtube.com/watch?v=4Qj9jMkbwrY
+    title: "Pioneer 11 Flyby Animation - Saturn and Titan (1979)"
+    channel: "Ian Regan"
+    caption: "The flyby rebuilt from Pioneer 11's own pictures."
+    duration: "2:02"
+    published: 2010-09-11
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=WmQIUNvsRqI
+    title: "PIONEER 11 - Saturn - First Ring Crossing (1979/09/01)"
+    channel: "Retro Space HD"
+    caption: "Period film of the first crossing of Saturn's ring plane."
+    duration: "1:09"
+    published: 2018-01-02
+    kind: footage
+    picked_by: claude
+
+1979-12-24-ariane-1:
+  - url: https://www.youtube.com/watch?v=OQghAcjrkVc
+    title: "Ariane 1 inaugural launch (ESA archive - December 1979)"
+    channel: "ESA Extras"
+    caption: "ESA's own archive film of the first launch, on Christmas Eve."
+    duration: "20:00"
+    published: 2026-02-26
+    kind: footage
+    picked_by: claude
+
+1980-03-18-plesetsk-disaster:
+  - url: https://www.youtube.com/watch?v=Ie2Qm6DvbqU
+    title: "How the Soviet Plesetsk cosmodrome exploded"
+    channel: "Wisioner"
+    caption: "The fueling accident that killed 48 people, and the years of secrecy after it."
+    duration: "10:23"
+    published: 2022-03-26
+    picked_by: claude
+    note: "A small channel; its description quotes the call to the hospital in Mirny. Check against the event's facts."
+
+1980-07-18-rohini-slv3:
+  - url: https://www.youtube.com/watch?v=I4k2jHNNid8
+    title: "What Dr Abdul Kalam Said On Failure Of SLV-3"
+    channel: "Brut India"
+    caption: "A. P. J. Abdul Kalam on the failed launch of 1979, and how his boss took the blame."
+    duration: "3:39"
+    published: 2019-09-13
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=1e73A3B-7DU
+    title: "1980's classic - The beginning of India's Space Program and ISRO"
+    channel: "Space. Tech. Things."
+    caption: "A period film of the program that put Rohini in orbit."
+    duration: "4:50"
+    published: 2021-01-08
+    kind: footage
+    picked_by: claude
+
+1980-07-23-pham-tuan:
+  - url: https://www.youtube.com/watch?v=Xf60t4k4gW8
+    title: "Home isn’t just Vietnam, it’s Earth: Asia’s 1st astronaut recalls historic journey"
+    channel: "VIETNAM NEWS"
+    caption: "Phạm Tuân, years later, on what he saw from orbit."
+    duration: "4:01"
+    published: 2018-05-24
+    kind: interview
+    picked_by: claude
+
+1980-09-18-tamayo-mendez:
+  - url: https://www.youtube.com/watch?v=TBvPSMKQbcg
+    title: "Cuba commemorates first Cuban astronaut"
+    channel: "TeleSUR English"
+    caption: "Cuba marks the anniversary of his flight."
+    duration: "3:20"
+    published: 2014-10-13
+    picked_by: claude
+
+1980-09-28-cosmos-premieres:
+  - url: https://www.youtube.com/watch?v=gZpsVSVRsZk
+    title: "Carl Sagan - COSMOS - Evolution"
+    channel: "carlsagandotcom"
+    caption: "Eight minutes of Cosmos itself: Sagan on evolution, as viewers saw him in 1980."
+    duration: "8:01"
+    published: 2009-02-11
+    kind: footage
+    picked_by: claude
+
+1980-11-12-voyager-1-saturn:
+  - url: https://www.youtube.com/watch?v=ZSMiQQ7aQKI
+    title: "Voyager 1 Reaches Saturn - CBS Evening News - November 12, 1980"
+    channel: "Shatner Method"
+    caption: "The evening news the night Voyager 1 reached Saturn."
+    duration: "2:52"
+    published: 2018-07-17
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=zd9TOvFelFg
+    title: "Voyager 1 flyby Animation - Saturn and Moons (1980)"
+    channel: "Ian Regan"
+    caption: "The flyby rebuilt from Voyager's own pictures."
+    duration: "3:49"
+    published: 2009-04-11
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=p22x9c2LAH4
+    title: "How NASA Visualized Voyager, and Helped Revolutionize Cinema"
+    channel: "Scott Manley"
+    caption: "Jim Blinn's computer animations of the flybys, made before they happened, and what they did for film."
+    duration: "15:02"
+    published: 2023-06-20
+    picked_by: claude
+
+1981-03-19-columbia-technicians: []   # nothing found (2026-12-17)
+
+1981-04-12-sts-1:
+  - url: https://www.youtube.com/watch?v=qde9hnb4pqk
+    title: "STS-1 Full Mission - Historical Narration and Footage - First Shuttle Flight, Launch, Landing, 1981"
+    channel: "Retro Space HD"
+    caption: "The whole first flight in NASA's film, with chapters, from launch day to the landing."
+    duration: "46:12"
+    published: 2022-03-31
+    kind: footage
+    picked_by: claude
+    note: "Has chapters; launch day starts at 10:17."
+  - url: https://www.youtube.com/watch?v=Ja4ZlswGvpE
+    title: "Was the Space Shuttle Doomed From the Beginning ?"
+    channel: "Curious Droid"
+    caption: "The compromises built into the shuttle from the start."
+    duration: "12:33"
+    published: 2016-08-01
+    picked_by: claude
+
+1982-03-01-venera-13:
+  - url: https://www.youtube.com/watch?v=M5pXx_AjjlM
+    title: "The First and Only Photos From Venus - What Did We See? (4K)"
+    channel: "V101 SPACE"
+    caption: "The Venera landers' pictures, Venera 13's color panoramas among them, restored and explained."
+    duration: "9:04"
+    published: 2022-07-21
+    picked_by: claude
+
+1982-08-19-savitskaya-second-woman:
+  - url: https://www.youtube.com/watch?v=EldwN3da1cA
+    title: "Svetlana Savitskaya, the 53rd Cosmonaut (1982 Soviet Documentary) Salyut 7,  Soyuz T-7, Soyuz T-5"
+    channel: "Retro Space HD"
+    caption: "The Soviet documentary of her first flight."
+    duration: "10:15"
+    published: 2020-06-03
+    kind: footage
+    picked_by: claude
+    selected: false
+    note: "A 1982 Soviet documentary, probably in Russian, so left unselected like the other non-English picks."
+
+1982-09-09-conestoga-1:
+  - url: https://www.youtube.com/watch?v=dczjDFuuRrs
+    title: "Conestoga1: Pioneering The Commercial Space Future"
+    channel: "Celestis Memorial Spaceflights"
+    caption: "The first private rocket to space, told by the company that later flew on its successors."
+    duration: "5:11"
+    published: 2014-09-10
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=AGCFWOVeSS4
+    title: "The First Privately Funded Launch Vehicles - Conestoga & Percheron"
+    channel: "Scott Manley"
+    caption: "Conestoga, its exploding predecessor Percheron, and the Mercury astronaut who ran the company."
+    duration: "8:43"
+    published: 2018-09-08
+    picked_by: claude
+
+1982-09-10-cospas-sarsat-first-rescue: []   # nothing found (2026-12-17)
+
+1983-01-25-iras: []   # only Nibiru videos (2026-12-17)
+
+1983-06-13-pioneer-10-beyond-neptune: []   # nothing found (2026-12-17)
+
+1983-06-18-sally-ride:
+  - url: https://www.youtube.com/watch?v=-QFySooMwG4
+    title: "Sally Ride's Historic Launch: the First American Woman in Space | Sally | National Geographic"
+    channel: "National Geographic"
+    caption: "A clip from the documentary Sally: the launch, and what it meant to the people watching."
+    duration: "5:00"
+    published: 2025-06-17
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=hffVvDNNBoI
+    title: "First U.S. Woman in Space:STS-7"
+    channel: "issmania"
+    caption: "NASA's footage of STS-7."
+    duration: "2:23"
+    published: 2008-03-04
+    kind: footage
+    picked_by: claude
+    note: "ABC News's clip of the day doesn't allow embedding, so this NASA footage stands in."
+
+1983-08-30-guion-bluford:
+  - url: https://www.youtube.com/watch?v=VedWWOo8pL0
+    title: "Interview with Guion S. \"Guy\" Bluford, Jr., NASA's first African-American in space."
+    channel: "Cosmosphere"
+    caption: "Bluford in his own words."
+    duration: "7:27"
+    published: 2022-07-01
+    kind: interview
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=iYbQrBW8m1M
+    title: "Celebrating the Legacy of Dr. Guion Bluford"
+    channel: "The Weather Channel"
+    caption: "A short tribute to the engineer and pilot who broke the barrier."
+    duration: "2:56"
+    published: 2020-02-20
+    picked_by: claude
+
+1983-09-26-petrov-false-alarm:
+  - url: https://www.youtube.com/watch?v=quM5obcn8R0
+    title: "The night the world almost ended - BBC REEL"
+    channel: "BBC Global"
+    caption: "The BBC on the night the screens showed American missiles and Petrov decided they weren't real."
+    duration: "5:54"
+    published: 2020-01-09
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=F5TERw9-vO4
+    title: "The Soviet Scientist Who Saved the World"
+    channel: "fern"
+    caption: "A longer, carefully made telling of the false alarm and the man who called it."
+    duration: "17:04"
+    published: 2025-06-22
+    picked_by: claude
+
+1983-09-26-soyuz-t-10-1-pad-abort:
+  - url: https://www.youtube.com/watch?v=qs53WsBzUUA
+    title: "Incidents & Accidents Involving Launch Escape Systems"
+    channel: "Scott Manley"
+    caption: "The pad fire, and the escape tower that fired seconds before the blast."
+    start: "8:05"
+    duration: "9:52"
+    published: 2018-07-27
+    picked_by: claude
+    note: "Start from the transcript (the 1983 Soyuz at 8:13)."
+  - url: https://www.youtube.com/watch?v=-bDJGZQsuhU
+    title: "Soyuz T-10-1 - launch failure"
+    channel: "Space Resources"
+    caption: "The rocket burning on the pad."
+    duration: "0:44"
+    published: 2021-11-10
+    kind: footage
+    picked_by: claude
+    note: "Not watched; a short clip from a small channel."
+
+1983-11-28-spacelab-1:
+  - url: https://www.youtube.com/watch?v=dbTQvH9tDE8
+    title: "Three Women's Impact on Spacelab"
+    channel: "The Vintage Space"
+    caption: "The three women whose work shaped Europe's laboratory in the shuttle's bay."
+    duration: "8:22"
+    published: 2019-11-15
+    picked_by: claude
+    note: "Picked by its title; check that it covers Spacelab 1."
+
+1984-01-25-reagan-space-station:
+  - url: https://www.youtube.com/watch?v=SD4egsoOdAw
+    title: "President Reagan directs NASA to build space station in 1984 State of the Union"
+    channel: "Space Center Houston"
+    caption: "Reagan's words to Congress: a station \"within a decade.\""
+    duration: "1:58"
+    published: 2020-01-20
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=NO_1ydgOZ2w
+    title: "Before the ISS There Was Space Station Freedom"
+    channel: "The Vintage Space"
+    caption: "What became of the station Reagan announced."
+    duration: "5:35"
+    published: 2015-11-24
+    picked_by: claude
+
+1984-02-07-mccandless-mmu:
+  - url: https://www.youtube.com/watch?v=RvnC--JjDBw
+    title: "Astronaut Bruce McCandless II Floats Free in Space"
+    channel: "NASA Video"
+    caption: "The first untethered spacewalk, as NASA filmed it."
+    duration: "1:08"
+    published: 2017-12-22
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=lCU4sMUF7y8
+    title: "Why Did We Stop Doing Untethered Spacewalks?"
+    channel: "Ellie in Space"
+    caption: "The jetpack's short career, and why astronauts went back to tethers."
+    duration: "34:41"
+    published: 2025-01-04
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=FR-W0OefB54
+    title: "NASA Remembers Astronaut Bruce McCandless II"
+    channel: "NASA Video"
+    caption: "NASA's tribute to McCandless, who spent years helping design the jetpack he flew."
+    duration: "13:04"
+    published: 2017-12-22
+    picked_by: claude
+
+1984-03-01-landsat-5:
+  - url: https://www.youtube.com/watch?v=q_Umv3aAdcA
+    title: "NASA | Continuing Landsat's 40-Year Legacy"
+    channel: "NASA Goddard"
+    caption: "What forty years of Landsat pictures have shown us about a changing planet."
+    duration: "5:29"
+    published: 2013-01-29
+    picked_by: claude
+
+1984-04-03-rakesh-sharma:
+  - url: https://www.youtube.com/watch?v=4xcennjp1BQ
+    title: "April 2, 1984 Rakesh Sharma from space tells PM Indira Gandhi that India is ‘Saare jahan se achcha’"
+    channel: "Sandeep Vangala"
+    caption: "The call itself: asked how India looked from space, Sharma answers with a line from a patriotic song."
+    duration: "2:06"
+    published: 2019-09-14
+    kind: footage
+    picked_by: claude
+    note: "In Hindi."
+
+1984-04-11-solar-max-repair: []   # nothing but new, likely AI-made channels (2026-12-17)
+
+1984-07-25-savitskaya-spacewalk: []   # nothing found (2026-12-17)
+
+1984-08-30-sts-41d-charles-walker:
+  - url: https://www.youtube.com/watch?v=4uiirsLz25k
+    title: "Interview with Charlie Walker - World's 1st Commercial Astronaut (short version)"
+    channel: "Solstar Space Company"
+    caption: "Charlie Walker on flying as the first astronaut sent by a company."
+    duration: "13:33"
+    published: 2020-08-24
+    kind: interview
+    picked_by: claude
+
+1984-10-30-commercial-space-launch-act:
+  - url: https://www.youtube.com/watch?v=JYj2YxxVsng
+    title: "America 250: The History of Commercial Space (Part 1)"
+    channel: "Federal Aviation Administration"
+    caption: "The FAA, which licenses every commercial launch, on how it got that job."
+    duration: "1:57"
+    published: 2026-06-22
+    picked_by: claude
+
+1984-11-14-satellite-salvage:
+  - url: https://www.youtube.com/watch?v=jSefxa9SslU
+    title: "Space Shuttle Flight 14 (STS-51A) Post Flight Presentation"
+    channel: "National Space Society"
+    caption: "NASA's post-flight film: the crew catching two satellites by hand, and the \"For Sale\" sign."
+    duration: "18:09"
+    published: 2011-05-12
+    kind: footage
+    picked_by: claude
+
+1985-06-08-salyut-7-rescue:
+  - url: https://www.youtube.com/watch?v=8EPbJRsN1Zk
+    title: "Salyut 7 - The forgotten rescue of a dead space station"
+    channel: "Curious Droid"
+    caption: "Two cosmonauts dock with a frozen, silent station and bring it back to life."
+    duration: "10:36"
+    published: 2017-06-29
+    picked_by: claude
+
+1985-06-17-sultan-bin-salman:
+  - url: https://www.youtube.com/watch?v=Pzydxy6w9gU
+    title: "The first Arab Astronaut Prince Sultan bin Salman"
+    channel: "Arab News"
+    caption: "A short look back at the first Arab and the first Muslim in space."
+    duration: "1:38"
+    published: 2019-09-23
+    picked_by: claude
+
+1985-09-11-ice-comet:
+  - url: https://www.youtube.com/watch?v=m4D6pRT04PY
+    title: "ISEE-3 Reboot Project - Recovering a 30 year old space probe."
+    channel: "Scott Manley"
+    caption: "The comet probe's later life: volunteers who tried to wake it in 2014."
+    duration: "14:59"
+    published: 2014-05-07
+    picked_by: claude
+
+1985-11-26-neri-vela: []   # only Spanish-language videos and new, likely AI-made channels (2026-12-17)
+
+1986-01-24-voyager-2-uranus:
+  - url: https://www.youtube.com/watch?v=DrKQaDupdWQ
+    title: "Voyager 2 Flyby of Uranus (1986) Official NASA animations"
+    channel: "Ian Regan"
+    caption: "NASA's animations of the only visit to Uranus."
+    duration: "5:42"
+    published: 2010-09-11
+    picked_by: claude
+
+1986-01-28-challenger:
+  - url: https://www.youtube.com/watch?v=DsBF5Uf_T3g
+    title: "The Challenger disaster | 60 Minutes Archive"
+    channel: "60 Minutes"
+    caption: "60 Minutes on the launch, the seven, and the warnings that were overruled."
+    duration: "14:32"
+    published: 2026-01-28
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=KlpOYLJAGqA
+    title: "How the Challenger Disaster Changed NASA"
+    channel: "The Vintage Space"
+    caption: "What NASA changed afterwards, and what it didn't."
+    duration: "6:13"
+    published: 2018-01-26
+    picked_by: claude
+
+1986-02-11-feynman-o-ring:
+  - url: https://www.youtube.com/watch?v=raMmRKGkGD4
+    title: "Richard Feynman debunks NASA"
+    channel: "David Erdody"
+    caption: "The moment itself: the clamp, the glass of ice water, and the O-ring that doesn't spring back."
+    duration: "1:17"
+    published: 2014-06-02
+    kind: footage
+    picked_by: claude
+
+1986-02-20-mir:
+  - url: https://www.youtube.com/watch?v=mNtCjoplM28
+    title: "What Was the Mir Space Station?"
+    channel: "The Vintage Space"
+    caption: "Four minutes on Mir, the station built in pieces."
+    duration: "3:50"
+    published: 2016-06-03
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=oPAQnXxfT2Q
+    title: "Mir Space Station 1986-2001"
+    channel: "Space Age"
+    caption: "Mir's fifteen years, module by module."
+    duration: "11:14"
+    published: 2019-06-05
+    picked_by: claude
+
+1986-03-14-giotto-halley:
+  - url: https://www.youtube.com/watch?v=eI-W8ss4x5I
+    title: "GIOTTO, ESA remembers the night of the comet"
+    channel: "European Space Agency, ESA"
+    caption: "ESA's own film of the night Giotto flew into Halley's Comet, with the people who were there."
+    duration: "44:46"
+    published: 2011-03-11
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=g6JD_FIksTA
+    title: "1985: Giotto (ESA)"
+    channel: "International Astronautical Federation"
+    caption: "Period film of the probe, from the IAF's series on space firsts."
+    duration: "5:01"
+    published: 2009-01-01
+    kind: footage
+    picked_by: claude
+
+1987-09-16-ozone-montreal-protocol: []   # only new, likely AI-made channels (2026-12-17)
+
+1988-09-02-phobos-1-lost: []   # only new, likely AI-made channels (2026-12-17)
+
+1988-09-06-soyuz-tm-5-stranded: []   # nothing found (2026-12-17)
+
+1988-09-19-ofeq-1:
+  - url: https://www.youtube.com/watch?v=dC2aCOaiGu0
+    title: "Israel's Retro Space Launch System - The Shavit"
+    channel: "Scott Manley"
+    caption: "The rocket that launched Ofeq 1, and why Israel launches westward, against Earth's spin."
+    duration: "9:40"
+    published: 2020-07-08
+    picked_by: claude
+
+1988-09-29-sts-26:
+  - url: https://www.youtube.com/watch?v=usIJ94ZPX9I
+    title: "Return To Space: STS-26 (1988)"
+    channel: "A/V Geeks 16mm Films"
+    caption: "NASA's 1988 film of the flight that put Americans back in space."
+    duration: "14:29"
+    published: 2013-12-27
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=vUlMj5FF-GI
+    title: "STS-26 Return to Flight, launch & landing (9-29-88)"
+    channel: "3210andLiftoff"
+    caption: "The launch and the landing, as they were broadcast."
+    duration: "8:23"
+    published: 2009-07-31
+    kind: footage
+    picked_by: claude
+
+1988-11-15-buran:
+  - url: https://www.youtube.com/watch?v=XLOCQw5s9Uw
+    title: "Buran-Energia : The Soviet Space Shuttle 2.0 on a Moon Rocket"
+    channel: "Curious Droid"
+    caption: "How the Soviet shuttle differed from America's, and its single flight."
+    duration: "13:15"
+    published: 2018-01-20
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=E3HJtSfDX1o
+    title: "Buran-Energia 1988 - Soviet Space Program"
+    channel: "Hakushin Channel"
+    caption: "Film of the launch and the landing, with no one aboard."
+    duration: "5:14"
+    published: 2021-04-04
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=N1WUk6zmRr8
+    title: "Why was the Soviet space shuttle left to rot?"
+    channel: "The Vintage Space"
+    caption: "What became of Buran after its only flight."
+    duration: "4:04"
+    published: 2015-06-16
+    picked_by: claude
+
+1988-12-21-titov-manarov-year: []   # nothing found (2026-12-17)
+
+1989-08-25-voyager-2-neptune:
+  - url: https://www.youtube.com/watch?v=IKm6WYtvXyc
+    title: "Voyager 2 Reaches Neptune - CBS Evening News - August 18, 1989"
+    channel: "Shatner Method"
+    caption: "The evening news as Voyager 2 closed in on its last planet."
+    duration: "3:12"
+    published: 2018-11-01
+    kind: footage
+    picked_by: claude
+  - url: https://www.youtube.com/watch?v=PdBOZWB3iAI
+    title: "Voyager 2 flyby Animation - Neptune and Triton (1989)"
+    channel: "Ian Regan"
+    caption: "The flyby rebuilt from Voyager 2's own pictures."
+    duration: "4:13"
+    published: 2009-04-10
     picked_by: claude
 
 2024-10-13-starship-booster-catch:
