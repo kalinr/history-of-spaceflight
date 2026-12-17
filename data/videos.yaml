@@ -5,6 +5,7 @@
 # To add one: on YouTube, Share > (tick "Start at" if it should start partway) > Copy,
 # and paste the link as `url`. Add the title, the channel and a one-line caption in our
 # own voice saying why it's worth watching (VISION, "Videos to watch").
+# At most three selected per event, and no live streams (Kalin, 2026-12-17).
 #
 # Sample batch (2026-12-17): three events, picked by Claude with the Exa search
 # connector, to try the layout. Nobody has watched these all the way through yet.
@@ -79,18 +80,3 @@
     duration: "31:20"
     published: 2024-10-11
     picked_by: claude
-  - url: https://www.youtube.com/watch?v=TfHL3B_NDFg
-    title: "Replay: Spacex Starship Flight 5! Booster Catch!"
-    channel: What About It!?
-    caption: The live stream from Starbase at the moment of the catch.
-    duration: "5:59:07"
-    published: 2024-10-13
-    kind: footage
-    picked_by: claude
-    selected: false
-    note: >-
-      Needs a start time before it can show: a six-hour stream, and the catch is about
-      7 minutes after liftoff. Find liftoff in the stream, then Share > Start at a few
-      seconds before the catch, and paste that link as `url`. Video id found through a
-      mirror site, so check the link opens the right stream. Ellie in Space's "SpaceX
-      Starship BOOSTER CATCH LIVE" (2:20:52) would work the same way.

@@ -370,3 +370,8 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 
 > Okay, the other chat is done. can you go ahead and build out the youtube sample? I'm not sure if I'll like the B setup but I'd like to see it working and decide.
 
+> Okay, this is great. Should we cap it at three videos per event do you think, since that fills out the space properly?
+> Do you want to start filling out the list of videos for other events? What's the best way to go about that?
+> I guess I don't have python installed but that's okay. (...) They look good as-is so I think I can just test the inline playing once I upload to my website.
+> I'm thinking we shouldn't include livestreams, especially with something like the booster catch, there are usually videos made after the fact that show summaries and highlights much better than a livestream.
+

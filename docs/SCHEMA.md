@@ -151,7 +151,7 @@ YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, k
     selected: false      # optional: keep a candidate without showing it
 ```
 
-`url`, `title` and `channel` are required; every entry should have a `caption`. Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
+`url`, `title` and `channel` are required; every entry should have a `caption`. At most three per event can be selected (the check enforces it); no live streams (VISION). Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
 
 ## Actor codes
 

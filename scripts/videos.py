@@ -47,6 +47,7 @@ YT_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 YT_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com",
             "youtu.be", "www.youtube-nocookie.com", "youtube-nocookie.com"}
 KINDS = {"explainer", "footage", "interview"}
+MAX_SHOWN = 3      # at most three per event: three fill the row (Kalin, 2026-12-17)
 KEYS = {"url", "title", "channel", "caption", "start", "end", "duration", "published",
         "kind", "picked_by", "note", "selected"}
 
@@ -140,6 +141,10 @@ def check_videos(videos, event_ids):
         if not isinstance(items, list):
             problems.append(f"{where}: must be a list of videos")
             continue
+        shown = sum(1 for v in items if isinstance(v, dict) and v.get("selected", True) is not False)
+        if shown > MAX_SHOWN:
+            problems.append(f"{where}: {shown} videos selected; at most {MAX_SHOWN} per event "
+                            f"(mark the rest selected: false)")
         seen = set()
         for i, v in enumerate(items, 1):
             w = f"{where} #{i}"
