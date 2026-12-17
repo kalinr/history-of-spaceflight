@@ -136,7 +136,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `1929-10-15-frau-im-mond-countdown`: the film still is credited to Horst von Harbou (died 1953), so it should be public domain in Germany too; confirm.
 - [ ] `1982-03-01-venera-13`: the small color strip is "recolorized"; find out how, or replace it with a full-color panorama whose terms allow use (Don P. Mitchell's reprocessing is the best known).
 - [ ] `1983-09-26-soyuz-t-10-1-pad-abort`: the 1974 Baikonur pad photo on NASA's site is credited to the USSR Academy of Sciences, so it's `unknown`.
-- [ ] Picks chosen from their descriptions because Commons wouldn't send thumbnails (each `note` says "Chosen unseen"): Voskhod 1's capsule, the Salyut 7 model, Mir from STS-76, the KH-8 photo of the N1, the second Soyuz 37 view, the 1866 Columbiad plate. Look at them once they're fetched.
+- [ ] Picks chosen from their descriptions because Commons wouldn't send thumbnails (each `note` says "Chosen unseen"): the Salyut 7 model, Mir from STS-76, the KH-8 photo of the N1, the 1866 Columbiad plate. Look at them once they're fetched.
 
 ## Gaps
 
