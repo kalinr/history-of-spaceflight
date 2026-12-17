@@ -247,6 +247,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .sources { padding-top: 24px; font-size: 15px; }
 .sources ol { margin: 0; padding-left: 1.4em; }
 .sources li { margin-bottom: 6px; }
+.sources .report { margin: 14px 0 0; font: 14px/1.5 var(--sans); color: var(--muted); }
 
 .neighbours { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px;
   background: linear-gradient(var(--rule), var(--rule)) content-box no-repeat top / 100% 1px; }

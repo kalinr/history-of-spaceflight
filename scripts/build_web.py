@@ -42,7 +42,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlencode, urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -351,8 +351,23 @@ class Site:
             "asset": lambda p: self.link(depth, "assets/" + p),
             "canonical": self.absolute(page_path),
         }
+        label = ((extra.get("ev") or {}).get("title") or (extra.get("thread") or {}).get("name")
+                 or ("Threads" if page_path == "threads/" else "the timeline"))
+        base["report_url"] = self.report_url(page_path, label)
         base.update(extra)
         return base
+
+    def report_url(self, page_path, label):
+        """A link that opens a new GitHub issue on the "Problem on a page" form
+        (.github/ISSUE_TEMPLATE/page-problem.yml) with the page's address and title filled in,
+        so a reader can report a mistake in two clicks (Kalin, 2026-12-17). The query keys are
+        the form's field ids. None if site.yaml has no repo."""
+        repo = (self.config.get("repo") or "").rstrip("/")
+        if not repo:
+            return None
+        return f"{repo}/issues/new?" + urlencode({"template": "page-problem.yml",
+                                                  "title": f"Problem on: {label}",
+                                                  "page": self.absolute(page_path)})
 
     def write(self, page_path, template, **context):
         dest = self.out / page_path / "index.html"

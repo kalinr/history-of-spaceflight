@@ -1,0 +1,43 @@
+# The "Report it" link at the bottom of every web page opens this form with the page and
+# its title filled in (scripts/build_web.py, report_url). Field ids are the query
+# parameters, so keep `page` as it is. (Kalin, 2026-12-17)
+name: Problem on a page
+description: A wrong fact, a typo, a broken link or picture, or a credit that needs fixing
+title: "Problem on: "
+labels: ["from-site"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping get this right. The page you came from is filled in below.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page's address. Filled in for you when you use the link on the page.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - A fact is wrong
+        - A typo or unclear wording
+        - A broken link, picture or video
+        - A picture's credit or license
+        - A missing event
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's wrong?
+      description: What the page says, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link that backs up the fix, if you have one.

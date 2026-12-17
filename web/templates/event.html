@@ -156,6 +156,7 @@
     <ol>
     {% for s in ev.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
     </ol>
+    {% if report_url %}<p class="report">Spot a mistake? <a href="{{ report_url }}">Report it</a> (needs a free GitHub account).</p>{% endif %}
   </section>
 </article>
 
