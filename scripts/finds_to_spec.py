@@ -59,6 +59,9 @@ def classify(u):
         return "commons", urllib.parse.unquote(m.group(1)).replace("_", " ")
     if re.match(r"https://commons\.wikimedia\.org/", u):
         return "skip", "a Commons search or category page, not a file"
+    if re.match(r"https?://(?:www\.)?spacesnaps\.com/", u):
+        return "skip", ("SpaceSnaps is a finder only: find the same picture in NASA's library or on "
+                        "Commons and record that instead (their pages give no photo ID)")
     m = re.match(r"https://archive\.org/details/([^?#/\s]+)", u)
     if m:
         return "archive", m.group(1)

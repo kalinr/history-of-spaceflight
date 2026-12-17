@@ -10,6 +10,9 @@
 #          look_for: a line for Kalin on what to look for (shots that matter, and which
 #            sources need permission)
 #          Any query can be a list, for two searches (or two Commons categories) in one source.
+#
+# A source with `every_event: true` gets a link on every event, searched by the event's own
+# query for that source if it has one, otherwise by its short name.
 
 sources:
   nasa:
@@ -94,6 +97,15 @@ sources:
     free: true
     url: https://svs.gsfc.nasa.gov/search/?search={q}
     good_for: Maps and animations made from mission data (ozone, Landsat), many in 4K for the video
+  # Added 2026-12-17 (Kalin): a finder only. Their print pages credit "NASA" with no photo ID
+  # or link, and their terms claim their restorations and text as their own work, so never
+  # take their files or words: find the same picture at NASA or on Commons and paste that.
+  spacesnaps:
+    name: SpaceSnaps (finder only)
+    license: "Finder only: paste the original from NASA's library or Commons, not their copy"
+    url: https://spacesnaps.com/search/?q={q}
+    every_event: true
+    good_for: Spotting strong shots fast, especially crowds and people, from a curated set of about 5,500 pictures
 
 events:
   1951-07-22-dezik-and-tsygan:

@@ -126,9 +126,11 @@ def build(eras, tier, ids):
         for x in q.get("extra", []):
             links.append({"source": "extra", "label": x["label"], "detail": "", "url": x["url"],
                           "count": None, "license": x.get("license", ""), "free": bool(x.get("free"))})
+        short = q.get("short") or short_label(ev)
+        links += every_event_links(q, short, sources)
         picked = [m.get("caption") or m.get("wanted") for m in ev.get("media") or [] if m.get("selected")]
         rows.append({"id": ev["id"], "date": str(ev["date"]), "title": ev["title"],
-                     "short": q.get("short") or short_label(ev), "era": era_of(ev) or eras[-1][0],
+                     "short": short, "era": era_of(ev) or eras[-1][0],
                      "tier": ev.get("tier"), "people": ev.get("people") or [],
                      "moments": (ev.get("moments") or [])[:2], "picked": picked, "links": links,
                      "look_for": q.get("look_for", "")})
@@ -136,6 +138,21 @@ def build(eras, tier, ids):
                "good_for": s.get("good_for", "")} for k, s in sources.items()
               if any(l["source"] == k for r in rows for l in r["links"])]
     return {"eras": [label for label, _, _ in eras], "events": rows, "sources": legend}
+
+
+def every_event_links(q, short, sources):
+    """Links for the sources marked `every_event: true` (finders such as SpaceSnaps), which
+    every event gets without its own entry: searched by the event's query for that source if
+    it has one, otherwise by its short name. Not checked, so no hit count."""
+    out = []
+    for key, src in sources.items():
+        if not src.get("every_event"):
+            continue
+        for term in as_list(q.get(key) or short):
+            out.append({"source": key, "label": src["name"], "detail": term,
+                        "url": src["url"].replace("{q}", encode(key, term)), "count": None,
+                        "subcats": 0, "license": src["license"], "free": bool(src.get("free"))})
+    return out
 
 
 def make_link(ev, key, term, sources, cats, y0, y1):
