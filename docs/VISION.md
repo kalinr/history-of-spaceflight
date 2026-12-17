@@ -58,6 +58,7 @@ The `teaser` is the line under the title on the timeline and the lead on each pa
 - **One or two sentences.** Never repeats the title (see "Voice").
 - **Losses keep the names.** When people died, the teaser names them, whatever else it says.
 - **Nothing is dropped.** When a teaser is replaced, its old text moves, in its own words where possible: to `meaning` if it says what the event meant, to `moments` if it's a human detail, or into the `goal` if it's the motive. Never just delete it. The same goes for every later change to a teaser.
+- **A moment promoted to the teaser moves there** instead of being copied, so the page doesn't say it twice. Any detail the teaser leaves out stays behind as a shorter moment (Luna 2's replica, now in Abilene). *(Kalin, 2026-12-16: "that all sounds good to me" to the test batch and its rules.)*
 
 **`meaning`** holds what the event meant for people (one or two sentences) when the teaser is a different hook. It's shown under "Why it mattered", after "What they wanted" and "What went wrong". Leave it out when the teaser already says it.
 

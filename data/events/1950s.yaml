@@ -11,8 +11,8 @@
   threads: []
   tier: 4
   teaser: >-
-    On a remote stretch of Florida coast with a single new launch pad, the place that
-    would one day send people to the Moon fired its first rocket.
+    The blockhouse was a tarpaper shack, and the service tower was built from painters'
+    scaffolding.
   goal: >-
     White Sands in New Mexico worked for rockets fired straight up, but the military
     needed to test missiles that flew long distances, which meant flying them over the
@@ -20,8 +20,9 @@
     choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20
     miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went
     there because its low, flat flight path needed more room than White Sands had.
-  moments:
-    - "The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding."
+  meaning: >-
+    On a remote stretch of Florida coast with a single new launch pad, the place that
+    would one day send people to the Moon fired its first rocket.
   sources:
     - title: NASA, 70 Years Ago, First Launch from Cape Canaveral
       url: https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/
@@ -45,11 +46,20 @@
   threads: [animals-who-went-first]
   tier: 4
   teaser: >-
-    A camera watched a mouse during its flight so scientists could see how a living animal
-    handled weightlessness. It did not survive the landing.
+    The photographs showed a mouse that kept its coordination but no longer cared which
+    way was up: it was "as much at ease when inverted as when upright." It did not
+    survive the landing.
+  goal: >-
+    The Air Force's Aero Medical Laboratory, under James Henry, had flown anesthetized
+    monkeys on four V-2s to see whether a body could survive the trip. This time the
+    question was weightlessness itself. They sent a mouse, awake, with a camera
+    photographing it at fixed intervals, so scientists could see how a conscious animal
+    reacted as gravity faded.
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
+    - title: NASA, History of Research in Space Biology and Biodynamics, Part I (Air Force Missile Development Center, 1958)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
   verified: true
   notes: "2018 list says the rocket disintegrated after a parachute failure; NASA's history confirms only that the mouse did not survive impact."
 
@@ -139,23 +149,24 @@
   threads: [dreamers]
   tier: 6
   teaser: >-
-    Before any satellite had flown, a Disney TV special mixed animation with real
-    engineering to show how humans might travel to space. It helped turn science fiction
-    into something the public expected to happen.
+    When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's
+    director, Ward Kimball, to say they were "following our script."
   goal: >-
     Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series
     and had no old films to fill them, so he asked animator Ward Kimball for
     "science-factual" programs about the future. Wernher von Braun had his own reason to
     sign on: he was struggling to convince the military to build big rockets, and
     television reached far more people than his magazine articles had.
+  meaning: >-
+    Before any satellite had flown, a Disney TV special mixed animation with real
+    engineering to show how humans might travel to space. It helped turn science fiction
+    into something the public expected to happen.
   quotes:
     - text: "Disney has close to 100,000,000 Americans believing."
       speaker: Scholer Bangs
       context: Los Angeles Herald & Express, reviewing the show in 1955
       source: D23, Man in Space, Disney's First TV Trip to Tomorrowland
       url: https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/
-  moments:
-    - "When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director, Ward Kimball, to say they were \"following our script.\""
   sources:
     - title: Smithsonian National Air and Space Museum, The Disney–von Braun TV Space Specials, 1955–57
       url: https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57
@@ -557,9 +568,8 @@
   threads: []
   tier: 6
   teaser: >-
-    America's first satellite carried a simple radiation counter, and it found something
-    nobody expected: belts of charged particles trapped around the Earth by its magnetic
-    field. It was the first scientific discovery of the space age.
+    JPL had quietly built a backup satellite "just in case," which is how America's
+    first was ready to launch 84 days after the go-ahead.
   goal: >-
     The government had chosen the Navy's Vanguard to launch America's first satellite,
     but after Sputnik, Wernher von Braun told the new Defense Secretary that his Army
@@ -567,6 +577,10 @@
     job went to the Army and JPL: put something American in orbit, fast. James Van Allen
     of the University of Iowa had designed his cosmic-ray detector to fit either rocket,
     so real science rode along.
+  meaning: >-
+    America's first satellite carried a simple radiation counter, and it found something
+    nobody expected: belts of charged particles trapped around the Earth by its magnetic
+    field. It was the first scientific discovery of the space age.
   quotes:
     - text: "The longest 8 minutes I've ever spent in my life."
       speaker: William Pickering
@@ -586,7 +600,6 @@
       url: https://www.nasa.gov/history/americas-first-satellite-established-foothold-in-space/
   moments:
     - "When the tracking signal confirmed orbit, JPL's Frank Goddard said simply: \"We've got the bird.\""
-    - "JPL had quietly built a backup satellite \"just in case,\" which is how it was ready to launch 84 days after the go-ahead."
   sources:
     - title: NASA JPL, Explorer 1, The Beginning of American Space Science
       url: https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/
@@ -1225,15 +1238,19 @@
   threads: [new-worlds]
   tier: 6
   teaser: >-
-    Less than two years after the first satellite, something made by human hands touched
-    another world for the first time, when the probe Luna 2 crashed into the Moon.
+    A few days after it hit, on his only visit to the United States, Nikita Khrushchev
+    gave President Eisenhower a replica of the Soviet emblem ball it had carried to the
+    Moon.
   goal: >-
     This time Korolev's team was aiming to hit the Moon, and to leave proof of who had
     got there: two small metal balls covered in Soviet emblems. Its instruments also
     checked whether the Moon had a magnetic field or radiation belts like Earth's. They
     found neither.
+  meaning: >-
+    Less than two years after the first satellite, something made by human hands touched
+    another world for the first time, when the probe Luna 2 crashed into the Moon.
   moments:
-    - "A few days later, on his only visit to the United States, Khrushchev gave Eisenhower a replica of the emblem ball. It's now at the Eisenhower Presidential Library in Abilene, Kansas."
+    - "The replica Khrushchev gave Eisenhower is now at the Eisenhower Presidential Library in Abilene, Kansas."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
@@ -1272,18 +1289,21 @@
   threads: [new-worlds]
   tier: 6
   teaser: >-
-    For all of human history, people had seen only one face of the Moon. Luna 3 looped
-    behind it and sent home grainy pictures of the hidden side, a rugged landscape
-    strikingly different from the one we know.
+    The film that photographed the Moon's hidden side came from an American spy balloon
+    that had drifted over the Soviet Union. Soviet engineers found it stood up to heat
+    and radiation, and put it to use.
   goal: >-
     Luna 3 had one job: photograph the side of the Moon no one had ever seen. It carried
     a two-lens camera, a tiny darkroom that developed, fixed and dried the film on
     board, and a scanner that turned each picture into a radio signal, like a fax. Its
     path was planned so that every picture would include some of the familiar near side,
     for reference.
+  meaning: >-
+    For all of human history, people had seen only one face of the Moon. Luna 3 looped
+    behind it and sent home grainy pictures of the hidden side, a rugged landscape
+    strikingly different from the one we know.
   moments:
     - "One of the craters in its first picture was later named for Tsiolkovsky."
-    - "Its film came from an American spy balloon that had drifted over the Soviet Union. Soviet engineers found it stood up to heat and radiation and put it to use."
   sources:
     - title: NASA NSSDCA, Earth's Moon, Luna 3, first image of the far side
       url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html

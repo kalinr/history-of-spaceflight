@@ -69,6 +69,8 @@ It flew for two and a half seconds and landed in a snowy cabbage patch, but this
 
 To build suspense before his movie rocket lifted off, Lang counted backward to zero on screen. Every real launch since has done the same.
 
+*What they wanted:* Fritz Lang and his wife and screenwriter, Thea von Harbou, were fascinated by rocketry, and had once planned to end Metropolis with a flight into space. After his spy thriller Spies made money, the UFA studio gave Lang the budget for another epic, and he wanted its spaceflight to look real. He hired two rocket pioneers, Hermann Oberth and Willy Ley, as advisers, and the film got the multistage rocket, the crushing force of launch and the weightlessness of space right.
+
 - Lang explained that if you count up, the audience doesn't know when the rocket will go; count down to zero and they do.
 - The studio paid Hermann Oberth, the film's adviser, to build a real rocket to launch at the premiere as a publicity stunt. It wasn't ready in time.
 
@@ -94,6 +96,8 @@ Young enthusiasts raced their rocket to a forest outside Moscow in a rented truc
 **Sergei Korolev is arrested in Stalin's purges and sent to the Gulag**
 
 Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken jaw and teeth lost to scurvy, and asked his family never to ask him about it.
+
+*What they wanted:* Sergei Korolev was working toward flying rockets with people aboard. At RNII, the military rocket institute that took over his amateur group GIRD, the work on rocket-powered missiles and gliders was building toward his RP-318, the country's first rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.
 
 - The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight.
 - He was pulled out of the camps because Andrei Tupolev, a famous aircraft designer also in prison, asked for him for a prison design bureau.
@@ -151,6 +155,8 @@ For the first time, people saw their own world from above the sky: grainy frames
 
 The first living things to cross into space were insects in a canister with some seeds, sent to find out whether the radiation up there would harm a living body, and they came back alive.
 
+*What they wanted:* Scientists from Harvard and the Naval Research Laboratory proposed the experiment, and a panel at White Sands that was handing out room on captured V-2s approved it. They wanted to know what cosmic radiation would do to living cells. Fruit flies were the natural choice: cheap, quick to breed, and the animal in which Hermann Muller had shown that radiation causes mutations, work that won him a Nobel Prize months before the launch. Corn seeds went along too.
+
 <sub>Tier 4 PDF · Threads: The animals who went first · Sources: [aps.org](https://www.aps.org/apsnews/2023/01/fruit-flies-space) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/)</sub>
 
 ### 24 February 1949 · United States · Army / General Electric / Jet Propulsion Laboratory
@@ -182,20 +188,22 @@ A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the grou
 ### 24 July 1950 · United States · Army
 **The first rocket launch from Cape Canaveral**
 
-On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
+The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.
 
 *What they wanted:* White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
 
-- The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.
+*Why it mattered:* On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 
 <sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/) · [patrick.spaceforce.mil](https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf) · [ccspacemuseum.org](https://ccspacemuseum.org/wp-content/uploads/histories/6555.pdf) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf)</sub>
 
 ### 31 August 1950 · United States
 **A mouse is filmed in weightlessness during a V-2 flight**
 
-A camera watched a mouse during its flight so scientists could see how a living animal handled weightlessness. It did not survive the landing.
+The photographs showed a mouse that kept its coordination but no longer cared which way was up: it was "as much at ease when inverted as when upright." It did not survive the landing.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/)</sub>
+*What they wanted:* The Air Force's Aero Medical Laboratory, under James Henry, had flown anesthetized monkeys on four V-2s to see whether a body could survive the trip. This time the question was weightlessness itself. They sent a mouse, awake, with a camera photographing it at fixed intervals, so scientists could see how a conscious animal reacted as gravity faded.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm)</sub>
 
 ### 22 July 1951 · Soviet Union · OKB-1 (Sergei Korolev)
 **Dezik and Tsygan, the first dogs to fly to space, come home alive**
@@ -214,13 +222,13 @@ Two stray dogs from the streets of Moscow rode a rocket about 100 km up and para
 ### 9 March 1955 · United States · Walt Disney Productions
 **Disney's "Man in Space" shows American families how people could really go to space**
 
-Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
+When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
 
 *What they wanted:* Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series and had no old films to fill them, so he asked animator Ward Kimball for "science-factual" programs about the future. Wernher von Braun had his own reason to sign on: he was struggling to convince the military to build big rockets, and television reached far more people than his magazine articles had.
 
-> “Disney has close to 100,000,000 Americans believing.” — Scholer Bangs, Los Angeles Herald & Express, reviewing the show in 1955  
+*Why it mattered:* Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
 
-- When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
+> “Disney has close to 100,000,000 Americans believing.” — Scholer Bangs, Los Angeles Herald & Express, reviewing the show in 1955  
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57) · [waltdisney.org](https://www.waltdisney.org/blog/disney-space) · [waltdisney.org](https://www.waltdisney.org/blog/well-ward-theyre-following-our-script) · [d23.com](https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/)</sub>
 
@@ -275,16 +283,17 @@ The first American answer to Sputnik rose about four feet, fell back and explode
 ### 31 January 1958 · United States · Army / Jet Propulsion Laboratory
 **Explorer 1, America's first satellite, discovers the Van Allen radiation belts**
 
-America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
+JPL had quietly built a backup satellite "just in case," which is how America's first was ready to launch 84 days after the go-ahead.
 
 *What they wanted:* The government had chosen the Navy's Vanguard to launch America's first satellite, but after Sputnik, Wernher von Braun told the new Defense Secretary that his Army team could do it within 60 days of a go-ahead. When Vanguard blew up on the pad, the job went to the Army and JPL: put something American in orbit, fast. James Van Allen of the University of Iowa had designed his cosmic-ray detector to fit either rocket, so real science rode along.
+
+*Why it mattered:* America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
 
 > “The longest 8 minutes I've ever spent in my life.” — William Pickering, JPL's director, on waiting at the Pentagon for the first signal from orbit  
 > “Make it 90 days, Wernher.” — Maj. Gen. John Medaris, the Army missile chief, cutting in when von Braun promised a satellite in 60  
 > “We have firmly established our foothold in space. We will never give it up.” — Wernher von Braun, after the satellite was confirmed in orbit  
 
 - When the tracking signal confirmed orbit, JPL's Frank Goddard said simply: "We've got the bird."
-- JPL had quietly built a backup satellite "just in case," which is how it was ready to launch 84 days after the go-ahead.
 
 <sub>Tier 6 Book · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/explorer-1-the-beginning-of-american-space-science/) · [nasa.gov](https://www.nasa.gov/history/story-of-explorer-1/) · [science.nasa.gov](https://science.nasa.gov/mission/explorer-1/about/) · [nasa.gov](https://www.nasa.gov/history/americas-first-satellite-established-foothold-in-space/)</sub>
 
@@ -382,23 +391,26 @@ From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over
 ### 13 September 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 2 becomes the first human-made object to reach the Moon**
 
-Less than two years after the first satellite, something made by human hands touched another world for the first time, when the probe Luna 2 crashed into the Moon.
+A few days after it hit, on his only visit to the United States, Nikita Khrushchev gave President Eisenhower a replica of the Soviet emblem ball it had carried to the Moon.
 
 *What they wanted:* This time Korolev's team was aiming to hit the Moon, and to leave proof of who had got there: two small metal balls covered in Soviet emblems. Its instruments also checked whether the Moon had a magnetic field or radiation belts like Earth's. They found neither.
 
-- A few days later, on his only visit to the United States, Khrushchev gave Eisenhower a replica of the emblem ball. It's now at the Eisenhower Presidential Library in Abilene, Kansas.
+*Why it mattered:* Less than two years after the first satellite, something made by human hands touched another world for the first time, when the probe Luna 2 crashed into the Moon.
+
+- The replica Khrushchev gave Eisenhower is now at the Eisenhower Presidential Library in Abilene, Kansas.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ### 7 October 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 3 sends back the first pictures of the far side of the Moon**
 
-For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
+The film that photographed the Moon's hidden side came from an American spy balloon that had drifted over the Soviet Union. Soviet engineers found it stood up to heat and radiation, and put it to use.
 
 *What they wanted:* Luna 3 had one job: photograph the side of the Moon no one had ever seen. It carried a two-lens camera, a tiny darkroom that developed, fixed and dried the film on board, and a scanner that turned each picture into a radio signal, like a fax. Its path was planned so that every picture would include some of the familiar near side, for reference.
 
+*Why it mattered:* For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
+
 - One of the craters in its first picture was later named for Tsiolkovsky.
-- Its film came from an American spy balloon that had drifted over the Soviet Union. Soviet engineers found it stood up to heat and radiation and put it to use.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html) · [archive.org](https://web.archive.org/web/20130226011215/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1959-008A) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
