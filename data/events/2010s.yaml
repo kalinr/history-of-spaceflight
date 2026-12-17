@@ -2787,12 +2787,26 @@
   threads: [who-gets-to-go]
   tier: 4
   teaser: >-
-    Fifty-four years after the first spacewalk, two women went outside together to replace a
-    broken battery charger, the first time men weren't part of the job. Both came from the
-    2013 astronaut class, the first with equal numbers of women and men.
+    The first try, that March, was called off over spacesuit sizes: Anne McClain had
+    found on her first spacewalk that a medium top fit her best, and only one could be
+    made ready in time. In October a broken battery charger sent Christina Koch and
+    Jessica Meir outside together instead.
+  goal: >-
+    NASA had planned a run of October spacewalks to swap the station's old
+    nickel-hydrogen batteries for lithium-ion ones, but after the first new batteries
+    went in on 11 October, one of the charge-discharge units that control how the
+    batteries store solar power for the station's nights failed to switch on. Managers
+    postponed the battery work and sent Christina Koch and Jessica Meir out to replace
+    it, so the new batteries could start supplying power. NASA said it doesn't assign
+    spacewalks by gender, and its leaders used the day to look ahead to landing the
+    first woman on the Moon by 2024.
+  meaning: >-
+    Fifty-four years after the first spacewalk, two women went outside together to
+    replace a broken battery charger, the first time men weren't part of the job. Both
+    came from the 2013 astronaut class, the first with equal numbers of women and men.
   moments:
-    - "The first attempt, planned for March with Anne McClain, was called off because only one spacesuit torso in the right size was ready."
     - "Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space."
+    - "NASA said it had enough spacesuit tops in orbit. Readying the spare medium would have taken 12 hours of crew time, and two cargo ships were about to arrive."
   sources:
     - title: NASA, NASA astronauts wrap up historic all-woman spacewalk (2019)
       url: https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/
@@ -2800,8 +2814,15 @@
       url: https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/
     - title: AP News, First all-female spacewalking team makes history (2019)
       url: https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade
+    - title: NASA, NASA updates spacewalk assignments (25 March 2019)
+      url: https://www.nasa.gov/news-release/nasa-updates-spacewalk-assignments-announces-final-preview-briefing/
+    - title: "NASA on Tumblr, Spacewalk reassignments, what's the deal? (2019)"
+      url: https://www.tumblr.com/nasa/183755220359/spacewalk-reassignments-whats-the-deal
+    - title: NASA, NASA to televise first all-female spacewalk (17 October 2019)
+      url: https://www.nasa.gov/news-release/nasa-to-televise-first-all-female-spacewalk-host-media-teleconference/
   verified: true
   notes: >-
-    7 h 17 min. Meir was the 15th woman to spacewalk. "Only one torso in the right size" is a
-    paraphrase of Reuters' "one of the medium-sized suits was not configured"; check the
-    NASA explanation. Koch: 328 days, a women's record at the time.
+    7 h 17 min. Meir was the 15th woman to spacewalk. The spacesuit story is now checked against
+    NASA (2026-12-17): its 25 March 2019 release says only one medium upper torso could be made
+    ready by 29 March, and its Tumblr explainer says a spare medium was aboard but needed 12 hours
+    of crew time to configure. Koch: 328 days, a women's record at the time.

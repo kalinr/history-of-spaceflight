@@ -19,7 +19,7 @@ Kalin set the tiers in the sheet himself rather than ticking OK?, and put everyt
 - **Merges done** (Kalin agreed to all of them): the first N1 into the second, Pioneer 10's belt crossing into its Jupiter flyby, Skylab's launch into the Skylab 2 rescue (retitled), the 2004 Amendments into SpaceShipOne, COTS into the CRS contract, Kibo into Columbus (one entry, retitled, with Kibo's teaser leading) and Voyager 2's crossing into Voyager 1's. Each partner took the merged event's main lines as `meaning`, with its moments and sources; Skylab 2 also took the launch's `cause`. Both sides have a `notes` line.
 - **The web is now 324 events** (153 at tier 6, 171 at tier 4); 35 events are at tier 2.
 - **No server cleanup needed:** Kalin hasn't uploaded the site yet, so the 21 pages `build_web.py` removed were never online.
-- **Next:** the 17 promoted events need goals (teaser and goal pass) and starter images.
+- **Next:** the 17 promoted events need starter images. *(Their goals were written in the teaser and goal pass, 2026-12-17; see `teaser-pass-2026-12-16.md`.)*
 
 ## Applying the sheet
 

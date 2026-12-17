@@ -1763,19 +1763,23 @@ A year after the first attempt tumbled into the Bay of Bengal, the little all-so
 
 A farmer's son who grew up tending buffalo flew to a space station five years after the war in his country ended. Up there, he said, home stopped being Vietnam or Russia and became the Earth.
 
+*What they wanted:* Preparations for a Vietnamese flight began as soon as Vietnam, pushed by its break with China to choose a side, signed a treaty of friendship with the Soviet Union in November 1978. The historian Gerard Sasges notes that Interkosmos flights were meant to reward, or shore up, key allies, and Vietnam was moved three places up the queue, a move both countries' news agencies said had political meaning. Vietnam also wanted the first surveys of its territory from space, of silting river mouths, coastal flooding and the Mekong and Red River basins, to help it recover from three decades of war. Phạm Tuân took along azolla, a fast-growing water fern that Vietnamese farmers use to fertilize rice, to see how it grew in orbit, and said before the flight that it would show what the Vietnamese people could do.
+
 - He and his backup trained in parallel and were never told their scores. He learned he would fly only three days before launch.
 - Looking down, he picked out Vietnam by the S-shaped curve of its coastline.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [e.vnexpress.net](https://e.vnexpress.net/news/news/home-isn-t-just-vietnam-it-s-earth-asia-s-1st-astronaut-recalls-historic-journey-3752597.html) · [vovworld.vn](https://vovworld.vn/sunday-show/pham-tuan-vietnams-journey-into-space-2464591.vov5) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/asia-pacific/3189768.stm) · [vietnamjournal.ru](https://vietnamjournal.ru/2618-9453/article/view/87023)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [e.vnexpress.net](https://e.vnexpress.net/news/news/home-isn-t-just-vietnam-it-s-earth-asia-s-1st-astronaut-recalls-historic-journey-3752597.html) · [vovworld.vn](https://vovworld.vn/sunday-show/pham-tuan-vietnams-journey-into-space-2464591.vov5) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/asia-pacific/3189768.stm) · [vietnamjournal.ru](https://vietnamjournal.ru/2618-9453/article/view/87023) · [doi.org](https://doi.org/10.1038/286653a0) · [epizodsspace.airbase.ru](https://epizodsspace.airbase.ru/bibl/inostr-yazyki/Vietnam_Courier/1980/8/The_Soviet-Vietnamese_Space_Flight_Vietnam_Courier_16_no_08_(1980).pdf)</sub>
 
 ### 18 September 1980 · Cuba + Soviet Union · Interkosmos
 **Arnaldo Tamayo Méndez of Cuba becomes the first person from Latin America, and the first of African descent, in space**
 
 Orphaned as a small child, he was shining shoes by 13 and grew up watching warplanes over Guantánamo, sure that flying was only for the rich. He spent a week aboard a Soviet space station.
 
+*What they wanted:* Cuba's leaders needed good news: months earlier about 125,000 Cubans had left for the United States in the Mariel boatlift, and Cuba's bid to lead the developing world had been hurt by its loyalty to Moscow over Afghanistan. The historian Gloria Gómez Revuelta describes the flight as a joint Cuban and Soviet campaign to lift national pride and show the Revolution as a source of technological progress in the Americas, fulfilling Yuri Gagarin's promise on a 1961 visit that a Cuban would soon fly. Cuban institutions weighed about 50 research proposals; the experiments chosen studied how the body adapts to weightlessness, from the brain to the soles of the feet, grew crystals of Cuban sugar in orbit, and surveyed Cuba and the Caribbean from space.
+
 - For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [blackpast.org](https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/) · [contraloria.gob.cu](https://www.contraloria.gob.cu/en/noticias/glorious-84-years-first-cuban-cosmonaut-arnaldo-tamayo) · [cambridge.org](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/black-in-space-arnaldo-tamayo-and-the-cuban-cosmic-revolution/4B1D250F90C2B85C82D8FE8C1107768E) · [repository.si.edu](https://repository.si.edu/bitstream/handle/10088/99397/Lewis_Cathleen_S_-20181220-Lewis_Final_edited.pdf?sequence=1)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [blackpast.org](https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/) · [contraloria.gob.cu](https://www.contraloria.gob.cu/en/noticias/glorious-84-years-first-cuban-cosmonaut-arnaldo-tamayo) · [cambridge.org](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/black-in-space-arnaldo-tamayo-and-the-cuban-cosmic-revolution/4B1D250F90C2B85C82D8FE8C1107768E) · [repository.si.edu](https://repository.si.edu/bitstream/handle/10088/99397/Lewis_Cathleen_S_-20181220-Lewis_Final_edited.pdf?sequence=1) · [academiaciencias.cu](https://www.academiaciencias.cu/sites/default/files/adjuntonoticias/wilfredo_torres_yribar_notas_para_un_recuento.pdf) · [scielo.sld.cu](http://scielo.sld.cu/scielo.php?pid=S0864-03002010000300008&script=sci_arttext) · [mek.kosmo.cz](https://mek.kosmo.cz/domains/mek.kosmo.cz/pil_lety/rusko/sojuz/so-38/exp.htm)</sub>
 
 ### 28 September 1980 · United States · PBS / KCET
 **Carl Sagan's Cosmos premieres on public television**
@@ -2008,10 +2012,12 @@ Designed for three years, it sent home millions of images of forests, farms, cit
 
 On a live link watched across India, Prime Minister Indira Gandhi asked him how India looked from up there. He answered with a patriotic line every schoolchild knew: "Saare jahan se achha," better than the whole world.
 
+*What they wanted:* Soviet leader Leonid Brezhnev proposed a joint flight to Indira Gandhi when he visited India in December 1980, the high point of years of Soviet help with India's space program, and India accepted. Rakesh Sharma said later that the mission was scientific in content but had a political end at home. Its main science was a photographic survey of India's natural resources from orbit: Himalayan snow and glaciers, forests, the Ganges basin, the coastline, and the Andaman and Nicobar Islands, for signs of oil and gas. Sharma also tested whether yoga could protect the body against the effects of weightlessness, exercising in orbit while his Soviet crewmates stuck to their cycling machine.
+
 - He said there was nothing boastful in it: he had recited the poem every school morning after the national anthem, and India really did look that beautiful.
 - Another Indian citizen would not go to space for 41 years.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/) · [indiatoday.in](https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-1984-rakesh-sharma-indias-space-hero-2746145-2025-06-25) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19850012916/downloads/19850012916.pdf)</sub>
 
 ### 11 April 1984 · United States · NASA
 **Astronauts catch a crippled satellite and repair it in orbit**
@@ -2116,6 +2122,8 @@ Dropped off on the way to Halley's Comet, two small balloons rode Venus's winds 
 
 The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite for the Arab world. Over the week, he said, the crew went from pointing out their own countries to their continents to the whole Earth.
 
+*What they wanted:* STS-51G was to launch three communications satellites, for Mexico, for AT&T, and for the Arab Satellite Communications Organization, whose Arabsat-1B would link its member nations, and to set loose and recover a small astronomy satellite, Spartan 1. Sultan bin Salman Al Saud, a 28-year-old Saudi prince, a pilot and an official in Saudi television, flew as Arabsat's payload specialist. He was to photograph Saudi Arabia from orbit for Saudi scientists studying its geology, sand dunes, groundwater and the Red Sea, and to film how Saudi, Kuwaiti and Algerian oils separated from water in weightlessness.
+
 > “By the fifth day we were aware of only one Earth.” — Sultan bin Salman Al Saud  
 
 - Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
@@ -2146,6 +2154,8 @@ Two months into a long stay, commander Vladimir Vasyutin fell ill with an inflam
 **Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas**
 
 He flew to launch Mexico's second communications satellite, and asked for tortillas in his food supply. They make no crumbs to drift into equipment, and astronauts have eaten them in orbit ever since.
+
+*What they wanted:* STS-61B was to launch three communications satellites, among them Morelos-B, which would carry telephone calls, television and data across Mexico, and to test whether spacewalkers could put together large structures in orbit, a rehearsal for building a space station. Rodolfo Neri Vela flew as Mexico's payload specialist, with experiments by Mexican scientists on how bacteria, plants and seeds of amaranth, lentil and wheat fare in weightlessness. He was also to photograph Mexico City, devastated by an earthquake two months earlier.
 
 - Two days after launch, the crew ate the first Thanksgiving dinner aboard a space shuttle.
 
@@ -2191,11 +2201,13 @@ On the coldest morning NASA had ever launched, a rubber seal in a booster joint 
 
 In a televised hearing, the physicist squeezed a sliver of the seal's rubber in a small clamp, chilled it in his glass of ice water, and showed that it no longer sprang back. His report ended with a warning to NASA that nature cannot be fooled.
 
+*What they wanted:* President Ronald Reagan created the commission on 3 February 1986 to find the probable cause of the accident and recommend what to do about it, and gave it 120 days. Richard Feynman, a Caltech physicist with a rule of staying away from Washington, agreed to serve only after his wife, Gweneth, talked him into it, and planned to work on nothing else for six months. He wanted to skip the briefings and talk straight to the engineers. When NASA's answers about how the seal rubber behaved in the cold proved useless, he decided over a glass of ice water at dinner to test it himself, so the open hearing would learn something new.
+
 - The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. He steered Feynman toward it, and kept her secret until she died.
-- Feynman bought the clamp that morning, waiting in the snow for a Washington hardware store to open.
+- Feynman bought clamps that morning, waiting in the snow for a Washington hardware store to open. They were too big to fit in a glass, so he got smaller ones from NASA's medical office.
 - Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/rogersrep/v2appf.htm) · [doi.org](https://doi.org/10.1063/1.881143) · [popularmechanics.com](https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/rogersrep/v2appf.htm) · [doi.org](https://doi.org/10.1063/1.881143) · [popularmechanics.com](https://www.popularmechanics.com/space/a18616/an-oral-history-of-the-space-shuttle-challenger-disaster/) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/executive-order-12546-presidential-commission-space-shuttle-challenger-accident)</sub>
 
 ### 20 February 1986 · Soviet Union
 **The Soviet Union launches the core of Mir, the first modular space station**
@@ -2249,11 +2261,16 @@ A command typed at a different control center lacked a single letter, and the sp
 ### 6 September 1988 · Afghanistan + Soviet Union · Interkosmos
 **The first Afghan in space is stranded in orbit for a day when his capsule won't come home**
 
-Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
+Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw that the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down, and when mission control asked what he had done, he answered: "Saved our lives."
+
+*What they wanted:* Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved up so it would happen before they were gone, a gesture of support for Mohammad Najibullah's government, which the Soviets were leaving to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir he was to observe and photograph Afghanistan, in a program called Shamshad, so the country could be mapped in detail for the first time and searched for signs of oil and gas.
+
+*What went wrong:* As the ship passed from night into day, sunlight confused the infrared sensor that lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven minutes late, and Lyakhov shut it off rather than come down hundreds of miles off target, possibly in China. Neither the crew nor mission control knew that the guidance computer was still running the docking software from the Bulgarian visit in June, and the second try, three hours later, was cut short too. The government newspaper Izvestia broke with tradition to ask in print why the supposedly fail-proof automatic systems had failed twice; the American analyst James Oberg blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it was rushed but doubted that had caused the fault. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
 
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
+- Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-07-mn-1542-story.html) · [deseret.com](https://www.deseret.com/1988/9/7/18777593/2-cosmonauts-float-to-a-safe-landing/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-09-mn-1940-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-07-mn-1542-story.html) · [deseret.com](https://www.deseret.com/1988/9/7/18777593/2-cosmonauts-float-to-a-safe-landing/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-09-mn-1940-story.html) · [observer.co.uk](https://observer.co.uk/profile/obituary/article/abdul-ahad-momand-the-first-afghan-astronaut) · [theatlantic.com](https://www.theatlantic.com/magazine/archive/2010/05/a-space-oddity/308020/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19950016829/downloads/19950016829.pdf) · [deseret.com](https://www.deseret.com/1988/9/8/18777708/soviet-flight-called-pure-propaganda/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-09-08-mn-2132-story.html) · [caymancompass.com](https://www.caymancompass.com/1988/02/19/first-afghan-cosmanaut-for-soviet-space-station)</sub>
 
 ### 19 September 1988 · Israel · Israel Space Agency / Israel Aircraft Industries
 **Israel launches its first satellite, Ofeq 1**
@@ -2409,12 +2426,14 @@ Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, metha
 
 She heard "Astronaut wanted. No experience necessary" on her car radio and was chosen from about 13,000 applicants. When the private British funding fell through, a Soviet-owned bank in London stepped in and she flew anyway.
 
+*What they wanted:* Project Juno was set up in 1989 as Britain's first purely commercial space mission: a London company, Antequera, started with money from the Soviet-owned Moscow Narodny Bank, would raise £16 million from sponsors to fly a Briton to Mir, since the British government would not pay for human spaceflight. Its science director, Heinz Wolff of Brunel University, wanted about 15 weightlessness experiments aboard, to keep alive British research the government had stopped funding, while the Soviets, as Mikhail Gorbachev opened their program to the West, wanted foreign money and goodwill. When sponsorship fell short and those experiments were dropped, Helen Sharman flew Soviet experiments instead: medical and agricultural tests, photographs of the British Isles and a radio call with British schoolchildren. She said later that what drew her was less the flight itself than the training: learning Russian and living in the Soviet Union.
+
 - She was working as a chemist at Mars, the confectionery company, when she applied.
 - Mir's wake-up alarm sounded exactly like its emergency alarm.
 - When the hatch opened after landing, the first thing she noticed was the air: fresh, and full of the smell of flowers.
 - When some batteries failed after docking, cosmonaut Viktor Afanasyev just shrugged: they had thought that might happen.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno) · [newscientist.com](https://www.newscientist.com/article/1816338-sponsorship-lifts-abandoned-research-towards-space/) · [api.parliament.uk](https://api.parliament.uk/historic-hansard/commons/1990/jun/20/juno-project) · [bbc.com](https://www.bbc.com/culture/article/20260518-helen-sharman-the-story-behind-the-first-british-person-in-space) · [lse.ac.uk](https://www.lse.ac.uk/lse-player/who-owns-outer-space)</sub>
 
 ### 25 March 1992 · Soviet Union + Russia
 **Sergei Krikalev lands after ten months on Mir, having left Earth from a country that no longer exists**
@@ -2621,11 +2640,14 @@ Modeled on the prize Charles Lindbergh won for flying the Atlantic, the X Prize 
 
 David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock that might have been left by bacteria. Most scientists came to doubt it, but the claim revived the search for life on Mars.
 
+*What they wanted:* In 1993 scientists at NASA's Johnson Space Center found orange-brown specks of carbonate inside the rock, formed 3.6 billion years ago in water seeping through its cracks, at temperatures like those on Earth's surface. In 1994 Chris Romanek and Everett Gibson took their microscope images to David McKay, and the three set out, telling no one, to search the carbonate for fossils, looking at a much finer scale than anyone had because of recent reports of extremely small bacteria on Earth. When a leading paleobiologist told them shapes alone would never convince anyone, they brought in Richard Zare's laboratory at Stanford to look for the chemistry of life.
+
 > “Today, rock 84001 speaks to us across all those billions of years” — President Bill Clinton  
+> “We are putting this evidence out to the scientific community for other investigators to verify, enhance, attack -- disprove if they can -- as part of the scientific process.” — Everett Gibson, NASA Johnson Space Center planetary scientist, at the announcement  
 
 - Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/1996/96-160.txt) · [sciencefocus.com](https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [www3.nasa.gov](https://www3.nasa.gov/home/hqnews/1996/96-160.txt) · [sciencefocus.com](https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf) · [texasmonthly.com](https://www.texasmonthly.com/news-politics/it-came-from-outer-space/) · [nasw.org](https://www.nasw.org/sites/default/files/sciencewriters/html/spr00tex/martian.htm)</sub>
 
 ### 26 September 1996 · United States · NASA + Russia
 **Shannon Lucid comes home after six months on Mir, an American record**
@@ -2720,10 +2742,14 @@ An aerospace engineer and pilot from Karnal who came to the US for graduate scho
 
 A chain of operator mistakes sent the observatory spinning out of control, until the giant Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen fuel, pointed it back at the Sun and brought every instrument back to life.
 
+*What they wanted:* ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give solar physicists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years of study in April 1998 and was in an extended mission when it was lost.
+
+*What went wrong:* The investigation board found nothing wrong aboard SOHO, only three errors on the ground. To cut costs and save gyroscope life in the extended mission, the operations team had changed its command sequences without proper review: one spun down the gyro the safe mode relied on without setting the computer to restart it, another made a second gyro report a roll 20 times too fast, and then, in a hurry, the team decided that this working gyro was the faulty one and turned it off. The board blamed a packed week of operations with no extra staff and no time for the unexpected, a team too small for emergencies, and a recommended review put off after earlier warnings; at any point in the five-hour emergency, checking whether that one gyro was spinning would have saved the spacecraft.
+
 - The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear.
 - When all three of its gyroscopes later failed, engineers wrote new software so it could fly without them, a first for a spacecraft of its kind.
 
-<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1998-soho-is-pointing-at-the-sun-again) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/newsroom/oldesapr/press35.html) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/)</sub>
+<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-33-1998-soho-is-pointing-at-the-sun-again) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/newsroom/oldesapr/press35.html) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/) · [soho.nascom.nasa.gov](https://soho.nascom.nasa.gov/operations/Recovery/docs/SOHO_final_report.html) · [sci.esa.int](https://sci.esa.int/web/soho/-/38381-10-years-of-soho) · [science.nasa.gov](https://science.nasa.gov/mission/soho/)</sub>
 
 ### 29 October 1998 · United States · NASA + European Space Agency + Japan · NASDA
 **John Glenn flies to space again, at 77**
@@ -2949,15 +2975,19 @@ SpaceX began as a plan to grow plants on Mars. When the Russians raised the pric
 
 The second space tourist, a 28-year-old South African internet entrepreneur, flew experiments designed by South African universities. Nelson Mandela called him the "Afronaut."
 
+*What they wanted:* Mark Shuttleworth, who had made his fortune selling his internet company, paid Russia's space agency a reported $20 million to fulfil a long-held dream of flying in space, encouraged by Dennis Tito's trip a year earlier. He was determined not to be a mere tourist: he commissioned South African universities to design experiments on stem cells, HIV proteins and how weightlessness affects the heart and muscles, and launched a schools campaign to get children interested in maths and science, using space, as he put it, as a platform for science and education in South Africa. The crew's official job, a mission called Marco Polo, was to deliver a fresh Soyuz to the space station as its lifeboat.
+
 - Asked from orbit whether the money should have gone to people in need, he said he wanted to show African children that dreams can come true.
 - One of his experiments grew crystals of HIV proteins, in the hope of better drugs.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [theguardian.com](https://www.theguardian.com/science/2002/apr/25/spaceexploration) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1959369.stm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-space-flight-participants/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [theguardian.com](https://www.theguardian.com/science/2002/apr/25/spaceexploration) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1959369.stm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-space-flight-participants/) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1937802.stm) · [csmonitor.com](https://www.csmonitor.com/2002/0426/p03s02-woaf.html) · [newscientist.com](https://www.newscientist.com/article/1913677-second-space-tourist-begins-voyage/)</sub>
 
 ### 23 November 2002 · United States · NASA
 **John Herrington, an enrolled member of the Chickasaw Nation, becomes the first Native American in space**
 
 He carried the Chickasaw flag, a traditional flute and an eagle feather given to him by tribal elders, and made three spacewalks to help build the station. He wanted something with him that stood for the heritage of all Native people.
+
+*What they wanted:* STS-113 was to bring up the station's sixth crew, Ken Bowersox, Donald Pettit and Nikolai Budarin, take the fifth home, and add the P1 truss, a girder carrying a radiator for the station's cooling system. John Herrington was to make three spacewalks with Michael Lopez-Alegria to connect and outfit it. A Sequoyah Fellow of the American Indian Science and Engineering Society, he spoke to its members about the flight, and called space travel "one of the greatest accomplishments of human beings."
 
 - Twenty years later, Nicole Aunapu Mann, of the Wailacki of the Round Valley Indian Tribes, commanded SpaceX's Crew-5 and became NASA's first Indigenous woman in space.
 
@@ -3196,11 +3226,13 @@ Instead of owning the spacecraft, NASA paid SpaceX and Rocketplane Kistler fixed
 
 A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons. She became the first Muslim woman in space, and blogged the whole trip.
 
+*What they wanted:* Anousheh Ansari had wanted to go to space for as long as she could remember, and her family had put up the $10 million Ansari X Prize to open spaceflight to private companies and, she said, to everyone equally. She hoped her flight would show young people, especially women and girls in Middle Eastern countries that deny them the same chances as men, that they need not give up their dreams, and she wanted to draw more private money into space. On the station she ran four experiments for ESA, on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations for schools.
+
 - Her blog began like a fairy tale, with a young girl in Tehran staring at the stars.
 - She wrote that space smelled like a burnt almond cookie.
 - Saying goodbye to Star City, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/5355022.stm) · [theguardian.com](https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms) · [archive.org](https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/) · [xprize.org](https://www.xprize.org/competitions/ansari)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/5355022.stm) · [theguardian.com](https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms) · [archive.org](https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/) · [xprize.org](https://www.xprize.org/competitions/ansari) · [space.com](https://www.space.com/2889-interview-anousheh-ansari-female-space-tourist.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna14590348) · [bigthink.com](https://bigthink.com/videos/big-think-interview-with-anousheh-ansari/)</sub>
 
 ### 11 January 2007 · China
 **China destroys one of its own satellites with a missile, creating the worst debris cloud in history**
@@ -3228,20 +3260,24 @@ Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test 
 
 The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after the disaster, and became NASA's first educator astronaut. In orbit she finally taught the lessons from space.
 
+*What they wanted:* STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays could go up, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist and NASA's first educator astronaut, was the crew's loadmaster, in charge of moving 5,000 pounds of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering, and her lessons from orbit were live question-and-answer sessions with students in Idaho, Virginia and Canada.
+
 - She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
 - She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, The fallen · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/morganbr-9-22-11.pdf) · [latimes.com](https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, The fallen · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/morganbr-9-22-11.pdf) · [latimes.com](https://www.latimes.com/archives/la-xpm-2007-aug-15-sci-shuttle15-story.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/182728main-sts-118-press-kit.pdf) · [nasa.gov](https://www.nasa.gov/mission/sts-118/)</sub>
 
 ### 10 October 2007 · Malaysia · ANGKASA (National Space Agency) + Russia
 **Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit**
 
 How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
 
+*What they wanted:* Malaysia's seat came out of a 2003 deal to buy 18 Russian Sukhoi Su-30MKM fighter jets, under which Russia agreed to train two Malaysians and fly one to the space station at its own cost. The government wanted to lift the country's image and its young people's interest in maths and science, and Mazlan Othman, head of the national space agency, hoped to show the world that Muslims too did cutting-edge science. Sheikh Muszaphar Shukor, an orthopedic surgeon chosen from more than 11,000 applicants, flew Malaysian experiments on how liver cancer and leukemia cells, bacteria and crystals of an industrial enzyme behave in weightlessness, and said his own aim was to inspire his country.
+
 - The answer for prayer: face Mecca if you can, Earth if you can't, and any direction if even that's impossible.
 - Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [islam.gov.my](https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf) · [reuters.com](https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/) · [nytimes.com](https://www.nytimes.com/2007/12/09/magazine/09interstellar.html) · [theguardian.com](https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [islam.gov.my](https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf) · [reuters.com](https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/) · [nytimes.com](https://www.nytimes.com/2007/12/09/magazine/09interstellar.html) · [theguardian.com](https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration) · [angkasawan.com.my](https://www.angkasawan.com.my/about-us/) · [malaysiakini.com](https://www.malaysiakini.com/news/52154) · [reuters.com](https://www.reuters.com/article/lifestyle/science/malaysian-hopes-space-trip-inspires-his-country-idUSN23389003/) · [nst.com.my](https://www.nst.com.my/news/nation/2020/08/617670/nst175-doctor-who-went-space)</sub>
 
 ### 24 October 2007 · China · CNSA
 **China sends its first probe to the Moon, Chang'e 1**
@@ -3836,12 +3872,16 @@ A military pilot spent eight days on the station, the opening step of a space pr
 ### 18 October 2019 · United States · NASA
 **Christina Koch and Jessica Meir make the first spacewalk by an all-woman team**
 
-Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
+The first try, that March, was called off over spacesuit sizes: Anne McClain had found on her first spacewalk that a medium top fit her best, and only one could be made ready in time. In October a broken battery charger sent Christina Koch and Jessica Meir outside together instead.
 
-- The first attempt, planned for March with Anne McClain, was called off because only one spacesuit torso in the right size was ready.
+*What they wanted:* NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones, but after the first new batteries went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could start supplying power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.
+
+*Why it mattered:* Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
+
 - Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
+- NASA said it had enough spacesuit tops in orbit. Readying the spare medium would have taken 12 hours of crew time, and two cargo ships were about to arrive.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/blogs/spacestation/2019/10/18/nasa-astronauts-wrap-up-historic-all-woman-spacewalk/) · [reuters.com](https://www.reuters.com/article/us-space-exploration-spacewalk/u-s-astronauts-embark-on-the-first-all-female-spacewalk-idUSKBN1WX1IG/) · [apnews.com](https://apnews.com/article/774dc759788d4e42a5eecaa4f739aade) · [nasa.gov](https://www.nasa.gov/news-release/nasa-updates-spacewalk-assignments-announces-final-preview-briefing/) · [tumblr.com](https://www.tumblr.com/nasa/183755220359/spacewalk-reassignments-whats-the-deal) · [nasa.gov](https://www.nasa.gov/news-release/nasa-to-televise-first-all-female-spacewalk-host-media-teleconference/)</sub>
 
 ## 2020s
 
@@ -4131,11 +4171,13 @@ It was the first American landing on the Moon since Apollo 17 and the closest an
 
 In the early 1960s President Kennedy pushed for a Black astronaut and Dwight, an Air Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black history, and 60 years later made the trip, then the oldest person to reach space.
 
+*What they wanted:* Space for Humanity, a nonprofit that sends people from all walks of life to space to see Earth whole and come home as ambassadors for it, sponsored Ed Dwight's seat, with help from the Jaison and Jamie Robinson Foundation; the idea grew out of the documentary The Space Race, when former astronaut Leland Melvin asked him whether he'd like to go up. Dwight told CBS News he wanted to fill in a part of his career left unfinished, but more to satisfy the people who had wanted him to fly for 60 years, for whom it would be justice. He also wanted to see the small round Earth for himself, and wished every candidate for national office had to circle it three times.
+
 > “I thought I didn't need it in my life. But I lied.” — Ed Dwight, after landing  
 
 - He said the fan mail had never stopped since 1964, and flying was a way to answer it.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Hard truths · Sources: [cbsnews.com](https://www.cbsnews.com/news/first-black-astronaut-candidate-now-90-finally-reaches-space/) · [apnews.com](https://apnews.com/article/ed-dwight-blue-origin-jeff-bezos-9fb11af587996ba6833f2b19e9aee68f) · [upi.com](https://www.upi.com/Science_News/2024/05/19/blue-origin-launch-ed-dwight/3091716136477/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Hard truths · Sources: [cbsnews.com](https://www.cbsnews.com/news/first-black-astronaut-candidate-now-90-finally-reaches-space/) · [apnews.com](https://apnews.com/article/ed-dwight-blue-origin-jeff-bezos-9fb11af587996ba6833f2b19e9aee68f) · [upi.com](https://www.upi.com/Science_News/2024/05/19/blue-origin-launch-ed-dwight/3091716136477/) · [blueorigin.com](https://www.blueorigin.com/news/new-shepard-ns-25-mission-announcement) · [spaceforhumanity.org](https://spaceforhumanity.org/blog/dwightflight)</sub>
 
 ### 5 June 2024 · United States · NASA / Boeing
 **Boeing's Starliner carries its first crew to the station, and comes home without them**

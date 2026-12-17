@@ -33,6 +33,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] `2021-09-15-inspiration4`: the goal says the flight helped raise more than $240 million for St. Jude; a moment says more than $250 million. Pick one, from St. Jude.
 - [ ] `2025-11-27-baikonur-pad-damage`: the service cabin weighs 17 tonnes in the teaser and in NASASpaceFlight (March 2026), about 20 in Ars Technica, 144 tons in NASASpaceFlight (November 2025).
 - [ ] `2026-11-25-shenzhou-24-pakistan`: SUPARCO calls Shenzhou-24 Tang Hongbo's second flight; the moment counts his third visit to Tiangong (Shenzhou-12, -17 and -24). Check against China Manned Space.
+- [ ] `1988-09-06-soyuz-tm-5-stranded`: who stopped the countdown to cast off the engine module. The Atlantic (2010) says Mohmand did; the Observer (2026) and James Oberg's retelling say Mohmand spotted it and Lyakhov shut the system down. The teaser follows the second; Oberg's "Secrets of Soyuz" (Launchspace, 1999) or a Russian account would settle it.
 
 ### Data to update
 
@@ -41,6 +42,9 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [x] `2017-05-25-electron-first-launch`: the `notes` said the 2018 list's "$6 million" price wasn't checked; Spaceflight Now (2017) gives $4.9 million. *(Notes updated 2026-12-17.)*
 - [ ] `2000-09-08-blue-origin-founded`: the Van Horn Advocate moment has no date and may be later than the 2003 land purchases. Date it, and keep the two apart until then.
 - [ ] `2025-11-13-new-glenn-landing`: the first launch losing its booster (January 2025) is in the `notes` but unsourced; the ship's name, Jacklyn, for Bezos's mother, is from memory.
+- [ ] `1980-09-18-tamayo-mendez`: the goal's sugar-crystal experiment (Azúcar) is sourced to MEK, a Czech spaceflight encyclopedia; cite Altshuler et al., "Cuban Techno-physical Experiments in Space" (Springer, 2014) for the book.
+- [x] `1986-02-11-feynman-o-ring`: the clamp moment said he bought "the clamp" at a hardware store. *(Corrected 2026-12-17 from his own account in Physics Today: those clamps were too big for the glass, and the small one came from NASA's medical department.)*
+- [x] `2019-10-18-all-woman-spacewalk`: the spacesuit story was a paraphrase of Reuters. *(Checked 2026-12-17 against NASA's 25 March 2019 release and its Tumblr explainer; the story is now the teaser, and NASA's side, a spare that needed 12 hours of crew time, is a moment.)*
 
 ### Unsourced claims in events' notes, by decade
 

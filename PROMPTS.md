@@ -344,3 +344,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I'm not gonna set anything to a 1.
 
 > Okay, I updated the sun watching soho one to a 4. (…) I still have not yet uploaded anything to my website. Will do that once we have most of the pictures filled out.
+
+## 2026-12-17: Goals for the promoted events
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and do the teaser and goal pass for the events promoted in the tier audit (PLAN, Phase 3).
