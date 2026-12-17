@@ -703,7 +703,7 @@
     - title: "Arms Control Association, Prelude to an ICBM? Putting North Korea's Unha-3 launch into context (Michael Elleman, 2013)"
       url: https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context
   verified: true
-  notes: "Added 2026-12-12. Whether the satellite ever worked was never established. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
+  notes: "Added 2026-12-12. The Arms Control Association (Elleman, 2013) says the satellite never stabilized and never transmitted; not yet in the teaser. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
   media:
     - ref: wanted:starter
       type: image
@@ -1981,7 +1981,8 @@
       url: https://spaceflightnow.com/2017/05/25/maiden-flight-of-rocket-labs-small-satellite-launcher-reaches-space/
   verified: true
   notes: >-
-    The 2018 wording called it a "$6 million" rocket; price not checked. The second flight
+    The 2018 wording called it a "$6 million" rocket; Spaceflight Now (2017) gives $4.9 million
+    a flight, now in the goal. The second flight
     secretly carried the "Humanity Star," a reflective sphere astronomers criticized as light
     pollution (source needed).
   media:

@@ -316,3 +316,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Teaser and goal pass, the 2020s
 
 > you wanna just continue 2020s here?
+
+## 2026-12-17: One list of open questions
+
+> with the worth a look and things to decide stuff, are you recording those questions somewhere? I have mostly just been skimming over them
+
+> sure, go ahead (to gathering them into one file, with a short "Needs Kalin" part)

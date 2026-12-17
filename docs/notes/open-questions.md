@@ -1,0 +1,151 @@
+# Open questions
+
+One list of everything still unsettled in the timeline's text, so nothing hides in the batch notes. *(Started 2026-12-17, at Kalin's request, from the running notes, PLAN and every event's `notes`.)*
+
+- **Needs Kalin** is short: calls only Kalin can make. Each has Claude's suggestion, so a one-word answer is enough.
+- **Fact checks**, **Gaps** and **Leads** are Claude's to work through; nothing there needs Kalin unless it turns into a decision.
+- Event ids are the events' web pages (`/spaceflight/<id>/`) and their entries in `data/events/<decade>.yaml`.
+- **When an item is settled:** tick it, add the date and what changed, and fix the event's `notes` line too. New questions from any batch go here, as well as in that batch's running note.
+
+Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/notes/people-to-find-*.md` lists.
+
+## Needs Kalin
+
+- [ ] **Unconfirmed reports.** So far, a claim with one unnamed source or a public denial stays out until a second source turns up. Three cases now: the Baikonur pad crew reportedly trying several times to lock the service cabin and launching anyway (`2025-11-27-baikonur-pad-damage`, RussianSpaceWeb); Lori Garver's claim that SpaceX offered Falcon Heavy's first payload slot free to NASA and the Air Force, which the Air Force denies (`2018-02-06-falcon-heavy`); the names of two engineers killed at Xichang (`1996-02-15-xichang-long-march-crash`). *Suggestion: keep leaving them out of the book; on the web, a clearly labeled "reportedly" is fine if you want the color.*
+- [ ] **Xichang can't name its dead.** VISION says losses keep the names in the teaser, but China never released them. *Suggestion: allow the exception (the teaser already says the toll was never confirmed); if the two engineers' names are confirmed, add them.*
+- [ ] **A moments pass.** 73 events at tier 4 and up have no moment, partly because the teaser pass moved some events' only moment into the teaser. VISION aims for one on every PDF event. *Suggestion: do it together with the voices hunt, a decade at a time, before the `summary` paragraphs.* The events are listed under "Gaps" below.
+- [ ] **The 31 text-only (tier 2) events** have no goal. *Suggestion: wait until the tiers settle, since some may be cut or promoted.*
+- [ ] **Merges and cuts the data suggests:** fold the 2004 Commercial Space Launch Amendments into SpaceShipOne, or cut it (`2004-12-23-commercial-space-launch-amendments`); merge Columbus and Kibo into one "the station becomes truly international" entry (`2008-02-11-columbus-lab`, `2008-03-14-kibo`); add the other 1980–81 Interkosmos firsts (Farkas, Gürragchaa, Prunariu) if you want every nation's first person in space (`1980-09-18-tamayo-mendez`). *Suggestion: settle these in the review sheet.*
+- [ ] **Text document format** *(moved from PLAN)*: Markdown in the repo is the source either way. Do you also want a Claude Doc to read and comment on?
+- [ ] **Web pages** *(moved from PLAN)*: after seeing the pages, do you want the one-or-two-paragraph `summary` on every page, or are the teaser, "What they wanted" and the moments enough?
+- [ ] **PDF vs print book** *(moved from PLAN)*: is the PDF the complete printable version and the book the curated one, or are they the same selection?
+- [ ] **Tweets** *(moved from PLAN)*: post on anniversaries, in chronological order, or a mix?
+
+## Fact checks before the book
+
+### Conflicts between sources
+
+- [ ] `1933-08-17-gird-09`: GIRD-09 burned liquid oxygen with jellied gasoline, a hybrid; its title calls it liquid-fueled, which some historians give to GIRD-X instead. Retitle if needed.
+- [ ] `1980-03-26-arianespace`: ESA's own history (SP-1235, vol. II) dates the founding to 16 March 1980; the event uses 26 March, from ESA's archive page.
+- [ ] `1992-11-16-europe-america-500`: dated at the launch (16 November) but titled for the splashdown (22 November, Museum of Flight); the sponsor is the Foundation for Social Inventions in the actor line, Social Innovations in UPI.
+- [ ] `1995-02-03-sts63-collins-pilot`: closest approach to Mir was 37 feet by NASA's mission page (as the event says), 33 feet in a 2025 NASA history piece (the planned distance).
+- [ ] `2021-09-15-inspiration4`: the goal says the flight helped raise more than $240 million for St. Jude; a moment says more than $250 million. Pick one, from St. Jude.
+- [ ] `2025-11-27-baikonur-pad-damage`: the service cabin weighs 17 tonnes in the teaser and in NASASpaceFlight (March 2026), about 20 in Ars Technica, 144 tons in NASASpaceFlight (November 2025).
+- [ ] `2026-11-25-shenzhou-24-pakistan`: SUPARCO calls Shenzhou-24 Tang Hongbo's second flight; the moment counts his third visit to Tiangong (Shenzhou-12, -17 and -24). Check against China Manned Space.
+
+### Data to update
+
+- [x] `2012-12-12-north-korea-satellite`: the Arms Control Association (2013) says the satellite never stabilized or transmitted; the `notes` said that was never established. *(Notes updated 2026-12-17.)*
+- [ ] `2012-12-12-north-korea-satellite`: add the failed satellite to the teaser? (A small editorial call; Claude will propose wording in the polish pass.)
+- [x] `2017-05-25-electron-first-launch`: the `notes` said the 2018 list's "$6 million" price wasn't checked; Spaceflight Now (2017) gives $4.9 million. *(Notes updated 2026-12-17.)*
+- [ ] `2000-09-08-blue-origin-founded`: the Van Horn Advocate moment has no date and may be later than the 2003 land purchases. Date it, and keep the two apart until then.
+- [ ] `2025-11-13-new-glenn-landing`: the first launch losing its booster (January 2025) is in the `notes` but unsourced; the ship's name, Jacklyn, for Bezos's mother, is from memory.
+
+### Unsourced claims in events' notes, by decade
+
+Each needs a source before it's used, or comes out.
+
+**Prologue to 1950s**
+- [ ] `1949-06-14-albert-ii`: Albert I's altitude, if he's ever featured.
+- [ ] `1955-03-09-disney-man-in-space`: the audience of 42 million.
+- [ ] `1959-10-07-luna-3-far-side`: image rights for the far-side picture (Roscosmos; may not be public domain).
+
+**1960s**
+- [ ] `1960-08-19-belka-and-strelka`: "the first animals to orbit and return safely" needs an explicit source before the web page says it.
+- [ ] `1961-04-12-gagarin-vostok-1`: the girl with Anna Takhtarova, often said to be her granddaughter.
+- [ ] `1961-07-21-grissom-liberty-bell-7`: the hatch blowing early, his suit filling with water, the capsule raised in 1999.
+- [ ] `1965-06-03-ed-white-first-american-spacewalk`: White's reluctance to come back in.
+- [ ] `1969-07-03-n1-explodes-on-pad`: "largest non-nuclear explosion ever."
+
+**1970s**
+- [ ] `1971-06-30-soyuz-11`: "the only people to have died in space (above 100 km)."
+- [ ] `1971-11-14-mariner-9`: Valles Marineris.
+- [ ] `1973-05-25-skylab-2-rescue`: Joseph Kerwin as the first American physician in space.
+- [ ] `1979-07-11-skylab-falls`: Esperance fining NASA for littering.
+
+**1980s**
+- [ ] `1981-04-12-sts-1`: "never flown with a crew before" (recheck against Starship); STS-2 as the first reuse of a crewed orbital spacecraft (date and wording).
+- [ ] `1983-11-28-spacelab-1`: whether King Hussein and Barry Goldwater actually reached Owen Garriott by ham radio.
+
+**1990s**
+- [ ] `1995-03-22-polyakov-437-days`: that the single-flight record still stands.
+- [ ] `1995-12-07-galileo-jupiter`: Germany's propulsion module (for a German actor line).
+- [ ] `1996-02-15-xichang-long-march-crash`: a second source for the two engineers' names.
+- [ ] `1996-08-07-alh84001`: "most scientists came to doubt it," against a recent review.
+- [ ] `1996-09-26-shannon-lucid`: a Russian official telling her the record was being offered to her.
+- [ ] `1999-07-23-chandra-collins`: Chandra's budget status in the 2020s.
+
+**2000s**
+- [ ] `2003-08-22-alcantara-vls`: the planned launch date of 25 August, and the later cancellation of the VLS program.
+- [ ] `2005-01-14-huygens-titan`: an ESA results source for channels carved by liquid methane.
+- [ ] `2006-01-19-new-horizons-pluto`: the IAU vote date (24 August 2006, Prague).
+- [ ] `2006-06-rocket-lab-founded`: the founding date (30 June 2006 in the 2018 list).
+- [ ] `2006-07-12-genesis-i`: the idea's descent from NASA's TransHab.
+- [ ] `2007-10-24-change-1`: Chang'e as the moon goddess of Chinese legend.
+- [x] `2008-02-11-columbus-lab`: the Columbus Control Centre in Oberpfaffenhofen, now in the goal from ESA. *(Notes updated 2026-12-17, along with the stale "needs a human moment".)*
+
+**2010s**
+- [ ] `2012-06-16-liu-yang`: launched 49 years to the day after Tereshkova.
+- [ ] `2012-08-05-curiosity-lands`: a NASA source for the ancient lake (candidate: JPL, 12 March 2013).
+- [ ] `2013-05-12-hadfield-space-oddity`: a neutral view count (75 million comes from a speaker biography).
+- [ ] `2013-07-19-day-the-earth-smiled`: MESSENGER photographing Earth from Mercury the same day.
+- [ ] `2014-09-24-mangalyaan`: contact lost in 2022.
+- [ ] `2014-10-31-spaceshiptwo-crash`: VSS Unity reaching space on 13 December 2018.
+- [ ] `2014-11-12-philae-comet-landing`: "washing-machine-sized."
+- [ ] `2016-04-16-beam`: the stalled first expansion attempt on 26 May.
+- [ ] `2016-09-01-amos-6-explosion`: the June 2015 CRS-7 failure.
+- [ ] `2017-05-25-electron-first-launch`: the Humanity Star on the second flight.
+- [ ] `2018-02-22-starlink`: a current satellite count.
+- [ ] `2018-05-11-bangabandhu-1`: Bangladesh as the 57th country with its own satellite (Banglapedia and BTRC say so; find a primary source), and its 2024 renaming.
+- [ ] `2018-10-11-soyuz-ms-10-abort`: the first crewed launch abort since Soyuz T-10-1; MS-12's launch date.
+- [ ] `2019-01-03-change-4-far-side`: Yutu-2 as the longest-working lunar rover.
+- [ ] `2019-04-11-beresheet`: "thousands" of tardigrades (trim to "tardigrades" if unsourced).
+
+**2020s**
+- [ ] `2020-05-30-crew-dragon-demo-2`: the sons' toy dinosaur as the zero-g indicator.
+- [ ] `2020-12-06-hayabusa2-returns`: amino acids and water-bearing minerals in the Ryugu samples.
+- [ ] `2021-04-29-tiangong-tianhe`: the Long March 5B core stage's uncontrolled fall.
+- [ ] `2021-05-14-zhurong-mars`: worked about a year, then never woke from winter hibernation.
+- [ ] `2021-07-20-wally-funk`: Branson's flight nine days earlier; Funk's death in 2025.
+- [ ] `2021-09-15-inspiration4`: "metal rods in her leg" (reword to match St. Jude or FAI); Isaacman as NASA administrator.
+- [ ] `2023-04-20-starship-first-flight`: the pad's concrete and debris, and the scrutiny that followed.
+- [ ] `2023-05-21-rayyanah-barnawi`: Sara Sabry's 2022 suborbital flight.
+- [ ] `2024-02-22-odysseus-im-1`: IM-2 tipping over in March 2025.
+- [ ] `2024-10-14-europa-clipper`: whether the December 2026 Earth flyby happened.
+- [ ] `2026-07-10-long-march-10b-net-catch`: Zhuque-3's booster recovery on 18 August 2026.
+- [ ] `2026-08-30-roman-telescope`: the mirror donated by a U.S. intelligence agency.
+- [ ] `2026-11-18-voyager-1-light-day`: whether the data problem was fixed.
+- [ ] `2026-11-21-bepicolombo-mercury`: the name, for Giuseppe "Bepi" Colombo.
+- [ ] `2026-11-25-shenzhou-24-pakistan`: Namira Salim's 2023 suborbital flight, which makes Ali the first Pakistani in orbit.
+- [ ] `2026-12-05-tianwen-2-kamooalewa`: the capsule's landing date.
+
+## Gaps
+
+- [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.
+- [ ] **73 events at tier 4 and up with no moment** (see "A moments pass" above):
+
+<details>
+<summary>The list</summary>
+
+Prologue to 1950s: `1944-06-20-mw-18014-first-object-in-space`, `1946-05-10-v2-cosmic-radiation`, `1947-02-20-fruit-flies`, `1949-06-14-albert-ii`, `1950-07-24-first-launch-cape-canaveral`, `1950-08-31-first-mouse`, `1955-03-09-disney-man-in-space`, `1958-03-17-vanguard-1`, `1958-12-13-gordo`, `1959-01-02-luna-1`, `1959-05-28-able-and-baker`, `1959-08-14-explorer-6-first-photo-from-orbit`
+
+1960s: `1960-03-11-pioneer-5`, `1960-04-01-tiros-1`, `1960-08-12-echo-1`, `1960-08-19-belka-and-strelka`, `1961-02-22-hector-the-rat`, `1961-07-21-grissom-liberty-bell-7`, `1962-03-07-oso-1`, `1962-08-31-communications-satellite-act`, `1962-09-29-alouette-1`, `1964-10-10-syncom-3-tokyo-olympics`, `1965-04-06-early-bird`, `1965-06-03-ed-white-first-american-spacewalk`, `1965-11-26-asterix`, `1965-12-15-gemini-6a-7-rendezvous`, `1966-01-14-korolev-dies`, `1966-02-22-kosmos-110`, `1966-03-01-venera-3`, `1966-03-16-gemini-8-first-docking`, `1966-04-03-luna-10`, `1966-08-23-lunar-orbiter-1-earth-from-moon`, `1966-09-08-star-trek-premieres`, `1967-01-27-outer-space-treaty`, `1967-01-27-apollo-1-fire`, `1967-04-24-soyuz-1-komarov`, `1967-11-09-apollo-4`, `1968-01-22-apollo-5`, `1968-03-27-gagarin-dies`, `1969-02-21-n1-first-launch`, `1969-07-03-n1-explodes-on-pad`
+
+1970s: `1970-02-11-ohsumi`, `1970-12-15-venera-7`, `1971-04-19-salyut-1`, `1971-11-14-mariner-9`, `1971-12-02-mars-3`, `1972-07-15-pioneer-10-asteroid-belt`, `1972-07-23-landsat-1`, `1973-05-14-skylab-launch`, `1973-12-04-pioneer-10-jupiter`, `1974-03-29-mariner-10-mercury`, `1975-04-19-aryabhata`, `1975-05-30-esa-founded`, `1975-10-22-venera-9`, `1977-08-20-voyager-golden-record`, `1978-01-astronaut-class-of-1978`, `1978-02-22-first-gps-satellite`, `1979-09-01-pioneer-11-saturn`, `1979-12-24-ariane-1`
+
+1980s: `1980-03-26-arianespace`, `1982-03-01-venera-13`, `1983-01-25-iras`, `1984-01-25-reagan-space-station`, `1984-10-30-commercial-space-launch-act`
+
+1990s to 2010s: `1990-12-08-galileo-finds-life-on-earth`, `2004-12-23-commercial-space-launch-amendments`, `2007-01-11-china-asat-test`, `2008-12-23-crs-contract`, `2009-02-03-iran-omid`, `2009-02-10-iridium-cosmos-collision`, `2012-12-12-north-korea-satellite`
+
+</details>
+
+## Leads (optional additions)
+
+Possible moments, quotes and events noticed along the way. Nothing is wrong if these stay unused.
+
+- [ ] `2013-05-12-hadfield-space-oddity`: the video came down after a year to honor the license from Bowie's publisher, then went back up under a new agreement; Hadfield wondered whose copyright law applies on a station built by 15 countries.
+- [ ] `2007-11-07-kaguya-earthrise`: Kaguya's project scientist watched Apollo 11 as a student (JAXA interview; his name doesn't load in the page's text).
+- [ ] `1998-11-20-zarya`: the launch-day mood at Baikonur, or who chose the name.
+- [ ] `1990-04-24-hubble-launch`: Bob Odom's line about observing from the ground being like birdwatching from the bottom of a lake (a quote; needs its source).
+- [ ] `2023-09-24-osiris-rex-sample`: Dante Lauretta's "time capsule" line (a quote; needs its source).
+- [ ] Possible new events: GPS opening up fully to civilian use (`1978-02-22-first-gps-satellite`'s notes); the 2014 citizen-science team that took control of ISEE-3/ICE again (`1985-09-11-ice-comet`); Zhuque-3, China's second booster recovery (August 2026).
