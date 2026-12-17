@@ -837,7 +837,7 @@ events:
     look_for: The helicopter straining to lift the flooded capsule, the capsule recovered from the seafloor in 1999
   1961-08-06-titov-vostok-2:
     short: Vostok 2
-    commons_cat: Vostok 2
+    commons_cat: [Vostok 2, Vostok spacecraft models]
     look_for: Titov, his film of Earth from orbit
   1961-11-29-enos-orbit:
     short: Enos
@@ -902,7 +902,7 @@ events:
     look_for: Each spacecraft seen from the other, the crews' "Jingle Bells" harmonica
   1966-01-14-korolev-dies:
     short: Korolev
-    commons_cat: Sergei Korolev
+    commons_cat: [Sergei Korolyov Museum (Moscow), Sergei Korolyov personal items, Kremlin Wall Necropolis]
     look_for: Korolev, his funeral, his house-museum in Moscow
   1966-02-22-kosmos-110:
     short: Veterok and Ugolyok
@@ -941,7 +941,7 @@ events:
     look_for: Williams, the Apollo 12 patch's fourth star for him
   1967-10-18-venera-4:
     short: Venera 4
-    commons_cat: Venera 4
+    commons_cat: [Venera 4 model at the Memorial Museum of Cosmonautics, Venera 4]
     look_for: The descent capsule in museums
   1967-11-10-ats-3-whole-earth:
     short: ATS-3
@@ -967,16 +967,16 @@ events:
     look_for: The Saturn IB launch, LM-1 in the shroud
   1968-03-27-gagarin-dies:
     short: Gagarin dies
-    commons_cat: [Yuri Gagarin memorial (Novoselovo)]
+    commons_cat: [Gagarin and Seregin Deathplace, Grave of Yuri Gagarin]
     look_for: Gagarin, his funeral, the crash-site memorial
   1968-09-18-zond-5:
     short: Zond 5
     nasa: Zond 5
-    commons_cat: Zond 5
+    commons_cat: [Zond program]
     look_for: Zond 5's Earth picture, the capsule in the Indian Ocean
   1969-01-16-soyuz-4-5:
     short: Soyuz 4 and 5
-    commons_cat: [Soyuz 4, Soyuz 5]
+    commons_cat: [Soyuz 4, Soyuz 5, Soyuz 7K-OK]
     look_for: The crews, the docked spacecraft (drawings or models)
   1969-02-21-n1-first-launch:
     short: N1 first launch
@@ -990,7 +990,7 @@ events:
     look_for: Snoopy over the Moon, Earthrise, the crew with Snoopy and Charlie Brown
   1969-07-03-n1-explodes-on-pad:
     short: N1 pad explosion
-    commons_cat: N1 (rocket)
+    commons_cat: [N-1 (rocket), N1-L3 program]
     look_for: The wrecked pad (American spy satellite photos), the N1 on the pad before
   1969-12-23-juan-the-monkey:
     short: Juan

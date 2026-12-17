@@ -721,11 +721,52 @@
     that Bondarenko kept saying it was his own fault. The same oxygen-fire danger would
     kill the Apollo 1 crew in 1967.
   media:
-    - ref: wanted:starter
+    - ref: commons:Grave of Valentin Bondarenko (1).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Grave_of_Valentin_Bondarenko_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Grave_of_Valentin_Bondarenko_(1).jpg
+      credit: Venzz
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4608
+      height: 3456
+      caption: Bondarenko's grave in a city cemetery in Kharkiv, Ukraine, the city where he was born. 2013.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Пам’ятний знак на могилі космонавта Бондаренко В.В.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/0/06/%D0%9F%D0%B0%D0%BC%E2%80%99%D1%8F%D1%82%D0%BD%D0%B8%D0%B9_%D0%B7%D0%BD%D0%B0%D0%BA_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%96_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%91%D0%BE%D0%BD%D0%B4%D0%B0%D1%80%D0%B5%D0%BD%D0%BA%D0%BE_%D0%92.%D0%92.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%E2%80%99%D1%8F%D1%82%D0%BD%D0%B8%D0%B9_%D0%B7%D0%BD%D0%B0%D0%BA_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%96_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%91%D0%BE%D0%BD%D0%B4%D0%B0%D1%80%D0%B5%D0%BD%D0%BA%D0%BE_%D0%92.%D0%92.jpg
+      credit: HalynaMA
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3456
+      height: 5184
+      caption: The plaque at his grave, which calls him a pilot-cosmonaut, a title he never got to earn in flight. 2019.
+      picked_by: claude
+      selected: true
+    - ref: commons:Bondarenko crater AS15-M-0106.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Bondarenko_crater_AS15-M-0106.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bondarenko_crater_AS15-M-0106.jpg
+      credit: James Stuby based on NASA image
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1200
+      height: 1200
+      caption: The crater on the far side of the Moon that now bears Bondarenko's name, photographed by Apollo 15's mapping camera. 1971.
+      note: Small (1200 px), so web only. Taken in 1971, years before the crater could be named for him (his death was kept secret until 1986).
+      picked_by: claude
+      selected: true
+    - ref: wanted:bondarenko
       type: image
       subject: people
-      wanted: Bondarenko with the first cosmonaut group; his name kept secret until 1986
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Valentin_Bondarenko"
+      wanted: Bondarenko himself, or with the first cosmonaut group (his name was kept secret until 1986)
+      where: "Commons (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Valentin_Bondarenko.jpg ; Category: https://commons.wikimedia.org/wiki/Category:Valentin_Bondarenko"
       selected: false
 
 - id: 1961-04-12-gagarin-vostok-1
@@ -1275,11 +1316,51 @@
   verified: true
   notes: "25 h 18 min. He woke to find his arms floating above him, tucked them under his belts, and overslept by 35 minutes. The Soviet press admitted only 'unpleasant feelings'."
   media:
-    - ref: wanted:starter
+    - ref: commons:Vostok spacecraft replica2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/60/Vostok_spacecraft_replica2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vostok_spacecraft_replica2.jpg
+      credit: R. J. Mathar
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4016
+      height: 6016
+      caption: A copy of the Vostok spacecraft at the Technik Museum Speyer, Germany. Titov's ball-shaped cabin, the same as Gagarin's, was his home for 25 hours. 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Address of the Central Committee of the CPSU.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Address_of_the_Central_Committee_of_the_CPSU.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Address_of_the_Central_Committee_of_the_CPSU.jpg
+      credit: Scanning Dmitry Makeev , scan date - 2020 year.
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 4114
+      height: 5133
+      caption: "The front page the day after the landing: \"A feat in the name of communism\", announcing 17 orbits in 25 hours. 7 August 1961."
+      picked_by: claude
+      selected: true
+    - ref: commons:Wirtschaftserfolge-Kosmos04.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/Wirtschaftserfolge-Kosmos04.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Wirtschaftserfolge-Kosmos04.jpg
+      credit: Paebi
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 2911
+      height: 2215
+      caption: A Vostok capsule on show under the dome of the space pavilion at Moscow's exhibition of economic achievements. 1968.
+      picked_by: claude
+      selected: true
+    - ref: wanted:titov
       type: image
       subject: people
-      wanted: Titov, his film of Earth from orbit
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Vostok_2"
+      wanted: Titov in his Vostok suit, or with Gagarin after the flight; and the film he shot of Earth through the window, the first pictures of Earth taken by a person in orbit
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Titov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Gherman_Titov"
       selected: false
 
 - id: 1961-11-29-enos-orbit
@@ -2421,11 +2502,40 @@
   verified: true
   notes: "Verified 2026-12-16 against Chertok's Rockets and People (NASA) and RussianSpaceWeb; the Wikipedia link was only the finder. Feoktistov, a Vostok designer, was the only Soviet spacecraft designer ever to fly."
   media:
-    - ref: wanted:starter
+    - ref: commons:Voskhod 1 capsule on display, 2016.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Voskhod_1_capsule_on_display%2C_2016.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Voskhod_1_capsule_on_display,_2016.jpg
+      credit: Andrew Gray
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3264
+      height: 1836
+      caption: The Voskhod 1 capsule itself, the one that carried three men without spacesuits, on show in the Science Museum's Cosmonauts exhibition in London. 2016.
+      note: Chosen unseen (no thumbnail loaded); check the picture.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:History of radio in Russia 06.jpg
       type: image
       subject: people
-      wanted: The three crew without spacesuits
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Voskhod_1"
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1b/History_of_radio_in_Russia_06.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:History_of_radio_in_Russia_06.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 600
+      height: 838
+      caption: Engineers at a Ministry of Communications radio station taking down and taping messages from Voskhod during the flight. 12 October 1964.
+      note: Team shot. Small (838 px tall), so web only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:voskhod-crew
+      type: image
+      subject: people
+      wanted: Komarov, Feoktistov and Yegorov together in their light flight suits, with no spacesuits, before or after the flight
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Voskhod&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Voskhod_1"
       selected: false
 
 - id: 1964-10-31-theodore-freeman
@@ -3095,11 +3205,57 @@
   verified: true
   notes: "Born 12 Jan 1907; arrested in 1938 after a colleague denounced him. Luna 9 landed two weeks after his death, the last big Soviet first for a long time (ESA)."
   media:
-    - ref: wanted:starter
+    - ref: commons:Kremlin wall - Red Square.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Kremlin_wall_-_Red_Square.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kremlin_wall_-_Red_Square.jpg
+      credit: Юрий Д.К.
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 6000
+      height: 4000
+      caption: The Kremlin wall on Red Square, where Korolev's ashes were laid among the country's honored dead after a state funeral.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Sergei Korolyov personal items (2021-05-11) 03.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Sergei_Korolyov_personal_items_%282021-05-11%29_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sergei_Korolyov_personal_items_(2021-05-11)_03.jpg
+      credit: Vyacheslav Kirillin
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5152
+      height: 3864
+      caption: Korolev's chess set, in a canvas bag embroidered with his initials "SK", with his pipe and a binocular case, kept from his years in a Kazan prison design bureau. National Museum of Tatarstan, 2021.
+      picked_by: claude
+      selected: true
+    - ref: commons:Sergei Korolyov personal items (2024-04-05) 03.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/4/47/Sergei_Korolyov_personal_items_%282024-04-05%29_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sergei_Korolyov_personal_items_(2024-04-05)_03.jpg
+      credit: Vyacheslav Kirillin
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5152
+      height: 3864
+      caption: His pipe resting on the canvas bag that held the chess set, in the exhibition "They Were the First" in Kazan. 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:korolev
       type: image
       subject: people
-      wanted: Korolev, his funeral, his house-museum in Moscow
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolev"
+      wanted: Korolev himself (with Gagarin, or at work at Baikonur), and his state funeral in Red Square in January 1966
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Korolev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolyov"
+      selected: false
+    - ref: wanted:korolev-house
+      type: image
+      subject: place
+      wanted: The Korolev house-museum in Moscow, where he lived from 1959 until his death
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolyov_Museum_(Moscow)"
       selected: false
 
 - id: 1966-02-03-luna-9
@@ -3179,11 +3335,66 @@
   verified: true
   notes: "Corrects 2018 date (16 Mar was the landing). The flight tested life support for long crewed missions."
   media:
-    - ref: wanted:starter
+    - ref: commons:Rymdhunden Veterok (16679531481).jpg
       type: image
       subject: other
-      wanted: The two dogs after landing
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Veterok_and_Ugolyok ; https://commons.wikimedia.org/wiki/Category:Kosmos_110"
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Rymdhunden_Veterok_%2816679531481%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Rymdhunden_Veterok_(16679531481).jpg
+      credit: Tekniska museet
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 991
+      height: 1300
+      caption: Veterok, one of the two dogs who spent 22 days in orbit. 1966.
+      note: Small (1300 px tall), so web and PDF only.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Rymdhunden Veterok (16679871882).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Rymdhunden_Veterok_%2816679871882%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Rymdhunden_Veterok_(16679871882).jpg
+      credit: Tekniska museet
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 1300
+      height: 859
+      caption: Handlers fitting Veterok into the suit with sensors that he wore in flight. 1966.
+      note: Small (1300 px wide), so web and PDF only.
+      picked_by: claude
+      selected: true
+    - ref: commons:Кабина собаки Ветерок.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%9A%D0%B0%D0%B1%D0%B8%D0%BD%D0%B0_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8_%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%BE%D0%BA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B1%D0%B8%D0%BD%D0%B0_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8_%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%BE%D0%BA.jpg
+      credit: Bekhruzbek Ochilov
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2592
+      height: 1456
+      caption: The cabin Veterok rode in, on display in a museum. 2015.
+      picked_by: claude
+      selected: true
+    - ref: commons:1966. Уголек и Ветерок.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/21/1966._%D0%A3%D0%B3%D0%BE%D0%BB%D0%B5%D0%BA_%D0%B8_%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%BE%D0%BA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1966._%D0%A3%D0%B3%D0%BE%D0%BB%D0%B5%D0%BA_%D0%B8_%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%BE%D0%BA.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1855
+      height: 2511
+      caption: A Soviet stamp issued in 1966 for "Ugolyok and Veterok in space", with the dates of their flight, 22 February to 16 March.
+      picked_by: claude
+      selected: true
+    - ref: wanted:dogs-handlers
+      type: image
+      subject: people
+      wanted: The two dogs after landing with the doctors who cared for them, or the press conference where they were shown off
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Veterok_and_Ugolyok ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Veterok&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1966-02-28-see-and-bassett
@@ -3264,11 +3475,26 @@
       url: https://www.aps.org/apsnews/2023/02/object-impacts-another-planet
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: commons:1966 CPA 3379.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2d/1966_CPA_3379.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1966_CPA_3379.jpg
+      credit: Russian government
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 877
+      height: 1243
+      caption: A Soviet stamp from 1966 for the "pennant and medal on Venus", showing the coat-of-arms pennant Venera 3 carried to the planet on 1 March 1966.
+      note: The only free picture found so far, and small (1243 px tall).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:venera-3-craft
       type: image
       subject: craft
-      wanted: The spacecraft, the pennant it carried
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_3"
+      wanted: The Venera 3 spacecraft, a museum copy of its 3MV design, or the pennant itself
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_3 ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-092A"
       selected: false
 
 - id: 1966-03-16-gemini-8-first-docking
@@ -3921,11 +4147,51 @@
   verified: true
   notes: "The Soviets first claimed it transmitted all the way to the surface; later analysis showed it failed about 28 km up."
   media:
-    - ref: wanted:starter
+    - ref: commons:Venera 4 (MMA 2011) (1).JPG
       type: image
       subject: craft
-      wanted: The descent capsule in museums
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_4"
+      url: https://upload.wikimedia.org/wikipedia/commons/0/05/Venera_4_%28MMA_2011%29_%281%29.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Venera_4_(MMA_2011)_(1).JPG
+      credit: Armael
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2048
+      height: 3072
+      caption: A one-third-scale model of Venera 4 at the Memorial Museum of Cosmonautics in Moscow, its round landing capsule at the bottom. 2011.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Спускаемый аппарат межпланетной станции "Венера-4".jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1e/%D0%A1%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9_%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82_%D0%BC%D0%B5%D0%B6%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%22%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0-4%22.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9_%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82_%D0%BC%D0%B5%D0%B6%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%22%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0-4%22.jpg
+      credit: Bekhruzbek Ochilov
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1456
+      height: 2592
+      caption: A copy of the descent capsule, built to survive the plunge and radio back temperature, pressure and the makeup of the air. 2015.
+      picked_by: claude
+      selected: true
+    - ref: commons:1967 Souvenir of the mission "Венера-4" (left side).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/0/00/1967_Souvenir_of_the_mission_%22%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0-4%22_%28left_side%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1967_Souvenir_of_the_mission_%22%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0-4%22_(left_side).jpg
+      credit: 51114u9
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2560
+      height: 1920
+      caption: A souvenir of the mission, a little model of the solar system tracing Venera 4's path, sent from the Soviet Union to a party member in Cochabamba, Bolivia, in 1967.
+      picked_by: claude
+      selected: true
+    - ref: wanted:venera-4-team
+      type: image
+      subject: people
+      wanted: The Venera 4 team at the control center in Yevpatoria, or scientists reading the data from the descent
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1967-11-09-apollo-4
@@ -4399,11 +4665,57 @@
       url: https://www.bbc.com/news/science-environment-22940068
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: commons:Андреевский погост, мемориал, миг.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/6/60/%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%B3%D0%BE%D1%81%D1%82%2C_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%2C_%D0%BC%D0%B8%D0%B3.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%B3%D0%BE%D1%81%D1%82,_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB,_%D0%BC%D0%B8%D0%B3.jpg
+      credit: Dmitriy Konstantinov
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5312
+      height: 3984
+      caption: The memorial at the crash site near Novoselovo, northeast of Moscow, where an old MiG jet now stands among the birches. 2019.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Img DIAP 453.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Img_DIAP_453.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Img_DIAP_453.jpg
+      credit: Tikhomirov Mikhail Gennadievich
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2208
+      height: 3408
+      caption: Looking through the birch woods toward the memorial stone at the crash site, four years after the crash. July 1972.
+      picked_by: claude
+      selected: true
+    - ref: commons:Img DIAP 452.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/9/96/Img_DIAP_452.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Img_DIAP_452.jpg
+      credit: Tikhomirov Mikhail Gennadievich
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2944
+      height: 4592
+      caption: The road being built through the forest to the crash-site memorial, with a child walking along it. July 1972.
+      picked_by: claude
+      selected: true
+    - ref: wanted:gagarin-kremlin
       type: image
       subject: people
-      wanted: Gagarin, his funeral, the crash-site memorial
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Yuri_Gagarin_memorial_%28Novoselovo%29"
+      wanted: A crew laying flowers at the Kremlin wall where Gagarin's ashes lie, as crews do before launch (NASA has Expedition 52's visit in 2017), or Gagarin's funeral in Red Square in 1968
+      where: "Commons (NASA, public domain): https://commons.wikimedia.org/wiki/File:Expedition_52_Red_Square_Visit_(NHQ201707100035).jpg ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Gagarin+funeral&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:gagarin-seryogin
+      type: image
+      subject: people
+      wanted: Gagarin and his instructor Vladimir Seryogin, who died with him
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Vladimir_Seryogin"
       selected: false
 
 - id: 1968-09-18-zond-5
@@ -4440,11 +4752,39 @@
   verified: true
   notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came."
   media:
-    - ref: wanted:starter
+    - ref: commons:Zond-5 descent module.jpg
       type: image
       subject: craft
-      wanted: Zond 5's Earth picture, the capsule in the Indian Ocean
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Zond_5 ; NASA Images (public domain): https://images.nasa.gov/search?q=Zond%205"
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Zond-5_descent_module.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Zond-5_descent_module.jpg
+      credit: Ndorogov
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 960
+      height: 1280
+      caption: The Zond 5 capsule that carried two tortoises around the Moon and back, scarred from reentry, at the museum of its maker, RKK Energia.
+      note: Small (1280 px tall), so web and PDF only.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:ZOND.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5c/ZOND.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ZOND.jpg
+      credit: Ebs08
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3758
+      height: 2480
+      caption: An artist's view of a Zond spacecraft, the crewless version of the ship meant to send two cosmonauts around the Moon.
+      picked_by: claude
+      selected: true
+    - ref: wanted:zond-5-earth
+      type: image
+      subject: earth
+      wanted: Zond 5's picture of the whole Earth, the recovery of the capsule in the Indian Ocean, or the tortoises afterward
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Zond+5&title=Special:MediaSearch&type=image ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1968-076A"
       selected: false
 
 - id: 1968-10-11-apollo-7
@@ -4978,11 +5318,39 @@
   verified: true
   notes: "Added 2026-12-12. Volynov's service module failed to separate; he was injured on landing (broken teeth per most accounts). The detail that he walked to a farmhouse in deep cold is from Wikipedia only, so it isn't used."
   media:
-    - ref: wanted:starter
+    - ref: commons:3F9A5619 (36924796890).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/85/3F9A5619_%2836924796890%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:3F9A5619_(36924796890).jpg
+      credit: Музей Космонавтики from Россия
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4611
+      height: 2882
+      caption: A model of two Soyuz spacecraft docked nose to nose, as Soyuz 4 and 5 were, at the Museum of Cosmonautics in Moscow. 2017.
+      note: The museum's own photo with no description; check that the model shows the 1969 pair.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Житомир. Музей космонавтики 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f8/%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8_02.jpg
+      credit: Sergiy Remez
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3072
+      height: 2304
+      caption: A Soyuz model hanging in the Museum of Cosmonautics in Zhytomyr, Ukraine, the city where Korolev was born. 2012.
+      picked_by: claude
+      selected: true
+    - ref: wanted:soyuz-4-5-crews
       type: image
       subject: people
-      wanted: The crews, the docked spacecraft (drawings or models)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_4 ; https://commons.wikimedia.org/wiki/Category:Soyuz_5"
+      wanted: The four cosmonauts, Shatalov, Volynov, Yeliseyev and Khrunov, together after the flight (a 1969 Soviet souvenir stamp sheet shows all four)
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Shatalov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_4"
       selected: false
 
 - id: 1969-02-21-n1-first-launch
@@ -5164,11 +5532,53 @@
     stays out until it's sourced. Took in `1969-02-21-n1-first-launch` (now tier 2) in
     the tier audit, 2026-12-17 (Kalin): its story is in the second launch's `meaning`.
   media:
-    - ref: wanted:starter
+    - ref: commons:KH-8 N1.jpg
       type: image
       subject: craft
-      wanted: The wrecked pad (American spy satellite photos), the N1 on the pad before
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:N1_%28rocket%29"
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/KH-8_N1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:KH-8_N1.jpg
+      credit: U.S. Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 2624
+      height: 3456
+      caption: An N1 on its pad at Baikonur, photographed from orbit by an American KH-8 Gambit spy satellite, nine months before the explosion. 19 September 1968.
+      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:N1 1M1 mockup on the launch pad at the Baikonur Cosmodrome in late 1967.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d3/N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:N1_1M1_mockup_on_the_launch_pad_at_the_Baikonur_Cosmodrome_in_late_1967.jpg
+      credit: National Reconnaissance Office
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NRO"
+      width: 916
+      height: 1500
+      caption: A full-size test model of the N1 standing on its launch pad at Baikonur beside its service tower. Late 1967.
+      note: Commons credits the National Reconnaissance Office, but it looks like a Soviet ground photo, so check the source before the book. Small (1500 px tall).
+      picked_by: claude
+      selected: true
+    - ref: commons:N1+Saturn5.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/N1%2BSaturn5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:N1%2BSaturn5.jpg
+      credit: Ebs08
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1909
+      height: 3527
+      caption: The N1 (right) beside the Saturn V that won the race, drawn to scale. Both stood over 100 m tall.
+      picked_by: claude
+      selected: true
+    - ref: wanted:n1-pad-after
+      type: image
+      subject: place
+      wanted: The wrecked launch complex after the explosion, as American spy satellites saw it in July 1969 (declassified CORONA or Gambit images)
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:N-1_(rocket) ; USGS EarthExplorer, declassified satellite imagery"
       selected: false
 
 - id: 1969-07-20-apollo-11-moon-landing
