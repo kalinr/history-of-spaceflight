@@ -1747,7 +1747,7 @@ Two hours before launch, a Vostok rocket blew up on the pad and burned the launc
 
 *What went wrong:* The rocket's hydrogen peroxide filters were supposed to be made with pure tin solder, which doesn't react with the peroxide. The factory had switched to a tin-lead solder that was easier to work with, and lead makes hydrogen peroxide break down violently. As the peroxide was loaded, it began to decompose in the lines, and the rocket exploded. It took veterans of the cosmodrome almost 16 years to prove it and clear the crew.
 
-- The official inquiry blamed one of the crew, many of whom had died in the fire. They were cleared in 1996, and the likely culprit turned out to be the rocket's fuel filters.
+- The government commission put the explosion down to the "unauthorized actions" of one member of the launch crew, many of whom had died in the fire.
 
 <sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm) · [kpi.ua](https://kpi.ua/en/15-03-27)</sub>
 
@@ -1803,7 +1803,7 @@ A porter at Washington's Union Station once refused a tip from Carl Sagan, telli
 
 *Why it mattered:* Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
 
-- "Billions and billions" became his catchphrase, though he never actually said it on the show.
+- "Billions and billions" became his catchphrase, though he insisted he had never said it. When he wrote to Johnny Carson to say so, Carson answered that even if he hadn't, he should have.
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [pbssocal.org](https://www.pbssocal.org/kcet-50th-anniversary/september-1980-carl-sagans-cosmos-a-personal-journey-airs) · [paleycenter.org](https://www.paleycenter.org/collection/item?item=T%3A13722) · [smithsonianmag.com](https://www.smithsonianmag.com/science-nature/why-carl-sagan-truly-irreplaceable-180949818/) · [pbssocal.org](https://www.pbssocal.org/tv-talk/cosmos-a-look-at-the-old-on-the-eve-of-the-new)</sub>
 
@@ -1817,7 +1817,7 @@ To get a close look at Titan, the only moon with a thick atmosphere, the team ga
 > “We understood at the time the enormous potential of this mission.” — Bradford Smith, leader of Voyager's imaging team  
 
 - Because Voyager 1's look at Titan went perfectly, Voyager 2 didn't need to try again, and stayed free to go on to Uranus and Neptune.
-- Ed Stone sketched the strange braided F ring in his notebook and wrote no explanation beside it. Nobody had one yet.
+- In his notebook Ed Stone sketched the odd F ring, scalloped and made of several strands, and left no explanation beside it. Nobody had one yet.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-voyager-1-explores-saturn/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/saturn-then-and-now-30-years-since-voyager-visit/) · [science.nasa.gov](https://science.nasa.gov/solar-system/40-years-on-remembering-voyagers-legacy-at-saturn/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html)</sub>
 
@@ -1828,7 +1828,7 @@ After a countdown rehearsal, workers stepped into the shuttle's engine compartme
 
 *What went wrong:* Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the engine compartment during the test was kept on longer than planned. The change was written up without saying how long it would last and marked as no added hazard, so it skipped safety review. When the astronauts left the cockpit, controllers reopened the pad for normal work; the few who knew the purge was still on didn't know a crew was heading into the compartment. The board also found no rescue or breathing equipment close by.
 
-- Coworkers who rushed in to drag them out collapsed too.
+- Two coworkers who tried to help, William Wolford and Jimmy Harper, were overcome by the nitrogen too.
 - Three weeks later, John Young and Bob Crippen honored them from orbit: "They believed in the space program, and it meant a lot to them."
 
 <sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-three-weeks-before-launch-the-sts-1-crew-completes-a-countdown-demonstration/) · [sma.nasa.gov](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2011-10-03-sts1prelaunchaccident-vits.pdf) · [upi.com](https://www.upi.com/Archives/1981/03/19/A-space-shuttle-worker-was-killed-Thursday-apparently-by/5620353826000/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/)</sub>
@@ -1840,7 +1840,7 @@ Twenty years to the day after Gagarin, two men rode a winged spaceship on the fi
 
 *What they wanted:* NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
 
-- Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?"
+- Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
 - Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
 
@@ -1930,7 +1930,7 @@ Reporters had asked whether she cried when things went wrong in training; she sp
 
 - Reaching orbit, she radioed: "Ever been to Disneyland? That was definitely an E ticket."
 - NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half.
-- She looked forward to a time when a woman going to space wasn't news: "It'll be a wonderful day when this isn't news."
+- Looking back in 2002, she said it had been a little irritating that her flight was such a big deal: "It'll be a wonderful day when this isn't news."
 
 <sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-7-and-the-flight-of-sally-ride/) · [upi.com](https://www.upi.com/Archives/1983/06/18/The-shuttle-Challenger-flawlessly-rocketed-Sally-Ride-into-history/5066424756800/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/11/ridesk-10-22-02.pdf) · [pbs.org](https://www.pbs.org/video/blank-blank-ride/) · [newsweek.com](https://www.newsweek.com/sally-ride-dies-1983-newsweek-profile-space-pioneer-207036) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/)</sub>
 
@@ -1973,7 +1973,7 @@ A minute before launch, a fire at the base of the rocket burned through the cabl
 
 *What went wrong:* About 90 seconds before launch, a faulty valve let pressurized nitrogen into an empty fuel pump on one of the strap-on boosters. With no fuel to slow it, the pump's turbine spun far past its limits and broke apart, spilling kerosene that caught fire.
 
-- When rescuers reached the capsule, the cosmonauts' first request was for a cigarette.
+- The first thing the cosmonauts asked their rescuers for was a cigarette. They were also offered a shot of vodka.
 - The Soviet Union said nothing for about a month before confirming that the crew had survived.
 
 <sub>Tier 4 PDF · Sources: [thespacereview.com](https://www.thespacereview.com/article/4692/1) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz_sas.html) · [tass.com](https://tass.com/science/1025605) · [drewexmachina.com](https://www.drewexmachina.com/2019/09/26/soyuz-t-10a-the-first-crewed-on-pad-abort/)</sub>
@@ -1985,7 +1985,7 @@ Europe built the laboratory in Columbia's cargo bay, and West German physicist U
 
 *What they wanted:* In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
 
-- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio built by volunteer hams at a Motorola plant, the first amateur radio from space.
+- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.
 
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/spacelab-1-factsheet) · [nasa.gov](https://www.nasa.gov/mission/sts-9/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-009-press-kit.pdf) · [csmonitor.com](https://www.csmonitor.com/1983/1201/120122.html) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on) · [esa.int](https://www.esa.int/articles/how-we-made-spacelab)</sub>
 
@@ -2034,7 +2034,8 @@ On a live link watched across India, Prime Minister Indira Gandhi asked him how 
 *What they wanted:* Soviet leader Leonid Brezhnev proposed a joint flight to Indira Gandhi when he visited India in December 1980, the high point of years of Soviet help with India's space program, and India accepted. Rakesh Sharma said later that the mission was scientific in content but had a political end at home. Its main science was a photographic survey of India's natural resources from orbit: Himalayan snow and glaciers, forests, the Ganges basin, the coastline, and the Andaman and Nicobar Islands, for signs of oil and gas. Sharma also tested whether yoga could protect the body against the effects of weightlessness, exercising in orbit while his Soviet crewmates stuck to their cycling machine.
 
 - He said there was nothing boastful in it: he had recited the poem every school morning after the national anthem, and India really did look that beautiful.
-- Another Indian citizen would not go to space for 41 years.
+- The New York Times predicted that his might be the last flight by an Indian for a long time. Another Indian citizen would not go to space for 41 years.
+- From orbit the Himalayas looked purple to him, because sunlight couldn't reach down into the valleys.
 
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [hsfc.gov.in](https://www.hsfc.gov.in/AstronautCorner) · [bbc.com](https://www.bbc.com/news/world-asia-india-39124828) · [thehindu.com](https://www.thehindu.com/todays-paper/tp-features/tp-youngworld/conquering-the-skies/article66547661.ece) · [indianexpress.com](https://indianexpress.com/article/explained/explained-sci-tech/shubhanshu-shukla-axiom-rakesh-sharma-first-indian-space-10058868/) · [indiatoday.in](https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-1984-rakesh-sharma-indias-space-hero-2746145-2025-06-25) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19850012916/downloads/19850012916.pdf)</sub>
 
@@ -2047,8 +2048,9 @@ The first try to grab it failed and set it tumbling, so the crew backed off whil
 
 - Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
 - The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
+- The long chase left 13 percent of the fuel in the nose thrusters. "It's STS-13 now," Crippen said.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41c-the-solar-max-repair-mission/) · [appel.nasa.gov](https://appel.nasa.gov/2022/02/07/this-month-in-nasa-history-solar-maximum-mission/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-sts-41c-the-solar-max-repair-mission/) · [appel.nasa.gov](https://appel.nasa.gov/2022/02/07/this-month-in-nasa-history-solar-maximum-mission/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/07/crippenrl-5-26-06.pdf)</sub>
 
 ### 25 July 1984 · Soviet Union
 **Svetlana Savitskaya becomes the first woman to walk in space**
@@ -2057,7 +2059,7 @@ Outside Salyut 7 she spent three and a half hours cutting, welding and soldering
 
 *What they wanted:* The spacewalk's main experiment was a new hand tool from the Paton Welding Institute in Kyiv for cutting, welding and soldering metal outside the station. Svetlana Savitskaya said the walk also had a political job. After her first flight she had suggested a Soviet woman's spacewalk to Valentin Glushko, the program's chief, who put the idea off; once the Americans planned one for a woman, she was told to join the crew, because "we must be first."
 
-- The Soviets assigned her to the spacewalk less than a month after NASA named Kathy Sullivan to one. Sullivan and Sally Ride had predicted exactly that.
+- The Soviets put her on a second flight less than a month after NASA announced Kathy Sullivan's crew. Sullivan and Sally Ride had predicted that a Soviet woman would walk in space before Sullivan's shuttle even reached orbit.
 - Asked thirty years later how she felt that day, she said there were no special emotions: what mattered was doing the job without mistakes.
 - While she trained, colleagues asked why a woman needed to weld in orbit at all, and warned she might burn a suit or the station. "After my space flight," she said, "everyone had to shut up!"
 
@@ -2110,7 +2112,7 @@ Left in useless orbits by faulty rocket motors, the two satellites were caught b
 
 *What they wanted:* The two satellites were healthy, just in the wrong orbits. NASA planned to send astronauts on jetpacks to dock with each one using a probe nicknamed the stinger, then have the robot arm stow them in the cargo bay for the trip home. Weeks beforehand, controllers lowered the satellites' orbits and slowed their spin from 50 turns a minute to one.
 
-- Dale Gardner posed above the recovered satellites holding a "For Sale" sign.
+- Dale Gardner and Joe Allen posed above the recovered satellites with a "For Sale" sign.
 - Anna Fisher, who ran the robot arm, was the first mother to fly in space.
 - Lloyd's of London, which had insured the satellites, gave the crew its medal for meritorious salvage.
 
@@ -2148,8 +2150,9 @@ The youngest aboard at 28, he flew with Americans and a Frenchman to launch a sa
 > “By the fifth day we were aware of only one Earth.” — Sultan bin Salman Al Saud  
 
 - Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
+- His backup, Saudi air force major Abdulmohsen Al-Bassam, watched the launch from the Cape: "This is one of the greatest moments."
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-51g/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-51g-press-kit.pdf) · [arabnews.com](https://www.arabnews.com/SaudiInSpace) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-10-28-vw-241-story.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-51g/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-51g-press-kit.pdf) · [arabnews.com](https://www.arabnews.com/SaudiInSpace) · [latimes.com](https://www.latimes.com/archives/la-xpm-1988-10-28-vw-241-story.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19870017497/downloads/19870017497.pdf)</sub>
 
 ### 11 September 1985 · United States · NASA (Goddard Space Flight Center)
 **A NASA probe flies through a comet's tail, the first visit to a comet**
@@ -2160,7 +2163,7 @@ Robert Farquhar sent an old Sun-watching satellite looping past the Moon five ti
 
 - The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/isee-3-ice/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19860049505) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19850026414/downloads/19850026414.pdf) · [ion.org](https://www.ion.org/awards/2001-Tycho-Brahe-Farquhar.cfm)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/isee-3-ice/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19860049505) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19850026414/downloads/19850026414.pdf) · [ion.org](https://www.ion.org/awards/2001-Tycho-Brahe-Farquhar.cfm) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19860013333)</sub>
 
 ### 21 November 1985 · Soviet Union
 **For the first time, a crew cuts a mission short because one of them is sick**
@@ -2196,10 +2199,10 @@ Eight years after launch it found ten new moons, a magnetic field knocked sidewa
 
 *What they wanted:* Officially Voyager 2 was a Jupiter and Saturn mission; Uranus was only a possible extension if things went well. They did, and its path past Saturn was chosen for one reason: to bend its course toward Uranus.
 
-- The new moons were named for characters from Shakespeare, among them Puck, Juliet, Ophelia and Desdemona.
+- Like Uranus's older moons, the new ones were named for characters from Shakespeare and Alexander Pope, among them Puck, Juliet, Ophelia and Desdemona.
 - It was the first planetary encounter for a young engineer, Suzanne Dodd, who later became Voyager's project manager.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-mission-celebrates-30-years-since-uranus/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-2/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19810022513/downloads/19810022513.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-mission-celebrates-30-years-since-uranus/) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-voyager-2-explores-uranus/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-2/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19810022513/downloads/19810022513.pdf) · [science.nasa.gov](https://science.nasa.gov/uranus/moons/)</sub>
 
 ### 28 January 1986 · United States · NASA
 **Challenger breaks apart 73 seconds after launch, killing all seven aboard**
@@ -2212,7 +2215,7 @@ On the coldest morning NASA had ever launched, a rubber seal in a booster joint 
 
 - Christa McAuliffe, chosen from more than 11,000 teachers, wrote on her application: "I watched the Space Age being born and I would like to participate."
 - The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch.
-- Ron McNair had rehearsed a saxophone piece by Jean-Michel Jarre to play in orbit, the first music to be recorded in space. Jarre called it "Ron's Piece."
+- Ron McNair, who had played his saxophone in orbit on his first flight, rehearsed a piece Jean-Michel Jarre wrote for him to record on this one, for a concert in Houston. Jarre called it "Ron's Piece" and billed it as the first music performed and recorded in space.
 - That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
 
 <sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch5.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch6.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch8.htm) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/)</sub>
@@ -2224,7 +2227,7 @@ In a televised hearing, the physicist squeezed a sliver of the seal's rubber in 
 
 *What they wanted:* President Ronald Reagan created the commission on 3 February 1986 to find the probable cause of the accident and recommend what to do about it, and gave it 120 days. Richard Feynman, a Caltech physicist with a rule of staying away from Washington, agreed to serve only after his wife, Gweneth, talked him into it, and planned to work on nothing else for six months. He wanted to skip the briefings and talk straight to the engineers. When NASA's answers about how the seal rubber behaved in the cold proved useless, he decided over a glass of ice water at dinner to test it himself, so the open hearing would learn something new.
 
-- The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. He steered Feynman toward it, and kept her secret until she died.
+- The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. Over dinner, Kutyna showed Feynman the carburetor of his Opel GT and wondered aloud whether its O-rings leaking in the cold might matter. He kept Ride's secret until she died.
 - Feynman bought clamps that morning, waiting in the snow for a Washington hardware store to open. They were too big to fit in a glass, so he got smaller ones from NASA's medical office.
 - Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
 
@@ -2275,7 +2278,7 @@ A command typed at a different control center lacked a single letter, and the sp
 
 *What went wrong:* The command was meant to switch on an instrument. With one character missing, it instead started a test routine from ground checks, still in the probe's permanent memory because there hadn't been time to remove it, which ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
 
-- A Soviet scientist summed it up with a Russian proverb: measure seven times before you cut.
+- Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut.
 
 <sub>Tier 4 PDF · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/phobos.html) · [upi.com](https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/) · [newyorker.com](https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [russianspaceweb.com](https://russianspaceweb.com/phobos.html)</sub>
 
@@ -2303,7 +2306,7 @@ Haim Eshed, who founded and led Israel's defense satellite program, once asked a
 *Why it mattered:* It made Israel the eighth nation to reach orbit on its own rocket.
 
 - Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
-- Its builders first called it Oz, Hebrew for courage, because sending a satellite into space at all felt so bold.
+- Haim Eshed recalled that because sending a satellite into space at all was so bold, they first called it Oz, Hebrew for courage.
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm) · [iaf.org.il](https://www.iaf.org.il/9613-56241-he/IAF.aspx) · [cia.gov](https://www.cia.gov/resources/csi/static/israel-quest-satellite-intelligence.pdf) · [timesofisrael.com](https://www.timesofisrael.com/30-years-later-israel-declassifies-footage-of-its-first-satellite-launch/)</sub>
 
@@ -2317,7 +2320,7 @@ More than a million people crowded the beaches, and the country held its breath 
 - Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard.
 - Commander Rick Hauck ended the tribute by telling the lost crew, "we have resumed the journey that we promised to continue for you."
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-26-returns-shuttle-to-flight/) · [planetary.org](https://www.planetary.org/articles/20130702-patriotic-return-to-space) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://nasa.gov/wp-content/uploads/2023/05/sts-026r-press-kit.pdf)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-26-returns-shuttle-to-flight/) · [planetary.org](https://www.planetary.org/articles/20130702-patriotic-return-to-space) · [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://nasa.gov/wp-content/uploads/2023/05/sts-026r-press-kit.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/07/coveyro-11-15-06.pdf)</sub>
 
 ### 15 November 1988 · Soviet Union · NPO Energia / NPO Molniya
 **The Soviet shuttle Buran flies to orbit and lands itself with no one aboard**
@@ -2328,7 +2331,7 @@ After two orbits, its computer flew it home through gusty winds and set it down 
 
 > “Naturally we assumed it would be used to deliver nuclear weapons.” — Alexander Bashilov, engineer, later head of the Molniya company that built Buran  
 
-- On final approach the computer swung into a sharp, unexpected turn. Some in mission control thought it was out of control, and a failure announcement was already being drafted, until it lined up and landed perfectly.
+- On final approach the computer swung into a sharp, unexpected turn. Some in mission control, sure the controls had failed, even suggested blowing it up, and a failure announcement was already being drafted, until it lined up and landed perfectly.
 - Watching it come out of the clouds, cosmonaut Sergei Krikalev, a pilot himself, admitted to feeling a little jealous.
 
 <sub>Tier 4 PDF · Sources: [buran.tass.com](https://buran.tass.com/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/soviet-buran-shuttle-one-flight-long-history) · [russianspaceweb.com](https://www.russianspaceweb.com/buran.html)</sub>

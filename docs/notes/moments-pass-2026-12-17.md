@@ -122,6 +122,32 @@ The nine web events after 1979 that had no moment now each have one (9 moments, 
 - Iridium–Cosmos: the station's crew sheltering in their Soyuz in March 2012 from a Cosmos fragment (NASA ODQN; ESA). The BBC's report that night called it a piece of Russian rocket; NASA's newsletter names the Cosmos 2251 debris.
 - North Korea's satellite: after admitting April's failure in front of foreign reporters, the regime waiting until it was sure this time (AP).
 
+## Audit: the 1980s *(2026-12-17, second session)*
+
+85 moments on 45 web events, each read against its source (the nine added earlier today, and Soyuz TM-5's and Ofeq 1's from the promoted-events and teaser batches, were already checked and skipped). Most held up word for word. 17 corrected in place, 3 new moments beside them, 5 new sources. Method as above; the fixes went in with a small helper (`build/fix_moments.py`, exact text in, exact text out) and were checked against a snapshot: 21 events changed, nothing else touched.
+
+**Corrected** (wrong or not in the source):
+- Cosmos: "never said it on the show" became what Smithsonian reports: Sagan insisted he had never said "billions and billions" at all, and Johnny Carson wrote back that he should have.
+- Voyager 1 at Saturn: Ed Stone's notebook sketch was of a "scalloped, multi-stranded" F ring (JPL), not "braided".
+- Columbia technicians: "coworkers who rushed in to drag them out collapsed too" became the two NASA names, William Wolford and Jimmy Harper, who tried to help and were overcome.
+- Spacelab 1: the radio was built by the ham radio club at Motorola's Fort Lauderdale plant (the Monitor doesn't call them volunteers), and the first was Garriott as a ham transmitting from space.
+- Savitskaya's spacewalk: NASA says the Soviets put her on a second flight less than a month after Sullivan's crew was announced, not on "the spacewalk"; and what Sullivan and Ride predicted is now spelled out.
+- Satellite salvage: Gardner and Joe Allen posed with the "For Sale" sign together.
+- Voyager 2 at Uranus: the moons are named for characters from Shakespeare and Alexander Pope (Belinda is Pope's); source added (NASA Science).
+- Challenger: "the first music to be recorded in space" was Jean-Michel Jarre's billing, and McNair had already played his saxophone in orbit on STS-41B (NASA's own caption). Now attributed, with both.
+- Sally Ride: "It'll be a wonderful day when this isn't news" is from her 2002 oral history, looking back; the moment now says so and no longer paraphrases the quote before giving it.
+- Plesetsk: the moment repeated the `cause` (filters, cleared after 16 years); it now keeps only what the cause doesn't say, the commission's verdict of "unauthorized actions" by one crew member (KPI).
+
+**Sharpened** with the human detail the source had: STS-1 (capcom Joe Allen: they'd dust it off first), Soyuz T-10-1 (a shot of vodka with the cigarette), Feynman (Kutyna's carburetor from his Opel GT, the dinner-table hint that led to the ice water), Buran (some in mission control suggested blowing it up, TASS), Phobos 1 (the proverb was Mikhail Marov's, in the New Yorker), Ofeq 1 (the name Oz was Haim Eshed's, IAF), Rakesh Sharma (the New York Times's 1984 guess that his might be the last Indian flight for a long time, next to the 41 years).
+
+**New moments:** Rakesh Sharma (the Himalayas looking purple, BBC), Solar Max (Crippen's "It's STS-13 now" with 13 percent of the nose-thruster fuel left, his NASA oral history), Sultan bin Salman (his backup, Abdulmohsen Al-Bassam, at the Cape: "This is one of the greatest moments", NASA KSC chronology).
+
+**Sources added for moments whose source wasn't listed:** ICE (Arecibo's receiver built for the encounter: TDA Progress Report 42-84), STS-26 (Covey as Challenger's last capcom: his NASA oral history), the Uranus moon names, Solar Max, Sultan.
+
+**Checked and kept:** Rohini (Dhawan taking the blame, Kalam's own speeches), Phạm Tuân (training in parallel, the S-shaped coast, VOV), Tamayo (Cathleen Lewis), Pioneer 10 (the red line at Ames and Fred Wirth's Oregon line, UPI), the E ticket and the tampons (UPI; Ride's oral history), Bluford (all three, NASA), Petrov (BBC), Conestoga (18 agencies, the export license the weekend before: Celestis and the Museum of Flight), COSPAS-SARSAT (Ziegelheim's axe, in his own words), McCandless (both, NASA), Landsat 5, Solar Max (the button, the shirts, the six months in Washington), STS-41D, Salyut 7 (all three, Astronomy, NASA TM-77712, Spacefacts), Neri Vela, Mir's guitar, Giotto (the blank screens), the ozone hole (McPeters, Shanklin's unanswered letter, Strahan in Punta Arenas), STS-26, Buran (Krikalev), Titov and Manarov, Voyager at Neptune (Chuck Berry, Tom Spilker's Captain Cook, Stone's bookend), Challenger's other three, Feynman's microphone.
+
+**Facts rather than human moments** (kept, for the polish pass): Voyager 2 freed for Uranus by Voyager 1's Titan pass; the Uranus moon names; Titov's earlier pad abort (a cross-reference); Tamayo's "first Black person in space" label taking hold only in 1983 (half human); Conestoga's 18 agencies; Arecibo fitted for ICE.
+
 ## Totals so far
 
 82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.

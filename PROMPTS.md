@@ -390,3 +390,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Moments pass
 
 > We were talking earlier about doing another moments pass to find new moments and audit the ones we currently have. Can you do that?
+
+## 2026-12-17: Moments pass, the audit from the 1980s on
+
+> Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and continue the moments pass (PLAN, Phase 3): audit the existing moments from the 1980s on, a decade at a time, following docs/notes/moments-pass-2026-12-17.md.
