@@ -89,6 +89,8 @@
       featured: true
   moments:
     - "The lunar module was built to keep two men alive for two days. It kept three alive for four."
+    - "Days before launch, blood tests showed that Ken Mattingly had no immunity to German measles, which Charlie Duke had caught from a friend's child. Mattingly phoned his mother to ask if he had ever had it; she didn't think so. Driving back from a flight two days before launch, he heard on his car radio that Jack Swigert would fly in his place."
+    - "During the crisis Mattingly helped put together the procedure for powering the dead command module back up. Contrary to the movie, he said, nobody solved problems in the simulator: once it was written, they had astronauts who hadn't seen it run it there to check it, and Swigert copied it down on the backs of pages torn from his flight plan."
   sources:
     - title: NASA, Apollo 13 Mission Details
       url: https://www.nasa.gov/missions/apollo/apollo-13-mission-details/
@@ -100,6 +102,10 @@
       url: https://ntrs.nasa.gov/api/citations/19700076776/downloads/19700076776.pdf
     - title: "AP, Apollo 13's most famous quotes originated in Hollywood (2020)"
       url: https://apnews.com/article/c17fd5526198f00139b097452206bc77
+    - title: NASA JSC Oral History Project, Thomas K. Mattingly II (2001)
+      url: https://www.nasa.gov/wp-content/uploads/2024/11/mattinglytk-11-6-01.pdf
+    - title: NASA, 50 years ago, Apollo 13 and German measles (2020)
+      url: https://www.nasa.gov/history/50-years-ago-apollo-13-and-german-measles/
   verified: true
   notes: "Corrects 2018 ('rescued three days later'). The lunar module was built for two men for two days and kept three alive for four. Ed Smylie's team designed the scrubber fix using only copies of items on board."
   media:
@@ -313,6 +319,7 @@
       url: https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/
   moments:
     - "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams of their returned samples."
+    - "Three grains of its soil, a gift from the Soviet state to Korolev's widow, Nina Koroleva, became the first pieces of another world ever offered for sale. She sold them through Sotheby's in 1993 for $442,500, and in 2018 they sold again for $855,000."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
@@ -322,6 +329,10 @@
       url: https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/
     - title: NASA, Deep Space Chronicle (Asif Siddiqi)
       url: https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf
+    - title: "Sotheby's, Lunar rocks returned to Earth by the Russian Luna-16 mission (2018, lot 63)"
+      url: https://www.sothebys.com/en/auctions/ecatalogue/2018/space-and-exploration-n09897/lot.63.html
+    - title: "collectSPACE, Soviet robot-retrieved moon rocks sell for $855,000 at Sotheby's (2018)"
+      url: https://www.collectspace.com/news/news-112918a-sothebys-moon-rock-auction.html
   verified: true
   media:
     - ref: commons:Возвращаемый аппарат автоматической станции "Луна-16".jpg
@@ -483,6 +494,7 @@
     to the equator.
   moments:
     - "Its project manager, Marjorie Townsend, had been the first woman to earn an engineering degree from George Washington University."
+    - "No project manager at Goddard wanted the job, because the scientist behind it, Riccardo Giacconi, had a reputation for being hard to work with. Marjorie Townsend took it, and said they got along just fine: they had the same goals. She was in Africa for the launch."
   sources:
     - title: NASA HEASARC, The Uhuru Satellite
       url: https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/uhuru.html
@@ -492,6 +504,10 @@
       url: https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/uhuru
     - title: A Chronological History of X-Ray Astronomy Missions (arXiv, 2023)
       url: https://arxiv.org/html/2307.06652v1
+    - title: AAAS, Small satellite a big success for engineer Marjorie Townsend (2010)
+      url: https://www.aaas.org/membership/member-spotlight/small-satellite-big-success-engineer-marjorie-townsend
+    - title: Online Journal of Space Communication, Profile of Marjorie Rhodes Townsend (2009)
+      url: https://ohioopen.library.ohio.edu/cgi/viewcontent.cgi?article=1388&context=spacejournal
   verified: true
   notes: "Added 2026-12-12. Launched from the San Marco platform off the Kenyan coast near Mombasa. NASA's later Chandra X-ray Observatory descends from it. Who ran the launch (an Italian team) wasn't checked, so Italy isn't listed as an actor."
   media:
@@ -1271,6 +1287,7 @@
     who designed it with Frank Drake, and Linda Salzman Sagan drew it.
   moments:
     - "It is drifting toward the star Aldebaran and should pass it in about two million years."
+    - "Once the plaque was published, some newspapers erased parts of the naked figures, and a Los Angeles Times reader was shocked that NASA would spread \"this filth even beyond our own solar system.\" Others saw a Nazi salute in the man's raised hand, or a passive woman. Frank Drake decided it had turned out to be a Rorschach test."
   sources:
     - title: NASA Science, Pioneer 10
       url: https://science.nasa.gov/mission/pioneer-10/
@@ -1280,6 +1297,10 @@
       url: https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf
     - title: NASA, Pioneer F Mission to Jupiter press kit (1972)
       url: https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf
+    - title: TIME, Behavior, Rorschach in Space (1972)
+      url: https://time.com/archive/6839816/behavior-rorschach-in-space/
+    - title: Cosmic Search (Big Ear Radio Observatory), issue 7
+      url: https://www.bigear.org/CSMO/HTML/CS07/cs07all.htm
   verified: true
   notes: "Fastest object ever launched at the time; passed the Moon's orbit in 11 hours. Last signal 23 Jan 2003 from 7.6 billion miles. It's heading toward Aldebaran, about two million years away."
   media:
@@ -2440,6 +2461,8 @@
     Its orbiter first spent a month hunting for a safe landing spot.
   moments:
     - "The landing was planned for 4 July 1976, America's bicentennial, but the chosen site looked too rough."
+    - "Pressed to release the first color picture within eight hours, the imaging team adjusted it until the sky looked neutral gray, and in printing it came out blue, to reporters' delight. When the team said the next day that the sky was really pink, the press groaned; Carl Sagan called it a \"typical Earth chauvinist response.\" The corrected picture days later brought headlines about the Martian sky turning from blue to red."
+    - "On 30 July Gilbert Levin's Labeled Release experiment came back positive, its curves like those from living soil on Earth. At an early press conference, Levin wrote, mission manager Jim Martin elbowed him and urged him to stand up and say he had detected life; he held back. NASA concluded that something in the soil was mimicking life, and Levin argued until his death in 2021 that they had found it."
   sources:
     - title: NASA Science, Viking 1
       url: https://science.nasa.gov/mission/viking-1/
@@ -2451,6 +2474,16 @@
       url: https://nssdc.gsfc.nasa.gov/planetary/viking.html
     - title: NASA, 50 Years Ago, Mariner 9 Enters Mars Orbit
       url: https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/
+    - title: NASA SP-425, The Martian Landscape, by the Viking Lander Imaging Team (1978)
+      url: https://www.nasa.gov/wp-content/uploads/2024/01/sp-425-the-martian-landscape.pdf
+    - title: NBC News, Color controversies started with Mars, not with
+      url: https://www.nbcnews.com/science/space/color-controversies-started-mars-not-thedress-n314601
+    - title: "Scientific American, Gilbert V. Levin, I'm convinced we found evidence of life on Mars in the 1970s (2019)"
+      url: https://www.scientificamerican.com/blog/observations/im-convinced-we-found-evidence-of-life-on-mars-in-the-1970s/
+    - title: Gilbert V. Levin, The Viking Labeled Release experiment and life on Mars
+      url: https://gillevin.com/pdf/THE_VIKING_MISSION_AND_LIFE_ON_MARS.pdf
+    - title: New York Times, Gilbert V. Levin, who said he found signs of life on Mars, dies at 97 (2021)
+      url: https://www.nytimes.com/2021/08/04/science/space/gilbert-v-levin-dead.html
   verified: true
   notes: "Planned for 4 July, the U.S. bicentennial, but delayed to find a safer site. Built for 90 days, the lander worked until Nov 1982."
   media:

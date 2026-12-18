@@ -1736,6 +1736,7 @@
     for a few hours at a time, to collect its data.
   moments:
     - "Expanding it took more than seven hours and 25 short bursts of air."
+    - "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 5 inches instead of 72, and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold."
   sources:
     - title: NASA, Bigelow Expandable Activity Module (BEAM)
       url: https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/
@@ -1745,6 +1746,10 @@
       url: https://www.nasa.gov/news-release/nasa-to-test-bigelow-expandable-module-on-space-station/
     - title: NASA, BEAM fact sheet (2016)
       url: https://www.nasa.gov/wp-content/uploads/2015/06/2016-march-beam-factsheet-508.pdf
+    - title: NASA, ISS Daily Summary Report, 05/26/16
+      url: https://www.nasa.gov/blogs/stationreport/2016/05/26/iss-daily-summary-report-05-26-16/
+    - title: NASA, BEAM open for the first time (2016)
+      url: https://www.nasa.gov/blogs/spacestation/2016/06/06/beam-open-for-the-first-time/
   verified: true
   date_note: "Launched 8 Apr 2016 (the 2018 date); attached 16 Apr; expanded 28 May; first entered 6 June."
   notes: "The first expansion attempt, on 26 May, stalled (source needed). Extended to the end of the station's life in 2018."
@@ -2664,6 +2669,7 @@
     radio frequencies.
   moments:
     - "A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it."
+    - "In July 2019, as the drivers were about to put Yutu-2 down for its midday nap, Yu Tianyi of the drive team spotted something in a small crater with a color and sheen unlike the soil around it. The team called in the scientists and changed the rover's route to look. Reported as \"gel-like,\" it turned out to be rock glass melted by an impact."
   sources:
     - title: Science, Chinese spacecraft successfully lands on moon's far side (2019)
       url: https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home
@@ -2673,6 +2679,12 @@
       url: https://www.planetary.org/space-missions/change-4
     - title: Science, China sets out for the far side of the moon (Dennis Normile, 2018)
       url: https://www.science.org/content/article/china-sets-out-far-side-moon
+    - title: "Space.com, China's lunar rover has found something weird on the far side of the Moon (2019)"
+      url: https://www.space.com/china-far-side-moon-rover-strange-substance.html
+    - title: "Newsweek, Weird 'gel-like' substance found on Moon by China's lunar rover Yutu-2 (2019)"
+      url: https://www.newsweek.com/gel-like-subsance-moon-china-rover-1457179
+    - title: Space.com, Chinese scientists reveal analysis of weird substance found by Yutu 2 (2020)
+      url: https://www.space.com/moon-far-side-yutu-2-rover-weird-substance-analysis.html
   verified: true
   notes: >-
     Touchdown 10:26 a.m. Beijing time. Queqiao launched May 2018. Yutu-2 became the

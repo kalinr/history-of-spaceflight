@@ -284,6 +284,8 @@
     from space.
   moments:
     - "For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford."
+    - "Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile; he also spoke with his wife and children from space. He slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep."
+    - "Back in Havana, with Fidel Castro waiting at the airport and crowds filling the streets, his heart pounded harder than it had at liftoff, he said, and he had to hold the rail coming down the plane's steps."
   sources:
     - title: BlackPast, Arnaldo Tamayo Méndez
       url: https://blackpast.org/global-african-history/tamayo-mendez-arnaldo-1942/
@@ -299,6 +301,12 @@
       url: http://scielo.sld.cu/scielo.php?pid=S0864-03002010000300008&script=sci_arttext
     - title: MEK (Malá encyklopedie kosmonautiky), Sojuz 38, experiments
       url: https://mek.kosmo.cz/domains/mek.kosmo.cz/pil_lety/rusko/sojuz/so-38/exp.htm
+    - title: Periódico 26 (Prensa Latina), Observing Cuba from outer space, a great experience (2020)
+      url: https://periodico26.cu/index.php/en/cuba-news-2/1516-observing-cuba-from-outer-space-a-great-experience
+    - title: BBC Mundo, Ver el planeta desde la altura (2005, in Spanish)
+      url: http://news.bbc.co.uk/hi/spanish/misc/newsid_4305000/4305772.stm
+    - title: Granma, A cada rato sueño con el cosmos (2010, in Spanish)
+      url: https://www.granma.cu/granmad/2010/09/17/nacional/artic02.html
   verified: true
   notes: >-
     Same year, other Interkosmos firsts not given their own entries: Bertalan Farkas (Hungary,
@@ -889,6 +897,7 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
   moments:
     - "Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch."
+    - "Hours before launch, the company's first and keenest investor, Toddie Lee Wynne, whose cattle ranch on Matagorda Island was the launch site, died of a heart attack. The flags flew at half-mast, the crew asked for a moment of silence, and before leaving the pad the pad chief, Hal Geise, wrote on the rocket: \"God bless Toddie Lee Wynne.\""
   sources:
     - title: Museum of Flight archives (Smithsonian NASM historical note), Space Services Inc. of America
       url: https://archives.museumofflight.org/repositories/2/resources/152
@@ -900,6 +909,10 @@
       url: https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off
     - title: NASA SP-4025, Astronautics and Aeronautics 1979-1984
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
+    - title: "Texas Monthly, Stephen Harrigan, Mr. Hannah's Rocket (1982)"
+      url: https://www.texasmonthly.com/news-politics/mr-hannahs-rocket/
+    - title: "UPI, Wynne's memory rode with the rocket (1982)"
+      url: https://www.upi.com/Archives/1982/09/10/Wynnes-memory-rode-with-the-rocket/1913400478400/
   verified: true
   notes: >-
     Settles the 2018 review's L76 question: this, not the 1992 Russian "Europe-America 500"
@@ -2436,6 +2449,7 @@
     half a year before the international fleet bound for Halley.
   moments:
     - "The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day."
+    - "In 2014, as it swung back toward Earth, a crowdfunded team of volunteers led by Keith Cowing and Dennis Wingo won NASA's permission to take it over, ran mission control from an old McDonald's at NASA's Ames Research Center, and spoke to it through Arecibo. It answered, and Balint Seeber did a happy dance. Its thrusters fired for the first time in 27 years, but a longer burn failed, probably for lack of nitrogen, and it sailed on past the Moon."
   sources:
     - title: NASA Science, ISEE-3/ICE
       url: https://science.nasa.gov/mission/isee-3-ice/
@@ -2447,6 +2461,8 @@
       url: https://www.ion.org/awards/2001-Tycho-Brahe-Farquhar.cfm
     - title: Gordon and Ward, Arecibo Observatory Support of the ICE Encounter at Comet Giacobini-Zinner (TDA Progress Report 42-84, 1986)
       url: https://ntrs.nasa.gov/citations/19860013333
+    - title: The Planetary Society, After decades of silence, a vintage spacecraft is talking again (2014)
+      url: https://www.planetary.org/articles/20140606-decades-silence-isee
   verified: true
   notes: "ICE also observed Halley in 1986. In 2014 a citizen-science team briefly took control of it again (candidate for era 8)."
   media:
@@ -2926,6 +2942,7 @@
     time and cargo ships could keep it supplied.
   moments:
     - "Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar."
+    - "One evening in 1996, floating around the table with tea and cookies, Shannon Lucid and her crewmates Yuri Onufrienko and Yuri Usachev talked about her childhood in Texas and Oklahoma and theirs in a Ukrainian village and a Russian one, and found they had all grown up afraid of an atomic war between their two countries. Now, she wrote, here they were living together in peace, and having a great time."
   sources:
     - title: NASA, 35 Years Ago, Launch of Mir Space Station's First Module
       url: https://www.nasa.gov/history/35-years-ago-launch-of-mir-space-stations-first-module/
@@ -2937,6 +2954,8 @@
       url: https://russianspaceweb.com/mir.html
     - title: ESA, Mir FAQs, Facts and history (2001)
       url: https://www.esa.int/fr/articles/news-media/news/mir-faqs-facts-and-history
+    - title: Shannon Lucid, Six months on Mir, Scientific American (1998), reprinted in NASA SP-4225
+      url: https://www.nasa.gov/history/SP-4225/documentation/lucid-article/lucid.htm
   verified: true
   notes: "Visitor counts differ: 104 people (NASA 2021, RussianSpaceWeb) or 125 (NASA SP-4225, counting repeat visits?). Deorbited 23 March 2001 (era 7)."
   media:

@@ -1707,6 +1707,7 @@
     carry telephone calls and television across an ocean.
   moments:
     - "A poll found Telstar better known in Britain than Sputnik had been."
+    - "The record producer Joe Meek watched the first live pictures from America and, by one account, woke before dawn with a tune in his head. Recorded within days by the Tornados, \"Telstar\" went to number one in Britain and then in the United States, the first record by a British group to top the American chart."
   sources:
     - title: NASA, Telstar Opened Era of Global Satellite Television
       url: https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/
@@ -1714,6 +1715,10 @@
       url: https://memorial.bellsystem.com/telstar.html
     - title: NASA SP-4402, Origins of NASA Names, Chapter 2 (Telstar, Ariel, Alouette)
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4402/ch2.htm
+    - title: "BBC Radio 2, The People's Songs, Telstar"
+      url: https://www.bbc.co.uk/programmes/profiles/R9XbkSPBvz1yr5bm9nvHvS/telstar
+    - title: "Vintage Rock, The story of the Tornados' Telstar (2022)"
+      url: http://www.vintagerockmag.com/2022/08/the-tornados-telstar/
   verified: true
   notes: >-
     Corrects 2018 wording ("first radio, television and telegraph signals from space"). The
@@ -4542,6 +4547,8 @@
     - "It was the only death in the X-15's 199 flights."
     - "In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory."
     - "In 2004 a memorial was raised where his cockpit came down in the Mojave Desert."
+    - "Riding under the B-52 before the drop, Adams told the control room, \"I am just a tourist,\" then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean."
+    - "When he radioed \"I'm in a spin, Pete,\" the controllers, who had no display of his heading, saw only slow pitching and rolling. One reaction, the record says, was disbelief: a feeling that he might be overstating it."
   sources:
     - title: NASA Armstrong, Remembers Pilots Who Lost Their Lives
       url: https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/
@@ -4557,8 +4564,10 @@
       url: https://ntrs.nasa.gov/api/citations/20190001985/downloads/20190001985.pdf
     - title: NASA, The Human Factors of an Early Space Accident, Flight 3-65 of the X-15
       url: https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf
+    - title: Check-Six, X-15-3 flight 3-65 radio transcript (from the 1968 accident board report)
+      url: https://www.check-six.com/Crash_Sites/X-15_Report/Radio_transcript.htm
   verified: true
-  notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo."
+  notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo. The pre-drop radio lines in the moments ('just a tourist', the father ship) come from Check-Six's transcription of the 1968 accident board report; check against the report before the book (moments pass, 2026-12-17)."
   media:
     - ref: wanted:starter
       type: image
@@ -4858,6 +4867,7 @@
     was deciding whether to send Apollo 8 to the Moon.
   moments:
     - "A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive."
+    - "On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. \"Why else would they have transmitted the human voice that we recorded?\" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan."
   sources:
     - title: NASA Solar System Exploration (archived), Zond 5 In Depth
       url: https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/
@@ -4867,8 +4877,14 @@
       url: https://www.russianspaceweb.com/zond5.html
     - title: Smithsonian Air & Space, Why the Soviets Lost the Moon Race (Asif Siddiqi, 2019)
       url: https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/
+    - title: "Jodrell Bank Centre for Astrophysics, Sven Grahn, Jodrell Bank's role in early space tracking activities, part 2"
+      url: https://www.jb.man.ac.uk/history/tracking/part2.html
+    - title: TIME, Space, Evaluating Zond (1968)
+      url: https://time.com/archive/6632911/space-evaluating-zond/
+    - title: Moskovsky Komsomolets, Pavel Popovich, They called me a space hooligan (2008, in Russian)
+      url: https://www.mk.ru/editions/daily/article/2008/04/11/45689-menya-nazyivali-kosmicheskim-huliganom.html
   verified: true
-  notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came."
+  notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came. Voice (moments pass, 2026-12-17): Popovich says he spoke live from Yevpatoria through a jumper wire; Jodrell Bank and Bochum took it for a tape recording. He also misremembers the president (Nixon; it was Johnson) and dates Borman's visit a month later (it was July 1969). The moment credits it to him; check Siddiqi before the book."
   media:
     - ref: commons:Zond-5 descent module.jpg
       type: image

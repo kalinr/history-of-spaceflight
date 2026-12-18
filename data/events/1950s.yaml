@@ -526,6 +526,7 @@
       url: https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html
   moments:
     - "Her real name was Kudryavka, \"Little Curly.\""
+    - "The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye. \"I asked her to forgive us,\" she said sixty years later; she cried as she stroked her for the last time."
   sources:
     - title: BBC News, First dog in space died within hours (2002)
       url: http://news.bbc.co.uk/2/hi/science/nature/2367681.stm
@@ -541,6 +542,8 @@
       url: https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/
     - title: Radio Free Europe/Radio Liberty, Laika the Space Dog (2017)
       url: https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html
+    - title: Phys.org (AFP), Dog star, scientist recalls training Laika for space (2017)
+      url: https://phys.org/news/2017-11-dog-star-scientist-recalls-laika.html
   verified: true
   notes: >-
     Corrects 2018 ("dies in orbit as planned"). Her real name was Kudryavka ("Little Curly").
@@ -1495,6 +1498,7 @@
     another world for the first time, when the probe Luna 2 crashed into the Moon.
   moments:
     - "The replica Khrushchev gave Eisenhower is now at the Eisenhower Presidential Library in Abilene, Kansas."
+    - "When Moscow announced the launch, Bernard Lovell of Jodrell Bank was on his way to captain his village cricket team, and told a reporter that was what he was going to do. That evening he found a telex from Moscow spilling onto the floor with aiming directions for his telescope. Many in the West had doubted that Luna 1 flew at all, and this time the Soviets wanted an outside witness. The next night Jodrell Bank heard the signal stop a few minutes after 10 p.m., the world's first independent confirmation that it had hit the Moon."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
@@ -1504,6 +1508,10 @@
       url: https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/
     - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: "Jodrell Bank Centre for Astrophysics, Sven Grahn, Jodrell Bank's role in early space tracking activities, part 1"
+      url: https://www.jb.man.ac.uk/history/tracking/part1.html
+    - title: Web of Stories, Bernard Lovell, The Russians succeed in sending a rocket to the Moon
+      url: https://www.webofstories.com/play/bernard.lovell/99
   verified: true
   notes: "Corrects 2018 'lands' — it hit the Moon on purpose, with no attempt to land. Impact site near Palus Putredinis."
   media:
@@ -1548,6 +1556,7 @@
     strikingly different from the one we know.
   moments:
     - "One of the craters in its first picture was later named for Tsiolkovsky."
+    - "As the first far-side picture printed out line by line at the Crimean receiving station, so faint it showed little but a disc, Boris Chertok told Korolev they had established that the Moon is round. Yevgeny Boguslavsky tore it up, promising cleaner frames, and Korolev, for once not angry, asked why so hasty: it was the first. Later Korolev signed a print for the astronomer Andrei Severny, who had warned that radiation would fog the film: the first photograph of the far side, he wrote, which was not supposed to come out."
   sources:
     - title: NASA NSSDCA, Earth's Moon, Luna 3, first image of the far side
       url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/lu3_1.html
@@ -1557,6 +1566,10 @@
       url: https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/
     - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: NASA SP-2006-4110, Boris Chertok, Rockets and People, vol. II, ch. 29
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4110-vol2.pdf
+    - title: "Memorial Museum of Cosmonautics, Moscow, Champagne for a photo of the Moon's back (2019, in Russian)"
+      url: https://kosmo-museum.ru/kosmo_news/shampanskoe-za-foto-lunnogo-zatylka
   verified: true
   notes: >-
     29 photos covering about 70% of the far side, developed on board and transmitted as the

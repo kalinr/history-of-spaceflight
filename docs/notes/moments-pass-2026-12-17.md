@@ -235,15 +235,65 @@ The nine web events after 1979 that had no moment now each have one (9 moments, 
 
 **Facts rather than human moments** (kept): Chang'e 5's 2-billion-year-old rocks, Webb's fuel, Ingenuity's last flight, Wally Funk's flightmate Oliver Daemen, Inspiration4's three (the $250 million now repeats the goal), Tianhe's Liu Yang, DART's cubesat, Artemis I's heat shield, OSIRIS-REx's fasteners, Starliner's two, Chang'e 6's partners, Blue Ghost's 9,000 pictures, Fram2's crew list, Roman's namesake, Long March 10B's ship, the booster's end on Flight 15, Voyager 1's two, Shenzhou-22's 210 days, Tianwen-2's name. Several of these events (Tianhe, DART, Artemis I, OSIRIS-REx, Blue Ghost, Roman) have no human moment at all yet.
 
+## Human moments for the events that only had facts *(2026-12-17, third session)*
+
+The scope was every web event whose moments were all on the facts lists above, plus the ones the audit hadn't listed but whose only moment was plainly a fact with no person in it (Apollo 13, Luna 16, Telstar, Mir, Chang'e 4, Europe-America 500, Hiten, SLIM, SETI@home, Zhurong, Uhuru). 38 events, 43 new moments, 74 new sources; nothing else changed (snapshot check: only `moments` and `sources` grew, on those 38 events, plus three `notes` lines). Exa did the finding; every moment was written from the page it cites. Quotes stay under 15 words, one per copyrighted source.
+
+**New moments, by decade:**
+- Laika: Adilya Kotovskaya asking her forgiveness the night before (AFP, 2017).
+- Luna 2: Bernard Lovell off to captain his village cricket team, then the telex from Moscow on the floor at Jodrell Bank, and the signal stopping just after 10 p.m. (Jodrell Bank; Lovell's Web of Stories interview).
+- Luna 3: Chertok's "the Moon is round", Boguslavsky tearing up the first picture, and Korolev signing a print for the astronomer who'd said the film would fog (NASA SP-2006-4110; the Memorial Museum of Cosmonautics).
+- Telstar: Joe Meek waking with the tune after the first live pictures; the Tornados' record at number one on both sides of the Atlantic (BBC; Vintage Rock).
+- Michael Adams: "I am just a tourist" and the "father ship" joke before the drop; the control room's disbelief at "I'm in a spin, Pete" (accident-board transcript via Check-Six; NASA).
+- Zond 5: the voice Jodrell Bank heard, Lovell sure cosmonauts would follow, and Popovich's "space hooligan" story (Jodrell Bank; TIME; Moskovsky Komsomolets).
+- Apollo 13: Mattingly phoning his mother about measles and hearing on his car radio that he'd been replaced; his correction of the movie, that nobody solved problems in the simulator (his JSC oral history; NASA).
+- Luna 16: three grains given to Korolev's widow, the first pieces of another world ever sold (Sotheby's; collectSPACE).
+- Uhuru: Marjorie Townsend taking the project no one else at Goddard wanted (AAAS; her own profile).
+- Pioneer 10's plaque: newspapers erasing the figures, the "filth" letter, Frank Drake's Rorschach test (TIME; Cosmic Search).
+- Viking 1: the blue sky that turned pink, and Gilbert Levin's positive result and Jim Martin's elbow (NASA SP-425; NBC; Levin).
+- Tamayo Méndez: Cuba from orbit like a crocodile, four hours' sleep, and his heart at the Havana welcome (Prensa Latina; BBC Mundo; Granma).
+- Conestoga I: Toddie Lee Wynne, whose ranch was the launch site, dying hours before; "God bless Toddie Lee Wynne" on the rocket (Texas Monthly; UPI).
+- ICE: the 2014 volunteers in an old McDonald's who talked to it through Arecibo (NASA; Planetary Society). This also uses the ISEE-3 lead in open questions.
+- Mir: Shannon Lucid and the two Yuris finding over tea that they'd all grown up afraid of atomic war (her Scientific American article, reprinted by NASA). The Lucid event itself is text-only.
+- Hiten: Belbruno, let go by JPL, clearing his office when the knock came (New Scientist; The Planetary Report).
+- Europe-America 500: Digswell the toy dog, a present for Clinton, and a Russian couple's wedding rings (Seattle Times).
+- SETI@home: David Anderson wanting the volunteers to know they'd done real science (Berkeley News, already a source).
+- Mars Climate Orbiter: the hours from confidence to "We fear the worst" (CNN; Wired).
+- Herrington: "Amazing Grace" on the flute with Don Pettit on a vacuum-hose didgeridoo, and the Mohawk ironworkers on his mind on the girders (ICT).
+- Phoenix: @MarsPhoenix's "We have ICE!!!!!" and why the feed was in the first person (IEEE Spectrum; Wired).
+- BEAM: the stalled first inflation and Jeff Williams finding it "pristine", and cold (NASA).
+- Chang'e 4: Yu Tianyi spotting the "gel-like" glass in a crater (Space.com; Newsweek).
+- Tiangong: Wang Yaping promising to pick stars for her daughter (CGTN; China Manned Space).
+- Zhurong: Zhang Rongqiao's tears (CGTN; Nature, via CNSA).
+- Wally Funk: "burning daylight" on the pad, "Oh my word, look at the world!" (Space.com; NPR).
+- Inspiration4: Kyle Hippchen, the real sweepstakes winner, giving the seat to his roommate (AP; the Guardian).
+- Webb's launch: Jane Rigby's lucky photos, her family and Frank Kameny (NASA's Webb blog).
+- DART: Elena Adams jumping up and down (AP; TIME).
+- Artemis I: the red crew at the fueled rocket, both nervous (NASA; Spaceflight Now).
+- OSIRIS-REx: Dante Lauretta in tears in the helicopter, wanting to hug the capsule (University of Arizona; Space.com).
+- SLIM: Kuninaka's harsh 60 out of 100 (BBC).
+- Starliner: "a couple of weeks", the bell and Suni Williams's dance (Space.com; NDTV).
+- Chang'e 6: "Sixth Girl" and Hu Hao's door onto darkness (Xinhua, in Chinese).
+- Blue Ghost: "Y'all stuck the landing" and champagne down the street (NPR; Ars Technica).
+- Fram2: Mikkelsen not recognizing Svalbard upside down; Antarctica pure white (NASASpaceFlight; Space.com).
+- Roman: Dominic Benford, his twins and his tears (NASA's *Curious Universe*).
+- Voyager 1 at a light-day: the Empire State Building in gold, and Merav Opher wishing she could hug Ed Stone (Boston Globe; Space.com).
+
+**Found along the way** (in the events' `notes` and open questions): Popovich's Zond 5 story conflicts with Jodrell Bank's reading of the voice as a tape, and gets the president and Borman's visit wrong; Adams's pre-drop lines come from a hobby site's transcription of the accident-board report; Belbruno's two accounts of the knock on his door differ. Ken Mattingly's "never got measles" is widely told but not in the sources used, so the moment leaves it out. Kuninaka's score (60 out of 100) is from the BBC's live report of the first night's press conference, before the precision landing was confirmed.
+
+**Still facts-only, and left for the thin-events step:** a few events whose single moment has a person in it but no real scene, so they weren't counted here: Glenn (Kennedy watching on TV), the Mercury Seven (the wives and LIFE), Leonov (the sweat), Neri Vela (Thanksgiving dinner).
+
 ## Totals so far
 
 First session: 82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.
 
 Second session (the audit, 1980s to 2020s: 397 moments read, nearly all against their sources): 52 moments corrected or sharpened in place, 9 new moments, 38 new sources. No moment, field or source removed (checked against a snapshot taken before the audit).
 
+Third session (the facts-only events): 43 new moments and 74 new sources on 38 events. Nothing removed or reworded (snapshot check).
+
 ## Still to do
 
 - ~~**Audit the 1980s through the 2020s.**~~ Done *(2026-12-17, second session)*.
-- **Events with no human moment yet:** the 2020s list above (Tianhe, DART, Artemis I, OSIRIS-REx, Blue Ghost, Roman) plus any earlier event whose only moments are on the facts lists. These come first.
-- **Thin events:** big events with a single moment (Apollo 11 has three, Gagarin one, the first Shuttle and Challenger are worth a look) could take a second, especially a bystander voice.
+- ~~**Events with no human moment yet.**~~ Done *(2026-12-17, third session)*: all 38 have one.
+- **Thin events (next):** the 48 tier 6 events with a single moment (as of the third session) could each take a second, especially a bystander voice: Albert II, Disney's *Man in Space*, Explorer 1, NASA's founding, SCORE, Luna 1, the Mercury Seven, TIROS-1, Nedelin, Gagarin, Shepard, Kennedy's Moon goal, Glenn, the Rice speech, Alouette 1, Mariner 2, Tereshkova, Syncom 3, Leonov, Early Bird, Mariner 4, Luna 9, Star Trek, Apollo 4, Apollo 7, Apollo 8, Landsat 1, the Blue Marble, Apollo 17, Mariner 10, Apollo–Soyuz, the Golden Record, the class of 1978, the first GPS satellite, Remek, Pioneer 11, Rohini, *Cosmos*, COSPAS-SARSAT, Reagan's station, the CRS contract, New Shepard's landing, Musk's Mars plan, Parker, Perseverance, Starship's first flight, Polaris Dawn and New Glenn's landing. Glenn, the Mercury Seven and Leonov first: their one moment is thin.
 - **Facts that aren't human moments,** listed under each decade above, for the polish pass.

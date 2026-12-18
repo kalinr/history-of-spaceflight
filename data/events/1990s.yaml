@@ -30,6 +30,7 @@
   moments:
     - "Hiten is named for a flying, music-playing angel from Buddhist art."
     - "The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun."
+    - "Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. He was clearing out his office, he later recalled, when an engineer knocked to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno looked at the ceiling and silently said thank you."
   sources:
     - title: ISAS/JAXA, HITEN
       url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/hiten.html
@@ -41,11 +42,18 @@
       url: https://descanso.jpl.nasa.gov/monograph/series12/LunarTraj--Overall.pdf
     - title: NASA Technical Reports Server, Belbruno and Miller, Sun-perturbed Earth-to-Moon transfers with ballistic capture (1993)
       url: https://ntrs.nasa.gov/citations/19930057901
+    - title: New Scientist, Ed Belbruno, Turning point, the angel that flew to the Moon (2007)
+      url: https://www.newscientist.com/article/1887521-turning-point-the-angel-that-flew-to-the-moon/
+    - title: The Planetary Report, vol. 12 no. 3, Edward Belbruno (1992; archive copy)
+      url: https://epizodyspace.ru/bibl/inostr-yazyki/the_planetary_report/1992/tpr-1992-v12n3.pdf
   verified: true
   notes: >-
     Japan was the third nation (after the USSR and US) to achieve a lunar flyby, orbit and
     impact. First aerobraking by a deep-space probe: 19 Mar 1991. Lunar impact 10 Apr 1993
-    UTC (11 Apr in Japan).
+    UTC (11 Apr in Japan). Belbruno's two accounts differ on where the knock came: New
+    Scientist (2007) has him clearing out his JPL office after being let go; The Planetary
+    Report (1992) has him already at Pomona College when James Miller walked in. The moment
+    says "he later recalled" (moments pass, 2026-12-17).
   media:
     - ref: wanted:starter
       type: image
@@ -857,6 +865,7 @@
     recovered at sea.
   moments:
     - "A Russian navy ship, the Marshal Krylov, fished the capsule out of the Pacific and carried it into Seattle. It now sits in the Museum of Flight."
+    - "Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there. The Marshal Krylov had netted the capsule in winds over 50 mph and waves up to 40 feet."
   sources:
     - title: The Museum of Flight archives, Resurs-500 collection
       url: https://archives.museumofflight.org/repositories/2/resources/40
@@ -868,6 +877,12 @@
       url: https://www.upi.com/Archives/1992/11/16/Promotional-Russian-space-flight-launched/2022721890000/
     - title: SRC Progress, chronology of events
       url: https://en.samspace.ru/about/chronology_of_events/
+    - title: Seattle Times, From Russia, with ambition, Seattle-bound Russian ship hauls in capsule (1992)
+      url: https://archive.seattletimes.com/archive/19921123/1526213/from-russia-with-ambition----seattle-bound-russian-ship-hauls-in-capsule
+    - title: Seattle Times, Seattle greets a new order (1992)
+      url: https://archive.seattletimes.com/archive/19921123/1526205/seattle-greets-a-new-order----soviet-capsule-visitors-symbolize-good-will
+    - title: Seattle Times, From Russia with love, via space (1992)
+      url: https://archive.seattletimes.com/archive/19921129/1527157/from-russia-with-love---via-space----men-of-the-sea-on-solid-ground-open-capsule-from-air
   verified: true
   date_note: "Launched from Plesetsk just after midnight Moscow time on 16 Nov 1992 (15 Nov in the US); splashed down 22 Nov."
   notes: >-
@@ -2693,6 +2708,7 @@
   moments:
     - "Within months of launch, the volunteers together were running about twice as fast as the best supercomputer of the day."
     - "No alien signal turned up, but in 2025 the team was rechecking its 100 best candidates with China's giant FAST telescope."
+    - "Within days of the launch, 200,000 people in more than 100 countries had downloaded it. In 2026, with no signal from anyone found, co-founder David Anderson said he wanted that community, and the world, to know that they had actually done some science; Eric Korpela admitted to a little disappointment."
   sources:
     - title: UC Berkeley, SETI@home project celebrates 10th anniversary (2009)
       url: https://newsarchive.berkeley.edu/news/media/releases/2009/05/19_setianniv.shtml
@@ -2964,6 +2980,7 @@
   moments:
     - "The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km."
     - "Ten weeks later its sister craft, Mars Polar Lander, was lost too."
+    - "The orbiter fired its engine and slipped behind Mars on schedule. When no signal came back, project managers at first stayed confident it was safely in orbit; eight hours later Sam Thurman, the flight operations manager, told reporters, \"We fear the worst,\" and said his whole team was stunned."
   sources:
     - title: NASA JPL, Mars Climate Orbiter team finds likely cause of loss (1999)
       url: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/
@@ -2975,6 +2992,10 @@
       url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-073A
     - title: Science, A System Fails at Mars, a Spacecraft Is Lost (1999)
       url: https://www.science.org/doi/10.1126/science.286.5444.1457
+    - title: CNN, NASA loses contact with Mars orbiter (1999)
+      url: https://www.cnn.com/TECH/space/9909/23/mars.orbiter.03/
+    - title: Wired, Mars probe feared destroyed (1999)
+      url: https://www.wired.com/1999/09/mars-probe-feared-destroyed/
   verified: true
   notes: >-
     Weiler's full point: people make errors; the failure was in the checks that should have
