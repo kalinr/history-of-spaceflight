@@ -29,7 +29,7 @@
   moments:
     - "Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff."
     - "With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran."
-    - "Just before the end, Hayabusa turned its camera back and sent a final picture of Earth."
+    - "Just before the end, Hayabusa turned its camera back and sent a final picture of Earth. Tatsuaki Hashimoto, the only one left who could run a camera switched off for four and a half years, got the shot with about 40 minutes to spare, and missed the applause and the tearful handshakes to do it."
   sources:
     - title: ISAS, Welcome back HAYABUSA to Earth (2010)
       url: https://www.isas.jaxa.jp/e/topics/2010/0614.shtml
@@ -41,6 +41,8 @@
       url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html
     - title: JAXA ISAS Astromaterials Science Research Group, Hayabusa and Itokawa
       url: https://curation.isas.jaxa.jp/en/research/hayabusa/index.html
+    - title: ISAS, Tatsuaki Hashimoto, Last-chance imaging of Earth (2010, in Japanese)
+      url: https://www.isas.jaxa.jp/j/topics/topics/2010/0618_3.shtml
   verified: true
   date_note: "Capsule released 7:51 p.m. JST, reentry 10:51 p.m. JST, 13 June 2010. Particles confirmed as Itokawa's on 16 Nov 2010."
   notes: >-
@@ -1622,7 +1624,7 @@
   moments:
     - "In space, Scott's telomeres, the protective caps on his chromosomes, grew longer. Within 48 hours of landing they began shrinking back."
     - "About 91% of the gene-expression changes went back to normal after he returned."
-    - "The Twins Study began almost as an afterthought. Walking off a stage with NASA's chief scientist, John Charles, Kelly reminded him that his twin brother was an astronaut too, and asked what NASA was going to do about that."
+    - "The Twins Study began almost as an afterthought. Walking off a stage with John Charles of NASA's Human Research Program, Kelly reminded him that his twin brother was an astronaut too, and asked what NASA was going to do about that."
   sources:
     - title: NASA, NASA's Twins Study results published in Science (2019)
       url: https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/
@@ -1986,7 +1988,7 @@
     recording more than 20,000 channels of data; Peter Beck, Rocket Lab's founder, said
     the priority was to gather enough data and experience to start flying customers.
   moments:
-    - "The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had left one box unticked on ground equipment. Beck called it an incorrect tick box."
+    - "The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box."
     - "The second flight was named 'Still Testing.'"
   sources:
     - title: Rocket Lab, Rocket Lab completes post-flight analysis for Electron 'It's a Test' (2017)
@@ -2258,7 +2260,7 @@
     satellites, Tintin A and B, were to check the spacecraft's design and its links with
     test stations on the ground before SpaceX began building the network.
   moments:
-    - "Days after the first 60 launched, an amateur satellite tracker filmed them crossing the night sky in a single line, like a train of lights."
+    - "Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights."
     - "The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework."
   sources:
     - title: SpaceNews, SpaceX launches pair of its demo internet satellites (2018)
@@ -2463,7 +2465,7 @@
     it struck the core stage's fuel tank. Investigators found the same kind of sensor
     failure had caused a Soyuz accident in 1986.
   moments:
-    - "The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur."
+    - "At the top of their arc, before the fall back to Earth, Hague looked out the window at the curve of the planet and the black of space: a bittersweet, fleeting moment, he said, knowing how close he had come."
     - "Both men flew again on Soyuz MS-12 the following spring and reached the station."
   sources:
     - title: NASA, NASA statement on Soyuz MS-10 launch abort (2018)
@@ -2476,6 +2478,8 @@
       url: https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight
     - title: RussianSpaceWeb, Soyuz MS-10 makes emergency landing after a launch failure
       url: https://www.russianspaceweb.com/soyuz-ms-10.html
+    - title: CBS News, NASA astronaut Nick Hague unfazed by frightening Soyuz launch abort (2018)
+      url: https://www.cbsnews.com/news/nasa-astronaut-nick-hague-unfazed-by-frightening-soyuz-launch-abort/
   verified: true
   notes: >-
     Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);

@@ -3607,9 +3607,9 @@ After seven years, a fuel leak, two months of lost contact and the failure of ev
 
 - Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff.
 - With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran.
-- Just before the end, Hayabusa turned its camera back and sent a final picture of Earth.
+- Just before the end, Hayabusa turned its camera back and sent a final picture of Earth. Tatsuaki Hashimoto, the only one left who could run a camera switched off for four and a half years, got the shot with about 40 minutes to spare, and missed the applause and the tearful handshakes to do it.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/en/research/hayabusa/index.html)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/en/research/hayabusa/index.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/j/topics/topics/2010/0618_3.shtml)</sub>
 
 ### 8 December 2010 · United States · SpaceX / NASA COTS
 **SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit**
@@ -3835,7 +3835,7 @@ Scott Kelly and Mikhail Kornienko spent 340 days on the station to learn what a 
 
 - In space, Scott's telomeres, the protective caps on his chromosomes, grew longer. Within 48 hours of landing they began shrinking back.
 - About 91% of the gene-expression changes went back to normal after he returned.
-- The Twins Study began almost as an afterthought. Walking off a stage with NASA's chief scientist, John Charles, Kelly reminded him that his twin brother was an astronaut too, and asked what NASA was going to do about that.
+- The Twins Study began almost as an afterthought. Walking off a stage with John Charles of NASA's Human Research Program, Kelly reminded him that his twin brother was an astronaut too, and asked what NASA was going to do about that.
 
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/) · [science.org](https://www.science.org/doi/10.1126/science.aau8650) · [nasa.gov](https://www.nasa.gov/news-release/year-in-space-starts-for-one-american-and-one-russian/) · [nasa.gov](https://www.nasa.gov/one-year-mission-key-messages/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20160008931) · [nasa.gov](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/twins-study/)</sub>
 
@@ -3894,7 +3894,7 @@ Built around 3D-printed engines whose fuel pumps are driven by batteries and ele
 
 *What they wanted:* Small satellites, such as the CubeSats companies were launching to photograph Earth every day or to track weather and ships, usually had to ride along with bigger ones, going when and where the main customer chose. Rocket Lab's Electron was meant to give them rides of their own, at $4.9 million a flight and eventually as often as twice a week, from the company's private launch site on New Zealand's Mahia Peninsula. This first of three test flights carried no satellite, only instruments recording more than 20,000 channels of data; Peter Beck, Rocket Lab's founder, said the priority was to gather enough data and experience to start flying customers.
 
-- The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had left one box unticked on ground equipment. Beck called it an incorrect tick box.
+- The first flight, named 'It's a Test,' was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.
 - The second flight was named 'Still Testing.'
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [rocketlabcorp.com](https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2018/01/rocket-lab-second-electron-launch/) · [theverge.com](https://www.theverge.com/2018/1/21/16915996/rocket-lab-electron-orbit-still-testing-small-satellites-success) · [spaceflightnow.com](https://spaceflightnow.com/2017/05/20/small-satellite-launcher-set-for-first-orbital-test-flight/) · [spaceflightnow.com](https://spaceflightnow.com/2017/05/25/maiden-flight-of-rocket-labs-small-satellite-launcher-reaches-space/)</sub>
@@ -3932,7 +3932,7 @@ Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in M
 
 *What they wanted:* Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through user dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money to help pay for a city on Mars, he said. The two test satellites, Tintin A and B, were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
 
-- Days after the first 60 launched, an amateur satellite tracker filmed them crossing the night sky in a single line, like a train of lights.
+- Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [spacenews.com](https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/) · [technologyreview.com](https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/) · [iau.org](https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx) · [space.com](https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html) · [geekwire.com](https://www.geekwire.com/2015/elon-musk-plans-get-mars-via-seattle-spacex-founder-said-private-event/) · [spacenews.com](https://spacenews.com/spacex-opening-seattle-plant-to-build-4000-broadband-satellites/) · [seattletimes.com](https://www.seattletimes.com/business/spacex-launch-brings-elon-musks-broadband-internet-satellite-plan-closer-to-reality/)</sub>
@@ -3970,10 +3970,10 @@ One of the four strap-on boosters failed to separate cleanly and smashed into th
 
 *What went wrong:* During final assembly at Baikonur, the rod of a separation sensor on one booster was bent by almost 7 degrees. When the boosters dropped away, the damaged sensor never sent its signal, so a vent on that booster's nose didn't open to push it clear, and it struck the core stage's fuel tank. Investigators found the same kind of sensor failure had caused a Soyuz accident in 1986.
 
-- The cause was a sensor bent by less than seven degrees when the rocket was put together at Baikonur.
+- At the top of their arc, before the fall back to Earth, Hague looked out the window at the curve of the planet and the black of space: a bittersweet, fleeting moment, he said, knowing how close he had come.
 - Both men flew again on Soyuz MS-12 the following spring and reached the station.
 
-<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/) · [blogs.esa.int](https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/) · [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz-ms-10.html)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2018/11/01/rocket-investigation-complete-russia-japan-announce-mission-updates/) · [blogs.esa.int](https://blogs.esa.int/alexander-gerst/2018/11/01/launch-and-return-update/) · [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/esa-expertise-aids-uae-spaceflight) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz-ms-10.html) · [cbsnews.com](https://www.cbsnews.com/news/nasa-astronaut-nick-hague-unfazed-by-frightening-soyuz-launch-abort/)</sub>
 
 ### 5 November 2018 · United States · NASA / Jet Propulsion Laboratory
 **Voyager 2 follows its twin out of the Sun's bubble and into interstellar space**
