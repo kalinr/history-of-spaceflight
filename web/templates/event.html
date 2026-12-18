@@ -88,25 +88,6 @@
         {% endfor %}
       </section>
       {%- endif %}
-      {%- if ev.led_from or ev.led_to %}
-      {#- Cause and effect (SCHEMA, "Cause and effect"): led_to links from the data, and the
-          reverse, worked out by the build. Each how-line reads the same from both pages. -#}
-      <div class="chain" id="chain">
-        {%- for part, links, heading in [('from', ev.led_from, 'What led to it'), ('to', ev.led_to, 'What it led to')] if links %}
-        <section class="chain-part {{ part }}" aria-labelledby="chain-{{ part }}-h">
-          <h2 id="chain-{{ part }}-h">{{ heading }}</h2>
-          <ul>
-            {% for l in links %}
-            <li>
-              <a href="{{ l.url }}"><time datetime="{{ l.iso }}">{{ l.year }}</time><span class="t">{{ l.title }}</span></a>
-              <p>{{ l.how }}</p>
-            </li>
-            {% endfor %}
-          </ul>
-        </section>
-        {%- endfor %}
-      </div>
-      {%- endif %}
     </div>
 
     <aside class="facts" aria-label="Facts">
@@ -116,10 +97,6 @@
         {% if ev.threads %}
         <dt>Threads</dt>
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
-        {% endif %}
-        {% if ev.led_from or ev.led_to %}
-        <dt>Cause and effect</dt>
-        <dd><a href="#chain">{% if ev.led_from %}What led to it{% endif %}{% if ev.led_from and ev.led_to %}, and what it led to{% elif ev.led_to %}What it led to{% endif %}</a></dd>
         {% endif %}
         {% if ev.videos %}
         <dt>Watch</dt>

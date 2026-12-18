@@ -30,13 +30,6 @@
     - "Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff."
     - "With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran."
     - "Just before the end, Hayabusa turned its camera back and sent a final picture of Earth. Tatsuaki Hashimoto, the only one left who could run a camera switched off for four and a half years, got the shot with about 40 minutes to spare, and missed the applause and the tearful handshakes to do it."
-  led_to:
-    - id: 2020-12-06-hayabusa2-returns
-      how: >-
-        JAXA built Hayabusa2 on Hayabusa's way of collecting a sample, with a series
-        of fixes for reliability and a new tool to blast a crater and reach the rock
-        beneath.
-      source: https://www.isas.jaxa.jp/en/missions/spacecraft/current/hayabusa2.html
   sources:
     - title: ISAS, Welcome back HAYABUSA to Earth (2010)
       url: https://www.isas.jaxa.jp/e/topics/2010/0614.shtml
@@ -50,8 +43,6 @@
       url: https://curation.isas.jaxa.jp/en/research/hayabusa/index.html
     - title: ISAS, Tatsuaki Hashimoto, Last-chance imaging of Earth (2010, in Japanese)
       url: https://www.isas.jaxa.jp/j/topics/topics/2010/0618_3.shtml
-    - title: JAXA ISAS, Asteroid explorer Hayabusa2
-      url: https://www.isas.jaxa.jp/en/missions/spacecraft/current/hayabusa2.html
   verified: true
   date_note: "Capsule released 7:51 p.m. JST, reentry 10:51 p.m. JST, 13 June 2010. Particles confirmed as Itokawa's on 16 Nov 2010."
   notes: >-

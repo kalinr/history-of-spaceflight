@@ -122,9 +122,6 @@ Moments:
 - Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16.
 - Pages of Ramon's diary survived the fall to Earth.
 - Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek.
-What it led to:
-- The shuttle flies again after Columbia, already scheduled for retirement (2005): The shuttles stayed grounded for two and a half years while NASA reworked the fuel tank's foam and found ways to inspect the wings' leading edges.
-- Atlantis lands for the last time, ending 30 years of space shuttle flights (2011): Columbia's loss pushed the White House to a new plan: fly the shuttle only until the space station was finished, then retire it.
 People: Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon
 Threads: The fallen, Hard truths
 Content notes: People die
@@ -174,8 +171,6 @@ What they wanted: The twin rovers were sent to read the history of water on Mars
 Moments:
 - Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'
 - She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries.
-What led to it:
-- Mars Pathfinder bounces onto Mars on airbags and sends out the first rover (1997): Pathfinder's cheap airbag landing worked, so NASA used almost the same method to set down its twin rovers, Spirit first.
 People: Sofi Collis, Steve Squyres
 Threads: New worlds, Machines that outlived their missions
 
@@ -187,8 +182,6 @@ Moments:
 - In June 2018 a planet-wide dust storm blacked out the sky over the solar-powered rover. Engineers sent more than a thousand commands over eight months, and never heard from it again.
 - As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing 'I'll Be Seeing You.'
 - Opportunity never said 'my battery is low and it's getting dark.' A reporter's loose translation of its last data went viral as if it had.
-What led to it:
-- Mars Pathfinder bounces onto Mars on airbags and sends out the first rover (1997): Like Spirit three weeks earlier, Opportunity landed on Pathfinder's airbag system, redesigned with double-walled bags for a heavier lander.
 People: Steve Squyres, John Callas
 Threads: New worlds, Machines that outlived their missions
 
@@ -244,8 +237,6 @@ Moments:
 - Before docking, Collins flipped the shuttle end over end below the station so its crew could photograph the heat shield, a maneuver never done before.
 - Steve Robinson rode the station's robotic arm under the shuttle and pulled two loose gap fillers out from between the tiles by hand.
 - From orbit Collins saw fires burning in Africa and rivers turned brown by soil eroding from cleared land in Madagascar.
-What led to it:
-- Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven (2003): The shuttles stayed grounded for two and a half years while NASA reworked the fuel tank's foam and found ways to inspect the wings' leading edges.
 People: Eileen Collins, Stephen Robinson, Soichi Noguchi, Wendy Lawrence
 Threads: Hard truths
 
@@ -329,8 +320,6 @@ What they wanted: STS-118's main job was to add the S5 truss, a spacer the stati
 Moments:
 - She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
 - She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
-What led to it:
-- Challenger breaks apart 73 seconds after launch, killing all seven aboard (1986): After the accident, Barbara Morgan, Christa McAuliffe's backup, took on the Teacher in Space duties herself, and kept working with NASA until it chose her as an astronaut in 1998.
 People: Barbara Morgan, Christa McAuliffe
 Threads: Who gets to go, The fallen
 
@@ -383,8 +372,6 @@ What they wanted: Elon Musk founded SpaceX in 2002 after trying to buy rockets f
 Moments:
 - Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
 - The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
-What it led to:
-- NASA awards SpaceX $1.6 billion to fly cargo to the space station, days before the company would have run out of money (2008): Reaching orbit kept SpaceX alive and, by Ars Technica's account, helped it win NASA's cargo contract three months later.
 People: Elon Musk, Gwynne Shotwell
 Threads: Opening space to everyone
 
@@ -397,8 +384,6 @@ Moments:
 - SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
 Voices:
 - "I couldn't even hold the phone, I just blurted out, 'I love you guys!'" (Elon Musk, on NASA's call)
-What led to it:
-- On its fourth try, SpaceX's Falcon 1 reaches orbit, the first privately developed liquid-fueled rocket to do it (2008): Reaching orbit kept SpaceX alive and, by Ars Technica's account, helped it win NASA's cargo contract three months later.
 People: Elon Musk, Bill Gerstenmaier
 Threads: Opening space to everyone
 
@@ -425,8 +410,6 @@ What they wanted: Kepler was built to find planets the size of Earth around othe
 Moments:
 - William Borucki's proposal was rejected four times starting in 1992. It was selected in 2001, 17 years after he first wrote about the idea.
 - Carl Sagan was one of the team members who suggested renaming the mission for Johannes Kepler.
-What led to it:
-- Astronomers announce the first planet found orbiting a star like the Sun (1995): Bill Borucki's team, twice turned down for a space telescope to count Earth-sized planets, could now point to a real planet around a Sun-like star. It took two more tries, but Kepler was approved.
 People: William Borucki
 Threads: New worlds
 

@@ -360,10 +360,6 @@ Moments:
 - The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch.
 - Ron McNair, who had played his saxophone in orbit on his first flight, rehearsed a piece Jean-Michel Jarre wrote for him to record on this one, for a concert in Houston. Jarre called it "Ron's Piece" and billed it as the first music performed and recorded in space.
 - That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
-What it led to:
-- Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong (1986): President Reagan appointed a commission to find out why Challenger was lost, and the physicist Richard Feynman was one of its members.
-- Discovery returns Americans to space, 32 months after Challenger (1988): The commission's findings led to more than 200 changes, among them redesigned booster joints, a bailout pole and pressure suits for the crew, before a shuttle flew again.
-- Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger (2007): After the accident, Barbara Morgan, Christa McAuliffe's backup, took on the Teacher in Space duties herself, and kept working with NASA until it chose her as an astronaut in 1998.
 People: Francis R. Scobee, Michael J. Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis, Christa McAuliffe
 Threads: The fallen, Hard truths
 Content notes: People die
@@ -376,8 +372,6 @@ Moments:
 - The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. Over dinner, Kutyna showed Feynman the carburetor of his Opel GT and wondered aloud whether its O-rings leaking in the cold might matter. He kept Ride's secret until she died.
 - Feynman bought clamps that morning, waiting in the snow for a Washington hardware store to open. They were too big to fit in a glass, so he got smaller ones from NASA's medical office.
 - Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
-What led to it:
-- Challenger breaks apart 73 seconds after launch, killing all seven aboard (1986): President Reagan appointed a commission to find out why Challenger was lost, and the physicist Richard Feynman was one of its members.
 People: Richard Feynman, Donald Kutyna, Sally Ride, William Rogers
 Threads: Hard truths
 
@@ -449,8 +443,6 @@ What they wanted: The flight had two jobs. One was to prove the redesigned boost
 Moments:
 - Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard.
 - Commander Rick Hauck ended the tribute by telling the lost crew, "we have resumed the journey that we promised to continue for you."
-What led to it:
-- Challenger breaks apart 73 seconds after launch, killing all seven aboard (1986): The commission's findings led to more than 200 changes, among them redesigned booster joints, a bailout pole and pressure suits for the crew, before a shuttle flew again.
 People: Frederick Hauck, Richard Covey, John Lounge, David Hilmers, George Nelson
 Threads: The fallen
 

@@ -94,13 +94,6 @@
     - "The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun."
     - "Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good."
     - "Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable."
-  led_to:
-    - id: 2013-07-19-day-the-earth-smiled
-      how: >-
-        Carolyn Porco, who worked out the exposure times for Sagan's picture, set
-        out as Cassini's imaging leader to take it again from Saturn, and this time
-        to tell the world beforehand.
-      source: https://www.scientificamerican.com/blog/observations/how-the-celebrated-pale-blue-dot-image-came-to-be/
   sources:
     - title: NASA Science, 10 things you might not know about Voyager's famous 'Pale Blue Dot' photo
       url: https://science.nasa.gov/earth/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/
@@ -112,8 +105,6 @@
       url: https://www.jpl.nasa.gov/images/pia23645-pale-blue-dot-revisited/
     - title: "Library of Congress, National Recording Registry, \"Pale Blue Dot\", Carl Sagan (1994), essay by William Poundstone"
       url: https://www.loc.gov/static/programs/national-recording-preservation-board/documents/pale-blue-dot.pdf
-    - title: "Carolyn Porco, How the Celebrated \"Pale Blue Dot\" Image Came to Be, Scientific American (2020)"
-      url: https://www.scientificamerican.com/blog/observations/how-the-celebrated-pale-blue-dot-image-came-to-be/
   verified: true
   notes: >-
     Part of the 60-frame "family portrait" of the solar system. Earth frames at 04:48 GMT,
@@ -964,20 +955,6 @@
     - "Some of the correcting mirrors were the size of a nickel."
     - "At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in."
     - "In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over."
-  led_to:
-    - id: 1996-01-15-hubble-deep-field
-      how: >-
-        The first deep pictures from the repaired telescope showed galaxies unlike
-        any nearby, and gave astronomers the idea of staring at one patch of sky for
-        days.
-      source: https://esahubble.org/science/deep_fields/
-    - id: 2021-12-25-jwst-launch
-      how: >-
-        Once it could see clearly, Hubble found galaxies forming earlier than theory
-        said, but the very first ones were too dim, their light stretched too far
-        toward the infrared. In January 1996 NASA agreed to build a big infrared
-        telescope to find them: the one that became Webb.
-      source: https://ntrs.nasa.gov/api/citations/20150023310/downloads/20150023310.pdf
   sources:
     - title: NASA Science, Hubble Celebrates 30th Anniversary of Servicing Mission 1
       url: https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/
@@ -987,10 +964,6 @@
       url: https://www.nasa.gov/history/SP-4219/Chapter16.html
     - title: NASA Science, Hubble Servicing Mission 1
       url: https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/
-    - title: ESA/Hubble, The Hubble Deep Fields
-      url: https://esahubble.org/science/deep_fields/
-    - title: John Mather, Giving Birth to the James Webb Space Telescope, Part 1 (NASA)
-      url: https://ntrs.nasa.gov/api/citations/20150023310/downloads/20150023310.pdf
   verified: true
   date_note: "Launched 2 Dec 1993; first corrected image 18 Dec; shown to the public 13 Jan 1994."
   notes: >-
@@ -1474,13 +1447,6 @@
     - "Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one."
     - "Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics."
     - "Two months into the survey, in June 1994, Antoine Duquennoy was killed in a car accident, and Mayor and Queloz carried on as a team of two."
-  led_to:
-    - id: 2009-03-06-kepler
-      how: >-
-        Bill Borucki's team, twice turned down for a space telescope to count
-        Earth-sized planets, could now point to a real planet around a Sun-like
-        star. It took two more tries, but Kepler was approved.
-      source: https://www.nasa.gov/missions/kepler/keplers-borucki-retires-after-five-decades-at-nasa/
   sources:
     - title: Nobel Prize, Popular information, Physics 2019
       url: https://www.nobelprize.org/prizes/physics/2019/popular-information/
@@ -1490,8 +1456,6 @@
       url: https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/
     - title: Michel Mayor, Nobel lecture (2019)
       url: https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf
-    - title: "NASA, Kepler's Borucki Retires after Five Decades at NASA (2015)"
-      url: https://www.nasa.gov/missions/kepler/keplers-borucki-retires-after-five-decades-at-nasa/
   verified: true
   notes: >-
     Corrects the 2018 wording ("first planet around another star"): Aleksander Wolszczan and
@@ -2137,17 +2101,6 @@
     - "Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom."
     - "The lander was named the Carl Sagan Memorial Station; Sagan had died months before."
     - "On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew."
-  led_to:
-    - id: 2004-01-03-spirit-lands
-      how: >-
-        Pathfinder's cheap airbag landing worked, so NASA used almost the same
-        method to set down its twin rovers, Spirit first.
-      source: https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/
-    - id: 2004-01-24-opportunity-lands
-      how: >-
-        Like Spirit three weeks earlier, Opportunity landed on Pathfinder's airbag
-        system, redesigned with double-walled bags for a heavier lander.
-      source: https://ntrs.nasa.gov/api/citations/20040085793/downloads/20040085793.pdf
   sources:
     - title: NASA History, 25 Years Ago, Mars Pathfinder launches
       url: https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/
@@ -2163,10 +2116,6 @@
       url: https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm
     - title: NASA JPL, On a Mission, season 4 episode 2, First Steps, Sojourner (2022)
       url: https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/
-    - title: NASA Science, How We Land on Mars (2012)
-      url: https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/
-    - title: Steltzner et al., The Mars Exploration Rovers Entry Descent and Landing and the Use of Aerodynamic Decelerators (NASA, 2003)
-      url: https://ntrs.nasa.gov/api/citations/20040085793/downloads/20040085793.pdf
   verified: true
   notes: >-
     Spelling: JPL's 1995 release says Ambroise; NASA's 2021 history piece says Ambrose.

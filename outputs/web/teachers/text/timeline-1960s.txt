@@ -32,8 +32,6 @@ Moments:
 - Transit guided Navy ships for about 40 years and paved the way for GPS.
 Voices:
 - "We said, 'Well, that ought to work. We think we've been doing it.'" (William Guier, on the day Frank McClure closed his office door and asked whether the Sputnik trick could be turned around)
-What led to it:
-- Sputnik 1, the first artificial satellite, orbits the Earth (1957): Listening to Sputnik's beeps, two scientists at the Johns Hopkins Applied Physics Laboratory hit on the idea that became satellite navigation.
 People: William Guier, George Weiffenbach, Frank McClure, Richard Kershner
 Threads: Gifts to Earth
 
@@ -89,8 +87,6 @@ What they wanted: Ham's flight was the last test before NASA would put a person 
 Why it mattered: A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
 Moments:
 - Back at the Cape, flashbulbs and crowding reporters upset him. When a handler led him toward a capsule again for TV pictures, it took three men to calm him.
-What it led to:
-- Alan Shepard becomes the first American in space (1961): Ham's booster burned too long and flew him higher than planned, so von Braun's engineers insisted on one more test without a crew. It cost Alan Shepard a launch date in March, weeks before Gagarin flew.
 People: Ham
 Threads: The animals who went first
 
@@ -123,8 +119,6 @@ Moments:
 - Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
 Voices:
 - "Poyekhali! (Let's go!)" (Yuri Gagarin, at liftoff)
-What it led to:
-- President Kennedy asks Congress to commit to landing a man on the Moon within the decade (1961): Gagarin's orbit embarrassed the United States, and six weeks later President Kennedy asked Congress for a goal America had a real chance of reaching first.
 People: Yuri Gagarin, Sergei Korolev, Gherman Titov
 Threads: Who gets to go
 
@@ -136,8 +130,6 @@ Moments:
 - Katherine Johnson worked his flight backward: tell her when and where you wanted the capsule to come down, she said, and she would tell you when to launch.
 Voices:
 - "Why don't you fix your little problem and light this candle?" (Alan Shepard, reportedly, to controllers during hours of delays on the pad)
-What led to it:
-- Ham the chimpanzee flies a Mercury capsule and splashes down safely (1961): Ham's booster burned too long and flew him higher than planned, so von Braun's engineers insisted on one more test without a crew. It cost Alan Shepard a launch date in March, weeks before Gagarin flew.
 People: Alan Shepard, Katherine Johnson
 Threads: Who gets to go
 
@@ -150,10 +142,6 @@ Moments:
 Voices:
 - "…before this decade is out, of landing a man on the Moon and returning him safely to the Earth." (President John F. Kennedy, address to Congress)
 - "If somebody could just tell me how to catch up." (President John F. Kennedy, to his advisers two nights after Gagarin's flight)
-What led to it:
-- Yuri Gagarin becomes the first human in space (1961): Gagarin's orbit embarrassed the United States, and six weeks later President Kennedy asked Congress for a goal America had a real chance of reaching first.
-What it led to:
-- Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon (1969): Mercury's later flights, Gemini and Apollo were all shaped to meet Kennedy's deadline, and Neil Armstrong and Buzz Aldrin met it with five months to spare.
 People: John F. Kennedy, Lyndon B. Johnson, Wernher von Braun
 Threads: Rivals to partners
 
@@ -519,9 +507,6 @@ What they wanted: Gene Roddenberry pitched the show to NBC as a "Wagon Train to 
 Why it mattered: At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
 Moments:
 - NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one.
-What it led to:
-- NASA picks its first women, African American and Asian American astronauts (1978): NASA enlisted Nichelle Nichols, Lt. Uhura herself, to recruit women and minorities for the shuttle's astronaut corps, and thousands of them applied.
-- Mae Jemison becomes the first African American woman in space (1992): Mae Jemison often said that Nichelle Nichols, playing Uhura, was part of what drew her to space.
 People: Gene Roddenberry, Nichelle Nichols
 Threads: The dreamers, Who gets to go
 
@@ -535,8 +520,6 @@ Moments:
 - Fed up with a simulator that never kept up with the spacecraft's changes, Gus Grissom hung a lemon on it.
 Voices:
 - "How are we going to get to the Moon if we can't talk between three buildings?" (Gus Grissom, frustrated by radio problems during the long test, about an hour before the fire)
-What it led to:
-- Apollo 7, the first crewed Apollo flight (1968): The fire led to a redesigned command module and stricter safety rules, and Apollo 7's crew was the first to fly the new spacecraft, quick-opening hatch and all.
 People: Gus Grissom, Ed White, Roger Chaffee
 Threads: The fallen
 Content notes: People die
@@ -561,8 +544,6 @@ What went wrong: Investigators concluded that the main parachute stuck in its co
 Moments:
 - Yuri Gagarin, his backup, was his link to the ground near the end. "We're waiting on Earth!" Gagarin told him, and Komarov answered that it wasn't long now until they would meet.
 - At home his family guessed something was wrong when the phone line went dead. A general came to the door, and his wife, Valentina, asked only, "Are you sure?"
-What it led to:
-- Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other (1969): Soyuz 4 and 5 finally flew the plan Soyuz 1 had been launched to begin: two ships docking, and cosmonauts crossing from one to the other by spacewalk.
 People: Vladimir Komarov
 Threads: The fallen, Hard truths
 Content notes: People die
@@ -593,8 +574,6 @@ Moments:
 - At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. "Our building's shaking!" he told viewers.
 Voices:
 - "It was a very bold move." (James Webb, NASA Administrator, on the decision to fly the whole rocket at once)
-What led to it:
-- Wernher von Braun's rocket team surrenders to the U.S. Army (1945): Von Braun's group moved to NASA in 1960 as the Marshall Space Flight Center and designed the Saturn V, with von Braun as its chief architect.
 
 ## 10 November 1967 | United States (NASA): ATS-3 sends back the first color picture of the whole Earth that the public gets to see
 Page: https://www.kalinflash.com/spaceflight/1967-11-10-ats-3-whole-earth/
@@ -667,8 +646,6 @@ In short: Twenty-one months after the fire, Apollo flew with people aboard, and 
 What they wanted: Apollo 7 was the shakedown cruise of the redesigned command and service module, ten days in Earth orbit. A great deal hung on it: NASA's managers had agreed to send Apollo 8 to the Moon only if Apollo 7 went well.
 Moments:
 - "She is riding like a dream," Wally Schirra radioed after liftoff.
-What led to it:
-- Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire (1967): The fire led to a redesigned command module and stricter safety rules, and Apollo 7's crew was the first to fly the new spacecraft, quick-opening hatch and all.
 People: Wally Schirra, Donn Eisele, Walter Cunningham
 
 ## 24 December 1968 | United States (NASA): Apollo 8: the first humans to orbit the Moon see the Earth rise
@@ -692,8 +669,6 @@ What they wanted: Soyuz 4 and 5 were a test of docking two crewed ships and movi
 Moments:
 - The spacewalkers carried newspapers and letters for Shatalov, including papers with news of his own launch: the first space mail.
 - Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Yeliseyev freed it.
-What led to it:
-- Vladimir Komarov becomes the first person to die during a spaceflight (1967): Soyuz 4 and 5 finally flew the plan Soyuz 1 had been launched to begin: two ships docking, and cosmonauts crossing from one to the other by spacewalk.
 People: Vladimir Shatalov, Boris Volynov, Aleksei Yeliseyev, Yevgeny Khrunov
 
 ## 22 May 1969 | United States (NASA): Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing
@@ -726,8 +701,6 @@ Moments:
 Voices:
 - "That's one small step for a man, one giant leap for mankind." (Neil Armstrong)
 - "Houston, Tranquility Base here. The Eagle has landed." (Neil Armstrong, moments after touchdown)
-What led to it:
-- President Kennedy asks Congress to commit to landing a man on the Moon within the decade (1961): Mercury's later flights, Gemini and Apollo were all shaped to meet Kennedy's deadline, and Neil Armstrong and Buzz Aldrin met it with five months to spare.
 People: Neil Armstrong, Buzz Aldrin, Michael Collins
 Threads: Who gets to go, New worlds
 

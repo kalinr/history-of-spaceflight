@@ -18,9 +18,6 @@ What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publishe
 Moments:
 - Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad.
 - He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
-What it led to:
-- Konstantin Tsiolkovsky works out the mathematics of reaching space (1903): Konstantin Tsiolkovsky wrote that he owed his interest in space travel to Jules Verne, who "caused my mind to work in this direction."
-- Hermann Oberth publishes "The Rocket into Interplanetary Space" (1923): Hermann Oberth's mother gave him Verne's two Moon novels when he was 11, and three years later he designed his first spacecraft.
 People: Jules Verne
 Threads: The dreamers
 
@@ -34,8 +31,6 @@ Moments:
 Voices:
 - "Earth is the cradle of humanity, but one cannot live in the cradle forever." (Konstantin Tsiolkovsky)
 - "This is the question that tormented me all my life." (Konstantin Tsiolkovsky, on how a ship could reach the speed to leave Earth, writing in 1926)
-What led to it:
-- Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida (1865): Konstantin Tsiolkovsky wrote that he owed his interest in space travel to Jules Verne, who "caused my mind to work in this direction."
 People: Konstantin Tsiolkovsky
 Threads: The dreamers
 
@@ -48,8 +43,6 @@ Moments:
 - In 1930 he demonstrated a liquid-fuel rocket engine in Berlin. Standing near him in the photograph is an 18-year-old Wernher von Braun.
 Voices:
 - "I had already proof that one can reach the moon." (Hermann Oberth, recalling, in 1987, how he felt on first hearing of Goddard's work)
-What led to it:
-- Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida (1865): Hermann Oberth's mother gave him Verne's two Moon novels when he was 11, and three years later he designed his first spacecraft.
 People: Hermann Oberth, Wernher von Braun
 Threads: The dreamers
 

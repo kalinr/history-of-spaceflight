@@ -268,8 +268,6 @@ In short: Eighteen years after Sputnik started the race, American and Soviet cre
 What they wanted: The space treaties of 1967 and 1968 had committed both countries to rescue each other's crews, but their spacecraft couldn't connect. In the détente of the early 1970s, Nixon and Kosygin signed an agreement in 1972 to design a common docking system and test it with an Apollo and a Soyuz. Engineers also had to bridge two different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
 Moments:
 - Reaching orbit, first-time flier Vance Brand called out "We're in orbit!" in Russian.
-What it led to:
-- Atlantis docks with Mir, and an American and a Russian shake hands in a hatchway again (1995): The docking system Soviet and American engineers worked out for Apollo–Soyuz was the ancestor of the one Russia's Energia built for the shuttle's dockings with Mir.
 People: Thomas Stafford, Vance Brand, Deke Slayton, Alexei Leonov, Valery Kubasov
 Threads: Rivals to partners
 
@@ -309,8 +307,6 @@ Moments:
 - At the press conference introducing all 35, reporters crowded around only the six women, which Rhea Seddon found really awkward. Seated on stage near her was Robert Gibson, whom she married a few years later.
 Voices:
 - "We didn't want to become 'the girl astronauts,' distinct and separate from the guys." (Kathryn Sullivan, one of the six women in the class)
-What led to it:
-- Star Trek premieres (1966): NASA enlisted Nichelle Nichols, Lt. Uhura herself, to recruit women and minorities for the shuttle's astronaut corps, and thousands of them applied.
 People: Sally Ride, Judith Resnik, Kathryn Sullivan, Guion Bluford, Ronald McNair, Frederick Gregory, Ellison Onizuka, Nichelle Nichols
 Threads: Who gets to go
 

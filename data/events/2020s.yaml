@@ -1317,13 +1317,6 @@
   moments:
     - "An Italian cubesat that had separated 15 days earlier flew past to photograph the plume of rock blasted off the surface."
     - "As the last pictures filled with boulders and the signal stopped, which was the plan, Elena Adams, the mission systems engineer, jumped up and down shouting, \"We have impact!\" Earthlings should sleep better now, she said afterwards, and she certainly would."
-  led_to:
-    - id: 2026-11-25-hera-dimorphos
-      how: >-
-        DART showed an asteroid could be moved but not how efficiently, so ESA sent
-        Hera to measure what was missing: Dimorphos's mass and the shape of the
-        crater.
-      source: https://www.esa.int/cs/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview
   sources:
     - title: NASA, NASA confirms DART mission impact changed asteroid's motion in space (2022)
       url: https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/
@@ -1339,8 +1332,6 @@
       url: https://apnews.com/article/nasa-dart-asteroid-updates-b6cfccd90a0450c3cce6048af61a1c01
     - title: "TIME, Jeffrey Kluger, NASA's $325 million collision with an asteroid could one day save the world (2022)"
       url: https://time.com/6217306/nasa-asteroid-mission-save-world/
-    - title: ESA, Hera mission overview
-      url: https://www.esa.int/cs/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview
   verified: true
   notes: >-
     Impact 7:14 p.m. EDT 26 Sept 2022 (one NASA page says 27 Sept; the release says 26).

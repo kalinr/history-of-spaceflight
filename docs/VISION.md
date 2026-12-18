@@ -97,18 +97,6 @@ The `quotes` list holds what people said: the crew, mission controllers, enginee
 - **A quote goes in one place.** If a line is already part of a moment, don't repeat it in `quotes`.
 - No quote is better than a weak one. Not every event needs one.
 
-## Cause and effect
-
-*(Kalin, 2026-12-18: "Let's do the what it led to part now." The rules below are Claude's, from the test batch; see `docs/notes/led-to-test-batch-2026-12-18.md`.)*
-
-An event's `led_to` names the later events it led to, so a reader can follow consequences across decades: Gagarin to Kennedy's Moon goal to Apollo 11, Verne to Oberth, Ham's extra test to Shepard's lost March date. It's the clearest way the site can show what each step meant.
-- **A source has to make the connection.** Someone credible must say the one led to the other (Tsiolkovsky on Verne, a NASA history, an engineer's account). Two facts side by side that we join ourselves don't count.
-- **Few and strong:** one to three per event, the strongest consequences, not every later event that touched it.
-- **Hard causes and inspiration both count:** a redesigned hatch, a docking system's ancestry, a test that cost a launch date; and a novel that set a boy designing spacecraft, or Uhura on TV for a girl in Chicago.
-- **The how-line reads the same from both pages.** Name the people and things on both sides instead of "this" or "it"; say how, concretely; don't repeat the other event's title or teaser. One or two sentences.
-- **Label judgment calls** as "Truth over legend" says ("by Ars Technica's account"), and say when historians disagree.
-- **Not a mission's own milestones** (a launch and its later discoveries), which the timeline already shows in order, unless something new connects them (the repaired Hubble's first deep images gave astronomers the idea for the Deep Field).
-
 ## Videos to watch
 
 *(Kalin, 2026-12-17: "add a youtube videos section to any event where we can find a decent youtube video")*

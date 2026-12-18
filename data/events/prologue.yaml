@@ -26,17 +26,6 @@
   moments:
     - "Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad."
     - "He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way."
-  led_to:
-    - id: 1903-tsiolkovsky-rocket-equation
-      how: >-
-        Konstantin Tsiolkovsky wrote that he owed his interest in space travel to
-        Jules Verne, who "caused my mind to work in this direction."
-      source: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf
-    - id: 1923-oberth-rocket-into-interplanetary-space
-      how: >-
-        Hermann Oberth's mother gave him Verne's two Moon novels when he was 11, and
-        three years later he designed his first spacecraft.
-      source: https://www.nmspacemuseum.dca.nm.gov/inductee/hermann-j-oberth/
   sources:
     - title: Smithsonian National Air and Space Museum, Pioneers of Flight, Rockets and the Dream of Spaceflight
       url: https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight
@@ -52,10 +41,6 @@
       url: https://www.space.com/entertainment/how-jules-verne-predicted-the-artemis-2-mission-to-the-moon-almost-160-years-ago
     - title: Jules Verne, Round the Moon, Chapter VIII (Standard Ebooks, public domain)
       url: https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/text/chapter-8
-    - title: Tsiolkovsky, Works on Rocket Technology (NASA technical translation)
-      url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf
-    - title: New Mexico Museum of Space History, Hermann J. Oberth
-      url: https://www.nmspacemuseum.dca.nm.gov/inductee/hermann-j-oberth/
   verified: true
   notes: >-
     Added 2026-12-12 in the gap-filling pass. Year precision only; the exact publication

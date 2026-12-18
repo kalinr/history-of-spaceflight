@@ -2704,24 +2704,6 @@
     - "The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch."
     - "Ron McNair, who had played his saxophone in orbit on his first flight, rehearsed a piece Jean-Michel Jarre wrote for him to record on this one, for a concert in Houston. Jarre called it \"Ron's Piece\" and billed it as the first music performed and recorded in space."
     - "That evening President Reagan told the nation, \"We will never forget them, nor the last time we saw them.\""
-  led_to:
-    - id: 1986-02-11-feynman-o-ring
-      how: >-
-        President Reagan appointed a commission to find out why Challenger was lost,
-        and the physicist Richard Feynman was one of its members.
-      source: https://www.nasa.gov/history/rogersrep/v2appf.htm
-    - id: 1988-09-29-sts-26
-      how: >-
-        The commission's findings led to more than 200 changes, among them
-        redesigned booster joints, a bailout pole and pressure suits for the crew,
-        before a shuttle flew again.
-      source: https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/
-    - id: 2007-08-08-barbara-morgan
-      how: >-
-        After the accident, Barbara Morgan, Christa McAuliffe's backup, took on the
-        Teacher in Space duties herself, and kept working with NASA until it chose
-        her as an astronaut in 1998.
-      source: https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf
   sources:
     - title: NASA, 35 Years Ago, Remembering Challenger and Her Crew
       url: https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/
@@ -2745,12 +2727,6 @@
       url: https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf
     - title: NASA, 40 Years Ago, President Reagan Announces Teacher in Space Project
       url: https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/
-    - title: Rogers Commission Report, Appendix F, Feynman, Personal Observations on the Reliability of the Shuttle
-      url: https://www.nasa.gov/history/rogersrep/v2appf.htm
-    - title: NASA, 35 Years Ago, STS-26 Returns the Space Shuttle to Flight
-      url: https://www.nasa.gov/history/35-years-ago-sts-26-returns-the-space-shuttle-to-flight/
-    - title: NASA, Barbara Morgan biographical data
-      url: https://www.nasa.gov/wp-content/uploads/2016/01/morgan_barbara.pdf
   verified: true
   notes: >-
     The 2018 entry named all seven; kept. It was 36 °F at launch, 15 degrees colder than any

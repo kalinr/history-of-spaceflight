@@ -33,8 +33,6 @@ Moments:
 - Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable.
 Voices:
 - "That's here. That's home. That's us." (Carl Sagan)
-What it led to:
-- Cassini photographs Earth from Saturn while people around the world wave back (2013): Carolyn Porco, who worked out the exposure times for Sagan's picture, set out as Cassini's imaging leader to take it again from Saturn, and this time to tell the world beforehand.
 People: Carl Sagan, Candice Hansen
 Threads: Looking back at Earth, Machines that outlived their missions
 
@@ -125,8 +123,6 @@ Moments:
 - She carried a photo of Bessie Coleman, the first African American woman to earn a pilot's license, and a flag of the Organization of African Unity.
 - LeVar Burton invited her onto Star Trek: The Next Generation, and she played a lieutenant in a 1993 episode.
 - The same flight carried Mamoru Mohri, the first Japanese astronaut on the shuttle, and Jan Davis and Mark Lee, the first married couple to fly in space together.
-What led to it:
-- Star Trek premieres (1966): Mae Jemison often said that Nichelle Nichols, playing Uhura, was part of what drew her to space.
 People: Mae Jemison, Mamoru Mohri, Jan Davis, Mark Lee
 Threads: Who gets to go, The dreamers
 
@@ -152,9 +148,6 @@ Moments:
 - In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over.
 Voices:
 - "It's fixed beyond our wildest expectations." (Ed Weiler, Hubble chief scientist)
-What it led to:
-- Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies (1996): The first deep pictures from the repaired telescope showed galaxies unlike any nearby, and gave astronomers the idea of staring at one patch of sky for days.
-- The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out (2021): Once it could see clearly, Hubble found galaxies forming earlier than theory said, but the very first ones were too dim, their light stretched too far toward the infrared. In January 1996 NASA agreed to build a big infrared telescope to find them: the one that became Webb.
 People: Richard Covey, Kenneth Bowersox, Kathryn Thornton, Claude Nicollier, Jeffrey Hoffman, Story Musgrave, Thomas Akers
 Threads: Machines that outlived their missions
 
@@ -201,8 +194,6 @@ Moments:
 - It was the 100th American human spaceflight launch.
 - Gibson flew Atlantis in to within about an inch of its target point.
 - Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket.
-What led to it:
-- Apollo and Soyuz dock in orbit, and rivals shake hands (1975): The docking system Soviet and American engineers worked out for Apollo–Soyuz was the ancestor of the one Russia's Energia built for the shuttle's dockings with Mir.
 People: Robert Gibson, Vladimir Dezhurov, Norman Thagard
 Threads: Rivals to partners
 
@@ -215,8 +206,6 @@ Moments:
 - Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one.
 - Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics.
 - Two months into the survey, in June 1994, Antoine Duquennoy was killed in a car accident, and Mayor and Queloz carried on as a team of two.
-What it led to:
-- NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars (2009): Bill Borucki's team, twice turned down for a space telescope to count Earth-sized planets, could now point to a real planet around a Sun-like star. It took two more tries, but Kepler was approved.
 People: Michel Mayor, Didier Queloz
 Threads: New worlds
 
@@ -237,8 +226,6 @@ What they wanted: Robert Williams, director of the Space Telescope Science Insti
 Moments:
 - Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.
 - Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
-What led to it:
-- Astronauts fix Hubble's eyesight in five spacewalks (1993): The first deep pictures from the repaired telescope showed galaxies unlike any nearby, and gave astronomers the idea of staring at one patch of sky for days.
 People: Robert Williams
 Threads: New worlds
 
@@ -312,9 +299,6 @@ Moments:
 - On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew.
 Voices:
 - "This is a new way of landing a spacecraft on a planet." (Brian Muirhead, Pathfinder's flight system manager, before landing)
-What it led to:
-- The Spirit rover lands on Mars for a 90-day mission and works for six years (2004): Pathfinder's cheap airbag landing worked, so NASA used almost the same method to set down its twin rovers, Spirit first.
-- Opportunity lands on the other side of Mars for 90 days, and keeps going for nearly 15 years (2004): Like Spirit three weeks earlier, Opportunity landed on Pathfinder's airbag system, redesigned with double-walled bags for a heavier lander.
 People: Valerie Ambroise
 Threads: New worlds, Machines that outlived their missions
 

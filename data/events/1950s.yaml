@@ -377,22 +377,6 @@
   moments:
     - "Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage."
     - "Bars across the U.S. advertised \"Sputnik cocktails\": one third vodka, two thirds sour grapes."
-  led_to:
-    - id: 1958-01-31-explorer-1
-      how: >-
-        Sputnik sent the United States racing to orbit a satellite of its own, and
-        von Braun's Army team and JPL got there first, before the Navy's Vanguard.
-      source: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
-    - id: 1958-07-29-nasa-created
-      how: >-
-        Sputnik caught the United States by surprise, and within ten months Congress
-        and President Eisenhower had answered it with NASA.
-      source: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
-    - id: 1960-04-13-transit-1b
-      how: >-
-        Listening to Sputnik's beeps, two scientists at the Johns Hopkins Applied
-        Physics Laboratory hit on the idea that became satellite navigation.
-      source: https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system
   sources:
     - title: NASA, 65 Years Ago, Sputnik Ushers in the Space Age
       url: https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/
@@ -404,8 +388,6 @@
       url: https://www.nasa.gov/history/monograph10/onesmlbl.html
     - title: NASA SP-4202, Vanguard, A History, Chapter 11
       url: https://www.nasa.gov/history/sputnik/chap11.html
-    - title: Smithsonian National Air and Space Museum, Time and Navigation, The First Satellite Navigation System
-      url: https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/first-satellite-navigation-system
   verified: true
   notes: >-
     Launched as the Soviet contribution to the International Geophysical Year, a 67-nation

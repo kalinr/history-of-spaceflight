@@ -46,7 +46,7 @@ from urllib.parse import urlencode, urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from build_text import as_date, fmt_date, led_from, load_events, load_yaml, ordered_quotes, validate
+from build_text import as_date, fmt_date, load_events, load_yaml, ordered_quotes, validate
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
@@ -134,9 +134,6 @@ class Site:
         self.web_total = len(web_events)
         chosen = [ev for ev in web_events if has_picked_image(ev)] if args.with_images else web_events
         self.events = sorted(chosen, key=lambda ev: (as_date(ev["date"]), ev["id"]))
-        # Cause and effect (SCHEMA, "Cause and effect"): links shown only between pages built here.
-        self.by_id = {ev["id"]: ev for ev in self.events}
-        self.led_from = led_from(self.events)
 
         self.env = Environment(loader=FileSystemLoader(WEBSRC / "templates"),
                                autoescape=select_autoescape(["html", "xml"]),
@@ -349,19 +346,8 @@ class Site:
             "docs": [m for m in media if m["kind"] == "document"],
             # Explainers and footage on YouTube: the Watch row, under Pictures.
             "videos": video_views(self.videos.get(ev["id"])),
-            # Cause and effect: what this event led to (its own led_to), and what led to it
-            # (other events' led_to pointing here, worked out by the build).
-            "led_to": [self.link_view(self.by_id[l["id"]], l, depth) for l in ev.get("led_to") or []
-                       if l["id"] in self.by_id],
-            "led_from": [self.link_view(cause, l, depth) for cause, l in self.led_from.get(ev["id"], [])],
             "prologue": ev.get("prologue", False),
         }
-
-    def link_view(self, other, link, depth):
-        """One cause-and-effect link as a page shows it: the other event, and how they connect."""
-        return {"url": self.link(depth, other["id"] + "/"), "title": smart_quotes(other["title"]),
-                "date": fmt_date(other), "iso": as_date(other["date"]).isoformat(),
-                "year": as_date(other["date"]).year, "how": smart_quotes(" ".join(link["how"].split()))}
 
     # ------------------------------------------------------------ pages
 

@@ -29,7 +29,7 @@ import json
 import re
 from pathlib import Path
 
-from build_text import as_date, fmt_date, load_content_notes, load_yaml, ordered_quotes
+from build_text import fmt_date, load_content_notes, load_yaml, ordered_quotes
 from selection import included, load_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -89,14 +89,6 @@ def ai_text(site, ev, notes_table, short=False):
             for q in quotes:
                 ctx = f", {flat(q['context'])}" if q.get("context") else ""
                 lines.append(f"- \"{flat(q['text'])}\" ({q['speaker']}{ctx})")
-        made = site.led_from.get(ev["id"], [])
-        if made:
-            lines.append("What led to it:")
-            lines += [f"- {flat(c['title'])} ({as_date(c['date']).year}): {flat(l['how'])}" for c, l in made]
-        led = [(site.by_id[l["id"]], l) for l in ev.get("led_to") or [] if l["id"] in site.by_id]
-        if led:
-            lines.append("What it led to:")
-            lines += [f"- {flat(t['title'])} ({as_date(t['date']).year}): {flat(l['how'])}" for t, l in led]
         if ev.get("people"):
             lines.append("People: " + ", ".join(ev["people"]))
         if ev.get("threads"):
@@ -440,9 +432,6 @@ def event_record(site, ev, view, outputs):
         "quotes": [{k: (flat(q[k]) if isinstance(q.get(k), str) else q.get(k))
                     for k in ("text", "speaker", "context", "source", "url") if q.get(k)} for q in ordered_quotes(ev)],
         "content_notes": ev.get("content_notes") or [],
-        # Cause and effect (SCHEMA, "Cause and effect"), between events on the web timeline.
-        "led_to": [{"id": l["id"], "how": flat(l["how"])} for l in ev.get("led_to") or [] if l["id"] in site.by_id],
-        "led_from": [{"id": c["id"], "how": flat(l["how"])} for c, l in site.led_from.get(ev["id"], [])],
         "verified": ev.get("verified"),
         "sources": [{"title": s.get("title"), "url": s.get("url")} for s in ev["sources"]],
         "image": image,
@@ -455,7 +444,7 @@ def events_csv(site, records):
     w = csv.writer(buf)
     w.writerow(["date", "year", "decade", "title", "countries", "organizations", "craft", "people", "threads",
                 "categories", "content_notes", "in_book", "has_what_went_wrong", "teaser", "what_they_wanted",
-                "what_went_wrong", "why_it_mattered", "led_to", "page"])
+                "what_went_wrong", "why_it_mattered", "page"])
     for r in records:
         w.writerow([r["date"], r["year"], r["decade"], r["title"],
                     "; ".join(dict.fromkeys(a["name"] for a in r["actors"])),
@@ -464,6 +453,5 @@ def events_csv(site, records):
                     "; ".join(site.threads[t]["name"] for t in r["threads"]),
                     "; ".join(r["categories"]), "; ".join(r["content_notes"]),
                     "yes" if r["book"] else "no", "yes" if r["cause"] else "no",
-                    r["teaser"], r["goal"] or "", r["cause"] or "", r["meaning"] or "",
-                    "; ".join(flat(site.by_id[l["id"]]["title"]) for l in r["led_to"]), r["url"]])
+                    r["teaser"], r["goal"] or "", r["cause"] or "", r["meaning"] or "", r["url"]])
     return buf.getvalue()
