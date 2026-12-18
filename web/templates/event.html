@@ -28,7 +28,6 @@
   <header class="event-head">
     <div class="wrap head-grid{% if not ev.hero %} no-pic{% endif %}">
       <div class="head-text">
-        <a class="back" href="{{ timeline_at }}">Timeline, {{ ev.year }}</a>
         <time class="big-date" datetime="{{ ev.iso }}" data-f="date" data-fp="{{ ev.fp.date }}">{{ ev.date }}</time>
         {% if ev.date_note %}<p class="date-note">{{ ev.date_note }}</p>{% endif %}
         <h1 data-f="title" data-fp="{{ ev.fp.title }}">{{ ev.title }}</h1>

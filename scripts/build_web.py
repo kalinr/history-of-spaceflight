@@ -434,8 +434,7 @@ class Site:
             prev = views1[i - 1] if i > 0 else None
             nxt = views1[i + 1] if i + 1 < len(views1) else None
             self.write(view["id"], "event.html", **self.common(
-                1, view["id"] + "/", ev=view, prev=prev, next=nxt,
-                timeline_at=self.link(1) + f"#y{view['year']}"))
+                1, view["id"] + "/", ev=view, prev=prev, next=nxt))
 
         # The timeline (site root) and the per-year strip.
         views0 = [self.event_view(ev, 0) for ev in self.events]

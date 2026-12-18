@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-351 events · generated 2026-12-17 from `data/events/` · this file is generated, so edit the data, not this file.
+351 events · generated 2026-12-18 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 

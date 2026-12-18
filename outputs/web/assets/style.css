@@ -168,8 +168,6 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .event-head { background: var(--limb); color: var(--on-band); padding-block: 18px clamp(28px, 4vw, 48px); }
 .head-grid { display: grid; gap: 28px; align-items: center; }
 @media (min-width: 980px) { .head-grid { grid-template-columns: minmax(0, 10fr) minmax(0, 11fr); gap: 56px; } }
-.event-head .back { font: 15px/1 var(--sans); color: var(--on-band-soft); text-decoration: none; display: inline-block; padding-block: 8px; }
-.event-head .back:hover { color: #fff; text-decoration: underline; }
 .big-date { display: block; font: 600 clamp(26px, 3.2vw, 38px)/1.1 var(--sans); margin-top: 14px; font-variant-numeric: tabular-nums; }
 .date-note { font: 15px/1.4 var(--sans); color: var(--on-band-soft); margin: 6px 0 0; }
 .event-head h1 { font-size: clamp(32px, 4.2vw, 54px); line-height: 1.05; max-width: 22ch; margin: 16px 0 18px; }

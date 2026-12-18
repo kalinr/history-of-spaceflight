@@ -418,3 +418,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > I'm interested in doing fine-tune editing on nearly everything you've made and want some ideas on how to most efficiently do that. I was thinking if we could somehow put the pages into edit mode when I'm looking at them locally, but there's a lot of different sections to potentially edit, and then in some cases I would ask you to make the edit and other times I would do it myself. Can you come up with any good systems to do that?
 
 > yeah, I think I like the more ambitious idea. Go ahead and give it a shot. don't worry too much about what it looks like in edit mode. I prefer functionality here over looking good.
+
+## 2026-12-18: Header link and footer line
+
+> can you remove the Timeline, [year] link from right above the bigger year text that appears on every page? I don't think the link is all that useful and clutters the page header
+>
+> also, in the footer, I think we need another line break after 'ready to fork'
