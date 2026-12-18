@@ -228,7 +228,8 @@ events:
     commons: National Aeronautics and Space Act 1958
     newsreels: space agency 1958
   1958-12-19-score-eisenhower-christmas-message:
-    commons_cat: SCORE (satellite)
+    short: SCORE
+    commons_cat: [SCORE, Atlas 10B]
     nasa: Project SCORE
     newsreels: Atlas satellite Eisenhower
   1959-01-02-luna-1:
@@ -510,9 +511,8 @@ events:
         license: ISRO's photos; its terms aren't stated, so ask ISRO
   1975-05-30-esa-founded:
     short: ESA founded
+    commons_cat: [COS-B, ESA Headquarters, European Space Research Organisation]
     esa_kw: Historic Photo Archive
-    commons_cat: [European Space Agency, European Space Research Organisation]
-    commons: ESA Convention 1975
     look_for: The signing of the ESA Convention in Paris on 30 May 1975, and the Brussels conference in April that agreed it
     extra:
       - label: ESA history image archive
@@ -551,7 +551,7 @@ events:
   1978-02-22-first-gps-satellite:
     nasa: Navstar GPS satellite
     short: First GPS satellite
-    commons_cat: GPS satellites
+    commons_cat: [Block I GPS satellites, GPS satellites]
     commons: Navstar GPS Block I satellite
     flickr_free: GPS Block I
     si: GPS satellite
@@ -680,20 +680,35 @@ events:
     commons_cat: STS-41-D
     flickr_free: STS-41D
     look_for: Walker at the McDonnell Douglas experiment in the middeck, the crew soaked after the pad abort, Discovery's first launch
+  1985-06-17-sultan-bin-salman:
+    short: Sultan bin Salman
+    commons_cat: [STS-51-G, Arabsat (satellite)]
+    nasa: [STS-51G, 51-G Discovery]
+    look_for: Discovery's STS-51-G launch and landing, the Arabsat and Morelos satellites leaving the bay, Sultan bin Salman at the window and with the crew (people shots for Kalin)
   1985-09-11-ice-comet:
     short: ICE at a comet
+    commons: [International Cometary Explorer, Giacobini-Zinner comet]
     nasa: ISEE-3
     commons_cat: ISEE-3
-    commons: International Cometary Explorer
     flickr_free: ISEE-3
     nssdca: 1978-079A
     look_for: The spacecraft, the Arecibo dish that listened for it, Robert Farquhar's looping route. In 2014 a volunteer team tried to bring it back (the ISEE-3 Reboot Project).
+  1985-11-26-neri-vela:
+    short: Neri Vela
+    commons_cat: [STS-61-B]
+    nasa: [STS-61B, 61-B Atlantis]
+    look_for: Atlantis's night launch, the Morelos 2 satellite leaving the bay, the EASE/ACCESS truss spacewalks, Neri Vela aboard (people shots for Kalin)
   1986-01-28-challenger:
     nasa: STS-51L
     commons_cat: [STS-51-L, Space Shuttle Challenger disaster]
     flickr_free: Challenger STS-51L
     si: Challenger
     look_for: Already started in the test batch. Still wanted, the crew in training, the Teacher in Space classroom lessons, the memorials.
+  1986-02-11-feynman-o-ring:
+    short: Feynman's O-ring
+    commons_cat: [Space Shuttle Challenger disaster]
+    nasa: [Challenger solid rocket booster joint, Rogers Commission, Challenger debris recovery]
+    look_for: The booster field joint and O-rings, the plume from the right booster, recovered pieces; Feynman at the hearing with his clamp and glass of ice water (people shot for Kalin)
   1986-02-20-mir:
     short: Mir
     nasa: Mir space station
@@ -727,7 +742,7 @@ events:
     short: Soyuz TM-5
   1988-09-19-ofeq-1:
     short: Ofeq 1
-    commons_cat: Shavit (rocket)
+    commons_cat: [Shavit (rocket), Palmachim]
     commons: Ofeq satellite
     flickr_free: Ofeq
     look_for: The Shavit launch from Palmachim, the satellite. Photos from Israel Aerospace Industries and the Ministry of Defense need permission.
@@ -741,6 +756,7 @@ events:
   # image map (it shows tier 6), but starter_sheets.py reads the same searches.
   1970-02-11-ohsumi:
     short: Ohsumi
+    commons_cat: [Ohsumi, Lambda Rocket]
     commons: [Ohsumi satellite, Lambda 4S rocket]
     look_for: The Lambda-4S rocket at Uchinoura, the satellite. JAXA's own photos need permission.
   1970-12-12-uhuru:
@@ -799,6 +815,7 @@ events:
     look_for: The parasol sunshade, the freed solar wing, the station after the repair, the crew at work
   1975-04-05-soyuz-18a-abort:
     short: Soyuz 18a
+    commons_cat: [Soyuz 7K-T No.39]
     commons: [Soyuz 18a, Soyuz 18a capsule]
     rian: Soyuz 18
     look_for: Lazarev and Makarov, the capsule after landing in the Altai mountains
@@ -863,22 +880,23 @@ events:
     look_for: The spinning observatory, its solar images
   1962-04-26-ariel-1:
     short: Ariel 1
+    commons_cat: [Ariel 1, Starfish Prime]
     nasa: Ariel 1 satellite
-    commons_cat: Ariel 1
     look_for: The satellite at Goddard, British and American teams
   1962-08-31-communications-satellite-act:
     short: Communications Satellite Act
+    commons: [Early Bird Intelsat I satellite]
     nasa: [Early Bird satellite, Telstar]
-    commons_cat: Intelsat I
     look_for: The signing, Early Bird (COMSAT's first satellite)
   1963-07-19-x15-walker-space:
     short: X-15 Flight 90
+    commons_cat: [North American X-15 in flight, North American X-15]
+    commons: [X-15 B-52 launch]
     nasa: [X-15 launch from B-52, X-15 in flight, X-15 landing lakebed]
-    commons_cat: North American X-15
     look_for: The X-15 under the B-52's wing, Joe Walker with the plane
   1963-10-18-felicette:
     short: Félicette
-    commons_cat: Félicette
+    commons: [Félicette cat, Félicette statue Strasbourg]
     look_for: Félicette before the flight, her statue at the International Space University in Strasbourg
   1964-07-31-ranger-7:
     short: Ranger 7
@@ -962,12 +980,13 @@ events:
     look_for: The full-disk Earth picture, the satellite
   1967-11-15-michael-adams-x15:
     short: Michael Adams
+    commons_cat: [North American X-15-3, Michael J Adams Memorial, X-15 Flight 3-65-97]
     nasa: [X-15 ship 3, X-15 56-6672, X-15 flight 191]
-    commons_cat: North American X-15
     look_for: Adams, the X-15-3 airplane, his memorial near Randsburg
   1967-11-29-wresat:
     short: WRESAT
-    commons_cat: WRESAT
+    commons: [WRESAT]
+    commons_cat: [Redstone Sparta]
     look_for: The Redstone-based Sparta rocket at Woomera, the satellite, the small team
   1967-12-08-robert-lawrence:
     short: Robert Lawrence
@@ -1031,7 +1050,7 @@ events:
     look_for: The color panoramas from the surface, the lander in museums
   1982-08-19-savitskaya-second-woman:
     short: Savitskaya
-    commons_cat: Soyuz T-7
+    commons_cat: [Soyuz T-7, Salyut 7]
     look_for: Savitskaya, the Soyuz T-7 crew, Salyut 7
   1982-09-09-conestoga-1:
     short: Conestoga I
@@ -1043,11 +1062,13 @@ events:
     look_for: The satellite, its infrared all-sky map, the Dutch, British and American team
   1983-06-13-pioneer-10-beyond-neptune:
     short: Pioneer 10 beyond Neptune
+    commons_cat: [Pioneer 10]
     nasa: [Pioneer 10 1983, Pioneer 10 heliosphere]
     look_for: The spacecraft, Ames controllers marking the crossing
   1983-09-26-petrov-false-alarm:
     short: Petrov
-    commons_cat: Stanislav Petrov
+    commons: [Oko early warning satellite]
+    commons_cat: [Stanislaw Jewgrafowitsch Petrow]
     look_for: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
   1983-09-26-soyuz-t-10-1-pad-abort:
     short: Soyuz T-10-1
@@ -1100,7 +1121,7 @@ events:
   # (commons_categories() in image_map.py) before the image map or a Commons starter run.
   1990-01-24-hiten:
     short: Hiten
-    commons_cat: Hiten
+    commons_cat: [MUSES-A, Scale model of the Hiten at Noshiro City Children's Center]
     commons: Hiten MUSES-A spacecraft
     look_for: The spacecraft, the M-3SII launch from Uchinoura. JAXA's own photos need permission (ask JAXA).
   1990-02-14-pale-blue-dot:
@@ -1120,16 +1141,21 @@ events:
     look_for: The global radar map, pancake domes, Maat Mons, the spacecraft leaving Atlantis on STS-30
   1990-12-02-akiyama:
     short: Akiyama
-    commons_cat: Soyuz TM-11
+    commons_cat: [Soyuz TM-11, Exterior of Mir]
     look_for: Akiyama on Mir with his TBS broadcast, the Soyuz TM-11 launch. TBS footage belongs to the network.
   1990-12-08-galileo-finds-life-on-earth:
     short: Galileo sees Earth
     nasa: [Galileo Earth 1990, Galileo Earth Moon]
     commons_cat: Galileo (spacecraft)
     look_for: Galileo's pictures of Earth and the Moon, Carl Sagan and the team who wrote the Nature paper
+  1991-05-18-helen-sharman:
+    short: Helen Sharman
+    commons_cat: [Soyuz TM-12, Exterior of Mir]
+    nasa: [Mir space station 1991]
+    look_for: The Soyuz TM-12 launch, Mir in 1991, Sharman in training at Star City and aboard Mir (people shots for Kalin)
   1992-03-25-krikalev-returns:
     short: Krikalev
-    commons_cat: [Soyuz TM-12, Soyuz TM-13]
+    commons_cat: [Soyuz TM-13, Soyuz TM-12, Exterior of Mir]
     look_for: Krikalev on Mir, his landing in Kazakhstan, Mir in 1991-92
   1992-04-23-cobe-ripples:
     short: COBE
@@ -1143,6 +1169,7 @@ events:
     look_for: Jemison at work in Spacelab-J, the Endeavour launch, the crew of seven (with Mamoru Mohri)
   1992-11-16-europe-america-500:
     short: Europe-America 500
+    commons_cat: [Resurs-500 (spacecraft), Resurs-500 (spacecraft) at the Museum of Flight]
     commons: Resurs-500
     look_for: The capsule, its recovery off Washington state, the gift handover in Seattle
   1993-12-02-hubble-repaired:
@@ -1187,12 +1214,17 @@ events:
     look_for: The Deep Field, Robert Williams who gave his director's time to it, its place in the sky
   1996-02-15-xichang-long-march-crash:
     short: Xichang crash
-    commons_cat: [Long March 3B, Xichang Satellite Launch Center]
+    commons_cat: [Intelsat 708, Long March 3B, Xichang Satellite Launch Center]
     look_for: The Long March 3B, the launch center, the village afterwards. Most footage belongs to news agencies.
   1996-05-18-x-prize:
     short: X Prize
-    commons_cat: Ansari X Prize
+    commons_cat: [Ansari X-Prize]
     look_for: The announcement under the Gateway Arch, Peter Diamandis, the trophy
+  1996-08-07-alh84001:
+    short: ALH84001
+    commons_cat: [Allan Hills 84001]
+    nasa: [ALH84001, Martian meteorite ALH84001]
+    look_for: The meteorite, the electron-microscope picture of the tiny chains, the 1996 press conference (people), Antarctic meteorite hunters on the ice
   1997-02-24-mir-fire:
     short: Mir fire
     nasa: [Mir space station 1997, STS-84 Mir]
@@ -1213,6 +1245,11 @@ events:
     nasa: [Cassini launch 1997, Cassini Huygens spacecraft]
     commons_cat: Cassini–Huygens
     look_for: The night launch on a Titan IV, the spacecraft being stacked, the signature disc
+  1998-06-25-soho-lost-and-found:
+    short: SOHO
+    commons_cat: [SOHO (spacecraft)]
+    nasa: [SOHO spacecraft, SOHO EIT]
+    look_for: The spacecraft, its views of the Sun and comets, the Arecibo radar that found it, the recovery team (people)
   1998-10-29-john-glenn-sts95:
     short: Glenn returns
     nasa: [STS-95 launch, STS-95 Discovery]
@@ -1230,7 +1267,8 @@ events:
     look_for: Unity and Zarya joined, the spacewalkers, Cabana and Krikalev opening the hatch together
   1999-05-17-seti-at-home:
     short: SETI@home
-    commons_cat: [Arecibo Observatory, SETI@home]
+    commons: [Arecibo Observatory aerial view]
+    commons_cat: [SETI@home]
     look_for: The screensaver, the Arecibo dish, the Berkeley team
   1999-07-23-chandra-collins:
     short: Chandra and Collins
@@ -1261,7 +1299,7 @@ events:
     look_for: The 60-meter mast sticking out of Endeavour's bay, the elevation maps, the crew working in shifts around the clock
   2000-09-08-blue-origin-founded:
     short: Blue Origin
-    commons_cat: Blue Origin
+    commons_cat: [Blue Origin vehicles]
     look_for: Blue Origin's early test vehicles (Charon, Goddard) and the Kent, Washington shop. Company photos need permission unless released freely.
   2000-11-02-expedition-1:
     short: Expedition 1
@@ -1289,8 +1327,18 @@ events:
     look_for: Tito in training and aboard the station, the Soyuz TM-32 launch
   2002-03-14-spacex-founded:
     short: SpaceX
-    commons_cat: SpaceX
+    commons_cat: [SpaceX facilities, SpaceX rocket engines]
     look_for: SpaceX's first El Segundo factory, early Merlin engine tests at McGregor. SpaceX later put many of its photos into the public domain (Flickr, CC0).
+  2002-04-25-mark-shuttleworth:
+    short: Mark Shuttleworth
+    commons_cat: [Soyuz TM-34]
+    nasa: [Soyuz TM-34, Expedition 4 Soyuz]
+    look_for: The Soyuz TM-34 launch and docking, Shuttleworth aboard the station (people shots for Kalin)
+  2002-11-23-john-herrington:
+    short: John Herrington
+    commons_cat: [STS-113]
+    nasa: [STS-113, STS-113 spacewalk]
+    look_for: Endeavour's STS-113 launch, the P1 truss, the spacewalks (Herrington in his suit), Herrington with the Chickasaw flag (people shot for Kalin)
   2003-02-01-columbia:
     short: Columbia
     nasa: [STS-107 Columbia, Columbia debris reconstruction]
@@ -1298,7 +1346,7 @@ events:
     look_for: The crew of seven, the launch, the debris hangar at Kennedy, the memorials and the searchers in Texas and Louisiana
   2003-08-22-alcantara-vls:
     short: Alcântara VLS
-    commons_cat: VLS-1
+    commons_cat: [2003 Alcântara VLS accident, VLS-1]
     look_for: The VLS rocket, the Alcântara launch center, the memorial to the 21 technicians
   2003-12-25-beagle-2:
     short: Beagle 2
@@ -1357,18 +1405,35 @@ events:
     look_for: Peter Beck, the early Ātea sounding rockets. Rocket Lab's Flickr photos are CC BY-NC.
   2006-07-12-genesis-i:
     short: Genesis I
+    commons: [Genesis I Bigelow, Bigelow Aerospace Genesis]
     commons_cat: Genesis I
     look_for: Genesis I in orbit (its own cameras), the launch on a Dnepr rocket, Bigelow's plant in Las Vegas
   2006-08-18-cots:
     short: COTS
     look_for: The 2006 announcement, the first Dragon and Cygnus cargo ships that came out of it
+  2006-09-18-anousheh-ansari:
+    short: Anousheh Ansari
+    commons_cat: [Soyuz TMA-9]
+    nasa: [Soyuz TMA-9]
+    look_for: The Soyuz TMA-9 launch from Baikonur, the docking, Ansari aboard the station (people shots for Kalin)
   2007-01-11-china-asat-test:
     short: China ASAT test
-    commons_cat: 2007 Chinese anti-satellite missile test
+    commons: [Fengyun-1C, 2007 Chinese anti-satellite test]
     look_for: Debris maps of the Fengyun-1C cloud, the satellite type
   2007-07-26-scaled-composites-explosion:
     short: Scaled Composites explosion
+    commons_cat: [Scaled Composites, Mojave Air and Space Port]
     look_for: The three workers who died (Eric Blackwell, Todd Ivens, Glenn May), the Mojave test site
+  2007-08-08-barbara-morgan:
+    short: Barbara Morgan
+    commons_cat: [STS-118]
+    nasa: [STS-118]
+    look_for: Endeavour's STS-118 launch, the station, Morgan teaching from orbit (people shots for Kalin)
+  2007-10-10-muszaphar-shukor:
+    short: Muszaphar Shukor
+    commons_cat: [Soyuz TMA-11]
+    nasa: [Soyuz TMA-11, Expedition 16 launch]
+    look_for: The Soyuz TMA-11 launch from Baikonur, Shukor aboard the station (people shots for Kalin)
   2007-10-24-change-1:
     short: Chang'e 1
     commons_cat: Chang'e 1
@@ -1394,18 +1459,19 @@ events:
     look_for: The before-and-after pictures of the ice chunks in the trench "Dodo-Goldilocks", the lander under its parachute, the Arizona team
   2008-09-27-shenzhou-7-spacewalk:
     short: Shenzhou 7
-    commons_cat: Shenzhou 7
+    commons_cat: [Shenzhou-7]
     look_for: Zhai Zhigang outside with the flag, the launch. Chinese official photos need permission.
   2008-09-28-falcon-1-orbit:
     short: Falcon 1
-    commons_cat: Falcon 1
+    commons_cat: [Falcon 1 Flight 4, Falcon 1]
     look_for: The launch from Omelek, the SpaceX team watching in Hawthorne, the dummy payload Ratsat
   2008-12-23-crs-contract:
     short: Cargo contract
+    commons_cat: [SpaceX CRS-1]
     look_for: The first Dragon cargo ship (2012) that the contract paid for
   2009-02-03-iran-omid:
     short: Omid
-    commons_cat: Omid (satellite)
+    commons_cat: [Omid, Safir]
     look_for: The Safir launch, the satellite
   2009-02-10-iridium-cosmos-collision:
     short: Satellite collision
@@ -1440,8 +1506,8 @@ events:
     look_for: Itokawa up close, the reentry seen from NASA's DC-8, the capsule on the Woomera ground, the JAXA team at Sagamihara. JAXA photos need permission.
   2010-12-08-dragon-first-orbit:
     short: First Dragon
+    commons_cat: [COTS Demo Flight 1, SpaceX Dragon C101]
     nasa: [SpaceX Dragon 2010, COTS demonstration]
-    commons_cat: SpaceX COTS Demo Flight 1
     look_for: The launch from Cape Canaveral, the capsule bobbing in the Pacific after splashdown, the wheel of cheese. SpaceX's photos on Commons are mostly CC0.
   2011-07-21-last-shuttle-flight:
     short: Last shuttle
@@ -1465,7 +1531,7 @@ events:
     look_for: The artist's views of the heliosphere, the plasma "violin string" data, Ed Stone and Don Gurnett at the 2013 announcement
   2012-12-12-north-korea-satellite:
     short: North Korea's satellite
-    commons_cat: Kwangmyongsong-3 Unit 2
+    commons_cat: [Unha-3 2, Sohae Satellite Launching Station]
     look_for: The Unha-3 on its pad at Sohae (shown to foreign reporters in April 2012), the celebrations in Pyongyang. KCNA and news agency photos need permission.
   2013-05-12-hadfield-space-oddity:
     short: Space Oddity
@@ -1483,10 +1549,11 @@ events:
     look_for: Yutu on the surface seen from the lander and the lander seen from Yutu (CNSA and the Chinese Academy of Sciences; check terms), LRO's picture of the lander from orbit (NASA/GSFC/Arizona State)
   2014-09-24-mangalyaan:
     short: Mangalyaan
-    commons_cat: Mars Orbiter Mission
+    commons_cat: [Mars Orbiter Mission, Mangalyaan]
     look_for: The control room in Bangalore at orbit insertion, the PSLV launch, MOM's first full-disc picture of Mars. ISRO photos need permission.
   2014-10-31-spaceshiptwo-crash:
     short: SpaceShipTwo crash
+    commons: [SpaceShipTwo NTSB wreckage]
     commons_cat: VSS Enterprise
     look_for: SpaceShipTwo under WhiteKnightTwo, the NTSB's photos of the wreckage (US government, public domain), Michael Alsbury
   2014-11-12-philae-comet-landing:
@@ -1532,7 +1599,7 @@ events:
     look_for: SpaceX's renders of the ship (many released CC0), the hall in Guadalajara
   2017-03-30-falcon-9-reflight:
     short: Reflight
-    commons_cat: SES-10
+    commons_cat: [Falcon 9 Flight 32]
     look_for: The launch, the booster back on the drone ship, the crowd in Hawthorne
   2017-05-25-electron-first-launch:
     short: Electron
@@ -1550,11 +1617,11 @@ events:
     look_for: The liftoff, the two boosters landing side by side, Starman with Earth behind (SpaceX, CC0), the crowds on the Space Coast
   2018-02-22-starlink:
     short: Starlink
-    commons_cat: Starlink
+    commons_cat: [Starlink train, Starlink satellites]
     look_for: The first 60 satellites stacked, the train of lights over the night sky, astronomers' streaked pictures (NOIRLab/CTIO, CC BY 4.0)
   2018-05-11-bangabandhu-1:
     short: Bangabandhu-1
-    commons_cat: Bangabandhu-1
+    commons_cat: [Bangladesh Satellite-1, Falcon 9 Flight 54]
     look_for: The first Block 5 launch, people in Bangladesh watching
   2018-08-12-parker-solar-probe:
     short: Parker Solar Probe
@@ -1580,6 +1647,11 @@ events:
     short: Beresheet
     commons_cat: Beresheet
     look_for: The selfie with Israel's flag 22 km above the Moon and the control room in Yehud (SpaceIL, need permission), LRO's picture of the impact site (NASA/GSFC/Arizona State)
+  2019-10-18-all-woman-spacewalk:
+    short: All-woman spacewalk
+    commons_cat: [ISS Expedition 61]
+    nasa: [Koch Meir spacewalk, all-woman spacewalk]
+    look_for: Koch and Meir outside the station (suited), the battery charger they replaced, Mission Control on the day
   # ---- 2020s (added 2026-12-16 for the starter picks; tier 3+ events) ----
   # NASA searches were run for the starter sheets (events with no `nasa` line had no useful NASA
   # hits). Commons categories checked 2026-12-16, except Perseverance and Ingenuity (guesses);
@@ -1622,6 +1694,7 @@ events:
     look_for: The selfie of Zhurong beside its lander, taken by a camera it dropped; HiRISE's view of the rover and lander from orbit (NASA/JPL-Caltech/University of Arizona)
   2021-07-20-wally-funk:
     short: Wally Funk
+    commons: [New Shepard NS-16]
     commons_cat: New Shepard
     look_for: New Shepard lifting off from West Texas, the capsule under its parachutes, Wally Funk stepping out with her arms up (Blue Origin photos need permission)
   2021-09-15-inspiration4:
@@ -1630,6 +1703,7 @@ events:
     look_for: The night launch from Pad 39A, Earth through the Dragon's dome window, the crew floating together, Hayley Arceneaux at St. Jude
   2021-10-13-shatner:
     short: Shatner
+    commons: [New Shepard NS-18]
     commons_cat: New Shepard
     look_for: The launch, the capsule landing in the desert, Shatner talking to Bezos just after stepping out
   2021-12-25-jwst-launch:
@@ -1639,7 +1713,7 @@ events:
     look_for: The Ariane 5 launch from Kourou, the last look at Webb drifting away from the rocket's upper stage, the golden mirror in the clean room, the control room in Baltimore
   2022-06-21-nuri:
     short: Nuri
-    commons_cat: KSLV-II
+    commons_cat: [KSLV-II, KSLV-II TLV]
     look_for: The launch from Naro Space Center in Goheung, the rocket on its pad (KARI; check terms), people watching along the coast
   2022-07-12-jwst-first-images:
     short: Webb's first pictures
@@ -1675,12 +1749,18 @@ events:
     look_for: The picture from the tiny LEV-2 rover of SLIM upside down on its nose (JAXA/Tomy/Sony/Doshisha University), the H-IIA launch
   2024-02-21-varda-w1:
     short: Varda W-1
+    commons: [Varda W-1 capsule]
     look_for: The capsule on the Utah range after landing, the crystals (Varda; need permission)
   2024-02-22-odysseus-im-1:
     short: Odysseus
     nasa: [Intuitive Machines IM-1, Odysseus lander]
     commons_cat: IM-1
     look_for: Odysseus's pictures on the way down and on its side on the surface (Intuitive Machines; check terms), the launch, the control room in Houston
+  2024-05-19-ed-dwight:
+    short: Ed Dwight
+    commons: [New Shepard NS-25]
+    commons_cat: [New Shepard]
+    look_for: The NS-25 launch and landing, Dwight stepping out of the capsule, his sculptures (people and artworks for Kalin)
   2024-06-05-starliner-crew-flight-test:
     short: Starliner
     nasa: [Crew Flight Test Launch, Starliner docked station 2024, Starliner undocking]
@@ -1692,7 +1772,7 @@ events:
     look_for: The lander's flag of carved basalt on the far side, the ascent stage launching, the capsule in Inner Mongolia, the grey and black far-side samples (CNSA; check terms)
   2024-09-12-polaris-dawn:
     short: Polaris Dawn
-    commons_cat: Polaris Dawn
+    commons_cat: [Launch of Falcon 9 Flight 372, Polaris Dawn]
     look_for: Isaacman and Gillis halfway out of the hatch above Earth, the launch, the crew in their suits (Polaris Program and SpaceX; check terms)
   2024-10-13-starship-booster-catch:
     short: Booster catch
@@ -1710,7 +1790,7 @@ events:
     look_for: The lander's pictures of its own shadow on Mare Crisium, Earth eclipsing the Sun, the sunset glow (Firefly; check terms), the launch
   2025-04-01-fram2-polar-orbit:
     short: Fram2
-    commons_cat: Fram2
+    commons_cat: [Fram2, Falcon 9 Flight 454]
     look_for: The crew's pictures of the poles through the dome, the launch, the four of them together
   2025-11-13-new-glenn-landing:
     short: New Glenn lands
@@ -1728,6 +1808,7 @@ events:
     look_for: The Soyuz MS-28 launch (NASA/Bill Ingalls), the damaged service platform in the flame trench, the repair work (Roscosmos; need permission)
   2025-12-20-michaela-benthaus:
     short: Michaela Benthaus
+    commons: [New Shepard NS-37]
     commons_cat: New Shepard
     look_for: Michaela Benthaus floating in the capsule, the launch, the elevator up the tower (ESA and Blue Origin; check terms)
   2026-04-01-artemis-ii:
@@ -1746,7 +1827,7 @@ events:
     look_for: The Falcon Heavy launch, the telescope in the clean room, the billion-pixel Carina Nebula, Nancy Grace Roman herself
   2026-11-14-starship-ship-catch:
     short: Ship catch
-    commons: [Starship ship catch]
+    commons: [Starship ship catch, Starship tower catch ship]
     look_for: The ship held in the tower's arms, the reentry glow, the crowds at Starbase
   2026-11-18-voyager-1-light-day:
     short: One light-day

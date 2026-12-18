@@ -50,7 +50,7 @@ OUT = ROOT / "build" / "starter"
 PEOPLE = re.compile(
     r"astronaut|cosmonaut|portrait|\bcrew\b|commander|\bpilot\b|president|premier|nixon|brezhnev|"
     r"kosygin|\bford\b|carter|gagarin|tereshkova|\bdr\.|\bmr\.|\bmrs\.|\bwife\b|family|"
-    r"aldrin|armstrong|cernan|schmitt|shepard|mitchell|roosa|scott|irwin|worden|lovell|haise|swigert|"
+    r"aldrin|armstrong|cernan|schmitt|(?<!new )shepard|mitchell|roosa|scott|irwin|worden|lovell|haise|swigert|"
     r"conrad|kerwin|weitz|stafford|slayton|brand|leonov|kubasov|dobrovolsky|volkov|patsayev|"
     r"lazarev|makarov|remek|gubarev|sagan|drake|van allen|kalam|rao\b", re.I)
 
@@ -159,7 +159,11 @@ def commons_hits(cats, searches, limit):
               if not PEOPLE.search(t) and not JUNK.search(t)]
     if not titles:
         return []
-    items = commons_items(titles[:50], thumb_width=330)  # one request; 330 px thumbnails are usually cached
+    try:
+        items = commons_items(titles[:50], thumb_width=330)  # one request; 330 px thumbnails are usually cached
+    except Exception as e:  # throttled, or not in the browser relay yet (commons_relay.py)
+        print(f"  Commons lookup failed: {e}", file=sys.stderr)
+        return []
     order = {t[5:]: i for i, t in enumerate(titles)}
     keep = []
     for it in items:

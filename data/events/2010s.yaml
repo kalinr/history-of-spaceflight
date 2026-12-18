@@ -196,12 +196,46 @@
       url: https://www.spaceflightnow.com/falcon9/002/cots1_presskit.pdf
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: commons:SpaceX Dragon overhead.jpg
       type: image
       subject: craft
-      wanted: The Falcon 9 launch from Cape Canaveral on 8 December 2010, and the Dragon capsule bobbing in the Pacific after splashdown. NASA's library only has a mock-up of the capsule shown to reporters in 2011. SpaceX's photos on Commons are mostly CC0
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_COTS_Demo_Flight_1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/SpaceX_Dragon_overhead.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_Dragon_overhead.jpg
+      credit: Steve Jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3000
+      height: 3937
+      caption: A flown Dragon capsule hanging in SpaceX's headquarters in 2012, two years after the first one came back from orbit.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:COTS-1 Dragon Separation.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/90/COTS-1_Dragon_Separation.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:COTS-1_Dragon_Separation.jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 7080
+      height: 5304
+      caption: Dragon separating in orbit on 8 December 2010.
+      picked_by: claude
+      selected: true
+    - ref: commons:Two SpaceX Dragons (4928532022).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Two_SpaceX_Dragons_%284928532022%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Two_SpaceX_Dragons_(4928532022).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5039
+      height: 3277
+      caption: Two Dragons in SpaceX's factory in August 2010, four months before the first flight.
+      picked_by: claude
+      selected: true
 
 - id: 2011-07-21-last-shuttle-flight
   date: 2011-07-21
@@ -725,12 +759,33 @@
   verified: true
   notes: "Added 2026-12-12. The Arms Control Association (Elleman, 2013) says the satellite never stabilized and never transmitted; not yet in the teaser. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
   media:
-    - ref: wanted:starter
+    - ref: commons:North Korean Unha-3 rocket at launch pad.jpg
       type: image
       subject: craft
-      wanted: The Unha-3 on its pad at Sohae, shown to foreign reporters in April 2012, and the celebrations in Pyongyang. KCNA and news agency photos need permission
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Kwangmyongsong-3_Unit_2"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/58/North_Korean_Unha-3_rocket_at_launch_pad.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:North_Korean_Unha-3_rocket_at_launch_pad.jpg
+      credit: Sungwon Baik / VOA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov-VOA"
+      width: 640
+      height: 960
+      caption: An Unha-3 on its pad, shown to foreign reporters in April 2012. That launch failed; the next, in December, reached orbit.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Kwangymyongsong-3-2 gt.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/8/85/Kwangymyongsong-3-2_gt.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kwangymyongsong-3-2_gt.jpg
+      credit: Secretlondon
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1004
+      height: 793
+      caption: The ground track of Kwangmyŏngsŏng-3 Unit 2, from US tracking data, days after the launch.
+      picked_by: claude
+      selected: true
 
 - id: 2013-05-12-hadfield-space-oddity
   date: 2013-05-12
@@ -1060,12 +1115,46 @@
     Launched 5 Nov 2013. Planned for six months; contact lost in 2022 (source needed). The
     2018 review listed it for this decade.
   media:
-    - ref: wanted:starter
+    - ref: commons:Successful launch of Mangalyaan - celebration at koorachundu gp.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/Successful_launch_of_Mangalyaan_-_celebration_at_koorachundu_gp.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Successful_launch_of_Mangalyaan_-_celebration_at_koorachundu_gp.jpg
+      credit: Jaisuvyas
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3264
+      height: 2448
+      caption: "A cake from a village council in Kerala on 24 September 2014: \"We are in Mars, we salute ISRO.\""
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:MOM1MODEL NSPD24 TVM.jpg
       type: image
       subject: craft
-      wanted: MOM's first full picture of Mars, the PSLV launch from Sriharikota, and the control room in Bangalore at orbit insertion. ISRO photos need permission
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Mars_Orbiter_Mission"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/89/MOM1MODEL_NSPD24_TVM.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MOM1MODEL_NSPD24_TVM.jpg
+      credit: 4-RAZOR 01
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3264
+      height: 1836
+      caption: A model of the Mars Orbiter Mission in Thiruvananthapuram, 2024.
+      picked_by: claude
+      selected: true
+    - ref: commons:Atmospheric optical depth (AOD) in the Valles Marineris on Mars by Indian Mars Orbiter Mission (MOM) data.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Atmospheric_optical_depth_%28AOD%29_in_the_Valles_Marineris_on_Mars_by_Indian_Mars_Orbiter_Mission_%28MOM%29_data.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Atmospheric_optical_depth_(AOD)_in_the_Valles_Marineris_on_Mars_by_Indian_Mars_Orbiter_Mission_(MOM)_data.jpg
+      credit: Kevin Gill from Nashua, NH, United States
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 1917
+      height: 1080
+      caption: Dust in the air over Valles Marineris, mapped from the orbiter's data.
+      picked_by: claude
+      selected: true
 
 - id: 2014-10-31-spaceshiptwo-crash
   date: 2014-10-31
@@ -1111,12 +1200,46 @@
     NTSB probable cause: Scaled Composites' failure to protect against a single human error.
     The VSS Unity date (13 Dec 2018) needs its own source.
   media:
-    - ref: wanted:starter
+    - ref: commons:The three noses of SpaceShipTwo and White Knight Two.jpg
       type: image
       subject: craft
-      wanted: SpaceShipTwo under its carrier plane WhiteKnightTwo, and the NTSB's photos of the wreckage (US government, public domain)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:VSS_Enterprise"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/The_three_noses_of_SpaceShipTwo_and_White_Knight_Two.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_three_noses_of_SpaceShipTwo_and_White_Knight_Two.jpg
+      credit: Jeff Foust
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3872
+      height: 2592
+      caption: SpaceShipTwo slung between the hulls of its carrier, White Knight Two, over Spaceport America in 2010.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceShip 2 VSS Enterprise.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/SpaceShip_2_VSS_Enterprise.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceShip_2_VSS_Enterprise.jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5418
+      height: 2576
+      caption: VSS Enterprise mated to the carrier in October 2014, weeks before the crash.
+      picked_by: claude
+      selected: true
+    - ref: commons:Michael Alsbury Memorial, Mojave Air and Space Port.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/5/57/Michael_Alsbury_Memorial%2C_Mojave_Air_and_Space_Port.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_Alsbury_Memorial,_Mojave_Air_and_Space_Port.jpg
+      credit: Sevgonlernassau
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 5712
+      height: 4284
+      caption: The memorial to copilot Michael Alsbury at the Mojave Air and Space Port.
+      picked_by: claude
+      selected: true
 
 - id: 2014-11-12-philae-comet-landing
   date: 2014-11-12
@@ -1471,12 +1594,33 @@
     2016) and L118 (third flight, 2 Apr 2016); logged in cuts.md. Suborbital: a much easier
     landing than an orbital booster's, which matters for the next entry.
   media:
-    - ref: wanted:starter
+    - ref: commons:New Shephard - Upright View.jpg
       type: image
       subject: craft
-      wanted: The booster landing on its pad in West Texas and the capsule under its parachutes. Blue Origin photos need permission unless released freely
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/New_Shephard_-_Upright_View.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:New_Shephard_-_Upright_View.jpg
+      credit: ThePenultimateOne
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: A New Shepard booster that had flown to space and landed, on show at the EAA AirVenture air show in Oshkosh in 2017.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:New Shephard - Upward Angle.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/New_Shephard_-_Upward_Angle.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:New_Shephard_-_Upward_Angle.jpg
+      credit: ThePenultimateOne
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4032
+      height: 3024
+      caption: The same booster from below, its landing legs and fins scorched.
+      picked_by: claude
+      selected: true
 
 - id: 2015-12-21-falcon-9-lands
   date: 2015-12-21
@@ -1907,12 +2051,46 @@
     becoming Starship, per the 2018 review; logged in cuts.md. The dates promised (cargo to
     Mars 2022, crew 2024) didn't happen; Starship's own flights are in the 2020s.
   media:
-    - ref: wanted:starter
+    - ref: commons:Interplanetary Transport System (29343909374).jpg
       type: image
       subject: craft
-      wanted: SpaceX's renders of the Interplanetary Transport System (many released CC0) and the hall in Guadalajara where it was unveiled
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Interplanetary_Transport_System"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/41/Interplanetary_Transport_System_%2829343909374%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Interplanetary_Transport_System_(29343909374).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 18900
+      height: 8400
+      caption: SpaceX's 2016 picture of the Interplanetary Spaceship passing Jupiter.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:ITS Interplanetary Spaceship, landed on Enceladus.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d3/ITS_Interplanetary_Spaceship%2C_landed_on_Enceladus.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ITS_Interplanetary_Spaceship,_landed_on_Enceladus.jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 7500
+      height: 3300
+      caption: The ship landed on Saturn's moon Enceladus, from the same presentation.
+      picked_by: claude
+      selected: true
+    - ref: commons:ITS Interplanetary Spaceship, in orbit near the rings of Saturn.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/ITS_Interplanetary_Spaceship%2C_in_orbit_near_the_rings_of_Saturn.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ITS_Interplanetary_Spaceship,_in_orbit_near_the_rings_of_Saturn.jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 1920
+      height: 1080
+      caption: And near Saturn's rings.
+      picked_by: claude
+      selected: true
 
 - id: 2017-03-30-falcon-9-reflight
   date: 2017-03-30
@@ -1962,12 +2140,46 @@
     launch from pad 39A); logged in cuts.md. Source L124 before using it as a moment. The
     2018 review noted L125 was out of order in the original list.
   media:
-    - ref: wanted:starter
+    - ref: commons:SpaceX SES-10 Launch !!! (33589317582).jpg
       type: image
       subject: craft
-      wanted: The SES-10 launch, the reused booster back on the drone ship, and the crowd at SpaceX in Hawthorne
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:SES-10"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6f/SpaceX_SES-10_Launch_%21%21%21_%2833589317582%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_SES-10_Launch_!!!_(33589317582).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4172
+      height: 4548
+      caption: Falcon 9 lifts off with SES-10 on 30 March 2017, on a first stage that had flown before.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceX marks the spot (33702615946).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a6/SpaceX_marks_the_spot_%2833702615946%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_marks_the_spot_(33702615946).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 6720
+      height: 4480
+      caption: The rocket on Pad 39A before the launch.
+      picked_by: claude
+      selected: true
+    - ref: commons:-SES10 -Falcon9 with reused first stage (33802688181).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/-SES10_-Falcon9_with_reused_first_stage_%2833802688181%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:-SES10_-Falcon9_with_reused_first_stage_(33802688181).jpg
+      credit: Michael Seeley from Melbourne, FL, United States
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4096
+      height: 4096
+      caption: A tiny-planet view of the launch from the Kennedy press site, 12 seconds after liftoff.
+      picked_by: claude
+      selected: true
 
 - id: 2017-05-25-electron-first-launch
   date: 2017-05-25
@@ -2015,12 +2227,33 @@
     secretly carried the "Humanity Star," a reflective sphere astronomers criticized as light
     pollution (source needed).
   media:
-    - ref: wanted:starter
+    - ref: commons:CAPSTONE-LAUNCH.jpg
       type: image
       subject: craft
-      wanted: Launch Complex 1 on the Mahia Peninsula and the first launch, "It's a Test". Rocket Lab's Flickr photos are CC BY-NC
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Electron_(rocket)"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/CAPSTONE-LAUNCH.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:CAPSTONE-LAUNCH.jpg
+      credit: Yourong F. Wang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3997
+      height: 2998
+      caption: An Electron climbs from Mahia, seen from the town of Nuhaka in 2022, five years after the first launch from the same launch site.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:RocketLab Electron California Science Center.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c8/RocketLab_Electron_California_Science_Center.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RocketLab_Electron_California_Science_Center.jpg
+      credit: Blervis
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3024
+      height: 4032
+      caption: An Electron on display at the California Science Center.
+      picked_by: claude
+      selected: true
 
 - id: 2017-09-15-cassini-grand-finale
   date: 2017-09-15
@@ -2291,12 +2524,46 @@
     Stars. Musk first said helping billions of people was the greater
     good, then asked his team to make the satellites less reflective.
   media:
-    - ref: wanted:starter
+    - ref: commons:Starlink Overpass Composite (47943839008).jpg
       type: image
-      subject: craft
-      wanted: The first 60 satellites stacked before launch, the train of lights crossing the night sky, and astronomers' pictures streaked by satellites (NOIRLab/CTIO, CC BY 4.0)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Starlink"
-      selected: false
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b2/Starlink_Overpass_Composite_%2847943839008%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starlink_Overpass_Composite_(47943839008).jpg
+      credit: Mike Lewinski from Tres Piedras, NM, United States
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 6000
+      height: 4000
+      caption: The first full batch of 60 Starlink satellites crosses the night sky in May 2019, a year after the two test satellites.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Starlink Satellites Imaged from CTIO.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Starlink_Satellites_Imaged_from_CTIO.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Imaged_from_CTIO.jpg
+      credit: NSF’s National Optical-Infrared Astronomy Research Laboratory/CTIO/AURA/DELVE
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 7939
+      height: 7185
+      caption: Starlink satellites streak across a long exposure at Cerro Tololo in Chile in November 2019.
+      picked_by: claude
+      selected: true
+    - ref: commons:Starlink über dem Rathaus in Tübingen.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg
+      credit: Dktue
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 5387
+      height: 4078
+      caption: A Starlink train over the town hall in Tübingen, Germany, in April 2020.
+      picked_by: claude
+      selected: true
 
 - id: 2018-05-11-bangabandhu-1
   date: 2018-05-11
@@ -2343,12 +2610,59 @@
     Satellite-1 after the 2024 change of government; find primary sources. The anthem and
     Dhaka University details (BSS, via the Dhaka Tribune) were added in the 2010s teaser batch.
   media:
-    - ref: wanted:starter
+    - ref: commons:Bangabandhu Satellite-1 Mission (42025499722).jpg
       type: image
       subject: craft
-      wanted: The first Block 5 launch carrying Bangabandhu-1, and people in Bangladesh watching it
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Bangabandhu-1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Bangabandhu_Satellite-1_Mission_%2842025499722%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bangabandhu_Satellite-1_Mission_(42025499722).jpg
+      credit: Official SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 2000
+      height: 3000
+      caption: The first Block 5 Falcon 9 lifts off with Bangabandhu-1 on 11 May 2018.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:বঙ্গবন্ধু-১ স্যাটেলাইট প্রাথমিক ভূ-নিয়ন্ত্রণ কেন্দ্র.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A7%A7_%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%AD%E0%A7%82-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3_%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81-%E0%A7%A7_%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%AD%E0%A7%82-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3_%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0.jpg
+      credit: Hasibulhasansv
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3456
+      height: 2304
+      caption: The satellite's ground station dish in Gazipur, Bangladesh.
+      picked_by: claude
+      selected: true
+    - ref: commons:বঙ্গবন্ধু=১ স্যাটেলাইট প্রাথমিক ভূ-নিয়ন্ত্রণ কেন্দ্র ২০১৯.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e6/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%3D%E0%A7%A7_%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%AD%E0%A7%82-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3_%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AF.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%3D%E0%A7%A7_%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%AD%E0%A7%82-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3_%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AF.jpg
+      credit: Hasibulhasansv
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3456
+      height: 2304
+      caption: The ground control station in 2019.
+      picked_by: claude
+      selected: true
+    - ref: commons:Bangabandhu Satellite-1 Mission (42025498972).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Bangabandhu_Satellite-1_Mission_%2842025498972%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bangabandhu_Satellite-1_Mission_(42025498972).jpg
+      credit: Official SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 3000
+      height: 2000
+      caption: The launch from Pad 39A at Kennedy.
+      picked_by: claude
+      selected: true
 
 - id: 2018-08-12-parker-solar-probe
   date: 2018-08-12
@@ -2765,12 +3079,46 @@
     "Thousands" of tardigrades is from memory (Space Review doesn't give a count); trim to
     "tardigrades" if unsourced. Beresheet means Genesis. Major donor Morris Kahn gave $40M.
   media:
-    - ref: wanted:starter
+    - ref: commons:Spacecraft 03.jpg
       type: image
       subject: craft
-      wanted: Beresheet's selfie with Israel's flag 22 km above the Moon and the control room in Yehud (SpaceIL; need permission), and LRO's picture of the impact site (NASA/GSFC/Arizona State, on the LROC site)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Beresheet"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Spacecraft_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Spacecraft_03.jpg
+      credit: Oshratsl
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5906
+      height: 3686
+      caption: Beresheet on the Moon, as SpaceIL imagined it in 2017.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Beresheet model on Habima Square 20190222 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Beresheet_model_on_Habima_Square_20190222_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_01.jpg
+      credit: TaBaZzz
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1828
+      height: 1836
+      caption: A full-size model in Tel Aviv's Habima Square on launch day, with "Am Yisrael Chai" on its side.
+      picked_by: claude
+      selected: true
+    - ref: commons:Beresheet model on Habima Square 20190222 05.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/8/80/Beresheet_model_on_Habima_Square_20190222_05.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_05.jpg
+      credit: TaBaZzz
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2700
+      height: 1811
+      caption: The model on display in the square, 22 February 2019.
+      picked_by: claude
+      selected: true
 
 - id: 2019-09-25-hazzaa-al-mansouri
   date: 2019-09-25
@@ -2848,3 +3196,52 @@
     NASA (2026-12-17): its 25 March 2019 release says only one medium upper torso could be made
     ready by 29 March, and its Tumblr explainer says a spare medium was aboard but needed 12 hours
     of crew time to configure. Koch: 328 days, a women's record at the time.
+  media:
+    - ref: nasa:NHQ201910180006
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201910180006/NHQ201910180006~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201910180006
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4728
+      height: 3298
+      caption: At NASA headquarters, a member of Congress films the screen as Christina Koch and Jessica Meir work outside the station.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201910180007
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201910180007/NHQ201910180007~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201910180007
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4125
+      height: 2135
+      caption: Watching the start of the spacewalk in NASA's operations center.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: nasa:NHQ201910180008
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201910180008/NHQ201910180008~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201910180008
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5152
+      height: 2391
+      caption: The room at headquarters on 18 October 2019.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:koch-meir
+      type: image
+      subject: people
+      wanted: Koch and Meir outside the station on 18 October 2019, or together in the airlock
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Koch%20Meir%20spacewalk"
+      selected: false

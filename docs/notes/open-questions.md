@@ -177,6 +177,15 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `1983-09-26-soyuz-t-10-1-pad-abort`: the 1974 Baikonur pad photo on NASA's site is credited to the USSR Academy of Sciences, so it's `unknown`.
 - [ ] Picks chosen from their descriptions because Commons wouldn't send thumbnails (each `note` says "Chosen unseen"): the Salyut 7 model, Mir from STS-76, the KH-8 photo of the N1, the 1866 Columbiad plate. Look at them once they're fetched.
 
+**From the Commons-dependent starter picks *(2026-12-18)*:**
+
+- [ ] `2002-11-23-john-herrington`: the Chickasaw flute, eagle feather and seed pot on display at the National Museum of the American Indian are filed on Commons as STS-113 (his flight), but their descriptions say STS-133. Captions say only that the museum shows them among the items flown on his mission; confirm with NMAI.
+- [ ] `2026-12-05-tianwen-2-kamooalewa`: the picture of Kamoʻoalewa from 300 meters is tagged public domain on Commons ("PD-because", credited to the China National Space Administration), so it's recorded as `unknown` until CNSA's terms are checked.
+- [ ] `2010-12-08-dragon-first-orbit`: the lead picture is a flown Dragon hanging in SpaceX's headquarters (2012). It may be the second Dragon (the first to reach the station), not the one from December 2010; the caption doesn't claim which.
+- [ ] `1962-04-26-ariel-1`: "Starfish prime 35mm frame" is credited to the US Department of Defense but licensed CC BY-SA 4.0 by its uploader; DoD photos are usually public domain. Recorded as Commons gives it.
+- [ ] New Shepard boosters on four people events (`2021-07-20-wally-funk`, `2021-10-13-shatner`, `2024-05-19-ed-dwight`, `2025-12-20-michaela-benthaus`): the only free pictures are of a flown booster shown at Oshkosh in 2017, so each page has one, captioned as the type of rocket they flew. Swap in a photo of their own flight if a free one turns up.
+- [ ] Licenses SCHEMA has no value for: Korea's KOGL Type 1 (attribution only; KARI's photos of Nuri on Commons) and the GPL (the classic 1999 SETI@home screensaver screenshot). Both are usable under Kalin's rules. *Suggestion: add `KOGL-1` and `GPL-2.0` to SCHEMA's list, then add those pictures.*
+
 ## Gaps
 
 - [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.

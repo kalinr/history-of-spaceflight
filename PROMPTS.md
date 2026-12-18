@@ -424,3 +424,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > can you remove the Timeline, [year] link from right above the bigger year text that appears on every page? I don't think the link is all that useful and clutters the page header
 >
 > also, in the footer, I think we need another line break after 'ready to fork'
+
+## 2026-12-18: Pictures for the 83 events without any, through the desktop app
+
+> next can you work on the 83 events with no pictures? You said commons is blocking you on most of them but you can do it if I'm on the desktop app and the app stays open. I'll keep it open for this chat.

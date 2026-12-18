@@ -1685,12 +1685,46 @@
   verified: true
   notes: "Added 2026-12-12. The test was Starfish Prime, 9 July 1962, over Johnston Island. Ariel 1 limped on sporadically until November 1964. Telstar launched the day after the test, into the new radiation belt."
   media:
-    - ref: wanted:starter
+    - ref: commons:Ariel I, United Kingdom, Launched 1962 (10437787556).jpg
       type: image
       subject: craft
-      wanted: The satellite at Goddard, British and American teams
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ariel_1 ; NASA Images (public domain): https://images.nasa.gov/search?q=Ariel%201%20satellite"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/15/Ariel_I%2C_United_Kingdom%2C_Launched_1962_%2810437787556%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ariel_I,_United_Kingdom,_Launched_1962_(10437787556).jpg
+      credit: Gary Todd from Xinzheng, China
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3888
+      height: 2592
+      caption: "An Ariel 1 at the Smithsonian's Udvar-Hazy Center: British instruments on an American-built satellite."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Ariel 1 satellite, London Science Museum.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Ariel_1_satellite%2C_London_Science_Museum.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Ariel_1_satellite,_London_Science_Museum.JPG
+      credit: Stephencdickson
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3088
+      height: 2056
+      caption: A scale model of Ariel 1 at the Science Museum in London.
+      picked_by: claude
+      selected: true
+    - ref: commons:Starfish prime 35mm frame.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/1/14/Starfish_prime_35mm_frame.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starfish_prime_35mm_frame.jpg
+      credit: US Department of Defense
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1840
+      height: 1930
+      caption: Starfish Prime, the American nuclear test 400 kilometers up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.
+      picked_by: claude
+      selected: true
 
 - id: 1962-07-10-telstar
   date: 1962-07-10
@@ -1963,12 +1997,33 @@
       url: https://www.senate.gov/about/powers-procedures/filibusters-cloture/comsat-filibuster-defeated.htm
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: nasa:41d-037-050
       type: image
       subject: craft
-      wanted: The signing, Early Bird (COMSAT's first satellite)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Intelsat_I ; NASA Images (public domain): https://images.nasa.gov/search?q=Early%20Bird%20satellite"
-      selected: false
+      url: https://images-assets.nasa.gov/image/41d-037-050/41d-037-050~orig.jpg
+      source_page: https://images.nasa.gov/details/41d-037-050
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4122
+      height: 4122
+      caption: A commercial Telstar satellite leaves Discovery's cargo bay in 1984. The 1962 act set up COMSAT and the private satellite business that grew from it.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:41d-39-0068
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/41d-39-0068/41d-39-0068~orig.jpg
+      source_page: https://images.nasa.gov/details/41d-39-0068
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4070
+      height: 4062
+      caption: The SBS-4 business satellite drifts away from Discovery over the clouds, August 1984.
+      picked_by: claude
+      selected: true
 
 - id: 1962-09-12-kennedy-rice-speech
   date: 1962-09-12
@@ -2318,12 +2373,46 @@
     first person to enter space twice (1965), but by the 100 km line Walker did it first;
     the Gemini 3 entry avoids the claim.
   media:
-    - ref: wanted:starter
+    - ref: commons:X-15 contrail after launch.jpg
       type: image
       subject: craft
-      wanted: The X-15 under the B-52's wing, Joe Walker with the plane
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:North_American_X-15 ; NASA Images (public domain): https://images.nasa.gov/search?q=X-15%20launch%20from%20B-52"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ac/X-15_contrail_after_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:X-15_contrail_after_launch.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2400
+      height: 3180
+      caption: An X-15 climbs on its rocket after dropping from the B-52, leaving a contrail against the sun over the Mojave.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:X-15 Mated to B-52 Captive Flight - GPN-2000-000109.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/X-15_Mated_to_B-52_Captive_Flight_-_GPN-2000-000109.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:X-15_Mated_to_B-52_Captive_Flight_-_GPN-2000-000109.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 5100
+      height: 4000
+      caption: The X-15 rides under the wing of its B-52 mother ship in 1959. Each flight began with a drop from about 13 kilometers up.
+      picked_by: claude
+      selected: true
+    - ref: commons:Fastest Windshield on Earth (4976265598).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/db/Fastest_Windshield_on_Earth_%284976265598%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fastest_Windshield_on_Earth_(4976265598).jpg
+      credit: jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5460
+      height: 2815
+      caption: The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h, scorched by hypersonic heat.
+      picked_by: claude
+      selected: true
 
 - id: 1963-10-18-felicette
   date: 1963-10-18
@@ -2361,12 +2450,20 @@
   verified: true
   notes: "Known only as C341 until the press nicknamed her. A bronze statue was unveiled at the International Space University in Strasbourg in Dec 2019, crowdfunded by more than 1,100 people."
   media:
-    - ref: wanted:starter
+    - ref: commons:Felicette carte commemorative 1963.jpg
       type: image
       subject: other
-      wanted: Félicette before the flight, her statue at the International Space University in Strasbourg
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:F%C3%A9licette"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Felicette_carte_commemorative_1963.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Felicette_carte_commemorative_1963.jpg
+      credit: Centre d'Enseignement et de Recherches de Médecine Aéronautique (CERMA).
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-US-no notice"
+      width: 1920
+      height: 1080
+      caption: Félicette on a commemorative card from 1963, with her paw print.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 1964-07-31-ranger-7
   date: 1964-07-31
@@ -3133,12 +3230,59 @@
   verified: true
   notes: "A military test satellite whose antennas were damaged at launch, so it never transmitted; CNES tracked it by radar. Canada built a satellite earlier (1962) but launched it on an American rocket."
   media:
-    - ref: wanted:starter
+    - ref: commons:Diamant A.jpg
       type: image
       subject: craft
-      wanted: The Diamant rocket at Hammaguir in Algeria, the satellite
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ast%C3%A9rix_%28satellite%29 ; https://commons.wikimedia.org/wiki/Category:Diamant_%28rocket%29"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Diamant_A.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Diamant_A.jpg
+      credit: San Diego Air & Space Museum
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-SDASM"
+      width: 2000
+      height: 2601
+      caption: A Diamant A rocket in its servicing tower. On 26 November 1965 one carried Astérix to orbit from Hammaguir in the Algerian desert.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Asterix Musee du Bourget P1020341.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/98/Asterix_Musee_du_Bourget_P1020341.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Asterix_Musee_du_Bourget_P1020341.JPG
+      credit: Pline
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 3301
+      height: 2580
+      caption: A copy of Astérix (A-1), France's first satellite, at the Musée de l'Air et de l'Espace at Le Bourget.
+      picked_by: claude
+      selected: true
+    - ref: commons:LRBA Vexin - Musée Safran.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/LRBA_Vexin_-_Mus%C3%A9e_Safran.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LRBA_Vexin_-_Mus%C3%A9e_Safran.jpg
+      credit: Duch
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2616
+      height: 3896
+      caption: A Vexin engine, the first-stage motor of the Diamant, at the Safran museum.
+      picked_by: claude
+      selected: true
+    - ref: commons:Giratoire fusée Diamant.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Giratoire_fus%C3%A9e_Diamant.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Giratoire_fus%C3%A9e_Diamant.jpg
+      credit: PA
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5650
+      height: 3767
+      caption: A model of a Diamant rocket on a roundabout in France.
+      picked_by: claude
+      selected: true
 
 - id: 1965-12-15-gemini-6a-7-rendezvous
   date: 1965-12-15
@@ -4523,12 +4667,59 @@
   verified: true
   notes: "Added 2026-12-12. ATS-3 launched 5 Nov 1967 into geostationary orbit over Brazil. Later Whole Earth Catalog covers used Apollo photos, which is why some accounts link the catalog to the 1972 Blue Marble."
   media:
-    - ref: wanted:starter
+    - ref: commons:ATSIII 10NOV67 153107.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/0/06/ATSIII_10NOV67_153107.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ATSIII_10NOV67_153107.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1256
+      height: 1030
+      caption: "The picture itself: the whole Earth in color, taken by ATS-3 on 10 November 1967, with the Americas in the middle."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Concept artwork of the ATS-3 satellite (G-66-3652).jpg
       type: image
       subject: craft
-      wanted: The full-disk Earth picture, the satellite
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:ATS-3 ; NASA Images (public domain): https://images.nasa.gov/search?q=ATS-3%20Earth"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/7/75/Concept_artwork_of_the_ATS-3_satellite_%28G-66-3652%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Concept_artwork_of_the_ATS-3_satellite_(G-66-3652).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2840
+      height: 2222
+      caption: "NASA artwork of ATS-3, about 1966: a spinning drum with its camera looking down at Earth."
+      picked_by: claude
+      selected: true
+    - ref: commons:ATS-3 full disc image Forerunner of GOES satellite system (2268-402).jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4a/ATS-3_full_disc_image_Forerunner_of_GOES_satellite_system_%282268-402%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ATS-3_full_disc_image_Forerunner_of_GOES_satellite_system_(2268-402).jpg
+      credit: NOAA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NOAA"
+      width: 2000
+      height: 1519
+      caption: Another ATS-3 view of the full disc of the Earth. Pictures like this led to today's GOES weather satellites.
+      picked_by: claude
+      selected: true
+    - ref: commons:Hurricane Camille 16 aug 1969 2340Z.jpg
+      type: image
+      subject: earth
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/Hurricane_Camille_16_aug_1969_2340Z.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hurricane_Camille_16_aug_1969_2340Z.jpg
+      credit: NOAA / National Climatic Data Center
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NOAA"
+      width: 1276
+      height: 1064
+      caption: Hurricane Camille in the Gulf of Mexico on 16 August 1969, seen by ATS-3 about a day before it struck the Mississippi coast.
+      picked_by: claude
+      selected: true
 
 - id: 1967-11-15-michael-adams-x15
   date: 1967-11-15
@@ -4586,12 +4777,59 @@
   verified: true
   notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo. The pre-drop radio lines in the moments ('just a tourist', the father ship) come from Check-Six's transcription of the 1968 accident board report; check against the report before the book (moments pass, 2026-12-17)."
   media:
-    - ref: wanted:starter
+    - ref: commons:X-15 ship 3 on lakebed at Edwards Air Force Base.jpg
       type: image
       subject: craft
-      wanted: Adams, the X-15-3 airplane, his memorial near Randsburg
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:North_American_X-15 ; NASA Images (public domain): https://images.nasa.gov/search?q=X-15%20ship%203"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/66/X-15_ship_3_on_lakebed_at_Edwards_Air_Force_Base.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:X-15_ship_3_on_lakebed_at_Edwards_Air_Force_Base.jpg
+      credit: NASA Dryden Flight Research Center (NASA-DFRC)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 5100
+      height: 4000
+      caption: X-15 number 3 on the lakebed at Edwards in 1962, the airplane that broke apart with Adams five years later.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Michael J Adams Memorial Wide Shot.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Michael_J_Adams_Memorial_Wide_Shot.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_J_Adams_Memorial_Wide_Shot.jpg
+      credit: Sevgonlernassau
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 4032
+      height: 3024
+      caption: The memorial in the Mojave Desert near Randsburg, where the wreckage came down.
+      picked_by: claude
+      selected: true
+    - ref: commons:Michael J Adams Memorial Plaque.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Michael_J_Adams_Memorial_Plaque.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_J_Adams_Memorial_Plaque.jpg
+      credit: Sevgonlernassau
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 3024
+      height: 4032
+      caption: The memorial's plaque, with the details of his last flight.
+      picked_by: claude
+      selected: true
+    - ref: commons:A memorial off of Trona Road. (50610871057).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a5/A_memorial_off_of_Trona_Road._%2850610871057%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:A_memorial_off_of_Trona_Road._(50610871057).jpg
+      credit: Tracie Hall from Orange County, us
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 4032
+      height: 3024
+      caption: The memorial's information board, off Trona Road.
+      picked_by: claude
+      selected: true
 
 - id: 1967-11-29-wresat
   date: 1967-11-29
@@ -4633,12 +4871,46 @@
   verified: true
   notes: "Added 2026-12-12. Counting varies: Defence calls Australia the third country to build and launch its own satellite (after the USSR and US); the National Archives counts France and says fourth. France launched from Algeria, which is why some counts skip it."
   media:
-    - ref: wanted:starter
+    - ref: commons:Redstone Sparta CC-2029 4.jpg
       type: image
       subject: craft
-      wanted: The Redstone-based Sparta rocket at Woomera, the satellite, the small team
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:WRESAT"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Redstone_Sparta_CC-2029_4.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Redstone_Sparta_CC-2029_4.jpg
+      credit: US Army
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Army"
+      width: 600
+      height: 876
+      caption: The Redstone-Sparta rocket lifts off from Woomera on 29 November 1967 with WRESAT.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Redstone Sparta CC-2029 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Redstone_Sparta_CC-2029_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Redstone_Sparta_CC-2029_1.jpg
+      credit: US Army
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Army"
+      width: 640
+      height: 800
+      caption: The rocket on its pad in the South Australian desert before the launch.
+      picked_by: claude
+      selected: true
+    - ref: commons:Redstone Sparta CC-2029 3.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Redstone_Sparta_CC-2029_3.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Redstone_Sparta_CC-2029_3.jpg
+      credit: US Army
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Army"
+      width: 600
+      height: 800
+      caption: Final preparations at the pad. The rocket was a spare from SPARTA, a joint American-Australian test program.
+      picked_by: claude
+      selected: true
 
 - id: 1967-12-08-robert-lawrence
   date: 1967-12-08

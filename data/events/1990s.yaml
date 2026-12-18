@@ -55,12 +55,46 @@
     Report (1992) has him already at Pomona College when James Miller walked in. The moment
     says "he later recalled" (moments pass, 2026-12-17).
   media:
-    - ref: wanted:starter
+    - ref: commons:MUSES-A Hiten Sagamihara city museum05.jpg
       type: image
       subject: craft
-      wanted: The spacecraft, its M-3SII launch from Kagoshima. JAXA's own photos need permission (ask JAXA)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Hiten"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/MUSES-A_Hiten_Sagamihara_city_museum05.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MUSES-A_Hiten_Sagamihara_city_museum05.jpg
+      credit: テレストレラッソ
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 6000
+      height: 4000
+      caption: A ground-test model of Hiten at the Sagamihara City Museum, near JAXA's space science campus.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:MUSES-A-LO Hagoromo Sagamihara city museum01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f3/MUSES-A-LO_Hagoromo_Sagamihara_city_museum01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MUSES-A-LO_Hagoromo_Sagamihara_city_museum01.jpg
+      credit: テレストレラッソ
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2791
+      height: 2093
+      caption: Hagoromo, the little orbiter Hiten released at the Moon. Its transmitter failed soon after it was released.
+      picked_by: claude
+      selected: true
+    - ref: commons:MUSES-A Hiten Sagamihara city museum01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7c/MUSES-A_Hiten_Sagamihara_city_museum01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MUSES-A_Hiten_Sagamihara_city_museum01.jpg
+      credit: テレストレラッソ
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4367
+      height: 3275
+      caption: Another view of the Hiten model at Sagamihara.
+      picked_by: claude
+      selected: true
 
 - id: 1990-02-14-pale-blue-dot
   date: 1990-02-14
@@ -434,12 +468,33 @@
     now." The New York Times called him a "space antihero." He later became an organic
     farmer, and died in August 2026.
   media:
-    - ref: wanted:starter
+    - ref: commons:Почтовый конверт первого дня - Совместный космический полёт СССР-ЯПОНИЯ, 1990.jpg
       type: image
-      subject: people
-      wanted: Akiyama on Mir during his TBS broadcasts, the Soyuz TM-11 launch. TBS footage belongs to the network
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_TM-11"
-      selected: false
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/ff/%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BD%D1%8F_-_%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%91%D1%82_%D0%A1%D0%A1%D0%A1%D0%A0-%D0%AF%D0%9F%D0%9E%D0%9D%D0%98%D0%AF%2C_1990.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BD%D1%8F_-_%D0%A1%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%91%D1%82_%D0%A1%D0%A1%D0%A1%D0%A0-%D0%AF%D0%9F%D0%9E%D0%9D%D0%98%D0%AF,_1990.jpg
+      credit: Unknown
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 949
+      height: 682
+      caption: A Soviet first-day cover for the joint USSR-Japan flight of December 1990.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:STS076-708-038.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/31/STS076-708-038.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS076-708-038.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 6843
+      height: 6843
+      caption: Mir over the Earth, photographed from the shuttle Atlantis in 1996. Akiyama broadcast from the station for a week in December 1990.
+      picked_by: claude
+      selected: true
 
 - id: 1990-12-08-galileo-finds-life-on-earth
   date: 1990-12-08
@@ -605,6 +660,40 @@
   notes: >-
     The first woman to visit Mir. Bank: Moscow Narodny Bank. She flew up with Sergei Krikalev,
     whose stay turned into the "last Soviet citizen" story (next entry but one).
+  media:
+    - ref: nasa:STS063-712-017
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/STS063-712-017/STS063-712-017~orig.jpg
+      source_page: https://images.nasa.gov/details/STS063-712-017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5763
+      height: 5763
+      caption: Mir with its solar arrays spread, photographed from Discovery in 1995. Sharman spent a week aboard in May 1991.
+      picked_by: claude
+      selected: true
+    - ref: wanted:sharman
+      type: image
+      subject: people
+      wanted: Helen Sharman in training at Star City or aboard Mir, the Soyuz TM-12 launch
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Helen_Sharman ; Science Museum Group collection"
+      selected: false
+    - ref: commons:Soyuz TM-12 patch.png
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Soyuz_TM-12_patch.png
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-12_patch.png
+      credit: Soviet space program
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1990
+      height: 1807
+      caption: The Soyuz TM-12 patch, with the British and Soviet flags of Project Juno, the flight that took Sharman to Mir.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 1992-03-25-krikalev-returns
   date: 1992-03-25
@@ -659,6 +748,33 @@
       wanted: Krikalev on Mir, his landing in Kazakhstan in March 1992, Mir in 1991–92
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_TM-13"
       selected: false
+    - ref: commons:SU-FDC 1991 MiNo6228g.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e0/SU-FDC_1991_MiNo6228g.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SU-FDC_1991_MiNo6228g.jpg
+      credit: Ministry of the Posts and Telecommunications of the URSS ("Ministerstvo svjasi SSSR", "Ministière des Postes et Télécommunications de l'URSS")
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-RU-exempt"
+      width: 2222
+      height: 1722
+      caption: A Soviet first-day cover for the Soviet-Austrian flight of October 1991. It brought Krikalev a new commander but no replacement, so he stayed aboard as the Soviet Union dissolved.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:MIR onboard computer IF 1990s CHM.agr.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/MIR_onboard_computer_IF_1990s_CHM.agr.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MIR_onboard_computer_IF_1990s_CHM.agr.jpg
+      credit: ArnoldReinhold
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1280
+      height: 843
+      caption: A Mir onboard computer panel from the 1990s, now at the Computer History Museum.
+      picked_by: claude
+      selected: true
 
 - id: 1992-04-23-cobe-ripples
   date: 1992-04-23
@@ -891,12 +1007,20 @@
     a promotional flight on a state-built Soyuz, sponsored by a private foundation. The quote
     is Gennady Alferenko's, in UPI.
   media:
-    - ref: wanted:starter
+    - ref: commons:Resurs 500 Raumkapsel.jpg
       type: image
       subject: craft
-      wanted: The Resurs-500 capsule, its recovery off Washington state, the gift handover in Seattle
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Resurs-500&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/18/Resurs_500_Raumkapsel.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Resurs_500_Raumkapsel.jpg
+      credit: Jochen Smolek
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1024
+      height: 1024
+      caption: The Europe-America 500 capsule itself, now at the Museum of Flight in Seattle.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 1993-04-08-ellen-ochoa
   date: 1993-04-08
@@ -1700,12 +1824,46 @@
     stay, labeled); a second source would let the label go. China never released the names of
     the dead, so the teaser goes without them (Kalin's exception, same day).
   media:
-    - ref: wanted:starter
+    - ref: commons:Chang zheng 3b and intelsat708 failure.jpg
       type: image
       subject: craft
-      wanted: The Long March 3B, the Xichang launch center, the village afterwards. Most footage belongs to news agencies
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Long_March_3B"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Chang_zheng_3b_and_intelsat708_failure.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang_zheng_3b_and_intelsat708_failure.jpg
+      credit: US House of Representatives select committee (the Cox Report, 1999)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Congress"
+      width: 817
+      height: 1142
+      caption: "Frames of the failed launch of 15 February 1996, from a US congressional report: the rocket veers off course and comes down in a village by the launch site."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Chinese Space Junk (8604232655).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Chinese_Space_Junk_%288604232655%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chinese_Space_Junk_(8604232655).jpg
+      credit: Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2524
+      height: 3843
+      caption: A piece said to come from the lost Intelsat 708, hung on the wall of Buck's restaurant in Woodside, California, with its story on a placard.
+      picked_by: claude
+      selected: true
+    - ref: commons:The Launch of Long March 3B Rocket.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2f/The_Launch_of_Long_March_3B_Rocket.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Launch_of_Long_March_3B_Rocket.jpg
+      credit: AAxanderr
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-user"
+      width: 1008
+      height: 1404
+      caption: A Long March 3B launches from Xichang in 1997, a year after the crash.
+      picked_by: claude
+      selected: true
 
 - id: 1996-05-18-x-prize
   date: 1996-05-18
@@ -1833,6 +1991,60 @@
     Disputed: whether the features are biological. The event (the announcement) is certain;
     the claim is not, and that is the point of the entry. "Most scientists came to doubt it"
     is a fair summary of the literature but should be checked against a recent review.
+  media:
+    - ref: commons:ALH84001 (S85-39565).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c7/ALH84001_%28S85-39565%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ALH84001_(S85-39565).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4683
+      height: 3664
+      caption: ALH84001, the 4.5-billion-year-old Martian meteorite found in Antarctica in 1984, with a centimeter cube for scale.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00288
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA00288/PIA00288~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00288
+      credit: NASA/JSC/Stanford University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 718
+      height: 497
+      caption: "The electron-microscope picture that made headlines: tiny tube-like shapes inside the rock, far thinner than a hair."
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA00290
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA00290/PIA00290~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00290
+      credit: NASA/JSC/Stanford University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 651
+      height: 430
+      caption: Orange carbonate globules in the meteorite, where the team found the chemistry they thought might come from life.
+      picked_by: claude
+      selected: true
+    - ref: commons:ALH 84001.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/ALH_84001.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ALH_84001.jpg
+      credit: Kunalm
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0,3.0,2.5,2.0,1.0, Cc-by-sa-all, Cc-by-sa-layout, GFDL"
+      width: 1575
+      height: 1820
+      caption: A piece of the meteorite on display at the Smithsonian's National Museum of Natural History.
+      picked_by: claude
+      selected: true
 
 - id: 1996-09-26-shannon-lucid
   date: 1996-09-26
@@ -2372,6 +2584,60 @@
   notes: >-
     Launched 2 Dec 1995. Still operating decades later; it has found thousands of
     comets. Moved up to the web in the tier audit, 2026-12-17 (Kalin).
+  media:
+    - ref: commons:SOHO ESA350759.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/34/SOHO_ESA350759.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SOHO_ESA350759.jpg
+      credit: "Spacecraft: ESA/ATG medialab; Sun: ESA/NASA SOHO"
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 4967
+      height: 3508
+      caption: SOHO and the Sun as it sees it, in an ESA illustration.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA03149
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA03149/PIA03149~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA03149
+      credit: SOHO/EIT consortium (ESA & NASA)
+      license: public-domain
+      license_note: NASA release (PIA03149) of a SOHO EIT image; SOHO is an ESA/NASA mission and asks for the credit 'SOHO/EIT consortium (ESA & NASA)'
+      width: 2100
+      height: 2034
+      caption: A huge handle-shaped prominence on the Sun, seen by SOHO in 1999, the year after it came back.
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002121
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002121/GSFC_20171208_Archive_e002121~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002121
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 720
+      height: 720
+      caption: A comet diving into the Sun, seen by SOHO in 2010. Volunteers have found thousands of comets in its pictures.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9701589
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9701589/9701589~orig.jpg
+      source_page: https://images.nasa.gov/details/9701589
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo of the launch; ESA is named only as SOHO's partner in the mission
+      width: 690
+      height: 1000
+      caption: The Atlas rocket carrying SOHO, reflected in the water before its launch in December 1995.
+      picked_by: claude
+      selected: true
 - id: 1998-10-29-john-glenn-sts95
   date: 1998-10-29
   title: John Glenn flies to space again, at 77
@@ -2722,12 +2988,46 @@
     Funded early by The Planetary Society and Paramount Pictures. Stopped sending new data to
     volunteers at the end of March 2020. FAST follow-up began July 2025.
   media:
-    - ref: wanted:starter
+    - ref: commons:Arecibo Observatory Aerial View.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Arecibo_Observatory_Aerial_View.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg
+      credit: H. Schweiker/WIYN and NOAO/AURA/NSF
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 757
+      height: 600
+      caption: The Arecibo radio telescope in Puerto Rico, whose recordings SETI@home handed out to home computers.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SETI@home Astropulse Screensaver.JPG
       type: image
       subject: other
-      wanted: The SETI@home screensaver, the Arecibo dish that recorded the data, the Berkeley team. NASA's image library has no picture of Arecibo itself
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Arecibo_Observatory ; Commons: https://commons.wikimedia.org/wiki/Category:SETI@home"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/SETI%40home_Astropulse_Screensaver.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:SETI@home_Astropulse_Screensaver.JPG
+      credit: Alberthuang2 ( talk )
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 1152
+      height: 804
+      caption: The SETI@home screensaver in 2009, crunching a slice of Arecibo data on someone's computer.
+      picked_by: claude
+      selected: true
+    - ref: commons:Seticertificate.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/89/Seticertificate.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Seticertificate.jpg
+      credit: Nongio at Italian Wikipedia
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 906
+      height: 656
+      caption: A volunteer's certificate of computation from SETI@home, counting the work their computer had done.
+      picked_by: claude
+      selected: true
 
 - id: 1999-07-23-chandra-collins
   date: 1999-07-23

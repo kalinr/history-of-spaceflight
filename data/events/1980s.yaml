@@ -869,6 +869,20 @@
       wanted: Savitskaya, the Soyuz T-7 crew, Salyut 7
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-7"
       selected: false
+    - ref: commons:Restos de salyut 7.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Restos_de_salyut_7.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Restos_de_salyut_7.jpg
+      credit: Carloszelayeta
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2048
+      height: 1536
+      caption: A piece of Salyut 7, the station Savitskaya visited in 1982, where it came down in Argentina in 1991.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 1982-09-09-conestoga-1
   date: 1982-09-09
@@ -978,12 +992,46 @@
     63,000 people rescued worldwide by September 2025. Cospas-Sarsat Day (10 Sept) now marks
     this rescue.
   media:
-    - ref: wanted:starter
+    - ref: commons:3F9A5697 (36924794750).jpg
       type: image
       subject: craft
-      wanted: The Cospas-1 satellite, the rescue in the mountains of British Columbia, the ground stations in Canada and the US
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Cospas-Sarsat ; NASA Images (public domain): https://images.nasa.gov/search?q=SARSAT"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/3F9A5697_%2836924794750%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:3F9A5697_(36924794750).jpg
+      credit: Музей Космонавтики from Россия
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4611
+      height: 2882
+      caption: A model of a Soviet Nadezhda navigation satellite at the Memorial Museum of Cosmonautics in Moscow. The first Cospas satellite was built on the same design.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:ELT on airplane.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/ca/ELT_on_airplane.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ELT_on_airplane.jpg
+      credit: Cosy-ch
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3264
+      height: 2448
+      caption: An emergency locator transmitter label on an aircraft. A beacon like this, aboard the crashed plane, was what the satellite heard.
+      picked_by: claude
+      selected: true
+    - ref: commons:Micro personal locator beacon.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Micro_personal_locator_beacon.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Micro_personal_locator_beacon.jpg
+      credit: NASA Goddard/Rebecca Roth
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2832
+      height: 2490
+      caption: "A handheld personal locator beacon, a descendant of that first rescue: it sends a distress call to the same satellites."
+      picked_by: claude
+      selected: true
 
 - id: 1983-01-25-iras
   date: 1983-01-25
@@ -1113,12 +1161,47 @@
     Neptune was then the outermost planet, because Pluto's orbit took it inside Neptune's
     until 1999. Pioneer 10's last signal came in January 2003 (see the 1973 entry).
   media:
-    - ref: wanted:starter
+    - ref: commons:Testing Pioneer F Spacecraft - GPN-2000-001626.jpg
       type: image
       subject: craft
-      wanted: The spacecraft, Ames controllers marking the crossing
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Pioneer+10+beyond+Neptune&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%201983"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Testing_Pioneer_F_Spacecraft_-_GPN-2000-001626.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Testing_Pioneer_F_Spacecraft_-_GPN-2000-001626.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2401
+      height: 2674
+      caption: Pioneer F, soon to be Pioneer 10, readied for a space-simulation test at TRW in January 1972.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Pioneer F-G spacecraft structural model on shaker (ARC-1971-AC71-2697).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/Pioneer_F-G_spacecraft_structural_model_on_shaker_%28ARC-1971-AC71-2697%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pioneer_F-G_spacecraft_structural_model_on_shaker_(ARC-1971-AC71-2697).jpg
+      credit: NASA Ames Research Center / TRW
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1848
+      height: 2303
+      caption: A structural model of the Pioneer spacecraft on a shaker table, testing that it would survive the launch.
+      picked_by: claude
+      selected: true
+    - ref: commons:PIONEER 10 SPACECRAFT FINAL ASSEMBLY AT TRW (TRW SYSTEMS GROUP, REDONDO BEACH, CALIFORNIA DESIGNED AND FABRICATED THE PIONEER SPACECRAFT) (ARC-1973-AC73-9019).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/22/PIONEER_10_SPACECRAFT_FINAL_ASSEMBLY_AT_TRW_%28TRW_SYSTEMS_GROUP%2C_REDONDO_BEACH%2C_CALIFORNIA_DESIGNED_AND_FABRICATED_THE_PIONEER_SPACECRAFT%29_%28ARC-1973-AC73-9019%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:PIONEER_10_SPACECRAFT_FINAL_ASSEMBLY_AT_TRW_(TRW_SYSTEMS_GROUP,_REDONDO_BEACH,_CALIFORNIA_DESIGNED_AND_FABRICATED_THE_PIONEER_SPACECRAFT)_(ARC-1973-AC73-9019).jpg
+      credit: NASA Ames Research Center / TRW
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1952
+      height: 2160
+      caption: Final assembly of Pioneer 10 at TRW in Redondo Beach, California.
+      note: Team shot
+      picked_by: claude
+      selected: true
 
 - id: 1983-06-18-sally-ride
   date: 1983-06-18
@@ -1353,6 +1436,20 @@
       wanted: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Stanislav_Petrov"
       selected: false
+    - ref: commons:2023 Warszawa Ogród Sprawiedliwych, Stanisław Jewgrafowicz Pietrow.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/2023_Warszawa_Ogr%C3%B3d_Sprawiedliwych%2C_Stanis%C5%82aw_Jewgrafowicz_Pietrow.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:2023_Warszawa_Ogr%C3%B3d_Sprawiedliwych,_Stanis%C5%82aw_Jewgrafowicz_Pietrow.jpg
+      credit: Cybularny
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 5354
+      height: 4016
+      caption: Petrov's memorial stone in Warsaw's Garden of the Righteous, 2023, honoring his judgment in 1983.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 1983-09-26-soyuz-t-10-1-pad-abort
   date: 1983-09-26
@@ -2429,6 +2526,66 @@
       url: https://ntrs.nasa.gov/api/citations/19870017497/downloads/19870017497.pdf
   verified: true
   notes: "Also aboard: Patrick Baudry of France, born in Cameroon. The satellite was Arabsat-1B."
+  media:
+    - ref: nasa:51g-s-098
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/51g-s-098/51g-s-098~orig.jpg
+      source_page: https://images.nasa.gov/details/51g-s-098
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4092
+      height: 4104
+      caption: Discovery lifts off on 17 June 1985 with seven people from three countries, among them Sultan bin Salman.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:51G-32-074 - STS-51G - Morelos-A deploys from the payload bay - DPLA - 4e63f14ca63a1525a5cdd46c930ed2c6.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/51G-32-074_-_STS-51G_-_Morelos-A_deploys_from_the_payload_bay_-_DPLA_-_4e63f14ca63a1525a5cdd46c930ed2c6.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:51G-32-074_-_STS-51G_-_Morelos-A_deploys_from_the_payload_bay_-_DPLA_-_4e63f14ca63a1525a5cdd46c930ed2c6.jpg
+      credit: National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-US, PD-USGov-NASA"
+      width: 5700
+      height: 5900
+      caption: Mexico's Morelos 1 leaves Discovery's cargo bay. The crew also launched Arabsat 1B, the satellite Sultan bin Salman flew to watch over.
+      picked_by: claude
+      selected: true
+    - ref: nasa:51g-s-225
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/51g-s-225/51g-s-225~orig.jpg
+      source_page: https://images.nasa.gov/details/51g-s-225
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3286
+      height: 2598
+      caption: Discovery lands on the lakebed at Edwards on 24 June 1985.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8555243
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/8555243/8555243~orig.jpg
+      source_page: https://images.nasa.gov/details/8555243
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2746
+      height: 3000
+      caption: The STS-51G patch, with Al-Saud among the crew's names.
+      picked_by: claude
+      selected: true
+    - ref: wanted:sultan
+      type: image
+      subject: people
+      wanted: "Sultan bin Salman aboard Discovery: at the window, with the crew, or reading the Quran in orbit"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=51-G%20Al-Saud"
+      selected: false
 
 - id: 1985-09-11-ice-comet
   date: 1985-09-11
@@ -2469,18 +2626,66 @@
   verified: true
   notes: "ICE also observed Halley in 1986. In 2014 a citizen-science team briefly took control of it again (candidate for era 8)."
   media:
-    - ref: wanted:spacecraft
-      type: image
-      subject: craft
-      wanted: ISEE-3/ICE, the spacecraft rerouted to the comet, or Comet Giacobini-Zinner
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=ISEE-3 ; Commons: https://commons.wikimedia.org/wiki/Category:International_Cometary_Explorer"
-      selected: false
     - ref: wanted:farquhar
       type: image
       subject: people
       wanted: Robert Farquhar, who worked out the route
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Farquhar"
       selected: false
+    - ref: commons:ISEE-C (ISEE 3) in dynamic test chamber.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/ISEE-C_%28ISEE_3%29_in_dynamic_test_chamber.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ISEE-C_(ISEE_3)_in_dynamic_test_chamber.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2218
+      height: 2817
+      caption: ISEE-3 in a test chamber at NASA Goddard in 1976. Renamed ICE, the same spacecraft flew through a comet's tail nine years later.
+      note: Team shot
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:International Sun-Earth Explorer 3 (detail view).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2b/International_Sun-Earth_Explorer_3_%28detail_view%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:International_Sun-Earth_Explorer_3_(detail_view).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 702
+      height: 570
+      caption: A 1975 NASA chart of the International Sun-Earth Explorers' orbits, before ISEE-3 was sent off toward the comet.
+      picked_by: claude
+      selected: true
+    - ref: commons:Comet Giacobini-Zinner in 1959 by Flagstaff.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Comet_Giacobini-Zinner_in_1959_by_Flagstaff.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Comet_Giacobini-Zinner_in_1959_by_Flagstaff.jpg
+      credit: Elizabeth Roemer
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-Navy, PD-USGov-Military-Navy"
+      width: 842
+      height: 759
+      caption: "Comet Giacobini-Zinner in 1959, photographed from Flagstaff, Arizona: the comet ICE flew through 26 years later."
+      picked_by: claude
+      selected: true
+    - ref: commons:Comet 21P Giacobini-Zinner September 2018.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Comet_21P_Giacobini-Zinner_September_2018.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Comet_21P_Giacobini-Zinner_September_2018.jpg
+      credit: Alexander Vasenin
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4764
+      height: 3352
+      caption: The same comet back in Earth's sky in September 2018.
+      picked_by: claude
+      selected: true
 
 - id: 1985-11-21-vasyutin-illness
   date: 1985-11-21
@@ -2541,6 +2746,66 @@
     - title: Smithsonian National Air and Space Museum, Rodolfo Neri Vela (photo)
       url: https://airandspace.si.edu/multimedia-gallery/image/cropped-velajpg
   verified: true
+  media:
+    - ref: nasa:61b-s-067
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/61b-s-067/61b-s-067~orig.jpg
+      source_page: https://images.nasa.gov/details/61b-s-067
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4482
+      height: 4476
+      caption: Atlantis climbs into the night sky on 26 November 1985 with Rodolfo Neri Vela and six crewmates.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:61B-39-018 - STS-61B - MORELOS satellite deploys from payload bay of Atlantis - DPLA - 5156ad02dd7d7cbf48e4a1ac2428f3a2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/61B-39-018_-_STS-61B_-_MORELOS_satellite_deploys_from_payload_bay_of_Atlantis_-_DPLA_-_5156ad02dd7d7cbf48e4a1ac2428f3a2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:61B-39-018_-_STS-61B_-_MORELOS_satellite_deploys_from_payload_bay_of_Atlantis_-_DPLA_-_5156ad02dd7d7cbf48e4a1ac2428f3a2.jpg
+      credit: National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-US"
+      width: 5700
+      height: 5900
+      caption: Morelos 2, Mexico's second communications satellite, rises out of Atlantis's cargo bay.
+      picked_by: claude
+      selected: true
+    - ref: nasa:8562554
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8562554/8562554~orig.jpg
+      source_page: https://images.nasa.gov/details/8562554
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2983
+      caption: Spacewalkers build the EASE truss in Atlantis's bay, a test of assembling structures in orbit.
+      picked_by: claude
+      selected: true
+    - ref: nasa:EC85-33180-1
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/EC85-33180-1/EC85-33180-1~orig.jpg
+      source_page: https://images.nasa.gov/details/EC85-33180-1
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2400
+      caption: Atlantis lands at Edwards on 3 December 1985.
+      picked_by: claude
+      selected: true
+    - ref: wanted:neri-vela
+      type: image
+      subject: people
+      wanted: Rodolfo Neri Vela aboard Atlantis, ideally with the tortillas he brought
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=61-B%20Neri"
+      selected: false
 
 - id: 1986-01-12-chang-diaz
   date: 1986-01-12
@@ -2923,6 +3188,53 @@
     engineers who gave it to her their jobs (Kutyna, Popular Mechanics). Clamp moment corrected
     2026-12-17: Feynman's own account (Physics Today, 1988) says the hardware-store clamps were too
     big for the glass and the small one came from NASA's medical department.
+  media:
+    - ref: commons:Icicles on the Launch Tower - GPN-2000-001348.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Icicles_on_the_Launch_Tower_-_GPN-2000-001348.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Icicles_on_the_Launch_Tower_-_GPN-2000-001348.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2404
+      height: 3000
+      caption: Icicles on Challenger's launch tower on the morning of 28 January 1986. The cold that stiffened the O-rings is what Feynman showed with his glass of ice water.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S86-30503
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S86-30503/S86-30503~orig.jpg
+      source_page: https://images.nasa.gov/details/S86-30503
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4258
+      height: 3319
+      caption: A recovered piece of the right booster's joint, where the O-rings failed, April 1986.
+      picked_by: claude
+      selected: true
+    - ref: commons:STS-51-L Recovered Debris (Left Solid Rocket Booster) - GPN-2004-00009.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a7/STS-51-L_Recovered_Debris_%28Left_Solid_Rocket_Booster%29_-_GPN-2004-00009.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS-51-L_Recovered_Debris_(Left_Solid_Rocket_Booster)_-_GPN-2004-00009.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2880
+      height: 2303
+      caption: Part of the left booster pulled from the Atlantic in March 1986, during the search that let investigators study the joints.
+      picked_by: claude
+      selected: true
+    - ref: wanted:feynman
+      type: image
+      subject: people
+      wanted: Feynman at the Rogers Commission hearing on 11 February 1986, with his C-clamp and glass of ice water
+      where: "NASA Images: https://images.nasa.gov/search?q=Rogers%20Commission ; news agencies hold most hearing photos (need permission)"
+      selected: false
 
 - id: 1986-02-20-mir
   date: 1986-02-20

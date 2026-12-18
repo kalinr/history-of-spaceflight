@@ -1071,6 +1071,34 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1958.pdf
   verified: true
   notes: "Built in secret; only 35 people knew the message was planned. SCORE proved that satellites could relay messages anywhere on the planet."
+  media:
+    - ref: commons:Atlas-B with Score payload.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/Atlas-B_with_Score_payload.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Atlas-B_with_Score_payload.jpg
+      credit: U.S. Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Air Force"
+      width: 960
+      height: 1300
+      caption: Atlas 10B at Cape Canaveral's Launch Complex 11 in December 1958, with the SCORE payload and its tape-recorded Christmas message on board.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Score atlas rocket.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Score_atlas_rocket.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Score_atlas_rocket.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 972
+      height: 1200
+      caption: The Atlas on its pad on 18 December 1958, the day it put the whole missile into orbit as a talking satellite.
+      picked_by: claude
+      selected: true
 
 - id: 1959-01-02-luna-1
   date: 1959-01-02

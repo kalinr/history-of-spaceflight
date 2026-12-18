@@ -189,7 +189,7 @@
       width: 3216
       height: 2136
       caption: Engineers of ESA's tracking network at ESOC in Darmstadt, Germany, who helped follow Hayabusa2 for JAXA.
-      note: "Team shot. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Team shot. Seen 2026-12-18: a posed group of identifiable people, so left unselected for Kalin"
       picked_by: claude
       selected: false
     - ref: wanted:starter
@@ -260,13 +260,13 @@
       license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
       width: 3968
       height: 2240
-      caption: Chang'e 5's return capsule and its main parachute on display at the National Museum of China, March 2021.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: Chang'e 5's return capsule and main parachute on display in 2021, after bringing 1.7 kilograms of Moon rock home.
+      hero: true
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Landepunkt Chang’e 5.jpg
       type: image
-      subject: place
+      subject: space
       url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Landepunkt_Chang%E2%80%99e_5.jpg
       source_page: https://commons.wikimedia.org/wiki/File:Landepunkt_Chang%E2%80%99e_5.jpg
       credit: NASA / LRO_LROC_TEAM
@@ -274,10 +274,9 @@
       license_note: "Commons: Public domain; templates: PD-USGov-NASA"
       width: 2657
       height: 2359
-      caption: Chang'e 5's landing site (black circle) on a map made from NASA's Lunar Reconnaissance Orbiter mosaic, with nearby features named.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: The landing site near Mons Rümker, marked on a map of the Moon.
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Chang'e-5 mockup at ZHAL 02.jpg
       type: image
       subject: craft
@@ -288,10 +287,9 @@
       license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
       width: 1800
       height: 2400
-      caption: A full-size model of the complete Chang'e 5 spacecraft at Zhuhai Aerospace Land (2024).
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: A full-size model of the lander and ascent stage at an exhibition in 2024.
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:change5-surface
       type: image
       subject: craft
@@ -356,9 +354,8 @@
       width: 900
       height: 675
       caption: The Hope probe arriving in Japan from Dubai on an Antonov cargo plane in late April 2020, ahead of its launch from Tanegashima.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Emirates Mars Mission mockup at IAC 2021 01.jpg
       type: image
       subject: craft
@@ -685,7 +682,7 @@
       width: 6000
       height: 4000
       caption: The young station, then only the Tianhe module, crossing the night sky over Manuel B. Gonnet, near La Plata, Argentina, August 2021.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Seen 2026-12-18: the station is only a faint streak in a dark sky, so left unselected"
       picked_by: claude
       selected: false
     - ref: commons:Tianhe core module interior at NMC 03.jpg
@@ -699,9 +696,9 @@
       width: 1600
       height: 2400
       caption: The kitchen inside a full-size model of the Tianhe module at the National Museum of China (2023).
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Model."
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:tiangong-complete
       type: image
       subject: craft
@@ -778,9 +775,9 @@
       width: 4032
       height: 3024
       caption: A model of Tianwen-1's orbiter with the rover that became Zhurong, at the International Astronautical Congress in Bremen, 2018.
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Model."
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:zhurong-selfie
       type: image
       subject: craft
@@ -840,18 +837,26 @@
     (source needed). Funk was among the seven Mercury 13 women Eileen Collins invited to STS-63
     in 1995. Funk died in 2025 (from memory; verify before adding).
   media:
-    - ref: wanted:starter
-      type: image
-      subject: craft
-      wanted: New Shepard lifting off from West Texas on 20 July 2021 and the capsule under its parachutes (Blue Origin photos need permission)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
-      selected: false
     - ref: wanted:wally-funk
       type: image
       subject: people
       wanted: Wally Funk stepping out of the capsule with her arms up, and with Jeff and Mark Bezos and Oliver Daemen; Funk in the 1960s at her Mercury 13 tests
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Wally+Funk&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:New Shepard booster at Oshkosh Airventure 2017 (35336726553).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/14/New_Shepard_booster_at_Oshkosh_Airventure_2017_%2835336726553%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:New_Shepard_booster_at_Oshkosh_Airventure_2017_(35336726553).jpg
+      credit: LunchboxLarry
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3456
+      height: 4608
+      caption: A flown New Shepard booster draws a crowd at the Oshkosh air show in 2017. Wally Funk rode the same type of rocket in 2021.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2021-09-15-inspiration4
   date: 2021-09-15
@@ -908,9 +913,8 @@
       width: 3766
       height: 2506
       caption: A Falcon 9 launches the Inspiration4 crew from Kennedy Space Center on the evening of 15 September 2021.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:MOC supports Inspiration4 (2002855380).jpg
       type: image
       subject: people
@@ -937,9 +941,8 @@
       width: 2048
       height: 1536
       caption: The Inspiration4 Advanced Research Center at St. Jude Children's Research Hospital in Memphis, named for the flight that raised money for the hospital.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:inspiration4-crew
       type: image
       subject: people
@@ -994,18 +997,26 @@
     Closes the Star Trek thread from 1966 (the 2018 review asked for this). Oldest person in
     space at the time. Star Trek premiered 8 Sept 1966, so 55 years.
   media:
-    - ref: wanted:starter
-      type: image
-      subject: craft
-      wanted: New Shepard's launch on 13 October 2021 and the capsule landing in the desert (Blue Origin photos need permission)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
-      selected: false
     - ref: wanted:shatner
       type: image
       subject: people
       wanted: William Shatner talking to Jeff Bezos just after stepping out of the capsule
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shatner+Blue+Origin&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:New Shepard booster at Oshkosh Airventure 2017 02 (36143645465).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/New_Shepard_booster_at_Oshkosh_Airventure_2017_02_%2836143645465%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:New_Shepard_booster_at_Oshkosh_Airventure_2017_02_(36143645465).jpg
+      credit: LunchboxLarry
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3456
+      height: 4608
+      caption: A New Shepard booster, scorched from its flights, on show at Oshkosh in 2017. One like it carried Shatner up in 2021.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2021-12-25-jwst-launch
   date: 2021-12-25
@@ -1583,10 +1594,9 @@
       license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
       width: 2578
       height: 2861
-      caption: Chunks of the launch pad's concrete flung out by the first launch, which had no water deluge to protect the pad.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: A chunk of the launch pad's concrete flung out by the first launch, which had no water deluge to protect the pad, kept as a souvenir.
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:starship-ift1
       type: image
       subject: craft
@@ -1677,9 +1687,9 @@
       width: 4160
       height: 3120
       caption: People at the Birla Industrial and Technological Museum in Kolkata watch the live broadcast of Chandrayaan-3's landing, 23 August 2023.
-      note: "Crowd shot. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Crowd shot."
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:VIKRAM&PRAGYANMODEL.jpg
       type: image
       subject: craft
@@ -1932,9 +1942,8 @@
       width: 4048
       height: 3036
       caption: SLIM's landing site near Shioli crater, circled on a photo taken from lunar orbit by Apollo 16 in 1972.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:slim-on-nose
       type: image
       subject: craft
@@ -2147,6 +2156,27 @@
   notes: >-
     The 2018 review asked for this. At 90 years and 8 months he edged out Shatner. Pairs with
     Guion Bluford (1983), the first African American in space.
+  media:
+    - ref: commons:New Shepard booster at Oshkosh Airventure 2017 03 (36103651636).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a5/New_Shepard_booster_at_Oshkosh_Airventure_2017_03_%2836103651636%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:New_Shepard_booster_at_Oshkosh_Airventure_2017_03_(36103651636).jpg
+      credit: LunchboxLarry
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3456
+      height: 4608
+      caption: A New Shepard booster at Oshkosh in 2017, the kind of rocket that finally took Ed Dwight to space in 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:ed-dwight
+      type: image
+      subject: people
+      wanted: Ed Dwight stepping out of the capsule after NS-25, or with his sculptures
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ed_Dwight ; NASA Images: https://images.nasa.gov/search?q=Ed%20Dwight"
+      selected: false
 
 - id: 2024-06-05-starliner-crew-flight-test
   date: 2024-06-05
@@ -2338,9 +2368,8 @@
       width: 1100
       height: 1064
       caption: The Chang'e 6 landing region in the Apollo basin, in a color mosaic from NASA's Lunar Reconnaissance Orbiter camera, June 2024.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Chang'e 6 mockup at IAC 2024 02.jpg
       type: image
       subject: craft
@@ -2404,18 +2433,52 @@
     depressurized for the spacewalk. The 2018 review listed it. Isaacman later became NASA
     Administrator (he is quoted in that role in NASA's April 2026 Artemis II release).
   media:
-    - ref: wanted:starter
-      type: image
-      subject: craft
-      wanted: The Falcon 9 launch on 10 September 2024 and Dragon above Earth with its hatch open (Polaris Program and SpaceX; check terms)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Polaris_Dawn"
-      selected: false
     - ref: wanted:polaris-eva
       type: image
       subject: people
       wanted: Jared Isaacman and Sarah Gillis halfway out of the hatch above Earth, and the four crew in their suits
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Polaris_Dawn"
       selected: false
+    - ref: commons:Falcon 9 Polaris Dawn Launch (8634900).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/59/Falcon_9_Polaris_Dawn_Launch_%288634900%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon_9_Polaris_Dawn_Launch_(8634900).jpg
+      credit: U.S. Space Force photo by Joshua Conti
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force"
+      width: 6177
+      height: 4118
+      caption: Falcon 9 lifts off with the Polaris Dawn crew on 10 September 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Falcon 9 Polaris Dawn Launch (8634899).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Falcon_9_Polaris_Dawn_Launch_%288634899%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon_9_Polaris_Dawn_Launch_(8634899).jpg
+      credit: U.S. Space Force photo by Joshua Conti
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 5939
+      height: 3965
+      caption: The launch from Pad 39A at Kennedy.
+      picked_by: claude
+      selected: true
+    - ref: commons:Falcon 9 Polaris Dawn Launch (8634902).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Falcon_9_Polaris_Dawn_Launch_%288634902%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon_9_Polaris_Dawn_Launch_(8634902).jpg
+      credit: U.S. Space Force photo by DeAnna Murano
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force"
+      width: 5336
+      height: 3550
+      caption: The rocket climbing away from the Cape.
+      picked_by: claude
+      selected: true
 
 - id: 2024-10-13-starship-booster-catch
   date: 2024-10-13
@@ -2762,18 +2825,52 @@
     The name honors the polar ship Fram (Fram2's own announcements, added in the 2020s teaser
     batch).
   media:
-    - ref: wanted:starter
-      type: image
-      subject: earth
-      wanted: The crew's pictures of the poles through the Dragon's dome window, and the launch on 31 March 2025
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Fram2"
-      selected: false
     - ref: wanted:fram2-crew
       type: image
       subject: people
       wanted: Chun Wang, Jannicke Mikkelsen, Rabea Rogge and Eric Philips together
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Fram2+crew&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Fram 2 Launches from Kennedy Space Center (250331-F-BF973-2899).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/05/Fram_2_Launches_from_Kennedy_Space_Center_%28250331-F-BF973-2899%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fram_2_Launches_from_Kennedy_Space_Center_(250331-F-BF973-2899).jpg
+      credit: U.S. Space Force photo by Robert Mason
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USSF"
+      width: 5971
+      height: 3986
+      caption: Lightning behind the Falcon 9 waiting to carry Fram2 from Pad 39A, March 2025.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Fram 2 Launches from Kennedy Space Center (9103514).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/Fram_2_Launches_from_Kennedy_Space_Center_%289103514%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fram_2_Launches_from_Kennedy_Space_Center_(9103514).jpg
+      credit: U.S. Space Force SLD45 by Robert Mason
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 4480
+      height: 6720
+      caption: Liftoff on 31 March 2025, heading south toward a polar orbit.
+      picked_by: claude
+      selected: true
+    - ref: commons:Fram 2 Launches from Kennedy Space Center (9103516).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/77/Fram_2_Launches_from_Kennedy_Space_Center_%289103516%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fram_2_Launches_from_Kennedy_Space_Center_(9103516).jpg
+      credit: U.S. Space Force photo by Robert Mason
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 3818
+      height: 5719
+      caption: The launch, seen from the Space Force's camera site.
+      picked_by: claude
+      selected: true
 
 - id: 2025-06-25-axiom-4
   date: 2025-06-25
@@ -2963,12 +3060,20 @@
     cracked window. Shenzhou-21 crew names (Zhang Lu, Wu Fei, Zhang Hongzhang) are in the goal,
     from Xinhua.
   media:
-    - ref: wanted:starter
+    - ref: commons:Shenzhou 22 CZ-2F Y22 launch 10.png
       type: image
       subject: craft
-      wanted: The empty Shenzhou-22 launching from Jiuquan, the cracked window of Shenzhou-20, and the crew landing in the older capsule (CMSA; check terms)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou-22"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Shenzhou_22_CZ-2F_Y22_launch_10.png
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_22_CZ-2F_Y22_launch_10.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2560
+      height: 1440
+      caption: The empty Shenzhou-22 lifts off from Jiuquan on 25 November 2025, sent up as a lifeboat for the stranded crew.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2025-11-27-baikonur-pad-damage
   date: 2025-11-27
@@ -3119,18 +3224,26 @@
   verified: true
   notes: "Added 2026-12-12. Suborbital, from West Texas. She was 33 (CNN). Blue Origin says New Shepard has also flown people who are hard of hearing, have limited mobility or limb differences, or are legally blind."
   media:
-    - ref: wanted:starter
-      type: image
-      subject: craft
-      wanted: New Shepard's launch on 20 December 2025, and the tower elevator that took Benthaus to the capsule (Blue Origin and ESA; check terms)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:New_Shepard"
-      selected: false
     - ref: wanted:benthaus
       type: image
       subject: people
       wanted: Michaela Benthaus floating in the capsule, and before the flight
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Michaela+Benthaus&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:NewShepard1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/NewShepard1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:NewShepard1.jpg
+      credit: Freedom Without The Beef
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: A New Shepard booster at Oshkosh in 2017, the type of rocket Michaela Benthaus flew on in December 2025.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2026-01-15-crew-11-medical-return
   date: 2026-01-15
@@ -3355,9 +3468,9 @@
       width: 2400
       height: 1600
       caption: Models of China's Long March rockets at Zhuhai Aerospace Land, with the Long March 10 at far right (2024).
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Model."
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:lm10b-net
       type: image
       subject: craft
@@ -3702,9 +3815,8 @@
       width: 7500
       height: 1875
       caption: Mercury seen by BepiColombo's monitoring cameras during a flyby on 4 September 2024, two years before it could stay.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:BepiColombo stack ESA380728.jpg
       type: image
       subject: craft
@@ -3716,9 +3828,8 @@
       width: 4690
       height: 3124
       caption: The complete BepiColombo stack at ESA's test centre, 5 July 2017, with the European and Japanese orbiters stacked on the transfer module.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:BepiColombo's MPO firing its thrusters ESA402724.jpg
       type: image
       subject: craft
@@ -3730,9 +3841,9 @@
       width: 6000
       height: 3372
       caption: An artist's view of the European orbiter firing its thrusters as BepiColombo neared Mercury's south pole on 21 November 2026.
-      note: "Artist's concept. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      note: "Artist's concept."
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:bepi-esoc
       type: image
       subject: people
@@ -3795,9 +3906,8 @@
       width: 4800
       height: 2700
       caption: Didymos from 28.5 km away in a 25-color image from Hera's HyperScout H camera, 6 November 2026.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Hera Didymos Approach.jpg
       type: image
       subject: space
@@ -3823,9 +3933,8 @@
       width: 1020
       height: 1020
       caption: Dimorphos, the moonlet DART struck, peeks out from behind Didymos in an early preview from 56 km away, released 12 November 2026.
-      note: "Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
       picked_by: claude
-      selected: false
+      selected: true
     - ref: wanted:hera-crater
       type: image
       subject: space
@@ -3952,10 +4061,9 @@
       license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
       width: 2400
       height: 1800
-      caption: A full-size model of Tianwen-2 at Airshow China in Zhuhai, 2026.
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: A model of Tianwen-2 on display in December 2026.
       picked_by: claude
-      selected: false
+      selected: true
     - ref: commons:Tianwen-2 mockup 02.jpg
       type: image
       subject: craft
@@ -3966,13 +4074,20 @@
       license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
       width: 1800
       height: 2400
-      caption: The Tianwen-2 model from another side, Airshow China, 2026.
-      note: "Model. Candidate, not yet seen: Commons refused the download on 2026-12-16, so look at it before selecting"
+      caption: Another view of the model, with its round solar panels.
       picked_by: claude
-      selected: false
-    - ref: wanted:kamooalewa
+      selected: true
+    - ref: commons:Tianwen-2 Image of Kamoʻoalewa from 300 meters.png
       type: image
       subject: space
-      wanted: Tianwen-2's pictures of Kamoʻoalewa and the Long March 3B launch (CNSA; check terms)
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Tianwen-2"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Tianwen-2_Image_of_Kamo%CA%BBoalewa_from_300_meters.png
+      source_page: https://commons.wikimedia.org/wiki/File:Tianwen-2_Image_of_Kamo%CA%BBoalewa_from_300_meters.png
+      credit: Chinese National Space Agency
+      license: unknown
+      license_note: Commons tags it public domain ('PD-because', credited to the China National Space Administration); CNSA's own terms not checked
+      width: 1944
+      height: 1883
+      caption: "Kamoʻoalewa from 300 meters away, photographed by Tianwen-2: a tumbling rock that may have been knocked off the Moon."
+      hero: true
+      picked_by: claude
+      selected: true

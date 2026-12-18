@@ -37,18 +37,52 @@
   verified: true
   notes: "'Fourth' follows from France being third (1965, CNES) and China fifth (1970, CNSA). Named for the peninsula of its launch site. Its signal faded after a day."
   media:
-    - ref: wanted:satellite
-      type: image
-      subject: craft
-      wanted: Ohsumi, or the Lambda-4S rocket that launched it (the museum copy in Tokyo's National Museum of Nature and Science is on Commons)
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Ohsumi+satellite&title=Special:MediaSearch&type=image ; JAXA's own photos need permission"
-      selected: false
     - ref: wanted:team
       type: image
       subject: people
       wanted: The launch team of the University of Tokyo's Institute of Space and Aeronautical Science at Uchinoura
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lambda+4S+Uchinoura&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Ohsumi Artificial Satellite - National Museum of Nature and Science, Tokyo - DSC07396.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Ohsumi_Artificial_Satellite_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07396.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Ohsumi_Artificial_Satellite_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC07396.JPG
+      credit: Daderot
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3648
+      height: 5472
+      caption: An Ohsumi satellite at the National Museum of Nature and Science in Tokyo.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:National Museum of Nature and Science 6.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e0/National_Museum_of_Nature_and_Science_6.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:National_Museum_of_Nature_and_Science_6.jpg
+      credit: Syced
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3456
+      height: 4608
+      caption: A Lambda rocket on its tilted launcher outside the museum in Tokyo. A Lambda-4S put Ohsumi in orbit on the fifth try, after four failures.
+      picked_by: claude
+      selected: true
+    - ref: commons:Tokyo 2013 018 (9409109319).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/Tokyo_2013_018_%289409109319%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tokyo_2013_018_(9409109319).jpg
+      credit: Maarten Heerlien from Voorschoten, The Netherlands
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4912
+      height: 7360
+      caption: The Lambda launcher and rocket in Ueno, Tokyo, in 2013.
+      picked_by: claude
+      selected: true
 
 - id: 1970-04-13-apollo-13
   date: 1970-04-13
@@ -2257,12 +2291,33 @@
       wanted: The meeting in Paris where the convention was signed, 30 May 1975, or ESA's first headquarters
       where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Images ; Commons: https://commons.wikimedia.org/w/index.php?search=ESA+convention+1975&title=Special:MediaSearch&type=image"
       selected: false
-    - ref: wanted:early-missions
+    - ref: commons:Space Expo ESRO-1 prototype 09.jpg
       type: image
       subject: craft
-      wanted: ESA's first projects (COS-B, Spacelab, Ariane) from its archive, to stand for the new agency
-      where: "ESA image library: https://www.esa.int/ESA_Multimedia/Keywords/Description/ESA_history/(result_type)/images"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Space_Expo_ESRO-1_prototype_09.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Space_Expo_ESRO-1_prototype_09.jpg
+      credit: Hnapel
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4110
+      height: 2655
+      caption: A prototype of ESRO-1 at Space Expo in Noordwijk. ESRO, one of the two groups merged into ESA in 1975, launched it in 1968.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:50th Anniversary (35201834334).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/50th_Anniversary_%2835201834334%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:50th_Anniversary_(35201834334).jpg
+      credit: ESA_events
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 945
+      height: 884
+      caption: The sign at Europe's operations center in Darmstadt from the ESRO years, before it became part of ESA.
+      picked_by: claude
+      selected: true
 
 - id: 1975-07-17-apollo-soyuz-handshake
   date: 1975-07-17
@@ -2856,18 +2911,40 @@
   verified: true
   notes: "For years civilians got a deliberately degraded signal ('selective availability'). When it opened up fully is a candidate event for era 7."
   media:
-    - ref: wanted:block-i
-      type: image
-      subject: craft
-      wanted: A GPS Block I (Navstar) satellite, or its Atlas launch from Vandenberg (US Air Force photos are public domain)
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=GPS+Block+I&title=Special:MediaSearch&type=image ; Flickr, free licenses: https://www.flickr.com/search/?text=GPS%20Block%20I&license=7%2C8%2C9%2C10"
-      selected: false
     - ref: wanted:team
       type: image
       subject: people
       wanted: Bradford Parkinson and the Navstar program team in the 1970s
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bradford+Parkinson+GPS&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:150710-F-0000U-001.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/150710-F-0000U-001.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:150710-F-0000U-001.jpg
+      credit: US Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 1960
+      height: 2930
+      caption: Engineers with a Navstar GPS satellite in a space-simulation chamber in Tennessee in the late 1970s, before the first launch.
+      note: Team shot
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:150710-F-0000U-002 2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c2/150710-F-0000U-002_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:150710-F-0000U-002_2.jpg
+      credit: US Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 2870
+      height: 1960
+      caption: A full-scale Block I GPS satellite in the Mark I Space Chamber in 1977.
+      picked_by: claude
+      selected: true
 
 - id: 1978-03-02-vladimir-remek
   date: 1978-03-02

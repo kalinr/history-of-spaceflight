@@ -151,12 +151,33 @@
     flight, of the Goddard vehicle, was 13 Nov 2006, with no announcement. A primary-source
     record of the founding date (Washington state filing) would be better than Engadget.
   media:
-    - ref: wanted:starter
+    - ref: commons:Blue Origin Charon Test Vehicle - Flickr - brewbooks.jpg
       type: image
       subject: craft
-      wanted: Blue Origin's early test vehicles (Charon in 2005, Goddard in 2006) and its first shop in Kent, Washington. Company photos need permission unless released freely
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Blue_Origin"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/07/Blue_Origin_Charon_Test_Vehicle_-_Flickr_-_brewbooks.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Blue_Origin_Charon_Test_Vehicle_-_Flickr_-_brewbooks.jpg
+      credit: brewbooks from near Seattle, USA
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 1948
+      height: 1783
+      caption: Charon, Blue Origin's first flying test vehicle, at the Museum of Flight in Seattle. It flew once, in 2005, rising to about 96 meters.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Charon test vehicle closeup (9613570113).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Charon_test_vehicle_closeup_%289613570113%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Charon_test_vehicle_closeup_(9613570113).jpg
+      credit: Chris Radcliff from San Diego, CA, USA
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 1936
+      height: 2592
+      caption: A closer look at Charon's four jet engines.
+      picked_by: claude
+      selected: true
 
 - id: 2000-11-02-expedition-1
   date: 2000-11-02
@@ -612,12 +633,33 @@
     complete during a critical assembly period. His fare was reportedly close to 15% of the
     Russian agency's annual budget (BBC).
   media:
-    - ref: wanted:starter
+    - ref: commons:Soyuz TM-32.jpg
       type: image
-      subject: people
-      wanted: Tito in training at Star City and aboard the station, the Soyuz TM-32 launch
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_TM-32"
-      selected: false
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Soyuz_TM-32.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-32.jpg
+      credit: NASA (ISS Expedition 3 )
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA, Pd-usgov-nasa"
+      width: 3060
+      height: 2035
+      caption: Soyuz TM-32, the spacecraft that carried Tito up, leaving the station in October 2001.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz TM-32 departing the International Space Station.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/97/Soyuz_TM-32_departing_the_International_Space_Station.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-32_departing_the_International_Space_Station.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3060
+      height: 2034
+      caption: The same Soyuz, with Earth's horizon behind it.
+      picked_by: claude
+      selected: true
 
 - id: 2001-09-11-culbertson-9-11
   date: 2001-09-11
@@ -694,12 +736,20 @@
     a plan to land a small greenhouse on Mars. "Reusable rockets routine" rests on later
     entries (2015 onward); tie to them in the 2010s batch.
   media:
-    - ref: wanted:starter
+    - ref: commons:SpaceX Rocket Manufacturing (8233307823).jpg
       type: image
       subject: craft
-      wanted: SpaceX's first factory in El Segundo, early Merlin engine tests at McGregor, Texas. SpaceX put many of its photos in the public domain (CC0) on Flickr in 2015
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b4/SpaceX_Rocket_Manufacturing_%288233307823%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_Rocket_Manufacturing_(8233307823).jpg
+      credit: jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3407
+      height: 2846
+      caption: "Building a Falcon 9 interstage in SpaceX's factory in Hawthorne, California: the company made most of its rocket in-house."
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2002-04-25-mark-shuttleworth
   date: 2002-04-25
@@ -744,6 +794,27 @@
       url: https://www.newscientist.com/article/1913677-second-space-tourist-begins-voyage/
   verified: true
   date_note: "Launched 25 Apr 2002, Moscow time (NASA gives 24 Apr, US time)."
+  media:
+    - ref: commons:Soyuz TM-34 docked to the ISS.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Soyuz_TM-34_docked_to_the_ISS.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-34_docked_to_the_ISS.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3032
+      height: 2006
+      caption: Soyuz TM-34, the spacecraft Shuttleworth rode to the space station, docked there in June 2002.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:shuttleworth
+      type: image
+      subject: people
+      wanted: Mark Shuttleworth in training or aboard the station
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Shuttleworth"
+      selected: false
 
 - id: 2002-11-23-john-herrington
   date: 2002-11-23
@@ -789,6 +860,82 @@
       url: https://ictnews.org/archive/from-six-nations-uplink-to-chickasaw-astronaut/
   verified: true
   notes: "Added 2026-12-12. KSC described him as the first tribally enrolled Native American in space. The eagle feather was a gift from the American Indian Science and Engineering Society's tribal elders. Mann launched 5 Oct 2022."
+  media:
+    - ref: nasa:sts113-306-003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts113-306-003/sts113-306-003~orig.jpg
+      source_page: https://images.nasa.gov/details/sts113-306-003
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1974
+      caption: Herrington moves along the station's new truss during a spacewalk on 30 November 2002.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:20180404 STS-113 Chickasaw flute.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d5/20180404_STS-113_Chickasaw_flute.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:20180404_STS-113_Chickasaw_flute.jpg
+      credit: Balon Greyjoy
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 5578
+      height: 2336
+      caption: A Chickasaw flute shown at the National Museum of the American Indian among the items flown on his mission.
+      note: Commons' description says STS-133; the file name says STS-113, Herrington's flight. Check
+      picked_by: claude
+      selected: true
+    - ref: commons:20180404 STS-113 Chickasaw feather.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/76/20180404_STS-113_Chickasaw_feather.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:20180404_STS-113_Chickasaw_feather.jpg
+      credit: Balon Greyjoy
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4989
+      height: 1783
+      caption: A Chickasaw-decorated eagle feather from the same display.
+      note: Commons' description says STS-133; the file name says STS-113, Herrington's flight. Check
+      picked_by: claude
+      selected: true
+    - ref: commons:A Chickasaw seed pot that flew on STS-133 on display at the National Museum of the American Indian.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f9/A_Chickasaw_seed_pot_that_flew_on_STS-133_on_display_at_the_National_Museum_of_the_American_Indian.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:A_Chickasaw_seed_pot_that_flew_on_STS-133_on_display_at_the_National_Museum_of_the_American_Indian.jpg
+      credit: Balon Greyjoy
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 4216
+      height: 2811
+      caption: A Chickasaw seed pot from the same display.
+      note: The file's title and description say STS-133; the display it belongs to is of Herrington's STS-113 items. Check
+      picked_by: claude
+      selected: true
+    - ref: commons:Shuttle delivers ISS P1 truss.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Shuttle_delivers_ISS_P1_truss.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shuttle_delivers_ISS_P1_truss.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3032
+      height: 2000
+      caption: Endeavour arrives at the station with the P1 truss, which Herrington helped install.
+      picked_by: claude
+      selected: true
+    - ref: wanted:herrington
+      type: image
+      subject: people
+      wanted: John Herrington aboard the station, ideally with the Chickasaw flag
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Herrington%20STS-113"
+      selected: false
 
 - id: 2003-02-01-columbia
   date: 2003-02-01
@@ -983,12 +1130,33 @@
     program was later cancelled. Cause: most likely an electrostatic discharge set off the detonator of
     booster A; the report also faults the absence of a mechanical safety device.
   media:
-    - ref: wanted:starter
+    - ref: commons:07 03 2023 - Visita ao Centro de Lançamento de Alcântara - CLA (52734199715).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b4/07_03_2023_-_Visita_ao_Centro_de_Lan%C3%A7amento_de_Alc%C3%A2ntara_-_CLA_%2852734199715%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:07_03_2023_-_Visita_ao_Centro_de_Lan%C3%A7amento_de_Alc%C3%A2ntara_-_CLA_(52734199715).jpg
+      credit: Ministério da Ciência, Tecnologia e Inovação from Brasília - DF, Brasil
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5472
+      height: 3648
+      caption: The Alcântara Launch Center in Maranhão, Brazil, in 2023.
+      picked_by: claude
+      selected: true
+    - ref: commons:At Memorial Aeroespacial Brasileiro 2019 073.jpg
       type: image
       subject: craft
-      wanted: The VLS-1 rocket, the Alcântara launch center, the memorial to the 21 technicians who died
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:VLS-1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/eb/At_Memorial_Aeroespacial_Brasileiro_2019_073.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:At_Memorial_Aeroespacial_Brasileiro_2019_073.jpg
+      credit: Photograph by Mike Peel ( www.mikepeel.net ).
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3456
+      height: 5184
+      caption: A model of the VLS-1 at the Memorial Aeroespacial Brasileiro in São José dos Campos, where Brazil's rocket was designed.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2003-10-15-yang-liwei
   date: 2003-10-15
@@ -1173,12 +1341,46 @@
     Europe's longest-running missions; possible separate entry. Beagle 2 team members George
     Fraser and David Barnes also died in 2014.
   media:
-    - ref: wanted:starter
+    - ref: commons:Beagle 2 replica.jpg
       type: image
       subject: craft
-      wanted: The lander, Colin Pillinger and the team, and the 2015 HiRISE pictures that found it on the surface with its petals partly open
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Beagle_2"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Beagle_2_replica.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Beagle_2_replica.jpg
+      credit: user:geni
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0,3.0,2.5,2.0,1.0, Cc-by-sa-all, Cc-by-sa-layout, GFDL"
+      width: 4000
+      height: 3000
+      caption: A replica of Beagle 2 with its petals open, at the Science Museum in London.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:PIA19107-Beagle2-Found-MRO-20140629.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/1/18/PIA19107-Beagle2-Found-MRO-20140629.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:PIA19107-Beagle2-Found-MRO-20140629.jpg
+      credit: http://www.nasa.gov/jpl/lost-2003-mars-lander-found-by-mars-reconnaissance-orbiter/
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 946
+      height: 897
+      caption: "Found at last: Beagle 2 on Mars in a NASA orbiter picture, released in January 2015. At least some of its panels had opened."
+      picked_by: claude
+      selected: true
+    - ref: commons:Beagle 2 model at Liverpool Spaceport.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Beagle_2_model_at_Liverpool_Spaceport.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Beagle_2_model_at_Liverpool_Spaceport.jpg
+      credit: Photograph by Mike Peel ( www.mikepeel.net ).
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5184
+      height: 3456
+      caption: A Beagle 2 model at the Spaceport museum in Liverpool.
+      picked_by: claude
+      selected: true
 
 - id: 2004-01-03-spirit-lands
   date: 2004-01-03
@@ -1549,12 +1751,60 @@
     in `2004-12-23-commercial-space-launch-amendments` (now tier 2) in the tier audit,
     2026-12-17 (Kalin): the law is SpaceShipOne's `meaning`.
   media:
-    - ref: wanted:starter
+    - ref: commons:A sea of people watch 10 4 2004 as SpaceShipOne makes it second flight photo Don Ramey Logan.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/02/A_sea_of_people_watch_10_4_2004_as_SpaceShipOne_makes_it_second_flight_photo_Don_Ramey_Logan.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:A_sea_of_people_watch_10_4_2004_as_SpaceShipOne_makes_it_second_flight_photo_Don_Ramey_Logan.jpg
+      credit: Photograph by Don Ramey Logan
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3008
+      height: 2000
+      caption: A sea of people in Mojave watch SpaceShipOne's second X Prize flight on 4 October 2004.
+      note: Crowd shot
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceShipOne Takeoff photo Don Ramey Logan.jpg
       type: image
       subject: craft
-      wanted: SpaceShipOne under White Knight, the flights over Mojave, the crowds, Mike Melvill standing on the craft after his first flight
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceShipOne"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/37/SpaceShipOne_Takeoff_photo_Don_Ramey_Logan.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceShipOne_Takeoff_photo_Don_Ramey_Logan.jpg
+      credit: Photograph by Don Ramey Logan
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3008
+      height: 2000
+      caption: White Knight takes off with SpaceShipOne slung underneath.
+      picked_by: claude
+      selected: true
+    - ref: commons:White Knight ^ Space Ship 1 - Flickr - rmahle.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d6/White_Knight_%5E_Space_Ship_1_-_Flickr_-_rmahle.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:White_Knight_%5E_Space_Ship_1_-_Flickr_-_rmahle.jpg
+      credit: Ryan Mahle from Sherman Oaks, CA, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0"
+      width: 3008
+      height: 2000
+      caption: White Knight and SpaceShipOne taxi out before the prize-winning flight.
+      picked_by: claude
+      selected: true
+    - ref: commons:After X-2 Completion - Flickr - rmahle.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/After_X-2_Completion_-_Flickr_-_rmahle.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:After_X-2_Completion_-_Flickr_-_rmahle.jpg
+      credit: Ryan Mahle from Sherman Oaks, CA, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0"
+      width: 3008
+      height: 2000
+      caption: Both craft in the sky after SpaceShipOne completed the second flight.
+      picked_by: claude
+      selected: true
 
 - id: 2004-12-23-commercial-space-launch-amendments
   date: 2004-12-23
@@ -2189,12 +2439,20 @@
     module was attached to the ISS in 2016 (2010s batch). Bigelow made his fortune in hotels
     (Budget Suites of America); source before using.
   media:
-    - ref: wanted:starter
+    - ref: commons:Model, Space Station, Bigelow Aerospace, 1-30 - DPLA - 0381d014e27efd6e15ece9a84db97808 (page 1).jpg
       type: image
       subject: craft
-      wanted: Genesis I in orbit from its own cameras, the Dnepr launch, Bigelow's plant in Las Vegas
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Genesis_I"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3f/Model%2C_Space_Station%2C_Bigelow_Aerospace%2C_1-30_-_DPLA_-_0381d014e27efd6e15ece9a84db97808_%28page_1%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Model,_Space_Station,_Bigelow_Aerospace,_1-30_-_DPLA_-_0381d014e27efd6e15ece9a84db97808_(page_1).jpg
+      credit: Bigelow Aerospace, LLC
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2000
+      height: 1711
+      caption: A Smithsonian model of the inflatable station Bigelow hoped to build from modules like Genesis I.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: 2006-08-18-cots
   date: 2006-08-18
@@ -2292,6 +2550,55 @@
       url: https://bigthink.com/videos/big-think-interview-with-anousheh-ansari/
   verified: true
   notes: "She replaced Daisuke Enomoto of Japan. Ran four ESA experiments, including one on back pain."
+  media:
+    - ref: nasa:20060918_exp14_01
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/20060918_exp14_01/20060918_exp14_01~orig.tif
+      source_page: https://images.nasa.gov/details/20060918_exp14_01
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2136
+      height: 3216
+      caption: Soyuz TMA-9 lifts off from Baikonur on 18 September 2006 with Ansari aboard.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:20060918_exp14_33
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/20060918_exp14_33/20060918_exp14_33~orig.tif
+      source_page: https://images.nasa.gov/details/20060918_exp14_33
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3929
+      height: 2429
+      caption: Photographers set up at Baikonur before the launch.
+      note: Crowd shot
+      picked_by: claude
+      selected: true
+    - ref: commons:Jsc2006e40120.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Jsc2006e40120.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Jsc2006e40120.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2304
+      height: 3456
+      caption: Technicians with the Soyuz TMA-9 spacecraft at Baikonur a few days before the flight.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:ansari
+      type: image
+      subject: people
+      wanted: Anousheh Ansari aboard the station or in the Soyuz
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ansari"
+      selected: false
 
 - id: 2007-01-11-china-asat-test
   date: 2007-01-11
@@ -2391,6 +2698,33 @@
       wanted: The three workers who died (Eric Blackwell, Todd Ivens, Glenn May) and the Mojave test site
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Scaled_Composites"
       selected: false
+    - ref: commons:Kluft-photo-aerial-Mojave-Spaceport-Sept-2009-Img 0227.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Kluft-photo-aerial-Mojave-Spaceport-Sept-2009-Img_0227.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kluft-photo-aerial-Mojave-Spaceport-Sept-2009-Img_0227.jpg
+      credit: Ikluft
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 4272
+      height: 2848
+      caption: The Mojave Air and Space Port from the air in 2009, where Scaled Composites built and tested SpaceShipTwo.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Mojave Spaceport - panoramio (1).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Mojave_Spaceport_-_panoramio_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mojave_Spaceport_-_panoramio_(1).jpg
+      credit: Ed Parsons
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 4320
+      height: 3240
+      caption: The sign at the entrance to the Mojave spaceport.
+      picked_by: claude
+      selected: true
 
 - id: 2007-08-08-barbara-morgan
   date: 2007-08-08
@@ -2432,6 +2766,66 @@
     - title: NASA, STS-118
       url: https://www.nasa.gov/mission/sts-118/
   verified: true
+  media:
+    - ref: nasa:0701343
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0701343/0701343~orig.jpg
+      source_page: https://images.nasa.gov/details/0701343
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2008
+      height: 3000
+      caption: Endeavour launches on 8 August 2007 with Barbara Morgan aboard.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:0701345
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0701345/0701345~orig.jpg
+      source_page: https://images.nasa.gov/details/0701345
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2122
+      height: 3000
+      caption: The launch seen from close to the pad.
+      picked_by: claude
+      selected: true
+    - ref: commons:Space Shuttle Endeavour - STS-118 - August 2007.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Space_Shuttle_Endeavour_-_STS-118_-_August_2007.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Space_Shuttle_Endeavour_-_STS-118_-_August_2007.jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2852
+      height: 4220
+      caption: Endeavour on the pad at night before STS-118.
+      picked_by: claude
+      selected: true
+    - ref: commons:STS-118 - EOM - DPLA - 2ab38297c8f7871fea352b088e0bd5c9.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/STS-118_-_EOM_-_DPLA_-_2ab38297c8f7871fea352b088e0bd5c9.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS-118_-_EOM_-_DPLA_-_2ab38297c8f7871fea352b088e0bd5c9.jpg
+      credit: National Aeronautics and Space Administration. John F. Kennedy Space Center. (12/1963)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-US"
+      width: 4288
+      height: 2848
+      caption: Endeavour lands at Kennedy on 21 August 2007.
+      picked_by: claude
+      selected: true
+    - ref: wanted:morgan
+      type: image
+      subject: people
+      wanted: Barbara Morgan teaching students from orbit
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Barbara%20Morgan%20STS-118"
+      selected: false
 
 - id: 2007-10-10-muszaphar-shukor
   date: 2007-10-10
@@ -2481,6 +2875,67 @@
       url: https://www.nst.com.my/news/nation/2020/08/617670/nst175-doctor-who-went-space
   verified: true
   notes: "Added 2026-12-12. An orthopedic surgeon. Not the first Muslim in space (Sultan bin Salman, 1985). Harvard's case study notes the seat came as part of a Malaysian deal to buy Russian fighter jets."
+  media:
+    - ref: nasa:200710100004HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/200710100004HQ/200710100004HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200710100004HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2106
+      height: 3219
+      caption: Soyuz TMA-11 launches from Baikonur on 10 October 2007, carrying Malaysia's first astronaut.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:200710080002HQ
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/200710080002HQ/200710080002HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200710080002HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4056
+      height: 2608
+      caption: The Soyuz pads at Baikonur at sunset, two days before the launch.
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz TMA-11 spacecraft transported by railcar.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Soyuz_TMA-11_spacecraft_transported_by_railcar.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TMA-11_spacecraft_transported_by_railcar.jpg
+      credit: Bill Ingalls
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3864
+      height: 2609
+      caption: The Soyuz rolls out to its pad by rail.
+      picked_by: claude
+      selected: true
+    - ref: commons:Jsc2007e052157.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/db/Jsc2007e052157.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Jsc2007e052157.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3906
+      height: 2710
+      caption: Russian Mission Control near Moscow as the Soyuz reaches the station on 12 October 2007.
+      note: Team shot
+      picked_by: claude
+      selected: true
+    - ref: wanted:shukor
+      type: image
+      subject: people
+      wanted: Sheikh Muszaphar Shukor aboard the station
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Muszaphar"
+      selected: false
 
 - id: 2007-10-24-change-1
   date: 2007-10-24
@@ -2966,12 +3421,46 @@
   verified: true
   notes: "Spacewalk lasted 19 min 35 s (China Youth Daily). Liu Boming wore a Russian Orlan suit."
   media:
-    - ref: wanted:starter
+    - ref: commons:ShenzhouVII.jpg
       type: image
-      subject: people
-      wanted: Zhai Zhigang outside with the flag, the launch. Chinese official photos need permission
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou_7"
-      selected: false
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3a/ShenzhouVII.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ShenzhouVII.jpg
+      credit: Ohconfucius
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 2136
+      height: 2848
+      caption: The Shenzhou 7 return capsule on show in Hong Kong in December 2008, scorched from reentry.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Shenzhou 7 Space capsule.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/Shenzhou_7_Space_capsule.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_7_Space_capsule.JPG
+      credit: 风之清扬
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 2592
+      height: 1944
+      caption: The capsule on display in 2010.
+      picked_by: claude
+      selected: true
+    - ref: commons:Shenzhou 7 spacecraft model.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Shenzhou_7_spacecraft_model.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_7_spacecraft_model.JPG
+      credit: 风之清扬
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 1944
+      height: 2592
+      caption: A one-third-scale model of the whole Shenzhou 7 spacecraft.
+      picked_by: claude
+      selected: true
 
 - id: 2008-09-28-falcon-1-orbit
   date: 2008-09-28
@@ -3018,12 +3507,46 @@
     "fourth time's the charm," is in the launch webcast. Launched from Omelek Island,
     Kwajalein Atoll.
   media:
-    - ref: wanted:starter
+    - ref: commons:Falcon 1 Flight 4 launch.jpg
       type: image
       subject: craft
-      wanted: The launch from Omelek in the Kwajalein Atoll, the SpaceX team watching in Hawthorne, the dummy payload Ratsat
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Falcon_1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Falcon_1_Flight_4_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_launch.jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 3000
+      height: 2000
+      caption: Falcon 1 lifts off from Omelek Island on 28 September 2008, the fourth try and the first to reach orbit.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceX Rocks!!! (117363190).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fa/SpaceX_Rocks%21%21%21_%28117363190%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_Rocks!!!_(117363190).jpg
+      credit: Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2425
+      height: 1611
+      caption: The webcast of the first try, in March 2006, on a fan's screen. That rocket failed after half a minute.
+      picked_by: claude
+      selected: true
+    - ref: commons:SpaceX falcon in warehouse.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9c/SpaceX_falcon_in_warehouse.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_falcon_in_warehouse.jpg
+      credit: Image courtesy of SpaceX
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-3.0-migrated, GFDL"
+      width: 700
+      height: 504
+      caption: An early Falcon 1 in SpaceX's factory.
+      picked_by: claude
+      selected: true
 
 - id: 2008-12-23-crs-contract
   date: 2008-12-23
@@ -3083,12 +3606,46 @@
     (Kalin): the milestone model is the contract's `meaning`, and Shotwell's moment is
     there too.
   media:
-    - ref: wanted:starter
+    - ref: commons:SpaceX CRS-1 at a port near Los Angeles2.jpg
       type: image
       subject: craft
-      wanted: The first Dragon cargo ship the contract paid for (October 2012); the 2012 Dragon pictures are on its own event
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_CRS-1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/de/SpaceX_CRS-1_at_a_port_near_Los_Angeles2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpaceX_CRS-1_at_a_port_near_Los_Angeles2.jpg
+      credit: NASA/Tom Tschida
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 5682
+      height: 3941
+      caption: The first Dragon cargo ship paid for by the contract, back at a port near Los Angeles in October 2012.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:CRS-1 Dragon Parachutes on Descent.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fa/CRS-1_Dragon_Parachutes_on_Descent.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:CRS-1_Dragon_Parachutes_on_Descent.jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 4608
+      height: 3456
+      caption: The Dragon under its parachutes on the way down to the Pacific, 28 October 2012.
+      picked_by: claude
+      selected: true
+    - ref: commons:SpX-1 Dragon loaded onto truck.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/06/SpX-1_Dragon_loaded_onto_truck.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SpX-1_Dragon_loaded_onto_truck.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4770
+      height: 3730
+      caption: The capsule loaded onto a truck for the drive back to SpaceX.
+      picked_by: claude
+      selected: true
 
 - id: 2009-02-03-iran-omid
   date: 2009-02-03
@@ -3127,12 +3684,46 @@
   verified: true
   notes: "Added 2026-12-12. Often counted as the ninth nation to launch its own satellite; that count wasn't checked here."
   media:
-    - ref: wanted:starter
+    - ref: commons:Omid 0650.jpg
       type: image
       subject: craft
-      wanted: The Safir rocket launch, the satellite
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Omid_(satellite)"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/47/Omid_0650.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Omid_0650.jpg
+      credit: Mardetanha
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 2736
+      height: 3648
+      caption: A Safir rocket, the type that launched Omid, at a Tehran exhibition in May 2009.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Omid 0664.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/33/Omid_0664.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Omid_0664.jpg
+      credit: Mardetanha
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 3648
+      height: 2736
+      caption: A model of the Omid satellite at the same exhibition.
+      picked_by: claude
+      selected: true
+    - ref: commons:Musée de la révolution islamique et de la défense sacrée, Téhéran (9).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Mus%C3%A9e_de_la_r%C3%A9volution_islamique_et_de_la_d%C3%A9fense_sacr%C3%A9e%2C_T%C3%A9h%C3%A9ran_%289%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_r%C3%A9volution_islamique_et_de_la_d%C3%A9fense_sacr%C3%A9e,_T%C3%A9h%C3%A9ran_(9).jpg
+      credit: ZarlokX
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 6000
+      height: 4000
+      caption: Iranian rockets outside a museum in Tehran in 2024.
+      picked_by: claude
+      selected: true
 
 - id: 2009-02-10-iridium-cosmos-collision
   date: 2009-02-10
@@ -3175,12 +3766,46 @@
       url: https://blogs.esa.int/orion/2012/03/24/all-clear-on-iss-after-close-approach-of-space-debris/
   verified: true
   media:
-    - ref: wanted:starter
+    - ref: commons:Collision-1a1.jpg
       type: image
       subject: space
-      wanted: Maps of the debris clouds, an Iridium satellite. NASA's image library had nothing that fit
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:2009_satellite_collision"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/Collision-1a1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Collision-1a1.jpg
+      credit: Rlandmann
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1200
+      height: 1200
+      caption: The paths of Kosmos 2251 and Iridium 33, crossing over Siberia where they met on 10 February 2009.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Collision-20a.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Collision-20a.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Collision-20a.jpg
+      credit: Rlandmann
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1200
+      height: 1200
+      caption: A simulation of the debris 20 minutes after the crash.
+      picked_by: claude
+      selected: true
+    - ref: commons:Collision-50a.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Collision-50a.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Collision-50a.jpg
+      credit: Rlandmann
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1200
+      height: 1200
+      caption: And after 50 minutes, the fragments already spreading along both orbits.
+      picked_by: claude
+      selected: true
 
 - id: 2009-03-06-kepler
   date: 2009-03-06

@@ -20,6 +20,8 @@ Licenses: NASA media is public domain unless the metadata names another rights
 holder, so the NASA lookup flags any credit, photographer or description that
 mentions an outside source (Getty, AP, SpaceX, "courtesy of" ...) for a closer look.
 
+With COMMONS_RELAY set, Commons answers come from bundles fetched through a browser
+instead (scripts/commons_relay.py), since Commons refuses the workspace.
 Only the hosts Kalin allowed for the workspace are used: images-api.nasa.gov,
 images-assets.nasa.gov, commons.wikimedia.org and upload.wikimedia.org. Commons asks
 for a descriptive User-Agent and polite pacing, so requests there are spaced out.
@@ -34,6 +36,8 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+
+import commons_relay  # noqa: E402  (scripts/commons_relay.py: Commons via a browser, when COMMONS_RELAY is set)
 
 UA = ("HistoryOfSpaceflight/0.1 (https://github.com/kalinr/history-of-spaceflight) "
       f"Python-urllib/{sys.version_info.major}.{sys.version_info.minor}")
@@ -51,6 +55,11 @@ _last_commons = [0.0]
 
 
 def _get(url, headers=None, timeout=40, raw=False, tries=5):
+    if commons_relay.folder() and "upload.wikimedia.org" in url:
+        data = commons_relay.get_file(url)        # Commons through the browser relay
+        if headers and "Range" in headers:
+            data = data[:524288]
+        return data if raw else json.loads(data)
     h = {"User-Agent": UA}
     h.update(headers or {})
     for attempt in range(tries):
@@ -184,6 +193,8 @@ def nasa_item(nasa_id):
 # ---------------------------------------------------------------- Commons
 
 def _commons(params):
+    if commons_relay.folder():
+        return commons_relay.api(params)          # Commons through the browser relay
     params = dict(params, format="json", maxlag=5)
     return _get(f"{COMMONS_API}?{urllib.parse.urlencode(params)}")
 
