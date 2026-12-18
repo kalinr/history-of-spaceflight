@@ -386,3 +386,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: No pull quote; every quote under "Voices"
 
 > I see on a lot of the events, they have sort of like a title-quote that's bigger and separate from the other quotes. I think we should remove those and bring all of those down into the 'voices' section. can you go ahead and do that?
+
+## 2026-12-17: Moments pass
+
+> We were talking earlier about doing another moments pass to find new moments and audit the ones we currently have. Can you do that?

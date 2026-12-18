@@ -458,6 +458,8 @@
     turn its instruments on Earth as if it were an unknown world. They wanted to test
     whether the signs scientists planned to look for on other planets would actually
     reveal life on the one planet known to have it.
+  moments:
+    - "Sagan's team treated life as the \"hypothesis of last resort\" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new."
   sources:
     - title: Sagan et al., A search for life on Earth from the Galileo spacecraft, Nature 365 (1993)
       url: https://www.nature.com/articles/365715a0
@@ -469,6 +471,8 @@
       url: https://www.jpl.nasa.gov/news/galileo-earth-flyby/
     - title: "Nature, editorial, Carl Sagan's audacious search for life on Earth has lessons for science today (2023)"
       url: https://www.nature.com/articles/d41586-023-03240-x
+    - title: Nature, How would we know whether there is life on Earth? This bold experiment found out (Alexandra Witze, 2023)
+      url: https://www.nature.com/articles/d41586-023-03230-z
   verified: true
   notes: >-
     Closest approach was 8 Dec 1990; the paper says only "December 1990," so month precision

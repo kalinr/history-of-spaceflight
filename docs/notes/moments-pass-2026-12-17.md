@@ -15,7 +15,7 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 
 ## Prologue through the 1950s *(2026-12-17)*
 
-34 web events, 9 of them with no moment. All 9 now have at least one: 18 new moments on 14 events, one new public-domain quote, 17 new sources. Two moments corrected.
+34 web events, 9 of them with no moment. All 9 now have at least one: 15 new moments on 12 events, one new public-domain quote, 14 new sources. Two moments corrected.
 
 **New moments** (events that had none are marked \*):
 - \*MW 18014: von Braun's Gestapo arrest three months earlier (reportedly for saying he'd rather build a spaceship), and the Dora prisoners' resistance that tried to sabotage the rockets they built (Neufeld for PBS; USHMM).
@@ -47,7 +47,7 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 
 ## The 1960s *(2026-12-17)*
 
-67 web events, 25 of them with no moment. All 25 now have at least one: 34 new moments, one new public-domain quote (Johnson at the Outer Space Treaty signing), 41 new sources. No existing moment needed correcting, though Gagarin's wording is worth a check (below).
+67 web events, 25 of them with no moment. All 25 now have at least one: 33 new moments, one new public-domain quote (Johnson at the Outer Space Treaty signing), 29 new sources. No existing moment needed correcting, though Gagarin's wording is worth a check (below).
 
 **New moments** (all on events that had none):
 - TIROS-1: David Johnson's claim that the very first picture came down in Hawaii, to a handful of people in a borrowed Air Force tent (UPI, 1985).
@@ -83,7 +83,7 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 
 ## The 1970s *(2026-12-17)*
 
-36 web events, 16 of them with no moment. All 16 now have at least one: 26 new moments (one on Soyuz 11, which had a single moment), one new public-domain quote (Thomas Young's "Come on through, the rings are clear"), 31 new sources. No existing moment needed correcting.
+36 web events, 16 of them with no moment. All 16 now have at least one: 25 new moments (one on Soyuz 11, which had a single moment), one new public-domain quote (Thomas Young's "Come on through, the rings are clear"), 24 new sources. No existing moment needed correcting.
 
 **New moments:**
 - Ohsumi: the signal coming back two and a half minutes late "out of the western mountains", and Kozaburo Inoue shaking hands with the pacing Tamiya Nomura; and the fishermen whose objections halted launches for more than a year (JAXA; ISAS).
@@ -107,3 +107,27 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 **Audit:** the 1970s' existing moments held up where checked.
 
 **Facts rather than human moments** (kept, for the polish pass): Apollo 14's Shepard as the oldest moonwalker; Prospero's expected reentry; Pioneer 10 heading for Aldebaran; Viking's bicentennial landing plan (half human).
+
+## The last nine, 1980s to 2010s *(2026-12-17)*
+
+The nine web events after 1979 that had no moment now each have one (9 moments, 14 new sources). With that, **every one of the 324 web events has at least one moment**, as VISION asks for every PDF event.
+
+- Venera 13: its twin Venera 14 measuring its own ejected camera cover instead of Venus, by NASA's chronicle (Siddiqi). Don Mitchell's account differs (the probe landed inside the cap and may have reached rock); noted in open questions.
+- IRAS: George Alcock, 70, finding IRAS's comet through his stair window; the closest comet since 1770 (JPL, 1983; BAA obituary; ESO).
+- Reagan's space station: Weinberger's opposition, the 1 December 1983 cabinet meeting, and the NASA model that showed no foreign parts (Logsdon, NASA SP-4511).
+- The 1984 launch law: Conestoga's company run by Deke Slayton, and the "I Survived the 1st Matagorda Space Shot" T-shirts (Museum of Flight; Rice archives).
+- Galileo finds life on Earth: life as the "hypothesis of last resort", the straight-faced case for intelligent life from radio, and Nature's editors divided over a paper with no new finding (Nature, 2023).
+- China's ASAT test: Terra dodging a fragment within 19 meters, and the station's 64-second burn in 2012 (NASA; ESA). A popular claim that FY-1C debris hit the BLITS satellite in 2013 is wrong by NASA's own newsletter (ODQN 17-2), so it stays out.
+- Iran's Omid: Ahmadinejad's "your children" address (ITN).
+- Iridium–Cosmos: the station's crew sheltering in their Soyuz in March 2012 from a Cosmos fragment (NASA ODQN; ESA). The BBC's report that night called it a piece of Russian rocket; NASA's newsletter names the Cosmos 2251 debris.
+- North Korea's satellite: after admitting April's failure in front of foreign reporters, the regime waiting until it was sure this time (AP).
+
+## Totals so far
+
+82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.
+
+## Still to do
+
+- **Audit the 1980s through the 2020s:** about 390 existing moments, read against their sources the same way. The gaps are closed, so this is now the whole of the remaining pass.
+- **Thin events:** big events with a single moment (Apollo 11 has three, Gagarin one, the first Shuttle and Challenger are worth a look) could take a second, especially a bystander voice.
+- **Facts that aren't human moments,** listed under each decade above, for the polish pass.

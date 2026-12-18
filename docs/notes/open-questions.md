@@ -51,6 +51,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] `1950-07-24-first-launch-cape-canaveral`: the teaser's tarpaper blockhouse and painters' scaffolding come from NASA's caption; Cliff Lethbridge (Spaceline) argues Pad 3 was neither primitive nor makeshift (underground rooms, a water deluge system). Fine for the web; the book could note both *(moments pass, 2026-12-17)*.
 - [ ] `1958-03-17-vanguard-1`: the goal calls "grapefruit" the designers' own nickname; the new moment gives it as Khrushchev's jab (NRL). Check the goal's source; both may be true *(moments pass, 2026-12-17)*.
 - [ ] `1961-04-12-gagarin-vostok-1`: the moment quotes him three minutes after liftoff, "I can see Earth… Beautiful, so beautiful!" The declassified transcript has him seeing Earth as the fairing came off (09:10 Moscow time), then the clouds and their shadows, "Beautiful. What beauty!" (about 09:11). None of the event's sources has it; cite the 2011 stenogram and match the wording *(moments pass, 2026-12-17)*.
+- [ ] `1982-03-01-venera-13`: the new moment tells Siddiqi's version (NASA, *Beyond Earth*): Venera 14's soil probe tested an ejected camera cover instead of the ground. Don Mitchell's account has the probe landing inside the cap and perhaps still reaching rock. Check before the book; say "reportedly" if it stays unsettled *(moments pass, 2026-12-17)*.
 - [ ] `1980-03-26-arianespace`: ESA's own history (SP-1235, vol. II) dates the founding to 16 March 1980; the event uses 26 March, from ESA's archive page.
 - [ ] `1992-11-16-europe-america-500`: dated at the launch (16 November) but titled for the splashdown (22 November, Museum of Flight); the sponsor is the Foundation for Social Inventions in the actor line, Social Innovations in UPI.
 - [ ] `1995-02-03-sts63-collins-pilot`: closest approach to Mir was 37 feet by NASA's mission page (as the event says), 33 feet in a 2025 NASA history piece (the planned distance).
@@ -164,7 +165,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 ## Gaps
 
 - [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.
-- [ ] **59 events at tier 4 and up with no moment** (see "A moments pass" above). *The moments pass (2026-12-17) is working through them a decade at a time; progress in `docs/notes/moments-pass-2026-12-17.md`.*
+- [x] **59 events at tier 4 and up with no moment** (see "A moments pass" above). *Done 2026-12-17 in the moments pass: every web event now has at least one moment; see `docs/notes/moments-pass-2026-12-17.md`.*
 
 <details>
 <summary>The list</summary>
@@ -175,7 +176,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 
 ~~1970s~~ *(all 16 done in the moments pass, 2026-12-17)*: `1970-02-11-ohsumi`, `1970-12-15-venera-7`, `1971-04-19-salyut-1`, `1971-11-14-mariner-9`, `1971-12-02-mars-3`, `1972-07-23-landsat-1`, `1973-12-04-pioneer-10-jupiter`, `1974-03-29-mariner-10-mercury`, `1975-04-19-aryabhata`, `1975-05-30-esa-founded`, `1975-10-22-venera-9`, `1977-08-20-voyager-golden-record`, `1978-01-astronaut-class-of-1978`, `1978-02-22-first-gps-satellite`, `1979-09-01-pioneer-11-saturn`, `1979-12-24-ariane-1`
 
-1980s: `1982-03-01-venera-13`, `1983-01-25-iras`, `1984-01-25-reagan-space-station`, `1984-10-30-commercial-space-launch-act`
+~~1980s to 2010s~~ *(all nine done, 2026-12-17)*: 1980s: `1982-03-01-venera-13`, `1983-01-25-iras`, `1984-01-25-reagan-space-station`, `1984-10-30-commercial-space-launch-act`
 
 1990s to 2020s: `1990-12-08-galileo-finds-life-on-earth`, `2007-01-11-china-asat-test`, `2009-02-03-iran-omid`, `2009-02-10-iridium-cosmos-collision`, `2012-12-12-north-korea-satellite`
 

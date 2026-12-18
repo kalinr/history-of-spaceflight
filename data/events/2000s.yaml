@@ -2300,6 +2300,8 @@
     was meant to push the United States into talks on banning space weapons. Two
     American researchers who later spoke with Chinese officials found that the United
     States had weighed less in the decision than American commentators assumed.
+  moments:
+    - "Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris."
   sources:
     - title: NASA Orbital Debris Quarterly News 11-2, Chinese anti-satellite test creates most severe orbital debris cloud in history (2007)
       url: https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf
@@ -2309,6 +2311,10 @@
       url: https://www.everycrsreport.com/reports/RS22652.html
     - title: "Kulacki and Lewis, Understanding China's Antisatellite Test, Nonproliferation Review (2008)"
       url: https://www.tandfonline.com/doi/abs/10.1080/10736700802117346
+    - title: NASA, The Characteristics and Consequences of the Break-up of the Fengyun-1C Spacecraft (Nicholas Johnson, 2007)
+      url: https://ntrs.nasa.gov/api/citations/20070007324/downloads/20070007324.pdf
+    - title: ESA, Space Station manoeuvres to avoid space debris (2012)
+      url: https://www.esa.int/it/articoli/space-station-manoeuvres-to-avoid-space-debris
   verified: true
   notes: >-
     About 2,600–2,700 large tracked fragments by 2008; NASA estimated at least 150,000 pieces
@@ -3084,6 +3090,8 @@
     Ahmadinejad said Iran had "officially achieved a presence in space," and the foreign
     minister, Manouchehr Mottaki, insisted the program was purely peaceful and met the
     country's needs.
+  moments:
+    - "In a televised address, Ahmadinejad told the nation, \"your children have placed the first indigenous satellite into orbit,\" launched, he said, to spread monotheism, peace and justice."
   sources:
     - title: BBC News, Iran launches homegrown satellite (2009)
       url: http://news.bbc.co.uk/2/hi/7866357.stm
@@ -3091,6 +3099,8 @@
       url: https://www.reuters.com/article/world/-iran-launches-first-own-satellite-idUSTRE5121X7/
     - title: The Guardian, Iran launches first domestically produced satellite (2009)
       url: https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid
+    - title: Channel 4 News (ITN), Iran launches first satellite (2009)
+      url: https://www.channel4.com/news/articles/world/iran%2blaunches%2bfirst%2bsatellite/2920702.html
   verified: true
   notes: "Added 2026-12-12. Often counted as the ninth nation to launch its own satellite; that count wasn't checked here."
   media:
@@ -3123,6 +3133,8 @@
     week's warnings, and there was no routine government screening that included the
     satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In
     the two years afterward, it made 41 avoidance maneuvers.
+  moments:
+    - "Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed."
   sources:
     - title: NASA Orbital Debris Program, The collision of Iridium 33 and Cosmos 2251, the shape of things to come (2009)
       url: https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf
@@ -3134,6 +3146,10 @@
       url: https://www.nationalacademies.org/read/13244/chapter/11
     - title: "NASA, It's Not a Big Sky After All (AAS 09-369, 2009)"
       url: https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf
+    - title: NASA, Orbital Debris Quarterly News 16-2 (April 2012)
+      url: https://orbitaldebris.jsc.nasa.gov/newsletter/pdfs/ODQNv16i2.pdf
+    - title: ESA, All clear on ISS after close approach of space debris (24 March 2012)
+      url: https://blogs.esa.int/orion/2012/03/24/all-clear-on-iss-after-close-approach-of-space-debris/
   verified: true
   media:
     - ref: wanted:starter

@@ -712,6 +712,8 @@
     lander carried cameras for color panoramas, a drill to bring a sample of the ground
     into a sealed chamber for analysis, and a seismometer. Two experiments that had
     failed on the previous pair of landers, in 1978, were tried again.
+  moments:
+    - "Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus."
   sources:
     - title: NASA NSSDCA, Venera 13 Descent Craft (archived)
       url: https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D
@@ -719,6 +721,8 @@
       url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html
     - title: NASA Solar System Exploration (archived), Venera 13 In Depth
       url: https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/
+    - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi, 2018)
+      url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
   verified: true
   notes: >-
     About 457 °C and 84 Earth atmospheres (NSSDCA). Possible moment, disputed: its twin
@@ -988,6 +992,8 @@
     IRAS, built by the United States, the Netherlands and Britain, was meant to make the
     first full catalog of the infrared sky, scanning almost all of it with a telescope
     chilled by liquid helium so its own warmth wouldn't drown out the stars.
+  moments:
+    - "In late April a fast-moving comet turned up in its data. On 3 May George Alcock, a 70-year-old retired English schoolteacher, found the same comet from inside his house, looking through the double-glazed window at the top of his stairs. Comet IRAS–Araki–Alcock passed closer to Earth than any comet since 1770."
   sources:
     - title: NASA JPL, Infrared Astronomical Satellite
       url: https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/
@@ -995,6 +1001,12 @@
       url: https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/
     - title: NASA SP-4025, Astronautics and Aeronautics 1979-1984
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf
+    - title: NASA JPL, New Comet Discovered (4 May 1983)
+      url: https://www.jpl.nasa.gov/news/new-comet-discovered/
+    - title: British Astronomical Association, George Eric Deacon Alcock, 1912–2000 (obituary, Guy Hurst)
+      url: https://britastro.org/wp-content/uploads/sites/George%20Eric%20Deacon%20Alcock%201912%20-%202000.pdf
+    - title: ESO Messenger, Observations of Comet IRAS-Araki-Alcock (1983d) at La Silla
+      url: https://www.eso.org/sci/publications/messenger/archive/no.33-sep83/messenger-no33-15-16.pdf
   verified: true
   media:
     - ref: nasa:PIA12335
@@ -1544,6 +1556,8 @@
       source: NASA, President Reagan's Statement on the International Space Station
       url: https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/
       featured: true
+  moments:
+    - "Inside the government NASA was losing; Defense Secretary Caspar Weinberger fought the station hard. So White House allies took it to a cabinet meeting on 1 December 1983, where Reagan heard both sides with NASA's model on the table, and four days later he approved it. That model showed no foreign parts at all."
   sources:
     - title: NASA History, President Reagan's Statement on the International Space Station
       url: https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/
@@ -1551,6 +1565,8 @@
       url: https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/
     - title: Reagan Library, State of the Union, January 1984
       url: https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984
+    - title: NASA SP-4511, Together in Orbit, The Origins of International Participation in the Space Station (John Logsdon, 1998)
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4511.pdf
   verified: true
   notes: "Named Space Station Freedom in July 1988. Russia joined in 1993; first module launched November 1998; first crew November 2000."
   media:
@@ -2145,6 +2161,8 @@
     Office of Commercial Space Transportation. Reagan said he hoped the new industry
     would make American launches stronger and more efficient, and keep the country in
     the lead.
+  moments:
+    - "The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read \"I Survived the 1st Matagorda Space Shot.\""
   sources:
     - title: Reagan Library, Statement on Signing the Commercial Space Launch Act
       url: https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act
@@ -2156,6 +2174,10 @@
       url: https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off
     - title: FAA, About the Office of Commercial Space Transportation
       url: https://www.faa.gov/about/office_org/headquarters_offices/ast
+    - title: Museum of Flight Archives, Terry Hammonds Percheron and Conestoga Collection
+      url: https://archives.museumofflight.org/repositories/2/resources/152
+    - title: Rice University, Woodson Research Center, Space Services, Inc. records
+      url: https://archives.library.rice.edu/repositories/2/resources/509
   verified: true
   notes: >-
     Corrects the 2018 framing ("so NASA can start outsourcing"): the Act set up Department of

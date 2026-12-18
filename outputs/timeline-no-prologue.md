@@ -1853,7 +1853,9 @@ In heat hot enough to melt lead and pressure like the deep sea, it drilled into 
 
 *What they wanted:* Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [archive.org](https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html) · [archive.org](https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/)</sub>
+- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [archive.org](https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html) · [archive.org](https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
 
 ### 19 August 1982 · Soviet Union
 **Svetlana Savitskaya becomes the second woman in space**
@@ -1901,7 +1903,9 @@ Checking a bright star they were using only to calibrate the telescope, scientis
 
 *What they wanted:* Earth's air blocks most infrared light, the glow of cool and dust-hidden things. IRAS, built by the United States, the Netherlands and Britain, was meant to make the first full catalog of the infrared sky, scanning almost all of it with a telescope chilled by liquid helium so its own warmth wouldn't drown out the stars.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf)</sub>
+- In late April a fast-moving comet turned up in its data. On 3 May George Alcock, a 70-year-old retired English schoolteacher, found the same comet from inside his house, looking through the double-glazed window at the top of his stairs. Comet IRAS–Araki–Alcock passed closer to Earth than any comet since 1770.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/infrared-astronomical-satellite-iras/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/iras-discovers-new-phenomenas/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1979-1984.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/new-comet-discovered/) · [britastro.org](https://britastro.org/wp-content/uploads/sites/George%20Eric%20Deacon%20Alcock%201912%20-%202000.pdf) · [eso.org](https://www.eso.org/sci/publications/messenger/archive/no.33-sep83/messenger-no33-15-16.pdf)</sub>
 
 ### 13 June 1983 · United States · NASA (Ames Research Center)
 **Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind**
@@ -1994,7 +1998,9 @@ He told NASA to invite America's friends to help. It took 14 years and many rede
 
 > “We can follow our dreams to distant stars, living and working in space for peaceful, economic, and scientific gain.” — Ronald Reagan, State of the Union address  
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984)</sub>
+- Inside the government NASA was losing; Defense Secretary Caspar Weinberger fought the station hard. So White House allies took it to a cabinet meeting on 1 December 1983, where Reagan heard both sides with NASA's model on the table, and four days later he approved it. That model showed no foreign parts at all.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/president-reagans-statement-on-the-international-space-station/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/address-joint-session-congress-state-union-january-1984) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4511.pdf)</sub>
 
 ### 7 February 1984 · United States · NASA
 **Bruce McCandless flies free of the shuttle on the first untethered spacewalk**
@@ -2093,7 +2099,9 @@ Two years earlier, the little Conestoga rocket had needed permission from 18 fed
 
 *What they wanted:* President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast)</sub>
+- The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast) · [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [archives.library.rice.edu](https://archives.library.rice.edu/repositories/2/resources/509)</sub>
 
 ### 14 November 1984 · United States · NASA
 **Astronauts bring two stranded satellites home, and hold up a "For Sale" sign**
@@ -2432,7 +2440,9 @@ Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, metha
 
 *What they wanted:* Galileo was passing Earth only to borrow speed: after the Challenger disaster its powerful upper stage was banned from the shuttle, so it had to loop past Venus and twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens would conclude if Galileo's data were sent to them instead, and persuaded NASA to turn its instruments on Earth as if it were an unknown world. They wanted to test whether the signs scientists planned to look for on other planets would actually reveal life on the one planet known to have it.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nature.com](https://www.nature.com/articles/365715a0) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20040112275) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/galileo-earth-flyby/) · [nature.com](https://www.nature.com/articles/d41586-023-03240-x)</sub>
+- Sagan's team treated life as the "hypothesis of last resort" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new.
+
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nature.com](https://www.nature.com/articles/365715a0) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20040112275) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/galileo-earth-flyby/) · [nature.com](https://www.nature.com/articles/d41586-023-03240-x) · [nature.com](https://www.nature.com/articles/d41586-023-03230-z)</sub>
 
 ### 18 May 1991 · United Kingdom · Project Juno + Soviet Union
 **Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space**
@@ -3254,7 +3264,9 @@ The test shattered an old weather satellite at 850 km, high enough that thousand
 
 *What they wanted:* China gave no warning and no explanation; 12 days later its foreign ministry said the "experiment" was not aimed at any country and that China opposed weapons in space. It was the fourth known test of the missile and the first to destroy a satellite, confirming an anti-satellite program the Pentagon had been reporting since 1998. Chinese military officers and analysts justified it as a counter to American dominance in space and America's dependence on satellites, and some said it was meant to push the United States into talks on banning space weapons. Two American researchers who later spoke with Chinese officials found that the United States had weighed less in the decision than American commentators assumed.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf) · [everycrsreport.com](https://www.everycrsreport.com/reports/RS22652.html) · [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/10736700802117346)</sub>
+- Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf) · [everycrsreport.com](https://www.everycrsreport.com/reports/RS22652.html) · [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/10736700802117346) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070007324/downloads/20070007324.pdf) · [esa.int](https://www.esa.int/it/articoli/space-station-manoeuvres-to-avoid-space-debris)</sub>
 
 ### 26 July 2007 · United States · Scaled Composites
 **An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert**
@@ -3398,7 +3410,9 @@ Timed for the 30th anniversary of the Islamic revolution, it made Iran one of th
 
 *What they wanted:* Iran's state television said Omid was for telecommunications and research, and called it an achievement of Iranian scientists working under international sanctions. Iran's first satellite, Sina-1, had gone up on a Russian rocket in 2005; this time the satellite and its Safir rocket were both Iran's own. President Mahmoud Ahmadinejad said Iran had "officially achieved a presence in space," and the foreign minister, Manouchehr Mottaki, insisted the program was purely peaceful and met the country's needs.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/7866357.stm) · [reuters.com](https://www.reuters.com/article/world/-iran-launches-first-own-satellite-idUSTRE5121X7/) · [theguardian.com](https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid)</sub>
+- In a televised address, Ahmadinejad told the nation, "your children have placed the first indigenous satellite into orbit," launched, he said, to spread monotheism, peace and justice.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/7866357.stm) · [reuters.com](https://www.reuters.com/article/world/-iran-launches-first-own-satellite-idUSTRE5121X7/) · [theguardian.com](https://www.theguardian.com/world/2009/feb/03/iran-satellite-launch-omid) · [channel4.com](https://www.channel4.com/news/articles/world/iran%2blaunches%2bfirst%2bsatellite/2920702.html)</sub>
 
 ### 10 February 2009 · United States · Iridium + Russia
 **Two satellites collide by accident over Siberia, the first crash of its kind**
@@ -3407,7 +3421,9 @@ A working American communications satellite and a dead Russian one met at about 
 
 *What went wrong:* Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf) · [orbitaldebris.jsc.nasa.gov](https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf) · [nationalacademies.org](https://www.nationalacademies.org/read/13244/chapter/11) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf)</sub>
+- Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100002023/downloads/20100002023.pdf) · [orbitaldebris.jsc.nasa.gov](https://www.orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv13i3.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20100008433/downloads/20100008433.pdf) · [nationalacademies.org](https://www.nationalacademies.org/read/13244/chapter/11) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20090032050/downloads/20090032050.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/newsletter/pdfs/ODQNv16i2.pdf) · [blogs.esa.int](https://blogs.esa.int/orion/2012/03/24/all-clear-on-iss-after-close-approach-of-space-debris/)</sub>
 
 ### 6 March 2009 · United States · NASA Ames
 **NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars**
@@ -3557,7 +3573,9 @@ After claiming orbits in 1998 and 2009 that no one could ever detect, it finally
 
 *What they wanted:* North Korea said Kwangmyongsong-3 was an Earth-observation satellite, to watch forests and natural disasters, help plan crop planting and forecast the weather, and to broadcast hymns to its late leaders Kim Il Sung and Kim Jong Il; it called the launch its right to peaceful activity in space. It came eight months after the same kind of rocket failed in April, and about a year after Kim Jong Il's death. The United States, South Korea and Japan called it a disguised test of long-range missile technology, which UN resolutions banned for North Korea after its nuclear tests, because a rocket that can reach orbit uses much the same technology as an intercontinental missile.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683) · [38north.org](https://www.38north.org/2012/09/nhansen091212/) · [csis.org](https://www.csis.org/analysis/north-koreas-second-rocket-launch-2012) · [armscontrol.org](https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context)</sub>
+- In April, with dozens of foreign reporters invited in, the regime had to admit a failure on the spot. This time it waited about an hour and a half, until it was sure, before announcing success.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683) · [38north.org](https://www.38north.org/2012/09/nhansen091212/) · [csis.org](https://www.csis.org/analysis/north-koreas-second-rocket-launch-2012) · [armscontrol.org](https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context) · [globalnews.ca](https://globalnews.ca/news/318363/north-koreans-dance-in-the-streets-celebrating-rocket-launch/)</sub>
 
 ### 12 May 2013 · Canada · Canadian Space Agency
 **Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch**
