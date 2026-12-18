@@ -2571,10 +2571,10 @@ She heard "Astronaut wanted. No experience necessary" on her car radio and was c
 
 - She was working as a chemist at Mars, the confectionery company, when she applied.
 - Mir's wake-up alarm sounded exactly like its emergency alarm.
-- When the hatch opened after landing, the first thing she noticed was the air: fresh, and full of the smell of flowers.
+- When the rescue team cracked open the hatch after landing, a rush of fresh air came in. Pulled out, she was handed a bunch of roses, and she still remembered their scent two years later.
 - When some batteries failed after docking, cosmonaut Viktor Afanasyev just shrugged: they had thought that might happen.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno) · [newscientist.com](https://www.newscientist.com/article/1816338-sponsorship-lifts-abandoned-research-towards-space/) · [api.parliament.uk](https://api.parliament.uk/historic-hansard/commons/1990/jun/20/juno-project) · [bbc.com](https://www.bbc.com/culture/article/20260518-helen-sharman-the-story-behind-the-first-british-person-in-space) · [lse.ac.uk](https://www.lse.ac.uk/lse-player/who-owns-outer-space)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/objects-and-stories/helen-sharman) · [blog.sciencemuseum.org.uk](https://blog.sciencemuseum.org.uk/helen-sharmans-silver-space-anniversary/) · [news.bbc.co.uk](http://news.bbc.co.uk/onthisday/hi/dates/stories/may/18/newsid_2380000/2380649.stm) · [esa.int](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/juno) · [newscientist.com](https://www.newscientist.com/article/1816338-sponsorship-lifts-abandoned-research-towards-space/) · [api.parliament.uk](https://api.parliament.uk/historic-hansard/commons/1990/jun/20/juno-project) · [bbc.com](https://www.bbc.com/culture/article/20260518-helen-sharman-the-story-behind-the-first-british-person-in-space) · [lse.ac.uk](https://www.lse.ac.uk/lse-player/who-owns-outer-space) · [independent.co.uk](https://www.independent.co.uk/life-style/best-of-times-i-thought-the-world-of-those-cosmonauts-helen-sharman-talks-to-danny-danziger-1508605.html) · [sciencemuseum.org.uk](https://www.sciencemuseum.org.uk/about-us/press-office/helen-sharman-first-brit-space-anniversary)</sub>
 
 ### 25 March 1992 · Soviet Union + Russia
 **Sergei Krikalev lands after ten months on Mir, having left Earth from a country that no longer exists**
@@ -2585,11 +2585,11 @@ He launched as a Soviet citizen in May 1991 and agreed to stay on when his relie
 
 - The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed.
 - His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself.
-- Ham radio operators around the world chatted with him as he passed overhead.
+- Ham radio operators around the world chatted with him as he passed overhead. In Machias, Maine, a shop teacher, Karl Kurz, and his students got about 90 seconds a pass.
 - The Los Angeles Times called him the Rip Van Winkle of the Space Age.
 - Helen Sharman said he felt he was coming home whenever he boarded Mir. He and his crewmates spent their spare moments at the window, looking for places they knew.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners, Hard truths · Sources: [esa.int](https://www.esa.int/articles/sergei-konstantinovich-krikalev) · [archive.org](https://web.archive.org/web/2016/https://www.jsc.nasa.gov/Bios/htmlbios/krikalev.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1992-03-21-mn-4000-story.html) · [discovermagazine.com](https://www.discovermagazine.com/the-last-soviet-citizen-1492) · [bbc.com](https://www.bbc.com/mundo/noticias-59771544)</sub>
+<sub>Tier 4 PDF · Threads: Rivals to partners, Hard truths · Sources: [esa.int](https://www.esa.int/articles/sergei-konstantinovich-krikalev) · [archive.org](https://web.archive.org/web/2016/https://www.jsc.nasa.gov/Bios/htmlbios/krikalev.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-1992-03-21-mn-4000-story.html) · [discovermagazine.com](https://www.discovermagazine.com/the-last-soviet-citizen-1492) · [bbc.com](https://www.bbc.com/mundo/noticias-59771544) · [edweek.org](https://www.edweek.org/education/expanding-their-horizons/1992/03)</sub>
 
 ### 23 April 1992 · United States · NASA
 **The COBE satellite finds the faint ripples in the Big Bang's afterglow that grew into galaxies**
@@ -2600,9 +2600,9 @@ COBE found the afterglow of the Big Bang uneven by about ten parts per million, 
 
 - When John Mather first showed COBE's measurement of the afterglow in January 1990, more than a thousand astronomers rose in a standing ovation he hadn't seen coming.
 - The team sat on the ripple result for months, afraid of becoming the next cold fusion.
-- George Smoot told reporters that seeing the ripples was like seeing the face of God.
+- George Smoot told reporters, "If you're religious, it's like seeing God." He meant it as an image people would understand, he said later, not as proof of anything.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf) · [www3.nasa.gov](https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/03oct06.html) · [science.nasa.gov](https://science.nasa.gov/mission/cobe/science/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nobelprize.org](https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf) · [www3.nasa.gov](https://www3.nasa.gov/vision/universe/starsgalaxies/mather_spotlight.html) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/03oct06.html) · [science.nasa.gov](https://science.nasa.gov/mission/cobe/science/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf) · [aether.lbl.gov](https://aether.lbl.gov/www/personnel/Smoot-bio.html) · [aether.lbl.gov](https://aether.lbl.gov/www/personnel/OMNIinterviewSmMarch93.html)</sub>
 
 ### 12 September 1992 · United States · NASA + Japan · NASDA
 **Mae Jemison becomes the first African American woman in space**
@@ -2652,7 +2652,7 @@ In more than 35 hours of spacewalks, Endeavour's crew gave Hubble corrective opt
 - Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird.
 - Some of the correcting mirrors were the size of a nickel.
 - At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in.
-- In January 1994 Senator Mikulski, once Hubble's harshest critic, showed off the new pictures, declared the trouble with Hubble over, and had NASA's chief hold up her chart.
+- In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over.
 
 <sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/) · [nasa.gov](https://www.nasa.gov/history/30-years-ago-sts-61-the-first-hubble-servicing-mission/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter16.html) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/)</sub>
 
@@ -2665,7 +2665,7 @@ Over six days, 21 fragments of Comet Shoemaker–Levy 9 plunged into Jupiter whi
 
 - Heidi Hammel, who led the Hubble imaging team, said the first picture hit her like a punch in the gut: astonishment, then elation. She barely slept that week.
 - Carolyn and Gene Shoemaker and David Levy found the comet in March 1993, already torn into a string of pieces.
-- Galileo, still on its way to Jupiter, had the only direct view of the impacts, which happened on the far side from Earth.
+- Galileo, still on its way to Jupiter, had a direct view of the impacts, which struck Jupiter's night side, out of sight of telescopes on Earth.
 
 <sub>Tier 6 Book · Threads: New worlds, Gifts to Earth · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/how-historic-jupiter-comet-impact-led-to-planetary-defense/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/looking-back-at-the-jupiter-crash-20-years-later/) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/comet_body.html)</sub>
 
@@ -2678,12 +2678,12 @@ More than 30 years after a group of women pilots passed astronaut tests and were
 
 > “We are one. We are human.” — Alexander Viktorenko, Mir commander, answering Discovery  
 
-- The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.
+- Seven of them posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.
 - With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.
-- Valeri Polyakov, then 13 months into his record stay, photographed Discovery from Mir's window.
+- Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window.
 - On the same flight, physician Bernard Harris became the first African American to walk in space.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/image-article/mercury-13/) · [nasa.gov](https://www.nasa.gov/mission/sts-63/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/30-years-ago-sts-63-first-shuttle-and-mir-rendezvous-mission/) · [nasa.gov](https://www.nasa.gov/former-astronaut-eileen-collins/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-nasas-first-female-shuttle-commander/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/image-article/mercury-13/) · [nasa.gov](https://www.nasa.gov/mission/sts-63/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/johnson/30-years-ago-sts-63-first-shuttle-and-mir-rendezvous-mission/) · [nasa.gov](https://www.nasa.gov/former-astronaut-eileen-collins/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-nasas-first-female-shuttle-commander/) · [nasa.gov](https://www.nasa.gov/history/lovelaces-woman-in-space-program/)</sub>
 
 ### 22 March 1995 · Russia
 **Valeri Polyakov lands after 437 days in space, the longest single spaceflight ever**
@@ -2708,7 +2708,7 @@ Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dez
 - Gibson flew Atlantis in to within about an inch of its target point.
 - Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm) · [nasa.gov](https://www.nasa.gov/mission/sts-71/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/hhs/hhs.htm)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/sts71/sts-71.htm) · [nasa.gov](https://www.nasa.gov/mission/sts-71/) · [nasa.gov](https://www.nasa.gov/history/SP-4225/hhs/hhs.htm) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-launch-of-mir-18-crew/)</sub>
 
 ### 6 October 1995 · Switzerland · Geneva Observatory + France · Haute-Provence Observatory
 **Astronomers announce the first planet found orbiting a star like the Sun**
@@ -2717,7 +2717,7 @@ Michel Mayor and his student Didier Queloz found a giant planet whipping around 
 
 *What they wanted:* In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 Sun-like stars near the Sun with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters per second. Mayor wanted to carry his long study of double stars down to the smallest companions: brown dwarfs, failed stars too small to shine by fusion, which no one had yet found, or giant planets. He said he had no idea what they would find. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.
 
-- When the strange wobble first showed up, Queloz, still a PhD student, thought their instrument was broken.
+- When the strange wobble first showed up, Queloz, still a PhD student, panicked, sure that something was wrong with the spectrograph or his analysis.
 - Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one.
 - Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics.
 - Two months into the survey, in June 1994, Antoine Duquennoy was killed in a car accident, and Mayor and Queloz carried on as a team of two.
@@ -2758,7 +2758,7 @@ The first Long March 3B tipped over and hit the ground 22 seconds after liftoff,
 
 *What went wrong:* A tiny bond between gold and aluminum wires in a power module of the rocket's guidance platform had deteriorated, cutting current to one of the platform's motors, so the rocket lost its sense of direction moments after liftoff. Chinese engineers first blamed a different part. An outside review committee set up by the satellite's American builder pointed them to the right one, help that a U.S. congressional investigation later examined as a possible transfer of rocket know-how.
 
-- The village, Mayelin, later disappeared from the map. There is no memorial.
+- Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before.
 - According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 
 <sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1) · [govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html)</sub>
@@ -2835,7 +2835,7 @@ Vasily Tsibliev was steering an uncrewed Progress by remote control, watching on
 - With the station dark, silent and tumbling, Foale worked out how fast it was spinning by holding his thumb up against the stars.
 - Shannon Lucid's books, left behind for later crews, were sealed inside Spektr.
 
-<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir24/wr.htm)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths, Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/SP-4225/nasa5/nasa5.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/multimedia/progress-collision.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/foale.pdf) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm) · [nasa.gov](https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir24/wr.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/nasa2/nasa2.htm)</sub>
 
 ### 4 July 1997 · United States · NASA / JPL
 **Mars Pathfinder bounces onto Mars on airbags and sends out the first rover**
@@ -2847,10 +2847,10 @@ Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. 
 > “This is a new way of landing a spacecraft on a planet.” — Brian Muirhead, Pathfinder's flight system manager, before landing  
 
 - Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom.
-- The lander was renamed the Carl Sagan Memorial Station; Sagan had died months before.
-- On 7 July the mission's websites logged about 80 million hits, a record for the young web.
+- The lander was named the Carl Sagan Memorial Station; Sagan had died months before.
+- On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/) · [mars.nasa.gov](https://mars.nasa.gov/internal_resources/816/) · [pds.nasa.gov](https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/) · [mars.nasa.gov](https://mars.nasa.gov/internal_resources/816/) · [pds.nasa.gov](https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/)</sub>
 
 ### 15 October 1997 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini and its Huygens probe launch for Saturn, carrying 616,400 signatures from Earth**
@@ -2899,11 +2899,11 @@ Thirty-six years after he became the first American to orbit Earth, Glenn flew o
 
 *What they wanted:* John Glenn, grounded by NASA after his 1962 flight for fear of losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed if Glenn passed the same physicals as other astronauts and the flight carried peer-reviewed science, and NASA and the National Institute on Aging built a program around him to study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.
 
-- At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn,' on NASA TV. The crew couldn't hear him.
-- The same crew included Pedro Duque, the first Spaniard in space, and Japan's Chiaki Mukai on her second flight.
+- At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn.' The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back.
+- The same crew included Pedro Duque, the first Spanish national in space, and Japan's Chiaki Mukai on her second flight.
 - About 250,000 people came to watch the launch.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-95-john-glenn-returns-to-space/) · [cbsnews.com](https://www.cbsnews.com/network/news/space/STS-95_Archive.txt)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-95-john-glenn-returns-to-space/) · [cbsnews.com](https://www.cbsnews.com/network/news/space/STS-95_Archive.txt) · [latimes.com](https://www.latimes.com/archives/la-xpm-1998-oct-30-mn-37651-story.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/07/carpenterms-1-27-99.pdf) · [esa.int](https://www.esa.int/media-advisories/news-media/media/media-advisories/n-44-1998-first-spanish-astronaut-carries-nation-s-dreams-into-space-and-takes-europe-a-step-into)</sub>
 
 ### 20 November 1998 · Russia · Khrunichev / Russian Space Agency + United States · NASA
 **Zarya, the first piece of the International Space Station, launches from Kazakhstan**
@@ -2914,10 +2914,10 @@ Built in Moscow and launched on a Russian rocket, the first piece of the station
 
 *Why it mattered:* A Russian Proton rocket lifted the first module of a station built by the two old rivals together.
 
-- Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own.
+- Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own. The frame of the station's future living quarters, Zvezda, had sat in storage at the factory for years, labeled "Mir-2".
 - Bob Cabana, who would fly up to meet Zarya two weeks later, had his whole shuttle crew over to his house to watch it launch. Once it was up, he said, they knew they had a mission.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/) · [nasa.gov](https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/) · [nasa.gov](https://www.nasa.gov/international-space-station/zarya-module/) · [nasa.gov](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-international-space-station-begins-part-1/) · [nasa.gov](https://www.nasa.gov/podcasts/welcome-to-rocket-ranch/episode-6-starting-up-the-space-station/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67363main_nov20.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/05/iss-testimony-april-4-2001.pdf) · [clinton.presidentiallibraries.us](https://clinton.presidentiallibraries.us/exhibits/show/space4diplomacy/space4diplomacy-partnering)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/) · [nasa.gov](https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/) · [nasa.gov](https://www.nasa.gov/international-space-station/zarya-module/) · [nasa.gov](https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-international-space-station-begins-part-1/) · [nasa.gov](https://www.nasa.gov/podcasts/welcome-to-rocket-ranch/episode-6-starting-up-the-space-station/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67363main_nov20.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/05/iss-testimony-april-4-2001.pdf) · [clinton.presidentiallibraries.us](https://clinton.presidentiallibraries.us/exhibits/show/space4diplomacy/space4diplomacy-partnering) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/zvezda-service-module-celebrates-15-years-orbit)</sub>
 
 ### 4 December 1998 · United States · NASA + Russia
 **Endeavour carries up the American module Unity and joins it to Zarya**
@@ -2952,11 +2952,11 @@ Columbia carried the heaviest payload any shuttle ever launched: Chandra, an X-r
 *What they wanted:* Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory, the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's air absorbs the X-rays given off by black holes and exploding stars, so astronomers had wanted a powerful X-ray telescope in space since the 1970s; Chandra, the third of NASA's four Great Observatories, was built to take X-ray pictures 25 times sharper than any before and help explain the origin, evolution and fate of the universe.
 
 - Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'
-- Collins invited women who had flown in World War II and members of the Mercury 13 to her launches.
+- Collins invited women who had flown in World War II and members of the Mercury 13 to her launches. "In a way, it's like my dream come true," said Betty Skelton Frankman, a pioneering pilot, just before this one.
 - First Lady Hillary Clinton announced Collins as commander.
 - Chandra's name came from a contest that drew 6,000 entries from all 50 states and 61 countries.
 
-<sub>Tier 4 PDF · Threads: Who gets to go, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-93-launch-of-the-chandra-x-ray-observatory/) · [nasa.gov](https://www.nasa.gov/mission/sts-93/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-pilot-and-commander/) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/28jan99.html) · [chandra.si.edu](https://chandra.si.edu/about/deployment.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-sts-93-launch-of-the-chandra-x-ray-observatory/) · [nasa.gov](https://www.nasa.gov/mission/sts-93/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-pilot-and-commander/) · [imagine.gsfc.nasa.gov](https://imagine.gsfc.nasa.gov/news/28jan99.html) · [chandra.si.edu](https://chandra.si.edu/about/deployment.html) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-commander/)</sub>
 
 ### 31 July 1999 · United States · NASA
 **Lunar Prospector crashes into the Moon carrying the ashes of Gene Shoemaker**

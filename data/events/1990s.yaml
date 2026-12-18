@@ -570,7 +570,7 @@
   moments:
     - "She was working as a chemist at Mars, the confectionery company, when she applied."
     - "Mir's wake-up alarm sounded exactly like its emergency alarm."
-    - "When the hatch opened after landing, the first thing she noticed was the air: fresh, and full of the smell of flowers."
+    - "When the rescue team cracked open the hatch after landing, a rush of fresh air came in. Pulled out, she was handed a bunch of roses, and she still remembered their scent two years later."
     - "When some batteries failed after docking, cosmonaut Viktor Afanasyev just shrugged: they had thought that might happen."
   sources:
     - title: Science Museum, Helen Sharman
@@ -589,6 +589,10 @@
       url: https://www.bbc.com/culture/article/20260518-helen-sharman-the-story-behind-the-first-british-person-in-space
     - title: LSE Player, Who owns outer space? (interview with Helen Sharman, 2024)
       url: https://www.lse.ac.uk/lse-player/who-owns-outer-space
+    - title: The Independent, Best of Times, Helen Sharman talks to Danny Danziger (1993)
+      url: https://www.independent.co.uk/life-style/best-of-times-i-thought-the-world-of-those-cosmonauts-helen-sharman-talks-to-danny-danziger-1508605.html
+    - title: Science Museum, Helen Sharman, First Brit in Space anniversary (2026)
+      url: https://www.sciencemuseum.org.uk/about-us/press-office/helen-sharman-first-brit-space-anniversary
   verified: true
   notes: >-
     The first woman to visit Mir. Bank: Moscow Narodny Bank. She flew up with Sergei Krikalev,
@@ -618,7 +622,7 @@
   moments:
     - "The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed."
     - "His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself."
-    - "Ham radio operators around the world chatted with him as he passed overhead."
+    - "Ham radio operators around the world chatted with him as he passed overhead. In Machias, Maine, a shop teacher, Karl Kurz, and his students got about 90 seconds a pass."
     - "The Los Angeles Times called him the Rip Van Winkle of the Space Age."
     - "Helen Sharman said he felt he was coming home whenever he boarded Mir. He and his crewmates spent their spare moments at the window, looking for places they knew."
   sources:
@@ -632,6 +636,8 @@
       url: https://www.discovermagazine.com/the-last-soviet-citizen-1492
     - title: BBC Mundo, the cosmonaut left behind in space as the USSR fell (in Spanish)
       url: https://www.bbc.com/mundo/noticias-59771544
+    - title: Education Week, Expanding Their Horizons (1992)
+      url: https://www.edweek.org/education/expanding-their-horizons/1992/03
   verified: true
   date_note: "Launched 18–19 May 1991 (UTC/Moscow); the USSR dissolved on 25 Dec 1991; landed 25 Mar 1992."
   notes: >-
@@ -669,7 +675,7 @@
   moments:
     - "When John Mather first showed COBE's measurement of the afterglow in January 1990, more than a thousand astronomers rose in a standing ovation he hadn't seen coming."
     - "The team sat on the ripple result for months, afraid of becoming the next cold fusion."
-    - "George Smoot told reporters that seeing the ripples was like seeing the face of God."
+    - "George Smoot told reporters, \"If you're religious, it's like seeing God.\" He meant it as an image people would understand, he said later, not as proof of anything."
   sources:
     - title: John Mather, Nobel lecture (2006)
       url: https://www.nobelprize.org/uploads/2018/06/mather_lecture.pdf
@@ -681,6 +687,10 @@
       url: https://science.nasa.gov/mission/cobe/science/
     - title: NASA, Flight Project Data Book (1993), COBE
       url: https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf
+    - title: Lawrence Berkeley National Laboratory, George Smoot (from Current Biography, 1994)
+      url: https://aether.lbl.gov/www/personnel/Smoot-bio.html
+    - title: Lawrence Berkeley National Laboratory, OMNI interview with George Smoot (1994)
+      url: https://aether.lbl.gov/www/personnel/OMNIinterviewSmMarch93.html
   verified: true
   notes: >-
     Launched 18 Nov 1989. The anisotropy result was announced at the American Physical
@@ -929,7 +939,7 @@
     - "Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird."
     - "Some of the correcting mirrors were the size of a nickel."
     - "At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in."
-    - "In January 1994 Senator Mikulski, once Hubble's harshest critic, showed off the new pictures, declared the trouble with Hubble over, and had NASA's chief hold up her chart."
+    - "In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over."
   sources:
     - title: NASA Science, Hubble Celebrates 30th Anniversary of Servicing Mission 1
       url: https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/
@@ -1033,7 +1043,7 @@
   moments:
     - "Heidi Hammel, who led the Hubble imaging team, said the first picture hit her like a punch in the gut: astonishment, then elation. She barely slept that week."
     - "Carolyn and Gene Shoemaker and David Levy found the comet in March 1993, already torn into a string of pieces."
-    - "Galileo, still on its way to Jupiter, had the only direct view of the impacts, which happened on the far side from Earth."
+    - "Galileo, still on its way to Jupiter, had a direct view of the impacts, which struck Jupiter's night side, out of sight of telescopes on Earth."
   sources:
     - title: NASA Science, How Historic Jupiter Comet Impact Led to Planetary Defense
       url: https://science.nasa.gov/missions/hubble/how-historic-jupiter-comet-impact-led-to-planetary-defense/
@@ -1137,9 +1147,9 @@
       speaker: Alexander Viktorenko, Mir commander, answering Discovery
       source: NASA, 30 Years Ago, STS-63
   moments:
-    - "The seven who came were Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman."
+    - "Seven of them posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came."
     - "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too."
-    - "Valeri Polyakov, then 13 months into his record stay, photographed Discovery from Mir's window."
+    - "Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window."
     - "On the same flight, physician Bernard Harris became the first African American to walk in space."
   sources:
     - title: NASA, Mercury 13
@@ -1152,6 +1162,8 @@
       url: https://www.nasa.gov/former-astronaut-eileen-collins/
     - title: "NASA, Eileen Collins, NASA's First Female Shuttle Commander (2003)"
       url: https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-nasas-first-female-shuttle-commander/
+    - title: "NASA History, Margaret Weitekamp, Lovelace's Woman in Space Program"
+      url: https://www.nasa.gov/history/lovelaces-woman-in-space-program/
   verified: true
   notes: >-
     "Mercury 13" is a later nickname; the women were never part of NASA's program. Russian
@@ -1322,6 +1334,8 @@
       url: https://www.nasa.gov/mission/sts-71/
     - title: "NASA SP-4225, History's Highest Stage, Shuttle-Mir Goals"
       url: https://www.nasa.gov/history/SP-4225/hhs/hhs.htm
+    - title: NASA History, Space Station 20th, Launch of Mir 18 Crew
+      url: https://www.nasa.gov/history/space-station-20th-launch-of-mir-18-crew/
   verified: true
   notes: >-
     Combined mass about half a million pounds. Thagard launched on Soyuz TM-21, 14 Mar 1995.
@@ -1414,7 +1428,7 @@
     Earlier searches had come up empty, and a planet like Jupiter was expected to take
     ten years or more to circle its star.
   moments:
-    - "When the strange wobble first showed up, Queloz, still a PhD student, thought their instrument was broken."
+    - "When the strange wobble first showed up, Queloz, still a PhD student, panicked, sure that something was wrong with the spectrograph or his analysis."
     - "Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one."
     - "Many astronomers doubted the result for years. In 2019 the two shared the Nobel Prize in Physics."
     - "Two months into the survey, in June 1994, Antoine Duquennoy was killed in a car accident, and Mayor and Queloz carried on as a team of two."
@@ -1650,7 +1664,7 @@
     American builder pointed them to the right one, help that a U.S. congressional
     investigation later examined as a possible transfer of rocket know-how.
   moments:
-    - "The village, Mayelin, later disappeared from the map. There is no memorial."
+    - "Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before."
     - "According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen."
   sources:
     - title: Smithsonian Air & Space, Disaster at Xichang
@@ -1989,6 +2003,8 @@
       url: https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir23/interviews.htm
     - title: NASA SP-4225, Mir-24 weekly reports
       url: https://www.nasa.gov/history/SP-4225/documentation/mir-summaries/mir24/wr.htm
+    - title: NASA SP-4225, NASA-2, Shannon Lucid (books on Mir)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/nasa2/nasa2.htm
   verified: true
   media:
     - ref: nasa:sts086-720-007
@@ -2067,8 +2083,8 @@
       url: https://mars.nasa.gov/internal_resources/816/
   moments:
     - "Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom."
-    - "The lander was renamed the Carl Sagan Memorial Station; Sagan had died months before."
-    - "On 7 July the mission's websites logged about 80 million hits, a record for the young web."
+    - "The lander was named the Carl Sagan Memorial Station; Sagan had died months before."
+    - "On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew."
   sources:
     - title: NASA History, 25 Years Ago, Mars Pathfinder launches
       url: https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/
@@ -2082,6 +2098,8 @@
       url: https://mars.nasa.gov/internal_resources/816/
     - title: NASA PDS, Mars Pathfinder Mission Description
       url: https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm
+    - title: NASA JPL, On a Mission, season 4 episode 2, First Steps, Sojourner (2022)
+      url: https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/
   verified: true
   notes: >-
     Spelling: JPL's 1995 release says Ambroise; NASA's 2021 history piece says Ambrose.
@@ -2365,14 +2383,20 @@
     muscle loss, balance, sleep and the immune system, among more than 80 experiments on
     the flight.
   moments:
-    - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn,' on NASA TV. The crew couldn't hear him."
-    - "The same crew included Pedro Duque, the first Spaniard in space, and Japan's Chiaki Mukai on her second flight."
+    - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn.' The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back."
+    - "The same crew included Pedro Duque, the first Spanish national in space, and Japan's Chiaki Mukai on her second flight."
     - "About 250,000 people came to watch the launch."
   sources:
     - title: NASA History, 25 Years Ago, STS-95, John Glenn Returns to Space
       url: https://www.nasa.gov/history/25-years-ago-sts-95-john-glenn-returns-to-space/
     - title: CBS News, STS-95 mission archive
       url: https://www.cbsnews.com/network/news/space/STS-95_Archive.txt
+    - title: Los Angeles Times, Space Age Pioneer Glenn Returns to Orbit (1998)
+      url: https://www.latimes.com/archives/la-xpm-1998-oct-30-mn-37651-story.html
+    - title: NASA JSC Oral History, M. Scott Carpenter (1999)
+      url: https://www.nasa.gov/wp-content/uploads/2025/07/carpenterms-1-27-99.pdf
+    - title: "ESA, First Spanish astronaut carries nation's dreams into space (1998)"
+      url: https://www.esa.int/media-advisories/news-media/media/media-advisories/n-44-1998-first-spanish-astronaut-carries-nation-s-dreams-into-space-and-takes-europe-a-step-into
   verified: true
   notes: >-
     Glenn was grounded after 1962; the oldest-person record has since been broken.
@@ -2471,7 +2495,7 @@
     A Russian Proton rocket lifted the first module of a station built by the two old
     rivals together.
   moments:
-    - "Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own."
+    - "Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own. The frame of the station's future living quarters, Zvezda, had sat in storage at the factory for years, labeled \"Mir-2\"."
     - "Bob Cabana, who would fly up to meet Zarya two weeks later, had his whole shuttle crew over to his house to watch it launch. Once it was up, he said, they knew they had a mission."
   sources:
     - title: NASA History, 20 Years Ago, Space Station Construction Begins
@@ -2490,6 +2514,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/05/iss-testimony-april-4-2001.pdf
     - title: Clinton Digital Library, A Space for Diplomacy, Partnering with Russia
       url: https://clinton.presidentiallibraries.us/exhibits/show/space4diplomacy/space4diplomacy-partnering
+    - title: Smithsonian National Air and Space Museum, Zvezda Service Module Celebrates 15 Years in Orbit (Cathleen Lewis, 2015)
+      url: https://airandspace.si.edu/stories/editorial/zvezda-service-module-celebrates-15-years-orbit
   verified: true
   notes: >-
     Still wants a real human moment (a person, not hardware). Candidates: the launch-day
@@ -2714,7 +2740,7 @@
     universe.
   moments:
     - "Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'"
-    - "Collins invited women who had flown in World War II and members of the Mercury 13 to her launches."
+    - "Collins invited women who had flown in World War II and members of the Mercury 13 to her launches. \"In a way, it's like my dream come true,\" said Betty Skelton Frankman, a pioneering pilot, just before this one."
     - "First Lady Hillary Clinton announced Collins as commander."
     - "Chandra's name came from a contest that drew 6,000 entries from all 50 states and 61 countries."
   sources:
@@ -2728,6 +2754,8 @@
       url: https://imagine.gsfc.nasa.gov/news/28jan99.html
     - title: Chandra X-ray Center, Deployment
       url: https://chandra.si.edu/about/deployment.html
+    - title: "NASA, Eileen Collins Broke Barriers as America's First Female Space Shuttle Commander (2024)"
+      url: https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-commander/
   verified: true
   notes: >-
     Combines L83 (Chandra) with Collins as commander, as suggested in the 2018 review. The

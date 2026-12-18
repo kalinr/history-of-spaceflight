@@ -148,6 +148,34 @@ The nine web events after 1979 that had no moment now each have one (9 moments, 
 
 **Facts rather than human moments** (kept, for the polish pass): Voyager 2 freed for Uranus by Voyager 1's Titan pass; the Uranus moon names; Titov's earlier pad abort (a cross-reference); Tamayo's "first Black person in space" label taking hold only in 1983 (half human); Conestoga's 18 agencies; Arecibo fitted for ICE.
 
+## Audit: the 1990s *(2026-12-17, second session)*
+
+92 moments on 33 web events (Galileo's search for life, Zarya's Cabana moment and SOHO's two were checked when they were added today and skipped). 15 corrected or sharpened in place, no new moments, 15 sources added. Snapshot check: 14 events changed in the decade, nothing else touched.
+
+**Corrected:**
+- Helen Sharman: the hatch let in fresh air, and the flowers were a bunch of roses handed to her outside (her 1993 interview in the Independent), not a smell in the air.
+- COBE: Smoot's line was conditional, "If you're religious, it's like seeing God" (LBL, from Current Biography); "the face of God" is how it's often retold. He said later he meant it as an image people would understand.
+- Hubble repaired: in January 1994 Mikulski held up a before-and-after picture of a star; nothing in the sources has NASA's chief holding her chart, so that part is gone.
+- Shoemaker–Levy 9: Galileo had "a front-row seat" on the night side, which Earth couldn't see; it wasn't the only spacecraft watching (JPL also lists Voyager 2 and Ulysses).
+- STS-63: NASA's photo shows seven of the Mercury 13 at the pad, but Margaret Weitekamp's NASA history says eight of the eleven then living came. The moment now says both. And Polyakov watched Discovery from Mir's window (NASA's caption); nothing says he photographed it.
+- 51 Pegasi b: Queloz thought something was wrong with the spectrograph or his analysis, in his words a moment of panic (his Nobel lecture), not "the instrument was broken".
+- Xichang: the moment had joined two sources that disagree. Air & Space says the village beside the launch center vanished (unnamed); Chen Lan in The Space Review names the nearest village, Mayelin, and found it still there, and growing, in 2007 and 2010. Now both, attributed. Also in open questions.
+- Mars Pathfinder: the 80 million hits weren't called a record by NASA; now compared with the Deep Blue match as NASA does. The lander was "named" for Sagan (NASA Science).
+- John Glenn: Carpenter said it at liftoff as an NBC commentator, not on NASA TV, and Glenn heard it nine and a half hours later (Los Angeles Times; Carpenter's oral history). Pedro Duque was the first Spanish national in space (ESA); Michael López-Alegría, born in Madrid, had flown for NASA in 1995.
+
+**Sharpened** with a voice from outside: Krikalev (Karl Kurz, a shop teacher in Machias, Maine, and his students on the radio with him, Education Week, 1992), Chandra (Betty Skelton Frankman among the women pilots Collins invited: "it's like my dream come true", NASA), Zarya (Zvezda's frame labeled "Mir-2" in the factory, NASM).
+
+**Sources added for moments whose source wasn't listed:** Thagard as the first American to launch on a Russian rocket (NASA), Shannon Lucid's books lost in Spektr (NASA SP-4225 and her oral history), Sojourner Truth's freedom 170 years to the day (NASA/JPL podcast), the Glenn crowd (Los Angeles Times).
+
+**Checked and kept:** Hiten (NASA Science; see below), the Pale Blue Dot (all four: the 1981 idea, the camera's own sunbeams, 34 minutes, Candy Hansen), Hubble's launch (2 microns and the 1.3 mm lens from NASA's timeline, the airlock, Naked Gun, "techno-turkey"), Magellan, Akiyama (the smoking, "a mass of desire", the Soviet reporters, the mushrooms; his space sickness only in secondary accounts), Sharman's other three, Krikalev's other four, COBE's ovation and the months of checking, Hubble's servicing (the giant bird, the nickel-sized mirrors, 1 a.m.), Hammel, Polyakov, Shuttle–Mir, the rest of 51 Pegasi b, Galileo (the truck trips, 13,000 hammerings, 230 g), the Deep Field, the X Prize, ALH84001, the Mir fire, Mir's collision (the shark, the thumb), Unity (all three, Rocket Ranch), SETI@home (twice the best supercomputer, Wired; FAST), Chandra's other three, Shoemaker (all three), Mars Climate Orbiter (226 km and 57 km, the board's report).
+
+**Found along the way** (in the event notes or open questions):
+- Hiten: ISAS says Hagoromo was put into lunar orbit; NASA says contact was lost at release and its fate is unknown. The moment follows NASA.
+- Pathfinder: NASA's podcast says the airbags bounced at least 16 times; the teaser says about 15.
+- Akiyama: the obituaries put TBS's total at $35 million (New York Times) against the $12 million fare in the teaser; both may be right (fare against total cost).
+
+**Facts rather than human moments** (kept): Magellan's data total, Galileo's probe speed, the Chandra naming contest, Shuttle–Mir as the 100th U.S. human launch, the Glenn crowd, Mars Polar Lander lost ten weeks later, Krikalev on an American shuttle.
+
 ## Totals so far
 
 82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.
