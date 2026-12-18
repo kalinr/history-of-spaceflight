@@ -19,7 +19,7 @@ The spec maps event ids to the fields to set:
           context: capcom, just after the landing
           source: NASA, Apollo 11 transcript
           url: https://...          # must also be one of the event's sources (list it under sources)
-          featured: true            # optional: the pull quote on the page
+          featured: true            # optional: listed first under "Voices"
       moments:                      # optional; new human moments, appended to the event's list
         - "Short of silver for solder, members melted down their own spoons."
       sources:                      # optional; added to the event's sources unless the URL is there already

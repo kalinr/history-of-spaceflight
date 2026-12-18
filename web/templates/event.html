@@ -68,12 +68,6 @@
       </section>
       {%- endif %}
 
-      {% if ev.quote %}
-      <blockquote class="quote">
-        <p>{{ ev.quote.text }}</p>
-        <footer>{{ ui.quote_credit(ev.quote) }}</footer>
-      </blockquote>
-      {% endif %}
 
       {% if ev.moments %}
       <section class="moments" aria-labelledby="moments-h">

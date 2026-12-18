@@ -186,9 +186,6 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .story .teaser { font-size: clamp(21px, 2.3vw, 25px); line-height: 1.45; }
 .disputed { font: 15px/1.5 var(--sans); color: var(--muted); }
 
-.quote { margin: 36px 0; padding: 0; max-width: 60ch; }
-.quote p { font: italic 400 clamp(24px, 2.8vw, 32px)/1.3 var(--serif); margin: 0; }
-.quote footer { font: 15px/1.4 var(--sans); color: var(--muted); margin-top: 10px; }
 .quote-note { display: block; font-style: italic; margin-top: 4px; }
 .voices { margin-top: 40px; }
 .voices h2 { font-size: 22px; margin-bottom: 14px; }

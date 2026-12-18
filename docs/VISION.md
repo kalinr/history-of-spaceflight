@@ -47,7 +47,7 @@ These details are the heart of the project. Some examples:
 - a child who watched and grew up to fly
 - what happened to the animal afterward
 
-They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into the teaser. The rest appear as bullets in the text, captions and pull quotes on the web and in the PDF, and on-screen text in the video.
+They go in the event's `moments` field: short, in our own words, with any quote under 15 words, and backed by one of the event's `sources`. The best one can be promoted into the teaser. The rest appear as bullets in the text, captions on the web and in the PDF, and on-screen text in the video.
 
 Aim for at least one moment on every event that makes the PDF (tier 4 and up). `notes` stays internal: corrections, open questions and things to verify.
 
@@ -90,7 +90,7 @@ Two fields, `goal` and `cause`, 1-4 sentences each. Intent is one of the most hu
 
 *(Kalin, 2026-12-16: "if we went looking for quotes for these events, even if they're from random commentators on the ground, we might find some interesting stuff")*
 
-The `quotes` list holds what people said: the crew, mission controllers, engineers, families, reporters, someone in the crowd. One is featured as the page's pull quote; the rest appear under "Voices".
+The `quotes` list holds what people said: the crew, mission controllers, engineers, families, reporters, someone in the crowd. They all appear under "Voices" on the web page; the featured one, the strongest, goes first. *(Kalin, 2026-12-17: no separate pull quote; the one that used to sit above "Moments" now leads Voices.)*
 - **Look beyond the famous line.** NASA's oral histories and mission transcripts are full of controllers, engineers and families, and they're public domain.
 - **Trace every quote to a real source**, and give the speaker and the moment (`context`). Famous lines are where myths live: if a quote is usually misremembered, use the real wording and say so in `note`.
 - **Keep them short.** Under 15 words when the source is a book, a news story or any other copyrighted text; take no more than one quote from each such source per event. Longer is fine from public-domain records (NASA and other U.S. government transcripts, reports and speeches) and from anything published before 1929.

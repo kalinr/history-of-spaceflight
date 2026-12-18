@@ -381,3 +381,8 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, build the video catalog, then pick YouTube videos for the prologue through the 1960s (PLAN, Phase 3, "Watch row").
 
 > Okay, awesome! these look like good picks so far. How about you continue on with the rest and I'll look at the "needs kalin" questions once you're all finished? I extended the timeout on this computer in case you want to use the browser some more. should I start a new chat for the next pass?
+
+
+## 2026-12-17: No pull quote; every quote under "Voices"
+
+> I see on a lot of the events, they have sort of like a title-quote that's bigger and separate from the other quotes. I think we should remove those and bring all of those down into the 'voices' section. can you go ahead and do that?

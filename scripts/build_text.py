@@ -235,7 +235,7 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
             if ev.get(field):
                 lines += ["", f"*{label}:* " + " ".join(ev[field].split())]
         if ev.get("quotes"):
-            # Voices: the featured (pull) quote first, then the rest.
+            # Voices: the featured quote first, then the rest.
             lines.append("")
             for q in ordered_quotes(ev):
                 who = q["speaker"] + (f", {q['context']}" if q.get("context") else "")

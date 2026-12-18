@@ -331,9 +331,9 @@ class Site:
             # What it meant: kept when the teaser is a hook rather than the event's significance.
             "meaning": smart_quotes(ev["meaning"]) if ev.get("meaning") else None,
             "moments": [smart_quotes(m) for m in ev.get("moments") or []],
-            # The featured quote becomes the pull quote; the rest are listed under "Voices".
-            "quote": self.quote_view((ordered_quotes(ev) or [None])[0], ev),
-            "voices": [self.quote_view(q, ev) for q in ordered_quotes(ev)[1:]],
+            # Every quote is listed under "Voices", the featured one first. (There was a big
+            # pull quote above "Moments" until 2026-12-17; Kalin had it folded into Voices.)
+            "voices": [self.quote_view(q, ev) for q in ordered_quotes(ev)],
             "actors": self.actor_views(ev, depth),
             "craft": ev.get("craft"), "people": ev.get("people") or [],
             "threads": [{"id": t, "name": self.threads[t]["name"],
