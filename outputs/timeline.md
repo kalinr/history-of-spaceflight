@@ -1360,7 +1360,10 @@ After four straight failures and harsh public criticism, a university team's fif
 
 *What they wanted:* Japan's space science grew out of a university: Hideo Itokawa's team at the University of Tokyo, which had started with pencil-sized rockets in 1955. Barred after the war from guidance technology that could serve weapons, and with far less money than the superpowers, the team let gravity bend the rocket's path and steered only its final stage, a method called a gravity turn. The satellite itself carried little more than thermometers and accelerometers; the point was to prove the method.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/no082/02.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/japan_s_history/detail/challenge.shtml) · [u-tokyo.ac.jp](https://www.u-tokyo.ac.jp/en/whyutokyo/hongo_hi_009.html)</sub>
+- Its first signal came back over Japan two and a half minutes late, out of the western mountains. Engineer Kozaburo Inoue remembered the team leaping from the depths of worry to joy, and shaking hands with Tamiya Nomura, who had paced a corner of the telemetry room since launch.
+- Fishermen worried about rockets falling near their grounds had halted every launch for more than a year in 1967–68, and for years afterward launches were limited to two seasons a year.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/no082/02.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/ohsumi.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/japan_s_history/detail/challenge.shtml) · [u-tokyo.ac.jp](https://www.u-tokyo.ac.jp/en/whyutokyo/hongo_hi_009.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/e/japan_s_history/detail/fisher.shtml)</sub>
 
 ### 13 April 1970 · United States · NASA
 **"Houston, we've had a problem": Apollo 13 fights its way home**
@@ -1440,7 +1443,9 @@ Its signal seemed to stop at landing. Only when computers processed the recordin
 
 *Why it mattered:* A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf)</sub>
+- On the way down, a stuck switch cut the probe's data to a single channel. "We were lucky, this switch stuck on a temperature reading," deputy designer Vladimir Perminov said; from the temperature, scientists could work out the pressure too.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [russianspaceweb.com](https://russianspaceweb.com/venera7.html)</sub>
 
 ### 5 February 1971 · United States · NASA
 **Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls**
@@ -1464,7 +1469,10 @@ For the first time people had somewhere to live in orbit, not just a capsule to 
 
 *What they wanted:* After losing the Moon race, a group of Soviet engineers including Konstantin Feoktistov and Boris Chertok proposed a quick, cheap space station that could beat America's Skylab into orbit. They took the empty hull of a secret military station, Almaz, and filled it with proven parts from the Soyuz spacecraft. Approved in February 1970, it flew 14 months later.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/) · [russianspaceweb.com](https://www.russianspaceweb.com/salyut1-origin.html)</sub>
+- For Viktor Patsayev's birthday his crewmates gave him an onion and a lemon that Vladislav Volkov had smuggled aboard.
+- When smoke filled the station on 16 June, Volkov radioed the code word for fire, "curtain." Controllers had forgotten what it meant, and he reportedly had to spell it out, profanely, before the crew traced it to a smoldering console and decided to stay.
+
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/) · [russianspaceweb.com](https://www.russianspaceweb.com/salyut1-origin.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz11.html)</sub>
 
 ### 30 June 1971 · Soviet Union
 **The Soyuz 11 crew die on the way home from the first space station**
@@ -1478,6 +1486,7 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 *Why it mattered:* Since then, every cosmonaut has worn a pressure suit for launch and landing.
 
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
+- They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung, the rules said the whole crew had to go, and Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
 
 <sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz11-accident.html)</sub>
 
@@ -1518,7 +1527,9 @@ It arrived to find Mars hidden by a dust storm that covered the planet, with onl
 
 *Why it mattered:* Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/)</sub>
+- One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/) · [astronomy.com](https://www.astronomy.com/science/50-years-on-mars/)</sub>
 
 ### 2 December 1971 · Soviet Union
 **Mars 3 lands on Mars, then falls silent within seconds**
@@ -1529,7 +1540,10 @@ It survived the fall to the surface, the first machine to do so, and then its si
 
 *What went wrong:* No one knows. The lander set down intact and began sending a picture, which stopped after about 15 to 20 seconds and showed only gray. Controllers guessed that electrical discharges in the dust storm had shorted its instruments.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf)</sub>
+- As the first signal arrived from the surface, an engineer by the display ordered it turned down because it was too strong. Then came a gray picture with no detail, and silence. Soviet scientists judged that one picture worthless and didn't release it until the late 1980s.
+- Its tiny rover, a five-kilogram box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [rferl.org](https://www.rferl.org/a/soviet-mars-shot-everyone-forgot-space-race/30759023.html)</sub>
 
 ### 2 March 1972 · United States · NASA
 **Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it**
@@ -1560,7 +1574,9 @@ Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was 
 
 > “Our ability to survive will depend in large part on critical assessment of all the earth's resources.” — William Pecora, Under Secretary of the Interior, in a 1971 speech on Earth-surveying satellites  
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1) · [usgs.gov](https://www.usgs.gov/news/idea-worked-a-vision-observe-earth-benefit-all) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf)</sub>
+- Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, "the Mother of Landsat," she said she had created it, birthed it and fought for it.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1) · [usgs.gov](https://www.usgs.gov/news/idea-worked-a-vision-observe-earth-benefit-all) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/)</sub>
 
 ### 7 December 1972 · United States · NASA
 **The Blue Marble, the whole Earth in one photograph**
@@ -1625,6 +1641,9 @@ After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and 
 
 > “We can say that we sent Pioneer 10 off to tweak a dragon's tail, and it did that and more. It gave it a really good yank and … it managed to survive.” — Robert Kraemer, NASA Headquarters, during the Jupiter encounter  
 
+- Project manager Charles Hall told reporters they were only twelve generations from Galileo's first crude look at the planet, and now they were there, measuring it.
+- Jupiter's radiation kept setting off false commands in the camera, so controllers sent correcting commands on a schedule, before they could even see what had gone wrong. Only the close-up of the moon Io and a few partial views of Jupiter were lost.
+
 <sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/mission/pioneer-10/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-pioneer-10-first-to-explore-jupiter/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19720011181/downloads/19720011181.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/)</sub>
 
 ### 29 March 1974 · United States · NASA / Jet Propulsion Laboratory
@@ -1634,7 +1653,9 @@ To reach the innermost planet it borrowed Venus's gravity on the way, the first 
 
 *What they wanted:* Reaching Mercury directly would have needed a much bigger rocket. Using Venus's gravity to bend its path, Mariner 10 could study both planets on one trip. Giuseppe "Bepi" Colombo of the University of Padua then worked out that it could be put on an orbit that brought it back past Mercury every 176 days, so one spacecraft flew by three times.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-mariner-10-first-to-explore-mercury/)</sub>
+- When its attitude-control gas began running out, engineers found, by calculation and trial and error, that tilting its two solar panels at slightly different angles let the pressure of sunlight steer it. They had turned it into a solar sailboat, and it limped on to a third pass of Mercury.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-mariner-10-first-to-explore-mercury/) · [lpi.usra.edu](https://www.lpi.usra.edu/publications/newsletters/mercmessenger/issue10.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19760010080/downloads/19760010080.pdf)</sub>
 
 ### 5 April 1975 · Soviet Union
 **A rocket fails under two cosmonauts on the way to orbit, the first time a crewed launch is aborted in flight**
@@ -1657,7 +1678,10 @@ Designed and built entirely in India and named for a famous astronomer of ancien
 
 *What they wanted:* The Indian Space Research Organisation's first aim was to learn to build satellites at home: to design one, operate it in orbit, track it and set up the factories and test rooms for more. In 1972 the Soviet Academy of Sciences agreed to launch an Indian-built satellite, and about 200 engineers and scientists built it in a new center at Peenya, outside Bangalore. Three science experiments went along.
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp) · [ias.ac.in](https://www.ias.ac.in/article/fulltext/sadh/001/02/0117-0133) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/aryabhata_1.html)</sub>
+- U. R. Rao's team built it in industrial sheds on the edge of Bangalore, and for want of space turned a toilet into the satellite's data-receiving room.
+- Rao's team offered three names: Aryabhata, Maitri (friendship) and Jawahar. Prime Minister Indira Gandhi chose the astronomer.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp) · [ias.ac.in](https://www.ias.ac.in/article/fulltext/sadh/001/02/0117-0133) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/aryabhata_1.html) · [thenewsminute.com](https://www.thenewsminute.com/features/forty-years-after-aryabhata-isro-marches-29560) · [livemint.com](https://www.livemint.com/Politics/LeDNQvGLCBKKteyKcDVgFN/Aryabhata-launch-a-turning-point-in-Indias-space-programme.html)</sub>
 
 ### 30 May 1975 · European Space Agency
 **Ten European nations create the European Space Agency**
@@ -1666,7 +1690,10 @@ Thirty years after a war that tore Europe apart, ten of its nations agreed to ex
 
 *What they wanted:* Europe had two space organizations: ESRO, which built science satellites well, and ELDO, whose Europa rocket kept failing. A 1973 package deal gave each big country what it wanted (a launcher led by France, Spacelab led by Germany, a maritime satellite led by Britain) on condition that all joined in, and folded both bodies into one agency, with optional programs so countries could back the projects they cared about.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/about-us/who-we-are/governance/the-esa-convention) · [historicalarchives.esa.int](https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention) · [esa.int](https://www.esa.int/about-us/who-we-are/history) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane)</sub>
+- When France proposed putting the science program directly under the ministers on ESA's council, Britain's delegate Harry Atkinson found himself outvoted alone. He rallied Europe's space scientists, and within weeks the vote was reversed: scientists would steer the science.
+- Its first director general, Roy Gibson, warned in 1975 that ESA's goals would need sacrifice, and that so far "sacrifice" had always been something someone else made.
+
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [esa.int](https://www.esa.int/about-us/who-we-are/governance/the-esa-convention) · [historicalarchives.esa.int](https://historicalarchives.esa.int/marking-50-years-esa-digitised-1975-esa-convention) · [esa.int](https://www.esa.int/about-us/who-we-are/history) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/how-space-science-adapted-to-esa-guest-contribution) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/esa-s-first-director-general-at-100)</sub>
 
 ### 17 July 1975 · United States · NASA + Soviet Union
 **Apollo and Soyuz dock in orbit, and rivals shake hands**
@@ -1686,7 +1713,10 @@ It lasted 53 minutes on the scorching surface of Venus, long enough to show flat
 
 *What they wanted:* Venera 9 began a new, much heavier generation of Soviet Venus probes, launched on the Proton rocket. Its lander was built to brake in the thick air and photograph the surface; its mothership was to become the first spacecraft to orbit Venus and relay the lander's signal.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html) · [archive.org](https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/)</sub>
+- "Even the moon does not have such rocks," the Soviet scientist Boris Nepoklonov said. They had expected Venus to have worn every rock smooth, and these edges were sharp.
+- Only one of its two camera covers came off, so it saw half the view it was built for.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html) · [archive.org](https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/) · [newatlas.com](https://newatlas.com/space/space-exploration-soviet-union-venera-7-probe) · [russianspaceweb.com](https://www.russianspaceweb.com/venera75.html)</sub>
 
 ### 20 July 1976 · United States · NASA
 **Viking 1 makes the first successful landing on Mars**
@@ -1706,7 +1736,9 @@ Each carries greetings in 55 languages, music from many cultures and the sounds 
 
 *What they wanted:* Once every 175 years the outer planets line up so that one spacecraft can swing from each to the next, and the next lineup was due in the late 1970s. NASA cancelled the full "Grand Tour" as too expensive and paid for Jupiter and Saturn only. JPL's engineers kept Voyager 2's path open to Uranus and Neptune anyway, and quietly built it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a message for anyone who might find the craft, one that Sagan and Ann Druyan hoped would still "speak for us" a billion years from now.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions, The dreamers, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/45-years-ago-voyager-2-begins-its-epic-journey-to-the-outer-planets-and-beyond/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-set-to-enter-interstellar-space/)</sub>
+- While making the record, its creative director, Ann Druyan, called Carl Sagan to say she'd found the right piece of Chinese music. By the end of the call they were engaged, though they had never kissed. Two days later she had her brain waves recorded for the record while she thought, in part, about being in love.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions, The dreamers, New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/voyager/golden-record-contents/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/five-things-about-nasas-voyager-mission/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/45-years-ago-voyager-2-begins-its-epic-journey-to-the-outer-planets-and-beyond/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter11.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/voyager-set-to-enter-interstellar-space/) · [npr.org](https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape) · [music.si.edu](https://music.si.edu/story/voyager-golden-record-through-struggle-stars)</sub>
 
 ### January 1978 · United States · NASA
 **NASA picks its first women, African American and Asian American astronauts**
@@ -1717,7 +1749,9 @@ After Star Trek's Nichelle Nichols toured the country urging women and minoritie
 
 > “We didn't want to become 'the girl astronauts,' distinct and separate from the guys.” — Kathryn Sullivan, one of the six women in the class  
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/1978-astronaut-class/) · [nasa.gov](https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/) · [nationalacademies.org](https://www.nationalacademies.org/read/13227/chapter/3) · [woman-in-motion.com](https://woman-in-motion.com/wp-content/uploads/2019/03/WIM-Final-NASA-Report-Execitive-Summary.pdf) · [nasa.gov](https://www.nasa.gov/history/the-class-of-1978-and-the-flats/)</sub>
+- At the press conference introducing all 35, reporters crowded around only the six women, which Rhea Seddon found really awkward. Seated on stage near her was Robert Gibson, whom she married a few years later.
+
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/image-article/1978-astronaut-class/) · [nasa.gov](https://www.nasa.gov/history/50-years-of-nasa-and-star-trek-connections/) · [nationalacademies.org](https://www.nationalacademies.org/read/13227/chapter/3) · [woman-in-motion.com](https://woman-in-motion.com/wp-content/uploads/2019/03/WIM-Final-NASA-Report-Execitive-Summary.pdf) · [nasa.gov](https://www.nasa.gov/history/the-class-of-1978-and-the-flats/) · [astronautrheaseddon.com](https://astronautrheaseddon.com/who-me-day-and-the-tfngs/)</sub>
 
 ### 22 January 1978 · Soviet Union · TsKBEM (today RKK Energia)
 **Progress 1, the first robot cargo ship, docks with a space station**
@@ -1737,7 +1771,9 @@ A military navigation satellite was the first of a constellation that now guides
 
 *What they wanted:* The U.S. Navy, Air Force and Army each had their own satellite navigation projects. Over Labor Day weekend in 1973, a small group led by Air Force Colonel Bradford Parkinson met in an empty Pentagon and combined the best of them into one system, with atomic clocks in orbit, meant for locating ships and aiming weapons. This first satellite was a prototype, one of a handful launched to prove the idea at a test range in Arizona. Civilian use was offered from the start, but not guaranteed.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps/gps-begins) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps) · [gps.gov](https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf)</sub>
+- On 1 September 1983 a Korean Air Lines jet strayed off course into Soviet airspace and was shot down, killing all 269 aboard. Two weeks later President Reagan promised that GPS would be open to civilian aircraft once it was working.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps/gps-begins) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps) · [gps.gov](https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-soviet-attack-korean-civilian-airliner-1) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/challenges-of-satellite-navigation/soviets-shoot-down-an-airliner)</sub>
 
 ### 2 March 1978 · Czechoslovakia + Soviet Union · Interkosmos
 **Vladimír Remek becomes the first person in space from neither superpower**
@@ -1797,7 +1833,11 @@ Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that n
 
 *Why it mattered:* For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/) · [science.nasa.gov](https://science.nasa.gov/resource/pioneer-11-at-saturn/)</sub>
+> “We can report to Voyager: 'Come on through, the rings are clear.'” — A. Thomas Young, deputy director of NASA's Ames Research Center, after the flyby  
+
+- Signals took 86 minutes to cross from Saturn, so the team at Ames watched their screens long after the ring crossing had already happened. When the data kept flowing past 9:04 a.m., someone called out, "We made it."
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/) · [science.nasa.gov](https://science.nasa.gov/resource/pioneer-11-at-saturn/) · [atmos.nmsu.edu](https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf) · [earthsky.org](https://earthsky.org/space/pioneer-11-watching-the-saturn-watchers/)</sub>
 
 ### 24 December 1979 · European Space Agency
 **Ariane 1 lifts off, giving Europe its own way to space**
@@ -1808,7 +1848,10 @@ After an engine shutdown at zero and a week of delays, Europe's rocket rose from
 
 > “The conditions they set for launching European satellites were totally unacceptable.” — Charles Hanin, Belgian science minister at the time  
 
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane)</sub>
+- On what the team knew was its last chance before the rocket had to be taken apart and overhauled in Europe, a faulty sensor kept stopping the countdown, so the crew fooled the computer, feeding it the right signal at the right instant. As the clock ran on, Pierre Perez shouted, "Vas-y Gaston!" Ariane lifted off with only 90 minutes of liquid hydrogen to spare.
+- At the launch party the spaceport's firemen soaked everyone with their hoses, and the heads of CNES and ESA, Hubert Curien and Roy Gibson, led the crowd in "Auprès de ma blonde."
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979) · [esa.int](https://www.esa.int/media/launch-of-the-first-ariane) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/part-5-a-marvellous-christmas-present) · [esa.int](https://www.esa.int/es/articles/about-us/who-we-are/history/thirty-five-years-of-ariane-recollections-of-l01)</sub>
 
 ## 1980s
 

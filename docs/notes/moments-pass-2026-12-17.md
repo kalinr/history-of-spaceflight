@@ -80,3 +80,30 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 - Gagarin's moment quotes him three minutes after liftoff: "I can see Earth… Beautiful, so beautiful!" The declassified transcript (09:10–09:11 Moscow time) has him seeing Earth as the fairing came off, then about a minute later the clouds and their shadows, "Beautiful. What beauty!" None of the event's sources quotes it; find one (the 2011 stenogram) and match the wording.
 
 **Facts rather than human moments** (kept, for the polish pass): Transit guiding ships for 40 years; Walker's two flights above 100 km; Michael Adams's MOL selection, the X-15's only death and his memorial; Robert Lawrence's schooling and the memorial; Zond 5's mannequin; See and Bassett as the first backup crew to take over.
+
+## The 1970s *(2026-12-17)*
+
+36 web events, 16 of them with no moment. All 16 now have at least one: 26 new moments (one on Soyuz 11, which had a single moment), one new public-domain quote (Thomas Young's "Come on through, the rings are clear"), 31 new sources. No existing moment needed correcting.
+
+**New moments:**
+- Ohsumi: the signal coming back two and a half minutes late "out of the western mountains", and Kozaburo Inoue shaking hands with the pacing Tamiya Nomura; and the fishermen whose objections halted launches for more than a year (JAXA; ISAS).
+- Venera 7: the stuck switch that luckily stuck on temperature, which gave pressure too (Vladimir Perminov, RussianSpaceWeb).
+- Salyut 1: Patsayev's birthday onion and lemon, smuggled by Volkov; and the "curtain" fire call that controllers had forgotten the meaning of (NASA; RussianSpaceWeb).
+- Soyuz 11: the spot on Kubasov's lung that sent Leonov's crew home and the backups up (NASA).
+- Mariner 9: Carl Sagan running in with a Polaroid of a TV screen showing a caldera (William Hartmann, via Astronomy).
+- Mars 3: the engineer turning down a signal that was too strong, the gray picture kept back until the late 1980s, and the rover on skis that never walked (Perminov and Brian Harvey, via RFE/RL).
+- Landsat 1: Virginia Norwood's doubted scanner, driven around California on a truck to prove itself, then outshining the main camera; "the Mother of Landsat" (NASA).
+- Pioneer 10 at Jupiter: Charles Hall's "twelve generations from Galileo"; and the radiation's false commands, answered with corrections sent in advance (NASA SP-446).
+- Mariner 10: solar panels tilted to sail on sunlight when the gas ran low (LPI; JPL final report).
+- Aryabhata: the toilet turned data room in the Bangalore sheds, and Indira Gandhi choosing the name from three (U. R. Rao, in Mint and IANS).
+- ESA's founding: Harry Atkinson, outvoted alone, rallying scientists to keep the science program in scientists' hands; Roy Gibson on sacrifice being "something someone else makes" (ESA).
+- Venera 9: Boris Nepoklonov's "Even the moon does not have such rocks", and the camera cover that stuck (New Atlas; RussianSpaceWeb).
+- The Golden Record: Ann Druyan and Carl Sagan engaged in one phone call over a piece of Chinese music, and her brain waves recorded two days later (NPR; Smithsonian).
+- The class of 1978: reporters crowding only the six women, and Rhea Seddon seated near her future husband, Robert Gibson (Seddon's own account).
+- First GPS satellite: KAL 007 shot down in 1983 and Reagan's promise two weeks later to open GPS to civilian aircraft (Reagan Library; Smithsonian). This also covers the "GPS opens to civilians" lead in open questions.
+- Pioneer 11: the 86-minute wait and "We made it" at Ames (NASA SP-446; Patty Winter, EarthSky).
+- Ariane 1: fooling the computer on the last chance, "Vas-y Gaston!", 90 minutes of hydrogen to spare; and the firemen's hoses and "Auprès de ma blonde" at the party (ESA).
+
+**Audit:** the 1970s' existing moments held up where checked.
+
+**Facts rather than human moments** (kept, for the polish pass): Apollo 14's Shepard as the oldest moonwalker; Prospero's expected reentry; Pioneer 10 heading for Aldebaran; Viking's bicentennial landing plan (half human).

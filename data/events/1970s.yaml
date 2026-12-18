@@ -20,6 +20,9 @@
     money than the superpowers, the team let gravity bend the rocket's path and steered
     only its final stage, a method called a gravity turn. The satellite itself carried
     little more than thermometers and accelerometers; the point was to prove the method.
+  moments:
+    - "Its first signal came back over Japan two and a half minutes late, out of the western mountains. Engineer Kozaburo Inoue remembered the team leaping from the depths of worry to joy, and shaking hands with Tamiya Nomura, who had paced a corner of the telemetry room since launch."
+    - "Fishermen worried about rockets falling near their grounds had halted every launch for more than a year in 1967–68, and for years afterward launches were limited to two seasons a year."
   sources:
     - title: JAXA, The Beginning of Japan's Space Exploration
       url: https://global.jaxa.jp/activity/pr/jaxas/no082/02.html
@@ -29,6 +32,8 @@
       url: https://www.isas.jaxa.jp/e/japan_s_history/detail/challenge.shtml
     - title: "University of Tokyo, Ohsumi, Japan's First Satellite"
       url: https://www.u-tokyo.ac.jp/en/whyutokyo/hongo_hi_009.html
+    - title: "ISAS/JAXA, The Fishermen's Problem (History of Japanese Space Research)"
+      url: https://www.isas.jaxa.jp/e/japan_s_history/detail/fisher.shtml
   verified: true
   notes: "'Fourth' follows from France being third (1965, CNES) and China fifth (1970, CNSA). Named for the peninsula of its launch site. Its signal faded after a day."
   media:
@@ -538,11 +543,15 @@
     A capsule hardened against Venus's crushing heat parachuted down and kept
     transmitting after it hit the ground: the first message ever sent from the surface
     of another planet.
+  moments:
+    - "On the way down, a stuck switch cut the probe's data to a single channel. \"We were lucky, this switch stuck on a temperature reading,\" deputy designer Vladimir Perminov said; from the temperature, scientists could work out the pressure too."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
     - title: NASA, Deep Space Chronicle (Asif Siddiqi)
       url: https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf
+    - title: RussianSpaceWeb, Venera-7
+      url: https://russianspaceweb.com/venera7.html
   verified: true
   media:
     - ref: commons:Venera-7.jpg
@@ -721,11 +730,18 @@
     America's Skylab into orbit. They took the empty hull of a secret military station,
     Almaz, and filled it with proven parts from the Soyuz spacecraft. Approved in
     February 1970, it flew 14 months later.
+  moments:
+    - "For Viktor Patsayev's birthday his crewmates gave him an onion and a lemon that Vladislav Volkov had smuggled aboard."
+    - "When smoke filled the station on 16 June, Volkov radioed the code word for fire, \"curtain.\" Controllers had forgotten what it meant, and he reportedly had to spell it out, profanely, before the crew traced it to a smoldering console and decided to stay."
   sources:
     - title: NASA, 50 Years Ago, Launch of Salyut, the World's First Space Station
       url: https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/
     - title: RussianSpaceWeb, The USSR begins enduring space station program
       url: https://www.russianspaceweb.com/salyut1-origin.html
+    - title: NASA, 50 Years Ago, Remembering the Crew of Soyuz 11 (John Uri, 2021)
+      url: https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/
+    - title: RussianSpaceWeb, Soyuz-11 begins a fateful expedition
+      url: https://www.russianspaceweb.com/soyuz11.html
   verified: true
   notes: "The 2018 list said 'our first space station', a phrasing worth keeping in the full entry. The crew boarded on 7 June 1971."
   media:
@@ -795,6 +811,7 @@
     Since then, every cosmonaut has worn a pressure suit for launch and landing.
   moments:
     - "At their state funeral, American astronaut Tom Stafford represented the President of the United States."
+    - "They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung, the rules said the whole crew had to go, and Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble."
   sources:
     - title: NASA, 50 Years Ago, Remembering the Crew of Soyuz 11
       url: https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/
@@ -1063,6 +1080,8 @@
   meaning: >-
     Mars stopped being a world glimpsed in quick flybys and became a place under steady
     watch.
+  moments:
+    - "One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
@@ -1070,6 +1089,8 @@
       url: https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/
     - title: NASA Science, Mariner 9
       url: https://science.nasa.gov/mission/mariner-9/
+    - title: Astronomy, 50 years on Mars (Jim Bell, 2021)
+      url: https://www.astronomy.com/science/50-years-on-mars/
   verified: true
   notes: "The global dust storm and the volcanoes appearing through it are now sourced (NASA, 50 Years Ago, Mariner 9 Enters Mars Orbit). Valles Marineris still needs a source before it's used."
   media:
@@ -1154,11 +1175,16 @@
     No one knows. The lander set down intact and began sending a picture, which stopped
     after about 15 to 20 seconds and showed only gray. Controllers guessed that
     electrical discharges in the dust storm had shorted its instruments.
+  moments:
+    - "As the first signal arrived from the surface, an engineer by the display ordered it turned down because it was too strong. Then came a gray picture with no detail, and silence. Soviet scientists judged that one picture worthless and didn't release it until the late 1980s."
+    - "Its tiny rover, a five-kilogram box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance."
   sources:
     - title: NASA Science, Viking 1
       url: https://science.nasa.gov/mission/viking-1/
     - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: Radio Free Europe/Radio Liberty, The Soviet Mars Shot That Almost Everyone Forgot (Andy Heil, 2020)
+      url: https://www.rferl.org/a/soviet-mars-shot-everyone-forgot-space-race/30759023.html
   verified: true
   notes: "Its sister, Mars 2, crashed days earlier (27 Nov 1971), the first object to reach Mars's surface (NASA firsts list)."
   media:
@@ -1411,6 +1437,8 @@
       context: Under Secretary of the Interior, in a 1971 speech on Earth-surveying satellites
       source: NASA SP-4016, Astronautics and Aeronautics 1971
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf
+  moments:
+    - "Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, \"the Mother of Landsat,\" she said she had created it, birthed it and fought for it."
   sources:
     - title: NASA Science, Landsat 1
       url: https://science.nasa.gov/mission/landsat-1/
@@ -1422,6 +1450,8 @@
       url: https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/
     - title: NASA SP-4016, Astronautics and Aeronautics 1971
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf
+    - title: NASA, Virginia T. Norwood, The Mother of Landsat (Laura Rocchio, 2020)
+      url: https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/
   verified: true
   notes: "Designed for one year, it worked nearly six. After the 1972 'Great Grain Robbery' wheat crisis, the government turned to Landsat to track crops worldwide."
   media:
@@ -1889,6 +1919,9 @@
       context: NASA Headquarters, during the Jupiter encounter
       source: NASA SP-446, Pioneer, First to Jupiter, Saturn, and Beyond (1980)
       url: https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf
+  moments:
+    - "Project manager Charles Hall told reporters they were only twelve generations from Galileo's first crude look at the planet, and now they were there, measuring it."
+    - "Jupiter's radiation kept setting off false commands in the camera, so controllers sent correcting commands on a schedule, before they could even see what had gone wrong. Only the close-up of the moon Io and a few partial views of Jupiter were lost."
   sources:
     - title: NASA Science, Pioneer 10
       url: https://science.nasa.gov/mission/pioneer-10/
@@ -1977,11 +2010,17 @@
     "Bepi" Colombo of the University of Padua then worked out that it could be put on an
     orbit that brought it back past Mercury every 176 days, so one spacecraft flew by
     three times.
+  moments:
+    - "When its attitude-control gas began running out, engineers found, by calculation and trial and error, that tilting its two solar panels at slightly different angles let the pressure of sunlight steer it. They had turned it into a solar sailboat, and it limped on to a third pass of Mercury."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
     - title: NASA, 45 Years Ago, Mariner 10 First to Explore Mercury
       url: https://www.nasa.gov/history/45-years-ago-mariner-10-first-to-explore-mercury/
+    - title: Lunar and Planetary Institute, Mariner 10, A Retrospective (Mercury Messenger, 2003)
+      url: https://www.lpi.usra.edu/publications/newsletters/mercmessenger/issue10.pdf
+    - title: NASA/JPL, Mariner Venus-Mercury 1973 Project Final Report, Extended Mission (1975)
+      url: https://ntrs.nasa.gov/api/citations/19760010080/downloads/19760010080.pdf
   verified: true
   notes: "Venus flyby 5 Feb 1974; first spacecraft to visit two planets."
   media:
@@ -2109,6 +2148,9 @@
     test rooms for more. In 1972 the Soviet Academy of Sciences agreed to launch an
     Indian-built satellite, and about 200 engineers and scientists built it in a new
     center at Peenya, outside Bangalore. Three science experiments went along.
+  moments:
+    - "U. R. Rao's team built it in industrial sheds on the edge of Bangalore, and for want of space turned a toilet into the satellite's data-receiving room."
+    - "Rao's team offered three names: Aryabhata, Maitri (friendship) and Jawahar. Prime Minister Indira Gandhi chose the astronomer."
   sources:
     - title: ISRO U R Rao Satellite Centre, Aryabhata
       url: https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp
@@ -2116,6 +2158,10 @@
       url: https://www.ias.ac.in/article/fulltext/sadh/001/02/0117-0133
     - title: ISRO, Aryabhata
       url: https://www.isro.gov.in/ISRO_EN/aryabhata_1.html
+    - title: The News Minute, Forty years after the Aryabhata, ISRO marches on (IANS, 2015)
+      url: https://www.thenewsminute.com/features/forty-years-after-aryabhata-isro-marches-29560
+    - title: "Mint, Aryabhata launch a turning point in India's space programme, U. R. Rao (2015)"
+      url: https://www.livemint.com/Politics/LeDNQvGLCBKKteyKcDVgFN/Aryabhata-launch-a-turning-point-in-Indias-space-programme.html
   verified: true
   media:
     - ref: commons:Почтовая марка СССР "Сотрудничество в космосе СССР и Индии".jpg
@@ -2164,6 +2210,9 @@
     satellite led by Britain) on condition that all joined in, and folded both bodies
     into one agency, with optional programs so countries could back the projects they
     cared about.
+  moments:
+    - "When France proposed putting the science program directly under the ministers on ESA's council, Britain's delegate Harry Atkinson found himself outvoted alone. He rallied Europe's space scientists, and within weeks the vote was reversed: scientists would steer the science."
+    - "Its first director general, Roy Gibson, warned in 1975 that ESA's goals would need sacrifice, and that so far \"sacrifice\" had always been something someone else made."
   sources:
     - title: ESA, The ESA Convention
       url: https://www.esa.int/about-us/who-we-are/governance/the-esa-convention
@@ -2173,6 +2222,10 @@
       url: https://www.esa.int/about-us/who-we-are/history
     - title: ESA, The origins of Ariane
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane
+    - title: ESA, How space science adapted to ESA (guest contribution, 2025)
+      url: https://www.esa.int/articles/about-us/who-we-are/history/how-space-science-adapted-to-esa-guest-contribution
+    - title: "ESA, ESA's first Director General at 100 (2024)"
+      url: https://www.esa.int/articles/about-us/who-we-are/history/esa-s-first-director-general-at-100
   verified: true
   notes: "Belgium, Denmark, France, West Germany, Italy, the Netherlands, Spain, Sweden, Switzerland and the UK; Ireland signed on 31 Dec 1975. Merged the earlier ESRO and ELDO. Entered into force 30 Oct 1980."
   media:
@@ -2315,11 +2368,18 @@
     the Proton rocket. Its lander was built to brake in the thick air and photograph the
     surface; its mothership was to become the first spacecraft to orbit Venus and relay
     the lander's signal.
+  moments:
+    - "\"Even the moon does not have such rocks,\" the Soviet scientist Boris Nepoklonov said. They had expected Venus to have worn every rock smooth, and these edges were sharp."
+    - "Only one of its two camera covers came off, so it saw half the view it was built for."
   sources:
     - title: NASA NSSDCA, Venus, Venera 9 Lander
       url: https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v09_lander_corr.html
     - title: NASA Solar System Exploration (archived; from Siddiqi), Venera 9 In Depth
       url: https://web.archive.org/web/20200501141914/https:/solarsystem.nasa.gov/missions/venera-9/in-depth/
+    - title: "New Atlas, Into the great unknown, the Soviet Union's secretive Venera 7 probe (Nick Lavars, 2019)"
+      url: https://newatlas.com/space/space-exploration-soviet-union-venera-7-probe
+    - title: RussianSpaceWeb, Venera-9 and 10
+      url: https://www.russianspaceweb.com/venera75.html
   verified: true
   notes: "NASA's 'Deep Space Robotic Firsts' page credits Venera 10 with the first surface photos on 22 Oct 1975, but Venera 10 landed 25 Oct; NSSDCA and Siddiqi credit Venera 9. One camera cover stuck, so only half the panorama came back."
   media:
@@ -2499,6 +2559,8 @@
     it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a
     message for anyone who might find the craft, one that Sagan and Ann Druyan hoped
     would still "speak for us" a billion years from now.
+  moments:
+    - "While making the record, its creative director, Ann Druyan, called Carl Sagan to say she'd found the right piece of Chinese music. By the end of the call they were engaged, though they had never kissed. Two days later she had her brain waves recorded for the record while she thought, in part, about being in love."
   sources:
     - title: NASA Science, Golden Record Contents
       url: https://science.nasa.gov/mission/voyager/golden-record-contents/
@@ -2510,6 +2572,10 @@
       url: https://www.nasa.gov/history/SP-4219/Chapter11.html
     - title: NASA JPL, Voyager Set to Enter Interstellar Space (2011)
       url: https://www.jpl.nasa.gov/news/voyager-set-to-enter-interstellar-space/
+    - title: "NPR, Carl Sagan and Ann Druyan's Ultimate Mix Tape (Radiolab, 2010)"
+      url: https://www.npr.org/2010/02/12/123534818/carl-sagan-and-ann-druyans-ultimate-mix-tape
+    - title: Smithsonian Music, Voyager Golden Record, Through Struggle to the Stars (2019)
+      url: https://music.si.edu/story/voyager-golden-record-through-struggle-stars
   verified: true
   notes: "Between them the Voyagers explored all four giant planets. Voyager 1 is the most distant human-made object. Check their current operating status before stating it."
   media:
@@ -2616,6 +2682,8 @@
       context: one of the six women in the class
       source: NASA, The Class of 1978 and the FLATs
       url: https://www.nasa.gov/history/the-class-of-1978-and-the-flats/
+  moments:
+    - "At the press conference introducing all 35, reporters crowded around only the six women, which Rhea Seddon found really awkward. Seated on stage near her was Robert Gibson, whom she married a few years later."
   sources:
     - title: NASA, 1978 Astronaut Class
       url: https://www.nasa.gov/image-article/1978-astronaut-class/
@@ -2627,6 +2695,8 @@
       url: https://woman-in-motion.com/wp-content/uploads/2019/03/WIM-Final-NASA-Report-Execitive-Summary.pdf
     - title: NASA, The Class of 1978 and the FLATs
       url: https://www.nasa.gov/history/the-class-of-1978-and-the-flats/
+    - title: "Rhea Seddon, \"Who, me?\" Day and the TFNGs (2021)"
+      url: https://astronautrheaseddon.com/who-me-day-and-the-tfngs/
   verified: true
   notes: "NASA's first new astronaut group since 1969, closing the door left shut at the 1962 Mercury 13 hearing. Resnik, McNair and Onizuka would die on Challenger in 1986."
   media:
@@ -2729,6 +2799,8 @@
     with atomic clocks in orbit, meant for locating ships and aiming weapons. This first
     satellite was a prototype, one of a handful launched to prove the idea at a test
     range in Arizona. Civilian use was offered from the start, but not guaranteed.
+  moments:
+    - "On 1 September 1983 a Korean Air Lines jet strayed off course into Soviet airspace and was shot down, killing all 269 aboard. Two weeks later President Reagan promised that GPS would be open to civilian aircraft once it was working."
   sources:
     - title: U.S. Space Force (Los Angeles AFB), GPS Wing Observes Navstar's 30th Anniversary
       url: https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/
@@ -2742,6 +2814,10 @@
       url: https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf
     - title: NASA SP-4024, Astronautics and Aeronautics 1978
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf
+    - title: Reagan Library, Statement by Deputy Press Secretary Speakes on the Soviet Attack on a Korean Civilian Airliner (16 September 1983)
+      url: https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-soviet-attack-korean-civilian-airliner-1
+    - title: Smithsonian National Air and Space Museum, Time and Navigation, Soviets Shoot Down an Airliner
+      url: https://timeandnavigation.si.edu/satellite-navigation/challenges-of-satellite-navigation/soviets-shoot-down-an-airliner
   verified: true
   notes: "For years civilians got a deliberately degraded signal ('selective availability'). When it opened up fully is a candidate event for era 7."
   media:
@@ -3043,6 +3119,14 @@
   meaning: >-
     For all of history Saturn had been a ringed jewel seen only through telescopes.
     Pioneer 11 swept past and showed it to us up close.
+  quotes:
+    - text: "We can report to Voyager: 'Come on through, the rings are clear.'"
+      speaker: A. Thomas Young
+      context: deputy director of NASA's Ames Research Center, after the flyby
+      source: NASA SP-446, Pioneer, First to Jupiter, Saturn, and Beyond
+      url: https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf
+  moments:
+    - "Signals took 86 minutes to cross from Saturn, so the team at Ames watched their screens long after the ring crossing had already happened. When the data kept flowing past 9:04 a.m., someone called out, \"We made it.\""
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
@@ -3050,6 +3134,10 @@
       url: https://www.nasa.gov/solar-system/planets/saturn/40-years-ago-pioneer-11-first-to-explore-saturn/
     - title: NASA Science, Pioneer 11 at Saturn
       url: https://science.nasa.gov/resource/pioneer-11-at-saturn/
+    - title: NASA SP-446, Pioneer, First to Jupiter, Saturn, and Beyond (Fimmel, Colin and Burgess, 1980)
+      url: https://atmos.nmsu.edu/data_and_services/atmospheres_data/PIONEER/nasa-sp-446-Pioneer-First-to-Jupiter-Saturn-and-Beyond.pdf
+    - title: EarthSky, Pioneer 11, Watching the Saturn Watchers (Patty Winter)
+      url: https://earthsky.org/space/pioneer-11-watching-the-saturn-watchers/
   verified: true
   notes: "Kalin asked specifically for 'first pictures of Saturn' moments; find Pioneer 11's best images and a source on what it found for the full entry. Voyager 1 followed in Nov 1980."
   media:
@@ -3111,6 +3199,9 @@
       context: Belgian science minister at the time
       source: ESA, The origins of Ariane
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane
+  moments:
+    - "On what the team knew was its last chance before the rocket had to be taken apart and overhauled in Europe, a faulty sensor kept stopping the countdown, so the crew fooled the computer, feeding it the right signal at the right instant. As the clock ran on, Pierre Perez shouted, \"Vas-y Gaston!\" Ariane lifted off with only 90 minutes of liquid hydrogen to spare."
+    - "At the launch party the spaceport's firemen soaked everyone with their hoses, and the heads of CNES and ESA, Hubert Curien and Roy Gibson, led the crowd in \"Auprès de ma blonde.\""
   sources:
     - title: ESA, History, Ariane L01, 1979
       url: https://www.esa.int/articles/about-us/who-we-are/history/history-ariane-l01-1979
@@ -3118,6 +3209,10 @@
       url: https://www.esa.int/media/launch-of-the-first-ariane
     - title: ESA, The origins of Ariane
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane
+    - title: ESA, Part 5, A marvellous Christmas present
+      url: https://www.esa.int/articles/about-us/who-we-are/history/part-5-a-marvellous-christmas-present
+    - title: ESA, Thirty-five years of Ariane, recollections of L01 (2014)
+      url: https://www.esa.int/es/articles/about-us/who-we-are/history/thirty-five-years-of-ariane-recollections-of-l01
   verified: true
   notes: "Arianespace, the company created to sell these launches, followed on 26 Mar 1980 (2018 L67, era 5)."
   media:
