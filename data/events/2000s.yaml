@@ -828,6 +828,17 @@
     - "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16."
     - "Pages of Ramon's diary survived the fall to Earth."
     - "Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek."
+  led_to:
+    - id: 2005-07-26-return-to-flight
+      how: >-
+        The shuttles stayed grounded for two and a half years while NASA reworked
+        the fuel tank's foam and found ways to inspect the wings' leading edges.
+      source: https://www.nasa.gov/mission/sts-114/
+    - id: 2011-07-21-last-shuttle-flight
+      how: >-
+        Columbia's loss pushed the White House to a new plan: fly the shuttle only
+        until the space station was finished, then retire it.
+      source: https://www.nasa.gov/wp-content/uploads/2019/05/origins_of_21st_century-tagged.pdf
   sources:
     - title: Columbia Accident Investigation Board, Report Volume 1 (2003)
       url: https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf
@@ -845,6 +856,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%201/chapter2.pdf
     - title: Columbia Accident Investigation Board, Report, Chapter 5
       url: https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%202/chapter5.pdf
+    - title: NASA, STS-114
+      url: https://www.nasa.gov/mission/sts-114/
+    - title: Asner and Garber, Origins of 21st-Century Space Travel (NASA SP-2019-4415)
+      url: https://www.nasa.gov/wp-content/uploads/2019/05/origins_of_21st_century-tagged.pdf
   verified: true
   notes: >-
     Strike at 81.9 s (CAIB). Over 4,000 searchers within a month. Rocha's unsent email and
@@ -3000,6 +3015,12 @@
   moments:
     - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
     - "The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage."
+  led_to:
+    - id: 2008-12-23-crs-contract
+      how: >-
+        Reaching orbit kept SpaceX alive and, by Ars Technica's account, helped it
+        win NASA's cargo contract three months later.
+      source: https://arstechnica.com/science/2018/09/inside-the-eight-desperate-weeks-that-saved-spacex-from-ruin/
   sources:
     - title: SpaceX (archived), Falcon 1 Flight 4 summary (2008)
       url: https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php
@@ -3011,6 +3032,8 @@
       url: https://www.wired.com/story/elon-musks-mission-to-mars/
     - title: Wired, Fast, Cheap Ride to Earth Orbit (2003)
       url: https://www.wired.com/2003/12/fast-cheap-ride-to-earth-orbit/
+    - title: Ars Technica, Inside the eight desperate weeks that saved SpaceX from ruin (Eric Berger, 2018)
+      url: https://arstechnica.com/science/2018/09/inside-the-eight-desperate-weeks-that-saved-spacex-from-ruin/
   verified: true
   notes: >-
     "No customer would fly" is from Eric Berger's Liftoff via an unofficial archive; check the
@@ -3216,6 +3239,9 @@
   notes: >-
     Launched 6 Mar 2009 US time (7 Mar UTC). Fewer than 400 exoplanets known at launch.
     Retired 30 Oct 2018. Its original name was FRESIP.
+
+    Approval date: NASA's 2015 Borucki retirement story says accepted in 2000; NASA's 2024
+    history says selected in 2001 (open-questions, 2026-12-18).
   media:
     - ref: nasa:PIA11188
       type: image

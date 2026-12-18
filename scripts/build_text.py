@@ -122,7 +122,72 @@ def validate(events, actors, threads, outputs):
         # Prologue events belong in prologue.yaml and nowhere else.
         if bool(ev.get("prologue")) != (ev.get("_file") == "prologue.yaml"):
             problems.append(f"{where}: prologue flag doesn't match file")
+    problems += validate_led_to(events)
     return problems
+
+
+# ---------------------------------------------------------------- cause and effect
+
+LED_TO_KEYS = {"id", "how", "source"}
+LED_TO_MAX = 3     # "few and strong" (PLAN, Phase 3, "Setting the site apart")
+
+
+def validate_led_to(events):
+    """`led_to` (SCHEMA, "Cause and effect"): a list of {id, how, source} naming later events
+    this one led to. Ids must exist, point forward in time (or to the same day), never to the
+    event itself or twice to the same event; `how` is one or two sentences; `source` is a URL
+    that is also in this event's sources, and makes the connection."""
+    problems = []
+    by_id = {ev.get("id"): ev for ev in events}
+    for ev in events:
+        links = ev.get("led_to")
+        if links is None:
+            continue
+        where = f"{ev.get('_file')}:{ev.get('id', '?')}"
+        if not isinstance(links, list) or not links:
+            problems.append(f"{where}: led_to must be a non-empty list (leave it out instead)")
+            continue
+        if len(links) > LED_TO_MAX:
+            problems.append(f"{where}: led_to has {len(links)} links; keep it to {LED_TO_MAX} (few and strong)")
+        source_urls = {s.get("url") for s in ev.get("sources") or []}
+        seen = set()
+        for i, link in enumerate(links, 1):
+            if not isinstance(link, dict):
+                problems.append(f"{where}: led_to {i} must be a mapping")
+                continue
+            target = link.get("id")
+            extra = set(link) - LED_TO_KEYS
+            if extra:
+                problems.append(f"{where}: led_to {i} has unknown keys {sorted(extra)}")
+            if target not in by_id:
+                problems.append(f"{where}: led_to {i} names an unknown event {target!r}")
+            elif target == ev.get("id"):
+                problems.append(f"{where}: led_to {i} points to the event itself")
+            else:
+                try:
+                    if as_date(by_id[target]["date"]) < as_date(ev["date"]):
+                        problems.append(f"{where}: led_to {i} points back in time, to {target}")
+                except (TypeError, ValueError, KeyError):
+                    pass   # a bad date is reported above
+            if target in seen:
+                problems.append(f"{where}: led_to names {target} twice")
+            seen.add(target)
+            if not (isinstance(link.get("how"), str) and link["how"].strip()):
+                problems.append(f"{where}: led_to {i} needs 'how' (one or two sentences)")
+            if not link.get("source"):
+                problems.append(f"{where}: led_to {i} needs a 'source' (a URL that makes the connection)")
+            elif link["source"] not in source_urls:
+                problems.append(f"{where}: led_to {i}'s source isn't in the event's sources")
+    return problems
+
+
+def led_from(events):
+    """The reverse of every led_to: {target id: [(cause event, link), ...]} in date order."""
+    back = {}
+    for ev in sorted(events, key=lambda e: (as_date(e["date"]), e["id"])):
+        for link in ev.get("led_to") or []:
+            back.setdefault(link["id"], []).append((ev, link))
+    return back
 
 
 QUOTE_KEYS = {"text", "speaker", "context", "source", "url", "note", "featured"}
@@ -216,6 +281,7 @@ def section_name(ev):
 def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
     """Render the given events (already chosen by the caller) as Markdown."""
     chosen = sorted(chosen, key=lambda ev: as_date(ev["date"]))
+    by_id = {ev["id"]: ev for ev in chosen}
 
     lines = [
         "# History of Spaceflight",
@@ -261,6 +327,13 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
             # Human moments: short, sourced details that make the event land.
             lines.append("")
             lines += [f"- {m}" for m in ev["moments"]]
+        links = [l for l in ev.get("led_to") or [] if l["id"] in by_id]
+        if links:
+            # Cause and effect: the later events this one led to (only those in this list).
+            lines += ["", "*What it led to:*"]
+            for l in links:
+                target = by_id[l["id"]]
+                lines.append(f"- → {target['title']} ({as_date(target['date']).year}): " + " ".join(l["how"].split()))
         lines.append("")
         meta = [f"Tier {tier_label(ev['tier'], outputs)}"]
         if ev.get("threads"):

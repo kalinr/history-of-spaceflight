@@ -2291,6 +2291,13 @@
     different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
   moments:
     - "Reaching orbit, first-time flier Vance Brand called out \"We're in orbit!\" in Russian."
+  led_to:
+    - id: 1995-06-29-shuttle-mir-docking
+      how: >-
+        The docking system Soviet and American engineers worked out for Apollo–Soyuz
+        was the ancestor of the one Russia's Energia built for the shuttle's
+        dockings with Mir.
+      source: https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/
   sources:
     - title: NASA, Apollo-Soyuz Test Project
       url: https://www.nasa.gov/apollo-soyuz-test-project/
@@ -2302,6 +2309,8 @@
       url: https://www.nasa.gov/history/astp/overview.html
     - title: NASA, 50 Years Ago, The United States and the Soviet Union Sign a Space Cooperation Agreement
       url: https://www.nasa.gov/history/50-years-ago-the-united-states-and-the-soviet-union-sign-a-space-cooperation-agreement/
+    - title: NASA History, Space Station 20th, STS-71, First Shuttle-Mir Docking
+      url: https://www.nasa.gov/history/space-station-20th-sts-71-first-shuttle-mir-docking/
   verified: true
   notes: "The last flight of an Apollo spacecraft and of the Saturn IB, as the 2018 list notes. Vance Brand announced reaching orbit in Russian."
   media:

@@ -55,6 +55,10 @@ Voices:
 - "Now, somehow, in some new way, the sky seemed almost alien." (Lyndon B. Johnson, Senate Majority Leader, remembering the night at his Texas ranch)
 - "They have put one small ball in the air." (President Dwight D. Eisenhower, at his press conference five days later, trying to calm the country)
 - "There is a vague feeling that we have stepped into a new era." (A Newsweek correspondent in Denver, wiring his editors about how people there were taking the news)
+What it led to:
+- Explorer 1, America's first satellite, discovers the Van Allen radiation belts (1958): Sputnik sent the United States racing to orbit a satellite of its own, and von Braun's Army team and JPL got there first, before the Navy's Vanguard.
+- President Eisenhower signs the law creating NASA, a civilian space agency (1958): Sputnik caught the United States by surprise, and within ten months Congress and President Eisenhower had answered it with NASA.
+- Transit 1B, the first navigation satellite, lets ships find where they are from space (1960): Listening to Sputnik's beeps, two scientists at the Johns Hopkins Applied Physics Laboratory hit on the idea that became satellite navigation.
 People: Sergei Korolev
 Threads: Rivals to partners
 
@@ -96,6 +100,9 @@ Voices:
 - "The longest 8 minutes I've ever spent in my life." (William Pickering, JPL's director, on waiting at the Pentagon for the first signal from orbit)
 - "Make it 90 days, Wernher." (Maj. Gen. John Medaris, the Army missile chief, cutting in when von Braun promised a satellite in 60)
 - "We have firmly established our foothold in space. We will never give it up." (Wernher von Braun, after the satellite was confirmed in orbit)
+What led to it:
+- Wernher von Braun's rocket team surrenders to the U.S. Army (1945): Moved to the Army's Redstone Arsenal in Alabama in 1950, von Braun's team built the Jupiter-C rocket that carried Explorer 1 to orbit.
+- Sputnik 1, the first artificial satellite, orbits the Earth (1957): Sputnik sent the United States racing to orbit a satellite of its own, and von Braun's Army team and JPL got there first, before the Navy's Vanguard.
 People: James Van Allen, William Pickering, Wernher von Braun
 
 ## 17 March 1958 | United States (Naval Research Laboratory (Project Vanguard)): Vanguard 1, the first solar-powered satellite and now the oldest object in orbit
@@ -117,6 +124,8 @@ Moments:
 Voices:
 - "…outer space be devoted to peaceful and scientific purposes." (President Dwight D. Eisenhower, asking Congress for a civilian space agency, 2 April 1958)
 - "We didn't have any enemies on the moon!" (President Dwight D. Eisenhower, as the minutes of a White House meeting in early 1958 recorded him, preferring a good missile to a Moon shot)
+What led to it:
+- Sputnik 1, the first artificial satellite, orbits the Earth (1957): Sputnik caught the United States by surprise, and within ten months Congress and President Eisenhower had answered it with NASA.
 People: Dwight D. Eisenhower, Lyndon B. Johnson, T. Keith Glennan, Eilene Galloway
 
 ## 19 December 1958 | United States (Army Signal Corps / Air Force): The first human voice from space, a Christmas wish for peace

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write prose fields (teaser, goal, cause, meaning, summary) into data/events/*.yaml from a spec, and add sources.
+"""Write prose fields (teaser, goal, cause, meaning, summary) and led_to links into data/events/*.yaml from a spec, and add sources.
 
     python3 scripts/set_text.py spec.yaml            # write
     python3 scripts/set_text.py spec.yaml --dry-run  # show what would change
@@ -22,6 +22,11 @@ The spec maps event ids to the fields to set:
           featured: true            # optional: listed first under "Voices"
       moments:                      # optional; new human moments, appended to the event's list
         - "Short of silver for solder, members melted down their own spoons."
+      led_to:                       # optional; cause and effect (SCHEMA, "Cause and effect"): later events this one led to
+        - id: 1958-07-29-nasa-created   # a link to an id already listed is replaced; others are appended
+          how: >-
+            One or two sentences on how, readable from either event's page.
+          source: https://...       # must also be one of the event's sources (list it under sources)
       sources:                      # optional; added to the event's sources unless the URL is there already
         - title: NASA, Korolev, Sputnik, and the International Geophysical Year
           url: https://www.nasa.gov/history/sputnik/siddiqi.html
@@ -31,7 +36,8 @@ Why a script instead of loading and dumping the YAML: a dump would reformat ever
 only the lines it owns. Prose fields go right after `teaser` (in the order goal, cause,
 meaning, summary, whatever is already there), and an existing field of the same name is
 replaced in place. Quotes go after the prose fields and before moments; new ones are appended
-to an existing list. Run build_text.py afterwards; it validates the result.
+to an existing list. `led_to` goes after moments, just before sources. Run build_text.py
+afterwards; it validates the result.
 """
 import argparse
 import json
@@ -118,7 +124,53 @@ def add_quotes(block, quotes):
     return len(quotes)
 
 
-def edit_event(block, fields, sources, quotes=(), moments=()):
+LINK_ORDER = ["id", "how", "source"]
+
+
+def link_lines(link):
+    """One `led_to` entry: id, a folded `how`, and the source URL."""
+    out = [f"    - id: {link['id']}", "      how: >-"]
+    out += textwrap.wrap(" ".join(str(link["how"]).split()), WIDTH - 8, initial_indent="        ",
+                         subsequent_indent="        ", break_long_words=False, break_on_hyphens=False)
+    out.append(f"      source: {link['source']}")
+    return out
+
+
+def entry_spans(block, span):
+    """[(start, end, id)] for each `    - id:` entry inside a list field's span."""
+    starts = [i for i in range(span[0] + 1, span[1]) if block[i].startswith("    - id: ")]
+    ends = starts[1:] + [span[1]]
+    return [(a, b, block[a][len("    - id: "):].strip()) for a, b in zip(starts, ends)]
+
+
+def set_links(block, links):
+    """Replace or append `led_to` entries by id. Returns how many changed."""
+    span = field_span(block, "led_to")
+    changed = 0
+    if span:
+        for link in links:
+            new = link_lines(link)
+            span = field_span(block, "led_to")
+            match = [e for e in entry_spans(block, span) if e[2] == link["id"]]
+            if match:
+                a, b, _ = match[0]
+                if block[a:b] != new:
+                    block[a:b] = new
+                    changed += 1
+            else:
+                block[span[1]:span[1]] = new
+                changed += 1
+        return changed
+    anchor = None
+    for key in ["teaser"] + PROSE + ["quotes", "moments"]:
+        found = field_span(block, key)
+        if found and (anchor is None or found[1] > anchor[1]):
+            anchor = found
+    block[anchor[1]:anchor[1]] = ["  led_to:"] + [l for link in links for l in link_lines(link)]
+    return len(links)
+
+
+def edit_event(block, fields, sources, quotes=(), moments=(), links=()):
     changed = []
     for key in PROSE:
         if key not in fields:
@@ -161,6 +213,11 @@ def edit_event(block, fields, sources, quotes=(), moments=()):
         if lines:
             changed.append(f"+{len(lines)} moments")
 
+    if links:
+        n = set_links(block, links)
+        if n:
+            changed.append(f"{n} led_to")
+
     if sources:
         span = field_span(block, "sources")
         have = {m.group(1) for line in block[span[0]:span[1]] if (m := re.match(r"\s+url:\s*(\S+)", line))}
@@ -196,11 +253,11 @@ def main():
             if ev_id in todo:
                 entry = todo.pop(ev_id) or {}
                 fields = {k: v for k, v in entry.items() if k in PROSE}
-                unknown = set(entry) - set(PROSE) - {"sources", "quotes", "moments"}
+                unknown = set(entry) - set(PROSE) - {"sources", "quotes", "moments", "led_to"}
                 if unknown:
                     sys.exit(f"{ev_id}: unknown keys {sorted(unknown)}")
                 changed = edit_event(block, fields, entry.get("sources") or [], entry.get("quotes") or [],
-                                     entry.get("moments") or [])
+                                     entry.get("moments") or [], entry.get("led_to") or [])
                 if changed:
                     touched = True
                     print(f"{path.name}: {ev_id}: {', '.join(changed)}")

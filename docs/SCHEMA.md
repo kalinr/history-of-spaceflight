@@ -44,6 +44,11 @@ One structured data source feeds every output: the text timeline, the web pages,
       featured: true                    # optional: listed first under "Voices" (default: the first one)
   moments:                             # human moments: short, vivid, sourced details (see VISION.md)
     - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
+  led_to:                              # optional: later events this one led to, at most 3 (see "Cause and effect" below)
+    - id: 1961-05-25-kennedy-moon-goal
+      how: >-
+        Gagarin's orbit embarrassed the United States, and six weeks later ...
+      source: https://www.nasa.gov/history/the-decision-to-go-to-the-moon/   # must also be in sources
   sources:
     - title: NASA — Yuri Gagarin, First Man in Space
       url: https://...
@@ -59,6 +64,16 @@ One structured data source feeds every output: the text timeline, the web pages,
 `goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it mattered", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
 
 *(Changed 2026-12-16: `why_it_matters` was renamed `teaser`, because it's now whatever hooks a reader, not necessarily the event's significance (Kalin). Where the significance is no longer in the teaser, it goes in the new `meaning` field.)*
+
+## Cause and effect *(2026-12-18)*
+
+`led_to` lists the later events an event led to: what it caused, made possible or inspired. Rules for choosing and writing them are in VISION, "Cause and effect".
+
+- **`id`**: a later event (or one on the same day). **`how`**: one or two sentences on how the one led to the other, written to read the same on both events' pages. **`source`**: a URL that makes the connection; it must also be in this event's `sources`.
+- **At most three per event,** one entry per target. Left out (not empty) when there are none.
+- **Only the cause carries the link.** The reverse, "What led to it", is worked out by the build (`led_from()` in `build_text.py`), so a link is written once.
+- `build_text.py` checks all of this. `set_text.py` writes links from a spec: a link to an id already listed is replaced, others are appended, after `moments`.
+- **Where it shows:** event pages ("What led to it" and "What it led to", after Voices, plus a jump link in the facts box), only between events that both have pages; the text timeline ("What it led to", within the same list); `data/events.json` (`led_to` and `led_from`, ids and how-lines); `events.csv` (a `led_to` column of titles); the teachers' AI text (both directions).
 
 ## Content notes *(2026-12-17)*
 

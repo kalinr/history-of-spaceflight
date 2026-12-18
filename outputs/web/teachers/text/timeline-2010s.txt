@@ -19,6 +19,8 @@ Moments:
 - Project manager Jun'ichiro Kawaguchi watched the reentry alone in his office, unsure he could keep his composure in front of his staff.
 - With the last engines failing in 2009, engineers wired together the working half of one engine and the working half of another to make one that ran.
 - Just before the end, Hayabusa turned its camera back and sent a final picture of Earth. Tatsuaki Hashimoto, the only one left who could run a camera switched off for four and a half years, got the shot with about 40 minutes to spare, and missed the applause and the tearful handshakes to do it.
+What it led to:
+- Hayabusa2 drops off a capsule of asteroid Ryugu, including rock from beneath its surface (2020): JAXA built Hayabusa2 on Hayabusa's way of collecting a sample, with a series of fixes for reliability and a new tool to blast a crater and reach the rock beneath.
 People: Jun'ichiro Kawaguchi, Hitoshi Kuninaka
 Threads: New worlds, Machines that outlived their missions
 
@@ -40,6 +42,8 @@ Moments:
 - On the runway Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.
 - Told that the rescue plan could leave him on the station for nearly a year, Hurley called it a bonus: nine months of training for a year in space.
 - The flag didn't stay on the hatch. Crews moved it to a wall to free the space, then into a storage bag that drifted off to another module, until an inventory found it in 2018. Its new label said only a crew launching from Kennedy could remove it.
+What led to it:
+- Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven (2003): Columbia's loss pushed the White House to a new plan: fly the shuttle only until the space station was finished, then retire it.
 People: Chris Ferguson, Doug Hurley, Sandra Magnus, Rex Walheim
 Threads: Machines that outlived their missions
 
@@ -105,6 +109,8 @@ Moments:
 - Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile.
 Voices:
 - "This time, I wanted to turn the entire event into an opportunity for everyone around the globe to savor the uniqueness of our planet and the preciousness of the life on it." (Carolyn Porco, Cassini imaging team lead, a month before the picture)
+What led to it:
+- Voyager 1 looks back from 6 billion kilometers and photographs Earth as a pale blue dot (1990): Carolyn Porco, who worked out the exposure times for Sagan's picture, set out as Cassini's imaging leader to take it again from Saturn, and this time to tell the world beforehand.
 People: Carolyn Porco
 Threads: Looking back at Earth
 

@@ -19,6 +19,9 @@ Moments:
 - His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident.
 Voices:
 - "…weapons of greater power and greater range than any other nation can produce." (Lt. Col. Harold Turner, first commander of White Sands Proving Ground, on what the Army's rocket program was for)
+What it led to:
+- Explorer 1, America's first satellite, discovers the Van Allen radiation belts (1958): Moved to the Army's Redstone Arsenal in Alabama in 1950, von Braun's team built the Jupiter-C rocket that carried Explorer 1 to orbit.
+- Apollo 4, the first flight of the Saturn V Moon rocket (1967): Von Braun's group moved to NASA in 1960 as the Marshall Space Flight Center and designed the Saturn V, with von Braun as its chief architect.
 People: Wernher von Braun, Magnus von Braun
 Threads: Hard truths
 Content notes: War and weapons

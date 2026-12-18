@@ -29,6 +29,8 @@ What they wanted: Hayabusa2 was the sequel to Hayabusa, sent to a different kind
 Moments:
 - The capsule streaked over the Australian desert like a shooting star before dawn.
 - Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest.
+What led to it:
+- Japan's battered Hayabusa brings home the first sample from an asteroid (2010): JAXA built Hayabusa2 on Hayabusa's way of collecting a sample, with a series of fixes for reliability and a new tool to blast a crater and reach the rock beneath.
 People: Yuichi Tsuda
 Threads: New worlds, Machines that outlived their missions
 
@@ -133,6 +135,8 @@ What they wanted: Webb was built to see what Hubble couldn't: the first galaxies
 Moments:
 - The Ariane 5 put Webb on its path so precisely that its course corrections took less fuel than planned, leaving enough to run well past its 10-year goal.
 - Jane Rigby, Webb's operations project scientist, worked the launch from mission control in Baltimore with photos she had brought for luck: her wife and child in front of the telescope under construction, and her hero, the astronomer Frank Kameny, as a young man at a telescope. When the call came that sunlight was on the solar array, she wrote, the voice loops went deafeningly loud.
+What led to it:
+- Astronauts fix Hubble's eyesight in five spacewalks (1993): Once it could see clearly, Hubble found galaxies forming earlier than theory said, but the very first ones were too dim, their light stretched too far toward the infrared. In January 1996 NASA agreed to build a big infrared telescope to find them: the one that became Webb.
 Threads: New worlds
 
 ## 21 June 2022 | South Korea: South Korea reaches orbit on a rocket entirely its own
@@ -165,6 +169,8 @@ What they wanted: NASA wanted to test, before any real need arose, whether crash
 Moments:
 - An Italian cubesat that had separated 15 days earlier flew past to photograph the plume of rock blasted off the surface.
 - As the last pictures filled with boulders and the signal stopped, which was the plan, Elena Adams, the mission systems engineer, jumped up and down shouting, "We have impact!" Earthlings should sleep better now, she said afterwards, and she certainly would.
+What it led to:
+- Europe's Hera arrives to inspect the asteroid humanity pushed (2026): DART showed an asteroid could be moved but not how efficiently, so ESA sent Hera to measure what was missing: Dimorphos's mass and the shape of the crater.
 People: Nancy Chabot
 Threads: Gifts to Earth
 
@@ -433,6 +439,8 @@ Moments:
 - Mission manager Ian Carnelli unveiled the first close-ups in the dinosaur hall of Berlin's natural history museum, as a reminder of what an asteroid once did to life on Earth.
 Voices:
 - "Much to our surprise the answer turns out to be all three at once!" (Patrick Michel, Hera principal investigator, on whether DART left a crater, reshaped the asteroid or changed nothing)
+What led to it:
+- NASA crashes a spacecraft into an asteroid and changes its orbit, the first test of planetary defense (2022): DART showed an asteroid could be moved but not how efficiently, so ESA sent Hera to measure what was missing: Dimorphos's mass and the shape of the crater.
 People: Patrick Michel, Ian Carnelli
 Threads: Gifts to Earth
 

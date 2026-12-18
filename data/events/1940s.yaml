@@ -31,6 +31,17 @@
       url: https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/
   moments:
     - "His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident."
+  led_to:
+    - id: 1958-01-31-explorer-1
+      how: >-
+        Moved to the Army's Redstone Arsenal in Alabama in 1950, von Braun's team
+        built the Jupiter-C rocket that carried Explorer 1 to orbit.
+      source: https://www.nasa.gov/people/wernher-von-braun/
+    - id: 1967-11-09-apollo-4
+      how: >-
+        Von Braun's group moved to NASA in 1960 as the Marshall Space Flight Center
+        and designed the Saturn V, with von Braun as its chief architect.
+      source: https://www.nasa.gov/people/wernher-von-braun/
   sources:
     - title: NASA, Wernher von Braun
       url: https://www.nasa.gov/people/wernher-von-braun/

@@ -207,6 +207,23 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 :root[data-theme=dark] .moments li::before { border-color: #8fa9f5; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .moments li::before { border-color: #8fa9f5; } }
 
+/* Cause and effect: what led to it, and what it led to. A rail with arrows pointing down,
+   the way time runs on the page: earlier causes above, later effects below. */
+.chain { margin-top: 44px; display: grid; gap: 30px; --chain: var(--limb); }
+:root[data-theme=dark] .chain { --chain: #8fa9f5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .chain { --chain: #8fa9f5; } }
+.chain-part h2 { font-size: 22px; margin-bottom: 12px; }
+.chain-part ul { list-style: none; margin: 0; padding: 2px 0 2px 26px; border-left: 2px solid var(--chain); max-width: 64ch; }
+.chain-part li { position: relative; margin: 0 0 20px; }
+.chain-part li:last-child { margin-bottom: 0; }
+.chain-part li::before { content: ""; position: absolute; left: -33px; top: .4em; border: 6px solid transparent;
+  border-bottom: 0; border-top: 9px solid var(--chain); }
+.chain-part a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; text-decoration: none; color: var(--ink); }
+.chain-part time { font: 600 15px/1.3 var(--sans); color: var(--link); }
+.chain-part .t { font: 600 17px/1.35 var(--sans); }
+.chain-part a:hover .t, .chain-part a:focus-visible .t { text-decoration: underline; text-decoration-color: var(--flame); }
+.chain-part p { margin: 4px 0 0; font-size: 17px; line-height: 1.5; color: var(--muted); }
+
 .facts { font: 15px/1.5 var(--sans); align-self: start; border-top: 2px solid var(--ink); padding-top: 14px; }
 @media (min-width: 980px) { .facts { position: sticky; top: 24px; } }
 .facts dl { margin: 0; }

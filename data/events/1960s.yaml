@@ -566,6 +566,13 @@
     back tired but healthy, clearing the way for Alan Shepard three months later.
   moments:
     - "Back at the Cape, flashbulbs and crowding reporters upset him. When a handler led him toward a capsule again for TV pictures, it took three men to calm him."
+  led_to:
+    - id: 1961-05-05-shepard-freedom-7
+      how: >-
+        Ham's booster burned too long and flew him higher than planned, so von
+        Braun's engineers insisted on one more test without a crew. It cost Alan
+        Shepard a launch date in March, weeks before Gagarin flew.
+      source: https://airandspace.si.edu/stories/editorial/first-american-space-flight-alan-b-shepard
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -577,6 +584,8 @@
       url: https://time.com/archive/6809774/science-the-nearest-thing/
     - title: Smithsonian National Air and Space Museum, Mercury Primate Capsule and Ham the Astrochimp (2015)
       url: https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp
+    - title: Smithsonian National Air and Space Museum, First American In Space (Michael Neufeld, 2021)
+      url: https://airandspace.si.edu/stories/editorial/first-american-space-flight-alan-b-shepard
   verified: true
   notes: "The flight went higher and faster than planned (157 miles) and landed 422 miles downrange. His name comes from Holloman Aero Med."
   media:
@@ -824,6 +833,13 @@
       source: Vostok 1 communications
   moments:
     - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
+  led_to:
+    - id: 1961-05-25-kennedy-moon-goal
+      how: >-
+        Gagarin's orbit embarrassed the United States, and six weeks later President
+        Kennedy asked Congress for a goal America had a real chance of reaching
+        first.
+      source: https://www.nasa.gov/history/the-decision-to-go-to-the-moon/
   sources:
     - title: ESA, The flight of Vostok 1
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1
@@ -833,6 +849,8 @@
       url: https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/
     - title: NASA SP-2006-4702, Human-Machine Issues in the Soviet Space Program (Slava Gerovitch)
       url: https://web.mit.edu/slava/homepage/articles/Gerovitch-Human-Machine-Issues.pdf
+    - title: NASA, The Decision to Go to the Moon
+      url: https://www.nasa.gov/history/the-decision-to-go-to-the-moon/
   verified: true
   notes: >-
     In orbit he radioed that he could see the Earth and called it beautiful. He ejected at
@@ -1145,6 +1163,13 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/JFK-Webbconv/pages/garber-jfk.pdf
   moments:
     - "Asked whether America could win a race to the Moon, Wernher von Braun told Vice President Johnson it had \"a sporting chance.\""
+  led_to:
+    - id: 1969-07-20-apollo-11-moon-landing
+      how: >-
+        Mercury's later flights, Gemini and Apollo were all shaped to meet Kennedy's
+        deadline, and Neil Armstrong and Buzz Aldrin met it with five months to
+        spare.
+      source: https://www.nasa.gov/history/the-decision-to-go-to-the-moon/
   sources:
     - title: NASA, President John F. Kennedy and NASA
       url: https://www.nasa.gov/feature/president-john-f-kennedy-and-nasa/
@@ -3908,6 +3933,17 @@
     its first women and minority astronauts.
   moments:
     - "NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one."
+  led_to:
+    - id: 1978-01-astronaut-class-of-1978
+      how: >-
+        NASA enlisted Nichelle Nichols, Lt. Uhura herself, to recruit women and
+        minorities for the shuttle's astronaut corps, and thousands of them applied.
+      source: https://www.nasa.gov/news-release/science-fictions-most-famous-comm-officer-visits-goddard/
+    - id: 1992-09-12-mae-jemison
+      how: >-
+        Mae Jemison often said that Nichelle Nichols, playing Uhura, was part of
+        what drew her to space.
+      source: https://www.nasa.gov/news-release/science-fictions-most-famous-comm-officer-visits-goddard/
   sources:
     - title: NASA, 55 Years Ago, Star Trek Debuts, Begins an Enduring Relationship with NASA
       url: https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/
@@ -4029,6 +4065,13 @@
   moments:
     - "Worried about the flammable netting and Velcro in their cabin, the crew gave program manager Joe Shea a joke portrait of the three of them praying over a model of the spacecraft. The inscription said that this time they'd \"decided to go over your head.\""
     - "Fed up with a simulator that never kept up with the spacecraft's changes, Gus Grissom hung a lemon on it."
+  led_to:
+    - id: 1968-10-11-apollo-7
+      how: >-
+        The fire led to a redesigned command module and stricter safety rules, and
+        Apollo 7's crew was the first to fly the new spacecraft, quick-opening hatch
+        and all.
+      source: https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/
   sources:
     - title: NASA, 55 Years Ago, The Apollo 1 Fire and its Aftermath
       url: https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/
@@ -4120,6 +4163,12 @@
   moments:
     - "Yuri Gagarin, his backup, was his link to the ground near the end. \"We're waiting on Earth!\" Gagarin told him, and Komarov answered that it wasn't long now until they would meet."
     - "At home his family guessed something was wrong when the phone line went dead. A general came to the door, and his wife, Valentina, asked only, \"Are you sure?\""
+  led_to:
+    - id: 1969-01-16-soyuz-4-5
+      how: >-
+        Soyuz 4 and 5 finally flew the plan Soyuz 1 had been launched to begin: two
+        ships docking, and cosmonauts crossing from one to the other by spacewalk.
+      source: https://russianspaceweb.com/soyuz4-soyuz5.html
   sources:
     - title: NASA Safety & Mission Assurance, Tragic Tangle (System Failure Case Study)
       url: https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf
@@ -4131,6 +4180,8 @@
       url: https://thespacereview.com/article/3229/2
     - title: The Space Review, Fifty years later, Soyuz-1 revisited, part 2 (Asif Siddiqi, 2017)
       url: https://www.thespacereview.com/article/3229/1
+    - title: RussianSpaceWeb, Soyuz-4 and -5 crews perform docking, spacewalk between ships
+      url: https://russianspaceweb.com/soyuz4-soyuz5.html
   verified: true
   notes: "Don't use the popular story of Komarov cursing Soviet leaders over the radio; no credible recording exists, and the antenna that would have carried it was in the stuck parachute (Zak)."
   media:
