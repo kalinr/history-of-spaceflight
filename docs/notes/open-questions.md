@@ -47,6 +47,9 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 ### Conflicts between sources
 
 - [ ] `1933-08-17-gird-09`: GIRD-09 burned liquid oxygen with jellied gasoline, a hybrid; its title calls it liquid-fueled, which some historians give to GIRD-X instead. Retitle if needed.
+- [ ] `1933-08-17-gird-09`: the teaser has the team racing the rocket to the woods "before its liquid oxygen boiled away"; RussianSpaceWeb's detailed account has the oxygen loaded at the launch stand, after the trip. Check the teaser's source *(moments pass, 2026-12-17)*.
+- [ ] `1950-07-24-first-launch-cape-canaveral`: the teaser's tarpaper blockhouse and painters' scaffolding come from NASA's caption; Cliff Lethbridge (Spaceline) argues Pad 3 was neither primitive nor makeshift (underground rooms, a water deluge system). Fine for the web; the book could note both *(moments pass, 2026-12-17)*.
+- [ ] `1958-03-17-vanguard-1`: the goal calls "grapefruit" the designers' own nickname; the new moment gives it as Khrushchev's jab (NRL). Check the goal's source; both may be true *(moments pass, 2026-12-17)*.
 - [ ] `1980-03-26-arianespace`: ESA's own history (SP-1235, vol. II) dates the founding to 16 March 1980; the event uses 26 March, from ESA's archive page.
 - [ ] `1992-11-16-europe-america-500`: dated at the launch (16 November) but titled for the splashdown (22 November, Museum of Flight); the sponsor is the Foundation for Social Inventions in the actor line, Social Innovations in UPI.
 - [ ] `1995-02-03-sts63-collins-pilot`: closest approach to Mir was 37 feet by NASA's mission page (as the event says), 33 feet in a 2025 NASA history piece (the planned distance).
@@ -160,12 +163,12 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 ## Gaps
 
 - [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.
-- [ ] **59 events at tier 4 and up with no moment** (see "A moments pass" above):
+- [ ] **59 events at tier 4 and up with no moment** (see "A moments pass" above). *The moments pass (2026-12-17) is working through them a decade at a time; progress in `docs/notes/moments-pass-2026-12-17.md`.*
 
 <details>
 <summary>The list</summary>
 
-Prologue to 1950s: `1944-06-20-mw-18014-first-object-in-space`, `1947-02-20-fruit-flies`, `1949-06-14-albert-ii`, `1950-07-24-first-launch-cape-canaveral`, `1955-03-09-disney-man-in-space`, `1958-03-17-vanguard-1`, `1959-01-02-luna-1`, `1959-05-28-able-and-baker`, `1959-08-14-explorer-6-first-photo-from-orbit`
+~~Prologue to 1950s~~ *(all nine done in the moments pass, 2026-12-17; see `docs/notes/moments-pass-2026-12-17.md`)*: `1944-06-20-mw-18014-first-object-in-space`, `1947-02-20-fruit-flies`, `1949-06-14-albert-ii`, `1950-07-24-first-launch-cape-canaveral`, `1955-03-09-disney-man-in-space`, `1958-03-17-vanguard-1`, `1959-01-02-luna-1`, `1959-05-28-able-and-baker`, `1959-08-14-explorer-6-first-photo-from-orbit`
 
 1960s: `1960-04-01-tiros-1`, `1960-08-12-echo-1`, `1960-08-19-belka-and-strelka`, `1961-02-22-hector-the-rat`, `1961-07-21-grissom-liberty-bell-7`, `1962-08-31-communications-satellite-act`, `1962-09-29-alouette-1`, `1964-10-10-syncom-3-tokyo-olympics`, `1965-04-06-early-bird`, `1965-06-03-ed-white-first-american-spacewalk`, `1965-11-26-asterix`, `1965-12-15-gemini-6a-7-rendezvous`, `1966-01-14-korolev-dies`, `1966-02-22-kosmos-110`, `1966-03-01-venera-3`, `1966-03-16-gemini-8-first-docking`, `1966-04-03-luna-10`, `1966-08-23-lunar-orbiter-1-earth-from-moon`, `1966-09-08-star-trek-premieres`, `1967-01-27-outer-space-treaty`, `1967-01-27-apollo-1-fire`, `1967-04-24-soyuz-1-komarov`, `1967-11-09-apollo-4`, `1968-03-27-gagarin-dies`, `1969-07-03-n1-explodes-on-pad`
 
@@ -186,4 +189,5 @@ Possible moments, quotes and events noticed along the way. Nothing is wrong if t
 - [ ] `1998-11-20-zarya`: the launch-day mood at Baikonur, or who chose the name.
 - [ ] `1990-04-24-hubble-launch`: Bob Odom's line about observing from the ground being like birdwatching from the bottom of a lake (a quote; needs its source).
 - [ ] `2023-09-24-osiris-rex-sample`: Dante Lauretta's "time capsule" line (a quote; needs its source).
+- [ ] `1933-08-17-gird-09`: a Russian popular-science book (S. Venetsky, *V mire metallov*) has Korolev's mother recalling him asking for anything silver to solder the engine, and her bringing the family's only two silver spoons. A lovely moment beside the spoons-and-samovars one, if a better source turns up.
 - [ ] Possible new events: GPS opening up fully to civilian use (`1978-02-22-first-gps-satellite`'s notes); the 2014 citizen-science team that took control of ISEE-3/ICE again (`1985-09-11-ice-comet`); Zhuque-3, China's second booster recovery (August 2026).

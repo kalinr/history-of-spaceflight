@@ -14,9 +14,9 @@ Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could 
 *What they wanted:* Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers while teaching them science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher, and the book gives the speed needed to escape Earth's gravity.
 
 - Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad.
-- He correctly guessed that his travelers would float weightless on the way.
+- He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [loc.gov](https://www.loc.gov/item/2021666982/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/) · [library.si.edu](https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [loc.gov](https://www.loc.gov/item/2021666982/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/) · [library.si.edu](https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf) · [space.com](https://www.space.com/entertainment/how-jules-verne-predicted-the-artemis-2-mission-to-the-moon-almost-160-years-ago) · [standardebooks.org](https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/text/chapter-8)</sub>
 
 ### 1903 · Russian Empire
 **Konstantin Tsiolkovsky works out the mathematics of reaching space**
@@ -29,6 +29,7 @@ A self-taught schoolteacher in provincial Russia proved with pencil and paper th
 > “This is the question that tormented me all my life.” — Konstantin Tsiolkovsky, on how a ship could reach the speed to leave Earth, writing in 1926  
 
 - His great work came out in 1903, the same year the Wright brothers first flew.
+- Scarlet fever took most of his hearing when he was 10 and ended his schooling. He taught himself at home, and in Moscow the philosopher Nikolai Fedorov tutored him.
 
 <sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/sputnik/kon.html) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [esa.int](https://www.esa.int/articles/konstantin-tsiolkovsky) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/konstantin-tsiolkovsky-slept-here-32294363/) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf)</sub>
 
@@ -89,8 +90,9 @@ Young enthusiasts raced their rocket to a forest outside Moscow in a rented truc
 - Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team.
 - The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier.
 - Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars.
+- So many well-wishers came to the first launch attempt, on 11 August, that nearly 30 people crammed into GIRD's only truck, holding the rocket on their laps.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies) · [interfas.univ-tlse2.fr](https://interfas.univ-tlse2.fr/nacelles/816?lang=en) · [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/group-study-reactive-motion-gird-gruppa-izucheniya-reaktivnogo-dvizheniya) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets.html)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/early-rocket-societies) · [interfas.univ-tlse2.fr](https://interfas.univ-tlse2.fr/nacelles/816?lang=en) · [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/group-study-reactive-motion-gird-gruppa-izucheniya-reaktivnogo-dvizheniya) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets.html) · [russianspaceweb.com](https://www.russianspaceweb.com/gird09.html)</sub>
 
 ### 27 June 1938 · Soviet Union
 **Sergei Korolev is arrested in Stalin's purges and sent to the Gulag**
@@ -112,7 +114,10 @@ Humanity's first touch of space came from a weapon built partly by concentration
 
 *What they wanted:* The rocket was a weapon, built to drop a ton of explosives on cities 200 miles away, and the German army paid for it for that reason. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor) · [astronomy.com](https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space) · [si.edu](https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf)</sub>
+- Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon.
+- In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor) · [astronomy.com](https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space) · [si.edu](https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf) · [pbs.org](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-wernher-von-braun-and-nazis/) · [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/dora-mittelbau-overview)</sub>
 
 ## 1940s
 
@@ -157,6 +162,10 @@ The first living things to cross into space were insects in a canister with some
 
 *What they wanted:* Scientists from Harvard and the Naval Research Laboratory proposed the experiment, and a panel at White Sands that was handing out room on captured V-2s approved it. They wanted to know what cosmic radiation would do to living cells. Fruit flies were the natural choice: cheap, quick to breed, and the animal in which Hermann Muller had shown that radiation causes mutations, work that won him a Nobel Prize months before the launch. Corn seeds went along too.
 
+> “Analysis made by Harvard on recovered seeds and flies has shown that no detectable changes are produced by the radiation.” — Ernst H. Krause, Naval Research Laboratory physicist, in his 1947 report on the flight  
+
+- The canister drifted down for 50 minutes under two parachutes whose ribbons were woven with metal mesh so radar could follow them, and the recovery crew picked it up right away. The flies were alive.
+
 <sub>Tier 4 PDF · Threads: The animals who went first · Sources: [aps.org](https://www.aps.org/apsnews/2023/01/fruit-flies-space) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/)</sub>
 
 ### 24 February 1949 · United States · Army / General Electric / Jet Propulsion Laboratory
@@ -181,7 +190,9 @@ A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the grou
 
 > “Only by actually performing the experiment can one prove or disprove the validity of the hypothesis.” — Capt. David Simons, Air Force project engineer, on why the animal flights were needed  
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/)</sub>
+- David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a "ring-side view of the heavens."
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/) · [nationalmuseum.af.mil](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196749/) · [pbs.org](https://www.pbs.org/wgbh/americanexperience/features/spacemen-heavens)</sub>
 
 ## 1950s
 
@@ -194,7 +205,9 @@ The blockhouse was a tarpaper shack, and the service tower was built from painte
 
 *Why it mattered:* On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/) · [patrick.spaceforce.mil](https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf) · [ccspacemuseum.org](https://ccspacemuseum.org/wp-content/uploads/histories/6555.pdf) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf)</sub>
+- In 1998 Norris "Chief" Gray, the Cape's fire safety chief at the first launch, walked onto the overgrown pad and within 30 seconds found a faint stain: the outline of the V-2's launch table. "We launched Bumper from right here," he said.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/) · [patrick.spaceforce.mil](https://www.patrick.spaceforce.mil/Portals/14/documents/History/SLD%2045%20Heritage%20Book%202022.pdf) · [ccspacemuseum.org](https://ccspacemuseum.org/wp-content/uploads/histories/6555.pdf) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf) · [spaceline.org](https://www.spaceline.org/?p=7374)</sub>
 
 ### 31 August 1950 · United States
 **A mouse is filmed in weightlessness during a V-2 flight**
@@ -229,6 +242,8 @@ When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's dire
 *Why it mattered:* Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
 
 > “Disney has close to 100,000,000 Americans believing.” — Scholer Bangs, Los Angeles Herald & Express, reviewing the show in 1955  
+
+- Walt Disney wanted jokes alongside the science so the show wouldn't turn dry, and von Braun pitched gags about weightlessness. An animated everyman floated, slept and played a game of pool in space, all for laughs.
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57) · [waltdisney.org](https://www.waltdisney.org/blog/disney-space) · [waltdisney.org](https://www.waltdisney.org/blog/well-ward-theyre-following-our-script) · [d23.com](https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/)</sub>
 
@@ -275,10 +290,11 @@ The first American answer to Sputnik rose about four feet, fell back and explode
 
 > “Most humiliating.” — Senator Lyndon B. Johnson, on the day's failure  
 
-- The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian.
+- The tiny satellite was thrown clear of the fireball and lay on the beach by the pad, still beeping, until someone thought to collect it. It now sits in the Smithsonian.
 - At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like aid from the Soviet program for backward nations.
+- Weeks later Donald Markarian, the Martin Company's engineer on Vanguard, couldn't get a painter to work at his Baltimore home. The man didn't want to work for anyone connected with the project.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/) · [airandspace.si.edu](https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/) · [airandspace.si.edu](https://airandspace.si.edu/events/flopnik-vanguard-tv-3-disaster) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/)</sub>
 
 ### 31 January 1958 · United States · Army / Jet Propulsion Laboratory
 **Explorer 1, America's first satellite, discovers the Van Allen radiation belts**
@@ -304,7 +320,11 @@ A six-inch sphere covered in solar cells is still circling the Earth more than 6
 
 *What they wanted:* Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds, a "grapefruit" in their own nickname, to give an untried rocket a better chance of reaching orbit.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/image-article/vanguard-satellite-1958/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/2515444/vanguard-i-celebrates-its-59th-anniversary-in-space/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/3332003/nrl-achieves-65-year-milestone-in-space-satellite-exploration) · [nasa.gov](https://www.nasa.gov/history/sputnik/chapter8.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html)</sub>
+- Nikita Khrushchev mocked it as "the grapefruit satellite."
+- The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won.
+- John Hagen, the project's director, had a 13-year-old son whose friends kept asking why his dad's satellite wasn't up. When the Army's Explorer 1 went first, the boy grumbled. His father smiled and told him it was a good thing.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/image-article/vanguard-satellite-1958/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/2515444/vanguard-i-celebrates-its-59th-anniversary-in-space/) · [nrl.navy.mil](https://www.nrl.navy.mil/Media/News/Article/3332003/nrl-achieves-65-year-milestone-in-space-satellite-exploration) · [nasa.gov](https://www.nasa.gov/history/sputnik/chapter8.html) · [nasa.gov](https://www.nasa.gov/history/sputnik/appendix.html) · [phys.org](https://phys.org/news/2008-03-vanguard-celebrates-years-space.pdf) · [spectrum.ieee.org](https://spectrum.ieee.org/photovoltaics-in-satellites) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/)</sub>
 
 ### 29 July 1958 · United States · NASA
 **President Eisenhower signs the law creating NASA, a civilian space agency**
@@ -352,6 +372,8 @@ Aimed at the Moon, it missed by a few thousand kilometers and kept going. It bec
 
 *What went wrong:* An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 kilometers and on into orbit around the Sun.
 
+- Officers at a tracking station celebrated when its signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them.
+
 <sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/) · [russianspaceweb.com](https://www.russianspaceweb.com/luna1.html)</sub>
 
 ### 9 April 1959 · United States · NASA
@@ -377,7 +399,9 @@ Two small monkeys rode in the nose of an Army missile 300 miles up and were reco
 
 *What they wanted:* The flight tested the Army's Jupiter nose cone, and whether engineers could build a capsule that kept living passengers safe through launch, weightlessness and reentry. Riding along with the two monkeys were seeds, fruit-fly pupae, sea urchin sperm and human blood, to see what the trip did to living cells.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [achh.army.mil](https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
+- Miss Baker lived out her days as a celebrity, at the end at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [achh.army.mil](https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/blazing-trail-space)</sub>
 
 ### 14 August 1959 · United States · NASA
 **Explorer 6 takes the first picture of Earth from orbit**
@@ -386,7 +410,9 @@ From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over
 
 *What they wanted:* Explorer 6 was built to study the newly found radiation belts, Earth's magnetic field and the dust of space, from the most stretched-out orbit any satellite had flown. Four "paddlewheel" solar panels powered its 14 experiments. The camera was a trial of scanning a picture line by line from a spinning satellite, a first try at what the TIROS weather satellite would do much better a year later.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nga.gov](https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite) · [svs.gsfc.nasa.gov](https://svs.gsfc.nasa.gov/14831/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1959.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
+- Engineers built the picture by hand, one strip of paper for each scan line, lined up by eye. It took about six weeks, and when NASA finally showed it some reporters called it a fake.
+
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nga.gov](https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite) · [svs.gsfc.nasa.gov](https://svs.gsfc.nasa.gov/14831/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1959.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf) · [drewexmachina.com](https://drewexmachina.com/2024/08/14/first-pictures-view-of-the-earth-from-nasas-explorer-6-august-14-1959)</sub>
 
 ### 13 September 1959 · Soviet Union · OKB-1 (Sergei Korolev)
 **Luna 2 becomes the first human-made object to reach the Moon**

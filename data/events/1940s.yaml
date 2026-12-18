@@ -246,6 +246,14 @@
     the natural choice: cheap, quick to breed, and the animal in which Hermann Muller
     had shown that radiation causes mutations, work that won him a Nobel Prize months
     before the launch. Corn seeds went along too.
+  quotes:
+    - text: "Analysis made by Harvard on recovered seeds and flies has shown that no detectable changes are produced by the radiation."
+      speaker: Ernst H. Krause
+      context: Naval Research Laboratory physicist, in his 1947 report on the flight
+      source: American Physical Society, APS News (quoting Krause's 1947 report)
+      url: https://www.aps.org/apsnews/2023/01/fruit-flies-space
+  moments:
+    - "The canister drifted down for 50 minutes under two parachutes whose ribbons were woven with metal mesh so radar could follow them, and the recovery crew picked it up right away. The flies were alive."
   sources:
     - title: American Physical Society, February 1947, The First Animals, Fruit Flies, Rocket Into Space and Return to Earth
       url: https://www.aps.org/apsnews/2023/01/fruit-flies-space
@@ -410,6 +418,8 @@
       context: Air Force project engineer, on why the animal flights were needed
       source: NASA History, History of Research in Space Biology and Biodynamics (1958)
       url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
+  moments:
+    - "David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a \"ring-side view of the heavens.\""
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -417,6 +427,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
     - title: White Sands Missile Range Museum, The V-2 Program (Blossom Project)
       url: https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/
+    - title: National Museum of the U.S. Air Force, Project Man High Gondola
+      url: https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196749/
+    - title: PBS American Experience, Space Men, A Ring-Side View of the Heavens
+      url: https://www.pbs.org/wgbh/americanexperience/features/spacemen-heavens
   verified: true
   notes: >-
     Corrects 2018 L11, which called Gordo (1958) the first monkey in space. NASA's history

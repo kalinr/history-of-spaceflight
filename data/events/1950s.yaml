@@ -23,6 +23,8 @@
   meaning: >-
     On a remote stretch of Florida coast with a single new launch pad, the place that
     would one day send people to the Moon fired its first rocket.
+  moments:
+    - "In 1998 Norris \"Chief\" Gray, the Cape's fire safety chief at the first launch, walked onto the overgrown pad and within 30 seconds found a faint stain: the outline of the V-2's launch table. \"We launched Bumper from right here,\" he said."
   sources:
     - title: NASA, 70 Years Ago, First Launch from Cape Canaveral
       url: https://www.nasa.gov/centers-and-facilities/kennedy/70-years-ago-first-launch-from-cape-canaveral/
@@ -32,6 +34,8 @@
       url: https://ccspacemuseum.org/wp-content/uploads/histories/6555.pdf
     - title: "NASA, America's Spaceport (Kennedy Space Center history)"
       url: https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf
+    - title: Cliff Lethbridge, Primitive and Makeshift, Bumper Myth Versus Bumper Reality (Spaceline)
+      url: https://www.spaceline.org/?p=7374
   verified: true
   notes: "The upper stage separated but failed to ignite. Since then the Eastern Range has seen thousands of launches."
   media:
@@ -218,6 +222,8 @@
       context: Los Angeles Herald & Express, reviewing the show in 1955
       source: D23, Man in Space, Disney's First TV Trip to Tomorrowland
       url: https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/
+  moments:
+    - "Walt Disney wanted jokes alongside the science so the show wouldn't turn dry, and von Braun pitched gags about weightlessness. An animated everyman floated, slept and played a game of pool in space, all for laughs."
   sources:
     - title: Smithsonian National Air and Space Museum, The Disney–von Braun TV Space Specials, 1955–57
       url: https://airandspace.si.edu/events/disney-von-braun-tv-space-specials-1955-57
@@ -592,8 +598,9 @@
       source: NASA SP-4202, Vanguard, A History
       url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf
   moments:
-    - "The tiny satellite was thrown clear of the fireball and now sits in the Smithsonian."
+    - "The tiny satellite was thrown clear of the fireball and lay on the beach by the pad, still beeping, until someone thought to collect it. It now sits in the Smithsonian."
     - "At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like aid from the Soviet program for backward nations."
+    - "Weeks later Donald Markarian, the Martin Company's engineer on Vanguard, couldn't get a painter to work at his Baltimore home. The man didn't want to work for anyone connected with the project."
   sources:
     - title: NASA, 60 Years Ago, Vanguard Fails to Reach Orbit
       url: https://www.nasa.gov/history/60-years-ago-vanguard-fails-to-reach-orbit/
@@ -603,6 +610,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf
     - title: NASA SP-4202, Vanguard, A History, Appendixes (TV3 objectives)
       url: https://www.nasa.gov/history/sputnik/appendix.html
+    - title: Smithsonian Air & Space, In the Museum, Second, But Still Up
+      url: https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/
   verified: true
   notes: "The tiny six-inch satellite was thrown clear of the fireball and is on display at the Smithsonian."
   media:
@@ -814,6 +823,10 @@
     test of whether solar cells could keep a spacecraft running. Its designers had
     shrunk it to 6.4 inches and 4 pounds, a "grapefruit" in their own nickname, to give
     an untried rocket a better chance of reaching orbit.
+  moments:
+    - "Nikita Khrushchev mocked it as \"the grapefruit satellite.\""
+    - "The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won."
+    - "John Hagen, the project's director, had a 13-year-old son whose friends kept asking why his dad's satellite wasn't up. When the Army's Explorer 1 went first, the boy grumbled. His father smiled and told him it was a good thing."
   sources:
     - title: NASA, Vanguard Satellite, 1958
       url: https://www.nasa.gov/image-article/vanguard-satellite-1958/
@@ -825,6 +838,12 @@
       url: https://www.nasa.gov/history/sputnik/chapter8.html
     - title: NASA SP-4202, Vanguard, A History, Appendixes (TV3 objectives)
       url: https://www.nasa.gov/history/sputnik/appendix.html
+    - title: Naval Research Laboratory, Vanguard I celebrates 50 years in space (2008, via Phys.org)
+      url: https://phys.org/news/2008-03-vanguard-celebrates-years-space.pdf
+    - title: IEEE Spectrum, Photovoltaics in Satellites (Vaclav Smil, 2018)
+      url: https://spectrum.ieee.org/photovoltaics-in-satellites
+    - title: Smithsonian Air & Space, In the Museum, Second, But Still Up
+      url: https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/
   verified: true
   notes: "Launched on St. Patrick's Day. Transmitted until 1964 on solar power, when battery-powered satellites of the day lasted only weeks."
   media:
@@ -1071,6 +1090,8 @@
     An antenna on the ground that radioed guidance commands to the rocket was set up
     wrong, and the upper stage burned too long. The extra speed carried the probe past
     the Moon by about 6,000 kilometers and on into orbit around the Sun.
+  moments:
+    - "Officers at a tracking station celebrated when its signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them."
   sources:
     - title: NASA, Pioneer 4 Marked NASA's First Exploration Mission Beyond Earth
       url: https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/
@@ -1277,6 +1298,8 @@
     capsule that kept living passengers safe through launch, weightlessness and reentry.
     Riding along with the two monkeys were seeds, fruit-fly pupae, sea urchin sperm and
     human blood, to see what the trip did to living cells.
+  moments:
+    - "Miss Baker lived out her days as a celebrity, at the end at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there."
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -1284,6 +1307,8 @@
       url: https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/
     - title: NASA, Astronautics and Aeronautics chronology of space biology missions (NTRS)
       url: https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf
+    - title: Smithsonian National Air and Space Museum, Blazing the Trail into Space
+      url: https://airandspace.si.edu/stories/editorial/blazing-trail-space
   verified: true
   notes: >-
     The 2018 list calls them the first monkeys to survive spaceflight. NASA's history says
@@ -1373,6 +1398,8 @@
     flown. Four "paddlewheel" solar panels powered its 14 experiments. The camera was a
     trial of scanning a picture line by line from a spinning satellite, a first try at
     what the TIROS weather satellite would do much better a year later.
+  moments:
+    - "Engineers built the picture by hand, one strip of paper for each scan line, lined up by eye. It took about six weeks, and when NASA finally showed it some reporters called it a fake."
   sources:
     - title: National Gallery of Art, NASA press photo, "This Is the First Crude Picture Obtained from Explorer VI..."
       url: https://www.nga.gov/artworks/218441-title-caption-object-first-crude-picture-obtained-explorer-vi-earth-satellite
@@ -1382,6 +1409,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1959.pdf
     - title: NASA, Astronautics and Aeronautics chronology of space biology missions (NTRS)
       url: https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf
+    - title: "Andrew LePage, Drew Ex Machina, First Pictures, The View of Earth from NASA's Explorer 6 (2024)"
+      url: https://drewexmachina.com/2024/08/14/first-pictures-view-of-the-earth-from-nasas-explorer-6-august-14-1959
   verified: true
   notes: "Corrects 2018 date (7 Aug was the launch). The signal was received at South Point, Hawaii, while the satellite passed over Mexico."
   media:

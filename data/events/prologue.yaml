@@ -25,7 +25,7 @@
     escape Earth's gravity.
   moments:
     - "Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad."
-    - "He correctly guessed that his travelers would float weightless on the way."
+    - "He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way."
   sources:
     - title: Smithsonian National Air and Space Museum, Pioneers of Flight, Rockets and the Dream of Spaceflight
       url: https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight
@@ -37,6 +37,10 @@
       url: https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/
     - title: Smithsonian Libraries, Rosalind Williams, Engineering Romance in Late Nineteenth-Century Literature (Dibner Lecture, 2012)
       url: https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf
+    - title: Space.com, How Jules Verne predicted the Artemis 2 mission to the moon almost 160 years ago (Neil Oseman)
+      url: https://www.space.com/entertainment/how-jules-verne-predicted-the-artemis-2-mission-to-the-moon-almost-160-years-ago
+    - title: Jules Verne, Round the Moon, Chapter VIII (Standard Ebooks, public domain)
+      url: https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/text/chapter-8
   verified: true
   notes: >-
     Added 2026-12-12 in the gap-filling pass. Year precision only; the exact publication
@@ -137,6 +141,7 @@
       url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf
   moments:
     - "His great work came out in 1903, the same year the Wright brothers first flew."
+    - "Scarlet fever took most of his hearing when he was 10 and ended his schooling. He taught himself at home, and in Moscow the philosopher Nikolai Fedorov tutored him."
   sources:
     - title: NASA, Sputnik Biographies, Konstantin E. Tsiolkovskiy
       url: https://www.nasa.gov/history/sputnik/kon.html
@@ -549,6 +554,7 @@
     - "Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team."
     - "The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier."
     - "Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars."
+    - "So many well-wishers came to the first launch attempt, on 11 August, that nearly 30 people crammed into GIRD's only truck, holding the rocket on their laps."
   sources:
     - title: Smithsonian Air & Space, The Man Behind the Curtain (Asif Siddiqi, 2007)
       url: https://www.smithsonianmag.com/air-space-magazine/the-man-behind-the-curtain-22131111/
@@ -560,6 +566,8 @@
       url: https://pioneersofflight.si.edu/content/group-study-reactive-motion-gird-gruppa-izucheniya-reaktivnogo-dvizheniya
     - title: RussianSpaceWeb, Rocketry (GIRD and RNII)
       url: https://www.russianspaceweb.com/rockets.html
+    - title: RussianSpaceWeb, 85 years ago, The USSR launched its first rocket using liquid propellant
+      url: https://www.russianspaceweb.com/gird09.html
   verified: true
   notes: "Added 2026-12-12. Height given as about 1,300 ft. Seven years after Goddard's first liquid-fueled rocket."
   media:
@@ -749,6 +757,9 @@
     the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a
     series of test rockets fired straight up from a small Baltic island, partly to study
     how the missile heated up as it fell back through the air.
+  moments:
+    - "Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon."
+    - "In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build."
   sources:
     - title: Smithsonian National Air and Space Museum, "Wonder Weapons" and Slave Labor (Michael Neufeld)
       url: https://www.airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor
@@ -758,6 +769,10 @@
       url: https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space
     - title: Smithsonian National Air and Space Museum, Peenemünde Interviews Project, Hermann Oberth (1987)
       url: https://www.si.edu/media/NASM/NASM-NASM_AudioIt-000006596DOCS-000001.pdf
+    - title: PBS American Experience, Chasing the Moon, Wernher von Braun and the Nazis (Michael J. Neufeld)
+      url: https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-wernher-von-braun-and-nazis/
+    - title: United States Holocaust Memorial Museum, Dora-Mittelbau, Overview
+      url: https://encyclopedia.ushmm.org/content/en/article/dora-mittelbau-overview
   verified: true
   notes: >-
     Launched from Greifswalder Oie off Peenemünde; peak altitude about 175 km. Nobody
