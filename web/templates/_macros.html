@@ -17,8 +17,9 @@
 {% if not m.cleared %}<span class="uncleared">{{ m.license }}</span>{% endif %}
 {% endmacro %}
 
-{% macro picture(m, sizes="(min-width: 1000px) 33vw, 100vw", eager=false) %}
-<figure class="pic{% if not m.cleared %} not-cleared{% endif %}">
+{# data-f / data-ref / data-fp: edit mode (Kalin, 2026-12-18; scripts/edit_mode.py). #}
+{% macro picture(m, sizes="(min-width: 1000px) 33vw, 100vw", eager=false, main=false) %}
+<figure class="pic{% if not m.cleared %} not-cleared{% endif %}" data-f="image" data-ref="{{ m.ref }}" data-fp="{{ m.fp }}"{% if main %} data-main{% endif %}{% if m.hero %} data-hero{% endif %}{% if not m.caption %} data-nocap{% endif %}>
   <a class="frame" href="{{ m.full }}">
     <img src="{{ m.src }}"{% if m.srcset %} srcset="{{ m.srcset }}" sizes="{{ sizes }}"{% endif %}
       {% if m.width %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}
@@ -32,13 +33,13 @@
 {% endmacro %}
 
 {% macro row(ev, anchor=true, first_of_year=false) %}
-<article class="row{% if not ev.hero %} no-thumb{% endif %}"{% if first_of_year %} id="y{{ ev.year }}"{% endif %}>
+<article class="row{% if not ev.hero %} no-thumb{% endif %}"{% if first_of_year %} id="y{{ ev.year }}"{% endif %} data-ev="{{ ev.id }}">
   <time class="when" datetime="{{ ev.iso }}">{{ ev.date }}</time>
   <div class="dot" aria-hidden="true"></div>
   <div class="body">
-    <h3><a href="{{ ev.url }}">{{ ev.title }}</a></h3>
+    <h3 data-f="title" data-fp="{{ ev.fp.title }}"><a href="{{ ev.url }}">{{ ev.title }}</a></h3>
     {{ actors(ev.actors) }}
-    <p>{{ ev.teaser }}</p>
+    <p data-f="teaser" data-fp="{{ ev.fp.teaser }}">{{ ev.teaser }}</p>
   </div>
   {% if ev.hero %}
   <a class="thumb{% if not ev.hero.cleared %} not-cleared{% endif %}" href="{{ ev.url }}" tabindex="-1" aria-hidden="true">

@@ -24,19 +24,19 @@
 {% endblock %}
 {% block body_class %}event{% endblock %}
 {% block main %}
-<article>
+<article data-ev="{{ ev.id }}" data-tier="{{ ev.tier }}">
   <header class="event-head">
     <div class="wrap head-grid{% if not ev.hero %} no-pic{% endif %}">
       <div class="head-text">
         <a class="back" href="{{ timeline_at }}">Timeline, {{ ev.year }}</a>
-        <time class="big-date" datetime="{{ ev.iso }}">{{ ev.date }}</time>
+        <time class="big-date" datetime="{{ ev.iso }}" data-f="date" data-fp="{{ ev.fp.date }}">{{ ev.date }}</time>
         {% if ev.date_note %}<p class="date-note">{{ ev.date_note }}</p>{% endif %}
-        <h1>{{ ev.title }}</h1>
+        <h1 data-f="title" data-fp="{{ ev.fp.title }}">{{ ev.title }}</h1>
         {{ ui.actors(ev.actors) }}
       </div>
       {% if ev.hero %}
       <div class="head-pic">
-        {{ ui.picture(ev.hero, sizes="(min-width: 980px) 52vw, 100vw", eager=true) }}
+        {{ ui.picture(ev.hero, sizes="(min-width: 980px) 52vw, 100vw", eager=true, main=true) }}
       </div>
       {% endif %}
     </div>
@@ -44,46 +44,46 @@
 
   <div class="wrap event-grid">
     <div class="story">
-      <p class="teaser">{{ ev.teaser }}</p>
-      {% for para in ev.summary %}<p>{{ para }}</p>{% endfor %}
+      <p class="teaser" data-f="teaser" data-fp="{{ ev.fp.teaser }}">{{ ev.teaser }}</p>
+      {% for para in ev.summary %}<p data-f="summary" data-fp="{{ ev.fp.summary }}">{{ para }}</p>{% endfor %}
       {% if ev.verified == 'disputed' %}
       <p class="disputed">Sources disagree on part of this story; see the sources below.</p>
       {% endif %}
       {%- if ev.goal %}
       <section class="story-part goal" aria-labelledby="goal-h">
         <h2 id="goal-h">What they wanted</h2>
-        <p>{{ ev.goal }}</p>
+        <p data-f="goal" data-fp="{{ ev.fp.goal }}">{{ ev.goal }}</p>
       </section>
       {%- endif %}
       {%- if ev.cause %}
       <section class="story-part cause" aria-labelledby="cause-h">
         <h2 id="cause-h">What went wrong</h2>
-        <p>{{ ev.cause }}</p>
+        <p data-f="cause" data-fp="{{ ev.fp.cause }}">{{ ev.cause }}</p>
       </section>
       {%- endif %}
       {%- if ev.meaning %}
       <section class="story-part meaning" aria-labelledby="meaning-h">
         <h2 id="meaning-h">Why it mattered</h2>
-        <p>{{ ev.meaning }}</p>
+        <p data-f="meaning" data-fp="{{ ev.fp.meaning }}">{{ ev.meaning }}</p>
       </section>
       {%- endif %}
 
 
       {% if ev.moments %}
       <section class="moments" aria-labelledby="moments-h">
-        <h2 id="moments-h">Moments</h2>
-        <ul>
-        {% for m in ev.moments %}<li>{{ m }}</li>{% endfor %}
+        <h2 id="moments-h" data-f="section" data-s="moments">Moments</h2>
+        <ul data-list="moments">
+        {% for m in ev.moments %}<li data-f="moments" data-fp="{{ ev.moments_fp[loop.index0] }}">{{ m }}</li>{% endfor %}
         </ul>
       </section>
       {% endif %}
       {%- if ev.voices %}
       <section class="voices" aria-labelledby="voices-h">
-        <h2 id="voices-h">Voices</h2>
+        <h2 id="voices-h" data-f="section" data-s="voices">Voices</h2>
         {% for q in ev.voices %}
         <blockquote>
-          <p>{{ q.text }}</p>
-          <footer>{{ ui.quote_credit(q) }}</footer>
+          <p data-f="quote" data-fp="{{ q.fp }}">{{ q.text }}</p>
+          <footer data-f="quote-credit" data-fp="{{ q.fp }}">{{ ui.quote_credit(q) }}</footer>
         </blockquote>
         {% endfor %}
       </section>
@@ -92,8 +92,8 @@
 
     <aside class="facts" aria-label="Facts">
       <dl>
-        {% if ev.craft %}<dt>Craft</dt><dd>{{ ev.craft }}</dd>{% endif %}
-        {% if ev.people %}<dt>People</dt><dd>{{ ev.people | join(', ') }}</dd>{% endif %}
+        {% if ev.craft %}<dt>Craft</dt><dd data-f="craft" data-fp="{{ ev.fp.craft }}">{{ ev.craft }}</dd>{% endif %}
+        {% if ev.people %}<dt>People</dt><dd data-f="people" data-fp="{{ ev.fp.people }}">{{ ev.people | join(', ') }}</dd>{% endif %}
         {% if ev.threads %}
         <dt>Threads</dt>
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
@@ -109,8 +109,8 @@
   {% if ev.gallery %}
   <section class="gallery-band" aria-labelledby="pictures-h">
     <div class="wrap">
-      <h2 id="pictures-h">Pictures</h2>
-      <div class="gallery">
+      <h2 id="pictures-h" data-f="section" data-s="pictures">Pictures</h2>
+      <div class="gallery" data-list="gallery">
       {% for m in ev.gallery %}{{ ui.picture(m) }}{% endfor %}
       </div>
     </div>
@@ -124,11 +124,11 @@
       cookies load until a reader clicks: the thumbnails are plain images. -#}
   <section class="watch-band" id="watch" aria-labelledby="watch-h" data-player="{{ site.video_player or 'popout' }}">
     <div class="wrap">
-      <h2 id="watch-h">Watch</h2>
+      <h2 id="watch-h" data-f="section" data-s="watch">Watch</h2>
       <p class="watch-note">Picked for this event. Videos play from YouTube.</p>
       <ul class="watch-row">
         {% for v in ev.videos %}
-        <li>
+        <li data-f="video" data-yt="{{ v.id }}" data-fp="{{ v.fp }}"{% if not v.caption %} data-nocap{% endif %}>
           <a class="watch-card" href="{{ v.watch }}" target="_blank" rel="noopener" title="{{ v.title }} ({{ v.channel }})"
              data-yt="{{ v.id }}" data-title="{{ v.title }}"{% if v.start %} data-start="{{ v.start }}"{% endif %}{% if v.end %} data-end="{{ v.end }}"{% endif %}>
             <span class="watch-thumb"><img src="{{ v.thumb }}" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="watch-play" aria-hidden="true"></span>{% if v.badge %}<span class="watch-badge">{{ v.badge }}</span>{% endif %}</span>
@@ -145,9 +145,9 @@
   {% endif %}
   {% if ev.films %}
   <section class="wrap films" aria-labelledby="film-h">
-    <h2 id="film-h">Film</h2>
+    <h2 id="film-h" data-f="section" data-s="films">Film</h2>
     {% for f in ev.films %}
-    <figure class="film{% if not f.cleared %} not-cleared{% endif %}">
+    <figure class="film{% if not f.cleared %} not-cleared{% endif %}" data-f="film" data-ref="{{ f.ref }}" data-fp="{{ f.fp }}"{% if not f.caption %} data-nocap{% endif %}>
       {% if f.kind == 'embed' %}
       <div class="film-frame" style="aspect-ratio: {{ f.ratio }}"><iframe src="{{ f.src }}" title="{{ f.caption or 'Film' }}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
       {% elif f.kind == 'video' %}
@@ -166,19 +166,19 @@
 
   {% if ev.docs %}
   <section class="wrap docs" aria-labelledby="docs-h">
-    <h2 id="docs-h">Read more</h2>
+    <h2 id="docs-h" data-f="section" data-s="docs">Read more</h2>
     <ul>
       {% for d in ev.docs %}
-      <li><a href="{{ d.href }}">{{ d.caption }}</a>{% if d.credit %} <span class="credit">{{ d.credit }}</span>{% endif %}</li>
+      <li data-f="doc" data-ref="{{ d.ref }}" data-fp="{{ d.fp }}"><a href="{{ d.href }}">{{ d.caption }}</a>{% if d.credit %} <span class="credit">{{ d.credit }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
   </section>
   {% endif %}
 
   <section class="wrap sources" aria-labelledby="sources-h">
-    <h2 id="sources-h">Sources</h2>
+    <h2 id="sources-h" data-f="section" data-s="sources">Sources</h2>
     <ol>
-    {% for s in ev.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
+    {% for s in ev.sources %}<li data-f="source" data-fp="{{ ev.sources_fp[loop.index0] }}"><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
     </ol>
     {% if report_url %}<p class="report">Spot a mistake? <a href="{{ report_url }}">Report it</a> (needs a free GitHub account).</p>{% endif %}
   </section>

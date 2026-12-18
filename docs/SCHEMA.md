@@ -173,6 +173,14 @@ YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, k
 
 `url`, `title` and `channel` are required; every entry should have a `caption`. At most three per event can be selected (the check enforces it); no live streams (VISION). Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
 
+## Edit rounds *(2026-12-18)*
+
+`data/edits/` records Kalin's edits from the pages' edit mode (PLAN, Phase 3, "Edit mode"). It isn't read by any output except the edit mode itself:
+
+- `batches/<time>-pages.json`: each batch as Kalin sent it (`<time>-claude.json` for Claude's follow-ups). Format `hsf-edits/1`: `made`, `from` (`pages` or `claude`) and `edits`, one entry per piece: `ev` (event id), `f` (the piece: `title`, `teaser`, `goal`, `cause`, `meaning`, `moments`, `quote`, `quote-credit`, `image`, `film`, `doc`, `video`, `source`, `section`, `event`, `gallery`, `moments-order`, `add-moment`, `note`, `page`), `fp` (the fingerprint of its text when the page was built), `ref` or `yt` for media and videos, `was` (the text he saw), and what he wants: `text`, `ask`, `rule`, `remove`, `hero`, `order`, `start`/`end`, `tier`, `add` (+ `source`), or for notes `selector` and `snippet`.
+- `round.json`: the current round, the commit it started from (`base`), its batches, and the change keys of what Kalin's own edits changed (`kalin`), so the pages can say "your edit" or "Claude".
+- `rounds/<round>.md`: each round's reports, with Claude's checklist.
+
 ## Actor codes
 
 - Countries: `USSR` (until Dec 1991), `RU`, `US`, `FR`, `UK`, `DE` (Nazi Germany for 1944 V-2 entries, labeled as such), `CN`, `JP`, `IN`, `IL`, `AE`, `AR`, `CA`, and so on.

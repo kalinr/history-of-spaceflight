@@ -412,3 +412,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Let's do the what it led to part now
 
 > No, I don't think I like this idea in its current form. Can you revert these changes. I do like the idea of chaining events though. Let's hold onto that for later on another page or something
+
+## 2026-12-18: Edit mode
+
+> I'm interested in doing fine-tune editing on nearly everything you've made and want some ideas on how to most efficiently do that. I was thinking if we could somehow put the pages into edit mode when I'm looking at them locally, but there's a lot of different sections to potentially edit, and then in some cases I would ask you to make the edit and other times I would do it myself. Can you come up with any good systems to do that?
+
+> yeah, I think I like the more ambitious idea. Go ahead and give it a shot. don't worry too much about what it looks like in edit mode. I prefer functionality here over looking good.

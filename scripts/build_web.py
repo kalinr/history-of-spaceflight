@@ -53,6 +53,7 @@ from media import video_embed  # noqa: E402
 from selection import included, load_outputs
 from videos import check_videos, load_videos, video_views
 import teachers  # the teacher pages and downloads (Kalin, 2026-12-17)
+from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -123,6 +124,7 @@ class Site:
         self.threads = load_yaml(DATA / "threads.yaml")
         outputs = load_outputs()
         events = load_events()
+        self.all_events = events
         problems = validate(events, self.actors, self.threads, outputs)
         # YouTube videos for each page's Watch row (data/videos.yaml, Kalin 2026-12-17).
         self.videos = load_videos()
@@ -163,7 +165,7 @@ class Site:
             host = urlparse(item["url"]).netloc.removeprefix("www.")
             return {"kind": "document", "href": item["url"], "host": host,
                     "caption": smart_quotes(item.get("caption") or host), "credit": item.get("credit") or "",
-                    "hero": False}
+                    "hero": False, "ref": item.get("ref"), "fp": fp(item.get("caption"))}
         lic = item.get("license")
         cleared = lic not in NOT_CLEARED
         count = depth == 1          # event_view runs at three depths; count each item once
@@ -181,6 +183,8 @@ class Site:
             "license": label, "license_url": deed, "cleared": cleared,
             "source_page": item.get("source_page") or item.get("url"),
             "hero": bool(item.get("hero")),
+            # Edit mode: which media item this is, and its caption's fingerprint.
+            "ref": item.get("ref"), "fp": fp(item.get("caption")),
         }
         embed = video_embed(item) if view["kind"] == "video" else None
         if embed:
@@ -306,7 +310,7 @@ class Site:
     def quote_view(self, q, ev):
         if not q:
             return None
-        return {"text": smart_quotes(q["text"]), "speaker": q["speaker"],
+        return {"text": smart_quotes(q["text"]), "fp": fp(q["text"]), "speaker": q["speaker"],
                 "context": smart_quotes(q.get("context") or ""), "source": q.get("source") or "",
                 "url": q.get("url"), "note": smart_quotes(q.get("note") or "")}
 
@@ -345,9 +349,24 @@ class Site:
             "films": [m for m in media if m["kind"] in ("video", "embed", "link")],
             "docs": [m for m in media if m["kind"] == "document"],
             # Explainers and footage on YouTube: the Watch row, under Pictures.
-            "videos": video_views(self.videos.get(ev["id"])),
+            "videos": self.video_list(ev["id"]),
             "prologue": ev.get("prologue", False),
+            # Edit mode (Kalin, 2026-12-18): every editable piece carries a fingerprint of its
+            # text as the data holds it, so scripts/apply_edits.py can tell whether the page
+            # an edit was made on is older than the data. See scripts/edit_mode.py.
+            "tier": ev.get("tier"),
+            "fp": {**{k: fp(ev.get(k)) for k in ("title", "teaser", "goal", "cause", "meaning", "summary", "craft")},
+                   "people": fp(ev.get("people") or []), "date": fp(str(ev.get("date")))},
+            "moments_fp": [fp(m) for m in ev.get("moments") or []],
+            "sources_fp": [fp(s.get("url")) for s in ev["sources"]],
         }
+
+    def video_list(self, ev_id):
+        """The Watch row's videos, each with its caption's fingerprint for edit mode."""
+        views = video_views(self.videos.get(ev_id))
+        for v in views:
+            v["fp"] = fp(v["caption"])
+        return views
 
     # ------------------------------------------------------------ pages
 
@@ -360,6 +379,7 @@ class Site:
             "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p),
             "canonical": self.absolute(page_path),
+            "page_here": page_path,          # edit mode names the page an edit was made on
         }
         label = ((extra.get("ev") or {}).get("title") or (extra.get("thread") or {}).get("name")
                  or extra.get("page_title") or ("Threads" if page_path == "threads/" else "the timeline"))
@@ -444,6 +464,10 @@ class Site:
         teacher_pages = teachers.build(self, views0)
 
         self.write_sitemap(views0, thread_list, teacher_pages)
+        # Edit mode's "what changed" list: the data's changes since the edit round began
+        # (data/edits/round.json), with the old text. Only loaded in edit mode.
+        self.report["changes"] = write_changes_js(self.out / "assets", self.all_events, self.videos,
+                                                  [ev["id"] for ev in self.events])
         for svg in (self.out / "assets" / "flags").glob("*.svg"):   # ship only the flags in use
             if svg.name not in self.flags_used:
                 svg.unlink()
@@ -518,6 +542,8 @@ def main():
     print(f"{report['pages']} pages, {len(site.events)} events ({'draft' if args.draft else 'public'}"
           f"{', noindex' if site.noindex else ''}) -> {site.out.resolve().relative_to(ROOT) if site.out.resolve().is_relative_to(ROOT) else site.out}  ({size / 1e6:.1f} MB)")
     print(f"  {report['local']} media files served from the site")
+    if report.get("changes"):
+        print(f"  {report['changes']} changes in the current edit round (edit mode shows them)")
     if report["tagged"]:
         print(f"  {report['tagged']} images shown with a license tag (unknown{' or restricted' if args.draft else ''})")
     if report["left_out"]:

@@ -196,3 +196,38 @@
     }
   }
 }
+
+{
+  // 5. Edit mode (Kalin, 2026-12-18): ?edit on any page's address turns it on in this
+  //    browser, ?edit=off turns it off, and once it has been on here, E toggles it. Only
+  //    then is edit.js loaded, so readers never download it. What it does is in edit.js.
+  const script = document.currentScript;
+  const KEY = "hsf-edit-on", UNLOCKED = "hsf-edit-unlocked";
+  const read = k => { try { return localStorage.getItem(k); } catch { return null; } };
+  const write = (k, v) => { try { localStorage.setItem(k, v); } catch { /* storage refused */ } };
+  const params = new URLSearchParams(location.search);
+  let on = read(KEY) === "1";
+  if (params.has("edit")) {
+    on = params.get("edit") !== "off";
+    write(KEY, on ? "1" : "0");
+    if (on) write(UNLOCKED, "1");
+    // Take ?edit off the address, so reloading or "Exit" doesn't turn it straight back on.
+    params.delete("edit");
+    const q = params.toString();
+    try { history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash); } catch { /* file:// in some browsers */ }
+  }
+  const load = () => {
+    if (window.HSF_EDIT || !script) return;
+    const s = document.createElement("script");
+    s.src = script.src.replace(/site\.js(\?.*)?$/, "edit.js");
+    document.body.append(s);
+  };
+  if (on) load();
+  document.addEventListener("keydown", e => {
+    if ((e.key !== "e" && e.key !== "E") || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable]")) return;
+    if (read(UNLOCKED) !== "1") return;
+    if (window.HSF_EDIT_TOGGLE) window.HSF_EDIT_TOGGLE();      // on: turn it off
+    else { write(KEY, "1"); load(); }
+  });
+}
