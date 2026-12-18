@@ -176,6 +176,28 @@ The nine web events after 1979 that had no moment now each have one (9 moments, 
 
 **Facts rather than human moments** (kept): Magellan's data total, Galileo's probe speed, the Chandra naming contest, Shuttle–Mir as the 100th U.S. human launch, the Glenn crowd, Mars Polar Lander lost ten weeks later, Krikalev on an American shuttle.
 
+## Audit: the 2000s *(2026-12-17, second session)*
+
+91 moments on 40 web events (Columbus's Schlegel moment, Kibo's name, Omid, the China ASAT test and Iridium–Cosmos were added earlier today and skipped). 7 corrected or sharpened in place, 2 new moments, 4 sources added. Snapshot check: 8 events changed in the decade.
+
+**Corrected:**
+- Mir's reentry: four former residents went to Fiji (Avdeyev, Kondakova, Manarov, Titov), with Mir's designer, Leonid Gorshkov, as the fifth (NASA); the moment now names them.
+- Columbia: the moment repeated the `cause` (the three requests for imagery); it now keeps only Rodney Rocha's unsent email.
+- Rocket Lab: the NBR piece calls Mark Rocket an early director, not an investor, and doesn't say Christchurch or "legally".
+- Muszaphar Shukor: JAKIM's guideline has four steps, not three: the Kaaba, its projection (the point above it), the Earth, then any direction.
+- Falcon 1: no source says the stand-in payload flew "because no customer would fly"; SpaceX's summary says only that it built the 364-pound simulator for this flight, bolted to the second stage. The reason is gone.
+- Hubble's last servicing: Massimino's tweet was sent from orbit (not "on the way up"), by email to Johnson Space Center, which posted it; the first live tweet was T. J. Creamer's from the station in January 2010 (NASA; Guinness).
+
+**Sharpened:** Ansari's goodbye was a speech in Russian, and she choked up at the end (her blog).
+
+**New moments, voices from outside:** Mir's reentry: Neli Vuatalevu, flying his light plane home to Nadi, "The best fireworks I've ever seen" (AP via NBC), and Gennady Strekalov, who had fought to keep Mir up, leaving the control room teary-eyed (Newsweek).
+
+**Sources added for moments whose source wasn't listed:** the Moscow court throwing out the astrologer's suit against Deep Impact (RIA Novosti, November 2005; the appeal failed in March 2006), and the tweet.
+
+**Checked and kept:** SRTM (Yunjin Kim), Blue Origin (the Van Horn Advocate, NYT 2007; 2003, Engadget), Expedition 1 (Alpha, Goldin's surprise, the Russians' "Beta or Mir 2", the STS-106 sign, the hot water), NEAR (Farquhar's words, the three-point landing, the extension), Pronin's "I am feel proud" (NYT; the visible part matches), Taco Bell, Tito (all three), SpaceX (Cantrell, Esquire), Shuttleworth, Herrington, Columbia's other four (Clark's email, Ramon and Petr Ginz, the diary, Mier and Krenek in the CAIB report), Alcântara (the names, 1:26 p.m. and the 21 fireworks, IAE; the crowded tower, in the report's section 3.4), Yang Liwei (all three), Beagle 2 (Blur, Hirst, Judith's face), Spirit (Sofi Collis), Opportunity (1,000 commands, Squyres's song, the "battery is low" myth), Cassini (700 hits a second like hail, Porco's "mind-boggling", Elachi), SpaceShipOne (the M&M's, the roll, the libertarians' sign, "covert for two years"), Huygens (Boris Smeds, Channel A, crème brûlée), Deep Impact's CD, Return to Flight (all three), Stardust's Dusters, New Horizons (Tombaugh's inscription, Patsy), Rocket Lab's toolmaker, Genesis ($295, the cockroaches, Blair), Ansari's other two, Scaled Composites, Barbara Morgan (both), Kibo (Doi), Phoenix, Shenzhou 7 (the hatch, the false alarm), Falcon 1's worst year, the CRS contract (Shotwell), Kepler (both), Massimino's screw, the water recycler (the labels, yesterday's coffee), water on the Moon (both).
+
+**Facts rather than human moments** (kept): Nicole Mann on Herrington's page (a cross-reference), Magellan-style records (Deep Impact's names CD is half human), Phoenix's "It must be ice" largely repeats the teaser, Alcântara's crowded tower overlaps the `cause`.
+
 ## Totals so far
 
 82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.

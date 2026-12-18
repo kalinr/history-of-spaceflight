@@ -3079,10 +3079,12 @@ After 86,000 orbits and 104 visitors from 13 countries and agencies, the first m
 > “We must discard it while we are still capable of controlling it.” — Yuri Koptev, head of the Russian Space Agency  
 
 - In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'
-- Five former Mir residents flew to Fiji to watch their old home come down.
+- Four former Mir residents, Sergei Avdeyev, Yelena Kondakova, Musa Manarov and Vladimir Titov, flew to Fiji with Mir's designer, Leonid Gorshkov, to watch their old home come down.
 - Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close.
+- In Fiji, Neli Vuatalevu, flying his light plane home to Nadi, had a front-row seat: "The best fireworks I've ever seen."
+- Former cosmonaut Gennady Strekalov, who had fought to keep Mir flying, left the control room teary-eyed, likening it to watching his own house burn down, though he granted that Mir had died honorably.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [nytimes.com](https://www.nytimes.com/2001/03/24/world/russians-find-pride-and-regret-in-mir-s-splashdown.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077781) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1236899.stm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4030.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Rivals to partners, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/) · [nytimes.com](https://www.nytimes.com/2001/03/24/world/russians-find-pride-and-regret-in-mir-s-splashdown.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077781) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/1236899.stm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4030.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf) · [newsweek.com](https://www.newsweek.com/wake-149043)</sub>
 
 ### 28 April 2001 · United States · Space Adventures + Russia
 **Dennis Tito pays his own way to the space station, the first space tourist**
@@ -3143,7 +3145,7 @@ Foam that broke off the fuel tank 82 seconds after launch punched a hole in the 
 
 *What went wrong:* The investigation board put as much weight on NASA's organization as on the foam. Pieces of foam had come off the tank on many earlier flights, and with each safe landing managers came to see it as routine maintenance, not a danger. During the flight, engineers asked three times for military cameras to photograph the wing; managers turned the requests down. The board also pointed to years of tight budgets, schedule pressure to finish the station, and a culture that discouraged dissent.
 
-- Engineers asked three times for spy-satellite photos of the wing during the flight, and managers turned them down. Rodney Rocha wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads.
+- Rodney Rocha, one of the engineers worried about the foam strike, wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads.
 - The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'
 - Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16.
 - Pages of Ramon's diary survived the fall to Earth.
@@ -3284,7 +3286,7 @@ A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flas
 - A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out.
 - A mini CD carrying 625,000 names, sent in through NASA's 'Send Your Name to a Comet' campaign, rode on the impactor and was vaporized with it.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649423.stm) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649987.stm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/deep-impact/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/deep-impact-encounter.pdf) · [science.nasa.gov](https://science.nasa.gov/mission/deep-impact-epoxi/)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649423.stm) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/europe/4649987.stm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/missions/deep-impact/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/deep-impact-encounter.pdf) · [science.nasa.gov](https://science.nasa.gov/mission/deep-impact-epoxi/) · [sputnikglobe.com](https://sputnikglobe.com/20051108/42022896.html)</sub>
 
 ### 26 July 2005 · United States · NASA + Japan · JAXA
 **The shuttle flies again after Columbia, already scheduled for retirement**
@@ -3332,7 +3334,7 @@ A self-taught engineer from Invercargill who never went to university set out to
 *What they wanted:* Peter Beck founded Rocket Lab in Auckland as a center for advanced space systems, and its first work was engines and sounding rockets. One of its founding principles, he said later, was that making space accessible would take an orbital rocket that could be built in large numbers and sold at prices no one else could match. That rocket became Electron, announced in 2014 to give small satellites frequent launches of their own, to the orbits they needed.
 
 - Beck learned his trade as an apprentice toolmaker at the appliance maker Fisher & Paykel.
-- One of his first investors was a Christchurch entrepreneur who had legally changed his name to Mark Rocket.
+- One of the company's first directors was a New Zealand entrepreneur who had changed his name to Mark Rocket.
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [rocketlabcorp.com](https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/) · [nbr.co.nz](https://www.nbr.co.nz/10-things-about-rocket-lab/)</sub>
 
@@ -3371,7 +3373,7 @@ A telecom entrepreneur who had emigrated from Iran at 16, and whose family had s
 
 - Her blog began like a fairy tale, with a young girl in Tehran staring at the stars.
 - She wrote that space smelled like a burnt almond cookie.
-- Saying goodbye to Star City, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true.
+- Saying goodbye to Star City in a speech she gave in Russian, choking up at the end, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true.
 
 <sub>Tier 4 PDF · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/5355022.stm) · [theguardian.com](https://www.theguardian.com/news/blog/2006/sep/29/bloggingfroms) · [archive.org](https://web.archive.org/web/20200410020933/https:/spaceblog.xprize.org/) · [xprize.org](https://www.xprize.org/competitions/ansari) · [space.com](https://www.space.com/2889-interview-anousheh-ansari-female-space-tourist.html) · [nbcnews.com](https://www.nbcnews.com/id/wbna14590348) · [bigthink.com](https://bigthink.com/videos/big-think-interview-with-anousheh-ansari/)</sub>
 
@@ -3417,7 +3419,7 @@ How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to su
 
 *What they wanted:* Malaysia's seat came out of a 2003 deal to buy 18 Russian Sukhoi Su-30MKM fighter jets, under which Russia agreed to train two Malaysians and fly one to the space station at its own cost. The government wanted to lift the country's image and its young people's interest in maths and science, and Mazlan Othman, head of the national space agency, hoped to show the world that Muslims too did cutting-edge science. Sheikh Muszaphar Shukor, an orthopedic surgeon chosen from more than 11,000 applicants, flew Malaysian experiments on how liver cancer and leukemia cells, bacteria and crystals of an industrial enzyme behave in weightlessness, and said his own aim was to inspire his country.
 
-- The answer for prayer: face Mecca if you can, Earth if you can't, and any direction if even that's impossible.
+- The answer for prayer: face the Kaaba in Mecca if you can, or the point in space above it; failing that, the Earth; and failing that, any direction.
 - Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan.
 
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [islam.gov.my](https://www.islam.gov.my/images/garis-panduan/Buku-Garis-Panduan-ISS-Dalam-Versi-Malaysia-Arab-Russia-Inggeris.pdf) · [reuters.com](https://www.reuters.com/article/lifestyle/guidebook-issued-for-muslims-in-space-idUSKLR333377/) · [nytimes.com](https://www.nytimes.com/2007/12/09/magazine/09interstellar.html) · [theguardian.com](https://www.theguardian.com/world/2007/oct/10/religion.spaceexploration) · [angkasawan.com.my](https://www.angkasawan.com.my/about-us/) · [malaysiakini.com](https://www.malaysiakini.com/news/52154) · [reuters.com](https://www.reuters.com/article/lifestyle/science/malaysian-hopes-space-trip-inspires-his-country-idUSN23389003/) · [nst.com.my](https://www.nst.com.my/news/nation/2020/08/617670/nst175-doctor-who-went-space)</sub>
@@ -3502,7 +3504,7 @@ After three failures and with almost no money left, SpaceX launched from a tiny 
 *What they wanted:* Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded mission to land a small greenhouse on Mars. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.
 
 - Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
-- The payload was a 364-pound aluminum stand-in built by SpaceX, because no customer would fly on the fourth attempt.
+- The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
 
 <sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [archive.org](https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php) · [space.com](https://www.space.com/25355-elon-musk-60-minutes-interview.html) · [businessinsider.com](https://www.businessinsider.com/elon-musk-starship-mars-rocket-update-mars-colonization-texas-2019-9) · [wired.com](https://www.wired.com/story/elon-musks-mission-to-mars/) · [wired.com](https://www.wired.com/2003/12/fast-cheap-ride-to-earth-orbit/)</sub>
 
@@ -3564,9 +3566,9 @@ In five spacewalks the crew installed a new camera, repaired two instruments nev
 
 - Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe.
 - After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly.
-- On the way up he posted the first tweet from space: launch was awesome.
+- From orbit he sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/10-years-ago-hubbles-final-servicing-mission-made-it-better-than-ever/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/) · [publicism.info](https://publicism.info/biography/spaceman/24.html)</sub>
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/10-years-ago-hubbles-final-servicing-mission-made-it-better-than-ever/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/) · [publicism.info](https://publicism.info/biography/spaceman/24.html) · [nasa.gov](https://www.nasa.gov/missions/space-shuttle/sts-125/mike-massimino-becomes-the-first-to-tweet-from-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/509164-first-live-tweet-from-space)</sub>
 
 ### 20 May 2009 · United States · NASA + Russia + Japan · JAXA
 **Astronauts drink water recycled from their own urine and sweat**

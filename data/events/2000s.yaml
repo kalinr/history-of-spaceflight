@@ -499,8 +499,10 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf
   moments:
     - "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'"
-    - "Five former Mir residents flew to Fiji to watch their old home come down."
+    - "Four former Mir residents, Sergei Avdeyev, Yelena Kondakova, Musa Manarov and Vladimir Titov, flew to Fiji with Mir's designer, Leonid Gorshkov, to watch their old home come down."
     - "Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close."
+    - "In Fiji, Neli Vuatalevu, flying his light plane home to Nadi, had a front-row seat: \"The best fireworks I've ever seen.\""
+    - "Former cosmonaut Gennady Strekalov, who had fought to keep Mir flying, left the control room teary-eyed, likening it to watching his own house burn down, though he granted that Mir had died honorably."
   sources:
     - title: NASA History, 20 Years Ago, Space Station Mir Reenters Earth's Atmosphere
       url: https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/
@@ -514,6 +516,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4030.pdf
     - title: NASA SP-2009-4031, Astronautics and Aeronautics 2001-2005
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf
+    - title: "Newsweek, 'This Is A Wake' (Eve Conant, 2001)"
+      url: https://www.newsweek.com/wake-149043
   verified: true
   notes: >-
     The five in Fiji: Sergei Avdeyev, Yelena Kondakova, Musa Manarov, Vladimir Titov and Mir
@@ -810,7 +814,7 @@
     managers turned the requests down. The board also pointed to years of tight budgets,
     schedule pressure to finish the station, and a culture that discouraged dissent.
   moments:
-    - "Engineers asked three times for spy-satellite photos of the wing during the flight, and managers turned them down. Rodney Rocha wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads."
+    - "Rodney Rocha, one of the engineers worried about the foam strike, wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads."
     - "The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'"
     - "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16."
     - "Pages of Ramon's diary survived the fall to Earth."
@@ -1736,6 +1740,8 @@
       url: https://www.jpl.nasa.gov/news/press_kits/deep-impact-encounter.pdf
     - title: NASA Science, Deep Impact (EPOXI)
       url: https://science.nasa.gov/mission/deep-impact-epoxi/
+    - title: RIA Novosti, Russian astrologist loses damages claim against NASA (2005)
+      url: https://sputnikglobe.com/20051108/42022896.html
   verified: true
   notes: >-
     About 625,000 names flew on a disc aboard the impactor (via Wikipedia; find the NASA
@@ -2106,7 +2112,7 @@
     of their own, to the orbits they needed.
   moments:
     - "Beck learned his trade as an apprentice toolmaker at the appliance maker Fisher & Paykel."
-    - "One of his first investors was a Christchurch entrepreneur who had legally changed his name to Mark Rocket."
+    - "One of the company's first directors was a New Zealand entrepreneur who had changed his name to Mark Rocket."
   sources:
     - title: Rocket Lab, Rocket Lab celebrates rich ten-year history (2016)
       url: https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/
@@ -2256,7 +2262,7 @@
   moments:
     - "Her blog began like a fairy tale, with a young girl in Tehran staring at the stars."
     - "She wrote that space smelled like a burnt almond cookie."
-    - "Saying goodbye to Star City, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true."
+    - "Saying goodbye to Star City in a speech she gave in Russian, choking up at the end, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true."
   sources:
     - title: ESA, First woman space tourist on her way to the ISS (2006)
       url: https://www.esa.int/articles/first-woman-space-tourist-on-her-way-to-the-iss
@@ -2442,7 +2448,7 @@
     bacteria and crystals of an industrial enzyme behave in weightlessness, and said his
     own aim was to inspire his country.
   moments:
-    - "The answer for prayer: face Mecca if you can, Earth if you can't, and any direction if even that's impossible."
+    - "The answer for prayer: face the Kaaba in Mecca if you can, or the point in space above it; failing that, the Earth; and failing that, any direction."
     - "Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan."
   sources:
     - title: Department of Islamic Development Malaysia (JAKIM), Guideline for Performing Islamic Rites at the ISS (2007)
@@ -2976,7 +2982,7 @@
     a quarter of the going rate.
   moments:
     - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
-    - "The payload was a 364-pound aluminum stand-in built by SpaceX, because no customer would fly on the fourth attempt."
+    - "The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage."
   sources:
     - title: SpaceX (archived), Falcon 1 Flight 4 summary (2008)
       url: https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php
@@ -3282,7 +3288,7 @@
   moments:
     - "Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe."
     - "After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly."
-    - "On the way up he posted the first tweet from space: launch was awesome."
+    - "From orbit he sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later."
   sources:
     - title: NASA Science, 10 years ago, Hubble's final servicing mission made it better than ever (2019)
       url: https://science.nasa.gov/missions/hubble/10-years-ago-hubbles-final-servicing-mission-made-it-better-than-ever/
@@ -3290,6 +3296,10 @@
       url: https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/
     - title: Mike Massimino, Spaceman (2016), chapter 23
       url: https://publicism.info/biography/spaceman/24.html
+    - title: "NASA, Mike Massimino Becomes the First to 'Tweet' From Space (2009)"
+      url: https://www.nasa.gov/missions/space-shuttle/sts-125/mike-massimino-becomes-the-first-to-tweet-from-space/
+    - title: Guinness World Records, First live post from space (Timothy Creamer, 2010)
+      url: https://www.guinnessworldrecords.com/world-records/509164-first-live-tweet-from-space
   verified: true
   notes: >-
     Massimino's handrail spacewalk was 17 May 2009. The Spaceman link is an unofficial copy of
