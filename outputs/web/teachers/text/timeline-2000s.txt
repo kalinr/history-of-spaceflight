@@ -1,0 +1,447 @@
+HISTORY OF SPACEFLIGHT: the 2000s
+40 events, from https://www.kalinflash.com/spaceflight/
+
+Every event has its own web page (the Page line), with pictures, videos and sources.
+"What they wanted" is what the people behind it set out to do; "What went wrong" is
+what investigators found, for losses and failures. "Content notes" mark hard topics:
+people die, animals die, forced labor, war and weapons, prison and persecution.
+Unconfirmed reports are labeled with words like "reportedly" or "according to".
+
+The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
+pages keep their own licenses, shown beside each one.
+Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+
+## 11 February 2000 | United States (NASA / National Imagery and Mapping Agency); Germany; Italy: In eleven days, Endeavour maps the height of nearly all the land on Earth
+Page: https://www.kalinflash.com/spaceflight/2000-02-11-srtm/
+In short: When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of humanity lives.
+What they wanted: The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with the German and Italian space agencies supplying a second radar, and its aim was elevation maps of most of the world's land 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.
+Why it mattered: The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
+Moments:
+- Its project manager predicted its maps would be among the most useful data any science mission had ever produced, for everyone from earthquake researchers to city planners.
+Threads: Gifts to Earth, Looking back at Earth
+
+## 8 September 2000 | United States (Blue Origin): Jeff Bezos founds Blue Origin, and keeps it secret for years
+Page: https://www.kalinflash.com/spaceflight/2000-09-08-blue-origin-founded/
+In short: Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to build orbiting colonies for two or three million people, and in the end move everyone off Earth and leave it as a national park. "The whole idea is to preserve the earth," he said.
+What they wanted: Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He has said he was obsessed with space from the age of five, when he watched Neil Armstrong walk on the Moon, and that the first step is much cheaper access to space, through rockets that can be reused again and again. His reason, as he explained in 2016, is to save Earth rather than leave it: in time, he argues, humanity's growing need for energy will outstrip the planet, so heavy industry should move to space, and the company's name refers to Earth as our "blue origin."
+Moments:
+- Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets.
+- The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.
+People: Jeff Bezos
+Threads: Opening space to everyone
+
+## 2 November 2000 | United States (NASA); Russia (Russian Aviation and Space Agency): The first crew moves into the International Space Station, and humans have lived in space ever since
+Page: https://www.kalinflash.com/spaceflight/2000-11-02-expedition-1/
+In short: Sergei Krikalev floated into the dark Zvezda module and switched on the lights, with Yuri Gidzenko and Bill Shepherd behind him. Since that day there has always been someone living off the Earth.
+What they wanted: Bill Shepherd, Yuri Gidzenko and Sergei Krikalev were to bring the bare station to life over about four months. Their main jobs were to install and switch on its life-support and communication systems, and to help three visiting shuttle crews keep building it, then hand it over to the next crew, Expedition 2.
+Moments:
+- Less than two hours after arriving, Shepherd surprised NASA's chief on live TV by asking to use the radio call sign Alpha. Dan Goldin, taken aback, approved it for the mission.
+- Russian officials disliked Alpha because it implied the station was the first. To them, Mir was. They had suggested Beta, or Mir 2.
+- On the toilet hung a sign left by the last shuttle crew: 'Sanitized for your safety and health by the crew of STS-106.'
+- The first jobs were turning on the hot water dispenser, for a warm drink, and the toilet.
+Voices:
+- "As the most 'forward deployed' citizens of the planet at this moment, We, the first expedition crew aboard Space Station Alpha, send our holiday greetings to Earth." (Bill Shepherd, Yuri Gidzenko and Sergei Krikalev, the opening of the crew's Christmas message to the ground, December 2000)
+People: William Shepherd, Yuri Gidzenko, Sergei Krikalev
+Threads: Rivals to partners
+
+## 12 February 2001 | United States (NASA / Johns Hopkins Applied Physics Laboratory): NEAR Shoemaker lands on the asteroid Eros, though it was never built to land
+Page: https://www.kalinflash.com/spaceflight/2001-02-12-near-shoemaker-eros/
+In short: After a year circling Eros, the little orbiter was steered down to its surface at walking pace, and to everyone's amazement it kept talking. It was the first spacecraft to land on an asteroid.
+What they wanted: NEAR was built to be the first spacecraft to orbit an asteroid: to circle Eros for a year and measure its mass, makeup, minerals, shape and magnetism, so scientists could learn what these leftovers from the birth of the planets are really like. The landing was an unplanned bonus at the end.
+Moments:
+- Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros.
+- It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away.
+People: Robert Farquhar
+Threads: New worlds, Machines that outlived their missions
+
+## 23 March 2001 | Russia (Russian Aviation and Space Agency): Russia brings Mir down into the South Pacific after 15 years in orbit
+Page: https://www.kalinflash.com/spaceflight/2001-03-23-mir-deorbited/
+In short: After 86,000 orbits and 104 visitors from 13 countries and agencies, the first modular space station streaked across the evening sky over Fiji in glowing pieces and fell into the ocean, right on target.
+What they wanted: Russia couldn't afford to keep Mir flying and also build its share of the International Space Station, which was running far behind. A private company, MirCorp, leased the station and paid for one last crew in 2000, but no more money came. The aim then was to bring Mir down on purpose, while it could still be steered into an empty stretch of the Pacific.
+Moments:
+- In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'
+- Four former Mir residents, Sergei Avdeyev, Yelena Kondakova, Musa Manarov and Vladimir Titov, flew to Fiji with Mir's designer, Leonid Gorshkov, to watch their old home come down.
+- Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close.
+- In Fiji, Neli Vuatalevu, flying his light plane home to Nadi, had a front-row seat: "The best fireworks I've ever seen."
+- Former cosmonaut Gennady Strekalov, who had fought to keep Mir flying, left the control room teary-eyed, likening it to watching his own house burn down, though he granted that Mir had died honorably.
+Voices:
+- "We must discard it while we are still capable of controlling it." (Yuri Koptev, head of the Russian Space Agency)
+Threads: Rivals to partners, Machines that outlived their missions
+
+## 28 April 2001 | United States (Space Adventures); Russia: Dennis Tito pays his own way to the space station, the first space tourist
+Page: https://www.kalinflash.com/spaceflight/2001-04-28-dennis-tito/
+In short: A 60-year-old financier who had once been a JPL engineer paid Russia a reported $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a ticket to space was something a private person could buy.
+What they wanted: Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he decided it was "now or never" and signed with MirCorp for a trip to Mir; when Russia decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz to the new space station instead. For Russia's space agency the fare was a great deal of money: the BBC reported it was close to 15 percent of the agency's yearly budget.
+Moments:
+- Floating through the hatch, grinning, he announced: 'I love space!'
+- He agreed to pay for anything he broke, and not to enter the American part of the station without an escort.
+- He had trained at Star City for eight months without knowing if he would be allowed to fly.
+People: Dennis Tito, Talgat Musabayev, Yuri Baturin
+Threads: Opening space to everyone, Who gets to go
+
+## 14 March 2002 | United States (SpaceX): Elon Musk founds SpaceX to make rockets cheaper
+Page: https://www.kalinflash.com/spaceflight/2002-03-14-spacex-founded/
+In short: SpaceX began as a plan to grow plants on Mars. When the Russians raised the price of a rocket to carry his greenhouse there, Elon Musk decided he could build launchers himself, for a fraction of the going rate.
+What they wanted: Elon Musk, who had made his money with Zip2 and PayPal, first wanted to land a small greenhouse on Mars: a picture of green plants on red ground, he hoped, would get the public excited about going there. Launch cost was the obstacle, so he changed the goal to making it "technically and financially possible" to extend life to Mars, starting with rockets designed for low cost and, in time, reuse. SpaceX still gives its mission as making humanity multiplanetary.
+Why it mattered: SpaceX went on to make reusable rockets routine.
+Moments:
+- On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, 'I think we can build a rocket ourselves.'
+- He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry.
+People: Elon Musk, Tom Mueller, Jim Cantrell
+Threads: Opening space to everyone
+
+## 25 April 2002 | South Africa; Russia: Mark Shuttleworth becomes the first African in space
+Page: https://www.kalinflash.com/spaceflight/2002-04-25-mark-shuttleworth/
+In short: The second space tourist, a 28-year-old South African internet entrepreneur, flew experiments designed by South African universities. Nelson Mandela called him the "Afronaut."
+What they wanted: Mark Shuttleworth, who had made his fortune selling his internet company, paid Russia's space agency a reported $20 million to fulfil a long-held dream of flying in space, encouraged by Dennis Tito's trip a year earlier. He was determined not to be a mere tourist: he commissioned South African universities to design experiments on stem cells, HIV proteins and how weightlessness affects the heart and muscles, and launched a schools campaign to get children interested in maths and science, using space, as he put it, as a platform for science and education in South Africa. The crew's official job, a mission called Marco Polo, was to deliver a fresh Soyuz to the space station as its lifeboat.
+Moments:
+- Asked from orbit whether the money should have gone to people in need, he said he wanted to show African children that dreams can come true.
+- One of his experiments grew crystals of HIV proteins, in the hope of better drugs.
+People: Mark Shuttleworth, Yuri Gidzenko, Roberto Vittori
+Threads: Who gets to go, Opening space to everyone
+
+## 23 November 2002 | United States (NASA): John Herrington, an enrolled member of the Chickasaw Nation, becomes the first Native American in space
+Page: https://www.kalinflash.com/spaceflight/2002-11-23-john-herrington/
+In short: He carried the Chickasaw flag, a traditional flute and an eagle feather given to him by tribal elders, and made three spacewalks to help build the station. He wanted something with him that stood for the heritage of all Native people.
+What they wanted: STS-113 was to bring up the station's sixth crew, Ken Bowersox, Donald Pettit and Nikolai Budarin, take the fifth home, and add the P1 truss, a girder carrying a radiator for the station's cooling system. John Herrington was to make three spacewalks with Michael Lopez-Alegria to connect and outfit it. A Sequoyah Fellow of the American Indian Science and Engineering Society, he spoke to its members about the flight, and called space travel "one of the greatest accomplishments of human beings."
+Moments:
+- Twenty years later, Nicole Aunapu Mann, of the Wailacki of the Round Valley Indian Tribes, commanded SpaceX's Crew-5 and became NASA's first Indigenous woman in space.
+- Near the end of the mission he finally got his flute out and played "Amazing Grace" aboard the station, while Don Pettit, whose didgeridoo was still packed away, played along on a vacuum cleaner hose. Michael López-Alegría floated by and was astonished.
+- Working on the station's girders, he thought of a monument he had visited to Mohawk ironworkers killed when a bridge collapsed in 1907, and sent them his condolences in his thoughts. Tim Johnson, a Mohawk editor who interviewed him in orbit, called him the first Indian steelworker in space.
+People: John Herrington, Nicole Aunapu Mann
+Threads: Who gets to go
+
+## 1 February 2003 | United States (NASA); Israel: Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven
+Page: https://www.kalinflash.com/spaceflight/2003-02-01-columbia/
+In short: Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing, and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon died 16 minutes before landing.
+What they wanted: STS-107 was a 16-day science flight, one of the last shuttle missions not going to the space station. More than 70 scientists had experiments aboard, in fields from biology to physics to Earth science, and the crew worked around the clock in two shifts. Part of the point was to keep scientists in practice for research on the station.
+What went wrong: The investigation board put as much weight on NASA's organization as on the foam. Pieces of foam had come off the tank on many earlier flights, and with each safe landing managers came to see it as routine maintenance, not a danger. During the flight, engineers asked three times for military cameras to photograph the wing; managers turned the requests down. The board also pointed to years of tight budgets, schedule pressure to finish the station, and a culture that discouraged dissent.
+Moments:
+- Rodney Rocha, one of the engineers worried about the foam strike, wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads.
+- The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'
+- Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16.
+- Pages of Ramon's diary survived the fall to Earth.
+- Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek.
+People: Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon
+Threads: The fallen, Hard truths
+Content notes: People die
+
+## 22 August 2003 | Brazil (Centro Técnico Aeroespacial): A Brazilian rocket ignites on the launch pad at Alcântara, killing 21 technicians
+Page: https://www.kalinflash.com/spaceflight/2003-08-22-alcantara-vls/
+In short: During launch preparations, one of the rocket's first-stage motors fired without warning while 21 engineers and technicians worked on the tower around it. It was the worst accident in the history of Brazil's launch center.
+What they wanted: The VLS-1, the goal of a program begun in 1980, was meant to give Brazil the ability to put satellites in orbit on a rocket of its own design. Its first two flights had failed, in 1997 when one first-stage motor didn't ignite and in 1999 when the second stage exploded, so this third attempt, Operation São Luís, was to qualify the rocket at last. It was to carry two small satellites, INPE's SATEC, with a GPS receiver to confirm the orbit reached, and UNOSAT, built at the Universidade do Norte do Paraná to broadcast audio signals, and to prove the Alcântara center ready for orbital launches.
+What went wrong: Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove which cause. After the first VLS failed in 1997, when a mechanical safety device kept a motor from lighting, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.
+Moments:
+- The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
+- Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
+- The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
+Threads: The fallen
+Content notes: People die
+
+## 15 October 2003 | China (China Manned Space Engineering): Yang Liwei becomes China's first astronaut, making China the third country to send a person into space
+Page: https://www.kalinflash.com/spaceflight/2003-10-15-yang-liwei/
+In short: Before launch, Yang Liwei offered to teach his wife, Zhang Yumei, how to set the alarm clock, a job that was always his. She refused: he could do it himself when he got back.
+What they wanted: Shenzhou 5 was the first step of a three-step plan China's leaders approved in September 1992 as Project 921: first a crewed spacecraft, then spacewalks, docking and a small space lab, and finally a permanent space station. The officials who drew up the plan that summer listed what it was for: national strength, scientific progress, a new generation of engineers, international prestige and national pride. The flight itself, with Yang Liwei aboard, was to test the cabin with a person inside and gather data on how a taikonaut lived and stayed safe in orbit.
+Why it mattered: A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
+Moments:
+- He learned he had been chosen over the two other finalists only the night before launch, and went to sleep at 8 p.m.
+- In orbit he held up two small flags, China's and the United Nations'.
+- He phoned his wife, Zhang Yumei, to say it looked splendid up there. She didn't sleep that night, and wept when the parachute opened.
+Voices:
+- "I thought I was going to die." (Yang Liwei, on 26 seconds of violent shaking during launch)
+People: Yang Liwei
+Threads: Who gets to go, Opening space to everyone
+
+## 25 December 2003 | United Kingdom (Open University and partners); European Space Agency: Britain's Beagle 2 lands on Mars on Christmas Day and is never heard from, until it is found in 2015
+Page: https://www.kalinflash.com/spaceflight/2003-12-25-beagle-2/
+In short: Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went silent. Twelve years later a NASA orbiter found that it had landed after all, its solar panels only partly unfolded and covering its antenna.
+What they wanted: Colin Pillinger's team at the Open University had studied Martian meteorites with traces that might be organic matter. Testing them on Earth risked contamination, so he wanted to test Mars itself: to analyze the ground, study the weather and look for any sign of life, past or present.
+What went wrong: No technical cause was ever pinned down. The inquiry found the project had been set up to fail: treated as one of Mars Express's instruments instead of a spacecraft in its own right, run by a university-led group without the experience, and started without guaranteed money, counting on sponsors who never came. It said ESA should not have approved it. The 2015 images showed it had landed but its solar panels hadn't fully opened.
+Moments:
+- Pillinger enlisted the band Blur to write its call sign and Damien Hirst to paint its camera calibration chart.
+- Live on television on Christmas morning, he kept insisting it was early days, while his wife Judith's face told the real story.
+- Pillinger died in May 2014, months before a former Mars Express engineer, Michael Croon, found Beagle 2 in the images.
+People: Colin Pillinger, Michael Croon
+Threads: New worlds, Hard truths
+
+## 3 January 2004 | United States (NASA / JPL): The Spirit rover lands on Mars for a 90-day mission and works for six years
+Page: https://www.kalinflash.com/spaceflight/2004-01-03-spirit-lands/
+In short: The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.
+What they wanted: The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once acted there, with instruments to find minerals formed in water and judge whether those wet places could ever have supported life.
+Moments:
+- Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'
+- She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries.
+People: Sofi Collis, Steve Squyres
+Threads: New worlds, Machines that outlived their missions
+
+## 24 January 2004 | United States (NASA / JPL): Opportunity lands on the other side of Mars for 90 days, and keeps going for nearly 15 years
+Page: https://www.kalinflash.com/spaceflight/2004-01-24-opportunity-lands/
+In short: Spirit's twin rolled to a stop inside a small crater, an interplanetary hole in one, right beside bedrock that showed liquid water had once soaked the ground. It went on to drive more than a marathon across Mars.
+What they wanted: Opportunity was sent to look for a different kind of evidence of water from its twin. Spirit went to Gusev Crater, which looked like an old crater lake fed by a riverbed; Opportunity went to Meridiani Planum, on the other side of Mars, where instruments in orbit had found a large deposit of gray hematite, a mineral that usually forms in water. Like Spirit, it was to work as a robotic field geologist, reading the planet's past in its rocks.
+Moments:
+- In June 2018 a planet-wide dust storm blacked out the sky over the solar-powered rover. Engineers sent more than a thousand commands over eight months, and never heard from it again.
+- As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing 'I'll Be Seeing You.'
+- Opportunity never said 'my battery is low and it's getting dark.' A reporter's loose translation of its last data went viral as if it had.
+People: Steve Squyres, John Callas
+Threads: New worlds, Machines that outlived their missions
+
+## 30 June 2004 | United States (NASA / JPL); European Space Agency; Italy (Italian Space Agency): Cassini threads a gap in Saturn's rings and becomes the first spacecraft to orbit Saturn
+Page: https://www.kalinflash.com/spaceflight/2004-06-30-cassini-saturn/
+In short: After seven years in flight, Cassini rose through a gap between two of Saturn's rings, fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups showed ripples in the rings like waves on a pond.
+What they wanted: Cassini's arrival began a four-year study of Saturn, its rings and its 31 known moons, with 52 planned close passes by seven of them, most by the haze-covered moon Titan. Scientists saw the rings and moons as a working model of the disc of gas and dust around the young Sun that formed the planets, so learning how they pull on each other could show how each planet evolved. The first measurements, taken during the arrival itself, were the closest ever made of Saturn, and its gravity and magnetic fields could reveal what lies inside it.
+Moments:
+- Dust grains pinging off the spacecraft as it crossed the ring plane, about 700 a second, sounded on its radio instrument like hail on a tin roof.
+- Imaging team leader Carolyn Porco, who had worked on the mission for 14 years, called the first ring images mind-boggling.
+- JPL's director, Charles Elachi, said it felt awfully good to be in orbit around the lord of the rings.
+People: Carolyn Porco, Charles Elachi
+Threads: New worlds
+
+## 4 October 2004 | United States (Scaled Composites / Mojave Aerospace Ventures): SpaceShipOne wins the X Prize, months after the first privately funded human spaceflight
+Page: https://www.kalinflash.com/spaceflight/2004-10-04-spaceshipone/
+In short: A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004, then did it twice in five days that autumn to win the $10 million prize. No government had paid for any of it.
+What they wanted: Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12; he believed affordable space travel would come from a small company with a business reason to make it, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Their target was the Ansari X Prize, which required reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, and with it the chance to show that a small private team could fly people to space cheaply and safely.
+Why it mattered: Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
+Moments:
+- At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
+- Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'
+- Burt Rutan said the team had worked in secret for two years; the government didn't know it was running a human spaceflight program.
+- Seconds after the rocket lit on the June flight, SpaceShipOne rolled unexpectedly to the right. Mike Melvill nearly shut the engine down, then switched to the backup controls and wrestled it back on course.
+People: Mike Melvill, Brian Binnie, Burt Rutan, Paul Allen
+Threads: Opening space to everyone
+
+## 14 January 2005 | European Space Agency; United States (NASA / JPL); Italy (Italian Space Agency): Europe's Huygens probe lands on Titan, the most distant landing ever made
+Page: https://www.kalinflash.com/spaceflight/2005-01-14-huygens-titan/
+In short: After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon, among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed what looked like drainage channels and a shoreline.
+What they wanted: Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours, and ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.
+Moments:
+- In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
+- On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
+- One scientist compared the surface to crème brûlée, a crust over something softer.
+People: Boris Smeds, Jean-Pierre Lebreton, John Zarnecki
+Threads: New worlds
+
+## 4 July 2005 | United States (NASA / JPL): NASA's Deep Impact fires a probe into a comet to see what's inside
+Page: https://www.kalinflash.com/spaceflight/2005-07-04-deep-impact/
+In short: A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flash, the first attempt to see beneath a comet's surface. The comet turned out to be a fluffy ball of dust weaker than powder snow, rich in carbon compounds.
+What they wanted: Comets are frozen leftovers from the birth of the solar system 4.6 billion years ago, but no one knew whether the material on their surfaces was the same as what lay inside. The team, led by Michael A'Hearn of the University of Maryland, wanted to find out by blasting a crater somewhere between the size of a house and the size of the Roman Colosseum, then comparing the fresh material from inside with the old surface. They hoped it would show what comets are made of and how they formed, and whether comet impacts helped set the stage for life on the early Earth.
+Moments:
+- A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out.
+- A mini CD carrying 625,000 names, sent in through NASA's 'Send Your Name to a Comet' campaign, rode on the impactor and was vaporized with it.
+Threads: New worlds
+
+## 26 July 2005 | United States (NASA); Japan (JAXA): The shuttle flies again after Columbia, already scheduled for retirement
+Page: https://www.kalinflash.com/spaceflight/2005-07-26-return-to-flight/
+In short: Commanded by Eileen Collins, Discovery flew after two and a half years of safety work, and a large piece of foam still broke off the tank at launch. The fleet was grounded again, and President Bush had already decided the shuttle would retire once the station was built.
+What they wanted: Discovery's flight was a test of everything changed after Columbia: new cameras and radar to watch the launch, a laser on a long boom to scan the wings, a backflip under the space station so its crew could photograph the heat shield, and spacewalks to try out repairs on damaged tiles carried up for the purpose. It also brought supplies and a new gyroscope to the station.
+Moments:
+- Before docking, Collins flipped the shuttle end over end below the station so its crew could photograph the heat shield, a maneuver never done before.
+- Steve Robinson rode the station's robotic arm under the shuttle and pulled two loose gap fillers out from between the tiles by hand.
+- From orbit Collins saw fires burning in Africa and rivers turned brown by soil eroding from cleared land in Madagascar.
+People: Eileen Collins, Stephen Robinson, Soichi Noguchi, Wendy Lawrence
+Threads: Hard truths
+
+## 15 January 2006 | United States (NASA / JPL): The Stardust capsule parachutes into Utah with dust from a comet
+Page: https://www.kalinflash.com/spaceflight/2006-01-15-stardust-returns/
+In short: After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.
+What they wanted: Comets are thought to be among the best-preserved leftovers from the birth of the solar system. Stardust was sent to fly through the dust around Comet Wild 2, which had only recently been nudged inward by Jupiter and so was still fresh, catch grains of it along with dust from between the stars, and bring them home for laboratories to study.
+Moments:
+- Volunteers who called themselves 'Dusters' scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system.
+Voices:
+- "We believe that most of them are well-preserved remnants from the earliest days of star and planetary formation." (Wesley Huntress, NASA's head of space science, announcing the mission in 1995)
+People: Andrew Westphal, Jamie Elsila
+Threads: New worlds, Opening space to everyone
+
+## 19 January 2006 | United States (NASA / Johns Hopkins APL / Southwest Research Institute): New Horizons leaves for Pluto with its discoverer's ashes aboard, and seven months later Pluto is no longer a planet
+Page: https://www.kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
+In short: The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and New Horizons flew on anyway.
+What they wanted: New Horizons was built for the first look at Pluto and its moon Charon: to map their geology and what their surfaces are made of, and to study Pluto's thin atmosphere before it froze back onto the ground as Pluto moved farther from the Sun. After that it would fly on into the Kuiper Belt.
+Moments:
+- Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him 'astronomer, teacher, punster, and friend.'
+- His widow, Patsy, said she thought of her husband as the rocket went up, because a part of him was on it.
+People: Clyde Tombaugh, Alan Stern, Patricia Tombaugh
+Threads: New worlds, The dreamers
+
+## June 2006 | New Zealand (Rocket Lab): Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
+Page: https://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
+In short: A self-taught engineer from Invercargill who never went to university set out to launch small satellites cheaply. In 2009 Rocket Lab became the first private company in the Southern Hemisphere to reach space.
+What they wanted: Peter Beck founded Rocket Lab in Auckland as a center for advanced space systems, and its first work was engines and sounding rockets. One of its founding principles, he said later, was that making space accessible would take an orbital rocket that could be built in large numbers and sold at prices no one else could match. That rocket became Electron, announced in 2014 to give small satellites frequent launches of their own, to the orbits they needed.
+Moments:
+- Beck learned his trade as an apprentice toolmaker at the appliance maker Fisher & Paykel.
+- One of the company's first directors was a New Zealand entrepreneur who had changed his name to Mark Rocket.
+People: Peter Beck, Mark Rocket
+Threads: Opening space to everyone
+
+## 12 July 2006 | United States (Bigelow Aerospace); Russia (ISC Kosmotras): Bigelow Aerospace's Genesis I unfolds in orbit, the first private test of an inflatable space habitat
+Page: https://www.kalinflash.com/spaceflight/2006-07-12-genesis-i/
+In short: Robert Bigelow's prototype space habitats rode to orbit on converted Soviet nuclear missiles, fired from a silo at an active Russian missile base, because American rockets were too expensive.
+What they wanted: Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, modules launched packed tight and inflated in orbit. Genesis I was the first test of the idea in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing in orbit, and Bigelow wanted the benefits of space development to come "not just for the privileged few, but for all of humanity."
+Why it mattered: Robert Bigelow's company launched a one-third-scale module that expanded like a balloon once in orbit. Genesis II followed in 2007, and both kept working for over two years.
+Moments:
+- Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class.
+- Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft.
+People: Robert Bigelow
+Threads: Opening space to everyone
+
+## 18 September 2006 | United States; Russia: Anousheh Ansari becomes the first woman to pay her own way to space, and the first Iranian-born person in orbit
+Page: https://www.kalinflash.com/spaceflight/2006-09-18-anousheh-ansari/
+In short: A telecom entrepreneur who had emigrated from Iran at 16, and whose family had sponsored the X Prize, got her seat when the passenger ahead of her was pulled for medical reasons. She became the first Muslim woman in space, and blogged the whole trip.
+What they wanted: Anousheh Ansari had wanted to go to space for as long as she could remember, and her family had put up the $10 million Ansari X Prize to open spaceflight to private companies and, she said, to everyone equally. She hoped her flight would show young people, especially women and girls in Middle Eastern countries that deny them the same chances as men, that they need not give up their dreams, and she wanted to draw more private money into space. On the station she ran four experiments for ESA, on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations for schools.
+Moments:
+- Her blog began like a fairy tale, with a young girl in Tehran staring at the stars.
+- She wrote that space smelled like a burnt almond cookie.
+- Saying goodbye to Star City in a speech she gave in Russian, choking up at the end, she said three countries had a place in her heart: Iran, where she was born; America, which gave her an education; and Russia, which made her dream come true.
+People: Anousheh Ansari, Mikhail Tyurin, Michael Lopez-Alegria
+Threads: Who gets to go, Opening space to everyone
+
+## 11 January 2007 | China: China destroys one of its own satellites with a missile, creating the worst debris cloud in history
+Page: https://www.kalinflash.com/spaceflight/2007-01-11-china-asat-test/
+In short: The test shattered an old weather satellite at 850 km, high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
+What they wanted: China gave no warning and no explanation; 12 days later its foreign ministry said the "experiment" was not aimed at any country and that China opposed weapons in space. It was the fourth known test of the missile and the first to destroy a satellite, confirming an anti-satellite program the Pentagon had been reporting since 1998. Chinese military officers and analysts justified it as a counter to American dominance in space and America's dependence on satellites, and some said it was meant to push the United States into talks on banning space weapons. Two American researchers who later spoke with Chinese officials found that the United States had weighed less in the decision than American commentators assumed.
+Moments:
+- Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
+Threads: Hard truths
+Content notes: War and weapons
+
+## 26 July 2007 | United States (Scaled Composites): An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert
+Page: https://www.kalinflash.com/spaceflight/2007-07-26-scaled-composites-explosion/
+In short: Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a chain-link fence when the tank exploded, and three more people were badly hurt. The company said nothing then known about the propellant had hinted at the danger.
+What went wrong: The cause was never publicly reported. California's workplace safety agency cited the company for failing to give workers effective information and training about the hazards of nitrous oxide, which can break down explosively. Safety guidelines Scaled published later suggest contamination combined with compression of the gas may have set it off.
+Moments:
+- Founder Burt Rutan said it was the first injury in a test in the company's 25 years.
+- The company redesigned the tank and promised to share what it learned with the rest of the young industry.
+People: Eric Blackwell, Glen May, Todd Ivens
+Threads: The fallen
+Content notes: People die
+
+## 8 August 2007 | United States (NASA): Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger
+Page: https://www.kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
+In short: The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after the disaster, and became NASA's first educator astronaut. In orbit she finally taught the lessons from space.
+What they wanted: STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays could go up, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist and NASA's first educator astronaut, was the crew's loadmaster, in charge of moving 5,000 pounds of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering, and her lessons from orbit were live question-and-answer sessions with students in Idaho, Virginia and Canada.
+Moments:
+- She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
+- She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
+People: Barbara Morgan, Christa McAuliffe
+Threads: Who gets to go, The fallen
+
+## 10 October 2007 | Malaysia (ANGKASA (National Space Agency)); Russia: Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit
+Page: https://www.kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
+In short: How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
+What they wanted: Malaysia's seat came out of a 2003 deal to buy 18 Russian Sukhoi Su-30MKM fighter jets, under which Russia agreed to train two Malaysians and fly one to the space station at its own cost. The government wanted to lift the country's image and its young people's interest in maths and science, and Mazlan Othman, head of the national space agency, hoped to show the world that Muslims too did cutting-edge science. Sheikh Muszaphar Shukor, an orthopedic surgeon chosen from more than 11,000 applicants, flew Malaysian experiments on how liver cancer and leukemia cells, bacteria and crystals of an industrial enzyme behave in weightlessness, and said his own aim was to inspire his country.
+Moments:
+- The answer for prayer: face the Kaaba in Mecca if you can, or the point in space above it; failing that, the Earth; and failing that, any direction.
+- Prayer and fasting times follow the place the astronaut launched from, which for him was Baikonur in Kazakhstan.
+People: Sheikh Muszaphar Shukor
+Threads: Who gets to go
+
+## 11 February 2008 | European Space Agency; United States (NASA): Europe's Columbus and Japan's Kibo laboratories join the space station, five weeks apart
+Page: https://www.kalinflash.com/spaceflight/2008-02-11-columbus-lab/
+In short: Within five weeks, Europe's Columbus laboratory and the first piece of Japan's Kibo were attached, and the station held pieces from the United States, Russia, Canada, Europe and Japan. Kibo means "hope," a name chosen from 20,227 suggestions sent in by the public.
+What they wanted: Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; Europe's earlier experiments on the shuttle's Spacelab had been short-term. Inside, it held racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.
+Why it mattered: Columbus gave Europe its own permanent research laboratory in orbit, and a French astronaut, Léopold Eyharts, stayed aboard to bring it to life. Kibo was Japan's first facility built for people in space, a laboratory where experiments could run far longer than the week or two of a shuttle flight.
+Moments:
+- Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside.
+- Takao Doi installed Kibo's first piece himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled.
+- One of the 132 people who had suggested the name Kibo, Naoki Suzuki, said he chose it in the hope that this beautiful word would become a common word of space in the 21st century.
+People: Hans Schlegel, Léopold Eyharts
+Threads: Rivals to partners
+
+## 19 June 2008 | United States (NASA / University of Arizona): Phoenix digs into Mars and watches chunks of ice vanish
+Page: https://www.kalinflash.com/spaceflight/2008-06-19-phoenix-ice/
+In short: Near the Martian north pole, dice-sized bright crumbs in a freshly dug trench were gone four days later, turned straight to vapor. Salt couldn't do that; it had to be water ice.
+What they wanted: NASA's strategy for Mars was to follow the water. Phoenix was sent to the far north, where an orbiter had found ice just under the soil, to dig down to it, learn its history, test whether the soil could ever support life, and watch the arctic weather. It was built from a lander shelved when an earlier mission was cancelled, with improved copies of instruments lost on Mars Polar Lander.
+Moments:
+- Principal investigator Peter Smith: 'It must be ice.'
+- The lander's Twitter feed, written by JPL's Veronica McGregor, slipped into the first person only because "the spacecraft" used up too much of Twitter's 140 characters. When the ice was confirmed, @MarsPhoenix posted: "We have ICE!!!!! Yes, ICE, *WATER ICE* on Mars!" Tens of thousands followed it.
+People: Peter Smith
+Threads: New worlds
+
+## 27 September 2008 | China (China Manned Space Engineering): Zhai Zhigang makes China's first spacewalk
+Page: https://www.kalinflash.com/spaceflight/2008-09-27-shenzhou-7-spacewalk/
+In short: Wearing a Chinese-made suit, Zhai floated out of the orbital module for about 20 minutes and waved China's flag, making China the third country to carry out a spacewalk on its own.
+What they wanted: Shenzhou 7 opened the second step of China's human spaceflight program, and its main purpose was the first Chinese spacewalk, to learn and prove the techniques of working outside a spacecraft. Doing that after only two crewed flights was a big leap, said the program's spokesman, Wang Zhaoyao: it took an airlock, suits for outside work and new ground training, and this was the first Shenzhou to carry a full crew of three. Zhai Zhigang was to bring in samples of lubricants and solar-cell materials that had ridden outside, and afterward the ship would release a small satellite to photograph it and test a link through China's first data-relay satellite.
+Moments:
+- The hatch fought him. Viewers heard him breathing hard as it opened a crack, closed again, and finally gave way.
+- Moments after he climbed out, a fire alarm sounded from the module he had just left. It was a faulty sensor; with the module open to space, there was no air to burn.
+People: Zhai Zhigang, Liu Boming, Jing Haipeng
+Threads: Opening space to everyone
+
+## 28 September 2008 | United States (SpaceX): On its fourth try, SpaceX's Falcon 1 reaches orbit, the first privately developed liquid-fueled rocket to do it
+Page: https://www.kalinflash.com/spaceflight/2008-09-28-falcon-1-orbit/
+In short: After three failures and with almost no money left, SpaceX launched from a tiny island in the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would have ended the company.
+What they wanted: Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded mission to land a small greenhouse on Mars. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.
+Moments:
+- Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
+- The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
+People: Elon Musk, Gwynne Shotwell
+Threads: Opening space to everyone
+
+## 23 December 2008 | United States (NASA / SpaceX): NASA awards SpaceX $1.6 billion to fly cargo to the space station, days before the company would have run out of money
+Page: https://www.kalinflash.com/spaceflight/2008-12-23-crs-contract/
+In short: NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had never flown, and a second contract from Orbital Sciences. It saved SpaceX.
+What they wanted: NASA was to retire the shuttle in 2010, once the station was built, and the cargo ships of its partners couldn't carry everything the station would need: the Government Accountability Office counted a shortfall of 40 metric tons between 2010 and 2015. NASA had meant to buy deliveries only after the COTS companies had proved their ships, but its planners found that waiting would leave the station without them for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons, and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
+Why it mattered: The contract grew out of a bet NASA made in 2006, when it began paying companies fixed sums for reaching milestones as they built their own cargo ships, acting more like an investor than a customer. The same model later carried astronauts.
+Moments:
+- SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
+Voices:
+- "I couldn't even hold the phone, I just blurted out, 'I love you guys!'" (Elon Musk, on NASA's call)
+People: Elon Musk, Bill Gerstenmaier
+Threads: Opening space to everyone
+
+## 3 February 2009 | Iran (Iranian Space Agency): Iran puts its first homemade satellite, Omid ("Hope"), in orbit
+Page: https://www.kalinflash.com/spaceflight/2009-02-03-iran-omid/
+In short: Timed for the 30th anniversary of the Islamic revolution, it made Iran one of the few countries able to reach orbit on its own rocket. Western governments warned that the same technology could carry missiles.
+What they wanted: Iran's state television said Omid was for telecommunications and research, and called it an achievement of Iranian scientists working under international sanctions. Iran's first satellite, Sina-1, had gone up on a Russian rocket in 2005; this time the satellite and its Safir rocket were both Iran's own. President Mahmoud Ahmadinejad said Iran had "officially achieved a presence in space," and the foreign minister, Manouchehr Mottaki, insisted the program was purely peaceful and met the country's needs.
+Moments:
+- In a televised address, Ahmadinejad told the nation, "your children have placed the first indigenous satellite into orbit," launched, he said, to spread monotheism, peace and justice.
+Threads: Opening space to everyone
+
+## 10 February 2009 | United States (Iridium); Russia: Two satellites collide by accident over Siberia, the first crash of its kind
+Page: https://www.kalinflash.com/spaceflight/2009-02-10-iridium-cosmos-collision/
+In short: A working American communications satellite and a dead Russian one met at about 11.6 km a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.
+What went wrong: Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
+Moments:
+- Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed.
+Threads: Hard truths
+
+## 6 March 2009 | United States (NASA Ames): NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars
+Page: https://www.kalinflash.com/spaceflight/2009-03-06-kepler/
+In short: Staring at 150,000 stars for tiny dips in their light, Kepler found more than 2,600 planets, many in the zone where liquid water could pool. Its data showed there are more planets than stars in our galaxy.
+What they wanted: Kepler was built to find planets the size of Earth around other stars, especially in the zone where liquid water could exist, and from what it found to estimate how many of the Milky Way's billions of stars have such planets. NASA saw it as a step toward one of humanity's oldest questions, whether we are alone in the universe.
+Moments:
+- William Borucki's proposal was rejected four times starting in 1992. It was selected in 2001, 17 years after he first wrote about the idea.
+- Carl Sagan was one of the team members who suggested renaming the mission for Johannes Kepler.
+People: William Borucki
+Threads: New worlds
+
+## 11 May 2009 | United States (NASA): Astronauts service Hubble for the last time, leaving it better than ever
+Page: https://www.kalinflash.com/spaceflight/2009-05-11-hubble-final-servicing/
+In short: In five spacewalks the crew installed a new camera, repaired two instruments never meant to be fixed in space, and took out the corrective optics added in 1993. Hubble was still working more than 15 years later.
+What they wanted: After Columbia, NASA's administrator, Sean O'Keefe, cancelled the last servicing flight, even though three of Hubble's six gyroscopes had failed and one of its main instruments, the STIS spectrograph, broke down in 2004; engineers began designing a robot to do the work instead. In 2006 his successor, Michael Griffin, restored the mission, with a second shuttle and crew ready to launch to the rescue if Atlantis was damaged. The crew was to install two new instruments, replace worn-out parts such as gyroscopes and a fine guidance sensor, and repair STIS and the Advanced Camera for Surveys, which had also failed. Scientists hoped it would give Hubble about five more years.
+Moments:
+- Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe.
+- After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly.
+- From orbit he sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later.
+People: Mike Massimino, Michael Good, John Grunsfeld, Andrew Feustel, Megan McArthur
+Threads: Machines that outlived their missions
+
+## 20 May 2009 | United States (NASA); Russia; Japan (JAXA): Astronauts drink water recycled from their own urine and sweat
+Page: https://www.kalinflash.com/spaceflight/2009-05-20-iss-recycled-water/
+In short: The station's new system boiled and filtered urine, sweat and breath into drinking water, so a crew could live far from Earth without shipping up all its water. The technology had already helped purify water after the 2004 Asian tsunami.
+What they wanted: The Water Recovery System, which reclaims water from urine and from moisture in the station's air, was built so the station could support crews of six, twice the usual three, from the end of May 2009, and so less water would have to be launched once the shuttle retired. NASA's Kirk Shireman said it also tested a technology people would need for long missions to the Moon and Mars.
+Moments:
+- Their water bags carried joke labels: drink when real water is over 200 miles away.
+- Don Pettit toasted from Houston with yesterday's coffee, and Mike Barratt replied that they'd be drinking yesterday's coffee up there often, and happily.
+Voices:
+- "This has been the stuff of science fiction. Everybody's talked about recycling water in a closed loop system, but nobody's ever done it before." (Mike Barratt, flight engineer, as the crew toasted the first recycled water, 20 May 2009)
+People: Michael Barratt, Koichi Wakata, Gennady Padalka, Don Pettit
+Threads: Gifts to Earth
+
+## 24 September 2009 | India (ISRO); United States (NASA): India's Chandrayaan-1 and NASA instruments find water on the Moon
+Page: https://www.kalinflash.com/spaceflight/2009-09-24-water-on-the-moon/
+In short: A NASA instrument riding on India's first Moon mission found traces of water and hydroxyl bound into the lunar soil, after a search lasting 40 years. That water could one day help supply people living there.
+What they wanted: Chandrayaan-1, announced by Prime Minister Atal Bihari Vajpayee in his Independence Day speech in 2003, was India's first mission beyond Earth orbit. ISRO wanted to learn more about how the Moon formed and changed, to push India's technology beyond the orbits of its communication satellites, and to give young planetary scientists a challenge, and it carried instruments from other countries, including two from NASA. One of them, the Moon Mineralogy Mapper, built by Brown University and JPL, was to map the Moon's minerals in detail, and its range reached the wavelengths where even small amounts of water or hydroxyl show up clearly; the other, Mini-SAR, was to look for ice in the dark craters at the poles.
+Moments:
+- Chandrayaan-1's impact probe crashed near the south pole in November 2008 carrying the Indian flag. ISRO said its instrument had sensed water on the way down, months before the announcement.
+- As the lead scientist put it, this wasn't lakes or puddles but molecules mixed into the top millimeters of rock and dust.
+People: Carle Pieters, G. Madhavan Nair
+Threads: New worlds, Opening space to everyone

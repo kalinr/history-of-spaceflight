@@ -1,0 +1,155 @@
+# Sample lesson for high school. The event list and the editor's picks are pulled from the data
+# at build time: the picks are the decade's events at the book's tier (data/outputs.yaml), so
+# the reveal stays right when Kalin changes tiers. In text below, {count} is the number of
+# events in the decade and {book} the number the editor picked. See docs/PLAN.md, Phase 3,
+# "For teachers".
+
+id: youre-the-editor
+order: 3
+title: You're the editor
+grades: Grades 9–12
+subjects: History, English
+time: Two 50-minute classes (or one 90-minute block)
+set: decade:1990s
+summary: >-
+  Students decide which of a decade's {count} events earn a place in a printed book with room for
+  only some of them, defend their choices, then compare them with the real editor's {book} picks
+  and argue with the ones they disagree with.
+big_idea: >-
+  History is made of choices about what to remember. Deciding what's significant means agreeing
+  on what significance is, and being able to defend it.
+goals:
+  - Build and use criteria for historical significance.
+  - Defend a choice with evidence, and answer an argument against it.
+  - See that every history, including this one, is the result of an editor's choices.
+
+# This lesson uses a whole decade, so it has no per-event notes. The list and the picks are
+# generated from the set above.
+events_from_set: true
+
+materials:
+  - The decade list, one per student or group.
+  - The significance criteria sheet and the letter organizer, one per student.
+  - The editor's picks sheet, kept back until the second class.
+  - A projector, to show event pages during the debate.
+
+prep: >-
+  This timeline is a real project with a real editor, and it really is choosing which events go
+  into a printed book: every event in the list has a web page, but only some make the book. Print
+  the list and the criteria sheet, and keep the picks sheet for day two.
+
+steps:
+  - name: The problem
+    minutes: 5
+    do: >-
+      Tell the class: a book about the history of spaceflight has room for {book} of the 1990s'
+      {count} events. They're the editors. Which ones make it?
+  - name: What makes an event significant?
+    minutes: 10
+    do: >-
+      Groups brainstorm what makes an event worth remembering, then compare with the criteria
+      sheet and agree on their own top four. Push them to be specific: "important" isn't a
+      criterion; "changed what came after" is.
+  - name: Choose
+    minutes: 25
+    do: >-
+      Groups read the list and pick exactly {book} events. For three of their picks, and for their
+      hardest cut, they write one sentence of reasons using their criteria. They can open any
+      event's page to read more.
+  - name: Tally
+    minutes: 10
+    do: >-
+      Each group posts its picks. Tally them on the board. Which events did everyone choose? Which
+      did no one choose? Save the tally for day two.
+  - name: "Day two: the reveal"
+    minutes: 10
+    do: >-
+      Hand out the editor's picks. Compare them with the class tally. Read the editor's rule for
+      firsts (on the picks sheet) and ask whether the class would have made the same rule.
+  - name: Debate
+    minutes: 20
+    do: >-
+      Choose two disagreements between the class and the editor: a pick that surprised the class
+      and a cut that did. Split the room for each and argue it out using the criteria and the
+      event pages.
+  - name: Letter to the editor
+    minutes: 20
+    do: >-
+      Each student writes a letter arguing to add one event to the book or to cut one, using the
+      organizer: a claim, criteria, evidence from the event's page, and an answer to the other
+      side.
+
+questions:
+  - Which criterion mattered most in your group's choices? Which did you argue about?
+  - Did your picks favor some countries, or some kinds of events (firsts, disasters, science)?
+    Is that a problem?
+  - Should a book include events that were mostly failures? Why or why not?
+  - Who should decide what goes into history books?
+
+check: >-
+  The letter: a clear claim, at least two criteria applied to the event, specific evidence from
+  its page, and a fair answer to the other side.
+
+easier: >-
+  Cut the list to fifteen events chosen in advance, pick five, and use three given criteria
+  instead of building them.
+harder: >-
+  Give each group a different decade and have them present their choices to the class, or ask
+  them to write the editor's rule the project is missing: when should a failure make the book?
+
+make_it_yours:
+  - Any decade works. The cards page prints the list for another decade, and the editor's picks
+    are the events marked as book picks.
+  - English class? Have students rewrite the teaser of the event they argued for, to make the
+    case in two sentences.
+  - "Your students' letters can go to the real editor: the project takes suggestions through the
+    feedback link at the bottom of the teacher page."
+
+sheets:
+  - title: "The {decade}: {count} events"
+    intro: >-
+      Every event below has its own web page. A book has room for {book} of them. Mark your
+      choices in the first column.
+    event_list:
+      show: [check, date, title, teaser]
+  - title: What makes an event significant?
+    intro: >-
+      Some questions historians ask. Cross out any your group doesn't agree with, add your own,
+      then circle your top four.
+    blocks:
+      - list:
+          - How many people did it affect?
+          - How deeply did it change their lives?
+          - For how long did it matter?
+          - Did it change what came after?
+          - Does it show us something about the people of its time?
+          - Would its story catch a reader's attention?
+      - lines: 3
+        prompt: "Our own criteria:"
+      - lines: 2
+        prompt: "Our top four, in order:"
+  - title: "The editor's picks: {book} of {count}"
+    intro: >-
+      These are the events the project's editor chose for the printed book. (Choices can change
+      before the book is printed; this sheet is made from the project's current data.)
+    event_list:
+      picks: true
+      show: [date, title]
+    after: >-
+      The editor's rule for firsts, from the project's guide: not every first gets its own page. A
+      first earns one when it opens space to a very large part of humanity, such as the first
+      woman or the first person from a continent, or when its story would catch a reader's
+      attention. A first that only adds one more country or group stays in the shorter text
+      version.
+  - title: Letter to the editor
+    blocks:
+      - lines: 2
+        prompt: "I think the book should (add / cut) this event:"
+      - lines: 3
+        prompt: "The criteria that matter most here, and how this event meets them (or doesn't):"
+      - lines: 4
+        prompt: "Evidence from the event's page:"
+      - lines: 3
+        prompt: "Someone might argue the other way, because"
+      - lines: 2
+        prompt: "But I still think so, because"

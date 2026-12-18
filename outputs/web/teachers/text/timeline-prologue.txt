@@ -1,0 +1,111 @@
+HISTORY OF SPACEFLIGHT: the prologue (before 1945)
+8 events, from https://www.kalinflash.com/spaceflight/
+
+Every event has its own web page (the Page line), with pictures, videos and sources.
+"What they wanted" is what the people behind it set out to do; "What went wrong" is
+what investigators found, for losses and failures. "Content notes" mark hard topics:
+people die, animals die, forced labor, war and weapons, prison and persecution.
+Unconfirmed reports are labeled with words like "reportedly" or "according to".
+
+The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
+pages keep their own licenses, shown beside each one.
+Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+
+## 1865 | France: Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida
+Page: https://www.kalinflash.com/spaceflight/1865-verne-from-the-earth-to-the-moon/
+In short: Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really be done, all drew inspiration from Verne. His giant cannon would have crushed its passengers, but the dream outlived the physics.
+What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers while teaching them science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher, and the book gives the speed needed to escape Earth's gravity.
+Moments:
+- Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad.
+- He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
+People: Jules Verne
+Threads: The dreamers
+
+## 1903 | Russian Empire: Konstantin Tsiolkovsky works out the mathematics of reaching space
+Page: https://www.kalinflash.com/spaceflight/1903-tsiolkovsky-rocket-equation/
+In short: A self-taught schoolteacher in provincial Russia proved with pencil and paper that rockets could carry people off the Earth, decades before anyone could build one.
+What they wanted: Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's future lay in spreading through the solar system, living in settlements in space powered by sunlight, an idea shaped by the Moscow philosopher Nikolai Fedorov, who taught that people would one day have to leave Earth. Jules Verne's novels turned that belief into a practical question: how fast would a ship have to go to escape Earth's gravity, and how could it get that fast?
+Moments:
+- His great work came out in 1903, the same year the Wright brothers first flew.
+- Scarlet fever took most of his hearing when he was 10 and ended his schooling. He taught himself at home, and in Moscow the philosopher Nikolai Fedorov tutored him.
+Voices:
+- "Earth is the cradle of humanity, but one cannot live in the cradle forever." (Konstantin Tsiolkovsky)
+- "This is the question that tormented me all my life." (Konstantin Tsiolkovsky, on how a ship could reach the speed to leave Earth, writing in 1926)
+People: Konstantin Tsiolkovsky
+Threads: The dreamers
+
+## 1923 | Germany: Hermann Oberth publishes "The Rocket into Interplanetary Space"
+Page: https://www.kalinflash.com/spaceflight/1923-oberth-rocket-into-interplanetary-space/
+In short: His university rejected the work as too speculative, so he turned it into a book. It showed that liquid-fueled rockets could carry people to space, and it set off the rocket clubs where a teenage Wernher von Braun got his start.
+What they wanted: Oberth had been designing rockets since his school days, and in 1917 he offered the German War Ministry a long-range rocket, which it turned down. His thesis set out to prove, with mathematics, that a rocket could escape Earth's gravity and carry people with it.
+Moments:
+- Oberth reached his conclusions without drawing on Tsiolkovsky or Goddard. Three men in three countries had found the same road to space on their own.
+- In 1930 he demonstrated a liquid-fuel rocket engine in Berlin. Standing near him in the photograph is an 18-year-old Wernher von Braun.
+Voices:
+- "I had already proof that one can reach the moon." (Hermann Oberth, recalling, in 1987, how he felt on first hearing of Goddard's work)
+People: Hermann Oberth, Wernher von Braun
+Threads: The dreamers
+
+## 16 March 1926 | United States: Robert Goddard launches the world's first liquid-fueled rocket
+Page: https://www.kalinflash.com/spaceflight/1926-03-16-goddard-first-liquid-rocket/
+In short: It flew for two and a half seconds and landed in a snowy cabbage patch, but this hop by a professor the newspapers had mocked was the first flight of the kind of rocket that would one day carry people to the Moon.
+What they wanted: In 1899, at 17, Goddard climbed a cherry tree to trim it and came down with a purpose: to build a device that might one day rise to Mars. He marked that date as his "Anniversary Day" for the rest of his life. His first practical aim was humbler. In the paper that won him Smithsonian funding, he proposed rockets to carry weather instruments higher than balloons could go, and only near the end suggested that one might even reach the Moon.
+Moments:
+- His wife, Esther, photographed and filmed much of his work.
+- The next day he wrote that the rocket rose as if it said, "I've been here long enough; I think I'll be going somewhere else."
+- In 1920 the New York Times scoffed that a rocket couldn't work in a vacuum. On 17 July 1969, the day after Apollo 11 launched, it printed a correction.
+Voices:
+- "It has often proved true that the dream of yesterday is the hope of today and the reality of tomorrow." (Robert Goddard, high school graduation speech, 1904)
+- "I was a different boy when I descended the tree from when I ascended." (Robert Goddard, remembering the afternoon of 19 October 1899, in 1927)
+- "Every vision is a joke until the first man accomplishes it." (Robert Goddard, answering a reporter after newspapers mocked his Moon rocket idea, 1920)
+- "Tree destroyed. Must go on alone." (Robert Goddard, in his diary, after the cherry tree fell in a 1938 storm)
+People: Robert Goddard, Esther Goddard, Henry Sachs, Percy Roope
+Threads: The dreamers
+
+## 15 October 1929 | Germany (UFA): Fritz Lang's film "Woman in the Moon" invents the launch countdown
+Page: https://www.kalinflash.com/spaceflight/1929-10-15-frau-im-mond-countdown/
+In short: To build suspense before his movie rocket lifted off, Lang counted backward to zero on screen. Every real launch since has done the same.
+What they wanted: Fritz Lang and his wife and screenwriter, Thea von Harbou, were fascinated by rocketry, and had once planned to end Metropolis with a flight into space. After his spy thriller Spies made money, the UFA studio gave Lang the budget for another epic, and he wanted its spaceflight to look real. He hired two rocket pioneers, Hermann Oberth and Willy Ley, as advisers, and the film got the multistage rocket, the crushing force of launch and the weightlessness of space right.
+Moments:
+- Lang explained that if you count up, the audience doesn't know when the rocket will go; count down to zero and they do.
+- The studio paid Hermann Oberth, the film's adviser, to build a real rocket to launch at the premiere as a publicity stunt. It wasn't ready in time.
+People: Fritz Lang, Hermann Oberth
+Threads: The dreamers
+
+## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The Soviet Union's first liquid-fueled rocket flies, launched by Sergei Korolev's amateur group
+Page: https://www.kalinflash.com/spaceflight/1933-08-17-gird-09/
+In short: Young enthusiasts raced their rocket to a forest outside Moscow in a rented truck before its liquid oxygen boiled away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.
+What they wanted: GIRD's members, mostly young engineers and students, wanted to build engines for rocket planes and, in the end, to fly to other planets. Their founder, Friedrich Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense society, was so thin that members joked GIRD stood for "Group of Engineers Working for Nothing." The GIRD-09 was their first test of whether one of their engines could fly.
+Moments:
+- The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: "Examination passed."
+- Decades later an obelisk in the woods carried only Tikhonravov's name. It embarrassed him; he said the launch belonged to the whole team.
+- The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier.
+- Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars.
+- So many well-wishers came to the first launch attempt, on 11 August, that nearly 30 people crammed into GIRD's only truck, holding the rocket on their laps.
+Voices:
+- "Forward to Mars!" (Friedrich Tsander, his rallying cry to the GIRD team)
+People: Mikhail Tikhonravov, Sergei Korolev, Friedrich Tsander
+Threads: The dreamers
+
+## 27 June 1938 | Soviet Union: Sergei Korolev is arrested in Stalin's purges and sent to the Gulag
+Page: https://www.kalinflash.com/spaceflight/1938-06-27-korolev-arrested/
+In short: Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken jaw and teeth lost to scurvy, and asked his family never to ask him about it.
+What they wanted: Sergei Korolev was working toward flying rockets with people aboard. At RNII, the military rocket institute that took over his amateur group GIRD, the work on rocket-powered missiles and gliders was building toward his RP-318, the country's first rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.
+Moments:
+- The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight.
+- He was pulled out of the camps because Andrei Tupolev, a famous aircraft designer also in prison, asked for him for a prison design bureau.
+- His daughter recalled that on his first night home he told the adults everything once, then said never to ask him again.
+People: Sergei Korolev, Kseniia Koroleva, Valentin Glushko, Andrei Tupolev
+Threads: Hard truths
+Content notes: Prison and persecution, Forced labor
+
+## 20 June 1944 | Nazi Germany: A V-2 test rocket becomes the first human-made object to reach space
+Page: https://www.kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object-in-space/
+In short: Humanity's first touch of space came from a weapon built partly by concentration-camp prisoners, and more people died building the V-2 than were killed by it. The space age began in that shadow, and this story should never forget it.
+What they wanted: The rocket was a weapon, built to drop a ton of explosives on cities 200 miles away, and the German army paid for it for that reason. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
+Moments:
+- Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon.
+- In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build.
+People: Wernher von Braun
+Threads: Hard truths
+Content notes: People die, Forced labor, Prison and persecution, War and weapons

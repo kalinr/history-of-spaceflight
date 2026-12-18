@@ -52,6 +52,7 @@ from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commo
 from media import video_embed  # noqa: E402
 from selection import included, load_outputs
 from videos import check_videos, load_videos, video_views
+import teachers  # the teacher pages and downloads (Kalin, 2026-12-17)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -354,11 +355,14 @@ class Site:
         base = {
             "site": self.config, "draft": self.draft, "noindex": self.noindex,
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
+            "teachers_url": self.link(depth, "teachers/"),
+            # appended to links to folder pages written by hand in templates (--explicit-index)
+            "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p),
             "canonical": self.absolute(page_path),
         }
         label = ((extra.get("ev") or {}).get("title") or (extra.get("thread") or {}).get("name")
-                 or ("Threads" if page_path == "threads/" else "the timeline"))
+                 or extra.get("page_title") or ("Threads" if page_path == "threads/" else "the timeline"))
         base["report_url"] = self.report_url(page_path, label)
         base.update(extra)
         return base
@@ -435,7 +439,11 @@ class Site:
                 events=members, decades=self.decades(members)))
         self.write("threads", "threads.html", **self.common(1, "threads/", threads=thread_list))
 
-        self.write_sitemap(views0, thread_list)
+        # For teachers: the teacher page, sample lessons, worksheets, cards and the downloads
+        # (data/events.json and .csv, the timeline as text for AI apps). See scripts/teachers.py.
+        teacher_pages = teachers.build(self, views0)
+
+        self.write_sitemap(views0, thread_list, teacher_pages)
         for svg in (self.out / "assets" / "flags").glob("*.svg"):   # ship only the flags in use
             if svg.name not in self.flags_used:
                 svg.unlink()
@@ -484,9 +492,10 @@ class Site:
                 return {"image": v["hero"], "event": v}
         return None
 
-    def write_sitemap(self, views, thread_list):
+    def write_sitemap(self, views, thread_list, extra=()):
         urls = [self.absolute("")] + [v["absolute"] for v in views]
         urls += [self.absolute("threads/")] + [self.absolute(f"threads/{t['id']}/") for t in thread_list]
+        urls += [self.absolute(p) for p in extra]
         # No <lastmod>: a date that changed on every build would make every build a diff.
         body = "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls)
         (self.out / "sitemap.xml").write_text(

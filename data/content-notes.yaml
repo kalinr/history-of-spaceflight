@@ -1,0 +1,22 @@
+# Content notes: what a teacher (or any reader choosing for someone else) may want to
+# know before showing an event's page, especially to young students. An event lists the
+# ids that apply in its `content_notes` field. See SCHEMA.md, "Content notes", for the
+# rule on when to add one. Added 2026-12-17 for the teacher pages (Kalin: "set up a link
+# for teachers"). They feed the teacher pages, the lesson builder's "leave out hard
+# topics" switch and the downloads; event pages don't show them (yet).
+
+deaths:
+  label: People die
+  description: People die in this story, in an accident, a disaster, an attack or in prison, and the page says how.
+animal-deaths:
+  label: Animals die
+  description: Animals sent on or around a flight die, or are put down afterwards.
+forced-labor:
+  label: Forced labor
+  description: People forced to work as prisoners, in Nazi concentration camps or the Soviet Gulag.
+war:
+  label: War and weapons
+  description: War, or weapons of war (bombing, missiles, nuclear weapons) at the center of the story.
+imprisonment:
+  label: Prison and persecution
+  description: People arrested and held in prisons or camps, and mistreated there.

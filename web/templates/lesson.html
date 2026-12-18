@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui with context %}
+{% import "_teach.html" as teach with context %}
+{% block title %}{{ lesson.title }}: a lesson for {{ lesson.grades | lower }} | {{ site.title }}{% endblock %}
+{% block description %}{{ lesson.summary | trim }}{% endblock %}
+{% block og_title %}{{ lesson.title }}: a free lesson on the history of spaceflight{% endblock %}
+{% block body_class %}teach lesson{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <a class="back" href="{{ teachers_home }}">For teachers</a>
+    <h1>{{ lesson.title }}</h1>
+    <p class="lede">{{ lesson.summary | sq }}</p>
+    <p class="lesson-meta">{{ lesson.grades }} · {{ lesson.subjects }} · {{ lesson.time }}</p>
+  </div>
+</header>
+
+<div class="wrap lesson-tools no-print">
+  <button type="button" class="btn" data-print="plan">Print the lesson plan</button>
+  <button type="button" class="btn" data-print="handouts">Print the handouts</button>
+  <a class="btn" href="#adapt">Adapt it with AI</a>
+</div>
+
+<div class="wrap plan printable" id="plan">
+  <div class="lesson-grid">
+    <section aria-labelledby="idea-h">
+      <h2 id="idea-h">The big idea</h2>
+      <p class="big-idea">{{ lesson.big_idea | sq }}</p>
+      <h3>Students will</h3>
+      <ul>{% for g in lesson.goals %}<li>{{ g | sq }}</li>{% endfor %}</ul>
+    </section>
+    <section aria-labelledby="before-h">
+      <h2 id="before-h">Before you teach</h2>
+      <p class="hard-note">
+      {% if flagged %}
+        <b>Content notes.</b> {% for v in flagged %}{{ v.title }} ({{ v.date }}): {{ v.content_notes | join(', ') | lower }}.{% if not loop.last %} {% endif %}{% endfor %}
+        {%- if flagged | length < events | length %} The other events have none.{% endif %}
+      {% else %}
+        <b>Content notes:</b> none of these events has one.
+      {% endif %}
+      {% if lesson.hard_topics %}{{ lesson.hard_topics | sq }}{% endif %}
+      </p>
+      <h3>You'll need</h3>
+      <ul>{% for m in lesson.materials %}<li>{{ m | sq }}</li>{% endfor %}</ul>
+      <p>{{ lesson.prep | sq }}</p>
+    </section>
+  </div>
+
+  <section aria-labelledby="steps-h">
+    <h2 id="steps-h">Step by step</h2>
+    <ol class="steps">
+    {% for s in lesson.steps %}
+      <li><span class="step-name">{{ s.name }}</span> <span class="mins">{{ s.minutes }} min</span><p>{{ s.do | sq }}</p></li>
+    {% endfor %}
+    </ol>
+    <p class="total">About {{ lesson.steps | sum(attribute='minutes') }} minutes in all.</p>
+  </section>
+
+  {% if lesson.questions %}
+  <section aria-labelledby="q-h">
+    <h2 id="q-h">Questions to talk over</h2>
+    <ul class="questions">{% for q in lesson.questions %}<li>{{ q | sq }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="events-h">
+    <h2 id="events-h">The events</h2>
+    {% if lesson.events_from_set %}
+    <p>All {{ events | length }} events are on the list handout below, each linked here to its page. The book picks are marked for you; keep them from students until the reveal.</p>
+    <ul class="event-links">
+      {% for v in events %}<li><a href="{{ v.url }}">{{ v.title }}</a> <span class="when">{{ v.date }}</span>{% if v.book %} <span class="pick-tag">Book pick</span>{% endif %}</li>{% endfor %}
+    </ul>
+    {% else %}
+    <ol class="lesson-events">
+    {% for v in events %}
+      <li>
+        <p class="when">{{ v.date }}</p>
+        <h3><a href="{{ v.url }}">{{ v.title }}</a></h3>
+        <p>{{ v.teaser }}</p>
+        {% if v.note %}<p class="t-note"><b>Teacher note.</b> {{ v.note | sq }}</p>{% endif %}
+        {% if key[v.id] %}<p class="t-note"><b>Motives.</b> {{ key[v.id].motives }}.{% if key[v.id].said_vs_meant %} <b>Said versus meant:</b> {{ key[v.id].said_vs_meant | sq }}{% endif %}</p>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+    {% endif %}
+  </section>
+
+  <div class="lesson-grid">
+    <section aria-labelledby="check-h">
+      <h2 id="check-h">Check what they learned</h2>
+      <p>{{ lesson.check | sq }}</p>
+    </section>
+    <section aria-labelledby="diff-h">
+      <h2 id="diff-h">Easier or harder</h2>
+      <p><b>Easier:</b> {{ lesson.easier | sq }}</p>
+      <p><b>Harder:</b> {{ lesson.harder | sq }}</p>
+    </section>
+  </div>
+
+  <section aria-labelledby="yours-h">
+    <h2 id="yours-h">Make it yours</h2>
+    <ul>{% for m in lesson.make_it_yours %}<li>{{ m | sq }}</li>{% endfor %}</ul>
+  </section>
+</div>
+
+<section class="teach-band no-print" id="adapt" aria-labelledby="adapt-h">
+  <div class="wrap">
+    <h2 id="adapt-h">Adapt it with AI</h2>
+    <p class="sec-intro">This prompt hands the whole plan, and the text of its events, to an AI app (ChatGPT, Gemini, Claude, Copilot). It will ask your grade, your time and what you'd like changed, one question at a time, then rewrite the plan. Copy it, paste it into a new chat, and press Enter.</p>
+    {{ teach.prompt_box("adapt-prompt", adapt, "adapt-" ~ lesson.id ~ ".txt", label="The prompt", words=adapt_words) }}
+    <p class="tip">Look up anything the AI marks [CHECK] before you teach it. If your app cuts the message off, download the prompt as a file, attach it, and type "Please follow the instructions in this file." New to AI apps? See <a href="{{ teachers_home }}#build">the teacher page</a>.</p>
+  </div>
+</section>
+
+<div class="handouts printable" id="handouts">
+  <div class="wrap">
+    <h2 class="no-print handouts-h">Handouts</h2>
+    {% if cards %}
+    <section class="card-sheet" aria-label="Event cards">
+      <p class="no-print">Cards: print, then cut apart. {% if 'picture' in cards.show %}Every picture's credit and license is printed under it.{% endif %}</p>
+      <div class="cards cards-4">
+        {% for v in events %}{{ teach.card(v, cards.show) }}{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% for sh in sheets %}{{ teach.sheet(sh) }}{% endfor %}
+  </div>
+</div>
+{% endblock %}

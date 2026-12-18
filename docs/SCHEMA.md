@@ -22,6 +22,7 @@ One structured data source feeds every output: the text timeline, the web pages,
   people: [Yuri Gagarin, Sergei Korolev]
   categories: [human-spaceflight, first]
   threads: [who-gets-to-go]            # see VISION.md
+  content_notes: [deaths]              # optional: hard topics, for teachers; see "Content notes" below
   tier: 6                              # 0-6: where it appears (6 book ... 1 tweets, 0 nowhere); see below
   outputs: {}                          # optional, rare per-output exceptions, e.g. {video: drop}; see below
   teaser: >-                           # required: the line under the title on the timeline, and the lead on the page
@@ -58,6 +59,25 @@ One structured data source feeds every output: the text timeline, the web pages,
 `goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it mattered", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
 
 *(Changed 2026-12-16: `why_it_matters` was renamed `teaser`, because it's now whatever hooks a reader, not necessarily the event's significance (Kalin). Where the significance is no longer in the teaser, it goes in the new `meaning` field.)*
+
+## Content notes *(2026-12-17)*
+
+`content_notes` lists the hard topics in an event's story, so a teacher can decide before showing its page to a class. The ids and their labels are in `data/content-notes.yaml`:
+
+| Id | Label | When |
+|---|---|---|
+| `deaths` | People die | People die in the story (an accident, a disaster, an attack, in prison) and the page says how |
+| `animal-deaths` | Animals die | Animals sent on or around a flight die, or are put down afterwards |
+| `forced-labor` | Forced labor | Prisoners forced to work: the Nazi camps, the Gulag |
+| `war` | War and weapons | War, or weapons of war (bombing, missiles, nuclear weapons) at the center of the story |
+| `imprisonment` | Prison and persecution | People arrested and held in prisons or camps, and mistreated there |
+
+- **Flag what a teacher would want to know before showing the page to young students.** The test is the page's text (teaser, goal, cause, meaning, moments, quotes), not the event's category.
+- **A death counts when the page tells it:** the event is a death, or the text describes one, even in a moment (Joe Walker's crash on the X-15 page, the airliner shot down on the GPS page). A passing mention of a death outside the story doesn't (Ed Stone's on Voyager's page, an unrelated car accident on the 51 Pegasi b page), nor does a tribute that names the dead without telling how they died (Apollo 15's plaque, STS-26's remembrance).
+- **Weapons count when they're the story** (the V-2, a nuclear test, an anti-satellite test, a missile alarm), not when the text only says a rocket grew out of a missile program.
+- Left out (not empty) when nothing applies. `build_text.py` checks the ids. Every web event has been checked; tier 2 events haven't yet.
+
+They appear on the teacher page ("Before you teach: hard topics"), on each sample lesson, in the lesson builder (which can leave those events out) and in the downloads, and in the text timeline's footer line for each event. Event pages don't show them (open question in `docs/notes/open-questions.md`). The judgment calls made when they were first assigned are in `docs/notes/teachers-2026-12-17.md`.
 
 ## Choosing what each output includes
 

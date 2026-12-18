@@ -1,0 +1,38 @@
+# The "Send feedback" link on the teacher page (/teachers/, scripts/teachers.py feedback_url)
+# opens this form. Teachers need a free GitHub account for it; a no-account route is an open
+# question for Kalin (docs/notes/open-questions.md). (2026-12-17)
+name: How a lesson went
+description: For teachers who used the timeline, a sample lesson, a worksheet or an AI prompt from the teacher page
+title: "Teacher feedback: "
+labels: ["from-site", "teachers"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for trying it. Anything helps, even a sentence. Please leave out students' names.
+  - type: input
+    id: grade
+    attributes:
+      label: Grade or age, and subject
+      placeholder: e.g. grade 7 social studies
+  - type: checkboxes
+    id: used
+    attributes:
+      label: What did you use?
+      options:
+        - label: An event page, shown in class
+        - label: A sample lesson
+        - label: A worksheet or the printable cards
+        - label: The lesson builder or an AI prompt
+        - label: A download (the text files or the spreadsheet)
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked?
+  - type: textarea
+    id: didnt
+    attributes:
+      label: What didn't, or what was confusing?
+  - type: textarea
+    id: wish
+    attributes:
+      label: What do you wish it had?

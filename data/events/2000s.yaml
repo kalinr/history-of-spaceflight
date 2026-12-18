@@ -802,6 +802,7 @@
   people: [Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon]
   categories: [loss, human-spaceflight]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 6
   teaser: >-
     Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing,
@@ -933,6 +934,7 @@
   craft: VLS-1 V03
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     During launch preparations, one of the rocket's first-stage motors fired without warning
@@ -2299,6 +2301,7 @@
   craft: Fengyun-1C weather satellite
   categories: [failure]
   threads: [hard-truths]
+  content_notes: [war]
   tier: 4
   teaser: >-
     The test shattered an old weather satellite at 850 km, high enough that thousands of
@@ -2351,6 +2354,7 @@
   people: [Eric Blackwell, Glen May, Todd Ivens]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test through a

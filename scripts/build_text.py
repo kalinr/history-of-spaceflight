@@ -59,6 +59,12 @@ def load_events():
     return events
 
 
+def load_content_notes():
+    """{id: {label, description}} from data/content-notes.yaml (SCHEMA, "Content notes")."""
+    path = DATA / "content-notes.yaml"
+    return load_yaml(path) if path.exists() else {}
+
+
 def as_date(value):
     """YAML gives us datetime.date for unquoted ISO dates; accept strings too."""
     if isinstance(value, dt.date):
@@ -71,6 +77,7 @@ def as_date(value):
 def validate(events, actors, threads, outputs):
     """Return a list of human-readable problems. Empty list = data is good."""
     problems = []
+    content_notes = load_content_notes()
     ids = Counter(ev.get("id") for ev in events)
     for dup, n in ids.items():
         if n > 1:
@@ -95,6 +102,15 @@ def validate(events, actors, threads, outputs):
         if not isinstance(moments, list) or not all(isinstance(m, str) and m.strip() for m in moments):
             problems.append(f"{where}: moments must be a list of non-empty strings")
         problems += validate_quotes(ev, where)
+        # Content notes (data/content-notes.yaml): hard topics a teacher may want to know about.
+        notes = ev.get("content_notes")
+        if notes is not None:
+            if not isinstance(notes, list) or not notes:
+                problems.append(f"{where}: content_notes must be a non-empty list (leave it out instead)")
+            else:
+                for n in notes:
+                    if n not in content_notes:
+                        problems.append(f"{where}: unknown content note {n!r} (see data/content-notes.yaml)")
         # Optional prose: what they set out to do, and for losses and failures, what went wrong.
         for field in ("goal", "cause", "summary"):
             if field in ev and not (isinstance(ev[field], str) and ev[field].strip()):
@@ -249,6 +265,9 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
         meta = [f"Tier {tier_label(ev['tier'], outputs)}"]
         if ev.get("threads"):
             meta.append("Threads: " + ", ".join(threads[t]["name"] for t in ev["threads"]))
+        if ev.get("content_notes"):
+            notes = load_content_notes()
+            meta.append("Content notes: " + ", ".join(notes[n]["label"] for n in ev["content_notes"]))
         meta.append("Sources: " + fmt_sources(ev))
         if ev.get("outputs"):
             # Per-event exceptions, so they're visible while reviewing.

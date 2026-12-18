@@ -1,0 +1,136 @@
+# Sample lesson for younger students. Facts come only from the events listed (their text is
+# pulled from data/events/ at build time); this file holds the teaching: steps, questions,
+# notes. Every fact in a note or question here is from the event it names. See
+# docs/PLAN.md, Phase 3, "For teachers".
+
+id: how-we-saw-our-home
+order: 1
+title: How we saw our home
+grades: Grades 2–5
+subjects: Science, social studies, art
+time: 45 minutes, or two sessions of about 25
+summary: >-
+  A picture walk through the first photographs of Earth from space, in the order they were
+  taken, ending with each student's own postcard from space.
+big_idea: >-
+  Each time people saw Earth from farther away, they felt something new about their home.
+goals:
+  - Put pictures of Earth from space in time order and say how they changed.
+  - Tell how seeing Earth from space made people feel, using what they said.
+  - Imagine the view, and share it in a drawing and a sentence.
+
+# The events, in the order they're shown. `note` is for the teacher: what to point out.
+events:
+  - id: 1946-10-24-first-photo-of-earth-from-space
+    note: >-
+      The very first. Ask what they can see: the curve of the Earth and the black of space. Then
+      share the moment: when the film came back safe, the scientists were "jumping up and down
+      like kids."
+  - id: 1959-08-14-explorer-6-first-photo-from-orbit
+    note: >-
+      Engineers built this picture by hand, one strip of paper for each line, and when NASA showed
+      it, some reporters called it a fake. Would your class have believed it?
+  - id: 1968-12-24-apollo-8-earthrise
+    note: >-
+      Read what Jim Lovell said from lunar orbit: "The Earth from here is a grand oasis in the big
+      vastness of space."
+  - id: 1972-12-07-blue-marble
+    note: >-
+      Turn your copy upside down together, to see the Earth the way the crew did. No one can say
+      for sure which of the three astronauts took it.
+  - id: 1990-02-14-pale-blue-dot
+    note: >-
+      Earth is smaller than one dot of the picture: can the class find it? Read Carl Sagan's words:
+      "That's here. That's home. That's us." Candy Hansen, the scientist who first found Earth in
+      the picture, said it struck her how special the planet looked, and how easily hurt.
+  - id: 2013-07-19-day-the-earth-smiled
+    note: >-
+      Carolyn Porco asked everyone on Earth to step outside at that minute and smile. Find the dot
+      that is us.
+
+materials:
+  - A projector or large screen, with the six event pages open in browser tabs.
+  - The picture cards at the end of this page, printed and cut apart (one set for the board, or
+    one per group).
+  - String and clothespins or tape, for a timeline across the room.
+  - The postcard sheet at the end of this page (or paper folded in half), and crayons or markers.
+
+prep: >-
+  Open the six event pages before class. Each page's main picture is at the top; scroll down for
+  more pictures, and on most pages a few short videos.
+
+steps:
+  - name: Wonder
+    minutes: 5
+    do: >-
+      Ask: "Has anyone seen a photo of the whole Earth? Who do you think took the first picture of
+      Earth from space, and when?" Take a few guesses, then show the 1946 picture and read its
+      teaser.
+  - name: Picture walk
+    minutes: 15
+    do: >-
+      For each event, in order: show its picture and ask "What do you notice? What do you wonder?"
+      Read the teaser (shorten it for younger students) and share the teacher note. Then a
+      student clips that card onto the string, so the timeline grows across the room.
+  - name: Talk it over
+    minutes: 10
+    do: >-
+      Stand back and look at the whole line. Use the questions below.
+  - name: Postcard from space
+    minutes: 12
+    do: >-
+      Students imagine they're looking back at Earth from space. On the front of the postcard they
+      draw what they see; on the back they write one sentence to someone on Earth.
+  - name: Share
+    minutes: 3
+    do: >-
+      A few students hold up their postcards and read their sentence.
+
+questions:
+  - How did the pictures change from 1946 to 2013?
+  - Which picture shows the most of Earth? Which shows the least? Why might a tiny dot still
+    matter?
+  - Jim Lovell called Earth "a grand oasis in the big vastness of space." What do you think he
+    meant?
+  - In 2013 people went outside to smile while a spacecraft near Saturn took their picture.
+    Would you have? What would you have wanted to say?
+
+check: >-
+  Give each student three cards out of order. Can they put them in order and tell you one thing
+  that changed?
+
+easier: >-
+  Use four pictures (1946, Earthrise, Blue Marble, Pale Blue Dot). Skip the teasers and just look
+  and talk. Students can draw the postcard without writing.
+harder: >-
+  Older students write two sentences on the back of each card: what the picture shows, and why it
+  mattered to people. They can also add the first weather-satellite pictures (TIROS 1) and ask how
+  pictures from space help us on the ground.
+
+make_it_yours:
+  - Teaching weather? Add TIROS 1, the first weather satellite, whose pictures of storms began the
+    forecasts that warn people before hurricanes.
+  - Teaching maps or geography? Pair the Blue Marble with a globe, and ask which continents the
+    class can find.
+  - Short on time? Do the picture walk one day and the postcards the next.
+  - Every event in the "Looking back at Earth" thread works here. The lesson builder on the
+    teacher page can make a new version for your grade.
+
+# Printables at the end of the page.
+cards:
+  show: [picture, date, title]
+sheets:
+  - title: Postcard from space
+    intro: Draw on the top half and write on the bottom half, then fold along the dashed line.
+    blocks:
+      - box: "Draw the Earth as you would see it from space."
+        height: tall
+      - fold: fold here
+      - lines: 1
+        prompt: "Dear ______________________,"
+      - lines: 2
+        prompt: "From space, the Earth looks"
+      - lines: 2
+        prompt: "I want everyone on Earth to know"
+      - lines: 1
+        prompt: "From,"

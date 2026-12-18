@@ -130,6 +130,7 @@
   people: [Dezik, Tsygan, Sergei Korolev, Vladimir Yazdovsky]
   categories: [first, animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 6
   teaser: >-
     Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
@@ -496,6 +497,7 @@
   people: [Laika]
   categories: [first, animals, loss]
   threads: [animals-who-went-first, hard-truths]
+  content_notes: [animal-deaths]
   tier: 6
   teaser: >-
     Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
@@ -1291,6 +1293,7 @@
   people: [Able, Baker]
   categories: [animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 4
   teaser: >-
     Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered

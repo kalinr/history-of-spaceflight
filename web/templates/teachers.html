@@ -1,0 +1,263 @@
+{% extends "base.html" %}
+{% import "_teach.html" as teach with context %}
+{% block title %}For teachers | {{ site.title }}{% endblock %}
+{% block description %}Free lessons, printable worksheets and ready-made AI prompts for teaching the history of spaceflight. No sign-up, nothing to install, and every word free to copy.{% endblock %}
+{% block og_title %}For teachers: the history of spaceflight in your classroom{% endblock %}
+{% block body_class %}teach{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>For teachers</h1>
+    <p class="lede">All {{ event_total }} events on this timeline are free to use in class: show them, print them, copy them, change them. No sign-up and nothing to install.</p>
+  </div>
+</header>
+
+<nav class="wrap page-toc" aria-label="On this page">
+  <a href="#start">Start here</a>
+  <a href="#lessons">Sample lessons</a>
+  <a href="#ideas">Lesson ideas</a>
+  <a href="#build">Build a lesson with AI</a>
+  <a href="#downloads">Downloads</a>
+  <a href="#hard">Hard topics</a>
+  <a href="#reuse">Copying and pictures</a>
+  <a href="#elsewhere">Other free lessons</a>
+  <a href="#feedback">Tell us how it went</a>
+</nav>
+
+<section class="wrap teach-sec" id="start" aria-labelledby="start-h">
+  <h2 id="start-h">Start in five minutes</h2>
+  <div class="tiles">
+    <article>
+      <h3>Show a page</h3>
+      <p>Every event has its own page. Project one and read it together: the date and who did it, a short teaser, then <b>What they wanted</b>, <b>What went wrong</b> for losses and failures, <b>Why it mattered</b>, human <b>Moments</b>, <b>Voices</b> (what people said), pictures with their credits, and on most pages a few short videos.</p>
+      <p><a href="{{ home }}">Open the timeline</a>, or follow a <a href="{{ threads_url }}">thread</a>, a story that runs across the decades.</p>
+    </article>
+    <article>
+      <h3>Print something</h3>
+      <p><b>Event detective</b> is a one-page worksheet that fits any event page; <b>Picture detective</b> is for younger students. The cards page prints any set of events for a card sort or a wall timeline.</p>
+      <p><a href="worksheets/{{ ix }}">Worksheets</a> · <a href="cards/{{ ix }}">Printable cards</a></p>
+    </article>
+    <article>
+      <h3>Plan with an AI app</h3>
+      <p>Copy a ready-made prompt into ChatGPT, Gemini, Claude or Copilot. It asks you about your class, one question at a time, then writes a lesson from this timeline's facts.</p>
+      <p><a href="#build">Build a lesson with AI</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="lessons" aria-labelledby="lessons-h">
+  <h2 id="lessons-h">Sample lessons</h2>
+  <p class="sec-intro">Ready to teach, with steps, questions, printables and notes on making each one your own. Each also has a prompt that hands the whole plan to an AI app to adapt for your class.</p>
+  <ul class="lesson-cards">
+  {% for l in lessons %}
+    <li>
+      <a href="{{ l.url }}">
+        <span class="meta">{{ l.grades }} · {{ l.time }}</span>
+        <span class="name">{{ l.title }}</span>
+        <span class="sum">{{ l.summary | sq }}</span>
+        <span class="subj">{{ l.subjects }}</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap teach-sec" id="ideas" aria-labelledby="ideas-h">
+  <h2 id="ideas-h">Lesson ideas</h2>
+  <p class="sec-intro">Each is built on something every event page already has. Pick one and the lesson builder below turns it into a prompt for your grade and subject.</p>
+  <ul class="idea-grid">
+  {% for i in ideas %}
+    <li id="idea-{{ i.id }}">
+      <h3>{{ i.name }}</h3>
+      <p class="meta">{{ i.grades }} · {{ i.subjects }}</p>
+      <p>{{ i.blurb | sq }}</p>
+      <p class="links">
+        {% if i.lesson_url %}<a href="{{ i.lesson_url }}">See the sample lesson</a>{% endif %}
+        <a href="?idea={{ i.id }}#build" data-idea="{{ i.id }}">Build it with AI</a>
+      </p>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="teach-band" id="build" aria-labelledby="build-h">
+  <div class="wrap">
+    <h2 id="build-h">Build a lesson with AI</h2>
+    <p class="sec-intro">An AI app can turn this timeline into a lesson plan for your grade and subject in a few minutes, and you don't need to know anything about AI to do it. Choose a few options, copy the prompt, paste it into the app, and answer its questions.</p>
+
+    <details class="new-to-ai">
+      <summary>Never used an AI app? Start here</summary>
+      <ol>
+        <li>Open one in your web browser. Any of these works, and all have a free version: <a href="https://chatgpt.com/">ChatGPT</a>, <a href="https://gemini.google.com/">Gemini</a>, <a href="https://claude.ai/">Claude</a> or <a href="https://copilot.microsoft.com/">Copilot</a>. Most ask you to sign in with an email address or a Google or Microsoft account.</li>
+        <li>Check your school's rules first. Many schools have a policy on AI tools, and some have one they've already approved.</li>
+        <li>Find the message box at the bottom of the page. That's where the prompt goes.</li>
+        <li>Never type students' names or personal details into an AI app.</li>
+      </ol>
+    </details>
+
+    <div class="builder-grid">
+      <form id="builder" class="builder js-only" aria-label="Lesson builder" hidden>
+        <fieldset>
+          <legend>Your class</legend>
+          <label>Grade or age
+            <select name="grade">
+              <option value="">Not sure yet</option>
+              <option>Kindergarten to grade 2 (ages 5 to 8)</option>
+              <option>Grades 3 to 5 (ages 8 to 11)</option>
+              <option>Grades 6 to 8 (ages 11 to 14)</option>
+              <option>Grades 9 to 12 (ages 14 to 18)</option>
+              <option>College or adult learners</option>
+            </select>
+          </label>
+          <label>Subject
+            <select name="subject">
+              <option value="">Not sure yet</option>
+              <option>History or social studies</option>
+              <option>Science</option>
+              <option>English or language arts</option>
+              <option>Math</option>
+              <option>Engineering or technology</option>
+              <option>Art</option>
+              <option>Civics or ethics</option>
+            </select>
+          </label>
+          <label>Time
+            <select name="time">
+              <option value="">Not sure yet</option>
+              <option>one 30-minute class</option>
+              <option>one 45-minute class</option>
+              <option>one 60-minute class</option>
+              <option>one 90-minute block</option>
+              <option>two or three classes</option>
+              <option>a unit of a week or more</option>
+            </select>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>The lesson</legend>
+          <label>Kind of activity
+            <select name="idea">
+              <option value="">Let the AI suggest one</option>
+              {% for i in ideas %}<option value="{{ i.id }}">{{ i.name }}</option>{% endfor %}
+            </select>
+          </label>
+          <label>Which events
+            <select name="set">
+              {% for grouper, members in set_groups %}
+              <optgroup label="{{ grouper }}">
+                {% for s in members %}<option value="{{ s.id }}">{{ s.name }}{% if s.id != 'all' %} ({{ s.ids | length }}){% endif %}</option>{% endfor %}
+              </optgroup>
+              {% endfor %}
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" name="book"> Only the biggest moments (the events picked for the book)</label>
+          <label class="check"><input type="checkbox" name="hard"> Leave out events with content notes (deaths, war and the like)</label>
+          <div class="radios" role="radiogroup" aria-label="How much of each event">
+            <span>How much of each event</span>
+            <label class="check"><input type="radio" name="detail" value="full" checked> Everything (moments and voices too)</label>
+            <label class="check"><input type="radio" name="detail" value="short"> The short version (a shorter prompt)</label>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="builder-out">
+        <p class="attach-note" id="attach-note">This prompt goes with the whole timeline, as a file. First <a href="text/timeline-all.txt" download>download the timeline</a> (timeline-all.txt), then attach it in your AI app along with the prompt.</p>
+        {{ teach.prompt_box("prompt", simple_prompt, "spaceflight-lesson-prompt.txt", label="Your prompt") }}
+        <h3>Then</h3>
+        <ol class="then">
+          <li>Open your AI app and start a new chat.</li>
+          <li id="attach-step">Attach the file named above: look for a paperclip or + button next to the message box, and choose the file from your Downloads folder.</li>
+          <li>Click in the message box and paste: Ctrl+V on Windows or a Chromebook, Cmd+V on a Mac, or right-click and choose Paste. Press Enter.</li>
+          <li>Answer the AI's questions, one at a time. Tell it what you'd like changed until the plan suits you.</li>
+          <li>Look up anything it marks <b>[CHECK]</b> before you teach it.</li>
+        </ol>
+        <p class="tip">If the prompt is too long for your app (some cut off very long messages), pick fewer events or the short version, or download the prompt as a file, attach that, and type "Please follow the instructions in this file."</p>
+      </div>
+    </div>
+
+    <div class="why-check">
+      <h3>Why the prompt asks for [CHECK]</h3>
+      <p>AI apps sometimes state things that aren't true in a confident voice: a wrong date, a quote no one said. The prompt tells the AI to use only this timeline's facts, each backed by the sources on its event page, to name the event each fact comes from, and to mark anything else so you know what to double-check. It also asks the AI to point out events with content notes, so nothing hard catches you by surprise.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="downloads" aria-labelledby="downloads-h">
+  <h2 id="downloads-h">Downloads</h2>
+  <p class="sec-intro">The timeline as plain text, to attach to an AI app or read on its own. The whole timeline is long, so smaller files cover one decade, or just the biggest moments.</p>
+  <table class="dl-table">
+    <thead><tr><th scope="col">File</th><th scope="col">Events</th><th scope="col">Length</th></tr></thead>
+    <tbody>
+    {% for d in downloads %}
+      <tr><td><a href="{{ d.href }}" download>{{ d.name }}</a> <span class="file">{{ d.file }}</span></td><td>{{ d.count }}</td><td>about {{ '{:,}'.format((d.words / 1000) | round(0, 'ceil') | int) }},000 words</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <h3>As data</h3>
+  <ul class="dl-list">
+  {% for d in data_downloads %}
+    <li><a href="{{ d.href }}" download>{{ d.name }}</a>: {{ d.about }}</li>
+  {% endfor %}
+  </ul>
+  <h3>To print</h3>
+  <ul class="dl-list">
+    <li><a href="worksheets/{{ ix }}">Worksheets</a>: {% for w in worksheets %}{{ w.title }} ({{ w.for }}){% if not loop.last %}, {% endif %}{% endfor %}.</li>
+    <li><a href="cards/{{ ix }}">Printable cards</a>: any decade or thread, one event per page for a wall timeline or four per page for a card sort.</li>
+  </ul>
+</section>
+
+<section class="wrap teach-sec" id="hard" aria-labelledby="hard-h">
+  <h2 id="hard-h">Before you teach: hard topics</h2>
+  <p class="sec-intro">This timeline tells the hard parts plainly. The people who died are named, the animals who went first are acknowledged, and the space age's roots in weapons and forced labor are part of the story. The event pages don't carry warnings, so every event with a hard topic is listed here, and the lesson builder can leave them all out.</p>
+  <div class="hard-grid">
+  {% for h in hard %}
+    <details>
+      <summary><span class="name">{{ h.label }}</span> <span class="count">{{ h.events | length }} event{{ 's' if h.events | length != 1 }}</span></summary>
+      <p>{{ h.description }}</p>
+      <ul>
+      {% for e in h.events %}<li><a href="../{{ e.path }}{{ ix }}">{{ e.title }}</a> <span class="when">{{ e.date }}</span></li>{% endfor %}
+      </ul>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="reuse" aria-labelledby="reuse-h">
+  <h2 id="reuse-h">Copying and pictures</h2>
+  <div class="two-col">
+    <div>
+      <h3>The words are yours</h3>
+      <p>Everything written for this timeline is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Copy it into handouts, slides and tests, change it, translate it. You don't need permission, or even to give credit.</p>
+      <p>Every fact has its sources listed at the bottom of its event page, so students can follow a claim back to where it came from.</p>
+    </div>
+    <div>
+      <h3>Pictures keep their own licenses</h3>
+      <p>The license is printed under every picture:</p>
+      <ul>
+        <li><b>Public domain</b> or <b>CC0</b>: use it any way you like.</li>
+        <li><b>CC BY</b> or <b>CC BY-SA</b>: free to use if you keep the credit line printed with it. BY-SA also asks that anything you make from it be shared under the same license.</li>
+        <li><b>NC</b> in a license means non-commercial: nothing that's sold.</li>
+        <li><b>License unknown</b>: we haven't traced where it came from yet. Leave it out of handouts.</li>
+      </ul>
+      <p>The printable cards only use pictures whose license is known. Videos play from YouTube, Wikimedia Commons, the Internet Archive or NASA, so your school's rules for those sites apply.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="elsewhere" aria-labelledby="elsewhere-h">
+  <h2 id="elsewhere-h">Other free lessons</h2>
+  <p class="sec-intro">Most free space-history lessons focus on the race between the United States and the Soviet Union up to the Moon landing. They pair well with this timeline, which covers what came before and after, the rest of the world, the failures and the people.</p>
+  <ul class="res-list">
+  {% for r in resources %}
+    <li><a href="{{ r.url }}">{{ r.name }}</a> <span class="by">{{ r.by }} · {{ r.grades }}</span><p>{{ r.about }}</p></li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap teach-sec" id="feedback" aria-labelledby="feedback-h">
+  <h2 id="feedback-h">Tell us how it went</h2>
+  <p>This is a new part of the site, made without a classroom to test it in. If you use anything here, we'd love to hear what worked, what didn't and what you wish it had.{% if feedback_url %} <a href="{{ feedback_url }}">Send feedback</a> (on GitHub, which needs a free account).{% endif %}</p>
+</section>
+
+<script type="application/json" id="builder-config">{{ builder | tojson }}</script>
+{% endblock %}

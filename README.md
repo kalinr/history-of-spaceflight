@@ -34,6 +34,8 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/image_map.py`, `finds_to_spec.py` | Phase 2: build the image map (links into the photo and film collections for each event, from `data/media-sources.yaml`; page in `web/image-map/`), and turn the links Kalin pastes back into media entries |
 | `scripts/fetch_media.py` | Downloads the selected images and video into the gitignored `media/` folder and makes web-sized copies |
 | `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `outputs/web/`. Templates and styles in `web/`, settings in `web/site.yaml` |
+| `scripts/teachers.py`, `data/teachers/` | The teacher pages (`/teachers/`): lesson builder and AI prompts, sample lessons, worksheets, printable cards, and the downloads (the timeline as text, `data/events.json` and `.csv`). Run by `build_web.py` |
+| `data/content-notes.yaml` | The hard-topic labels events can carry in `content_notes` (people die, war and weapons...), for teachers |
 | [`outputs/web/`](outputs/web/) | Generated web pages, ready to upload (with web-sized copies of the images in `img/`; each image's credit and license is on its page) |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
 | [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |

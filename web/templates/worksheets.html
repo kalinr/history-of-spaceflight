@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% import "_teach.html" as teach with context %}
+{% block title %}Worksheets | For teachers | {{ site.title }}{% endblock %}
+{% block description %}Free printable worksheets that work with any event in the history of spaceflight timeline.{% endblock %}
+{% block body_class %}teach{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <a class="back" href="{{ teachers_home }}">For teachers</a>
+    <h1>Worksheets</h1>
+    <p class="lede">Each one follows the sections of an event page, so it works with any of them. Print as many as you like.</p>
+  </div>
+</header>
+<div class="wrap">
+  <ul class="sheet-picker no-print">
+  {% for w in worksheets %}
+    <li>
+      <h2>{{ w.title }}</h2>
+      <p class="meta">{{ w.for }}</p>
+      <p>{{ w.about | sq }}</p>
+      <button type="button" class="btn primary" data-print="ws-{{ w.id }}">Print {{ w.title }}</button>
+    </li>
+  {% endfor %}
+  </ul>
+  {% for w in worksheets %}
+  {{ teach.sheet(w, id="ws-" ~ w.id) }}
+  {% endfor %}
+</div>
+{% endblock %}

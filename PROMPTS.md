@@ -398,3 +398,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-17: Moments pass, the events whose only moments were facts
 
 > Pull kalinr/history-of-spaceflight, read CLAUDE.md and PLAN, and continue the moments pass (PLAN, Phase 3): find a human moment for the events whose only moments are facts, following docs/notes/moments-pass-2026-12-17.md.
+
+## 2026-12-17: For teachers
+
+> How could this timeline be used as a resource for teachers? I feel like we should set up a link for teachers on the pages with some kind of instructions they can use, maybe prompts they can use with their favorite AI to walk them through (assuming computer illiteracy) how to turn the repository into a lesson.
+> Or maybe we should even make some sample lesson plans with explanations for teachers on how to continue or customize them? I wouldn't even know where to start. What ideas do you have? Let's do some brainstorming. I'm running updates in another chat so careful if you do anything in the repo.
+
+> Okay, other chat is done. I like all of your ideas, though I'm not totally clear on the AI mistakes note. does that mean you're limited in what you can put in the lesson plan in some way? I do not know any teachers unfortunately. we may have to go in blind.
+> You can go ahead and get started. lets see what you come up with

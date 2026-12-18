@@ -1,0 +1,64 @@
+HISTORY OF SPACEFLIGHT: the 1940s
+5 events, from https://www.kalinflash.com/spaceflight/
+
+Every event has its own web page (the Page line), with pictures, videos and sources.
+"What they wanted" is what the people behind it set out to do; "What went wrong" is
+what investigators found, for losses and failures. "Content notes" mark hard topics:
+people die, animals die, forced labor, war and weapons, prison and persecution.
+Unconfirmed reports are labeled with words like "reportedly" or "according to".
+
+The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
+pages keep their own licenses, shown beside each one.
+Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+
+## 2 May 1945 | United States (Army): Wernher von Braun's rocket team surrenders to the U.S. Army
+Page: https://www.kalinflash.com/spaceflight/1945-05-02-von-braun-surrenders/
+In short: The engineers behind the V-2 came to America through Project Paperclip with their Nazi records kept quiet. It was an uncomfortable bargain, and the American space program grew from it.
+What they wanted: With Soviet troops closing in, von Braun's team chose to surrender to the Americans, betting it gave them the best chance to keep working on rockets. The U.S. Army wanted them for its weapons programs, and wanted to keep their knowledge from the Soviet Union, which was gathering German rocket experts of its own. Their arrival in Texas was kept secret, partly because officials feared Americans wouldn't welcome former enemies.
+Moments:
+- His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident.
+Voices:
+- "…weapons of greater power and greater range than any other nation can produce." (Lt. Col. Harold Turner, first commander of White Sands Proving Ground, on what the Army's rocket program was for)
+People: Wernher von Braun, Magnus von Braun
+Threads: Hard truths
+Content notes: War and weapons
+
+## 24 October 1946 | United States (Army / Johns Hopkins Applied Physics Laboratory): The first photographs of Earth from space
+Page: https://www.kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-from-space/
+In short: For the first time, people saw their own world from above the sky: grainy frames from a film camera 65 miles up, showing the curve of the Earth against the black of space.
+What they wanted: The camera wasn't there to take pictures of Earth for their own sake. Engineers needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed to know which way their instruments had pointed, so the photos were mainly a way to track the rocket. Clyde Holliday, the Johns Hopkins engineer who built the camera, saw more in them.
+Moments:
+- Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists "jumping up and down like kids" when they found the film intact.
+- The camera's designer, Clyde Holliday, wrote that the pictures showed for the first time how Earth would look to visitors arriving from another planet.
+People: Clyde Holliday, Fred Rulli
+Threads: Looking back at Earth
+
+## 20 February 1947 | United States (Army / Harvard / Naval Research Laboratory): Fruit flies become the first animals sent to space and brought back alive
+Page: https://www.kalinflash.com/spaceflight/1947-02-20-fruit-flies/
+In short: The first living things to cross into space were insects in a canister with some seeds, sent to find out whether the radiation up there would harm a living body, and they came back alive.
+What they wanted: Scientists from Harvard and the Naval Research Laboratory proposed the experiment, and a panel at White Sands that was handing out room on captured V-2s approved it. They wanted to know what cosmic radiation would do to living cells. Fruit flies were the natural choice: cheap, quick to breed, and the animal in which Hermann Muller had shown that radiation causes mutations, work that won him a Nobel Prize months before the launch. Corn seeds went along too.
+Moments:
+- The canister drifted down for 50 minutes under two parachutes whose ribbons were woven with metal mesh so radar could follow them, and the recovery crew picked it up right away. The flies were alive.
+Voices:
+- "Analysis made by Harvard on recovered seeds and flies has shown that no detectable changes are produced by the radiation." (Ernst H. Krause, Naval Research Laboratory physicist, in his 1947 report on the flight)
+Threads: The animals who went first
+
+## 24 February 1949 | United States (Army / General Electric / Jet Propulsion Laboratory): Bumper 5, a small rocket riding on a captured V-2, climbs 393 kilometers, higher than anything before
+Page: https://www.kalinflash.com/spaceflight/1949-02-24-bumper-5/
+In short: Firing a second rocket from the top of the first more than doubled the old altitude record. Staging is the trick every launch to orbit still depends on.
+What they wanted: Project Bumper tested an idea Robert Goddard had patented back in 1914: stack one rocket on another, and light the second when the first is already flying fast. The Army wanted to learn how to separate two stages at high speed and start an engine in thin air, and to fly higher and faster than anything before. The four Bumper flights before this one ended early or failed, one with an upper stage that blew up just before separation.
+Moments:
+- Radar tracked the flight, but it took more than a year to find the smashed wreckage in the New Mexico desert.
+
+## 14 June 1949 | United States (Air Force Aeromedical Laboratory): Albert II becomes the first monkey in space
+Page: https://www.kalinflash.com/spaceflight/1949-06-14-albert-ii/
+In short: A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground. He was one of many animals whose lives were spent finding out whether a body like ours could survive the trip.
+What they wanted: Air Force doctors James Henry and David Simons wanted to know whether a living body could survive what a spaceflight would throw at it: the push of launch, cosmic radiation, and weightlessness, which no mammal had felt. Simons, a space fan since childhood, hoped to fly one day himself. The first Albert had died in his cramped capsule, probably before liftoff, so Albert II rode in a roomier one with better instruments.
+What went wrong: Albert II survived the flight itself: his heartbeat and breathing were recorded all the way, with no sign of serious harm. Then the parachute meant to lower his capsule failed, as it had for the first Albert.
+Moments:
+- David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a "ring-side view of the heavens."
+Voices:
+- "Only by actually performing the experiment can one prove or disprove the validity of the hypothesis." (Capt. David Simons, Air Force project engineer, on why the animal flights were needed)
+People: Albert II
+Threads: The animals who went first
+Content notes: Animals die

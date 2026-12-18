@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable cards | For teachers | History of Spaceflight</title>
+<meta name="description" content="Print any decade or thread of the history of spaceflight as cards, for a card sort or a wall timeline.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.kalinflash.com/spaceflight/teachers/cards/">
+<meta property="og:site_name" content="History of Spaceflight">
+<meta property="og:title" content="History of Spaceflight">
+<meta property="og:description" content="Print any decade or thread of the history of spaceflight as cards, for a card sort or a wall timeline.">
+<meta property="og:url" content="https://www.kalinflash.com/spaceflight/teachers/cards/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body class="teach cards-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="../../">History of Spaceflight</a>
+    <nav aria-label="Site">
+      <a href="../../">Timeline</a>
+      <a href="../../threads/">Threads</a>
+      <a href="../../teachers/">For teachers</a>
+<a href="https://www.kalinflash.com/">KalinFlash.com</a>    </nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head no-print">
+  <div class="wrap">
+    <a class="back" href="../../teachers/">For teachers</a>
+    <h1>Printable cards</h1>
+    <p class="lede">Choose a set of events and what goes on each card, then print. One per page makes a wall timeline; four per page makes cards to sort.</p>
+  </div>
+</header>
+<div class="wrap">
+  <form id="card-form" class="builder card-form no-print js-only" hidden aria-label="Card options">
+    <fieldset>
+      <legend>Which events</legend>
+      <label>Set
+        <select name="set">
+          <optgroup label="A decade">
+<option value="decade:Prologue">The prologue (before 1945) (8)</option><option value="decade:1940s">The 1940s (5)</option><option value="decade:1950s">The 1950s (16)</option><option value="decade:1960s">The 1960s (67)</option><option value="decade:1970s">The 1970s (36)</option><option value="decade:1980s">The 1980s (45)</option><option value="decade:1990s">The 1990s (33)</option><option value="decade:2000s">The 2000s (40)</option><option value="decade:2010s">The 2010s (31)</option><option value="decade:2020s">The 2020s (43)</option>          </optgroup>
+          <optgroup label="A thread (a story across the decades)">
+<option value="thread:dreamers">The dreamers (26)</option><option value="thread:who-gets-to-go">Who gets to go (46)</option><option value="thread:looking-back-at-earth" selected>Looking back at Earth (20)</option><option value="thread:the-fallen">The fallen (23)</option><option value="thread:animals-who-went-first">The animals who went first (12)</option><option value="thread:hard-truths">Hard truths (37)</option><option value="thread:machines-that-outlived-their-missions">Machines that outlived their missions (34)</option><option value="thread:rivals-to-partners">Rivals to partners (23)</option><option value="thread:new-worlds">New worlds (81)</option><option value="thread:gifts-to-earth">Gifts to Earth (20)</option><option value="thread:opening-space-to-everyone">Opening space to everyone (74)</option>          </optgroup>
+          <optgroup label="Other">
+<option value="cause">Failures and losses (events with “What went wrong”) (46)</option><option value="book">The biggest moments (the book picks) (153)</option><option value="all">Everything (324)</option>          </optgroup>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" name="book"> Only the biggest moments (the book picks)</label>
+      <label class="check"><input type="checkbox" name="hard"> Leave out events with content notes</label>
+    </fieldset>
+    <fieldset>
+      <legend>Layout</legend>
+      <label class="check"><input type="radio" name="layout" value="cards-4" checked> Four cards per page, to cut apart</label>
+      <label class="check"><input type="radio" name="layout" value="cards-1"> One per page, for a wall timeline</label>
+      <label class="check"><input type="radio" name="layout" value="cards-list"> A list, several to a page</label>
+    </fieldset>
+    <fieldset>
+      <legend>On each card</legend>
+      <label class="check"><input type="checkbox" name="show" value="picture" checked> Picture (with its credit)</label>
+      <label class="check"><input type="checkbox" name="show" value="actors" checked> Who did it</label>
+      <label class="check"><input type="checkbox" name="show" value="teaser" checked> The teaser</label>
+      <label class="check"><input type="checkbox" name="show" value="goal"> What they wanted</label>
+      <label class="check"><input type="checkbox" name="show" value="cause"> What went wrong</label>
+      <label class="check"><input type="checkbox" name="show" value="moment"> A human moment</label>
+      <label class="check"><input type="checkbox" name="show" value="voice"> A voice</label>
+      <label class="check"><input type="checkbox" name="show" value="link"> The page's address</label>
+      <label class="check"><input type="checkbox" name="hide_date"> Hide the dates (to put them in order)</label>
+    </fieldset>
+    <div class="form-actions">
+      <button type="button" class="btn primary" data-print="cards">Print the cards</button>
+      <span class="status" id="card-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <noscript><p class="note">This page builds the cards in your browser, so it needs JavaScript. The worksheets and the sample lessons' handouts print without it.</p></noscript>
+  <div id="cards" class="cards cards-4 printable" data-src="../../data/events.json" data-root="../../"></div>
+</div>
+</main>
+<footer class="colophon">
+  <div class="wrap">
+    <p>Written for everyone: the text is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), so you can copy, translate or remix it freely. Every image keeps its own license, shown beside it.</p>
+    <p>Built from open data. The events, sources and this site’s code are on <a href="https://github.com/kalinr/history-of-spaceflight">GitHub</a>, ready to fork. Teaching? <a href="../../teachers/">Lessons, worksheets and AI prompts for teachers</a>.</p>
+<p>Spot a mistake on this page? <a href="https://github.com/kalinr/history-of-spaceflight/issues/new?template=page-problem.yml&amp;title=Problem+on%3A+Printable+cards&amp;page=https%3A%2F%2Fwww.kalinflash.com%2Fspaceflight%2Fteachers%2Fcards%2F">Report it on GitHub</a>.</p><p>A project by Kalin Ringkvist at <a href="https://www.kalinflash.com/">KalinFlash.com</a>.</p>  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+<script src="../../assets/teachers.js" defer></script>
+</body>
+</html>

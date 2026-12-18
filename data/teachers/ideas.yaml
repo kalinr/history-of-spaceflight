@@ -1,0 +1,168 @@
+# Lesson ideas on the teacher page, and the "kind of activity" list in the lesson builder.
+# Each idea is built on something the timeline already has (a section of every page, a
+# thread, the tiers, the data download). See docs/PLAN.md, Phase 3, "For teachers".
+#
+#   name     shown on the page and in the builder
+#   grades   a suggestion, not a rule
+#   blurb    for teachers: what students do (one or two sentences)
+#   brief    for the AI: what to build (goes into the builder's prompt after the name)
+#   lesson   optional: the id of a sample lesson in data/teachers/lessons/
+#   set      optional: the events the builder picks for it (decade:<label>, thread:<id>,
+#            cause = events with "What went wrong", all)
+#   attach   optional: a download the prompt should ask the teacher to attach instead of events
+#   notes    true when most of its events have content notes (deaths and the like)
+
+- id: wall-timeline
+  name: Build a wall timeline
+  grades: Any grade
+  subjects: History, any subject
+  blurb: >-
+    Each student takes one event, makes a one-page poster of it, and the class hangs them in date
+    order and walks the line. The printable cards give younger students a head start.
+  brief: >-
+    Each student or pair gets one event, makes a one-page poster about it (the date, who did it,
+    what they wanted, one human moment and why it mattered), presents it in about a minute and
+    adds it to a wall timeline in date order. Finish with a gallery walk and a talk about the
+    patterns the class notices across time.
+
+- id: how-we-saw-our-home
+  name: How we saw our home
+  grades: Grades 2–5
+  subjects: Science, social studies, art
+  lesson: how-we-saw-our-home
+  set: thread:looking-back-at-earth
+  blurb: >-
+    A picture walk through the first photos of Earth from space, from a grainy 1946 film frame to
+    a pale blue dot, ending with each student's own postcard from space.
+  brief: >-
+    A picture walk through the photographs of Earth from space in the order they were taken.
+    Students say what they notice and wonder about each, talk about how seeing Earth from far away
+    made people feel (using the quotes and moments), and finish by drawing a postcard from space
+    with one sentence to someone on Earth.
+
+- id: what-did-they-want
+  name: What did they want?
+  grades: Grades 6–8
+  subjects: History, social studies, English
+  lesson: what-did-they-want
+  blurb: >-
+    Students sort the motives behind eight missions (science, winning, spying, helping people,
+    money, a personal dream) and find where the public reason and the real one were different.
+  brief: >-
+    Students read the "What they wanted" section of several events and sort the motives (science
+    and curiosity, winning and national pride, security and spying, helping people on Earth, money
+    and business, working together, a personal dream, building skills at home). Then they find the
+    events where the public reason and the real one were different, and write a short argument,
+    with evidence, about what has driven spaceflight most.
+
+- id: youre-the-editor
+  name: You're the editor
+  grades: Grades 9–12
+  subjects: History, English
+  lesson: youre-the-editor
+  set: decade:1990s
+  blurb: >-
+    Students choose which events from a decade make it into a printed book, defend their picks,
+    then compare them with the real editor's choices and argue with the ones they disagree with.
+  brief: >-
+    Students act as editors of a printed book with room for only some of these events. They agree
+    on what makes an event significant (how many people it affected, how deeply, for how long,
+    what it changed, what it shows about its time, whether it would catch a reader), choose their
+    events, defend their choices, and write a letter to the editor arguing to add or cut one.
+
+- id: who-gets-to-go
+  name: Who gets to go?
+  grades: Grades 5–12
+  subjects: History, social studies, civics
+  set: thread:who-gets-to-go
+  blurb: >-
+    Follow one thread from the first person in space to the latest crews: who went first, who had
+    to wait, and who was kept out, and why.
+  brief: >-
+    Students follow the "Who gets to go" events in order and track who was able to go to space at
+    each step (by country, gender, race, background and age). They notice who had to wait and why,
+    using the events where people were kept out or waited decades, and discuss who still hasn't
+    gone.
+
+- id: investigate-a-failure
+  name: Investigate a failure
+  grades: Grades 7–12
+  subjects: Science, engineering, ethics
+  set: cause
+  notes: true
+  blurb: >-
+    Students act as an investigation board, using the "What went wrong" sections to separate the
+    spark from the decisions behind it. Many of these events involve deaths, so check the content
+    notes first; plenty of failures had none.
+  brief: >-
+    Small groups act as an accident investigation board for one failure. Using the "What went
+    wrong" section, they separate the immediate trigger from the decisions, pressures and warnings
+    behind it, then recommend one change and explain how it would have helped. For younger or more
+    sensitive classes, choose failures in which no one died.
+
+- id: write-the-hook
+  name: Write the hook
+  grades: Grades 5–12
+  subjects: English, journalism
+  blurb: >-
+    Every event opens with a short teaser, the single most interesting thing about it. Students
+    write their own for an event, then compare it with the timeline's.
+  brief: >-
+    A writing lesson on hooks. Students read an event's full page and write a one- or two-sentence
+    teaser: the single most interesting thing about the event, without repeating its title (this
+    timeline's own rule). Then they compare theirs with the timeline's and discuss what makes a
+    hook work: a specific detail, a surprise, a person, the stakes.
+
+- id: voices-and-moments
+  name: Voices and moments
+  grades: Grades 4–12
+  subjects: English, history
+  blurb: >-
+    Every page collects what people said and the small human details. Students choose one person
+    and write a journal entry from that day, in that person's voice.
+  brief: >-
+    Students use the "Moments" and "Voices" of the events. Each chooses one person, reads what
+    that person said or did, and writes a short journal entry from their point of view on that
+    day, keeping the facts from the timeline separate from what they imagine the person felt.
+
+- id: hard-truths
+  name: Hard truths
+  grades: Grades 9–12
+  subjects: History, ethics
+  set: thread:hard-truths
+  notes: true
+  blurb: >-
+    The space age grew out of weapons and rivalry, and the first rocket to reach space was built
+    partly by prisoners. A structured discussion about remembering achievements with dark roots.
+  brief: >-
+    A structured discussion (for example, a Socratic seminar) using the "Hard truths" events. The
+    guiding question: how should we remember achievements that came from weapons, rivalry, forced
+    labor, secrecy or harm to animals? Students must use evidence from the events and answer more
+    than one point of view.
+
+- id: how-do-we-know
+  name: How do we know?
+  grades: Grades 8–12
+  subjects: History, media literacy
+  blurb: >-
+    Some stories in space history are disputed, or were kept secret for decades. Students hunt for
+    the words that signal doubt and sort what's confirmed from what's only reported.
+  brief: >-
+    A lesson on judging evidence. Students look for the words that signal uncertainty, such as
+    "reportedly", "according to", "disputed", "accounts differ" and "debated", sort statements into
+    confirmed, reported and disputed, and discuss why some space history stayed secret or uncertain
+    for decades, and how historians found out.
+
+- id: count-it-up
+  name: Count it up
+  grades: Grades 6–12
+  subjects: Math, data science
+  attach: events.csv
+  blurb: >-
+    Open the spreadsheet download in Google Sheets or Excel and chart the space age: events per
+    decade, which countries joined when, and how often things went wrong.
+  brief: >-
+    A data lesson using the timeline as a spreadsheet (the events.csv file I've attached, one row
+    per event with its date, countries, threads and more). Give me click-by-click steps for Google
+    Sheets, since I'm not confident with spreadsheets. Students count events by decade and by
+    country, make a chart, and explain one pattern they find.

@@ -1,0 +1,479 @@
+HISTORY OF SPACEFLIGHT: the 1980s
+45 events, from https://www.kalinflash.com/spaceflight/
+
+Every event has its own web page (the Page line), with pictures, videos and sources.
+"What they wanted" is what the people behind it set out to do; "What went wrong" is
+what investigators found, for losses and failures. "Content notes" mark hard topics:
+people die, animals die, forced labor, war and weapons, prison and persecution.
+Unconfirmed reports are labeled with words like "reportedly" or "according to".
+
+The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
+pages keep their own licenses, shown beside each one.
+Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+
+## 18 March 1980 | Soviet Union (Strategic Missile Forces (Plesetsk Cosmodrome)): A rocket explodes during fueling at Plesetsk, killing 48 people, and the disaster stays secret for nine years
+Page: https://www.kalinflash.com/spaceflight/1980-03-18-plesetsk-disaster/
+In short: Two hours before launch, a Vostok rocket blew up on the pad and burned the launch crew, most of them young soldiers. Pravda reported that the launch had been a success.
+What went wrong: The rocket's hydrogen peroxide filters were supposed to be made with pure tin solder, which doesn't react with the peroxide. The factory had switched to a tin-lead solder that was easier to work with, and lead makes hydrogen peroxide break down violently. As the peroxide was loaded, it began to decompose in the lines, and the rocket exploded. It took veterans of the cosmodrome almost 16 years to prove it and clear the crew.
+Moments:
+- The government commission put the explosion down to the "unauthorized actions" of one member of the launch crew, many of whom had died in the fire.
+Threads: The fallen, Hard truths
+Content notes: People die
+
+## 18 July 1980 | India (ISRO): India puts a satellite in orbit on a rocket of its own
+Page: https://www.kalinflash.com/spaceflight/1980-07-18-rohini-slv3/
+In short: A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3 rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul Kalam, later became India's president.
+What they wanted: Vikram Sarabhai, the founder of India's space program, saw satellites as a way to tackle real problems at home: communications, weather, mapping resources. The Satellite Launch Vehicle project was meant to give India its own way to put such satellites up, and in building it ISRO learned rocket design, solid propellants, guidance and launch operations from scratch.
+Moments:
+- After the 1979 failure, ISRO chairman Satish Dhawan faced the reporters himself and took the blame. After the 1980 success he sent Kalam out to take the credit, a lesson Kalam retold for the rest of his life.
+People: A. P. J. Abdul Kalam, Satish Dhawan
+Threads: Opening space to everyone
+
+## 23 July 1980 | Vietnam; Soviet Union (Interkosmos): Phạm Tuân of Vietnam becomes the first person from Asia in space
+Page: https://www.kalinflash.com/spaceflight/1980-07-23-pham-tuan/
+In short: A farmer's son who grew up tending buffalo flew to a space station five years after the war in his country ended. Up there, he said, home stopped being Vietnam or Russia and became the Earth.
+What they wanted: Preparations for a Vietnamese flight began as soon as Vietnam, pushed by its break with China to choose a side, signed a treaty of friendship with the Soviet Union in November 1978. The historian Gerard Sasges notes that Interkosmos flights were meant to reward, or shore up, key allies, and Vietnam was moved three places up the queue, a move both countries' news agencies said had political meaning. Vietnam also wanted the first surveys of its territory from space, of silting river mouths, coastal flooding and the Mekong and Red River basins, to help it recover from three decades of war. Phạm Tuân took along azolla, a fast-growing water fern that Vietnamese farmers use to fertilize rice, to see how it grew in orbit, and said before the flight that it would show what the Vietnamese people could do.
+Moments:
+- He and his backup trained in parallel and were never told their scores. He learned he would fly only three days before launch.
+- Looking down, he picked out Vietnam by the S-shaped curve of its coastline.
+People: Phạm Tuân, Viktor Gorbatko
+Threads: Who gets to go
+
+## 18 September 1980 | Cuba; Soviet Union (Interkosmos): Arnaldo Tamayo Méndez of Cuba becomes the first person from Latin America, and the first of African descent, in space
+Page: https://www.kalinflash.com/spaceflight/1980-09-18-tamayo-mendez/
+In short: Orphaned as a small child, he was shining shoes by 13 and grew up watching warplanes over Guantánamo, sure that flying was only for the rich. He spent a week aboard a Soviet space station.
+What they wanted: Cuba's leaders needed good news: months earlier about 125,000 Cubans had left for the United States in the Mariel boatlift, and Cuba's bid to lead the developing world had been hurt by its loyalty to Moscow over Afghanistan. The historian Gloria Gómez Revuelta describes the flight as a joint Cuban and Soviet campaign to lift national pride and show the Revolution as a source of technological progress in the Americas, fulfilling Yuri Gagarin's promise on a 1961 visit that a Cuban would soon fly. Cuban institutions weighed about 50 research proposals; the experiments chosen studied how the body adapts to weightlessness, from the brain to the soles of the feet, grew crystals of Cuban sugar in orbit, and surveyed Cuba and the Caribbean from space.
+Moments:
+- For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford.
+- Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile; he also spoke with his wife and children from space. He slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep.
+- Back in Havana, with Fidel Castro waiting at the airport and crowds filling the streets, his heart pounded harder than it had at liftoff, he said, and he had to hold the rail coming down the plane's steps.
+People: Arnaldo Tamayo Méndez, Yuri Romanenko
+Threads: Who gets to go
+
+## 28 September 1980 | United States (PBS / KCET): Carl Sagan's Cosmos premieres on public television
+Page: https://www.kalinflash.com/spaceflight/1980-09-28-cosmos-premieres/
+In short: A porter at Washington's Union Station once refused a tip from Carl Sagan, telling him, "You gave me the universe."
+What they wanted: KCET, the public television station in Los Angeles, wanted a major series that would make science popular and easier to teach, and its programmers chose Carl Sagan after watching him explain the universe on The Tonight Show. Sagan, who wrote it with Ann Druyan and others, told a television critic he hoped to astonish his viewers. He also used it to warn: much of the last episode, "Who Speaks for Earth?", is about the danger of nuclear war.
+Why it mattered: Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+Moments:
+- "Billions and billions" became his catchphrase, though he insisted he had never said it. When he wrote to Johnny Carson to say so, Carson answered that even if he hadn't, he should have.
+People: Carl Sagan, Ann Druyan, Steven Soter
+Threads: The dreamers
+
+## 12 November 1980 | United States (NASA / Jet Propulsion Laboratory): Voyager 1 explores Saturn and its haze-wrapped moon Titan
+Page: https://www.kalinflash.com/spaceflight/1980-11-12-voyager-1-saturn/
+In short: To get a close look at Titan, the only moon with a thick atmosphere, the team gave up every other planet: the flyby flung Voyager 1 out of the plane of the planets for good. It found an orange smog hiding Titan's surface, and rings made of thousands of ringlets.
+What they wanted: Voyager began as the Grand Tour, a plan to use a rare lining-up of the outer planets, once in 175 years, to visit all of them. In December 1971 it lost out to the Space Shuttle in a shrinking budget, and NASA replaced it with a cheaper mission to Jupiter and Saturn. The engineers kept the Grand Tour launch dates, though, and quietly built spacecraft that could last long enough to go further.
+Moments:
+- Because Voyager 1's look at Titan went perfectly, Voyager 2 didn't need to try again, and stayed free to go on to Uranus and Neptune.
+- In his notebook Ed Stone sketched the odd F ring, scalloped and made of several strands, and left no explanation beside it. Nobody had one yet.
+Voices:
+- "We understood at the time the enormous potential of this mission." (Bradford Smith, leader of Voyager's imaging team)
+People: Ed Stone
+Threads: New worlds
+
+## 19 March 1981 | United States (NASA / Rockwell International): Three technicians die preparing Columbia for the first Space Shuttle flight
+Page: https://www.kalinflash.com/spaceflight/1981-03-19-columbia-technicians/
+In short: After a countdown rehearsal, workers stepped into the shuttle's engine compartment without knowing it was still filled with pure nitrogen, and passed out within a few breaths. John Bjornstad died that day and Forrest Cole on April 1; Nick Mullon died of his injuries in 1995.
+What went wrong: Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the engine compartment during the test was kept on longer than planned. The change was written up without saying how long it would last and marked as no added hazard, so it skipped safety review. When the astronauts left the cockpit, controllers reopened the pad for normal work; the few who knew the purge was still on didn't know a crew was heading into the compartment. The board also found no rescue or breathing equipment close by.
+Moments:
+- Two coworkers who tried to help, William Wolford and Jimmy Harper, were overcome by the nitrogen too.
+- Three weeks later, John Young and Bob Crippen honored them from orbit: "They believed in the space program, and it meant a lot to them."
+People: John Bjornstad, Forrest Cole, Nick Mullon
+Threads: The fallen
+Content notes: People die
+
+## 12 April 1981 | United States (NASA): Columbia makes the first Space Shuttle flight
+Page: https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
+In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
+What they wanted: NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
+Moments:
+- Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
+- Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
+- Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
+People: John Young, Robert Crippen
+
+## 1 March 1982 | Soviet Union (Lavochkin design bureau): Venera 13 sends the first color pictures from the surface of Venus
+Page: https://www.kalinflash.com/spaceflight/1982-03-01-venera-13/
+In short: In heat hot enough to melt lead and pressure like the deep sea, it drilled into the ground and photographed orange rocks under an orange sky. Built to last 32 minutes, it kept talking for 127.
+What they wanted: Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
+Moments:
+- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus.
+Threads: New worlds
+
+## 19 August 1982 | Soviet Union: Svetlana Savitskaya becomes the second woman in space
+Page: https://www.kalinflash.com/spaceflight/1982-08-19-savitskaya-second-woman/
+In short: The two men already aboard Salyut 7 welcomed her with an apron, and Valentin Lebedev told her to start on the housework. Svetlana Savitskaya, a record-setting test pilot, answered that housekeeping chores "are the responsibility of the host cosmonauts!"
+What they wanted: In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
+Why it mattered: Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+Moments:
+- Looking back, she said her first flight had a job to do: silence the people who said space was no work for a woman.
+People: Svetlana Savitskaya, Leonid Popov, Alexander Serebrov
+Threads: Who gets to go
+
+## 9 September 1982 | United States (Space Services Inc. of America): Conestoga I becomes the first privately funded rocket to reach space
+Page: https://www.kalinflash.com/spaceflight/1982-09-09-conestoga-1/
+In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
+What they wanted: Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that wanted their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
+Moments:
+- Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
+- Hours before launch, the company's first and keenest investor, Toddie Lee Wynne, whose cattle ranch on Matagorda Island was the launch site, died of a heart attack. The flags flew at half-mast, the crew asked for a moment of silence, and before leaving the pad the pad chief, Hal Geise, wrote on the rocket: "God bless Toddie Lee Wynne."
+Voices:
+- "You can't do this at a government launch site." (Lee Scherer, former director of Kennedy Space Center, toasting the launch with champagne)
+People: Deke Slayton, David Hannah Jr., Charles Chafer
+Threads: Opening space to everyone
+
+## 10 September 1982 | Canada; Soviet Union; United States; France: A Soviet satellite helps save three men from a plane crash in Canada, the first satellite-aided rescue
+Page: https://www.kalinflash.com/spaceflight/1982-09-10-cospas-sarsat-first-rescue/
+In short: The three men went down in the mountains of British Columbia while searching on their own for a missing pilot, the son of one of them, after an official search had been called off. A Soviet satellite switched on only days earlier heard their crash beacon, and a Canadian ground station pinned down the spot.
+What they wanted: In 1972 a plane carrying two U.S. congressmen vanished in Alaska and was never found. Congress then required planes to carry crash beacons, but a beacon could only be heard by another aircraft flying close enough. NASA engineers saw that a satellite passing overhead could hear beacons anywhere, ships' too. The United States, Canada and France built one system, the Soviet Union a matching one, and in 1979 the four agreed to join them.
+Why it mattered: The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+Moments:
+- Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day.
+People: Jonathan Ziegelheim
+Threads: Gifts to Earth, Rivals to partners
+
+## 25 January 1983 | United States (NASA / Jet Propulsion Laboratory); Netherlands; United Kingdom: IRAS maps the sky in infrared and finds dust circling the star Vega
+Page: https://www.kalinflash.com/spaceflight/1983-01-25-iras/
+In short: Checking a bright star they were using only to calibrate the telescope, scientists found a ring of solid material around it: the first direct look at the stuff planets are made from, around a star other than the Sun.
+What they wanted: Earth's air blocks most infrared light, the glow of cool and dust-hidden things. IRAS, built by the United States, the Netherlands and Britain, was meant to make the first full catalog of the infrared sky, scanning almost all of it with a telescope chilled by liquid helium so its own warmth wouldn't drown out the stars.
+Moments:
+- In late April a fast-moving comet turned up in its data. On 3 May George Alcock, a 70-year-old retired English schoolteacher, found the same comet from inside his house, looking through the double-glazed window at the top of his stairs. Comet IRAS–Araki–Alcock passed closer to Earth than any comet since 1770.
+Threads: New worlds
+
+## 13 June 1983 | United States (NASA (Ames Research Center)): Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind
+Page: https://www.kalinflash.com/spaceflight/1983-06-13-pioneer-10-beyond-neptune/
+In short: Built to last 21 months, it was eleven years out and still calling home on a transmitter about as strong as a Christmas-tree light. NASA expected it to outlast the Earth.
+What they wanted: Pioneer 10's main mission, the flyby of Jupiter, had ended in December 1973. NASA's Ames Research Center kept tracking it to answer new questions: where the Sun's influence finally ends, at a boundary called the heliopause; whether an unseen tenth planet or dark star, long suspected from wobbles in the orbits of Uranus and Neptune, was tugging on its path; and whether its radio signal could pick up gravitational waves from colliding galaxies or black holes. NASA hoped to keep listening for another ten years.
+Moments:
+- At Ames Research Center, people applauded as a model on the wall was moved past a red line marking Neptune's orbit, hours before the signal could confirm it.
+- A longtime team member compared it to driving across the state line into Oregon: nothing actually changes, but it still feels like something.
+Voices:
+- "Every time a Deep Space Network receiver locks onto Pioneer, it's like an athlete setting a record." (Catherine McGhan, Pioneer mission operations manager, June 1983)
+Threads: Machines that outlived their missions, New worlds
+
+## 18 June 1983 | United States (NASA): Sally Ride becomes the first American woman in space
+Page: https://www.kalinflash.com/spaceflight/1983-06-18-sally-ride/
+In short: Reporters had asked whether she cried when things went wrong in training; she spent the mission running the robot arm and launching satellites. Hundreds of thousands of people gathered at the Cape, under signs reading "Ride, Sally Ride."
+What they wanted: STS-7 was to launch two communications satellites, for Canada and Indonesia, and to test the shuttle's Canadian-built robot arm by letting a German-built satellite go and catching it again, which no one had done before. Sally Ride, John Fabian and Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to include women and people of color. Physician Norman Thagard was added to study space sickness, under commander Robert Crippen.
+Moments:
+- Reaching orbit, she radioed: "Ever been to Disneyland? That was definitely an E ticket."
+- NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half.
+- Looking back in 2002, she said it had been a little irritating that her flight was such a big deal: "It'll be a wonderful day when this isn't news."
+People: Sally Ride, Robert Crippen, Frederick Hauck, John Fabian, Norman Thagard
+Threads: Who gets to go
+
+## 30 August 1983 | United States (NASA): Guion Bluford becomes the first African American in space
+Page: https://www.kalinflash.com/spaceflight/1983-08-30-guion-bluford/
+In short: A high school counselor had told him to learn a trade instead of going to college. After 144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first night launch into a rainy Florida sky and released a weather satellite for India.
+What they wanted: STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, and the orbit it needed meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load, checked the new relay-satellite link that the Spacelab flight would rely on, and served as test subjects for physician William Thornton, who was studying the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
+Moments:
+- He'd hoped someone else would go first, figuring the number two spot would be more fun.
+- Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford.
+- He said he wanted to do the job so well that other people would be comfortable with African Americans flying in space.
+People: Guion Bluford, Richard Truly, Daniel Brandenstein, Dale Gardner, William Thornton
+Threads: Who gets to go
+
+## 26 September 1983 | Soviet Union (Air Defense Forces): A Soviet early-warning satellite reports an American missile attack, and one officer decides it is a false alarm
+Page: https://www.kalinflash.com/spaceflight/1983-09-26-petrov-false-alarm/
+In short: Sunlight glinting off high clouds looked to the new satellite system like five missile launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war with five missiles, and reported a malfunction instead of an attack.
+What they wanted: The Oko satellites were built to spot American missile launches the moment they happened, by the heat of their exhaust, so Soviet leaders would have time to respond. The system had only entered service in December 1982, and Petrov had been told repeatedly that an American attack would come as one massive strike.
+What went wrong: Sunlight, a satellite and the American missile fields lined up so that glare off high clouds looked like rocket plumes. An investigation reportedly found the software had mishandled the signal in those difficult lighting conditions. How close the world came is debated: Pavel Podvig, who studies Soviet nuclear forces, argues that commanders higher up would probably have recognized the alarm as false anyway.
+Moments:
+- "I felt like I was sitting on a hot frying pan," he said of the minutes when he couldn't move.
+- Instead of thanks he got a reprimand, for mistakes in his logbook, and he kept the story to himself for ten years.
+Voices:
+- "When people start a war, they don't start it with only five missiles." (Stanislav Petrov, on why he reported a malfunction)
+- "If I had sent my report up the chain of command, nobody would have said a word against it." (Stanislav Petrov, speaking to the BBC 30 years later)
+People: Stanislav Petrov
+Threads: Hard truths
+Content notes: War and weapons
+
+## 26 September 1983 | Soviet Union: Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad
+Page: https://www.kalinflash.com/spaceflight/1983-09-26-soyuz-t-10-1-pad-abort/
+In short: A minute before launch, a fire at the base of the rocket burned through the cables that should have fired the escape system. Two officers had to send the command by radio within five seconds of each other; they made it with a second to spare, moments before the rocket blew up.
+What they wanted: Vladimir Titov and Gennady Strekalov were heading to Salyut 7 to help the crew aboard add new solar panels on spacewalks, and then stay for three months.
+What went wrong: About 90 seconds before launch, a faulty valve let pressurized nitrogen into an empty fuel pump on one of the strap-on boosters. With no fuel to slow it, the pump's turbine spun far past its limits and broke apart, spilling kerosene that caught fire.
+Moments:
+- The first thing the cosmonauts asked their rescuers for was a cigarette. They were also offered a shot of vodka.
+- The Soviet Union said nothing for about a month before confirming that the crew had survived.
+People: Vladimir Titov, Gennady Strekalov
+
+## 28 November 1983 | European Space Agency; United States (NASA): Spacelab 1 carries Europe's first astronaut and the first scientists from outside NASA's astronaut corps
+Page: https://www.kalinflash.com/spaceflight/1983-11-28-spacelab-1/
+In short: Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the US, Canada and Japan.
+What they wanted: In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
+Moments:
+- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.
+People: Ulf Merbold, Byron Lichtenberg, Owen Garriott, Robert Parker, John Young, Brewster Shaw
+Threads: Who gets to go
+
+## 25 January 1984 | United States (NASA): President Reagan directs NASA to build a permanently crewed space station "within a decade"
+Page: https://www.kalinflash.com/spaceflight/1984-01-25-reagan-space-station/
+In short: He told NASA to invite America's friends to help. It took 14 years and many redesigns before the first piece flew, and by then the partners included Russia: the station had become the International Space Station.
+What they wanted: Reagan sold the station as a place for research and for making metals and medicines that could only be made in space, and as something to share: inviting other nations in would, he said, strengthen peace and build prosperity.
+Moments:
+- Inside the government NASA was losing; Defense Secretary Caspar Weinberger fought the station hard. So White House allies took it to a cabinet meeting on 1 December 1983, where Reagan heard both sides with NASA's model on the table, and four days later he approved it. That model showed no foreign parts at all.
+Voices:
+- "We can follow our dreams to distant stars, living and working in space for peaceful, economic, and scientific gain." (Ronald Reagan, State of the Union address)
+People: Ronald Reagan
+Threads: Rivals to partners
+
+## 7 February 1984 | United States (NASA): Bruce McCandless flies free of the shuttle on the first untethered spacewalk
+Page: https://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
+In short: With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
+What they wanted: The jetpack flights were a rehearsal. Two months later, astronauts planned to fly out on the same backpacks to catch the broken Solar Max satellite and repair it, so this crew tested the equipment and the techniques first.
+Moments:
+- To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, "but it's a heck of a big leap for me." He had been the capcom talking to Armstrong on the Moon.
+- His visor was down against the Sun, so no face shows in the famous photo. He liked that: anyone could imagine themselves inside.
+People: Bruce McCandless II, Robert Stewart
+
+## 1 March 1984 | United States (NASA / NOAA / USGS): Landsat 5 launches and goes on to watch the Earth for nearly 29 years
+Page: https://www.kalinflash.com/spaceflight/1984-03-01-landsat-5/
+In short: Designed for three years, it sent home millions of images of forests, farms, cities and disasters while the world's population grew from under 5 billion to more than 7 billion. Guinness lists it as the longest-operating Earth-observation satellite.
+What they wanted: Landsat 5 began as Landsat D-prime, an identical spare for Landsat 4, kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA launched the spare about a year early, with those faults fixed, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also carried extra fuel, so that a Space Shuttle crew could one day reach it for repairs.
+Moments:
+- When its solar panel drive jammed in 2005, engineers tilted the whole satellite toward the Sun on every orbit to keep its batteries charged.
+- In 2012, with its main camera dead, they switched on an instrument that had been off for 17 years. It worked.
+Threads: Gifts to Earth, Machines that outlived their missions, Looking back at Earth
+
+## 3 April 1984 | India (Indian Air Force); Soviet Union (Interkosmos): Rakesh Sharma becomes the first Indian in space
+Page: https://www.kalinflash.com/spaceflight/1984-04-03-rakesh-sharma/
+In short: On a live link watched across India, Prime Minister Indira Gandhi asked him how India looked from up there. He answered with a patriotic line every schoolchild knew: "Saare jahan se achha," better than the whole world.
+What they wanted: Soviet leader Leonid Brezhnev proposed a joint flight to Indira Gandhi when he visited India in December 1980, the high point of years of Soviet help with India's space program, and India accepted. Rakesh Sharma said later that the mission was scientific in content but had a political end at home. Its main science was a photographic survey of India's natural resources from orbit: Himalayan snow and glaciers, forests, the Ganges basin, the coastline, and the Andaman and Nicobar Islands, for signs of oil and gas. Sharma also tested whether yoga could protect the body against the effects of weightlessness, exercising in orbit while his Soviet crewmates stuck to their cycling machine.
+Moments:
+- He said there was nothing boastful in it: he had recited the poem every school morning after the national anthem, and India really did look that beautiful.
+- The New York Times predicted that his might be the last flight by an Indian for a long time. Another Indian citizen would not go to space for 41 years.
+- From orbit the Himalayas looked purple to him, because sunlight couldn't reach down into the valleys.
+People: Rakesh Sharma, Yury Malyshev, Gennady Strekalov, Indira Gandhi
+Threads: Who gets to go
+
+## 11 April 1984 | United States (NASA): Astronauts catch a crippled satellite and repair it in orbit
+Page: https://www.kalinflash.com/spaceflight/1984-04-11-solar-max-repair/
+In short: The first try to grab it failed and set it tumbling, so the crew backed off while ground controllers calmed it down. On the second try the robot arm caught it, and a spacewalk later the sun-watching satellite was back at work.
+What they wanted: Solar Max had been built to be serviced by Shuttle astronauts. Months after its 1980 launch, fuses in its pointing system failed, leaving only three of its seven instruments useful while it waited in a slow spin. The crew was to catch it, replace the broken module and set it free again, or, if the repair failed, bring it home.
+Moments:
+- Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
+- The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
+- The long chase left 13 percent of the fuel in the nose thrusters. "It's STS-13 now," Crippen said.
+People: Robert Crippen, Dick Scobee, Terry Hart, James van Hoften, George Nelson
+
+## 25 July 1984 | Soviet Union: Svetlana Savitskaya becomes the first woman to walk in space
+Page: https://www.kalinflash.com/spaceflight/1984-07-25-savitskaya-spacewalk/
+In short: Outside Salyut 7 she spent three and a half hours cutting, welding and soldering metal with an experimental hand tool. On the same trip she became the first woman to fly to space twice.
+What they wanted: The spacewalk's main experiment was a new hand tool from the Paton Welding Institute in Kyiv for cutting, welding and soldering metal outside the station. Svetlana Savitskaya said the walk also had a political job. After her first flight she had suggested a Soviet woman's spacewalk to Valentin Glushko, the program's chief, who put the idea off; once the Americans planned one for a woman, she was told to join the crew, because "we must be first."
+Moments:
+- The Soviets put her on a second flight less than a month after NASA announced Kathy Sullivan's crew. Sullivan and Sally Ride had predicted that a Soviet woman would walk in space before Sullivan's shuttle even reached orbit.
+- Asked thirty years later how she felt that day, she said there were no special emotions: what mattered was doing the job without mistakes.
+- While she trained, colleagues asked why a woman needed to weld in orbit at all, and warned she might burn a suit or the station. "After my space flight," she said, "everyone had to shut up!"
+People: Svetlana Savitskaya, Vladimir Dzhanibekov, Igor Volk
+Threads: Who gets to go
+
+## 30 August 1984 | United States (NASA / McDonnell Douglas): Discovery's first flight carries the first person to fly for a private company
+Page: https://www.kalinflash.com/spaceflight/1984-08-30-sts-41d-charles-walker/
+In short: McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 105 feet long.
+What they wanted: McDonnell Douglas had built a machine that used electric fields to separate biological materials, aiming to make very pure medicines in weightlessness, where the process works better than on the ground. After test runs on earlier flights, the company wanted to purify enough of its secret protein for clinical studies, and sent its own engineer to run it.
+Moments:
+- On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: "Gee, I thought we'd be a little higher at main engine cutoff."
+- Nobody could see the hydrogen fire burning at the back of the orbiter. The pad's water spray drenched the crew on their way out.
+People: Charles Walker, Judith Resnik, Henry Hartsfield, Michael Coats, Mike Mullane, Steven Hawley
+Threads: Opening space to everyone
+
+## 30 October 1984 | United States (Congress / Department of Transportation): The Commercial Space Launch Act lets private companies launch rockets under one license
+Page: https://www.kalinflash.com/spaceflight/1984-10-30-commercial-space-launch-act/
+In short: Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
+What they wanted: President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
+Moments:
+- The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
+People: Ronald Reagan, Elizabeth Dole, Jennifer Dorn
+Threads: Opening space to everyone
+
+## 14 November 1984 | United States (NASA): Astronauts bring two stranded satellites home, and hold up a "For Sale" sign
+Page: https://www.kalinflash.com/spaceflight/1984-11-14-satellite-salvage/
+In short: Left in useless orbits by faulty rocket motors, the two satellites were caught by spacewalkers on jetpacks, wrestled into the cargo bay by hand when a fitting didn't match, and flown back to Earth. Both were refurbished and launched again in 1990.
+What they wanted: The two satellites were healthy, just in the wrong orbits. NASA planned to send astronauts on jetpacks to dock with each one using a probe nicknamed the stinger, then have the robot arm stow them in the cargo bay for the trip home. Weeks beforehand, controllers lowered the satellites' orbits and slowed their spin from 50 turns a minute to one.
+Moments:
+- Dale Gardner and Joe Allen posed above the recovered satellites with a "For Sale" sign.
+- Anna Fisher, who ran the robot arm, was the first mother to fly in space.
+- Lloyd's of London, which had insured the satellites, gave the crew its medal for meritorious salvage.
+People: Joseph Allen, Dale Gardner, Anna Fisher, Frederick Hauck, David Walker
+
+## 8 June 1985 | Soviet Union: Two cosmonauts bring a dead, frozen space station back to life
+Page: https://www.kalinflash.com/spaceflight/1985-06-08-salyut-7-rescue/
+In short: Salyut 7 had lost all power and gone silent, so Vladimir Dzhanibekov had to dock with it by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired the drained batteries one by one until the station came back to life, after power engineers had said it couldn't be done.
+What they wanted: The Soviet press had announced that Salyut 7 was finished and flying on automatic. By the end of March 1985, though, officials decided to try to save it, which meant the first docking ever with a dead station.
+What went wrong: Dzhanibekov traced it to a failed sensor in the system that pointed the solar panels, which stopped the batteries from recharging. A problem with the telemetry radio kept controllers from seeing it, so the station drained its batteries, shut down and went silent.
+Moments:
+- Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold.
+- Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong.
+- They kept the wall heaters off until the frost had gone, so meltwater wouldn't seep into the electronics.
+People: Vladimir Dzhanibekov, Viktor Savinykh
+
+## 17 June 1985 | Saudi Arabia; United States (NASA): Sultan bin Salman Al Saud becomes the first Arab and first Muslim in space
+Page: https://www.kalinflash.com/spaceflight/1985-06-17-sultan-bin-salman/
+In short: The youngest aboard at 28, he flew with Americans and a Frenchman to launch a satellite for the Arab world. Over the week, he said, the crew went from pointing out their own countries to their continents to the whole Earth.
+What they wanted: STS-51G was to launch three communications satellites, for Mexico, for AT&T, and for the Arab Satellite Communications Organization, whose Arabsat-1B would link its member nations, and to set loose and recover a small astronomy satellite, Spartan 1. Sultan bin Salman Al Saud, a 28-year-old Saudi prince, a pilot and an official in Saudi television, flew as Arabsat's payload specialist. He was to photograph Saudi Arabia from orbit for Saudi scientists studying its geology, sand dunes, groundwater and the Red Sea, and to film how Saudi, Kuwaiti and Algerian oils separated from water in weightlessness.
+Moments:
+- Among the guests watching the launch was Star Trek's creator, Gene Roddenberry.
+- His backup, Saudi air force major Abdulmohsen Al-Bassam, watched the launch from the Cape: "This is one of the greatest moments."
+Voices:
+- "By the fifth day we were aware of only one Earth." (Sultan bin Salman Al Saud)
+People: Sultan bin Salman Al Saud, Patrick Baudry, Shannon Lucid, Daniel Brandenstein, John Creighton, Steven Nagel, John Fabian
+Threads: Who gets to go, Looking back at Earth
+
+## 11 September 1985 | United States (NASA (Goddard Space Flight Center)): A NASA probe flies through a comet's tail, the first visit to a comet
+Page: https://www.kalinflash.com/spaceflight/1985-09-11-ice-comet/
+In short: Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.
+What they wanted: ISEE-3 had finished its job watching the solar wind and then surveyed Earth's magnetic tail. Rather than leave it there, NASA agreed in 1982 to Robert Farquhar's plan to send it to a comet, which would make it the first spacecraft to reach one, half a year before the international fleet bound for Halley.
+Moments:
+- The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day.
+- In 2014, as it swung back toward Earth, a crowdfunded team of volunteers led by Keith Cowing and Dennis Wingo won NASA's permission to take it over, ran mission control from an old McDonald's at NASA's Ames Research Center, and spoke to it through Arecibo. It answered, and Balint Seeber did a happy dance. Its thrusters fired for the first time in 27 years, but a longer burn failed, probably for lack of nitrogen, and it sailed on past the Moon.
+People: Robert Farquhar
+Threads: New worlds, Machines that outlived their missions
+
+## 26 November 1985 | Mexico; United States (NASA): Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas
+Page: https://www.kalinflash.com/spaceflight/1985-11-26-neri-vela/
+In short: He flew to launch Mexico's second communications satellite, and asked for tortillas in his food supply. They make no crumbs to drift into equipment, and astronauts have eaten them in orbit ever since.
+What they wanted: STS-61B was to launch three communications satellites, among them Morelos-B, which would carry telephone calls, television and data across Mexico, and to test whether spacewalkers could put together large structures in orbit, a rehearsal for building a space station. Rodolfo Neri Vela flew as Mexico's payload specialist, with experiments by Mexican scientists on how bacteria, plants and seeds of amaranth, lentil and wheat fare in weightlessness. He was also to photograph Mexico City, devastated by an earthquake two months earlier.
+Moments:
+- Two days after launch, the crew ate the first Thanksgiving dinner aboard a space shuttle.
+People: Rodolfo Neri Vela, Charles Walker, Jerry Ross, Mary Cleave, Brewster Shaw, Bryan O'Connor, Sherwood Spring
+Threads: Who gets to go
+
+## 24 January 1986 | United States (NASA / Jet Propulsion Laboratory): Voyager 2 makes the first and only visit to Uranus
+Page: https://www.kalinflash.com/spaceflight/1986-01-24-voyager-2-uranus/
+In short: Eight years after launch it found ten new moons, a magnetic field knocked sideways, and a small moon, Miranda, that looks as if it was shattered and put back together. Four days later Challenger was lost, and the news from Uranus was all but forgotten.
+What they wanted: Officially Voyager 2 was a Jupiter and Saturn mission; Uranus was only a possible extension if things went well. They did, and its path past Saturn was chosen for one reason: to bend its course toward Uranus.
+Moments:
+- Like Uranus's older moons, the new ones were named for characters from Shakespeare and Alexander Pope, among them Puck, Juliet, Ophelia and Desdemona.
+- It was the first planetary encounter for a young engineer, Suzanne Dodd, who later became Voyager's project manager.
+People: Ed Stone, Suzanne Dodd
+Threads: New worlds, Machines that outlived their missions
+
+## 28 January 1986 | United States (NASA): Challenger breaks apart 73 seconds after launch, killing all seven aboard
+Page: https://www.kalinflash.com/spaceflight/1986-01-28-challenger/
+In short: On the coldest morning NASA had ever launched, a rubber seal in a booster joint failed, and children watching in classrooms saw the shuttle vanish in a cloud with its crew: Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis and Christa McAuliffe, who was to be America's first teacher in space. Engineers had warned the night before that the cold could do exactly this, and were overruled.
+What they wanted: The crew was to launch a NASA communications satellite and release a small observatory to study Halley's Comet. Christa McAuliffe was aboard for Reagan's Teacher in Space project, with two live lessons planned from orbit, one of them on why we explore space. NASA also badly wanted to show that the shuttle was as routine and economical as promised, and was aiming for 24 flights a year by 1990.
+What went wrong: The Rogers Commission traced the disaster back to 1977, when tests showed the booster joints opening under pressure instead of sealing tighter. NASA and the contractor, Morton Thiokol, never redesigned the joint. As burned O-rings kept coming back from flights that landed safely, they came to treat the damage as normal, which commissioner Richard Feynman likened to Russian roulette. Six waivers of a launch restriction on the joints stayed with middle managers, so the officials who approved the launch never knew about them.
+Moments:
+- Christa McAuliffe, chosen from more than 11,000 teachers, wrote on her application: "I watched the Space Age being born and I would like to participate."
+- The night before, Thiokol engineer Allan McDonald refused to sign the approval to launch.
+- Ron McNair, who had played his saxophone in orbit on his first flight, rehearsed a piece Jean-Michel Jarre wrote for him to record on this one, for a concert in Houston. Jarre called it "Ron's Piece" and billed it as the first music performed and recorded in space.
+- That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
+People: Francis R. Scobee, Michael J. Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis, Christa McAuliffe
+Threads: The fallen, Hard truths
+Content notes: People die
+
+## 11 February 1986 | United States (Rogers Commission): Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong
+Page: https://www.kalinflash.com/spaceflight/1986-02-11-feynman-o-ring/
+In short: In a televised hearing, the physicist squeezed a sliver of the seal's rubber in a small clamp, chilled it in his glass of ice water, and showed that it no longer sprang back. His report ended with a warning to NASA that nature cannot be fooled.
+What they wanted: President Ronald Reagan created the commission on 3 February 1986 to find the probable cause of the accident and recommend what to do about it, and gave it 120 days. Richard Feynman, a Caltech physicist with a rule of staying away from Washington, agreed to serve only after his wife, Gweneth, talked him into it, and planned to work on nothing else for six months. He wanted to skip the briefings and talk straight to the engineers. When NASA's answers about how the seal rubber behaved in the cold proved useless, he decided over a glass of ice water at dinner to test it himself, so the open hearing would learn something new.
+Moments:
+- The clue came from Sally Ride. Walking beside General Donald Kutyna, she silently handed him a NASA chart showing the O-rings stiffen in the cold. Over dinner, Kutyna showed Feynman the carburetor of his Opel GT and wondered aloud whether its O-rings leaking in the cold might matter. He kept Ride's secret until she died.
+- Feynman bought clamps that morning, waiting in the snow for a Washington hardware store to open. They were too big to fit in a glass, so he got smaller ones from NASA's medical office.
+- Each time he reached for his microphone too early, Kutyna stopped him: "Copilot to pilot: Not now!"
+People: Richard Feynman, Donald Kutyna, Sally Ride, William Rogers
+Threads: Hard truths
+
+## 20 February 1986 | Soviet Union: The Soviet Union launches the core of Mir, the first modular space station
+Page: https://www.kalinflash.com/spaceflight/1986-02-20-mir/
+In short: Its name means both "peace" and "world." Built up module by module over ten years, it outlived the country that launched it, hosted more than a hundred people from a dozen countries, and taught former rivals to live together in orbit before the ISS.
+What they wanted: Mir was built to learn what it takes for people to live in space permanently. Instead of launching a whole station at once, the Soviets launched a core with living quarters and six docking ports, so laboratory modules could be added one at a time and cargo ships could keep it supplied.
+Moments:
+- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.
+- One evening in 1996, floating around the table with tea and cookies, Shannon Lucid and her crewmates Yuri Onufrienko and Yuri Usachev talked about her childhood in Texas and Oklahoma and theirs in a Ukrainian village and a Russian one, and found they had all grown up afraid of an atomic war between their two countries. Now, she wrote, here they were living together in peace, and having a great time.
+People: Leonid Kizim, Vladimir Solovyov
+Threads: Rivals to partners
+
+## 14 March 1986 | European Space Agency; Soviet Union; Japan: An international fleet meets Halley's Comet, and Giotto sees its heart
+Page: https://www.kalinflash.com/spaceflight/1986-03-14-giotto-halley/
+In short: When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.
+What they wanted: Halley's Comet comes back only every 75 years or so. Europe's first deep-space mission was sent to get as close as it could, photograph a comet's solid core for the first time, and measure the ice, gas and dust it gives off. No one expected it to survive the dust.
+Moments:
+- Seconds before closest approach, a grain of dust sent Giotto spinning and the screens in mission control went blank. Then, to everyone's amazement, bursts of data began to come through.
+- The probe was named for the painter Giotto di Bondone, who saw Halley's Comet in 1301 and painted it as the Star of Bethlehem.
+People: Gerhard Schwehm
+Threads: New worlds, Rivals to partners
+
+## 16 September 1987 | United States (NASA (Nimbus 7 TOMS)); United Kingdom (British Antarctic Survey): With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it
+Page: https://www.kalinflash.com/spaceflight/1987-09-16-ozone-montreal-protocol/
+In short: British scientists measuring from the ground in Antarctica found the ozone layer thinning each spring, and NASA's satellite maps then showed the hole was as big as the continent. The Montreal Protocol that followed, now ratified by every country, has been called the most successful international agreement ever.
+What they wanted: The treaty's signers set out to protect the ozone layer, and with it people's skin and eyes from the Sun's ultraviolet light, before the measurements that would pin the hole on CFCs were in. Its text called its measures precautionary: it froze the main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to eliminate them as the science developed, with a review of the evidence at least every four years so the limits could be tightened. Later meetings tightened them into a ban.
+Moments:
+- A popular story says NASA's computers threw the low readings out as errors. The satellite team says the values were flagged, not discarded, and that they were already checking them when the British paper came out.
+- Before publishing, Jonathan Shanklin wrote to the satellite data center asking whether it saw the same low values. He never got an answer.
+- On the day the treaty was signed, NASA's Susan Strahan and colleagues in Chile were looking at the airborne measurements that would tie the hole to chlorine from CFCs.
+People: Joseph Farman, Brian Gardiner, Jonathan Shanklin, Susan Strahan
+Threads: Gifts to Earth, Looking back at Earth
+
+## 2 September 1988 | Soviet Union (Space Research Institute (IKI) / Lavochkin): Phobos 1 is lost on the way to Mars because one letter was missing from a command
+Page: https://www.kalinflash.com/spaceflight/1988-09-02-phobos-1-lost/
+In short: A command typed at a different control center lacked a single letter, and the spacecraft's computer read it as an order to switch off its thrusters. With its solar panels turned away from the Sun, it "froze to death," in the words of the head of the institute that ran the mission.
+What they wanted: The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.
+What went wrong: The command was meant to switch on an instrument. With one character missing, it instead started a test routine from ground checks, still in the probe's permanent memory because there hadn't been time to remove it, which ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
+Moments:
+- Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut.
+People: Roald Sagdeev
+
+## 6 September 1988 | Afghanistan; Soviet Union (Interkosmos): The first Afghan in space is stranded in orbit for a day when his capsule won't come home
+Page: https://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stranded/
+In short: Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw that the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down, and when mission control asked what he had done, he answered: "Saved our lives."
+What they wanted: Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved up so it would happen before they were gone, a gesture of support for Mohammad Najibullah's government, which the Soviets were leaving to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir he was to observe and photograph Afghanistan, in a program called Shamshad, so the country could be mapped in detail for the first time and searched for signs of oil and gas.
+What went wrong: As the ship passed from night into day, sunlight confused the infrared sensor that lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven minutes late, and Lyakhov shut it off rather than come down hundreds of miles off target, possibly in China. Neither the crew nor mission control knew that the guidance computer was still running the docking software from the Bulgarian visit in June, and the second try, three hours later, was cut short too. The government newspaper Izvestia broke with tradition to ask in print why the supposedly fail-proof automatic systems had failed twice; the American analyst James Oberg blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it was rushed but doubted that had caused the fault. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
+Moments:
+- Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
+- Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
+People: Abdul Ahad Mohmand, Vladimir Lyakhov
+Threads: Who gets to go
+
+## 19 September 1988 | Israel (Israel Space Agency / Israel Aircraft Industries): Israel launches its first satellite, Ofeq 1
+Page: https://www.kalinflash.com/spaceflight/1988-09-19-ofeq-1/
+In short: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 343 pounds.
+What they wanted: Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links in space. Officials denied it was a spy satellite, but the program was headed there: an article in the CIA's journal traces Israel's wish for its own eyes in orbit to the 1973 war, when the United States didn't provide the satellite intelligence Israel asked for, and the Israeli Air Force says the 1979 peace with Egypt added a need to watch the Sinai without flying over it. Ofeq 3, launched in 1995, was the first to carry a camera. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
+Why it mattered: It made Israel the eighth nation to reach orbit on its own rocket.
+Moments:
+- Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
+- Haim Eshed recalled that because sending a satellite into space at all was so bold, they first called it Oz, Hebrew for courage.
+Threads: Opening space to everyone
+
+## 29 September 1988 | United States (NASA): Discovery returns Americans to space, 32 months after Challenger
+Page: https://www.kalinflash.com/spaceflight/1988-09-29-sts-26/
+In short: More than a million people crowded the beaches, and the country held its breath as the shuttle climbed past the point where Challenger had been lost. In orbit, each of the five veterans spoke in turn to remember the seven.
+What they wanted: The flight had two jobs. One was to prove the redesigned boosters, whose joints, nozzle and ignition had been reworked after Challenger. The other was to deliver a tracking and data relay satellite, a replacement for the one lost with Challenger.
+Moments:
+- Pilot Dick Covey had been the capcom on Challenger's last flight, the final voice from the ground its crew heard.
+- Commander Rick Hauck ended the tribute by telling the lost crew, "we have resumed the journey that we promised to continue for you."
+People: Frederick Hauck, Richard Covey, John Lounge, David Hilmers, George Nelson
+Threads: The fallen
+
+## 15 November 1988 | Soviet Union (NPO Energia / NPO Molniya): The Soviet shuttle Buran flies to orbit and lands itself with no one aboard
+Page: https://www.kalinflash.com/spaceflight/1988-11-15-buran/
+In short: After two orbits, its computer flew it home through gusty winds and set it down within a few meters of the runway's center line, the first spaceplane to land entirely on autopilot. It never flew again; the money ran out, and in 2002 its hangar roof collapsed on it.
+What they wanted: Soviet military planners didn't believe NASA's cost estimates for the Shuttle, so they assumed it had another purpose, and saw it first as a possible carrier for nuclear weapons. In 1976 the government ordered a matching system. What Buran itself would do was never settled; ideas ranged from military missions to building the next space station.
+Moments:
+- On final approach the computer swung into a sharp, unexpected turn. Some in mission control, sure the controls had failed, even suggested blowing it up, and a failure announcement was already being drafted, until it lined up and landed perfectly.
+- Watching it come out of the clouds, cosmonaut Sergei Krikalev, a pilot himself, admitted to feeling a little jealous.
+Voices:
+- "Naturally we assumed it would be used to deliver nuclear weapons." (Alexander Bashilov, engineer, later head of the Molniya company that built Buran)
+People: Gleb Lozino-Lozinsky, Magomed Tolboyev, Sergei Krikalev
+
+## 21 December 1988 | Soviet Union: Vladimir Titov and Musa Manarov come home after the first full year in space
+Page: https://www.kalinflash.com/spaceflight/1988-12-21-titov-manarov-year/
+In short: They lived aboard Mir for a whole year, a stay Soviet officials saw as a step toward flying to Mars. Back on the ground, Titov said, the hardest part was trying to "convince the doctors that we are still healthy."
+What they wanted: Vladimir Titov and Musa Manarov were sent up to stay a full year, longer than anyone had before; a doctor, Valery Polyakov, joined them for the final months to monitor their health. Meanwhile they were to keep the station running, adding new solar panels on a spacewalk, photographing galaxies in ultraviolet light with Kvant's Glazar telescope, and hosting visiting crews from Bulgaria, Afghanistan and France.
+Moments:
+- Five years earlier, Titov had been pulled off an exploding rocket by its escape tower.
+- Soviet tradition kept the families away from the landing site; their wives waited at Star City.
+- Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the US and USSR. He called it the best month of his life.
+People: Vladimir Titov, Musa Manarov, Jean-Loup Chrétien
+
+## 25 August 1989 | United States (NASA / Jet Propulsion Laboratory): Voyager 2 reaches Neptune, completing the first tour of all four giant planets
+Page: https://www.kalinflash.com/spaceflight/1989-08-25-voyager-2-neptune/
+In short: Twelve years after launch, with its pictures taking four hours to reach home, it showed a deep-blue world with a great dark storm and a frozen moon, Triton, shooting geysers into its thin sky. No spacecraft has been back since.
+What they wanted: At the last planet of its tour, the team wanted the closest look they could get at Neptune and its largest moon, Triton, and adjusted Voyager 2's course and speed during the encounter to fly near both. Neptune gets about a thousandth of the sunlight Earth does, so engineers programmed the thrusters to turn the spacecraft as it sped past, holding the camera on its target for long exposures, and the Deep Space Network enlarged its biggest dishes and enlisted radio telescopes in Australia and New Mexico to catch the faint signal. The team also wanted the public along, with daily press conferences and an all-night broadcast at closest approach.
+Moments:
+- That night Chuck Berry played at JPL's celebration. His "Johnny B. Goode" is the only rock song on the Golden Record.
+- A radio scientist said he felt as if he were standing in the bow of one of Captain Cook's ships, sailing where no one had been.
+- Ed Stone called Triton a bookend: the planetary journey had begun with volcanoes on Io ten years earlier, and ended with geysers on the coldest world it found.
+People: Ed Stone, Carl Sagan, Chuck Berry, Tom Spilker
+Threads: New worlds, Machines that outlived their missions

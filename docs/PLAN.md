@@ -126,7 +126,8 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [x] **Report-a-problem link** on every page *(Kalin, 2026-12-17; see "Setting the site apart" in Phase 3)*. In `outputs/web/` from the next build.
   - [ ] **Watch row: YouTube videos** *(Kalin, 2026-12-17)*: built, and filled for every decade on 2026-12-17: 513 videos on 286 of the 324 web events (at most three each, no live streams; 10 more kept unselected), 38 events with nothing worth showing. Next: Kalin checks the picks flagged in open questions and chooses pop-out or inline once the site is up. See Phase 3, "Watch row".
   - [ ] **Cause and effect**: `led_to` links between events *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
-  - [ ] **Free poster, data download and a "Use this" page** *(Kalin, 2026-12-17; planned, see "Setting the site apart")*
+  - [ ] **Free poster, data download and a "Use this" page** *(Kalin, 2026-12-17; planned, see "Setting the site apart")*. The data download is done (`/data/events.json` and `.csv`, with the teacher pages, 2026-12-17); the teacher page covers the teachers' part of "Use this".
+  - [x] **For teachers** *(Kalin, 2026-12-17; see "For teachers" below)*: a teacher page linked from every page, a lesson builder that writes an AI prompt to order, three sample lessons, two worksheets, printable cards, the timeline as text for AI apps, and content notes on the 39 web events with hard topics. Next: Kalin tries a prompt in an AI app or two, and decides the open questions (content notes on event pages, a no-account feedback route).
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
@@ -251,9 +252,24 @@ Kalin found SpaceSnaps (spacesnaps.com), the closest thing to this project onlin
 - **Cause and effect** *(planned)*: a `led_to` list on each event naming the later events it made possible (event ids, each with a short line on how), shown on its page as "What it led to", with the reverse, "What made it possible", worked out by the build. It turns the list into a web of consequences, closer to VISION's "what it meant" than anything a reference site does. Steps: add the field to SCHEMA and the validator (ids must exist, links point forward in time, no self-links); a test batch of about 15 events from different eras for Kalin to react to, like the teaser test batch; then a pass decade by decade. Keep links few and strong (one to three per event), each backed by a source that makes the connection.
 - **Give away what they sell** *(planned)*:
   - A **free printable poster** of the whole timeline: one large PDF (24 × 36 in and A1) that any print shop can print, built from the data like everything else. Probably the tier 6 set, with a picture per era.
-  - **The data as a download**: `events.json` and `events.csv`, written from the YAML on every build and linked from the footer and the "Use this" page, so anyone can make their own timeline, app, lesson or poster.
-  - A **"Use this" page**: what's free to reuse and how (the text is CC0; each image keeps its own license, credited beside it), with starting points for teachers (the one-page-per-event PDF as handouts or flashcards), builders (the data, forking the repo) and translators.
+  - **The data as a download** *(done 2026-12-17, with the teacher pages)*: `/data/events.json` and `/data/events.csv`, written from the YAML on every build (`scripts/teachers.py`), linked from the teacher page. Still to do: a link from the footer and the "Use this" page.
+  - A **"Use this" page**: what's free to reuse and how (the text is CC0; each image keeps its own license, credited beside it), with starting points for teachers (now the teacher page, `/teachers/`; see "For teachers"), builders (the data, forking the repo) and translators.
 - **Video link** *(parked; Kalin, 2026-12-17: web first)*: each event page could link to its moment in the *Icarus* video, and the video's description back to the pages.
+
+### For teachers *(Kalin, 2026-12-17)*
+
+Kalin asked how the timeline could serve teachers: a link on the pages with instructions, prompts a teacher could paste into their own AI app ("assuming computer illiteracy") to turn it into a lesson, and sample lessons with notes on customizing them. He liked all of the brainstorm's ideas and asked for them built, untested by teachers ("we may have to go in blind"). What was built, and the judgment calls, are in `docs/notes/teachers-2026-12-17.md`.
+
+- **Where it lives:** `/teachers/` (linked as "For teachers" in every page's header and footer), with `lessons/<id>/`, `worksheets/`, `cards/`, `text/` (the timeline as plain text, whole, book picks and by decade) and `events-ai.json` (the lesson builder's text); plus `/data/events.json` and `.csv`. All built by `scripts/teachers.py`, which `build_web.py` runs after the event pages.
+- **Content lives in `data/teachers/`:** `prompts.yaml` (the AI prompt, in pieces the builder assembles), `ideas.yaml` (eleven lesson ideas), `lessons/*.yaml` (three sample lessons), `worksheets.yaml`, `resources.yaml` (other free lessons). Lessons hold the teaching, not facts: they name events by id, and their text, pictures, content notes and (for *You're the editor*) the book picks come from the data at build time. Any fact a lesson's note or question repeats must come from the event it names.
+- **The prompt's rules** (keep them when editing): the AI asks one question at a time and suggests answers; asks about whatever the teacher didn't choose; uses only the timeline's facts, naming the event for each; marks anything else [CHECK]; never invents quotes; lists events with content notes; hands back handouts as plain text with paste instructions; gives page links.
+- **Content notes** (`content_notes`, SCHEMA, "Content notes") mark the hard topics; every web event has been checked. **When adding or changing a web event, check whether it needs one.**
+- **Scripts:** `teachers.js` (copy and download buttons, printing one part of a page, the builder, the cards) and the teacher styles in `style.css`, including print styles. Card pictures load eagerly, since a lazy image can print blank. Pictures with unknown licenses stay off cards.
+- **Sizes:** `events.json` about 1 MB, `events-ai.json` about 0.8 MB (loaded only when the builder comes into view), the whole-timeline text about 77,000 words.
+- [ ] Kalin tries the builder's prompt (and one lesson's "Adapt it with AI") in an AI app or two, as a teacher would.
+- [ ] Open questions for Kalin: content notes on event pages; a no-account route for teacher feedback; the line in *You're the editor* inviting students' letters to the editor (`docs/notes/open-questions.md`).
+- [ ] Content notes for the 35 tier 2 events, if any of them ever reach the web.
+- Later: lesson ideas on cause and effect once the `led_to` links exist, and on the *Icarus* myth once the video does.
 
 ### Watch row: YouTube videos *(Kalin, 2026-12-17)*
 

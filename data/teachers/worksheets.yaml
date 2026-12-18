@@ -1,0 +1,51 @@
+# Printable worksheets that work with any event page (teachers/worksheet/ on the site). They
+# follow the page's own sections, so one sheet fits all of the events. Same block format as
+# the lesson sheets: see scripts/teachers.py. See docs/PLAN.md, Phase 3, "For teachers".
+
+- id: event-detective
+  title: Event detective
+  for: Grades 5 and up
+  about: >-
+    One page that works with any event: it follows the sections of the event page, from what the
+    people wanted to why it mattered.
+  intro: Pick an event and open its page. Answer in your own words.
+  blocks:
+    - lines: 1
+      prompt: "The event, and its date:"
+    - lines: 1
+      prompt: "Who did it? (country, organization, people)"
+    - lines: 2
+      prompt: "What did they want? (the page's \"What they wanted\" section, in your words)"
+    - lines: 2
+      prompt: "What happened?"
+    - lines: 2
+      prompt: "Did anything go wrong? What, and why? (If nothing did, what was the hardest part?)"
+    - lines: 2
+      prompt: "A moment that stuck with you, and why:"
+    - lines: 2
+      prompt: "A voice: who said what, and what does it tell you about how they felt?"
+    - lines: 2
+      prompt: "Why did it matter, to people then, and to you now?"
+    - lines: 2
+      prompt: "Look closely at one picture. What do you notice that you didn't at first?"
+    - lines: 1
+      prompt: "A question you still have:"
+
+- id: picture-detective
+  title: Picture detective
+  for: Grades K–4
+  about: >-
+    For younger students: look closely at one picture from an event page, draw it, and say what
+    you notice and wonder.
+  intro: Look at the picture your teacher shows you.
+  blocks:
+    - lines: 1
+      prompt: "The event:"
+    - box: "Draw what you see."
+      height: tall
+    - lines: 1
+      prompt: "I notice"
+    - lines: 1
+      prompt: "I wonder"
+    - lines: 1
+      prompt: "I think the people felt"

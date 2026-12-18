@@ -36,6 +36,7 @@
     <nav aria-label="Site">
       <a href="{{ home }}">Timeline</a>
       <a href="{{ threads_url }}">Threads</a>
+      <a href="{{ teachers_url }}">For teachers</a>
       {% if site.home %}<a href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
     </nav>
   </div>
@@ -46,11 +47,13 @@
 <footer class="colophon">
   <div class="wrap">
     <p>Written for everyone: the text is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), so you can copy, translate or remix it freely. Every image keeps its own license, shown beside it.</p>
-    <p>Built from open data. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork.</p>
+    <p>Built from open data. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork. Teaching? <a href="{{ teachers_url }}">Lessons, worksheets and AI prompts for teachers</a>.</p>
     {% if report_url %}<p>Spot a mistake on this page? <a href="{{ report_url }}">Report it on GitHub</a>.</p>{% endif %}
     {% if site.home %}<p>A project by {{ site.author }} at <a href="{{ site.home.url }}">{{ site.home.name }}</a>.</p>{% endif %}
   </div>
 </footer>
 <script src="{{ asset('site.js') }}" defer></script>
+{% for js in page_scripts or [] %}<script src="{{ asset(js) }}" defer></script>
+{% endfor %}
 </body>
 </html>

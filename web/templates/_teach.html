@@ -1,0 +1,91 @@
+{# Printables for the teacher pages: event cards and worksheets (scripts/teachers.py).
+   A sheet is a mapping from data/teachers/ with a title, an optional intro, and either
+   `blocks` (box, lines, list), a `table` or an event list (rows prepared by teachers.py). #}
+{% import "_macros.html" as ui with context %}
+
+{% macro name_line() %}
+<p class="name-line"><span>Name</span><span>Date</span></p>
+{% endmacro %}
+
+{% macro sheet(sh, id=None) %}
+<section class="sheet printable"{% if id %} id="{{ id }}"{% endif %}>
+  {{ name_line() }}
+  <h2>{{ sh.title }}</h2>
+  {% if sh.intro %}<p class="sheet-intro">{{ sh.intro | sq }}</p>{% endif %}
+  {% for b in sh.blocks or [] %}
+    {% if b.box %}
+    <div class="box{% if b.height == 'tall' %} tall{% endif %}"><span>{{ b.box | sq }}</span></div>
+    {% elif b.fold %}
+    <p class="fold"><span>{{ b.fold | sq }}</span></p>
+    {% elif b.list %}
+    <ul class="tick-list">{% for item in b.list %}<li>{{ item | sq }}</li>{% endfor %}</ul>
+    {% else %}
+    <div class="write">
+      {% if b.prompt %}<p class="prompt">{{ b.prompt | sq }}</p>{% endif %}
+      <div class="ruled" style="--lines: {{ b.lines or 1 }}"></div>
+    </div>
+    {% endif %}
+  {% endfor %}
+  {% if sh.table %}
+  <table class="fill-table">
+    <thead><tr>{% for c in sh.table.columns %}<th scope="col">{{ c | sq }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for r in sh.table.rows %}
+      <tr><th scope="row">{{ r | sq }}</th>{% for c in sh.table.columns[1:] %}<td></td>{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+  {% if sh.rows %}
+  <table class="event-list">
+    <thead><tr>
+      {% for f in sh.show %}<th scope="col" class="c-{{ f }}">{{ {'check': 'Pick', 'date': 'Date', 'title': 'Event', 'teaser': 'In short'}[f] }}</th>{% endfor %}
+    </tr></thead>
+    <tbody>
+    {% for v in sh.rows %}
+      <tr>{% for f in sh.show %}
+        {% if f == 'check' %}<td class="c-check"><span class="tick" aria-hidden="true"></span></td>
+        {% elif f == 'date' %}<td class="c-date">{{ v.date }}</td>
+        {% elif f == 'title' %}<td class="c-title">{{ v.title }}{% if v.content_notes %} <span class="note-tag">Content note: {{ v.content_notes | join(', ') }}</span>{% endif %}</td>
+        {% elif f == 'teaser' %}<td class="c-teaser">{{ v.teaser }}</td>{% endif %}
+      {% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+  {% if sh.after %}<p class="sheet-after">{{ sh.after | sq }}</p>{% endif %}
+</section>
+{% endmacro %}
+
+{# One printable card. `show` lists what's on it: picture, date, actors, title, teaser, goal. #}
+{% macro card(v, show) %}
+<article class="card">
+  {% if 'picture' in show and v.hero and v.hero.cleared and v.hero.local %}
+  <figure class="card-pic">
+    <img src="{{ v.hero.src }}" alt="{{ v.hero.caption }}" decoding="async"{% if v.hero.width %} width="{{ v.hero.width }}" height="{{ v.hero.height }}"{% endif %}>
+    <figcaption>{{ v.hero.credit | trim('.') }}. {{ v.hero.license }}.</figcaption>
+  </figure>
+  {% endif %}
+  {% if 'date' in show %}<p class="card-date">{{ v.date }}</p>{% endif %}
+  {% if 'actors' in show %}{{ ui.actors(v.actors) }}{% endif %}
+  {% if 'title' in show %}<h3>{{ v.title }}</h3>{% endif %}
+  {% if 'teaser' in show %}<p>{{ v.teaser }}</p>{% endif %}
+  {% if 'goal' in show and v.goal %}<p class="card-label">What they wanted</p><p>{{ v.goal }}</p>{% endif %}
+</article>
+{% endmacro %}
+
+{# A box with a prompt to copy, its word count and the copy and download buttons. #}
+{% macro prompt_box(id, text, filename, label="The prompt", words=None) %}
+<div class="prompt-box">
+  <div class="prompt-head">
+    <label for="{{ id }}">{{ label }}</label>
+    <span class="prompt-meta" id="{{ id }}-meta">{% if words %}About {{ '{:,}'.format(words) }} words{% endif %}</span>
+  </div>
+  <textarea id="{{ id }}" readonly rows="12" spellcheck="false">{{ text }}</textarea>
+  <div class="actions">
+    <button type="button" class="btn primary" data-copy="{{ id }}">Copy the prompt</button>
+    <button type="button" class="btn" data-download="{{ id }}" data-filename="{{ filename }}">Download it as a file</button>
+    <span class="copied" role="status" aria-live="polite"></span>
+  </div>
+</div>
+{% endmacro %}

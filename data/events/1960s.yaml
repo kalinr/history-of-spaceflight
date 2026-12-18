@@ -377,6 +377,7 @@
   people: [Belka, Strelka]
   categories: [first, animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 6
   teaser: >-
     One of Strelka's puppies later became a Cold War gift to President Kennedy's
@@ -481,6 +482,7 @@
   people: [Mitrofan Nedelin]
   categories: [loss]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 6
   teaser: >-
     Rushing to launch a new missile in time for a national holiday, about 250 people kept
@@ -643,6 +645,7 @@
   people: [Hector]
   categories: [animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 6
   teaser: >-
     A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara
@@ -714,6 +717,7 @@
   people: [Valentin Bondarenko]
   categories: [loss]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     The youngest of the first cosmonauts, 24 years old, died after a fire swept through
@@ -1401,6 +1405,7 @@
   people: [Enos]
   categories: [animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 4
   teaser: >-
     When a lever broke, it shocked him dozens of times even for right answers, and he kept doing
@@ -1653,6 +1658,7 @@
   people: [Ken Pounds, Harold Macmillan]
   categories: [first, science]
   threads: [hard-truths]
+  content_notes: [war]
   tier: 4
   teaser: >-
     Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth
@@ -2266,6 +2272,7 @@
   people: [Joseph Walker]
   categories: [first, human-spaceflight]
   threads: []
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     Walker rode a rocket plane out of the atmosphere and glided home to land like an airplane.
@@ -2328,6 +2335,7 @@
   people: [Félicette]
   categories: [animals]
   threads: [animals-who-went-first, hard-truths]
+  content_notes: [animal-deaths]
   tier: 4
   teaser: >-
     A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
@@ -2591,6 +2599,7 @@
   people: [Theodore Freeman, Jim Lovell, Pete Conrad]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     A snow goose shattered his canopy as he came in to land near Houston, and both engines died.
@@ -2912,6 +2921,7 @@
   people: [Ed White, James McDivitt]
   categories: [human-spaceflight]
   threads: []
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether
@@ -3250,6 +3260,7 @@
   people: [Sergei Korolev]
   categories: [loss]
   threads: [hard-truths]
+  content_notes: [deaths, imprisonment]
   tier: 4
   teaser: >-
     The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor
@@ -3478,6 +3489,7 @@
   people: [Elliot See, Charles Bassett, Thomas Stafford, Eugene Cernan]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     Coming in to land in rain, snow and fog at St. Louis, their T-38 clipped the roof of the
@@ -3931,6 +3943,7 @@
     - country: UK
   categories: [policy]
   threads: [rivals-to-partners]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out
@@ -3990,6 +4003,7 @@
   people: [Gus Grissom, Ed White, Roger Chaffee]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 6
   teaser: >-
     In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds,
@@ -4083,6 +4097,7 @@
   people: [Vladimir Komarov]
   categories: [loss]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 6
   teaser: >-
     His new spacecraft failed in orbit, and on the way home its parachutes tangled and never
@@ -4181,6 +4196,7 @@
   people: [Clifton C. Williams, Alan Bean, Pete Conrad, Richard Gordon, Beth Williams]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     A mechanical failure brought down his T-38 near Tallahassee while he was flying to visit his
@@ -4524,6 +4540,7 @@
   people: [Michael J. Adams]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     On his first flight above 50 miles, the rocket plane went into a spin on the way down and
@@ -4632,6 +4649,7 @@
   people: [Robert H. Lawrence Jr., Bob Cabana]
   categories: [loss]
   threads: [the-fallen, who-gets-to-go]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     A test pilot with a doctorate in chemistry, he was teaching the steep, engine-off glide that
@@ -4758,6 +4776,7 @@
   people: [Yuri Gagarin, Vladimir Seryogin]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     The first human in space died at 34, with his instructor Vladimir Seryogin, in bad

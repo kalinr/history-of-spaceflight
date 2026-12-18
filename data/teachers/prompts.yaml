@@ -1,0 +1,95 @@
+# The prompts teachers paste into an AI app (ChatGPT, Gemini, Claude, Copilot...) to turn the
+# timeline into a lesson. Used by the teacher page (the simple prompt and the lesson builder)
+# and by each sample lesson's "Adapt it with AI" box. See docs/PLAN.md, Phase 3, "For teachers".
+#
+# Written for a teacher who isn't comfortable with technology (Kalin, 2026-12-17: "assuming
+# computer illiteracy"): the AI asks its questions one at a time, and hands back anything to
+# use as plain text with instructions for where to paste it.
+#
+# Guardrails, because AI apps sometimes make things up: only the timeline's facts, each tied
+# to its event; anything else marked [CHECK]; no invented quotes; content notes listed.
+#
+# Placeholders, filled by scripts/teachers.py and web/static/teachers.js:
+#   {where}        "in the file I've attached" or "below"
+#   {ask_missing}  questions about anything the teacher hasn't said (grade, subject, time)
+#   {hard_line}    an extra sentence when events with content notes were left out
+
+intro: >-
+  I'm a teacher, and I'd like your help turning part of a free history of spaceflight into a
+  lesson for my class. I'm not very comfortable with technology, so keep your instructions
+  simple, and whenever you give me something to use, tell me exactly what to copy and where to
+  paste it. If I seem unsure how to answer a question, suggest a few answers I could pick from.
+
+attach_line: >-
+  I've attached a file with the timeline. Please read it before you start.
+attach_csv_line: >-
+  I've attached events.csv, the timeline as a spreadsheet with one row per event. Please read it
+  before you start.
+
+# One line each, under "About my class". The builder leaves a line out when the teacher picks
+# "Not sure", and asks the AI to find out instead (ask_missing).
+class_heading: "About my class:"
+class_lines:
+  grade: "Grade or age of my students: {value}"
+  subject: "Subject: {value}"
+  time: "Time I have: {value}"
+  idea: "The kind of activity I'd like: {name}. {brief}"
+
+steps_heading: "How I'd like you to work:"
+steps:
+  - >-
+    Before you write anything, ask me a few short questions, one at a time, and wait for my
+    answer each time. Ask what my students already know about space and this period, what I want
+    them to understand or be able to do by the end, and whether there are standards I need to
+    meet (if so, ask for my state or country and my subject).{ask_missing}
+  - >-
+    Then write the lesson plan: the goal in plain words, a short opening to catch the students'
+    interest, the main activity step by step with the minutes for each step, three to five
+    discussion questions, and a quick way to check what they learned. Add one way to make it
+    easier and one way to make it harder.
+  - >-
+    Use only facts from the timeline {where}. Each time you use a fact, name the event it comes
+    from. If you add anything that isn't in the timeline, mark it [CHECK] so I know to look it up
+    before I teach it. Never make up a quote: use only the quotes in the timeline, with the
+    speaker's name.
+  - >-
+    Some events have "Content notes" (people die, animals die, forced labor, war and weapons,
+    prison and persecution). List the events in your lesson that have them, so I can decide what
+    is right for my students.{hard_line}
+  - >-
+    When the plan is ready, offer to make a student handout. Give it to me as plain text I can
+    paste into Google Docs or Word, and tell me how to do that.
+  - >-
+    Every event has its own web page with pictures, videos and sources. Whenever you name an
+    event, give me its page link so I can show it to the class.
+
+where_attached: in the file I've attached
+where_below: below
+ask_missing: " Also ask me {list}, since I haven't told you yet."
+ask_missing_names:
+  grade: the grade or age of my students
+  subject: the subject I teach
+  time: how much class time I have
+hard_line: " I've already left out every event with a content note, so please don't bring any in."
+
+timeline_heading: "THE TIMELINE: {set}, {count} events, from History of Spaceflight ({site}). The text is in the public domain."
+
+# The "Adapt it with AI" box on each sample lesson page: the same rules, but the first two
+# steps change, and the lesson plan and its events come after.
+adapt_intro: >-
+  I'm a teacher. Below is a lesson plan from History of Spaceflight, a free timeline of
+  spaceflight, followed by the events it uses. Please help me adapt it for my class. I'm not
+  very comfortable with technology, so keep your instructions simple, and whenever you give me
+  something to use, tell me exactly what to copy and where to paste it. If I seem unsure how to
+  answer a question, suggest a few answers I could pick from.
+adapt_steps:
+  - >-
+    First ask me, one at a time and waiting for each answer: the grade or age of my students, how
+    much class time I have, and what I'd like to change (for example: shorter, simpler reading,
+    another subject, more writing, or standards I need to meet).
+  - >-
+    Then rewrite the plan with my changes, keeping its shape: the goal, the steps with minutes,
+    the discussion questions, a quick check of what they learned, and ways to make it easier or
+    harder.
+adapt_plan_heading: "THE LESSON PLAN: {title}"
+adapt_events_heading: "THE EVENTS IT USES, from History of Spaceflight ({site}). The text is in the public domain."

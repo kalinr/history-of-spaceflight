@@ -1,0 +1,159 @@
+# Sample lesson for middle school. Facts come only from the events listed (their "What they
+# wanted" text is pulled from data/events/ at build time); the answer key below restates those
+# goals briefly. See docs/PLAN.md, Phase 3, "For teachers".
+
+id: what-did-they-want
+order: 2
+title: What did they want?
+grades: Grades 6–8
+subjects: History, social studies, English
+time: 50 minutes
+summary: >-
+  Students read what the people behind eight missions set out to do, sort their motives, find
+  where the public reason and the real one were different, and argue what has driven spaceflight
+  most.
+big_idea: >-
+  Behind every launch were people who wanted something, and what they said in public wasn't
+  always the whole story.
+goals:
+  - Identify the motives behind a mission, using evidence from what its makers said and did.
+  - Tell the difference between a stated reason and a real one, and explain why they might differ.
+  - Make a claim about what drives spaceflight and support it with evidence from more than one
+    event.
+hard_topics: The Cold War is in the background of several of them.
+
+events:
+  - id: 1957-10-04-sputnik-1
+  - id: 1960-08-11-discoverer-13-corona
+  - id: 1969-07-20-apollo-11-moon-landing
+  - id: 1975-04-19-aryabhata
+  - id: 1975-07-17-apollo-soyuz-handshake
+  - id: 1982-09-10-cospas-sarsat-first-rescue
+  - id: 2001-04-28-dennis-tito
+  - id: 2018-05-11-bangabandhu-1
+
+materials:
+  - The event cards at the end of this page, one set per group of three or four, cut apart.
+  - The motive chart and the argument organizer, one of each per student.
+  - Highlighters, if you have them.
+  - A projector, to show an event page when a group wants to see more.
+
+prep: >-
+  Print and cut the cards. Each card shows the date, who did it, the event and its "What they
+  wanted" section, the part of every event page that says what the people behind it set out to do.
+
+steps:
+  - name: Quick write
+    minutes: 5
+    do: >-
+      Ask: "Why would a country spend a fortune to put a metal ball in orbit?" Students write down
+      as many reasons as they can in two minutes, then share a few. Keep the list on the board.
+  - name: Card sort
+    minutes: 15
+    do: >-
+      Groups read the eight cards, highlight the words that show what people wanted, and fill in
+      the motive chart. Most events fit more than one motive; that's the point. Groups add any
+      motive the chart is missing.
+  - name: Said versus meant
+    minutes: 10
+    do: >-
+      Ask: "On which cards was the reason given in public different from the real one?" Groups
+      find them and underline the evidence. Discuss: why would leaders give a different reason in
+      public? Is that ever all right?
+  - name: Make a claim
+    minutes: 15
+    do: >-
+      Each student answers in a paragraph: "What has driven spaceflight most: competition,
+      curiosity, or helping people?" They use the organizer: a claim, evidence from at least two
+      cards (quoted or in their own words, with the event named), and their reasoning.
+  - name: Exit ticket
+    minutes: 5
+    do: >-
+      "If you were in charge of the next mission to the Moon, what would you want it to be for,
+      and why?"
+
+questions:
+  - Which motives show up most often? Do they change between 1957 and 2018?
+  - Which mission do you think had the best reason? The worst?
+  - Can a mission done for one reason (winning, say) still do good for another (science, or
+    people on the ground)?
+  - Who gets to decide what a country does in space? Who paid for these missions?
+
+check: >-
+  The paragraph: a clear claim, at least two pieces of evidence that each name their event, and
+  reasoning that connects them. The exit ticket shows whether they can name a motive of their own
+  and defend it.
+
+easier: >-
+  Use four cards (Sputnik, Corona, COSPAS-SARSAT, Dennis Tito) and give sentence starters: "One
+  reason was ... because the card says ..."
+harder: >-
+  Add newer events about companies (Blue Origin's and SpaceX's founding, Musk's Mars plan) and ask
+  how the motives changed once companies, not just governments, went to space.
+
+make_it_yours:
+  - Teaching the Cold War? Keep Sputnik, Corona, Apollo 11 and Apollo–Soyuz, and add Kennedy's
+    Rice speech.
+  - English class? Turn the paragraph into a full argument essay with a counterclaim.
+  - Any event with a "What they wanted" section works on a card. The lesson builder on the teacher
+    page can swap in events from another decade.
+
+# A short answer key for the teacher, restating each event's "What they wanted" text.
+key:
+  - id: 1957-10-04-sputnik-1
+    motives: Science (officially), winning, possible military uses
+    said_vs_meant: >-
+      Officially it was the Soviet part in a worldwide science year; its designer, Sergei Korolev,
+      was racing to get there before the Americans.
+  - id: 1960-08-11-discoverer-13-corona
+    motives: Security and spying
+    said_vs_meant: >-
+      Announced as a science program bringing mice and monkeys home from space; really a spy
+      satellite photographing the Soviet Union.
+  - id: 1969-07-20-apollo-11-moon-landing
+    motives: Exploring and building skills (on paper), winning
+    said_vs_meant: >-
+      On paper, exploring the Moon; President Kennedy said privately he was "not that interested in
+      space" and that beating the Russians justified the cost.
+  - id: 1975-04-19-aryabhata
+    motives: Building skills at home, science, working together
+  - id: 1975-07-17-apollo-soyuz-handshake
+    motives: Working together, safety (rescuing each other's crews)
+  - id: 1982-09-10-cospas-sarsat-first-rescue
+    motives: Helping people on Earth, working together
+  - id: 2001-04-28-dennis-tito
+    motives: A personal dream; money for Russia's space agency
+  - id: 2018-05-11-bangabandhu-1
+    motives: Money, helping people on Earth (TV, internet, disasters), national pride
+
+cards:
+  show: [date, actors, title, goal]
+sheets:
+  - title: Motive chart
+    intro: >-
+      For each motive, write which events show it, and a few words from the card as evidence.
+      An event can go in more than one row.
+    table:
+      columns: ["Motive", "Which events?", "Evidence (a few words from the card)"]
+      rows:
+        - Science and curiosity
+        - Winning and national pride
+        - Security and spying
+        - Helping people on Earth
+        - Money and business
+        - Working together
+        - A personal dream
+        - Building skills at home
+        - "Another motive: ________________"
+  - title: "My argument: what has driven spaceflight most?"
+    blocks:
+      - lines: 2
+        prompt: "My claim (competition, curiosity, or helping people, and why):"
+      - lines: 3
+        prompt: "Evidence 1 (name the event):"
+      - lines: 3
+        prompt: "Evidence 2 (name the event):"
+      - lines: 4
+        prompt: "My reasoning: how does the evidence prove my claim?"
+      - lines: 2
+        prompt: "Someone might disagree because"

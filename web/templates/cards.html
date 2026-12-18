@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Printable cards | For teachers | {{ site.title }}{% endblock %}
+{% block description %}Print any decade or thread of the history of spaceflight as cards, for a card sort or a wall timeline.{% endblock %}
+{% block body_class %}teach cards-page{% endblock %}
+{% block main %}
+<header class="page-head no-print">
+  <div class="wrap">
+    <a class="back" href="{{ teachers_home }}">For teachers</a>
+    <h1>Printable cards</h1>
+    <p class="lede">Choose a set of events and what goes on each card, then print. One per page makes a wall timeline; four per page makes cards to sort.</p>
+  </div>
+</header>
+<div class="wrap">
+  <form id="card-form" class="builder card-form no-print js-only" hidden aria-label="Card options">
+    <fieldset>
+      <legend>Which events</legend>
+      <label>Set
+        <select name="set">
+          {% for grouper, members in set_groups %}
+          <optgroup label="{{ grouper }}">
+            {% for s in members %}<option value="{{ s.id }}"{% if s.id == 'thread:looking-back-at-earth' %} selected{% endif %}>{{ s.name }} ({{ s.count }})</option>{% endfor %}
+          </optgroup>
+          {% endfor %}
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" name="book"> Only the biggest moments (the book picks)</label>
+      <label class="check"><input type="checkbox" name="hard"> Leave out events with content notes</label>
+    </fieldset>
+    <fieldset>
+      <legend>Layout</legend>
+      <label class="check"><input type="radio" name="layout" value="cards-4" checked> Four cards per page, to cut apart</label>
+      <label class="check"><input type="radio" name="layout" value="cards-1"> One per page, for a wall timeline</label>
+      <label class="check"><input type="radio" name="layout" value="cards-list"> A list, several to a page</label>
+    </fieldset>
+    <fieldset>
+      <legend>On each card</legend>
+      <label class="check"><input type="checkbox" name="show" value="picture" checked> Picture (with its credit)</label>
+      <label class="check"><input type="checkbox" name="show" value="actors" checked> Who did it</label>
+      <label class="check"><input type="checkbox" name="show" value="teaser" checked> The teaser</label>
+      <label class="check"><input type="checkbox" name="show" value="goal"> What they wanted</label>
+      <label class="check"><input type="checkbox" name="show" value="cause"> What went wrong</label>
+      <label class="check"><input type="checkbox" name="show" value="moment"> A human moment</label>
+      <label class="check"><input type="checkbox" name="show" value="voice"> A voice</label>
+      <label class="check"><input type="checkbox" name="show" value="link"> The page's address</label>
+      <label class="check"><input type="checkbox" name="hide_date"> Hide the dates (to put them in order)</label>
+    </fieldset>
+    <div class="form-actions">
+      <button type="button" class="btn primary" data-print="cards">Print the cards</button>
+      <span class="status" id="card-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <noscript><p class="note">This page builds the cards in your browser, so it needs JavaScript. The worksheets and the sample lessons' handouts print without it.</p></noscript>
+  <div id="cards" class="cards cards-4 printable" data-src="{{ data_url }}" data-root="{{ root }}"></div>
+</div>
+{% endblock %}

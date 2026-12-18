@@ -17,7 +17,7 @@ The engineers behind the V-2 came to America through Project Paperclip with thei
 
 - His brother Magnus, the group's best English speaker, went out to find American troops; Wernher surrendered with his arm in a cast from a car accident.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [nasa.gov](https://www.nasa.gov/people/wernher-von-braun/) · [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/project-paperclip-and-american-rocketry-after-world-war-ii) · [wsmrmuseum.com](https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: War and weapons · Sources: [nasa.gov](https://www.nasa.gov/people/wernher-von-braun/) · [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/project-paperclip-and-american-rocketry-after-world-war-ii) · [wsmrmuseum.com](https://wsmrmuseum.com/2022/03/28/operation-paperclip-at-fort-bliss-1945-1950/)</sub>
 
 ### 10 May 1946 · United States · Army / Johns Hopkins Applied Physics Laboratory
 **The first successful American V-2 flight carries science instruments to space**
@@ -77,7 +77,7 @@ A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the grou
 
 - David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a "ring-side view of the heavens."
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/) · [nationalmuseum.af.mil](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196749/) · [pbs.org](https://www.pbs.org/wgbh/americanexperience/features/spacemen-heavens)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first · Content notes: Animals die · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm) · [wsmrmuseum.com](https://wsmrmuseum.com/2020/10/06/the-v-2-program-operation-backfire-to-the-hermes-project/5/) · [nationalmuseum.af.mil](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196749/) · [pbs.org](https://www.pbs.org/wgbh/americanexperience/features/spacemen-heavens)</sub>
 
 ## 1950s
 
@@ -115,7 +115,7 @@ Two stray dogs from the streets of Moscow rode a rocket about 100 km up and para
 - Korolev was devastated when Dezik died on her next flight.
 - When a dog named Bobik ran off before a later launch, the team found a stray near the canteen and named her ZIB, the Russian initials for "Substitute for Missing Dog Bobik."
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets_dogs.html) · [cambridge.org](https://www.cambridge.org/core/journals/bjhs-themes/article/what-the-dogs-did-animal-agency-in-the-soviet-manned-space-flight-programme/12AACC1131EE4DDDDF7FDED0B68341E7)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first · Content notes: Animals die · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/601672-first-dog-in-space) · [russianspaceweb.com](https://www.russianspaceweb.com/rockets_dogs.html) · [cambridge.org](https://www.cambridge.org/core/journals/bjhs-themes/article/what-the-dogs-did-animal-agency-in-the-soviet-manned-space-flight-programme/12AACC1131EE4DDDDF7FDED0B68341E7)</sub>
 
 ### 9 March 1955 · United States · Walt Disney Productions
 **Disney's "Man in Space" shows American families how people could really go to space**
@@ -163,7 +163,7 @@ Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had 
 - Her real name was Kudryavka, "Little Curly."
 - The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye. "I asked her to forgive us," she said sixty years later; she cried as she stroked her for the last time.
 
-<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/history/sputnik/harford.html) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/) · [rferl.org](https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html) · [phys.org](https://phys.org/news/2017-11-dog-star-scientist-recalls-laika.html)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first, Hard truths · Content notes: Animals die · Sources: [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/science/nature/2367681.stm) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/laika-declassified-180967077/) · [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [nasa.gov](https://www.nasa.gov/history/sputnik/harford.html) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/) · [rferl.org](https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html) · [phys.org](https://phys.org/news/2017-11-dog-star-scientist-recalls-laika.html)</sub>
 
 ### 6 December 1957 · United States · Naval Research Laboratory (Project Vanguard)
 **America's first attempt to launch a satellite explodes on the pad**
@@ -287,7 +287,7 @@ Two small monkeys rode in the nose of an Army missile 300 miles up and were reco
 
 - Miss Baker lived out her days as a celebrity, at the end at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [achh.army.mil](https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/blazing-trail-space)</sub>
+<sub>Tier 4 PDF · Threads: The animals who went first · Content notes: Animals die · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [achh.army.mil](https://achh.army.mil/history/book-annualrpt1959-researchanddevelopment/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/blazing-trail-space)</sub>
 
 ### 14 August 1959 · United States · NASA
 **Explorer 6 takes the first picture of Earth from orbit**
@@ -405,7 +405,7 @@ One of Strelka's puppies later became a Cold War gift to President Kennedy's chi
 - For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
 - They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/remembering-belka-and-strelka-143143843/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/) · [museumgagarin.ru](https://museumgagarin.ru/news/belka_strelka_i_drugie_otryad_chetveronogikh_kosmonavtov_prodolzhenie/)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first · Content notes: Animals die · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/remembering-belka-and-strelka-143143843/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/) · [museumgagarin.ru](https://museumgagarin.ru/news/belka_strelka_i_drugie_otryad_chetveronogikh_kosmonavtov_prodolzhenie/)</sub>
 
 ### 24 October 1960 · Soviet Union · Strategic Missile Forces (R-16 program)
 **A rocket explodes on the pad at Baikonur, killing more than 90 people, and the disaster is kept secret for decades**
@@ -420,7 +420,7 @@ Rushing to launch a new missile in time for a national holiday, about 250 people
 
 - Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [russianspaceweb.com](https://www.russianspaceweb.com/r16_disaster.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-nedelin-disaster-146124579/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-04-17-mn-1968-story.html)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Content notes: People die · Sources: [russianspaceweb.com](https://www.russianspaceweb.com/r16_disaster.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-nedelin-disaster-146124579/) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-04-17-mn-1968-story.html)</sub>
 
 ### 31 January 1961 · United States · NASA
 **Ham the chimpanzee flies a Mercury capsule and splashes down safely**
@@ -445,7 +445,7 @@ A white rat named Hector rode a French rocket about 150 km up from the Algerian 
 - The rat first chosen chewed through his recording wires two days before launch and was swapped for a backup, one of ten brought to the Sahara. It was the stand-in who flew, and the press who named him Hector.
 - Six months after the flight he was put down so scientists could study the electrodes in his brain.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales) · [defnat.com](https://www.defnat.com/article/release/22754) · [marc.mistral.free.fr](http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf) · [link.springer.com](https://link.springer.com/book/10.1007/978-0-387-49678-8)</sub>
+<sub>Tier 6 Book · Threads: The animals who went first · Content notes: Animals die · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales) · [defnat.com](https://www.defnat.com/article/release/22754) · [marc.mistral.free.fr](http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf) · [link.springer.com](https://link.springer.com/book/10.1007/978-0-387-49678-8)</sub>
 
 ### 23 March 1961 · Soviet Union
 **Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight**
@@ -456,7 +456,7 @@ The youngest of the first cosmonauts, 24 years old, died after a fire swept thro
 
 - Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame.
 
-<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/) · [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/chapter-10--dead-cosmonauts.pdf)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/60-years-ago-soviets-select-their-first-cosmonauts/) · [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/chapter-10--dead-cosmonauts.pdf)</sub>
 
 ### 12 April 1961 · Soviet Union · OKB-1 (Sergei Korolev)
 **Yuri Gagarin becomes the first human in space**
@@ -536,7 +536,7 @@ When a lever broke, it shocked him dozens of times even for right answers, and h
 - After splashdown he waited three hours in his box, then broke free of his straps and tore off his sensors. Once out, he calmed down and ate fresh fruit.
 - NASA wasn't very frank with reporters about what he had been through.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/enos-forgotten-chimp) · [airandspace.si.edu](https://airandspace.si.edu/collection-objects/capsule-mercury-ma-5/nasm_A19680242000)</sub>
+<sub>Tier 4 PDF · Threads: The animals who went first · Content notes: Animals die · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/enos-forgotten-chimp) · [airandspace.si.edu](https://airandspace.si.edu/collection-objects/capsule-mercury-ma-5/nasm_A19680242000)</sub>
 
 ### 12 December 1961 · United States · Project OSCAR (amateur radio operators)
 **OSCAR 1, the first satellite built by private citizens, says "HI" from orbit**
@@ -582,7 +582,7 @@ Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific fill
 - Prime Minister Harold Macmillan named it for the sprite in Shakespeare's The Tempest.
 - Ken Pounds, a young scientist on the team, remembered their X-ray counts suddenly going off the scale, then a puzzling call from NASA asking if they had "seen anything strange lately."
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19630006724/downloads/19630006724.pdf) · [assets.publishing.service.gov.uk](https://assets.publishing.service.gov.uk/media/5a7d9e8140f0b630d051c6ad/space-uk-issue-35.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19630004838/downloads/19630004838.pdf) · [airandspace.si.edu](https://airandspace.si.edu/collection-objects/ariel-1-satellite/nasm_A19751410000)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: War and weapons · Sources: [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19630006724/downloads/19630006724.pdf) · [assets.publishing.service.gov.uk](https://assets.publishing.service.gov.uk/media/5a7d9e8140f0b630d051c6ad/space-uk-issue-35.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19630004838/downloads/19630004838.pdf) · [airandspace.si.edu](https://airandspace.si.edu/collection-objects/ariel-1-satellite/nasm_A19751410000)</sub>
 
 ### 10 July 1962 · United States · AT&T / Bell Labs (launched by NASA)
 **Telstar relays the first live television across the Atlantic**
@@ -592,7 +592,7 @@ Hours after launch, live pictures of an American flag flickered onto screens in 
 *What they wanted:* AT&T built Telstar and paid NASA to launch it, making it the first satellite paid for by a private company. Its Bell Labs engineers wanted to show that an active satellite, one that picked up signals, amplified them and sent them back down, could carry telephone calls and television across an ocean.
 
 - A poll found Telstar better known in Britain than Sputnik had been.
-- The record producer Joe Meek watched the first live pictures from America and, by his biographers' account, woke before dawn with a tune in his head. Recorded within days by the Tornados, "Telstar" went to number one in Britain and then in the United States, the first record by a British group to top the American chart.
+- The record producer Joe Meek watched the first live pictures from America and, by one account, woke before dawn with a tune in his head. Recorded within days by the Tornados, "Telstar" went to number one in Britain and then in the United States, the first record by a British group to top the American chart.
 
 <sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/) · [memorial.bellsystem.com](https://memorial.bellsystem.com/telstar.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4402/ch2.htm) · [bbc.co.uk](https://www.bbc.co.uk/programmes/profiles/R9XbkSPBvz1yr5bm9nvHvS/telstar) · [vintagerockmag.com](http://www.vintagerockmag.com/2022/08/the-tornados-telstar/)</sub>
 
@@ -689,7 +689,7 @@ Walker rode a rocket plane out of the atmosphere and glided home to land like an
 - As a civilian, he never received astronaut wings in his lifetime. Decades later NASA presented them to his family.
 - He died in 1966 when his F-104 was caught in the wake of the giant XB-70 bomber during a formation flight.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/reference/x-15/) · [nasa.gov](https://www.nasa.gov/people/joseph-a-walker/) · [aftc.af.mil](https://www.aftc.af.mil/News/On-This-Day-in-Test-History/Article-Display-Test-History/Article/2232890/july-19-1963-north-american-x-15-flight-records/) · [nasa.gov](https://www.nasa.gov/news-release/x-15-space-pioneers-now-honored-as-astronauts/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter6.html) · [nasa.gov](https://www.nasa.gov/history/x15/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf)</sub>
+<sub>Tier 4 PDF · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/reference/x-15/) · [nasa.gov](https://www.nasa.gov/people/joseph-a-walker/) · [aftc.af.mil](https://www.aftc.af.mil/News/On-This-Day-in-Test-History/Article-Display-Test-History/Article/2232890/july-19-1963-north-american-x-15-flight-records/) · [nasa.gov](https://www.nasa.gov/news-release/x-15-space-pioneers-now-honored-as-astronauts/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/history/SP-4219/Chapter6.html) · [nasa.gov](https://www.nasa.gov/history/x15/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf)</sub>
 
 ### 18 October 1963 · France
 **Félicette becomes the only cat to fly to space and return**
@@ -701,7 +701,7 @@ A former stray rode a French rocket 157 km up and parachuted home alive. Two mon
 - Her capsule landed with her hanging upside down until a helicopter crew arrived.
 - In 2019, more than 1,100 people crowdfunded a bronze statue of her.
 
-<sub>Tier 4 PDF · Threads: The animals who went first, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space) · [rfi.fr](https://www.rfi.fr/en/france/20231015-felicette-the-french-space-cat-the-world-s-only-feline-astronaut)</sub>
+<sub>Tier 4 PDF · Threads: The animals who went first, Hard truths · Content notes: Animals die · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/) · [skyatnightmagazine.com](https://www.skyatnightmagazine.com/space-missions/felicette-first-cat-space) · [rfi.fr](https://www.rfi.fr/en/france/20231015-felicette-the-french-space-cat-the-world-s-only-feline-astronaut)</sub>
 
 ### 31 July 1964 · United States · NASA / Jet Propulsion Laboratory
 **After six failures, Ranger 7 sends back the first close-up pictures of the Moon's surface**
@@ -746,7 +746,7 @@ A snow goose shattered his canopy as he came in to land near Houston, and both e
 
 - Jim Lovell and Pete Conrad, driving back from a day of goose hunting, came upon the wreck. Lovell led the investigation and found the remains of the snow goose.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/2016/01/freeman_theodore.pdf) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/first-astronaut-killed-in-flight-during-training) · [science.time.com](https://science.time.com/2013/02/01/nasas-astronaut-day-of-remembrance/slide/ted-freeman/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/2016/01/freeman_theodore.pdf) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/first-astronaut-killed-in-flight-during-training) · [science.time.com](https://science.time.com/2013/02/01/nasas-astronaut-day-of-remembrance/slide/ted-freeman/)</sub>
 
 ### 18 March 1965 · Soviet Union · OKB-1 (Sergei Korolev)
 **Alexei Leonov makes the first spacewalk**
@@ -798,7 +798,7 @@ His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his
 - The radio link between the ground and White failed, so Jim McDivitt had to relay the order to come back inside.
 - One of White's thermal gloves slipped out of the hatch before the two of them could get it shut.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/) · [airandspace.si.edu](https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/walking-space-our-favorite-facts-about-first-us-spacewalk)</sub>
+<sub>Tier 4 PDF · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/) · [airandspace.si.edu](https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/walking-space-our-favorite-facts-about-first-us-spacewalk)</sub>
 
 ### 14 July 1965 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 4 sends back the first close-up pictures of Mars**
@@ -850,7 +850,7 @@ The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era 
 
 - His mother had told her neighbors only that his work had to do with aviation, so they took him for a pilot. When his daughter Natalia called her office to say her father had died, her colleagues didn't connect it with the Chief Designer in the news.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/) · [famhist.ru](http://www.famhist.ru/famhist/korol/00058a35.htm)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: People die, Prison and persecution · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/) · [famhist.ru](http://www.famhist.ru/famhist/korol/00058a35.htm)</sub>
 
 ### 3 February 1966 · Soviet Union
 **Luna 9 makes the first soft landing on the Moon**
@@ -882,7 +882,7 @@ Coming in to land in rain, snow and fog at St. Louis, their T-38 clipped the roo
 - Their spacecraft wasn't damaged. Two days later it rolled out for shipment to the Cape past a flag at half-staff.
 - It was the first time a NASA backup crew had to take over a mission.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-elliot-see-and-charles-bassett/) · [archive.org](https://web.archive.org/web/20190714132646/https:/www.hq.nasa.gov/office/pao/History/SP-4203/ch14-2.htm) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-elliot-see-and-charles-bassett/) · [archive.org](https://web.archive.org/web/20190714132646/https:/www.hq.nasa.gov/office/pao/History/SP-4203/ch14-2.htm) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
 
 ### 1 March 1966 · Soviet Union
 **Venera 3 becomes the first spacecraft to reach another planet**
@@ -973,7 +973,7 @@ Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons
 
 - NASA's leaders were in Washington that day for a conference, and its members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space) · [1997-2001.state.gov](https://1997-2001.state.gov/www/global/arms/treaties/space1.html) · [1997-2001.state.gov](https://1997-2001.state.gov/briefings/statements/970425a.html) · [lbjlibrary.org](https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html)</sub>
+<sub>Tier 4 PDF · Threads: Rivals to partners · Content notes: People die · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space) · [1997-2001.state.gov](https://1997-2001.state.gov/www/global/arms/treaties/space1.html) · [1997-2001.state.gov](https://1997-2001.state.gov/briefings/statements/970425a.html) · [lbjlibrary.org](https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html)</sub>
 
 ### 27 January 1967 · United States · NASA
 **Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire**
@@ -989,7 +989,7 @@ In a test considered safe, a spark in the pure-oxygen cabin became an inferno in
 - Worried about the flammable netting and Velcro in their cabin, the crew gave program manager Joe Shea a joke portrait of the three of them praying over a model of the spacecraft. The inscription said that this time they'd "decided to go over your head."
 - Fed up with a simulator that never kept up with the spacecraft's changes, Gus Grissom hung a lemon on it.
 
-<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html) · [history.com](https://www.history.com/articles/remembering-the-apollo-1-tragedy)</sub>
+<sub>Tier 6 Book · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html) · [history.com](https://www.history.com/articles/remembering-the-apollo-1-tragedy)</sub>
 
 ### 24 April 1967 · Soviet Union
 **Vladimir Komarov becomes the first person to die during a spaceflight**
@@ -1003,7 +1003,7 @@ His new spacecraft failed in orbit, and on the way home its parachutes tangled a
 - Yuri Gagarin, his backup, was his link to the ground near the end. "We're waiting on Earth!" Gagarin told him, and Komarov answered that it wasn't long now until they would meet.
 - At home his family guessed something was wrong when the phone line went dead. A general came to the door, and his wife, Valentina, asked only, "Are you sure?"
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [thespacereview.com](https://thespacereview.com/article/3229/2) · [thespacereview.com](https://www.thespacereview.com/article/3229/1)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Content notes: People die · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [thespacereview.com](https://thespacereview.com/article/3229/2) · [thespacereview.com](https://www.thespacereview.com/article/3229/1)</sub>
 
 ### 5 October 1967 · United States · NASA
 **Astronaut C. C. Williams dies in a jet crash, and the crew he would have joined carries him to the Moon**
@@ -1013,7 +1013,7 @@ A mechanical failure brought down his T-38 near Tallahassee while he was flying 
 - Alan Bean, who took his place on the crew, asked Williams's widow, Beth, if they could take his wings to the Moon. She said it seemed the right thing to do.
 - Bean set the wings down near the edge of Surveyor Crater while Pete Conrad saluted.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-on-the-way-to-the-moon-astronaut-clifton-c-c-c-williams/) · [science.nasa.gov](https://science.nasa.gov/resource/apollo-mission-patches/) · [alanbeangallery.com](https://www.alanbeangallery.com/dedication) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-on-the-way-to-the-moon-astronaut-clifton-c-c-c-williams/) · [science.nasa.gov](https://science.nasa.gov/resource/apollo-mission-patches/) · [alanbeangallery.com](https://www.alanbeangallery.com/dedication) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
 
 ### 18 October 1967 · Soviet Union · Lavochkin design bureau
 **Venera 4 parachutes into the atmosphere of Venus**
@@ -1066,7 +1066,7 @@ On his first flight above 50 miles, the rocket plane went into a spin on the way
 - Riding under the B-52 before the drop, Adams told the control room, "I am just a tourist," then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.
 - When he radioed "I'm in a spin, Pete," the controllers, who had no display of his heading, saw only slow pitching and rolling. One reaction, the record says, was disbelief: a feeling that he might be overstating it.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/reference/x-15/) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [nasa.gov](https://www.nasa.gov/people-of-nasa/kennedy-space-centers-nasa-day-of-remembrance-honors-fallen-astronauts/) · [nasa.gov](https://www.nasa.gov/history/x15/adams.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20190001985/downloads/20190001985.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf) · [check-six.com](https://www.check-six.com/Crash_Sites/X-15_Report/Radio_transcript.htm)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/centers-and-facilities/armstrong/nasa-armstrong-remembers-pilots-who-lost-their-lives/) · [nasa.gov](https://www.nasa.gov/reference/x-15/) · [amfcse.org](https://www.amfcse.org/who-we-honor) · [nasa.gov](https://www.nasa.gov/people-of-nasa/kennedy-space-centers-nasa-day-of-remembrance-honors-fallen-astronauts/) · [nasa.gov](https://www.nasa.gov/history/x15/adams.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20190001985/downloads/20190001985.pdf) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf) · [check-six.com](https://www.check-six.com/Crash_Sites/X-15_Report/Radio_transcript.htm)</sub>
 
 ### 29 November 1967 · Australia · Weapons Research Establishment / University of Adelaide
 **Australia launches its first satellite, WRESAT, from the Woomera desert**
@@ -1088,7 +1088,7 @@ A test pilot with a doctorate in chemistry, he was teaching the steep, engine-of
 - Seven younger astronauts from his program later moved to NASA, and all of them flew on the shuttle. NASA's Bob Cabana said Lawrence would have been one of them.
 - His name was added to the Space Mirror Memorial on the 30th anniversary of his death.
 
-<sub>Tier 4 PDF · Threads: The fallen, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/people-of-nasa/robert-lawrence-honored-in-50th-anniversary-memorial-ceremony/) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Who gets to go · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/people-of-nasa/robert-lawrence-honored-in-50th-anniversary-memorial-ceremony/) · [amfcse.org](https://www.amfcse.org/who-we-honor)</sub>
 
 ### 22 January 1968 · United States · NASA / Grumman
 **Apollo 5, the first test flight of the lunar module**
@@ -1111,7 +1111,7 @@ The first human in space died at 34, with his instructor Vladimir Seryogin, in b
 - His younger daughter, Galina, was seven. She remembered asking whether he wanted to go to space again. Very much, he told her.
 - Thirty years later some 4,000 people gathered at the crash site. An 11-year-old girl told a visiting reporter she had studied Gagarin in world history, not Russian: "He belongs to world."
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [phys.org](https://phys.org/news/2011-04-sharp-plane-manoeuvre-gagarin-death.html) · [kosmonavtika.com](http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf) · [bbc.com](https://www.bbc.com/news/science-environment-22940068) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-family-he-left-behind-516092/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/saint-yuri-351794/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [phys.org](https://phys.org/news/2011-04-sharp-plane-manoeuvre-gagarin-death.html) · [kosmonavtika.com](http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf) · [bbc.com](https://www.bbc.com/news/science-environment-22940068) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-family-he-left-behind-516092/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/saint-yuri-351794/)</sub>
 
 ### 18 September 1968 · Soviet Union
 **Zond 5 carries the first living things around the Moon and home**
@@ -1384,7 +1384,7 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 - They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung, the rules said the whole crew had to go, and Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
 
-<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz11-accident.html)</sub>
+<sub>Tier 6 Book · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/soyuz11-accident.html)</sub>
 
 ### 30 July 1971 · United States · NASA
 **Apollo 15 brings the first car to the Moon, and a memorial to the fallen**
@@ -1672,7 +1672,7 @@ A military navigation satellite was the first of a constellation that now guides
 
 - On 1 September 1983 a Korean Air Lines jet strayed off course into Soviet airspace and was shot down, killing all 269 aboard. Two weeks later President Reagan promised that GPS would be open to civilian aircraft once it was working.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps/gps-begins) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps) · [gps.gov](https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-soviet-attack-korean-civilian-airliner-1) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/challenges-of-satellite-navigation/soviets-shoot-down-an-airliner)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth · Content notes: People die · Sources: [losangeles.spaceforce.mil](https://www.losangeles.spaceforce.mil/News/Commentaries/Display/Article/344771/gps-wing-observes-navstars-30th-anniversary/) · [spoc.spaceforce.mil](https://www.spoc.spaceforce.mil/News/Article-Display/Article/4172691/space-warfighter-heritage-gps-improved-for-public-use) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps/gps-begins) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/gps) · [gps.gov](https://www.gps.gov/sites/default/files/2025-06/AdvisoryMeetings_Parkinson-2_May2023.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf) · [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-soviet-attack-korean-civilian-airliner-1) · [timeandnavigation.si.edu](https://timeandnavigation.si.edu/satellite-navigation/challenges-of-satellite-navigation/soviets-shoot-down-an-airliner)</sub>
 
 ### 2 March 1978 · Czechoslovakia + Soviet Union · Interkosmos
 **Vladimír Remek becomes the first person in space from neither superpower**
@@ -1763,7 +1763,7 @@ Two hours before launch, a Vostok rocket blew up on the pad and burned the launc
 
 - The government commission put the explosion down to the "unauthorized actions" of one member of the launch crew, many of whom had died in the fire.
 
-<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm) · [kpi.ua](https://kpi.ua/en/15-03-27)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Content notes: People die · Sources: [guraran.ru](http://guraran.ru/news/newsread/news_id-14095) · [latimes.com](https://www.latimes.com/archives/la-xpm-1989-09-28-mn-335-story.html) · [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/world/monitoring/media_reports/705808.stm) · [globalsecurity.org](https://www.globalsecurity.org/space/world/russia/plesetsk-chron.htm) · [kpi.ua](https://kpi.ua/en/15-03-27)</sub>
 
 ### 26 March 1980 · France · Arianespace
 **Arianespace, the world's first commercial launch company, is founded**
@@ -1847,7 +1847,7 @@ After a countdown rehearsal, workers stepped into the shuttle's engine compartme
 - Two coworkers who tried to help, William Wolford and Jimmy Harper, were overcome by the nitrogen too.
 - Three weeks later, John Young and Bob Crippen honored them from orbit: "They believed in the space program, and it meant a lot to them."
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-three-weeks-before-launch-the-sts-1-crew-completes-a-countdown-demonstration/) · [sma.nasa.gov](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2011-10-03-sts1prelaunchaccident-vits.pdf) · [upi.com](https://www.upi.com/Archives/1981/03/19/A-space-shuttle-worker-was-killed-Thursday-apparently-by/5620353826000/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-three-weeks-before-launch-the-sts-1-crew-completes-a-countdown-demonstration/) · [sma.nasa.gov](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2011-10-03-sts1prelaunchaccident-vits.pdf) · [upi.com](https://www.upi.com/Archives/1981/03/19/A-space-shuttle-worker-was-killed-Thursday-apparently-by/5620353826000/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/)</sub>
 
 ### 12 April 1981 · United States · NASA
 **Columbia makes the first Space Shuttle flight**
@@ -1979,7 +1979,7 @@ Sunlight glinting off high clouds looked to the new satellite system like five m
 - "I felt like I was sitting on a hot frying pan," he said of the minutes when he couldn't move.
 - Instead of thanks he got a reprimand, for mistakes in his logbook, and he kept the story to himself for ten years.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-europe-24280831) · [armscontrol.org](https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77) · [armscontrol.ru](https://www.armscontrol.ru/start/publications/petrov.htm) · [russianspaceweb.com](https://russianspaceweb.com/oko.html) · [pbs.org](https://www.pbs.org/wgbh/nova/military/nuclear-false-alarms.html) · [russianforces.org](https://russianforces.org/podvig/Podvig-False_alarms_and_incidents-2025.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: War and weapons · Sources: [bbc.com](https://www.bbc.com/news/world-europe-24280831) · [armscontrol.org](https://www.armscontrol.org/act/2017-10/news-briefs/man-who-saved-world-dies-77) · [armscontrol.ru](https://www.armscontrol.ru/start/publications/petrov.htm) · [russianspaceweb.com](https://russianspaceweb.com/oko.html) · [pbs.org](https://www.pbs.org/wgbh/nova/military/nuclear-false-alarms.html) · [russianforces.org](https://russianforces.org/podvig/Podvig-False_alarms_and_incidents-2025.pdf)</sub>
 
 ### 26 September 1983 · Soviet Union
 **Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad**
@@ -2236,7 +2236,7 @@ On the coldest morning NASA had ever launched, a rubber seal in a booster joint 
 - Ron McNair, who had played his saxophone in orbit on his first flight, rehearsed a piece Jean-Michel Jarre wrote for him to record on this one, for a concert in Houston. Jarre called it "Ron's Piece" and billed it as the first music performed and recorded in space.
 - That evening President Reagan told the nation, "We will never forget them, nor the last time we saw them."
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch5.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch6.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch8.htm) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew/) · [nasa.gov](https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch3.htm) · [npr.org](https://www.npr.org/2021/03/07/974534021/remembering-allan-mcdonald-he-refused-to-approve-challenger-launch-exposed-cover) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v4part7.htm) · [jeanmicheljarre.com](https://jeanmicheljarre.com/music/rendez-vous) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch5.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch6.htm) · [nasa.gov](https://www.nasa.gov/history/rogersrep/v1ch8.htm) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19860015255/downloads/19860015255.pdf) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-president-reagan-announces-teacher-in-space-project/)</sub>
 
 ### 11 February 1986 · United States · Rogers Commission
 **Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong**
@@ -2667,7 +2667,7 @@ The first Long March 3B tipped over and hit the ground 22 seconds after liftoff,
 - Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before.
 - According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 
-<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1) · [govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html)</sub>
+<sub>Tier 4 PDF · Threads: The fallen, Hard truths · Content notes: People die · Sources: [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/disaster-at-xichang-2873673/) · [thespacereview.com](https://www.thespacereview.com/article/2323/1) · [thespacereview.com](https://www.thespacereview.com/article/2326/1) · [govinfo.gov](https://www.govinfo.gov/content/pkg/GPO-CRPT-105hrpt851/html/ch6bod.html)</sub>
 
 ### 18 May 1996 · United States · X Prize Foundation
 **A $10 million prize is offered for the first private spaceship**
@@ -3061,7 +3061,7 @@ Foam that broke off the fuel tank 82 seconds after launch punched a hole in the 
 - Pages of Ramon's diary survived the fall to Earth.
 - Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-remembering-columbia-and-her-crew/) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077592) · [yadvashem.org](https://www.yadvashem.org/press-release/05-february-2003-07-55.html) · [blog.nli.org.il](https://blog.nli.org.il/en/ilan_ramon_diary/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%201/chapter2.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%202/chapter5.pdf)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Content notes: People die · Sources: [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/history/20-years-ago-remembering-columbia-and-her-crew/) · [nbcnews.com](https://www.nbcnews.com/id/wbna3077592) · [yadvashem.org](https://www.yadvashem.org/press-release/05-february-2003-07-55.html) · [blog.nli.org.il](https://blog.nli.org.il/en/ilan_ramon_diary/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%201/chapter2.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/columbia/troxell/columbia%20web%20site/caib/caib%20website/caib%20report/volume%201/part%202/chapter5.pdf)</sub>
 
 ### 22 August 2003 · Brazil · Centro Técnico Aeroespacial
 **A Brazilian rocket ignites on the launch pad at Alcântara, killing 21 technicians**
@@ -3076,7 +3076,7 @@ During launch preparations, one of the rocket's first-stage motors fired without
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
 - The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls1) · [gov.br](https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/transporte-espacial/vls-1)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls1) · [gov.br](https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/transporte-espacial/vls-1)</sub>
 
 ### 15 October 2003 · China · China Manned Space Engineering
 **Yang Liwei becomes China's first astronaut, making China the third country to send a person into space**
@@ -3296,7 +3296,7 @@ The test shattered an old weather satellite at 850 km, high enough that thousand
 
 - Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf) · [everycrsreport.com](https://www.everycrsreport.com/reports/RS22652.html) · [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/10736700802117346) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070007324/downloads/20070007324.pdf) · [esa.int](https://www.esa.int/it/articoli/space-station-manoeuvres-to-avoid-space-debris)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: War and weapons · Sources: [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf) · [orbitaldebris.jsc.nasa.gov](https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv12i1.pdf) · [everycrsreport.com](https://www.everycrsreport.com/reports/RS22652.html) · [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/10736700802117346) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070007324/downloads/20070007324.pdf) · [esa.int](https://www.esa.int/it/articoli/space-station-manoeuvres-to-avoid-space-debris)</sub>
 
 ### 26 July 2007 · United States · Scaled Composites
 **An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert**
@@ -3308,7 +3308,7 @@ Eric Blackwell, Glen May and Todd Ivens were watching a nitrous oxide flow test 
 - Founder Burt Rutan said it was the first injury in a test in the company's 25 years.
 - The company redesigned the tank and promised to share what it learned with the rest of the young industry.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-2007-jul-28-me-mojave28-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-2008-jan-19-sci-rutan19-story.html) · [nytimes.com](https://www.nytimes.com/2008/02/09/us/09scaled.html) · [spacenews.com](https://spacenews.com/scaled-composites-accident-investigation-update/) · [csb.gov](https://www.csb.gov/file.aspx?DocumentId=6022) · [ishn.com](https://www.ishn.com/articles/87352-private-rocketship-builder-cited-following-deadly-explosion-1-21)</sub>
+<sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [latimes.com](https://www.latimes.com/archives/la-xpm-2007-jul-28-me-mojave28-story.html) · [latimes.com](https://www.latimes.com/archives/la-xpm-2008-jan-19-sci-rutan19-story.html) · [nytimes.com](https://www.nytimes.com/2008/02/09/us/09scaled.html) · [spacenews.com](https://spacenews.com/scaled-composites-accident-investigation-update/) · [csb.gov](https://www.csb.gov/file.aspx?DocumentId=6022) · [ishn.com](https://www.ishn.com/articles/87352-private-rocketship-builder-cited-following-deadly-explosion-1-21)</sub>
 
 ### 8 August 2007 · United States · NASA
 **Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger**
@@ -3606,7 +3606,7 @@ After claiming orbits in 1998 and 2009 that no one could ever detect, it finally
 
 - In April, with dozens of foreign reporters invited in, the regime had to admit a failure on the spot. This time it waited about an hour and a half, until it was sure, before announcing success.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683) · [38north.org](https://www.38north.org/2012/09/nhansen091212/) · [csis.org](https://www.csis.org/analysis/north-koreas-second-rocket-launch-2012) · [armscontrol.org](https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context) · [globalnews.ca](https://globalnews.ca/news/318363/north-koreans-dance-in-the-streets-celebrating-rocket-launch/)</sub>
+<sub>Tier 4 PDF · Threads: Hard truths · Content notes: War and weapons · Sources: [bbc.com](https://www.bbc.com/news/world-asia-20690338) · [bbc.com](https://www.bbc.com/news/world-asia-20695913) · [cbc.ca](https://www.cbc.ca/news/world/north-korean-satellite-in-orbit-after-rocket-launch-1.1133683) · [38north.org](https://www.38north.org/2012/09/nhansen091212/) · [csis.org](https://www.csis.org/analysis/north-koreas-second-rocket-launch-2012) · [armscontrol.org](https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context) · [globalnews.ca](https://globalnews.ca/news/318363/north-koreans-dance-in-the-streets-celebrating-rocket-launch/)</sub>
 
 ### 12 May 2013 · Canada · Canadian Space Agency
 **Chris Hadfield sings "Space Oddity" aboard the space station, and millions watch**
@@ -3672,7 +3672,7 @@ Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "fea
 - Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
 - Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths, Opening space to everyone · Sources: [ntsb.gov](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf) · [spacepolicyonline.com](https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/) · [ntsb.gov](https://www.ntsb.gov/news/events/Documents/2015_spaceship2_BMG_HumanPerformancePresentation.pdf)</sub>
+<sub>Tier 6 Book · Threads: The fallen, Hard truths, Opening space to everyone · Content notes: People die · Sources: [ntsb.gov](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf) · [spacepolicyonline.com](https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/) · [ntsb.gov](https://www.ntsb.gov/news/events/Documents/2015_spaceship2_BMG_HumanPerformancePresentation.pdf)</sub>
 
 ### 12 November 2014 · European Space Agency + Germany · DLR (German Aerospace Center)
 **Europe's Philae lands on a comet, bounces, and keeps working where it falls**
@@ -4056,7 +4056,7 @@ One of the Mercury 13 women who passed astronaut tests six decades earlier rode 
 > “I want to go again, fast.” — Wally Funk, after landing  
 
 - The same flight carried the youngest person to fly in space, Oliver Daemen, 18, the first paying customer.
-- During a short hold on the pad, Jeff Bezos said, she got impatient: they were burning daylight, so let's go. In space she called out, "Oh my word, look at the world!" Waiting at the landing site was one of the roughly 3,000 pilots she had taught.
+- During a short hold on the pad, Jeff Bezos said, she got impatient: they were burning daylight, so let's go. In space she called out, "Oh my word, look at the world!" Waiting at the landing site was one of the 3,000 or more pilots she had taught.
 
 <sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [blueorigin.com](https://www.blueorigin.com/news/first-human-flight-updates) · [theguardian.com](https://www.theguardian.com/science/2021/jul/20/wally-funk-space-blue-origin-flight) · [reuters.com](https://www.reuters.com/business/aerospace-defense/pioneering-female-aviator-wally-funk-is-americas-new-sweetheart-2021-07-20/) · [blueorigin.com](https://www.blueorigin.com/news/wally-funk-will-fly-to-space-on-new-shepard) · [reuters.com](https://www.reuters.com/lifestyle/science/trailblazing-female-pilot-will-go-space-age-82-with-jeff-bezos-2021-07-01/) · [nbcnews.com](https://www.nbcnews.com/science/space/jeff-bezos-picks-female-aerospace-pioneer-space-launch-rcna1319) · [space.com](https://www.space.com/wally-funk-blue-origin-new-shepard-launch-reaction) · [npr.org](https://www.npr.org/2021/07/20/1018367152/jeff-bezos-skittle-blue-origin-space-overheard)</sub>
 
@@ -4195,7 +4195,7 @@ About 122 grams of a carbon-rich asteroid came home, more than twice the goal. I
 *What they wanted:* Dante Lauretta's team framed the mission around two of the oldest questions, where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.
 
 - Two of 35 fasteners on the sampler wouldn't budge with the approved tools. Curators scooped what they could and waited months for a custom tool to get the rest.
-- Flying to the landing zone in a helicopter, without the live video, Dante Lauretta braced for a crater and told himself to keep it together. When "main chute" came over the radio, tears streamed down his face. Reaching the capsule felt like seeing an old friend, he said: "I did want to give it a hug."
+- Flying to the landing zone in a helicopter, without the live video, Dante Lauretta braced for the worst and told himself to keep it together. When "main chute" came over the radio, tears streamed down his face. Reaching the capsule felt like seeing an old friend, he said: "I did want to give it a hug."
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/full/10.1111/maps.14227) · [nasa.gov](https://www.nasa.gov/news-release/nasas-bennu-asteroid-sample-contains-carbon-water/) · [nasa.gov](https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/) · [osiris-rex.lpl.arizona.edu](https://osiris-rex.lpl.arizona.edu/objectives/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/osirisrexpresskit-2023.pdf) · [nasa.gov](https://www.nasa.gov/missions/osiris-rex/osiris-rex-prepared-for-mapping-sampling-mission-to-asteroid-bennu/) · [news.arizona.edu](https://news.arizona.edu/news/gift-space-uarizona-led-osiris-rex-mission-delivers-largest-ever-asteroid-sample-earth) · [space.com](https://www.space.com/nasa-osiris-rex-dante-lauretta-parachute-emotions)</sub>
 
@@ -4210,7 +4210,7 @@ Japan became the fifth country to soft-land on the Moon, and proved a landing co
 
 - Two tiny rovers hopped off just before touchdown. One, a tennis-ball-sized robot co-built by a toy company, split open, crawled across the dust and sent home the photo of SLIM standing on its head.
 - When the sunlight swung around, SLIM woke up and kept working. It survived three freezing lunar nights it was never built to live through.
-- Asked at the press conference that night to score the mission, Hitoshi Kuninaka, head of JAXA's space science institute, gave it a bare pass, 60 out of 100, and said his staff wouldn't be surprised that he was being harsh.
+- Asked at the first press conference to score the mission, Hitoshi Kuninaka, head of JAXA's space science institute, gave it a bare pass, 60 out of 100, and said his staff wouldn't be surprised that he was being harsh.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2024/01/20240125-1_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/outreach/announcements/files/SLIM-pressconf-20240125.pdf) · [space.com](https://www.space.com/japan-slim-moon-lander-photo-lunar-surface) · [reuters.com](https://www.reuters.com/world/asia-pacific/japan-says-slim-spacecrafts-pinpoint-moon-landing-is-success-2024-01-25/) · [apnews.com](https://apnews.com/article/japan-jaxa-moon-probe-slim-78edbd90fd46837d272277700431ed95) · [global.jaxa.jp](https://global.jaxa.jp/countdown/slim/SLIM-mediakit-EN_2308.pdf) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/topics/files/SLIM-press-briefing-20241226.pdf) · [bbc.com](https://www.bbc.com/news/live/science-environment-68019846)</sub>
 

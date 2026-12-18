@@ -10,6 +10,7 @@
   people: [Wernher von Braun, Magnus von Braun]
   categories: [turning-point]
   threads: [hard-truths]
+  content_notes: [war]
   tier: 4
   teaser: >-
     The engineers behind the V-2 came to America through Project Paperclip with their
@@ -396,6 +397,7 @@
   people: [Albert II]
   categories: [first, animals]
   threads: [animals-who-went-first]
+  content_notes: [animal-deaths]
   tier: 6
   teaser: >-
     A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground.

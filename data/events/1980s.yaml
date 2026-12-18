@@ -10,6 +10,7 @@
   craft: Vostok-2M carrying a spy satellite
   categories: [loss]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     Two hours before launch, a Vostok rocket blew up on the pad and burned the launch crew,
@@ -530,6 +531,7 @@
   people: [John Bjornstad, Forrest Cole, Nick Mullon]
   categories: [loss]
   threads: [the-fallen]
+  content_notes: [deaths]
   tier: 4
   teaser: >-
     After a countdown rehearsal, workers stepped into the shuttle's engine compartment
@@ -1294,6 +1296,7 @@
   people: [Stanislav Petrov]
   categories: [turning-point]
   threads: [hard-truths]
+  content_notes: [war]
   tier: 4
   teaser: >-
     Sunlight glinting off high clouds looked to the new satellite system like five missile
@@ -2673,6 +2676,7 @@
   people: [Francis R. Scobee, Michael J. Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis, Christa McAuliffe]
   categories: [loss]
   threads: [the-fallen, hard-truths]
+  content_notes: [deaths]
   tier: 6
   teaser: >-
     On the coldest morning NASA had ever launched, a rubber seal in a booster joint
