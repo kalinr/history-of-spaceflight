@@ -213,12 +213,37 @@ The nine web events after 1979 that had no moment now each have one (9 moments, 
 
 **Facts rather than human moments** (kept): BEAM's 25 bursts of air, Voyager 2 following in 2018, VSS Unity reaching space in 2018, Hague and Ovchinin flying again on MS-12, the Kelly twins' gene numbers.
 
+## Audit: the 2020s *(2026-12-17, second session)*
+
+70 moments on 43 web events. 8 corrected or sharpened in place, 4 new moments, 12 sources added. Snapshot check: 11 events changed in the decade (moments and sources only; Inspiration4's goal changed by hand afterwards, below).
+
+**Corrected:**
+- Chang'e 5's flag: the cited CGTN piece doesn't name a textile university. It's right, though: the flag was made by a CASIC Sanjiang team with Wuhan Textile University, and choosing the fiber alone took more than a year of testing twenty or thirty candidates (Xinhua / People's Daily Overseas, in Chinese; WTU's own page, which says the university's work ran eight years). The moment now says so, with both sources.
+- Odysseus (IM-1): the first moment repeated the `cause` (the switch never flipped) and read as if the NASA-laser patch had worked, which the `cause` says it didn't. It's now the human part: they found the dead lasers a day early only because the orbit looked wrong, about five minutes before landing otherwise, and did a month's software work in an hour and a half (CTO Tim Crain, SpaceNews; The Space Review). The CEO's "punch in the stomach" now has its scene: Tim Crain's face going white when Steve Altemus told him (The Space Review, 2024).
+- Webb's launch: the Ariane 5 didn't spare it course corrections; the two burns just took less fuel than planned (NASA's Webb blog, 2021).
+- Inspiration4's goal (not a moment): it said more than $240 million for St. Jude; St. Jude's own page says more than $250 million against a $200 million goal, and the goal now says so (open question ticked). The third moment now repeats it, so it's on the facts list.
+
+**Sharpened:** Hope's 80 percent: Sarah Al Amiri's science team started out all women, and a diversity push brought it down to 80 (CSIS transcript, 2021). Ingenuity's Wright Flyer swatch, now sourced (JPL, PIA24438) and with the engineers practicing their heat sterilization first on store-bought fabric (Bob Balaram, JPL's *On a Mission* podcast). Shenzhou-22's cracked window: Chen Dong wondered if something was stuck to the glass, Chen Zhongrui thought it looked like a leaf, and they studied it with tablets, phones, a magnifier and a 40x microscope (People's Daily, April 2026, in Chinese). Varda's capsule passed over its Utah landing site twice a day through the eight-month wait, which, co-founder Delian Asparouhov said, ground the team down (Ars Technica, 2024).
+
+**New moments:** Nuri: Han Young-min's wife, seeing the video of his hand-heart, complained he had never made one for her; and the night before, he prayed to "God, Mother, Buddha" while walking around the assembly building, and for once didn't dream of the engine blowing up (Korea JoongAng Daily, 2022). Michaela Benthaus laughed the whole way up; a patient transfer board got her aboard, and Koenigsmann and the crew's trainer Jake Mills lifted her down after landing (Sky News, 2025). Shenzhou-24: Tang Hongbo's mother's "You are amazing, son!" after his second flight, and the village in Hunan he never imagined flying three times from (Xinhua profile, 2026).
+
+**Sources added:** Time on the Abelas cracking the parachute code about two hours after Allen Chen's hint (Steltzner's "something like 6 hours" was for the whole internet, CNN).
+
+**Checked against their sources and kept:** Hayabusa2 (Tsuda's treasure chest), Hope's "bunch of kids" (Nature), Perseverance's code (Ian Clark, AP), Ingenuity (Aung's Wright brothers moment; Wright Brothers Field), Zhurong, Shatner (all three), Nuri's sensor (JoongAng), Webb's first images (Pontoppidan's two hours in his basement; the quiet room, both Scientific American), Starship's first flight (Kate Tice's "icing on the cake", Space.com), Chandrayaan-3 (Sivan's tears and Modi's long hug; Somanath's "India is on the Moon", ThePrint/PTI), Ed Dwight's fan mail (CBS), Starliner (Williams's 62 hours, NASA), the booster catch (Huot's "magic", Tice's "absolutely insane", Space.com), Europa Clipper (Ada Limón's tear, Library of Congress blog), New Glenn (Dave Limp's odds, Blue Origin), Shenzhou-22 (Chen Dong and Zhang Lu; 210 days, Xinhua), Shenzhou-24 (Tang's third visit; Ali's cyanobacteria, Xinhua), Baikonur (the 1970s spare cabins, 150 workers, NASASpaceflight), Benthaus's training (Blue Origin), Artemis II's crater (Wiseman wept, AP; the minute of silence, NPR), Long March 10B (Navigator's lidar, Chen Muye's net that forgives a near miss, Xinhua; Chen Mingbo's "dead center", CGTN), Starship's ship catch ("Baby Come Back", Space.com; the booster exploding before it hit the water, CNBC), Voyager 1 (the carrier signal; the three swapped devices, "not without risk", NASA), BepiColombo (Frank Budnik's call around 1 a.m., ESA), Hera (the dinosaur hall, ESA), Tianwen-2 (the spin that made sampling risky, CGTN).
+
+**Read and kept, not re-fetched this session** (well-documented facts that match what their cited NASA, agency and news pages cover; worth a source check in the polish pass): Demo-2 (Endeavour; Hurley's flag; the first American splashdown since 1975), Tianhe (Liu Yang), Wally Funk (Oliver Daemen), Inspiration4 (all three), DART (LICIACube), Artemis I (Moonikin Campos; the heat shield), OSIRIS-REx's two fasteners, SLIM (both), Starliner's thrusters, Chang'e 6 (both), Polaris Dawn (Gillis's violin), Blue Ghost's 9,000 pictures, Fram2 (both), Artemis II's Rise and eclipse glasses, Roman, Tianwen-2's name.
+
+**Facts rather than human moments** (kept): Chang'e 5's 2-billion-year-old rocks, Webb's fuel, Ingenuity's last flight, Wally Funk's flightmate Oliver Daemen, Inspiration4's three (the $250 million now repeats the goal), Tianhe's Liu Yang, DART's cubesat, Artemis I's heat shield, OSIRIS-REx's fasteners, Starliner's two, Chang'e 6's partners, Blue Ghost's 9,000 pictures, Fram2's crew list, Roman's namesake, Long March 10B's ship, the booster's end on Flight 15, Voyager 1's two, Shenzhou-22's 210 days, Tianwen-2's name. Several of these events (Tianhe, DART, Artemis I, OSIRIS-REx, Blue Ghost, Roman) have no human moment at all yet.
+
 ## Totals so far
 
-82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.
+First session: 82 new moments, 3 new public-domain quotes and 81 new sources, on 62 events; 2 moments corrected (Verne, Vanguard TV3); every web event now has a moment.
+
+Second session (the audit, 1980s to 2020s: 397 moments read, nearly all against their sources): 52 moments corrected or sharpened in place, 9 new moments, 38 new sources. No moment, field or source removed (checked against a snapshot taken before the audit).
 
 ## Still to do
 
-- **Audit the 1980s through the 2020s:** about 390 existing moments, read against their sources the same way. The gaps are closed, so this is now the whole of the remaining pass.
+- ~~**Audit the 1980s through the 2020s.**~~ Done *(2026-12-17, second session)*.
+- **Events with no human moment yet:** the 2020s list above (Tianhe, DART, Artemis I, OSIRIS-REx, Blue Ghost, Roman) plus any earlier event whose only moments are on the facts lists. These come first.
 - **Thin events:** big events with a single moment (Apollo 11 has three, Gagarin one, the first Shuttle and Challenger are worth a look) could take a second, especially a bystander voice.
 - **Facts that aren't human moments,** listed under each decade above, for the polish pass.

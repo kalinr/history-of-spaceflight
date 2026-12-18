@@ -224,7 +224,7 @@
     rock ever brought back, and dating them could show how long the Moon's volcanoes
     stayed active.
   moments:
-    - "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of a fabric a textile university spent a year developing so its red wouldn't fade in raw sunlight."
+    - "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. Just choosing the fiber took the team more than a year, testing twenty or thirty candidates for one whose red wouldn't fade in raw sunlight."
     - "The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove."
   sources:
     - title: CNSA, China's Chang'e-5 retrieves 1,731 grams of moon samples (2020)
@@ -239,6 +239,10 @@
       url: https://doi.org/10.1360/sst-2021-0155
     - title: "Qian et al., Geology and scientific significance of the Rümker region, Chang'E-5's landing region, JGR Planets (2018)"
       url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JE005595
+    - title: "Xinhua / People's Daily Overseas, Custom-made \"China red\" for the Moon (2020, in Chinese)"
+      url: http://www.xinhuanet.com/politics/2020-12/06/c_1126826351.htm
+    - title: "Wuhan Textile University, Chang'e-5 fabric national flag developed by WTU (2020)"
+      url: https://english.wtu.edu.cn/info/1018/1408.htm
   verified: true
   date_note: "Capsule landed early on 17 Dec 2020, Beijing time (16 Dec UTC)."
   notes: >-
@@ -320,7 +324,7 @@
     that weather drives the loss of hydrogen and oxygen, the makings of water, to space.
   moments:
     - "The engineers, average age 27, kept hearing: 'You guys are a bunch of kids. How are you going to reach Mars?'"
-    - "Eighty percent of the mission's scientists were women."
+    - "Eighty percent of the mission's scientists were women. The science team Sarah Al Amiri led had started out all women; she said a push for diversity brought it down to 80 percent."
   sources:
     - title: Nature, How a small Arab nation built a Mars mission from scratch in six years (2020)
       url: https://www.nature.com/immersive/d41586-020-01862-z/index.html
@@ -334,6 +338,8 @@
       url: https://emiratesmarsmission.ae/mission/science/
     - title: UCL News, UAE Mars mission shows how space exploration can benefit small nations (2020)
       url: https://www.ucl.ac.uk/news/2020/jul/uae-mars-mission-extraordinary-feat-shows-how-space-exploration-can-benefit-small-nations
+    - title: CSIS, A mission to Mars, a conversation with Sarah Al Amiri (transcript, 2021)
+      url: https://www.csis.org/analysis/mission-mars-conversation-her-excellency-sarah-al-amiri-uae-minister-state-advanced
   verified: true
   notes: >-
     Launched 19 July 2020 on a Japanese H-IIA. Fifth to reach Mars after the US, USSR, ESA and
@@ -418,6 +424,8 @@
       url: https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/
     - title: NASA JPL, Mars 2020 Perseverance launch press kit, science
       url: https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/science/
+    - title: Time, NASA hid an inspiring message on the parachute of the Mars rover Perseverance (2021)
+      url: https://time.com/5942177/perseverance-rover-parachute-message/
   verified: true
   notes: >-
     The Mars Sample Return mission to collect the tubes was in serious budget trouble by
@@ -519,7 +527,7 @@
     its own, because radio signals take too long to steer it from Earth.
   moments:
     - "Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, 'and here it is.'"
-    - "It carried a small swatch of fabric from the original Wright Flyer, and the patch of ground it flew from was named Wright Brothers Field."
+    - "It carried a stamp-sized square of muslin from the Wright Flyer's wing, and the patch of ground it flew from was named Wright Brothers Field. Before heat-sterilizing the swatch, engineers practiced first on samples from a fabric store."
     - "On its 72nd flight in January 2024 a rotor blade broke on landing. It never flew again, but it stayed upright and kept talking to Earth."
   sources:
     - title: NASA, NASA's Ingenuity Mars helicopter succeeds in historic first flight (2021)
@@ -530,6 +538,10 @@
       url: https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/
     - title: Aviation Week, Perseverance arrives at Mars (2021)
       url: https://aviationweek.com/space/perseverance-arrives-mars
+    - title: NASA JPL, PIA24438, Pride of the West, and Mars (2021)
+      url: https://www.jpl.nasa.gov/images/pia24438-pride-of-the-west-mdash-and-mars/
+    - title: NASA JPL, On a Mission podcast, Flying with Ingenuity (2022)
+      url: https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-7-flying-with-ingenuity-the-mars-helicopter/
   verified: true
   notes: >-
     First flight lasted 39.1 seconds. Over the mission it flew more than 14 times farther than
@@ -843,8 +855,8 @@
     as a child and went back to work there as a physician assistant.
   goal: >-
     Jared Isaacman, a payments-company founder and pilot, bought the flight and used it
-    to raise money for St. Jude Children's Research Hospital. It helped raise more than
-    $240 million.
+    to raise money for St. Jude Children's Research Hospital. Its goal was $200 million;
+    it raised more than $250 million.
   moments:
     - "Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis."
     - "Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft."
@@ -1000,7 +1012,7 @@
     a sunshield the size of a tennis court and sits 1.5 million km from Earth, with the
     Sun, Earth and Moon always on one side.
   moments:
-    - "The Ariane 5 put Webb on its path so precisely that it barely needed to correct course, saving enough fuel to stretch its working life by years."
+    - "The Ariane 5 put Webb on its path so precisely that its course corrections took less fuel than planned, leaving enough to run well past its 10-year goal."
   sources:
     - title: NASA Science, Webb deployment
       url: https://science.nasa.gov/mission/webb/deployment/
@@ -1012,6 +1024,8 @@
       url: https://science.nasa.gov/mission/webb/webbs-sunshield/
     - title: NASA Science, How Does Webb Stay Cold?
       url: https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-stay-cold/
+    - title: "NASA Webb blog, NASA says Webb's excess fuel likely to extend its lifetime expectations (2021)"
+      url: https://science.nasa.gov/blogs/webb/2021/12/29/nasa-says-webbs-excess-fuel-likely-to-extend-its-lifetime-expectations/
   verified: true
   notes: >-
     Launched 7:20 a.m. EST. NASA counted 344 single-point failures and 178 release mechanisms.
@@ -1108,6 +1122,8 @@
     that can put satellites in orbit with homegrown rockets.
   moments:
     - "A faulty sensor in an oxidizer tank threatened to delay the launch by a month or two while the stages were taken apart. Then someone suggested sending a person inside the rocket to replace it, and it worked."
+    - "When Han later saw video of himself making the big hand-heart, his wife complained that he had never once made one for her."
+    - "The night before, walking around the assembly building, Han, who isn't religious, prayed to 'God, Mother, Buddha' to keep the launch safe. That night, for once, he didn't dream of the engine exploding."
   sources:
     - title: BBC News, South Korea successfully launches its first satellites into space (2022)
       url: https://www.bbc.co.uk/news/av/world-asia-61886555
@@ -1908,7 +1924,7 @@
     crystallize. W-1 was the first test of the whole chain, as Bruey put it: going to
     space, working there and coming back.
   moments:
-    - "The crystals had formed by about a week after launch. Then the capsule waited in orbit for eight months while the company sought permission to land."
+    - "The crystals had formed by about a week after launch. Then the capsule waited in orbit for eight months while the company sought permission to land, passing over its Utah landing site twice a day; co-founder Delian Asparouhov said the wait ground the whole team down."
   sources:
     - title: Varda Space Industries, W-1 mission
       url: https://www.varda.com/mission/w-1
@@ -1924,6 +1940,8 @@
       url: https://content.delphi.co/delian/the-company-building-factories-in-space-c17211117808
     - title: "IEEE Spectrum, The space-based drug factory that can't come home (2023)"
       url: https://spectrum.ieee.org/space-manufacturing-varda
+    - title: "Ars Technica, Varda's drug-cooking Winnebago will be remembered as a space pioneer (Stephen Clark, 2024)"
+      url: https://arstechnica.com/space/2024/02/vardas-drug-cooking-winnebago-will-be-remembered-as-a-space-pioneer/
   verified: true
   notes: "Added 2026-12-12. Launched June 2023 on SpaceX Transporter-8. Varda calls it the first orbital drug processing outside a government-run space station. Ritonavir treats HIV."
   media:
@@ -1971,8 +1989,8 @@
       source: Reuters, Moon lander Odysseus mission to be cut short after sideways touchdown (2024)
       url: https://www.reuters.com/technology/space/moon-lander-odysseus-mission-expected-end-tuesday-morning-5-days-after-touchdown-2024-02-26/
   moments:
-    - "In lunar orbit the team found its laser rangefinders dead: a safety switch had never been flipped before launch. In about 90 minutes they rewired the landing software to use a NASA experiment's lasers instead."
-    - "The company's CEO called the discovery like a punch in the stomach."
+    - "The team found the dead lasers a day early only because the orbit looked wrong and they switched one on to check; otherwise, said CTO Tim Crain, they'd have learned about five minutes before landing. Reworking the software to read NASA's lasers instead would normally take a month, he said. His team did it in an hour and a half."
+    - "When CEO Steve Altemus told Crain they would have to land without rangefinders, he said Crain's face went absolutely white. 'It was like a punch in the stomach.'"
   sources:
     - title: SpaceNews, IM-1 lunar lander tipped over on its side (2024)
       url: https://spacenews.com/im-1-lunar-lander-tipped-over-on-its-side/
@@ -1988,6 +2006,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/01/np-2023-12-016-jsc-clps-im-press-kit-web-508.pdf
     - title: NASA, Six NASA instruments will fly to Moon on Intuitive Machines lander (2024)
       url: https://www.nasa.gov/missions/artemis/clps/six-nasa-instruments-will-fly-to-moon-on-intuitive-machines-lander/
+    - title: The Space Review, The phases of lunar lander success, revisited (Jeff Foust, 2024)
+      url: https://www.thespacereview.com/article/4749/1
   verified: true
   notes: >-
     Landed near Malapert A, about 80 degrees south. Also flew art and student payloads. Its
@@ -2861,7 +2881,7 @@
     also carried food, medicine, fresh fruit and vegetables, and tools to repair the
     cracked window.
   moments:
-    - "The day before they were due home, the crew noticed a small triangular mark like a dab of paint at the edge of a window. They photographed it from every angle and under different lights."
+    - "The day before they were due home, commander Chen Dong spotted a small triangle at the edge of a window and wondered if something was stuck to the glass; to Chen Zhongrui it looked like a leaf. The crew photographed it from every angle and under different lights, with tablets, phones, a magnifier and a 40x microscope, and found what looked like fine cracks."
     - "Before taking the newer ship home, Shenzhou-20's commander Chen Dong warned Zhang Lu that if anything went wrong, his crew would have no ship to return in. Zhang told him not to worry: if they were safe, his crew could rest easy."
     - "Zhang Lu, Wu Fei and Zhang Hongzhang came home in Shenzhou-22 on 29 May 2026 after 210 days, the longest stay yet by a Chinese crew. Because the ship flew up empty, there will never be a Shenzhou-22 crew."
   sources:
@@ -2875,6 +2895,8 @@
       url: https://www.news.cn/tech/20251127/26d2f836ea564c178330e8f01e27c4a4/c.html
     - title: "Xinhua, On the Shenzhou-21 crew's return (2026, in Chinese)"
       url: https://www.xinhuanet.com/20260529/5c075e378c14498bbc511dec5eba61d1/c.html
+    - title: "People's Daily, \"We treat the space station as a friend we live with day and night\" (2026, in Chinese)"
+      url: https://paper.people.com.cn/rmrb/pc/content/202604/23/content_30152676.html
   verified: true
   notes: >-
     Original return date 5 Nov; crew landed on Shenzhou-21 on 14 Nov 2025. The standby rocket
@@ -3019,6 +3041,7 @@
     beside her; Blue Origin said her flight showed that space is for everyone.
   moments:
     - "Before the flight she had trained on a zero-gravity research plane and completed an analog astronaut mission."
+    - "She said she laughed the whole way up. Getting aboard took only a patient transfer board to slide from the hatch to her seat, and after landing Koenigsmann and the crew's trainer, Jake Mills, lifted her down the capsule's steps."
   sources:
     - title: Blue Origin, New Shepard Completes 37th Mission (2025)
       url: https://www.blueorigin.com/news/new-shepard-ns-37-mission
@@ -3032,6 +3055,8 @@
       url: https://www.cbsnews.com/news/blue-origin-sub-orbital-space-trip-wheelchair-user-michaela-benthaus/
     - title: BBC News, Engineer becomes first wheelchair user to go to space (2025)
       url: https://www.bbc.com/news/articles/c5y9z0g7lleo
+    - title: Sky News, Engineer becomes first wheelchair user in space onboard Blue Origin flight (2025)
+      url: https://news.sky.com/story/engineer-becomes-first-wheelchair-user-in-space-onboard-blue-origin-flight-13486209
   verified: true
   notes: "Added 2026-12-12. Suborbital, from West Texas. She was 33 (CNN). Blue Origin says New Shepard has also flown people who are hard of hearing, have limited mobility or limb differences, or are legally blind."
   media:
@@ -3769,6 +3794,7 @@
     oxygen and food.
   moments:
     - "Commander Tang Hongbo became the first person to visit Tiangong three times; Ali's own experiment grows photosynthetic cyanobacteria in orbit."
+    - "When Tang came home from his second flight, his mother told him he was amazing and hoped he would go again. Two years later he did, and said that when he left a small mountain village in Hunan 30 years before, he never imagined flying three times."
   sources:
     - title: Xinhua, China launches Shenzhou-24 with first foreign astronaut on board (2026)
       url: https://english.news.cn/20261125/3ecfd338c3c44c4896a7a4fa4bf96b5b/c.html
@@ -3782,6 +3808,8 @@
       url: https://english.news.cn/20251030/b931b73fb5e7422bac864a2d391be7c7/c.html
     - title: "SUPARCO, Mission timeline, Pakistan's first human spaceflight"
       url: https://astronaut.suparco.gov.pk/timeline
+    - title: Xinhua, Profile, Always ready, Tang Hongbo embarks on his third space mission (2026)
+      url: http://english.news.cn/20261125/8552800a89a04f1aa87e337dc88a2074/c.html
   verified: true
   notes: >-
     The Soviet guest-cosmonaut (Interkosmos) flights are in the 1970s-80s files. Ali returns on
