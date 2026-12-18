@@ -406,3 +406,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 
 > Okay, other chat is done. I like all of your ideas, though I'm not totally clear on the AI mistakes note. does that mean you're limited in what you can put in the lesson plan in some way? I do not know any teachers unfortunately. we may have to go in blind.
 > You can go ahead and get started. lets see what you come up with
+
+## 2026-12-18: Cause and effect, the test batch (then parked)
+
+> Let's do the what it led to part now
+
+> No, I don't think I like this idea in its current form. Can you revert these changes. I do like the idea of chaining events though. Let's hold onto that for later on another page or something

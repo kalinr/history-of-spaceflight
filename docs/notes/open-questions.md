@@ -50,6 +50,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ### Conflicts between sources
 
+- [ ] `2009-03-06-kepler`: NASA's 2015 story on Bill Borucki's retirement says the mission was accepted in 2000; NASA's 2024 history of Kepler says selected in 2001 (Borucki to Discover, 2012: funded in January 2000 against two rivals, approved officially in 2001). The event gives no year yet; settle it before adding one *(found 2026-12-18 while researching cause-and-effect links)*.
 - [ ] `1933-08-17-gird-09`: GIRD-09 burned liquid oxygen with jellied gasoline, a hybrid; its title calls it liquid-fueled, which some historians give to GIRD-X instead. Retitle if needed.
 - [ ] `1933-08-17-gird-09`: the teaser has the team racing the rocket to the woods "before its liquid oxygen boiled away"; RussianSpaceWeb's detailed account has the oxygen loaded at the launch stand, after the trip. Check the teaser's source *(moments pass, 2026-12-17)*.
 - [ ] `1950-07-24-first-launch-cape-canaveral`: the teaser's tarpaper blockhouse and painters' scaffolding come from NASA's caption; Cliff Lethbridge (Spaceline) argues Pad 3 was neither primitive nor makeshift (underground rooms, a water deluge system). Fine for the web; the book could note both *(moments pass, 2026-12-17)*.
