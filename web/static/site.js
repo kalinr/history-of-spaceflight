@@ -105,13 +105,20 @@
     next.setAttribute("aria-label", "Next video");
     nav.append(prev, count, next);
     nav.hidden = cards.length < 2;
-    const out = el("a", "", "Open on YouTube");
+    const out = el("a", "", "Play on YouTube");
     out.target = "_blank";
     out.rel = "noopener";
     const close = el("button", "", "Close");
     close.type = "button";
     bar.append(now, nav, out, close);
-    player.append(screen, bar);
+    // A big X in the player's top right corner, above the video (not over it, where
+    // YouTube's own buttons are). It does the same as Close.
+    const x = el("button", "watch-x");
+    x.type = "button";
+    x.setAttribute("aria-label", "Close video");
+    x.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+    x.addEventListener("click", () => close.click());
+    player.append(x, screen, bar);
 
     let dialog = null;
     if (mode === "popout") {

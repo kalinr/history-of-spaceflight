@@ -264,6 +264,9 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .watch-caption { display: block; margin-top: 10px; font-size: 16px; line-height: 1.4; }
 .watch-card:hover .watch-caption { text-decoration: underline; text-decoration-color: var(--flame); text-underline-offset: .18em; }
 .watch-meta { display: block; margin-top: 4px; font: 13px/1.45 var(--sans); color: #a9b2c6; }
+.watch-yt { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; padding: 6px 11px 6px 9px;
+  font: 500 13px/1 var(--sans); color: #fff; text-decoration: none; border: 1px solid rgba(255, 255, 255, .4); border-radius: 3px; }
+.watch-yt:hover, .watch-yt:focus-visible { border-color: var(--flame); background: rgba(232, 71, 29, .18); }
 .watch-card[aria-current] .watch-thumb { outline: 3px solid var(--flame); outline-offset: 3px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .watch-band { border-block: 1px solid var(--rule); } }
 :root[data-theme=dark] .watch-band { border-block: 1px solid var(--rule); }
@@ -275,7 +278,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   border-style: solid; border-width: 5px 0 5px 8px; border-color: transparent transparent transparent #fff; }
 
 /* the player: one block, used in the pop-out and above the row */
-.watch-player { color: #fff; }
+.watch-player { color: #fff; position: relative; padding-top: 52px; }
+.watch-x { position: absolute; top: 0; right: 0; width: 44px; height: 44px; display: grid; place-items: center; padding: 0;
+  color: #fff; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .45); border-radius: 50%; cursor: pointer; }
+.watch-x:hover, .watch-x:focus-visible { background: var(--flame); border-color: var(--flame); }
 .watch-band .watch-player { max-width: 960px; margin: 0 0 26px; }
 .watch-screen { aspect-ratio: 16 / 9; background: #000; border-radius: 3px; overflow: hidden; }
 .watch-screen iframe { display: block; width: 100%; height: 100%; border: 0; }
@@ -289,7 +295,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   border-radius: 3px; padding: 8px 12px; cursor: pointer; }
 .watch-bar button:hover { border-color: var(--flame); background: rgba(232, 71, 29, .18); }
 .watch-dialog { padding: 14px 14px 16px; border: 1px solid #29344f; border-radius: 6px; background: var(--night); color: #fff;
-  overflow: visible; max-width: none; max-height: none; width: min(1128px, 96vw, calc((100vh - 190px) * 16 / 9 + 28px)); }
+  overflow: visible; max-width: none; max-height: none; width: min(1128px, 96vw, calc((100vh - 242px) * 16 / 9 + 28px)); }
 @media (max-width: 600px) { .watch-dialog { padding: 10px 10px 12px; } }
 .watch-dialog::backdrop { background: rgba(5, 8, 16, .96); }
 html:has(.watch-dialog[open]) { overflow: hidden; }

@@ -135,6 +135,8 @@
             <span class="watch-caption">{{ v.caption or v.title }}</span>
             <span class="watch-meta">{{ v.meta }}</span>
           </a>
+          {# Outside the card's link (links can't nest): always opens YouTube itself. #}
+          <a class="watch-yt" href="{{ v.watch }}" target="_blank" rel="noopener"><span class="mini-play" aria-hidden="true"></span>Play on YouTube</a>
         </li>
         {% endfor %}
       </ul>
