@@ -461,7 +461,9 @@ The first weather satellite sent back television pictures of clouds and the spir
 > “If it were possible for a person to rise by plane or rocket to a height where he could see the entire country from the Atlantic to the Pacific...” — U.S. Weather Bureau, the opening of a 1952 pamphlet on forecasting, imagining the view  
 > “A marvelous development.” — President Dwight D. Eisenhower, shown the first pictures about five hours after launch  
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/) · [nasa.gov](https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/) · [science.nasa.gov](https://science.nasa.gov/mission/tiros/) · [library.oarcloud.noaa.gov](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/TIROS/TL798M4U531971.pdf) · [vlab.noaa.gov](https://vlab.noaa.gov/web/nws-heritage/-/tiros-i-tv-weather-eye-in-space)</sub>
+- Weather Bureau meteorologist David Johnson always said the very first picture came down in Hawaii, to six or eight people in a tent borrowed from the Air Force. They had no way to send it anywhere, so almost no one else ever saw it.
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/) · [nasa.gov](https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/) · [science.nasa.gov](https://science.nasa.gov/mission/tiros/) · [library.oarcloud.noaa.gov](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/TIROS/TL798M4U531971.pdf) · [vlab.noaa.gov](https://vlab.noaa.gov/web/nws-heritage/-/tiros-i-tv-weather-eye-in-space) · [upi.com](https://www.upi.com/Archives/1985/03/23/Officials-disagree-on-first-weather-satellite-photo/8619480402000/)</sub>
 
 ### 13 April 1960 · United States · Navy / Johns Hopkins Applied Physics Laboratory
 **Transit 1B, the first navigation satellite, lets ships find where they are from space**
@@ -499,7 +501,9 @@ A silvery Mylar balloon as wide as a ten-story building is tall reflected phone 
 
 *What they wanted:* Echo began as an experiment on how big, light structures behaved in orbit. Bell Labs engineers John Pierce and Rudolf Kompfner saw that a giant shiny balloon could also be a mirror in the sky, and proposed bouncing phone calls and radio off it between distant stations: the first test of whether satellites could carry communications at all.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/) · [nasa.gov](https://www.nasa.gov/image-article/50-years-of-communications-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch5.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm)</sub>
+- John Pierce and Rudolf Kompfner, who had dreamed up Echo, were sent out of the busy control room to a small building with only a loudspeaker. Eisenhower's recorded message came through so clearly that they took it for a local test, until a pointing glitch cut it off and they realized it had bounced off the balloon.
+
+<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/) · [nasa.gov](https://www.nasa.gov/image-article/50-years-of-communications-space/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch5.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm) · [smecc.org](http://smecc.org/john_pierce___echoredo.htm)</sub>
 
 ### 19 August 1960 · Soviet Union · OKB-1 (Sergei Korolev)
 **Belka and Strelka spend a day in orbit and come home alive**
@@ -510,7 +514,10 @@ One of Strelka's puppies later became a Cold War gift to President Kennedy's chi
 
 *Why it mattered:* Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html)</sub>
+- For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
+- They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [russianspaceweb.com](https://russianspaceweb.com/vostok-1k-2.html) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/remembering-belka-and-strelka-143143843/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/) · [museumgagarin.ru](https://museumgagarin.ru/news/belka_strelka_i_drugie_otryad_chetveronogikh_kosmonavtov_prodolzhenie/)</sub>
 
 ### 24 October 1960 · Soviet Union · Strategic Missile Forces (R-16 program)
 **A rocket explodes on the pad at Baikonur, killing more than 90 people, and the disaster is kept secret for decades**
@@ -547,7 +554,10 @@ A white rat named Hector rode a French rocket about 150 km up from the Algerian 
 
 *What they wanted:* France was building its own space program and, like the superpowers, started with animals. Doctors at CERMA, the French military's aviation-medicine center, wired electrodes into rats' brains to see whether a mind stayed alert in weightlessness. Hector rode a Véronique sounding rocket from the Hammaguir range in the Algerian Sahara to find out.
 
-<sub>Tier 6 Book · Threads: The animals who went first · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales) · [defnat.com](https://www.defnat.com/article/release/22754) · [marc.mistral.free.fr](http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf)</sub>
+- The rat first chosen chewed through his recording wires two days before launch and was swapped for a backup, one of ten brought to the Sahara. It was the stand-in who flew, and the press who named him Hector.
+- Six months after the flight he was put down so scientists could study the electrodes in his brain.
+
+<sub>Tier 6 Book · Threads: The animals who went first · Sources: [lemonde.fr](https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html) · [20minutes.fr](https://www.20minutes.fr/sciences/834270-20111201-cnes-expose-paris-feter-50-ans-aventures-spatiales) · [defnat.com](https://www.defnat.com/article/release/22754) · [marc.mistral.free.fr](http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf) · [link.springer.com](https://link.springer.com/book/10.1007/978-0-387-49678-8)</sub>
 
 ### 23 March 1961 · Soviet Union
 **Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight**
@@ -611,7 +621,9 @@ The flight went perfectly; the ending nearly didn't. Minutes after splashdown th
 
 > “I was just laying there minding my own business when, POW, the hatch went.” — Gus Grissom, at the press conference after the flight  
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/project-mercury/) · [nasa.gov](https://www.nasa.gov/history/mercury-seven-astronaut-biographies/)</sub>
+- Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/) · [nasa.gov](https://www.nasa.gov/project-mercury/) · [nasa.gov](https://www.nasa.gov/history/mercury-seven-astronaut-biographies/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/home-on-the-plains-9971794/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000025483/downloads/20000025483.pdf)</sub>
 
 ### 6 August 1961 · Soviet Union · OKB-1 (Sergei Korolev)
 **Gherman Titov spends a full day in orbit**
@@ -720,7 +732,9 @@ The law committed the United States to a global satellite network and created a 
 
 > “Its purpose is to establish a commercial communications system, utilizing space satellites which will serve our needs and those of other countries and contribute to world peace and understanding.” — President John F. Kennedy, signing the act  
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf)</sub>
+- Ten senators filibustered, calling it a giveaway to AT&T, and Wayne Morse shouted across the floor, "I do not believe the majority leader!" On 14 August the Senate voted to cut off debate, only the fifth time it ever had and the first since 1927.
+
+<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf) · [senate.gov](https://www.senate.gov/about/powers-procedures/filibusters-cloture/comsat-filibuster-defeated.htm)</sub>
 
 ### 12 September 1962 · United States
 **"We choose to go to the Moon": Kennedy at Rice University**
@@ -743,7 +757,9 @@ A team with no experience building spacecraft made one designed to last a year. 
 
 *What they wanted:* Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km it was almost unknown, so Canadian scientists proposed a "topside sounder" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.
 
-<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/satellites/alouette.asp) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/about/milestones.asp) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19880006813/downloads/19880006813.pdf)</sub>
+- NASA later admitted it had been so sure the Canadian satellite would last an hour or two at most that it made no plans to use its data. "Never once were we told that what we were doing was impossible," its chief electrical engineer, Colin Franklin, said at 95.
+
+<sub>Tier 6 Book · Threads: Machines that outlived their missions · Sources: [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/satellites/alouette.asp) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/about/milestones.asp) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19880006813/downloads/19880006813.pdf) · [ewh.ieee.org](https://ewh.ieee.org/reg/7/millennium/alouette/alouette_franklin.html) · [asc-csa.gc.ca](https://www.asc-csa.gc.ca/eng/blog/2023/09/27/alouette-i-saving-its-data-60-years-later.asp)</sub>
 
 ### 14 December 1962 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 2 flies past Venus, the first successful visit to another planet**
@@ -818,6 +834,8 @@ Hanging over one spot of the Pacific, turning with the Earth, it let Americans w
 
 *What they wanted:* In 1962, many experts thought a satellite parked 36,000 km up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.
 
+- Europe saw the Games the same day by relay: Syncom 3 to California, a microwave link to Montreal, then jets carrying the tapes across the Atlantic. During the tests one session was lost when a typhoon forced the dish in Japan to be stowed.
+
 <sub>Tier 6 Book · Threads: Gifts to Earth · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A) · [hdl.handle.net](https://hdl.handle.net/2060/19670015715) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm)</sub>
 
 ### 12 October 1964 · Soviet Union · OKB-1 (Sergei Korolev)
@@ -874,7 +892,9 @@ Global satellite communication stopped being an experiment and became a service.
 
 *What they wanted:* Early Bird was the first satellite of Intelsat, a new international consortium set up to run a single global system, managed by the American company Comsat. Its job was to prove that a satellite hovering over the Atlantic could carry paying traffic every day. Its 240 telephone circuits nearly matched all the undersea cables across the Atlantic combined, at much lower cost.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch11.htm) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf)</sub>
+- On its first day of public service, 2 May, Michael DeBakey's open-heart surgery in Houston went out live to surgeons in Geneva, with DeBakey explaining in English and French. When his sound failed, the CBS producer in New York cried, "They're having heart attacks in Europe!"
+
+<sub>Tier 6 Book · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch11.htm) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf) · [findingaids.nlm.nih.gov](https://findingaids.nlm.nih.gov/repositories/ammp/resources/debakey582) · [newyorker.com](https://www.newyorker.com/magazine/1965/05/15/the-bird)</sub>
 
 ### 3 June 1965 · United States · NASA
 **Ed White becomes the first American to walk in space**
@@ -886,7 +906,10 @@ His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his
 > “It's the saddest moment of my life.” — Ed White, after being told several times to get back inside  
 > “I feel like a million dollars.” — Ed White, just after floating out of the hatch  
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/) · [airandspace.si.edu](https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf)</sub>
+- The radio link between the ground and White failed, so Jim McDivitt had to relay the order to come back inside.
+- One of White's thermal gloves slipped out of the hatch before the two of them could get it shut.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/mission/gemini-iv/) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/) · [airandspace.si.edu](https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/walking-space-our-favorite-facts-about-first-us-spacewalk)</sub>
 
 ### 14 July 1965 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 4 sends back the first close-up pictures of Mars**
@@ -908,7 +931,10 @@ Its antennas were damaged at launch, so France's first satellite never sent a si
 
 *Why it mattered:* Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf)</sub>
+- Its nickname winked at the comic-book Gaul. For a while Zébulon, the bouncing character from a children's TV show, was in the running.
+- Christian Lardier was 13 and kept every newspaper about the launch. He grew up to cover space for Air & Cosmos and to lead the French Institute of Space History.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [cnes.fr](https://cnes.fr/en/history) · [cnes.fr](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf) · [cite-espace.com](https://www.cite-espace.com/centre_ressources/asterix-la-france-troisieme-puissance-spatiale/)</sub>
 
 ### 15 December 1965 · United States · NASA
 **Gemini 6A and Gemini 7 make the first rendezvous in space**
@@ -922,7 +948,9 @@ Three days earlier, Gemini 6A's engines had lit and shut down on the pad, and it
 > “That was live, Seven, not taped.” — Wally Schirra, after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells  
 > “My gosh, there is a real bright star out there!” — Wally Schirra, on first spotting Gemini 7, 60 miles away  
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/) · [nasa.gov](https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/)</sub>
+- Before heading home, Tom Stafford reported a strange "satellite" in polar orbit that seemed to be signaling. Then Wally Schirra played "Jingle Bells" on a tiny harmonica while Stafford shook sleigh bells, the first music played in space. They had smuggled the instruments aboard.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/) · [nasa.gov](https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/) · [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica)</sub>
 
 ### 14 January 1966 · Soviet Union
 **Sergei Korolev dies, and the world finally learns the Chief Designer's name**
@@ -931,7 +959,9 @@ The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era 
 
 *What they wanted:* When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the N1. The rocket had been held up by his feud with the engine designer Valentin Glushko, whose testimony, ESA's history says, had led to Korolev's arrest in 1938, and it was approved only in 1964, three years after Kennedy's challenge.
 
-<sub>Tier 4 PDF · Threads: Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/)</sub>
+- His mother had told her neighbors only that his work had to do with aviation, so they took him for a pilot. When his daughter Natalia called her office to say her father had died, her colleagues didn't connect it with the Chief Designer in the news.
+
+<sub>Tier 4 PDF · Threads: Hard truths · Sources: [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space) · [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/) · [famhist.ru](http://www.famhist.ru/famhist/korol/00058a35.htm)</sub>
 
 ### 3 February 1966 · Soviet Union
 **Luna 9 makes the first soft landing on the Moon**
@@ -951,7 +981,9 @@ They came home thin, exhausted and losing clumps of fur to radiation, then fully
 
 *What they wanted:* Kosmos 110 was a modified Voskhod, the capsule that had carried three cosmonauts, sent into a high orbit that passed through Earth's inner radiation belt. According to the flight program Roscosmos declassified in 2021, the aim was to learn what three weeks in orbit, through that radiation, would do to living things, and to test life support for the long crewed missions to come. Bacteria, plant seeds and yeast flew along with the dogs.
 
-<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [tass.com](https://tass.com/science/1266591) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog)</sub>
+- Ugolyok ("Little Coal") and Veterok ("Little Breeze") were chosen from about a hundred strays. For 22 days they wore suits that kept them still and were fed through tubes straight into their stomachs.
+
+<sub>Tier 4 PDF · Threads: The animals who went first · Sources: [tass.com](https://tass.com/science/1266591) · [guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog) · [russianspaceweb.com](https://www.russianspaceweb.com/voskhod-3kv-no5-kosmos110.html)</sub>
 
 ### 28 February 1966 · United States · NASA
 **Astronauts Elliot See and Charles Bassett die when their jet hits the building where their spacecraft was being built**
@@ -970,6 +1002,8 @@ Its radio had gone silent two weeks earlier, but the dead probe kept falling, an
 
 *What they wanted:* After a string of Soviet failures, America's Mariner 2 had flown past Venus first, in 1962. For the 1965 launch window, Sergei Korolev's design bureau re-equipped spacecraft left over from its Mars attempts and sent a pair: Venera 2 to photograph Venus as it flew by, and Venera 3 to drop a capsule by parachute and radio back the temperature, pressure and makeup of the air on the way down. The capsule also carried a metal pennant with the Soviet coat of arms, meant to be left on the planet's surface.
 
+- When American and British scientists worried that it might carry Earth's microbes to Venus, the Soviet press assured them the lander had been carefully sterilized.
+
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [aps.org](https://www.aps.org/apsnews/2023/02/object-impacts-another-planet)</sub>
 
 ### 16 March 1966 · United States · NASA
@@ -983,6 +1017,8 @@ Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wil
 
 > “We have serious problems here. We're tumbling end over end.” — David Scott, radioing a tracking ship as the capsule spun nearly once a second  
 
+- Three Air Force pararescuers parachuted into the sea to fix a flotation collar to the capsule and wait with the crew. The destroyer Leonard F. Mason took three hours to reach them.
+
 <sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/) · [nasa.gov](https://www.nasa.gov/gemini/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/) · [nasa.gov](https://www.nasa.gov/mission/gemini-viii/) · [nasa.gov](https://www.nasa.gov/history/geminis-first-docking-turns-to-wild-ride-in-orbit/)</sub>
 
 ### 3 April 1966 · Soviet Union
@@ -994,7 +1030,10 @@ It was rigged to play the Internationale live from lunar orbit for the Communist
 
 *Why it mattered:* Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf)</sub>
+- The Soviet anthem was ruled out, in case playing it from the Moon sounded like a territorial claim, and so was a patriotic song judged too nationalistic. The Internationale was thought neutral enough.
+- The controllers who swapped in the tape kept their secret for 30 years, until a biography of their chief designer, Georgy Babakin, came out in 1996.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf) · [russianspaceweb.com](https://www.russianspaceweb.com/luna10.html)</sub>
 
 ### 2 June 1966 · United States · NASA / Jet Propulsion Laboratory
 **Surveyor 1 makes America's first soft landing on the Moon**
@@ -1016,7 +1055,9 @@ From 380,000 km away, a robot camera caught a thin crescent Earth hanging over t
 
 *What they wanted:* Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so engineers could check them for boulders and craters. This one covered all nine candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it was an extra, squeezed in among the mapping shots.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-view-of-earth-from-moon/) · [science.nasa.gov](https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/) · [science.nasa.gov](https://science.nasa.gov/mission/lunar-orbiter-1/)</sub>
+- Boeing's program manager, Robert Helberg, said no at first: turning the camera away from the Moon risked losing the spacecraft before it had done its real job. NASA's Cliff Nelson, Floyd Thompson and Lee Scherer went to JPL to talk him round, promising Boeing compensation if anything went wrong.
+
+<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nasa.gov](https://www.nasa.gov/image-article/first-view-of-earth-from-moon/) · [science.nasa.gov](https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/) · [science.nasa.gov](https://science.nasa.gov/mission/lunar-orbiter-1/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19770016195/downloads/19770016195.pdf)</sub>
 
 ### 8 September 1966 · United States · NBC / Desilu
 **Star Trek premieres**
@@ -1026,6 +1067,8 @@ Nichelle Nichols meant to quit after the first season, until Martin Luther King 
 *What they wanted:* Gene Roddenberry pitched the show to NBC as a "Wagon Train to the stars," a western set in space. Underneath, he wanted a way past TV's censors: a story about religion, politics or Vietnam might get on the air, he said, if it happened on another planet. He also wanted what Nichelle Nichols called a crew of equals, men and women of every race, though NBC made him drop the woman who was second-in-command in the first pilot.
 
 *Why it mattered:* At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+
+- NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one.
 
 <sub>Tier 6 Book · Threads: The dreamers, Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/star-trek-at-50-180960063/) · [nasa.gov](https://www.nasa.gov/news-release/science-fictions-most-famous-comm-officer-visits-goddard/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/oral-history-star-trek-180958779/) · [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/q-a-nichelle-nichols-aka-lt-uhura-and-nasa-180943982/)</sub>
 
@@ -1037,8 +1080,11 @@ Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons
 *What they wanted:* Since 1957 the United States had pushed to keep nuclear weapons out of space. The Soviets at first tied any deal to removing American missile bases overseas, then dropped that demand after the 1963 test-ban treaty. Both sides wanted to stop a nuclear arms race in orbit before it started and to keep anyone from claiming the Moon, and the treaty borrowed its approach from the one that had kept Antarctica open and unarmed.
 
 > “The most important arms control development since the limited test ban treaty of 1963.” — President Lyndon B. Johnson, on the treaty  
+> “It means that astronaut and cosmonaut will meet someday on the surface of the moon as brothers and not as warriors for competing nationalities or ideologies.” — President Lyndon B. Johnson, at the signing in the White House East Room, 5:15 p.m., 27 January 1967  
 
-<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space) · [1997-2001.state.gov](https://1997-2001.state.gov/www/global/arms/treaties/space1.html) · [1997-2001.state.gov](https://1997-2001.state.gov/briefings/statements/970425a.html)</sub>
+- NASA's leaders were in Washington that day for a conference, and its members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34.
+
+<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [state.gov](https://www.state.gov/outer-space-treaty) · [un.org](https://www.un.org/en/global-issues/outer-space) · [1997-2001.state.gov](https://1997-2001.state.gov/www/global/arms/treaties/space1.html) · [1997-2001.state.gov](https://1997-2001.state.gov/briefings/statements/970425a.html) · [lbjlibrary.org](https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html)</sub>
 
 ### 27 January 1967 · United States · NASA
 **Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire**
@@ -1051,7 +1097,10 @@ In a test considered safe, a spark in the pure-oxygen cabin became an inferno in
 
 > “How are we going to get to the Moon if we can't talk between three buildings?” — Gus Grissom, frustrated by radio problems during the long test, about an hour before the fire  
 
-<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html)</sub>
+- Worried about the flammable netting and Velcro in their cabin, the crew gave program manager Joe Shea a joke portrait of the three of them praying over a model of the spacecraft. The inscription said that this time they'd "decided to go over your head."
+- Fed up with a simulator that never kept up with the spacecraft's changes, Gus Grissom hung a lemon on it.
+
+<sub>Tier 6 Book · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/) · [nasa.gov](https://www.nasa.gov/missions/apollo/apollo-1/report-of-the-apollo-204-review-board/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html) · [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html) · [nasa.gov](https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html) · [history.com](https://www.history.com/articles/remembering-the-apollo-1-tragedy)</sub>
 
 ### 24 April 1967 · Soviet Union
 **Vladimir Komarov becomes the first person to die during a spaceflight**
@@ -1062,7 +1111,10 @@ His new spacecraft failed in orbit, and on the way home its parachutes tangled a
 
 *What went wrong:* Investigators concluded that the main parachute stuck in its container: when the lid blew off, the sudden pressure difference squeezed the container out of shape, and the small drogue chute couldn't pull the main one out. The reserve then tangled with the drogue, which was still attached. Earlier test capsules hadn't revealed the flaw. Stories of Komarov cursing the Kremlin over the radio as he fell have no credible source; with the parachute antenna never deployed, no one could have heard him.
 
-<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [thespacereview.com](https://thespacereview.com/article/3229/2)</sub>
+- Yuri Gagarin, his backup, was his link to the ground near the end. "We're waiting on Earth!" Gagarin told him, and Komarov answered that it wasn't long now until they would meet.
+- At home his family guessed something was wrong when the phone line went dead. A general came to the door, and his wife, Valentina, asked only, "Are you sure?"
+
+<sub>Tier 6 Book · Threads: The fallen, Hard truths · Sources: [sma.nasa.gov](https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/first-fatal-spaceflight-180963019/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [thespacereview.com](https://thespacereview.com/article/3229/2) · [thespacereview.com](https://www.thespacereview.com/article/3229/1)</sub>
 
 ### 5 October 1967 · United States · NASA
 **Astronaut C. C. Williams dies in a jet crash, and the crew he would have joined carries him to the Moon**
@@ -1094,7 +1146,9 @@ NASA gambled on testing the whole 363-foot rocket at once instead of stage by st
 
 > “It was a very bold move.” — James Webb, NASA Administrator, on the decision to fly the whole rocket at once  
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm)</sub>
+- At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. "Our building's shaking!" he told viewers.
+
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm) · [nasa.gov](https://www.nasa.gov/centers-and-facilities/kennedy/apollo-4-was-first-ever-launch-from-nasas-kennedy-space-center/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/)</sub>
 
 ### 10 November 1967 · United States · NASA
 **ATS-3 sends back the first color picture of the whole Earth that the public gets to see**
@@ -1163,7 +1217,10 @@ The first human in space died at 34, with his instructor Vladimir Seryogin, in b
 
 *What went wrong:* A government commission concluded in secret in 1968, in findings Russia made public in 2011, that the pilots most likely swerved sharply to avoid a weather balloon, or less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in poor weather. The same decree listed failures behind the crash: the weather-scout plane landed only a minute before they took off, when the rules called for 30 to 50 minutes; the airfield's only radar altimeter had been broken since the previous November; no one plotted their flight on a map; and the jet carried drop tanks the training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a different account: an Su-15 fighter flying far below its assigned altitude passed close enough to flip the MiG into a spin. The pilot he blamed has never been named.
 
-<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [phys.org](https://phys.org/news/2011-04-sharp-plane-manoeuvre-gagarin-death.html) · [kosmonavtika.com](http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf) · [bbc.com](https://www.bbc.com/news/science-environment-22940068)</sub>
+- His younger daughter, Galina, was seven. She remembered asking whether he wanted to go to space again. Very much, he told her.
+- Thirty years later some 4,000 people gathered at the crash site. An 11-year-old girl told a visiting reporter she had studied Gagarin in world history, not Russian: "He belongs to world."
+
+<sub>Tier 4 PDF · Threads: The fallen · Sources: [nasa.gov](https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/) · [phys.org](https://phys.org/news/2011-04-sharp-plane-manoeuvre-gagarin-death.html) · [kosmonavtika.com](http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf) · [bbc.com](https://www.bbc.com/news/science-environment-22940068) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-family-he-left-behind-516092/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/saint-yuri-351794/)</sub>
 
 ### 18 September 1968 · Soviet Union
 **Zond 5 carries the first living things around the Moon and home**
@@ -1250,6 +1307,8 @@ Seconds after liftoff the giant came back down, destroying its launch complex an
 *What went wrong:* A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
 
 *Why it mattered:* It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
+
+- Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
 
 <sub>Tier 4 PDF · Sources: [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/building-moon-rocket) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/n1.html) · [sma.nasa.gov](https://sma.nasa.gov/launchvehicle/assets/the-second-launch-of-the-n1-rocket.pdf) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/apollo-why-the-soviets-lost-180972229/) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/n1-no.-3l-launch.pdf)</sub>
 

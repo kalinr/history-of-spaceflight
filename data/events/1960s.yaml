@@ -73,6 +73,8 @@
       context: shown the first pictures about five hours after launch
       source: NWS Heritage, TIROS I, TV Weather Eye in Space (Weather Bureau Topics, 1960)
       url: https://vlab.noaa.gov/web/nws-heritage/-/tiros-i-tv-weather-eye-in-space
+  moments:
+    - "Weather Bureau meteorologist David Johnson always said the very first picture came down in Hawaii, to six or eight people in a tent borrowed from the Air Force. They had no way to send it anywhere, so almost no one else ever saw it."
   sources:
     - title: NASA, First Photo of Earth From a Weather Satellite, TIROS-1
       url: https://www.nasa.gov/image-article/first-photo-of-earth-from-weather-satellite-tiros-1/
@@ -84,6 +86,8 @@
       url: https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/TIROS/TL798M4U531971.pdf
     - title: NWS Heritage, TIROS I, TV Weather Eye in Space (Weather Bureau Topics, 1960)
       url: https://vlab.noaa.gov/web/nws-heritage/-/tiros-i-tv-weather-eye-in-space
+    - title: UPI, Officials disagree on first weather satellite photo (William Harwood, 1985)
+      url: https://www.upi.com/Archives/1985/03/23/Officials-disagree-on-first-weather-satellite-photo/8619480402000/
   verified: true
   notes: "Its first picture was taken on launch day. TIROS satellites gave continuous coverage of Earth's weather from 1962 and were used by meteorologists worldwide."
   media:
@@ -283,6 +287,8 @@
     be a mirror in the sky, and proposed bouncing phone calls and radio off it between
     distant stations: the first test of whether satellites could carry communications at
     all.
+  moments:
+    - "John Pierce and Rudolf Kompfner, who had dreamed up Echo, were sent out of the busy control room to a small building with only a loudspeaker. Eisenhower's recorded message came through so clearly that they took it for a local test, until a pointing glitch cut it off and they realized it had bounced off the balloon."
   sources:
     - title: NASA, Echo, NASA's First Communications Satellite
       url: https://www.nasa.gov/image-article/echo-nasas-first-communications-satellite/
@@ -292,6 +298,8 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch5.htm
     - title: "NASA SP-4217, Beyond the Ionosphere, Chapter 6 (NASA's communications satellites)"
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm
+    - title: "John R. Pierce, ECHO, America's First Communications Satellite (SMECC)"
+      url: http://smecc.org/john_pierce___echoredo.htm
   verified: true
   notes: >-
     Carried the first coast-to-coast telephone call by satellite. NASA credits Echo with the
@@ -382,11 +390,20 @@
   meaning: >-
     Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
     day in a prototype of the capsule Gagarin would fly, and they came home alive.
+  moments:
+    - "For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit."
+    - "They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those \"too French and bourgeois\" and ordered proper Russian names."
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
     - title: RussianSpaceWeb, Belka and Strelka pioneer a two-way trip to orbit
       url: https://russianspaceweb.com/vostok-1k-2.html
+    - title: Smithsonian Air & Space, Remembering Belka and Strelka (Tony Reichhardt, 2010)
+      url: https://www.smithsonianmag.com/air-space-magazine/remembering-belka-and-strelka-143143843/
+    - title: Smithsonian Air & Space, Belka and Strelka, Space Celebrities (Rebecca Maksel, 2015)
+      url: https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/
+    - title: Gagarin Museum (Gzhatsk), Belka, Strelka and others (in Russian, 2025)
+      url: https://museumgagarin.ru/news/belka_strelka_i_drugie_otryad_chetveronogikh_kosmonavtov_prodolzhenie/
   verified: true
   notes: >-
     The previous attempt (28 July 1960, dogs Bars and Lisichka) exploded on launch, killing
@@ -637,6 +654,9 @@
     electrodes into rats' brains to see whether a mind stayed alert in weightlessness.
     Hector rode a Véronique sounding rocket from the Hammaguir range in the Algerian
     Sahara to find out.
+  moments:
+    - "The rat first chosen chewed through his recording wires two days before launch and was swapped for a backup, one of ten brought to the Sahara. It was the stand-in who flew, and the press who named him Hector."
+    - "Six months after the flight he was put down so scientists could study the electrodes in his brain."
   sources:
     - title: Le Monde, Un rat lancé à 150 kilomètres d'altitude par une fusée Véronique est récupéré en bonne santé (24 Feb 1961)
       url: https://www.lemonde.fr/archives/article/1961/02/24/un-rat-lance-a-150-kilometres-d-altitude-par-une-fusee-veronique-est-recupere-en-bonne-sante_2263794_1819218.html
@@ -646,6 +666,8 @@
       url: https://www.defnat.com/article/release/22754
     - title: "ESA HSR-37, La France dans l'Espace 1959-1979 (in French)"
       url: http://marc.mistral.free.fr/aventure/contexte/France%20espace%2059%2079.pdf
+    - title: Colin Burgess and Chris Dubbs, Animals in Space (Springer-Praxis, 2007)
+      url: https://link.springer.com/book/10.1007/978-0-387-49678-8
   verified: true
   notes: >-
     Launched from Hammaguir, the French military range in Algeria. The exact launch date
@@ -1203,6 +1225,8 @@
       context: at the press conference after the flight
       source: NASA, Mercury Seven Astronaut Biographies
       url: https://www.nasa.gov/history/mercury-seven-astronaut-biographies/
+  moments:
+    - "Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap."
   sources:
     - title: NASA, Mercury Crewed Flights Summary
       url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
@@ -1210,6 +1234,10 @@
       url: https://www.nasa.gov/project-mercury/
     - title: NASA, Mercury Seven Astronaut Biographies
       url: https://www.nasa.gov/history/mercury-seven-astronaut-biographies/
+    - title: Smithsonian Air & Space, Home on the Plains (Paul Hoversten, 2006)
+      url: https://www.smithsonianmag.com/air-space-magazine/home-on-the-plains-9971794/
+    - title: NASA, Liberty Bell 7 Recovery Evaluation and Nondestructive Testing (TM-1999-209824)
+      url: https://ntrs.nasa.gov/api/citations/20000025483/downloads/20000025483.pdf
   verified: true
   notes: "Popular details (the hatch blowing early, his suit filling with water, the capsule raised from the seafloor in 1999) need a source before they go in the full entry."
   media:
@@ -1909,6 +1937,8 @@
       context: signing the act
       source: NASA, U.S. Aeronautics and Space Activities 1962, Report to Congress
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf
+  moments:
+    - "Ten senators filibustered, calling it a giveaway to AT&T, and Wayne Morse shouted across the floor, \"I do not believe the majority leader!\" On 14 August the Senate voted to cut off debate, only the fifth time it ever had and the first since 1927."
   sources:
     - title: NASA, August 1962, Communications Satellite Act Signed
       url: https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/
@@ -1918,6 +1948,8 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm
     - title: NASA, U.S. Aeronautics and Space Activities 1962, Report to Congress
       url: https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf
+    - title: U.S. Senate Historical Office, Turning Point (the COMSAT filibuster, 1962)
+      url: https://www.senate.gov/about/powers-procedures/filibusters-cloture/comsat-filibuster-defeated.htm
   verified: true
   media:
     - ref: wanted:starter
@@ -2030,6 +2062,8 @@
     above about 400 km it was almost unknown, so Canadian scientists proposed a "topside
     sounder" to probe it from above. NASA agreed to launch it if Canada built it, each
     country paying its own way.
+  moments:
+    - "NASA later admitted it had been so sure the Canadian satellite would last an hour or two at most that it made no plans to use its data. \"Never once were we told that what we were doing was impossible,\" its chief electrical engineer, Colin Franklin, said at 95."
   sources:
     - title: Canadian Space Agency, Alouette I and II
       url: https://www.asc-csa.gc.ca/eng/satellites/alouette.asp
@@ -2037,6 +2071,10 @@
       url: https://www.asc-csa.gc.ca/eng/about/milestones.asp
     - title: NASA NSSDC, Alouette-ISIS Program Summary (John Jackson, 1986)
       url: https://ntrs.nasa.gov/api/citations/19880006813/downloads/19880006813.pdf
+    - title: Colin A. Franklin, Alouette/ISIS, How it all Began (IEEE Milestone address, 1993)
+      url: https://ewh.ieee.org/reg/7/millennium/alouette/alouette_franklin.html
+    - title: Canadian Space Agency, Alouette-I, saving its data 60 years later (2023)
+      url: https://www.asc-csa.gc.ca/eng/blog/2023/09/27/alouette-i-saving-its-data-60-years-later.asp
   verified: true
   media:
     - ref: commons:Affiche publicitaire.jpg
@@ -2439,6 +2477,8 @@
     satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one
     step further and sat over a single point on the equator, with a wideband channel for
     television.
+  moments:
+    - "Europe saw the Games the same day by relay: Syncom 3 to California, a microwave link to Montreal, then jets carrying the tapes across the Atlantic. During the tests one session was lost when a typhoon forced the dish in Japan to be stowed."
   sources:
     - title: NASA NSSDCA, Syncom 3
       url: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-047A
@@ -2775,6 +2815,8 @@
     was to prove that a satellite hovering over the Atlantic could carry paying traffic
     every day. Its 240 telephone circuits nearly matched all the undersea cables across
     the Atlantic combined, at much lower cost.
+  moments:
+    - "On its first day of public service, 2 May, Michael DeBakey's open-heart surgery in Houston went out live to surgeons in Geneva, with DeBakey explaining in English and French. When his sound failed, the CBS producer in New York cried, \"They're having heart attacks in Europe!\""
   sources:
     - title: NASA, Communications Satellites, Making the Global Village Possible
       url: https://www.nasa.gov/history/communications-satellites/
@@ -2782,6 +2824,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch11.htm
     - title: ESA SP-1235, A History of the European Space Agency, Volume I
       url: https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf
+    - title: National Library of Medicine, Michael E. DeBakey Archives
+      url: https://findingaids.nlm.nih.gov/repositories/ammp/resources/debakey582
+    - title: The New Yorker, The Bird (May 1965)
+      url: https://www.newyorker.com/magazine/1965/05/15/the-bird
   verified: true
   notes: "INTELSAT, the international body that took ownership of the system, was formed in Aug 1964."
   media:
@@ -2883,6 +2929,9 @@
       context: just after floating out of the hatch
       source: NASA, Gemini IV, Learning to Walk in Space
       url: https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/
+  moments:
+    - "The radio link between the ground and White failed, so Jim McDivitt had to relay the order to come back inside."
+    - "One of White's thermal gloves slipped out of the hatch before the two of them could get it shut."
   sources:
     - title: NASA, Gemini IV
       url: https://www.nasa.gov/mission/gemini-iv/
@@ -2892,6 +2941,8 @@
       url: https://airandspace.si.edu/exhibition/outside-spacecraft/floating.html
     - title: NASA SP-4507, Walking to Olympus, An EVA Chronology
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4507.pdf
+    - title: Smithsonian National Air and Space Museum, Walking in Space, Our Favorite Facts about the First U.S. Spacewalk (Jennifer Levasseur, 2015)
+      url: https://airandspace.si.edu/stories/editorial/walking-space-our-favorite-facts-about-first-us-spacewalk
   verified: true
   notes: "Even closing the hatch afterward was a struggle for both men. White's often-quoted reluctance to come back in needs a source before it's used."
   media:
@@ -3052,6 +3103,9 @@
     Launched from the Algerian Sahara on a French rocket, a small satellite made France
     the third nation able to reach orbit on its own. It was the seed of Europe's Ariane
     program.
+  moments:
+    - "Its nickname winked at the comic-book Gaul. For a while Zébulon, the bouncing character from a children's TV show, was in the running."
+    - "Christian Lardier was 13 and kept every newspaper about the launch. He grew up to cover space for Air & Cosmos and to lead the French Institute of Space History."
   sources:
     - title: CNES, 60 years of history
       url: https://cnes.fr/en/history
@@ -3059,6 +3113,8 @@
       url: https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix
     - title: ESA SP-1235, A History of the European Space Agency, Volume I
       url: https://media.esa.int/global/public/common/document/2026/12/sp1235v1web.pdf
+    - title: "Cité de l'espace, Astérix, la France troisième puissance spatiale (in French, 2025)"
+      url: https://www.cite-espace.com/centre_ressources/asterix-la-france-troisieme-puissance-spatiale/
   verified: true
   notes: "A military test satellite whose antennas were damaged at launch, so it never transmitted; CNES tracked it by radar. Canada built a satellite earlier (1962) but launched it on an American rocket."
   media:
@@ -3106,6 +3162,8 @@
       context: on first spotting Gemini 7, 60 miles away
       source: NASA, 55 Years Ago, The Spirit of 76
       url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
+  moments:
+    - "Before heading home, Tom Stafford reported a strange \"satellite\" in polar orbit that seemed to be signaling. Then Wally Schirra played \"Jingle Bells\" on a tiny harmonica while Stafford shook sleigh bells, the first music played in space. They had smuggled the instruments aboard."
   sources:
     - title: NASA, Project Gemini, Apollo's Training Ground
       url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
@@ -3115,6 +3173,8 @@
       url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
     - title: NASA, Dual Gemini Flights Achieved Crucial Spaceflight Milestones
       url: https://www.nasa.gov/missions/gemini/dual-gemini-flights-achieved-crucial-spaceflight-milestones/
+    - title: "Smithsonian National Air and Space Museum, Tom Stafford's Jingle Bells and Wally Schirra's Harmonica (2014)"
+      url: https://www.airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica
   verified: true
   media:
     - ref: nasa:S65-63220
@@ -3196,11 +3256,15 @@
     N1. The rocket had been held up by his feud with the engine designer Valentin
     Glushko, whose testimony, ESA's history says, had led to Korolev's arrest in 1938,
     and it was approved only in 1964, three years after Kennedy's challenge.
+  moments:
+    - "His mother had told her neighbors only that his work had to do with aviation, so they took him for a pilot. When his daughter Natalia called her office to say her father had died, her colleagues didn't connect it with the Chief Designer in the news."
   sources:
     - title: ESA, Sergei Korolev, Father of the Soviet Union's success in space
       url: https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space
     - title: Smithsonian, The First Manned Space Flight Was the Rocket Designer's Victory as Much as Yuri Gagarin's
       url: https://www.smithsonianmag.com/smart-news/first-manned-space-flight-was-rocket-designers-victory-much-or-more-yuri-gagarins-180962822/
+    - title: "Natalia Koroleva, Otets (Father), on her father's death and funeral (in Russian)"
+      url: http://www.famhist.ru/famhist/korol/00058a35.htm
   verified: true
   notes: "Born 12 Jan 1907; arrested in 1938 after a colleague denounced him. Luna 9 landed two weeks after his death, the last big Soviet first for a long time (ESA)."
   media:
@@ -3326,11 +3390,15 @@
     three weeks in orbit, through that radiation, would do to living things, and to test
     life support for the long crewed missions to come. Bacteria, plant seeds and yeast
     flew along with the dogs.
+  moments:
+    - "Ugolyok (\"Little Coal\") and Veterok (\"Little Breeze\") were chosen from about a hundred strays. For 22 days they wore suits that kept them still and were fed through tubes straight into their stomachs."
   sources:
     - title: TASS, Russian space agency publishes declassified materials on dogs' orbital flight
       url: https://tass.com/science/1266591
     - title: Guinness World Records, Longest spaceflight by a dog
       url: https://www.guinnessworldrecords.com/world-records/76221-longest-spaceflight-by-a-dog
+    - title: RussianSpaceWeb, Soviet dogs spend three weeks in orbit
+      url: https://www.russianspaceweb.com/voskhod-3kv-no5-kosmos110.html
   verified: true
   notes: "Corrects 2018 date (16 Mar was the landing). The flight tested life support for long crewed missions."
   media:
@@ -3465,6 +3533,8 @@
     temperature, pressure and makeup of the air on the way down. The capsule also
     carried a metal pennant with the Soviet coat of arms, meant to be left on the
     planet's surface.
+  moments:
+    - "When American and British scientists worried that it might carry Earth's microbes to Venus, the Soviet press assured them the lander had been carefully sterilized."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
@@ -3528,6 +3598,8 @@
       context: radioing a tracking ship as the capsule spun nearly once a second
       source: NASA, 55 Years Ago, Gemini VIII, the First Docking in Space
       url: https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/
+  moments:
+    - "Three Air Force pararescuers parachuted into the sea to fix a flotation collar to the capsule and wait with the crew. The destroyer Leonard F. Mason took three hours to reach them."
   sources:
     - title: NASA, Project Gemini, Apollo's Training Ground
       url: https://www.nasa.gov/missions/gemini/project-gemini-apollos-training-ground/
@@ -3624,11 +3696,16 @@
   meaning: >-
     Eight and a half years after Sputnik, people had built a moon for the Moon: the
     first machine to circle another world.
+  moments:
+    - "The Soviet anthem was ruled out, in case playing it from the Moon sounded like a territorial claim, and so was a patriotic song judged too nationalistic. The Internationale was thought neutral enough."
+    - "The controllers who swapped in the tape kept their secret for 30 years, until a biography of their chief designer, Georgy Babakin, came out in 1996."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
     - title: NASA SP-2002-4524, Deep Space Chronicle (Asif Siddiqi)
       url: https://ntrs.nasa.gov/api/citations/20020052429/downloads/20020052429.pdf
+    - title: RussianSpaceWeb, Soviet probe plays communist anthem from the Moon
+      url: https://www.russianspaceweb.com/luna10.html
   verified: true
   notes: "Corrects 2018 date (31 Mar was the launch)."
   media:
@@ -3743,6 +3820,8 @@
     engineers could check them for boulders and craters. This one covered all nine
     candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it
     was an extra, squeezed in among the mapping shots.
+  moments:
+    - "Boeing's program manager, Robert Helberg, said no at first: turning the camera away from the Moon risked losing the spacecraft before it had done its real job. NASA's Cliff Nelson, Floyd Thompson and Lee Scherer went to JPL to talk him round, promising Boeing compensation if anything went wrong."
   sources:
     - title: NASA, First View of Earth From Moon
       url: https://www.nasa.gov/image-article/first-view-of-earth-from-moon/
@@ -3750,6 +3829,8 @@
       url: https://science.nasa.gov/resource/first-view-of-earth-from-the-moon-and-oblique-view-of-the-lunar-surface/
     - title: NASA Science, Lunar Orbiter 1
       url: https://science.nasa.gov/mission/lunar-orbiter-1/
+    - title: NASA, Bruce K. Byers, Destination Moon, A History of the Lunar Orbiter Program (TM X-3487, 1977)
+      url: https://ntrs.nasa.gov/api/citations/19770016195/downloads/19770016195.pdf
   verified: true
   notes: "Received at NASA's tracking station near Madrid. The day–night line on Earth ran through Odessa, Istanbul and near Cape Town."
   media:
@@ -3808,6 +3889,8 @@
     officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy
     together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit
     its first women and minority astronauts.
+  moments:
+    - "NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one."
   sources:
     - title: NASA, 55 Years Ago, Star Trek Debuts, Begins an Enduring Relationship with NASA
       url: https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/
@@ -3861,6 +3944,13 @@
       context: on the treaty
       source: U.S. Department of State, This Day in Diplomacy, The Outer Space Treaty
       url: https://1997-2001.state.gov/briefings/statements/970425a.html
+    - text: "It means that astronaut and cosmonaut will meet someday on the surface of the moon as brothers and not as warriors for competing nationalities or ideologies."
+      speaker: President Lyndon B. Johnson
+      context: at the signing in the White House East Room, 5:15 p.m., 27 January 1967
+      source: LBJ Presidential Library, Remarks at the Signing of the Treaty on Outer Space
+      url: https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967
+  moments:
+    - "NASA's leaders were in Washington that day for a conference, and its members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34."
   sources:
     - title: U.S. Department of State, Outer Space Treaty
       url: https://www.state.gov/outer-space-treaty
@@ -3870,6 +3960,10 @@
       url: https://1997-2001.state.gov/www/global/arms/treaties/space1.html
     - title: U.S. Department of State, This Day in Diplomacy, The Outer Space Treaty (1997)
       url: https://1997-2001.state.gov/briefings/statements/970425a.html
+    - title: LBJ Presidential Library, Remarks at the Signing of the Treaty on Outer Space (27 January 1967)
+      url: https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967
+    - title: NASA SP-4205, Chariots for Apollo, Tragedy and Recovery 1967
+      url: https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html
   verified: true
   notes: "Opened for signature in Washington, London and Moscow; entered into force 10 Oct 1967. It still frames space law, including for private companies."
   media:
@@ -3913,6 +4007,9 @@
       context: frustrated by radio problems during the long test, about an hour before the fire
       source: NSSDCA, Apollo 1
       url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html
+  moments:
+    - "Worried about the flammable netting and Velcro in their cabin, the crew gave program manager Joe Shea a joke portrait of the three of them praying over a model of the spacecraft. The inscription said that this time they'd \"decided to go over your head.\""
+    - "Fed up with a simulator that never kept up with the spacecraft's changes, Gus Grissom hung a lemon on it."
   sources:
     - title: NASA, 55 Years Ago, The Apollo 1 Fire and its Aftermath
       url: https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/
@@ -3924,6 +4021,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/Apollo204/find.html
     - title: NSSDCA, Apollo 1
       url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html
+    - title: NASA SP-4205, Chariots for Apollo, Tragedy and Recovery 1967
+      url: https://nasa.gov/wp-content/uploads/static/history/Apollo204/chariot.html
+    - title: HISTORY, How the Apollo 1 Mission Turned Deadly, Before Blastoff (Christopher Klein, 2017)
+      url: https://www.history.com/articles/remembering-the-apollo-1-tragedy
   verified: true
   notes: "Launch Complex 34, 25 days before their planned launch. Flammable materials were cut back and suits redesigned afterward. Bondarenko died of the same oxygen-fire danger in 1961."
   media:
@@ -3996,6 +4097,9 @@
     flaw. Stories of Komarov cursing the Kremlin over the radio as he fell have no
     credible source; with the parachute antenna never deployed, no one could have heard
     him.
+  moments:
+    - "Yuri Gagarin, his backup, was his link to the ground near the end. \"We're waiting on Earth!\" Gagarin told him, and Komarov answered that it wasn't long now until they would meet."
+    - "At home his family guessed something was wrong when the phone line went dead. A general came to the door, and his wife, Valentina, asked only, \"Are you sure?\""
   sources:
     - title: NASA Safety & Mission Assurance, Tragic Tangle (System Failure Case Study)
       url: https://sma.nasa.gov/SignificantIncidents/assets/tragic-tangle.pdf
@@ -4005,6 +4109,8 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
     - title: The Space Review, Fifty years later, Soyuz-1 revisited, part 2 (Asif Siddiqi)
       url: https://thespacereview.com/article/3229/2
+    - title: The Space Review, Fifty years later, Soyuz-1 revisited, part 2 (Asif Siddiqi, 2017)
+      url: https://www.thespacereview.com/article/3229/1
   verified: true
   notes: "Don't use the popular story of Komarov cursing Soviet leaders over the radio; no credible recording exists, and the antenna that would have carried it was in the stuck parachute (Zak)."
   media:
@@ -4220,6 +4326,8 @@
       context: NASA Administrator, on the decision to fly the whole rocket at once
       source: NASA SP-4206, Stages to Saturn, Chapter 12
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm
+  moments:
+    - "At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. \"Our building's shaking!\" he told viewers."
   sources:
     - title: NASA, 55 Years Ago, Apollo 4, the First Flight of the Saturn V
       url: https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/
@@ -4227,6 +4335,10 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html
     - title: NASA SP-4206, Stages to Saturn, Chapter 12 (All-up)
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm
+    - title: "NASA, Apollo 4 Was First-Ever Launch from NASA's Kennedy Space Center (Bob Granath, 2017)"
+      url: https://www.nasa.gov/centers-and-facilities/kennedy/apollo-4-was-first-ever-launch-from-nasas-kennedy-space-center/
+    - title: Smithsonian Air & Space, We Built the Saturn V (Mark Betancourt, 2017)
+      url: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/
   verified: true
   notes: "First launch from Pad 39A. Its heat shield survived a return at lunar speed, 25,000 mph."
   media:
@@ -4653,6 +4765,9 @@
     training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a
     different account: an Su-15 fighter flying far below its assigned altitude passed
     close enough to flip the MiG into a spin. The pilot he blamed has never been named.
+  moments:
+    - "His younger daughter, Galina, was seven. She remembered asking whether he wanted to go to space again. Very much, he told her."
+    - "Thirty years later some 4,000 people gathered at the crash site. An 11-year-old girl told a visiting reporter she had studied Gagarin in world history, not Russian: \"He belongs to world.\""
   sources:
     - title: NASA, Remembering Yuri Gagarin 50 Years Later
       url: https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/
@@ -4662,6 +4777,10 @@
       url: http://www.kosmonavtika.com/bibliographie/documents/932-331.pdf
     - title: BBC News, Yuri Gagarin air crash details emerge (2013)
       url: https://www.bbc.com/news/science-environment-22940068
+    - title: Smithsonian Air & Space, The Family He Left Behind (Allen Abel, 2011)
+      url: https://www.smithsonianmag.com/air-space-magazine/the-family-he-left-behind-516092/
+    - title: Smithsonian Air & Space, Saint Yuri (Tom Harpole, 1999)
+      url: https://www.smithsonianmag.com/air-space-magazine/saint-yuri-351794/
   verified: true
   media:
     - ref: commons:Андреевский погост, мемориал, миг.jpg
@@ -5513,6 +5632,8 @@
     engines in its first stage, had crashed about a minute after liftoff, when a fire in
     its tail fooled the safety system into shutting every engine down. All four N1
     launches failed, and the program was cancelled in 1974.
+  moments:
+    - "Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive."
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
       url: https://airandspace.si.edu/stories/editorial/building-moon-rocket

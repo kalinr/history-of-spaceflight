@@ -44,3 +44,39 @@ Research: Exa was briefly unavailable during the first batch, so web search and 
 - Cape Canaveral: Cliff Lethbridge argues Pad 3 was neither primitive nor makeshift (underground equipment rooms, a water deluge system). The teaser's tarpaper blockhouse and painters' scaffolding come from NASA's own caption, so they stay, but the book could note both sides.
 - Vanguard 1's goal calls "grapefruit" the designers' own nickname; the new moment gives Khrushchev's jab. Both may be true; check the goal's source.
 - A lead: a Russian popular-science book (S. Venetsky, *V mire metallov*) has Korolev's mother recalling him asking for anything silver to solder the engine, and her bringing the family's only two silver spoons. Needs a better source.
+
+## The 1960s *(2026-12-17)*
+
+67 web events, 25 of them with no moment. All 25 now have at least one: 34 new moments, one new public-domain quote (Johnson at the Outer Space Treaty signing), 41 new sources. No existing moment needed correcting, though Gagarin's wording is worth a check (below).
+
+**New moments** (all on events that had none):
+- TIROS-1: David Johnson's claim that the very first picture came down in Hawaii, to a handful of people in a borrowed Air Force tent (UPI, 1985).
+- Echo 1: John Pierce and Rudolf Kompfner, banished to a hut with a loudspeaker, mistaking Eisenhower's message for a local test until a glitch showed it had come off the balloon (Pierce's own account).
+- Belka and Strelka: three motionless orbits, then Belka sick on the fourth, one reason Gagarin got a single orbit; and their first names, Albina and Marquise, rejected by Marshal Nedelin as "too French and bourgeois" (Air & Space; Gagarin Museum).
+- Hector: the first rat chewed through his wires and was replaced, so the stand-in flew; six months later he was put down to study his electrodes (Burgess and Dubbs).
+- Liberty Bell 7: raised in 1999 with Grissom's notebook, 52 Mercury dimes, five dollar bills and a bar of motel soap inside (Air & Space; NASA).
+- Communications Satellite Act: Wayne Morse's "I do not believe the majority leader!" and the first cloture since 1927 (Senate Historical Office).
+- Alouette 1: NASA so sure it would fail that it planned no use for its data; Colin Franklin at 95: never told it was impossible (IEEE; CSA).
+- Syncom 3: Europe got the Games the same day by satellite, microwave link and jet; a typhoon stowed the Japanese dish during tests (NASA TR R-252).
+- Early Bird: DeBakey's open-heart surgery live to surgeons in Geneva, and the CBS producer's "They're having heart attacks in Europe!" (NLM; The New Yorker).
+- Ed White: the broken radio link that left McDivitt relaying the order to come in, and the glove that floated away (Smithsonian NASM).
+- Astérix: the comic-book nickname, with Zébulon once in the running; and Christian Lardier, 13, keeping every newspaper, who grew up to lead the French Institute of Space History (Cité de l'espace; CNES).
+- Gemini 6A/7: the "satellite" in polar orbit, and "Jingle Bells" on a smuggled harmonica and sleigh bells (NASM).
+- Korolev's death: his mother's neighbors thought he was a pilot; his daughter's colleagues didn't connect her loss with the Chief Designer in the news (Natalia Koroleva, *Otets*).
+- Kosmos 110: Little Coal and Little Breeze, picked from a hundred strays and fed by tube for 22 days (RussianSpaceWeb).
+- Venera 3: the Soviet press assuring worried Western scientists the lander was sterilized (Siddiqi, *Beyond Earth*).
+- Gemini 8: three pararescuers in the sea with the crew for three hours (NASA).
+- Luna 10: the anthem ruled out as a territorial claim, a patriotic song as too nationalistic; and the 30-year secret of the swapped tape (RussianSpaceWeb).
+- Lunar Orbiter 1: Boeing's Robert Helberg refusing the Earth picture until NASA's managers flew to JPL to talk him round (Byers, NASA).
+- Star Trek: NBC rejected the first pilot as too cerebral and paid for a second (Air & Space).
+- Outer Space Treaty: NASA's leaders invited to the signing that day, and the news from Launch Complex 34 that evening (NASA SP-4205); Johnson's "as brothers and not as warriors" as a voice.
+- Apollo 1: the crew's joke prayer portrait for Joe Shea ("decided to go over your head") and Grissom's lemon on the simulator (NASA SP-4205; HISTORY).
+- Soyuz 1: Gagarin, his backup, telling him "We're waiting on Earth!"; and his wife's one question at the door, "Are you sure?" (Siddiqi, from the transcripts and his daughter's 2013 interview). The legend of him cursing the Kremlin is already answered in the `cause`.
+- Apollo 4: Cronkite holding his booth's window: "Our building's shaking!" (NASA; Air & Space).
+- Gagarin's death: his daughter Galina asking if he wanted to fly again ("Very much"); and a girl at the crash site 30 years later: "He belongs to world" (Air & Space).
+- N1: families on the rooftops 35 km away shouting the countdown, then hours without news when the phone lines were cut (RussianSpaceWeb, via NASA).
+
+**Audit:** the 1960s' existing moments held up against their sources where checked (Leonov's liters of sweat, ESA; the Corona colonel, NRO). One to check:
+- Gagarin's moment quotes him three minutes after liftoff: "I can see Earth… Beautiful, so beautiful!" The declassified transcript (09:10–09:11 Moscow time) has him seeing Earth as the fairing came off, then about a minute later the clouds and their shadows, "Beautiful. What beauty!" None of the event's sources quotes it; find one (the 2011 stenogram) and match the wording.
+
+**Facts rather than human moments** (kept, for the polish pass): Transit guiding ships for 40 years; Walker's two flights above 100 km; Michael Adams's MOL selection, the X-15's only death and his memorial; Robert Lawrence's schooling and the memorial; Zond 5's mannequin; See and Bassett as the first backup crew to take over.
