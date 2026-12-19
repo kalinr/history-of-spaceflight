@@ -563,3 +563,85 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
   .cards-1 .card:last-child { break-after: auto; }
   .card { border-color: #999; }
 }
+
+/* ------------------------------------------------------------ live counters (Kalin, 2026-12-18)
+   An event's `counter` under its teaser, and the home page's "Right now" strip. The figure
+   is the build day's until site.js brings it up to the reader's today. */
+
+:root { --chart-bar: #1e46b4; }          /* bars and counter rules; checked with the dataviz validator */
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { --chart-bar: #7b97f0; } }
+:root[data-theme=dark] { --chart-bar: #7b97f0; }
+
+.counter { margin: 24px 0 0; padding: 12px 0 12px 18px; border-left: 3px solid var(--chart-bar); font-family: var(--sans); max-width: 64ch; }
+.counter > span { display: block; }
+.counter-when { font: 500 13px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.counter-fig { margin-top: 4px; }
+.counter-n { font: 600 clamp(34px, 5vw, 46px)/1.05 var(--sans); color: var(--ink); }
+.counter-rest { font: 500 clamp(19px, 2.4vw, 24px)/1.2 var(--sans); color: var(--ink); }
+.counter .counter-l { font: 500 19px/1.35 var(--sans); color: var(--ink); margin-top: 2px; }
+.counter-note { font: 16px/1.5 var(--serif); color: var(--muted); margin-top: 6px; }
+
+.right-now { margin: 26px 0 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); max-width: 40ch; }
+.right-now h2 { font: 500 13px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--on-band-soft); }
+.now-item { display: block; color: var(--on-band); text-decoration: none; margin-top: 12px; line-height: 1.3; }
+.now-item .counter-n { font: 600 28px/1.1 var(--sans); color: var(--on-band); }
+.now-item .counter-rest, .now-item .counter-l { font: 500 17px/1.35 var(--sans); color: var(--on-band-soft); }
+.now-item:hover .counter-l { color: var(--on-band); text-decoration: underline; text-decoration-color: var(--flame); }
+.to-chart { font: 16px/1.5 var(--sans); color: var(--on-band-soft); margin: 18px 0 0; max-width: 40ch; }
+.to-chart a { color: var(--on-band); }
+
+/* ------------------------------------------------------------ the farthest-from-Earth chart (Kalin, 2026-12-18)
+   An inline SVG from scripts/farthest.py: x in percentages, y in pixels, so it fits any
+   width with the text at a fixed size. Marks follow the dataviz rules: thin bars with a
+   rounded data end, hairline grid, one dashed reference line, labels on the records only. */
+
+.chart-page { padding-block: 32px 56px; }
+.chart-fig { margin: 0; }
+.chart-fig h2 { font-size: 22px; margin-bottom: 18px; max-width: 46ch; }
+.chart-wrap { position: relative; }
+svg.chart { display: block; overflow: visible; font-family: var(--sans); }
+.chart .grid, .chart .ref, .chart .gap, .chart .labels { pointer-events: none; }
+.chart .grid line { stroke: var(--rule); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .grid line.base, .chart .grid line.tick { stroke: var(--muted); }
+.chart .grid text { font-size: 12px; fill: var(--muted); }
+.chart .grid text.year { font-size: 13px; }
+.chart .ref line { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chart .ref text { font-size: 13px; fill: var(--muted); }
+.chart .gap line { stroke: var(--muted); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .gap text { font-size: 15px; font-weight: 500; fill: var(--ink); }
+.chart .gap text.sub { font-size: 13px; font-weight: 400; fill: var(--muted); }
+.chart .bar { fill: var(--chart-bar); transition: opacity .15s; }
+.chart .hit { fill: transparent; }
+.chart .hit:focus { outline: none; }
+.chart .hit:focus-visible { stroke: var(--flame); stroke-width: 2; }
+.chart .yr.has-bar:hover .bar, .chart .yr.has-bar.on .bar { opacity: .7; }
+.chart .yr:not(.has-bar):hover .hit, .chart .yr.on:not(.has-bar) .hit { fill: var(--rule); fill-opacity: .45; }
+.chart .labels text { font-size: 14px; fill: var(--ink); }
+.chart .labels .strong { font-weight: 600; }
+@media (max-width: 640px) { .chart .ann-wide { display: none; } }
+@media (min-width: 641px) { .chart .ann-narrow { display: none; } }
+.chart .labels .ann-narrow { font-weight: 600; }
+
+.chart-tip { position: absolute; z-index: 3; pointer-events: none; min-width: 150px; max-width: 250px;
+  background: var(--panel); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px;
+  padding: 8px 11px; font: 14px/1.35 var(--sans); box-shadow: 0 4px 16px rgba(0, 0, 0, .14); }
+.chart-tip > * { display: block; }
+.chart-tip .tip-year { color: var(--muted); font-size: 13px; }
+.chart-tip .tip-km { font-size: 17px; font-weight: 600; }
+.chart-tip .tip-mi, .chart-tip .tip-what { color: var(--muted); }
+
+.chart-keys { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px 32px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); font: 16px/1.45 var(--sans); }
+.chart-keys li { border-top: 2px solid var(--ink); padding-top: 8px; }
+.chart-keys .key-year { display: block; color: var(--muted); font-size: 14px; }
+.chart-table { margin-top: 32px; font: 15px/1.45 var(--sans); overflow-x: auto; }
+.chart-table summary { cursor: pointer; font-weight: 600; }
+.chart-table table { border-collapse: collapse; width: 100%; margin-top: 14px; }
+.chart-table th, .chart-table td { text-align: left; vertical-align: top; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--rule); }
+.chart-table th { font-weight: 600; color: var(--muted); }
+.chart-table .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chart-table .when { color: var(--muted); font-size: 14px; }
+.chart-notes { margin-top: 36px; max-width: 64ch; }
+.chart-notes h2 { font-size: 22px; margin-bottom: 10px; }
+.chart-notes p { margin: 0 0 12px; }
+@media print { .chart-tip { display: none; } .chart-table { overflow: visible; } }

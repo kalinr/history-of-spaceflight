@@ -1667,6 +1667,12 @@
       source: Apollo 17, 14 Dec 1972
   moments:
     - "Stepping off the ladder days earlier, Cernan had dedicated Apollo 17's first step \"to all those who made it possible.\""
+  counter:
+    from: 1972-12-14
+    show: days
+    label: since anyone walked on the Moon
+    note: "That's {years} years and counting."
+    home: 2
   sources:
     - title: NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow
       url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
@@ -2650,6 +2656,12 @@
     would still "speak for us" a billion years from now.
   moments:
     - "While making the record, its creative director, Ann Druyan, called Carl Sagan to say she'd found the right piece of Chinese music. By the end of the call they were engaged, though they had never kissed. Two days later she had her brain waves recorded for the record while she thought, in part, about being in love."
+  counter:
+    from: 1977-08-20
+    show: age
+    label: since the first Voyager left Earth
+    note: Both are still out there, carrying the record.
+    home: 3
   sources:
     - title: NASA Science, Golden Record Contents
       url: https://science.nasa.gov/mission/voyager/golden-record-contents/

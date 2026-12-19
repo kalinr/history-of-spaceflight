@@ -8,6 +8,13 @@
     <div class="cover-text">
       <h1>{{ site.title }}</h1>
       <p class="lede">{{ site.intro }}</p>
+      {% if right_now %}
+      <section class="right-now" aria-labelledby="now-h">
+        <h2 id="now-h">Right now</h2>
+        {% for v in right_now %}{{ ui.counter(v.counter, href=v.url, compact=true) }}{% endfor %}
+      </section>
+      {% endif %}
+      <p class="to-chart"><a href="{{ farthest_url }}{{ ix }}">{{ farthest_title }}</a>: the whole story in one chart</p>
       {% if subset %}
       <p class="note">Work in progress: this test build has {{ events|length }} of the {{ web_total }} events so far.</p>
       {% endif %}

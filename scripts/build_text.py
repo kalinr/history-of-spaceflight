@@ -26,6 +26,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import counters  # live counters on event pages (scripts/counters.py)
+
 import yaml
 
 from media import validate_media
@@ -119,6 +121,7 @@ def validate(events, actors, threads, outputs):
             problems.append(f"{where}: verified must be true, false or disputed")
         problems += validate_event(ev, outputs, where)
         problems += validate_media(ev, where)
+        problems += counters.validate(ev, where)   # live counters (SCHEMA, "Counters")
         # Prologue events belong in prologue.yaml and nowhere else.
         if bool(ev.get("prologue")) != (ev.get("_file") == "prologue.yaml"):
             problems.append(f"{where}: prologue flag doesn't match file")

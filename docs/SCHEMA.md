@@ -151,6 +151,22 @@ The VISION rule of "as many people as spacecraft" is checked by counting `subjec
 - `scripts/media_add.py spec.yaml` writes an event's candidates from a short spec (ref, subject, caption, note), filling in the rest from the APIs. It replaces the listed events' whole `media` lists.
 - `scripts/media_review.py export` builds the review page's data and thumbnails; `apply` writes Kalin's picks (`hero`, `selected`, filled-in wanted items) back into the YAML.
 
+## Counters *(2026-12-18)*
+
+An event can carry a live count, shown under its teaser on the web page (and, with `home`, in the home page's "Right now" strip). Built by `scripts/counters.py`; checked by `build_text.py`.
+
+```yaml
+  counter:
+    from: 1972-12-14              # the day it counts from
+    show: days                    # days: "19,727 days"  |  age: "49 years, 3 months and 28 days"
+    label: since anyone walked on the Moon   # the words after the number
+    note: "That's {years} years and counting."   # optional; {days} and {years} are filled in
+    home: 2                       # optional: its place in the home page's "Right now" strip
+    until: 2027-06-01             # optional: the day it stopped; the count is then fixed
+```
+
+A counter states elapsed time only, which stays true as the years pass. Don't put claims that can go stale ("still working") in its label or note; those belong in the event's text, with a date. The `from` date must be backed by the event's sources, like any fact.
+
 ## Videos to watch *(Phase 3, 2026-12-17)*
 
 YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, keyed by event id, not in the event's `media`. They're links to someone else's video, not media we keep or license, so they need none of the media fields; and in their own file, a chat picking videos never touches the lines a chat picking images is editing.

@@ -44,6 +44,7 @@
   <div class="wrap event-grid">
     <div class="story">
       <p class="teaser" data-f="teaser" data-fp="{{ ev.fp.teaser }}">{{ ev.teaser }}</p>
+      {% if ev.counter %}{{ ui.counter(ev.counter) }}{% endif %}
       {% for para in ev.summary %}<p data-f="summary" data-fp="{{ ev.fp.summary }}">{{ para }}</p>{% endfor %}
       {% if ev.verified == 'disputed' %}
       <p class="disputed">Sources disagree on part of this story; see the sources below.</p>
@@ -96,6 +97,10 @@
         {% if ev.threads %}
         <dt>Threads</dt>
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+        {% endif %}
+        {% if ev.chart_url %}
+        <dt>Chart</dt>
+        <dd><a href="{{ ev.chart_url }}{{ ix }}">How far from Earth people have gone</a></dd>
         {% endif %}
         {% if ev.videos %}
         <dt>Watch</dt>

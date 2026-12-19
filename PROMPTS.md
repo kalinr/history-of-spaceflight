@@ -428,3 +428,11 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-18: Pictures for the 83 events without any, through the desktop app
 
 > next can you work on the 83 events with no pictures? You said commons is blocking you on most of them but you can do it if I'm on the desktop app and the app stays open. I'll keep it open for this chat.
+
+## 2026-12-18: Ideas, then counters and a distance chart
+
+> do you have any cool ideas for this project that I might not have thought of--or anything I might not of thought of in general? feel free to think outside the box
+
+> Sure, let's see what you come up with for the counters and distance chart.
+> I also really like the Google calendar idea. Tell me more about that before doing it tho
+

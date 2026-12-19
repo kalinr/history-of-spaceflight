@@ -231,3 +231,53 @@
     else { write(KEY, "1"); load(); }
   });
 }
+
+// Live counters (Kalin, 2026-12-18). An event's `counter` (scripts/counters.py) carries the
+// count as of the build day; bring it up to the reader's today. Same arithmetic as
+// counters.py, keep them in step: whole days between two calendar dates, and an age in
+// calendar years, months and days, where a month from 31 January ends on the last of February.
+{
+  const counters = document.querySelectorAll("[data-count-from]");
+  if (counters.length) {
+    const day = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+    const addMonths = (d, k) => {
+      const y = d.getFullYear(), m = d.getMonth() + k;
+      const last = new Date(y, m + 1, 0).getDate();      // day 0 of the next month: this one's last
+      return new Date(y, m, Math.min(d.getDate(), last));
+    };
+    const days = (a, b) => Math.round((b - a) / 864e5);  // round: a clock change makes a 23- or 25-hour day
+    const age = (a, b) => {
+      let y = b.getFullYear() - a.getFullYear();
+      if (addMonths(a, 12 * y) > b) y--;
+      let m = 0;
+      while (addMonths(a, 12 * y + m + 1) <= b) m++;
+      return [y, m, days(addMonths(a, 12 * y + m), b)];
+    };
+    const num = v => v.toLocaleString("en-US");
+    const plural = (v, unit) => `${num(v)} ${unit}${v === 1 ? "" : "s"}`;
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    for (const el of counters) {
+      const from = day(el.dataset.countFrom);
+      if (!(from <= today)) continue;
+      let big, rest;
+      if (el.dataset.countShow === "age") {
+        const parts = age(from, today).map((v, i) => [v, ["year", "month", "day"][i]])
+          .filter(([v]) => v).map(([v, unit]) => plural(v, unit));
+        big = parts.length ? parts[0] + (parts.length > 1 ? "," : "") : "0";
+        rest = parts.length ? parts.slice(1).join(" and ") : "days";
+      } else {
+        const v = days(from, today);
+        big = num(v);
+        rest = v === 1 ? "day" : "days";
+      }
+      el.querySelector(".counter-n").textContent = big;
+      el.querySelector(".counter-rest").textContent = rest;
+      const when = el.querySelector(".counter-when");
+      if (when) when.textContent = "As of today";
+      const note = el.querySelector(".counter-note[data-tpl]");
+      if (note) note.textContent = note.dataset.tpl
+        .replace("{days}", num(days(from, today))).replace("{years}", String(age(from, today)[0]));
+    }
+  }
+}

@@ -238,6 +238,10 @@
     - "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place."
     - "Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released."
     - "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'"
+  counter:
+    from: 1990-04-24
+    show: age
+    label: in orbit
   sources:
     - title: NASA, 30 Years Ago, Hubble Launched to Unlock the Secrets of the Universe
       url: https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/

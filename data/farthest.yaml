@@ -1,0 +1,117 @@
+# How far from Earth people have gone, year by year: the chart at /farthest/ (Kalin, 2026-12-18).
+# Built by scripts/farthest.py (run from build_web.py). Page text lives here, not in the template.
+#
+# `years` holds every year in which someone went beyond Earth orbit, with the farthest
+# anyone got that year. Every other year from 1961 on, everyone stayed in Earth orbit;
+# `earth_orbit` holds the highest of those flights, for the chart's notes and the table.
+# Give a distance as the source states it, in `km` or `miles`; the build converts.
+# `event` links the flight's page when that event is on the web.
+
+title: How far from Earth people have gone
+lead: >-
+  In December 1968 three people flew to the Moon, and for four years crews kept going.
+  Then, for 53 years, no one went more than 1,408 km from Earth, not even half a percent
+  of the way to the Moon, until Artemis II in April 2026.
+chart_title: The farthest anyone got from Earth each year since the first person reached space, in kilometers
+first_year: 1961
+last_year: 2026       # the chart runs through this year; move it on as the data is brought up to date
+gap_note: Everyone stayed in Earth orbit
+notes:
+  - >-
+    Each bar is the farthest any person got from Earth that year. In the years without
+    a bar, everyone stayed in Earth orbit, at most 1,408 km up: too low to see at this
+    scale, where a pixel is more than a thousand kilometers.
+  - >-
+    The figures for 1969, 1971 and 1972 come from a 2009 reconstruction of the flown
+    trajectories by the astrodynamicist Daniel Adamo. It also puts Apollo 13's peak
+    125 km lower than the official record of 400,171 km. The other Apollo crews reached
+    the Moon when it was nearer Earth, so he didn't reconstruct their flights; NASA put
+    Apollo 11's farthest point at 389,921 km.
+  - >-
+    Sources don't always say whether they measure from Earth's surface or its center.
+    The difference, about 6,400 km, is under 2 percent of the way to the Moon and doesn't
+    change the picture.
+
+moon:
+  km: 384400
+  label: The Moon, on average
+  source:
+    title: NASA Science, Moon facts
+    url: https://science.nasa.gov/moon/facts/
+
+years:
+  - year: 1968
+    flight: Apollo 8
+    event: 1968-12-24-apollo-8-earthrise
+    when: in lunar orbit, December 1968
+    km: 377349
+    line: the first people to leave Earth orbit
+    source:
+      title: "NASA SP-4009, The Apollo Spacecraft: A Chronology, vol. IV (MSC's reply to Guinness, 1969)"
+      url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4009vol4.pdf
+  - year: 1969
+    flight: Apollo 10
+    event: 1969-05-22-apollo-10
+    when: entering lunar orbit, May 1969
+    km: 399806
+    note: "Apollo 11 reached 389,921 km (NASA)."
+    source:
+      title: Daniel Adamo, The Elusive Human Maximum Altitude Record (AIAA Houston, 2009)
+      url: https://www.aiaahouston.org/Horizons/ApolloMaxH.pdf
+    also:
+      - title: "NASA SP-4009, The Apollo Spacecraft: A Chronology, vol. IV (MSC's reply to Guinness, 1969)"
+        url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4009vol4.pdf
+  - year: 1970
+    flight: Apollo 13
+    event: 1970-04-13-apollo-13
+    when: behind the Moon, April 1970
+    km: 400171
+    record: true
+    line: the record for 56 years
+    source:
+      title: Guinness World Records, Highest altitude achieved
+      url: https://www.guinnessworldrecords.com/world-records/72201-highest-altitude-achieved-male
+  - year: 1971
+    flight: Apollo 15
+    event: 1971-07-30-apollo-15
+    when: entering lunar orbit, July 1971
+    km: 398402
+    source:
+      title: Daniel Adamo, The Elusive Human Maximum Altitude Record (AIAA Houston, 2009)
+      url: https://www.aiaahouston.org/Horizons/ApolloMaxH.pdf
+  - year: 1972
+    flight: Apollo 16
+    when: in lunar orbit, April 1972
+    km: 398009
+    note: "Apollo 17, the last crew to the Moon, left lunar orbit on 17 December 1972."
+    source:
+      title: Daniel Adamo, The Elusive Human Maximum Altitude Record (AIAA Houston, 2009)
+      url: https://www.aiaahouston.org/Horizons/ApolloMaxH.pdf
+  - year: 2026
+    flight: Artemis II
+    event: 2026-04-01-artemis-ii
+    when: behind the Moon, April 2026
+    miles: 252756
+    record: true
+    line: the new record
+    source:
+      title: NASA, Artemis II mission milestones, an image and video recap (2026)
+      url: https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/
+
+earth_orbit:
+  - year: 1966
+    flight: Gemini 11
+    when: Earth orbit, September 1966
+    km: 1374
+    source:
+      title: NASA, Gemini XI
+      url: https://www.nasa.gov/mission/gemini-xi
+  - year: 2024
+    flight: Polaris Dawn
+    event: 2024-09-12-polaris-dawn
+    when: Earth orbit, September 2024
+    km: 1408
+    line: the highest anyone went in the 53 years between
+    source:
+      title: Polaris Program, Polaris Dawn
+      url: https://polarisprogram.com/dawn/
