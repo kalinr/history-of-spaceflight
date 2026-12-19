@@ -442,3 +442,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > So if I understand correctly this would be a link that points to a Google calendar that we manage and so updating it in Google would update for anyone who has previously loaded that calendar link? Then if we have two of them we have to manage both, right, but if we don't have a count in the entries and just have a simple yearly repeat, which is what I think we should do, then the only maintenance is adding new future events. 4 I think just one subscribe link.
 > But just put this in plans for now. Don't actually build it yet.
 
+## 2026-12-18: Custom calendars
+
+> Okay that's even better than managing a Google calendar. Could we do custom event calendars then kind of how you made custom lesson plans that allow you to bring in only some category of events?
+
+> I think we should do the two main calendars and then a build your own page that's just labeled as won't be updated
+

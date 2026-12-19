@@ -137,7 +137,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
 - [ ] **Phase 7: Tweet series.** About one event a day *(added 2026-12-12; order not decided)*
-- [ ] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web *(planned, Kalin, 2026-12-18; not built yet)*
+- [ ] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web, plus a build-your-own page whose downloads won't update *(planned, Kalin, 2026-12-18; not built yet)*
 
 ## Decisions *(2026-12-12)*
 
@@ -379,13 +379,15 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
   - Two feeds: the book highlights and everything on the web.
   - A plain yearly repeat, with no "N years ago" in the titles, so the files never go stale. The only upkeep is new events, and they reach the feeds through the normal rebuild.
   - One subscribe link per feed, in one place, rather than an "add to calendar" button on every event page.
-- **Still open:** the title style (probably the year first, "1969: Apollo 11 lands on the Moon", since there's no count) and where the subscribe links live (the home page, the teacher page, or both).
+  - **Plus a "build your own" page** *(Kalin, 2026-12-18)*: like the lesson builder, readers tick threads, countries or single events, and their browser makes a calendar file to download, labeled plainly that it **won't be updated** (a downloaded file is a one-time import; only the two subscribed feeds update themselves). No ready-made per-thread feeds.
+- **Still open:** the title style (probably the year first, "1969: Apollo 11 lands on the Moon", since there's no count) and where the subscribe links and the builder live (the home page, the teacher page, or both).
 - **Notes for building it:**
   - Add the two outputs to `data/outputs.yaml` (highlights at min_tier 6, everything at min_tier 3) so `selection.py` picks their events like any other output; write the files from one script (`scripts/calendar_feed.py`) run by `build_web.py`.
   - Leave out events without an exact day (`date_precision` month or year). All-day events (`DTSTART;VALUE=DATE`) repeating yearly; a stable `UID` built from each event's id, so an edit updates an event in people's calendars instead of duplicating it.
   - Serve the files as `text/calendar`: GoDaddy may need `AddType text/calendar .ics` in an `.htaccess` file in the spaceflight folder.
   - Subscribe links: `webcal://` for Apple (one tap on an iPhone or Mac), Google's subscribe-by-address link (works only over HTTPS, which the site has), and the plain address for Outlook. Google's phone app can't add a calendar by address; its web version can, and the calendar then shows on the phone.
   - There are no 29 February events today; if one is added, check how each app repeats it in other years.
+  - The builder: a static page with a script that reads `/data/events.json` (already built for the teacher pages) and writes the `.ics` in the browser, with the same titles, links and yearly repeat as the main feeds; reuse the lesson builder's event picking where it fits. Downloads need the real site: they're blocked in claude.ai previews. Considered and set aside (2026-12-18): ready-made feeds per thread, and a server script (PHP on GoDaddy) for custom picks that update; the second would be the first part of the site that isn't plain files.
 
 ---
 
