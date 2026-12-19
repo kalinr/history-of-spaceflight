@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-"This week in spaceflight" (Kalin, 2026-12-19): a no-prep warm-up teachers can project at the
-start of class, the web events whose anniversaries fall in the current Monday-to-Sunday week.
-Its own page at /this-week/, linked from For teachers and Right now (not the header, which is
-full on phones).
+"This week in spaceflight" (Kalin, 2026-12-19): the web events whose anniversaries fall in the
+current Monday-to-Sunday week, for anyone, and a no-prep warm-up teachers can project at the
+start of class. A standard secondary page at /this-week/ with its own header link, between
+Right now and For teachers (Kalin, 2026-12-19), also linked from For teachers.
 
 The build embeds every web event that has an exact date (month, day, year, title, teaser,
 link and main picture) as JSON in the page, and web/static/this-week.js picks the week in the

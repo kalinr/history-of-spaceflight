@@ -496,3 +496,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-19: Wording polish pass
 
 > Can you do a pass on all the text you've written in the events and look for any potential problems with clarity, sentence structure, clunky writing, and see if you can improve anything, to make it clearer and maybe punchier. It's already pretty good so this will probably be mostly nitpicky stuff. definitely don't remove any pieces of info. Is there anything else we should look to improve in the text?
+
+## 2026-12-19: This week in the header
+
+> I like the this week page. Can you make it a standard secondary page so we add one more link for it in the top right

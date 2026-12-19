@@ -75,7 +75,6 @@ farthest:
         title: NASA, Artemis II mission milestones, an image and video recap (2026)
         url: https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/
 
-# A line at the bottom of the page pointing to "This week in spaceflight" (Kalin, 2026-12-19).
-see_also:
-  before: For the events whose anniversaries fall this week, see
-  link: This week in spaceflight
+# Optional: a line at the bottom of the page pointing to "This week in spaceflight", e.g.
+#   see_also: {before: "For the events whose anniversaries fall this week, see", link: This week in spaceflight}
+# Dropped 2026-12-19 when This week got its own header link (Kalin).

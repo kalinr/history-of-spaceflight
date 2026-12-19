@@ -87,10 +87,12 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .masthead nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; }
 .masthead nav a { color: var(--on-band-soft); padding-block: 8px; }
 .masthead nav a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; }
-/* four links fit on one line on a phone */
-@media (max-width: 440px) { .masthead nav { gap: 4px 14px; font-size: 15px; } }
-/* Five links don't fit one row on a phone: the link to Kalin's site leaves the header there (it's in the footer too). */
+/* On a phone the nav gets a row of its own under the wordmark. Six links don't fit one row
+   there, so the link to Kalin's site leaves the header (it's in the footer too). The other five
+   (with This week, Kalin 2026-12-19) fit one row down to a 360px screen at 14px with 10px gaps,
+   spread across the row; narrower than that they wrap to two. */
 @media (max-width: 480px) { .masthead nav .site-home { display: none; } }
+@media (max-width: 440px) { .masthead nav { width: 100%; justify-content: space-between; gap: 4px 10px; font-size: 14px; } }
 
 .colophon { background: var(--limb-deep); color: var(--on-band-soft); font: 15px/1.6 var(--sans); padding-block: 40px 56px; margin-top: 72px; }
 .colophon p { max-width: 70ch; margin: 0 0 10px; }

@@ -1,13 +1,13 @@
-# "This week in spaceflight" (Kalin, 2026-12-19: its own page, linked from For teachers and
-# Right now), built by scripts/this_week.py from build_web.py. A no-prep warm-up teachers can
-# project at the start of class: the web events whose anniversaries fall in the current
-# Monday-to-Sunday week. The page works the week out in the browser
+# "This week in spaceflight" (Kalin, 2026-12-19), built by scripts/this_week.py from
+# build_web.py: a standard secondary page with its own header link (Kalin, 2026-12-19), also
+# linked from For teachers. The web events whose anniversaries fall in the current
+# Monday-to-Sunday week, for anyone, and a no-prep warm-up teachers can project. The page works the week out in the browser
 # (web/static/this-week.js), so it stays current without a rebuild. Page text lives here.
 
 title: This week in spaceflight
 lead: >-
-  A warm-up for the start of class: the events on this timeline whose anniversaries fall this
-  week. Put it on the projector. It changes by itself every week.
+  The events on this timeline whose anniversaries fall this week. It changes by itself every
+  Monday. Teaching? Put it on the projector as a warm-up for the start of class.
 
 # Shown when no event falls in the week; the next few events follow it.
 empty: Nothing on this timeline happened this week. These are the next anniversaries coming up.
