@@ -55,7 +55,7 @@ from selection import included, load_outputs
 from videos import check_videos, load_videos, video_views
 import teachers  # the teacher pages and downloads (Kalin, 2026-12-17)
 import counters  # live counters on event pages and the home page (Kalin, 2026-12-18)
-import farthest  # the "How far from Earth people have gone" chart page (Kalin, 2026-12-18)
+import right_now  # the "Right now" page: live counters and how far we've gone (Kalin, 2026-12-18)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -132,12 +132,10 @@ class Site:
         # YouTube videos for each page's Watch row (data/videos.yaml, Kalin 2026-12-17).
         self.videos = load_videos()
         problems += check_videos(self.videos, {ev["id"] for ev in events})
-        # The chart page's data (data/farthest.yaml), and the events whose pages link to it.
-        self.farthest = farthest.load()
-        problems += farthest.check(self.farthest, {ev["id"] for ev in events})
+        # The "Right now" page's data (data/right-now.yaml).
+        problems += right_now.check(right_now.load(), {ev["id"] for ev in events})
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
-        self.chart_events = farthest.linked_events(self.farthest)
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
         self.today = date.today()
 
@@ -363,10 +361,8 @@ class Site:
             "docs": [m for m in media if m["kind"] == "document"],
             # Explainers and footage on YouTube: the Watch row, under Pictures.
             "videos": self.video_list(ev["id"]),
-            # A live count under the teaser, e.g. days since anyone walked on the Moon (scripts/counters.py).
+            # A live count in the sidebar, e.g. time since anyone walked on the Moon (scripts/counters.py).
             "counter": counters.view(ev["counter"], self.today, self.fmt_day) if ev.get("counter") else None,
-            # The flights on the "How far from Earth" chart link to it from their facts box.
-            "chart_url": self.link(depth, "farthest/") if ev["id"] in self.chart_events else None,
             "prologue": ev.get("prologue", False),
             # Edit mode (Kalin, 2026-12-18): every editable piece carries a fingerprint of its
             # text as the data holds it, so scripts/apply_edits.py can tell whether the page
@@ -392,6 +388,7 @@ class Site:
             "site": self.config, "draft": self.draft, "noindex": self.noindex,
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
             "teachers_url": self.link(depth, "teachers/"),
+            "right_now_url": self.link(depth, "right-now/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p),
@@ -458,11 +455,7 @@ class Site:
         self.write("", "index.html", **self.common(
             0, "", events=views0, decades=self.decades(views0), years=self.year_strip(views0),
             cover=self.cover(views0), subset=len(views0) < self.web_total,
-            web_total=self.web_total,
-            # "Right now": the counters marked `home`, in their order (Kalin, 2026-12-18).
-            right_now=sorted((v for v in views0 if v["counter"] and v["counter"]["home"] is not None),
-                             key=lambda v: v["counter"]["home"]),
-            farthest_url=self.link(0, "farthest/"), farthest_title=self.farthest["title"]))
+            web_total=self.web_total))
 
         # Threads: an index and one page per thread that has events here.
         views2 = [self.event_view(ev, 2) for ev in self.events]
@@ -482,10 +475,10 @@ class Site:
         # For teachers: the teacher page, sample lessons, worksheets, cards and the downloads
         # (data/events.json and .csv, the timeline as text for AI apps). See scripts/teachers.py.
         teacher_pages = teachers.build(self, views0)
-        # How far from Earth people have gone: one chart, from data/farthest.yaml.
-        chart_pages = farthest.build(self, views0)
+        # Right now: the live counters and how far we've gone (data/right-now.yaml).
+        now_pages = right_now.build(self, views1)
 
-        self.write_sitemap(views0, thread_list, list(teacher_pages) + chart_pages)
+        self.write_sitemap(views0, thread_list, list(teacher_pages) + now_pages)
         # Edit mode's "what changed" list: the data's changes since the edit round began
         # (data/edits/round.json), with the old text. Only loaded in edit mode.
         self.report["changes"] = write_changes_js(self.out / "assets", self.all_events, self.videos,

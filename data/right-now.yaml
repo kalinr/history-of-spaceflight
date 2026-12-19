@@ -1,0 +1,57 @@
+# The "Right now" page (Kalin, 2026-12-18), built by scripts/right_now.py from build_web.py
+# and linked from the site's header. Page text lives here, not in the template.
+#
+# It has two parts:
+# 1. The live counters: every event whose `counter` has `right_now`, in that order
+#    (SCHEMA, "Counters"). Their wording is on the events, not here.
+# 2. "How far we've gone": a few flights that mark how far from Earth people have been.
+#    Give a distance as its source states it, in `km` or `miles`; the build converts.
+#    `event` links the flight's page.
+#
+# Until 2026-12-18 the second part was a year-by-year chart at /farthest/; Kalin kept only
+# these flights. The full year-by-year data (1961-2026, with sources for every year someone
+# left Earth orbit) is in data/farthest.yaml at commit 836077d, if it's ever wanted again.
+
+title: Right now
+lead: >-
+  Some of this story isn't over. These counts run from a moment on the timeline to today.
+
+farthest:
+  heading: How far we've gone
+  lead: >-
+    In December 1968 three people flew to the Moon, and for four years crews kept going.
+    Then, for 53 years, no one went more than 1,408 km from Earth, not even half a percent
+    of the way to the Moon, until Artemis II in April 2026.
+  items:
+    - year: 1968
+      flight: Apollo 8
+      event: 1968-12-24-apollo-8-earthrise
+      km: 377349
+      line: the first people to leave Earth orbit
+      source:
+        title: "NASA SP-4009, The Apollo Spacecraft: A Chronology, vol. IV (MSC's reply to Guinness, 1969)"
+        url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4009vol4.pdf
+    - year: 1970
+      flight: Apollo 13
+      event: 1970-04-13-apollo-13
+      km: 400171
+      line: the record for 56 years
+      source:
+        title: Guinness World Records, Highest altitude achieved
+        url: https://www.guinnessworldrecords.com/world-records/72201-highest-altitude-achieved-male
+    - year: 2024
+      flight: Polaris Dawn
+      event: 2024-09-12-polaris-dawn
+      km: 1408
+      line: the highest anyone went in the 53 years between
+      source:
+        title: Polaris Program, Polaris Dawn
+        url: https://polarisprogram.com/dawn/
+    - year: 2026
+      flight: Artemis II
+      event: 2026-04-01-artemis-ii
+      miles: 252756
+      line: the new record
+      source:
+        title: NASA, Artemis II mission milestones, an image and video recap (2026)
+        url: https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/

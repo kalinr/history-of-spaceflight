@@ -448,3 +448,10 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 
 > I think we should do the two main calendars and then a build your own page that's just labeled as won't be updated
 
+## 2026-12-18: Right now page, counters in the sidebar
+
+> For the how far have we gone graph, i don't think it adds much value with the exception of the four items underneath the chart. How about we just keep those four items, lose the chart and lose all the boring numbers explanation. then lets combine that with the "right now" counter that you did on the homepage. I like what you did there I just want it moved onto a page.
+> On the event page itself, I like the counter, but what do you think about moving it into the right side bar, above or below the people, craft and watch sections?
+> Also, the count is inconsistent. one is thousands of days and the other is counted in years and months and days. I think I prefer it counted in years and months and days. Lets make that consistent.
+> Also, move the link to the page up so it sits with the threads and for teachers links.
+

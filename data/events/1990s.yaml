@@ -240,8 +240,8 @@
     - "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'"
   counter:
     from: 1990-04-24
-    show: age
     label: in orbit
+    right_now: 4
   sources:
     - title: NASA, 30 Years Ago, Hubble Launched to Unlock the Secrets of the Universe
       url: https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/

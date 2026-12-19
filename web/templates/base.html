@@ -36,8 +36,9 @@
     <nav aria-label="Site">
       <a href="{{ home }}">Timeline</a>
       <a href="{{ threads_url }}">Threads</a>
+      <a href="{{ right_now_url }}{{ ix }}">Right now</a>
       <a href="{{ teachers_url }}">For teachers</a>
-      {% if site.home %}<a href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
+      {% if site.home %}<a class="site-home" href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
     </nav>
   </div>
 </header>

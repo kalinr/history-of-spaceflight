@@ -1,28 +1,29 @@
 #!/usr/bin/env python3
 """
-Live counters (Kalin, 2026-12-18): a running count on an event's page, such as
-"19,726 days since anyone walked on the Moon", and on the home page's "Right now" strip.
+Live counters (Kalin, 2026-12-18): a running count in an event page's sidebar, such as
+"54 years and 4 days since anyone walked on the Moon", and on the "Right now" page.
 
 An event opts in with a `counter` (SCHEMA, "Counters"):
 
     counter:
       from: 1972-12-14              # the day it counts from
-      show: days                    # days: "19,726 days"  |  age: "49 years, 3 months and 28 days"
       label: since anyone walked on the Moon
-      note: That's more than {years} years.   # optional; {days} and {years} are filled in
-      home: 2                       # optional: its place in the home page's "Right now" strip
+      note: Anyone younger than {years} ...   # optional; {days} and {years} are filled in
+      right_now: 2                  # optional: its place on the "Right now" page
       until: 2027-06-01             # optional: the day it stopped; then the count is fixed
+
+Every count reads in calendar years, months and days ("49 years, 3 months and 28 days"),
+the same everywhere (Kalin, 2026-12-18: one format, not days on some and years on others).
 
 The page carries the count as of the build, so it reads fine with no script and in
 search results; site.js then brings it up to the reader's today. Both do the same
-arithmetic (keep them in step): whole days between two calendar dates, and an age in
-calendar years, months and days, where a month from 31 January is the last of February.
+arithmetic (keep them in step): an age in calendar years, months and days, where a month
+from 31 January is the last of February, and whole days for a note's {days}.
 """
 
 from datetime import date
 
-SHOW = ("days", "age")
-KEYS = {"from", "show", "label", "note", "home", "until"}
+KEYS = {"from", "label", "note", "right_now", "until"}
 
 
 def as_day(value):
@@ -57,17 +58,18 @@ def plural(n, unit):
 
 
 def figure(c, today):
-    """The count as (big part, rest), e.g. ("19,726", "days") or ("49 years,", "3 months and 28 days")."""
+    """The count as (big part, rest): ("49 years,", "3 months and 28 days"), ("54 years", "and 4 days")
+    or ("3 months", ""). Parts that are zero are left out."""
     start, end = as_day(c["from"]), as_day(c.get("until") or today)
-    if c.get("show", "days") == "days":
-        n = (end - start).days
-        return f"{n:,}", "day" if n == 1 else "days"
     y, m, d = age(start, end)
     parts = [plural(v, u) for v, u in ((y, "year"), (m, "month"), (d, "day")) if v]
     if not parts:
         return "0", "days"
-    rest = parts[1:]
-    return parts[0] + ("," if rest else ""), " and ".join(rest)
+    if len(parts) == 1:
+        return parts[0], ""
+    if len(parts) == 2:
+        return parts[0], "and " + parts[1]
+    return parts[0] + ",", parts[1] + " and " + parts[2]
 
 
 def note_text(c, today):
@@ -82,11 +84,11 @@ def view(c, today, fmt_day):
     """What the templates need. fmt_day turns a date into the site's style ("18 December 2026")."""
     big, rest = figure(c, today)
     return {
-        "from": as_day(c["from"]).isoformat(), "show": c.get("show", "days"),
+        "from": as_day(c["from"]).isoformat(),
         "until": as_day(c["until"]).isoformat() if c.get("until") else None,
         "big": big, "rest": rest, "label": c["label"],
         "note": note_text(c, today), "note_tpl": c.get("note") or "",
-        "asof": fmt_day(today), "home": c.get("home"),
+        "asof": fmt_day(today), "right_now": c.get("right_now"),
     }
 
 
@@ -108,8 +110,6 @@ def validate(ev, where, today=None):
     except (TypeError, ValueError):
         problems.append(f"{where}: counter needs a 'from' date (YYYY-MM-DD)")
         start = None
-    if c.get("show", "days") not in SHOW:
-        problems.append(f"{where}: counter 'show' must be one of {', '.join(SHOW)}")
     if not (isinstance(c.get("label"), str) and c["label"].strip()):
         problems.append(f"{where}: counter needs a 'label' (the words after the number)")
     if c.get("until") is not None:
@@ -118,8 +118,8 @@ def validate(ev, where, today=None):
                 problems.append(f"{where}: counter 'until' is before 'from'")
         except (TypeError, ValueError):
             problems.append(f"{where}: counter 'until' must be a date")
-    if c.get("home") is not None and not isinstance(c["home"], int):
-        problems.append(f"{where}: counter 'home' must be a number (its place in the strip)")
+    if c.get("right_now") is not None and not isinstance(c["right_now"], int):
+        problems.append(f"{where}: counter 'right_now' must be a number (its place on the page)")
     return problems
 
 
@@ -130,5 +130,7 @@ if __name__ == "__main__":
     assert age(date(1977, 8, 20), date(2026, 12, 18)) == (49, 3, 28)
     assert age(date(2000, 11, 2), date(2026, 11, 1)) == (25, 11, 30)
     assert age(date(2000, 11, 2), date(2026, 11, 2)) == (26, 0, 0)
-    assert figure({"from": "1972-12-14"}, date(2026, 12, 18)) == ("19,727", "days")
+    assert figure({"from": "1972-12-14"}, date(2026, 12, 18)) == ("54 years", "and 4 days")
+    assert figure({"from": "1977-08-20"}, date(2026, 12, 18)) == ("49 years,", "3 months and 28 days")
+    assert figure({"from": "2026-09-18"}, date(2026, 12, 18)) == ("3 months", "")
     print("counters: ok")

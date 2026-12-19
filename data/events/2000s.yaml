@@ -215,10 +215,9 @@
     - "The first jobs were turning on the hot water dispenser, for a warm drink, and the toilet."
   counter:
     from: 2000-11-02
-    show: days
-    label: in a row with people living in space
+    label: of people living in space without a break
     note: Anyone younger than {years} has never lived a day when all of humanity was on Earth.
-    home: 1
+    right_now: 1
   sources:
     - title: NASA History, Space Station 20th, Expedition 1 Arrives at the ISS
       url: https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/

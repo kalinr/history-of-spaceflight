@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui with context %}
+{#- Right now (scripts/right_now.py): the live counters, then how far we've gone. The words
+    come from data/right-now.yaml and the events' `counter` fields. -#}
+{% block title %}{{ data.title }} | {{ site.title }}{% endblock %}
+{% block description %}{{ data.lead | trim }}{% endblock %}
+{% block og_title %}{{ data.title }}{% endblock %}
+{% block body_class %}right-now{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>{{ data.title }}</h1>
+    <p class="lede">{{ data.lead | sq }}</p>
+  </div>
+</header>
+
+<div class="wrap now-page">
+  <ul class="now-counters">
+    {% for v in counters %}{{ ui.counter(v.counter, ev=v) }}
+    {% endfor %}
+  </ul>
+
+  <section class="reach" aria-labelledby="reach-h">
+    <h2 id="reach-h">{{ far.heading }}</h2>
+    <p class="reach-lead">{{ far.lead | sq }}</p>
+    <ul class="reach-list">
+      {% for r in items %}
+      <li><span class="reach-year">{{ r.year }}</span>
+        <span class="reach-km">{{ r.km }} km</span>
+        <span class="reach-what">{% if r.url %}<a href="{{ r.url }}">{{ r.flight }}</a>{% else %}{{ r.flight }}{% endif %}: {{ r.line | sq }}</span></li>
+      {% endfor %}
+    </ul>
+    <p class="reach-sources">Sources: {% for r in items %}<a href="{{ r.source.url }}">{{ r.source.title }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+  </section>
+</div>
+{% endblock %}

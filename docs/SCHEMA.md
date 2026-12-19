@@ -153,15 +153,14 @@ The VISION rule of "as many people as spacecraft" is checked by counting `subjec
 
 ## Counters *(2026-12-18)*
 
-An event can carry a live count, shown under its teaser on the web page (and, with `home`, in the home page's "Right now" strip). Built by `scripts/counters.py`; checked by `build_text.py`.
+An event can carry a live count, shown at the top of its page's sidebar and, with `right_now`, on the Right now page. Built by `scripts/counters.py`; checked by `build_text.py`. Every count reads in calendar years, months and days ("49 years, 3 months and 28 days"; "54 years and 4 days"), the same everywhere *(Kalin, 2026-12-18)*.
 
 ```yaml
   counter:
     from: 1972-12-14              # the day it counts from
-    show: days                    # days: "19,727 days"  |  age: "49 years, 3 months and 28 days"
-    label: since anyone walked on the Moon   # the words after the number
-    note: "That's {years} years and counting."   # optional; {days} and {years} are filled in
-    home: 2                       # optional: its place in the home page's "Right now" strip
+    label: since anyone walked on the Moon   # the words after the count
+    note: "Anyone younger than {years} ..."  # optional; {years} and {days} are filled in
+    right_now: 2                  # optional: its place on the Right now page
     until: 2027-06-01             # optional: the day it stopped; the count is then fixed
 ```
 
