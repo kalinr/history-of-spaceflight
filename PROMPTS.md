@@ -461,3 +461,6 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > should we see if we can fit three counters in a row instead of two?
 > For the four how far have we gone items, what if we added two more to give some perspective: the altitude of the international space station and the altitude of a commercial airliner at cruising?
 
+## 2026-12-18: More counters
+
+> can you look for more events and things that could be added to the counters page?
