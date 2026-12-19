@@ -241,7 +241,7 @@
   counter:
     from: 1990-04-24
     label: in orbit
-    right_now: 4
+    right_now: 6
   sources:
     - title: NASA, 30 Years Ago, Hubble Launched to Unlock the Secrets of the Universe
       url: https://www.nasa.gov/missions/hubble/30-years-ago-hubble-launched-to-unlock-the-secrets-of-the-universe/
@@ -2317,6 +2317,11 @@
     - "Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom."
     - "The lander was named the Carl Sagan Memorial Station; Sagan had died months before."
     - "On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew."
+  counter:
+    from: 1997-07-04
+    label: of robots at work on or around Mars without a break
+    note: Anyone younger than {years} has never lived a day when no robot was working at Mars.
+    right_now: 2
   sources:
     - title: NASA History, 25 Years Ago, Mars Pathfinder launches
       url: https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/
@@ -2332,6 +2337,10 @@
       url: https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm
     - title: NASA JPL, On a Mission, season 4 episode 2, First Steps, Sojourner (2022)
       url: https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/
+    - title: NASA History, 25 Years of Continuous Robotic Mars Exploration, From Pathfinder to Perseverance (2022)
+      url: https://www.nasa.gov/history/25-years-of-continuous-robotic-mars-exploration-from-pathfinder-to-perseverance/
+    - title: NASA JPL, Why no one under 20 has experienced a day without NASA at Mars (2017)
+      url: https://www.jpl.nasa.gov/news/why-no-one-under-20-has-experienced-a-day-without-nasa-at-mars/
   verified: true
   notes: >-
     Spelling: JPL's 1995 release says Ambroise; NASA's 2021 history piece says Ambrose.

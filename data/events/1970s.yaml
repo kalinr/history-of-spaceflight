@@ -1495,6 +1495,11 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf
   moments:
     - "Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, \"the Mother of Landsat,\" she said she had created it, birthed it and fought for it."
+  counter:
+    from: 1972-07-23
+    label: of Landsat satellites watching Earth's land without a break
+    note: Satellite after satellite, it's the longest unbroken record of Earth's land from space.
+    right_now: 3
   sources:
     - title: NASA Science, Landsat 1
       url: https://science.nasa.gov/mission/landsat-1/
@@ -1508,6 +1513,12 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf
     - title: NASA, Virginia T. Norwood, The Mother of Landsat (Laura Rocchio, 2020)
       url: https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/
+    - title: NASA Science, Landsat (the longest continuous space-based record of Earth's land surface)
+      url: https://science.nasa.gov/mission/landsat/
+    - title: USGS, Landsat 2025 milestones continue mission's legacy (the unbroken record at 53)
+      url: https://www.usgs.gov/landsat-missions/news/landsat-2025-milestones-continue-missions-legacy
+    - title: USGS, Landsat Satellite Missions (Landsat 6 failed to reach orbit in 1993)
+      url: https://www.usgs.gov/landsat-missions/landsat-satellite-missions
   verified: true
   notes: "Designed for one year, it worked nearly six. After the 1972 'Great Grain Robbery' wheat crisis, the government turned to Landsat to track crops worldwide."
   media:
@@ -1670,7 +1681,7 @@
   counter:
     from: 1972-12-14
     label: since anyone walked on the Moon
-    right_now: 2
+    right_now: 4
   sources:
     - title: NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow
       url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
@@ -2658,7 +2669,7 @@
     from: 1977-08-20
     label: since the first Voyager left Earth
     note: Both are still out there, carrying the record.
-    right_now: 3
+    right_now: 5
   sources:
     - title: NASA Science, Golden Record Contents
       url: https://science.nasa.gov/mission/voyager/golden-record-contents/

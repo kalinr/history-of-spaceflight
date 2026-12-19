@@ -80,8 +80,8 @@
 <{{ 'li' if ev else 'div' }} class="counter{{ ' on-page' if ev else '' }}"{% if not c.until %} data-count-from="{{ c.from }}"{% endif %}>
   <span class="counter-when">{% if c.until %}The final count{% else %}As of <span class="counter-asof">{{ c.asof }}</span>{% endif %}</span>
   <span class="counter-fig"><span class="counter-n">{{ c.big }}</span> <span class="counter-rest">{{ c.rest }}</span></span>
-  <span class="counter-l">{{ c.label }}</span>
-  {%- if c.note %} <span class="counter-note"{% if not c.until %} data-tpl="{{ c.note_tpl }}"{% endif %}>{{ c.note }}</span>{% endif %}
+  <span class="counter-l">{{ c.label | sq }}</span>
+  {%- if c.note %} <span class="counter-note"{% if not c.until %} data-tpl="{{ c.note_tpl | sq }}"{% endif %}>{{ c.note | sq }}</span>{% endif %}
   {%- if ev %} <a class="counter-ev" href="{{ ev.url }}">{{ ev.title }}</a>{% endif %}
 </{{ 'li' if ev else 'div' }}>
 {%- endmacro %}

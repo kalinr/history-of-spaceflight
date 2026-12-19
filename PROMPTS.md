@@ -464,3 +464,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-18: More counters
 
 > can you look for more events and things that could be added to the counters page?
+
+## 2026-12-19: Two more counters
+
+> Okay let's just add two: robots on Mars and landsat. Is landsat a single satellite?

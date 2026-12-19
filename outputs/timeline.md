@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-359 events · generated 2026-12-18 from `data/events/` · this file is generated, so edit the data, not this file.
+359 events · generated 2026-12-19 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -1588,7 +1588,7 @@ Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was 
 
 - Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, "the Mother of Landsat," she said she had created it, birthed it and fought for it.
 
-<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1) · [usgs.gov](https://www.usgs.gov/news/idea-worked-a-vision-observe-earth-benefit-all) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/)</sub>
+<sub>Tier 6 Book · Threads: Gifts to Earth, Looking back at Earth · Sources: [science.nasa.gov](https://science.nasa.gov/mission/landsat-1/) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-1) · [usgs.gov](https://www.usgs.gov/news/idea-worked-a-vision-observe-earth-benefit-all) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/how-early-astronaut-photographs-inspired-the-landsat-program/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf) · [science.nasa.gov](https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/) · [science.nasa.gov](https://science.nasa.gov/mission/landsat/) · [usgs.gov](https://www.usgs.gov/landsat-missions/news/landsat-2025-milestones-continue-missions-legacy) · [usgs.gov](https://www.usgs.gov/landsat-missions/landsat-satellite-missions)</sub>
 
 ### 7 December 1972 · United States · NASA
 **The Blue Marble, the whole Earth in one photograph**
@@ -2871,7 +2871,7 @@ Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. 
 - The lander was named the Carl Sagan Memorial Station; Sagan had died months before.
 - On 7 July, the first weekday after the landing, the mission's websites logged about 80 million hits, almost four times as many as that year's Kasparov–Deep Blue chess match drew.
 
-<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/) · [mars.nasa.gov](https://mars.nasa.gov/internal_resources/816/) · [pds.nasa.gov](https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/)</sub>
+<sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [nasa.gov](https://www.nasa.gov/history/25-years-ago-mars-pathfinder-launches-to-mars-to-deploy-sojourner-the-first-planetary-rover/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-names-first-rover-to-explore-the-surface-of-mars/) · [nasa.gov](https://www.nasa.gov/pathfinder-20/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-pathfinder/) · [mars.nasa.gov](https://mars.nasa.gov/internal_resources/816/) · [pds.nasa.gov](https://pds.nasa.gov/data/mpfl-m-asimet-2-edr-surf-v1.0/mpam_0001/document/mission.htm) · [jpl.nasa.gov](https://www.jpl.nasa.gov/podcasts/on-a-mission-season-1/season-4-mars-rovers/episode-2-first-steps-sojourner/) · [nasa.gov](https://www.nasa.gov/history/25-years-of-continuous-robotic-mars-exploration-from-pathfinder-to-perseverance/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/why-no-one-under-20-has-experienced-a-day-without-nasa-at-mars/)</sub>
 
 ### 15 October 1997 · United States · NASA / JPL + European Space Agency + Italy · Italian Space Agency
 **Cassini and its Huygens probe launch for Saturn, carrying 616,400 signatures from Earth**

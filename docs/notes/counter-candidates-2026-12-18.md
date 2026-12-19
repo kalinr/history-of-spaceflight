@@ -8,6 +8,8 @@ Kalin asked: "can you look for more events and things that could be added to the
 
 Ranked. **My pick for two more: 1 and 2.** For five: add 3, 4, and either 5 (needs a new event) or 6.
 
+**Picked (Kalin, 2026-12-19): 1 and 3**, robots at Mars and Landsat, added the same day. Landsat's label says "Landsat satellites" and its note "Satellite after satellite, it's the longest unbroken record of Earth's land from space", because Landsat is a series, not one satellite (Kalin asked). On the page they sit after the space station, so the first row is the three "without a break" counts.
+
 1. **Robots at Mars without a break** on `1997-07-04-mars-pathfinder` (tier 6)
    - `from: 1997-07-04`, label "of robots at work on or around Mars without a break", note "Anyone younger than {years} has never lived a day when no robot was working at Mars."
    - Reads: **29 years, 5 months and 14 days.**
