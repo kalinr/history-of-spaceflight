@@ -455,3 +455,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Also, the count is inconsistent. one is thousands of days and the other is counted in years and months and days. I think I prefer it counted in years and months and days. Lets make that consistent.
 > Also, move the link to the page up so it sits with the threads and for teachers links.
 
+## 2026-12-18: Right now page, smaller years, two heights for scale
+
+> Awesome. Much better. the years text on the Right Now page is big and intimidating. Let's shrink it down so it's the same as the month and days text.
+> should we see if we can fit three counters in a row instead of two?
+> For the four how far have we gone items, what if we added two more to give some perspective: the altitude of the international space station and the altitude of a commercial airliner at cruising?
+

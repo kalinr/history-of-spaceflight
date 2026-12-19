@@ -5,8 +5,10 @@
 # 1. The live counters: every event whose `counter` has `right_now`, in that order
 #    (SCHEMA, "Counters"). Their wording is on the events, not here.
 # 2. "How far we've gone": a few flights that mark how far from Earth people have been.
-#    Give a distance as its source states it, in `km` or `miles`; the build converts.
-#    `event` links the flight's page.
+#    Listed from nearest to farthest. Give a distance as its source states it, in `km`,
+#    `miles` or `feet`; the build converts. `about: true` rounds it to two figures and says
+#    "about". `when` is shown above the distance (default: `year`). `event` links a page.
+#    The first two are everyday heights for scale (Kalin, 2026-12-18).
 #
 # Until 2026-12-18 the second part was a year-by-year chart at /farthest/; Kalin kept only
 # these flights. The full year-by-year data (1961-2026, with sources for every year someone
@@ -23,6 +25,31 @@ farthest:
     Then, for 53 years, no one went more than 1,408 km from Earth, not even half a percent
     of the way to the Moon, until Artemis II in April 2026.
   items:
+    - when: Every day
+      flight: A passenger jet
+      feet: 35000
+      about: true
+      line: cruising height
+      source:
+        title: TIME, How High Do Planes Fly? (typically 31,000 to 38,000 feet)
+        url: https://time.com/5309905/how-high-do-planes-fly/
+    - when: Every day since 2000
+      flight: The International Space Station
+      event: 2000-11-02-expedition-1
+      miles: 250
+      about: true
+      line: where people live in space today
+      source:
+        title: NASA, What Is the International Space Station?
+        url: https://www.nasa.gov/spot-the-station/what-is-the-international-space-station/
+    - year: 2024
+      flight: Polaris Dawn
+      event: 2024-09-12-polaris-dawn
+      km: 1408
+      line: the highest anyone went in the 53 years between
+      source:
+        title: Polaris Program, Polaris Dawn
+        url: https://polarisprogram.com/dawn/
     - year: 1968
       flight: Apollo 8
       event: 1968-12-24-apollo-8-earthrise
@@ -39,14 +66,6 @@ farthest:
       source:
         title: Guinness World Records, Highest altitude achieved
         url: https://www.guinnessworldrecords.com/world-records/72201-highest-altitude-achieved-male
-    - year: 2024
-      flight: Polaris Dawn
-      event: 2024-09-12-polaris-dawn
-      km: 1408
-      line: the highest anyone went in the 53 years between
-      source:
-        title: Polaris Program, Polaris Dawn
-        url: https://polarisprogram.com/dawn/
     - year: 2026
       flight: Artemis II
       event: 2026-04-01-artemis-ii

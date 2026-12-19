@@ -15,7 +15,7 @@
 </header>
 
 <div class="wrap now-page">
-  <ul class="now-counters">
+  <ul class="now-counters cols-{{ columns }}">
     {% for v in counters %}{{ ui.counter(v.counter, ev=v) }}
     {% endfor %}
   </ul>
@@ -25,8 +25,8 @@
     <p class="reach-lead">{{ far.lead | sq }}</p>
     <ul class="reach-list">
       {% for r in items %}
-      <li><span class="reach-year">{{ r.year }}</span>
-        <span class="reach-km">{{ r.km }} km</span>
+      <li><span class="reach-year">{{ r.when }}</span>
+        <span class="reach-km">{% if r.about %}<span class="about">about</span> {% endif %}{{ r.km }} km</span>
         <span class="reach-what">{% if r.url %}<a href="{{ r.url }}">{{ r.flight }}</a>{% else %}{{ r.flight }}{% endif %}: {{ r.line | sq }}</span></li>
       {% endfor %}
     </ul>

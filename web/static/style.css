@@ -584,11 +584,12 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
    The live counters, then "How far we've gone": a few flights, from data/right-now.yaml. */
 
 .now-page { padding-block: 36px 64px; }
-.now-counters { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px 48px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+.now-counters { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px 40px; }
+@media (min-width: 720px) { .now-counters.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .now-counters.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .counter.on-page { border-top: 2px solid var(--ink); padding-top: 14px; }
-.on-page .counter-n { font-size: clamp(36px, 5vw, 48px); }
-.on-page .counter-rest { font-size: clamp(20px, 2.4vw, 26px); }
+/* On the page the years are set like the months and days (Kalin, 2026-12-18): one even line. */
+.on-page .counter-n, .on-page .counter-rest { font: 600 clamp(22px, 2.6vw, 28px)/1.25 var(--sans); }
 .on-page .counter-l { font-size: 19px; }
 .counter-ev { font: 15px/1.4 var(--sans); margin-top: 10px; }
 
@@ -598,9 +599,10 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .reach h2 { color: #8fa9f5; } }
 .reach-lead { font-size: 19px; line-height: 1.55; max-width: 60ch; margin: 14px 0 0; }
 .reach-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 20px 32px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); font: 16px/1.45 var(--sans); }
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); font: 16px/1.45 var(--sans); }
+.reach-km .about { font-weight: 400; font-size: 18px; color: var(--muted); }
 .reach-list li { border-top: 2px solid var(--ink); padding-top: 8px; }
-.reach-list span { display: block; }
+.reach-list li > span { display: block; }
 .reach-year { color: var(--muted); font-size: 14px; }
 .reach-km { font: 600 28px/1.2 var(--sans); margin-top: 2px; }
 .reach-what { margin-top: 4px; }
