@@ -129,7 +129,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [x] **Report-a-problem link** on every page *(Kalin, 2026-12-17; see "Setting the site apart" in Phase 3)*. In `outputs/web/` from the next build.
   - [ ] **Watch row: YouTube videos** *(Kalin, 2026-12-17)*: built, and filled for every decade on 2026-12-17: 513 videos on 286 of the 324 web events (at most three each, no live streams; 10 more kept unselected), 38 events with nothing worth showing. Next: Kalin checks the picks flagged in open questions and chooses pop-out or inline once the site is up. See Phase 3, "Watch row".
   - [ ] **Cause and effect**: *parked (Kalin, 2026-12-18)*. A test batch on the event pages was built and reverted; Kalin likes chaining events, but for later, maybe on a page of its own. See "Setting the site apart".
-  - [ ] **Live counters and the "How far" chart** *(Kalin, 2026-12-18: "let's see what you come up with for the counters and distance chart"; test, see "Setting the site apart")*: built on four events and the home page, and a chart page at `/farthest/`. Next: Kalin's reaction (placement, wording, which events get counters); a calendar feed is explained and waits for his go-ahead.
+  - [ ] **Live counters and the "How far" chart** *(Kalin, 2026-12-18: "let's see what you come up with for the counters and distance chart"; test, see "Setting the site apart")*: built on four events and the home page, and a chart page at `/farthest/`. Next: Kalin's reaction (placement, wording, which events get counters). The calendar idea became Phase 8, planned, not built.
   - [ ] **Free poster, data download and a "Use this" page** *(Kalin, 2026-12-17; planned, see "Setting the site apart")*. The data download is done (`/data/events.json` and `.csv`, with the teacher pages, 2026-12-17); the teacher page covers the teachers' part of "Use this".
   - [x] **For teachers** *(Kalin, 2026-12-17; see "For teachers" below)*: a teacher page linked from every page, a lesson builder that writes an AI prompt to order, three sample lessons, two worksheets, printable cards, the timeline as text for AI apps, and content notes on the 39 web events with hard topics. Next: Kalin tries a prompt in an AI app or two, and decides the open questions (content notes on event pages, a no-account feedback route).
   - [x] **Edit mode** *(Kalin, 2026-12-18; see "Edit mode" below)*: Kalin fine-tunes everything from the pages themselves. `?edit` on any page's address turns it on; he clicks a piece and types his own wording, a note for Claude, or both, and pastes the tray into a chat; `scripts/apply_edits.py` writes it into the data and lists the rest for Claude, and "What changed" on the pages shows the round's changes with the old text. **Next:** Kalin tries it; then the first real batch.
@@ -137,6 +137,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
 - [ ] **Phase 7: Tweet series.** About one event a day *(added 2026-12-12; order not decided)*
+- [ ] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web *(planned, Kalin, 2026-12-18; not built yet)*
 
 ## Decisions *(2026-12-12)*
 
@@ -261,7 +262,7 @@ Kalin found SpaceSnaps (spacesnaps.com), the closest thing to this project onlin
   - A **"Use this" page**: what's free to reuse and how (the text is CC0; each image keeps its own license, credited beside it), with starting points for teachers (now the teacher page, `/teachers/`; see "For teachers"), builders (the data, forking the repo) and translators.
 - **Live counters** *(test, Kalin, 2026-12-18)*: an event's optional `counter` (SCHEMA, "Counters") shows a running count under its teaser, such as "19,727 days since anyone walked on the Moon", and the ones marked `home` make the home page's "Right now" strip. The page carries the build day's count (fine with no script, and for search engines); `site.js` brings it up to the reader's today with the same calendar arithmetic as `scripts/counters.py` (keep the two in step; `python3 scripts/counters.py` self-checks). On four events so far: Expedition 1 (days in a row with people living in space, plus "anyone younger than N has never lived a day when all of humanity was on Earth"), Apollo 17 (days since anyone walked on the Moon), the Voyagers' launch and Hubble's launch (time since). A counter only ever states elapsed time, which stays true; anything about a craft still working would need a checked date. When something stops a count (a crew walks on the Moon again), set its `until` and it freezes as "The final count". Built pages change a little each build day, since the build-day count is in them.
 - **How far from Earth people have gone** *(test, Kalin, 2026-12-18)*: `/farthest/`, one chart of the farthest any person got from Earth in each year from 1961 to 2026, from `data/farthest.yaml` (page text, distances, sources) by `scripts/farthest.py` (run from `build_web.py`). Bars only for the years someone left Earth orbit (1968–72 and 2026); the 53-year gap is bracketed and named, with its highest flight (Polaris Dawn, 1,408 km), and a dashed line marks the Moon's average distance. It's a plain inline SVG built at build time (x in percentages, y in pixels, so the text keeps its size at any width), with tooltips on hover, tap and keyboard focus (`web/static/farthest.js`), a list of the key flights under it, a table of every number with its source, and notes on the method. Linked from the home page's cover and from the facts box of every event the chart names. Sources: NASA for Apollo 8 and 11 and Artemis II, Guinness for Apollo 13's official record, and Daniel Adamo's 2009 trajectory reconstructions (AIAA Houston) for 1969, 1971 and 1972. Move `last_year` on, and add a year, when someone next leaves Earth orbit.
-- **Calendar feed** *(idea, Kalin, 2026-12-18: "tell me more about that before doing it")*: one `.ics` file built from the data that people subscribe to once in Google, Apple or Outlook calendar, so each anniversary shows up in their day with a link to its page. Explained in chat; waiting for Kalin's choices before building.
+- **Calendar feeds** *(Kalin, 2026-12-18)*: now an output of its own, planned but not built. See Phase 8.
 - **Video link** *(parked; Kalin, 2026-12-17: web first)*: each event page could link to its moment in the *Icarus* video, and the video's description back to the pages.
 
 ### For teachers *(Kalin, 2026-12-17)*
@@ -363,6 +364,28 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 - Each event will need its own short text for this format (a `tweet` field in the data, written in Phase 3 or later), plus an image from Phase 2.
 - **Scheduling:** 361 of the 367 events have an exact day, but they fall on only 220 calendar days (up to 5 on one day). Posting on anniversaries ("on this day") would leave about 145 days a year empty; posting in order at one a day takes about a year for 365 events.
 - Kalin has the Typefully connector, so the series could be queued there directly.
+
+---
+
+## Phase 8: Calendar feeds
+
+*(Planned, Kalin, 2026-12-18: "add it as another output type in the plans... Don't actually build it yet.")*
+
+- **What:** two calendars people subscribe to once, so each anniversary shows up in their own calendar as an all-day event, with the teaser and a link to the event's page.
+  - **Highlights:** the book set (tier 6): 151 dated events on 118 days of the year (counted 2026-12-18).
+  - **Everything:** the web set (tier 3 and up): 318 dated events on 200 days of the year, up to five on one day.
+- **How it works:** not a Google calendar kept by hand. The build writes two `.ics` files into `outputs/web/` from the data, like every other output, and Kalin uploads them with the site. Apple Calendar, Outlook and Google subscribe to a file's address and re-read it on their own schedule (Google often takes 12 to 24 hours), so each upload reaches every subscriber. Both files come from the same data in the same build, so two feeds take no more upkeep than one.
+- **Decisions (Kalin, 2026-12-18):**
+  - Two feeds: the book highlights and everything on the web.
+  - A plain yearly repeat, with no "N years ago" in the titles, so the files never go stale. The only upkeep is new events, and they reach the feeds through the normal rebuild.
+  - One subscribe link per feed, in one place, rather than an "add to calendar" button on every event page.
+- **Still open:** the title style (probably the year first, "1969: Apollo 11 lands on the Moon", since there's no count) and where the subscribe links live (the home page, the teacher page, or both).
+- **Notes for building it:**
+  - Add the two outputs to `data/outputs.yaml` (highlights at min_tier 6, everything at min_tier 3) so `selection.py` picks their events like any other output; write the files from one script (`scripts/calendar_feed.py`) run by `build_web.py`.
+  - Leave out events without an exact day (`date_precision` month or year). All-day events (`DTSTART;VALUE=DATE`) repeating yearly; a stable `UID` built from each event's id, so an edit updates an event in people's calendars instead of duplicating it.
+  - Serve the files as `text/calendar`: GoDaddy may need `AddType text/calendar .ics` in an `.htaccess` file in the spaceflight folder.
+  - Subscribe links: `webcal://` for Apple (one tap on an iPhone or Mac), Google's subscribe-by-address link (works only over HTTPS, which the site has), and the plain address for Outlook. Google's phone app can't add a calendar by address; its web version can, and the calendar then shows on the phone.
+  - There are no 29 February events today; if one is added, check how each app repeats it in other years.
 
 ---
 

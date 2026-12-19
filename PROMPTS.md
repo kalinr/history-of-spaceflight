@@ -436,3 +436,9 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Sure, let's see what you come up with for the counters and distance chart.
 > I also really like the Google calendar idea. Tell me more about that before doing it tho
 
+## 2026-12-18: Calendar feeds go in the plan, not built
+
+> Don't build anything yet for the calendar. Let's just add it as another output type in the plans. I do like your idea of having two different sets, one with just the book highlights and one with everything from web.
+> So if I understand correctly this would be a link that points to a Google calendar that we manage and so updating it in Google would update for anyone who has previously loaded that calendar link? Then if we have two of them we have to manage both, right, but if we don't have a count in the entries and just have a simple yearly repeat, which is what I think we should do, then the only maintenance is adding new future events. 4 I think just one subscribe link.
+> But just put this in plans for now. Don't actually build it yet.
+
