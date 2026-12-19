@@ -3047,6 +3047,36 @@
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Remek+1978&title=Special:MediaSearch&type=image"
       selected: false
 
+- id: 1978-06-27-miroslaw-hermaszewski
+  date: 1978-06-27
+  title: Mirosław Hermaszewski becomes the first Pole in space
+  actors:
+    - country: PL
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 30 / Salyut 6
+  people: [Mirosław Hermaszewski, Pyotr Klimuk]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 2
+  teaser: >-
+    Polish television broke into a farming program to announce his launch, and some viewers, seeing
+    the national emblem flash onto the screen, feared a war had started.
+  moments:
+    - "As a two-year-old he survived a 1943 raid on his village, Lipniki in Volhynia, that killed 182 of its people, his grandfather among them. His father found him the next morning in a frozen field, wrapped in a checked blanket, pale and still but alive."
+    - "For the \"Czajka\" experiment, which drew blood down into his legs, scientists on the ground kept asking him to raise the pressure, and he fainted several times. He felt sick, he wrote, while they were \"delighted and happy like children.\""
+    - "On his fourth orbit he pressed against the window as night fell over Poland and watched the Vistula glow along its whole length with the last of the daylight."
+    - "Among the things he carried was a miniature copy of Poland's national epic, Pan Tadeusz, which he later gave to Pope John Paul II."
+  sources:
+    - title: Polish Radio, Poland's first man in space, the story of Mirosław Hermaszewski (2025)
+      url: https://www.polskieradio.pl/395/7784/artykul/3543561,polands-first-man-in-space-the-story-of-miroslaw-hermaszewski
+    - title: Science in Poland (PAP), Poland's only astronaut Mirosław Hermaszewski dies at 81 (2022)
+      url: https://scienceinpoland.pl/en/news/news%2C94687%2Cpolands-only-astronaut-miroslaw-hermaszewski-dies-81.html
+    - title: POLSA (Polish Space Agency), Polacy w kosmosie
+      url: https://polsa.gov.pl/polska-w-kosmosie/polska-historia-eksploracji-kosmicznej/polacy-w-kosmosie/
+  verified: true
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 27 June 1978 at 17:27 Polish time with Pyotr Klimuk; docked with Salyut 6 (Kovalyonok and Ivanchenkov aboard); landed 5 July near Arkalyk after 126 orbits, nearly eight days. Poland was the fourth country with a citizen in space (POLSA). His backup was Zenon Jankowski. Died 12 December 2022. Polish Radio says the 1943 raid killed 19 of his family; Science in Poland gives 182 villagers including his grandfather. Needs a content note (violence) if it ever reaches the web."
+
 - id: 1978-08-26-sigmund-jahn
   date: 1978-08-26
   title: Sigmund Jähn of East Germany becomes the first German in space
@@ -3159,6 +3189,39 @@
       wanted: Linda Morabito, the JPL navigation engineer who spotted the first plume
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Linda%20Morabito"
       selected: false
+
+- id: 1979-04-10-georgi-ivanov
+  date: 1979-04-10
+  title: Georgi Ivanov becomes the first Bulgarian in space
+  actors:
+    - country: BG
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 33
+  people: [Georgi Ivanov, Nikolai Rukavishnikov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 2
+  teaser: >-
+    Soyuz 33's main engine failed as it closed in on Salyut 6, so instead of a week aboard the
+    station the crew came home on a damaged backup engine, shut off by hand, in a steep fall that
+    pressed them with 8 to 10 g.
+  moments:
+    - "His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian."
+    - "The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup."
+    - "The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; Rukavishnikov said he didn't sleep at all."
+    - "As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled."
+  sources:
+    - title: Rositsa Miteva (Bulgarian Academy of Sciences), 40 years since the flight of the first Bulgarian cosmonaut (2019)
+      url: https://www.researchgate.net/publication/332321521_40_years_since_the_flight_of_the_first_Bulgarian_cosmonaut
+    - title: Capital, interview with Georgi Ivanov (2003, in Bulgarian)
+      url: https://www.capital.bg/politika_i_ikonomika/bulgaria/2003/02/08/219766_chovek_vse_go_tegli_kum_neizvestnoto/
+    - title: Radio Bulgaria, 46 years ago today Georgi Ivanov became the first Bulgarian cosmonaut (2025)
+      url: https://bnrnews.bg/en/post/130861/46-years-ago-today-georgi-ivanov-became-the-first-bulgarian-cosmonaut
+    - title: Britannica, Georgi Ivanov
+      url: https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553
+  verified: true
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 10 April 1979 at 20:34 Moscow time with Nikolai Rukavishnikov (call sign Saturn); the main engine shut down three seconds into a burn about 3-4 km from Salyut 6; the backup didn't stop at 188 seconds and Rukavishnikov cut it by hand at 213; landed 12 April after 31 orbits (1 day 23 h 1 min). Miteva calls it the first failure of a main engine in orbit on a crewed flight. Landing site: Radio Bulgaria says 320 km southeast of Dzhezkazgan, Miteva 120 km. Ivanov says a fuel pump failed (Capital); Soyuz 34 went up uncrewed as a fresh lifeboat for the station. Interviews in Bulgarian translated by Claude. A candidate for the web (the failure and the hand-flown return would catch a reader); offered to Kalin 2026-12-19."
 
 - id: 1979-07-11-skylab-falls
   date: 1979-07-11

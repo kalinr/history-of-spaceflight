@@ -56,6 +56,7 @@ from videos import check_videos, load_videos, video_views
 import teachers  # the teacher pages and downloads (Kalin, 2026-12-17)
 import counters  # live counters on event pages and the home page (Kalin, 2026-12-18)
 import right_now  # the "Right now" page: live counters and how far we've gone (Kalin, 2026-12-18)
+import this_week  # "This week in spaceflight": the week's anniversaries, for teachers (Kalin, 2026-12-19)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -79,6 +80,8 @@ def license_label(lic):
         "public-domain": ("Public domain", None),
         "CC0": ("CC0", "https://creativecommons.org/publicdomain/zero/1.0/"),
         "no-known-restrictions": ("No known copyright restrictions", "https://www.flickr.com/commons/usage/"),
+        "KOGL-1": ("KOGL Type 1", "https://www.kogl.or.kr/info/licenseType1.do"),
+        "GPL-2.0": ("GPL 2.0", "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"),
         "unknown": ("License unknown", None),
         "restricted": ("Needs permission", None),
     }
@@ -134,6 +137,7 @@ class Site:
         problems += check_videos(self.videos, {ev["id"] for ev in events})
         # The "Right now" page's data (data/right-now.yaml).
         problems += right_now.check(right_now.load(), {ev["id"] for ev in events})
+        problems += this_week.check(this_week.load())
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -389,6 +393,7 @@ class Site:
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
             "teachers_url": self.link(depth, "teachers/"),
             "right_now_url": self.link(depth, "right-now/"),
+            "this_week_url": self.link(depth, "this-week/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p),
@@ -477,8 +482,10 @@ class Site:
         teacher_pages = teachers.build(self, views0)
         # Right now: the live counters and how far we've gone (data/right-now.yaml).
         now_pages = right_now.build(self, views1)
+        # This week in spaceflight: the week's anniversaries, worked out in the browser (data/this-week.yaml).
+        week_pages = this_week.build(self, views1)
 
-        self.write_sitemap(views0, thread_list, list(teacher_pages) + now_pages)
+        self.write_sitemap(views0, thread_list, list(teacher_pages) + now_pages + week_pages)
         # Edit mode's "what changed" list: the data's changes since the edit round began
         # (data/edits/round.json), with the old text. Only loaded in edit mode.
         self.report["changes"] = write_changes_js(self.out / "assets", self.all_events, self.videos,

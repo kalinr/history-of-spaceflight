@@ -621,3 +621,43 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .reach-what { margin-top: 4px; }
 .reach-sources { font: 13px/1.5 var(--sans); color: var(--muted); margin: 32px 0 0; max-width: 90ch; }
 .reach-sources a { color: var(--muted); }
+
+/* ------------------------------------------------------------ This week in spaceflight (Kalin, 2026-12-19)
+   The week's anniversaries, for teachers to project (scripts/this_week.py, this-week.js). */
+
+.now-more { font: 17px/1.5 var(--sans); margin: 40px 0 0; }
+.week-page { padding-block: 32px 64px; }
+.week { background: var(--dust); }
+.week:fullscreen { overflow-y: auto; padding: clamp(20px, 3vw, 48px) clamp(20px, 4vw, 72px); }
+.week::backdrop { background: var(--dust); }
+.week-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+.week-bar[hidden] { display: none; }
+.week-bar .btn:disabled { opacity: .5; cursor: default; border-color: var(--rule); }
+.week-range { font: 700 clamp(28px, 3.6vw, 44px)/1.15 var(--sans); color: var(--limb); margin: 0 0 24px; }
+:root[data-theme=dark] .week-range { color: #8fa9f5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .week-range { color: #8fa9f5; } }
+.week-empty { font-size: 19px; line-height: 1.5; margin: 0 0 24px; max-width: 60ch; }
+.week-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+@media (min-width: 960px) { .week-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 48px; } }
+.week-ev { display: grid; gap: 14px; border-top: 2px solid var(--ink); padding-top: 14px; align-content: start; }
+.week-ev.is-today { border-top: 4px solid var(--flame); padding-top: 12px; }
+@media (min-width: 560px) { .week-ev.has-img { grid-template-columns: 180px minmax(0, 1fr); gap: 20px; } }
+.week-img img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--night); }
+.week-when { font: 15px/1.4 var(--sans); color: var(--muted); margin: 0; }
+.week-day { font-weight: 600; color: var(--ink); }
+.week-today { font-weight: 600; color: #fff; background: var(--flame); padding: 1px 7px 2px; border-radius: 3px; }
+.week-ev h3 { font: 600 clamp(21px, 2.2vw, 26px)/1.25 var(--sans); margin: 6px 0 0; }
+.week-ev h3 a { color: inherit; text-decoration: none; }
+.week-ev h3 a:hover, .week-ev h3 a:focus-visible { text-decoration: underline; text-decoration-color: var(--flame); }
+.week-teaser { font-size: 18px; line-height: 1.5; margin: 8px 0 0; }
+.week-ask { margin-top: 48px; border-top: 1px solid var(--rule); padding-top: 18px; }
+.week-ask h3 { font: 600 20px/1.3 var(--sans); margin: 0; }
+.week-ask ul { font-size: 19px; line-height: 1.5; margin: 10px 0 0; padding-left: 1.2em; }
+.week-note { font: 14px/1.5 var(--sans); color: var(--muted); margin: 32px 0 0; max-width: 80ch; }
+/* Full screen on a projector: everything a size up, read from the back of the room. */
+.week:fullscreen .week-range { font-size: clamp(36px, 4vw, 60px); }
+.week:fullscreen .week-ev h3 { font-size: clamp(26px, 2.4vw, 36px); }
+.week:fullscreen .week-teaser, .week:fullscreen .week-ask ul { font-size: clamp(20px, 1.7vw, 26px); }
+.week:fullscreen .week-when { font-size: clamp(16px, 1.3vw, 20px); }
+@media (min-width: 560px) { .week:fullscreen .week-ev.has-img { grid-template-columns: clamp(180px, 16vw, 280px) minmax(0, 1fr); } }
+@media print { .week-bar { display: none !important; } .week-ev { break-inside: avoid; } }

@@ -119,6 +119,21 @@ KP:
 KR:
   name: South Korea
   emoji: "🇰🇷"
+PL:
+  name: Poland
+  emoji: "🇵🇱"
+BG:
+  name: Bulgaria
+  emoji: null          # the People's Republic flag (to 1990) carried an emblem the emoji lacks
+HU:
+  name: Hungary
+  emoji: "🇭🇺"
+MN:
+  name: Mongolia
+  emoji: null          # the People's Republic flag (to 1992) had a star above the Soyombo
+RO:
+  name: Romania
+  emoji: null          # the Socialist Republic flag (to 1989) carried an emblem the emoji lacks
 ESA:
   name: European Space Agency
   emoji: null          # ESA is not the EU, so no EU flag

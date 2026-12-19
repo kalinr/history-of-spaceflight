@@ -224,6 +224,8 @@ LICENSE_MAP = [
     (r"^public domain$|^pd", "public-domain"),
     (r"^cc0", "CC0"),
     (r"^no restrictions|^no known copyright", "no-known-restrictions"),
+    (r"^kogl[ -]?type[ -]?1", "KOGL-1"),
+    (r"^gpl[ -]?v?2", "GPL-2.0"),
     (r"^cc[ -]by[ -]sa[ -]([\d.]+)[ -]igo", r"CC-BY-SA-\1-IGO"),
     (r"^cc[ -]by[ -]sa[ -]([\d.]+)", r"CC-BY-SA-\1"),
     (r"^cc[ -]by[ -]([\d.]+)[ -]igo", r"CC-BY-\1-IGO"),

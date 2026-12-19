@@ -3028,6 +3028,19 @@
       caption: The SETI@home screensaver in 2009, crunching a slice of Arecibo data on someone's computer.
       picked_by: claude
       selected: true
+    - ref: commons:Setiathomeversion3point08.png
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Setiathomeversion3point08.png
+      source_page: https://commons.wikimedia.org/wiki/File:Setiathomeversion3point08.png
+      credit: SETI@home, University of California, Berkeley (screenshot by MpegMan)
+      license: GPL-2.0
+      license_note: "Commons: GNU GPL, version 2 or later (free screenshot of GPL software); license code added to SCHEMA 2026-12-19 (Kalin)"
+      width: 760
+      height: 491
+      caption: The classic SETI@home program, version 3.08, sifting a slice of Arecibo radio data on a volunteer's PC in 2004, its graph of signal power climbing across frequency and time.
+      picked_by: claude
+      selected: true
     - ref: commons:Seticertificate.jpg
       type: image
       subject: other

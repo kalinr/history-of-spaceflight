@@ -1,0 +1,25 @@
+# "This week in spaceflight" (Kalin, 2026-12-19: its own page, linked from For teachers and
+# Right now), built by scripts/this_week.py from build_web.py. A no-prep warm-up teachers can
+# project at the start of class: the web events whose anniversaries fall in the current
+# Monday-to-Sunday week. The page works the week out in the browser
+# (web/static/this-week.js), so it stays current without a rebuild. Page text lives here.
+
+title: This week in spaceflight
+lead: >-
+  A warm-up for the start of class: the events on this timeline whose anniversaries fall this
+  week. Put it on the projector. It changes by itself every week.
+
+# Shown when no event falls in the week; the next few events follow it.
+empty: Nothing on this timeline happened this week. These are the next anniversaries coming up.
+
+# Questions for the class, under the events. General, so they fit any week.
+prompts:
+  heading: Ask the class
+  questions:
+    - Which of these would you most like to have seen for yourself? Why?
+    - What did the people behind one of them want to do? Did they get it?
+    - Which of these still matters in your life today?
+
+note: >-
+  Anniversaries are counted by calendar date. Events known only to the month or year aren't
+  included.

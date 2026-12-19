@@ -13,7 +13,7 @@ import re
 TYPES = {"image", "video", "audio", "document"}  # document: a page to read (a transcript, a journal), linked
 SUBJECTS = {"people", "craft", "earth", "space", "place", "other"}
 LICENSE_RE = re.compile(
-    r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|"
+    r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|KOGL-1|GPL-2\.0|"
     r"CC-BY(-SA)?(-NC)?(-ND)?-\d\.\d(-IGO)?)$")
 
 # Order fields are written in. Anything else goes after these, before `selected`.
@@ -24,7 +24,8 @@ FIELD_ORDER = ["ref", "type", "subject", "wanted", "where", "url", "source_page"
 
 def is_free(license_):
     """True when no permission is needed for any use, the at-cost book and forks included."""
-    return license_ in ("public-domain", "CC0", "no-known-restrictions") or (
+    # KOGL-1 is Korea's attribution-only license; the GPL allows any use that keeps the license.
+    return license_ in ("public-domain", "CC0", "no-known-restrictions", "KOGL-1", "GPL-2.0") or (
         license_.startswith("CC-BY") and "-NC" not in license_ and "-ND" not in license_)
 
 

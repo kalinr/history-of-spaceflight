@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{#- This week in spaceflight (scripts/this_week.py): the week's anniversaries, for teachers to
+    project. The events are embedded as JSON below and web/static/this-week.js lays out the
+    current week in the browser. The words come from data/this-week.yaml. -#}
+{% block title %}{{ data.title }} | {{ site.title }}{% endblock %}
+{% block description %}{{ data.lead | trim }}{% endblock %}
+{% block og_title %}{{ data.title }}{% endblock %}
+{% block body_class %}this-week{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <a class="back" href="{{ teachers_url }}">For teachers</a>
+    <h1>{{ data.title }}</h1>
+    <p class="lede">{{ data.lead | sq }}</p>
+  </div>
+</header>
+
+<div class="wrap week-page">
+  <section class="week" id="week" aria-labelledby="week-range">
+    <div class="week-bar" hidden>
+      <button type="button" class="btn" data-step="-1"><span aria-hidden="true">←</span> Last week</button>
+      <button type="button" class="btn" data-step="0">This week</button>
+      <button type="button" class="btn" data-step="1">Next week <span aria-hidden="true">→</span></button>
+      <button type="button" class="btn primary" data-full>Full screen</button>
+    </div>
+    <h2 class="week-range" id="week-range" aria-live="polite">{{ data.title }}</h2>
+    <p class="week-empty" hidden>{{ data.empty | sq }}</p>
+    <ol class="week-list"></ol>
+    <aside class="week-ask">
+      <h3>{{ data.prompts.heading }}</h3>
+      <ul>
+        {% for q in data.prompts.questions %}<li>{{ q | sq }}</li>
+        {% endfor %}
+      </ul>
+    </aside>
+  </section>
+  <noscript><p class="week-empty">This page works out the week in your browser, so it needs JavaScript. The <a href="{{ home }}">timeline</a> has every event in date order.</p></noscript>
+  <p class="week-note">{{ data.note | sq }} Drawn from the {{ count }} events on the web timeline with an exact date; the arrow keys change the week.</p>
+</div>
+<script type="application/json" id="week-data">{{ payload | safe }}</script>
+{% endblock %}

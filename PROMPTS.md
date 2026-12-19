@@ -478,3 +478,18 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 ## 2026-12-19: Teacher review fixes
 
 > Okay go ahead and do the stuff that doesn't require me
+
+## 2026-12-19: Going through the items that need Kalin
+
+> Let's go through the items that need my feedback.
+
+Answered on cards (Claude's suggestion in brackets where he chose differently):
+- Video player: keep the pop-out.
+- Images in the print book: also allow NC images (suggestion was free-to-sell licenses only).
+- Content notes: keep them off the event pages.
+- Teacher feedback without an account: "GitHub for now but we will look at this and figure out a better option later".
+- The missing Interkosmos firsts: add all five at tier 2.
+- "This week in spaceflight": its own page.
+- KOGL-1 and GPL-2.0: add them and the pictures.
+- How the book picks were made: "Let's use the draft for now and we will go back later to audit the tiers and change them".
+

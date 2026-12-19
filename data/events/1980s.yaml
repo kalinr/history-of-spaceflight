@@ -123,6 +123,37 @@
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Arianespace"
       selected: false
 
+- id: 1980-05-26-bertalan-farkas
+  date: 1980-05-26
+  title: Bertalan Farkas becomes the first Hungarian in space
+  actors:
+    - country: HU
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 36 / Salyut 6
+  people: [Bertalan Farkas, Valery Kubasov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 2
+  teaser: >-
+    He packed goulash, foie gras and sausages in tins painted with Kalocsa folk patterns, and took
+    TV Maci, the teddy bear of Hungarian television's bedtime show, so one evening's bedtime story
+    came to the children from space.
+  moments:
+    - "His mother and wife hadn't wanted him to be a fighter pilot, let alone a cosmonaut. He got through training smiling, he said, because he never believed he'd reach the end; after each exam his wife, their daughter in her lap, asked whether he'd washed out."
+    - "On a free night he sat looking out one way at Earth, amazed at what people can do, and the other way into space, thinking how many questions are still unanswered. At first he couldn't find the Big Dipper and had to ask his crewmates."
+    - "He was the first to use Pille, a Hungarian-made radiation dosimeter; an updated version still measures astronauts' doses on the International Space Station."
+    - "He also carried Petőfi's National Song and János Bolyai's Appendix, the mathematician's famous work on geometry."
+  sources:
+    - title: ESA, The beginning of Hungarian manned spaceflight (2015)
+      url: https://www.esa.int/hu/articles/news-media/news/the-beginning-of-hungarian-manned-spaceflight
+    - title: Hungarian National Archives, 45 éve hódította meg az űrt Farkas Bertalan (2025, in Hungarian)
+      url: https://nemzetiarchivum.hu/stories/Farkas-Bertalan-kepvalogatas
+    - title: Honvédelem, Every astronaut works for the future of Earth (interview, 2008)
+      url: https://honvedelem.hu/hirek/every-astronaut-works-for-the-future-of-earth.html
+  verified: true
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 26 May 1980 at 20:20 Hungarian time with Valery Kubasov; docked with Salyut 6; came home in Soyuz 35 on 3 June after eight days. Hungary was the seventh nation with a citizen in space (National Archives). Backup: Béla Magyari. In the 2008 interview he describes a hard landing when the soft-landing engines failed; his figure for the load is unclear, so it's left out. The archive's text is in Hungarian, translated by Claude."
+
 - id: 1980-07-18-rohini-slv3
   date: 1980-07-18
   title: India puts a satellite in orbit on a rocket of its own
@@ -598,6 +629,39 @@
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Columbia+1981+nitrogen+accident&title=Special:MediaSearch&type=image"
       selected: false
 
+- id: 1981-03-22-jugderdemidiin-gurragchaa
+  date: 1981-03-22
+  title: Jügderdemidiin Gürragchaa becomes the first Mongolian in space
+  actors:
+    - country: MN
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 39 / Salyut 6
+  people: [Jügderdemidiin Gürragchaa, Vladimir Dzhanibekov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 2
+  teaser: >-
+    In 1961 he was a fifth-grader in rural Mongolia, dancing with his classmates around a telegraph
+    pole when its loudspeaker announced Gagarin's flight. Twenty years later he followed him, the
+    second Asian in space.
+  moments:
+    - "He hoped to carry a golden paiza, the Mongol Empire's tablet of safe passage, but Soviet ideology frowned on the age of Genghis Khan, so it stayed behind. Today, he said, it would be the first thing he packed."
+    - "In orbit the crew shared Mongolian milk tea with dried meat and sea-buckthorn milk, and a Mongolian song played aboard the station."
+    - "A neighbor's boy once gave Gürragchaa's young son a photo of a cosmonaut and wished him to fly one day. His father got there first."
+    - "Later Mongolia's defense minister, he argued that anyone who has seen their own country from space would never want to set off a nuclear bomb."
+  sources:
+    - title: MONTSAME, Today marks 40th anniversary of Mongolia's first space flight (2021)
+      url: https://montsame.mn/en/article/mpost-257604
+    - title: Altaiskaya Pravda, interview with Jügderdemidiin Gürragchaa (2011, in Russian)
+      url: https://www.ap22.ru/paper/paper_3262.html
+    - title: Zindaa, interview with J. Gürragchaa (2017, republished 2021, in Mongolian)
+      url: https://news.zindaa.mn/3mz5
+    - title: The UB Post, Exploring space science with Mongolia's first astronaut J. Gurragchaa (2017)
+      url: https://www.ubpost.mn/a/7994
+  verified: true
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 22 March 1981 (17:58:59 Moscow time) with Vladimir Dzhanibekov; docked with Salyut 6 while Kovalyonok and Savinykh were aboard; landed 30 March after 124 orbits. Mongolia was the tenth country with a citizen in space and he the 101st person (MONTSAME). Defense minister 2000-2004 (UB Post); began Ulaanbaatar's Astropark, opened 2014 (Institute of Astronomy and Geophysics). The Russian and Mongolian interviews are translated by Claude."
+
 - id: 1981-04-12-sts-1
   date: 1981-04-12
   date_note: "Launched 12 Apr 1981; landed at Edwards Air Force Base 14 Apr."
@@ -701,6 +765,36 @@
       note: Team shot
       picked_by: claude
       selected: true
+
+- id: 1981-05-14-dumitru-prunariu
+  date: 1981-05-14
+  title: Dumitru Prunariu becomes the first Romanian in space
+  actors:
+    - country: RO
+    - country: USSR
+      org: Interkosmos
+  craft: Soyuz 40 / Salyut 6
+  people: [Dumitru Prunariu, Leonid Popov]
+  categories: [first, human-spaceflight]
+  threads: [who-gets-to-go, rivals-to-partners]
+  tier: 2
+  teaser: >-
+    Hours before launch a spacesuit buckle cut his thumb. His commander told him to say nothing, since
+    a medical problem could get them swapped for the backup crew, so he hid the blood under his glove
+    and kept it on all the way to orbit.
+  moments:
+    - "On the bus to the rocket the crew doctor handed them a bunch of green onions wrapped in newspaper. Vladimir Kovalyonok, two months aboard Salyut 6, had told his wife he craved fresh onions, and she had ordered the doctor to get some up to him. Prunariu stuffed them into the pocket on his right shin."
+    - "When the last stage fell away, the only sound left in the cabin was the ticking of the onboard clock. Leonid Popov told him not to look out the window straight away, perhaps worried the sight would make him sick."
+    - "Waking on the first morning, he reached for the radio 20 minutes early. Popov stopped him: Cold War rules allowed contact only at the set time."
+  sources:
+    - title: Romanian Academy, interview with Dumitru-Dorin Prunariu (2016, in Romanian)
+      url: https://acad.ro/mediaAR/interv2016/int2016-0506-DumitruPrunariu/pag_media_interviuri_acad_2016_0506DP_text.htm
+    - title: Radio Romania International, Dumitru Prunariu, the first Romanian in outer space (2021)
+      url: https://www.rri.ro/en/features-and-reports/the-history-show/dumitru-prunariu-the-first-romanian-in-outer-space-id131257.html
+    - title: ESA, European astronauts in space
+      url: https://www.esa.int/ro/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space
+  verified: true
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 14 May 1981 at 20:17 Bucharest time with Leonid Popov; docked with Salyut 6 (Kovalyonok and Savinykh aboard); landed 22 May. Popov also carried a stainless-steel flask for the station crew (same interview). Later vice-chair of ESA's International Relations Committee and president of the Association of Space Explorers' European section (Global Times/Xinhua, 2016). Often called the last Interkosmos flight to Salyut 6 and the last flight of the original Soyuz; unchecked. The interview is in Romanian, translated by Claude."
 
 - id: 1982-03-01-venera-13
   date: 1982-03-01

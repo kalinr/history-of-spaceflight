@@ -64,8 +64,8 @@ steps:
   - name: "Day two: the reveal"
     minutes: 10
     do: >-
-      Hand out the editor's picks. Compare them with the class tally. Read the editor's rule for
-      firsts (on the picks sheet) and ask whether the class would have made the same rule.
+      Hand out the editor's picks. Compare them with the class tally. Read how the editor chose
+      (on the picks sheet) and ask whether the class would have chosen the same way.
   - name: Debate
     minutes: 20
     do: >-
@@ -163,12 +163,15 @@ sheets:
     event_list:
       picks: true
       show: [date, title]
+    # How the book picks are made (VISION, "What makes the book"): Claude's draft, used for now
+    # (Kalin, 2026-12-19); change it and VISION together when he audits the book's tiers.
     after: >-
-      The editor's rule for firsts, from the project's guide: not every first gets its own page. A
-      first earns one when it opens space to a very large part of humanity, such as the first
-      woman or the first person from a continent, or when its story would catch a reader's
-      attention. A first that only adds one more country or group stays in the shorter text
-      version.
+      How I chose, from the editor: "The printed book has room for about half of the web's events,
+      and the music video uses the same set. I picked the moments that changed how people see
+      Earth, the universe or themselves, like the Pale Blue Dot and the Hubble Deep Field; the
+      turning points that started something new, like the first piece of the space station; and
+      the stories with pictures strong enough to fill a page. Most records, failures, and firsts
+      for one more country or group stay on the web, where every event still has its own page."
   - title: Letter to the editor
     blocks:
       - lines: 2

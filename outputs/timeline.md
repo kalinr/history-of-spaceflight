@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-359 events · generated 2026-12-19 from `data/events/` · this file is generated, so edit the data, not this file.
+364 events · generated 2026-12-19 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -1802,6 +1802,18 @@ He flew less than ten years after Soviet tanks crushed the Prague Spring, and so
 
 <sub>Tier 6 Book · Threads: Who gets to go, Opening space to everyone · Sources: [esa.int](https://www.esa.int/cs/articles/about-us/directorates/human-and-robotic-exploration/25-years-of-human-spaceflight-in-europe) · [esa.int](https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/1978.pdf) · [english.radio.cz](https://english.radio.cz/first-non-superpower-astronaut-remek-says-both-sides-used-space-exploration-8598510) · [lidovky.cz](https://www.lidovky.cz/domov/vylet-10-let-po-invazi.A080301_000016_ln_noviny_sko)</sub>
 
+### 27 June 1978 · Poland + Soviet Union · Interkosmos
+**Mirosław Hermaszewski becomes the first Pole in space**
+
+Polish television broke into a farming program to announce his launch, and some viewers, seeing the national emblem flash onto the screen, feared a war had started.
+
+- As a two-year-old he survived a 1943 raid on his village, Lipniki in Volhynia, that killed 182 of its people, his grandfather among them. His father found him the next morning in a frozen field, wrapped in a checked blanket, pale and still but alive.
+- For the "Czajka" experiment, which drew blood down into his legs, scientists on the ground kept asking him to raise the pressure, and he fainted several times. He felt sick, he wrote, while they were "delighted and happy like children."
+- On his fourth orbit he pressed against the window as night fell over Poland and watched the Vistula glow along its whole length with the last of the daylight.
+- Among the things he carried was a miniature copy of Poland's national epic, Pan Tadeusz, which he later gave to Pope John Paul II.
+
+<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [polskieradio.pl](https://www.polskieradio.pl/395/7784/artykul/3543561,polands-first-man-in-space-the-story-of-miroslaw-hermaszewski) · [scienceinpoland.pl](https://scienceinpoland.pl/en/news/news%2C94687%2Cpolands-only-astronaut-miroslaw-hermaszewski-dies-81.html) · [polsa.gov.pl](https://polsa.gov.pl/polska-w-kosmosie/polska-historia-eksploracji-kosmicznej/polacy-w-kosmosie/)</sub>
+
 ### 26 August 1978 · East Germany + Soviet Union · Interkosmos
 **Sigmund Jähn of East Germany becomes the first German in space**
 
@@ -1822,6 +1834,18 @@ On a quiet Friday, the day after the reporters had gone home, navigation enginee
 - That day at lunch, her fellow navigator Steve Synnott had happened to sit with people discussing the paper that predicted a volcanic Io.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/images/pia00379-volcanic-eruptions-on-io/) · [science.nasa.gov](https://science.nasa.gov/people/ed-stone/) · [arxiv.org](https://arxiv.org/abs/1211.2554)</sub>
+
+### 10 April 1979 · Bulgaria + Soviet Union · Interkosmos
+**Georgi Ivanov becomes the first Bulgarian in space**
+
+Soyuz 33's main engine failed as it closed in on Salyut 6, so instead of a week aboard the station the crew came home on a damaged backup engine, shut off by hand, in a steep fall that pressed them with 8 to 10 g.
+
+- His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian.
+- The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup.
+- The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; Rukavishnikov said he didn't sleep at all.
+- As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled.
+
+<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [researchgate.net](https://www.researchgate.net/publication/332321521_40_years_since_the_flight_of_the_first_Bulgarian_cosmonaut) · [capital.bg](https://www.capital.bg/politika_i_ikonomika/bulgaria/2003/02/08/219766_chovek_vse_go_tegli_kum_neizvestnoto/) · [bnrnews.bg](https://bnrnews.bg/en/post/130861/46-years-ago-today-georgi-ivanov-became-the-first-bulgarian-cosmonaut) · [kids.britannica.com](https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553)</sub>
 
 ### 11 July 1979 · United States · NASA
 **Skylab falls back to Earth over Western Australia**
@@ -1888,6 +1912,18 @@ Owned by France's space agency together with European companies and banks, it so
 *What they wanted:* After Ariane's first launch in December 1979, someone had to build and sell it, and ESA's member governments couldn't agree how. France's Hubert Curien proposed a company under French law, owned by CNES and the firms that built the rocket, that would take no direct subsidies, live on its sales, and set its own prices for outside customers. Behind it lay the reason Europe had built Ariane at all: a way into space of its own, after terms for launching European satellites on American rockets that Belgian science minister Charles Hanin called "totally unacceptable." Richard Barnes, who negotiated those launches for NASA, later argued that the American conditions had been milder than Europe remembered.
 
 <sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [historicalarchives.esa.int](https://historicalarchives.esa.int/creation-arianespace) · [arianespace.com](https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021-1.pdf) · [princeton.edu](https://www.princeton.edu/~ota/disk2/1985/8513/851307.PDF) · [media.esa.int](https://media.esa.int/global/public/common/document/2026/12/sp1235v2web.pdf) · [esa.int](https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/11/nltr23-1.pdf)</sub>
+
+### 26 May 1980 · Hungary + Soviet Union · Interkosmos
+**Bertalan Farkas becomes the first Hungarian in space**
+
+He packed goulash, foie gras and sausages in tins painted with Kalocsa folk patterns, and took TV Maci, the teddy bear of Hungarian television's bedtime show, so one evening's bedtime story came to the children from space.
+
+- His mother and wife hadn't wanted him to be a fighter pilot, let alone a cosmonaut. He got through training smiling, he said, because he never believed he'd reach the end; after each exam his wife, their daughter in her lap, asked whether he'd washed out.
+- On a free night he sat looking out one way at Earth, amazed at what people can do, and the other way into space, thinking how many questions are still unanswered. At first he couldn't find the Big Dipper and had to ask his crewmates.
+- He was the first to use Pille, a Hungarian-made radiation dosimeter; an updated version still measures astronauts' doses on the International Space Station.
+- He also carried Petőfi's National Song and János Bolyai's Appendix, the mathematician's famous work on geometry.
+
+<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [esa.int](https://www.esa.int/hu/articles/news-media/news/the-beginning-of-hungarian-manned-spaceflight) · [nemzetiarchivum.hu](https://nemzetiarchivum.hu/stories/Farkas-Bertalan-kepvalogatas) · [honvedelem.hu](https://honvedelem.hu/hirek/every-astronaut-works-for-the-future-of-earth.html)</sub>
 
 ### 18 July 1980 · India · ISRO
 **India puts a satellite in orbit on a rocket of its own**
@@ -1964,6 +2000,18 @@ After a countdown rehearsal, workers stepped into the shuttle's engine compartme
 
 <sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-three-weeks-before-launch-the-sts-1-crew-completes-a-countdown-demonstration/) · [sma.nasa.gov](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2011-10-03-sts1prelaunchaccident-vits.pdf) · [upi.com](https://www.upi.com/Archives/1981/03/19/A-space-shuttle-worker-was-killed-Thursday-apparently-by/5620353826000/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/)</sub>
 
+### 22 March 1981 · Mongolia + Soviet Union · Interkosmos
+**Jügderdemidiin Gürragchaa becomes the first Mongolian in space**
+
+In 1961 he was a fifth-grader in rural Mongolia, dancing with his classmates around a telegraph pole when its loudspeaker announced Gagarin's flight. Twenty years later he followed him, the second Asian in space.
+
+- He hoped to carry a golden paiza, the Mongol Empire's tablet of safe passage, but Soviet ideology frowned on the age of Genghis Khan, so it stayed behind. Today, he said, it would be the first thing he packed.
+- In orbit the crew shared Mongolian milk tea with dried meat and sea-buckthorn milk, and a Mongolian song played aboard the station.
+- A neighbor's boy once gave Gürragchaa's young son a photo of a cosmonaut and wished him to fly one day. His father got there first.
+- Later Mongolia's defense minister, he argued that anyone who has seen their own country from space would never want to set off a nuclear bomb.
+
+<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [montsame.mn](https://montsame.mn/en/article/mpost-257604) · [ap22.ru](https://www.ap22.ru/paper/paper_3262.html) · [news.zindaa.mn](https://news.zindaa.mn/3mz5) · [ubpost.mn](https://www.ubpost.mn/a/7994)</sub>
+
 ### 12 April 1981 · United States · NASA
 **Columbia makes the first Space Shuttle flight**
 
@@ -1976,6 +2024,17 @@ Twenty years to the day after Gagarin, two men rode a winged spaceship on the fi
 - Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
 
 <sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/) · [nasa.gov](https://www.nasa.gov/history/40-years-ago-space-shuttle-columbia-returns-home/) · [nasa.gov](https://www.nasa.gov/history/sts-1-astronaut-bob-crippen-remembers-the-ride-of-his-life/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/white-elephant-3322957/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/05/sts-001-press-kit.pdf) · [nasa.gov](https://www.nasa.gov/mission/sts-1/) · [russianspaceweb.com](https://www.russianspaceweb.com/buran.html)</sub>
+
+### 14 May 1981 · Romania + Soviet Union · Interkosmos
+**Dumitru Prunariu becomes the first Romanian in space**
+
+Hours before launch a spacesuit buckle cut his thumb. His commander told him to say nothing, since a medical problem could get them swapped for the backup crew, so he hid the blood under his glove and kept it on all the way to orbit.
+
+- On the bus to the rocket the crew doctor handed them a bunch of green onions wrapped in newspaper. Vladimir Kovalyonok, two months aboard Salyut 6, had told his wife he craved fresh onions, and she had ordered the doctor to get some up to him. Prunariu stuffed them into the pocket on his right shin.
+- When the last stage fell away, the only sound left in the cabin was the ticking of the onboard clock. Leonid Popov told him not to look out the window straight away, perhaps worried the sight would make him sick.
+- Waking on the first morning, he reached for the radio 20 minutes early. Popov stopped him: Cold War rules allowed contact only at the set time.
+
+<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [acad.ro](https://acad.ro/mediaAR/interv2016/int2016-0506-DumitruPrunariu/pag_media_interviuri_acad_2016_0506DP_text.htm) · [rri.ro](https://www.rri.ro/en/features-and-reports/the-history-show/dumitru-prunariu-the-first-romanian-in-outer-space-id131257.html) · [esa.int](https://www.esa.int/ro/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space)</sub>
 
 ### 1 March 1982 · Soviet Union · Lavochkin design bureau
 **Venera 13 sends the first color pictures from the surface of Venus**

@@ -1176,6 +1176,48 @@
   verified: true
   notes: "Added 2026-12-12. KARI's accounts and Naro's Russian first stage were sourced in the 2020s teaser batch."
   media:
+    - ref: commons:누리호 발사 (1738).jpeg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ac/%EB%88%84%EB%A6%AC%ED%98%B8_%EB%B0%9C%EC%82%AC_%281738%29.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:누리호_발사_(1738).jpeg
+      credit: Korea Aerospace Research Institute (KARI)
+      license: KOGL-1
+      license_note: "Commons: Korea Open Government License Type 1 (attribution only), from KARI's image library (idx 1738); license code added to SCHEMA 2026-12-19 (Kalin)"
+      width: 3712
+      height: 6597
+      caption: Nuri climbs away from the Naro Space Center on its first flight, in October 2021. The second, in June 2022, reached orbit.
+      note: "Commons files it under Flight 1 (21 October 2021); the photo's own date says 4 November 2021, probably when KARI processed it."
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:제2발사대에 기립되는 누리호2 (1728).jpeg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/77/%EC%A0%9C2%EB%B0%9C%EC%82%AC%EB%8C%80%EC%97%90_%EA%B8%B0%EB%A6%BD%EB%90%98%EB%8A%94_%EB%88%84%EB%A6%AC%ED%98%B82_%281728%29.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:제2발사대에_기립되는_누리호2_(1728).jpeg
+      credit: Korea Aerospace Research Institute (KARI)
+      license: KOGL-1
+      license_note: "Commons: Korea Open Government License Type 1 (attribution only), from KARI (idx 1728)"
+      width: 3569
+      height: 5185
+      caption: Nuri raised upright on the Naro Space Center's second launch pad, 20 October 2021, the day before its first flight.
+      picked_by: claude
+      selected: true
+    - ref: commons:Second launch of the Korean Space Launch Vehicle-II on 21 June 2022.webm
+      type: video
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/Second_launch_of_the_Korean_Space_Launch_Vehicle-II_on_21_June_2022.webm
+      source_page: https://commons.wikimedia.org/wiki/File:Second_launch_of_the_Korean_Space_Launch_Vehicle-II_on_21_June_2022.webm
+      credit: Korea Aerospace Research Institute (KARI TV)
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0, from KARI TV's YouTube channel; license reviewed on Commons 26 February 2024"
+      width: 1920
+      height: 1080
+      duration: 67
+      caption: KARI's film of the launch on 21 June 2022, the flight that made South Korea a country that can reach orbit on its own rocket.
+      picked_by: claude
+      selected: true
     - ref: wanted:starter
       type: image
       subject: craft

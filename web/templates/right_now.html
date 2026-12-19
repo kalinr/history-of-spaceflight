@@ -32,5 +32,6 @@
     </ul>
     <p class="reach-sources">Sources: {% for r in items %}<a href="{{ r.source.url }}">{{ r.source.title }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.</p>
   </section>
+  {% if data.see_also %}<p class="now-more">{{ data.see_also.before | sq }} <a href="{{ this_week_url }}">{{ data.see_also.link }}</a>.</p>{% endif %}
 </div>
 {% endblock %}
