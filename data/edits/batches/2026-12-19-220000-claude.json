@@ -1,0 +1,21 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-19T22:00:00Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1865-verne-from-the-earth-to-the-moon",
+   "f": "goal",
+   "fp": "c59ba02f",
+   "text": "Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, 12,000 yards a second, comes within 2 percent of the real speed needed to escape Earth's gravity.",
+   "page": "1865-verne-from-the-earth-to-the-moon/"
+  },
+  {
+   "ev": "1926-03-16-goddard-first-liquid-rocket",
+   "f": "teaser",
+   "fp": "e725427c",
+   "text": "It flew for two and a half seconds and landed in a snowy cabbage patch. Forty-three years later, the same kind of rocket carried people to the Moon.",
+   "page": "1926-03-16-goddard-first-liquid-rocket/"
+  }
+ ]
+}

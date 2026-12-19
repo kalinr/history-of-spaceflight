@@ -11,25 +11,25 @@
 
 Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really be done, all drew inspiration from Verne. His giant cannon would have crushed its passengers, but the dream outlived the physics.
 
-*What they wanted:* Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers while teaching them science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher, and the book gives the speed needed to escape Earth's gravity.
+*What they wanted:* Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, 12,000 yards a second, comes within 2 percent of the real speed needed to escape Earth's gravity.
 
-- Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida too; Verne's cannon was the Columbiad.
+- Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida. Verne's cannon was named the Columbiad.
 - He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [loc.gov](https://www.loc.gov/item/2021666982/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/) · [library.si.edu](https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf) · [space.com](https://www.space.com/entertainment/how-jules-verne-predicted-the-artemis-2-mission-to-the-moon-almost-160-years-ago) · [standardebooks.org](https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/text/chapter-8)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [pioneersofflight.si.edu](https://pioneersofflight.si.edu/content/rockets-and-dream-spaceflight) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [loc.gov](https://www.loc.gov/item/2021666982/) · [smithsonianmag.com](https://www.smithsonianmag.com/arts-culture/prescient-and-accounted-for-83512133/) · [library.si.edu](https://library.si.edu/sites/default/files/pdf/generalpages/2012-dibnerlecture-rosalindwilliams.pdf) · [space.com](https://www.space.com/entertainment/how-jules-verne-predicted-the-artemis-2-mission-to-the-moon-almost-160-years-ago) · [standardebooks.org](https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/text/chapter-8) · [gutenberg.org](https://www.gutenberg.org/files/799/799-h/799-h.htm) · [inventionandtech.com](https://www.inventionandtech.com/content/manned-moon-shot-%E2%80%94-1865-1)</sub>
 
 ### 1903 · Russian Empire
 **Konstantin Tsiolkovsky works out the mathematics of reaching space**
 
-A self-taught schoolteacher in provincial Russia proved with pencil and paper that rockets could carry people off the Earth, decades before anyone could build one.
+A self-taught schoolteacher in provincial Russia proved with pencil and paper that rockets could carry people off Earth, decades before anyone built one.
 
 *What they wanted:* Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's future lay in spreading through the solar system, living in settlements in space powered by sunlight, an idea shaped by the Moscow philosopher Nikolai Fedorov, who taught that people would one day have to leave Earth. Jules Verne's novels turned that belief into a practical question: how fast would a ship have to go to escape Earth's gravity, and how could it get that fast?
 
 > “Earth is the cradle of humanity, but one cannot live in the cradle forever.” — Konstantin Tsiolkovsky  
 > “This is the question that tormented me all my life.” — Konstantin Tsiolkovsky, on how a ship could reach the speed to leave Earth, writing in 1926  
 
-- His great work came out in 1903, the same year the Wright brothers first flew.
-- Scarlet fever took most of his hearing when he was 10 and ended his schooling. He taught himself at home, and in Moscow the philosopher Nikolai Fedorov tutored him.
+- His work came out in 1903, the same year the Wright brothers first flew.
+- Scarlet fever took most of his hearing when he was 10, ending his schooling. He taught himself at home, and in Moscow the philosopher Nikolai Fedorov tutored him.
 
 <sub>Tier 4 PDF · Threads: The dreamers · Sources: [nasa.gov](https://www.nasa.gov/history/sputnik/kon.html) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf) · [esa.int](https://www.esa.int/articles/konstantin-tsiolkovsky) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/konstantin-tsiolkovsky-slept-here-32294363/) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf)</sub>
 
@@ -50,7 +50,7 @@ His university rejected the work as too speculative, so he turned it into a book
 ### 16 March 1926 · United States
 **Robert Goddard launches the world's first liquid-fueled rocket**
 
-It flew for two and a half seconds and landed in a snowy cabbage patch, but this hop by a professor the newspapers had mocked was the first flight of the kind of rocket that would one day carry people to the Moon.
+It flew for two and a half seconds and landed in a snowy cabbage patch. Forty-three years later, the same kind of rocket carried people to the Moon.
 
 *What they wanted:* In 1899, at 17, Goddard climbed a cherry tree to trim it and came down with a purpose: to build a device that might one day rise to Mars. He marked that date as his "Anniversary Day" for the rest of his life. His first practical aim was humbler. In the paper that won him Smithsonian funding, he proposed rockets to carry weather instruments higher than balloons could go, and only near the end suggested that one might even reach the Moon.
 
