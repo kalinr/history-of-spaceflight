@@ -850,7 +850,11 @@
     - title: Smithsonian Air & Space, In the Museum, Second, But Still Up
       url: https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/
   verified: true
-  notes: "Launched on St. Patrick's Day. Transmitted until 1964 on solar power, when battery-powered satellites of the day lasted only weeks."
+  notes: >-
+    Launched on St. Patrick's Day. Transmitted until 1964 on solar power, when
+    battery-powered satellites of the day lasted only weeks. To check (polish pass,
+    2026-12-19; open-questions): the goal's "4 pounds" against NSSDCA's 1.47 kg (about
+    3.2 lb).
   media:
     - ref: nasa:9139356
       type: image
@@ -1239,10 +1243,12 @@
       url: https://www.nasa.gov/history/project-mercury-overview-astronaut-selection/
   verified: true
   notes: >-
-    For the "who gets to go" thread: requiring military jet test pilots shut out women and,
-    in practice, people of color. Pick this up with the women of the Lovelace "Mercury 13"
-    tests and Ed Dwight. Their wives were swept into the spotlight too, through NASA's
-    LIFE magazine deal.
+    For the "who gets to go" thread: requiring military jet test pilots shut out women
+    and, in practice, people of color. Pick this up with the women of the Lovelace
+    "Mercury 13" tests and Ed Dwight. Their wives were swept into the spotlight too,
+    through NASA's LIFE magazine deal. To check (polish pass, 2026-12-19;
+    open-questions): the LIFE contract was the astronauts' own deal, approved by NASA,
+    not "NASA's exclusive deal" as the moment says.
   media:
     - ref: nasa:6413212
       type: image
