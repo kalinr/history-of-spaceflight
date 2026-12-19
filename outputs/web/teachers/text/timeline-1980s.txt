@@ -45,7 +45,7 @@ In short: Orphaned as a small child, he was shining shoes by 13 and grew up watc
 What they wanted: Cuba's leaders needed good news: months earlier about 125,000 Cubans had left for the United States in the Mariel boatlift, and Cuba's bid to lead the developing world had been hurt by its loyalty to Moscow over Afghanistan. The historian Gloria Gómez Revuelta describes the flight as a joint Cuban and Soviet campaign to lift national pride and show the Revolution as a source of technological progress in the Americas, fulfilling Yuri Gagarin's promise on a 1961 visit that a Cuban would soon fly. Cuban institutions weighed about 50 research proposals; the experiments chosen studied how the body adapts to weightlessness, from the brain to the soles of the feet, grew crystals of Cuban sugar in orbit, and surveyed Cuba and the Caribbean from space.
 Moments:
 - For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford.
-- Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile; he also spoke with his wife and children from space. He slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep.
+- Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile. He also spoke with his wife and children from space, and slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep.
 - Back in Havana, with Fidel Castro waiting at the airport and crowds filling the streets, his heart pounded harder than it had at liftoff, he said, and he had to hold the rail coming down the plane's steps.
 People: Arnaldo Tamayo Méndez, Yuri Romanenko
 Threads: Who gets to go
@@ -88,9 +88,9 @@ Page: https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
 In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
 What they wanted: NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
 Moments:
-- Rolling to a stop, Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
+- Rolling to a stop, John Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
-- Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
+- Bob Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.
 People: John Young, Robert Crippen
 
 ## 1 March 1982 | Soviet Union (Lavochkin design bureau): Venera 13 sends the first color pictures from the surface of Venus
@@ -104,7 +104,7 @@ Threads: New worlds
 ## 19 August 1982 | Soviet Union: Svetlana Savitskaya becomes the second woman in space
 Page: https://www.kalinflash.com/spaceflight/1982-08-19-savitskaya-second-woman/
 In short: The two men already aboard Salyut 7 welcomed her with an apron, and Valentin Lebedev told her to start on the housework. Svetlana Savitskaya, a record-setting test pilot, answered that housekeeping chores "are the responsibility of the host cosmonauts!"
-What they wanted: In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
+What they wanted: In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Svetlana Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
 Why it mattered: Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
 Moments:
 - Looking back, she said her first flight had a job to do: silence the people who said space was no work for a woman.
@@ -114,7 +114,7 @@ Threads: Who gets to go
 ## 9 September 1982 | United States (Space Services Inc. of America): Conestoga I becomes the first privately funded rocket to reach space
 Page: https://www.kalinflash.com/spaceflight/1982-09-09-conestoga-1/
 In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
-What they wanted: Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that wanted their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
+What they wanted: Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
 Moments:
 - Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
 - Hours before launch, the company's first and keenest investor, Toddie Lee Wynne, whose cattle ranch on Matagorda Island was the launch site, died of a heart attack. The flags flew at half-mast, the crew asked for a moment of silence, and before leaving the pad the pad chief, Hal Geise, wrote on the rocket: "God bless Toddie Lee Wynne."
@@ -155,7 +155,7 @@ Threads: Machines that outlived their missions, New worlds
 ## 18 June 1983 | United States (NASA): Sally Ride becomes the first American woman in space
 Page: https://www.kalinflash.com/spaceflight/1983-06-18-sally-ride/
 In short: Reporters had asked whether she cried when things went wrong in training; she spent the mission running the robot arm and launching satellites. Hundreds of thousands of people gathered at the Cape, under signs reading "Ride, Sally Ride."
-What they wanted: STS-7 was to launch two communications satellites, for Canada and Indonesia, and to test the shuttle's Canadian-built robot arm by letting a German-built satellite go and catching it again, which no one had done before. Sally Ride, John Fabian and Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to include women and people of color. Physician Norman Thagard was added to study space sickness, under commander Robert Crippen.
+What they wanted: STS-7 was to launch two communications satellites, for Canada and Indonesia, and to test the shuttle's Canadian-built robot arm by letting a German-built satellite go and catching it again, which no one had done before. Sally Ride, John Fabian and Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to include women and people of color. Physician Norman Thagard was added to study space sickness, and Robert Crippen commanded.
 Moments:
 - Reaching orbit, she radioed: "Ever been to Disneyland? That was definitely an E ticket."
 - NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half.
@@ -177,7 +177,7 @@ Threads: Who gets to go
 ## 26 September 1983 | Soviet Union (Air Defense Forces): A Soviet early-warning satellite reports an American missile attack, and one officer decides it is a false alarm
 Page: https://www.kalinflash.com/spaceflight/1983-09-26-petrov-false-alarm/
 In short: Sunlight glinting off high clouds looked to the new satellite system like five missile launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war with five missiles, and reported a malfunction instead of an attack.
-What they wanted: The Oko satellites were built to spot American missile launches the moment they happened, by the heat of their exhaust, so Soviet leaders would have time to respond. The system had only entered service in December 1982, and Petrov had been told repeatedly that an American attack would come as one massive strike.
+What they wanted: The Oko satellites were built to spot American missile launches the moment they happened, by the heat of their exhaust, so Soviet leaders would have time to respond. The system had only entered service in December 1982, and Stanislav Petrov had been told repeatedly that an American attack would come as one massive strike.
 What went wrong: Sunlight, a satellite and the American missile fields lined up so that glare off high clouds looked like rocket plumes. An investigation reportedly found the software had mishandled the signal in those difficult lighting conditions. How close the world came is debated: Pavel Podvig, who studies Soviet nuclear forces, argues that commanders higher up would probably have recognized the alarm as false anyway.
 Moments:
 - "I felt like I was sitting on a hot frying pan," he said of the minutes when he couldn't move.
@@ -201,7 +201,7 @@ People: Vladimir Titov, Gennady Strekalov
 
 ## 28 November 1983 | European Space Agency; United States (NASA): Spacelab 1 carries Europe's first astronaut and the first scientists from outside NASA's astronaut corps
 Page: https://www.kalinflash.com/spaceflight/1983-11-28-spacelab-1/
-In short: Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the US, Canada and Japan.
+In short: Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the U.S., Canada and Japan.
 What they wanted: In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
 Moments:
 - In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.
@@ -253,7 +253,7 @@ Page: https://www.kalinflash.com/spaceflight/1984-04-11-solar-max-repair/
 In short: The first try to grab it failed and set it tumbling, so the crew backed off while ground controllers calmed it down. On the second try the robot arm caught it, and a spacewalk later the sun-watching satellite was back at work.
 What they wanted: Solar Max had been built to be serviced by Shuttle astronauts. Months after its 1980 launch, fuses in its pointing system failed, leaving only three of its seven instruments useful while it waited in a slow spin. The crew was to catch it, replace the broken module and set it free again, or, if the repair failed, bring it home.
 Moments:
-- Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
+- George "Pinky" Nelson bounced off it three times. Commander Bob Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
 - The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
 - The long chase left 13 percent of the fuel in the nose thrusters. "It's STS-13 now," Crippen said.
 People: Robert Crippen, Dick Scobee, Terry Hart, James van Hoften, George Nelson
@@ -302,7 +302,7 @@ People: Joseph Allen, Dale Gardner, Anna Fisher, Frederick Hauck, David Walker
 Page: https://www.kalinflash.com/spaceflight/1985-06-08-salyut-7-rescue/
 In short: Salyut 7 had lost all power and gone silent, so Vladimir Dzhanibekov had to dock with it by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired the drained batteries one by one until the station came back to life, after power engineers had said it couldn't be done.
 What they wanted: The Soviet press had announced that Salyut 7 was finished and flying on automatic. By the end of March 1985, though, officials decided to try to save it, which meant the first docking ever with a dead station.
-What went wrong: Dzhanibekov traced it to a failed sensor in the system that pointed the solar panels, which stopped the batteries from recharging. A problem with the telemetry radio kept controllers from seeing it, so the station drained its batteries, shut down and went silent.
+What went wrong: Vladimir Dzhanibekov traced it to a failed sensor in the system that pointed the solar panels, which stopped the batteries from recharging. A problem with the telemetry radio kept controllers from seeing it, so the station drained its batteries, shut down and went silent.
 Moments:
 - Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold.
 - Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong.
@@ -410,7 +410,7 @@ Threads: Gifts to Earth, Looking back at Earth
 Page: https://www.kalinflash.com/spaceflight/1988-09-02-phobos-1-lost/
 In short: A command typed at a different control center lacked a single letter, and the spacecraft's computer read it as an order to switch off its thrusters. With its solar panels turned away from the Sun, it "froze to death," in the words of the head of the institute that ran the mission.
 What they wanted: The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.
-What went wrong: The command was meant to switch on an instrument. With one character missing, it instead started a test routine from ground checks, still in the probe's permanent memory because there hadn't been time to remove it, which ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
+What went wrong: The command was meant to switch on an instrument. With one character missing, it instead started a test routine left over from ground checks, still in the probe's permanent memory because there hadn't been time to remove it. The routine ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
 Moments:
 - Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut.
 People: Roald Sagdeev
@@ -418,8 +418,8 @@ People: Roald Sagdeev
 ## 6 September 1988 | Afghanistan; Soviet Union (Interkosmos): The first Afghan in space is stranded in orbit for a day when his capsule won't come home
 Page: https://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stranded/
 In short: Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw that the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down, and when mission control asked what he had done, he answered: "Saved our lives."
-What they wanted: Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved up so it would happen before they were gone, a gesture of support for Mohammad Najibullah's government, which the Soviets were leaving to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir he was to observe and photograph Afghanistan, in a program called Shamshad, so the country could be mapped in detail for the first time and searched for signs of oil and gas.
-What went wrong: As the ship passed from night into day, sunlight confused the infrared sensor that lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven minutes late, and Lyakhov shut it off rather than come down hundreds of miles off target, possibly in China. Neither the crew nor mission control knew that the guidance computer was still running the docking software from the Bulgarian visit in June, and the second try, three hours later, was cut short too. The government newspaper Izvestia broke with tradition to ask in print why the supposedly fail-proof automatic systems had failed twice; the American analyst James Oberg blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it was rushed but doubted that had caused the fault. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
+What they wanted: Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved up so it would happen before they were gone: a gesture of support for Mohammad Najibullah's government, which the Soviets were leaving to fend for itself. The American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir he was to observe and photograph Afghanistan, in a program called Shamshad, so the country could be mapped in detail for the first time and searched for signs of oil and gas.
+What went wrong: As the ship passed from night into day, sunlight confused the infrared sensor that lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven minutes late. Vladimir Lyakhov shut it off rather than come down hundreds of miles off target, possibly in China. Neither the crew nor mission control knew that the guidance computer was still running the docking software from the Bulgarian visit in June, and the second try, three hours later, was cut short too. The government newspaper Izvestia broke with tradition to ask in print why the supposedly fail-proof automatic systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it was rushed but doubted that had caused the fault. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
 Moments:
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
 - Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
@@ -464,7 +464,7 @@ What they wanted: Vladimir Titov and Musa Manarov were sent up to stay a full ye
 Moments:
 - Five years earlier, Titov had been pulled off an exploding rocket by its escape tower.
 - Soviet tradition kept the families away from the landing site; their wives waited at Star City.
-- Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the US and USSR. He called it the best month of his life.
+- Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the U.S. and USSR. He called it the best month of his life.
 People: Vladimir Titov, Musa Manarov, Jean-Loup Chrétien
 
 ## 25 August 1989 | United States (NASA / Jet Propulsion Laboratory): Voyager 2 reaches Neptune, completing the first tour of all four giant planets

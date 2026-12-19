@@ -493,3 +493,6 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 - KOGL-1 and GPL-2.0: add them and the pictures.
 - How the book picks were made: "Let's use the draft for now and we will go back later to audit the tiers and change them".
 
+## 2026-12-19: Wording polish pass
+
+> Can you do a pass on all the text you've written in the events and look for any potential problems with clarity, sentence structure, clunky writing, and see if you can improve anything, to make it clearer and maybe punchier. It's already pretty good so this will probably be mostly nitpicky stuff. definitely don't remove any pieces of info. Is there anything else we should look to improve in the text?

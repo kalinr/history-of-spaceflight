@@ -21,8 +21,8 @@
     where about 95 percent of humanity lives.
   goal: >-
     The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA,
-    with the German and Italian space agencies supplying a second radar, and its aim was
-    elevation maps of most of the world's land 30 times as precise as the best global
+    with the German and Italian space agencies supplying a second radar. Its aim was
+    elevation maps of most of the world's land, 30 times as precise as the best global
     maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and
     how the land changes; NIMA wanted them for military planning, flight simulators and
     missile guidance. The flight also tested how to unfold a large rigid structure in
@@ -127,7 +127,7 @@
     Moon, and that the first step is much cheaper access to space, through rockets that
     can be reused again and again. His reason, as he explained in 2016, is to save Earth
     rather than leave it: in time, he argues, humanity's growing need for energy will
-    outstrip the planet, so heavy industry should move to space, and the company's name
+    outstrip the planet, so heavy industry should move to space. The company's name
     refers to Earth as our "blue origin."
   moments:
     - "Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets."
@@ -211,7 +211,7 @@
   moments:
     - "Less than two hours after arriving, Shepherd surprised NASA's chief on live TV by asking to use the radio call sign Alpha. Dan Goldin, taken aback, approved it for the mission."
     - "Russian officials disliked Alpha because it implied the station was the first. To them, Mir was. They had suggested Beta, or Mir 2."
-    - "On the toilet hung a sign left by the last shuttle crew: 'Sanitized for your safety and health by the crew of STS-106.'"
+    - "On the toilet hung a sign left by the last shuttle crew: \"Sanitized for your safety and health by the crew of STS-106.\""
     - "The first jobs were turning on the hot water dispenser, for a warm drink, and the toilet."
   counter:
     from: 2000-11-02
@@ -309,10 +309,10 @@
   threads: [rivals-to-partners]
   tier: 2
   teaser: >-
-    As Bob Curbeam hooked up the new lab's cooling lines, frozen ammonia leaked onto his
-    spacesuit. He stood in the sunlight for half an hour to bake the crystals off, and
-    his crewmates in the shuttle's cabin wore oxygen masks for about 20 minutes as a
-    precaution.
+    As Bob Curbeam hooked up the new lab's cooling lines, ammonia leaked onto his
+    spacesuit and froze into crystals. He stood in the sunlight for half an hour to bake
+    them off, and his crewmates in the shuttle's cabin wore oxygen masks for about 20
+    minutes as a precaution.
   goal: >-
     Atlantis's main job was to deliver Destiny, the American laboratory, which had been
     under construction since 1995. Destiny was to be the center of NASA's research on
@@ -322,7 +322,7 @@
     carry more weight; the rest followed on later flights.
   meaning: >-
     Destiny became the station's main American science lab and grew its living space by
-    41%, the start of the ISS as a working research facility.
+    41 percent, the start of the ISS as a working research facility.
   moments:
     - "Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station."
   notes: >-
@@ -524,7 +524,7 @@
       source: NASA SP-2009-4031, Astronautics and Aeronautics 2001-2005
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp4031.pdf
   moments:
-    - "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: 'I am feel proud!'"
+    - "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: \"I am feel proud!\""
     - "Four former Mir residents, Sergei Avdeyev, Yelena Kondakova, Musa Manarov and Vladimir Titov, flew to Fiji with Mir's designer, Leonid Gorshkov, to watch their old home come down."
     - "Taco Bell floated a giant target off Australia and promised every American a free taco if Mir's core hit it. Nothing came close."
     - "In Fiji, Neli Vuatalevu, flying his light plane home to Nadi, had a front-row seat: \"The best fireworks I've ever seen.\""
@@ -616,13 +616,13 @@
   goal: >-
     Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to
     fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he
-    decided it was "now or never" and signed with MirCorp for a trip to Mir; when Russia
+    decided it was "now or never" and signed with MirCorp for a trip to Mir. When Russia
     decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz
     to the new space station instead. For Russia's space agency the fare was a great
     deal of money: the BBC reported it was close to 15 percent of the agency's yearly
     budget.
   moments:
-    - "Floating through the hatch, grinning, he announced: 'I love space!'"
+    - "Floating through the hatch, grinning, he announced: \"I love space!\""
     - "He agreed to pay for anything he broke, and not to enter the American part of the station without an escort."
     - "He had trained at Star City for eight months without knowing if he would be allowed to fly."
   sources:
@@ -721,7 +721,7 @@
   meaning: >-
     SpaceX went on to make reusable rockets routine.
   moments:
-    - "On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, 'I think we can build a rocket ourselves.'"
+    - "On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, \"I think we can build a rocket ourselves.\""
     - "He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry."
   sources:
     - title: SpaceX, Form S-1 registration statement (2026), corporate information
@@ -775,7 +775,7 @@
     Mark Shuttleworth, who had made his fortune selling his internet company, paid
     Russia's space agency a reported $20 million to fulfil a long-held dream of flying
     in space, encouraged by Dennis Tito's trip a year earlier. He was determined not to
-    be a mere tourist: he commissioned South African universities to design experiments
+    be a mere tourist. He commissioned South African universities to design experiments
     on stem cells, HIV proteins and how weightlessness affects the heart and muscles,
     and launched a schools campaign to get children interested in maths and science,
     using space, as he put it, as a platform for science and education in South Africa.
@@ -840,7 +840,7 @@
     STS-113 was to bring up the station's sixth crew, Ken Bowersox, Donald Pettit and
     Nikolai Budarin, take the fifth home, and add the P1 truss, a girder carrying a
     radiator for the station's cooling system. John Herrington was to make three
-    spacewalks with Michael Lopez-Alegria to connect and outfit it. A Sequoyah Fellow of
+    spacewalks with Michael López-Alegría to connect and outfit it. A Sequoyah Fellow of
     the American Indian Science and Engineering Society, he spoke to its members about
     the flight, and called space travel "one of the greatest accomplishments of human
     beings."
@@ -976,10 +976,10 @@
     schedule pressure to finish the station, and a culture that discouraged dissent.
   moments:
     - "Rodney Rocha, one of the engineers worried about the foam strike, wrote an email warning of possibly grave hazards, then didn't send it, unwilling to go over his bosses' heads."
-    - "The day before, Laurel Clark emailed friends and family: 'Hello from above our magnificent planet Earth.'"
-    - "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of 'Moon Landscape,' drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16."
+    - "The day before, Laurel Clark emailed friends and family: \"Hello from above our magnificent planet Earth.\""
+    - "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of \"Moon Landscape,\" drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16."
     - "Pages of Ramon's diary survived the fall to Earth."
-    - "Two more people died in the search for debris: helicopter pilot Jules F. 'Buzz' Mier Jr. and Texas Forest Service employee Charles Krenek."
+    - "Two more people died in the search for debris: helicopter pilot Jules F. \"Buzz\" Mier Jr. and Texas Forest Service employee Charles Krenek."
   sources:
     - title: Columbia Accident Investigation Board, Report Volume 1 (2003)
       url: https://nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf
@@ -1097,10 +1097,10 @@
     to put satellites in orbit on a rocket of its own design. Its first two flights had
     failed, in 1997 when one first-stage motor didn't ignite and in 1999 when the second
     stage exploded, so this third attempt, Operation São Luís, was to qualify the rocket
-    at last. It was to carry two small satellites, INPE's SATEC, with a GPS receiver to
+    at last. It was to carry two small satellites: INPE's SATEC, with a GPS receiver to
     confirm the orbit reached, and UNOSAT, built at the Universidade do Norte do Paraná
-    to broadcast audio signals, and to prove the Alcântara center ready for orbital
-    launches.
+    to broadcast audio signals. The flight was also to prove the Alcântara center ready
+    for orbital launches.
   cause: >-
     Investigators found strong signs that a detonator in the motor's igniter had fired
     on its own, most likely from a static discharge inside it, though they couldn't
@@ -1409,8 +1409,8 @@
     with instruments to find minerals formed in water and judge whether those wet places
     could ever have supported life.
   moments:
-    - "Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: 'I used to live in an orphanage.'"
-    - "She ended it: 'Thank you for the Spirit and the Opportunity.' It was picked from nearly 10,000 entries."
+    - "Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: \"I used to live in an orphanage.\""
+    - "She ended it: \"Thank you for the Spirit and the Opportunity.\" It was picked from nearly 10,000 entries."
   sources:
     - title: NASA JPL, Girl with dreams names Mars rovers 'Spirit' and 'Opportunity' (2003)
       url: https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/
@@ -1513,8 +1513,8 @@
     reading the planet's past in its rocks.
   moments:
     - "In June 2018 a planet-wide dust storm blacked out the sky over the solar-powered rover. Engineers sent more than a thousand commands over eight months, and never heard from it again."
-    - "As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing 'I'll Be Seeing You.'"
-    - "Opportunity never said 'my battery is low and it's getting dark.' A reporter's loose translation of its last data went viral as if it had."
+    - "As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing \"I'll Be Seeing You.\""
+    - "Opportunity never said \"my battery is low and it's getting dark.\" A reporter's loose translation of its last data went viral as if it had."
   sources:
     - title: NASA JPL, Six things to know about NASA's Opportunity Mars rover (2019)
       url: https://www.jpl.nasa.gov/news/six-things-to-know-about-nasas-opportunity-mars-rover/
@@ -1611,12 +1611,12 @@
     showed ripples in the rings like waves on a pond.
   goal: >-
     Cassini's arrival began a four-year study of Saturn, its rings and its 31 known
-    moons, with 52 planned close passes by seven of them, most by the haze-covered moon
-    Titan. Scientists saw the rings and moons as a working model of the disc of gas and
-    dust around the young Sun that formed the planets, so learning how they pull on each
-    other could show how each planet evolved. The first measurements, taken during the
-    arrival itself, were the closest ever made of Saturn, and its gravity and magnetic
-    fields could reveal what lies inside it.
+    moons, with 52 close flybys planned past seven of the moons, most of them past
+    haze-covered Titan. Scientists saw the rings and moons as a working model of the
+    disc of gas and dust around the young Sun that formed the planets, so learning how
+    they pull on each other could show how each planet evolved. The first measurements,
+    taken during the arrival itself, were the closest ever made of Saturn, and its
+    gravity and magnetic fields could reveal what lies inside it.
   moments:
     - "Dust grains pinging off the spacecraft as it crossed the ring plane, about 700 a second, sounded on its radio instrument like hail on a tin roof."
     - "Imaging team leader Carolyn Porco, who had worked on the mission for 14 years, called the first ring images mind-boggling."
@@ -1714,8 +1714,8 @@
     Microsoft co-founder, wanted "to do something in rocketry that no one had done
     before," and put about $25 million into Rutan's design. Their target was the Ansari
     X Prize, which required reaching 100 kilometers twice within two weeks in a reusable
-    craft carrying the weight of three people, and with it the chance to show that a
-    small private team could fly people to space cheaply and safely.
+    craft carrying the weight of three people. Winning it would show that a small
+    private team could fly people to space cheaply and safely.
   meaning: >-
     Congress took notice. That December a new law let companies fly paying passengers as
     long as they warned them in writing that the government had not certified the
@@ -1723,7 +1723,7 @@
     that has been extended ever since.
   moments:
     - "At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit."
-    - "Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: 'SpaceShipOne, GovernmentZero.'"
+    - "Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: \"SpaceShipOne, GovernmentZero.\""
     - "Burt Rutan said the team had worked in secret for two years; the government didn't know it was running a human spaceflight program."
     - "Seconds after the rocket lit on the June flight, SpaceShipOne rolled unexpectedly to the right. Mike Melvill nearly shut the engine down, then switched to the backup controls and wrestled it back on course."
   sources:
@@ -1814,7 +1814,7 @@
 - id: 2004-12-23-commercial-space-launch-amendments
   date: 2004-12-23
   from_2018: L96
-  title: A new US law opens the door to paying passengers on private rockets
+  title: A new U.S. law opens the door to paying passengers on private rockets
   actors:
     - country: US
       org: Congress / FAA
@@ -1878,9 +1878,9 @@
     sunlight builds complex carbon compounds, and some scientists thought it resembled
     the early Earth's before life began. Huygens was to measure that atmosphere's
     makeup, winds and temperatures on a parachute descent of two to two and a half
-    hours, and ESA's project scientist, Jean-Pierre Lebreton, said a key question was
-    how complex its organic molecules had grown. No one knew whether it would come down
-    on solid ground or in a sea of liquid methane and ethane, so its surface instruments
+    hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how
+    complex its organic molecules had grown. No one knew whether it would come down on
+    solid ground or in a sea of liquid methane and ethane, so its surface instruments
     were built to measure either, even the depth of a liquid.
   moments:
     - "In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it."
@@ -1993,7 +1993,7 @@
     whether comet impacts helped set the stage for life on the early Earth.
   moments:
     - "A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out."
-    - "A mini CD carrying 625,000 names, sent in through NASA's 'Send Your Name to a Comet' campaign, rode on the impactor and was vaporized with it."
+    - "A mini CD carrying 625,000 names, sent in through NASA's \"Send Your Name to a Comet\" campaign, rode on the impactor and was vaporized with it."
   sources:
     - title: BBC News, Astrologer sues Nasa over probe (2005)
       url: http://news.bbc.co.uk/2/hi/europe/4649423.stm
@@ -2175,9 +2175,9 @@
   threads: [new-worlds, opening-space-to-everyone]
   tier: 4
   teaser: >-
-    After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2
-    caught in aerogel, a foam that is more than 99% empty space. In 2009 scientists found
-    glycine in the samples, the first amino acid ever found in a comet.
+    After seven years and 3 billion miles, the capsule brought home grains of Comet Wild
+    2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009
+    scientists found glycine in the samples, the first amino acid ever found in a comet.
   goal: >-
     Comets are thought to be among the best-preserved leftovers from the birth of the
     solar system. Stardust was sent to fly through the dust around Comet Wild 2, which
@@ -2191,7 +2191,7 @@
       source: NASA JPL, Comet Sample Return Mission Picked as Next Discovery Flight (1995)
       url: https://www.jpl.nasa.gov/news/comet-sample-return-mission-picked-as-next-discovery-flight/
   moments:
-    - "Volunteers who called themselves 'Dusters' scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system."
+    - "Volunteers who called themselves \"Dusters\" scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system."
   sources:
     - title: NASA JPL, NASA's comet tale draws to a successful close in Utah desert (2006)
       url: https://www.jpl.nasa.gov/news/nasas-comet-tale-draws-to-a-successful-close-in-utah-desert/
@@ -2289,7 +2289,7 @@
     before it froze back onto the ground as Pluto moved farther from the Sun. After that
     it would fly on into the Kuiper Belt.
   moments:
-    - "Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him 'astronomer, teacher, punster, and friend.'"
+    - "Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him \"astronomer, teacher, punster, and friend.\""
     - "His widow, Patsy, said she thought of her husband as the rocket went up, because a part of him was on it."
   sources:
     - title: NASA, NASA's Pluto mission launched toward New Horizons (2006)
@@ -2421,7 +2421,7 @@
     the packing and expansion work, and how would the module's systems and soft walls
     stand up to radiation and debris? The company expected six to ten small
     demonstrators before a full-size private habitat, the BA-330, for research and
-    manufacturing in orbit, and Bigelow wanted the benefits of space development to come
+    manufacturing in orbit. Bigelow wanted the benefits of space development to come
     "not just for the privileged few, but for all of humanity."
   meaning: >-
     Robert Bigelow's company launched a one-third-scale module that expanded like a
@@ -2528,9 +2528,9 @@
     family had put up the $10 million Ansari X Prize to open spaceflight to private
     companies and, she said, to everyone equally. She hoped her flight would show young
     people, especially women and girls in Middle Eastern countries that deny them the
-    same chances as men, that they need not give up their dreams, and she wanted to draw
-    more private money into space. On the station she ran four experiments for ESA, on
-    radiation, bacteria, blood cells and back pain, and filmed physics demonstrations
+    same chances as men, that they need not give up their dreams. She also wanted to
+    draw more private money into space. On the station she ran four experiments for ESA,
+    on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations
     for schools.
   moments:
     - "Her blog began like a fairy tale, with a young girl in Tehran staring at the stars."
@@ -2956,16 +2956,17 @@
     China's first lunar orbiter mapped the whole Moon, the first step of a three-step plan to
     orbit, then land, then bring samples home.
   goal: >-
-    Chang'e 1 opened China's lunar program, studied for years at the urging of the
-    cosmochemist Ouyang Ziyuan and approved in 2004, which was to orbit the Moon, then
-    land, then bring samples home. Its engineers' aims, as the deputy chief designer
-    Long Lehao summed them up, were to get there, stay in orbit and send the data home.
-    Its scientists wanted a 3D map of the whole Moon to help choose landing sites, maps
-    of 14 elements where the United States had mapped five, the first microwave
-    measurements of how deep the lunar soil is, partly to estimate how much helium-3, a
-    possible fusion fuel, it holds, and readings of the space between Earth and Moon.
+    Chang'e 1 opened China's lunar program, which was to orbit the Moon, then land, then
+    bring samples home. The program had been studied for years at the urging of the
+    cosmochemist Ouyang Ziyuan and was approved in 2004. Its engineers' aims, as the
+    deputy chief designer Long Lehao summed them up, were to get there, stay in orbit
+    and send the data home. Its scientists wanted four things: a 3D map of the whole
+    Moon to help choose landing sites; maps of 14 elements, where the United States had
+    mapped five; the first microwave measurements of how deep the lunar soil is, partly
+    to estimate how much helium-3, a possible fusion fuel, it holds; and readings of the
+    space between Earth and Moon.
   moments:
-    - "Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song 'Ode to the Motherland' from lunar orbit."
+    - "Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song \"Ode to the Motherland\" from lunar orbit."
   sources:
     - title: CNSA, China's first lunar exploration project a complete success (in Chinese)
       url: https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html
@@ -3303,7 +3304,7 @@
     weather. It was built from a lander shelved when an earlier mission was cancelled,
     with improved copies of instruments lost on Mars Polar Lander.
   moments:
-    - "Principal investigator Peter Smith: 'It must be ice.'"
+    - "Principal investigator Peter Smith put it simply: \"It must be ice.\""
     - "The lander's Twitter feed, written by JPL's Veronica McGregor, slipped into the first person only because \"the spacecraft\" used up too much of Twitter's 140 characters. When the ice was confirmed, @MarsPhoenix posted: \"We have ICE!!!!! Yes, ICE, *WATER ICE* on Mars!\" Tens of thousands followed it."
   sources:
     - title: NASA JPL, Bright chunks at Phoenix lander's Mars site must have been ice (2008)
@@ -3925,7 +3926,7 @@
   goal: >-
     After Columbia, NASA's administrator, Sean O'Keefe, cancelled the last servicing
     flight, even though three of Hubble's six gyroscopes had failed and one of its main
-    instruments, the STIS spectrograph, broke down in 2004; engineers began designing a
+    instruments, the STIS spectrograph, broke down in 2004. Engineers began designing a
     robot to do the work instead. In 2006 his successor, Michael Griffin, restored the
     mission, with a second shuttle and crew ready to launch to the rescue if Atlantis
     was damaged. The crew was to install two new instruments, replace worn-out parts
@@ -3935,7 +3936,7 @@
   moments:
     - "Mike Massimino stripped the last screw on a handrail blocking a repair. He imagined everyone blaming him for never finding life in the universe."
     - "After four hours, engineers on the ground tested a spare and told him to just yank the handrail off. He did, cleanly."
-    - "From orbit he sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later."
+    - "From orbit Mike Massimino sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later."
   sources:
     - title: NASA Science, 10 years ago, Hubble's final servicing mission made it better than ever (2019)
       url: https://science.nasa.gov/missions/hubble/10-years-ago-hubbles-final-servicing-mission-made-it-better-than-ever/
@@ -4123,11 +4124,11 @@
     Day speech in 2003, was India's first mission beyond Earth orbit. ISRO wanted to
     learn more about how the Moon formed and changed, to push India's technology beyond
     the orbits of its communication satellites, and to give young planetary scientists a
-    challenge, and it carried instruments from other countries, including two from NASA.
-    One of them, the Moon Mineralogy Mapper, built by Brown University and JPL, was to
-    map the Moon's minerals in detail, and its range reached the wavelengths where even
-    small amounts of water or hydroxyl show up clearly; the other, Mini-SAR, was to look
-    for ice in the dark craters at the poles.
+    challenge. The spacecraft also carried instruments from other countries, including
+    two from NASA. One of them, the Moon Mineralogy Mapper, built by Brown University
+    and JPL, was to map the Moon's minerals in detail, and its range reached the
+    wavelengths where even small amounts of water or hydroxyl show up clearly. The
+    other, Mini-SAR, was to look for ice in the dark craters at the poles.
   moments:
     - "Chandrayaan-1's impact probe crashed near the south pole in November 2008 carrying the Indian flag. ISRO said its instrument had sensed water on the way down, months before the announcement."
     - "As the lead scientist put it, this wasn't lakes or puddles but molecules mixed into the top millimeters of rock and dust."

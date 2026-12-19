@@ -12,14 +12,14 @@
   threads: [new-worlds]
   tier: 2
   teaser: >-
-    A 95-pound probe went into orbit around the Sun between Earth and Venus, made the first
-    map of the faint magnetic field stretching between the planets, and called home from a
-    record 22.5 million miles away.
+    Circling the Sun between Earth and Venus, a 95-pound probe made the first map of the
+    faint magnetic field stretching between the planets. It called home from a record
+    22.5 million miles away.
   goal: >-
-    Pioneer 5 was as much a test as a science mission: it was meant to show that a probe
-    could be tracked and heard across tens of millions of miles, using the first digital
-    radio system on an American spacecraft. It had first been meant for Venus. To reach
-    the space between Earth and Venus, it was launched backward against Earth's motion
+    Pioneer 5 was as much a test as a science mission: it was to show that a probe could
+    be tracked and heard across tens of millions of miles, using the first digital radio
+    system on an American spacecraft. It had first been aimed at Venus. To reach the
+    space between Earth and Venus, it was launched backward against Earth's motion
     around the Sun, so that it would fall inward.
   sources:
     - title: NASA Science, Pioneer 5
@@ -53,9 +53,9 @@
   threads: [gifts-to-earth, looking-back-at-earth]
   tier: 6
   teaser: >-
-    The first weather satellite sent back television pictures of clouds and the spiral
-    shapes of great storms. That was the beginning of the forecasts that now give people
-    days of warning before a hurricane reaches the coast.
+    It sent back television pictures of clouds and the spiral shapes of great storms,
+    the start of the forecasts that now give people days of warning before a hurricane
+    reaches the coast.
   goal: >-
     TIROS was a test of one question: could TV cameras in orbit tell weather forecasters
     anything useful? Meteorologists had long wished they could see whole storm systems
@@ -166,7 +166,7 @@
       source: Johns Hopkins APL, Transit to Tomorrow
       url: https://www.jhuapl.edu/sites/default/files/2024-09/Transit-to-Tomorrow-eBook.pdf
   moments:
-    - "They started with a borrowed radio and Guier's home tape recorder."
+    - "The two scientists, William Guier and George Weiffenbach, started with a borrowed radio and Guier's home tape recorder."
     - "Of everyone tracking Sputnik that October, they were the only ones paying attention to its Doppler shift."
     - "Transit guided Navy ships for about 40 years and paved the way for GPS."
   sources:
@@ -278,9 +278,9 @@
   threads: [gifts-to-earth]
   tier: 4
   teaser: >-
-    A silvery Mylar balloon as wide as a ten-story building is tall reflected phone calls
-    and radio signals from one side of the country to the other, and people could step
-    outside at night and watch it glide across the sky.
+    A silvery Mylar balloon as wide as a ten-story building is tall bounced phone calls
+    and radio signals from one side of the country to the other. At night, people could
+    step outside and watch it glide across the sky.
   goal: >-
     Echo began as an experiment on how big, light structures behaved in orbit. Bell Labs
     engineers John Pierce and Rudolf Kompfner saw that a giant shiny balloon could also
@@ -720,19 +720,19 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    The youngest of the first cosmonauts, 24 years old, died after a fire swept through
-    the oxygen-rich test chamber where he was training. His name was kept secret for 25
-    years.
+    Valentin Bondarenko, at 24 the youngest of the first cosmonauts, died after a fire
+    swept through the oxygen-rich test chamber where he was training. His name was kept
+    secret for 25 years.
   cause: >-
     At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich
-    air, Valentin Bondarenko cleaned the spots where medical sensors had been attached
-    with alcohol-soaked cotton and tossed it aside without looking. It landed on an
-    electric hot plate, and in that much oxygen the fire filled the small chamber at
-    once and caught his training suit. The doctor on duty saw it through a porthole but
-    couldn't open the hatch until the pressure was bled off, which took several minutes.
-    James Oberg, who spent years uncovering hidden Soviet accidents, argues that the
-    secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1
-    crew in 1967.
+    air, Valentin Bondarenko wiped the spots where medical sensors had been attached,
+    using alcohol-soaked cotton, and tossed the cotton aside without looking. It landed
+    on an electric hot plate, and in that much oxygen the fire filled the small chamber
+    at once and caught his training suit. The doctor on duty saw it through a porthole
+    but couldn't open the hatch until the pressure was bled off, which took several
+    minutes. James Oberg, who spent years uncovering hidden Soviet accidents, argues
+    that the secrecy kept NASA from learning the lesson before an oxygen fire killed the
+    Apollo 1 crew in 1967.
   moments:
     - "Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame."
   sources:
@@ -808,9 +808,9 @@
   threads: [who-gets-to-go]
   tier: 6
   teaser: >-
-    A 27-year-old pilot became the first person to leave the Earth, circling it once in
-    108 minutes. He came down by parachute into a farm field, where he told a frightened
-    woman and a girl not to be afraid; he was a friend who had just come from space.
+    The 27-year-old pilot circled the Earth once in 108 minutes. He parachuted into a
+    farm field and told a frightened woman and a girl not to be afraid: he was a friend
+    who had just come from space.
   goal: >-
     The Soviet Union wanted a man in orbit before America's Mercury astronauts, chosen
     two years earlier, could get there. No one knew whether a person could think clearly
@@ -1211,8 +1211,8 @@
   threads: []
   tier: 4
   teaser: >-
-    The flight went perfectly; the ending nearly didn't. Minutes after splashdown the
-    capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
+    The flight went perfectly; the splashdown didn't. Minutes after it the capsule
+    flooded and sank, and Grissom had to be pulled from the Atlantic.
   goal: >-
     Gus Grissom's flight was meant to repeat Shepard's and prove it hadn't been a fluke
     before NASA moved on to orbit. His capsule had three upgrades: a redesigned control
@@ -1327,10 +1327,10 @@
     belts. Then he overslept by 35 minutes.
   goal: >-
     Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried
-    by dogs that had grown disoriented after six or seven. Korolev argued that the paths
-    over the ground left no good landing zone in European Russia between the third orbit
-    and a full day later, so the leap to a day would have to come sooner or later, and a
-    day in orbit would show a person could live through a whole cycle of waking and
+    by dogs that had grown disoriented after six or seven. Korolev argued that after the
+    third orbit, the ground tracks offered no good landing zone in European Russia until
+    a full day later, so the leap to a day would have to come sooner or later. A day in
+    orbit would also show that a person could live through a whole cycle of waking and
     sleeping. The official goals: study long weightlessness, test manual control, and
     observe and film the Earth.
   meaning: >-
@@ -1408,9 +1408,9 @@
   content_notes: [animal-deaths]
   tier: 4
   teaser: >-
-    When a lever broke, it shocked him dozens of times even for right answers, and he kept doing
-    the task exactly as trained. He died of dysentery a year later, and no one knows what became
-    of his body.
+    When a lever broke, it gave him dozens of shocks even for right answers, and he kept
+    doing the task exactly as trained. He died of dysentery a year later, and no one
+    knows what became of his body.
   goal: >-
     Enos's flight was NASA's dress rehearsal for John Glenn: the same rocket, capsule
     and three-orbit plan, flown first with a chimpanzee. Doctors still worried about
@@ -1967,9 +1967,9 @@
   threads: [gifts-to-earth, opening-space-to-everyone]
   tier: 4
   teaser: >-
-    The law committed the United States to a global satellite network and created a company
-    to run it, an early step toward space as a place of business and toward the satellites
-    that now carry the world's calls and broadcasts.
+    The law committed the United States to a global satellite network and created a
+    company to run it. It was an early step toward space as a place of business, and
+    toward the satellites that now carry the world's calls and broadcasts.
   goal: >-
     President Kennedy wanted one global satellite network, open to every country, poor
     ones included, and run as a business rather than by the government. Congress split
@@ -2276,11 +2276,11 @@
     time in orbit than every American astronaut before her combined. No other woman would
     fly for 19 years.
   goal: >-
-    After Gagarin, Sergei Korolev wanted to fly a woman, and since Vostok flew itself,
-    she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and
-    landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly
-    convinced that America was about to fly a woman, which hurried the plan along.
-    Khrushchev made the final pick himself.
+    After Gagarin, Sergei Korolev wanted to fly a woman. Since Vostok flew itself, she
+    didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed
+    on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced
+    that America was about to fly a woman, which hurried the plan along. Khrushchev made
+    the final pick himself.
   quotes:
     - text: "A bird cannot fly with one wing only."
       speaker: Valentina Tereshkova
@@ -2435,10 +2435,10 @@
     whose brain they could compare with existing lab results, and cats were then widely
     used in French neuroscience. Fourteen female cats were trained in centrifuges and
     noise chambers, with electrodes implanted to record their brain activity in flight.
-    To keep the team from getting attached, they had numbers instead of names; she was
-    C341.
+    To keep the team from getting attached, the cats had numbers instead of names; she
+    was C341.
   moments:
-    - "Her capsule landed with her hanging upside down until a helicopter crew arrived."
+    - "Her capsule came down with her hanging upside down, and she stayed that way until a helicopter crew arrived."
     - "In 2019, more than 1,100 people crowdfunded a bronze statue of her."
   sources:
     - title: Smithsonian, Félicette, the First Cat in Space, Finally Gets a Memorial
@@ -2699,8 +2699,9 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    A snow goose shattered his canopy as he came in to land near Houston, and both engines died.
-    He steered away from buildings and ejected, too low for his parachute to open.
+    A snow goose shattered Theodore Freeman's canopy as he came in to land near Houston,
+    and both engines died. He steered away from buildings and ejected, too low for his
+    parachute to open.
   moments:
     - "Jim Lovell and Pete Conrad, driving back from a day of goose hunting, came upon the wreck. Lovell led the investigation and found the remains of the snow goose."
   sources:
@@ -2768,11 +2769,11 @@
     forest surrounded by wolves.
   goal: >-
     Gemini was going to try a spacewalk, and the Soviet leadership wanted one first.
-    Soyuz wasn't ready, so engineers adapted the old Vostok capsule into Voskhod and
-    added an inflatable airlock, designed, built and tested in nine months, because the
-    capsule's electronics were cooled by cabin air and the whole cabin couldn't be
-    emptied. The aim was simply to prove a person could survive outside a spacecraft,
-    and to do it before the Americans.
+    Soyuz wasn't ready, so engineers turned the old Vostok capsule into Voskhod. Its
+    electronics were cooled by cabin air, so the whole cabin couldn't be emptied;
+    instead they added an inflatable airlock, designed, built and tested in nine months.
+    The aim was simply to prove a person could survive outside a spacecraft, and to do
+    it before the Americans.
   quotes:
     - text: "The silence struck me. I could hear my heart beating so clearly."
       speaker: Alexei Leonov
@@ -3043,7 +3044,7 @@
       url: https://www.nasa.gov/centers-and-facilities/kennedy/gemini-iv-learning-to-walk-in-space-2/
   moments:
     - "The radio link between the ground and White failed, so Jim McDivitt had to relay the order to come back inside."
-    - "One of White's thermal gloves slipped out of the hatch before the two of them could get it shut."
+    - "One of White's thermal gloves slipped out of the hatch before he and Jim McDivitt could get the hatch shut."
   sources:
     - title: NASA, Gemini IV
       url: https://www.nasa.gov/mission/gemini-iv/
@@ -3407,15 +3408,15 @@
   content_notes: [deaths, imprisonment]
   tier: 4
   teaser: >-
-    The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor
-    camp, and he died on an operating table at 59. Only his obituary told the world who he
-    was.
+    Sergei Korolev, the man behind Sputnik, Laika and Gagarin, had survived torture and
+    a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary
+    told the world who he was.
   goal: >-
     When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before
     the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the
     N1. The rocket had been held up by his feud with the engine designer Valentin
-    Glushko, whose testimony, ESA's history says, had led to Korolev's arrest in 1938,
-    and it was approved only in 1964, three years after Kennedy's challenge.
+    Glushko, whose testimony, according to ESA's history, had led to Korolev's arrest in
+    1938. The N1 was approved only in 1964, three years after Kennedy's challenge.
   moments:
     - "His mother had told her neighbors only that his work had to do with aviation, so they took him for a pilot. When his daughter Natalia called her office to say her father had died, her colleagues didn't connect it with the Chief Designer in the news."
   sources:
@@ -3636,9 +3637,10 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    Coming in to land in rain, snow and fog at St. Louis, their T-38 clipped the roof of the
-    McDonnell building where technicians were finishing the Gemini 9 capsule they were to fly.
-    Their backups, Tom Stafford and Gene Cernan, flew the mission three months later.
+    Coming in to land in rain, snow and fog at St. Louis, Elliot See and Charles
+    Bassett's T-38 clipped the roof of the McDonnell building where technicians were
+    finishing the Gemini 9 capsule they were to fly. Their backups, Tom Stafford and
+    Gene Cernan, flew the mission three months later.
   moments:
     - "Their spacecraft wasn't damaged. Two days later it rolled out for shipment to the Cape past a flag at half-staff."
     - "It was the first time a NASA backup crew had to take over a mission."
@@ -3744,9 +3746,9 @@
     Neil Armstrong cut loose and wrestled the capsule back under control, three years before
     he would land on the Moon.
   goal: >-
-    Docking was the last big skill Apollo needed that hadn't been tried. Neil Armstrong
-    and David Scott were to dock with an unpiloted Agena target four times and Scott was
-    to make a long spacewalk, over three days.
+    Docking was the last big skill Apollo needed that hadn't been tried. Over three
+    days, Neil Armstrong and David Scott were to dock with an unpiloted Agena target
+    four times, and Scott was to make a long spacewalk.
   cause: >-
     One of Gemini's own thrusters, No. 8, had stuck on, most likely from a short
     circuit, though the investigation never proved it. The crew first blamed the Agena
@@ -4112,7 +4114,7 @@
       source: LBJ Presidential Library, Remarks at the Signing of the Treaty on Outer Space
       url: https://www.lbjlibrary.org/object/text/remarks-signing-treaty-outer-space-01-27-1967
   moments:
-    - "NASA's leaders were in Washington that day for a conference, and its members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34."
+    - "NASA's leaders were in Washington that day for a conference whose members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34."
   sources:
     - title: U.S. Department of State, Outer Space Treaty
       url: https://www.state.gov/outer-space-treaty
@@ -4150,9 +4152,9 @@
   content_notes: [deaths]
   tier: 6
   teaser: >-
-    In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds,
-    and the inner hatch opened inward against the pressure. Every Apollo after them flew
-    with a hatch that opened in three seconds.
+    In a test considered safe, a spark in the pure-oxygen cabin became an inferno in
+    seconds, and the pressure held the inward-opening hatch shut. Every Apollo after Gus
+    Grissom, Ed White and Roger Chaffee flew with a hatch that opened in three seconds.
   goal: >-
     The "plugs-out" test was a full rehearsal of the countdown with the spacecraft
     running on its own power and every umbilical pulled, ending with the crew practicing
@@ -4244,8 +4246,9 @@
   content_notes: [deaths]
   tier: 6
   teaser: >-
-    His new spacecraft failed in orbit, and on the way home its parachutes tangled and never
-    opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
+    Vladimir Komarov's new spacecraft failed in orbit, and on the way home its
+    parachutes tangled and never opened. He flew at a time of relentless Kremlin
+    pressure for space spectaculars.
   goal: >-
     Soyuz 1 was meant to be half of a showpiece: Soyuz 2 would launch the next day with
     three cosmonauts and dock with Vladimir Komarov's ship, and two of them would
@@ -4343,9 +4346,9 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    A mechanical failure brought down his T-38 near Tallahassee while he was flying to visit his
-    parents. Two years later the Apollo 12 crew put a fourth star on their patch for him and left
-    his aviator wings on the Moon.
+    A mechanical failure brought down C. C. Williams's T-38 near Tallahassee while he
+    was flying to visit his parents. Two years later the Apollo 12 crew put a fourth
+    star on their patch for him and left his aviator wings on the Moon.
   moments:
     - "Alan Bean, who took his place on the crew, asked Williams's widow, Beth, if they could take his wings to the Moon. She said it seemed the right thing to do."
     - "Bean set the wings down near the edge of Surveyor Crater while Pete Conrad saluted."
@@ -4734,8 +4737,8 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    On his first flight above 50 miles, the rocket plane went into a spin on the way down and
-    broke apart. He was awarded astronaut wings after his death.
+    On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on
+    the way down and broke apart. He was awarded astronaut wings after his death.
   goal: >-
     Flight 3-65 was a high-altitude research flight with a crowded schedule: eight
     science objectives, from measuring the Sun's spectrum above the atmosphere and the
@@ -4924,9 +4927,10 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    A test pilot with a doctorate in chemistry, he was teaching the steep, engine-off glide that
-    space shuttles would later use to land when his F-104 crashed at Edwards. Because he had never
-    flown in space, it took 30 years for the Air Force to call him an astronaut.
+    Robert Lawrence, a test pilot with a doctorate in chemistry, was teaching the steep,
+    engine-off glide that space shuttles would later use to land when his F-104 crashed
+    at Edwards. Because he had never flown in space, it took 30 years for the Air Force
+    to call him an astronaut.
   moments:
     - "He finished high school at 16 and college at 20."
     - "Seven younger astronauts from his program later moved to NASA, and all of them flew on the shuttle. NASA's Bob Cabana said Lawrence would have been one of them."
@@ -4981,8 +4985,8 @@
     had to prove itself in Earth orbit with no one aboard. Apollo 5 was to rehearse a
     landing's key engine firings: the descent engine at changing thrust, as if coming
     down to the Moon, then a "fire-in-the-hole" abort, lighting the ascent engine while
-    still attached to the descent stage, the escape a crew would need if a landing went
-    wrong. Since it would never land, it flew without legs.
+    still attached to the descent stage. That was the escape a crew would need if a
+    landing went wrong. Since it would never land, it flew without legs.
   meaning: >-
     The spidery craft that would land on the Moon flew for the first time, with no one
     aboard. Despite a glitch, NASA decided the next one would carry people.
@@ -5055,8 +5059,8 @@
     weather on a routine flight. Crews still visit his resting place in the Kremlin wall
     before they launch.
   cause: >-
-    A government commission concluded in secret in 1968, in findings Russia made public
-    in 2011, that the pilots most likely swerved sharply to avoid a weather balloon, or
+    A government commission concluded in secret in 1968 (Russia made its findings public
+    in 2011) that the pilots most likely swerved sharply to avoid a weather balloon, or
     less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in
     poor weather. The same decree listed failures behind the crash: the weather-scout
     plane landed only a minute before they took off, when the rules called for 30 to 50
@@ -5727,8 +5731,8 @@
     Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them
     by spacewalk, steps the Soviet plan for landing on the Moon would need.
   moments:
-    - "The spacewalkers carried newspapers and letters for Shatalov, including papers with news of his own launch: the first space mail."
-    - "Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Yeliseyev freed it."
+    - "The spacewalkers, Aleksei Yeliseyev and Yevgeny Khrunov, carried newspapers and letters for Soyuz 4's Vladimir Shatalov, including papers with news of his own launch: the first space mail."
+    - "Yevgeny Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Aleksei Yeliseyev freed it."
   sources:
     - title: ESA, 15 January (Soyuz 4 and 5)
       url: https://www.esa.int/ga/articles/about-us/directorates/science/15-january
@@ -5834,8 +5838,9 @@
   threads: []
   tier: 4
   teaser: >-
-    Stafford and Cernan flew everything but the touchdown, dropping to 47,400 feet over the site
-    picked for Apollo 11. Coming home, the three became the fastest humans ever, at 24,791 miles an hour.
+    Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400
+    feet over the site picked for Apollo 11. Coming home, they and John Young became the
+    fastest humans ever, at 24,791 miles an hour.
   goal: >-
     Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all
     the unknowns" standing between NASA and a Moon landing. It was meant to fly every
@@ -6264,7 +6269,7 @@
   goal: >-
     Apollo 11 had come down several miles from its target. If later crews were to reach
     the places geologists most wanted to see, NASA had to show it could land exactly
-    where it aimed, so Apollo 12 was sent to set down beside Surveyor 3, a robot lander
+    where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander
     waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up
     the first of Apollo's long-running science stations.
   moments:
@@ -6466,12 +6471,12 @@
     came back safe. Argentina became the fourth country to launch a living creature and
     recover it.
   goal: >-
-    Juan flew in the BIO project, part of Argentina's aerospace research program, run by
-    its space research commission, CNIE, with the Argentine Air Force and championed by
-    the aeronautical engineer Aldo Zeoli. Its aim was to study what a suborbital flight
-    does to a living body, following the animal flights of the United States and the
-    Soviet Union. He rode sedated but conscious in a pressurized capsule named Amanecer
-    ("Dawn"), with oxygen for about 20 minutes.
+    Juan flew in the BIO project, part of Argentina's aerospace research program. The
+    country's space research commission, CNIE, ran it with the Argentine Air Force, and
+    the aeronautical engineer Aldo Zeoli championed it. Its aim was to study what a
+    suborbital flight does to a living body, following the animal flights of the United
+    States and the Soviet Union. He rode sedated but conscious in a pressurized capsule
+    named Amanecer ("Dawn"), with oxygen for about 20 minutes.
   moments:
     - "He lived about two more years at the Córdoba zoo."
   sources:

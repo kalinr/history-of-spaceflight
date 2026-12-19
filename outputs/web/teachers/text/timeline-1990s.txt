@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## 24 January 1990 | Japan (ISAS): Japan sends Hiten to the Moon, the third country to get there
 Page: https://www.kalinflash.com/spaceflight/1990-01-24-hiten/
-In short: Hiten wasn't built to orbit the Moon and didn't carry the fuel to get there the usual way. After its little orbiter's radio failed, Edward Belbruno and James Miller of JPL proposed a long, looping route on which the Sun's gravity did most of the work, and Japan's engineers flew Hiten to the Moon on the fuel it had.
+In short: Hiten wasn't built to orbit the Moon and lacked the fuel to get there the usual way. After its little orbiter's radio failed, JPL's Edward Belbruno and James Miller proposed a long, looping route on which the Sun's gravity did most of the work, and Japan's engineers flew it to the Moon on the fuel it had.
 What they wanted: Hiten was a test flight for Japan's future trips to the Moon and planets. Its job was to try out the techniques: precise orbit control, efficient data links, swinging past the Moon to change course, and aerobraking, dipping into Earth's upper air to slow down without fuel. It also released a tiny orbiter near the Moon and counted cosmic dust for a German university.
 Why it mattered: The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
 Moments:
@@ -44,13 +44,13 @@ What went wrong: Perkin-Elmer, the company that polished the mirror, checked its
 Moments:
 - The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place.
 - Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released.
-- The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'
+- The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a "techno-turkey."
 People: Loren Shriver, Charles Bolden, Bruce McCandless II, Steven Hawley, Kathryn Sullivan
 Threads: Hard truths, Machines that outlived their missions
 
 ## 10 August 1990 | United States (NASA / JPL): Magellan reaches Venus and maps almost the whole planet through its clouds by radar
 Page: https://www.kalinflash.com/spaceflight/1990-08-10-magellan-venus/
-In short: Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.
+In short: Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan imaged 98 percent of Venus, showing lava channels and pancake-shaped volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.
 What they wanted: The Soviet Venera 15 and 16 orbiters had mapped part of Venus by radar. Magellan was sent to map most of the planet at about ten times sharper detail, and to track its gravity, so geologists could study the whole surface for the first time and work out how it formed.
 Moments:
 - Magellan returned more data than all of NASA's earlier planetary missions put together.
@@ -62,7 +62,7 @@ Page: https://www.kalinflash.com/spaceflight/1990-12-02-akiyama/
 In short: Tokyo Broadcasting System paid the Soviet Union a reported $12 million to send its reporter Toyohiro Akiyama to Mir and broadcast the trip at home. He was also the first Japanese person in space.
 What they wanted: Tokyo Broadcasting System bought the seat from Glavkosmos, the Soviet space agency, to mark the network's 40th anniversary and win viewers, and it broadcast live from orbit every night. Toyohiro Akiyama, its former Washington bureau chief and a lifelong believer in the power of live television, wanted to be the first journalist to report live from space. Glavkosmos wanted hard currency, which no Soviet newspaper could pay: "the main thing is to have the partner pay," said its chief engineer, Nikolai Semyonov.
 Moments:
-- A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: 'To smoke.'
+- A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: "To smoke."
 - Space sickness hit him hard in his first days aboard.
 - Home again, he described himself as a bundle of appetites, starting with beer and cigarettes.
 - Soviet space reporters were furious that the first journalist in space would be a foreigner whose network could pay in dollars, and asked to fly one of their own first.
@@ -82,7 +82,7 @@ Threads: Looking back at Earth
 ## 18 May 1991 | United Kingdom (Project Juno); Soviet Union: Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space
 Page: https://www.kalinflash.com/spaceflight/1991-05-18-helen-sharman/
 In short: She heard "Astronaut wanted. No experience necessary" on her car radio and was chosen from about 13,000 applicants. When the private British funding fell through, a Soviet-owned bank in London stepped in and she flew anyway.
-What they wanted: Project Juno was set up in 1989 as Britain's first purely commercial space mission: a London company, Antequera, started with money from the Soviet-owned Moscow Narodny Bank, would raise £16 million from sponsors to fly a Briton to Mir, since the British government would not pay for human spaceflight. Its science director, Heinz Wolff of Brunel University, wanted about 15 weightlessness experiments aboard, to keep alive British research the government had stopped funding, while the Soviets, as Mikhail Gorbachev opened their program to the West, wanted foreign money and goodwill. When sponsorship fell short and those experiments were dropped, Helen Sharman flew Soviet experiments instead: medical and agricultural tests, photographs of the British Isles and a radio call with British schoolchildren. She said later that what drew her was less the flight itself than the training: learning Russian and living in the Soviet Union.
+What they wanted: Project Juno was set up in 1989 as Britain's first purely commercial space mission, since the British government would not pay for human spaceflight. A London company, Antequera, started with money from the Soviet-owned Moscow Narodny Bank, would raise £16 million from sponsors to fly a Briton to Mir. Its science director, Heinz Wolff of Brunel University, wanted about 15 weightlessness experiments aboard, to keep alive British research the government had stopped funding. The Soviets, as Mikhail Gorbachev opened their program to the West, wanted foreign money and goodwill. When sponsorship fell short and those experiments were dropped, Helen Sharman flew Soviet experiments instead: medical and agricultural tests, photographs of the British Isles and a radio call with British schoolchildren. She said later that what drew her was less the flight itself than the training: learning Russian and living in the Soviet Union.
 Moments:
 - She was working as a chemist at Mars, the confectionery company, when she applied.
 - Mir's wake-up alarm sounded exactly like its emergency alarm.
@@ -94,7 +94,7 @@ Threads: Who gets to go, Opening space to everyone
 ## 25 March 1992 | Soviet Union; Russia: Sergei Krikalev lands after ten months on Mir, having left Earth from a country that no longer exists
 Page: https://www.kalinflash.com/spaceflight/1992-03-25-krikalev-returns/
 In short: He launched as a Soviet citizen in May 1991 and agreed to stay on when his relief flight was cut. While he circled Earth, the Soviet Union broke up, his hometown of Leningrad became St. Petersburg, and his capsule came down in a newly independent Kazakhstan.
-What they wanted: Sergei Krikalev, a flight engineer making his second trip to Mir, launched in May 1991 with commander Anatoly Artsebarsky for a stay of about five months. Their main jobs were six spacewalks over the summer, for experiments, repairs and upgrades, and keeping the station running between visitors, starting with Helen Sharman, the first Briton in space, who flew up with them and stayed about a week.
+What they wanted: Sergei Krikalev, a flight engineer making his second trip to Mir, launched in May 1991 with commander Anatoly Artsebarsky for a stay of about five months. Their main jobs were six spacewalks over the summer, for experiments, repairs and upgrades, and keeping the station running between visitors. The first visitor, Helen Sharman, Britain's first astronaut, flew up with them and stayed about a week.
 Moments:
 - The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed.
 - His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself.
@@ -132,8 +132,8 @@ In short: Russians dreamed of a normal breakfast with plenty of eggs, said Genna
 What they wanted: Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big in the new Russia, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The flight's name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion it aimed at was not of industry but of people.
 Why it mattered: It was Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
 Moments:
-- A Russian navy ship, the Marshal Krylov, fished the capsule out of the Pacific and carried it into Seattle. It now sits in the Museum of Flight.
-- Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there. The Marshal Krylov had netted the capsule in winds over 50 mph and waves up to 40 feet.
+- A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight.
+- Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there.
 People: Gennady Alferenko
 Threads: Rivals to partners, Opening space to everyone
 
@@ -145,7 +145,7 @@ Moments:
 - Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird.
 - Some of the correcting mirrors were the size of a nickel.
 - At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in.
-- In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over.
+- In January 1994 Senator Barbara Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over.
 Voices:
 - "It's fixed beyond our wildest expectations." (Ed Weiler, Hubble chief scientist)
 People: Richard Covey, Kenneth Bowersox, Kathryn Thornton, Claude Nicollier, Jeffrey Hoffman, Story Musgrave, Thomas Akers
@@ -167,7 +167,7 @@ Page: https://www.kalinflash.com/spaceflight/1995-02-03-sts63-collins-pilot/
 In short: More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 37 feet of Mir, a rehearsal for docking.
 What they wanted: STS-63 was a dress rehearsal for docking with Mir: Discovery was to fly up close to the Russian station, hold there and back away, testing the approach, the radio links and the procedures the docking flights would need. The crew also ran 20 experiments in a Spacehab module, flew the SPARTAN-204 ultraviolet telescope on its own for two days and tested spacesuit changes on a spacewalk. Eileen Collins, the pilot, set her sights on the shuttle when NASA's first astronaut class with women visited her Air Force base in 1978: "I wanted to be part of our nation's space program," she said. "It's the greatest adventure on this planet, or off the planet, for that matter."
 Moments:
-- Seven of them posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.
+- Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.
 - With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.
 - Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window.
 - On the same flight, physician Bernard Harris became the first African American to walk in space.
@@ -182,7 +182,7 @@ In short: A doctor who volunteered to prove a human body could survive the trip 
 What they wanted: Valeri Polyakov, a physician who had turned to space medicine after the first doctor flew in 1964, volunteered for the record stay to show that the human body could survive weightlessness long enough for a trip to Mars. On Mir he ran medical and physiological studies, on himself and on the crews who came and went, some of them for Austrian, German, French and American programs, while psychologists tracked his own mental performance through the flight.
 Moments:
 - Norman Thagard, who reached Mir as the stay was ending, said Polyakov looked like he could wrestle a bear.
-- Climbing out, he reportedly told an old friend: 'We can fly to Mars.'
+- Climbing out, he reportedly told an old friend: "We can fly to Mars."
 People: Valeri Polyakov
 Threads: Who gets to go
 
@@ -211,7 +211,7 @@ Threads: New worlds
 
 ## 7 December 1995 | United States (NASA / JPL): Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna
 Page: https://www.kalinflash.com/spaceflight/1995-12-07-galileo-jupiter/
-In short: The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70% of the planned science.
+In short: The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70 percent of the planned science.
 What they wanted: Galileo was sent to study Jupiter for years instead of hours: its atmosphere, its four big moons and its huge magnetic field. A probe was to fall into the clouds and measure them directly for at least an hour, while the orbiter made repeated close passes of Io, Europa, Ganymede and Callisto.
 Moments:
 - The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays.
@@ -256,7 +256,7 @@ Threads: Opening space to everyone, The dreamers
 ## 7 August 1996 | United States (NASA Johnson Space Center / Stanford University): NASA scientists announce possible signs of ancient life in a meteorite from Mars
 Page: https://www.kalinflash.com/spaceflight/1996-08-07-alh84001/
 In short: David McKay's team reported tiny wormlike shapes and chemical traces in a Martian rock that might have been left by bacteria. Most scientists came to doubt it, but the claim revived the search for life on Mars.
-What they wanted: In 1993 scientists at NASA's Johnson Space Center found orange-brown specks of carbonate inside the rock, formed 3.6 billion years ago in water seeping through its cracks, at temperatures like those on Earth's surface. In 1994 Chris Romanek and Everett Gibson took their microscope images to David McKay, and the three set out, telling no one, to search the carbonate for fossils, looking at a much finer scale than anyone had because of recent reports of extremely small bacteria on Earth. When a leading paleobiologist told them shapes alone would never convince anyone, they brought in Richard Zare's laboratory at Stanford to look for the chemistry of life.
+What they wanted: In 1993 scientists at NASA's Johnson Space Center found orange-brown specks of carbonate inside the rock, formed 3.6 billion years ago in water seeping through its cracks, at temperatures like those on Earth's surface. In 1994 Chris Romanek and Everett Gibson took their microscope images to David McKay, and the three set out, telling no one, to search the carbonate for fossils. Recent reports of extremely small bacteria on Earth led them to look at a much finer scale than anyone had. When a leading paleobiologist told them shapes alone would never convince anyone, they brought in Richard Zare's laboratory at Stanford to look for the chemistry of life.
 Moments:
 - Roberta Score picked up the meteorite in Antarctica's Allan Hills in 1984. Nobody realized it came from Mars until 1993.
 Voices:
@@ -306,7 +306,7 @@ Threads: New worlds, Machines that outlived their missions
 Page: https://www.kalinflash.com/spaceflight/1998-06-25-soho-lost-and-found/
 In short: A chain of operator mistakes sent the observatory spinning out of control, until the giant Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen fuel, pointed it back at the Sun and brought every instrument back to life.
 What they wanted: ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give solar physicists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years of study in April 1998 and was in an extended mission when it was lost.
-What went wrong: The investigation board found nothing wrong aboard SOHO, only three errors on the ground. To cut costs and save gyroscope life in the extended mission, the operations team had changed its command sequences without proper review: one spun down the gyro the safe mode relied on without setting the computer to restart it, another made a second gyro report a roll 20 times too fast, and then, in a hurry, the team decided that this working gyro was the faulty one and turned it off. The board blamed a packed week of operations with no extra staff and no time for the unexpected, a team too small for emergencies, and a recommended review put off after earlier warnings; at any point in the five-hour emergency, checking whether that one gyro was spinning would have saved the spacecraft.
+What went wrong: The investigation board found nothing wrong aboard SOHO, only three errors on the ground. To cut costs and save gyroscope life in the extended mission, the operations team had changed its command sequences without proper review: one spun down the gyro the safe mode relied on without setting the computer to restart it, another made a second gyro report a roll 20 times too fast, and then, in a hurry, the team decided that this working gyro was the faulty one and turned it off. The board blamed a packed week of operations with no extra staff and no time for the unexpected, a team too small for emergencies, and a recommended review put off after earlier warnings. At any point in the five-hour emergency, checking whether that one gyro was spinning would have saved the spacecraft.
 Moments:
 - The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear.
 - When all three of its gyroscopes later failed, engineers wrote new software so it could fly without them, a first for a spacecraft of its kind.
@@ -314,10 +314,10 @@ Threads: Machines that outlived their missions
 
 ## 29 October 1998 | United States (NASA); European Space Agency; Japan (NASDA): John Glenn flies to space again, at 77
 Page: https://www.kalinflash.com/spaceflight/1998-10-29-john-glenn-sts95/
-In short: Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery as a test subject for research on aging, then the oldest person ever to fly in space.
-What they wanted: John Glenn, grounded by NASA after his 1962 flight for fear of losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed if Glenn passed the same physicals as other astronauts and the flight carried peer-reviewed science, and NASA and the National Institute on Aging built a program around him to study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.
+In short: Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery as a test subject for research on aging. No one older had ever flown in space.
+What they wanted: John Glenn, grounded by NASA after his 1962 flight for fear of losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed the same physicals as other astronauts and the flight carried peer-reviewed science. NASA and the National Institute on Aging built a program around him to study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.
 Moments:
-- At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn.' The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back.
+- At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, "Godspeed, John Glenn." The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back.
 - The same crew included Pedro Duque, the first Spanish national in space, and Japan's Chiaki Mukai on her second flight.
 - About 250,000 people came to watch the launch.
 People: John Glenn, Scott Carpenter, Pedro Duque, Chiaki Mukai
@@ -326,7 +326,7 @@ Threads: Who gets to go
 ## 20 November 1998 | Russia (Khrunichev / Russian Space Agency); United States (NASA): Zarya, the first piece of the International Space Station, launches from Kazakhstan
 Page: https://www.kalinflash.com/spaceflight/1998-11-20-zarya/
 In short: Built in Moscow and launched on a Russian rocket, the first piece of the station was paid for by the United States. Doug Drewry, NASA's manager for the module, was proud to see the NASA logo beside Russia's on a Russian rocket, the first time that had ever been done.
-What they wanted: Zarya was to keep the bare station alive on its own, steering it, powering it and keeping it in touch with the ground until Russia's living quarters, the service module, arrived. President Reagan had proposed an American station in 1984; President Clinton invited Russia aboard in 1993, to save money and draw on Russian experience, but mainly, in the Congressional Research Service's reading, for reasons of foreign policy: civilian work for Russia's rocket builders, and a reason to stop selling missile technology abroad. "Instead of building weapons in space," Clinton said in his 1994 State of the Union address, "Russian scientists will help us to build the international space station."
+What they wanted: Zarya was to keep the bare station alive on its own, steering it, powering it and keeping it in touch with the ground until Russia's living quarters, the service module, arrived. President Reagan had proposed an American station in 1984. President Clinton invited Russia aboard in 1993, to save money and draw on Russian experience, but mainly, in the Congressional Research Service's reading, for reasons of foreign policy: civilian work for Russia's rocket builders, and a reason to stop selling missile technology abroad. "Instead of building weapons in space," Clinton said in his 1994 State of the Union address, "Russian scientists will help us to build the international space station."
 Why it mattered: A Russian Proton rocket lifted the first module of a station built by the two old rivals together.
 Moments:
 - Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own. The frame of the station's future living quarters, Zvezda, had sat in storage at the factory for years, labeled "Mir-2".
@@ -339,7 +339,7 @@ In short: Built thousands of miles apart and never fitted together on Earth, the
 What they wanted: Endeavour's crew, led by Bob Cabana, was to start building the station: carry up Unity, the first American-built piece, a connecting node for modules still to come, and join it to Zarya. Spacewalkers Jerry Ross and James Newman were to wire the two together so power from Zarya's solar panels could reach Unity, and fit the antennas that would let Mission Control in Houston command the station through it.
 Moments:
 - Cabana said an international crew should enter as an international crew.
-- Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle.
+- Sergei Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle.
 - Inside, Cabana wrote the station's first logbook entry, and the whole crew signed it. The line he remembered best: "From small beginnings, great things come."
 People: Robert Cabana, Sergei Krikalev, Nancy Currie, Jerry Ross, James Newman, Frederick Sturckow
 Threads: Rivals to partners
@@ -358,9 +358,9 @@ Threads: The dreamers, Opening space to everyone
 ## 23 July 1999 | United States (NASA); France (CNES): Eileen Collins becomes the first woman to command a space shuttle, launching the Chandra X-ray Observatory
 Page: https://www.kalinflash.com/spaceflight/1999-07-23-chandra-collins/
 In short: Columbia carried the heaviest payload any shuttle ever launched: Chandra, an X-ray telescope named for astrophysicist Subrahmanyan Chandrasekhar. Built for five years, it was still working more than 25 years later.
-What they wanted: Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory, the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's air absorbs the X-rays given off by black holes and exploding stars, so astronomers had wanted a powerful X-ray telescope in space since the 1970s; Chandra, the third of NASA's four Great Observatories, was built to take X-ray pictures 25 times sharper than any before and help explain the origin, evolution and fate of the universe.
+What they wanted: Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory, the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's air absorbs the X-rays given off by black holes and exploding stars, so astronomers had wanted a powerful X-ray telescope in space since the 1970s. Chandra, the third of NASA's four Great Observatories, was built to take X-ray pictures 25 times sharper than any before and help explain the origin, evolution and fate of the universe.
 Moments:
-- Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'
+- Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: "Yikes! We don't need any more of these."
 - Collins invited women who had flown in World War II and members of the Mercury 13 to her launches. "In a way, it's like my dream come true," said Betty Skelton Frankman, a pioneering pilot, just before this one.
 - First Lady Hillary Clinton announced Collins as commander.
 - Chandra's name came from a contest that drew 6,000 entries from all 50 states and 61 countries.
@@ -370,10 +370,10 @@ Threads: Who gets to go, Machines that outlived their missions
 ## 31 July 1999 | United States (NASA): Lunar Prospector crashes into the Moon carrying the ashes of Gene Shoemaker
 Page: https://www.kalinflash.com/spaceflight/1999-07-31-shoemaker-ashes-moon/
 In short: The geologist who trained the Apollo astronauts had longed to go to the Moon himself but was ruled out on medical grounds. When the spacecraft ended its mission in a crater near the lunar south pole, a capsule of his ashes went with it.
-What they wanted: Lunar Prospector, a $63 million mission in NASA's low-cost Discovery program, was sent to map what the Moon is made of, chart its gravity and magnetic fields, and look for ice in the permanently dark craters at its poles. Its last act, with its fuel nearly gone, was a controlled crash into one of those craters near the south pole, in the hope of blasting out water vapor that Hubble and telescopes on Earth might see; NASA put the odds below one in ten. Carolyn Porco, Gene Shoemaker's former student, had the idea the day after he died in 1997 to give him the Moon as his final resting place, his last chance to get there.
+What they wanted: Lunar Prospector, a $63 million mission in NASA's low-cost Discovery program, was sent to map what the Moon is made of, chart its gravity and magnetic fields, and look for ice in the permanently dark craters at its poles. Its last act, with its fuel nearly gone, was a controlled crash into one of those craters near the south pole, in the hope of blasting out water vapor that Hubble and telescopes on Earth might see. NASA put the odds below one in ten. The day after Gene Shoemaker died in 1997, his former student Carolyn Porco had the idea of giving him the Moon as his final resting place, his last chance to get there.
 Moments:
 - He once said that not going to the Moon to hit it with his own hammer was the biggest disappointment of his life.
-- Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: 'cut him out in little stars.'
+- Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: "cut him out in little stars."
 - His widow, Carolyn, said that when she looked at the Moon she would wave and ask how Gene was doing.
 People: Eugene Shoemaker, Carolyn Shoemaker, Carolyn Porco
 Threads: The dreamers, The fallen

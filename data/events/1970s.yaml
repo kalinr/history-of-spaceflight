@@ -124,7 +124,7 @@
   moments:
     - "The lunar module was built to keep two men alive for two days. It kept three alive for four."
     - "Days before launch, blood tests showed that Ken Mattingly had no immunity to German measles, which Charlie Duke had caught from a friend's child. Mattingly phoned his mother to ask if he had ever had it; she didn't think so. Driving back from a flight two days before launch, he heard on his car radio that Jack Swigert would fly in his place."
-    - "During the crisis Mattingly helped put together the procedure for powering the dead command module back up. Contrary to the movie, he said, nobody solved problems in the simulator: once it was written, they had astronauts who hadn't seen it run it there to check it, and Swigert copied it down on the backs of pages torn from his flight plan."
+    - "During the crisis Ken Mattingly helped put together the procedure for powering the dead command module back up. Contrary to the movie, he said, nobody solved problems in the simulator: once the procedure was written, astronauts who hadn't seen it ran it there as a check, and Jack Swigert copied it down on the backs of pages torn from his flight plan."
   sources:
     - title: NASA, Apollo 13 Mission Details
       url: https://www.nasa.gov/missions/apollo/apollo-13-mission-details/
@@ -248,9 +248,9 @@
   threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
   tier: 6
   teaser: >-
-    Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made
-    China the fifth nation to reach orbit on its own, and crowds filled the streets to hear
-    its song on the radio. It is still circling the Earth.
+    Built in hard, turbulent years, sometimes by scientists eating one meal a day, it
+    made China the fifth nation to reach orbit on its own. Crowds filled the streets to
+    hear its song on the radio, and it is still circling the Earth.
   goal: >-
     In 1958 Mao Zedong declared that China would make satellites too. The scientists'
     first design was meant to be a real research tool, but in the turmoil of the
@@ -586,7 +586,7 @@
     did scientists find 23 minutes of faint data from the surface of Venus, sent by a
     capsule that had probably tipped onto its side.
   goal: >-
-    The goal was the first landing that a probe could survive on Venus. After the
+    The aim was the first landing on Venus that a probe could survive. Learning from the
     earlier Venera capsules, engineers redesigned the lander to withstand 180 times
     Earth's air pressure and 540 °C.
   meaning: >-
@@ -666,7 +666,7 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/04/1971.pdf
   moments:
     - "Shepard swung a six-iron head fixed to a sample-tool handle. \"That looked like a slice to me, Al,\" said Fred Haise in mission control."
-    - "Roosa's seeds burst out of their bags in a vacuum chamber after landing, but most still grew. The Moon trees were planted across the country for the 1976 bicentennial, one of them at the White House."
+    - "Roosa's seeds burst out of their bags in a vacuum chamber after the flight, but most still grew. The Moon trees were planted across the country for the 1976 bicentennial, one of them at the White House."
     - "At 47, Shepard was the oldest person ever to walk on the Moon."
   sources:
     - title: NASA SP-4029, Apollo by the Numbers, Apollo 14
@@ -862,7 +862,7 @@
     Since then, every cosmonaut has worn a pressure suit for launch and landing.
   moments:
     - "At their state funeral, American astronaut Tom Stafford represented the President of the United States."
-    - "They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung, the rules said the whole crew had to go, and Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble."
+    - "They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble."
   sources:
     - title: NASA, 50 Years Ago, Remembering the Crew of Soyuz 11
       url: https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/
@@ -1318,8 +1318,8 @@
     belt to Jupiter, and then, because Jupiter's gravity would fling it out, the first
     object headed out of the solar system. The plaque was a journalist's idea. Eric
     Burgess, seeing the spacecraft in a test chamber, thought humanity's first emissary
-    to the stars should carry a message; he and Richard Hoagland took it to Carl Sagan,
-    who designed it with Frank Drake, and Linda Salzman Sagan drew it.
+    to the stars should carry a message. He and Richard Hoagland took the idea to Carl
+    Sagan, who designed the plaque with Frank Drake; Linda Salzman Sagan drew it.
   moments:
     - "It is drifting toward the star Aldebaran and should pass it in about two million years."
     - "Once the plaque was published, some newspapers erased parts of the naked figures, and a Los Angeles Times reader was shocked that NASA would spread \"this filth even beyond our own solar system.\" Others saw a Nazi salute in the man's raised hand, or a passive woman. Frank Drake decided it had turned out to be a Rorschach test."
@@ -2173,7 +2173,7 @@
     the rocket rolled out of control, triggering the escape system. The relay was
     redesigned in a hurry.
   moments:
-    - "Afraid they had come down in China, then hostile to the Soviet Union, they reportedly burned secret papers. Local people who spoke Russian found them."
+    - "Afraid they had come down in China, then hostile to the Soviet Union, they reportedly burned secret papers. The local people who reached them spoke Russian."
     - "Both men were at first denied their spaceflight bonus and had to appeal all the way to Brezhnev."
   sources:
     - title: NASA Safety and Mission Assurance, Significant Incidents, Soyuz 18-1
@@ -2278,7 +2278,7 @@
     Europe had two space organizations: ESRO, which built science satellites well, and
     ELDO, whose Europa rocket kept failing. A 1973 package deal gave each big country
     what it wanted (a launcher led by France, Spacelab led by Germany, a maritime
-    satellite led by Britain) on condition that all joined in, and folded both bodies
+    satellite led by Britain) on condition that all joined in. It folded both bodies
     into one agency, with optional programs so countries could back the projects they
     cared about.
   moments:
@@ -2652,9 +2652,9 @@
   threads: [machines-that-outlived-their-missions, dreamers, new-worlds]
   tier: 6
   teaser: >-
-    Each carries greetings in 55 languages, music from many cultures and the sounds of surf,
-    wind, whales and birds, a message in a bottle for anyone out there. Carl Sagan said
-    launching it said something very hopeful about life on this planet.
+    Each carries greetings in 55 languages, music from many cultures and the sounds of
+    surf, wind, whales and birds, a message in a bottle for anyone out there. In Carl
+    Sagan's words, launching it said something very hopeful about life on this planet.
   goal: >-
     Once every 175 years the outer planets line up so that one spacecraft can swing from
     each to the next, and the next lineup was due in the late 1970s. NASA cancelled the
@@ -2985,8 +2985,8 @@
   goal: >-
     Since 1967 the Soviet Interkosmos program had flown experiments from allied
     countries on Soviet satellites. In 1978 it began flying their citizens too: a guest
-    cosmonaut from each partner country, flying with a Soviet commander. Remek, a
-    Czechoslovak pilot, went first, with Alexei Gubarev.
+    cosmonaut from each partner country, flying with a Soviet commander. Vladimír Remek,
+    a Czechoslovak pilot, went first, with Alexei Gubarev.
   meaning: >-
     A Czechoslovak pilot flew to a Soviet space station, the first person to go to space
     who was neither American nor Soviet. Within months, Poland and East Germany
@@ -3203,13 +3203,13 @@
   threads: [who-gets-to-go, rivals-to-partners]
   tier: 2
   teaser: >-
-    Soyuz 33's main engine failed as it closed in on Salyut 6, so instead of a week aboard the
-    station the crew came home on a damaged backup engine, shut off by hand, in a steep fall that
-    pressed them with 8 to 10 g.
+    Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard
+    the station, the crew came home on a damaged backup engine, shut off by hand, in a
+    steep fall that pressed them with 8 to 10 g.
   moments:
     - "His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian."
     - "The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup."
-    - "The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; Rukavishnikov said he didn't sleep at all."
+    - "The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; his commander, Nikolai Rukavishnikov, said he didn't sleep at all."
     - "As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled."
   sources:
     - title: Rositsa Miteva (Bulgarian Academy of Sciences), 40 years since the flight of the first Bulgarian cosmonaut (2019)

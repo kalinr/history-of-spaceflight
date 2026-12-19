@@ -134,11 +134,11 @@
     rockets could carry people off Earth, decades before anyone built one.
   goal: >-
     Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's
-    future lay in spreading through the solar system, living in settlements in space
-    powered by sunlight, an idea shaped by the Moscow philosopher Nikolai Fedorov, who
-    taught that people would one day have to leave Earth. Jules Verne's novels turned
-    that belief into a practical question: how fast would a ship have to go to escape
-    Earth's gravity, and how could it get that fast?
+    future lay in spreading through the solar system, in settlements in space powered by
+    sunlight. Nikolai Fedorov, the Moscow philosopher who taught that people would one
+    day have to leave Earth, helped shape that idea. Jules Verne's novels turned the
+    belief into a practical question: how fast would a ship have to go to escape Earth's
+    gravity, and how could it get that fast?
   quotes:
     - text: "Earth is the cradle of humanity, but one cannot live in the cradle forever."
       speaker: Konstantin Tsiolkovsky
@@ -464,11 +464,11 @@
     screen. Every real launch since has done the same.
   goal: >-
     Fritz Lang and his wife and screenwriter, Thea von Harbou, were fascinated by
-    rocketry, and had once planned to end Metropolis with a flight into space. After his
+    rocketry and had once planned to end Metropolis with a flight into space. After his
     spy thriller Spies made money, the UFA studio gave Lang the budget for another epic,
     and he wanted its spaceflight to look real. He hired two rocket pioneers, Hermann
-    Oberth and Willy Ley, as advisers, and the film got the multistage rocket, the
-    crushing force of launch and the weightlessness of space right.
+    Oberth and Willy Ley, as advisers, and the film got three things right: the
+    multistage rocket, the crushing force of launch and the weightlessness of space.
   moments:
     - "Lang explained that if you count up, the audience doesn't know when the rocket will go; count down to zero and they do."
     - "The studio paid Hermann Oberth, the film's adviser, to build a real rocket to launch at the premiere as a publicity stunt. It wasn't ready in time."
@@ -541,9 +541,9 @@
   threads: [dreamers]
   tier: 4
   teaser: >-
-    Young enthusiasts raced their rocket to a forest outside Moscow in a rented truck before
-    its liquid oxygen boiled away, and it climbed about 400 meters. Twenty-four years later
-    their leader, Sergei Korolev, launched Sputnik.
+    Young enthusiasts rushed their rocket to a forest outside Moscow in a rented truck
+    before its liquid oxygen could boil away, and it climbed about 400 meters.
+    Twenty-four years later their leader, Sergei Korolev, launched Sputnik.
   goal: >-
     GIRD's members, mostly young engineers and students, wanted to build engines for
     rocket planes and, in the end, to fly to other planets. Their founder, Friedrich
@@ -652,18 +652,18 @@
   content_notes: [imprisonment, forced-labor]
   tier: 4
   teaser: >-
-    Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was
-    sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken
-    jaw and teeth lost to scurvy, and asked his family never to ask him about it.
+    Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin
+    was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with
+    a broken jaw and teeth lost to scurvy, and told his family never to ask him about
+    it.
   goal: >-
     Sergei Korolev was working toward flying rockets with people aboard. At RNII, the
-    military rocket institute that took over his amateur group GIRD, the work on
-    rocket-powered missiles and gliders was building toward his RP-318, the country's
-    first rocket-powered aircraft. It still hadn't made a rocket flight when he was
-    arrested.
+    military rocket institute that took over his amateur group GIRD, he worked on
+    rocket-powered missiles and gliders, building toward his RP-318, the country's first
+    rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.
   moments:
     - "The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight."
-    - "He was pulled out of the camps because Andrei Tupolev, a famous aircraft designer also in prison, asked for him for a prison design bureau."
+    - "He got out of the camps because Andrei Tupolev, a famous aircraft designer who was also a prisoner, requested him for a prison design bureau."
     - "His daughter recalled that on his first night home he told the adults everything once, then said never to ask him again."
   sources:
     - title: Asif Siddiqi, The Rockets' Red Glare, Technology and Culture 44:3 (2003)
@@ -761,12 +761,12 @@
     prisoners, and more people died building the V-2 than were killed by it. The space
     age began in that shadow, and this story should never forget it.
   goal: >-
-    The rocket was a weapon, built to drop a ton of explosives on cities 200 miles away,
-    and the German army paid for it for that reason. Its technical director, Wernher von
-    Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying
-    the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a
-    series of test rockets fired straight up from a small Baltic island, partly to study
-    how the missile heated up as it fell back through the air.
+    The German army paid for the rocket as a weapon, built to drop a ton of explosives
+    on cities 200 miles away. Its technical director, Wernher von Braun, wanted
+    spaceflight, and he was briefly arrested in March 1944 after saying the spaceship,
+    not the weapon, was what mattered most to him. MW 18014 was one of a series of test
+    rockets fired straight up from a small Baltic island, partly to study how the
+    missile heated up as it fell back through the air.
   moments:
     - "Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon."
     - "In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build."

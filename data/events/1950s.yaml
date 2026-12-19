@@ -133,14 +133,14 @@
   content_notes: [animal-deaths]
   tier: 6
   teaser: >-
-    Two stray dogs from the streets of Moscow rode a rocket about 100 km up and parachuted
-    home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist
-    and lived out her life as a family pet.
+    Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted
+    home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet
+    scientist and lived out her life as a family pet.
   goal: >-
     Sergei Korolev's team needed to know whether a living body could survive a rocket
     ride before they designed a cabin for a person, so they flew animals first, two at a
     time to compare how each coped. They picked dogs over monkeys, which they judged too
-    nervous and fragile: dogs' bodies had been studied in detail since Pavlov, and
+    nervous and fragile. Dogs' bodies had been studied in detail since Pavlov, and
     street dogs were hardy and calm. They picked females because the waste-collection
     gear was easier to fit.
   quotes:
@@ -351,12 +351,12 @@
     started the race that would carry people to the Moon.
   goal: >-
     Officially, Sputnik was the Soviet Union's part in the International Geophysical
-    Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet
-    science that might also have military uses. Its chief designer, Sergei Korolev, was
-    racing the Americans, who had announced in 1955 that they would launch a satellite
-    during that science year. When his big scientific satellite fell behind schedule, Korolev
-    built the simplest one that could reach orbit and send a signal, to make sure he got
-    there first.
+    Year, a worldwide science effort, and the country's leaders backed it as a show of
+    its science that might also have military uses. Its chief designer, Sergei Korolev,
+    was racing the Americans, who had announced in 1955 that they would launch a
+    satellite during that science year. When his big scientific satellite fell behind
+    schedule, Korolev built the simplest one that could reach orbit and send a signal,
+    to make sure he got there first.
   quotes:
     - text: "Now, somehow, in some new way, the sky seemed almost alien."
       speaker: Lyndon B. Johnson
@@ -500,9 +500,9 @@
   content_notes: [animal-deaths]
   tier: 6
   teaser: >-
-    Laika, a stray picked up from the streets of Moscow, flew a spacecraft that had no way
-    to bring her home. She died of overheating within hours, a truth that stayed hidden
-    for 45 years.
+    Laika, a stray picked up from the streets of Moscow, rode a spacecraft that had no
+    way to bring her home. She died of overheating within hours, a truth that stayed
+    hidden for 45 years.
   goal: >-
     A month after Sputnik, Khrushchev asked Korolev for something new in orbit in time
     for the 40th anniversary of the Revolution on 7 November. The engineers had about
@@ -528,7 +528,7 @@
       url: https://www.rferl.org/a/laika-soviet-dog-in-space/28833194.html
   moments:
     - "Her real name was Kudryavka, \"Little Curly.\""
-    - "The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye. \"I asked her to forgive us,\" she said sixty years later; she cried as she stroked her for the last time."
+    - "The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye, and cried as she stroked her for the last time. \"I asked her to forgive us,\" she said sixty years later."
   sources:
     - title: BBC News, First dog in space died within hours (2002)
       url: http://news.bbc.co.uk/2/hi/science/nature/2367681.stm
@@ -585,10 +585,10 @@
   goal: >-
     Vanguard was meant to be the calm, scientific face of America in space. Eisenhower's
     government picked the Navy's research rocket over the Army's missile-based plan
-    partly because it wasn't a weapon, and its small satellite was to measure the shape
-    of the Earth and test solar cells for the International Geophysical Year. TV3 was
-    only the first test of the full rocket, but after two Sputniks it was pushed into
-    the spotlight as America's answer, with thousands watching.
+    partly because it wasn't a weapon. Its small satellite was to measure the shape of
+    the Earth and test solar cells for the International Geophysical Year. TV3 was only
+    the first test of the full rocket, but after two Sputniks it was pushed into the
+    spotlight as America's answer, with thousands watching.
   cause: >-
     The two companies behind the rocket couldn't agree. Martin, which built the tanks,
     blamed low fuel-tank pressure that let flames from the engine back into the fuel
@@ -604,7 +604,7 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/03/sp-4202.pdf
   moments:
     - "The tiny satellite was thrown clear of the fireball and lay on the beach by the pad, still beeping, until someone thought to collect it. It now sits in the Smithsonian."
-    - "At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like aid from the Soviet program for backward nations."
+    - "At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like help from the Soviet aid program for backward nations."
     - "Weeks later Donald Markarian, the Martin Company's engineer on Vanguard, couldn't get a painter to work at his Baltimore home. The man didn't want to work for anyone connected with the project."
   sources:
     - title: NASA, 60 Years Ago, Vanguard Fails to Reach Orbit
@@ -680,8 +680,8 @@
   threads: []
   tier: 6
   teaser: >-
-    JPL had quietly built a backup satellite "just in case," which is how America's
-    first was ready to launch 84 days after the go-ahead.
+    JPL had quietly built a backup satellite "just in case," so America's first was
+    ready to launch 84 days after the go-ahead.
   goal: >-
     The government had chosen the Navy's Vanguard to launch America's first satellite,
     but after Sputnik, Wernher von Braun told the new Defense Secretary that his Army
@@ -826,8 +826,8 @@
     Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere
     whose orbit would reveal the Earth's shape and the density of the upper air, and a
     test of whether solar cells could keep a spacecraft running. Its designers had
-    shrunk it to 6.4 inches and 4 pounds, a "grapefruit" in their own nickname, to give
-    an untried rocket a better chance of reaching orbit.
+    shrunk it to 6.4 inches and 4 pounds (they called it the "grapefruit") to give an
+    untried rocket a better chance of reaching orbit.
   moments:
     - "Nikita Khrushchev mocked it as \"the grapefruit satellite.\""
     - "The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won."
@@ -1040,15 +1040,15 @@
   threads: [gifts-to-earth]
   tier: 6
   teaser: >-
-    The world's first communications satellite played a recorded message from President
-    Eisenhower, so the first human voice ever to come down from orbit carried a wish for
-    peace to all of humanity.
+    The world's first communications satellite played back a recorded message from
+    President Eisenhower, so the first human voice to come down from orbit carried a
+    wish for peace to all of humanity.
   goal: >-
-    ARPA, the Pentagon's new research agency, used the Air Force's new Atlas missile to
-    put the whole rocket, more than four tons, into orbit, carrying an Army Signal Corps
-    experiment. The test: could a satellite take messages from one ground station and
-    pass them to another, live or recorded? The engineers planned to play a standard
-    test message until Eisenhower agreed to record a holiday greeting instead.
+    ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new
+    missile, into orbit: more than four tons, carrying an Army Signal Corps experiment.
+    The test: could a satellite take messages from one ground station and pass them to
+    another, live or recorded? The engineers planned to play a standard test message
+    until Eisenhower agreed to record a holiday greeting instead.
   quotes:
     - text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
       speaker: President Dwight D. Eisenhower
@@ -1124,7 +1124,7 @@
     wrong, and the upper stage burned too long. The extra speed carried the probe past
     the Moon by about 6,000 kilometers and on into orbit around the Sun.
   moments:
-    - "Officers at a tracking station celebrated when its signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them."
+    - "Officers at a tracking station celebrated when the probe's signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them."
   sources:
     - title: NASA, Pioneer 4 Marked NASA's First Exploration Mission Beyond Earth
       url: https://www.nasa.gov/history/pioneer-4-marked-nasas-first-exploration-mission-beyond-earth/
@@ -1333,7 +1333,7 @@
     Riding along with the two monkeys were seeds, fruit-fly pupae, sea urchin sperm and
     human blood, to see what the trip did to living cells.
   moments:
-    - "Miss Baker lived out her days as a celebrity, at the end at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there."
+    - "Miss Baker lived out her days as a celebrity, her last years at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there."
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -1424,8 +1424,8 @@
   tier: 4
   teaser: >-
     From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the
-    Pacific, the first picture of our planet taken from orbit and the start of a long line
-    of satellites watching over it.
+    Pacific: the first picture of our planet from orbit, and the start of a long line of
+    satellites watching over it.
   goal: >-
     Explorer 6 was built to study the newly found radiation belts, Earth's magnetic
     field and the dust of space, from the most stretched-out orbit any satellite had
@@ -1521,15 +1521,15 @@
     Moon.
   goal: >-
     This time Korolev's team was aiming to hit the Moon, and to leave proof of who had
-    got there: two small metal balls covered in Soviet emblems. Its instruments also
-    checked whether the Moon had a magnetic field or radiation belts like Earth's. They
-    found neither.
+    got there: two small metal balls covered in Soviet emblems. The probe's instruments
+    also checked whether the Moon had a magnetic field or radiation belts like Earth's.
+    They found neither.
   meaning: >-
     Less than two years after the first satellite, something made by human hands touched
     another world for the first time, when the probe Luna 2 crashed into the Moon.
   moments:
     - "The replica Khrushchev gave Eisenhower is now at the Eisenhower Presidential Library in Abilene, Kansas."
-    - "When Moscow announced the launch, Bernard Lovell of Jodrell Bank was on his way to captain his village cricket team, and told a reporter that was what he was going to do. That evening he found a telex from Moscow spilling onto the floor with aiming directions for his telescope. Many in the West had doubted that Luna 1 flew at all, and this time the Soviets wanted an outside witness. The next night Jodrell Bank heard the signal stop a few minutes after 10 p.m., the world's first independent confirmation that it had hit the Moon."
+    - "When Moscow announced the launch, Bernard Lovell of Jodrell Bank was on his way to captain his village cricket team, and told a reporter he was going to do just that. That evening he found a telex from Moscow spilling onto the floor with aiming directions for his telescope. Many in the West had doubted that Luna 1 flew at all, and this time the Soviets wanted an outside witness. The next night Jodrell Bank heard the signal stop a few minutes after 10 p.m., the world's first independent confirmation that it had hit the Moon."
   sources:
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/

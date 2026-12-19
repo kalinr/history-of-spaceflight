@@ -1,0 +1,1561 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-19T22:13:50Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "2020-05-30-crew-dragon-demo-2",
+   "f": "moments",
+   "fp": "ff735c90",
+   "text": "Doug Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011.",
+   "page": "2020-05-30-crew-dragon-demo-2/"
+  },
+  {
+   "ev": "2020-12-16-change-5",
+   "f": "goal",
+   "fp": "fcc393a9",
+   "text": "Chang'e 5 was the last of the three steps China had set for its robotic Moon program (orbit, land and return), and it had to master a run of firsts for China: drilling and sealing samples automatically, launching from the Moon, docking in lunar orbit with no one aboard, and hitting Earth's atmosphere at nearly the speed needed to escape it. Its designers, led by Hu Hao, said the mission would also lay foundations for landing people on the Moon. Scientists chose a site in the northern Ocean of Storms, near Mons Rümker, because its lava plains looked younger than any rock ever brought back, and dating them could show how long the Moon's volcanoes stayed active.",
+   "page": "2020-12-16-change-5/"
+  },
+  {
+   "ev": "2021-02-09-hope-mars",
+   "f": "teaser",
+   "fp": "63ecdb20",
+   "text": "A country with no space agency and no planetary scientists when it set the goal in 2014 built a Mars orbiter in six years, with U.S. university partners, and got it there on the first try. It mapped the whole Martian atmosphere and shared the data freely.",
+   "page": "2021-02-09-hope-mars/"
+  },
+  {
+   "ev": "2021-02-09-hope-mars",
+   "f": "goal",
+   "fp": "9e43e68d",
+   "text": "The United Arab Emirates set out as much to change the country as to study Mars. Timed to arrive for the nation's 50th anniversary, Hope was to build a corps of Emirati engineers and scientists and to help move an economy built on oil and finance toward science and innovation, steering young Arabs toward those careers. Its science aim was the first complete picture of Martian weather, through the day and across the seasons, from a high orbit no Mars spacecraft had used, and of how that weather drives the loss of hydrogen and oxygen, the makings of water, to space.",
+   "page": "2021-02-09-hope-mars/"
+  },
+  {
+   "ev": "2021-02-09-hope-mars",
+   "f": "moments",
+   "fp": "d41d7757",
+   "text": "The engineers, average age 27, kept hearing: \"You guys are a bunch of kids. How are you going to reach Mars?\"",
+   "page": "2021-02-09-hope-mars/"
+  },
+  {
+   "ev": "2021-02-18-perseverance-lands",
+   "f": "moments",
+   "fp": "bcd7dcc5",
+   "text": "Its orange-and-white parachute hid a message in binary code. Systems engineer Ian Clark had spelled out JPL's motto, \"Dare Mighty Things,\" and a father-son team cracked it within two hours.",
+   "page": "2021-02-18-perseverance-lands/"
+  },
+  {
+   "ev": "2021-04-19-ingenuity-first-flight",
+   "f": "moments",
+   "fp": "389ceac8",
+   "text": "Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, \"and here it is.\"",
+   "page": "2021-04-19-ingenuity-first-flight/"
+  },
+  {
+   "ev": "2021-04-29-tiangong-tianhe",
+   "f": "goal",
+   "fp": "9b637a3a",
+   "text": "China approved its human spaceflight program in 1992 with a three-step plan: crewed spaceships, then a small space laboratory, then a permanent station for research on a larger scale and over the long term. The station was to master long stays in orbit and the medicine they need, and to become a national laboratory; in 2018 China invited every member of the United Nations to fly experiments on it. It had no other way to a station of its own: since 2011 a U.S. law, the Wolf Amendment, had barred NASA from working with China without special certification, leaving no route into the International Space Station.",
+   "page": "2021-04-29-tiangong-tianhe/"
+  },
+  {
+   "ev": "2021-05-14-zhurong-mars",
+   "f": "goal",
+   "fp": "3aee8dd8",
+   "text": "Tianwen-1, named for \"Questions to Heaven,\" a poem by Qu Yuan written more than 2,000 years ago, was the first mission of China's planetary program, and its plan was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.",
+   "page": "2021-05-14-zhurong-mars/"
+  },
+  {
+   "ev": "2021-07-20-wally-funk",
+   "f": "teaser",
+   "fp": "08e5a07d",
+   "text": "One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch student, becoming the oldest person to reach space at the time.",
+   "page": "2021-07-20-wally-funk/"
+  },
+  {
+   "ev": "2021-07-20-wally-funk",
+   "f": "goal",
+   "fp": "8f0dc8fc",
+   "text": "Wally Funk had wanted to go to space since the early 1960s, when, at 21, she was the youngest of the 13 women who passed the same tests as the Mercury astronauts but were never allowed to fly. \"I didn't think I'd ever get to go up,\" she said. Jeff Bezos invited her on Blue Origin's first crewed flight as his honored guest, saying no one had waited longer. For Blue Origin the flight opened its business of flying people on New Shepard: one of the four seats had been sold at auction.",
+   "page": "2021-07-20-wally-funk/"
+  },
+  {
+   "ev": "2021-10-13-shatner",
+   "f": "teaser",
+   "fp": "8b3e219a",
+   "text": "Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the edge of space. He stepped out quiet while others popped champagne, and then tried to tell Jeff Bezos what he had seen.",
+   "page": "2021-10-13-shatner/"
+  },
+  {
+   "ev": "2021-10-13-shatner",
+   "f": "moments",
+   "fp": "f8414a45",
+   "text": "He described punching through the blue \"comforter\" of the sky into blackness and wondering whether that was what death is like.",
+   "page": "2021-10-13-shatner/"
+  },
+  {
+   "ev": "2022-06-21-nuri",
+   "f": "goal",
+   "fp": "8e31ed05",
+   "text": "South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Since buying rocket engine technology from abroad was all but impossible, Korea set out to build Nuri entirely itself, engines included. The Korea Aerospace Research Institute's aim was a rocket that could put a 1.5-tonne satellite into orbit 600 to 800 kilometers up, giving Korea its own satellites, rocket and launch site, and so the freedom to launch when it chose. The first Nuri's third stage had shut down early in 2021 because a helium tank inside it came loose. This second flight carried a satellite to check the rocket's performance, a dummy satellite and four university CubeSats.",
+   "page": "2022-06-21-nuri/"
+  },
+  {
+   "ev": "2022-06-21-nuri",
+   "f": "moments",
+   "fp": "fe252cfb",
+   "text": "The night before, walking around the assembly building, Han, who isn't religious, prayed to \"God, Mother, Buddha\" to keep the launch safe. That night, for once, he didn't dream of the engine exploding.",
+   "page": "2022-06-21-nuri/"
+  },
+  {
+   "ev": "2022-11-16-artemis-i",
+   "f": "moments",
+   "fp": "c9e1da53",
+   "text": "Hours before liftoff, with the rocket already fueling, a \"red crew\" of three, Trent Annis, Billy Cairns and Chad Garrett, drove to the pad to tighten loose bolts on a leaking hydrogen valve. On the way up Annis, nervous himself, asked Cairns if he was nervous too. He was, after nearly 38 years on the red crew. The rocket that had always seemed silent to Annis was alive now, creaking and venting.",
+   "page": "2022-11-16-artemis-i/"
+  },
+  {
+   "ev": "2023-04-20-starship-first-flight",
+   "f": "goal",
+   "fp": "287bb485",
+   "text": "Starship was built to be the first fully reusable rocket, both stages, to carry crews and cargo to Earth orbit, the Moon and Mars. NASA had chosen it in 2021 as the lander to bring astronauts back to the Moon, and Elon Musk said he had founded SpaceX to build something like it. This first flight carried no payload. The plan was to send the ship nearly around the world to come down north of Hawaii, while the booster dropped into the Gulf of Mexico. SpaceX said success would be measured by how much it learned, and Musk set expectations low: anything that didn't destroy the launch mount would be a win.",
+   "page": "2023-04-20-starship-first-flight/"
+  },
+  {
+   "ev": "2023-04-20-starship-first-flight",
+   "f": "moments",
+   "fp": "f522e2de",
+   "text": "Employees watching at headquarters cheered as it exploded. \"Everything after clearing the tower was icing on the cake,\" the webcast host said.",
+   "page": "2023-04-20-starship-first-flight/"
+  },
+  {
+   "ev": "2023-08-23-chandrayaan-3",
+   "f": "moments",
+   "fp": "d0be5564",
+   "text": "ISRO's chairman, S. Somanath, took the microphone and said simply: \"India is on the Moon.\"",
+   "page": "2023-08-23-chandrayaan-3/"
+  },
+  {
+   "ev": "2024-01-19-slim-moon",
+   "f": "goal",
+   "fp": "72e540e5",
+   "text": "Landers before SLIM could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters of a target, using cameras that matched the ground below to maps. It was also a test of making landers small and light, so missions to the Moon and planets could fly more often. Its target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.",
+   "page": "2024-01-19-slim-moon/"
+  },
+  {
+   "ev": "2024-02-22-odysseus-im-1",
+   "f": "moments",
+   "fp": "b3c89a3e",
+   "text": "When CEO Steve Altemus told Crain they would have to land without rangefinders, he said Crain's face went absolutely white. \"It was like a punch in the stomach.\"",
+   "page": "2024-02-22-odysseus-im-1/"
+  },
+  {
+   "ev": "2024-05-19-ed-dwight",
+   "f": "teaser",
+   "fp": "96591c75",
+   "text": "In the early 1960s President Kennedy pushed for a Black astronaut, and Dwight, an Air Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black history, and 60 years later made the trip, the oldest person to reach space at the time.",
+   "page": "2024-05-19-ed-dwight/"
+  },
+  {
+   "ev": "2024-05-19-ed-dwight",
+   "f": "goal",
+   "fp": "179c5da4",
+   "text": "Space for Humanity, a nonprofit that sends people from all walks of life to space to see Earth whole and come home as ambassadors for it, sponsored Ed Dwight's seat, with help from the Jaison and Jamie Robinson Foundation. The idea grew out of the documentary The Space Race, when former astronaut Leland Melvin asked him whether he'd like to go up. Dwight told CBS News he wanted to fill in a part of his career left unfinished, but more to satisfy the people who had wanted him to fly for 60 years, for whom it would be justice. He also wanted to see the small round Earth for himself, and wished every candidate for national office had to circle it three times.",
+   "page": "2024-05-19-ed-dwight/"
+  },
+  {
+   "ev": "2024-06-25-change-6-far-side-samples",
+   "f": "goal",
+   "fp": "d330c349",
+   "text": "China wanted the first rocks from the far side of the Moon, which differs so much from the near side in its landforms, makeup, crust and volcanic past that the reason is one of lunar science's open questions. Its target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said finding and collecting samples of different regions and ages was crucial to understanding the Moon. It also flew instruments from ESA, France and Italy and a small satellite from Pakistan.",
+   "page": "2024-06-25-change-6-far-side-samples/"
+  },
+  {
+   "ev": "2024-09-12-polaris-dawn",
+   "f": "moments",
+   "fp": "9fffaef4",
+   "text": "Sarah Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.",
+   "page": "2024-09-12-polaris-dawn/"
+  },
+  {
+   "ev": "2024-10-13-starship-booster-catch",
+   "f": "goal",
+   "fp": "b053b9d1",
+   "text": "SpaceX wanted Starship's booster to come back to the very tower it launched from, so it could be inspected, refueled and flown again quickly, without the time and trouble of trucking a booster from a landing site or a ship at sea. Rapid reuse was the heart of its plan, since a single Moon landing would take many Starship flights. The catch would be tried only if thousands of checks on the booster and the tower passed and the flight director sent a go command by hand; otherwise the booster would splash down in the Gulf of Mexico.",
+   "page": "2024-10-13-starship-booster-catch/"
+  },
+  {
+   "ev": "2024-10-13-starship-booster-catch",
+   "f": "moments",
+   "fp": "c50ec6cb",
+   "text": "\"Even in this day and age, what we just saw, that looked like magic,\" said SpaceX's Dan Huot.",
+   "page": "2024-10-13-starship-booster-catch/"
+  },
+  {
+   "ev": "2024-10-13-starship-booster-catch",
+   "f": "moments",
+   "fp": "acf9103e",
+   "text": "Behind the webcast host at headquarters, employees screamed and cheered. \"This is absolutely insane!\" she said.",
+   "page": "2024-10-13-starship-booster-catch/"
+  },
+  {
+   "ev": "2024-10-14-europa-clipper",
+   "f": "moments",
+   "fp": "f551f545",
+   "text": "Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching the spacecraft go, the poet laureate, Ada Limón, wiped away a tear, unsure if it was all okay until everyone started clapping.",
+   "page": "2024-10-14-europa-clipper/"
+  },
+  {
+   "ev": "2025-11-25-shenzhou-22-emergency-launch",
+   "f": "goal",
+   "fp": "6da64e91",
+   "text": "Since Shenzhou-12, China has kept a spare rocket and Shenzhou ship ready at the launch site for every crewed mission, a \"rolling backup\" meant for exactly this: a crew left without a safe way home. Once the cracked window ruled out Shenzhou-20 and its crew left in Shenzhou-21, the station's next crew, Zhang Lu, Wu Fei and Zhang Hongzhang, had no lifeboat. So the standby Shenzhou-22 was launched empty on a 16-day emergency schedule, squeezed from the usual 30, to be their ride home. It also carried food, medicine, fresh fruit and vegetables, and tools to repair the cracked window.",
+   "page": "2025-11-25-shenzhou-22-emergency-launch/"
+  },
+  {
+   "ev": "2025-12-20-michaela-benthaus",
+   "f": "goal",
+   "fp": "4b69ccda",
+   "text": "Michaela Benthaus, an engineer at the European Space Agency, had always wanted to go to space, but after her spinal cord injury she wondered whether someone who couldn't walk could ever fly. The accident, she said, had shown her how inaccessible the world still is for disabled people. She asked Hans Koenigsmann, a retired SpaceX engineer she met online, whether people like her could be astronauts, and he arranged the flight with Blue Origin. He and the company sponsored it, and he flew beside her. Blue Origin said her flight showed that space is for everyone.",
+   "page": "2025-12-20-michaela-benthaus/"
+  },
+  {
+   "ev": "2026-04-01-artemis-ii",
+   "f": "moments",
+   "fp": "b8fe8e61",
+   "text": "Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for commander Reid Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.",
+   "page": "2026-04-01-artemis-ii/"
+  },
+  {
+   "ev": "2026-07-10-long-march-10b-net-catch",
+   "f": "goal",
+   "fp": "496b71b9",
+   "text": "The Long March 10B was built for China's commercial launch market, to put up large satellites and low-orbit internet constellations far more cheaply by flying its first stage again. CASC's engineer Hao Jinjie estimated reuse could cut launch costs by 20 to 30 percent at first, and by half or more as it matured. Its first stage is shared with the Long March 10A, the crew-rated rocket of China's planned Moon landings, so the flight also advanced the next crewed rocket. CASC planned to fly the recovered stage again before the end of 2026.",
+   "page": "2026-07-10-long-march-10b-net-catch/"
+  },
+  {
+   "ev": "2026-07-10-long-march-10b-net-catch",
+   "f": "moments",
+   "fp": "4a618361",
+   "text": "\"Dead center,\" said Chen Mingbo, the chairman of CASC, as the stage hung in the net.",
+   "page": "2026-07-10-long-march-10b-net-catch/"
+  },
+  {
+   "ev": "2026-08-30-roman-telescope",
+   "f": "goal",
+   "fp": "abd82b55",
+   "text": "Roman was built to survey huge stretches of sky in infrared light and tackle three questions: what dark matter is; why the universe's expansion is speeding up, which it would track through the faint warping of galaxies and thousands of exploding stars; and how common planetary systems like ours are, through a search expected to find more than 1,000 planets in wide orbits, some as small as Mars. Its coronagraph was a test of technology for one day photographing planets like Earth around other stars.",
+   "page": "2026-08-30-roman-telescope/"
+  },
+  {
+   "ev": "2026-11-14-starship-ship-catch",
+   "f": "goal",
+   "fp": "4a35c519",
+   "text": "Flight 15 was SpaceX's first attempt to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 26 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit. The ship was to come home over Mexico and Texas only if checks in orbit, including a look at its heat shield by three of the new satellites, showed it was safe.",
+   "page": "2026-11-14-starship-ship-catch/"
+  },
+  {
+   "ev": "2026-11-14-starship-ship-catch",
+   "f": "moments",
+   "fp": "b3ca9a1c",
+   "text": "Employees went outside to watch it drop through the clouds, and the webcast played \"Baby Come Back\" as it settled into the arms.",
+   "page": "2026-11-14-starship-ship-catch/"
+  },
+  {
+   "ev": "2026-11-18-voyager-1-light-day",
+   "f": "teaser",
+   "fp": "f480d981",
+   "text": "After 49 years of travel, Voyager 1 is about 16.1 billion miles away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.",
+   "page": "2026-11-18-voyager-1-light-day/"
+  },
+  {
+   "ev": "2026-11-18-voyager-1-light-day",
+   "f": "goal",
+   "fp": "d7af51b9",
+   "text": "Long past the planets, Voyager 1 now works as part of NASA's heliophysics fleet, measuring how far the Sun's influence reaches. Its project scientist, Linda Spilker, said the open question is where the Sun's influence ends and pristine interstellar space begins. The team's aim is to keep it alive on a nuclear battery that loses about 4 watts a year, with its science instruments running until at least the 50th anniversary of its launch in the summer of 2027, and to keep listening for as long as it can still talk.",
+   "page": "2026-11-18-voyager-1-light-day/"
+  },
+  {
+   "ev": "2026-11-21-bepicolombo-mercury",
+   "f": "goal",
+   "fp": "8a307793",
+   "text": "Mercury was the least explored rocky planet, because orbiting it means braking hard against the pull of the Sun, which makes it harder for an orbiter to reach than Saturn. ESA and JAXA sent two orbiters to study it whole: how a planet forms so close to its star, its large iron core, why so small a planet has a magnetic field, the ice in its polar craters, its thin exosphere and why its surface is so dark. They would also test Einstein's general relativity by tracking the spacecraft precisely. Scientists hoped Mercury would help explain how all the rocky planets, Earth included, came to be.",
+   "page": "2026-11-21-bepicolombo-mercury/"
+  },
+  {
+   "ev": "2026-11-21-bepicolombo-mercury",
+   "f": "moments",
+   "fp": "802c0b47",
+   "text": "The braking burn cut off early from a software glitch and the spacecraft fell into safe mode. Around 1 a.m. in Darmstadt, flight dynamics came on the voice loop: \"We confirm Mercury orbit capture!\"",
+   "page": "2026-11-21-bepicolombo-mercury/"
+  },
+  {
+   "ev": "2026-11-25-shenzhou-24-pakistan",
+   "f": "goal",
+   "fp": "c6f26754",
+   "text": "In February 2025 China's human spaceflight agency signed an agreement with Pakistan's space agency, SUPARCO, under which China would, for the first time, select and train a foreign astronaut. China said it hoped the deal would set an example for more developing countries to join human spaceflight. Two Pakistanis trained alongside Chinese astronauts in Beijing, and one was to fly as a payload specialist running Pakistan's own experiments, chosen from more than 300 proposals: a graphene radiation shield and a self-healing composite mounted outside, quinoa seeds exposed to space to breed hardier crops, and microalgae grown inside for oxygen and food.",
+   "page": "2026-11-25-shenzhou-24-pakistan/"
+  },
+  {
+   "ev": "2026-11-25-shenzhou-24-pakistan",
+   "f": "moments",
+   "fp": "6024f30b",
+   "text": "Commander Tang Hongbo became the first person to visit Tiangong three times. Muhammad Zeeshan Ali's own experiment grows photosynthetic cyanobacteria in orbit.",
+   "page": "2026-11-25-shenzhou-24-pakistan/"
+  },
+  {
+   "ev": "1960-03-11-pioneer-5",
+   "f": "teaser",
+   "fp": "e0c9b37a",
+   "text": "Circling the Sun between Earth and Venus, a 95-pound probe made the first map of the faint magnetic field stretching between the planets. It called home from a record 22.5 million miles away.",
+   "page": "1960-03-11-pioneer-5/"
+  },
+  {
+   "ev": "1960-03-11-pioneer-5",
+   "f": "goal",
+   "fp": "902ea629",
+   "text": "Pioneer 5 was as much a test as a science mission: it was to show that a probe could be tracked and heard across tens of millions of miles, using the first digital radio system on an American spacecraft. It had first been aimed at Venus. To reach the space between Earth and Venus, it was launched backward against Earth's motion around the Sun, so that it would fall inward.",
+   "page": "1960-03-11-pioneer-5/"
+  },
+  {
+   "ev": "1960-04-01-tiros-1",
+   "f": "teaser",
+   "fp": "0ddfb53c",
+   "text": "It sent back television pictures of clouds and the spiral shapes of great storms, the start of the forecasts that now give people days of warning before a hurricane reaches the coast.",
+   "page": "1960-04-01-tiros-1/"
+  },
+  {
+   "ev": "1960-04-13-transit-1b",
+   "f": "moments",
+   "fp": "a21cec54",
+   "text": "The two scientists, William Guier and George Weiffenbach, started with a borrowed radio and Guier's home tape recorder.",
+   "page": "1960-04-13-transit-1b/"
+  },
+  {
+   "ev": "1960-08-12-echo-1",
+   "f": "teaser",
+   "fp": "3c865b49",
+   "text": "A silvery Mylar balloon as wide as a ten-story building is tall bounced phone calls and radio signals from one side of the country to the other. At night, people could step outside and watch it glide across the sky.",
+   "page": "1960-08-12-echo-1/"
+  },
+  {
+   "ev": "1961-03-23-valentin-bondarenko",
+   "f": "teaser",
+   "fp": "d1df4bdf",
+   "text": "Valentin Bondarenko, at 24 the youngest of the first cosmonauts, died after a fire swept through the oxygen-rich test chamber where he was training. His name was kept secret for 25 years.",
+   "page": "1961-03-23-valentin-bondarenko/"
+  },
+  {
+   "ev": "1961-03-23-valentin-bondarenko",
+   "f": "cause",
+   "fp": "b9094d2a",
+   "text": "At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich air, Valentin Bondarenko wiped the spots where medical sensors had been attached, using alcohol-soaked cotton, and tossed the cotton aside without looking. It landed on an electric hot plate, and in that much oxygen the fire filled the small chamber at once and caught his training suit. The doctor on duty saw it through a porthole but couldn't open the hatch until the pressure was bled off, which took several minutes. James Oberg, who spent years uncovering hidden Soviet accidents, argues that the secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1 crew in 1967.",
+   "page": "1961-03-23-valentin-bondarenko/"
+  },
+  {
+   "ev": "1961-04-12-gagarin-vostok-1",
+   "f": "teaser",
+   "fp": "c347605c",
+   "text": "The 27-year-old pilot circled the Earth once in 108 minutes. He parachuted into a farm field and told a frightened woman and a girl not to be afraid: he was a friend who had just come from space.",
+   "page": "1961-04-12-gagarin-vostok-1/"
+  },
+  {
+   "ev": "1961-07-21-grissom-liberty-bell-7",
+   "f": "teaser",
+   "fp": "6d96d79d",
+   "text": "The flight went perfectly; the splashdown didn't. Minutes after it the capsule flooded and sank, and Grissom had to be pulled from the Atlantic.",
+   "page": "1961-07-21-grissom-liberty-bell-7/"
+  },
+  {
+   "ev": "1961-08-06-titov-vostok-2",
+   "f": "goal",
+   "fp": "653f98cf",
+   "text": "Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Korolev argued that after the third orbit, the ground tracks offered no good landing zone in European Russia until a full day later, so the leap to a day would have to come sooner or later. A day in orbit would also show that a person could live through a whole cycle of waking and sleeping. The official goals: study long weightlessness, test manual control, and observe and film the Earth.",
+   "page": "1961-08-06-titov-vostok-2/"
+  },
+  {
+   "ev": "1961-11-29-enos-orbit",
+   "f": "teaser",
+   "fp": "d8a99df1",
+   "text": "When a lever broke, it gave him dozens of shocks even for right answers, and he kept doing the task exactly as trained. He died of dysentery a year later, and no one knows what became of his body.",
+   "page": "1961-11-29-enos-orbit/"
+  },
+  {
+   "ev": "1962-08-31-communications-satellite-act",
+   "f": "teaser",
+   "fp": "cd52fce7",
+   "text": "The law committed the United States to a global satellite network and created a company to run it. It was an early step toward space as a place of business, and toward the satellites that now carry the world's calls and broadcasts.",
+   "page": "1962-08-31-communications-satellite-act/"
+  },
+  {
+   "ev": "1963-06-16-tereshkova-vostok-6",
+   "f": "goal",
+   "fp": "34c3da60",
+   "text": "After Gagarin, Sergei Korolev wanted to fly a woman. Since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.",
+   "page": "1963-06-16-tereshkova-vostok-6/"
+  },
+  {
+   "ev": "1963-10-18-felicette",
+   "f": "goal",
+   "fp": "4ffc5f66",
+   "text": "After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, the cats had numbers instead of names; she was C341.",
+   "page": "1963-10-18-felicette/"
+  },
+  {
+   "ev": "1963-10-18-felicette",
+   "f": "moments",
+   "fp": "06a25568",
+   "text": "Her capsule came down with her hanging upside down, and she stayed that way until a helicopter crew arrived.",
+   "page": "1963-10-18-felicette/"
+  },
+  {
+   "ev": "1964-10-31-theodore-freeman",
+   "f": "teaser",
+   "fp": "a59b043f",
+   "text": "A snow goose shattered Theodore Freeman's canopy as he came in to land near Houston, and both engines died. He steered away from buildings and ejected, too low for his parachute to open.",
+   "page": "1964-10-31-theodore-freeman/"
+  },
+  {
+   "ev": "1965-03-18-leonov-first-spacewalk",
+   "f": "goal",
+   "fp": "b30fe226",
+   "text": "Gemini was going to try a spacewalk, and the Soviet leadership wanted one first. Soyuz wasn't ready, so engineers turned the old Vostok capsule into Voskhod. Its electronics were cooled by cabin air, so the whole cabin couldn't be emptied; instead they added an inflatable airlock, designed, built and tested in nine months. The aim was simply to prove a person could survive outside a spacecraft, and to do it before the Americans.",
+   "page": "1965-03-18-leonov-first-spacewalk/"
+  },
+  {
+   "ev": "1965-06-03-ed-white-first-american-spacewalk",
+   "f": "moments",
+   "fp": "ff5908b9",
+   "text": "One of White's thermal gloves slipped out of the hatch before he and Jim McDivitt could get the hatch shut.",
+   "page": "1965-06-03-ed-white-first-american-spacewalk/"
+  },
+  {
+   "ev": "1966-01-14-korolev-dies",
+   "f": "teaser",
+   "fp": "00062514",
+   "text": "Sergei Korolev, the man behind Sputnik, Laika and Gagarin, had survived torture and a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary told the world who he was.",
+   "page": "1966-01-14-korolev-dies/"
+  },
+  {
+   "ev": "1966-01-14-korolev-dies",
+   "f": "goal",
+   "fp": "c3798297",
+   "text": "When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the N1. The rocket had been held up by his feud with the engine designer Valentin Glushko, whose testimony, according to ESA's history, had led to Korolev's arrest in 1938. The N1 was approved only in 1964, three years after Kennedy's challenge.",
+   "page": "1966-01-14-korolev-dies/"
+  },
+  {
+   "ev": "1966-02-28-see-and-bassett",
+   "f": "teaser",
+   "fp": "975d25fa",
+   "text": "Coming in to land in rain, snow and fog at St. Louis, Elliot See and Charles Bassett's T-38 clipped the roof of the McDonnell building where technicians were finishing the Gemini 9 capsule they were to fly. Their backups, Tom Stafford and Gene Cernan, flew the mission three months later.",
+   "page": "1966-02-28-see-and-bassett/"
+  },
+  {
+   "ev": "1966-03-16-gemini-8-first-docking",
+   "f": "goal",
+   "fp": "8a24cb2f",
+   "text": "Docking was the last big skill Apollo needed that hadn't been tried. Over three days, Neil Armstrong and David Scott were to dock with an unpiloted Agena target four times, and Scott was to make a long spacewalk.",
+   "page": "1966-03-16-gemini-8-first-docking/"
+  },
+  {
+   "ev": "1967-01-27-outer-space-treaty",
+   "f": "moments",
+   "fp": "1251f8be",
+   "text": "NASA's leaders were in Washington that day for a conference whose members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34.",
+   "page": "1967-01-27-outer-space-treaty/"
+  },
+  {
+   "ev": "1967-01-27-apollo-1-fire",
+   "f": "teaser",
+   "fp": "10b18639",
+   "text": "In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds, and the pressure held the inward-opening hatch shut. Every Apollo after Gus Grissom, Ed White and Roger Chaffee flew with a hatch that opened in three seconds.",
+   "page": "1967-01-27-apollo-1-fire/"
+  },
+  {
+   "ev": "1967-04-24-soyuz-1-komarov",
+   "f": "teaser",
+   "fp": "e1c1eef9",
+   "text": "Vladimir Komarov's new spacecraft failed in orbit, and on the way home its parachutes tangled and never opened. He flew at a time of relentless Kremlin pressure for space spectaculars.",
+   "page": "1967-04-24-soyuz-1-komarov/"
+  },
+  {
+   "ev": "1967-10-05-cc-williams",
+   "f": "teaser",
+   "fp": "351fb7c8",
+   "text": "A mechanical failure brought down C. C. Williams's T-38 near Tallahassee while he was flying to visit his parents. Two years later the Apollo 12 crew put a fourth star on their patch for him and left his aviator wings on the Moon.",
+   "page": "1967-10-05-cc-williams/"
+  },
+  {
+   "ev": "1967-11-15-michael-adams-x15",
+   "f": "teaser",
+   "fp": "5cf4d8e2",
+   "text": "On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.",
+   "page": "1967-11-15-michael-adams-x15/"
+  },
+  {
+   "ev": "1967-12-08-robert-lawrence",
+   "f": "teaser",
+   "fp": "bc4435d1",
+   "text": "Robert Lawrence, a test pilot with a doctorate in chemistry, was teaching the steep, engine-off glide that space shuttles would later use to land when his F-104 crashed at Edwards. Because he had never flown in space, it took 30 years for the Air Force to call him an astronaut.",
+   "page": "1967-12-08-robert-lawrence/"
+  },
+  {
+   "ev": "1968-01-22-apollo-5",
+   "f": "goal",
+   "fp": "034f3adb",
+   "text": "Before NASA would let astronauts fly the lunar module, Grumman's first flight unit had to prove itself in Earth orbit with no one aboard. Apollo 5 was to rehearse a landing's key engine firings: the descent engine at changing thrust, as if coming down to the Moon, then a \"fire-in-the-hole\" abort, lighting the ascent engine while still attached to the descent stage. That was the escape a crew would need if a landing went wrong. Since it would never land, it flew without legs.",
+   "page": "1968-01-22-apollo-5/"
+  },
+  {
+   "ev": "1968-03-27-gagarin-dies",
+   "f": "cause",
+   "fp": "5147a356",
+   "text": "A government commission concluded in secret in 1968 (Russia made its findings public in 2011) that the pilots most likely swerved sharply to avoid a weather balloon, or less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in poor weather. The same decree listed failures behind the crash: the weather-scout plane landed only a minute before they took off, when the rules called for 30 to 50 minutes; the airfield's only radar altimeter had been broken since the previous November; no one plotted their flight on a map; and the jet carried drop tanks the training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a different account: an Su-15 fighter flying far below its assigned altitude passed close enough to flip the MiG into a spin. The pilot he blamed has never been named.",
+   "page": "1968-03-27-gagarin-dies/"
+  },
+  {
+   "ev": "1969-01-16-soyuz-4-5",
+   "f": "moments",
+   "fp": "a065ac03",
+   "text": "The spacewalkers, Aleksei Yeliseyev and Yevgeny Khrunov, carried newspapers and letters for Soyuz 4's Vladimir Shatalov, including papers with news of his own launch: the first space mail.",
+   "page": "1969-01-16-soyuz-4-5/"
+  },
+  {
+   "ev": "1969-01-16-soyuz-4-5",
+   "f": "moments",
+   "fp": "7742c5de",
+   "text": "Yevgeny Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Aleksei Yeliseyev freed it.",
+   "page": "1969-01-16-soyuz-4-5/"
+  },
+  {
+   "ev": "1969-05-22-apollo-10",
+   "f": "teaser",
+   "fp": "b709457a",
+   "text": "Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 24,791 miles an hour.",
+   "page": "1969-05-22-apollo-10/"
+  },
+  {
+   "ev": "1969-11-19-apollo-12",
+   "f": "goal",
+   "fp": "e6a74b57",
+   "text": "Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.",
+   "page": "1969-11-19-apollo-12/"
+  },
+  {
+   "ev": "1969-12-23-juan-the-monkey",
+   "f": "goal",
+   "fp": "ad0080b8",
+   "text": "Juan flew in the BIO project, part of Argentina's aerospace research program. The country's space research commission, CNIE, ran it with the Argentine Air Force, and the aeronautical engineer Aldo Zeoli championed it. Its aim was to study what a suborbital flight does to a living body, following the animal flights of the United States and the Soviet Union. He rode sedated but conscious in a pressurized capsule named Amanecer (\"Dawn\"), with oxygen for about 20 minutes.",
+   "page": "1969-12-23-juan-the-monkey/"
+  },
+  {
+   "ev": "2011-07-21-last-shuttle-flight",
+   "f": "teaser",
+   "fp": "a28f723f",
+   "text": "Before leaving, the last crew hung a small American flag on the station's hatch, one that had flown on the first shuttle mission, to wait for the next crew launched from U.S. soil. It waited nine years, until Atlantis's pilot, Doug Hurley, floated back through that hatch on SpaceX's Crew Dragon to take it home.",
+   "page": "2011-07-21-last-shuttle-flight/"
+  },
+  {
+   "ev": "2011-07-21-last-shuttle-flight",
+   "f": "moments",
+   "fp": "3f10bcac",
+   "text": "On the runway commander Chris Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.",
+   "page": "2011-07-21-last-shuttle-flight/"
+  },
+  {
+   "ev": "2012-05-25-dragon-reaches-iss",
+   "f": "goal",
+   "fp": "24032a14",
+   "text": "The flight combined two test missions that NASA and SpaceX had agreed on, which Dragon had to pass before regular cargo runs could begin. First it had to show, from a safe distance, that its GPS navigation, its radio link with the station and its ability to abort all worked, flying 2.5 kilometers beneath the station. Only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Because it was a test, its 460 kilograms of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kilograms back to Earth.",
+   "page": "2012-05-25-dragon-reaches-iss/"
+  },
+  {
+   "ev": "2012-05-25-dragon-reaches-iss",
+   "f": "moments",
+   "fp": "98fa3b74",
+   "text": "Grabbing it with the arm, Don Pettit radioed: \"looks like we've got us a dragon by the tail.\"",
+   "page": "2012-05-25-dragon-reaches-iss/"
+  },
+  {
+   "ev": "2012-05-25-dragon-reaches-iss",
+   "f": "moments",
+   "fp": "d59a269c",
+   "text": "Pettit joked that the simulation had gone really well, and they were ready to do it for real.",
+   "page": "2012-05-25-dragon-reaches-iss/"
+  },
+  {
+   "ev": "2012-08-25-voyager-1-interstellar",
+   "f": "moments",
+   "fp": "ce09949e",
+   "text": "Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing \"like a violin string\" and gave the answer.",
+   "page": "2012-08-25-voyager-1-interstellar/"
+  },
+  {
+   "ev": "2012-12-12-north-korea-satellite",
+   "f": "goal",
+   "fp": "d734cd4f",
+   "text": "North Korea said Kwangmyongsong-3 was an Earth-observation satellite, to watch forests and natural disasters, help plan crop planting and forecast the weather, and to broadcast hymns to its late leaders Kim Il Sung and Kim Jong Il. It called the launch its right to peaceful activity in space. It came eight months after the same kind of rocket failed in April, and about a year after Kim Jong Il's death. The United States, South Korea and Japan called it a disguised test of long-range missile technology, which UN resolutions had banned for North Korea after its nuclear tests: a rocket that can reach orbit uses much the same technology as an intercontinental missile.",
+   "page": "2012-12-12-north-korea-satellite/"
+  },
+  {
+   "ev": "2013-05-12-hadfield-space-oddity",
+   "f": "goal",
+   "fp": "661111b9",
+   "text": "Chris Hadfield, the first Canadian to command the space station, wanted to share the experience of spaceflight, which he said was far too good to keep to himself. His son Evan, who ran his social media without pay, said the point was to get people interested, since in a democracy a space program needs public support. After people online kept asking for \"Space Oddity,\" Hadfield recorded it one Saturday, with two musician friends on the ground adding the instruments and permission from Bowie's publisher arranged with the Canadian Space Agency. He hoped it would show where space exploration really stands, with humans living and working in orbit: \"science fiction come to life.\"",
+   "page": "2013-05-12-hadfield-space-oddity/"
+  },
+  {
+   "ev": "2013-07-19-day-the-earth-smiled",
+   "f": "goal",
+   "fp": "e678c2be",
+   "text": "Cassini's cameras can't look near the Sun without damage, so its imaging team, led by Carolyn Porco, searched the rest of the mission's flight plan for a time when Saturn would hide the Sun and nothing would block the view of Earth. From Saturn's shadow, the rings lit from behind show their finest dust, such as the E ring fed by the geysers of Enceladus, so scientists wanted a new backlit mosaic of the whole system. It would also catch Earth in natural color, as human eyes would see it. Porco wanted to repeat a 2006 view of Earth among the rings \"only better,\" this time as an event for everyone on the planet.",
+   "page": "2013-07-19-day-the-earth-smiled/"
+  },
+  {
+   "ev": "2013-12-14-change-3-yutu",
+   "f": "goal",
+   "fp": "fb4b5e0a",
+   "text": "Chang'e 3 was the second step of China's lunar program, after orbiting the Moon and before bringing samples home. Its engineering goal was China's first soft landing on another world: a lander and rover that could set down on their own, drive across the surface and survive the two-week lunar night. Its scientists summed up their aims as studying the Moon, watching the sky and looking at Earth. The rover was to map the rocks, soil and buried layers around the landing site, partly with a ground-penetrating radar. The lander carried an ultraviolet telescope for long stretches of astronomy, and a camera to photograph the cloud of charged gas around Earth from the outside.",
+   "page": "2013-12-14-change-3-yutu/"
+  },
+  {
+   "ev": "2014-10-31-spaceshiptwo-crash",
+   "f": "cause",
+   "fp": "5682358d",
+   "text": "The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock couldn't doom the ship on the way down. Copilot Michael Alsbury unlocked it at Mach 0.82, under time pressure and heavy vibration. Scaled's safety analysis had assumed trained pilots would never make that mistake, so nothing in the design prevented it or warned against it. The FAA had waived the rules on human-error hazards three times without checking that the safeguards worked.",
+   "page": "2014-10-31-spaceshiptwo-crash/"
+  },
+  {
+   "ev": "2014-11-12-philae-comet-landing",
+   "f": "teaser",
+   "fp": "d8e609d9",
+   "text": "After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.",
+   "page": "2014-11-12-philae-comet-landing/"
+  },
+  {
+   "ev": "2015-07-14-new-horizons-pluto",
+   "f": "goal",
+   "fp": "bf079a03",
+   "text": "When New Horizons launched in January 2006, Pluto was the last of the nine planets known at the start of the space age that no spacecraft had visited, and the U.S. National Academy of Sciences had ranked a mission to it and the Kuiper Belt beyond among its top priorities. Icy worlds like Pluto are leftovers from the building of the planets, so a close look could show how the outer solar system formed. NASA required the mission to map the geology and surface makeup of Pluto and its large moon Charon, and to measure Pluto's thin atmosphere and how fast it escapes to space. Afterward the spacecraft was to fly on into the Kuiper Belt.",
+   "page": "2015-07-14-new-horizons-pluto/"
+  },
+  {
+   "ev": "2015-07-14-new-horizons-pluto",
+   "f": "moments",
+   "fp": "7edb2b50",
+   "text": "New Horizons stayed silent for 22 hours while it gathered data. When the \"phone home\" signal finally came, mission operations manager Alice Bowman reported: \"We have a healthy spacecraft.\"",
+   "page": "2015-07-14-new-horizons-pluto/"
+  },
+  {
+   "ev": "2015-11-23-new-shepard-lands",
+   "f": "moments",
+   "fp": "bc3a3246",
+   "text": "Bezos announced that Blue Origin now owned \"the rarest of beasts, a used rocket.\"",
+   "page": "2015-11-23-new-shepard-lands/"
+  },
+  {
+   "ev": "2015-12-21-falcon-9-lands",
+   "f": "goal",
+   "fp": "c9098afd",
+   "text": "This was SpaceX's first launch since June 2015, when a Falcon 9 broke apart carrying a Dragon to the space station. Its main job was to put 11 Orbcomm satellites, which relay messages and track ships for businesses, into orbit on an upgraded, more powerful rocket. Landing the first stage, on land for the first time, at a pad built on an old Cape Canaveral launch site, was a secondary objective. Elon Musk's reason was cost: a Falcon 9 cost about $60 million to build but only about $200,000 to fuel, so flying boosters again could in time cut costs by a factor of 100 or more, which he called vital to his goal of a city on Mars.",
+   "page": "2015-12-21-falcon-9-lands/"
+  },
+  {
+   "ev": "2015-12-21-falcon-9-lands",
+   "f": "moments",
+   "fp": "0a6509a2",
+   "text": "At SpaceX headquarters, employees packed outside mission control erupted, chanting \"USA! USA!\"",
+   "page": "2015-12-21-falcon-9-lands/"
+  },
+  {
+   "ev": "2016-03-01-scott-kelly-year-in-space",
+   "f": "title",
+   "fp": "d3eab5dc",
+   "text": "Scott Kelly returns from almost a year in space, with his identical twin as the control",
+   "page": "2016-03-01-scott-kelly-year-in-space/"
+  },
+  {
+   "ev": "2016-03-01-scott-kelly-year-in-space",
+   "f": "moments",
+   "fp": "1de9c75e",
+   "text": "About 91 percent of the gene-expression changes went back to normal after he returned.",
+   "page": "2016-03-01-scott-kelly-year-in-space/"
+  },
+  {
+   "ev": "2016-09-01-amos-6-explosion",
+   "f": "goal",
+   "fp": "a9894857",
+   "text": "Amos-6, built by Israel Aerospace Industries for the Israeli operator Spacecom, was to replace an aging satellite and carry television and data across Europe, the Middle East and Africa for about 15 years. Facebook and the French operator Eutelsat had leased its Ka-band capacity for five years, for Facebook's Internet.org plan to bring broadband to 14 countries in sub-Saharan Africa beyond the reach of phone and cable networks. Mark Zuckerberg said it would connect millions of people. The test that morning was a routine \"static fire,\" a rehearsal of the countdown ending in a three-second firing of the engines, two days before launch.",
+   "page": "2016-09-01-amos-6-explosion/"
+  },
+  {
+   "ev": "2017-03-30-falcon-9-reflight",
+   "f": "goal",
+   "fp": "4df644da",
+   "text": "The booster had launched a Dragon cargo ship to the space station in April 2016 and landed at sea. After months of inspection and refurbishment, SpaceX wanted to prove it could fly again, a step toward the \"full and rapid reusability\" Elon Musk said was needed to open up access to space. SES, a satellite operator based in Luxembourg, agreed in August 2016 to put SES-10, a satellite to carry television across Latin America and the Caribbean, on the used rocket. SES hoped reuse would bring not only cheaper launches but more rockets to choose from; SES-10 had already waited six months for a ride.",
+   "page": "2017-03-30-falcon-9-reflight/"
+  },
+  {
+   "ev": "2017-05-25-electron-first-launch",
+   "f": "goal",
+   "fp": "535e2489",
+   "text": "Small satellites, such as the CubeSats companies were launching to photograph Earth every day or to track weather and ships, usually had to ride along with bigger ones, going when and where the main customer chose. Rocket Lab's Electron was meant to give them rides of their own, at $4.9 million a flight and eventually as often as twice a week, from the company's private launch site on New Zealand's Mahia Peninsula. This first of three test flights carried no satellite, only instruments recording more than 20,000 channels of data. Peter Beck, Rocket Lab's founder, said the priority was to gather enough data and experience to start flying customers.",
+   "page": "2017-05-25-electron-first-launch/"
+  },
+  {
+   "ev": "2017-05-25-electron-first-launch",
+   "f": "moments",
+   "fp": "04ed9f3a",
+   "text": "The first flight, named \"It's a Test,\" was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.",
+   "page": "2017-05-25-electron-first-launch/"
+  },
+  {
+   "ev": "2017-05-25-electron-first-launch",
+   "f": "moments",
+   "fp": "1f73a8cd",
+   "text": "The second flight was named \"Still Testing.\"",
+   "page": "2017-05-25-electron-first-launch/"
+  },
+  {
+   "ev": "2017-09-15-cassini-grand-finale",
+   "f": "moments",
+   "fp": "04bd857e",
+   "text": "Project manager Earl Maize told the room the signal was gone, \"and within the next 45 seconds so will be the spacecraft.\"",
+   "page": "2017-09-15-cassini-grand-finale/"
+  },
+  {
+   "ev": "2017-09-15-cassini-grand-finale",
+   "f": "moments",
+   "fp": "1296fbdc",
+   "text": "A sequencing team leader said that its last pass of Titan, which bent its path toward Saturn, was \"the lethal injection.\"",
+   "page": "2017-09-15-cassini-grand-finale/"
+  },
+  {
+   "ev": "2018-02-06-falcon-heavy",
+   "f": "goal",
+   "fp": "3a55e452",
+   "text": "SpaceX built Falcon Heavy, three Falcon 9 first stages side by side, to lift satellites and spacecraft too heavy for a Falcon 9, for NASA, the U.S. military and commercial customers, carrying more to orbit than any rocket since the Saturn V. Elon Musk gave this first test flight a 50 to 70 percent chance of full success, so it carried no valuable satellite. Test flights usually carry concrete or steel blocks, but Musk wanted \"the silliest thing we can imagine\" and chose his own Tesla Roadster, just for fun, he said, and to get the public excited. He also wanted to learn what it takes to fly a huge booster with so many engines, as a step toward his Mars rocket.",
+   "page": "2018-02-06-falcon-heavy/"
+  },
+  {
+   "ev": "2018-02-06-falcon-heavy",
+   "f": "moments",
+   "fp": "c98b6d6f",
+   "text": "The dashboard screen read \"Don't Panic,\" the car's stereo looped Bowie's \"Space Oddity,\" and a circuit board said \"Made on Earth by humans.\"",
+   "page": "2018-02-06-falcon-heavy/"
+  },
+  {
+   "ev": "2019-01-03-change-4-far-side",
+   "f": "goal",
+   "fp": "9524ac91",
+   "text": "Chang'e 4 was built as an identical backup for Chang'e 3, and when that mission succeeded, China's planners sent it where no one had landed: the far side, which never faces Earth. Li Chunlai of the National Astronomical Observatories said it promised \"unique and original science\" and a chance to build China's deep-space abilities. Its target, the South Pole–Aitken basin, is the Moon's largest, deepest and oldest impact scar and may have exposed rock from the mantle. And the far side, shielded from Earth's radio noise, is an ideal place to listen to the sky at low radio frequencies.",
+   "page": "2019-01-03-change-4-far-side/"
+  },
+  {
+   "ev": "2019-04-11-beresheet",
+   "f": "moments",
+   "fp": "b7e1fa17",
+   "text": "Watching from the control room, Prime Minister Benjamin Netanyahu said: \"If at first you don't succeed, try again.\"",
+   "page": "2019-04-11-beresheet/"
+  },
+  {
+   "ev": "2019-04-11-beresheet",
+   "f": "moments",
+   "fp": "6105707f",
+   "text": "Months later the founder of a foundation that had put a \"lunar library\" aboard revealed he had secretly added thousands of dried tardigrades, without telling the mission team.",
+   "page": "2019-04-11-beresheet/"
+  },
+  {
+   "ev": "2019-10-18-all-woman-spacewalk",
+   "f": "goal",
+   "fp": "47858d7b",
+   "text": "NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones. But after the first new batteries went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could start supplying power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.",
+   "page": "2019-10-18-all-woman-spacewalk/"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "goal",
+   "fp": "563d33d3",
+   "text": "The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with the German and Italian space agencies supplying a second radar. Its aim was elevation maps of most of the world's land, 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.",
+   "page": "2000-02-11-srtm/"
+  },
+  {
+   "ev": "2000-09-08-blue-origin-founded",
+   "f": "goal",
+   "fp": "22c0c161",
+   "text": "Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He has said he was obsessed with space from the age of five, when he watched Neil Armstrong walk on the Moon, and that the first step is much cheaper access to space, through rockets that can be reused again and again. His reason, as he explained in 2016, is to save Earth rather than leave it: in time, he argues, humanity's growing need for energy will outstrip the planet, so heavy industry should move to space. The company's name refers to Earth as our \"blue origin.\"",
+   "page": "2000-09-08-blue-origin-founded/"
+  },
+  {
+   "ev": "2000-11-02-expedition-1",
+   "f": "moments",
+   "fp": "f52126c7",
+   "text": "On the toilet hung a sign left by the last shuttle crew: \"Sanitized for your safety and health by the crew of STS-106.\"",
+   "page": "2000-11-02-expedition-1/"
+  },
+  {
+   "ev": "2001-02-10-destiny-lab",
+   "f": "teaser",
+   "fp": "49307694",
+   "text": "As Bob Curbeam hooked up the new lab's cooling lines, ammonia leaked onto his spacesuit and froze into crystals. He stood in the sunlight for half an hour to bake them off, and his crewmates in the shuttle's cabin wore oxygen masks for about 20 minutes as a precaution.",
+   "page": "2001-02-10-destiny-lab/"
+  },
+  {
+   "ev": "2001-02-10-destiny-lab",
+   "f": "meaning",
+   "fp": "68efb6b1",
+   "text": "Destiny became the station's main American science lab and grew its living space by 41 percent, the start of the ISS as a working research facility.",
+   "page": "2001-02-10-destiny-lab/"
+  },
+  {
+   "ev": "2001-03-23-mir-deorbited",
+   "f": "moments",
+   "fp": "7f2a746b",
+   "text": "In the control room, chief engineer Mikhail Pronin kept a stoic face, slipped out for a cigarette, then came back thumping his chest and saying in English: \"I am feel proud!\"",
+   "page": "2001-03-23-mir-deorbited/"
+  },
+  {
+   "ev": "2001-04-28-dennis-tito",
+   "f": "goal",
+   "fp": "219e3548",
+   "text": "Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he decided it was \"now or never\" and signed with MirCorp for a trip to Mir. When Russia decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz to the new space station instead. For Russia's space agency the fare was a great deal of money: the BBC reported it was close to 15 percent of the agency's yearly budget.",
+   "page": "2001-04-28-dennis-tito/"
+  },
+  {
+   "ev": "2001-04-28-dennis-tito",
+   "f": "moments",
+   "fp": "cd55bce2",
+   "text": "Floating through the hatch, grinning, he announced: \"I love space!\"",
+   "page": "2001-04-28-dennis-tito/"
+  },
+  {
+   "ev": "2002-03-14-spacex-founded",
+   "f": "moments",
+   "fp": "64d4cccc",
+   "text": "On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, \"I think we can build a rocket ourselves.\"",
+   "page": "2002-03-14-spacex-founded/"
+  },
+  {
+   "ev": "2002-04-25-mark-shuttleworth",
+   "f": "goal",
+   "fp": "8083a24b",
+   "text": "Mark Shuttleworth, who had made his fortune selling his internet company, paid Russia's space agency a reported $20 million to fulfil a long-held dream of flying in space, encouraged by Dennis Tito's trip a year earlier. He was determined not to be a mere tourist. He commissioned South African universities to design experiments on stem cells, HIV proteins and how weightlessness affects the heart and muscles, and launched a schools campaign to get children interested in maths and science, using space, as he put it, as a platform for science and education in South Africa. The crew's official job, a mission called Marco Polo, was to deliver a fresh Soyuz to the space station as its lifeboat.",
+   "page": "2002-04-25-mark-shuttleworth/"
+  },
+  {
+   "ev": "2002-11-23-john-herrington",
+   "f": "goal",
+   "fp": "087c2440",
+   "text": "STS-113 was to bring up the station's sixth crew, Ken Bowersox, Donald Pettit and Nikolai Budarin, take the fifth home, and add the P1 truss, a girder carrying a radiator for the station's cooling system. John Herrington was to make three spacewalks with Michael López-Alegría to connect and outfit it. A Sequoyah Fellow of the American Indian Science and Engineering Society, he spoke to its members about the flight, and called space travel \"one of the greatest accomplishments of human beings.\"",
+   "page": "2002-11-23-john-herrington/"
+  },
+  {
+   "ev": "2003-02-01-columbia",
+   "f": "moments",
+   "fp": "95047da9",
+   "text": "The day before, Laurel Clark emailed friends and family: \"Hello from above our magnificent planet Earth.\"",
+   "page": "2003-02-01-columbia/"
+  },
+  {
+   "ev": "2003-02-01-columbia",
+   "f": "moments",
+   "fp": "9da98de5",
+   "text": "Ilan Ramon, Israel's first astronaut and the son of an Auschwitz survivor, carried a copy of \"Moon Landscape,\" drawn in the Theresienstadt ghetto by Petr Ginz, a boy later murdered at Auschwitz at 16.",
+   "page": "2003-02-01-columbia/"
+  },
+  {
+   "ev": "2003-02-01-columbia",
+   "f": "moments",
+   "fp": "bb1a7427",
+   "text": "Two more people died in the search for debris: helicopter pilot Jules F. \"Buzz\" Mier Jr. and Texas Forest Service employee Charles Krenek.",
+   "page": "2003-02-01-columbia/"
+  },
+  {
+   "ev": "2003-08-22-alcantara-vls",
+   "f": "goal",
+   "fp": "40302509",
+   "text": "The VLS-1, the goal of a program begun in 1980, was meant to give Brazil the ability to put satellites in orbit on a rocket of its own design. Its first two flights had failed, in 1997 when one first-stage motor didn't ignite and in 1999 when the second stage exploded, so this third attempt, Operation São Luís, was to qualify the rocket at last. It was to carry two small satellites: INPE's SATEC, with a GPS receiver to confirm the orbit reached, and UNOSAT, built at the Universidade do Norte do Paraná to broadcast audio signals. The flight was also to prove the Alcântara center ready for orbital launches.",
+   "page": "2003-08-22-alcantara-vls/"
+  },
+  {
+   "ev": "2004-01-03-spirit-lands",
+   "f": "moments",
+   "fp": "19f1679e",
+   "text": "Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: \"I used to live in an orphanage.\"",
+   "page": "2004-01-03-spirit-lands/"
+  },
+  {
+   "ev": "2004-01-03-spirit-lands",
+   "f": "moments",
+   "fp": "dfc09e07",
+   "text": "She ended it: \"Thank you for the Spirit and the Opportunity.\" It was picked from nearly 10,000 entries.",
+   "page": "2004-01-03-spirit-lands/"
+  },
+  {
+   "ev": "2004-01-24-opportunity-lands",
+   "f": "moments",
+   "fp": "4d7701b3",
+   "text": "As the last commands went out in February 2019, Steve Squyres chose the wake-up song: Billie Holiday singing \"I'll Be Seeing You.\"",
+   "page": "2004-01-24-opportunity-lands/"
+  },
+  {
+   "ev": "2004-01-24-opportunity-lands",
+   "f": "moments",
+   "fp": "723c320c",
+   "text": "Opportunity never said \"my battery is low and it's getting dark.\" A reporter's loose translation of its last data went viral as if it had.",
+   "page": "2004-01-24-opportunity-lands/"
+  },
+  {
+   "ev": "2004-06-30-cassini-saturn",
+   "f": "goal",
+   "fp": "7de9955f",
+   "text": "Cassini's arrival began a four-year study of Saturn, its rings and its 31 known moons, with 52 close flybys planned past seven of the moons, most of them past haze-covered Titan. Scientists saw the rings and moons as a working model of the disc of gas and dust around the young Sun that formed the planets, so learning how they pull on each other could show how each planet evolved. The first measurements, taken during the arrival itself, were the closest ever made of Saturn, and its gravity and magnetic fields could reveal what lies inside it.",
+   "page": "2004-06-30-cassini-saturn/"
+  },
+  {
+   "ev": "2004-10-04-spaceshipone",
+   "f": "goal",
+   "fp": "3d40def1",
+   "text": "Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12; he believed affordable space travel would come from a small company with a business reason to make it, not from government. Paul Allen, the Microsoft co-founder, wanted \"to do something in rocketry that no one had done before,\" and put about $25 million into Rutan's design. Their target was the Ansari X Prize, which required reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people. Winning it would show that a small private team could fly people to space cheaply and safely.",
+   "page": "2004-10-04-spaceshipone/"
+  },
+  {
+   "ev": "2004-10-04-spaceshipone",
+   "f": "moments",
+   "fp": "0591e9d2",
+   "text": "Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: \"SpaceShipOne, GovernmentZero.\"",
+   "page": "2004-10-04-spaceshipone/"
+  },
+  {
+   "ev": "2004-12-23-commercial-space-launch-amendments",
+   "f": "title",
+   "fp": "8074a64f",
+   "text": "A new U.S. law opens the door to paying passengers on private rockets",
+   "page": "2004-12-23-commercial-space-launch-amendments/"
+  },
+  {
+   "ev": "2005-01-14-huygens-titan",
+   "f": "goal",
+   "fp": "59e8fde2",
+   "text": "Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.",
+   "page": "2005-01-14-huygens-titan/"
+  },
+  {
+   "ev": "2005-07-04-deep-impact",
+   "f": "moments",
+   "fp": "f04ae81f",
+   "text": "A mini CD carrying 625,000 names, sent in through NASA's \"Send Your Name to a Comet\" campaign, rode on the impactor and was vaporized with it.",
+   "page": "2005-07-04-deep-impact/"
+  },
+  {
+   "ev": "2006-01-15-stardust-returns",
+   "f": "teaser",
+   "fp": "fa48f138",
+   "text": "After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.",
+   "page": "2006-01-15-stardust-returns/"
+  },
+  {
+   "ev": "2006-01-15-stardust-returns",
+   "f": "moments",
+   "fp": "bff503d5",
+   "text": "Volunteers who called themselves \"Dusters\" scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system.",
+   "page": "2006-01-15-stardust-returns/"
+  },
+  {
+   "ev": "2006-01-19-new-horizons-pluto",
+   "f": "moments",
+   "fp": "08a6bebe",
+   "text": "Aboard is a small canister of Clyde Tombaugh's ashes, inscribed by Alan Stern with a line calling him \"astronomer, teacher, punster, and friend.\"",
+   "page": "2006-01-19-new-horizons-pluto/"
+  },
+  {
+   "ev": "2006-07-12-genesis-i",
+   "f": "goal",
+   "fp": "60780480",
+   "text": "Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, modules launched packed tight and inflated in orbit. Genesis I was the first test of the idea in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing in orbit. Bigelow wanted the benefits of space development to come \"not just for the privileged few, but for all of humanity.\"",
+   "page": "2006-07-12-genesis-i/"
+  },
+  {
+   "ev": "2006-09-18-anousheh-ansari",
+   "f": "goal",
+   "fp": "846ca91e",
+   "text": "Anousheh Ansari had wanted to go to space for as long as she could remember, and her family had put up the $10 million Ansari X Prize to open spaceflight to private companies and, she said, to everyone equally. She hoped her flight would show young people, especially women and girls in Middle Eastern countries that deny them the same chances as men, that they need not give up their dreams. She also wanted to draw more private money into space. On the station she ran four experiments for ESA, on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations for schools.",
+   "page": "2006-09-18-anousheh-ansari/"
+  },
+  {
+   "ev": "2007-10-24-change-1",
+   "f": "goal",
+   "fp": "cc0c6418",
+   "text": "Chang'e 1 opened China's lunar program, which was to orbit the Moon, then land, then bring samples home. The program had been studied for years at the urging of the cosmochemist Ouyang Ziyuan and was approved in 2004. Its engineers' aims, as the deputy chief designer Long Lehao summed them up, were to get there, stay in orbit and send the data home. Its scientists wanted four things: a 3D map of the whole Moon to help choose landing sites; maps of 14 elements, where the United States had mapped five; the first microwave measurements of how deep the lunar soil is, partly to estimate how much helium-3, a possible fusion fuel, it holds; and readings of the space between Earth and Moon.",
+   "page": "2007-10-24-change-1/"
+  },
+  {
+   "ev": "2007-10-24-change-1",
+   "f": "moments",
+   "fp": "21bab03b",
+   "text": "Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song \"Ode to the Motherland\" from lunar orbit.",
+   "page": "2007-10-24-change-1/"
+  },
+  {
+   "ev": "2008-06-19-phoenix-ice",
+   "f": "moments",
+   "fp": "03cac01e",
+   "text": "Principal investigator Peter Smith put it simply: \"It must be ice.\"",
+   "page": "2008-06-19-phoenix-ice/"
+  },
+  {
+   "ev": "2009-05-11-hubble-final-servicing",
+   "f": "goal",
+   "fp": "066b692d",
+   "text": "After Columbia, NASA's administrator, Sean O'Keefe, cancelled the last servicing flight, even though three of Hubble's six gyroscopes had failed and one of its main instruments, the STIS spectrograph, broke down in 2004. Engineers began designing a robot to do the work instead. In 2006 his successor, Michael Griffin, restored the mission, with a second shuttle and crew ready to launch to the rescue if Atlantis was damaged. The crew was to install two new instruments, replace worn-out parts such as gyroscopes and a fine guidance sensor, and repair STIS and the Advanced Camera for Surveys, which had also failed. Scientists hoped it would give Hubble about five more years.",
+   "page": "2009-05-11-hubble-final-servicing/"
+  },
+  {
+   "ev": "2009-05-11-hubble-final-servicing",
+   "f": "moments",
+   "fp": "b5fa777b",
+   "text": "From orbit Mike Massimino sent the first tweet from space, emailed down to Johnson Space Center, which posted it: launch was awesome. The first live tweet came from the station eight months later.",
+   "page": "2009-05-11-hubble-final-servicing/"
+  },
+  {
+   "ev": "2009-09-24-water-on-the-moon",
+   "f": "goal",
+   "fp": "3669bc87",
+   "text": "Chandrayaan-1, announced by Prime Minister Atal Bihari Vajpayee in his Independence Day speech in 2003, was India's first mission beyond Earth orbit. ISRO wanted to learn more about how the Moon formed and changed, to push India's technology beyond the orbits of its communication satellites, and to give young planetary scientists a challenge. The spacecraft also carried instruments from other countries, including two from NASA. One of them, the Moon Mineralogy Mapper, built by Brown University and JPL, was to map the Moon's minerals in detail, and its range reached the wavelengths where even small amounts of water or hydroxyl show up clearly. The other, Mini-SAR, was to look for ice in the dark craters at the poles.",
+   "page": "2009-09-24-water-on-the-moon/"
+  },
+  {
+   "ev": "1951-07-22-dezik-and-tsygan",
+   "f": "teaser",
+   "fp": "f2ec981b",
+   "text": "Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.",
+   "page": "1951-07-22-dezik-and-tsygan/"
+  },
+  {
+   "ev": "1951-07-22-dezik-and-tsygan",
+   "f": "goal",
+   "fp": "7c6248eb",
+   "text": "Sergei Korolev's team needed to know whether a living body could survive a rocket ride before they designed a cabin for a person, so they flew animals first, two at a time to compare how each coped. They picked dogs over monkeys, which they judged too nervous and fragile. Dogs' bodies had been studied in detail since Pavlov, and street dogs were hardy and calm. They picked females because the waste-collection gear was easier to fit.",
+   "page": "1951-07-22-dezik-and-tsygan/"
+  },
+  {
+   "ev": "1957-10-04-sputnik-1",
+   "f": "goal",
+   "fp": "660d3aec",
+   "text": "Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and the country's leaders backed it as a show of its science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during that science year. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.",
+   "page": "1957-10-04-sputnik-1/"
+  },
+  {
+   "ev": "1957-11-03-sputnik-2-laika",
+   "f": "teaser",
+   "fp": "937b49d7",
+   "text": "Laika, a stray picked up from the streets of Moscow, rode a spacecraft that had no way to bring her home. She died of overheating within hours, a truth that stayed hidden for 45 years.",
+   "page": "1957-11-03-sputnik-2-laika/"
+  },
+  {
+   "ev": "1957-11-03-sputnik-2-laika",
+   "f": "moments",
+   "fp": "554f3a0f",
+   "text": "The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye, and cried as she stroked her for the last time. \"I asked her to forgive us,\" she said sixty years later.",
+   "page": "1957-11-03-sputnik-2-laika/"
+  },
+  {
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "f": "goal",
+   "fp": "7ed675b1",
+   "text": "Vanguard was meant to be the calm, scientific face of America in space. Eisenhower's government picked the Navy's research rocket over the Army's missile-based plan partly because it wasn't a weapon. Its small satellite was to measure the shape of the Earth and test solar cells for the International Geophysical Year. TV3 was only the first test of the full rocket, but after two Sputniks it was pushed into the spotlight as America's answer, with thousands watching.",
+   "page": "1957-12-06-vanguard-tv3-explodes/"
+  },
+  {
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "f": "moments",
+   "fp": "e886cda3",
+   "text": "At the United Nations, Soviet delegates asked their American counterparts whether the U.S. would like help from the Soviet aid program for backward nations.",
+   "page": "1957-12-06-vanguard-tv3-explodes/"
+  },
+  {
+   "ev": "1958-01-31-explorer-1",
+   "f": "teaser",
+   "fp": "8efe5c29",
+   "text": "JPL had quietly built a backup satellite \"just in case,\" so America's first was ready to launch 84 days after the go-ahead.",
+   "page": "1958-01-31-explorer-1/"
+  },
+  {
+   "ev": "1958-03-17-vanguard-1",
+   "f": "goal",
+   "fp": "6a3a6a73",
+   "text": "Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds (they called it the \"grapefruit\") to give an untried rocket a better chance of reaching orbit.",
+   "page": "1958-03-17-vanguard-1/"
+  },
+  {
+   "ev": "1958-12-19-score-eisenhower-christmas-message",
+   "f": "teaser",
+   "fp": "c2fe0c07",
+   "text": "The world's first communications satellite played back a recorded message from President Eisenhower, so the first human voice to come down from orbit carried a wish for peace to all of humanity.",
+   "page": "1958-12-19-score-eisenhower-christmas-message/"
+  },
+  {
+   "ev": "1958-12-19-score-eisenhower-christmas-message",
+   "f": "goal",
+   "fp": "0ffca8f1",
+   "text": "ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new missile, into orbit: more than four tons, carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.",
+   "page": "1958-12-19-score-eisenhower-christmas-message/"
+  },
+  {
+   "ev": "1959-01-02-luna-1",
+   "f": "moments",
+   "fp": "ee9f97f4",
+   "text": "Officers at a tracking station celebrated when the probe's signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them.",
+   "page": "1959-01-02-luna-1/"
+  },
+  {
+   "ev": "1959-05-28-able-and-baker",
+   "f": "moments",
+   "fp": "ee0d1840",
+   "text": "Miss Baker lived out her days as a celebrity, her last years at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there.",
+   "page": "1959-05-28-able-and-baker/"
+  },
+  {
+   "ev": "1959-08-14-explorer-6-first-photo-from-orbit",
+   "f": "teaser",
+   "fp": "ab2fc95f",
+   "text": "From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the Pacific: the first picture of our planet from orbit, and the start of a long line of satellites watching over it.",
+   "page": "1959-08-14-explorer-6-first-photo-from-orbit/"
+  },
+  {
+   "ev": "1959-09-13-luna-2-impacts-moon",
+   "f": "goal",
+   "fp": "ffaca1d7",
+   "text": "This time Korolev's team was aiming to hit the Moon, and to leave proof of who had got there: two small metal balls covered in Soviet emblems. The probe's instruments also checked whether the Moon had a magnetic field or radiation belts like Earth's. They found neither.",
+   "page": "1959-09-13-luna-2-impacts-moon/"
+  },
+  {
+   "ev": "1959-09-13-luna-2-impacts-moon",
+   "f": "moments",
+   "fp": "4df68d66",
+   "text": "When Moscow announced the launch, Bernard Lovell of Jodrell Bank was on his way to captain his village cricket team, and told a reporter he was going to do just that. That evening he found a telex from Moscow spilling onto the floor with aiming directions for his telescope. Many in the West had doubted that Luna 1 flew at all, and this time the Soviets wanted an outside witness. The next night Jodrell Bank heard the signal stop a few minutes after 10 p.m., the world's first independent confirmation that it had hit the Moon.",
+   "page": "1959-09-13-luna-2-impacts-moon/"
+  },
+  {
+   "ev": "1990-01-24-hiten",
+   "f": "teaser",
+   "fp": "67b58aae",
+   "text": "Hiten wasn't built to orbit the Moon and lacked the fuel to get there the usual way. After its little orbiter's radio failed, JPL's Edward Belbruno and James Miller proposed a long, looping route on which the Sun's gravity did most of the work, and Japan's engineers flew it to the Moon on the fuel it had.",
+   "page": "1990-01-24-hiten/"
+  },
+  {
+   "ev": "1990-04-24-hubble-launch",
+   "f": "moments",
+   "fp": "0fc4db0f",
+   "text": "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a \"techno-turkey.\"",
+   "page": "1990-04-24-hubble-launch/"
+  },
+  {
+   "ev": "1990-08-10-magellan-venus",
+   "f": "teaser",
+   "fp": "3feb813d",
+   "text": "Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan imaged 98 percent of Venus, showing lava channels and pancake-shaped volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.",
+   "page": "1990-08-10-magellan-venus/"
+  },
+  {
+   "ev": "1990-12-02-akiyama",
+   "f": "moments",
+   "fp": "c0417890",
+   "text": "A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: \"To smoke.\"",
+   "page": "1990-12-02-akiyama/"
+  },
+  {
+   "ev": "1991-05-18-helen-sharman",
+   "f": "goal",
+   "fp": "f575bd7c",
+   "text": "Project Juno was set up in 1989 as Britain's first purely commercial space mission, since the British government would not pay for human spaceflight. A London company, Antequera, started with money from the Soviet-owned Moscow Narodny Bank, would raise £16 million from sponsors to fly a Briton to Mir. Its science director, Heinz Wolff of Brunel University, wanted about 15 weightlessness experiments aboard, to keep alive British research the government had stopped funding. The Soviets, as Mikhail Gorbachev opened their program to the West, wanted foreign money and goodwill. When sponsorship fell short and those experiments were dropped, Helen Sharman flew Soviet experiments instead: medical and agricultural tests, photographs of the British Isles and a radio call with British schoolchildren. She said later that what drew her was less the flight itself than the training: learning Russian and living in the Soviet Union.",
+   "page": "1991-05-18-helen-sharman/"
+  },
+  {
+   "ev": "1992-03-25-krikalev-returns",
+   "f": "goal",
+   "fp": "a29c9535",
+   "text": "Sergei Krikalev, a flight engineer making his second trip to Mir, launched in May 1991 with commander Anatoly Artsebarsky for a stay of about five months. Their main jobs were six spacewalks over the summer, for experiments, repairs and upgrades, and keeping the station running between visitors. The first visitor, Helen Sharman, Britain's first astronaut, flew up with them and stayed about a week.",
+   "page": "1992-03-25-krikalev-returns/"
+  },
+  {
+   "ev": "1992-11-16-europe-america-500",
+   "f": "moments",
+   "fp": "753794fe",
+   "text": "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight.",
+   "page": "1992-11-16-europe-america-500/"
+  },
+  {
+   "ev": "1992-11-16-europe-america-500",
+   "f": "moments",
+   "fp": "8242bebd",
+   "text": "Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there.",
+   "page": "1992-11-16-europe-america-500/"
+  },
+  {
+   "ev": "1993-12-02-hubble-repaired",
+   "f": "moments",
+   "fp": "f2e40546",
+   "text": "In January 1994 Senator Barbara Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over.",
+   "page": "1993-12-02-hubble-repaired/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "moments",
+   "fp": "ddee44c5",
+   "text": "Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-03-22-polyakov-437-days",
+   "f": "moments",
+   "fp": "a6283012",
+   "text": "Climbing out, he reportedly told an old friend: \"We can fly to Mars.\"",
+   "page": "1995-03-22-polyakov-437-days/"
+  },
+  {
+   "ev": "1995-12-07-galileo-jupiter",
+   "f": "teaser",
+   "fp": "5501b1ae",
+   "text": "The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70 percent of the planned science.",
+   "page": "1995-12-07-galileo-jupiter/"
+  },
+  {
+   "ev": "1996-08-07-alh84001",
+   "f": "goal",
+   "fp": "3cd6948c",
+   "text": "In 1993 scientists at NASA's Johnson Space Center found orange-brown specks of carbonate inside the rock, formed 3.6 billion years ago in water seeping through its cracks, at temperatures like those on Earth's surface. In 1994 Chris Romanek and Everett Gibson took their microscope images to David McKay, and the three set out, telling no one, to search the carbonate for fossils. Recent reports of extremely small bacteria on Earth led them to look at a much finer scale than anyone had. When a leading paleobiologist told them shapes alone would never convince anyone, they brought in Richard Zare's laboratory at Stanford to look for the chemistry of life.",
+   "page": "1996-08-07-alh84001/"
+  },
+  {
+   "ev": "1997-11-19-kalpana-chawla",
+   "f": "teaser",
+   "fp": "eae399c9",
+   "text": "An aerospace engineer and pilot from Karnal who came to the U.S. for graduate school, she ran Columbia's robotic arm. She died aboard Columbia on its final flight in 2003.",
+   "page": "1997-11-19-kalpana-chawla/"
+  },
+  {
+   "ev": "1998-06-25-soho-lost-and-found",
+   "f": "cause",
+   "fp": "0d5f32a8",
+   "text": "The investigation board found nothing wrong aboard SOHO, only three errors on the ground. To cut costs and save gyroscope life in the extended mission, the operations team had changed its command sequences without proper review: one spun down the gyro the safe mode relied on without setting the computer to restart it, another made a second gyro report a roll 20 times too fast, and then, in a hurry, the team decided that this working gyro was the faulty one and turned it off. The board blamed a packed week of operations with no extra staff and no time for the unexpected, a team too small for emergencies, and a recommended review put off after earlier warnings. At any point in the five-hour emergency, checking whether that one gyro was spinning would have saved the spacecraft.",
+   "page": "1998-06-25-soho-lost-and-found/"
+  },
+  {
+   "ev": "1998-10-29-john-glenn-sts95",
+   "f": "teaser",
+   "fp": "963865b2",
+   "text": "Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery as a test subject for research on aging. No one older had ever flown in space.",
+   "page": "1998-10-29-john-glenn-sts95/"
+  },
+  {
+   "ev": "1998-10-29-john-glenn-sts95",
+   "f": "goal",
+   "fp": "093a5032",
+   "text": "John Glenn, grounded by NASA after his 1962 flight for fear of losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed the same physicals as other astronauts and the flight carried peer-reviewed science. NASA and the National Institute on Aging built a program around him to study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.",
+   "page": "1998-10-29-john-glenn-sts95/"
+  },
+  {
+   "ev": "1998-10-29-john-glenn-sts95",
+   "f": "moments",
+   "fp": "b8d37361",
+   "text": "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, \"Godspeed, John Glenn.\" The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back.",
+   "page": "1998-10-29-john-glenn-sts95/"
+  },
+  {
+   "ev": "1998-11-20-zarya",
+   "f": "goal",
+   "fp": "ccef822c",
+   "text": "Zarya was to keep the bare station alive on its own, steering it, powering it and keeping it in touch with the ground until Russia's living quarters, the service module, arrived. President Reagan had proposed an American station in 1984. President Clinton invited Russia aboard in 1993, to save money and draw on Russian experience, but mainly, in the Congressional Research Service's reading, for reasons of foreign policy: civilian work for Russia's rocket builders, and a reason to stop selling missile technology abroad. \"Instead of building weapons in space,\" Clinton said in his 1994 State of the Union address, \"Russian scientists will help us to build the international space station.\"",
+   "page": "1998-11-20-zarya/"
+  },
+  {
+   "ev": "1998-12-04-unity-sts88",
+   "f": "moments",
+   "fp": "e2514a4c",
+   "text": "Sergei Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle.",
+   "page": "1998-12-04-unity-sts88/"
+  },
+  {
+   "ev": "1999-07-23-chandra-collins",
+   "f": "goal",
+   "fp": "2c6610b0",
+   "text": "Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory, the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's air absorbs the X-rays given off by black holes and exploding stars, so astronomers had wanted a powerful X-ray telescope in space since the 1970s. Chandra, the third of NASA's four Great Observatories, was built to take X-ray pictures 25 times sharper than any before and help explain the origin, evolution and fate of the universe.",
+   "page": "1999-07-23-chandra-collins/"
+  },
+  {
+   "ev": "1999-07-23-chandra-collins",
+   "f": "moments",
+   "fp": "6c69b56c",
+   "text": "Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: \"Yikes! We don't need any more of these.\"",
+   "page": "1999-07-23-chandra-collins/"
+  },
+  {
+   "ev": "1999-07-31-shoemaker-ashes-moon",
+   "f": "goal",
+   "fp": "5e23c844",
+   "text": "Lunar Prospector, a $63 million mission in NASA's low-cost Discovery program, was sent to map what the Moon is made of, chart its gravity and magnetic fields, and look for ice in the permanently dark craters at its poles. Its last act, with its fuel nearly gone, was a controlled crash into one of those craters near the south pole, in the hope of blasting out water vapor that Hubble and telescopes on Earth might see. NASA put the odds below one in ten. The day after Gene Shoemaker died in 1997, his former student Carolyn Porco had the idea of giving him the Moon as his final resting place, his last chance to get there.",
+   "page": "1999-07-31-shoemaker-ashes-moon/"
+  },
+  {
+   "ev": "1999-07-31-shoemaker-ashes-moon",
+   "f": "moments",
+   "fp": "e4e1c20a",
+   "text": "Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: \"cut him out in little stars.\"",
+   "page": "1999-07-31-shoemaker-ashes-moon/"
+  },
+  {
+   "ev": "1999-11-20-shenzhou-1",
+   "f": "moments",
+   "fp": "aca4f5dd",
+   "text": "President Jiang Zemin chose the name Shenzhou, usually translated as \"divine vessel.\"",
+   "page": "1999-11-20-shenzhou-1/"
+  },
+  {
+   "ev": "1946-10-24-first-photo-of-earth-from-space",
+   "f": "teaser",
+   "fp": "602d4f54",
+   "text": "Grainy frames from a film camera 65 miles up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.",
+   "page": "1946-10-24-first-photo-of-earth-from-space/"
+  },
+  {
+   "ev": "1947-02-20-fruit-flies",
+   "f": "teaser",
+   "fp": "b21be9d6",
+   "text": "Insects in a canister with some seeds were the first living things to cross into space, sent to find out whether the radiation up there would harm a living body. They came back alive.",
+   "page": "1947-02-20-fruit-flies/"
+  },
+  {
+   "ev": "1980-09-18-tamayo-mendez",
+   "f": "moments",
+   "fp": "9ef861d6",
+   "text": "Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile. He also spoke with his wife and children from space, and slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep.",
+   "page": "1980-09-18-tamayo-mendez/"
+  },
+  {
+   "ev": "1981-04-12-sts-1",
+   "f": "moments",
+   "fp": "e652f45d",
+   "text": "Rolling to a stop, John Young asked mission control, \"Do I have to take it up to the hangar, Joe?\" The capcom, Joe Allen, said they would dust it off first.",
+   "page": "1981-04-12-sts-1/"
+  },
+  {
+   "ev": "1981-04-12-sts-1",
+   "f": "moments",
+   "fp": "a9097601",
+   "text": "Bob Crippen, the rookie, said waiting 12 years for his first flight had been well worth it.",
+   "page": "1981-04-12-sts-1/"
+  },
+  {
+   "ev": "1982-08-19-savitskaya-second-woman",
+   "f": "goal",
+   "fp": "f20831f0",
+   "text": "In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Svetlana Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.",
+   "page": "1982-08-19-savitskaya-second-woman/"
+  },
+  {
+   "ev": "1982-09-09-conestoga-1",
+   "f": "goal",
+   "fp": "495b2653",
+   "text": "Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.",
+   "page": "1982-09-09-conestoga-1/"
+  },
+  {
+   "ev": "1983-06-18-sally-ride",
+   "f": "goal",
+   "fp": "e56aadcb",
+   "text": "STS-7 was to launch two communications satellites, for Canada and Indonesia, and to test the shuttle's Canadian-built robot arm by letting a German-built satellite go and catching it again, which no one had done before. Sally Ride, John Fabian and Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to include women and people of color. Physician Norman Thagard was added to study space sickness, and Robert Crippen commanded.",
+   "page": "1983-06-18-sally-ride/"
+  },
+  {
+   "ev": "1983-09-26-petrov-false-alarm",
+   "f": "goal",
+   "fp": "8e577aec",
+   "text": "The Oko satellites were built to spot American missile launches the moment they happened, by the heat of their exhaust, so Soviet leaders would have time to respond. The system had only entered service in December 1982, and Stanislav Petrov had been told repeatedly that an American attack would come as one massive strike.",
+   "page": "1983-09-26-petrov-false-alarm/"
+  },
+  {
+   "ev": "1983-11-28-spacelab-1",
+   "f": "teaser",
+   "fp": "19d7b944",
+   "text": "Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the U.S., Canada and Japan.",
+   "page": "1983-11-28-spacelab-1/"
+  },
+  {
+   "ev": "1984-04-11-solar-max-repair",
+   "f": "moments",
+   "fp": "2d9181b6",
+   "text": "George \"Pinky\" Nelson bounced off it three times. Commander Bob Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.",
+   "page": "1984-04-11-solar-max-repair/"
+  },
+  {
+   "ev": "1985-06-08-salyut-7-rescue",
+   "f": "cause",
+   "fp": "d0c04ee7",
+   "text": "Vladimir Dzhanibekov traced it to a failed sensor in the system that pointed the solar panels, which stopped the batteries from recharging. A problem with the telemetry radio kept controllers from seeing it, so the station drained its batteries, shut down and went silent.",
+   "page": "1985-06-08-salyut-7-rescue/"
+  },
+  {
+   "ev": "1988-09-02-phobos-1-lost",
+   "f": "cause",
+   "fp": "b6d26a97",
+   "text": "The command was meant to switch on an instrument. With one character missing, it instead started a test routine left over from ground checks, still in the probe's permanent memory because there hadn't been time to remove it. The routine ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.",
+   "page": "1988-09-02-phobos-1-lost/"
+  },
+  {
+   "ev": "1988-09-06-soyuz-tm-5-stranded",
+   "f": "goal",
+   "fp": "47db0c3b",
+   "text": "Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved up so it would happen before they were gone: a gesture of support for Mohammad Najibullah's government, which the Soviets were leaving to fend for itself. The American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir he was to observe and photograph Afghanistan, in a program called Shamshad, so the country could be mapped in detail for the first time and searched for signs of oil and gas.",
+   "page": "1988-09-06-soyuz-tm-5-stranded/"
+  },
+  {
+   "ev": "1988-09-06-soyuz-tm-5-stranded",
+   "f": "cause",
+   "fp": "2107655f",
+   "text": "As the ship passed from night into day, sunlight confused the infrared sensor that lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven minutes late. Vladimir Lyakhov shut it off rather than come down hundreds of miles off target, possibly in China. Neither the crew nor mission control knew that the guidance computer was still running the docking software from the Bulgarian visit in June, and the second try, three hours later, was cut short too. The government newspaper Izvestia broke with tradition to ask in print why the supposedly fail-proof automatic systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it was rushed but doubted that had caused the fault. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.",
+   "page": "1988-09-06-soyuz-tm-5-stranded/"
+  },
+  {
+   "ev": "1988-12-21-titov-manarov-year",
+   "f": "moments",
+   "fp": "da79b661",
+   "text": "Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the U.S. and USSR. He called it the best month of his life.",
+   "page": "1988-12-21-titov-manarov-year/"
+  },
+  {
+   "ev": "1903-tsiolkovsky-rocket-equation",
+   "f": "goal",
+   "fp": "ee4e88c7",
+   "text": "Tsiolkovsky wasn't interested in rockets for their own sake. He believed humanity's future lay in spreading through the solar system, in settlements in space powered by sunlight. Nikolai Fedorov, the Moscow philosopher who taught that people would one day have to leave Earth, helped shape that idea. Jules Verne's novels turned the belief into a practical question: how fast would a ship have to go to escape Earth's gravity, and how could it get that fast?",
+   "page": "1903-tsiolkovsky-rocket-equation/"
+  },
+  {
+   "ev": "1929-10-15-frau-im-mond-countdown",
+   "f": "goal",
+   "fp": "e9325340",
+   "text": "Fritz Lang and his wife and screenwriter, Thea von Harbou, were fascinated by rocketry and had once planned to end Metropolis with a flight into space. After his spy thriller Spies made money, the UFA studio gave Lang the budget for another epic, and he wanted its spaceflight to look real. He hired two rocket pioneers, Hermann Oberth and Willy Ley, as advisers, and the film got three things right: the multistage rocket, the crushing force of launch and the weightlessness of space.",
+   "page": "1929-10-15-frau-im-mond-countdown/"
+  },
+  {
+   "ev": "1933-08-17-gird-09",
+   "f": "teaser",
+   "fp": "f7a108e9",
+   "text": "Young enthusiasts rushed their rocket to a forest outside Moscow in a rented truck before its liquid oxygen could boil away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.",
+   "page": "1933-08-17-gird-09/"
+  },
+  {
+   "ev": "1938-06-27-korolev-arrested",
+   "f": "teaser",
+   "fp": "d1a6042f",
+   "text": "Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken jaw and teeth lost to scurvy, and told his family never to ask him about it.",
+   "page": "1938-06-27-korolev-arrested/"
+  },
+  {
+   "ev": "1938-06-27-korolev-arrested",
+   "f": "goal",
+   "fp": "e6b6351f",
+   "text": "Sergei Korolev was working toward flying rockets with people aboard. At RNII, the military rocket institute that took over his amateur group GIRD, he worked on rocket-powered missiles and gliders, building toward his RP-318, the country's first rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.",
+   "page": "1938-06-27-korolev-arrested/"
+  },
+  {
+   "ev": "1938-06-27-korolev-arrested",
+   "f": "moments",
+   "fp": "6108e756",
+   "text": "He got out of the camps because Andrei Tupolev, a famous aircraft designer who was also a prisoner, requested him for a prison design bureau.",
+   "page": "1938-06-27-korolev-arrested/"
+  },
+  {
+   "ev": "1944-06-20-mw-18014-first-object-in-space",
+   "f": "goal",
+   "fp": "27daf8fd",
+   "text": "The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 200 miles away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.",
+   "page": "1944-06-20-mw-18014-first-object-in-space/"
+  },
+  {
+   "ev": "1970-04-13-apollo-13",
+   "f": "moments",
+   "fp": "bfa14583",
+   "text": "During the crisis Ken Mattingly helped put together the procedure for powering the dead command module back up. Contrary to the movie, he said, nobody solved problems in the simulator: once the procedure was written, astronauts who hadn't seen it ran it there as a check, and Jack Swigert copied it down on the backs of pages torn from his flight plan.",
+   "page": "1970-04-13-apollo-13/"
+  },
+  {
+   "ev": "1970-04-24-dong-fang-hong-1",
+   "f": "teaser",
+   "fp": "6aebca9b",
+   "text": "Built in hard, turbulent years, sometimes by scientists eating one meal a day, it made China the fifth nation to reach orbit on its own. Crowds filled the streets to hear its song on the radio, and it is still circling the Earth.",
+   "page": "1970-04-24-dong-fang-hong-1/"
+  },
+  {
+   "ev": "1970-12-15-venera-7",
+   "f": "goal",
+   "fp": "f6ee8bc9",
+   "text": "The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C.",
+   "page": "1970-12-15-venera-7/"
+  },
+  {
+   "ev": "1971-02-05-apollo-14",
+   "f": "moments",
+   "fp": "f73dfb0f",
+   "text": "Roosa's seeds burst out of their bags in a vacuum chamber after the flight, but most still grew. The Moon trees were planted across the country for the 1976 bicentennial, one of them at the White House.",
+   "page": "1971-02-05-apollo-14/"
+  },
+  {
+   "ev": "1971-06-30-soyuz-11",
+   "f": "moments",
+   "fp": "078bbfa0",
+   "text": "They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.",
+   "page": "1971-06-30-soyuz-11/"
+  },
+  {
+   "ev": "1972-03-02-pioneer-10-plaque",
+   "f": "goal",
+   "fp": "1d80819d",
+   "text": "Pioneer 10 was built to be the first spacecraft beyond Mars: through the asteroid belt to Jupiter, and then, because Jupiter's gravity would fling it out, the first object headed out of the solar system. The plaque was a journalist's idea. Eric Burgess, seeing the spacecraft in a test chamber, thought humanity's first emissary to the stars should carry a message. He and Richard Hoagland took the idea to Carl Sagan, who designed the plaque with Frank Drake; Linda Salzman Sagan drew it.",
+   "page": "1972-03-02-pioneer-10-plaque/"
+  },
+  {
+   "ev": "1975-04-05-soyuz-18a-abort",
+   "f": "moments",
+   "fp": "469ca63e",
+   "text": "Afraid they had come down in China, then hostile to the Soviet Union, they reportedly burned secret papers. The local people who reached them spoke Russian.",
+   "page": "1975-04-05-soyuz-18a-abort/"
+  },
+  {
+   "ev": "1975-05-30-esa-founded",
+   "f": "goal",
+   "fp": "0a5e6aae",
+   "text": "Europe had two space organizations: ESRO, which built science satellites well, and ELDO, whose Europa rocket kept failing. A 1973 package deal gave each big country what it wanted (a launcher led by France, Spacelab led by Germany, a maritime satellite led by Britain) on condition that all joined in. It folded both bodies into one agency, with optional programs so countries could back the projects they cared about.",
+   "page": "1975-05-30-esa-founded/"
+  },
+  {
+   "ev": "1977-08-20-voyager-golden-record",
+   "f": "teaser",
+   "fp": "496e0064",
+   "text": "Each carries greetings in 55 languages, music from many cultures and the sounds of surf, wind, whales and birds, a message in a bottle for anyone out there. In Carl Sagan's words, launching it said something very hopeful about life on this planet.",
+   "page": "1977-08-20-voyager-golden-record/"
+  },
+  {
+   "ev": "1978-03-02-vladimir-remek",
+   "f": "goal",
+   "fp": "193ed811",
+   "text": "Since 1967 the Soviet Interkosmos program had flown experiments from allied countries on Soviet satellites. In 1978 it began flying their citizens too: a guest cosmonaut from each partner country, flying with a Soviet commander. Vladimír Remek, a Czechoslovak pilot, went first, with Alexei Gubarev.",
+   "page": "1978-03-02-vladimir-remek/"
+  },
+  {
+   "ev": "1979-04-10-georgi-ivanov",
+   "f": "teaser",
+   "fp": "aca21f33",
+   "text": "Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard the station, the crew came home on a damaged backup engine, shut off by hand, in a steep fall that pressed them with 8 to 10 g.",
+   "page": "1979-04-10-georgi-ivanov/"
+  },
+  {
+   "ev": "1979-04-10-georgi-ivanov",
+   "f": "moments",
+   "fp": "5d9f1418",
+   "text": "The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; his commander, Nikolai Rukavishnikov, said he didn't sleep at all.",
+   "page": "1979-04-10-georgi-ivanov/"
+  }
+ ]
+}

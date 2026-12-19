@@ -13,10 +13,10 @@
   threads: [opening-space-to-everyone, new-worlds]
   tier: 4
   teaser: >-
-    Hiten wasn't built to orbit the Moon and didn't carry the fuel to get there the
-    usual way. After its little orbiter's radio failed, Edward Belbruno and James Miller
-    of JPL proposed a long, looping route on which the Sun's gravity did most of the
-    work, and Japan's engineers flew Hiten to the Moon on the fuel it had.
+    Hiten wasn't built to orbit the Moon and lacked the fuel to get there the usual way.
+    After its little orbiter's radio failed, JPL's Edward Belbruno and James Miller
+    proposed a long, looping route on which the Sun's gravity did most of the work, and
+    Japan's engineers flew it to the Moon on the fuel it had.
   goal: >-
     Hiten was a test flight for Japan's future trips to the Moon and planets. Its job
     was to try out the techniques: precise orbit control, efficient data links, swinging
@@ -237,7 +237,7 @@
   moments:
     - "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place."
     - "Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released."
-    - "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a 'techno-turkey.'"
+    - "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a \"techno-turkey.\""
   counter:
     from: 1990-04-24
     label: in orbit
@@ -337,9 +337,9 @@
   threads: [new-worlds]
   tier: 4
   teaser: >-
-    Built partly from spare parts left over from Voyager, Galileo and other missions, Magellan
-    imaged 98% of Venus, showing lava channels and pancake-shaped volcanic domes. It also
-    tested aerobraking, a fuel-saving trick later used at Mars.
+    Built partly from spare parts left over from Voyager, Galileo and other missions,
+    Magellan imaged 98 percent of Venus, showing lava channels and pancake-shaped
+    volcanic domes. It also tested aerobraking, a fuel-saving trick later used at Mars.
   goal: >-
     The Soviet Venera 15 and 16 orbiters had mapped part of Venus by radar. Magellan was
     sent to map most of the planet at about ten times sharper detail, and to track its
@@ -449,7 +449,7 @@
     newspaper could pay: "the main thing is to have the partner pay," said its chief
     engineer, Nikolai Semyonov.
   moments:
-    - "A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: 'To smoke.'"
+    - "A heavy smoker, he had to quit to fly. Asked what he was looking forward to back on Earth, he said: \"To smoke.\""
     - "Space sickness hit him hard in his first days aboard."
     - "Home again, he described himself as a bundle of appetites, starting with beer and cigarettes."
     - "Soviet space reporters were furious that the first journalist in space would be a foreigner whose network could pay in dollars, and asked to fly one of their own first."
@@ -622,18 +622,18 @@
     about 13,000 applicants. When the private British funding fell through, a Soviet-owned
     bank in London stepped in and she flew anyway.
   goal: >-
-    Project Juno was set up in 1989 as Britain's first purely commercial space mission:
-    a London company, Antequera, started with money from the Soviet-owned Moscow Narodny
-    Bank, would raise £16 million from sponsors to fly a Briton to Mir, since the
-    British government would not pay for human spaceflight. Its science director, Heinz
-    Wolff of Brunel University, wanted about 15 weightlessness experiments aboard, to
-    keep alive British research the government had stopped funding, while the Soviets,
-    as Mikhail Gorbachev opened their program to the West, wanted foreign money and
-    goodwill. When sponsorship fell short and those experiments were dropped, Helen
-    Sharman flew Soviet experiments instead: medical and agricultural tests, photographs
-    of the British Isles and a radio call with British schoolchildren. She said later
-    that what drew her was less the flight itself than the training: learning Russian
-    and living in the Soviet Union.
+    Project Juno was set up in 1989 as Britain's first purely commercial space mission,
+    since the British government would not pay for human spaceflight. A London company,
+    Antequera, started with money from the Soviet-owned Moscow Narodny Bank, would raise
+    £16 million from sponsors to fly a Briton to Mir. Its science director, Heinz Wolff
+    of Brunel University, wanted about 15 weightlessness experiments aboard, to keep
+    alive British research the government had stopped funding. The Soviets, as Mikhail
+    Gorbachev opened their program to the West, wanted foreign money and goodwill. When
+    sponsorship fell short and those experiments were dropped, Helen Sharman flew Soviet
+    experiments instead: medical and agricultural tests, photographs of the British
+    Isles and a radio call with British schoolchildren. She said later that what drew
+    her was less the flight itself than the training: learning Russian and living in the
+    Soviet Union.
   moments:
     - "She was working as a chemist at Mars, the confectionery company, when she applied."
     - "Mir's wake-up alarm sounded exactly like its emergency alarm."
@@ -718,8 +718,8 @@
     Sergei Krikalev, a flight engineer making his second trip to Mir, launched in May
     1991 with commander Anatoly Artsebarsky for a stay of about five months. Their main
     jobs were six spacewalks over the summer, for experiments, repairs and upgrades, and
-    keeping the station running between visitors, starting with Helen Sharman, the first
-    Briton in space, who flew up with them and stayed about a week.
+    keeping the station running between visitors. The first visitor, Helen Sharman,
+    Britain's first astronaut, flew up with them and stayed about a week.
   moments:
     - "The seat that might have carried his replacement went to a cosmonaut from Kazakhstan, where the launch site stood, so Krikalev stayed."
     - "His wife Elena worked as a radio operator at mission control and kept the hardest news from home to herself."
@@ -984,8 +984,8 @@
     It was Russia's first commercial spacecraft and the first Russian spacecraft
     recovered at sea.
   moments:
-    - "A Russian navy ship, the Marshal Krylov, fished the capsule out of the Pacific and carried it into Seattle. It now sits in the Museum of Flight."
-    - "Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there. The Marshal Krylov had netted the capsule in winds over 50 mph and waves up to 40 feet."
+    - "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight."
+    - "Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there."
   sources:
     - title: The Museum of Flight archives, Resurs-500 collection
       url: https://archives.museumofflight.org/repositories/2/resources/40
@@ -1082,7 +1082,7 @@
     - "Kathy Thornton let go of an old, jammed solar array, and it flapped off into space like a giant bird."
     - "Some of the correcting mirrors were the size of a nickel."
     - "At 1 a.m. on 18 December, scientists crowded around a monitor at the Space Telescope Science Institute, shouting as the first new image came in."
-    - "In January 1994 Senator Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over."
+    - "In January 1994 Senator Barbara Mikulski, once Hubble's harshest critic, held up a before-and-after picture of a star and declared that the trouble with Hubble was over."
   sources:
     - title: NASA Science, Hubble Celebrates 30th Anniversary of Servicing Mission 1
       url: https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/
@@ -1290,7 +1290,7 @@
       speaker: Alexander Viktorenko, Mir commander, answering Discovery
       source: NASA, 30 Years Ago, STS-63
   moments:
-    - "Seven of them posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came."
+    - "Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came."
     - "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too."
     - "Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window."
     - "On the same flight, physician Bernard Harris became the first African American to walk in space."
@@ -1381,7 +1381,7 @@
     own mental performance through the flight.
   moments:
     - "Norman Thagard, who reached Mir as the stay was ending, said Polyakov looked like he could wrestle a bear."
-    - "Climbing out, he reportedly told an old friend: 'We can fly to Mars.'"
+    - "Climbing out, he reportedly told an old friend: \"We can fly to Mars.\""
   sources:
     - title: NASA SP-4225, Shuttle-Mir, Mir chronology
       url: https://www.nasa.gov/history/SP-4225/mir/mir.htm
@@ -1630,9 +1630,9 @@
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 4
   teaser: >-
-    The first spacecraft to orbit a giant planet did its work through a small backup antenna
-    after its main dish failed to open. Clever data compression still saved about 70% of the
-    planned science.
+    The first spacecraft to orbit a giant planet did its work through a small backup
+    antenna after its main dish failed to open. Clever data compression still saved
+    about 70 percent of the planned science.
   goal: >-
     Galileo was sent to study Jupiter for years instead of hours: its atmosphere, its
     four big moons and its huge magnetic field. A probe was to fall into the clouds and
@@ -1964,8 +1964,8 @@
     carbonate inside the rock, formed 3.6 billion years ago in water seeping through its
     cracks, at temperatures like those on Earth's surface. In 1994 Chris Romanek and
     Everett Gibson took their microscope images to David McKay, and the three set out,
-    telling no one, to search the carbonate for fossils, looking at a much finer scale
-    than anyone had because of recent reports of extremely small bacteria on Earth. When
+    telling no one, to search the carbonate for fossils. Recent reports of extremely
+    small bacteria on Earth led them to look at a much finer scale than anyone had. When
     a leading paleobiologist told them shapes alone would never convince anyone, they
     brought in Richard Zare's laboratory at Stanford to look for the chemistry of life.
   quotes:
@@ -2530,8 +2530,9 @@
   threads: [who-gets-to-go]
   tier: 2
   teaser: >-
-    An aerospace engineer and pilot from Karnal who came to the US for graduate school, she
-    ran Columbia's robotic arm. She died aboard Columbia on its final flight in 2003.
+    An aerospace engineer and pilot from Karnal who came to the U.S. for graduate
+    school, she ran Columbia's robotic arm. She died aboard Columbia on its final flight
+    in 2003.
   moments:
     - "India's prime minister, I. K. Gujral, called her in orbit to say how proud the country was."
     - "She held licenses to fly airplanes, seaplanes and gliders, and loved flying aerobatics."
@@ -2573,8 +2574,8 @@
     second gyro report a roll 20 times too fast, and then, in a hurry, the team decided
     that this working gyro was the faulty one and turned it off. The board blamed a
     packed week of operations with no extra staff and no time for the unexpected, a team
-    too small for emergencies, and a recommended review put off after earlier warnings;
-    at any point in the five-hour emergency, checking whether that one gyro was spinning
+    too small for emergencies, and a recommended review put off after earlier warnings.
+    At any point in the five-hour emergency, checking whether that one gyro was spinning
     would have saved the spacecraft.
   moments:
     - "The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear."
@@ -2666,19 +2667,20 @@
   threads: [who-gets-to-go]
   tier: 4
   teaser: >-
-    Thirty-six years after he became the first American to orbit Earth, Glenn flew on Discovery
-    as a test subject for research on aging, then the oldest person ever to fly in space.
+    Thirty-six years after he became the first American to orbit Earth, Glenn flew on
+    Discovery as a test subject for research on aging. No one older had ever flown in
+    space.
   goal: >-
     John Glenn, grounded by NASA after his 1962 flight for fear of losing a national
     hero, had always dreamed of going back. As a senator, he noticed that what
     spaceflight does to the body resembles aging, and lobbied NASA's administrator,
-    Daniel Goldin, to fly him as a test subject. Goldin agreed if Glenn passed the same
-    physicals as other astronauts and the flight carried peer-reviewed science, and NASA
-    and the National Institute on Aging built a program around him to study bone and
-    muscle loss, balance, sleep and the immune system, among more than 80 experiments on
-    the flight.
+    Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed
+    the same physicals as other astronauts and the flight carried peer-reviewed science.
+    NASA and the National Institute on Aging built a program around him to study bone
+    and muscle loss, balance, sleep and the immune system, among more than 80
+    experiments on the flight.
   moments:
-    - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, 'Godspeed, John Glenn.' The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back."
+    - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, \"Godspeed, John Glenn.\" The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back."
     - "The same crew included Pedro Duque, the first Spanish national in space, and Japan's Chiaki Mukai on her second flight."
     - "About 250,000 people came to watch the launch."
   sources:
@@ -2779,7 +2781,7 @@
   goal: >-
     Zarya was to keep the bare station alive on its own, steering it, powering it and
     keeping it in touch with the ground until Russia's living quarters, the service
-    module, arrived. President Reagan had proposed an American station in 1984;
+    module, arrived. President Reagan had proposed an American station in 1984.
     President Clinton invited Russia aboard in 1993, to save money and draw on Russian
     experience, but mainly, in the Congressional Research Service's reading, for reasons
     of foreign policy: civilian work for Russia's rocket builders, and a reason to stop
@@ -2889,7 +2891,7 @@
     that would let Mission Control in Houston command the station through it.
   moments:
     - "Cabana said an international crew should enter as an international crew."
-    - "Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle."
+    - "Sergei Krikalev, who had come home from Mir to a vanished country six years earlier, was now flying on an American shuttle."
     - "Inside, Cabana wrote the station's first logbook entry, and the whole crew signed it. The line he remembered best: \"From small beginnings, great things come.\""
   sources:
     - title: NASA History, 20 Years Ago, STS-88 Adds Unity to ISS
@@ -3077,12 +3079,12 @@
     Commander Eileen Collins and her crew were to release the Chandra X-ray Observatory,
     the heaviest payload a shuttle ever carried, on their first day in orbit. Earth's
     air absorbs the X-rays given off by black holes and exploding stars, so astronomers
-    had wanted a powerful X-ray telescope in space since the 1970s; Chandra, the third
+    had wanted a powerful X-ray telescope in space since the 1970s. Chandra, the third
     of NASA's four Great Observatories, was built to take X-ray pictures 25 times
     sharper than any before and help explain the origin, evolution and fate of the
     universe.
   moments:
-    - "Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: 'Yikes! We don't need any more of these.'"
+    - "Seconds after liftoff a short circuit knocked out two engine controllers and a loose pin punched holes in engine cooling tubes. The flight director's reaction: \"Yikes! We don't need any more of these.\""
     - "Collins invited women who had flown in World War II and members of the Mercury 13 to her launches. \"In a way, it's like my dream come true,\" said Betty Skelton Frankman, a pioneering pilot, just before this one."
     - "First Lady Hillary Clinton announced Collins as commander."
     - "Chandra's name came from a contest that drew 6,000 entries from all 50 states and 61 countries."
@@ -3186,12 +3188,12 @@
     look for ice in the permanently dark craters at its poles. Its last act, with its
     fuel nearly gone, was a controlled crash into one of those craters near the south
     pole, in the hope of blasting out water vapor that Hubble and telescopes on Earth
-    might see; NASA put the odds below one in ten. Carolyn Porco, Gene Shoemaker's
-    former student, had the idea the day after he died in 1997 to give him the Moon as
-    his final resting place, his last chance to get there.
+    might see. NASA put the odds below one in ten. The day after Gene Shoemaker died in
+    1997, his former student Carolyn Porco had the idea of giving him the Moon as his
+    final resting place, his last chance to get there.
   moments:
     - "He once said that not going to the Moon to hit it with his own hammer was the biggest disappointment of his life."
-    - "Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: 'cut him out in little stars.'"
+    - "Planetary scientist Carolyn Porco proposed the tribute. The capsule's foil wrapping carried lines from Romeo and Juliet: \"cut him out in little stars.\""
     - "His widow, Carolyn, said that when she looked at the Moon she would wave and ask how Gene was doing."
   sources:
     - title: NASA JPL (archived), Shoemaker's ashes to fly to the Moon (1998)
@@ -3416,7 +3418,7 @@
     and then a station, the first Shenzhou capsule launched from Jiuquan and landed
     safely in Inner Mongolia the next morning.
   moments:
-    - "President Jiang Zemin chose the name Shenzhou, usually translated as 'divine vessel.'"
+    - "President Jiang Zemin chose the name Shenzhou, usually translated as \"divine vessel.\""
     - "Its 1,200-square-meter parachute had to be sewn without a single flaw, and one seamstress could make only one a year."
   sources:
     - title: CNSA, Shenzhou I spaceship

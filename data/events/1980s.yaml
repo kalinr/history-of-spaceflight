@@ -316,7 +316,7 @@
     from space.
   moments:
     - "For three years almost nobody called him the first Black person in space. The label took hold only in 1983, when reporters compared him with Guion Bluford."
-    - "Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile; he also spoke with his wife and children from space. He slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep."
+    - "Crossing Cuba at about seven in the morning on 19 September, he saw the island clearly under a few clouds, shaped from orbit like a crocodile. He also spoke with his wife and children from space, and slept only four of his eight hours of rest: if this was his only chance to be in space, he told himself, he hadn't come to sleep."
     - "Back in Havana, with Fidel Castro waiting at the airport and crowds filling the streets, his heart pounded harder than it had at liftoff, he said, and he had to hold the rail coming down the plane's steps."
   sources:
     - title: BlackPast, Arnaldo Tamayo Méndez
@@ -686,9 +686,9 @@
     safely home. The flight plan was kept gentle to spare the vehicle, while sensors
     recorded how the whole stack and the heat tiles behaved.
   moments:
-    - "Rolling to a stop, Young asked mission control, \"Do I have to take it up to the hangar, Joe?\" The capcom, Joe Allen, said they would dust it off first."
+    - "Rolling to a stop, John Young asked mission control, \"Do I have to take it up to the hangar, Joe?\" The capcom, Joe Allen, said they would dust it off first."
     - "Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965."
-    - "Crippen, the rookie, said waiting 12 years for his first flight had been well worth it."
+    - "Bob Crippen, the rookie, said waiting 12 years for his first flight had been well worth it."
   sources:
     - title: NASA, 40 Years Ago, Columbia Takes Flight!
       url: https://www.nasa.gov/history/40-years-ago-columbia-takes-flight/
@@ -934,10 +934,10 @@
     pilot, answered that housekeeping chores "are the responsibility of the host
     cosmonauts!"
   goal: >-
-    In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Savitskaya was
-    on the crew of a Soviet flight set for August. Historian Ben Evans writes that
-    beating the Americans by flying another woman first was the mission's main point;
-    she also ran experiments on how her body adapted to weightlessness.
+    In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Svetlana
+    Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans
+    writes that beating the Americans by flying another woman first was the mission's
+    main point; she also ran experiments on how her body adapted to weightlessness.
   meaning: >-
     Nineteen years passed between the first woman in space and the second, a Soviet test
     pilot who flew ten months before America's first.
@@ -995,7 +995,7 @@
     Deke Slayton.
   goal: >-
     Space Services Inc., a two-year-old Houston company run by real-estate developer
-    David Hannah, wanted to sell cheap rides to companies that wanted their own
+    David Hannah, wanted to sell cheap rides to companies that hoped to put their own
     satellites up without the government's help. Conestoga I was a test: after an
     earlier rocket blew up in 1981, the plan was an orbital flight within two years and
     then a commercial business.
@@ -1318,7 +1318,7 @@
     and catching it again, which no one had done before. Sally Ride, John Fabian and
     Rick Hauck were the first to fly from NASA's 1978 astronaut class, the first to
     include women and people of color. Physician Norman Thagard was added to study space
-    sickness, under commander Robert Crippen.
+    sickness, and Robert Crippen commanded.
   moments:
     - "Reaching orbit, she radioed: \"Ever been to Disneyland? That was definitely an E ticket.\""
     - "NASA engineers asked her whether 100 tampons was the right number for a one-week flight. She told them they could cut that in half."
@@ -1482,8 +1482,8 @@
   goal: >-
     The Oko satellites were built to spot American missile launches the moment they
     happened, by the heat of their exhaust, so Soviet leaders would have time to
-    respond. The system had only entered service in December 1982, and Petrov had been
-    told repeatedly that an American attack would come as one massive strike.
+    respond. The system had only entered service in December 1982, and Stanislav Petrov
+    had been told repeatedly that an American attack would come as one massive strike.
   cause: >-
     Sunlight, a satellite and the American missile fields lined up so that glare off
     high clouds looked like rocket plumes. An investigation reportedly found the
@@ -1662,8 +1662,8 @@
   teaser: >-
     Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf
     Merbold became the first person from outside the United States to fly on an American
-    spacecraft. Working around the clock in shifts, six people ran more than 70 experiments
-    for scientists in Europe, the US, Canada and Japan.
+    spacecraft. Working around the clock in shifts, six people ran more than 70
+    experiments for scientists in Europe, the U.S., Canada and Japan.
   goal: >-
     In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European
     astronauts would fly with it. Earlier space science had squeezed experiments into
@@ -2085,7 +2085,7 @@
     instruments useful while it waited in a slow spin. The crew was to catch it, replace
     the broken module and set it free again, or, if the repair failed, bring it home.
   moments:
-    - "Pinky Nelson bounced off it three times. Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why."
+    - "George \"Pinky\" Nelson bounced off it three times. Commander Bob Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why."
     - "The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading \"Ace Satellite Repair Co.\""
     - "The long chase left 13 percent of the fuel in the nose thrusters. \"It's STS-13 now,\" Crippen said."
   sources:
@@ -2485,10 +2485,10 @@
     By the end of March 1985, though, officials decided to try to save it, which meant
     the first docking ever with a dead station.
   cause: >-
-    Dzhanibekov traced it to a failed sensor in the system that pointed the solar
-    panels, which stopped the batteries from recharging. A problem with the telemetry
-    radio kept controllers from seeing it, so the station drained its batteries, shut
-    down and went silent.
+    Vladimir Dzhanibekov traced it to a failed sensor in the system that pointed the
+    solar panels, which stopped the batteries from recharging. A problem with the
+    telemetry radio kept controllers from seeing it, so the station drained its
+    batteries, shut down and went silent.
   moments:
     - "Asked how cold it was as he floated in, Dzhanibekov answered with a Russian slang word for bitter, biting cold."
     - "Doctors allowed only one man inside at a time, for two hours at most, while the other waited in the Soyuz in case something went wrong."
@@ -3580,11 +3580,11 @@
     harpoon.
   cause: >-
     The command was meant to switch on an instrument. With one character missing, it
-    instead started a test routine from ground checks, still in the probe's permanent
-    memory because there hadn't been time to remove it, which ended by switching off
-    attitude control. The command was never run through the usual check first, because
-    the test equipment wasn't working that day, and the probe had no protection against
-    such an error.
+    instead started a test routine left over from ground checks, still in the probe's
+    permanent memory because there hadn't been time to remove it. The routine ended by
+    switching off attitude control. The command was never run through the usual check
+    first, because the test equipment wasn't working that day, and the probe had no
+    protection against such an error.
   moments:
     - "Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut."
   sources:
@@ -3668,8 +3668,8 @@
     he had done, he answered: "Saved our lives."
   goal: >-
     Soviet troops began leaving Afghanistan in May 1988, and the Afghan flight was moved
-    up so it would happen before they were gone, a gesture of support for Mohammad
-    Najibullah's government, which the Soviets were leaving to fend for itself; the
+    up so it would happen before they were gone: a gesture of support for Mohammad
+    Najibullah's government, which the Soviets were leaving to fend for itself. The
     American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an
     Afghan air force officer chosen from more than 400 applicants, trained in about six
     months instead of the usual year and a half. On Mir he was to observe and photograph
@@ -3678,12 +3678,12 @@
   cause: >-
     As the ship passed from night into day, sunlight confused the infrared sensor that
     lines a Soyuz up by Earth's warmth, so the computer fired the braking engine seven
-    minutes late, and Lyakhov shut it off rather than come down hundreds of miles off
-    target, possibly in China. Neither the crew nor mission control knew that the
+    minutes late. Vladimir Lyakhov shut it off rather than come down hundreds of miles
+    off target, possibly in China. Neither the crew nor mission control knew that the
     guidance computer was still running the docking software from the Bulgarian visit in
     June, and the second try, three hours later, was cut short too. The government
     newspaper Izvestia broke with tradition to ask in print why the supposedly
-    fail-proof automatic systems had failed twice; the American analyst James Oberg
+    fail-proof automatic systems had failed twice. The American analyst James Oberg
     blamed a flight rushed for propaganda, while another, Nicholas Johnson, agreed it
     was rushed but doubted that had caused the fault. Afterwards the Soviets kept the
     orbital module, with its docking system, until the braking burn was done.
@@ -3993,7 +3993,7 @@
   moments:
     - "Five years earlier, Titov had been pulled off an exploding rocket by its escape tower."
     - "Soviet tradition kept the families away from the landing site; their wives waited at Star City."
-    - "Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the US and USSR. He called it the best month of his life."
+    - "Riding home with them was Jean-Loup Chrétien, who had just made the first spacewalk by anyone from outside the U.S. and USSR. He called it the best month of his life."
   sources:
     - title: UPI, Two Soviet cosmonauts who spent a record 366 days... (1988)
       url: https://www.upi.com/Archives/1988/12/21/Two-Soviet-cosmonauts-who-spent-a-record-366-days/6625598683600/

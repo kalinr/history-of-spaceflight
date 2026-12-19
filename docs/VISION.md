@@ -137,3 +137,9 @@ Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika
 - **Lead with the strongest image or fact.** Cut warm-up clauses ("For the first time, …", "In a first, …").
 - **One idea per sentence; two sentences max.** If it needs more, it goes in `summary` later.
 - **Drama comes from specifics and stakes,** not adjectives: who was at risk, what was unknown, what it cost.
+
+**House style** *(polish pass, 2026-12-19; `docs/notes/polish-pass-2026-12-19.md`)*:
+- Quotations in double quotes (the pages curl them); single quotes only for a quote inside a quote. "Percent", not %; "U.S." with periods.
+- One idea per sentence holds in goals and causes too: split a chain of semicolons or "and ... and" into sentences rather than adding clauses.
+- A moment can appear on its own (a caption, a tweet), so give a person's full name there when a surname alone would leave a reader guessing.
+- Watch "then the oldest" and "the oldest person yet to fly": they can read as "hasn't flown yet". Say "at the time".

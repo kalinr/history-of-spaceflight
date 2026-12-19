@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## 1 April 1960 | United States (NASA): TIROS-1, the first weather satellite, sends back pictures of Earth's clouds
 Page: https://www.kalinflash.com/spaceflight/1960-04-01-tiros-1/
-In short: The first weather satellite sent back television pictures of clouds and the spiral shapes of great storms. That was the beginning of the forecasts that now give people days of warning before a hurricane reaches the coast.
+In short: It sent back television pictures of clouds and the spiral shapes of great storms, the start of the forecasts that now give people days of warning before a hurricane reaches the coast.
 What they wanted: TIROS was a test of one question: could TV cameras in orbit tell weather forecasters anything useful? Meteorologists had long wished they could see whole storm systems from above and spot hurricanes days before they reached land. The project began in 1958 at ARPA, the Pentagon's research agency, and moved to NASA in 1959, with RCA building the satellite and the Weather Bureau reading the pictures.
 Moments:
 - Weather Bureau meteorologist David Johnson always said the very first picture came down in Hawaii, to six or eight people in a tent borrowed from the Air Force. They had no way to send it anywhere, so almost no one else ever saw it.
@@ -27,7 +27,7 @@ Page: https://www.kalinflash.com/spaceflight/1960-04-13-transit-1b/
 In short: Two scientists listening to Sputnik's beeps out of curiosity realized they could work out its orbit from the shift in pitch. A colleague turned the idea around: if you knew the satellite's orbit, the pitch could tell you where you were, and satellite navigation was born.
 What they wanted: The Navy needed Transit for a new kind of weapon: Polaris submarines that would fire nuclear missiles from under the sea. A missile could be aimed no better than the submarine knew its own position, and surfacing to take star sightings gave a submarine away. With Transit, a sub could raise a small antenna, get a fix in minutes and stay hidden.
 Moments:
-- They started with a borrowed radio and Guier's home tape recorder.
+- The two scientists, William Guier and George Weiffenbach, started with a borrowed radio and Guier's home tape recorder.
 - Of everyone tracking Sputnik that October, they were the only ones paying attention to its Doppler shift.
 - Transit guided Navy ships for about 40 years and paved the way for GPS.
 Voices:
@@ -49,7 +49,7 @@ Threads: Hard truths
 
 ## 12 August 1960 | United States (NASA): Echo 1, a 100-foot balloon, bounces voices across the continent
 Page: https://www.kalinflash.com/spaceflight/1960-08-12-echo-1/
-In short: A silvery Mylar balloon as wide as a ten-story building is tall reflected phone calls and radio signals from one side of the country to the other, and people could step outside at night and watch it glide across the sky.
+In short: A silvery Mylar balloon as wide as a ten-story building is tall bounced phone calls and radio signals from one side of the country to the other. At night, people could step outside and watch it glide across the sky.
 What they wanted: Echo began as an experiment on how big, light structures behaved in orbit. Bell Labs engineers John Pierce and Rudolf Kompfner saw that a giant shiny balloon could also be a mirror in the sky, and proposed bouncing phone calls and radio off it between distant stations: the first test of whether satellites could carry communications at all.
 Moments:
 - John Pierce and Rudolf Kompfner, who had dreamed up Echo, were sent out of the busy control room to a small building with only a loudspeaker. Eisenhower's recorded message came through so clearly that they took it for a local test, until a pointing glitch cut it off and they realized it had bounced off the balloon.
@@ -103,8 +103,8 @@ Content notes: Animals die
 
 ## 23 March 1961 | Soviet Union: Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight
 Page: https://www.kalinflash.com/spaceflight/1961-03-23-valentin-bondarenko/
-In short: The youngest of the first cosmonauts, 24 years old, died after a fire swept through the oxygen-rich test chamber where he was training. His name was kept secret for 25 years.
-What went wrong: At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich air, Valentin Bondarenko cleaned the spots where medical sensors had been attached with alcohol-soaked cotton and tossed it aside without looking. It landed on an electric hot plate, and in that much oxygen the fire filled the small chamber at once and caught his training suit. The doctor on duty saw it through a porthole but couldn't open the hatch until the pressure was bled off, which took several minutes. James Oberg, who spent years uncovering hidden Soviet accidents, argues that the secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1 crew in 1967.
+In short: Valentin Bondarenko, at 24 the youngest of the first cosmonauts, died after a fire swept through the oxygen-rich test chamber where he was training. His name was kept secret for 25 years.
+What went wrong: At the end of a ten-day isolation test in a pressure chamber filled with oxygen-rich air, Valentin Bondarenko wiped the spots where medical sensors had been attached, using alcohol-soaked cotton, and tossed the cotton aside without looking. It landed on an electric hot plate, and in that much oxygen the fire filled the small chamber at once and caught his training suit. The doctor on duty saw it through a porthole but couldn't open the hatch until the pressure was bled off, which took several minutes. James Oberg, who spent years uncovering hidden Soviet accidents, argues that the secrecy kept NASA from learning the lesson before an oxygen fire killed the Apollo 1 crew in 1967.
 Moments:
 - Pulled from the chamber still conscious, he kept saying it was his own fault and no one else was to blame.
 People: Valentin Bondarenko
@@ -113,7 +113,7 @@ Content notes: People die
 
 ## 12 April 1961 | Soviet Union (OKB-1 (Sergei Korolev)): Yuri Gagarin becomes the first human in space
 Page: https://www.kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
-In short: A 27-year-old pilot became the first person to leave the Earth, circling it once in 108 minutes. He came down by parachute into a farm field, where he told a frightened woman and a girl not to be afraid; he was a friend who had just come from space.
+In short: The 27-year-old pilot circled the Earth once in 108 minutes. He parachuted into a farm field and told a frightened woman and a girl not to be afraid: he was a friend who had just come from space.
 What they wanted: The Soviet Union wanted a man in orbit before America's Mercury astronauts, chosen two years earlier, could get there. No one knew whether a person could think clearly in weightlessness, and Khrushchev himself asked whether the cosmonaut would stay stable, so Vostok was built to fly itself. Its manual controls were locked, with the code in a sealed envelope for an emergency; two people quietly told Gagarin the code before launch anyway.
 Moments:
 - Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
@@ -147,7 +147,7 @@ Threads: Rivals to partners
 
 ## 21 July 1961 | United States (NASA): Gus Grissom's Liberty Bell 7 sinks after splashdown
 Page: https://www.kalinflash.com/spaceflight/1961-07-21-grissom-liberty-bell-7/
-In short: The flight went perfectly; the ending nearly didn't. Minutes after splashdown the capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
+In short: The flight went perfectly; the splashdown didn't. Minutes after it the capsule flooded and sank, and Grissom had to be pulled from the Atlantic.
 What they wanted: Gus Grissom's flight was meant to repeat Shepard's and prove it hadn't been a fluke before NASA moved on to orbit. His capsule had three upgrades: a redesigned control panel, a real window, and a new explosive hatch the astronaut could blow open to get out fast.
 What went wrong: As Grissom waited for the helicopter, the new hatch blew off and water poured in. A review board found he had not set it off, but with the capsule on the ocean floor, engineers had nothing to examine. Grissom spent weeks trying to make it happen again in other capsules and never could.
 Moments:
@@ -159,7 +159,7 @@ People: Gus Grissom
 ## 6 August 1961 | Soviet Union (OKB-1 (Sergei Korolev)): Gherman Titov spends a full day in orbit
 Page: https://www.kalinflash.com/spaceflight/1961-08-06-titov-vostok-2/
 In short: Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
-What they wanted: Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Korolev argued that the paths over the ground left no good landing zone in European Russia between the third orbit and a full day later, so the leap to a day would have to come sooner or later, and a day in orbit would show a person could live through a whole cycle of waking and sleeping. The official goals: study long weightlessness, test manual control, and observe and film the Earth.
+What they wanted: Sergei Korolev pushed for a full day in orbit. Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Korolev argued that after the third orbit, the ground tracks offered no good landing zone in European Russia until a full day later, so the leap to a day would have to come sooner or later. A day in orbit would also show that a person could live through a whole cycle of waking and sleeping. The official goals: study long weightlessness, test manual control, and observe and film the Earth.
 Why it mattered: Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
 Moments:
 - Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
@@ -167,7 +167,7 @@ People: Gherman Titov
 
 ## 29 November 1961 | United States (NASA): Enos the chimpanzee orbits the Earth, clearing the way for John Glenn
 Page: https://www.kalinflash.com/spaceflight/1961-11-29-enos-orbit/
-In short: When a lever broke, it shocked him dozens of times even for right answers, and he kept doing the task exactly as trained. He died of dysentery a year later, and no one knows what became of his body.
+In short: When a lever broke, it gave him dozens of shocks even for right answers, and he kept doing the task exactly as trained. He died of dysentery a year later, and no one knows what became of his body.
 What they wanted: Enos's flight was NASA's dress rehearsal for John Glenn: the same rocket, capsule and three-orbit plan, flown first with a chimpanzee. Doctors still worried about hours of weightlessness, and engineers wanted one more test of the cabin's life support after problems on the previous unpiloted flight.
 Moments:
 - After splashdown he waited three hours in his box, then broke free of his straps and tore off his sensors. Once out, he calmed down and ate fresh fruit.
@@ -233,7 +233,7 @@ Threads: Who gets to go, Hard truths
 
 ## 31 August 1962 | United States: Kennedy signs the Communications Satellite Act
 Page: https://www.kalinflash.com/spaceflight/1962-08-31-communications-satellite-act/
-In short: The law committed the United States to a global satellite network and created a company to run it, an early step toward space as a place of business and toward the satellites that now carry the world's calls and broadcasts.
+In short: The law committed the United States to a global satellite network and created a company to run it. It was an early step toward space as a place of business, and toward the satellites that now carry the world's calls and broadcasts.
 What they wanted: President Kennedy wanted one global satellite network, open to every country, poor ones included, and run as a business rather than by the government. Congress split three ways: one bill would have handed it to the phone companies, led by AT&T; Senator Estes Kefauver wanted the government to own it. The law took the middle road, creating a new private company, Comsat, with shares open to the public.
 Moments:
 - Ten senators filibustered, calling it a giveaway to AT&T, and Wayne Morse shouted across the floor, "I do not believe the majority leader!" On 14 August the Senate voted to cut off debate, only the fifth time it ever had and the first since 1927.
@@ -277,7 +277,7 @@ Threads: New worlds
 ## 16 June 1963 | Soviet Union: Valentina Tereshkova becomes the first woman in space
 Page: https://www.kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
 In short: A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
-What they wanted: After Gagarin, Sergei Korolev wanted to fly a woman, and since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.
+What they wanted: After Gagarin, Sergei Korolev wanted to fly a woman. Since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.
 Moments:
 - Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.
 Voices:
@@ -301,9 +301,9 @@ Content notes: People die
 ## 18 October 1963 | France: Félicette becomes the only cat to fly to space and return
 Page: https://www.kalinflash.com/spaceflight/1963-10-18-felicette/
 In short: A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
-What they wanted: After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, they had numbers instead of names; she was C341.
+What they wanted: After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, the cats had numbers instead of names; she was C341.
 Moments:
-- Her capsule landed with her hanging upside down until a helicopter crew arrived.
+- Her capsule came down with her hanging upside down, and she stayed that way until a helicopter crew arrived.
 - In 2019, more than 1,100 people crowdfunded a bronze statue of her.
 People: Félicette
 Threads: The animals who went first, Hard truths
@@ -339,7 +339,7 @@ Threads: Who gets to go, Hard truths
 
 ## 31 October 1964 | United States (NASA): Theodore Freeman becomes the first NASA astronaut to die, when a goose strikes his jet
 Page: https://www.kalinflash.com/spaceflight/1964-10-31-theodore-freeman/
-In short: A snow goose shattered his canopy as he came in to land near Houston, and both engines died. He steered away from buildings and ejected, too low for his parachute to open.
+In short: A snow goose shattered Theodore Freeman's canopy as he came in to land near Houston, and both engines died. He steered away from buildings and ejected, too low for his parachute to open.
 Moments:
 - Jim Lovell and Pete Conrad, driving back from a day of goose hunting, came upon the wreck. Lovell led the investigation and found the remains of the snow goose.
 People: Theodore Freeman, Jim Lovell, Pete Conrad
@@ -349,7 +349,7 @@ Content notes: People die
 ## 18 March 1965 | Soviet Union (OKB-1 (Sergei Korolev)): Alexei Leonov makes the first spacewalk
 Page: https://www.kalinflash.com/spaceflight/1965-03-18-leonov-first-spacewalk/
 In short: Twelve minutes alone in the void nearly killed him: his suit swelled so stiff he couldn't get back inside, so without telling the ground he bled off its air to squeeze through the hatch. Then the capsule came down far off course, and the crew spent a night in a forest surrounded by wolves.
-What they wanted: Gemini was going to try a spacewalk, and the Soviet leadership wanted one first. Soyuz wasn't ready, so engineers adapted the old Vostok capsule into Voskhod and added an inflatable airlock, designed, built and tested in nine months, because the capsule's electronics were cooled by cabin air and the whole cabin couldn't be emptied. The aim was simply to prove a person could survive outside a spacecraft, and to do it before the Americans.
+What they wanted: Gemini was going to try a spacewalk, and the Soviet leadership wanted one first. Soyuz wasn't ready, so engineers turned the old Vostok capsule into Voskhod. Its electronics were cooled by cabin air, so the whole cabin couldn't be emptied; instead they added an inflatable airlock, designed, built and tested in nine months. The aim was simply to prove a person could survive outside a spacecraft, and to do it before the Americans.
 Moments:
 - Liters of sweat were recovered from his suit afterward.
 Voices:
@@ -380,7 +380,7 @@ In short: His hand-held gas gun ran dry in three minutes, so he kept moving by t
 What they wanted: Spacewalking was one of the skills Gemini had to master for Apollo, and after Alexei Leonov went first, Gemini 4's spacewalk became America's answer. White was to show an astronaut could leave the capsule and move around outside, and to test a hand-held "zip gun" that pushed him along with bursts of gas.
 Moments:
 - The radio link between the ground and White failed, so Jim McDivitt had to relay the order to come back inside.
-- One of White's thermal gloves slipped out of the hatch before the two of them could get it shut.
+- One of White's thermal gloves slipped out of the hatch before he and Jim McDivitt could get the hatch shut.
 Voices:
 - "It's the saddest moment of my life." (Ed White, after being told several times to get back inside)
 - "I feel like a million dollars." (Ed White, just after floating out of the hatch)
@@ -419,8 +419,8 @@ People: Wally Schirra, Tom Stafford, Frank Borman, Jim Lovell
 
 ## 14 January 1966 | Soviet Union: Sergei Korolev dies, and the world finally learns the Chief Designer's name
 Page: https://www.kalinflash.com/spaceflight/1966-01-14-korolev-dies/
-In short: The man behind Sputnik, Laika and Gagarin had survived torture and a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary told the world who he was.
-What they wanted: When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the N1. The rocket had been held up by his feud with the engine designer Valentin Glushko, whose testimony, ESA's history says, had led to Korolev's arrest in 1938, and it was approved only in 1964, three years after Kennedy's challenge.
+In short: Sergei Korolev, the man behind Sputnik, Laika and Gagarin, had survived torture and a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary told the world who he was.
+What they wanted: When he died, Sergei Korolev was racing to land Soviet cosmonauts on the Moon before the Americans. His plan rested on a new spacecraft, Soyuz, and a giant rocket, the N1. The rocket had been held up by his feud with the engine designer Valentin Glushko, whose testimony, according to ESA's history, had led to Korolev's arrest in 1938. The N1 was approved only in 1964, three years after Kennedy's challenge.
 Moments:
 - His mother had told her neighbors only that his work had to do with aviation, so they took him for a pilot. When his daughter Natalia called her office to say her father had died, her colleagues didn't connect it with the Chief Designer in the news.
 People: Sergei Korolev
@@ -446,7 +446,7 @@ Threads: The animals who went first
 
 ## 28 February 1966 | United States (NASA): Astronauts Elliot See and Charles Bassett die when their jet hits the building where their spacecraft was being built
 Page: https://www.kalinflash.com/spaceflight/1966-02-28-see-and-bassett/
-In short: Coming in to land in rain, snow and fog at St. Louis, their T-38 clipped the roof of the McDonnell building where technicians were finishing the Gemini 9 capsule they were to fly. Their backups, Tom Stafford and Gene Cernan, flew the mission three months later.
+In short: Coming in to land in rain, snow and fog at St. Louis, Elliot See and Charles Bassett's T-38 clipped the roof of the McDonnell building where technicians were finishing the Gemini 9 capsule they were to fly. Their backups, Tom Stafford and Gene Cernan, flew the mission three months later.
 Moments:
 - Their spacecraft wasn't damaged. Two days later it rolled out for shipment to the Cape past a flag at half-staff.
 - It was the first time a NASA backup crew had to take over a mission.
@@ -465,7 +465,7 @@ Threads: New worlds
 ## 16 March 1966 | United States (NASA): Gemini 8 makes the first docking in space, then nearly spins out of control
 Page: https://www.kalinflash.com/spaceflight/1966-03-16-gemini-8-first-docking/
 In short: Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly. Neil Armstrong cut loose and wrestled the capsule back under control, three years before he would land on the Moon.
-What they wanted: Docking was the last big skill Apollo needed that hadn't been tried. Neil Armstrong and David Scott were to dock with an unpiloted Agena target four times and Scott was to make a long spacewalk, over three days.
+What they wanted: Docking was the last big skill Apollo needed that hadn't been tried. Over three days, Neil Armstrong and David Scott were to dock with an unpiloted Agena target four times, and Scott was to make a long spacewalk.
 What went wrong: One of Gemini's own thrusters, No. 8, had stuck on, most likely from a short circuit, though the investigation never proved it. The crew first blamed the Agena and undocked, which only made the lighter capsule spin faster. To stop it, Armstrong used the thrusters meant for reentry, and the rules then required them to come home at once.
 Moments:
 - Three Air Force pararescuers parachuted into the sea to fix a flotation collar to the capsule and wait with the crew. The destroyer Leonard F. Mason took three hours to reach them.
@@ -512,7 +512,7 @@ Threads: The dreamers, Who gets to go
 
 ## 27 January 1967 | United States (NASA): Apollo 1: Gus Grissom, Ed White and Roger Chaffee die in a launch pad fire
 Page: https://www.kalinflash.com/spaceflight/1967-01-27-apollo-1-fire/
-In short: In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds, and the inner hatch opened inward against the pressure. Every Apollo after them flew with a hatch that opened in three seconds.
+In short: In a test considered safe, a spark in the pure-oxygen cabin became an inferno in seconds, and the pressure held the inward-opening hatch shut. Every Apollo after Gus Grissom, Ed White and Roger Chaffee flew with a hatch that opened in three seconds.
 What they wanted: The "plugs-out" test was a full rehearsal of the countdown with the spacecraft running on its own power and every umbilical pulled, ending with the crew practicing a quick exit, a drill they had asked to add themselves. Because the rocket wasn't fueled, the test wasn't classed as hazardous.
 What went wrong: The review board never pinned down the exact spark, but the most likely source was an arc in wiring near the floor on Gus Grissom's side. Flammable materials sat close to the wires, in pure oxygen at more than sea-level pressure. And because the test wasn't considered dangerous, no fire, rescue or medical teams were standing by, and no one had planned for a fire inside the capsule.
 Moments:
@@ -529,7 +529,7 @@ Page: https://www.kalinflash.com/spaceflight/1967-01-27-outer-space-treaty/
 In short: Rival superpowers agreed that no nation can claim the Moon, that nuclear weapons stay out of orbit, and that astronauts are "envoys of mankind." The same day, a fire on a Florida launch pad killed three of them.
 What they wanted: Since 1957 the United States had pushed to keep nuclear weapons out of space. The Soviets at first tied any deal to removing American missile bases overseas, then dropped that demand after the 1963 test-ban treaty. Both sides wanted to stop a nuclear arms race in orbit before it started and to keep anyone from claiming the Moon, and the treaty borrowed its approach from the one that had kept Antarctica open and unarmed.
 Moments:
-- NASA's leaders were in Washington that day for a conference, and its members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34.
+- NASA's leaders were in Washington that day for a conference whose members had been invited to the White House to watch the treaty signed. That evening the news came from Launch Complex 34.
 Voices:
 - "The most important arms control development since the limited test ban treaty of 1963." (President Lyndon B. Johnson, on the treaty)
 - "It means that astronaut and cosmonaut will meet someday on the surface of the moon as brothers and not as warriors for competing nationalities or ideologies." (President Lyndon B. Johnson, at the signing in the White House East Room, 5:15 p.m., 27 January 1967)
@@ -538,7 +538,7 @@ Content notes: People die
 
 ## 24 April 1967 | Soviet Union: Vladimir Komarov becomes the first person to die during a spaceflight
 Page: https://www.kalinflash.com/spaceflight/1967-04-24-soyuz-1-komarov/
-In short: His new spacecraft failed in orbit, and on the way home its parachutes tangled and never opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
+In short: Vladimir Komarov's new spacecraft failed in orbit, and on the way home its parachutes tangled and never opened. He flew at a time of relentless Kremlin pressure for space spectaculars.
 What they wanted: Soyuz 1 was meant to be half of a showpiece: Soyuz 2 would launch the next day with three cosmonauts and dock with Vladimir Komarov's ship, and two of them would spacewalk across to come home with him. It was timed for the anniversary of Lenin's birth and the May Day holiday, after two years with no Soviet crew in space. Notes from the period suggest Komarov himself pushed to fly crews instead of more unpiloted tests.
 What went wrong: Investigators concluded that the main parachute stuck in its container: when the lid blew off, the sudden pressure difference squeezed the container out of shape, and the small drogue chute couldn't pull the main one out. The reserve then tangled with the drogue, which was still attached. Earlier test capsules hadn't revealed the flaw. Stories of Komarov cursing the Kremlin over the radio as he fell have no credible source; with the parachute antenna never deployed, no one could have heard him.
 Moments:
@@ -550,7 +550,7 @@ Content notes: People die
 
 ## 5 October 1967 | United States (NASA): Astronaut C. C. Williams dies in a jet crash, and the crew he would have joined carries him to the Moon
 Page: https://www.kalinflash.com/spaceflight/1967-10-05-cc-williams/
-In short: A mechanical failure brought down his T-38 near Tallahassee while he was flying to visit his parents. Two years later the Apollo 12 crew put a fourth star on their patch for him and left his aviator wings on the Moon.
+In short: A mechanical failure brought down C. C. Williams's T-38 near Tallahassee while he was flying to visit his parents. Two years later the Apollo 12 crew put a fourth star on their patch for him and left his aviator wings on the Moon.
 Moments:
 - Alan Bean, who took his place on the crew, asked Williams's widow, Beth, if they could take his wings to the Moon. She said it seemed the right thing to do.
 - Bean set the wings down near the edge of Surveyor Crater while Pete Conrad saluted.
@@ -587,7 +587,7 @@ Threads: Looking back at Earth
 
 ## 15 November 1967 | United States (Air Force / NASA): Michael Adams dies when his X-15 breaks apart, the first American killed on a flight to space
 Page: https://www.kalinflash.com/spaceflight/1967-11-15-michael-adams-x15/
-In short: On his first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
+In short: On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
 What they wanted: Flight 3-65 was a high-altitude research flight with a crowded schedule: eight science objectives, from measuring the Sun's spectrum above the atmosphere and the ultraviolet glow of the X-15's own exhaust to collecting micrometeorites and testing an insulating material proposed for the Saturn Moon rocket. Near the top of the climb, Michael Adams was to rock the wings so an onboard camera could scan the horizon, then hold the plane steady so the solar instrument pointed at the Sun.
 What went wrong: An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system went into violent oscillations that tore it apart. That later study also found that three of the failures had shown warning signs on earlier flights.
 Moments:
@@ -611,7 +611,7 @@ Threads: Opening space to everyone
 
 ## 8 December 1967 | United States (Air Force (Manned Orbiting Laboratory)): Robert Lawrence, America's first Black astronaut, dies in a training crash six months after his selection
 Page: https://www.kalinflash.com/spaceflight/1967-12-08-robert-lawrence/
-In short: A test pilot with a doctorate in chemistry, he was teaching the steep, engine-off glide that space shuttles would later use to land when his F-104 crashed at Edwards. Because he had never flown in space, it took 30 years for the Air Force to call him an astronaut.
+In short: Robert Lawrence, a test pilot with a doctorate in chemistry, was teaching the steep, engine-off glide that space shuttles would later use to land when his F-104 crashed at Edwards. Because he had never flown in space, it took 30 years for the Air Force to call him an astronaut.
 Moments:
 - He finished high school at 16 and college at 20.
 - Seven younger astronauts from his program later moved to NASA, and all of them flew on the shuttle. NASA's Bob Cabana said Lawrence would have been one of them.
@@ -623,7 +623,7 @@ Content notes: People die
 ## 27 March 1968 | Soviet Union: Yuri Gagarin dies in a training jet crash
 Page: https://www.kalinflash.com/spaceflight/1968-03-27-gagarin-dies/
 In short: The first human in space died at 34, with his instructor Vladimir Seryogin, in bad weather on a routine flight. Crews still visit his resting place in the Kremlin wall before they launch.
-What went wrong: A government commission concluded in secret in 1968, in findings Russia made public in 2011, that the pilots most likely swerved sharply to avoid a weather balloon, or less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in poor weather. The same decree listed failures behind the crash: the weather-scout plane landed only a minute before they took off, when the rules called for 30 to 50 minutes; the airfield's only radar altimeter had been broken since the previous November; no one plotted their flight on a map; and the jet carried drop tanks the training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a different account: an Su-15 fighter flying far below its assigned altitude passed close enough to flip the MiG into a spin. The pilot he blamed has never been named.
+What went wrong: A government commission concluded in secret in 1968 (Russia made its findings public in 2011) that the pilots most likely swerved sharply to avoid a weather balloon, or less likely the top of a cloud layer, and their MiG-15 trainer stalled and spun in poor weather. The same decree listed failures behind the crash: the weather-scout plane landed only a minute before they took off, when the rules called for 30 to 50 minutes; the airfield's only radar altimeter had been broken since the previous November; no one plotted their flight on a map; and the jet carried drop tanks the training rules forbade. In 2013 Alexei Leonov, a member of the commission, gave a different account: an Su-15 fighter flying far below its assigned altitude passed close enough to flip the MiG into a spin. The pilot he blamed has never been named.
 Moments:
 - His younger daughter, Galina, was seven. She remembered asking whether he wanted to go to space again. Very much, he told her.
 - Thirty years later some 4,000 people gathered at the crash site. An 11-year-old girl told a visiting reporter she had studied Gagarin in world history, not Russian: "He belongs to world."
@@ -667,13 +667,13 @@ Page: https://www.kalinflash.com/spaceflight/1969-01-16-soyuz-4-5/
 In short: For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov, left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
 What they wanted: Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.
 Moments:
-- The spacewalkers carried newspapers and letters for Shatalov, including papers with news of his own launch: the first space mail.
-- Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Yeliseyev freed it.
+- The spacewalkers, Aleksei Yeliseyev and Yevgeny Khrunov, carried newspapers and letters for Soyuz 4's Vladimir Shatalov, including papers with news of his own launch: the first space mail.
+- Yevgeny Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Aleksei Yeliseyev freed it.
 People: Vladimir Shatalov, Boris Volynov, Aleksei Yeliseyev, Yevgeny Khrunov
 
 ## 22 May 1969 | United States (NASA): Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing
 Page: https://www.kalinflash.com/spaceflight/1969-05-22-apollo-10/
-In short: Stafford and Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, the three became the fastest humans ever, at 24,791 miles an hour.
+In short: Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 24,791 miles an hour.
 What they wanted: Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all the unknowns" standing between NASA and a Moon landing. It was meant to fly every part of a landing mission except the touchdown: the whole Apollo spacecraft carried to the Moon, the lunar module undocked and flown down over the site chosen for Apollo 11, then back up to rejoin John Young in the command module.
 Moments:
 - "We is down among 'em, Charlie," Cernan radioed as Snoopy skimmed the surface.
@@ -707,7 +707,7 @@ Threads: Who gets to go, New worlds
 ## 19 November 1969 | United States (NASA): Apollo 12 survives two lightning strikes and lands beside a waiting robot
 Page: https://www.kalinflash.com/spaceflight/1969-11-19-apollo-12/
 In short: Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
-What they wanted: Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed, so Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
+What they wanted: Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
 Moments:
 - Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
 - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.

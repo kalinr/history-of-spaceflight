@@ -25,7 +25,7 @@ Content notes: War and weapons
 
 ## 24 October 1946 | United States (Army / Johns Hopkins Applied Physics Laboratory): The first photographs of Earth from space
 Page: https://www.kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-from-space/
-In short: For the first time, people saw their own world from above the sky: grainy frames from a film camera 65 miles up, showing the curve of the Earth against the black of space.
+In short: Grainy frames from a film camera 65 miles up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.
 What they wanted: The camera wasn't there to take pictures of Earth for their own sake. Engineers needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed to know which way their instruments had pointed, so the photos were mainly a way to track the rocket. Clyde Holliday, the Johns Hopkins engineer who built the camera, saw more in them.
 Moments:
 - Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists "jumping up and down like kids" when they found the film intact.
@@ -35,7 +35,7 @@ Threads: Looking back at Earth
 
 ## 20 February 1947 | United States (Army / Harvard / Naval Research Laboratory): Fruit flies become the first animals sent to space and brought back alive
 Page: https://www.kalinflash.com/spaceflight/1947-02-20-fruit-flies/
-In short: The first living things to cross into space were insects in a canister with some seeds, sent to find out whether the radiation up there would harm a living body, and they came back alive.
+In short: Insects in a canister with some seeds were the first living things to cross into space, sent to find out whether the radiation up there would harm a living body. They came back alive.
 What they wanted: Scientists from Harvard and the Naval Research Laboratory proposed the experiment, and a panel at White Sands that was handing out room on captured V-2s approved it. They wanted to know what cosmic radiation would do to living cells. Fruit flies were the natural choice: cheap, quick to breed, and the animal in which Hermann Muller had shown that radiation causes mutations, work that won him a Nobel Prize months before the launch. Corn seeds went along too.
 Moments:
 - The canister drifted down for 50 minutes under two parachutes whose ribbons were woven with metal mesh so radar could follow them, and the recovery crew picked it up right away. The flies were alive.
