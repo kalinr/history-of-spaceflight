@@ -137,7 +137,7 @@ When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's dire
 
 A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 
-*What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during the IGY. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
+*What they wanted:* Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and Soviet leaders backed it as a show of Soviet science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during that science year. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
 
 > “Now, somehow, in some new way, the sky seemed almost alien.” — Lyndon B. Johnson, Senate Majority Leader, remembering the night at his Texas ranch  
 > “They have put one small ball in the air.” — President Dwight D. Eisenhower, at his press conference five days later, trying to calm the country  

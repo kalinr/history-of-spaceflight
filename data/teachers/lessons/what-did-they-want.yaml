@@ -22,15 +22,55 @@ goals:
     event.
 hard_topics: The Cold War is in the background of several of them.
 
+# `card_text` is a short, plain version of the event's "What they wanted" section for the cards
+# (teacher review, 2026-12-19: the full text reads at about an 11th-grade level). It restates the
+# event's own `goal` and keeps the evidence the motive chart and "said versus meant" need. The
+# full text is on the full-text cards, for the harder version.
 events:
   - id: 1957-10-04-sputnik-1
+    card_text: >-
+      Officially, Sputnik was the Soviet Union's part in a worldwide science year. Soviet leaders
+      also wanted to show off Soviet science, and saw it might have military uses. But its
+      designer, Sergei Korolev, was racing the Americans. He built the simplest satellite that
+      could reach orbit and send a signal, so he would get there first.
   - id: 1960-08-11-discoverer-13-corona
+    card_text: >-
+      The U.S. government said Discoverer was a science program that would bring mice and
+      monkeys home from space. Really, it was a spy satellite called Corona. It was built to
+      photograph the whole Soviet Union and find out how many long-range missiles and bombers
+      the Soviets had.
   - id: 1969-07-20-apollo-11-moon-landing
+    card_text: >-
+      Officially, Apollo was about exploring the Moon and learning how to work there. But in a
+      recorded meeting in 1962, President Kennedy said he was "not that interested in space."
+      Only beating the Russians, he said, made the cost worth it.
   - id: 1975-04-19-aryabhata
+    card_text: >-
+      India's space agency wanted to learn to build its own satellites and run them from home.
+      About 200 Indian engineers and scientists built Aryabhata. It carried three science
+      experiments, and the Soviet Union agreed to launch it.
   - id: 1975-07-17-apollo-soyuz-handshake
+    card_text: >-
+      The United States and the Soviet Union had promised to rescue each other's astronauts. But
+      their spacecraft couldn't connect. So in 1972 the two rivals agreed to build a way to dock
+      together, and to test it with an Apollo and a Soyuz.
   - id: 1982-09-10-cospas-sarsat-first-rescue
+    card_text: >-
+      In 1972 a plane carrying two U.S. congressmen disappeared in Alaska and was never found.
+      Engineers saw that a satellite could hear a crashed plane's emergency beacon from anywhere.
+      The United States, Canada, France and the Soviet Union built matching systems and joined
+      them.
   - id: 2001-04-28-dennis-tito
+    card_text: >-
+      Dennis Tito had wanted to fly in space ever since Yuri Gagarin's flight in 1961. At almost
+      60, he decided it was "now or never." His ticket was a lot of money for Russia's space
+      agency: close to 15 percent of its yearly budget, the BBC reported.
   - id: 2018-05-11-bangabandhu-1
+    card_text: >-
+      Bangladesh was paying satellite companies in other countries about $14 million a year for
+      its TV channels and other services. A satellite of its own would keep that money at home.
+      It would also carry TV and internet to faraway places, and keep people connected in
+      disasters. It was named for Sheikh Mujibur Rahman, the country's founding leader.
 
 materials:
   - The event cards at the end of this page, one set per group of three or four, cut apart.
@@ -39,8 +79,10 @@ materials:
   - A projector, to show an event page when a group wants to see more.
 
 prep: >-
-  Print and cut the cards. Each card shows the date, who did it, the event and its "What they
-  wanted" section, the part of every event page that says what the people behind it set out to do.
+  Print and cut the cards. Each card shows the date, who did it, the event and a short, plain
+  version of its "What they wanted" section, the part of every event page that says what the
+  people behind it set out to do. Strong readers can use the full-text cards, printed separately
+  at the bottom of this page.
 
 steps:
   - name: Quick write
@@ -79,6 +121,40 @@ questions:
     people on the ground)?
   - Who gets to decide what a country does in space? Who paid for these missions?
 
+# Under "About 50 minutes in all" (teacher review, 2026-12-19).
+timing: >-
+  That's every minute, with none for handing out cards or forming groups. Short on time? Make the
+  paragraph homework, or do the card sort one day and the paragraph the next.
+
+# Words to know, for the board. General meanings, not facts about the events.
+words:
+  - word: motive
+    means: the reason someone does something
+  - word: satellite
+    means: a machine sent up to circle the Earth, or another world
+  - word: orbit
+    means: the path something takes around a planet, moon or star
+  - word: Soviet Union
+    means: a country made up of Russia and its neighbors, ruled from Moscow, from 1922 to 1991
+  - word: Cold War
+    means: the rivalry between the United States and the Soviet Union from the late 1940s to 1991,
+      fought with spies, arms and races rather than a war between the two
+  - word: cover story
+    means: a false explanation given in public to hide the real one
+  - word: claim, evidence, reasoning
+    means: what you think, the facts that support it, and how those facts prove it
+
+# Standards it fits, checked against each standard's own text (teacher review, 2026-12-19).
+standards:
+  - code: Common Core RH.6-8.6
+    about: Find the parts of a text that show its author's point of view or purpose ("said versus
+      meant").
+  - code: Common Core WHST.6-8.1
+    about: Write an argument about history, with a claim and evidence (the paragraph).
+  - code: C3 Framework D2.His.4.6-8
+    about: Analyze the factors that shaped people's points of view in different eras (why each
+      country wanted what it did, on the motive chart).
+
 check: >-
   The paragraph: a clear claim, at least two pieces of evidence that each name their event, and
   reasoning that connects them. The exit ticket shows whether they can name a motive of their own
@@ -88,7 +164,8 @@ easier: >-
   Use four cards (Sputnik, Corona, COSPAS-SARSAT, Dennis Tito) and give sentence starters: "One
   reason was ... because the card says ..."
 harder: >-
-  Add newer events about companies (Blue Origin's and SpaceX's founding, Musk's Mars plan) and ask
+  Use the full-text cards, with each event's whole "What they wanted" section. Add newer events
+  about companies (Blue Origin's and SpaceX's founding, Musk's Mars plan) and ask
   how the motives changed once companies, not just governments, went to space.
 
 make_it_yours:
@@ -126,8 +203,12 @@ key:
   - id: 2018-05-11-bangabandhu-1
     motives: Money, helping people on Earth (TV, internet, disasters), national pride
 
+# `easy` puts each event's card_text on the cards; `full_text` adds a second set, printed on its
+# own, with the whole "What they wanted" section.
 cards:
   show: [date, actors, title, goal]
+  easy: true
+  full_text: true
 sheets:
   - title: Motive chart
     intro: >-
@@ -157,3 +238,16 @@ sheets:
         prompt: "My reasoning: how does the evidence prove my claim?"
       - lines: 2
         prompt: "Someone might disagree because"
+  - title: "Grading guide: my argument"
+    intro: How the paragraph will be graded. Use it to check your own before you hand it in.
+    rubric:
+      columns: ["", "Strong (3)", "Getting there (2)", "Not yet (1)"]
+      rows:
+        - ["Claim", "Answers the question clearly and says why.", "Answers the question, but the
+            why is fuzzy.", "No clear answer to the question."]
+        - ["Evidence", "Two or more pieces of evidence, each naming its event.", "One piece of
+            evidence, or evidence that doesn't name its event.", "No evidence from the cards."]
+        - ["Reasoning", "Explains how each piece of evidence proves the claim.", "Explains some of
+            it, or just repeats the evidence.", "No link between the evidence and the claim."]
+        - ["The other side", "Gives a fair reason someone might disagree.", "Mentions the other
+            side without a reason.", "Leaves out the other side."]

@@ -165,4 +165,6 @@
     A data lesson using the timeline as a spreadsheet (the events.csv file I've attached, one row
     per event with its date, countries, threads and more). Give me click-by-click steps for Google
     Sheets, since I'm not confident with spreadsheets. Students count events by decade and by
-    country, make a chart, and explain one pattern they find.
+    country, make a chart, and explain one pattern they find. The countries column can list
+    more than one country, separated by semicolons (an event done together lists all of them),
+    so any formula for counting by country has to handle that.

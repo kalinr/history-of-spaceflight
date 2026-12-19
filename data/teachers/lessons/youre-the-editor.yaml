@@ -86,6 +86,34 @@ questions:
   - Should a book include events that were mostly failures? Why or why not?
   - Who should decide what goes into history books?
 
+# Under "About 100 minutes in all" (teacher review, 2026-12-19).
+timing: >-
+  Each day fills its 50 minutes, with none for handing out sheets or forming groups. Short on
+  time? Make the letter homework, or skip the tally and go straight from choosing to the reveal.
+
+# Words to know, for the board. General meanings, not facts about the events.
+words:
+  - word: significant
+    means: important enough to be remembered, because of what it changed or what it shows
+  - word: criteria
+    means: the tests you use to judge something (one of them is a criterion)
+  - word: editor
+    means: the person who decides what goes into a book or publication, and what's left out
+  - word: counterargument
+    means: the best case against your claim, which a strong argument answers
+
+# Standards it fits, checked against each standard's own text (teacher review, 2026-12-19).
+standards:
+  - code: C3 Framework D2.His.3.9-12
+    about: Judge why people and events are seen as significant, and how that depends on time and
+      context (the criteria and the choosing).
+  - code: C3 Framework D2.His.6.9-12
+    about: Analyze how the point of view of the people writing a history shapes it (the reveal,
+      and the editor's choices).
+  - code: Common Core WHST.9-10.1 and WHST.11-12.1
+    about: Write an argument about history, with criteria, evidence and an answer to the other
+      side (the letter to the editor).
+
 check: >-
   The letter: a clear claim, at least two criteria applied to the event, specific evidence from
   its page, and a fair answer to the other side.
@@ -102,8 +130,8 @@ make_it_yours:
     are the events marked as book picks.
   - English class? Have students rewrite the teaser of the event they argued for, to make the
     case in two sentences.
-  - "Your students' letters can go to the real editor: the project takes suggestions through the
-    feedback link at the bottom of the teacher page."
+  - "Your students' letters can go to the real editor. Send them together, as one class batch with
+    students' names left off, through the feedback link at the bottom of the teacher page."
 
 sheets:
   - title: "The {decade}: {count} events"
@@ -153,3 +181,16 @@ sheets:
         prompt: "Someone might argue the other way, because"
       - lines: 2
         prompt: "But I still think so, because"
+  - title: "Grading guide: letter to the editor"
+    intro: How the letter will be graded. Use it to check your own before you hand it in.
+    rubric:
+      columns: ["", "Strong (3)", "Getting there (2)", "Not yet (1)"]
+      rows:
+        - ["Claim", "Names the event and says clearly whether to add or cut it.", "Names the event,
+            but the case is unclear.", "No clear event or claim."]
+        - ["Criteria", "Applies at least two criteria and explains how the event meets them (or
+            doesn't).", "Names criteria without applying them.", "No criteria."]
+        - ["Evidence", "Specific details from the event's page that back up each criterion.",
+            "General statements, or one detail.", "No evidence from the page."]
+        - ["The other side", "States the best argument the other way and answers it fairly.",
+            "Mentions the other side without answering it.", "Leaves out the other side."]

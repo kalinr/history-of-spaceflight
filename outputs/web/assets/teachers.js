@@ -84,11 +84,6 @@
       .then(r => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
       .then(j => { events = j.events; })
       .catch(() => { events = false; });
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { load(); io.disconnect(); } },
-        { rootMargin: "400px" });
-      io.observe(form);
-    }
 
     const matches = (setId, e) => {
       const [kind, value] = setId.split(":");
@@ -186,7 +181,15 @@
     }
     const pre = new URLSearchParams(location.search).get("idea");
     if (pre && cfg.ideas.some(i => i.id === pre)) { f.idea.value = pre; applyIdea(pre); }
-    render();
+    // The builder starts on a decade, whose text has to be loaded, so build the first prompt
+    // only when the builder comes near the screen: most visits never scroll that far.
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); render(); } },
+        { rootMargin: "400px" });
+      io.observe(form);
+    } else {
+      render();
+    }
   }
 
   // ---------------------------------------------------------------- printable cards

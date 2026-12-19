@@ -159,9 +159,16 @@ def event_sets(site, events, outputs):
     sets.append({"id": "book", "name": "The biggest moments (the book picks)", "group": "Other",
                  "ids": [ev["id"] for ev in events if included(ev, "book", outputs)]})
     # The whole timeline is far too long to paste, so the builder asks for the file instead.
-    sets.insert(0, {"id": "all", "name": "The whole timeline: I'll attach the file", "group": "The whole timeline",
-                    "ids": [ev["id"] for ev in events]})
+    # Last, not first: attaching a file is the hardest path for the teacher the builder is
+    # written for, so it's an option rather than the default (teacher review, 2026-12-19).
+    sets.append({"id": "all", "name": "The whole timeline: I'll attach the file", "group": "The whole timeline",
+                 "ids": [ev["id"] for ev in events]})
     return sets
+
+
+# The lesson builder's starting set: one copy-and-paste decade, the one most teachers come for
+# (teacher review, 2026-12-19). About 14,000 words with everything, 9,000 in the short version.
+BUILDER_DEFAULT_SET = "decade:1960s"
 
 
 # ---------------------------------------------------------------- prompts
@@ -232,10 +239,22 @@ def lesson_plain(lesson):
     if lesson.get("questions"):
         out.append("Discussion questions:")
         out += [f"- {flat(q)}" for q in lesson["questions"]]
+    if lesson.get("timing"):
+        out.append(f"About the time: {flat(lesson['timing'])}")
     out.append(f"Check for understanding: {flat(lesson['check'])}")
     out.append(f"To make it easier: {flat(lesson['easier'])}")
     out.append(f"To make it harder: {flat(lesson['harder'])}")
+    if lesson.get("words"):
+        out.append("Words to know:")
+        out += [f"- {w['word']}: {flat(w['means'])}" for w in lesson["words"]]
+    if lesson.get("standards"):
+        out.append("Standards it fits:")
+        out += [f"- {s['code']}: {flat(s['about'])}" for s in lesson["standards"]]
     for e in lesson.get("events") or []:
+        if e.get("read_aloud"):
+            out.append(f"Read-aloud line for {e['id']}: {flat(e['read_aloud'])}")
+        if e.get("card_text"):
+            out.append(f"Short card text for {e['id']}: {flat(e['card_text'])}")
         if e.get("note"):
             out.append(f"Teacher note on {e['id']}: {flat(e['note'])}")
     return "\n".join(out)
@@ -328,6 +347,8 @@ def build(site, views0):
         for e in entries:
             v = site.event_view(by_id[e["id"]], depth)
             v["note"] = flat(e.get("note")) or None
+            v["read_aloud"] = flat(e.get("read_aloud")) or None   # printed on the card, for young readers
+            v["card_text"] = flat(e.get("card_text")) or None     # a plain "What they wanted" for the cards
             v["content_notes"] = [notes_table[n]["label"] for n in by_id[e["id"]].get("content_notes") or []]
             v["book"] = included(by_id[e["id"]], "book", outputs)
             views.append(v)
@@ -390,7 +411,8 @@ def build(site, views0):
     site.write("teachers", "teachers.html", **site.common(
         1, "teachers/", lessons=lesson_cards, ideas=ideas, downloads=downloads, data_downloads=data_downloads,
         hard=hard, notes_table=notes_table, resources=teach["resources"], simple_prompt=simple_prompt(prompts),
-        builder=builder, set_groups=grouped(sets), worksheets=teach["worksheets"], feedback_url=feedback_url(site),
+        builder=builder, set_groups=grouped(sets), builder_default=BUILDER_DEFAULT_SET,
+        worksheets=teach["worksheets"], feedback_url=feedback_url(site),
         event_total=len(events), page_scripts=["teachers.js"], page_title="For teachers"))
     pages.insert(0, "teachers/")
     return pages

@@ -47,7 +47,7 @@
 
 <section class="wrap teach-sec" id="lessons" aria-labelledby="lessons-h">
   <h2 id="lessons-h">Sample lessons</h2>
-  <p class="sec-intro">Ready to teach, with steps, questions, printables and notes on making each one your own. Each also has a prompt that hands the whole plan to an AI app to adapt for your class.</p>
+  <p class="sec-intro">Ready to teach, with steps, questions, printables and notes on making each one your own. Each also has a prompt that hands the whole plan to an AI app to adapt for your class. They work as plans to leave for a substitute too: every step has its minutes, the handouts print from the page, and beyond the printouts they need little more than a projector.</p>
   <ul class="lesson-cards">
   {% for l in lessons %}
     <li>
@@ -145,7 +145,7 @@
             <select name="set">
               {% for grouper, members in set_groups %}
               <optgroup label="{{ grouper }}">
-                {% for s in members %}<option value="{{ s.id }}">{{ s.name }}{% if s.id != 'all' %} ({{ s.ids | length }}){% endif %}</option>{% endfor %}
+                {% for s in members %}<option value="{{ s.id }}"{% if s.id == builder_default %} selected{% endif %}>{{ s.name }}{% if s.id != 'all' %} ({{ s.ids | length }}){% endif %}</option>{% endfor %}
               </optgroup>
               {% endfor %}
             </select>

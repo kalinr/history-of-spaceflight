@@ -43,6 +43,10 @@
       <h3>You'll need</h3>
       <ul>{% for m in lesson.materials %}<li>{{ m | sq }}</li>{% endfor %}</ul>
       <p>{{ lesson.prep | sq }}</p>
+      {% if lesson.words %}
+      <h3>Words to know</h3>
+      <dl class="words">{% for w in lesson.words %}<div><dt>{{ w.word }}</dt><dd>{{ w.means | sq }}</dd></div>{% endfor %}</dl>
+      {% endif %}
     </section>
   </div>
 
@@ -53,7 +57,7 @@
       <li><span class="step-name">{{ s.name }}</span> <span class="mins">{{ s.minutes }} min</span><p>{{ s.do | sq }}</p></li>
     {% endfor %}
     </ol>
-    <p class="total">About {{ lesson.steps | sum(attribute='minutes') }} minutes in all.</p>
+    <p class="total">About {{ lesson.steps | sum(attribute='minutes') }} minutes in all.{% if lesson.timing %} {{ lesson.timing | sq }}{% endif %}</p>
   </section>
 
   {% if lesson.questions %}
@@ -77,6 +81,7 @@
         <p class="when">{{ v.date }}</p>
         <h3><a href="{{ v.url }}">{{ v.title }}</a></h3>
         <p>{{ v.teaser }}</p>
+        {% if v.read_aloud %}<p class="t-note"><b>Read aloud (on the card).</b> {{ v.read_aloud | sq }}</p>{% endif %}
         {% if v.note %}<p class="t-note"><b>Teacher note.</b> {{ v.note | sq }}</p>{% endif %}
         {% if key[v.id] %}<p class="t-note"><b>Motives.</b> {{ key[v.id].motives }}.{% if key[v.id].said_vs_meant %} <b>Said versus meant:</b> {{ key[v.id].said_vs_meant | sq }}{% endif %}</p>{% endif %}
       </li>
@@ -97,10 +102,19 @@
     </section>
   </div>
 
-  <section aria-labelledby="yours-h">
-    <h2 id="yours-h">Make it yours</h2>
-    <ul>{% for m in lesson.make_it_yours %}<li>{{ m | sq }}</li>{% endfor %}</ul>
-  </section>
+  <div class="lesson-grid">
+    <section aria-labelledby="yours-h">
+      <h2 id="yours-h">Make it yours</h2>
+      <ul>{% for m in lesson.make_it_yours %}<li>{{ m | sq }}</li>{% endfor %}</ul>
+    </section>
+    {% if lesson.standards %}
+    <section aria-labelledby="std-h">
+      <h2 id="std-h">Standards it fits</h2>
+      <ul class="standards">{% for s in lesson.standards %}<li><b>{{ s.code }}.</b> {{ s.about | sq }}</li>{% endfor %}</ul>
+      <p class="tip">Your state's own standards may number these differently.</p>
+    </section>
+    {% endif %}
+  </div>
 </div>
 
 <section class="teach-band no-print" id="adapt" aria-labelledby="adapt-h">
@@ -119,11 +133,28 @@
     <section class="card-sheet" aria-label="Event cards">
       <p class="no-print">Cards: print, then cut apart. {% if 'picture' in cards.show %}Every picture's credit and license is printed under it.{% endif %}</p>
       <div class="cards cards-4">
-        {% for v in events %}{{ teach.card(v, cards.show) }}{% endfor %}
+        {% for v in events %}{{ teach.card(v, cards.show, easy=cards.easy) }}{% endfor %}
       </div>
     </section>
     {% endif %}
     {% for sh in sheets %}{{ teach.sheet(sh) }}{% endfor %}
   </div>
 </div>
+
+{% if cards and cards.full_text %}
+{# The harder version's cards, with each event's whole "What they wanted" section. Printed on
+   their own, so "Print the handouts" doesn't print both sets. #}
+<div class="handouts printable" id="full-cards">
+  <div class="wrap">
+    <h2 class="no-print handouts-h">Full-text cards, for the harder version</h2>
+    <div class="no-print lesson-tools"><button type="button" class="btn" data-print="full-cards">Print the full-text cards</button></div>
+    <section class="card-sheet" aria-label="Full-text event cards">
+      <p class="no-print">The same events with each one's whole "What they wanted" section, as it reads on its event page.</p>
+      <div class="cards cards-4">
+        {% for v in events %}{{ teach.card(v, cards.show) }}{% endfor %}
+      </div>
+    </section>
+  </div>
+</div>
+{% endif %}
 {% endblock %}

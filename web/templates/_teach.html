@@ -36,6 +36,17 @@
     </tbody>
   </table>
   {% endif %}
+  {% if sh.rubric %}
+  {# A grading guide: the first column names each criterion, the rest describe each level. #}
+  <table class="fill-table rubric">
+    <thead><tr>{% for c in sh.rubric.columns %}<th scope="col">{{ c | sq }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for r in sh.rubric.rows %}
+      <tr><th scope="row">{{ r[0] | sq }}</th>{% for cell in r[1:] %}<td>{{ cell | sq }}</td>{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
   {% if sh.rows %}
   <table class="event-list">
     <thead><tr>
@@ -57,8 +68,9 @@
 </section>
 {% endmacro %}
 
-{# One printable card. `show` lists what's on it: picture, date, actors, title, teaser, goal. #}
-{% macro card(v, show) %}
+{# One printable card. `show` lists what's on it: picture, date, actors, title, read_aloud, teaser,
+   goal. With `easy`, "What they wanted" is the lesson's short card_text when it has one. #}
+{% macro card(v, show, easy=False) %}
 <article class="card">
   {% if 'picture' in show and v.hero and v.hero.cleared and v.hero.local %}
   <figure class="card-pic">
@@ -69,8 +81,10 @@
   {% if 'date' in show %}<p class="card-date">{{ v.date }}</p>{% endif %}
   {% if 'actors' in show %}{{ ui.actors(v.actors) }}{% endif %}
   {% if 'title' in show %}<h3>{{ v.title }}</h3>{% endif %}
+  {% if 'read_aloud' in show and v.read_aloud %}<p class="card-read">{{ v.read_aloud | sq }}</p>{% endif %}
   {% if 'teaser' in show %}<p>{{ v.teaser }}</p>{% endif %}
-  {% if 'goal' in show and v.goal %}<p class="card-label">What they wanted</p><p>{{ v.goal }}</p>{% endif %}
+  {% set goal = v.card_text if easy and v.card_text else v.goal %}
+  {% if 'goal' in show and goal %}<p class="card-label">What they wanted</p><p>{{ goal | sq }}</p>{% endif %}
 </article>
 {% endmacro %}
 

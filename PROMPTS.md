@@ -474,3 +474,7 @@ Then: "Sure thanks go ahead and make the map" (an image map for the 1950s and 60
 > Can you review the teacher resources. Tell me how much real world value they might have. Walk through them like you were a teacher and give me some feedback.
 
 > Okay, those all sound like good ideas though I'm gonna wait to show it off till ive done some more edits and found people pics. Let's capture all these and do them next.
+
+## 2026-12-19: Teacher review fixes
+
+> Okay go ahead and do the stuff that doesn't require me

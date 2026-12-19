@@ -20,30 +20,50 @@ goals:
   - Imagine the view, and share it in a drawing and a sentence.
 
 # The events, in the order they're shown. `note` is for the teacher: what to point out.
+# `read_aloud` is one or two short sentences for grades 2–5, printed on the picture card and
+# read in the picture walk (teacher review, 2026-12-19); it restates the event's own text.
 events:
   - id: 1946-10-24-first-photo-of-earth-from-space
+    read_aloud: >-
+      In 1946, a camera rode a rocket 65 miles up and took the first pictures of Earth from
+      space. They show the curve of the Earth against the black sky.
     note: >-
       The very first. Ask what they can see: the curve of the Earth and the black of space. Then
       share the moment: when the film came back safe, the scientists were "jumping up and down
       like kids."
   - id: 1959-08-14-explorer-6-first-photo-from-orbit
+    read_aloud: >-
+      In 1959, a satellite took the first picture of Earth from orbit: a blurry patch of
+      clouds. Engineers put it together by hand, from strips of paper.
     note: >-
       Engineers built this picture by hand, one strip of paper for each line, and when NASA showed
       it, some reporters called it a fake. Would your class have believed it?
   - id: 1968-12-24-apollo-8-earthrise
+    read_aloud: >-
+      In 1968, three astronauts flew around the Moon and saw the Earth rise over it. This
+      picture wasn't in their plan: they hurried to find color film and take it.
     note: >-
       Read what Jim Lovell said from lunar orbit: "The Earth from here is a grand oasis in the big
       vastness of space."
   - id: 1972-12-07-blue-marble
+    read_aloud: >-
+      In 1972, astronauts on their way to the Moon took a picture of the whole Earth, lit by
+      the Sun. It became one of the best-known pictures ever taken.
     note: >-
       Turn your copy upside down together, to see the Earth the way the crew did. No one can say
       for sure which of the three astronauts took it.
   - id: 1990-02-14-pale-blue-dot
+    read_aloud: >-
+      In 1990, a spacecraft very far away turned its camera back toward home. The whole
+      Earth is a tiny speck, smaller than one dot of the picture.
     note: >-
       Earth is smaller than one dot of the picture: can the class find it? Read Carl Sagan's words:
       "That's here. That's home. That's us." Candy Hansen, the scientist who first found Earth in
       the picture, said it struck her how special the planet looked, and how easily hurt.
   - id: 2013-07-19-day-the-earth-smiled
+    read_aloud: >-
+      In 2013, a spacecraft at Saturn took a picture of Earth as a tiny dot under Saturn's
+      rings. People knew it was coming, and went outside to smile.
     note: >-
       Carolyn Porco asked everyone on Earth to step outside at that minute and smile. Find the dot
       that is us.
@@ -70,8 +90,9 @@ steps:
     minutes: 15
     do: >-
       For each event, in order: show its picture and ask "What do you notice? What do you wonder?"
-      Read the teaser (shorten it for younger students) and share the teacher note. Then a
-      student clips that card onto the string, so the timeline grows across the room.
+      Read the line printed on its card (it's also under each event below) and share the
+      teacher note. Then a student clips that card onto the string, so the timeline grows across
+      the room.
   - name: Talk it over
     minutes: 10
     do: >-
@@ -95,16 +116,44 @@ questions:
   - In 2013 people went outside to smile while a spacecraft near Saturn took their picture.
     Would you have? What would you have wanted to say?
 
+# Under "About 45 minutes in all" (teacher review, 2026-12-19: no lesson left room for
+# handing things out).
+timing: >-
+  That's every minute, with none for handing out postcards or putting up the string. Hang the
+  string before class, or do the picture walk one day and the postcards the next.
+
+# Words to know, for the board. General meanings, not facts about the events.
+words:
+  - word: rocket
+    means: a machine that pushes itself up fast by blasting hot gas out the bottom
+  - word: satellite
+    means: a machine sent up to go around and around the Earth, or another world
+  - word: orbit
+    means: the path something takes going around a planet, moon or star
+  - word: astronaut
+    means: a person who travels into space
+  - word: spacecraft
+    means: any machine that travels in space, with or without people on board
+
+# Standards it fits, checked against each standard's own text (teacher review, 2026-12-19).
+# `about` says in our words how this lesson meets it.
+standards:
+  - code: C3 Framework D2.His.1.K-2
+    about: Put several events in time order (the string timeline).
+  - code: C3 Framework D2.His.1.3-5
+    about: Make and use a timeline of related events to compare how things changed (the talk
+      over the finished timeline, and the card check).
+
 check: >-
   Give each student three cards out of order. Can they put them in order and tell you one thing
   that changed?
 
 easier: >-
-  Use four pictures (1946, Earthrise, Blue Marble, Pale Blue Dot). Skip the teasers and just look
-  and talk. Students can draw the postcard without writing.
+  Use four pictures (1946, Earthrise, Blue Marble, Pale Blue Dot). Skip the card lines and just
+  look and talk. Students can draw the postcard without writing.
 harder: >-
-  Older students write two sentences on the back of each card: what the picture shows, and why it
-  mattered to people. They can also add the first weather-satellite pictures (TIROS 1) and ask how
+  Read each event page's teaser as well as the card line. Older students write two sentences on
+  the back of each card: what the picture shows, and why it mattered to people. They can also add the first weather-satellite pictures (TIROS 1) and ask how
   pictures from space help us on the ground.
 
 make_it_yours:
@@ -112,13 +161,12 @@ make_it_yours:
     forecasts that warn people before hurricanes.
   - Teaching maps or geography? Pair the Blue Marble with a globe, and ask which continents the
     class can find.
-  - Short on time? Do the picture walk one day and the postcards the next.
   - Every event in the "Looking back at Earth" thread works here. The lesson builder on the
     teacher page can make a new version for your grade.
 
 # Printables at the end of the page.
 cards:
-  show: [picture, date, title]
+  show: [picture, date, title, read_aloud]
 sheets:
   - title: Postcard from space
     intro: Draw on the top half and write on the bottom half, then fold along the dashed line.
