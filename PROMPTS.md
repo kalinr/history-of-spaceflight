@@ -504,3 +504,14 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-19: Calendar feeds
 
 > Let's go ahead and add the calendar feature as we planned
+
+## 2026-12-20: Future events (brainstorm; notes in `docs/notes/future-events-2026-12-20.md`)
+
+> I want to add a set of future items. Missions that are in the works, things like return to the moon, SpaceXs data centers in space, any bigger better space telescopes in the works,etc. Then I want some long term events like moon and asteroid mining, space elevator, mass drivers on the moon, generation ships, spin gravity, maybe even star mining. Probably not a Dyson sphere though. Don't start building yet but let's start brainstorming. What events would you suggest for this? Do you have other thoughts on this idea?
+
+> Do you think this should be on a separate page or do you think we should continue the current timeline? What do you mean by shape?
+
+> I like all your item ideas except the deep time ones. They might have solid dates but I don't think they mean much to a human. Maybe a couple that are more vague but meaningful. I'm trying to think of a couple isaac Arthur videos about billions of years in the future when we are spread across the galaxy or even farther
+> Oh and I was thinking we could have a near term event as a possible accident where satellites collide and spread cascading debris that cuts off our ability to get to orbit.
+
+> Yeah go ahead and save the notes. I think we are ready to draft it out. I think the debris cascade one should include a note on how we can or are planning to prevent it and what could we do if it does happen. Do you have other questions? I should probably move to another chat for that?
