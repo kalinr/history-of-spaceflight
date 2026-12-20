@@ -500,3 +500,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-19: This week in the header
 
 > I like the this week page. Can you make it a standard secondary page so we add one more link for it in the top right
+
+## 2026-12-19: Calendar feeds
+
+> Let's go ahead and add the calendar feature as we planned

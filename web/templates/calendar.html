@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{#- Spaceflight in your calendar (scripts/calendar_feed.py; PLAN, Phase 8): the two subscribable
+    feeds, then a form that builds a one-time .ics in the browser (web/static/calendar.js) from
+    the JSON below. The words come from data/calendar.yaml. -#}
+{% block title %}{{ data.title }} | {{ site.title }}{% endblock %}
+{% block description %}{{ data.lead | trim }}{% endblock %}
+{% block og_title %}{{ data.title }}{% endblock %}
+{% block body_class %}cal{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>{{ data.title }}</h1>
+    <p class="lede">{{ data.lead | sq }}</p>
+  </div>
+</header>
+
+<section class="wrap cal-sec" id="subscribe" aria-labelledby="subscribe-h">
+  <h2 id="subscribe-h">Subscribe</h2>
+  <div class="cal-feeds">
+  {% for f in feeds %}
+    <article class="cal-feed" id="feed-{{ f.id }}" aria-labelledby="feed-{{ f.id }}-h">
+      <h3 id="feed-{{ f.id }}-h">{{ f.heading }}</h3>
+      <p class="meta">{{ f.count }} events on {{ f.days }} days of the year</p>
+      <p>{{ f.blurb | sq }}</p>
+      <p class="cal-buttons">
+        <a class="btn primary" href="{{ f.links.webcal }}">Apple Calendar</a>
+        <a class="btn" href="{{ f.links.google }}" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn" href="{{ f.links.outlook }}" target="_blank" rel="noopener">Outlook</a>
+      </p>
+      <p class="cal-small">Outlook for work or school? <a href="{{ f.links.outlook_work }}" target="_blank" rel="noopener">Use this link</a>. Any other calendar app takes this address:</p>
+      <div class="cal-address">
+        <input type="text" readonly value="{{ f.links.url }}" aria-label="Address of the {{ f.heading | lower }} calendar" spellcheck="false">
+        <button type="button" class="btn" data-copy hidden>Copy</button>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  <ul class="cal-notes">
+  {% for n in data.subscribe_notes %}<li>{{ n | sq }}</li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="cal-band" id="build" aria-labelledby="build-h">
+  <div class="wrap">
+    <h2 id="build-h">{{ data.builder.heading }}</h2>
+    <p class="sec-intro">{{ data.builder.intro | sq }}</p>
+    <noscript><p class="attach-note">The calendar file is made in your browser, so this part needs JavaScript. The two calendars above work without it.</p></noscript>
+    <form class="builder cal-builder" id="cal-builder" hidden>
+      <div class="cal-grid">
+        <div class="cal-groups">
+          <fieldset>
+            <legend>Start from</legend>
+            <p class="actions cal-start">
+              {% for f in feeds %}<button type="button" class="btn" data-start="{{ f.follows }}">{{ f.heading }} ({{ f.count }})</button>
+              {% endfor %}<button type="button" class="btn" data-start="">Clear</button>
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Threads</legend>
+            <div class="cal-checks" data-group="h"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Countries and agencies</legend>
+            <div class="cal-checks cal-cols" data-group="c"></div>
+          </fieldset>
+        </div>
+        <fieldset class="cal-events">
+          <legend>Events</legend>
+          <label class="cal-filter">Find an event
+            <input type="search" placeholder="Apollo, Mars, Tereshkova…" autocomplete="off">
+          </label>
+          <div class="cal-list" tabindex="-1"></div>
+        </fieldset>
+      </div>
+      <div class="cal-make">
+        <p class="cal-count status" aria-live="polite"></p>
+        <label class="cal-name">Name for your calendar
+          <input type="text" value="{{ data.builder.default_name }}" maxlength="80">
+        </label>
+        <p class="attach-note">{{ data.builder.warning | sq }}</p>
+        <p class="actions"><button type="submit" class="btn primary" disabled>Download my calendar</button></p>
+        <h3>Adding the file</h3>
+        <ul class="cal-how">
+        {% for h in data.builder.how %}<li><b>{{ h.app }}:</b> {{ h.text | sq }}</li>
+        {% endfor %}
+        </ul>
+      </div>
+    </form>
+  </div>
+</section>
+
+<div class="wrap">
+  <p class="cal-note">{{ data.note | sq }} Drawn from the {{ count }} events on the web timeline with an exact date. Want just this week? See <a href="{{ this_week_url }}">This week in spaceflight</a>.</p>
+</div>
+<script type="application/json" id="cal-data">{{ payload | safe }}</script>
+{% endblock %}

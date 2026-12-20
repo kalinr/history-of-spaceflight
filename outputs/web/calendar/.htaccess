@@ -1,0 +1,5 @@
+# Serve calendar files as calendars (scripts/calendar_feed.py). Safe to delete if the
+# host already does; if this folder ever shows a server error, delete this file.
+<IfModule mod_mime.c>
+  AddType "text/calendar; charset=utf-8" .ics
+</IfModule>

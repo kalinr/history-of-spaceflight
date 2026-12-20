@@ -1,0 +1,74 @@
+# Calendar feeds (PLAN, Phase 8; Kalin, 2026-12-18, built 2026-12-19), built by
+# scripts/calendar_feed.py from build_web.py into outputs/web/calendar/.
+#
+# Two calendars people subscribe to once (each anniversary an all-day event that repeats every
+# year, with the teaser and a link to its page), plus a "build your own" page whose downloads
+# are a one-time copy that won't update. Kalin's calls: two feeds, the book highlights and
+# everything on the web; a plain yearly repeat with no "N years ago"; one subscribe link per
+# feed on one page, not buttons on every event page; no per-thread feeds.
+#
+# Each feed follows an existing output (`follows`), so it always holds exactly that output's
+# events (data/outputs.yaml and each event's `outputs` exceptions decide it) and needs no
+# tier of its own. Events known only to the month or year are left out: a calendar needs a day.
+# Page text lives here; the event text (title, teaser) comes from the events.
+
+title: Spaceflight in your calendar
+lead: >-
+  Every anniversary on this timeline, in the calendar you already use. Subscribe once and each
+  event shows up on its day, every year, with a link to its page.
+
+feeds:
+  - id: highlights
+    name: "History of Spaceflight: highlights"   # what the calendar is called in people's apps
+    file: spaceflight-highlights.ics
+    follows: book
+    heading: Highlights
+    blurb: >-
+      The biggest steps, the ones picked for the book. About one every three days, so it stays
+      a pleasant surprise.
+  - id: everything
+    name: "History of Spaceflight: everything"
+    file: spaceflight-everything.ics
+    follows: web
+    heading: Everything
+    blurb: >-
+      Every event on the timeline that has an exact date. Some days have several, many have none.
+
+# Under the two feeds.
+subscribe_notes:
+  - >-
+    Subscribing keeps the calendar up to date by itself: when an event is added or corrected
+    here, your calendar picks it up the next time it checks, which can be a few hours or about a
+    day later.
+  - >-
+    The anniversaries are all-day events marked as free time, with no alerts, and you can hide or
+    remove the calendar whenever you like.
+  - >-
+    Google Calendar's phone app can't subscribe to a calendar. Use the Google Calendar button on a
+    computer once, and the calendar shows on your phone from then on.
+
+builder:
+  heading: Build your own
+  intro: >-
+    Want only some of them? Pick threads, countries or single events, and your browser makes a
+    calendar file to download and add to your calendar.
+  warning: >-
+    A file you make here is a one-time copy: it won't update when the timeline changes. For a
+    calendar that keeps itself current, subscribe to one of the two above.
+  default_name: My spaceflight anniversaries
+  # How to add the downloaded file, one line per app.
+  how:
+    - app: iPhone or iPad
+      text: open the file, then tap Add All.
+    - app: Mac
+      text: open the file and pick the calendar to add it to.
+    - app: Google Calendar
+      text: >-
+        on a computer, open Settings, then Import & export, and import the file. Make a new
+        calendar for it first, so you can remove them all at once by deleting that calendar.
+    - app: Outlook
+      text: in the calendar, choose Add calendar, then Upload from file.
+
+note: >-
+  Anniversaries fall on the calendar date of the event. Events known only to the month or year
+  aren't included.

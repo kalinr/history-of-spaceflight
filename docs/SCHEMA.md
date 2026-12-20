@@ -105,7 +105,7 @@ outputs: {book: keep}      # tier 5, but the book needs it
 outputs: {tweets: keep}    # tier 0: tweets only
 ```
 
-The logic lives in `scripts/selection.py`. Every output builder picks its events through `included()` there, so the rules live in one place. `build_text.py --output book` writes the list exactly as one output will use it.
+The logic lives in `scripts/selection.py`. Every output builder picks its events through `included()` there, so the rules live in one place. The two calendar feeds (PLAN, Phase 8) have no tier of their own: they follow the book and the web (`follows` in `data/calendar.yaml`), exceptions included, and leave out events without an exact day. `build_text.py --output book` writes the list exactly as one output will use it.
 
 *(Changed 2026-12-13. Tier was a 1–3 prominence scale with a separate keep/maybe/drop status; Kalin simplified it to one 0–6 scale. Old tiers became 1→5, 2→4, 3→3, matching what they originally meant: headline = web + PDF + video, full entry = web + PDF, brief = web.)*
 

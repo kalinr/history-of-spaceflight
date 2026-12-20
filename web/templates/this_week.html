@@ -34,7 +34,7 @@
     </aside>
   </section>
   <noscript><p class="week-empty">This page works out the week in your browser, so it needs JavaScript. The <a href="{{ home }}">timeline</a> has every event in date order.</p></noscript>
-  <p class="week-note">{{ data.note | sq }} Drawn from the {{ count }} events on the web timeline with an exact date; the arrow keys change the week.</p>
+  <p class="week-note">{{ data.note | sq }} Drawn from the {{ count }} events on the web timeline with an exact date; the arrow keys change the week. Want them in your own calendar, every week? <a href="{{ calendar_url }}">Subscribe to a spaceflight calendar</a>.</p>
 </div>
 <script type="application/json" id="week-data">{{ payload | safe }}</script>
 {% endblock %}

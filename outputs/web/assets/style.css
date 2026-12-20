@@ -663,3 +663,49 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .week:fullscreen .week-when { font-size: clamp(16px, 1.3vw, 20px); }
 @media (min-width: 560px) { .week:fullscreen .week-ev.has-img { grid-template-columns: clamp(180px, 16vw, 280px) minmax(0, 1fr); } }
 @media print { .week-bar { display: none !important; } .week-ev { break-inside: avoid; } }
+
+/* ------------------------------------------------------------ Spaceflight in your calendar (PLAN, Phase 8)
+   The two subscribable feeds and the build-your-own form (scripts/calendar_feed.py, calendar.js). */
+
+.cal h2 { font-size: clamp(28px, 3.4vw, 38px); margin-bottom: 16px; }
+.cal h3 { font-size: 21px; margin: 22px 0 8px; }
+.cal-sec { padding-top: 44px; }
+.cal-feeds { display: grid; gap: 20px; }
+@media (min-width: 900px) { .cal-feeds { grid-template-columns: 1fr 1fr; } }
+.cal-feed { background: var(--panel); border-radius: 4px; padding: 22px 24px 20px; border-top: 4px solid var(--limb); }
+.cal-feed h3 { margin: 0 0 4px; font-size: 26px; }
+.cal-feed .meta { font: 500 14px/1.4 var(--sans); color: var(--muted); margin: 0 0 10px; }
+.cal-feed p { margin: 0 0 14px; }
+.cal-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.cal-small { font: 15px/1.5 var(--sans); color: var(--muted); }
+.cal-address { display: flex; gap: 8px; }
+.cal-address input { flex: 1; min-width: 0; font: 14px/1.3 ui-monospace, "SF Mono", Menlo, Consolas, monospace; padding: 10px;
+  color: var(--ink); background: var(--dust); border: 1px solid var(--rule); border-radius: 3px; }
+.cal-address .btn { padding-block: 9px; }
+.cal-notes { max-width: 70ch; margin: 22px 0 0; padding-left: 1.2em; font-size: 17px; }
+.cal-notes li { margin-bottom: 8px; }
+.cal-band { background: var(--panel); margin-top: 52px; padding-block: 44px 48px; border-block: 1px solid var(--rule); }
+.cal-builder[hidden] { display: none; }
+.cal-grid { display: grid; gap: 8px 48px; }
+@media (min-width: 1000px) { .cal-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.cal-start { margin-top: 0; }
+.cal-checks .n, .cal-list time { font: 14px/1.4 var(--sans); color: var(--muted); }
+.cal-checks .n { margin-left: 2px; }
+.cal-cols { columns: 2; column-gap: 20px; }
+.cal-cols label { break-inside: avoid; }
+.builder.cal-builder label.check { font-size: 15px; }
+.cal-filter input, .cal-name input { display: block; width: 100%; max-width: 420px; margin-top: 4px; font: 16px/1.3 var(--sans);
+  padding: 9px 10px; color: var(--ink); background: var(--dust); border: 1px solid var(--rule); border-radius: 3px; }
+.cal-list { max-height: min(560px, 70vh); overflow-y: auto; border: 1px solid var(--rule); border-radius: 3px; padding: 4px 14px 10px; background: var(--dust); }
+.cal-decade h4 { font: 600 16px/1.3 var(--sans); margin: 14px 0 8px; color: var(--muted); }
+.cal-decade[hidden], .cal-row[hidden] { display: none; }
+.cal-row { display: flex; align-items: baseline; gap: 8px; }
+.cal-row label.check { flex: 1; min-width: 0; }
+.cal-open { flex: none; font: 15px/1 var(--sans); color: var(--muted); text-decoration: none; padding: 2px 4px; }
+.cal-open:hover, .cal-open:focus-visible { color: var(--flame); }
+.cal-make { max-width: 70ch; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.cal-count { font-size: 17px; color: var(--ink); margin: 0 0 16px; }
+.cal-make .btn:disabled { opacity: .5; cursor: default; }
+.cal-how { padding-left: 1.2em; margin: 0; }
+.cal-how li { margin-bottom: 6px; }
+.cal-note { font: 14px/1.5 var(--sans); color: var(--muted); margin: 32px 0 64px; max-width: 80ch; }
