@@ -120,10 +120,20 @@ Claude's suggestion: the Sun and the galaxy, maybe ending on the last stars.
 
 ## Questions for Kalin
 
-- [ ] Placement: one timeline with a "today" line (Claude's suggestion), or a separate page?
-- [ ] Which outputs get future events? Suggestion: web, text and tweets get everything; the book and video get only Someday and the far future.
-- [ ] Which far-future events, and how many?
-- [ ] Add the history candidates above (Starcloud-1, Suncatcher's haiku, Kessler's 1978 warning)?
+All answered on cards, 2026-12-20:
+
+- [x] Placement: **one timeline**, continuing past a "today" line (as suggested).
+- [x] Outputs: **split by output** (as suggested). Web, text and tweets get every future event; the book and video get only Someday and the far future, since target dates go stale in print.
+- [x] Far future: **saving life from the Sun** and **settling the galaxy**. Another galaxy and the last stars stay out (keep them in the data at tier 0 if drafted, or leave them undrafted).
+- [x] History additions: **all four**: Starcloud-1 (Nov 2025), Suncatcher's haiku (Oct 2026), Kessler and Cour-Palais's 1978 paper, and Russia's 2021 ASAT test (check the details).
+
+## Next: drafting
+
+1. SCHEMA and `build_text.py`: the future status, dates past today, the order key, era text; keep future events out of the calendar feeds, This week and counters.
+2. The four history additions, drafted like any event (goal, teaser, moments, sources, `content_notes` check).
+3. The future events, Planned first, then Could happen, Someday and the far future, each with a goal ("What they want"), a teaser, "What stands in the way" and sources; check every *(check)* above.
+4. Web: the "today" divider, styling and labels for future entries; rebuild.
+5. Starter pictures (NASA concept art first) and Watch-row videos (Isaac Arthur for the far future).
 
 ## Sources (read 2026-12-20)
 
