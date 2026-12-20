@@ -190,6 +190,22 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .story .teaser { font-size: clamp(21px, 2.3vw, 25px); line-height: 1.45; }
 .disputed { font: 15px/1.5 var(--sans); color: var(--muted); }
 
+/* ------------------------------------------------------------ the future (Kalin, 2026-12-20)
+   Past a "today" line the timeline turns to what hasn't happened yet: Coming up, Could
+   happen, Someday, the far future. Future rows hang from a dashed line with hollow dots,
+   and their pages say plainly that none of it has happened. */
+.today-line { position: relative; scroll-margin-top: 72px; margin: 56px 0 8px; padding: 18px 0 18px 36px; border-top: 3px solid var(--flame); }
+.today-line::before { content: ""; position: absolute; left: 4px; top: -11px; width: 14px; height: 14px; border-radius: 50%; background: var(--flame); border: 3px solid var(--dust); }
+.today-line p { margin: 0; font: 600 clamp(19px, 2.2vw, 24px)/1.3 var(--sans); color: var(--ink); }
+.decade.future h2 { color: var(--muted); }
+.row.future .dot::before { border-left-style: dashed; }
+.row.future .dot::after { background: var(--dust); border-color: var(--muted); border-style: dashed; }
+.row.future:target .dot::after, .row.future:hover .dot::after { background: var(--dust); border-color: var(--flame); }
+.row.future .when { font-style: italic; }
+.row.future .thumb img { opacity: .85; }
+.future-label { display: inline-block; margin: 14px 0 -6px; padding: 3px 10px; border: 1px dashed currentColor; border-radius: 999px; font: 600 13px/1.3 var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--on-band-soft); }
+.future-note { font: 15px/1.5 var(--sans); color: var(--muted); border-left: 3px dashed var(--rule); padding-left: 12px; }
+
 .quote-note { display: block; font-style: italic; margin-top: 4px; }
 .voices { margin-top: 40px; }
 .voices h2 { font-size: 22px; margin-bottom: 14px; }

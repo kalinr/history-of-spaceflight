@@ -129,11 +129,26 @@ All answered on cards, 2026-12-20:
 
 ## Next: drafting
 
-1. SCHEMA and `build_text.py`: the future status, dates past today, the order key, era text; keep future events out of the calendar feeds, This week and counters.
-2. The four history additions, drafted like any event (goal, teaser, moments, sources, `content_notes` check).
-3. The future events, Planned first, then Could happen, Someday and the far future, each with a goal ("What they want"), a teaser, "What stands in the way" and sources; check every *(check)* above.
-4. Web: the "today" divider, styling and labels for future entries; rebuild.
+1. [x] SCHEMA and `build_text.py`: the future status, dates past today, the order key, era text; keep future events out of the calendar feeds, This week and counters. *(2026-12-20: a `future` block with `kind`, `as_of`, `when`, `order` and `since`; `quarter` and `decade` precisions for targets; `sort_key()` used by every output; upkeep warnings; SCHEMA, "Future events".)*
+2. [x] The four history additions, drafted like any event (goal, teaser, moments, sources, `content_notes` check). *(2026-12-20: `1978-06-01-kessler-debris-warning`, `2021-11-15-russia-asat-test` (content note: war), `2025-11-02-starcloud-1`, `2026-10-30-suncatcher-haiku`, all tier 4. New thread, "The junk we leave behind" (`orbital-debris`), with China's 2007 test and the Iridium–Cosmos collision.)*
+3. [x] The future events, Planned first, then Could happen, Someday and the far future, each with a goal ("What they want"), a teaser, "What stands in the way" and sources; check every *(check)* above. *(2026-12-20: 42 events in `data/events/future.yaml`; see "Drafted" below.)*
+4. [x] Web: the "today" divider, styling and labels for future entries; rebuild. *(2026-12-20: the timeline's decade bar ends in "Future", which jumps to the today line; future rows hang from a dashed line with hollow dots; each future page has a label above its date and a "This hasn't happened yet" line.)*
 5. Starter pictures (NASA concept art first) and Watch-row videos (Isaac Arthur for the far future).
+
+## Drafted *(2026-12-20)*
+
+Kalin: "Let's draft the future events." Everything is in `data/events/future.yaml`, ids starting `future-`, so pages keep their addresses when dates slip.
+
+- **Coming up (25, tier 4):** Starship propellant transfer, Haven-1 (early 2027); Artemis III, Gaganyaan's first crew, Xuntian, Chang'e-7, PLATO, the first orbital data centers (2027); uncrewed Starship and Blue Moon landings (late 2027 or early 2028); Artemis IV (by the end of 2028); the first Starship to Mars (late 2028 at the earliest); SR-1 Freedom (December 2028); Apophis (13 April 2029); Psyche (August 2029); China's moonwalk and the Moon reactor (2030); Europa Clipper and Juice at Jupiter (2030–31); the station's deorbit (end of 2030 or early 2031); MMX's Phobos samples and Tianwen-3's Mars samples (2031); Dragonfly on Titan (late 2034); LISA (2035); the Voyagers going silent (by about 2036); NewAthena (late 2030s); the Habitable Worlds Observatory (2040s).
+- **Could happen (1, tier 4):** the debris cascade, with how we're preventing it ("How we're trying to stop it") and what we could do ("If it happens"), as Kalin asked.
+- **Someday (14):** lunar ice for fuel (since 1961), asteroid mining (1911), spin gravity (1883), space solar power (1968), a mass driver on the Moon (1950), the first child born off Earth, a city on Mars (1948), O'Neill cylinders (1974), a space elevator (1895), the Sun-lens telescope (1979), a probe to another star (2016), terraforming Mars (1973), a generation ship (1918), star lifting (1985). Ten at tier 6 (book and video); space solar power, the Sun-lens telescope, terraforming and star lifting at 4.
+- **The far future (2, tier 6):** life from Earth escaping a brightening Sun (in about a billion years) and settling the galaxy (in millions of years).
+
+**Calls Claude made** (in open questions, "Needs Kalin"): the label "Coming up" instead of "In the works", since Apophis, the Voyagers and the deorbit aren't projects; the PDF takes the Coming up events (tier 4), the book and video only Someday and the far future; the arrivals as separate events; Gaganyaan, SR-1 Freedom, the Moon reactor, Tianwen-3 and Dragonfly added from "worth a look"; Rosalind Franklin, Comet Interceptor and Tianwen-2 at 311P left out. "Moon bases" became the Moon reactor plus China's research station inside the moonwalk and Chang'e-7 entries. Ground-based lasers for small debris are left out until sourced.
+
+**The *(check)* items:** NASA's reactor target is a 20 kW Lunar Reactor-1 ready by 2030 (the 2025 directive asked for 100 kW); Haven-1's latest stated target is Q1 2027 ("2027" on 2026-12-15); Xuntian, 2027 (CSST paper, no CMSA date); Ramses is approved and launches with JAXA's DESTINY+ in April–May 2028, arriving February 2029; Psyche arrives August 2029, Europa Clipper 11 April 2030, Juice July 2031, Dragonfly late 2034; the Voyagers could stay in contact until about 2036; the Habitable Worlds Observatory, 2040s; the ISS crew did shelter in Soyuz MS-19 and Crew Dragon in 2021; ClearSpace-1 now targets Proba-1, launching in 2030; MMX launched on 20 October 2026; the cradle quote is Tsiolkovsky's, but NASA's translation of his 1911–12 article words it differently from the famous version (noted on the quote). Starshot has been on hold since 2025.
+
+**Still open** (open questions, "Future events"): Chang'e-7's and star lifting's sources, Goddard's publication date, Apophis's size, the Gateway's pause date, a source for the two-year Mars windows, and Vast's artificial-gravity goal.
 
 ## Sources (read 2026-12-20)
 

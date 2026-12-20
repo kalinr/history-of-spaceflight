@@ -140,3 +140,7 @@ ESA:
 ISS:
   name: International Space Station partners
   emoji: null
+WORLD:
+  name: Everyone on Earth
+  emoji: null
+  flag: false          # far-future events belong to no one country (SCHEMA, "Future events")

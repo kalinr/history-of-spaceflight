@@ -38,8 +38,13 @@
 
 <nav class="decades" aria-label="Decades">
   <div class="wrap">
+  {% set ns = namespace(future=false) %}
   {% for decade, evs in decades %}
+    {% if not evs[0].future %}
     <a href="#d{{ decade }}" data-decade="{{ decade }}">{{ decade }}</a>
+    {% elif not ns.future %}{% set ns.future = true %}
+    <a href="#today" data-decade="future">Future</a>
+    {% endif %}
   {% endfor %}
   </div>
 </nav>

@@ -57,6 +57,8 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] **The same text twice on one page** *(polish pass, 2026-12-19; list in `docs/notes/polish-pass-2026-12-19.md`, "Worth a look")*: on about a dozen pages a moment repeats the goal or cause (Pale Blue Dot, Hubble Deep Field, Alcântara, Amos-6, Inspiration4, Chang'e 6, Starliner, Parker), and a few "Why it mattered" sections retell a neighboring event (Skylab 2, whose cause is also word for word Skylab's launch; Pioneer 10 at Jupiter; the second N1; Voyager 1 interstellar). *Suggestion: drop the repeat wherever the fact stays on the same page; nothing would leave the page.*
 - [ ] **Goals and causes past four sentences** *(polish pass, 2026-12-19)*: about 45 run 110–145 words (Helen Sharman, Phạm Tuân, Tamayo Méndez, Soyuz TM-5, Ofeq 1, the SOHO and Gagarin causes...). Shortening them means cutting facts or moving the overflow into `summary`. *Suggestion: decide together with the `summary` question below.*
 
+- [ ] **Future events: calls Claude made while drafting** *(2026-12-20; `docs/notes/future-events-2026-12-20.md`)*: (1) the planned label is "Coming up", not "In the works", because Apophis, the Voyagers going quiet and the station's deorbit aren't projects anyone is working on; (2) the PDF (tier 4) takes the Coming up events too, since it's rebuilt with the site, while the book and video take only Someday and the far future as you asked; (3) ten of the 14 Someday events are at tier 6 (book and video), and space solar power, the Sun-lens telescope, terraforming Mars and star lifting at 4; (4) the planetary arrivals became separate events (Psyche; Europa Clipper and Juice together; MMX; Tianwen-3; Dragonfly), and Gaganyaan, SR-1 Freedom, the Moon reactor and Tianwen-3 were added from the "worth a look" list; Rosalind Franklin, Comet Interceptor and Tianwen-2 at 311P were left out. *Suggestion: keep all four.*
+
 ## Fact checks before the book
 
 ### Conflicts between sources
@@ -201,6 +203,17 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `1962-04-26-ariel-1`: "Starfish prime 35mm frame" is credited to the US Department of Defense but licensed CC BY-SA 4.0 by its uploader; DoD photos are usually public domain. Recorded as Commons gives it.
 - [ ] New Shepard boosters on four people events (`2021-07-20-wally-funk`, `2021-10-13-shatner`, `2024-05-19-ed-dwight`, `2025-12-20-michaela-benthaus`): the only free pictures are of a flown booster shown at Oshkosh in 2017, so each page has one, captioned as the type of rocket they flew. Swap in a photo of their own flight if a free one turns up.
 - [x] Licenses SCHEMA has no value for: Korea's KOGL Type 1 (attribution only; KARI's photos of Nuri on Commons) and the GPL (the classic 1999 SETI@home screensaver screenshot). Both are usable under Kalin's rules. *Suggestion: add `KOGL-1` and `GPL-2.0` to SCHEMA's list, then add those pictures.* *Done 2026-12-19 (Kalin): both are in SCHEMA and the scripts (both count as free for the book), Nuri has two KARI photos (its launch on the first flight, the hero, and the rocket raised on the pad) plus KARI's CC BY film of the June 2022 launch, and SETI@home has the classic version 3.08 program.*
+
+### Future events *(2026-12-20)*
+
+- [ ] **Chang'e-7** (`future-change-7`, `verified: false`): its four parts, the hopper and the August 2026 delay come from azmth, a secondary source; check against CNSA.
+- [ ] **Star lifting** (`future-star-lifting`, `verified: false`): Criswell's 1985 chapter wasn't read; find a better source before the book.
+- [ ] **Goddard's "The Ultimate Migration"** (`future-generation-ship`, `verified: disputed`): first published 1963 (Smithsonian) or November 1972 (Gizmodo, Centauri Dreams)?
+- [ ] **Apophis** (`future-apophis-flyby`): its size (JPL ">300 m", Bern ~375 m, often 340 m) and whether it will be visible without a telescope, before adding that.
+- [ ] **The Gateway's pause** (`future-sr-1-freedom`): March 2026 per the brainstorm (from Wikipedia); confirm from NASA.
+- [ ] **Mars launch windows** (`future-mars-city`, `future-first-starship-to-mars`): "about every two years" is stated without its own source; add Space.com's or NASA's.
+- [ ] **Spin gravity** (`future-spin-gravity`): Vast lists artificial gravity among its goals (brainstorm); find Vast's own words before adding it.
+- [ ] **Upkeep**: every Coming up event carries `as_of: 2026-12-20`; `build_text.py` warns when one is six months old or its target has passed.
 
 ## Gaps
 

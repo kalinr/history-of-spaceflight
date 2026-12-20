@@ -14,6 +14,13 @@ base_url: https://www.kalinflash.com/spaceflight/
 # One line under the Prologue heading (events before 1945), after its year span.
 prologue_intro: Novels, equations, the first rockets and the war that came before.
 
+# One line under each future section's heading (SCHEMA, "Future events"; Kalin, 2026-12-20).
+future_intros:
+  planned: Built or flying, with each target date as it stood on the day its page gives. Dates like these often slip.
+  possible: Not anyone's plan, but a real risk, and what people are doing about it.
+  someday: No dates yet. Real physics, and dreams far older than most people think.
+  far: Where all of this could lead, if we keep going.
+
 # The timeline's cover picture: this event's hero image.
 cover_event: 1968-12-24-apollo-8-earthrise
 

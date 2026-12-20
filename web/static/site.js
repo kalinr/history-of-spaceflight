@@ -11,7 +11,8 @@
     const mark = () => {
       // the first decade (in page order) that has any part in the reading band
       const current = [...sections].find(s => visible.has(s));
-      const a = current && links.get(current.id.slice(1));
+      // Future sections (Coming up, Could happen, Someday, the far future) share one link.
+      const a = current && links.get(current.dataset.nav || current.id.slice(1));
       if (!a || a === shown) return;          // only touch the bar when the decade changes
       if (shown) shown.removeAttribute("aria-current");
       a.setAttribute("aria-current", "true");

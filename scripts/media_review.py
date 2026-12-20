@@ -37,7 +37,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_text import DATA, as_date, load_events  # noqa: E402
+from build_text import DATA, as_date, load_events, sort_key  # noqa: E402
 from media import set_item_fields  # noqa: E402
 from media_lookup import UA  # noqa: E402
 
@@ -107,7 +107,7 @@ def export(out, ids, from_tier, has_media, flags=None):
     if has_media:
         events = [e for e in events if e.get("media")]
     rows = []
-    for ev in sorted(events, key=lambda e: as_date(e["date"])):
+    for ev in sorted(events, key=sort_key):
         media = []
         for m in ev.get("media", []):
             item = {k: v for k, v in m.items()}

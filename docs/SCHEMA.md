@@ -12,7 +12,7 @@ One structured data source feeds every output: the text timeline, the web pages,
 ```yaml
 - id: 1961-04-12-gagarin-vostok-1      # date + short slug; doubles as the web page URL
   date: 1961-04-12                     # ISO 8601; see "Dates" below
-  date_precision: day                  # day | month | year
+  date_precision: day                  # day | month | year (quarter | decade for future targets)
   date_note: ""                        # e.g. "landing date; launched 22 Feb"
   title: Yuri Gagarin becomes the first human in space
   actors:                              # drives the flag/badge display
@@ -59,6 +59,35 @@ One structured data source feeds every output: the text timeline, the web pages,
 `goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it mattered", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
 
 *(Changed 2026-12-16: `why_it_matters` was renamed `teaser`, because it's now whatever hooks a reader, not necessarily the event's significance (Kalin). Where the significance is no longer in the teaser, it goes in the new `meaning` field.)*
+
+## Future events *(Kalin, 2026-12-20)*
+
+The timeline runs on past a "today" line into what hasn't happened yet. Future events live in `data/events/future.yaml` and carry a `future` block; everything else about them (title, teaser, goal, cause, meaning, moments, sources, media, tier) works as for any event.
+
+```yaml
+- id: future-artemis-iv          # no date in the id, so the page keeps its address when the date slips
+  date: 2028-01-01               # Coming up: the target, at the start of its period
+  date_precision: year           # day | month | quarter | year | decade (quarter and decade: future only)
+  future:
+    kind: planned                # planned | possible | someday | far
+    as_of: 2026-12-20            # planned, possible: the day the status was last checked
+    when: By the end of 2028     # shown instead of the date; required for `far`
+    order: 10                    # undated events (someday, far, a possible with no date): their order
+    since: 1895                  # optional: the year the idea was first put forward ("An idea since 1895")
+```
+
+| Kind | Label | Goal / cause / meaning headings | Date |
+|---|---|---|---|
+| `planned` | Coming up | What they want / What stands in the way / Why it would matter | required (the target) |
+| `possible` | Could happen | How we're trying to stop it / What could set it off / If it happens | optional |
+| `someday` | Someday | The dream / What stands in the way / Why it would matter | none; `order` |
+| `far` | The far future | The dream / What stands in the way / Why it would matter | none; `when` and `order` |
+
+- **Order** (`sort_key()` in `build_text.py`, used by every output): dated events by date (history, then Coming up; for the same start date the narrower target first), then undated Could happen, Someday and the far future, each in its `order`. Someday events go from the nearest-seeming to the farthest (Moon ice before space elevators, generation ships near the end).
+- **The checks** (`build_text.py`): only a future event may be dated after today; Coming up needs a date and `as_of`; Someday and far-future events have no date; undated ones need `order`; far-future ones need `when`; no counters on future events. Upkeep warnings, not errors, flag a Coming up event whose `as_of` is over six months old or whose target period has passed (it flew, slipped or was cancelled). Check them on every pass over the data.
+- **When one happens:** move it to its decade file, drop `future`, give it its real date and precision, and keep its id. If it's cancelled, lower its tier to 0 with the reason, like any cut.
+- **Outputs:** web, text and tweets take every future event (tier 4); the book and video only Someday and the far future (tier 6), since target dates go stale in print (*Kalin, 2026-12-20*). Future events stay out of the calendar feeds, This week and the counters, which are about anniversaries. The teacher downloads mark them (`future` in `events.json` and the CSV, "Not yet happened" in the AI text).
+- **Actors:** who is working on it now, or, for an old idea, the dreamer's country. `WORLD` ("Everyone on Earth", no flag) is for the far future.
 
 ## Content notes *(2026-12-17)*
 

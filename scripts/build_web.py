@@ -47,7 +47,8 @@ from urllib.parse import urlencode, urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from build_text import MONTHS, as_date, fmt_date, load_events, load_yaml, ordered_quotes, validate
+from build_text import (MONTHS, TODAY_LINE, as_date, fmt_date, future_kind, future_label, future_status, headings,
+                        load_events, load_yaml, ordered_quotes, sort_key, validate)
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
@@ -111,6 +112,24 @@ def smart_quotes(text):
     return text.replace("'", "\u2019")
 
 
+def machine_date(ev, d):
+    """The datetime attribute for an event's <time>: as precise as its date, and empty
+    for undated future events (or a target given only as a quarter or decade)."""
+    if d is None:
+        return ""
+    p = ev.get("date_precision", "day")
+    return {"day": d.isoformat(), "month": f"{d:%Y-%m}", "year": str(d.year)}.get(p, "")
+
+
+def section_anchor(label):
+    """The id for a timeline section: '1960s' and 'Prologue' as they've always been; future
+    sections get 'future-coming-up' and the like."""
+    label = str(label)
+    if label.isalnum():
+        return label
+    return "future-" + re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+
+
 # ---------------------------------------------------------------- the build
 
 class Site:
@@ -148,12 +167,13 @@ class Site:
         web_events = [ev for ev in events if included(ev, "web", outputs)]
         self.web_total = len(web_events)
         chosen = [ev for ev in web_events if has_picked_image(ev)] if args.with_images else web_events
-        self.events = sorted(chosen, key=lambda ev: (as_date(ev["date"]), ev["id"]))
+        self.events = sorted(chosen, key=sort_key)   # history, then the future (SCHEMA, "Future events")
 
         self.env = Environment(loader=FileSystemLoader(WEBSRC / "templates"),
                                autoescape=select_autoescape(["html", "xml"]),
                                trim_blocks=True, lstrip_blocks=True)
         self.env.filters["sq"] = smart_quotes
+        self.env.filters["anchor"] = section_anchor
 
     # ------------------------------------------------------------ links
 
@@ -335,14 +355,21 @@ class Site:
         media = [v for v in (self.media_view(ev, m, depth) for m in ev.get("media") or []
                              if m.get("selected") and m.get("url")) if v]
         hero = self.pick_hero(media)
-        d = as_date(ev["date"])
+        d = as_date(ev["date"]) if ev.get("date") is not None else None
+        kind = future_kind(ev)
         return {
             "id": ev["id"], "url": self.link(depth, ev["id"] + "/"),
             "absolute": self.absolute(ev["id"] + "/"),
-            "date": fmt_date(ev), "iso": d.isoformat(), "year": d.year,
+            "date": fmt_date(ev), "iso": machine_date(ev, d), "year": d.year if d else None,
             # Prologue events (before 1945, back to 1865) share one section instead of
-            # spreading the timeline across empty decades.
-            "decade": "Prologue" if ev.get("prologue") else f"{d.year // 10 * 10}s",
+            # spreading the timeline across empty decades. Future events are grouped by
+            # kind ("Coming up", "Could happen", "Someday", "The far future").
+            "decade": ("Prologue" if ev.get("prologue") else future_label(ev) if kind
+                       else f"{d.year // 10 * 10}s"),
+            # Future events (Kalin, 2026-12-20): their kind, label and "as of" line, and
+            # their own headings for the story sections ("What they want", "What stands in the way").
+            "future": {"kind": kind, "label": future_label(ev), "status": future_status(ev)} if kind else None,
+            "headings": headings(ev),
             "date_note": ev.get("date_note"),
             "title": smart_quotes(ev["title"]),
             "teaser": smart_quotes(ev["teaser"]),
@@ -392,6 +419,7 @@ class Site:
     def common(self, depth, page_path, **extra):
         base = {
             "site": self.config, "draft": self.draft, "noindex": self.noindex,
+            "today_line": TODAY_LINE,
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
             "teachers_url": self.link(depth, "teachers/"),
             "right_now_url": self.link(depth, "right-now/"),
@@ -519,7 +547,7 @@ class Site:
         links to it instead."""
         counts = {}
         for v in views:
-            if v["decade"] == "Prologue":
+            if v["decade"] == "Prologue" or v["future"]:
                 continue
             counts.setdefault(v["year"], 0)
             counts[v["year"]] += 1

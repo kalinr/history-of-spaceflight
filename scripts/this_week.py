@@ -41,7 +41,8 @@ def items(events, views):
     out = []
     for ev in events:
         v = by_id.get(ev["id"])
-        if not v or (ev.get("date_precision") or "day") != "day":
+        # Anniversaries only: future events (SCHEMA, "Future events") have none yet.
+        if not v or v.get("future") or (ev.get("date_precision") or "day") != "day":
             continue
         y, m, d = (int(x) for x in v["iso"].split("-"))
         item = {"y": y, "m": m, "d": d, "t": v["title"], "s": v["teaser"], "u": v["url"]}

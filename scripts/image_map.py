@@ -39,7 +39,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_text import DATA, as_date, load_events  # noqa: E402
+from build_text import DATA, as_date, load_events, sort_key  # noqa: E402
 ROOT = DATA.parent
 from media_lookup import UA, _commons, nasa_search  # noqa: E402
 from media_review import short_label  # noqa: E402
@@ -105,12 +105,14 @@ def build(eras, tier, ids):
     sources, queries = reg["sources"], reg["events"]
 
     def era_of(ev):
+        if ev.get("date") is None:      # undated future events belong to no era
+            return None
         y = int(str(ev["date"])[:4])
         return next((label for label, y0, y1 in eras if y0 <= y <= y1), None)
 
     events = [e for e in load_events()
               if e["id"] in ids or (era_of(e) and e.get("tier", 0) >= tier)]
-    events.sort(key=lambda e: as_date(e["date"]))
+    events.sort(key=sort_key)
 
     cats = commons_categories({c for e in events for c in as_list(queries.get(e["id"], {}).get("commons_cat", []))})
     rows = []

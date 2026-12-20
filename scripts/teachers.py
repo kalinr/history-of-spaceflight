@@ -29,7 +29,7 @@ import json
 import re
 from pathlib import Path
 
-from build_text import fmt_date, load_content_notes, load_yaml, ordered_quotes
+from build_text import fmt_date, future_status, headings, is_future, load_content_notes, load_yaml, ordered_quotes
 from selection import included, load_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,15 +71,19 @@ def ai_text(site, ev, notes_table, short=False):
     """One event as plain text for an AI app (or a person). The short version keeps what a
     lesson plan needs most: the teaser, what they wanted and what went wrong."""
     lines = [f"## {fmt_date(ev)} | {who(site, ev)}: {flat(ev['title'])}",
-             f"Page: {site.absolute(ev['id'] + '/')}",
-             f"In short: {flat(ev['teaser'])}"]
+             f"Page: {site.absolute(ev['id'] + '/')}"]
+    if is_future(ev):
+        # Future events (SCHEMA, "Future events"): say plainly that it hasn't happened.
+        lines.append(f"Not yet happened: {future_status(ev)}")
+    lines.append(f"In short: {flat(ev['teaser'])}")
+    heads = headings(ev)
     if ev.get("goal"):
-        lines.append(f"What they wanted: {flat(ev['goal'])}")
+        lines.append(f"{heads['goal']}: {flat(ev['goal'])}")
     if ev.get("cause"):
-        lines.append(f"What went wrong: {flat(ev['cause'])}")
+        lines.append(f"{heads['cause']}: {flat(ev['cause'])}")
     if not short:
         if ev.get("meaning"):
-            lines.append(f"Why it mattered: {flat(ev['meaning'])}")
+            lines.append(f"{heads['meaning']}: {flat(ev['meaning'])}")
         if ev.get("moments"):
             lines.append("Moments:")
             lines += [f"- {flat(m)}" for m in ev["moments"]]
@@ -133,7 +137,11 @@ def grouped(sets):
 
 
 def decade_of(ev):
-    return "Prologue" if ev.get("prologue") else f"{int(str(ev['date'])[:4]) // 10 * 10}s"
+    if ev.get("prologue"):
+        return "Prologue"
+    if is_future(ev):
+        return "Future"
+    return f"{int(str(ev['date'])[:4]) // 10 * 10}s"
 
 
 def event_sets(site, events, outputs):
@@ -147,7 +155,8 @@ def event_sets(site, events, outputs):
             decades.append((d, []))
         decades[-1][1].append(ev["id"])
     for d, ids in decades:
-        name = "The prologue (before 1945)" if d == "Prologue" else f"The {d}"
+        name = ("The prologue (before 1945)" if d == "Prologue"
+                else "The future (what hasn't happened yet)" if d == "Future" else f"The {d}")
         sets.append({"id": f"decade:{d}", "name": name, "group": "A decade", "ids": ids})
     for tid, info in site.threads.items():
         ids = [ev["id"] for ev in events if tid in (ev.get("threads") or [])]
@@ -155,7 +164,7 @@ def event_sets(site, events, outputs):
             sets.append({"id": f"thread:{tid}", "name": info["name"], "group": "A thread (a story across the decades)",
                          "ids": ids})
     sets.append({"id": "cause", "name": "Failures and losses (events with \u201cWhat went wrong\u201d)", "group": "Other",
-                 "ids": [ev["id"] for ev in events if ev.get("cause")]})
+                 "ids": [ev["id"] for ev in events if ev.get("cause") and not is_future(ev)]})
     sets.append({"id": "book", "name": "The biggest moments (the book picks)", "group": "Other",
                  "ids": [ev["id"] for ev in events if included(ev, "book", outputs)]})
     # The whole timeline is far too long to paste, so the builder asks for the file instead.
@@ -442,6 +451,8 @@ def event_record(site, ev, view, outputs):
     return {
         "id": ev["id"], "url": site.absolute(ev["id"] + "/"), "page": ev["id"] + "/",
         "date": view["iso"], "date_text": view["date"], "year": view["year"], "decade": view["decade"],
+        # Future events: "Coming up", "Could happen", "Someday" or "The far future" (else null).
+        "future": (view.get("future") or {}).get("label"),
         "title": flat(ev["title"]),
         "actors": [{"code": a["country"], "name": site.actors.get(a["country"], {}).get("name", a["country"]),
                     "org": a.get("org"), "flag": av["flag"]} for a, av in zip(ev["actors"], view["actors"])],
@@ -464,11 +475,11 @@ def events_csv(site, records):
     """The spreadsheet download: one row per event, the columns a class would chart."""
     buf = io.StringIO()
     w = csv.writer(buf)
-    w.writerow(["date", "year", "decade", "title", "countries", "organizations", "craft", "people", "threads",
+    w.writerow(["date", "year", "decade", "future", "title", "countries", "organizations", "craft", "people", "threads",
                 "categories", "content_notes", "in_book", "has_what_went_wrong", "teaser", "what_they_wanted",
                 "what_went_wrong", "why_it_mattered", "page"])
     for r in records:
-        w.writerow([r["date"], r["year"], r["decade"], r["title"],
+        w.writerow([r["date"], r["year"] or "", r["decade"], r["future"] or "", r["title"],
                     "; ".join(dict.fromkeys(a["name"] for a in r["actors"])),
                     "; ".join(a["org"] for a in r["actors"] if a.get("org")),
                     r["craft"] or "", "; ".join(r["people"]),

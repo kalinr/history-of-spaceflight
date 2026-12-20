@@ -34,3 +34,6 @@ gifts-to-earth:
 opening-space-to-everyone:
   name: Opening space to everyone
   description: Private companies, civilians and new nations joining in.
+orbital-debris:
+  name: The junk we leave behind
+  description: How dead satellites, spent rockets and weapons tests filled Earth's orbits with debris, the warnings, and the work to clean it up.

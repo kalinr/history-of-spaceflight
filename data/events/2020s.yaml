@@ -1019,6 +1019,67 @@
       picked_by: claude
       selected: true
 
+- id: 2021-11-15-russia-asat-test
+  date: 2021-11-15
+  title: Russia blows up one of its own dead satellites with a missile, and the space station crew takes shelter
+  actors:
+    - country: RU
+      org: Ministry of Defence
+  craft: Kosmos 1408 (Tselina-D)
+  people: [Pyotr Dubrov, Anton Shkaplerov, Mark Vande Hei, Thomas Marshburn, Raja Chari, Kayla Barron, Matthias Maurer]
+  categories: [turning-point]
+  threads: [hard-truths, orbital-debris]
+  content_notes: [war]
+  tier: 4
+  teaser: >-
+    The seven people on the space station, two of them Russian cosmonauts, were woken and sent
+    into the capsules that could carry them home in case the debris hit. The test left more than
+    1,500 trackable fragments, and likely hundreds of thousands too small to track.
+  goal: >-
+    Russia's Defence Ministry said the next day that it had destroyed the dead Tselina-D
+    satellite, in orbit since 1982, as routine work to strengthen the country's defenses. It
+    pointed to the U.S. strategy of seeking military advantage in space and noted that the United
+    States, China and India had run such tests before. Defense Minister Sergei Shoigu said the
+    new system had hit the old satellite with "precision worthy of a goldsmith," and that the
+    debris threatened no one. American officials said they had warned Moscow beforehand how
+    dangerous such a test would be.
+  meaning: >-
+    Five months later the United States became the first country to promise never to run a
+    destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted
+    155 to 9 to call on every country to make the same promise.
+  quotes:
+    - text: "With its long and storied history in human spaceflight, it is unthinkable that Russia would endanger not only the American and international partner astronauts on the ISS, but also their own cosmonauts."
+      speaker: Bill Nelson
+      context: NASA Administrator, the day of the test
+      source: NASA, Administrator statement on Russian ASAT test (2021)
+      url: https://www.nasa.gov/news-release/nasa-administrator-statement-on-russian-asat-test/
+  moments:
+    - "The crew sheltered through two passes near the debris cloud, from about 2 to 4 a.m. Eastern time, in the Soyuz MS-19 and Crew Dragon spacecraft docked to the station."
+    - "The hatches to Columbus, Kibo and the station's other outlying modules stayed closed for two days, until the early hours of 17 November."
+  sources:
+    - title: NASA, Administrator statement on Russian ASAT test (2021)
+      url: https://www.nasa.gov/news-release/nasa-administrator-statement-on-russian-asat-test/
+    - title: NASA Space Station blog, Crew operations aboard space station return to normal (2021)
+      url: https://www.nasa.gov/blogs/spacestation/2021/11/17/crew-operations-aboard-space-station-return-to-normal/
+    - title: U.S. Space Command, Russian direct-ascent anti-satellite missile test creates significant, long-lasting space debris (2021)
+      url: https://www.spacecom.mil/Newsroom/News/Article-Display/Article/2842957/russian-direct-ascent-anti-satellite-missile-test-creates-significant-long-last/
+    - title: U.S. Department of State, Department press briefing, 15 November 2021
+      url: https://2021-2025.state.gov/briefings/department-press-briefing-november-15-2021/
+    - title: TASS, New Russian system being tested hit old satellite with "goldsmith's precision", Shoigu (2021)
+      url: https://tass.com/science/1362219
+    - title: Interfax, Russian Defence Ministry statement on the test (2021, in Russian)
+      url: https://www.interfax.ru/russia/803315
+    - title: White House fact sheet, Vice President Harris advances national security norms in space (2022)
+      url: https://www.presidency.ucsb.edu/documents/fact-sheet-vice-president-harris-advances-national-security-norms-space
+    - title: UN General Assembly, Resolution 77/41, Destructive direct-ascent anti-satellite missile testing (2022)
+      url: https://digitallibrary.un.org/record/3997622
+  verified: true
+  notes: >-
+    Added 2026-12-20 with the future events (Kalin). Kosmos 1408 was a Tselina-D
+    electronic-intelligence satellite launched in 1982 (Russian Defence Ministry); its mass and the
+    missile's name aren't sourced here. Crew: Dubrov and Shkaplerov (Roscosmos), Vande Hei,
+    Marshburn, Chari and Barron (NASA), Maurer (ESA). The UN vote was 155-9-9.
+
 - id: 2021-12-25-jwst-launch
   date: 2021-12-25
   title: The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out
@@ -2976,6 +3037,51 @@
     The Krikalev moment links to his 1991-92 Mir flight in the 1990s file. More than 270
     spacewalks have gone into building and maintaining the station (NASA).
 
+- id: 2025-11-02-starcloud-1
+  date: 2025-11-02
+  date_note: Launch day, on SpaceX's Bandwagon-4 rideshare. Starcloud says Gemma first answered on 21 November and the Shakespeare model was trained on 24 November.
+  title: A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare
+  actors:
+    - country: US
+      org: Starcloud, with NVIDIA
+  craft: Starcloud-1
+  people: [Philip Johnston, Ezra Feilden, Adi Oltean]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 4
+  teaser: >-
+    Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful
+    than any computer flown before, had trained a small language model on the complete works of
+    Shakespeare. Google's Gemma model aboard opened its first message from orbit with
+    "Greetings, Earthlings!"
+  goal: >-
+    Starcloud, a startup from Redmond, Washington, founded in 2024, wanted to prove that AI data
+    centers can work in orbit, where solar panels get far more sunlight than on the ground. Its
+    chief executive, Philip Johnston, argued that data centers on Earth strain power grids and
+    water supplies, and predicted that within ten years almost all new ones would be built in
+    space. The satellite was also to process radar images from Capella's satellites in orbit and
+    send down only what they showed, a kilobyte instead of hundreds of gigabytes.
+  meaning: >-
+    It started a race. Within about a year Google had flown its own AI chips, and SpaceX had
+    permission to launch up to a million computing satellites.
+  moments:
+    - "Johnston said that when Starcloud-1 looked down, it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth."
+  sources:
+    - title: IEEE Spectrum, Nvidia sends a powerful GPU to space (2025)
+      url: https://spectrum.ieee.org/nvidia-h100-space
+    - title: NVIDIA Blog, How Starcloud is bringing data centers to outer space (2025)
+      url: https://blogs.nvidia.com/blog/starcloud/
+    - title: CNBC, Nvidia-backed Starcloud trains first AI model in space (2025)
+      url: https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html
+    - title: Starcloud, Starcloud-1
+      url: https://www.starcloud.com/starcloud-1
+    - title: "Orbit Economics, SpaceX Starmind: FCC approval for 1 million satellites (2026)"
+      url: https://orbiteconomics.com/spacex-starmind/
+  verified: true
+  notes: >-
+    Added 2026-12-20 with the future events (Kalin): the seed of the orbital data center story
+    (future-orbital-data-centers). Pairs with Google's Suncatcher haiku (2026-10-30).
+
 - id: 2025-11-13-new-glenn-landing
   date: 2025-11-13
   title: Blue Origin's New Glenn lands its booster at sea on only its second flight
@@ -3621,6 +3727,49 @@
       wanted: Roman's first pictures from December 2026, above all the billion-pixel Carina Nebula, and Nancy Grace Roman herself, NASA's first chief astronomer
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Nancy%20Grace%20Roman"
       selected: false
+
+- id: 2026-10-30-suncatcher-haiku
+  date: 2026-10-30
+  date_note: The day Google announced it; the poem came down earlier that week. Launched 1 October 2026 on SpaceX's Transporter-18 rideshare.
+  title: "Google's first AI satellite sends down its first answer from orbit: a haiku"
+  actors:
+    - country: US
+      org: Google, with Planet
+  craft: Project Suncatcher prototype
+  people: [Travis Beals]
+  categories: [first]
+  threads: [opening-space-to-everyone]
+  tier: 4
+  teaser: >-
+    Asked to write about being in space, the Gemma model running on a Google TPU answered as the
+    satellite passed over Svalbard: "Blue marble below / Data streams in silent grace / Starlight
+    feeds my core."
+  goal: >-
+    Project Suncatcher is a long-term research project, which Google calls a moonshot, to learn
+    whether clusters of satellites carrying its AI chips could one day run machine learning on
+    sunlight, which in orbit can give up to eight times the solar power it does on Earth. The
+    prototype, built with Planet, was a minimal first test of whether the chips survive launch,
+    radiation and heat with no air to carry it away. Its project lead, Travis Beals, said he
+    didn't expect computing in space to be cheaper than on the ground for more than five years.
+  moments:
+    - "Heat is so hard to shed that the satellite can run only one of its four TPUs at a time, for about 15 to 20 minutes."
+    - "After the haiku, engineers asked it for space-themed limericks, and for a report on the state of the payload."
+  sources:
+    - title: Google, Our Project Suncatcher prototype satellite is in orbit (2026)
+      url: https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/
+    - title: Google, We've received our first response from the Project Suncatcher prototype satellite (2026)
+      url: https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/
+    - title: Google, Behind Project Suncatcher, our moonshot to put AI in space (2026)
+      url: https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/
+    - title: TechCrunch, Google's first data center satellite is online and writing poetry (2026)
+      url: https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/
+    - title: NPR, Google launches Project Suncatcher, a step towards AI data centers in space (2026)
+      url: https://www.npr.org/2026/10/01/nx-s1-5983697/project-suncatcher-google-ai-data-center-space
+  verified: true
+  notes: >-
+    Added 2026-12-20 with the future events (Kalin). NPR says 15 minutes at a time, TechCrunch
+    about 20; TechCrunch's correction says one of the four TPUs runs at a time. Next: two linked
+    satellites in 2027 (future-orbital-data-centers).
 
 - id: 2026-11-14-starship-ship-catch
   date: 2026-11-14

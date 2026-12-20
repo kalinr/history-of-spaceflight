@@ -2612,7 +2612,7 @@
     - country: CN
   craft: Fengyun-1C weather satellite
   categories: [failure]
-  threads: [hard-truths]
+  threads: [hard-truths, orbital-debris]
   content_notes: [war]
   tier: 4
   teaser: >-
@@ -3740,7 +3740,7 @@
     - country: RU
   craft: Iridium 33 and Cosmos 2251
   categories: [failure]
-  threads: [hard-truths]
+  threads: [hard-truths, orbital-debris]
   tier: 4
   teaser: >-
     A working American communications satellite and a dead Russian one met at about 11.6 km

@@ -88,6 +88,15 @@ Two fields, `goal` and `cause`, 1-4 sentences each. Intent is one of the most hu
 - **Don't repeat the teaser.** Many loss entries already name the trigger there; the cause section adds what's behind it. Check the two side by side.
 - **No blame without a finding.** Name a person's mistake only as investigators described it, with the system that let it happen.
 
+## The future
+
+*(Kalin, 2026-12-20: missions in the works, a possible debris cascade, Someday ideas and a couple of far-future events, on the same timeline past a "today" line.)*
+
+- **The same questions apply,** in the future tense: what would happen, who is doing it, and what it would mean for people. Credit every plan, date and hope to whoever stated it ("NASA aims...", "Musk said in December 2026..."); a target date is someone's promise, not a fact.
+- **"What stands in the way" keeps the no-sugarcoating rule.** Every future event says what could stop it: slipped dates (Haven-1's first target was August 2025), unsolved problems (Starship's refueling, cooling chips in a vacuum), money and politics. Say it plainly, without cheerleading or scoffing.
+- **The bar** *(bends Decision 4, "announcements that never happened")*: a Coming up event needs hardware built or flying, or a target an agency stands behind; a Someday event needs real physics and a real history, and names its first dreamer (`since`), since most of these ideas are older than people think. No deep-time trivia: far-future events are vague but meaningful (*Kalin, 2026-12-20*: precise far-off dates "don't mean much to a human").
+- **Hope is part of the story.** The goal of a Someday or far-future event ("The dream") is what its dreamers hoped it would do for people, credited to them.
+
 ## Voices
 
 *(Kalin, 2026-12-16: "if we went looking for quotes for these events, even if they're from random commentators on the ground, we might find some interesting stuff")*

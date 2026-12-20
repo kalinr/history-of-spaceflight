@@ -515,3 +515,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Oh and I was thinking we could have a near term event as a possible accident where satellites collide and spread cascading debris that cuts off our ability to get to orbit.
 
 > Yeah go ahead and save the notes. I think we are ready to draft it out. I think the debris cascade one should include a note on how we can or are planning to prevent it and what could we do if it does happen. Do you have other questions? I should probably move to another chat for that?
+
+## 2026-12-20: Drafting the future events (notes in `docs/notes/future-events-2026-12-20.md`)
+
+> Let's draft the future events. Start with docs/notes/future-events-2026-12-20.md and follow its "Next: drafting" list.

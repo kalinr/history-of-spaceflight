@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the 1970s
-36 events, from https://www.kalinflash.com/spaceflight/
+37 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -336,6 +336,20 @@ Moments:
 - When the power supply for one of the Czechoslovak experiments failed, Remek and the station crew built a new one from spare batteries and sewed it a cover like a sock.
 People: Vladimír Remek, Aleksei Gubarev
 Threads: Who gets to go, Opening space to everyone
+
+## 1 June 1978 | United States (NASA Johnson Space Center): Two NASA scientists warn that colliding satellites could wrap Earth in a belt of debris
+Page: https://www.kalinflash.com/spaceflight/1978-06-01-kessler-debris-warning/
+In short: Each crash would make fragments that cause more crashes, until a miniature asteroid belt circled Earth. Donald Kessler published the math without his managers' permission, and a friend at NORAD gave the idea its name: the Kessler syndrome.
+What they wanted: Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he began to wonder how long it would take satellites to grind themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of building huge solar power stations in orbit, and he used the chance to show that debris could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted action early: their paper said limits on what launches leave in orbit could delay the belt significantly.
+Why it mattered: It turned space junk from a nuisance into an environmental problem. After Johnson's center director was briefed, NASA set up an orbital debris program, and Kessler was sent to explain the danger to the other countries that flew in space.
+Moments:
+- His interest began in 1963, when his first boss, Burton Cour-Palais, asked the young co-op student to work out the danger from meteoroids on a crewed mission to Mars.
+- John Gabbard of NORAD, who unofficially kept a record of satellite breakups, called the cascade the "Kessler syndrome" while talking to a reporter about the paper. The name stuck.
+- Kessler said he never meant a cascade over days or months, as films show it, but a slow rise in danger over decades.
+Voices:
+- "I was convinced that it couldn't not be bad." (Donald Kessler, in 2025, remembering why he did the math)
+People: Donald Kessler, Burton Cour-Palais, John Gabbard
+Threads: The junk we leave behind, Hard truths
 
 ## 9 March 1979 | United States (NASA / Jet Propulsion Laboratory): Voyager 1 reveals erupting volcanoes on Jupiter's moon Io
 Page: https://www.kalinflash.com/spaceflight/1979-03-09-io-volcanoes/

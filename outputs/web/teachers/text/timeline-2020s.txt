@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the 2020s
-43 events, from https://www.kalinflash.com/spaceflight/
+46 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -125,6 +125,20 @@ Voices:
 - "This air, which is keeping us alive, is thinner than your skin." (William Shatner, moments after landing)
 People: William Shatner, Jeff Bezos
 Threads: The dreamers, Looking back at Earth
+
+## 15 November 2021 | Russia (Ministry of Defence): Russia blows up one of its own dead satellites with a missile, and the space station crew takes shelter
+Page: https://www.kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
+In short: The seven people on the space station, two of them Russian cosmonauts, were woken and sent into the capsules that could carry them home in case the debris hit. The test left more than 1,500 trackable fragments, and likely hundreds of thousands too small to track.
+What they wanted: Russia's Defence Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, as routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had hit the old satellite with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
+Why it mattered: Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
+Moments:
+- The crew sheltered through two passes near the debris cloud, from about 2 to 4 a.m. Eastern time, in the Soyuz MS-19 and Crew Dragon spacecraft docked to the station.
+- The hatches to Columbus, Kibo and the station's other outlying modules stayed closed for two days, until the early hours of 17 November.
+Voices:
+- "With its long and storied history in human spaceflight, it is unthinkable that Russia would endanger not only the American and international partner astronauts on the ISS, but also their own cosmonauts." (Bill Nelson, NASA Administrator, the day of the test)
+People: Pyotr Dubrov, Anton Shkaplerov, Mark Vande Hei, Thomas Marshburn, Raja Chari, Kayla Barron, Matthias Maurer
+Threads: Hard truths, The junk we leave behind
+Content notes: War and weapons
 
 ## 25 December 2021 | United States (NASA); European Space Agency; Canada (Canadian Space Agency): The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out
 Page: https://www.kalinflash.com/spaceflight/2021-12-25-jwst-launch/
@@ -325,6 +339,16 @@ Moments:
 People: Chun Wang, Jannicke Mikkelsen, Rabea Rogge, Eric Philips
 Threads: Looking back at Earth, Opening space to everyone
 
+## 2 November 2025 | United States (Starcloud, with NVIDIA): A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare
+Page: https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
+In short: Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful than any computer flown before, had trained a small language model on the complete works of Shakespeare. Google's Gemma model aboard opened its first message from orbit with "Greetings, Earthlings!"
+What they wanted: Starcloud, a startup from Redmond, Washington, founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process radar images from Capella's satellites in orbit and send down only what they showed, a kilobyte instead of hundreds of gigabytes.
+Why it mattered: It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
+Moments:
+- Johnston said that when Starcloud-1 looked down, it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
+People: Philip Johnston, Ezra Feilden, Adi Oltean
+Threads: Opening space to everyone
+
 ## 13 November 2025 | United States (Blue Origin): Blue Origin's New Glenn lands its booster at sea on only its second flight
 Page: https://www.kalinflash.com/spaceflight/2025-11-13-new-glenn-landing/
 In short: After reaching orbit on its first try in January, the giant rocket sent NASA's twin ESCAPADE probes on their way to Mars and set its first stage down on a ship in the Atlantic. A second company could now land orbital boosters.
@@ -391,6 +415,16 @@ Moments:
 - It is named for Nancy Grace Roman, NASA's first chief astronomer, known as the mother of Hubble, who argued for telescopes above the atmosphere and for sharing their data widely.
 - Dominic Benford, Roman's program scientist, had worked on it for more than 20 years; his twins were born about when he began, and at 21 they came to Florida to watch. He compared it to sending a child off to college. At liftoff he tore off his microphone and ran out of the broadcast set to see it, tears running down his face.
 Threads: New worlds, The dreamers
+
+## 30 October 2026 | United States (Google, with Planet): Google's first AI satellite sends down its first answer from orbit: a haiku
+Page: https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
+In short: Asked to write about being in space, the Gemma model running on a Google TPU answered as the satellite passed over Svalbard: "Blue marble below / Data streams in silent grace / Starlight feeds my core."
+What they wanted: Project Suncatcher is a long-term research project, which Google calls a moonshot, to learn whether clusters of satellites carrying its AI chips could one day run machine learning on sunlight, which in orbit can give up to eight times the solar power it does on Earth. The prototype, built with Planet, was a minimal first test of whether the chips survive launch, radiation and heat with no air to carry it away. Its project lead, Travis Beals, said he didn't expect computing in space to be cheaper than on the ground for more than five years.
+Moments:
+- Heat is so hard to shed that the satellite can run only one of its four TPUs at a time, for about 15 to 20 minutes.
+- After the haiku, engineers asked it for space-themed limericks, and for a report on the state of the payload.
+People: Travis Beals
+Threads: Opening space to everyone
 
 ## 14 November 2026 | United States (SpaceX): Starship's upper stage comes back from orbit and is caught by its tower
 Page: https://www.kalinflash.com/spaceflight/2026-11-14-starship-ship-catch/

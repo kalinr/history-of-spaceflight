@@ -26,7 +26,7 @@ import re
 import sys
 from pathlib import Path
 
-from build_text import DATA, as_date, fmt_actors, load_events, load_yaml
+from build_text import DATA, as_date, fmt_actors, load_events, load_yaml, sort_key
 from selection import EXCEPTION_VALUES, TIERS, load_outputs, short_name, tier_label
 
 HEADERS = ["Date", "Title", "Tier", "Teaser", "Who", "Your comments"]
@@ -56,6 +56,8 @@ KEY_LINES = [
 
 def date_text(ev):
     """ISO text that sorts correctly, at the precision we actually know."""
+    if ev.get("date") is None:      # Someday and far-future events (SCHEMA, "Future events")
+        return (ev.get("future") or {}).get("when") or "Someday"
     d = as_date(ev["date"])
     precision = ev.get("date_precision", "day")
     if precision == "year":
@@ -68,6 +70,8 @@ def date_text(ev):
 def decade(ev):
     if ev.get("prologue"):
         return "Prologue"
+    if ev.get("future"):
+        return "Future"
     y = as_date(ev["date"]).year
     return f"{y - y % 10}s"
 
@@ -82,7 +86,7 @@ def export(path):
     actors = load_yaml(DATA / "actors.yaml")
     threads = load_yaml(DATA / "threads.yaml")
     outputs = load_outputs()
-    events = sorted(load_events(), key=lambda ev: as_date(ev["date"]))
+    events = sorted(load_events(), key=sort_key)
 
     out_names = list(outputs)  # largest output first, as listed in data/outputs.yaml
     header = HEADERS + [short_name(o) for o in out_names] + TRAILING

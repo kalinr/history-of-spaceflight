@@ -299,7 +299,7 @@ In short: The test shattered an old weather satellite at 850 km, high enough tha
 What they wanted: China gave no warning and no explanation; 12 days later its foreign ministry said the "experiment" was not aimed at any country and that China opposed weapons in space. It was the fourth known test of the missile and the first to destroy a satellite, confirming an anti-satellite program the Pentagon had been reporting since 1998. Chinese military officers and analysts justified it as a counter to American dominance in space and America's dependence on satellites, and some said it was meant to push the United States into talks on banning space weapons. Two American researchers who later spoke with Chinese officials found that the United States had weighed less in the decision than American commentators assumed.
 Moments:
 - Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
-Threads: Hard truths
+Threads: Hard truths, The junk we leave behind
 Content notes: War and weapons
 
 ## 26 July 2007 | United States (Scaled Composites): An explosion during a propellant test for SpaceShipTwo kills three workers in the Mojave Desert
@@ -401,7 +401,7 @@ In short: A working American communications satellite and a dead Russian one met
 What went wrong: Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
 Moments:
 - Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed.
-Threads: Hard truths
+Threads: Hard truths, The junk we leave behind
 
 ## 6 March 2009 | United States (NASA Ames): NASA launches Kepler to count Earth-sized planets, and learns there are more planets than stars
 Page: https://www.kalinflash.com/spaceflight/2009-03-06-kepler/

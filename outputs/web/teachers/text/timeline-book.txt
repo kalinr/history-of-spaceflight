@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the biggest moments (the book picks)
-153 events, from https://www.kalinflash.com/spaceflight/
+165 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -1671,3 +1671,115 @@ Moments:
 Voices:
 - "Plummeting through fire to be snatched out of the air by steel." (Dan Huot, SpaceX, on the webcast)
 Threads: Opening space to everyone
+
+## Someday | United States (NASA); China (CNSA): The first rocket fueled with ice from the Moon
+Page: https://www.kalinflash.com/spaceflight/future-lunar-ice-fuel/
+Not yet happened: Someday. An idea since 1961.
+In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg of water. Split into hydrogen and oxygen, that water is rocket fuel.
+The dream: In 1961 three Caltech scientists, Kenneth Watson, Bruce Murray and Harrison Brown, showed that water could collect and last as ice in "cold traps," craters near the Moon's poles that never see sunlight. Planners want to mine it for drinking water, air and propellant, so ships could fill up at the Moon instead of carrying everything up out of Earth's deep gravity.
+What stands in the way: No one knows yet how much ice there is or how hard it is to dig: only about 3.5 percent of the cold traps show ice at the surface, and they are some of the coldest, darkest places in the solar system.
+People: Kenneth Watson, Bruce Murray, Harrison Brown
+Threads: New worlds
+
+## Someday | United States (AstroForge): The first metal mined from an asteroid comes home
+Page: https://www.kalinflash.com/spaceflight/future-asteroid-mining/
+Not yet happened: Someday. An idea since 1911.
+In short: AstroForge's first spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
+The dream: In 1911 Konstantin Tsiolkovsky imagined people breaking up small asteroids to build homes in rings around the Sun, and called asteroids the first bodies astronauts would reach. Companies like AstroForge want to mine metal-rich asteroids for platinum-group metals, and in the process open deep space to everyday commercial work.
+What stands in the way: No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its target or land on it.
+People: Konstantin Tsiolkovsky, Matthew Gialich
+
+## Someday | United States (NASA): The first space station that spins to make its own gravity
+Page: https://www.kalinflash.com/spaceflight/future-spin-gravity/
+Not yet happened: Someday. An idea since 1883.
+In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
+The dream: Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883; Herman Potočnik drew a wheel-shaped station in 1928; and in 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating.
+What stands in the way: To turn slowly enough not to make people dizzy, a station has to be big, because the smaller the wheel, the faster it must spin. No crewed station has ever spun.
+Voices:
+- "There is an artificial gravity field. It makes the camera move back very rapidly." (Dick Gordon, aboard Gemini 11, 14 September 1966)
+People: Konstantin Tsiolkovsky, Herman Potočnik, Wernher von Braun, Pete Conrad, Dick Gordon
+
+## Someday | United Kingdom; United States (Space Studies Institute): A mass driver on the Moon flings cargo into space without rockets
+Page: https://www.kalinflash.com/spaceflight/future-mass-driver/
+Not yet happened: Someday. An idea since 1950.
+In short: With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that sped its load along at tens of g's.
+The dream: Arthur C. Clarke proposed an electromagnetic launcher on the Moon in 1950. Gerard O'Neill revived the idea in the 1970s as the way to build his space settlements: a mass driver would hurl raw lunar material, a few kilograms at a time, to a construction site in space, far more cheaply than lifting it from Earth.
+What stands in the way: It needs a working base on the Moon, a big power supply, and something in space to catch the loads, none of which exists yet.
+People: Arthur C. Clarke, Gerard K. O'Neill, Henry Kolm
+Threads: The dreamers
+
+## Someday | Japan (University of Yamanashi); China: The first child is born off Earth
+Page: https://www.kalinflash.com/spaceflight/future-first-child-born-off-earth/
+Not yet happened: Someday.
+In short: No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and some developed with their inner cells split in two, a hint that twins could be more common off Earth.
+The dream: If people are to live on the Moon, on Mars or in space for generations, they will have to be able to have children there. Researchers such as Teruhiko and Sayaka Wakayama in Japan have spent years testing what space does to mouse sperm and embryos, to learn whether it can be done safely.
+What stands in the way: Radiation and low gravity. Freeze-dried mouse sperm kept on the space station for six years still made healthy pups, but deep-space radiation does more damage, and no one knows how a human pregnancy would go away from Earth's gravity. There are ethical questions too, about whether people should try.
+People: Teruhiko Wakayama, Sayaka Wakayama
+Threads: Who gets to go
+
+## Someday | United States (SpaceX): A city on Mars
+Page: https://www.kalinflash.com/spaceflight/future-mars-city/
+Not yet happened: Someday. An idea since 1948.
+In short: Wernher von Braun worked out the first Mars expedition in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix ever came out under his name.
+The dream: Elon Musk founded SpaceX to make humans a multiplanetary species, and its plan is a self-sustaining city on Mars, reached by fleets of refueled Starships. In February 2026 SpaceX put a "self-growing city" on the Moon first, as the faster step.
+What stands in the way: Mars's air is less than 1 percent as thick as Earth's and can't be thickened with today's technology; ships can leave for Mars only about once every two years; and no one knows yet whether people could raise healthy children there.
+People: Wernher von Braun, Elon Musk
+Threads: New worlds
+
+## Someday | United States: Whole cities built in space, spinning to make gravity
+Page: https://www.kalinflash.com/spaceflight/future-oneill-cylinders/
+Not yet happened: Someday. An idea since 1974.
+In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations said a spinning steel shell miles across could hold soil, air and Earth's gravity.
+The dream: Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
+What stands in the way: Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended on mining the Moon and cheap launches, neither of which came.
+Moments:
+- NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge over the water like San Francisco Bay.
+People: Gerard K. O'Neill, Rick Guidice, Don Davis
+Threads: The dreamers
+
+## Someday | Russian Empire; Soviet Union: A space elevator, a cable from the ground to orbit
+Page: https://www.kalinflash.com/spaceflight/future-space-elevator/
+Not yet happened: Someday. An idea since 1895.
+In short: Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
+The dream: In 1960 Yuri Artsutanov described lowering a cable from a satellite in geostationary orbit to the ground, balanced by a counterweight farther out, so that cargo could climb to space without rockets. Arthur C. Clarke made it famous in his 1979 novel The Fountains of Paradise.
+What stands in the way: The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter long.
+People: Konstantin Tsiolkovsky, Yuri Artsutanov, Arthur C. Clarke, Jerome Pearson
+Threads: The dreamers
+
+## Someday | United States (Breakthrough Initiatives): A probe reaches another star
+Page: https://www.kalinflash.com/spaceflight/future-interstellar-probe/
+Not yet happened: Someday. An idea since 2016.
+In short: Breakthrough Starshot's plan was a fleet of chips weighing about as much as a paperclip, pushed by lasers on the ground to a fifth of the speed of light so they would reach Alpha Centauri in about 20 years. By 2025 it was on hold, a few million dollars into a $100 million pledge.
+The dream: Yuri Milner announced Starshot in 2016 with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation and send home a look at the Earth-sized planet known to circle Proxima Centauri.
+What stands in the way: The lasers would need about 100 gigawatts, and sails thinner than plastic wrap would have to survive 40,000 g. Laser power would have to get thousands of times cheaper. People who worked on it now talk of 30 to 50 years of hard work.
+People: Yuri Milner, Stephen Hawking, Mae Jemison, Pete Worden
+Threads: New worlds
+
+## Someday | United States: A generation ship sets out for another star
+Page: https://www.kalinflash.com/spaceflight/future-generation-ship/
+Not yet happened: Someday. An idea since 1918.
+In short: In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
+The dream: Goddard imagined ships made from asteroids or small moons, driven by atomic energy, carrying all of humanity's knowledge, literature and art so that "a new civilization could begin where the old ended." He guessed the passengers might change over the generations. Tsiolkovsky wrote in 1928 of thousand-year voyages aboard a kind of Noah's Ark.
+What stands in the way: With today's rockets, even the nearest star is thousands of years away. A ship would have to keep people alive, healthy and getting along for generations, with no help from home.
+People: Robert Goddard, Konstantin Tsiolkovsky
+Threads: The dreamers
+Note: sources disagree on part of this story.
+
+## In about a billion years | Everyone on Earth: Life from Earth escapes a brightening Sun
+Page: https://www.kalinflash.com/spaceflight/future-life-outlives-the-sun/
+Not yet happened: The far future. An idea since 1911.
+In short: The Sun grows slowly brighter, and in about a billion years it will make Earth too hot for life as we know it. Three astronomers worked out in 2001 that steering a large asteroid past Earth about once every 6,000 years could nudge the planet outward fast enough to keep it comfortable.
+The dream: Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds, or carrying life to other stars are the only ways anything from here outlives the Sun's aging.
+What stands in the way: Time and care more than physics: the asteroid plan would run for hundreds of millions of years, and a single mistake, a 100-km rock hitting Earth instead of passing it, would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
+Why it would matter: For anyone who asks why we should go to space at all, it is the longest-range answer: Earth won't stay habitable forever.
+Voices:
+- "A planet may be the cradle of the intelligence, but one can not live for ever in a cradle." (Konstantin Tsiolkovsky, in The Exploration of the Universe with Reaction Machines, 1911-12)
+People: Konstantin Tsiolkovsky, Donald Korycansky, Gregory Laughlin, Fred Adams
+
+## In millions of years | Everyone on Earth: Humanity spreads across the Milky Way
+Page: https://www.kalinflash.com/spaceflight/future-settling-the-galaxy/
+Not yet happened: The far future. An idea since 1918.
+In short: Even ships no faster than today's probes, hopping from star to star, could spread across the whole galaxy in a few hundred million years, astronomers calculated in 2019, a small fraction of its age. Faster ones might do it in under a million.
+The dream: Goddard's 1918 notes imagined expeditions sent to every part of the Milky Way where stars crowd thickly, each carrying all of human knowledge. Tsiolkovsky pictured humanity "swarming" to new suns again and again.
+What stands in the way: No one has sent anything to another star on purpose yet. Settlements would have to stand on their own for thousands of years, and a civilization would have to keep wanting to spread for millions. The same math raises an old puzzle, the Fermi paradox: if spreading is this easy, why haven't we seen anyone who did it?
+People: Robert Goddard, Konstantin Tsiolkovsky, Carl Sagan

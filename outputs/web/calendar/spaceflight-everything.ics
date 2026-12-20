@@ -1888,6 +1888,23 @@ URL:https://www.kalinflash.com/spaceflight/1978-03-02-vladimir-remek/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:everything-1978-06-01-kessler-debris-warning@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:19780601
+DTEND;VALUE=DATE:19780602
+RRULE:FREQ=YEARLY
+SUMMARY:1978: Two NASA scientists warn that colliding satellites could wrap
+  Earth in a belt of debris
+DESCRIPTION:Each crash would make fragments that cause more crashes\, until
+  a miniature asteroid belt circled Earth. Donald Kessler published the mat
+ h without his managers’ permission\, and a friend at NORAD gave the idea
+  its name: the Kessler syndrome.\n\nhttps://www.kalinflash.com/spaceflight
+ /1978-06-01-kessler-debris-warning/
+URL:https://www.kalinflash.com/spaceflight/1978-06-01-kessler-debris-warnin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:everything-1979-03-09-io-volcanoes@www.kalinflash.com
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:19790309
@@ -4426,6 +4443,22 @@ URL:https://www.kalinflash.com/spaceflight/2021-10-13-shatner/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:everything-2021-11-15-russia-asat-test@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20211115
+DTEND;VALUE=DATE:20211116
+RRULE:FREQ=YEARLY
+SUMMARY:2021: Russia blows up one of its own dead satellites with a missile
+ \, and the space station crew takes shelter
+DESCRIPTION:The seven people on the space station\, two of them Russian cos
+ monauts\, were woken and sent into the capsules that could carry them home
+  in case the debris hit. The test left more than 1\,500 trackable fragment
+ s\, and likely hundreds of thousands too small to track.\n\nhttps://www.ka
+ linflash.com/spaceflight/2021-11-15-russia-asat-test/
+URL:https://www.kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:everything-2021-12-25-jwst-launch@www.kalinflash.com
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20211225
@@ -4731,6 +4764,23 @@ URL:https://www.kalinflash.com/spaceflight/2025-04-01-fram2-polar-orbit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:everything-2025-11-02-starcloud-1@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+RRULE:FREQ=YEARLY
+SUMMARY:2025: A data-center chip reaches orbit\, and the first AI model tra
+ ined in space learns to talk like Shakespeare
+DESCRIPTION:Within weeks\, the fridge-sized satellite’s NVIDIA H100\, abo
+ ut a hundred times more powerful than any computer flown before\, had trai
+ ned a small language model on the complete works of Shakespeare. Google’
+ s Gemma model aboard opened its first message from orbit with “Greetings
+ \, Earthlings!”\n\nhttps://www.kalinflash.com/spaceflight/2025-11-02-sta
+ rcloud-1/
+URL:https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:everything-2025-11-13-new-glenn-landing@www.kalinflash.com
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20251113
@@ -4842,6 +4892,21 @@ DESCRIPTION:Roman sees as sharply as Hubble across a field at least 100 tim
  blic as soon as it is processed.\n\nhttps://www.kalinflash.com/spaceflight
  /2026-08-30-roman-telescope/
 URL:https://www.kalinflash.com/spaceflight/2026-08-30-roman-telescope/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:everything-2026-10-30-suncatcher-haiku@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+RRULE:FREQ=YEARLY
+SUMMARY:2026: Google’s first AI satellite sends down its first answer fro
+ m orbit: a haiku
+DESCRIPTION:Asked to write about being in space\, the Gemma model running o
+ n a Google TPU answered as the satellite passed over Svalbard: “Blue mar
+ ble below / Data streams in silent grace / Starlight feeds my core.”\n\n
+ https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
+URL:https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

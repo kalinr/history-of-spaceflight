@@ -155,7 +155,8 @@ def items(events, views, actors, threads, outputs):
     the builder need. `views` are event views (any depth) keyed by id."""
     from selection import included
     out = []
-    for ev in sorted(events, key=lambda ev: (ev["date"], ev["id"])):
+    # Anniversaries only: future events (SCHEMA, "Future events") have none yet.
+    for ev in sorted((e for e in events if not e.get("future")), key=lambda ev: (ev["date"], ev["id"])):
         v = views.get(ev["id"])
         if not v or (ev.get("date_precision") or "day") != "day":
             continue
@@ -248,7 +249,7 @@ if __name__ == "__main__":
         evs = load_events()
         for feed in data["feeds"]:
             chosen = [ev for ev in evs if included(ev, feed["follows"], outputs)
-                      and (ev.get("date_precision") or "day") == "day"]
+                      and (ev.get("date_precision") or "day") == "day" and not ev.get("future")]
             days = len({(ev["date"].month, ev["date"].day) for ev in chosen})
             print(f"{feed['file']}: {len(chosen)} events on {days} days of the year (follows {feed['follows']})")
     print("\n".join(problems) or "calendar.yaml: ok")

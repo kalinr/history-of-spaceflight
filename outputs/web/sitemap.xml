@@ -129,6 +129,7 @@
   <url><loc>https://www.kalinflash.com/spaceflight/1978-01-22-progress-1/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/1978-02-22-first-gps-satellite/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/1978-03-02-vladimir-remek/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/1978-06-01-kessler-debris-warning/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/1979-03-09-io-volcanoes/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/1979-07-11-skylab-falls/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/1979-09-01-pioneer-11-saturn/</loc></url>
@@ -293,6 +294,7 @@
   <url><loc>https://www.kalinflash.com/spaceflight/2021-07-20-wally-funk/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2021-09-15-inspiration4/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2021-10-13-shatner/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/2021-11-15-russia-asat-test/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2021-12-25-jwst-launch/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2022-06-21-nuri/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2022-07-12-jwst-first-images/</loc></url>
@@ -312,6 +314,7 @@
   <url><loc>https://www.kalinflash.com/spaceflight/2024-10-14-europa-clipper/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2025-03-02-blue-ghost/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2025-04-01-fram2-polar-orbit/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2025-11-13-new-glenn-landing/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2025-11-25-shenzhou-22-emergency-launch/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/</loc></url>
@@ -319,12 +322,55 @@
   <url><loc>https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-07-10-long-march-10b-net-catch/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-08-30-roman-telescope/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-11-14-starship-ship-catch/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-11-18-voyager-1-light-day/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-11-21-bepicolombo-mercury/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-11-25-hera-dimorphos/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-11-25-shenzhou-24-pakistan/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-haven-1/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-starship-propellant-transfer/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-artemis-iii/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-change-7/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-gaganyaan-crewed/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-orbital-data-centers/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-xuntian/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-plato/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-uncrewed-moon-landings/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-artemis-iv/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-first-starship-to-mars/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-sr-1-freedom/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-apophis-flyby/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-psyche-arrives/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-china-moonwalk/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-moon-reactor/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-jupiter-ocean-moons/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-iss-deorbit/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-mmx-phobos-samples/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-tianwen-3/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-dragonfly-titan/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-lisa/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-voyagers-fall-silent/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-newathena/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-habitable-worlds-observatory/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-debris-cascade/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-lunar-ice-fuel/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-asteroid-mining/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-spin-gravity/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-space-solar-power/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-mass-driver/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-first-child-born-off-earth/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-mars-city/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-oneill-cylinders/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-space-elevator/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-solar-lens-telescope/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-interstellar-probe/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-terraforming-mars/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-generation-ship/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-star-lifting/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-life-outlives-the-sun/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/future-settling-the-galaxy/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/threads/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/threads/dreamers/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/threads/who-gets-to-go/</loc></url>
@@ -337,6 +383,7 @@
   <url><loc>https://www.kalinflash.com/spaceflight/threads/new-worlds/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/threads/gifts-to-earth/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/threads/opening-space-to-everyone/</loc></url>
+  <url><loc>https://www.kalinflash.com/spaceflight/threads/orbital-debris/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/teachers/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/teachers/lessons/how-we-saw-our-home/</loc></url>
   <url><loc>https://www.kalinflash.com/spaceflight/teachers/lessons/what-did-they-want/</loc></url>
