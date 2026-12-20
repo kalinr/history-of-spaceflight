@@ -1079,6 +1079,13 @@
     electronic-intelligence satellite launched in 1982 (Russian Defence Ministry); its mass and the
     missile's name aren't sourced here. Crew: Dubrov and Shkaplerov (Roscosmos), Vande Hei,
     Marshburn, Chari and Barron (NASA), Maurer (ESA). The UN vote was 155-9-9.
+  media:
+    - ref: wanted:expedition-66
+      type: image
+      subject: people
+      wanted: The Expedition 66 crew (Dubrov, Shkaplerov, Vande Hei, Marshburn, Chari, Barron, Maurer), and the docked Soyuz MS-19 and Crew Dragon
+      where: "NASA Images: https://images.nasa.gov/search?q=Expedition%2066%20crew"
+      selected: false
 
 - id: 2021-12-25-jwst-launch
   date: 2021-12-25

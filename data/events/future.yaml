@@ -49,6 +49,21 @@
   notes: >-
     Creech told Ars "the first quarter of next year" (2027). A Starship has 1,600 tonnes of
     propellant with full tanks.
+  media:
+    - ref: nasa:11 14 24 fuel depot
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/11%2014%2024%20fuel%20depot/11%2014%2024%20fuel%20depot~orig.jpg
+      source_page: https://images.nasa.gov/details/11%2014%2024%20fuel%20depot
+      credit: NASA/Photo courtesy SpaceX
+      license: unknown
+      license_note: Hosted by NASA, but the art is SpaceX's; its terms not checked
+      width: 5000
+      height: 2619
+      caption: An artist's idea of Starships transferring propellant in Earth orbit before a trip to the Moon.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: future-haven-1
   date: 2027-01-01
@@ -141,6 +156,54 @@
     - title: Ars Technica, NASA's new Moon plan is taking shape, but some big questions remain (2026)
       url: https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/
   verified: true
+  media:
+    - ref: nasa:KSC-20261203-PH-CSH01-0010
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0010/KSC-20261203-PH-CSH01-0010~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20261203-PH-CSH01-0010
+      credit: NASA/Cory S Huston
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8192
+      height: 5464
+      caption: Technicians at work on the Artemis III Orion spacecraft at Kennedy Space Center after fitting its backshell panels, December 2026.
+      note: Team shot.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:Artemis III Con Ops
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/Artemis%20III%20Con%20Ops/Artemis%20III%20Con%20Ops~orig.jpg
+      source_page: https://images.nasa.gov/details/Artemis%20III%20Con%20Ops
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 1152
+      caption: NASA's plan for Artemis III, released in October 2026.
+      picked_by: claude
+      selected: true
+    - ref: nasa:MK2_EOR_ArtemisIII_Dock
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~orig.jpg
+      source_page: https://images.nasa.gov/details/MK2_EOR_ArtemisIII_Dock
+      credit: NASA/Blue Origin
+      license: unknown
+      license_note: Hosted by NASA, but the art is Blue Origin's; its terms not checked
+      width: 6330
+      height: 4320
+      caption: An artist's idea of Orion docking with Blue Origin's Blue Moon test lander in Earth orbit.
+      picked_by: claude
+      selected: true
+    - ref: wanted:artemis-iii-crew
+      type: image
+      subject: people
+      wanted: Randy Bresnik, Frank Rubio, Andre Douglas and Luca Parmitano together
+      where: "NASA Images: https://images.nasa.gov/search?q=Artemis%20III%20crew"
+      selected: false
 
 - id: future-gaganyaan-crewed
   date: 2027-01-01
@@ -364,6 +427,34 @@
     - title: ThePrint, Musk says SpaceX has a "decent shot" at landing astronauts on the Moon by end of 2028 (2026)
       url: https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/
   verified: true
+  media:
+    - ref: nasa:11 03 24 artemis 3 on surface
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/11%2003%2024%20artemis%203%20on%20surface/11%2003%2024%20artemis%203%20on%20surface~orig.jpg
+      source_page: https://images.nasa.gov/details/11%2003%2024%20artemis%203%20on%20surface
+      credit: NASA/Photo courtesy SpaceX
+      license: unknown
+      license_note: Hosted by NASA, but the art is SpaceX's; its terms not checked
+      width: 5376
+      height: 3000
+      caption: An artist's idea of SpaceX's Starship lander standing on the Moon.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:Artemis IV Blue Origin Concept of Operations
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/Artemis%20IV%20Blue%20Origin%20Concept%20of%20Operations/Artemis%20IV%20Blue%20Origin%20Concept%20of%20Operations~orig.jpg
+      source_page: https://images.nasa.gov/details/Artemis%20IV%20Blue%20Origin%20Concept%20of%20Operations
+      credit: NASA
+      license: public-domain
+      license_note: NASA's own graphic; Blue Origin is named only as the lander's builder
+      width: 2048
+      height: 1152
+      caption: NASA's plan for a landing with Blue Origin's Blue Moon Mark 2, released in October 2026.
+      picked_by: claude
+      selected: true
 
 - id: future-artemis-iv
   date: 2028-01-01
@@ -404,6 +495,61 @@
   notes: >-
     When this flies, set `until` on Apollo 17's counter ("since anyone walked on the Moon"). The
     crew isn't named yet.
+  media:
+    - ref: nasa:art002e009283
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/art002e009283/art002e009283~orig.jpg
+      source_page: https://images.nasa.gov/details/art002e009283
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: The cratered edge of the Moon's South Pole-Aitken basin, photographed by the Artemis II crew on 6 April 2026, near where Artemis IV is to land.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:CEB_1528
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/CEB_1528/CEB_1528~orig.jpg
+      source_page: https://images.nasa.gov/details/CEB_1528
+      credit: NASA/Charles Beason
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3600
+      height: 2400
+      caption: Engineers at Marshall recreating the long, low sunlight of the Moon's south pole, where shadows stretch for kilometers, 2025.
+      picked_by: claude
+      selected: true
+    - ref: nasa:CEB_1442
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/CEB_1442/CEB_1442~orig.jpg
+      source_page: https://images.nasa.gov/details/CEB_1442
+      credit: NASA/Charles Beason
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3600
+      height: 2400
+      caption: Suited testers working in the simulated south-pole light at Marshall, 2025.
+      note: Team shot.
+      picked_by: claude
+      selected: true
+    - ref: nasa:11 04 24 hls 2 raptors
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/11%2004%2024%20hls%202%20raptors/11%2004%2024%20hls%202%20raptors~orig.jpg
+      source_page: https://images.nasa.gov/details/11%2004%2024%20hls%202%20raptors
+      credit: NASA/Photo courtesy SpaceX
+      license: unknown
+      license_note: Hosted by NASA, but the art is SpaceX's; its terms not checked
+      width: 2911
+      height: 3471
+      caption: An artist's idea of SpaceX's Starship lander braking for its touchdown on the Moon.
+      picked_by: claude
+      selected: true
 
 - id: future-sr-1-freedom
   date: 2028-12-01
@@ -444,6 +590,34 @@
   notes: >-
     More than 20 kW from a Brayton power converter (NASA). The Gateway was paused in March 2026
     (notes; confirm the date from NASA).
+  media:
+    - ref: nasa:jsc2026e005277
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/jsc2026e005277/jsc2026e005277~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2026e005277
+      credit: NASA/Lanteris Space Systems
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2539
+      height: 1701
+      caption: The Gateway's power and propulsion module, the spacecraft that becomes SR-1 Freedom, getting its batteries installed in November 2025.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GRC-2025-C-01673
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GRC-2025-C-01673/GRC-2025-C-01673~orig.jpg
+      source_page: https://images.nasa.gov/details/GRC-2025-C-01673
+      credit: NASA/GRC/Jef Janis
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: The first of the electric thrusters built for the module, delivered to NASA Glenn in 2025. On SR-1 Freedom a nuclear reactor will power them.
+      picked_by: claude
+      selected: true
 
 - id: future-first-starship-to-mars
   date: 2028-10-01
@@ -529,6 +703,35 @@
     cannot hit Earth in 2029. Ramses launches on an H3 with JAXA's DESTINY+, 24 April - 11 May
     2028. A countdown on Right now could suit it (brainstorm note). Visible without a telescope
     from parts of the world (check before adding).
+  media:
+    - ref: nasa:PIA24168
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA24168/PIA24168~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24168
+      credit: NASA/JPL-Caltech and NSF/AUI/GBO
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2999
+      height: 1300
+      caption: Apophis as seen by NASA's Goldstone and Green Bank radar telescopes in March 2021.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA16675
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA16675/PIA16675~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA16675
+      credit: NASA/ESA/Herschel/PACS/MACH-11/MPE/ESAC
+      license: unknown
+      license_note: Herschel is ESA's observatory and the image is credited ESA/Herschel/PACS; ESA's terms for it not checked
+      width: 826
+      height: 485
+      caption: Apophis in infrared, seen by ESA's Herschel space observatory in January 2013.
+      picked_by: claude
+      selected: false
+      note: "Unselected 2026-12-20: three tiny color squares, not much to look at, and ESA's terms unchecked."
 
 - id: future-psyche-arrives
   date: 2029-08-01
@@ -559,6 +762,41 @@
     - title: NASA Science, Psyche mission overview
       url: https://science.nasa.gov/mission/psyche/mission-overview/
   verified: true
+  media:
+    - ref: nasa:PIA24472
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA24472/PIA24472~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24472
+      credit: NASA/JPL-Caltech/ASU
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1080
+      height: 1080
+      caption: An artist's idea of the asteroid Psyche, which may be made largely of metal.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-20220503-PH-ILW01_0067
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-20220503-PH-ILW01_0067/KSC-20220503-PH-ILW01_0067~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20220503-PH-ILW01_0067
+      credit: NASA/Isaac Watson
+      license: public-domain
+      license_note: NASA photographer (Isaac Watson); Astrotech is named only as the facility
+      width: 6147
+      height: 4052
+      caption: The Psyche spacecraft unwrapped at Astrotech near Kennedy Space Center, May 2022.
+      note: Team shot.
+      picked_by: claude
+      selected: true
+    - ref: wanted:psyche-team
+      type: image
+      subject: people
+      wanted: Lindy Elkins-Tanton and the Psyche team at launch, October 2023
+      where: "NASA Images: https://images.nasa.gov/search?q=Psyche%20team"
+      selected: false
 
 - id: future-moon-reactor
   date: 2030-01-01
@@ -597,6 +835,35 @@
   notes: >-
     The 2025 directive asked for at least 100 kW; the 2026 request is for 20 kW. NASA's March 2026
     fact sheet says LR-1 lands on the Moon in 2030.
+  media:
+    - ref: nasa:GRC-2023-C-10425
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GRC-2023-C-10425/GRC-2023-C-10425~orig.JPG
+      source_page: https://images.nasa.gov/details/GRC-2023-C-10425
+      credit: NASA/GRC/Sara Lowthian-Hanna
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6480
+      height: 4320
+      caption: Part of a fission surface power test structure at NASA Glenn, 2023, from NASA's work toward a reactor on the Moon.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GRC-2015-C-06315
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GRC-2015-C-06315/GRC-2015-C-06315~orig.jpg
+      source_page: https://images.nasa.gov/details/GRC-2015-C-06315
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2250
+      caption: A fission surface power test unit at NASA Glenn, part of decades of work toward a reactor on the Moon.
+      picked_by: claude
+      selected: false
+      note: "Unselected 2026-12-20: it shows a named technician (people shots are Kalin's to pick)."
 
 - id: future-china-moonwalk
   date: 2030-01-01
@@ -673,6 +940,60 @@
   notes: >-
     Europa Clipper's launch is in the timeline (2024-10-14-europa-clipper). Juice arrives 14 July
     2031 (NASA Astrobiology).
+  media:
+    - ref: nasa:PIA26442
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA26442/PIA26442~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26442
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3840
+      height: 2160
+      caption: An artist's idea of Europa Clipper passing over Europa, with Jupiter beyond.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA19048
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA19048/PIA19048~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA19048
+      credit: NASA/JPL-Caltech/SETI Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2300
+      height: 1700
+      caption: Europa, its ice cracked and stained, from images taken by NASA's Galileo spacecraft in the late 1990s and reprocessed in 2014.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA24681
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA24681/PIA24681~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA24681
+      credit: NASA/JPL-Caltech/SwRI/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1625
+      height: 2524
+      caption: Ganymede, the largest moon in the solar system, photographed by NASA's Juno in June 2021.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA25498
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA25498/PIA25498~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA25498
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 400
+      height: 400
+      caption: Europa's cracked ice up close, from a Juno flyby, released in 2023.
+      picked_by: claude
+      selected: true
 
 - id: future-iss-deorbit
   date: 2030-10-01
@@ -705,6 +1026,21 @@
   notes: >-
     Partners: the U.S., Russia, Europe, Japan and Canada. People have lived aboard without a break
     since November 2000 (Expedition 1's counter; China's Tiangong may keep that count going).
+  media:
+    - ref: nasa:iss069e018596
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss069e018596/iss069e018596~orig.jpg
+      source_page: https://images.nasa.gov/details/iss069e018596
+      credit: NASA
+      license: public-domain
+      license_note: Taken by a space station crew member; SpaceX is named only as Dragon's builder
+      width: 2784
+      height: 4176
+      caption: Part of the International Space Station, with a Dragon spacecraft docked, above Earth in 2023.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: future-mmx-phobos-samples
   date: 2031-01-01
@@ -825,6 +1161,40 @@
     Dated by NASA's "through about 2036" for staying in range of the Deep Space Network; the science
     could stop sooner. Voyager 1 still runs two science instruments (plasma waves and magnetic
     fields) after April 2026.
+  media:
+    - ref: nasa:PIA26147
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA26147/PIA26147~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26147
+      credit: NASA/MDSCC/INTA, Francisco "Paco" Moreno
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2000
+      height: 1500
+      caption: Six of the Deep Space Network's dishes near Madrid, linked together for the first time in April 2024. Arrays like this help catch the Voyagers' fading signals.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA14113
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA14113/PIA14113~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA14113
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 981
+      height: 552
+      caption: The golden record each Voyager carries, beside a model of the spacecraft.
+      picked_by: claude
+      selected: true
+    - ref: wanted:voyager-team-2026
+      type: image
+      subject: people
+      wanted: The Voyager team at JPL in 2026, such as mission manager Kareem Badaruddin
+      where: "NASA Images: https://images.nasa.gov/search?q=Voyager%20team%20JPL"
+      selected: false
 
 - id: future-dragonfly-titan
   date: 2034-10-01
@@ -865,6 +1235,40 @@
     One flight every one to two Titan days (a "Tsol" is about 16 Earth days); planned 3.3-year
     mission; sites include dunes and Selk Crater (NASA). Ingenuity's first flight is in the
     timeline (2021-04-19).
+  media:
+    - ref: nasa:PIA06230
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA06230/PIA06230~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA06230
+      credit: NASA/JPL/Space Science Institute
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 758
+      height: 766
+      caption: Titan in natural color, wrapped in orange haze, seen by Cassini in 2005.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA18410
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA18410/PIA18410~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18410
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4600
+      height: 4600
+      caption: An artist's idea of Cassini watching the Sun set through Titan's haze, 2014.
+      picked_by: claude
+      selected: true
+    - ref: wanted:dragonfly-art
+      type: image
+      subject: craft
+      wanted: Dragonfly flying over Titan's dunes (NASA/Johns Hopkins APL art) and the rotorcraft being built
+      where: "NASA Images: https://images.nasa.gov/search?q=Dragonfly ; https://dragonfly.jhuapl.edu"
+      selected: false
 
 - id: future-lisa
   date: 2035-01-01
@@ -900,6 +1304,34 @@
       url: https://www.science.esa.int/web/cm25/lisa
   verified: true
   notes: Adopted 25 January 2024; launch on an Ariane 6.
+  media:
+    - ref: nasa:PIA20196
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA20196/PIA20196~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA20196
+      credit: NASA/ESA
+      license: unknown
+      license_note: Credited NASA/ESA; the artwork may be ESA's, whose terms weren't checked
+      width: 2500
+      height: 1407
+      caption: An artist's idea of LISA Pathfinder, which proved in 2016 that LISA's free-floating test masses could work.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA20197
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA20197/PIA20197~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA20197
+      credit: ESA/NASA/JPL-Caltech
+      license: unknown
+      license_note: Credited ESA/NASA/JPL-Caltech; the artwork may be ESA's, whose terms weren't checked
+      width: 1024
+      height: 1262
+      caption: The tiny thrusters that kept LISA Pathfinder flying around its floating test masses without touching them.
+      picked_by: claude
+      selected: true
 
 - id: future-newathena
   date: 2039-01-01
@@ -1054,6 +1486,40 @@
     rocket; ClearSpace-1, retargeted to Proba-1, in 2030 (OHB). The FCC rule applies to
     satellites launched after 29 September 2024. Ground-based lasers nudging small debris down are
     a concept not yet sourced here, so left out.
+  media:
+    - ref: nasa:sts080-326-010
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts080-326-010/sts080-326-010~orig.jpg
+      source_page: https://images.nasa.gov/details/sts080-326-010
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3276
+      height: 2163
+      caption: A chip blasted into a window on the shuttle Columbia's flight deck by a speck of space debris, December 1996.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss074e0540224
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/iss074e0540224/iss074e0540224~orig.jpg
+      source_page: https://images.nasa.gov/details/iss074e0540224
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: A piece of space debris burning up as it falls back over Africa, photographed from the space station on 27 April 2026. Low orbits slowly clean themselves this way.
+      picked_by: claude
+      selected: true
+    - ref: wanted:adras-j-photo
+      type: image
+      subject: craft
+      wanted: ADRAS-J's close-up of the spent H-IIA upper stage (2024)
+      where: "Astroscale press images (ask): https://www.astroscale.com/en/news"
+      selected: false
 
 # ------------------------------------------------------------------ Someday
 
@@ -1099,6 +1565,34 @@
     LCROSS struck Cabeus crater on 9 October 2009; 155 +/- 12 kg of water vapor and ice in view.
     Helium-3 mining (and its skeptics) left out for now. Chang'e-7 (2027) and NASA's Moon Base
     both aim at the ice.
+  media:
+    - ref: nasa:PIA00001
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA00001/PIA00001~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA00001
+      credit: NASA/JPL/USGS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7943
+      height: 7943
+      caption: The Moon's south pole, mapped by the Clementine spacecraft in 1994. Craters near the pole hold shadows that never see the Sun.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PROMISE - 7
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PROMISE%20-%207/PROMISE%20-%207~orig.jpg
+      source_page: https://images.nasa.gov/details/PROMISE%20-%207
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3840
+      height: 2160
+      caption: An artist's idea of PROMISE, a nuclear-powered rover NASA is developing to explore the south pole, 2026.
+      picked_by: claude
+      selected: true
 
 - id: future-asteroid-mining
   future:
@@ -1141,6 +1635,27 @@
     (1911-12), as translated by NASA. AstroForge's debrief blames ground stations; its CEO later
     said the root problem was power (solar panels). DeepSpace-2 rides on Intuitive Machines' IM-3.
     NASA's Psyche (2029) is the first close look at a metal asteroid.
+  media:
+    - ref: nasa:PIA23876
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA23876/PIA23876~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA23876
+      credit: NASA/JPL-Caltech/ASU
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3375
+      height: 2625
+      caption: An artist's idea of a metal-rich asteroid, the kind of world miners dream of.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:astroforge
+      type: image
+      subject: people
+      wanted: AstroForge's team with Odin before launch, 2025
+      where: "AstroForge press images (ask): https://www.astroforge.com"
+      selected: false
 
 - id: future-spin-gravity
   future:
@@ -1186,6 +1701,34 @@
     Gemini 11's spin gave about 0.00015 g (NASA); a NASA history chapter gives 0.0005 g. Vast
     lists artificial gravity among its goals (brainstorm; source to find). Potočnik wrote as
     Hermann Noordung.
+  media:
+    - ref: nasa:s66-54571
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s66-54571/s66-54571~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-54571
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3354
+      height: 3660
+      caption: The Agena rocket stage on the end of Gemini 11's tether, 14 September 1966, the day the pair spun to make the first artificial gravity in space.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:9132079
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9132079/9132079~orig.jpg
+      source_page: https://images.nasa.gov/details/9132079
+      credit: NASA
+      license: unknown
+      license_note: NASA lists it as public domain, but it reproduces 1952 artwork made for Collier's; check the artist and rights
+      width: 3000
+      height: 2091
+      caption: Wernher von Braun's 1952 wheel-shaped space station, spinning to give its crew gravity.
+      picked_by: claude
+      selected: true
 
 - id: future-space-solar-power
   future:
@@ -1349,6 +1892,34 @@
     rewrite of the novel was published under its German author's name (Smithsonian). Neufeld says the
     calculations were mostly made in 1948 and the novel written in 1948-49. The two-year launch
     window figure should be checked against Space.com before the book.
+  media:
+    - ref: nasa:PIA23302
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA23302/PIA23302~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA23302
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 10224
+      height: 5144
+      caption: An artist's idea of astronauts and habitats on Mars, 2019.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:9249472
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/9249472/9249472~orig.jpg
+      source_page: https://images.nasa.gov/details/9249472
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2377
+      height: 3000
+      caption: Artist John J. Olson's idea of a base on Mars, 1992.
+      picked_by: claude
+      selected: true
 
 - id: future-oneill-cylinders
   future:
@@ -1391,6 +1962,66 @@
   notes: >-
     O'Neill's cylinders built on John Desmond Bernal's 1929 spheres. The Ames paintings are NASA
     art in the public domain, the brainstorm's first pick for pictures.
+  media:
+    - ref: nasa:ARC-1975-AC75-1920
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/ARC-1975-AC75-1920/ARC-1975-AC75-1920~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1975-AC75-1920
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2476
+      height: 3427
+      caption: Inside a space settlement, painted by Don Davis for NASA's 1975 summer study at Ames.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1975-AC75-1086
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/ARC-1975-AC75-1086/ARC-1975-AC75-1086~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1975-AC75-1086
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Life inside a ring-shaped settlement, painted by Rick Guidice for NASA in 1975.
+      picked_by: claude
+      selected: true
+    - ref: nasa:AC76-0628
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/AC76-0628/AC76-0628~orig.jpg
+      source_page: https://images.nasa.gov/details/AC76-0628
+      credit: NASA
+      license: public-domain
+      license_note: NASA Ames artwork by Rick Guidice for the 1975-76 space settlement studies
+      width: 10479
+      height: 7613
+      caption: Inside a spherical settlement, where gravity is strongest at the equator, painted by Rick Guidice in 1976.
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1976-AC76-0525
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/ARC-1976-AC76-0525/ARC-1976-AC76-0525~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1976-AC76-0525
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3204
+      height: 2210
+      caption: Neighboring ring-shaped settlements seen from outside, from NASA's 1975 design study.
+      picked_by: claude
+      selected: true
+    - ref: wanted:oneill
+      type: image
+      subject: people
+      wanted: Gerard K. O'Neill at Princeton or at the 1975 Ames summer study
+      where: "Space Studies Institute (ask): https://ssi.org ; NASA Images"
+      selected: false
 
 - id: future-space-elevator
   future:
@@ -1432,6 +2063,21 @@
   notes: >-
     Artsutanov's piece ran in Komsomolskaya Pravda on 31 July 1960. Isaacs and colleagues
     reinvented it in Science in 1966; Jerome Pearson's 1975 paper brought it to engineers.
+  media:
+    - ref: nasa:0302060
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/0302060/0302060~orig.jpg
+      source_page: https://images.nasa.gov/details/0302060
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: A NASA artist's idea of a space elevator, drawn for a Marshall study in 2000.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: future-solar-lens-telescope
   future:
@@ -1471,6 +2117,21 @@
   notes: >-
     The focus begins at about 548 AU. Voyager 1 was about 16.1 billion miles (about 173 AU) away in
     November 2026. Claudio Maccone's FOCAL proposals championed it from the 1990s.
+  media:
+    - ref: nasa:GSFC_20171208_Archive_e001983
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001983/GSFC_20171208_Archive_e001983~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e001983
+      credit: NASA
+      license: public-domain
+      license_note: Hubble image credited NASA (with ESA); STScI asserts no copyright
+      width: 3853
+      height: 3902
+      caption: The galaxy cluster Abell 1689, whose gravity bends and magnifies the light of galaxies behind it. The Sun's gravity does the same, more faintly.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: future-interstellar-probe
   future:
@@ -1508,6 +2169,21 @@
     (SciAm). About $4.5 million spent on some 30 contracts, by one estimate. Jim Benford argued in
     2026 that its first phase succeeded (Centauri Dreams). The since year is Starshot's; the dream
     of a probe to the stars is older.
+  media:
+    - ref: nasa:9906265
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9906265/9906265~orig.jpg
+      source_page: https://images.nasa.gov/details/9906265
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2400
+      caption: A solar sail carrying a probe out of the solar system, painted for NASA Marshall's interstellar propulsion research in 1999.
+      hero: true
+      picked_by: claude
+      selected: true
 
 - id: future-terraforming-mars
   future:
@@ -1547,6 +2223,34 @@
   notes: >-
     The 7 percent figure is NASA's infographic summary. Sagan also proposed seeding Venus with
     algae in 1961 (unchecked here).
+  media:
+    - ref: nasa:PIA22076
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA22076/PIA22076~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA22076
+      credit: NASA/GSFC
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3840
+      height: 2160
+      caption: An illustration of a solar storm stripping gas from Mars's thin air, the process that took most of its early atmosphere.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA02003
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02003/PIA02003~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02003
+      credit: NASA/JPL/MSSS
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 863
+      height: 827
+      caption: The edge of Mars's north polar cap, photographed by Mars Global Surveyor in 2000. Its ice holds some of the carbon dioxide terraformers hoped to release.
+      picked_by: claude
+      selected: true
 
 - id: future-generation-ship
   future:
@@ -1620,6 +2324,21 @@
     and Jones (eds.), Interstellar Migration and the Human Experience (University of California
     Press, 1985), pp. 50-87. Not read directly; the dimming point is from Lingam and Loeb's
     footnote. Find a better source before the book.
+  media:
+    - ref: nasa:PIA20008
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA20008/PIA20008~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA20008
+      credit: NASA/GSFC/Solar Dynamics Observatory
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 720
+      height: 720
+      caption: A huge prominence of gas erupting from the Sun, seen by the Solar Dynamics Observatory in 2015. Star lifting would pull such gas away on purpose.
+      hero: true
+      picked_by: claude
+      selected: true
 
 # ------------------------------------------------------------------ The far future
 
@@ -1670,6 +2389,34 @@
     1.1 billion years, enough for a "moist greenhouse." The usual cradle wording (ESA) is from a
     1911 letter to Boris Vorobiev; the letter NASA translates says mankind "will not remain forever
     confined to the Earth." Watch: Isaac Arthur, Surviving the Death of the Sun.
+  media:
+    - ref: nasa:GSFC_20171208_Archive_e000678
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000678/GSFC_20171208_Archive_e000678~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000678
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2048
+      height: 2048
+      caption: Earth from a million miles away, photographed by NASA's EPIC camera on the DSCOVR satellite in 2015.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002035
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002035/GSFC_20171208_Archive_e002035~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002035
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1024
+      caption: The Sun on 21 June 2010, seen by NASA's Solar Dynamics Observatory.
+      picked_by: claude
+      selected: true
 
 - id: future-settling-the-galaxy
   future:
@@ -1712,3 +2459,32 @@
     million years even for slow ones. Newman and Sagan (1981) argued slow population growth could
     stretch it much longer. Watch: Isaac Arthur, Interstellar Colonization and Crawlonizing the
     Galaxy.
+  media:
+    - ref: nasa:PIA10748
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA10748/PIA10748~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA10748
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5600
+      height: 5600
+      caption: An artist's idea of the Milky Way seen from above, drawn from Spitzer Space Telescope data in 2008. The Sun is one of a few hundred billion stars.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17009
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17009/PIA17009~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17009
+      credit: NASA/ESA/C. Carreau
+      license: unknown
+      license_note: Credited NASA/ESA/C. Carreau; Carreau's work may be ESA's, whose terms weren't checked
+      width: 4096
+      height: 2048
+      caption: The crowded center of the Milky Way in infrared, from NASA's Spitzer Space Telescope, 2013.
+      picked_by: claude
+      selected: false
+      note: "Unselected 2026-12-20: a diagram more than a picture, and possibly ESA art."

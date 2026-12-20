@@ -30,12 +30,13 @@ def main():
            "Paste what you find into the image map (or send it to Claude) with its link, credit and license.", ""]
     for f in sorted((ROOT / "data" / "events").glob("*.yaml")):
         for ev in yaml.safe_load(f.read_text(encoding="utf-8")) or []:
-            if not (ev["id"] in a.ids or (a.decade and str(ev["date"])[:3] == a.decade[:3])):
+            if not (ev["id"] in a.ids or (a.decade and str(ev.get("date"))[:3] == a.decade[:3])):
                 continue
             wanted = [m for m in ev.get("media") or [] if m.get("wanted") and not m.get("url")]
             if not wanted:
                 continue
-            out.append(f"**{ev['date']} · {ev['title']}** (`{ev['id']}`)")
+            when = (ev.get("future") or {}).get("when") or ev.get("date") or "Someday"   # future events
+            out.append(f"**{when} · {ev['title']}** (`{ev['id']}`)")
             for m in wanted:
                 # each URL becomes a link in place, so "Commons: <url> ; ESA: <url>" keeps its labels
                 where = URL.sub(lambda u: f"[search]({u.group(0)})", m.get("where", "")).replace(" ; ", "; ")

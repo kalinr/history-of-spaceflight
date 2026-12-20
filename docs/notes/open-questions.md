@@ -213,6 +213,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] **The Gateway's pause** (`future-sr-1-freedom`): March 2026 per the brainstorm (from Wikipedia); confirm from NASA.
 - [ ] **Mars launch windows** (`future-mars-city`, `future-first-starship-to-mars`): "about every two years" is stated without its own source; add Space.com's or NASA's.
 - [ ] **Spin gravity** (`future-spin-gravity`): Vast lists artificial gravity among its goals (brainstorm); find Vast's own words before adding it.
+- [ ] **Videos for the future events** (`data/videos.yaml`): ten Isaac Arthur videos, picked from titles, descriptions and transcripts, none watched; several lengths and one publish date weren't read. His full "Starlifting" episode would beat the one-minute Compendium clip on star lifting.
 - [ ] **Upkeep**: every Coming up event carries `as_of: 2026-12-20`; `build_text.py` warns when one is six months old or its target has passed.
 
 ## Gaps

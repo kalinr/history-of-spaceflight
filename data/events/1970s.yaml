@@ -3100,6 +3100,40 @@
     Added 2026-12-20 with the future events (Kalin): the first warning of the debris cascade
     (future-debris-cascade). The paper predicted random collisions would become an important
     source of debris around 2000.
+  media:
+    - ref: nasa:8898994
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8898994/8898994~orig.jpg
+      source_page: https://images.nasa.gov/details/8898994
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2893
+      caption: NASA's Long Duration Exposure Facility, a bus-sized test of how materials stand up to meteoroids and debris, released by the shuttle in 1984. Its pitted surfaces later helped measure the hazard Kessler had warned about.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss015e10854
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss015e10854/iss015e10854~orig.jpg
+      source_page: https://images.nasa.gov/details/iss015e10854
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: A hole punched in the insulation on the station's Zarya module, photographed on a spacewalk in June 2007.
+      picked_by: claude
+      selected: true
+    - ref: wanted:kessler-cour-palais
+      type: image
+      subject: people
+      wanted: Donald Kessler and Burton Cour-Palais at NASA Johnson in the 1970s; John Gabbard of NORAD
+      where: "NASA Images: https://images.nasa.gov/search?q=Kessler%20orbital%20debris ; NASA JSC Oral History Project"
+      selected: false
 
 - id: 1978-06-27-miroslaw-hermaszewski
   date: 1978-06-27

@@ -1850,3 +1850,192 @@ events:
     short: Tianwen-2
     commons_cat: Tianwen-2
     look_for: Tianwen-2's pictures of Kamoʻoalewa, the Long March 3B launch (CNSA; check terms)
+  # ---- Added 2026-12-20 with the future events (Kalin): the four history additions, then the future.
+  1978-06-01-kessler-debris-warning:
+    short: Kessler's warning
+    nasa: [debris strike window, micrometeoroid impact, LDEF impact, space debris]
+    commons_cat: Space debris
+    look_for: Donald Kessler and Burton Cour-Palais at Johnson in the 1970s (NASA JSC), John Gabbard's plots, NASA's orbital debris graphics
+  2021-11-15-russia-asat-test:
+    short: Russia's ASAT test
+    nasa: [Expedition 66 Soyuz MS-19 Crew Dragon docked, International Space Station November 2021]
+    commons_cat: Kosmos 1408
+    look_for: The Expedition 66 crew (NASA), the docked Soyuz MS-19 and Crew Dragon, a debris-tracking plot (LeoLabs; check terms)
+  2025-11-02-starcloud-1:
+    short: Starcloud-1
+    commons: Starcloud-1 satellite
+    look_for: The satellite with its H100 module (Starcloud; ask), the Bandwagon-4 launch (SpaceX, CC BY-NC 2.0 on Flickr)
+  2026-10-30-suncatcher-haiku:
+    short: Suncatcher
+    commons: Project Suncatcher satellite
+    look_for: The prototype built with Planet (Google or Planet; ask), the haiku as downlinked
+  future-starship-propellant-transfer:
+    short: Refueling test
+    nasa: [Starship propellant transfer, Starship human landing system orbit]
+    look_for: SpaceX's illustration of two Starships docked (SpaceX's Flickr is CC BY-NC 2.0), the Florida pad
+  future-haven-1:
+    short: Haven-1
+    commons: Haven-1 Vast space station
+    look_for: Haven-1 in integration at Long Beach (Vast; ask), renderings
+  future-artemis-iii:
+    short: Artemis III
+    nasa: [Artemis III, Orion spacecraft Artemis III, Artemis III concept of operations]
+    look_for: The crew (Bresnik, Rubio, Douglas, Parmitano; NASA), Orion and SLS, Blue Origin's and SpaceX's test articles (company art; check terms)
+  future-gaganyaan-crewed:
+    short: Gaganyaan
+    commons_cat: Gaganyaan
+    look_for: The four astronaut-designates (ISRO/PIB), the crew module in tests, Vyommitra (ISRO; check terms)
+  future-xuntian:
+    short: Xuntian
+    commons_cat: Chinese Space Station Telescope
+    look_for: The telescope model or illustration (CAS; check terms)
+  future-change-7:
+    short: Chang'e-7
+    commons_cat: Chang'e 7
+    look_for: Models of the hopper and lander (CNSA; check terms)
+  future-plato:
+    short: PLATO
+    commons_cat: PLATO (spacecraft)
+    look_for: The 26-camera spacecraft in the clean room (ESA, CC BY-SA 3.0 IGO)
+  future-orbital-data-centers:
+    short: Orbital data centers
+    commons: orbital data center satellite
+    look_for: Google's Suncatcher and Starcloud renderings (ask), a Starlink stack for scale
+  future-uncrewed-moon-landings:
+    short: Uncrewed landings
+    nasa: [human landing system, Blue Moon lander, Starship lunar lander]
+    look_for: NASA-released renderings of Starship and Blue Moon on the Moon (company art; check credit)
+  future-artemis-iv:
+    short: Artemis IV
+    nasa: [Artemis astronauts lunar surface, lunar south pole Artemis]
+    look_for: NASA concept art of astronauts at the south pole, the Sortie suit (Axiom; check terms)
+  future-sr-1-freedom:
+    short: SR-1 Freedom
+    nasa: [Space Reactor-1 Freedom, Power and Propulsion Element, Skyfall Mars helicopters]
+    look_for: NASA's art of SR-1 Freedom and Skyfall's helicopters
+  future-first-starship-to-mars:
+    short: Starship to Mars
+    commons_cat: SpaceX Starship
+    look_for: SpaceX's Mars Starship art (CC BY-NC 2.0 on Flickr)
+  future-apophis-flyby:
+    short: Apophis
+    nasa: [Apophis, OSIRIS-APEX]
+    commons_cat: 99942 Apophis
+    look_for: Goldstone radar images of Apophis (NASA), ESA's Ramses art (CC BY-SA 3.0 IGO)
+  future-psyche-arrives:
+    short: Psyche
+    nasa: [Psyche spacecraft, asteroid Psyche illustration]
+    look_for: Lindy Elkins-Tanton and the team (NASA), the spacecraft in the clean room
+  future-moon-reactor:
+    short: Moon reactor
+    nasa: [fission surface power, lunar fission power concept]
+    look_for: NASA's concept art of a reactor on the Moon
+  future-china-moonwalk:
+    short: China's moonwalk
+    commons_cat: Mengzhou (spacecraft)
+    look_for: Long March 10 and Mengzhou tests, the Lanyue lander mockup (CMSA; check terms)
+  future-jupiter-ocean-moons:
+    short: Jupiter's moons
+    nasa: [Europa Clipper, Europa Galileo mosaic, Ganymede Juno]
+    commons_cat: Jupiter Icy Moons Explorer
+    look_for: Europa and Ganymede up close (Galileo, Juno; NASA), both spacecraft
+  future-iss-deorbit:
+    short: ISS comes down
+    nasa: [International Space Station from Crew Dragon, ISS deorbit vehicle]
+    look_for: The station from a departing spacecraft (NASA), the deorbit vehicle (SpaceX art; check)
+  future-mmx-phobos-samples:
+    short: MMX
+    commons_cat: Martian Moons eXploration
+    look_for: The H3 launch and the spacecraft (JAXA; check terms), Phobos from Mars orbiters (NASA/ESA)
+  future-tianwen-3:
+    short: Tianwen-3
+    commons_cat: Tianwen-3
+    look_for: CNSA models (check terms)
+  future-voyagers-fall-silent:
+    short: Voyagers' last signal
+    nasa: [Voyager spacecraft, Voyager Golden Record, Deep Space Network Canberra Voyager]
+    look_for: The Voyager team at JPL today (NASA), a Deep Space Network dish
+  future-dragonfly-titan:
+    short: Dragonfly
+    nasa: [Dragonfly Titan rotorcraft, Titan Cassini]
+    look_for: Zibi Turtle and the APL team (NASA/APL), Dragonfly being built
+  future-lisa:
+    short: LISA
+    nasa: [LISA gravitational wave observatory, LISA Pathfinder]
+    commons_cat: Laser Interferometer Space Antenna
+    look_for: ESA's LISA art (CC BY-SA 3.0 IGO), the gold-platinum test masses
+  future-newathena:
+    short: NewAthena
+    commons: NewAthena X-ray observatory
+    look_for: ESA's NewAthena art (CC BY-SA 3.0 IGO)
+  future-habitable-worlds-observatory:
+    short: Habitable Worlds
+    nasa: [Habitable Worlds Observatory]
+    look_for: NASA's concept art and the simulated solar-system image
+  future-debris-cascade:
+    short: Debris cascade
+    nasa: [debris strike window, micrometeoroid impact, space debris, satellite collision]
+    commons_cat: Space debris
+    look_for: NASA's debris-field graphics, ADRAS-J's photo of the H-IIA stage (Astroscale; ask), ESA's debris art
+  future-lunar-ice-fuel:
+    short: Moon ice
+    nasa: [LCROSS, lunar south pole permanently shadowed, Moon water ice]
+    look_for: The LCROSS impact plume, Moon Mineralogy Mapper ice maps (NASA)
+  future-asteroid-mining:
+    short: Asteroid mining
+    nasa: [asteroid mining concept, Psyche asteroid]
+    look_for: AstroForge's team and Odin (AstroForge; ask), 1970s NASA asteroid-mining art
+  future-spin-gravity:
+    short: Spin gravity
+    nasa: [Gemini XI Agena tether, rotating space station concept, wheel space station]
+    look_for: Gemini 11's tethered Agena (NASA), von Braun's 1952 Collier's wheel (Chesley Bonestell; check rights)
+  future-space-solar-power:
+    short: Space solar power
+    nasa: [solar power satellite, space solar power concept]
+    look_for: 1970s NASA/DOE solar power satellite art, Caltech's MAPLE (Caltech; ask)
+  future-mass-driver:
+    short: Mass driver
+    nasa: [space colonization, space colony]
+    look_for: The Ames summer-study paintings of the lunar mass driver (NASA), MIT's Mass Driver 1 (SSI; ask)
+  future-first-child-born-off-earth:
+    short: First child off Earth
+    look_for: Mouse embryos grown on the ISS (Wakayama lab; ask), families of astronauts
+  future-mars-city:
+    short: Mars city
+    nasa: [Mars base concept, Mars habitat concept]
+    look_for: Von Braun's Mars Project art, NASA Mars base concepts, SpaceX's Mars city art (CC BY-NC 2.0)
+  future-oneill-cylinders:
+    short: O'Neill cylinders
+    nasa: [space colony, Bernal sphere, Stanford torus, space colonization]
+    look_for: Rick Guidice and Don Davis paintings (NASA Ames, public domain), O'Neill at Princeton (people)
+  future-space-elevator:
+    short: Space elevator
+    nasa: [space elevator]
+    look_for: Pat Rawlings' 1999 NASA space-elevator painting, Tsiolkovsky (people)
+  future-solar-lens-telescope:
+    short: Sun-lens telescope
+    nasa: [solar gravitational lens]
+    look_for: The NIAC study's figures (JPL; check), Einstein ring images
+  future-interstellar-probe:
+    short: Probe to the stars
+    nasa: [light sail, interstellar probe concept]
+    look_for: The 2016 announcement (Breakthrough; ask), LightSail 2 in orbit (Planetary Society, CC BY-NC-ND?)
+  future-terraforming-mars:
+    short: Terraforming Mars
+    nasa: [Mars atmosphere MAVEN, Mars polar cap]
+    look_for: MAVEN's infographic (NASA), the Martian polar caps
+  future-generation-ship:
+    short: Generation ship
+    look_for: Goddard's 1918 manuscript (Clark University archives; ask), worldship art
+  future-star-lifting:
+    short: Star lifting
+    nasa: [Solar Dynamics Observatory Sun prominence]
+    look_for: The Sun's surface (SDO, NASA)
+  future-life-outlives-the-sun:
+    short: Escaping the Sun
+    nasa: [Solar Dynamics Observatory full disk Sun, Earth from deep space]
+    look_for: The Sun (SDO), Earth from far away (DSCOVR, Voyager), a red giant (Hubble)
+  future-settling-the-galaxy:
+    short: Settling the galaxy
+    nasa: [Milky Way artist concept, Milky Way galaxy]
+    look_for: The Milky Way (NASA/JPL-Caltech art, Spitzer), Gaia's all-sky map (ESA, CC BY-SA 3.0 IGO)

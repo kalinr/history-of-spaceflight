@@ -4680,3 +4680,87 @@
     published: 2026-12-05
     picked_by: claude
 
+
+# ---- Future events (2026-12-20): Isaac Arthur for the Someday and far-future events, as the
+# brainstorm suggested. Found with Exa from isaacarthur.net, YouTube's own pages and episode
+# transcripts; none watched yet.
+future-spin-gravity:
+  - url: https://www.youtube.com/watch?v=86JAU3w9mB8
+    title: "Megastructures E04: Rotating Habitats"
+    channel: Isaac Arthur
+    caption: Why a spinning station has to be big, and how slow it can turn before people feel sick.
+    published: 2015-12-07
+    picked_by: claude
+    note: Found by its transcript (an early episode); not watched. Length not read.
+
+future-oneill-cylinders:
+  - url: https://www.youtube.com/watch?v=gTDlSORhI-k
+    title: "O'Neill Cylinders"
+    channel: Isaac Arthur
+    caption: A long look at how O'Neill's cylinders would be built, and why they might beat terraforming.
+    duration: "34:51"
+    published: 2018-04-19
+    picked_by: claude
+    note: Not watched.
+
+future-space-elevator:
+  - url: https://www.youtube.com/watch?v=V0ju74IqW0A
+    title: "Space Elevators: Strategies & Status"
+    channel: Isaac Arthur
+    caption: Where space-elevator engineering stands, with help from the International Space Elevator Consortium.
+    picked_by: claude
+    note: A recent episode (it says the channel covered elevators about eight years earlier); publish date and length not read. Not watched.
+
+future-generation-ship:
+  - url: https://www.youtube.com/watch?v=25ODAzr6Bbw
+    title: "The Million Year Ark"
+    channel: Isaac Arthur
+    caption: How you'd keep a ship, and a society aboard it, going for a voyage longer than recorded history.
+    published: 2018-10-11
+    picked_by: claude
+    note: Part four of his Generation Ships series; not watched. Length not read.
+
+future-star-lifting:
+  - url: https://www.youtube.com/watch?v=1xt13dn74wc&t=5736s
+    title: "The Megastructure Compendium"
+    channel: Isaac Arthur
+    caption: A one-minute definition of star lifting, from a tour of every megastructure idea.
+    start: "1:35:36"
+    end: "1:36:46"
+    duration: "1:51:26"
+    published: 2022-06-09
+    picked_by: claude
+    note: Start and end are the video's own chapter marks. His full "Starlifting" episode would be better; its link wasn't found. Not watched.
+
+future-life-outlives-the-sun:
+  - url: https://www.youtube.com/watch?v=1-ojYJqjd_0
+    title: "Surviving the Death of the Sun – Moving Earth or Finding a New Home"
+    channel: Isaac Arthur
+    caption: The ways life from Earth could outlast the Sun's brightening, from moving the planet to leaving it.
+    duration: "29:44"
+    published: 2025-12-07
+    picked_by: claude
+    note: From the brainstorm's list (it has chapters); not watched.
+  - url: https://www.youtube.com/watch?v=p58yFf7aZsM
+    title: "Civilizations at the End of Time: Dying Earth"
+    channel: Isaac Arthur
+    caption: How long we could keep Earth itself alive, if we wanted to.
+    published: 2018-03-15
+    picked_by: claude
+    note: Not watched. Length not read.
+
+future-settling-the-galaxy:
+  - url: https://www.youtube.com/watch?v=FpXwyDWDww8
+    title: "Crawlonizing The Galaxy: Settling Space At Ultra-Low Speeds"
+    channel: Isaac Arthur
+    caption: What settling the galaxy would look like if our ships never reach even 1 percent of light speed.
+    published: 2022-06-23
+    picked_by: claude
+    note: The podcast version runs 37 minutes; the video's length not read. Not watched.
+  - url: https://www.youtube.com/watch?v=3y3MmmfZmP8
+    title: "Interstellar Colonization"
+    channel: Isaac Arthur
+    caption: From starship designs and propulsion to spreading between galaxies.
+    published: 2015-12-24
+    picked_by: claude
+    note: Its transcript ends at 34:56; length not read from the page. Not watched.
