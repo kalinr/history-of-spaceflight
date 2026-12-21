@@ -339,7 +339,7 @@
   future:
     kind: planned
     as_of: 2026-12-20
-    when: 2027 (its partners' date)
+    when: Probably 2027
   title: China sends a hopper into a dark crater at the Moon's south pole to look for ice
   actors:
     - country: CN
@@ -357,8 +357,9 @@
     water ice in permanently shadowed craters is meant to show whether a base there could live off
     the land.
   cause: >-
-    China pulled it from its 2026 launch window in August 2026 without giving a reason. The 2027
-    date comes from its international partners, not from China.
+    China called off the launch hours before its August 2026 window, saying only that
+    the mission didn't meet the conditions for launch. It hasn't announced a new date;
+    SpaceNews reported that it could slip into 2027.
   meaning: >-
     NASA's first crew back on the Moon is to land in the same south polar region where
     China is building its research station, so what Chang'e-7 finds will help decide how
@@ -374,10 +375,24 @@
       url: https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/
     - title: "CNSA (Xinhua), China's Chang'e-7 lunar mission to carry instruments developed through international cooperation (2024)"
       url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10517200/content.html
-  verified: false
+    - title: "Xinhua, China's Chang'e-7 mission to land on lunar south pole for water ice search (2025)"
+      url: https://english.news.cn/20250203/3d467826683644d794de7db2e77b75a2/c.html
+    - title: "Xinhua, China's Chang'e-7 launch will not proceed in planned window this year (2026)"
+      url: https://english.news.cn/20260823/eabbb60384b7477594e7fd84789044ae/c.html
+    - title: "SpaceNews, China delays Chang'e-7 lunar south pole landing mission launch (2026)"
+      url: https://spacenews.com/china-delays-change-7-lunar-south-pole-landing-mission-launch/
+    - title: "Ars Technica, Due to need for \"absolute success,\" China delays critical Moon launch to 2027 (2026)"
+      url: https://arstechnica.com/space/2026/08/due-to-need-for-absolute-success-china-delays-critical-moon-launch-to-2027/
+  verified: true
   notes: >-
     Mission details and the delay come from azmth, a secondary source; check against CNSA before
-    the PDF. Chang'e-7 and -8 are parts of the ILRS basic model (CNSA).
+    the PDF. Chang'e-7 and -8 are parts of the ILRS basic model (CNSA). Checked 2026-12-20
+    (cleanup pass): Xinhua (2025) confirms the four parts and the hopper; Xinhua and SpaceNews
+    (2026-08-23) confirm the delay, announced by the China Manned Space Agency hours before
+    launch, citing only that the mission didn't meet launch conditions (Ars suspects Typhoon
+    Narra). The cause used to say the 2027 date came from China's international partners
+    (azmth); it now credits SpaceNews' report of a slip into 2027, and the label reads "Probably
+    2027".
 
 - id: future-plato
   date: 2027-04-01
@@ -707,10 +722,13 @@
       url: https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview
     - title: "U.S. Department of Energy, Lasting legacy: SNAP program laid critical groundwork for space nuclear power systems (2025)"
       url: https://www.energy.gov/etec/articles/lasting-legacy-snap-program-laid-critical-groundwork-space-nuclear-power-systems
+    - title: "NASA, NASA unveils initiatives to achieve America's National Space Policy (2026)"
+      url: https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/
   verified: true
   notes: >-
     More than 20 kW from a Brayton power converter (NASA). The Gateway was paused in March 2026
-    (notes; confirm the date from NASA).
+    (notes; confirm the date from NASA). Cleanup pass, 2026-12-20: NASA announced on 24 March
+    2026 that it intends to pause Gateway in its current form (NASA release 26-025).
   media:
     - ref: nasa:jsc2026e005277
       type: image
@@ -784,10 +802,13 @@
       url: https://www.wired.com/story/elon-musks-mission-to-mars/
     - title: "Smithsonian Air & Space, Is SpaceX changing the rocket equation? (2012)"
       url: https://www.smithsonianmag.com/air-space-magazine/is-spacex-changing-the-rocket-equation-132285884/
+    - title: "NASA Science, Mars mission timeline (launch opportunities about every 26 months)"
+      url: https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/
   verified: true
   notes: >-
     Musk (2026-12-07): "probably" within five or six years. The late-2028 window is the earliest
-    possible, not a SpaceX target.
+    possible, not a SpaceX target. Cleanup pass, 2026-12-20: "about every two years" is now
+    sourced to NASA (about once every 26 months).
 
 - id: future-apophis-flyby
   date: 2029-04-13
@@ -828,6 +849,7 @@
     someday.
   moments:
     - "David Tholen, one of its discoverers, went looking for a name fit for a dangerous rock and found Apep, the Egyptian god of evil and destruction, called Apophis by the Greeks. That it was also a villain in Stargate SG-1, a show he and co-discoverer Roy Tucker knew, was \"icing on the cake.\""
+    - "NASA says that, weather permitting, people across the Eastern Hemisphere will be able to watch it pass with their own eyes, no telescope or even binoculars needed."
   sources:
     - title: NASA JPL, Apophis 2029 (Goldstone radar planning)
       url: https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html
@@ -848,7 +870,10 @@
     Sizes vary by source: JPL "> 300 m", Bern "roughly 375 m", the brainstorm's 340 m. JPL: it
     cannot hit Earth in 2029. Ramses launches on an H3 with JAXA's DESTINY+, 24 April - 11 May
     2028. A countdown on Right now could suit it (brainstorm note). Visible without a telescope
-    from parts of the world (check before adding).
+    from parts of the world (check before adding). Cleanup pass, 2026-12-20: NASA's Apophis
+    facts page gives a mean diameter of 340 m and a long axis of at least 450 m, so "more than
+    300 meters" stands; it also confirms naked-eye visibility from the Eastern Hemisphere, now a
+    moment.
   media:
     - ref: nasa:PIA24168
       type: image
@@ -1971,7 +1996,8 @@
     drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's,
     turning three times a minute, made the idea famous. A spinning station would let
     people live in space for years with gravity under their feet, instead of losing bone
-    and muscle while floating.
+    and muscle while floating. Vast, the company building Haven-1, was founded to build
+    such stations: its long-term goal is a spinning station 100 meters long.
   cause: >-
     A station has to be big to turn slowly enough not to make people dizzy: the smaller
     the wheel, the faster it must spin. No crewed station has ever spun.
@@ -2000,11 +2026,16 @@
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm
     - title: "Joseph P. Allen, Scientists in space, Physics Education (1973)"
       url: https://doi.org/10.1088/0031-9120/8/7/002
+    - title: "Vast, Vast announces the Haven-1 and Vast-1 missions (2023)"
+      url: https://www.vastspace.com/updates/vast-announces-the-haven-1-and-vast-1-human-spaceflight-mission-launched-by-spacex-on-a-dragon-spacecraft
+    - title: "Vast, Vast launches with mission to develop the world's first artificial-gravity space stations (2022)"
+      url: https://www.vastspace.com/updates/vast-launches-with-mission-to-develop-the-worlds-first-artificial-gravity-space-stations
   verified: true
   notes: >-
-    Gemini 11's spin gave about 0.00015 g (NASA); a NASA history chapter gives 0.0005 g. Vast
-    lists artificial gravity among its goals (brainstorm; source to find). Potočnik wrote as
-    Hermann Noordung.
+    Gemini 11's spin gave about 0.00015 g (NASA); a NASA history chapter gives 0.0005 g. Vast's
+    own words (2022, 2023): founded to develop artificial-gravity stations; long-term goal a
+    100-meter spinning station launched on Starship (added to the goal in the cleanup pass,
+    2026-12-20). Potočnik wrote as Hermann Noordung.
   media:
     - ref: nasa:s66-54571
       type: image
@@ -2222,14 +2253,18 @@
       url: https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/
     - title: "Snopes, Unpacking claim famed rocket scientist 'predicted' in 1953 that Elon Musk would be leader of Mars (2025)"
       url: https://www.snopes.com/news/2025/02/04/musk-leader-mars/
+    - title: "NASA Science, Mars mission timeline (launch opportunities about every 26 months)"
+      url: https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/
   verified: true
   notes: >-
     Its appendix came out as Das Marsprojekt (1952) and The Mars Project (1953); a ghostwritten
-    rewrite of the novel was published under its German author's name (Smithsonian). Neufeld says the
-    calculations were mostly made in 1948 and the novel written in 1948-49. The two-year launch
-    window figure should be checked against Space.com before the book. The original novel came out
-    in 2006, 29 years after his death, as Project Mars: A Technical Tale (Smithsonian); the teaser
-    said only the appendix "ever" came out under his name until the polish pass, 2026-12-20.
+    rewrite of the novel was published under its German author's name (Smithsonian). Neufeld
+    says the calculations were mostly made in 1948 and the novel written in 1948-49. The
+    two-year launch window figure should be checked against Space.com before the book. The
+    original novel came out in 2006, 29 years after his death, as Project Mars: A Technical Tale
+    (Smithsonian); the teaser said only the appendix "ever" came out under his name until the
+    polish pass, 2026-12-20. Cleanup pass, 2026-12-20: "about every two years" is now sourced to
+    NASA (about once every 26 months).
   media:
     - ref: nasa:PIA23302
       type: image
@@ -2677,12 +2712,18 @@
       url: https://gizmodo.com/robert-goddards-secret-plan-for-the-future-of-humankin-1491133393
     - title: Scientific American, How a billionaire's plan to reach another star fell apart (2025)
       url: https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/
-  verified: disputed
+    - title: "DeSaussure, The impact of manned space stations on the law of outer space (San Diego Law Review, 1984), note 11"
+      url: https://digital.sandiego.edu/cgi/viewcontent.cgi?article=1716&context=sdlr
+  verified: true
   notes: >-
     Sources disagree on when it was first published: the Smithsonian says 1963, Gizmodo and
-    Centauri Dreams say November 1972. The teaser says only "after his death" (1945). Goddard wrote
-    a longer version ("The Last Migration") and a condensed one ("The Ultimate Migration") the same
-    day, 14 January 1918.
+    Centauri Dreams say November 1972. The teaser says only "after his death" (1945). Goddard
+    wrote a longer version ("The Last Migration") and a condensed one ("The Ultimate Migration")
+    the same day, 14 January 1918. Cleanup pass, 2026-12-20: the earliest specific publication
+    found is The Goddard Biblio Log, Friends of the Goddard Library, 11 November 1972, cited by
+    Gerard O'Neill's The High Frontier (1977) and by DeSaussure (1984); the Smithsonian's 1963
+    names no publication and stays unexplained. The page says only "after his death", true
+    either way, so verified is now true.
 
 - id: future-star-lifting
   future:
@@ -2699,9 +2740,13 @@
     Taking mass off a star could slow its aging and even dim it, keeping its planets habitable
     longer. In 1985 physicist David Criswell proposed doing exactly that to the Sun.
   goal: >-
-    David Criswell's chapter in the 1985 book Interstellar Migration and the Human
-    Experience imagined a civilization so advanced it could use its own star's energy to
-    lift gas from the star's surface, harvesting the material and steadying the star.
+    David Criswell first described it at a 1983 conference at Los Alamos, in a chapter
+    published in the 1985 book Interstellar Migration and the Human Experience. He
+    imagined a civilization so advanced it could use its own star's energy to lift gas
+    from the star's surface, harvesting the material for building and fuel and steadying
+    the star, which he thought could keep the Sun from ever swelling into a red giant. A
+    2023 study found it could add up to 3 billion years to the life of a star like the
+    Sun, though not stop it from swelling in the end.
   cause: >-
     It would take energy and machinery on a scale no one knows how to build. For now it's a thought
     experiment about what a far-future civilization might do.
@@ -2717,12 +2762,24 @@
       url: https://en.wikipedia.org/wiki/Stellar_engine
     - title: "AAS Division for Planetary Sciences, David R. Criswell (1941-2019)"
       url: https://dps.aas.org/news/davidrcriswell_1941-2019/
-  verified: false
+    - title: "Scoggins and Kipping, Lazarus stars: star-lifting as a life extension strategy (MNRAS, 2023)"
+      url: https://academic.oup.com/mnras/article/523/3/3251/7188305
+    - title: "Badescu and Cathcart, Stellar engines and the controlled movement of the Sun, in Macro-Engineering (Springer, 2006)"
+      url: https://www.dynamical-systems.org/zwicky/stellarengines.pdf
+    - title: "Ćirković, The reports of expunction are grossly exaggerated (International Journal of Astrobiology, 2018)"
+      url: https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/reports-of-expunction-are-grossly-exaggerated-a-reply-to-robert-klee/C963A834089142D12A5A67237C8339A3
+  verified: true
   notes: >-
-    Criswell, "Solar System Industrialization: Implications for Interstellar Migrations," in Finney
-    and Jones (eds.), Interstellar Migration and the Human Experience (University of California
-    Press, 1985), pp. 50-87. Not read directly; the dimming point is from Lingam and Loeb's
-    footnote. Find a better source before the book.
+    Criswell, "Solar System Industrialization: Implications for Interstellar Migrations," in
+    Finney and Jones (eds.), Interstellar Migration and the Human Experience (University of
+    California Press, 1985), pp. 50-87. Not read directly; the dimming point is from Lingam and
+    Loeb's footnote. Find a better source before the book. Checked 2026-12-20 (cleanup pass)
+    against three peer-reviewed accounts of Criswell's idea: Badescu and Cathcart (2006: first
+    presented at the 1983 Los Alamos conference on interstellar migration; Criswell thought star
+    lifting could keep the Sun from ever becoming a red giant), Scoggins and Kipping (2023:
+    first proposed by Criswell in 1985; up to 3 Gyr more for a Sun-like star, which still
+    becomes a red giant) and Cirkovic (2018: building material and fusion fuel). Criswell's
+    chapter itself still unread; the Wikipedia link stays as the finder only.
   media:
     - ref: nasa:PIA20008
       type: image

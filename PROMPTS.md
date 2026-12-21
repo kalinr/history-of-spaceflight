@@ -531,3 +531,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-20: Moments on the rest of the future events
 
 > sure, go ahead with the moments
+
+## 2026-12-20: Cleanup pass; automation later; pictures and videos next
+
+> lets save the check setup for later. we can automate that at the same time we figure out how to automate feedback via an email
+> Let's do the cleanup pass now and I should probably move to a new chat for pictures and videos which is what I think we should do next. any advice for finding pictures?

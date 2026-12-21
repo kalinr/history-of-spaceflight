@@ -78,3 +78,17 @@ One sourced moment on each of the 27 future events that had none (24 Coming up a
 | Terraforming Mars | Sagan's 1961 plan to seed Venus with algae | Science (1961) |
 | Star lifting | David Criswell, "a man ahead of his time" | AAS DPS |
 
+## Cleanup pass *(2026-12-20)*
+
+*(Kalin, 2026-12-20: "Let's do the cleanup pass now".)* The seven open fact checks on the future events, all settled (details in open-questions and each event's `notes`):
+
+- **Chang'e-7:** Xinhua confirms the orbiter, lander, rover and hopper; Xinhua, SpaceNews and Ars confirm the delay, called off hours before launch in August 2026 with only "does not meet launch conditions". The cause no longer leans on azmth's "partners' date"; the label reads "Probably 2027". Verified.
+- **Star lifting:** three peer-reviewed accounts of Criswell's idea; the goal adds the 1983 Los Alamos conference and the 2023 Scoggins and Kipping result (up to 3 billion more years for a Sun-like star, which still swells in the end). Verified.
+- **Goddard's notes:** first specific publication The Goddard Biblio Log, 11 November 1972 (cited by O'Neill and a 1984 law review); the Smithsonian's 1963 is unexplained; the page's "after his death" holds. Verified.
+- **Apophis:** NASA's 340 m mean diameter fits "more than 300 meters"; NASA's naked-eye visibility from the Eastern Hemisphere is a new moment.
+- **The Gateway's pause:** NASA release, 24 March 2026.
+- **Mars launch windows:** NASA, about every 26 months, on both Mars pages.
+- **Vast:** its 2022 and 2023 announcements, added to spin gravity's goal.
+
+Wording changes went in as Claude batch `data/edits/batches/2026-12-21-015350-claude.json`. Still waiting on Kalin: Claude's four drafting calls (open questions).
+

@@ -4807,21 +4807,21 @@ Artemis III was supposed to be the Moon landing. Instead, three spacecraft launc
 
 <sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/news-release/record-setting-nasa-astronaut-crewmates-return-from-space-mission/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/frank-rubio/)</sub>
 
-### 2027 (its partners' date) · China · CNSA
-**China sends a hopper into a dark crater at the Moon's south pole to look for ice *(unverified)***
+### Probably 2027 · China · CNSA
+**China sends a hopper into a dark crater at the Moon's south pole to look for ice**
 *Coming up, as of 20 December 2026.*
 
 Future Moon bases want polar ice to drink, breathe and burn. The hopper is one of the mission's four spacecraft, built to go where sunlight never reaches.
 
 *What they want:* Chang'e-7 carries an orbiter, a lander, a rover and a hopper to survey the south pole region, where China plans the first part of its International Lunar Research Station. Its search for water ice in permanently shadowed craters is meant to show whether a base there could live off the land.
 
-*What stands in the way:* China pulled it from its 2026 launch window in August 2026 without giving a reason. The 2027 date comes from its international partners, not from China.
+*What stands in the way:* China called off the launch hours before its August 2026 window, saying only that the mission didn't meet the conditions for launch. It hasn't announced a new date; SpaceNews reported that it could slip into 2027.
 
 *Why it would matter:* NASA's first crew back on the Moon is to land in the same south polar region where China is building its research station, so what Chang'e-7 finds will help decide how people live there.
 
 - One of its instruments, built by Swiss and Chinese scientists, will turn back toward home to measure the energy coming into and leaving Earth's climate system, the first time that's been done from the Moon.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [azmth.space](https://azmth.space/answers/china-moon-mission) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670178/content.html) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10517200/content.html)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [azmth.space](https://azmth.space/answers/china-moon-mission) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670178/content.html) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10517200/content.html) · [english.news.cn](https://english.news.cn/20250203/3d467826683644d794de7db2e77b75a2/c.html) · [english.news.cn](https://english.news.cn/20260823/eabbb60384b7477594e7fd84789044ae/c.html) · [spacenews.com](https://spacenews.com/china-delays-change-7-lunar-south-pole-landing-mission-launch/) · [arstechnica.com](https://arstechnica.com/space/2026/08/due-to-need-for-absolute-success-china-delays-critical-moon-launch-to-2027/)</sub>
 
 ### 2027 (India's target) · India · ISRO
 **India launches its own astronauts on its own rocket**
@@ -4933,7 +4933,7 @@ Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said
 
 - SpaceX began with a greenhouse. In 2001 Elon Musk planned to land one on Mars, for a photo of green plants against red ground, and went to Russia to try to buy old missiles to launch it. The trips convinced him the real obstacle was the cost of rockets.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/) · [wired.com](https://www.wired.com/story/elon-musks-mission-to-mars/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/is-spacex-changing-the-rocket-equation-132285884/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/) · [wired.com](https://www.wired.com/story/elon-musks-mission-to-mars/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/is-spacex-changing-the-rocket-equation-132285884/) · [science.nasa.gov](https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/)</sub>
 
 ### December 2028 · United States · NASA, with the Department of Energy
 **The first spacecraft driven by a nuclear reactor sets out for Mars**
@@ -4949,7 +4949,7 @@ It's built around the power and propulsion module NASA made for the Gateway, its
 
 - The only reactor the United States has flown in space, SNAP-10A, ran for 43 days in 1965 before an electrical failure in its spacecraft, not the reactor, shut it down. It's still circling Earth.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [energy.gov](https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview) · [energy.gov](https://www.energy.gov/etec/articles/lasting-legacy-snap-program-laid-critical-groundwork-space-nuclear-power-systems)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [energy.gov](https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview) · [energy.gov](https://www.energy.gov/etec/articles/lasting-legacy-snap-program-laid-critical-groundwork-space-nuclear-power-systems) · [nasa.gov](https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/)</sub>
 
 ### 13 April 2029 · European Space Agency · Ramses + Japan · JAXA + United States · NASA (OSIRIS-APEX)
 **The asteroid Apophis skims past Earth, closer than many satellites, as spacecraft watch**
@@ -4964,6 +4964,7 @@ A rock more than 300 meters across will pass about 32,000 km above the ground, i
 *Why it would matter:* Soon after its discovery in 2004, early calculations gave Apophis a 2.7 percent chance of hitting Earth in 2029, until more observations ruled it out, along with any risk for at least a century. Instead of a threat, its flyby is a free experiment in how a rock this size behaves, the kind of knowledge we'd need to push one aside someday.
 
 - David Tholen, one of its discoverers, went looking for a name fit for a dangerous rock and found Apep, the Egyptian god of evil and destruction, called Apophis by the Greeks. That it was also a villain in Stargate SG-1, a show he and co-discoverer Roy Tucker knew, was "icing on the cake."
+- NASA says that, weather permitting, people across the Eastern Hemisphere will be able to watch it pass with their own eyes, no telescope or even binoculars needed.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [echo.jpl.nasa.gov](https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html) · [esa.int](https://www.esa.int/cs/articles/ramses-esa-s-mission-to-asteroid-apophis) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/operations/first-switch-on-for-esa-jaxa-ramses-asteroid-mission) · [chances.unibe.ch](https://chances.unibe.ch/instrument__mission/mission_overview/index_eng.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/scientists-planning-now-for-asteroid-flyby-a-decade-away/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-analysis-earth-is-safe-from-asteroid-apophis-for-100-plus-years/) · [science.nasa.gov](https://science.nasa.gov/solar-system/asteroids/apophis-facts/)</sub>
 
@@ -5218,7 +5219,7 @@ AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and wa
 
 The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
 
-*The dream:* Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating.
+*The dream:* Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters long.
 
 *What stands in the way:* A station has to be big to turn slowly enough not to make people dizzy: the smaller the wheel, the faster it must spin. No crewed station has ever spun.
 
@@ -5228,7 +5229,7 @@ The first artificial gravity in space was a camera drifting to the back of Gemin
 
 - On a day off in June 1973, the first Skylab crew ran laps around the ring of storage lockers inside the station until they could stand upright on them, winning Pete Conrad a bet with friends in Houston. Flight controllers noticed the whole station start to turn.
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm) · [doi.org](https://doi.org/10.1088/0031-9120/8/7/002)</sub>
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm) · [doi.org](https://doi.org/10.1088/0031-9120/8/7/002) · [vastspace.com](https://www.vastspace.com/updates/vast-announces-the-haven-1-and-vast-1-human-spaceflight-mission-launched-by-spacex-on-a-dragon-spacecraft) · [vastspace.com](https://www.vastspace.com/updates/vast-launches-with-mission-to-develop-the-worlds-first-artificial-gravity-space-stations)</sub>
 
 ### Someday · United States · Caltech
 **Power stations in orbit beam sunlight down to Earth**
@@ -5292,7 +5293,7 @@ Wernher von Braun planned the first Mars expedition on paper in 1948, in his spa
 
 - In von Braun's novel, Mars is run by a leader elected for five years with the title "Elon." The book stayed unpublished until 2006.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [snopes.com](https://www.snopes.com/news/2025/02/04/musk-leader-mars/)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [snopes.com](https://www.snopes.com/news/2025/02/04/musk-leader-mars/) · [science.nasa.gov](https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/)</sub>
 
 ### Someday · United States
 **Whole cities built in space, spinning to make gravity**
@@ -5375,7 +5376,7 @@ In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [nature.com](https://www.nature.com/articles/s41550-018-0529-6) · [science.nasa.gov](https://science.nasa.gov/resource/terraforming-the-martian-atmosphere/) · [doi.org](https://doi.org/10.1126/science.181.4104.1045) · [science.org](https://www.science.org/doi/10.1126/science.133.3456.849)</sub>
 
 ### Someday · United States
-**A generation ship sets out for another star *(disputed)***
+**A generation ship sets out for another star**
 *Someday. An idea since 1918.*
 
 In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
@@ -5388,15 +5389,15 @@ In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, 
 
 - If atomic energy couldn't be tamed, Robert Goddard wondered whether travelers could be dried out and frozen for the voyage, with the pilot woken every 10,000 years to check the course.
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/robert-goddard-secret-space-visionary) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [gizmodo.com](https://gizmodo.com/robert-goddards-secret-plan-for-the-future-of-humankin-1491133393) · [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/)</sub>
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/robert-goddard-secret-space-visionary) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [gizmodo.com](https://gizmodo.com/robert-goddards-secret-plan-for-the-future-of-humankin-1491133393) · [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [digital.sandiego.edu](https://digital.sandiego.edu/cgi/viewcontent.cgi?article=1716&context=sdlr)</sub>
 
 ### Someday · United States
-**Star lifting, mining a star to make it last longer *(unverified)***
+**Star lifting, mining a star to make it last longer**
 *Someday. An idea since 1985.*
 
 Taking mass off a star could slow its aging and even dim it, keeping its planets habitable longer. In 1985 physicist David Criswell proposed doing exactly that to the Sun.
 
-*The dream:* David Criswell's chapter in the 1985 book Interstellar Migration and the Human Experience imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material and steadying the star.
+*The dream:* David Criswell first described it at a 1983 conference at Los Alamos, in a chapter published in the 1985 book Interstellar Migration and the Human Experience. He imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material for building and fuel and steadying the star, which he thought could keep the Sun from ever swelling into a red giant. A 2023 study found it could add up to 3 billion years to the life of a star like the Sun, though not stop it from swelling in the end.
 
 *What stands in the way:* It would take energy and machinery on a scale no one knows how to build. For now it's a thought experiment about what a far-future civilization might do.
 
@@ -5404,7 +5405,7 @@ Taking mass off a star could slow its aging and even dim it, keeping its planets
 
 - David Criswell spent much of his career pushing for solar power stations built on the Moon to beam clean energy to Earth. People often called him a man ahead of his time.
 
-<sub>Tier 4 PDF · Sources: [arxiv.org](https://arxiv.org/abs/2009.08874) · [en.wikipedia.org](https://en.wikipedia.org/wiki/Stellar_engine) · [dps.aas.org](https://dps.aas.org/news/davidrcriswell_1941-2019/)</sub>
+<sub>Tier 4 PDF · Sources: [arxiv.org](https://arxiv.org/abs/2009.08874) · [en.wikipedia.org](https://en.wikipedia.org/wiki/Stellar_engine) · [dps.aas.org](https://dps.aas.org/news/davidrcriswell_1941-2019/) · [academic.oup.com](https://academic.oup.com/mnras/article/523/3/3251/7188305) · [dynamical-systems.org](https://www.dynamical-systems.org/zwicky/stellarengines.pdf) · [cambridge.org](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/reports-of-expunction-are-grossly-exaggerated-a-reply-to-robert-klee/C963A834089142D12A5A67237C8339A3)</sub>
 
 ## The far future
 
