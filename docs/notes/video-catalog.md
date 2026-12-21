@@ -134,3 +134,7 @@ Matched by title only, before the batches above; most were used. Years are appro
 **Everyday Astronaut**: Apollo 16's Charlie Duke, [keynote at the Astro Awards](https://youtu.be/xuwgOlc-1AU) (47:26); [The Entire Soviet Rocket Engine Family Tree](https://youtu.be/Y-xyXDiC92s) (1:34:01); everything else is modern rockets, to match in the 2010s and 2020s batches.
 
 **What About It!? and Ellie in Space**: modern only. For the 2010s and 2020s, re-list their Videos tabs (snippet 1 in `scripts/youtube_browser.js`) and match by keyword. Ellie in Space also has [Take that, FAA! SpaceX 'catches' rocket booster for first time in history!](https://youtu.be/LSDMB1HppRo) for the booster catch.
+
+## The future events *(2026-12-20)*
+
+The Coming up events were picked with YouTube's own search (snippet 2 in `scripts/youtube_browser.js`), not from the channel lists, since most of their videos are less than a year old. Channels that served: Scott Manley (data centers, SR-1 Freedom, Blue Moon, China's Moon plan, Psyche, LISA, the debris count), the agencies (NASA, NASA Goddard, JPL, NASA Johnson, ESA, ESA Space Science Hub, DLR, ISRO), Vast, SciNews and VideoFromSpace for footage, CCTV and CNA for China, and Digital Astronaut, Eager Space, Real Engineering, Curious Droid, The B1M, StarTalk, Dr. Becky and What About It!? for explainers. Searches on the Voyagers' last years, Artemis IV, Apophis and Xuntian are crowded with new AI-narrated channels.

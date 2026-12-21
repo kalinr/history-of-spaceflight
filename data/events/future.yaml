@@ -74,6 +74,19 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: nasa:NHQ20261217_admin_0003
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/NHQ20261217_admin_0003/NHQ20261217_admin_0003~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ20261217_admin_0003
+      credit: NASA/John Kraus
+      license: public-domain
+      license_note: Photographed by NASA's John Kraus; SpaceX is named only as the booster's maker. NASA media, not copyrighted in the US.
+      width: 4684
+      height: 3123
+      caption: Super Heavy Booster 24, the first to reach Florida, moves to Launch Complex 39A at Kennedy Space Center on 17 December 2026.
+      picked_by: claude
+      selected: true
 
 - id: future-haven-1
   date: 2027-01-01
@@ -127,6 +140,47 @@
   notes: >-
     Vast's 2026-01-20 update says ready to launch Q1 2027; its 2026-12-15 update says "2027".
     Axiom and Starlab stations come later.
+  media:
+    - ref: commons:Vast Haven-1 mockup interior.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/35/Vast_Haven-1_mockup_interior.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vast_Haven-1_mockup_interior.jpg
+      credit: Blervis
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3904
+      height: 2928
+      caption: A full-size mockup of Haven-1's interior at the Space Symposium in Colorado Springs, April 2025, with the wood-slat walls Vast chose over bare metal.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Haven-1-station-render-noearth.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/66/Haven-1-station-render-noearth.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Haven-1-station-render-noearth.jpg
+      credit: Edits4019
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1971
+      height: 1312
+      caption: Haven-1 with a Crew Dragon docked, in a 3D rendering made in 2025 by a Wikimedia Commons contributor, not by Vast.
+      note: A fan's rendering, not Vast's. Swap it for Vast's own picture of the station if Vast lets us use one.
+      picked_by: claude
+      selected: true
+    - ref: wanted:haven-1-hardware
+      type: image
+      subject: craft
+      wanted: Haven-1 itself, the flight module in testing or integration at Vast's factory in Long Beach (2026)
+      where: "Vast's updates (company pictures; ask): https://www.vastspace.com/updates"
+      selected: false
+    - ref: wanted:haven-1-people
+      type: image
+      subject: people
+      wanted: Vast's team with Haven-1, or Haven-1's first crew once named
+      where: "Vast's updates (ask): https://www.vastspace.com/updates ; Commons: https://commons.wikimedia.org/wiki/Category:Haven-1"
+      selected: false
 
 - id: future-artemis-iii
   date: 2027-01-01
@@ -230,7 +284,7 @@
       type: image
       subject: people
       wanted: Randy Bresnik, Frank Rubio, Andre Douglas and Luca Parmitano together
-      where: "NASA Images: https://images.nasa.gov/search?q=Artemis%20III%20crew"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bresnik%20Rubio%20Douglas%20Parmitano"
       selected: false
 
 - id: future-gaganyaan-crewed
@@ -287,6 +341,80 @@
     Rakesh Sharma flew on Soyuz T-11 in 1984 and Shukla on Crew Dragon (Axiom-4) in 2025, both in
     the timeline. FlightGlobal gives three crew, a 400 km orbit and three days. Spellings of the
     names differ between PIB and ISRO; these follow PIB.
+  media:
+    - ref: commons:IADT2 in descent.webp
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e8/IADT2_in_descent.webp
+      source_page: https://commons.wikimedia.org/wiki/File:IADT2_in_descent.webp
+      credit: ISRO
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 6000
+      height: 4000
+      caption: Gaganyaan's parachutes lower a test capsule into the Bay of Bengal during ISRO's second integrated air-drop test, April 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:TVD1 launch 04.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e7/TVD1_launch_04.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:TVD1_launch_04.jpg
+      credit: ISRO
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 2048
+      height: 1363
+      caption: The TV-D1 test vehicle lifts off from Sriharikota on 21 October 2023, carrying an uncrewed crew module for Gaganyaan's first in-flight abort test.
+      picked_by: claude
+      selected: true
+    - ref: commons:TV-D1 mission stacking operations 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8d/TV-D1_mission_stacking_operations_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:TV-D1_mission_stacking_operations_01.jpg
+      credit: ISRO
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 5472
+      height: 3648
+      caption: The TV-D1 crew module on its way to be stacked on the rocket at Sriharikota, October 2023.
+      picked_by: claude
+      selected: true
+    - ref: commons:Gaganyaan TV-D1 successfully secured on deck 01.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Gaganyaan_TV-D1_successfully_secured_on_deck_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gaganyaan_TV-D1_successfully_secured_on_deck_01.jpg
+      credit: ISRO
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 2048
+      height: 1365
+      caption: Recovery crews secure the TV-D1 crew module on a ship's deck after its splashdown in the Bay of Bengal, 21 October 2023.
+      note: Team shot (an unnamed recovery crew).
+      picked_by: claude
+      selected: true
+    - ref: commons:Vyommitra (Space friend), ISRO.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/Vyommitra_%28Space_friend%29%2C_ISRO.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vyommitra_(Space_friend),_ISRO.jpg
+      credit: ISRO (still from a Rajya Sabha TV video)
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 2360
+      height: 2982
+      caption: Vyommitra, the half-humanoid robot ISRO plans to fly on the first uncrewed Gaganyaan flight, shown in January 2020.
+      picked_by: claude
+      selected: true
+    - ref: wanted:gaganyaan-astronauts
+      type: image
+      subject: people
+      wanted: The four astronaut-designates (Prashanth Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla) in training, or Shukla aboard the space station in 2025
+      where: "NASA Images (Shukla on Axiom Mission 4): https://images.nasa.gov/search?q=Shubhanshu%20Shukla ; Commons (ISRO and PIB, GODL-India): https://commons.wikimedia.org/w/index.php?search=Gaganyaan+astronaut-designates&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-xuntian
   date: 2027-01-01
@@ -332,6 +460,53 @@
   notes: >-
     2-meter mirror. The 2027 date is from the CSST Collaboration's 2026 overview paper; no CMSA
     launch date found. Launch on a Long March 5B (Wikipedia, unchecked).
+  media:
+    - ref: commons:CSST想象图.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/CSST%E6%83%B3%E8%B1%A1%E5%9B%BE.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:CSST%E6%83%B3%E8%B1%A1%E5%9B%BE.jpg
+      credit: Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 4500
+      height: 2057
+      caption: An artist's view of Xuntian in orbit, released by the Chinese Academy of Sciences in 2021.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Xuntian Space Telescope mockup at NMC 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/Xuntian_Space_Telescope_mockup_at_NMC_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Xuntian_Space_Telescope_mockup_at_NMC_02.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2400
+      height: 1600
+      caption: A model of Xuntian at the National Museum of China in Beijing, 2023, seen from the end where light enters.
+      picked_by: claude
+      selected: true
+    - ref: commons:Xuntian Space Telescope mockup at NMC 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Xuntian_Space_Telescope_mockup_at_NMC_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Xuntian_Space_Telescope_mockup_at_NMC_01.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2400
+      height: 1600
+      caption: The same model from the other side, with its solar panel folded against the body.
+      picked_by: claude
+      selected: true
+    - ref: wanted:xuntian-people
+      type: image
+      subject: people
+      wanted: Xuntian's scientists, such as project scientist Li Ran, or the team with the telescope's mirror
+      where: "Xinhua and CAS (check terms): https://english.news.cn/search?q=Xuntian ; Commons: https://commons.wikimedia.org/wiki/Category:Xuntian_Space_Telescope"
+      selected: false
 
 - id: future-change-7
   date: 2027-01-01
@@ -393,6 +568,66 @@
     Narra). The cause used to say the 2027 date came from China's international partners
     (azmth); it now credits SpaceNews' report of a slip into 2027, and the label reads "Probably
     2027".
+  media:
+    - ref: commons:Chang'e 7 arrive at Wenchang Space Launch Center 01.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Chang%27e_7_arrive_at_Wenchang_Space_Launch_Center_01.png
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e_7_arrive_at_Wenchang_Space_Launch_Center_01.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2560
+      height: 1432
+      caption: Chang'e-7, still crated, is unloaded at Haikou's airport on its way to the Wenchang launch site, April 2026 (a frame from China News Service's video).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Artist view of Chang'e 7 lunar mission post launch 01.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Artist_view_of_Chang%27e_7_lunar_mission_post_launch_01.png
+      source_page: https://commons.wikimedia.org/wiki/File:Artist_view_of_Chang%27e_7_lunar_mission_post_launch_01.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0; templates: Cc-by-3.0, Cc-by-layout"
+      width: 1312
+      height: 752
+      caption: An artist's view of the stacked Chang'e-7 spacecraft after launch, shown by China News Service in April 2024.
+      picked_by: claude
+      selected: true
+    - ref: commons:Artist view of Chang'e 7 lunar mission on the Moon.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/29/Artist_view_of_Chang%27e_7_lunar_mission_on_the_Moon.png
+      source_page: https://commons.wikimedia.org/wiki/File:Artist_view_of_Chang%27e_7_lunar_mission_on_the_Moon.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0; templates: Cc-by-3.0, Cc-by-layout"
+      width: 1800
+      height: 544
+      caption: An artist's view of Chang'e-7 on the Moon's surface, shown by China News Service in April 2024.
+      picked_by: claude
+      selected: true
+    - ref: commons:2024 China Space Day Chang'e 7 foreign payload announcement 01.png
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/2024_China_Space_Day_Chang%27e_7_foreign_payload_announcement_01.png
+      source_page: https://commons.wikimedia.org/wiki/File:2024_China_Space_Day_Chang%27e_7_foreign_payload_announcement_01.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0; templates: Cc-by-3.0, Cc-by-layout"
+      width: 2560
+      height: 1432
+      caption: Chang'e-7's instruments from other countries are announced on China's Space Day in Wuhan, April 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:change-7-people
+      type: image
+      subject: people
+      wanted: The engineers with Chang'e-7 at Wenchang, or the Swiss and Chinese team behind its instrument that measures Earth's energy budget
+      where: "Commons (China News Service frames, CC BY): https://commons.wikimedia.org/wiki/Category:Chang%27e_7 ; Xinhua (check terms)"
+      selected: false
 
 - id: future-plato
   date: 2027-04-01
@@ -434,6 +669,66 @@
       url: https://fys.kuleuven.be/ster/news/2024/tenth-camera-of-the-future-plato-space-telescope-ready-for-integration-on-the-spacecraft
   verified: true
   notes: Ready for launch Q2 2027 (ESA's 2026 highlights, updated November 2026).
+  media:
+    - ref: commons:Plato’s 26 eyes peer into space (artist impression) ESA521591.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/Plato%E2%80%99s_26_eyes_peer_into_space_%28artist_impression%29_ESA521591.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Plato%E2%80%99s_26_eyes_peer_into_space_(artist_impression)_ESA521591.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 3840
+      height: 2160
+      caption: PLATO's 26 cameras looking out from its optical bench, in an ESA artist's view (2026).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:ESA Plato mission visualisation.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/af/ESA_Plato_mission_visualisation.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ESA_Plato_mission_visualisation.jpg
+      credit: ESA/ATG Europe
+      license: CC-BY-SA-3.0-IGO
+      license_note: Commons says CC BY-SA 4.0, but its source is ESA's Plato key visual, which ESA released under CC BY-SA 3.0 IGO like the rest of its Plato pictures.
+      width: 9933
+      height: 5590
+      caption: PLATO watching a Sun-like star and its planets, in an artist's view by ESA and ATG Europe (2023).
+      picked_by: claude
+      selected: true
+    - ref: commons:Plato selfie above Earth (artist impression) ESA521588.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/38/Plato_selfie_above_Earth_%28artist_impression%29_ESA521588.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Plato_selfie_above_Earth_(artist_impression)_ESA521588.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 3840
+      height: 2160
+      caption: PLATO soon after separating from its rocket, in an ESA artist's view (2026).
+      picked_by: claude
+      selected: true
+    - ref: commons:At Noordwijk 2024 090.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e6/At_Noordwijk_2024_090.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:At_Noordwijk_2024_090.jpg
+      credit: Mike Peel (www.mikepeel.net)
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4032
+      height: 3024
+      caption: A model of PLATO on show at ESA's technical centre in Noordwijk, the Netherlands, October 2024.
+      picked_by: claude
+      selected: true
+    - ref: wanted:plato-people
+      type: image
+      subject: people
+      wanted: Pierre Royer and the camera team at KU Leuven, or engineers fitting the cameras to PLATO's optical bench
+      where: "ESA (CC BY-SA 3.0 IGO) on Commons: https://commons.wikimedia.org/w/index.php?search=Plato+cameras+ESA&title=Special:MediaSearch&type=image ; KU Leuven news"
+      selected: false
 
 - id: future-orbital-data-centers
   date: 2027-01-01
@@ -491,6 +786,54 @@
   notes: >-
     FCC grant 2026-11-25. SpaceX's prospectus says deployment "as early as 2028". The history:
     Starcloud-1 (2025-11-02) and Suncatcher's haiku (2026-10-30).
+  media:
+    - ref: nasa:iss074e0403068
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss074e0403068/iss074e0403068~orig.jpg
+      source_page: https://images.nasa.gov/details/iss074e0403068
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Looking down a pair of the space station's roll-out solar arrays during a spacewalk, March 2026.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e001591
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e001591
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US. Made from Suomi NPP data (NASA and NOAA, both U.S. government); NASA's metadata flag was the word "courtesy".
+      width: 8192
+      height: 8192
+      caption: The lights of Europe, Africa and the Middle East at night, assembled by NASA from the Suomi NPP satellite's views in 2012.
+      picked_by: claude
+      selected: true
+    - ref: commons:Starlink Mission (47926144123).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg
+      credit: Official SpaceX Photos
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 960
+      height: 540
+      caption: Sixty Starlink satellites stacked in orbit just before release, on SpaceX's first full Starlink launch, May 2019.
+      note: Small (960 px), so web only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:orbital-data-center-hardware
+      type: image
+      subject: craft
+      wanted: A real orbital computing satellite, such as Starcloud-1 with its H100 module or Google's Suncatcher prototype built with Planet
+      where: "Starcloud and Google or Planet press pictures (ask): https://www.starcloud.com ; https://research.google/blog/"
+      selected: false
 
 - id: future-uncrewed-moon-landings
   date: 2027-10-01
@@ -809,6 +1152,66 @@
     Musk (2026-12-07): "probably" within five or six years. The late-2028 window is the earliest
     possible, not a SpaceX target. Cleanup pass, 2026-12-20: "about every two years" is now
     sourced to NASA (about once every 26 months).
+  media:
+    - ref: nasa:iss072e220043
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~orig.jpg
+      source_page: https://images.nasa.gov/details/iss072e220043
+      credit: NASA/Don Pettit
+      license: public-domain
+      license_note: Photographed by a NASA astronaut aboard the station; SpaceX is mentioned only as the rocket's maker. NASA media, not copyrighted in the US.
+      width: 8256
+      height: 5504
+      caption: The plume of Starship's sixth test flight, launched from Starbase in Texas, seen from the space station by NASA astronaut Don Pettit, 19 November 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Starship & Moonset.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Starship_%26_Moonset.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg
+      credit: Hotel Pika
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 3072
+      height: 4080
+      caption: Starship stacked on its Super Heavy booster at Starbase as the Moon sets, March 2022.
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e000333
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000333
+      credit: NASA
+      license: public-domain
+      license_note: Hubble image released by NASA; NASA media, not copyrighted in the US. NASA's metadata flag was its Hubble/ESA co-credit.
+      width: 3000
+      height: 2400
+      caption: Mars from the Hubble Space Telescope in May 2016, near one of its close approaches to Earth. The best launch windows come about every 26 months.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA04531
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/PIA04531/PIA04531~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA04531
+      credit: NASA/JPL/Malin Space Science Systems
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 961
+      height: 961
+      caption: Earth and the Moon from Mars orbit, by NASA's Mars Global Surveyor in May 2003, the first picture from another planet to show Earth as a disk.
+      picked_by: claude
+      selected: true
+    - ref: wanted:starship-crowd
+      type: image
+      subject: people
+      wanted: Crowds on South Padre Island or the beach at Boca Chica watching a Starship launch
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+launch+spectators&title=Special:MediaSearch&type=image ; NASA Images"
+      selected: false
 
 - id: future-apophis-flyby
   date: 2029-04-13
@@ -974,7 +1377,7 @@
       type: image
       subject: people
       wanted: Lindy Elkins-Tanton and the Psyche team at launch, October 2023
-      where: "NASA Images: https://images.nasa.gov/search?q=Psyche%20team"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Elkins-Tanton ; https://images.nasa.gov/search?q=Psyche%20team"
       selected: false
 
 - id: future-moon-reactor
@@ -1100,6 +1503,53 @@
     - title: "Xinhua, China reveals names of moon-landing spacesuit, manned lunar rover (2025)"
       url: https://english.news.cn/20250212/ea98562723be4834a0d8f4696711e899/c.html
   verified: true
+  media:
+    - ref: commons:Mengzhou max-Q abort test 01.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Mengzhou_max-Q_abort_test_01.png
+      source_page: https://commons.wikimedia.org/wiki/File:Mengzhou_max-Q_abort_test_01.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2560
+      height: 1434
+      caption: A Long March 10 test rocket lifts off with a Mengzhou capsule on 11 February 2026 for an in-flight abort test, the first time the two flew together (a frame from China News Service's video).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Chinese next-generation crewed spacecraft mockup - NMC.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_next-generation_crewed_spacecraft_mockup_-_NMC.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chinese_next-generation_crewed_spacecraft_mockup_-_NMC.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3921
+      height: 5881
+      caption: A model of Mengzhou, the capsule meant to carry China's astronauts to lunar orbit, at the National Museum of China, 2023.
+      picked_by: claude
+      selected: true
+    - ref: commons:Chinese crewed lunar lander mockup 01 - NMC.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Chinese_crewed_lunar_lander_mockup_01_-_NMC.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chinese_crewed_lunar_lander_mockup_01_-_NMC.jpg
+      credit: Shujianyang
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3562
+      height: 5474
+      caption: A model of the Lanyue lander at the National Museum of China, 2023.
+      picked_by: claude
+      selected: true
+    - ref: wanted:china-moon-astronauts
+      type: image
+      subject: people
+      wanted: Chinese astronauts training for the Moon, or the Wangyu moonwalking suit being shown
+      where: "Commons (China News Service frames, CC BY): https://commons.wikimedia.org/w/index.php?search=Wangyu+spacesuit&title=Special:MediaSearch&type=image ; CMSA and Xinhua (check terms)"
+      selected: false
 
 - id: future-jupiter-ocean-moons
   date: 2030-04-11
@@ -1315,6 +1765,66 @@
   notes: >-
     JAXA gives the return as fiscal 2031. China's Tianwen-3 also aims to return Mars samples
     around 2031; which comes first is open.
+  media:
+    - ref: commons:MMX-CG01.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/29/MMX-CG01.png
+      source_page: https://commons.wikimedia.org/wiki/File:MMX-CG01.png
+      credit: JAXA/ISAS
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0. JAXA/ISAS released it under the Government of Japan Standard Terms of Use 2.0, which allow any use with credit and are compatible with CC BY 4.0."
+      width: 5000
+      height: 2813
+      caption: MMX in a JAXA/ISAS artist's view from 2019.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA10368
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA10368/PIA10368~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA10368
+      credit: NASA/JPL-Caltech/University of Arizona
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3374
+      height: 3300
+      caption: Phobos in color from NASA's Mars Reconnaissance Orbiter, 23 March 2008. The big crater at lower right is Stickney.
+      picked_by: claude
+      selected: true
+    - ref: commons:MMX Rover "IDEFIX" folded.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2e/MMX_Rover_%22IDEFIX%22_folded.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MMX_Rover_%22IDEFIX%22_folded.jpg
+      credit: Ebottlaender
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5184
+      height: 3456
+      caption: Idefix, the French and German rover, folded and ready for flight before it was shipped to Japan, September 2023.
+      picked_by: claude
+      selected: true
+    - ref: commons:MMX-CG03 separated.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/be/MMX-CG03_separated.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MMX-CG03_separated.jpg
+      credit: JAXA/ISAS
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0. JAXA/ISAS released it under the Government of Japan Standard Terms of Use 2.0, which allow any use with credit and are compatible with CC BY 4.0."
+      width: 2660
+      height: 2216
+      caption: MMX shown as its three separate modules, in a JAXA/ISAS rendering from 2019.
+      picked_by: claude
+      selected: true
+    - ref: wanted:mmx-launch
+      type: image
+      subject: craft
+      wanted: MMX's launch on an H3 rocket from Tanegashima, 20 October 2026, and the team at the launch
+      where: "JAXA Digital Archives (JAXA asks for an application before use): https://jda.jaxa.jp ; ISAS gallery (Government of Japan terms): https://isas-gallery.jp/tag/mmx"
+      selected: false
 
 - id: future-tianwen-3
   date: 2031-01-01
@@ -1364,6 +1874,67 @@
   notes: >-
     Five components: lander, ascender, service capsule, orbiter and reentry module (CNSA). Three
     final candidate landing sites by the end of 2026.
+  media:
+    - ref: commons:The Tianwen-3 payload development project has been launched1.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/19/The_Tianwen-3_payload_development_project_has_been_launched1.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Tianwen-3_payload_development_project_has_been_launched1.png
+      credit: China News Service (中国新闻社)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1471
+      height: 943
+      caption: Tianwen-3's orbiter and Earth-return craft, in an artist's view shown by China News Service in December 2025.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Zhurong rover and Tianwen-1 lander as seen by MRO in Southern Utopia Planitia (1).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Zhurong_rover_and_Tianwen-1_lander_as_seen_by_MRO_in_Southern_Utopia_Planitia_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Zhurong_rover_and_Tianwen-1_lander_as_seen_by_MRO_in_Southern_Utopia_Planitia_(1).jpg
+      credit: NASA/JPL/UArizona
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 799
+      height: 349
+      caption: China's Tianwen-1 landing site in Utopia Planitia, with the lander and the Zhurong rover, photographed by NASA's Mars Reconnaissance Orbiter on 11 June 2021.
+      note: Small (799 px), so web only.
+      picked_by: claude
+      selected: true
+    - ref: commons:Tianwen 3 preliminary landing sites.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Tianwen_3_preliminary_landing_sites.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Tianwen_3_preliminary_landing_sites.jpg
+      credit: Zengqian Hou and others (2024)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2008
+      height: 1042
+      caption: The candidate landing sites Chinese scientists published for Tianwen-3 in 2024.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26643
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA26643/PIA26643~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26643
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 12650
+      height: 4200
+      caption: The 33 tubes NASA's Perseverance rover had used by July 2025, most of them holding cores of Martian rock. None of them has left Mars yet.
+      picked_by: claude
+      selected: true
+    - ref: wanted:tianwen-3-people
+      type: image
+      subject: people
+      wanted: Liu Jizhong, Tianwen-3's chief designer, or the team with test hardware
+      where: "Xinhua (check terms): https://english.news.cn/search?q=Tianwen-3 ; Commons: https://commons.wikimedia.org/wiki/Category:Tianwen-3"
+      selected: false
 
 - id: future-voyagers-fall-silent
   date: 2036-01-01
@@ -1447,7 +2018,7 @@
       type: image
       subject: people
       wanted: The Voyager team at JPL in 2026, such as mission manager Kareem Badaruddin
-      where: "NASA Images: https://images.nasa.gov/search?q=Voyager%20team%20JPL"
+      where: "JPL's Voyager news pictures (NASA, mostly public domain): https://www.jpl.nasa.gov/images?search=Voyager ; NASA Images: https://images.nasa.gov/search?q=Voyager%20team"
       selected: false
 
 - id: future-dragonfly-titan
@@ -1517,7 +2088,6 @@
       width: 758
       height: 766
       caption: Titan in natural color, wrapped in orange haze, seen by Cassini in 2005.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:PIA18410
@@ -1533,11 +2103,39 @@
       caption: An artist's idea of Cassini watching the Sun set through Titan's haze, 2014.
       picked_by: claude
       selected: true
-    - ref: wanted:dragonfly-art
+    - ref: commons:Df-aerial.jpg
       type: image
       subject: craft
-      wanted: Dragonfly flying over Titan's dunes (NASA/Johns Hopkins APL art) and the rotorcraft being built
-      where: "NASA Images: https://images.nasa.gov/search?q=Dragonfly ; https://dragonfly.jhuapl.edu"
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/Df-aerial.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Df-aerial.jpg
+      credit: NASA/Johns Hopkins APL/Steve Gribben
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3440
+      height: 5300
+      caption: Dragonfly flying over Titan, in an artist's view by Steve Gribben of Johns Hopkins APL (2022).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:2026-05-12-Dragonfly Suspended Tap Test in VTL-8415.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a5/2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg
+      credit: NASA/Johns Hopkins APL/Ed Whitman
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3000
+      height: 1999
+      caption: Dragonfly's structure hangs from bungee cords inches above the floor for vibration tests in a clean room at Johns Hopkins APL, May 2026.
+      note: Picked from its description; its thumbnail didn't load on the contact sheet. Check it on the page.
+      picked_by: claude
+      selected: true
+    - ref: wanted:dragonfly-team
+      type: image
+      subject: people
+      wanted: Elizabeth "Zibi" Turtle, Dragonfly's principal investigator, and the APL team with the rotorcraft
+      where: "NASA Images: https://images.nasa.gov/search?q=Dragonfly%20Turtle ; Commons: https://commons.wikimedia.org/wiki/Category:Dragonfly_(spacecraft)"
       selected: false
 
 - id: future-lisa
@@ -1652,6 +2250,59 @@
   verified: true
   notes: >-
     ESA's factsheet says a 2039 launch; another ESA page said 2037 (brainstorm). Dated 2039 here.
+  media:
+    - ref: nasa:GSFC_20171208_Archive_e000078
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000078/GSFC_20171208_Archive_e000078~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000078
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4500
+      height: 4130
+      caption: A wave of hot gas about twice the size of the Milky Way rolling through the Perseus galaxy cluster, found with NASA's Chandra X-ray Observatory (2017). It's the kind of hot gas NewAthena is meant to map.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: wanted:newathena-art
+      type: image
+      subject: craft
+      wanted: ESA's artist's view of Athena (2012) or a newer one of NewAthena
+      where: "ESA (ESA Standard Licence: non-commercial use with credit, which SCHEMA has no value for yet): https://www.esa.int/media/athena-advanced-telescope-for-high-energy-astrophysics"
+      selected: false
+    - ref: wanted:newathena-people
+      type: image
+      subject: people
+      wanted: The X-ray optics team at ESA with the silicon pore optics, or Günther Hasinger
+      where: "ESA on Commons (CC BY-SA 3.0 IGO): https://commons.wikimedia.org/w/index.php?search=silicon+pore+optics&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: commons:XMM-Newton shows million-degree gas in Abell 2390 ESA279341.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/2/29/XMM-Newton_shows_million-degree_gas_in_Abell_2390_ESA279341.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:XMM-Newton_shows_million-degree_gas_in_Abell_2390_ESA279341.jpg
+      credit: ESA/XMM-Newton/Euclid/Euclid Consortium/NASA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 2500
+      height: 2500
+      caption: Million-degree gas (the blue glow) filling the space between the galaxies of the cluster Abell 2390, from ESA's XMM-Newton and Euclid (2024).
+      picked_by: claude
+      selected: true
+    - ref: commons:Artist rendering of the XMM-Newton telescope against Earth.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/94/Artist_rendering_of_the_XMM-Newton_telescope_against_Earth.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Artist_rendering_of_the_XMM-Newton_telescope_against_Earth.jpg
+      credit: ESA/XMM-Newton
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 4125
+      height: 3050
+      caption: XMM-Newton, ESA's X-ray observatory in orbit since 1999, in an ESA artist's view.
+      picked_by: claude
+      selected: true
 
 - id: future-habitable-worlds-observatory
   date: 2040-01-01
@@ -1703,6 +2354,66 @@
   notes: >-
     The pause on new commitments began 11 February 2026 (AAAC). Senate appropriators offered more
     money for 2027 (SpaceNews, 2026-11-16).
+  media:
+    - ref: commons:Habitable Worlds Observatory Beauty Pass Animations and Stills (SVS14594 - S8).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/63/Habitable_Worlds_Observatory_Beauty_Pass_Animations_and_Stills_%28SVS14594_-_S8%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Habitable_Worlds_Observatory_Beauty_Pass_Animations_and_Stills_(SVS14594_-_S8).jpg
+      credit: NASA Goddard Scientific Visualization Studio
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3840
+      height: 2160
+      caption: One early design for the Habitable Worlds Observatory, in a NASA artist's view from 2024.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Habitable Worlds Observatory Beauty Pass Animations and Stills (SVS14594 - S4).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Habitable_Worlds_Observatory_Beauty_Pass_Animations_and_Stills_%28SVS14594_-_S4%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Habitable_Worlds_Observatory_Beauty_Pass_Animations_and_Stills_(SVS14594_-_S4).jpg
+      credit: NASA Goddard Scientific Visualization Studio
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3840
+      height: 2160
+      caption: The same design from the side, with its sunshade spread out beneath it.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA26279
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA26279/PIA26279~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA26279
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1000
+      caption: Roman's coronagraph "digging a dark hole" in a 2024 lab test, darkening the glare beside a star where a faint planet could show up.
+      picked_by: claude
+      selected: true
+    - ref: nasa:PIA17001
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA17001/PIA17001~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17001
+      credit: NASA/Ames/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4268
+      height: 2400
+      caption: Kepler-62f, a planet in its star's habitable zone, as an artist imagined it in 2013. Nobody yet knows what such worlds look like.
+      picked_by: claude
+      selected: true
+    - ref: wanted:hwo-people
+      type: image
+      subject: people
+      wanted: NASA scientists and engineers working on the observatory's design or its coronagraph
+      where: "NASA Images: https://images.nasa.gov/search?q=Habitable%20Worlds%20Observatory ; NASA Goddard Flickr"
+      selected: false
 
 # ------------------------------------------------------------------ Could happen (possible)
 
@@ -1816,7 +2527,7 @@
       type: image
       subject: craft
       wanted: ADRAS-J's close-up of the spent H-IIA upper stage (2024)
-      where: "Astroscale press images (ask): https://www.astroscale.com/en/news"
+      where: "Astroscale (ask; its pictures aren't free to reuse): https://www.astroscale.com/en/missions/adras-j ; Commons: https://commons.wikimedia.org/w/index.php?search=ADRAS-J&title=Special:MediaSearch&type=image"
       selected: false
 
 # ------------------------------------------------------------------ Someday
@@ -2109,6 +2820,68 @@
   notes: >-
     MAPLE launched 3 January 2023; beam-to-Earth detections on 23 May, 30 June and 28 July 2023.
     The paper calls it detection, not power transfer, since less came back than the receiver used.
+  media:
+    - ref: commons:NASA solar power satellite concept 1976.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/86/NASA_solar_power_satellite_concept_1976.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:NASA_solar_power_satellite_concept_1976.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3020
+      height: 2400
+      caption: A solar power satellite being assembled in orbit, in a 1976 NASA painting.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:SPS Construction.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/78/SPS_Construction.png
+      source_page: https://commons.wikimedia.org/wiki/File:SPS_Construction.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1270
+      height: 940
+      caption: Engineers oversee the building of a solar power satellite, in a 1977 NASA painting.
+      picked_by: claude
+      selected: true
+    - ref: commons:Suntower.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/84/Suntower.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Suntower.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2018
+      height: 1296
+      caption: SunTower, a solar power satellite design from NASA's studies of the 1990s.
+      note: Commons gives no date or source page for this NASA picture; check before the book.
+      picked_by: claude
+      selected: true
+    - ref: commons:Solardisk.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Solardisk.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Solardisk.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2024
+      height: 1320
+      caption: Solar Disc, another solar power satellite design from NASA's studies of the 1990s.
+      note: Commons gives no date or source page for this NASA picture; check before the book.
+      picked_by: claude
+      selected: true
+    - ref: wanted:space-solar-power-people
+      type: image
+      subject: people
+      wanted: Peter Glaser with his 1968 design, or Ali Hajimiri's Caltech team with MAPLE in 2023
+      where: "Caltech news pictures (ask): https://www.caltech.edu/about/news ; Commons: https://commons.wikimedia.org/wiki/Category:Space-based_solar_power"
+      selected: false
 
 - id: future-mass-driver
   future:
@@ -2156,6 +2929,42 @@
   notes: >-
     The MIT model ("Mass Driver 1") was built in 1977 under Henry Kolm at the Francis Bitter
     National Magnet Laboratory. Its length isn't checked (the online copy of SP-428 is garbled).
+  media:
+    - ref: commons:Lunar base concept drawing s78 23252.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/4/40/Lunar_base_concept_drawing_s78_23252.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lunar_base_concept_drawing_s78_23252.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1023
+      height: 675
+      caption: A 1978 NASA painting of a mining base on the Moon, with a mass driver's straight track running out across the plain.
+      note: Small (1,023 px), so web only. Commons files it under mass drivers; NASA's own caption for S78-23252 wasn't found.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:ARC-1978-AC78-0330-1
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/ARC-1978-AC78-0330-1/ARC-1978-AC78-0330-1~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1978-AC78-0330-1
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: A lunar base painted by Rick Guidice for NASA Ames in 1978. The long track at right, with a load streaking along it, looks like a mass driver.
+      note: NASA's title says only "manufacturing, habitat and lunar base"; the mass driver is Claude's reading of the painting. Check.
+      picked_by: claude
+      selected: true
+    - ref: wanted:mass-driver-1
+      type: image
+      subject: people
+      wanted: Gerard O'Neill, Henry Kolm and the MIT students with Mass Driver 1 at Princeton, May 1977
+      where: "Space Studies Institute (ask): https://ssi.org ; NASA NTRS reports on the mass driver"
+      selected: false
 
 - id: future-first-child-born-off-earth
   future:
@@ -2206,6 +3015,54 @@
   notes: >-
     No "since" year: no clear first dreamer found. China's 2020 satellite study grew 3,400 mouse
     embryos in orbit (Lei et al.); the Wakayamas' 2023 ISS study grew 720.
+  media:
+    - ref: nasa:iss065e358449
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/iss065e358449/iss065e358449~orig.jpg
+      source_page: https://images.nasa.gov/details/iss065e358449
+      credit: NASA
+      license: public-domain
+      license_note: Photographed aboard the station; NASA media, not copyrighted in the US. NASA's metadata flag was the word JAXA (the astronaut's agency).
+      width: 5568
+      height: 3712
+      caption: Frozen mouse embryos being thawed in Japan's Kibo module for the Space Embryo study, 6 September 2021.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Stanford Torus interior.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Stanford_Torus_interior.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Stanford_Torus_interior.jpg
+      credit: NASA/ Donald Davis
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 5718
+      height: 4525
+      caption: Everyday life inside a spinning space settlement, painted by Don Davis for NASA's 1975 Ames summer study.
+      picked_by: claude
+      selected: true
+    - ref: nasa:jsc2020e008565
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/jsc2020e008565/jsc2020e008565~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2020e008565
+      credit: NASA/Dominic Hart
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 1024
+      caption: NASA's Rodent Habitat module, which has housed mice aboard the space station, with both doors open (2013).
+      note: Small (1,280 px), so web only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:wakayama-mukai
+      type: image
+      subject: people
+      wanted: Teruhiko and Sayaka Wakayama at the University of Yamanashi, or Chiaki Mukai with the medaka fish experiment on Columbia in 1994
+      where: "NASA Images (IML-2, STS-65): https://images.nasa.gov/search?q=STS-65%20Mukai ; University of Yamanashi (ask)"
+      selected: false
 
 - id: future-mars-city
   future:
@@ -2398,7 +3255,7 @@
       type: image
       subject: people
       wanted: Gerard K. O'Neill at Princeton or at the 1975 Ames summer study
-      where: "Space Studies Institute (ask): https://ssi.org ; NASA Images"
+      where: "Space Studies Institute (ask): https://ssi.org ; Commons: https://commons.wikimedia.org/w/index.php?search=Gerard+K.+O%27Neill&title=Special:MediaSearch&type=image ; Princeton University Library"
       selected: false
 
 - id: future-space-elevator
@@ -2724,6 +3581,67 @@
     Gerard O'Neill's The High Frontier (1977) and by DeSaussure (1984); the Smithsonian's 1963
     names no publication and stays unexplained. The page says only "after his death", true
     either way, so verified is now true.
+  media:
+    - ref: commons:The sky around Alpha Centauri and Proxima Centauri (eso1629i).jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/3/31/The_sky_around_Alpha_Centauri_and_Proxima_Centauri_%28eso1629i%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_sky_around_Alpha_Centauri_and_Proxima_Centauri_(eso1629i).jpg
+      credit: ESO
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: CC-Layout, Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 11086
+      height: 11256
+      caption: Alpha Centauri, the nearest star system, blazing in a sky survey picture, with faint Proxima Centauri nearby (ESO).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Best image of Alpha Centauri A and B.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/3/31/Best_image_of_Alpha_Centauri_A_and_B.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg
+      credit: ESA/Hubble
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: CC-Layout, Cc-by-4.0, Cc-by-layout, ESA-Hubble"
+      width: 1026
+      height: 670
+      caption: Alpha Centauri A and B, 4.3 light-years away, from the Hubble Space Telescope.
+      picked_by: claude
+      selected: true
+    - ref: commons:The Very Large Telescope and the star system Alpha Centauri.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Very_Large_Telescope_and_the_star_system_Alpha_Centauri.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Very_Large_Telescope_and_the_star_system_Alpha_Centauri.jpg
+      credit: ESO
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 3840
+      height: 2550
+      caption: Alpha Centauri shining over ESO's Very Large Telescope in Chile.
+      picked_by: claude
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e001171
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001171/GSFC_20171208_Archive_e001171~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e001171
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      caption: The solar system's distances on a scale where each step is ten times the last, with Alpha Centauri far out at the end.
+      note: Small (1,280 px), so web only.
+      picked_by: claude
+      selected: true
+    - ref: wanted:goddard-ultimate-migration
+      type: image
+      subject: other
+      wanted: Robert Goddard's 1918 manuscript "The Ultimate Migration" or its envelope
+      where: "Clark University Archives, Robert H. Goddard Collection (ask): https://www.clarku.edu/research/archives-and-special-collections/"
+      selected: false
 
 - id: future-star-lifting
   future:

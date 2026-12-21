@@ -1084,9 +1084,36 @@
     - ref: wanted:expedition-66
       type: image
       subject: people
-      wanted: The Expedition 66 crew (Dubrov, Shkaplerov, Vande Hei, Marshburn, Chari, Barron, Maurer), and the docked Soyuz MS-19 and Crew Dragon
-      where: "NASA Images: https://images.nasa.gov/search?q=Expedition%2066%20crew"
+      wanted: The Expedition 66 crew (Dubrov, Shkaplerov, Vande Hei, Marshburn, Chari, Barron, Maurer)
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2066%20crew%20portrait"
       selected: false
+    - ref: nasa:iss066e010716
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss066e010716/iss066e010716~orig.jpg
+      source_page: https://images.nasa.gov/details/iss066e010716
+      credit: NASA/Aki Hoshide
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Soyuz MS-19 docked to the station in October 2021, the ship its two cosmonauts sheltered in three weeks later.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:iss066e085568
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss066e085568/iss066e085568~orig.jpg
+      source_page: https://images.nasa.gov/details/iss066e085568
+      credit: NASA/Thomas Marshburn
+      license: public-domain
+      license_note: Photographed by a NASA astronaut on a spacewalk; SpaceX is named only as the capsule's maker. NASA media, not copyrighted in the US.
+      width: 5568
+      height: 3712
+      caption: Crew Dragon Endurance docked to the station's Harmony module, seen from Thomas Marshburn's camera on a spacewalk, 2 December 2021.
+      picked_by: claude
+      selected: true
 
 - id: 2021-12-25-jwst-launch
   date: 2021-12-25

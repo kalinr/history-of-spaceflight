@@ -4684,14 +4684,514 @@
 # ---- Future events (2026-12-20): Isaac Arthur for the Someday and far-future events, as the
 # brainstorm suggested. Found with Exa from isaacarthur.net, YouTube's own pages and episode
 # transcripts; none watched yet.
+future-starship-propellant-transfer:
+  - url: https://www.youtube.com/watch?v=yXdtgnFMqfU&t=379s
+    title: Starship Orbital Refueling
+    channel: Eager Space
+    caption: Docking, boil-off and pumping, the three problems Starship's refueling has to solve, taken one at a time.
+    start: "6:19"
+    duration: "14:51"
+    published: 2024-08-14
+    picked_by: claude
+    note: Starts at the video's own chapter "Is the SpaceX refueling architecture feasible?"; the first six minutes are on why Artemis uses it. Not watched.
+  - url: https://www.youtube.com/watch?v=m4hvv2AfIhM
+    title: Demonstrating Rocket Fuel Transfer in Space
+    channel: NASA Johnson
+    caption: Astronauts Matthew Dominick and Don Pettit use water bottles and a fizzy tablet to show why moving liquid around in weightlessness is so tricky.
+    duration: "8:59"
+    published: 2025-02-25
+    picked_by: claude
+    note: Not watched; from its description.
+
+future-haven-1:
+  - url: https://www.youtube.com/watch?v=BWQ5cTzWMx4
+    title: Haven-1 Integration Update
+    channel: Vast
+    caption: Vast's December 2026 look at the real Haven-1 coming together in Long Beach.
+    duration: "2:50"
+    published: 2026-12-14
+    kind: footage
+    picked_by: claude
+    note: The company's own video. Not watched.
+  - url: https://www.youtube.com/watch?v=AkjkBigTjNw
+    title: Tour the Haven-1 Experience
+    channel: Vast
+    caption: A minute and a half inside Vast's full-size Haven-1 mockup.
+    duration: "1:21"
+    published: 2025-04-10
+    kind: footage
+    picked_by: claude
+    note: The company's own video. Not watched.
+
+future-artemis-iii:
+  - url: https://www.youtube.com/watch?v=QONgJurkigk
+    title: Introducing Artemis III
+    channel: NASA
+    caption: NASA's own minute-and-a-half summary of the docking practice in Earth orbit.
+    duration: "1:27"
+    published: 2026-06-09
+    picked_by: claude
+    note: Not watched; from its description.
+  - url: https://www.youtube.com/watch?v=71CPzi_pU9o&t=93s
+    title: What Artemis III will do
+    channel: Digital Astronaut
+    caption: Why NASA's next crewed flight is a rehearsal in Earth orbit, like Apollo 9, rather than a landing.
+    start: "1:33"
+    duration: "16:37"
+    published: 2026-05-22
+    picked_by: claude
+    note: Starts at the video's own chapter "What Artemis III will do". Not watched.
+
+future-gaganyaan-crewed:
+  - url: https://www.youtube.com/watch?v=JUkF9L5uvfY
+    title: Gaganyaan TV-D1 - In-flight Abort Demonstration of Crew Escape System
+    channel: SciNews
+    caption: The October 2023 test that pulled an empty crew capsule off a climbing rocket and brought it down under parachutes.
+    duration: "4:20"
+    published: 2023-10-20
+    kind: footage
+    picked_by: claude
+    note: ISRO's footage, edited by SciNews. Not watched.
+  - url: https://www.youtube.com/watch?v=QkZvyXWZQ38
+    title: Timeline for the Gaganyaan mission.
+    channel: ISRO Official
+    caption: ISRO's then chairman, S. Somanath, answers when Indians will fly on Gaganyaan.
+    duration: "1:01"
+    published: 2024-08-22
+    kind: interview
+    picked_by: claude
+    note: From August 2024; the target has changed since (the page says 2027). Not watched.
+
+future-xuntian:
+  - url: https://www.youtube.com/watch?v=RvPNOV-YNMw
+    title: Chinese Xuntian Space Telescope Able to Observe Deep Space with Wider and More Accurate View
+    channel: CCTV Video News Agency
+    caption: A one-minute report from 2022 on what Xuntian's wide view is for, from the institute that builds its optics.
+    duration: "1:03"
+    published: 2022-07-18
+    picked_by: claude
+    note: State news report. Not watched.
+
+future-change-7:
+  - url: https://www.youtube.com/watch?v=WfDO03yQzIE
+    title: "China delays Chang’e-7 lunar mission: Why the moon’s south pole matters"
+    channel: CNA
+    caption: A news explainer from the day the launch was called off, on why the Moon's south pole matters.
+    duration: "9:51"
+    published: 2026-08-23
+    picked_by: claude
+    note: Not watched.
+
+future-plato:
+  - url: https://www.youtube.com/watch?v=LppoqXazKi8
+    title: Plato passes vibe check
+    channel: ESA Space Science Hub
+    caption: PLATO shaken on a test table to prove it can survive the ride to space.
+    duration: "1:17"
+    published: 2026-01-15
+    kind: footage
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=p6OI0uMgukQ
+    title: "Chasse aux exoplanètes : les 26 caméras de PLATO trouveront-elles une nouvelle « Terre » ?"
+    channel: Le Blob
+    caption: How PLATO's 26 cameras will hunt for another Earth.
+    duration: "10:04"
+    published: 2026-03-24
+    picked_by: claude
+    selected: false
+    note: In French (YouTube shows a translated title), so kept unselected.
+
+future-orbital-data-centers:
+  - url: https://www.youtube.com/watch?v=FlQYU3m1e80
+    title: Is It Really Impossible To Cool A Datacenter In Space?
+    channel: Scott Manley
+    caption: The hardest problem for computers in orbit isn't power but getting rid of their heat, worked through with real numbers.
+    duration: "24:30"
+    published: 2026-03-18
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=Bqd0b3X6Ejs
+    title: What Would SpaceX's Space Datacenter Plans Look Like?
+    channel: Scott Manley
+    caption: A million satellites, modelled in a simulator, to show what SpaceX's filing would actually put in the sky.
+    duration: "11:32"
+    published: 2026-02-10
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=ul3t-RSQPv0
+    title: SpaceX Wants to Blast Data Centers Into Orbit. Here’s What It May Take.
+    channel: The Wall Street Journal
+    caption: Six minutes on power, cooling, networking and cost, with an engineer's answers.
+    duration: "6:08"
+    published: 2026-05-04
+    picked_by: claude
+    note: Not watched.
+
+future-uncrewed-moon-landings:
+  - url: https://www.youtube.com/watch?v=GpoR87UDnPA
+    title: Why Blue Origin's Lunar Lander Is A Radical Rethink
+    channel: Scott Manley
+    caption: Why the crewed lander NASA picked from Blue Origin in 2023 is so unlike Apollo's.
+    duration: "12:33"
+    published: 2023-05-21
+    picked_by: claude
+    note: From 2023, so the schedule in it is out of date. Not watched.
+  - url: https://www.youtube.com/watch?v=-NrxN2r8Onc
+    title: We finally know what SpaceX’s Moon lander looks like and I have concerns
+    channel: Digital Astronaut
+    caption: A close look at the Starship lander's latest design, and the worries that come with it.
+    duration: "13:27"
+    published: 2025-11-04
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=kEwE3jXfaps
+    title: Blue Origin's Blue Moon Mk.1 Moon lander sets sail for Texas for prelaunch testing
+    channel: Spaceflight Now
+    caption: Blue Moon Mk.1, Blue Origin's smaller robotic pathfinder, shipped from Florida to NASA in Houston for testing, January 2026.
+    duration: "6:26"
+    published: 2026-01-21
+    kind: footage
+    picked_by: claude
+    note: Not watched.
+
+future-artemis-iv:
+  - url: https://www.youtube.com/watch?v=C1fp5PkMRQs
+    title: Can US Beat China to the Moon? NASA Chief Jared Isaacman on making 2028 a reality
+    channel: VideoFromSpace
+    caption: NASA's administrator on what it will take to land people on the Moon again by 2028.
+    duration: "9:55"
+    published: 2026-11-06
+    kind: interview
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=fpEblvFC3qs
+    title: NASA announces major overhaul to its Artemis moon program
+    channel: NBC News
+    caption: NASA's February 2026 overhaul of Artemis, which added missions and aimed for a landing in 2028.
+    duration: "2:17"
+    published: 2026-02-27
+    picked_by: claude
+    note: Not watched; from its description.
+
+future-sr-1-freedom:
+  - url: https://www.youtube.com/watch?v=eS8FYnq-ECI
+    title: Will NASA's Nuclear Powered Spacecraft Revolutionize Space Exploration?
+    channel: Scott Manley
+    caption: How a piece of the paused lunar Gateway became the first nuclear-electric spacecraft, and what it could do.
+    duration: "22:46"
+    published: 2026-05-16
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=gLWCeRRRf2I
+    title: NASA Is Speed Running Their Nuclear Powered Space Mission
+    channel: Scott Manley
+    caption: A December 2026 update on SR-1 Freedom's fast-moving development.
+    duration: "33:23"
+    published: 2026-12-10
+    picked_by: claude
+    note: Not watched.
+
+future-first-starship-to-mars:
+  - url: https://www.youtube.com/watch?v=CdVHxC9f_EA
+    title: See SpaceX Starship launch to Mars in awe-inspiring new animation
+    channel: VideoFromSpace
+    caption: SpaceX's own animation of a Starship flight to Mars, from launch and refueling in orbit to landing.
+    duration: "5:10"
+    published: 2023-04-10
+    picked_by: claude
+    note: SpaceX's animation, posted by VideoFromSpace. Not watched.
+  - url: https://www.youtube.com/watch?v=o2jfI67bblM
+    title: SpaceX's Unexpected Moon Strategy Is Actually Genius
+    channel: What about it!?
+    caption: Why SpaceX put a city on the Moon ahead of Mars in 2026, and what that means for the first Mars flights.
+    duration: "19:35"
+    published: 2026-02-17
+    picked_by: claude
+    note: Not watched.
+
+future-apophis-flyby:
+  - url: https://www.youtube.com/watch?v=VUq3ClMyNUw
+    title: NASA Will Explore Asteroid Apophis
+    channel: NASA Goddard
+    caption: NASA's short preview of OSIRIS-APEX meeting Apophis as Earth's pull reshapes it.
+    duration: "1:30"
+    published: 2026-09-23
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=1PLIAgXjV9o
+    title: Path Along Earth Where Apophis Astroid Will Be Visible on April 13, 2029
+    channel: NASA Video
+    caption: Twenty seconds of where on Earth you'll be able to see Apophis with your own eyes.
+    duration: "0:19"
+    published: 2019-04-29
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=_mqk_5L3H08
+    title: "Ramses: ESA’s mission to rendezvous with asteroid Apophis"
+    channel: European Space Agency, ESA
+    caption: Europe's plan to meet Apophis before its closest pass and watch Earth change it.
+    duration: "1:41"
+    published: 2025-10-13
+    picked_by: claude
+    note: Not watched.
+
+future-psyche-arrives:
+  - url: https://www.youtube.com/watch?v=y__vwRQ3PVg
+    title: "NASA's Psyche Mission to an Asteroid: Official NASA Trailer"
+    channel: NASA
+    caption: NASA's trailer for the trip to a world that may be the bare core of a planet.
+    duration: "3:25"
+    published: 2023-07-18
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=aI1DYyz0r1M
+    title: Why Psyche is Falcon Heavy's "Most Metal Launch Ever"
+    channel: Scott Manley
+    caption: Why Psyche flew on a Falcon Heavy, explained the week of the launch.
+    duration: "13:12"
+    published: 2023-10-13
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=51_L6DpoPzE
+    title: "Mission to Psyche: One Year Into the Spacecraft’s Journey to a Metal-Rich Asteroid"
+    channel: NASA Jet Propulsion Laboratory
+    caption: JPL's update after a year in flight.
+    duration: "3:02"
+    published: 2024-10-29
+    picked_by: claude
+    note: Not watched.
+
+future-moon-reactor:
+  - url: https://www.youtube.com/watch?v=fugONNLb9JE
+    title: "Kilopower: A Gateway to Abundant Power for Exploration"
+    channel: NASA Video
+    caption: NASA's 2018 film on Kilopower, the small reactor it had just tested in Nevada.
+    duration: "3:09"
+    published: 2018-05-02
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=RWL2efggMY0
+    title: Why We’re Putting Nuclear Reactors on the Moon
+    channel: StarTalk
+    caption: Neil deGrasse Tyson on why the race to a Moon base at the south pole is a race for nuclear power too.
+    duration: "14:56"
+    published: 2025-08-21
+    picked_by: claude
+    note: Not watched.
+
+future-china-moonwalk:
+  - url: https://www.youtube.com/watch?v=1huIM_ip6bQ
+    title: Long March-10 launches Mengzhou for in-flight abort test
+    channel: SciNews
+    caption: The February 2026 test flight, when the new rocket and capsule flew together for the first time.
+    duration: "2:02"
+    published: 2026-02-11
+    kind: footage
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=IJva2cvtF9k
+    title: What Is China's Plan To Beat the USA Back To The Moon.
+    channel: Scott Manley
+    caption: China's rocket, capsule and lander, piece by piece, and how they fit together for a landing.
+    duration: "18:36"
+    published: 2025-08-23
+    picked_by: claude
+    note: Not watched.
+
+future-jupiter-ocean-moons:
+  - url: https://www.youtube.com/watch?v=q88fSdGMbys
+    title: "Europa Clipper: Exploring Jupiter’s Ocean Moon (Mission Overview)"
+    channel: NASA Jet Propulsion Laboratory
+    caption: JPL's overview of the dozens of close flybys meant to tell whether Europa's ocean could hold life.
+    duration: "4:25"
+    published: 2024-09-17
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=Fw17N3rdN7s
+    title: Juice’s journey and Jupiter system tour
+    channel: European Space Agency, ESA
+    caption: ESA's animation of Juice's long route to Jupiter and its tour of the moons, ending in orbit around Ganymede.
+    duration: "4:42"
+    published: 2022-03-29
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=SzKkBOUvsAY
+    title: The Insane Engineering of Europa Clipper
+    channel: Real Engineering
+    caption: How Europa Clipper was engineered for one of the harshest places in the solar system.
+    duration: "20:57"
+    published: 2024-10-13
+    picked_by: claude
+    note: Not watched.
+
+future-iss-deorbit:
+  - url: https://www.youtube.com/watch?v=JO7HX3Irq14
+    title: The End of the ISS is Coming but Why and What Will Replace it?
+    channel: Curious Droid
+    caption: Why the station has to come down, how it will be done, and what might follow it.
+    duration: "14:52"
+    published: 2024-07-22
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=cohVHaVMBl8
+    title: The End of The International Space Station
+    channel: The B1M
+    caption: The plan to bring down the biggest structure ever built in space, from a channel about construction.
+    duration: "32:28"
+    published: 2025-03-26
+    picked_by: claude
+    note: Has chapters; a later chapter may be a better start for the deorbit itself. Not watched.
+
+future-mmx-phobos-samples:
+  - url: https://www.youtube.com/watch?v=4-y0h6QgpEU
+    title: "Blastoff! Japan launches MMX mission to Mars' moon Phobos"
+    channel: VideoFromSpace
+    caption: MMX lifting off on an H3 rocket from Tanegashima, October 2026.
+    duration: "8:24"
+    published: 2026-10-19
+    kind: footage
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=-a0e8AKOWg0
+    title: MMX mission – The journey to the Martian moon Phobos
+    channel: DLR
+    caption: Germany's space agency on MMX and Idefix, the rover it built with France's CNES.
+    duration: "7:10"
+    published: 2025-03-13
+    picked_by: claude
+    note: Not watched.
+
+future-tianwen-3:
+  - url: https://www.youtube.com/watch?v=K5iQfiflQvc
+    title: "China's Tianwen-3 Mars Mission Progressing Smoothly: Chief Scientist"
+    channel: CCTV Video News Agency
+    caption: The mission's chief scientist on where the work stood in September 2026.
+    duration: "1:14"
+    published: 2026-09-03
+    kind: interview
+    picked_by: claude
+    note: State news report. Not watched.
+
+future-voyagers-fall-silent:
+  - url: https://www.youtube.com/watch?v=2Er8qPlrbWI
+    title: What Will Happen to Voyager and Others in the Far Future?
+    channel: Curious Droid
+    caption: Where the Voyagers and the other probes leaving the solar system go once they stop talking.
+    duration: "17:42"
+    published: 2024-09-30
+    picked_by: claude
+    note: Most search results on the Voyagers' last years were new channels with AI narration, so only this one. Not watched.
+
+future-dragonfly-titan:
+  - url: https://www.youtube.com/watch?v=xn3-0a19sC8
+    title: "Dragonfly: NASA's New Mission to Explore Saturn's Moon Titan"
+    channel: NASA
+    caption: NASA's 2019 announcement film for Dragonfly.
+    duration: "1:21"
+    published: 2019-06-28
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=7EAEKfPxc5I
+    title: Inside Dragonfly | Mission to Titan
+    channel: WKYC Channel 3
+    caption: A half-hour visit behind the scenes with the people building Dragonfly, November 2026.
+    duration: "23:42"
+    published: 2026-11-20
+    picked_by: claude
+    note: A Cleveland TV station's special. Not watched.
+  - url: https://www.youtube.com/watch?v=wJuWuJBbc1s
+    title: NASA's Dragonfly Mission to Titan
+    channel: Real Engineering
+    caption: How you fly a nuclear-powered drone a billion kilometers from home.
+    duration: "15:20"
+    published: 2019-08-03
+    picked_by: claude
+    note: From 2019, so some details have changed. Not watched.
+
+future-lisa:
+  - url: https://www.youtube.com/watch?v=3mXNt-BDUss
+    title: How To Build A Million Mile Wide Telescope- Europe's Groundbreaking LISA Mission
+    channel: Scott Manley
+    caption: How three spacecraft millions of kilometers apart can feel a passing ripple in space itself.
+    duration: "17:58"
+    published: 2024-11-22
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=P4a0hXobXlo
+    title: LISA Pathfinder results
+    channel: European Space Agency, ESA
+    caption: ESA's 2016 announcement of LISA Pathfinder's results, which beat what it was built to show.
+    duration: "3:15"
+    published: 2016-06-07
+    picked_by: claude
+    note: Not watched.
+
+future-newathena:
+  - url: https://www.youtube.com/watch?v=ieMz6rApX8g
+    title: "Eric Wille: Catching X-rays in stacked silicon"
+    channel: European Space Agency, ESA
+    caption: An ESA engineer explains the stacked silicon plates that will focus NewAthena's X-rays.
+    duration: "2:52"
+    published: 2016-12-21
+    kind: interview
+    picked_by: claude
+    note: From 2016, before Athena was redesigned as NewAthena; the optics are the same kind. Not watched.
+  - url: https://www.youtube.com/watch?v=4GUfdbzJDJ0
+    title: Athena X-Ray Observatory
+    channel: SRON
+    caption: An animation of Athena, NewAthena's earlier design, made by the Netherlands' space research institute.
+    duration: "2:37"
+    published: 2016-10-20
+    picked_by: claude
+    note: Shows the 2016 design, not NewAthena. Not watched.
+
+future-habitable-worlds-observatory:
+  - url: https://www.youtube.com/watch?v=XJwDlLiQpS4
+    title: NASA’s Habitable Worlds Observatory Will Search for Life
+    channel: NASA Goddard
+    caption: NASA's own introduction to the telescope built to look for life around other stars.
+    duration: "3:39"
+    published: 2025-07-07
+    picked_by: claude
+    note: Not watched.
+  - url: https://www.youtube.com/watch?v=z2JIkAPcdnU
+    title: Can we take a picture of an Earth-like planet?! | Habitable Worlds Observatory 2040s
+    channel: Dr. Becky
+    caption: An astrophysicist on why photographing another Earth is so hard, and how the observatory means to do it.
+    duration: "19:23"
+    published: 2024-05-16
+    picked_by: claude
+    note: Has chapters. Not watched.
+
+future-debris-cascade:
+  - url: https://www.youtube.com/watch?v=H0jLiGAGtyg&t=130s
+    title: Neil deGrasse Tyson Explains Kessler Syndrome
+    channel: StarTalk
+    caption: How one collision could set off the next, and why anti-satellite tests make it worse.
+    start: "2:10"
+    duration: "11:13"
+    published: 2025-03-27
+    picked_by: claude
+    note: Starts at the video's own chapter "Space Junk & Anti-Satellite Tests". Not watched.
+  - url: https://www.youtube.com/watch?v=RpdgYoF_uqs
+    title: It's Official, There Are Too Many Satellites!
+    channel: Scott Manley
+    caption: So many satellites are up that the system used to track them since the 1950s ran out of numbers.
+    duration: "17:32"
+    published: 2026-07-15
+    picked_by: claude
+    note: Not watched.
+
 future-spin-gravity:
   - url: https://www.youtube.com/watch?v=86JAU3w9mB8
     title: "Megastructures E04: Rotating Habitats"
     channel: Isaac Arthur
     caption: Why a spinning station has to be big, and how slow it can turn before people feel sick.
+    duration: "31:32"
     published: 2015-12-07
     picked_by: claude
-    note: Found by its transcript (an early episode); not watched. Length not read.
+    note: Found by its transcript (an early episode); not watched.
 
 future-oneill-cylinders:
   - url: https://www.youtube.com/watch?v=gTDlSORhI-k
@@ -4708,17 +5208,20 @@ future-space-elevator:
     title: "Space Elevators: Strategies & Status"
     channel: Isaac Arthur
     caption: Where space-elevator engineering stands, with help from the International Space Elevator Consortium.
+    duration: "1:09:08"
+    published: 2024-12-19
     picked_by: claude
-    note: A recent episode (it says the channel covered elevators about eight years earlier); publish date and length not read. Not watched.
+    note: A recent episode (it says the channel covered elevators about eight years earlier). Not watched.
 
 future-generation-ship:
   - url: https://www.youtube.com/watch?v=25ODAzr6Bbw
     title: "The Million Year Ark"
     channel: Isaac Arthur
     caption: How you'd keep a ship, and a society aboard it, going for a voyage longer than recorded history.
+    duration: "35:56"
     published: 2018-10-11
     picked_by: claude
-    note: Part four of his Generation Ships series; not watched. Length not read.
+    note: Part four of his Generation Ships series; not watched.
 
 future-star-lifting:
   - url: https://www.youtube.com/watch?v=1xt13dn74wc&t=5736s
@@ -4745,22 +5248,25 @@ future-life-outlives-the-sun:
     title: "Civilizations at the End of Time: Dying Earth"
     channel: Isaac Arthur
     caption: How long we could keep Earth itself alive, if we wanted to.
+    duration: "29:33"
     published: 2018-03-15
     picked_by: claude
-    note: Not watched. Length not read.
+    note: Not watched.
 
 future-settling-the-galaxy:
   - url: https://www.youtube.com/watch?v=FpXwyDWDww8
     title: "Crawlonizing The Galaxy: Settling Space At Ultra-Low Speeds"
     channel: Isaac Arthur
     caption: What settling the galaxy would look like if our ships never reach even 1 percent of light speed.
+    duration: "37:08"
     published: 2022-06-23
     picked_by: claude
-    note: The podcast version runs 37 minutes; the video's length not read. Not watched.
+    note: Not watched.
   - url: https://www.youtube.com/watch?v=3y3MmmfZmP8
     title: "Interstellar Colonization"
     channel: Isaac Arthur
     caption: From starship designs and propulsion to spreading between galaxies.
-    published: 2015-12-24
+    duration: "35:13"
+    published: 2015-12-23
     picked_by: claude
-    note: Its transcript ends at 34:56; length not read from the page. Not watched.
+    note: Not watched.

@@ -55,7 +55,7 @@ PEOPLE = re.compile(
     r"lazarev|makarov|remek|gubarev|sagan|drake|van allen|kalam|rao\b", re.I)
 
 # Licenses SCHEMA accepts (anything else, such as fair use, stays off the sheet).
-OK_LICENSE = re.compile(r"^(public-domain|CC0|no-known-restrictions|KOGL-1|GPL-2\.0|CC-BY(-SA)?-[\d.]+(-IGO)?)$")
+OK_LICENSE = re.compile(r"^(public-domain|CC0|no-known-restrictions|KOGL-1|GODL-India|GPL-2\.0|CC-BY(-SA)?-[\d.]+(-IGO)?)$")
 
 TILE, COLS, MAX_NASA = 230, 6, 12
 NO_SEARCH = False  # --no-search

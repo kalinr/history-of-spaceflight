@@ -536,3 +536,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > lets save the check setup for later. we can automate that at the same time we figure out how to automate feedback via an email
 > Let's do the cleanup pass now and I should probably move to a new chat for pictures and videos which is what I think we should do next. any advice for finding pictures?
+
+## 2026-12-20: Pictures and videos for the future events
+
+> Pull kalinr/history-of-spaceflight and read CLAUDE.md and PLAN. Let's do pictures and videos for the future events: starter picks for the 16 future events with no pictures (NASA first, then ESA, JAXA, ISRO and Commons through the Commons relay in the desktop app's browser), people shots from docs/notes/people-to-find-future.md, then a Watch row for the Coming up events. Background is in docs/notes/future-events-2026-12-20.md and polish-pass-future-2026-12-20.md.

@@ -1875,7 +1875,8 @@ events:
     look_for: SpaceX's illustration of two Starships docked (SpaceX's Flickr is CC BY-NC 2.0), the Florida pad
   future-haven-1:
     short: Haven-1
-    commons: Haven-1 Vast space station
+    commons_cat: Haven-1
+    commons: [Haven-1 Vast space station, Haven Demo Vast]
     look_for: Haven-1 in integration at Long Beach (Vast; ask), renderings
   future-artemis-iii:
     short: Artemis III
@@ -1883,23 +1884,28 @@ events:
     look_for: The crew (Bresnik, Rubio, Douglas, Parmitano; NASA), Orion and SLS, Blue Origin's and SpaceX's test articles (company art; check terms)
   future-gaganyaan-crewed:
     short: Gaganyaan
-    commons_cat: Gaganyaan
+    commons_cat: [Gaganyaan, TV-D1, ISRO Pad Abort Test]
+    commons: Gaganyaan crew module
     look_for: The four astronaut-designates (ISRO/PIB), the crew module in tests, Vyommitra (ISRO; check terms)
   future-xuntian:
     short: Xuntian
-    commons_cat: Chinese Space Station Telescope
+    commons_cat: Xuntian Space Telescope
+    commons: [Xuntian telescope, Chinese Space Station Telescope model]
     look_for: The telescope model or illustration (CAS; check terms)
   future-change-7:
     short: Chang'e-7
     commons_cat: Chang'e 7
+    commons: [Chang'e-7 model, Chang'e 7 lander hopper]
     look_for: Models of the hopper and lander (CNSA; check terms)
   future-plato:
     short: PLATO
     commons_cat: PLATO (spacecraft)
+    commons: PLATO spacecraft ESA cameras
+    esa_mission: PLATO
     look_for: The 26-camera spacecraft in the clean room (ESA, CC BY-SA 3.0 IGO)
   future-orbital-data-centers:
     short: Orbital data centers
-    commons: orbital data center satellite
+    commons: [orbital data center satellite, Starlink satellites train night sky, space data center]
     look_for: Google's Suncatcher and Starcloud renderings (ask), a Starlink stack for scale
   future-uncrewed-moon-landings:
     short: Uncrewed landings
@@ -1915,7 +1921,9 @@ events:
     look_for: NASA's art of SR-1 Freedom and Skyfall's helicopters
   future-first-starship-to-mars:
     short: Starship to Mars
-    commons_cat: SpaceX Starship
+    nasa: [Mars Hubble, SpaceX Starship, Starship Mars]
+    commons_cat: [SpaceX Starship, SpaceX Starship integrated flight test 9, SpaceX Starship integrated flight test 10]
+    commons: Starship launch Starbase
     look_for: SpaceX's Mars Starship art (CC BY-NC 2.0 on Flickr)
   future-apophis-flyby:
     short: Apophis
@@ -1932,7 +1940,8 @@ events:
     look_for: NASA's concept art of a reactor on the Moon
   future-china-moonwalk:
     short: China's moonwalk
-    commons_cat: Mengzhou (spacecraft)
+    commons_cat: [Mengzhou spacecraft, Mengzhou, Long March 10, Long March 10 series, Lanyue Lunar Lander, Chinese crewed lunar lander]
+    commons: [Mengzhou spacecraft, Lanyue lunar lander]
     look_for: Long March 10 and Mengzhou tests, the Lanyue lander mockup (CMSA; check terms)
   future-jupiter-ocean-moons:
     short: Jupiter's moons
@@ -1945,11 +1954,15 @@ events:
     look_for: The station from a departing spacecraft (NASA), the deorbit vehicle (SpaceX art; check)
   future-mmx-phobos-samples:
     short: MMX
-    commons_cat: Martian Moons eXploration
+    nasa: [Phobos, Phobos HiRISE, Martian moon Phobos]
+    commons_cat: [Mars Moons eXploration, Idefix rover]
+    commons: MMX JAXA Phobos spacecraft
     look_for: The H3 launch and the spacecraft (JAXA; check terms), Phobos from Mars orbiters (NASA/ESA)
   future-tianwen-3:
     short: Tianwen-3
-    commons_cat: Tianwen-3
+    nasa: [Zhurong rover Utopia Planitia, Perseverance sample tubes, Utopia Planitia]
+    commons_cat: [Tianwen-3, Tianwen-1]
+    commons: Tianwen-1 Zhurong Mars
     look_for: CNSA models (check terms)
   future-voyagers-fall-silent:
     short: Voyagers' last signal
@@ -1966,11 +1979,14 @@ events:
     look_for: ESA's LISA art (CC BY-SA 3.0 IGO), the gold-platinum test masses
   future-newathena:
     short: NewAthena
-    commons: NewAthena X-ray observatory
+    commons: [NewAthena, Athena X-ray telescope ESA]
+    commons_cat: International X-ray Observatory
+    esa_mission: NewAthena
     look_for: ESA's NewAthena art (CC BY-SA 3.0 IGO)
   future-habitable-worlds-observatory:
     short: Habitable Worlds
-    nasa: [Habitable Worlds Observatory]
+    nasa: [Habitable Worlds, starshade, Roman coronagraph, Earth-like exoplanet]
+    commons_cat: Habitable Worlds Observatory
     look_for: NASA's concept art and the simulated solar-system image
   future-debris-cascade:
     short: Debris cascade
@@ -1991,14 +2007,20 @@ events:
     look_for: Gemini 11's tethered Agena (NASA), von Braun's 1952 Collier's wheel (Chesley Bonestell; check rights)
   future-space-solar-power:
     short: Space solar power
-    nasa: [solar power satellite, space solar power concept]
+    nasa: [SPS concept, satellite power system, solar power satellite]
+    commons_cat: Space-based solar power
+    commons: solar power satellite NASA concept
     look_for: 1970s NASA/DOE solar power satellite art, Caltech's MAPLE (Caltech; ask)
   future-mass-driver:
     short: Mass driver
-    nasa: [space colonization, space colony]
+    nasa: [space settlement, ARC-1977, ARC-1976, space colonization]
+    commons_cat: Mass driver
+    commons: lunar mass driver
     look_for: The Ames summer-study paintings of the lunar mass driver (NASA), MIT's Mass Driver 1 (SSI; ask)
   future-first-child-born-off-earth:
     short: First child off Earth
+    nasa: [embryo, Rodent Research, medaka, space settlement]
+    commons: [Stanford torus interior, space colony interior painting]
     look_for: Mouse embryos grown on the ISS (Wakayama lab; ask), families of astronauts
   future-mars-city:
     short: Mars city
@@ -2026,6 +2048,8 @@ events:
     look_for: MAVEN's infographic (NASA), the Martian polar caps
   future-generation-ship:
     short: Generation ship
+    nasa: [Hubble Alpha Centauri, interstellar travel concept, Proxima Centauri]
+    commons: [generation ship interstellar, worldship, generation starship art]
     look_for: Goddard's 1918 manuscript (Clark University archives; ask), worldship art
   future-star-lifting:
     short: Star lifting

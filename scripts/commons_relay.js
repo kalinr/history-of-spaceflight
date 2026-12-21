@@ -15,7 +15,7 @@
   // The same title filters as scripts/starter_sheets.py (people shots are Kalin's to pick).
   const PEOPLE = /astronaut|cosmonaut|portrait|\bcrew\b|commander|\bpilot\b|president|premier|nixon|brezhnev|kosygin|\bford\b|carter|gagarin|tereshkova|\bdr\.|\bmr\.|\bmrs\.|\bwife\b|family|aldrin|armstrong|cernan|schmitt|(?<!new )shepard|mitchell|roosa|scott|irwin|worden|lovell|haise|swigert|conrad|kerwin|weitz|stafford|slayton|brand|leonov|kubasov|dobrovolsky|volkov|patsayev|lazarev|makarov|remek|gubarev|sagan|drake|van allen|kalam|rao\b/i;
   const JUNK = /stamp|colnect|\bmap\b|diagram|\bchart\b|\bgraph\b|logo|patch|insignia|emblem|scaled|comparison|trajectory|signature|\bcoin|medal|badge|\bcard\b|poster/i;
-  const OK_LICENSE = /^(public domain|pd|cc0|no restrictions|no known copyright|cc[ -]by)/i;
+  const OK_LICENSE = /^(public domain|pd|cc0|no restrictions|no known copyright|cc[ -]by|kogl|godl)/i;
   const UPLOAD = "https://upload.wikimedia.org/wikipedia/commons/";
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

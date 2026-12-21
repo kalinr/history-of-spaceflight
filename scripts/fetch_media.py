@@ -92,10 +92,24 @@ def pick_events(args):
 
 # ---------------------------------------------------------------- names
 
-def item_name(item):
+def item_name(item, ev=None):
     """A short, readable file name from the ref: 'nasa:5800245' -> 'nasa-5800245',
     'commons:Explorer 1 conference 1958.jpg' -> 'explorer-1-conference-1958'.
-    Readable names help search engines a little and people a lot."""
+    Readable names help search engines a little and people a lot.
+
+    Names are cut at 60 characters, so two long file names in one event can come out the
+    same (two NASA SVS stills of the Habitable Worlds Observatory, 2026-12-20). Given the
+    event, every item after the first with the same name gets a short hash of its ref, so
+    neither overwrites the other; names that were already unique don't change."""
+    name = _base_name(item)
+    if ev is not None:
+        same = [m["ref"] for m in ev.get("media") or [] if m.get("url") and _base_name(m) == name]
+        if len(same) > 1 and item["ref"] in same and same.index(item["ref"]) > 0:
+            name += "-" + hashlib.sha1(item["ref"].encode("utf-8")).hexdigest()[:6]
+    return name
+
+
+def _base_name(item):
     ref = item["ref"]
     prefix, _, rest = ref.partition(":")
     rest = FILE_EXT.sub("", urllib.parse.unquote(rest))
@@ -297,7 +311,7 @@ def main():
             # Videos play from their own host on the web pages (Kalin, 2026-12-15).
             manifest.pop(key, None)
             continue
-        name = item_name(item)
+        name = item_name(item, ev)
         previous = manifest.get(key)
         src, label = fetch(item, ORIGINALS / ev["id"], name, args.originals, previous)
         if not src:

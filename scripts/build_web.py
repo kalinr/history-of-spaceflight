@@ -83,6 +83,7 @@ def license_label(lic):
         "CC0": ("CC0", "https://creativecommons.org/publicdomain/zero/1.0/"),
         "no-known-restrictions": ("No known copyright restrictions", "https://www.flickr.com/commons/usage/"),
         "KOGL-1": ("KOGL Type 1", "https://www.kogl.or.kr/info/licenseType1.do"),
+        "GODL-India": ("GODL-India", "https://www.data.gov.in/Godl"),
         "GPL-2.0": ("GPL 2.0", "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"),
         "unknown": ("License unknown", None),
         "restricted": ("Needs permission", None),
@@ -233,7 +234,7 @@ class Site:
             if count:
                 self.report["embedded"] = self.report.get("embedded", 0) + 1
             return view
-        made = self.manifest.get(f"{ev['id']}|{item['ref']}") or self.from_previous(ev["id"], item)
+        made = self.manifest.get(f"{ev['id']}|{item['ref']}") or self.from_previous(ev, item)
         img_dir = f"img/{ev['id']}/"
         if made and view["kind"] == "video":
             self.copy_media(ev["id"], [made["video"], made["poster"]])
@@ -291,11 +292,11 @@ class Site:
             return self.draft or bool(self.config.get("show_unknown_licenses"))
         return True
 
-    def from_previous(self, ev_id, item):
+    def from_previous(self, ev, item):
         """A manifest-style entry for web copies left by an earlier public build, or None."""
         from PIL import Image
-        name = item_name(item)
-        folder = self.previous_img / ev_id
+        name = item_name(item, ev)
+        folder = self.previous_img / ev["id"]
         if item.get("type") == "video":
             video, poster = folder / f"{name}.mp4", folder / f"{name}-poster.jpg"
             return {"video": video.name, "poster": poster.name} if video.exists() and poster.exists() else None

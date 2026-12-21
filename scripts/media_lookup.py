@@ -225,6 +225,7 @@ LICENSE_MAP = [
     (r"^cc0", "CC0"),
     (r"^no restrictions|^no known copyright", "no-known-restrictions"),
     (r"^kogl[ -]?type[ -]?1", "KOGL-1"),
+    (r"^godl", "GODL-India"),
     (r"^gpl[ -]?v?2", "GPL-2.0"),
     (r"^cc[ -]by[ -]sa[ -]([\d.]+)[ -]igo", r"CC-BY-SA-\1-IGO"),
     (r"^cc[ -]by[ -]sa[ -]([\d.]+)", r"CC-BY-SA-\1"),
