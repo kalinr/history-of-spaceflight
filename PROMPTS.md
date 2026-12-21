@@ -527,3 +527,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-20: Improving the future pages ("Why it would matter", repeats, moments)
 
 > yes, please, lets improve these future pages.
+
+## 2026-12-20: Moments on the rest of the future events
+
+> sure, go ahead with the moments

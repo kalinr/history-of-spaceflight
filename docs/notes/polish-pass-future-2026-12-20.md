@@ -40,5 +40,41 @@ The round's "What changed" view compares the data with the commit the round bega
 - **Lines left out on purpose:** none of the meanings claims a first that wasn't checked (no "first airborne science on another world", since the Vega balloons flew at Venus in 1985), and Tiangong is why the ISS line doesn't say people would stop living in space.
 - **The three repeats** are gone (see open questions).
 - **A moment on each of the 11 book events** (tier 6) that had none, each sourced: the LCROSS impact that showed nothing and then "Indeed, yes, we found water" (CBC); AstroForge's debrief titled "Odin't"; the first Skylab crew running laps around the lockers to win Pete Conrad's bet, and controllers seeing the station turn (NASA SP-4208, Allen 1973); Mass Driver 1 built by MIT students from about $3,000 of scrounged parts (NASA NTRS, SSI); the medaka fish that mated on Columbia in 1994, and Chiaki Mukai spotting the first hatchling (NASA IML-2 report, JAXA); the Martian leader called "Elon" in von Braun's novel (Snopes); Artsutanov's 1960 newspaper article (ISEC); Starshot announced on Gagarin's 55th anniversary, with Hawking's "Sooner or later, we must look to the stars" (Breakthrough Initiatives); Goddard's frozen travelers (Centauri Dreams); the Moon lost by the asteroid plan (the 2001 paper); Fermi's "Where is everybody?" (Los Alamos, 1985).
-- **Still open:** moments on the 27 Coming up events.
+- **Still open:** moments on the 27 Coming up events (done the same day; next section).
+
+## Moments on the Coming up events *(2026-12-20)*
+
+*(Kalin, 2026-12-20: "sure, go ahead with the moments.")*
+
+One sourced moment on each of the 27 future events that had none (24 Coming up and 3 Someday), so every future event now has one. Quotes are under 15 words, one per source. Leads already used elsewhere on the timeline were skipped (Taco Bell's Mir target is on Mir's page, Qu Yuan's poem on Tianwen-1's).
+
+| Event | Moment | Source |
+|---|---|---|
+| Haven-1 | maple-wood slats and a queen-size inflatable sleep system | Vast (2024), WIRED |
+| Starship refueling | Progress 1 refueled Salyut 6 in 1978, after the mail and fruit were unpacked | NASA History |
+| Artemis III | Frank Rubio's 371-day record, stretched by a Soyuz coolant leak | NASA |
+| Chang'e-7 | a Swiss-Chinese instrument will measure Earth's energy budget from the Moon | CNSA |
+| Gaganyaan | Shukla's "saare jahan se achha", echoing Rakesh Sharma | Hindustan Times |
+| Orbital data centers | Bezos's 2025 prediction: "no clouds and no rain, no weather" | Reuters |
+| Xuntian | Li Ran's flock of sheep | CAS (Xinhua) |
+| PLATO | Pierre Royer on how optimistic he had been about building 26 cameras | KU Leuven |
+| Uncrewed landings | Blue Origin's Endurance, grounded by the May 2026 pad explosion | Aerospace America, Orbit Economics |
+| Artemis IV | Artemis, Apollo's twin sister | NASA |
+| First Starship to Mars | Musk's 2001 Mars greenhouse and the trips to Russia that led to SpaceX | WIRED, Smithsonian Air & Space |
+| SR-1 Freedom | SNAP-10A, 43 days in 1965, still in orbit | DOE |
+| Apophis | Tholen's name, and Stargate as "icing on the cake" | NASA |
+| Psyche | Taters the cat, streamed by laser from 31 million km | JPL |
+| China's moonwalk | Mengzhou, Lanyue and Wangyu, named from public proposals | Xinhua |
+| Moon reactor | KRUSTY "passed with flying colors" | NASA |
+| Jupiter's ocean moons | Juice's stuck antenna freed by a jolt | ESA |
+| ISS deorbit | the ship's bell and logs; Bowersox's "emotional part of me" | AP, collectSPACE |
+| MMX | Idefix, named after Asterix's dog, 60 years after the Astérix satellite | CNES |
+| Tianwen-3 | "hardest since Apollo", and 20 kg set aside for partners | CNSA, Xinhua |
+| Dragonfly | Ralph Lorenz's idea, sketched over dinner in Texas | Eos, Aerospace America |
+| LISA | LISA Pathfinder hit its target on day one | ESA |
+| NewAthena | Hasinger's letter on the "turbulence" of the redesign | ESA |
+| Habitable Worlds Observatory | OSIRIS-APEX catches Earth's ocean glint, "Pale Blue Dot science" (Dec 2026) | NASA |
+| Solar-lens telescope | Claudio Maccone's decades of advocacy: "the roads of their cities" | Centauri Dreams, Acta Astronautica |
+| Terraforming Mars | Sagan's 1961 plan to seed Venus with algae | Science (1961) |
+| Star lifting | David Criswell, "a man ahead of his time" | AAS DPS |
 
