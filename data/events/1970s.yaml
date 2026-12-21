@@ -3059,21 +3059,22 @@
   threads: [orbital-debris, hard-truths]
   tier: 4
   teaser: >-
-    Each crash would make fragments that cause more crashes, until a miniature asteroid belt
-    circled Earth. Donald Kessler published the math without his managers' permission, and a
-    friend at NORAD gave the idea its name: the Kessler syndrome.
+    Each crash would scatter fragments that cause more crashes, until a miniature
+    asteroid belt circled Earth. Donald Kessler published the math without his managers'
+    permission, and a friend at NORAD named it the Kessler syndrome.
   goal: >-
-    Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he
-    began to wonder how long it would take satellites to grind themselves into a miniature
-    asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of
-    building huge solar power stations in orbit, and he used the chance to show that debris
-    could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted
-    action early: their paper said limits on what launches leave in orbit could delay the belt
-    significantly.
+    Donald Kessler had spent years working out how often meteoroids would hit
+    spacecraft, and he began to wonder how long satellites would take to grind
+    themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to
+    study the environmental effects of building huge solar power stations in orbit. He
+    used the chance to show that debris could threaten every spacecraft, not just giant
+    ones. He and Burton Cour-Palais wanted action early: their paper said that limiting
+    what launches leave in orbit could delay the belt significantly.
   meaning: >-
-    It turned space junk from a nuisance into an environmental problem. After Johnson's center
-    director was briefed, NASA set up an orbital debris program, and Kessler was sent to explain
-    the danger to the other countries that flew in space.
+    It turned space junk from a nuisance into an environmental problem. Once the
+    director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris
+    program and sent Donald Kessler to explain the danger to the other countries that
+    flew in space.
   quotes:
     - text: "I was convinced that it couldn't not be bad."
       speaker: Donald Kessler
@@ -3081,9 +3082,9 @@
       source: Aerospace America, A conversation with Donald Kessler (2025)
       url: https://aerospaceamerica.aiaa.org/a-conversation-with-donald-kessler/
   moments:
-    - "His interest began in 1963, when his first boss, Burton Cour-Palais, asked the young co-op student to work out the danger from meteoroids on a crewed mission to Mars."
+    - "Donald Kessler's interest began in 1963, when his first boss, Burton Cour-Palais, asked him, then a young co-op student, to work out the danger meteoroids posed to a crewed mission to Mars."
     - "John Gabbard of NORAD, who unofficially kept a record of satellite breakups, called the cascade the \"Kessler syndrome\" while talking to a reporter about the paper. The name stuck."
-    - "Kessler said he never meant a cascade over days or months, as films show it, but a slow rise in danger over decades."
+    - "Donald Kessler said he never meant a cascade over days or months, as films show it, but a danger that rises slowly over decades."
   sources:
     - title: "Kessler and Cour-Palais, Collision frequency of artificial satellites: The creation of a debris belt, Journal of Geophysical Research (1978)"
       url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JA083iA06p02637

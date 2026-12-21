@@ -519,3 +519,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-20: Drafting the future events (notes in `docs/notes/future-events-2026-12-20.md`)
 
 > Let's draft the future events. Start with docs/notes/future-events-2026-12-20.md and follow its "Next: drafting" list.
+
+## 2026-12-20: Polish pass on the future events (notes in `docs/notes/polish-pass-future-2026-12-20.md`)
+
+> can you do another timeline event text polish like we did in a recent chat, focusing on the new events that were added when we added the future events

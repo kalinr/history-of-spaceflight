@@ -5,7 +5,9 @@
  "batches": [
   "2026-12-19-214144-pages",
   "2026-12-19-220000-claude",
-  "2026-12-19-221350-claude"
+  "2026-12-19-221350-claude",
+  "2026-12-21-010315-claude",
+  "2026-12-21-010507-claude"
  ],
  "kalin": [
   "1865-verne-from-the-earth-to-the-moon|goal|c59ba02f",
@@ -13,5 +15,6 @@
   "1903-tsiolkovsky-rocket-equation|moments|9643d77c",
   "1903-tsiolkovsky-rocket-equation|moments|a0722c2b",
   "1903-tsiolkovsky-rocket-equation|teaser|9a59dd51"
- ]
+ ],
+ "later_base": "1dfacead4517f66d3f40e7af820fd7b3d805627d"
 }

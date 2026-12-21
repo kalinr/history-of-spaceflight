@@ -1,0 +1,33 @@
+# Wording polish pass on the future events, 2026-12-20
+
+*(Kalin, 2026-12-20: "can you do another timeline event text polish like we did in a recent chat, focusing on the new events that were added when we added the future events")*
+
+Same method and rules as the first pass (`docs/notes/polish-pass-2026-12-19.md`; house style in VISION, "Voice"), on the 46 events added with the future events: the 42 in `data/events/future.yaml` and the four history additions (Kessler's 1978 warning, Russia's 2021 ASAT test, Starcloud-1, Suncatcher's haiku). Every title, teaser, goal, cause, meaning and moment was read: 199 pieces, about 6,900 words.
+
+**86 pieces changed on 41 events** (33 goals, 25 teasers, 20 causes, 6 moments, 2 meanings; no titles). They went in as two Claude batches in the current edit round (`data/edits/batches/2026-12-21-010315-claude.json`, the polish, and `2026-12-21-010507-claude.json`, three of the fact fixes below). A script compared every edit's numbers, names and quotations with the old text; nothing was dropped.
+
+## What changed
+
+- **Run-ons split**, mostly in goals and causes: semicolon chains in the orbital data centers, debris cascade, spin gravity, Mars city and uncrewed landings entries, among others.
+- **Unclear references fixed**: Haven Station "as the station's successor" (which station?), "Johnson's center director", the data centers' "only for backup radio so far" (the FCC license covers only the satellites' backup control radios; their normal links are lasers), Artemis IV's lighter suit "to move faster" (NASA's schedule, not the astronauts), Peter Glaser's satellites "beyond the reach of clouds, night and dust" (the clause sat on the ground stations), Dragonfly's "about once every 16 Earth days" stranded mid-sentence, MMX dropping its rover "on the way", the 2019 galaxy calculation's stranded "a small fraction of its age", the debris teaser's bare "164".
+- **The teaser never repeats the title**: Chang'e-7's teaser retold its title (a hopper, a dark crater, ice); it now leads with why bases want the ice.
+- **Credit and full names** on first mention, since goals, causes and moments can appear alone: Elon Musk, Konstantin Tsiolkovsky, Robert Goddard, David Criswell, Donald Kessler, Philip Johnston, Travis Beals.
+- **House style**: "the United States" for "America" (SR-1, ISS deorbit); "Defense Ministry" to match "Defense Minister".
+- **One sentence moved**: Artemis III's "NASA changed it from a landing into this Earth-orbit test in 2026" went from "What stands in the way" (it isn't an obstacle) to the start of "What they want".
+- **Four fact fixes**, checked against sources and recorded in each event's `notes`:
+  - Debris cascade: the 2009 example was called a crash of "two big dead objects"; the Iridium satellite was working (as the project's own 2009 page says). Now "two big objects, like the 2009 crash of a working Iridium satellite into a dead Cosmos".
+  - Asteroid mining: Odin was AstroForge's second spacecraft, not its first (the Brokkr-1 cubesat flew in 2023; Space.com, added as a source). Now its "first deep-space spacecraft".
+  - Mars city: von Braun's novel did come out under his name, in 2006, 29 years after his death (Smithsonian, already a source). The teaser now says only the appendix came out "in his lifetime".
+  - Interstellar probe: Proxima b was found four months after Starshot was announced (Breakthrough Initiatives, added), so the goal no longer has the 2016 announcement aiming at it.
+
+Not touched: quotes (people's own words), `notes` (apart from the fix records), sources, `when` labels.
+
+## A small change to edit mode
+
+The round's "What changed" view compares the data with the commit the round began from (19 December), and these 46 events didn't exist then, so it could only say "Whole event added". `data/edits/round.json` now has an optional `later_base` (here `1dfacea`, the drafted future events): an event added after the round began is still listed as added, and its changes since that commit are listed too, with the old text. `scripts/edit_mode.py`, SCHEMA "Edit rounds". A new round drops it.
+
+## Worth a look (not changed)
+
+1. **"Why it would matter" is missing on 39 of the 42 future events.** Only Haven-1, the debris cascade and the Sun event have a `meaning`. Some teasers carry it (the Habitable Worlds Observatory's, Gaganyaan's), but most are hooks: a slipped date, a 1918 envelope, a camera drifting in Gemini 11. VISION's first question is what an event means to people, and for a future event that's most of the point. *Suggestion: a short pass writing one or two sentences of "Why it would matter" for each, credited where it's someone's hope, Someday and far-future first, since those make the book.*
+2. **38 of the 42 future events have no moments,** 11 of them at tier 6 (the book). VISION aims for one on every PDF event. Candidates are easy to find for the Someday ideas, whose dreamers left good stories (O'Neill's students, Clarke, Goddard, Artsutanov). *Suggestion: fold it into the moments pass.*
+3. **The same thing twice on one page:** Kessler's teaser and a moment both tell how a friend at NORAD named the Kessler syndrome; Haven-1's teaser and cause both give the August 2025 target; Starcloud-1's title and teaser both mention Shakespeare (the teaser adds that it was a small model, the complete works, within weeks).

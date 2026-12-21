@@ -1805,17 +1805,17 @@ He flew less than ten years after Soviet tanks crushed the Prague Spring, and so
 ### 1 June 1978 · United States · NASA Johnson Space Center
 **Two NASA scientists warn that colliding satellites could wrap Earth in a belt of debris**
 
-Each crash would make fragments that cause more crashes, until a miniature asteroid belt circled Earth. Donald Kessler published the math without his managers' permission, and a friend at NORAD gave the idea its name: the Kessler syndrome.
+Each crash would scatter fragments that cause more crashes, until a miniature asteroid belt circled Earth. Donald Kessler published the math without his managers' permission, and a friend at NORAD named it the Kessler syndrome.
 
-*What they wanted:* Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he began to wonder how long it would take satellites to grind themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of building huge solar power stations in orbit, and he used the chance to show that debris could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted action early: their paper said limits on what launches leave in orbit could delay the belt significantly.
+*What they wanted:* Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he began to wonder how long satellites would take to grind themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of building huge solar power stations in orbit. He used the chance to show that debris could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted action early: their paper said that limiting what launches leave in orbit could delay the belt significantly.
 
-*Why it mattered:* It turned space junk from a nuisance into an environmental problem. After Johnson's center director was briefed, NASA set up an orbital debris program, and Kessler was sent to explain the danger to the other countries that flew in space.
+*Why it mattered:* It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
 
 > “I was convinced that it couldn't not be bad.” — Donald Kessler, in 2025, remembering why he did the math  
 
-- His interest began in 1963, when his first boss, Burton Cour-Palais, asked the young co-op student to work out the danger from meteoroids on a crewed mission to Mars.
+- Donald Kessler's interest began in 1963, when his first boss, Burton Cour-Palais, asked him, then a young co-op student, to work out the danger meteoroids posed to a crewed mission to Mars.
 - John Gabbard of NORAD, who unofficially kept a record of satellite breakups, called the cascade the "Kessler syndrome" while talking to a reporter about the paper. The name stuck.
-- Kessler said he never meant a cascade over days or months, as films show it, but a slow rise in danger over decades.
+- Donald Kessler said he never meant a cascade over days or months, as films show it, but a danger that rises slowly over decades.
 
 <sub>Tier 4 PDF · Threads: The junk we leave behind, Hard truths · Sources: [agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JA083iA06p02637) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19780057167) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/KesSym.html) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/a-conversation-with-donald-kessler/)</sub>
 
@@ -4283,15 +4283,15 @@ Fifty-five years after Star Trek first aired, its captain made the ten-minute tr
 ### 15 November 2021 · Russia · Ministry of Defence
 **Russia blows up one of its own dead satellites with a missile, and the space station crew takes shelter**
 
-The seven people on the space station, two of them Russian cosmonauts, were woken and sent into the capsules that could carry them home in case the debris hit. The test left more than 1,500 trackable fragments, and likely hundreds of thousands too small to track.
+The seven people on the space station, two of them Russian cosmonauts, were woken and sent to the capsules that could carry them home if the debris hit. The test left more than 1,500 trackable fragments and likely hundreds of thousands too small to track.
 
-*What they wanted:* Russia's Defence Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, as routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had hit the old satellite with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
+*What they wanted:* Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had hit the old satellite with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
 
 *Why it mattered:* Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
 
 > “With its long and storied history in human spaceflight, it is unthinkable that Russia would endanger not only the American and international partner astronauts on the ISS, but also their own cosmonauts.” — Bill Nelson, NASA Administrator, the day of the test  
 
-- The crew sheltered through two passes near the debris cloud, from about 2 to 4 a.m. Eastern time, in the Soyuz MS-19 and Crew Dragon spacecraft docked to the station.
+- The station's crew sheltered in the docked Soyuz MS-19 and Crew Dragon spacecraft through two passes near the debris cloud, from about 2 to 4 a.m. Eastern time.
 - The hatches to Columbus, Kibo and the station's other outlying modules stayed closed for two days, until the early hours of 17 November.
 
 <sub>Tier 4 PDF · Threads: Hard truths, The junk we leave behind · Content notes: War and weapons · Sources: [nasa.gov](https://www.nasa.gov/news-release/nasa-administrator-statement-on-russian-asat-test/) · [nasa.gov](https://www.nasa.gov/blogs/spacestation/2021/11/17/crew-operations-aboard-space-station-return-to-normal/) · [spacecom.mil](https://www.spacecom.mil/Newsroom/News/Article-Display/Article/2842957/russian-direct-ascent-anti-satellite-missile-test-creates-significant-long-last/) · [2021-2025.state.gov](https://2021-2025.state.gov/briefings/department-press-briefing-november-15-2021/) · [tass.com](https://tass.com/science/1362219) · [interfax.ru](https://www.interfax.ru/russia/803315) · [presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/fact-sheet-vice-president-harris-advances-national-security-norms-space) · [digitallibrary.un.org](https://digitallibrary.un.org/record/3997622)</sub>
@@ -4565,13 +4565,13 @@ Shubhanshu Shukla became the first Indian aboard the space station and the first
 ### 2 November 2025 · United States · Starcloud, with NVIDIA
 **A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare**
 
-Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful than any computer flown before, had trained a small language model on the complete works of Shakespeare. Google's Gemma model aboard opened its first message from orbit with "Greetings, Earthlings!"
+Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful than any computer flown before, had trained a small language model on the complete works of Shakespeare. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
 
-*What they wanted:* Starcloud, a startup from Redmond, Washington, founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process radar images from Capella's satellites in orbit and send down only what they showed, a kilobyte instead of hundreds of gigabytes.
+*What they wanted:* Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found in them, a kilobyte instead of hundreds of gigabytes.
 
 *Why it mattered:* It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
 
-- Johnston said that when Starcloud-1 looked down, it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
+- Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spectrum.ieee.org](https://spectrum.ieee.org/nvidia-h100-space) · [blogs.nvidia.com](https://blogs.nvidia.com/blog/starcloud/) · [cnbc.com](https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html) · [starcloud.com](https://www.starcloud.com/starcloud-1) · [orbiteconomics.com](https://orbiteconomics.com/spacex-starmind/)</sub>
 
@@ -4666,7 +4666,7 @@ Roman sees as sharply as Hubble across a field at least 100 times larger, and in
 
 Asked to write about being in space, the Gemma model running on a Google TPU answered as the satellite passed over Svalbard: "Blue marble below / Data streams in silent grace / Starlight feeds my core."
 
-*What they wanted:* Project Suncatcher is a long-term research project, which Google calls a moonshot, to learn whether clusters of satellites carrying its AI chips could one day run machine learning on sunlight, which in orbit can give up to eight times the solar power it does on Earth. The prototype, built with Planet, was a minimal first test of whether the chips survive launch, radiation and heat with no air to carry it away. Its project lead, Travis Beals, said he didn't expect computing in space to be cheaper than on the ground for more than five years.
+*What they wanted:* Project Suncatcher is what Google calls a moonshot: a long-term research project to learn whether clusters of satellites carrying its AI chips could one day run machine learning on sunlight. In orbit, sunlight can give up to eight times the solar power it does on Earth. The prototype, built with Planet, was a minimal first test of whether the chips survive launch, radiation and heat with no air to carry it away. Project lead Travis Beals said he didn't expect computing in space to be cheaper than on the ground for more than five years.
 
 - Heat is so hard to shed that the satellite can run only one of its four TPUs at a time, for about 15 to 20 minutes.
 - After the haiku, engineers asked it for space-themed limericks, and for a report on the state of the payload.
@@ -4762,7 +4762,7 @@ Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun
 
 Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station. Its first launch target was August 2025.
 
-*What they want:* Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 it proposed a larger station built on Haven-1's technology, Haven Station, to NASA as the station's successor, with people aboard without a break by the end of 2030.
+*What they want:* Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
 
 *What stands in the way:* Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
 
@@ -4776,9 +4776,9 @@ Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as
 
 No spacecraft has ever handed another a big load of supercold fuel in orbit, and every Starship trip to the Moon or Mars depends on it. NASA plans on as many as 20 tanker launches for each Starship Moon landing; Elon Musk says six to eight.
 
-*What they want:* SpaceX plans to launch two Starships, one from Florida and one from Texas, dock them in low orbit, and move what NASA's lander manager, Steve Creech, calls a "meaningful" amount of methane and liquid oxygen from one to the other. Without refueling, a Starship can't leave low Earth orbit; with it, the same ship is meant to land people on the Moon and, later, Mars. The test will also show how much propellant boils away in the transfer, which sets how many tanker flights each mission needs.
+*What they want:* SpaceX plans to launch two Starships, one from Florida and one from Texas, dock them in low orbit, and move what NASA's lander manager, Steve Creech, calls a "meaningful" amount of methane and liquid oxygen from one to the other. Without refueling, a Starship can't leave low Earth orbit. With it, the same ship is meant to land people on the Moon and, later, on Mars. The test will also show how much propellant boils away in the transfer, which sets how many tanker flights each mission needs.
 
-*What stands in the way:* The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still lifts well under the 100 to 200 tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.
+*What stands in the way:* The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still carries well under the 100 to 200 tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/)</sub>
 
@@ -4786,11 +4786,11 @@ No spacecraft has ever handed another a big load of supercold fuel in orbit, and
 **Four astronauts test two Moon landers in Earth orbit**
 *Coming up, as of 20 December 2026.*
 
-Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both companies' landers with a crew before trusting one to reach the surface.
+Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
 
-*What they want:* NASA wants to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
+*What they want:* In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
 
-*What stands in the way:* It needs three heavy rockets launched within days of one another, something NASA has never tried, and it will be the first time Blue Origin has flown a crew cabin in orbit. NASA changed Artemis III from a landing into this Earth-orbit test in 2026.
+*What stands in the way:* It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
 
 > “Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon.” — Jeremy Parsons, NASA's Artemis program manager, October 2026  
 
@@ -4800,7 +4800,7 @@ Artemis III was supposed to be the Moon landing. Instead, three spacecraft launc
 **China sends a hopper into a dark crater at the Moon's south pole to look for ice *(unverified)***
 *Coming up, as of 20 December 2026.*
 
-One of its four spacecraft is built to hop into a crater that never sees sunlight, looking for the ice that future Moon bases want to drink, breathe and burn.
+Future Moon bases want polar ice to drink, breathe and burn. The hopper is one of the mission's four spacecraft, built to go where sunlight never reaches.
 
 *What they want:* Chang'e-7 carries an orbiter, a lander, a rover and a hopper to survey the south pole region, where China plans the first part of its International Lunar Research Station. Its search for water ice in permanently shadowed craters is meant to show whether a base there could live off the land.
 
@@ -4814,9 +4814,9 @@ One of its four spacecraft is built to hop into a crater that never sees sunligh
 
 Indians have flown on Soviet and American spacecraft. Gaganyaan would carry three of them on an Indian rocket, in an Indian capsule, for up to three days in orbit.
 
-*What they want:* ISRO wants to show India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla, who flew to the space station on Axiom-4 in 2025.
+*What they want:* ISRO wants to show that India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla. Shukla has already flown to the space station, on Axiom-4 in 2025.
 
-*What stands in the way:* The first uncrewed test, G1, was due in late 2026 and has slipped into 2027 while parachute and separation tests go on, and two more uncrewed flights must come before a crew.
+*What stands in the way:* The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly.
 
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6) · [ndtv.com](https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826) · [flightglobal.com](https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/) · [thespaceroad.com](https://thespaceroad.com/articles/gaganyaan-astronauts/)</sub>
 
@@ -4824,11 +4824,11 @@ Indians have flown on Soviet and American spacecraft. Gaganyaan would carry thre
 **The first data centers go into orbit**
 *Coming up, as of 20 December 2026.*
 
-In November 2026 the FCC let SpaceX launch up to a million computing satellites, though only for backup radio so far, with deadlines running to 2040. The bet is that sunshine in orbit will one day power AI more cheaply than anything on the ground.
+In November 2026 the FCC let SpaceX launch up to a million computing satellites, with deadlines running to 2040, though so far the license covers only their backup control radios. The bet is that sunshine in orbit will one day power AI more cheaply than anything on the ground.
 
-*What they want:* The companies say AI's data centers are straining power grids and water supplies on Earth, and want to move that computing into orbit. SpaceX's Starmind plan covers up to 1,000,000 satellites; NVIDIA says its Kyber Galaxy, built with SpaceX, launches in 2027; Starcloud and Blue Origin have filed for 88,000 and 51,600. Google plans two linked Suncatcher satellites in 2027 and rack-sized ones on a New Glenn in early 2029.
+*What they want:* The companies behind them say AI's data centers are straining power grids and water supplies on Earth, and they want to move that computing into orbit. SpaceX's Starmind plan covers up to 1,000,000 satellites, and NVIDIA says its Kyber Galaxy, built with SpaceX, launches in 2027. Starcloud has filed for 88,000 satellites and Blue Origin for 51,600. Google plans two linked Suncatcher satellites in 2027 and rack-sized ones on a New Glenn in early 2029.
 
-*What stands in the way:* Heat is the hardest problem: in a vacuum, chips can shed heat only through radiators, among the heaviest parts of a satellite. Radiation flips bits, nothing can be fixed by hand, and every satellite adds to crowded orbits. Google's project lead doesn't expect computing in space to beat the ground on cost for more than five years.
+*What stands in the way:* Heat is the hardest problem: in a vacuum, chips can shed heat only through radiators, which are among the heaviest parts of a satellite. Radiation flips bits, nothing can be fixed by hand, and every satellite adds to crowded orbits. Google's project lead, Travis Beals, doesn't expect computing in space to beat the ground on cost for more than five years.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [orbiteconomics.com](https://orbiteconomics.com/spacex-starmind/) · [thespacewiki.com](https://thespacewiki.com/wiki/project_suncatcher) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/) · [npr.org](https://www.npr.org/2026/10/01/nx-s1-5983697/project-suncatcher-google-ai-data-center-space) · [techcrunch.com](https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/)</sub>
 
@@ -4838,7 +4838,7 @@ In November 2026 the FCC let SpaceX launch up to a million computing satellites,
 
 Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong station so it can dock there for repairs and upgrades.
 
-*What they want:* Xuntian, "surveying the heavens," is China's first flagship space telescope, built to survey a large share of the sky. Chinese scientists say its data policy will follow the usual international practice and that they welcome astronomers abroad to use it.
+*What they want:* Xuntian (the name means "surveying the heavens") is China's first flagship space telescope, built to map a large share of the sky. Chinese scientists say its data policy will follow the usual international practice and that they welcome astronomers abroad to use it.
 
 *What stands in the way:* Delays have pushed its launch four years past the original 2023 target, and astronomers outside China are still waiting to learn how they'll get its data.
 
@@ -4848,9 +4848,9 @@ Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong s
 **Europe's PLATO goes looking for rocky planets around stars like the Sun**
 *Coming up, as of 20 December 2026.*
 
-Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hunting worlds like Earth in orbits out to the zone where water could stay liquid.
+Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hunting for worlds like Earth in orbits out to the zone where water could stay liquid.
 
-*What they want:* ESA wants PLATO (PLAnetary Transits and Oscillations of stars) to find terrestrial planets around Sun-like stars, in orbits out to their habitable zones, measure their sizes, and discover moons and rings around them.
+*What they want:* ESA wants PLATO (PLAnetary Transits and Oscillations of stars) to find terrestrial planets around Sun-like stars, in orbits as far out as their habitable zones. It is also to measure the planets' sizes and discover moons and rings around them.
 
 *What stands in the way:* Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in the second quarter of 2027.
 
@@ -4860,11 +4860,11 @@ Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hun
 **Starship and Blue Moon each land on the Moon with no one aboard**
 *Coming up, as of 20 December 2026.*
 
-Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode one down. This time NASA wants each company's lander to land and take off again empty first.
+Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode one down. This time NASA wants each company's lander to land and take off again empty before anyone rides it.
 
-*What they want:* NASA requires SpaceX and Blue Origin each to fly an uncrewed landing before a crewed one, and later added a takeoff from the Moon to the test. Blue Moon is to land and climb all the way back to where it would meet Orion; Starship is to land, lift off, and land a second time. Elon Musk said in December 2026 that SpaceX expects its uncrewed landings in 2028.
+*What they want:* NASA requires SpaceX and Blue Origin each to fly an uncrewed landing before a crewed one, and later added a takeoff from the Moon to the test. Blue Moon is to land and climb all the way back to where it would meet Orion. Starship is to land, lift off and land a second time. Elon Musk said in December 2026 that SpaceX expects its uncrewed landings in 2028.
 
-*What stands in the way:* Starship can't go without the orbital refueling SpaceX hasn't yet shown, and Blue Origin's lander needs four New Glenn launches. Some things a crew needs won't be tested on the Moon at all: Starship's elevator, which lowers astronauts about 15 stories to the ground, will be checked in a lab instead.
+*What stands in the way:* Starship can't go without orbital refueling, which SpaceX hasn't shown yet, and Blue Origin's lander needs four New Glenn launches. Some things a crew needs won't be tested on the Moon at all: Starship's elevator, which lowers astronauts about 15 stories to the ground, will be checked in a lab instead.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/)</sub>
 
@@ -4874,9 +4874,9 @@ Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode on
 
 Two of the four astronauts are to spend about four days near the Moon's south pole, where no one has ever walked. NASA hasn't yet picked whose lander will take them down: SpaceX's Starship or Blue Origin's Blue Moon.
 
-*What they want:* NASA wants Americans back on the lunar surface in 2028, as the start of an enduring presence there, and says it must move with urgency as strategic competitors pursue a permanent presence beyond Earth. The first moonwalks will use a lighter "Sortie" spacesuit from Axiom, about half the weight of its main suit, to move faster.
+*What they want:* NASA wants Americans back on the lunar surface in 2028, as the start of an enduring presence there. It says it must move with urgency as strategic competitors pursue a permanent presence beyond Earth. The first moonwalks will use a lighter "Sortie" spacesuit from Axiom, about half the weight of its main suit, so NASA can move faster on the earliest landings.
 
-*What stands in the way:* The landers set the pace: Starship needs refueling it hasn't yet demonstrated, and each lander must first make an uncrewed landing. NASA also hasn't decided whether the rocket will fly with a new upper stage or the last of its old ones.
+*What stands in the way:* The landers set the pace: Starship needs refueling it hasn't yet demonstrated, and each lander must first make an uncrewed landing. NASA also hasn't decided whether its SLS rocket will fly with a new upper stage or the last of its old ones.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/)</sub>
 
@@ -4884,9 +4884,9 @@ Two of the four astronauts are to spend about four days near the Moon's south po
 **The first Starship heads for Mars, with no one aboard**
 *Coming up, as of 20 December 2026.*
 
-Musk once said Starships would reach Mars in 2026. In December 2026 he said it would "probably" happen within five or six years, after SpaceX made a city on the Moon its first priority.
+Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said it would "probably" happen within five or six years, after SpaceX made a city on the Moon its first priority.
 
-*What they want:* SpaceX was founded to make humans a multiplanetary species, and it wants uncrewed Starships to land on Mars first, to prove the landing and deliver cargo, ahead of crews and eventually a self-sustaining city.
+*What they want:* SpaceX was founded to make humans a multiplanetary species. It wants uncrewed Starships to land on Mars first, proving the landing and delivering cargo ahead of crews and, eventually, a self-sustaining city.
 
 *What stands in the way:* Everything a Moon landing needs, plus more: refueling in orbit many times over, a landing in Mars's thin air, and launch windows that open only about every two years. In February 2026 SpaceX moved its Mars work behind the Moon.
 
@@ -4896,11 +4896,11 @@ Musk once said Starships would reach Mars in 2026. In December 2026 he said it w
 **The first spacecraft driven by a nuclear reactor sets out for Mars**
 *Coming up, as of 20 December 2026.*
 
-It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station, and it will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
+It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
 
-*What they want:* NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run electric thrusters on its power, then deliver the Skyfall helicopters with cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
+*What they want:* NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run electric thrusters on its power, then deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
 
-*What stands in the way:* It has to be ready for a fixed Mars launch window in December 2028, which NASA says forces decisions that decades of study never did. America hasn't flown a reactor in space in about 60 years.
+*What stands in the way:* It has to be ready for a Mars launch window in December 2028 that won't move, and NASA says that deadline forces decisions decades of study never did. The United States hasn't flown a reactor in space in about 60 years.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)</sub>
 
@@ -4908,11 +4908,11 @@ It's built around the power and propulsion module NASA made for the Gateway, its
 **The asteroid Apophis skims past Earth, closer than many satellites, as spacecraft watch**
 *Coming up, as of 20 December 2026.*
 
-A rock more than 300 meters across will pass about 32,000 km above the ground, inside the ring of geostationary satellites. A flyby this close by something this big happens about once every thousand years.
+A rock more than 300 meters across will pass about 32,000 km above the ground, inside the ring of geostationary satellites. A flyby this close by something this big happens only about once in a thousand years.
 
-*What they want:* Scientists want to see what Earth does to it: our gravity may change its spin and set off quakes and landslides on its surface. ESA and JAXA's Ramses is to arrive two months early and ride along through the flyby for a before-and-after view, and NASA's OSIRIS-APEX, the spacecraft that brought back samples of the asteroid Bennu, arrives about a month after.
+*What they want:* Scientists want to see what Earth does to Apophis: our gravity may change its spin and set off quakes and landslides on its surface. ESA and JAXA's Ramses is to arrive two months early and ride along through the flyby for a before-and-after view. NASA's OSIRIS-APEX, the spacecraft that brought back samples of the asteroid Bennu, arrives about a month after.
 
-*What stands in the way:* Nothing can delay Apophis; only the spacecraft can miss it. Ramses must launch in spring 2028, less than three and a half years after its contract was signed, a very short time to build a deep-space probe.
+*What stands in the way:* Nothing can delay Apophis. Only the spacecraft can miss it: Ramses must launch in spring 2028, less than three and a half years after its contract was signed, a very short time to build a deep-space probe.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [echo.jpl.nasa.gov](https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html) · [esa.int](https://www.esa.int/cs/articles/ramses-esa-s-mission-to-asteroid-apophis) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/operations/first-switch-on-for-esa-jaxa-ramses-asteroid-mission) · [chances.unibe.ch](https://chances.unibe.ch/instrument__mission/mission_overview/index_eng.html)</sub>
 
@@ -4934,7 +4934,7 @@ It will be the first close look at an asteroid with more metal than rock or ice.
 
 It would make China the second country to put people on the Moon. The rocket, capsule and lander are all new, and the rocket and capsule flew their first combined test in February 2026.
 
-*What they want:* China plans to land astronauts on the Moon by 2030, as a step toward the research station at the south pole that it is building with partners. In May 2026 it merged its robotic and crewed Moon programs.
+*What they want:* China plans to land astronauts on the Moon by 2030, as a step toward the research station it is building with partners at the south pole. In May 2026 it merged its robotic and crewed Moon programs.
 
 *What stands in the way:* None of the craft has flown with a crew: the Mengzhou capsule's first uncrewed orbital flight is expected in the first half of 2027, and an uncrewed landing of the Lanyue lander comes before the crewed one.
 
@@ -4946,9 +4946,9 @@ It would make China the second country to put people on the Moon. The rocket, ca
 
 Nights on the Moon last about two weeks, too long for batteries. NASA wants a 20-kilowatt reactor, enough for about 16 American homes, to keep a Moon base running through the dark.
 
-*What they want:* NASA aims to have Lunar Reactor-1 ready to launch by 2030 and running on the Moon for at least five years, powering habitats, rovers, radios and instruments, especially in places sunlight doesn't reach. Its 2025 directive gave a reason for haste: China and Russia had announced a joint reactor on the Moon by the mid-2030s, and the first country there might declare a keep-out zone around it.
+*What they want:* NASA aims to have Lunar Reactor-1 ready to launch by 2030 and running on the Moon for at least five years, powering habitats, rovers, radios and instruments, especially in places sunlight doesn't reach. A 2025 NASA directive gave the reason for haste: China and Russia had announced a joint reactor on the Moon by the mid-2030s, and the first country to put one there might declare a keep-out zone around it.
 
-*What stands in the way:* By NASA's own count it spent more than $200 million on surface reactors from 2000 on without getting one near flight. Proposals for this one were due on 21 December 2026.
+*What stands in the way:* By its own count, NASA spent more than $200 million on surface reactors from 2000 on without getting one near flight. Proposals for this one were due on 21 December 2026.
 
 <sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf)</sub>
 
@@ -4960,7 +4960,7 @@ Europa Clipper will use the moon Ganymede as a brake on the way in, then swoop p
 
 *What they want:* NASA built Europa Clipper to find out whether Europa, with its ocean under the ice, has conditions that could support life. ESA's Juice is to study Jupiter and three of its icy moons, Ganymede, Callisto and Europa, for at least three years.
 
-*What stands in the way:* Both are already on the way, Juice launched in 2023 and Europa Clipper in 2024, so only a failure on the long cruise could stop them.
+*What stands in the way:* Both are already on the way (Juice launched in 2023, Europa Clipper in 2024), so only a failure on the long cruise could stop them.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/europa-clipper/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/press-kits/europa-clipper/mission/) · [esa.int](https://www.esa.int/ga/articles/about-us/directorates/science/juice/juice-factsheet) · [science.nasa.gov](https://science.nasa.gov/mission/juice/)</sub>
 
@@ -4968,11 +4968,11 @@ Europa Clipper will use the moon Ganymede as a brake on the way in, then swoop p
 **The International Space Station comes down**
 *Coming up, as of 20 December 2026.*
 
-A tug built by SpaceX will push the station that former rivals spent more than a decade building into a remote stretch of the Pacific, where what survives the fall will sink.
+A SpaceX-built tug will push the station that former rivals spent more than a decade building into a remote stretch of the Pacific, where whatever survives the fall will sink.
 
 *What they want:* NASA and its partners want to bring the station down in a controlled way, over open ocean, rather than let it fall where it might. NASA decides in 2027 whether to go ahead on schedule or extend the station's life, depending on whether commercial stations are ready to take over.
 
-*What stands in the way:* The Government Accountability Office warned that if commercial stations aren't ready in time, America could be left without a place of its own in orbit.
+*What stands in the way:* The Government Accountability Office warned that if commercial stations aren't ready in time, the United States could be left without a place of its own in orbit.
 
 <sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [gao.gov](https://www.gao.gov/assets/gao-26-107805.pdf)</sub>
 
@@ -4980,9 +4980,9 @@ A tug built by SpaceX will push the station that former rivals spent more than a
 **Japan's MMX brings home samples from the Martian moon Phobos**
 *Coming up, as of 20 December 2026.*
 
-Its capsule, carrying at least 10 grams of Phobos, is to land in the Australian desert, as Hayabusa2's did. On the way, MMX will drop a small French and German rover, Idefix, onto the moon.
+Its capsule, carrying at least 10 grams of Phobos, is to land in the Australian desert, as Hayabusa2's did. While it's there, MMX will also drop a small French and German rover, Idefix, onto the moon.
 
-*What they want:* JAXA wants to settle how Mars's two moons formed, and learn how Mars and the solar system evolved, by orbiting Phobos, landing on it twice to collect samples, observing Deimos and bringing the samples back. It would be the first spacecraft to return to Earth from the Mars system.
+*What they want:* JAXA wants to settle how Mars's two moons formed, and learn how Mars and the solar system evolved. MMX is to orbit Phobos, land on it twice to collect samples, observe Deimos and bring the samples back. It would be the first spacecraft to return to Earth from the Mars system.
 
 *What stands in the way:* It's on its way, launched on 20 October 2026. Next it must reach Mars in summer 2027 and land twice on a small moon whose gravity is barely there.
 
@@ -4992,11 +4992,11 @@ Its capsule, carrying at least 10 grams of Phobos, is to land in the Australian 
 **China brings rock home from Mars**
 *Coming up, as of 20 December 2026.*
 
-It plans to drill 2 meters down, deeper than anyone has sampled Mars, and to gather more samples with a drone, then launch them off the planet and home.
+China plans to drill 2 meters down, deeper than anyone has sampled Mars, and to gather more samples with a drone, then launch them off the planet and home.
 
-*What they want:* China wants to return at least 500 grams of Mars to Earth around 2031, becoming the first to bring back material from the planet's surface, with the search for signs of life at the heart of its science. It is to launch around 2028 on two Long March 5 rockets.
+*What they want:* China wants to return at least 500 grams of Mars to Earth around 2031, which would make it the first to bring back material from the planet's surface. The search for signs of life is at the heart of its science. Tianwen-3 is to launch around 2028 on two Long March 5 rockets.
 
-*What stands in the way:* Some of its key technologies are still being developed, and it needs a landing, the first launch ever made from Mars, and a meeting in Mars orbit before the trip home.
+*What stands in the way:* Some of its key technologies are still being developed. Before the trip home it needs a landing, the first launch ever made from Mars, and a meeting in Mars orbit.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [english.www.gov.cn](https://english.www.gov.cn/news/202507/23/content_WS68803af3c6d0868f4e8f45d3.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10743241/content.html)</sub>
 
@@ -5004,9 +5004,9 @@ It plans to drill 2 meters down, deeper than anyone has sampled Mars, and to gat
 **NASA's Dragonfly starts flying across Saturn's moon Titan**
 *Coming up, as of 20 December 2026.*
 
-It's a rotorcraft that will fly miles at a time through Titan's smoggy orange haze, about once every 16 Earth days, landing at dunes and a crater to taste the ground.
+About once every 16 Earth days, the rotorcraft is to fly miles through Titan's smoggy orange haze, landing at dunes and a crater to taste the ground.
 
-*What they want:* NASA wants Dragonfly to work out how habitable Titan is and how far its chemistry has gone toward life. "Dragonfly isn't a mission to detect life," said principal investigator Elizabeth "Zibi" Turtle; it's about the chemistry that came before biology on Earth. It is to launch in July 2028 and fly for more than three years after arriving.
+*What they want:* NASA wants Dragonfly to work out how habitable Titan is and how far its chemistry has gone toward life. Principal investigator Elizabeth "Zibi" Turtle said that "Dragonfly isn't a mission to detect life," but one about the chemistry that came before biology on Earth. It is to launch in July 2028 and fly for more than three years after arriving.
 
 *What stands in the way:* It has already slipped more than two years from the plan it was chosen with in 2019, and its cost has roughly doubled, to $3.35 billion. Its instruments are still being fitted.
 
@@ -5030,7 +5030,7 @@ Three spacecraft 2.5 million km apart will bounce lasers between gold-platinum c
 
 Their plutonium power drops by about 4 watts a year. When it runs out, the two farthest things people have made will drift on toward the stars in silence, each carrying a golden record.
 
-*What they want:* JPL's engineers want to keep the last instruments running as long as they can, switching off heaters and instruments in an order the science and engineering teams agreed years ago. In 2026 a swap of heaters for leaner ones, nicknamed the "Big Bang," bought both spacecraft at least an extra year.
+*What they want:* JPL's engineers want to keep the last instruments running as long as they can, switching off heaters and instruments in an order the science and engineering teams agreed years ago. In 2026 a switch to leaner heaters, nicknamed the "Big Bang," bought both spacecraft at least an extra year.
 
 *What stands in the way:* Physics: the plutonium keeps decaying. NASA says engineering data could keep coming for some years after the science stops, and the probes could stay within reach of the Deep Space Network until about 2036.
 
@@ -5044,9 +5044,9 @@ Their plutonium power drops by about 4 watts a year. When it runs out, the two f
 
 It's meant to map gas millions of degrees hot in the space between galaxies, and to find black holes from the universe's first few hundred million years.
 
-*What they want:* ESA wants NewAthena to answer how ordinary matter gathers into galaxies and clusters, and how black holes grow and shape what's around them. It's designed to beat any X-ray mission so far by more than ten times in several ways, and to turn quickly toward sudden events, such as those LISA hears.
+*What they want:* ESA wants NewAthena to answer how ordinary matter gathers into galaxies and clusters, and how black holes grow and shape what's around them. It's designed to beat any X-ray mission so far by more than ten times in several ways, and to turn quickly toward sudden events, such as those LISA is to hear.
 
-*What stands in the way:* It isn't approved for building yet: it's due to be proposed for adoption in 2027, after a redesign to cut its cost in 2022 and 2023.
+*What stands in the way:* It isn't approved for building yet. After a redesign to cut its cost in 2022 and 2023, it's due to be proposed for adoption in 2027.
 
 <sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/science/newathena-factsheet) · [the-athena-x-ray-observatory.eu](https://www.the-athena-x-ray-observatory.eu/en/mission/status-and-milestones)</sub>
 
@@ -5054,9 +5054,9 @@ It's meant to map gas millions of degrees hot in the space between galaxies, and
 **A telescope built to find signs of life on another Earth**
 *Coming up, as of 20 December 2026.*
 
-Its main job: take pictures of about 25 planets around other stars that might be habitable, and test their air for gases like oxygen and methane that could mean life.
+Its main job: take pictures of about 25 possibly habitable planets around other stars, and test their air for gases like oxygen and methane that could mean life.
 
-*What they want:* NASA wants its next great observatory after Roman to be the first telescope designed from the start to search for signs of life on planets around other stars. It will need a coronagraph to block a star's glare well enough to see a faint planet beside it; Roman's coronagraph, which worked in its first test in December 2026, is a step toward that.
+*What they want:* NASA wants its next great observatory after Roman to be the first telescope designed from the start to search for signs of life on planets around other stars. It will need a coronagraph to block a star's glare well enough to see a faint planet beside it. Roman's coronagraph, which worked in its first test in December 2026, is a step toward that.
 
 *What stands in the way:* It's still a concept: launch is expected in the 2040s at the earliest, the design (a mirror 6 to 8 meters across) isn't settled, and early in 2026 a budget hold froze new spending on it.
 
@@ -5068,13 +5068,13 @@ Its main job: take pictures of about 25 planets around other stars that might be
 **Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on**
 *Could happen, as of 20 December 2026.*
 
-If every satellite suddenly lost the ability to steer, say in a huge solar storm, researchers estimate the first collision would come within about five and a half days; in 2018 it would have taken 164. A cascade wouldn't trap us on Earth, but over decades it could make the busiest orbits too dangerous to use.
+If every satellite suddenly lost the ability to steer, say in a huge solar storm, researchers estimate the first collision would come within about five and a half days, against 164 days in 2018. A cascade wouldn't trap us on Earth, but over decades it could make the busiest orbits too dangerous to use.
 
-*How we're trying to stop it:* The main fix is to stop leaving junk behind. The FCC now requires the satellites it licenses in low orbit to come down within five years of their missions ending, instead of the old 25-year guideline; more than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, aiming for no new debris by 2030; and since 2022 the United States, and a vote of the UN General Assembly, have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.
+*How we're trying to stop it:* The main fix is to stop leaving junk behind: the FCC now requires the satellites it licenses in low orbit to come down within five years of their missions ending, instead of the old 25-year guideline. More than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, which aims for no new debris by 2030. Since 2022 the United States, and a vote of the UN General Assembly, have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.
 
-*What could set it off:* One collision between two big dead objects, like the Iridium and Cosmos crash in 2009, or another weapons test like China's in 2007 or Russia's in 2021. Researchers say the band from 520 to 1,000 km may already be past the point where debris keeps multiplying on its own, and the number of satellites keeps climbing.
+*What could set it off:* One collision between two big objects, like the 2009 crash of a working Iridium satellite into a dead Cosmos, or another weapons test like China's in 2007 or Russia's in 2021. Researchers say the band from 520 to 1,000 km may already be past the point where debris keeps multiplying on its own, and the number of satellites keeps climbing.
 
-*If it happens:* Rockets would still reach space, crossing the danger zone in minutes, and debris below about 600 km falls back within a few years, so the lowest orbits would clean themselves. Operators would dodge more often, move satellites to safer altitudes and shield new ones; crews could shelter in their capsules, as the station's crew did in 2021; and cleanup missions could clear the worst of what's left.
+*If it happens:* Rockets would still reach space, crossing the danger zone in minutes. Debris below about 600 km falls back within a few years, so the lowest orbits would clean themselves. Operators would dodge more often, move satellites to safer altitudes and shield new ones. Crews could shelter in their capsules, as the station's crew did in 2021, and cleanup missions could clear the worst of what's left.
 
 - Researchers compare a major collision to an oil spill, not to the film Gravity.
 - In 2024 Astroscale's ADRAS-J flew within 15 meters of a spent Japanese H-IIA rocket stage, the first close look at a real piece of space junk.
@@ -5099,13 +5099,13 @@ In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole
 **The first metal mined from an asteroid comes home**
 *Someday. An idea since 1911.*
 
-AstroForge's first spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
+AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
 
 *The dream:* In 1911 Konstantin Tsiolkovsky imagined people breaking up small asteroids to build homes in rings around the Sun, and called asteroids the first bodies astronauts would reach. Companies like AstroForge want to mine metal-rich asteroids for platinum-group metals, and in the process open deep space to everyday commercial work.
 
 *What stands in the way:* No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its target or land on it.
 
-<sub>Tier 6 Book · Sources: [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf) · [astroforge.com](https://www.astroforge.com/updates-collection/odint-mission-debrief) · [astroforge.com](https://www.astroforge.com/odin-mission) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/)</sub>
+<sub>Tier 6 Book · Sources: [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf) · [astroforge.com](https://www.astroforge.com/updates-collection/odint-mission-debrief) · [astroforge.com](https://www.astroforge.com/odin-mission) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/) · [space.com](https://www.space.com/space-exploration/tech/asteroid-mining-company-astroforge-gets-1st-ever-fcc-license-for-commercial-deep-space-mission)</sub>
 
 ### Someday · United States · NASA
 **The first space station that spins to make its own gravity**
@@ -5113,9 +5113,9 @@ AstroForge's first spacecraft, Odin, got past the Moon in 2025 and was lost. Its
 
 The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
 
-*The dream:* Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883; Herman Potočnik drew a wheel-shaped station in 1928; and in 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating.
+*The dream:* Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating.
 
-*What stands in the way:* To turn slowly enough not to make people dizzy, a station has to be big, because the smaller the wheel, the faster it must spin. No crewed station has ever spun.
+*What stands in the way:* A station has to be big to turn slowly enough not to make people dizzy: the smaller the wheel, the faster it must spin. No crewed station has ever spun.
 
 > “There is an artificial gravity field. It makes the camera move back very rapidly.” — Dick Gordon, aboard Gemini 11, 14 September 1966  
 
@@ -5125,13 +5125,13 @@ The first artificial gravity in space was a camera drifting to the back of Gemin
 **Power stations in orbit beam sunlight down to Earth**
 *Someday. An idea since 1968.*
 
-In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from orbit at a receiver on a Pasadena rooftop, and the receiver picked it up: the first power beamed in space to be detected on the ground.
+In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from orbit at a receiver on a Pasadena rooftop, and the receiver picked it up: the first power beamed from space to be detected on the ground.
 
-*The dream:* In 1968 engineer Peter Glaser proposed in Science that satellites in geostationary orbit, almost always in sunlight, could collect solar energy and beam it to receiving stations on Earth, beyond the reach of clouds, night and dust.
+*The dream:* In 1968 engineer Peter Glaser proposed in Science that satellites in geostationary orbit, almost always in sunlight and beyond the reach of clouds, night and dust, could collect solar energy and beam it to receiving stations on Earth.
 
-*What stands in the way:* Launching collectors big enough to matter has always been too expensive, and the technology is still at the experiment stage: MAPLE's signal was far too weak to deliver usable power, and its team found heat a key weakness.
+*What stands in the way:* Launching collectors big enough to matter has always been too expensive, and the technology is still at the experiment stage. MAPLE's signal was far too weak to deliver usable power, and its team found heat a key weakness.
 
-- NASA's studies of giant solar power stations in orbit are what led Donald Kessler, asked in 1976 what would happen if one broke apart, to his warning about space debris.
+- Donald Kessler's warning about space debris grew out of NASA's studies of giant solar power stations in orbit: in 1976 he was asked what would happen if one broke apart.
 
 <sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [science.org](https://www.science.org/doi/10.1126/science.162.3856.857) · [chic.caltech.edu](https://chic.caltech.edu/wp-content/uploads/2024/11/MAPLE.pdf) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf)</sub>
 
@@ -5139,7 +5139,7 @@ In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from or
 **A mass driver on the Moon flings cargo into space without rockets**
 *Someday. An idea since 1950.*
 
-With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that sped its load along at tens of g's.
+With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that accelerated its load at tens of g's.
 
 *The dream:* Arthur C. Clarke proposed an electromagnetic launcher on the Moon in 1950. Gerard O'Neill revived the idea in the 1970s as the way to build his space settlements: a mass driver would hurl raw lunar material, a few kilograms at a time, to a construction site in space, far more cheaply than lifting it from Earth.
 
@@ -5151,11 +5151,11 @@ With no air and weak gravity, the Moon is the perfect place for an electric trac
 **The first child is born off Earth**
 *Someday.*
 
-No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and some developed with their inner cells split in two, a hint that twins could be more common off Earth.
+No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and in some the cluster of inner cells split in two, a hint that twins could be more common off Earth.
 
 *The dream:* If people are to live on the Moon, on Mars or in space for generations, they will have to be able to have children there. Researchers such as Teruhiko and Sayaka Wakayama in Japan have spent years testing what space does to mouse sperm and embryos, to learn whether it can be done safely.
 
-*What stands in the way:* Radiation and low gravity. Freeze-dried mouse sperm kept on the space station for six years still made healthy pups, but deep-space radiation does more damage, and no one knows how a human pregnancy would go away from Earth's gravity. There are ethical questions too, about whether people should try.
+*What stands in the way:* Radiation and low gravity. Freeze-dried mouse sperm kept on the space station for six years still made healthy pups, but deep-space radiation does more damage. No one knows how a human pregnancy would go away from Earth's gravity, and there are ethical questions too, about whether people should try.
 
 <sub>Tier 6 Book · Threads: Who gets to go · Sources: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286714/) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13394675/) · [nature.com](https://www.nature.com/articles/s41526-025-00535-3) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11654910/)</sub>
 
@@ -5163,11 +5163,11 @@ No mammal has ever been conceived, carried and born in space. Mouse embryos have
 **A city on Mars**
 *Someday. An idea since 1948.*
 
-Wernher von Braun worked out the first Mars expedition in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix ever came out under his name.
+Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix came out in his lifetime.
 
-*The dream:* Elon Musk founded SpaceX to make humans a multiplanetary species, and its plan is a self-sustaining city on Mars, reached by fleets of refueled Starships. In February 2026 SpaceX put a "self-growing city" on the Moon first, as the faster step.
+*The dream:* Elon Musk founded SpaceX to make humans a multiplanetary species. Its plan is a self-sustaining city on Mars, reached by fleets of refueled Starships. In February 2026 SpaceX put a "self-growing city" on the Moon first, as the faster step.
 
-*What stands in the way:* Mars's air is less than 1 percent as thick as Earth's and can't be thickened with today's technology; ships can leave for Mars only about once every two years; and no one knows yet whether people could raise healthy children there.
+*What stands in the way:* Mars's air is less than 1 percent as thick as Earth's, and today's technology can't thicken it. Ships can leave for Mars only about once every two years. And no one knows yet whether people could raise healthy children there.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/)</sub>
 
@@ -5175,13 +5175,13 @@ Wernher von Braun worked out the first Mars expedition in 1948, in his spare tim
 **Whole cities built in space, spinning to make gravity**
 *Someday. An idea since 1974.*
 
-It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations said a spinning steel shell miles across could hold soil, air and Earth's gravity.
+It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell miles across could hold soil and air, with gravity like Earth's.
 
 *The dream:* Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
 
 *What stands in the way:* Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended on mining the Moon and cheap launches, neither of which came.
 
-- NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge over the water like San Francisco Bay.
+- NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge across a bay like San Francisco's.
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [physicstoday.aip.org](https://physicstoday.aip.org/features/the-colonization-of-space) · [ssi.org](https://ssi.org/the-life-of-gerard-k-oneill/) · [nss.org](https://nss.org/reaching-for-the-high-frontier-chapter-4/) · [settlement.nss.org](https://settlement.nss.org/75SummerStudy/preface.html) · [publicdomainreview.org](https://publicdomainreview.org/collection/space-colony-art-from-the-1970s)</sub>
 
@@ -5189,7 +5189,7 @@ It began as a question for Princeton freshmen in 1969: is a planet's surface the
 **A space elevator, a cable from the ground to orbit**
 *Someday. An idea since 1895.*
 
-Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
+Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
 
 *The dream:* In 1960 Yuri Artsutanov described lowering a cable from a satellite in geostationary orbit to the ground, balanced by a counterweight farther out, so that cargo could climb to space without rockets. Arthur C. Clarke made it famous in his 1979 novel The Fountains of Paradise.
 
@@ -5215,11 +5215,11 @@ The Sun's gravity bends starlight to a focus that begins about 550 times as far 
 
 Breakthrough Starshot's plan was a fleet of chips weighing about as much as a paperclip, pushed by lasers on the ground to a fifth of the speed of light so they would reach Alpha Centauri in about 20 years. By 2025 it was on hold, a few million dollars into a $100 million pledge.
 
-*The dream:* Yuri Milner announced Starshot in 2016 with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation and send home a look at the Earth-sized planet known to circle Proxima Centauri.
+*The dream:* Yuri Milner announced Starshot in April 2016, with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation. Four months later astronomers found an Earth-sized planet circling Proxima Centauri, and sending home a look at it became Starshot's main aim.
 
-*What stands in the way:* The lasers would need about 100 gigawatts, and sails thinner than plastic wrap would have to survive 40,000 g. Laser power would have to get thousands of times cheaper. People who worked on it now talk of 30 to 50 years of hard work.
+*What stands in the way:* The lasers would need about 100 gigawatts, and laser power would have to get thousands of times cheaper. Sails thinner than plastic wrap would have to survive 40,000 g. People who worked on it now talk of 30 to 50 years of hard work.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [heise.de](https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html)</sub>
+<sub>Tier 6 Book · Threads: New worlds · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [heise.de](https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/target/3)</sub>
 
 ### Someday · United States
 **Mars is warmed and given air thick enough for water to flow again**
@@ -5239,7 +5239,7 @@ In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in
 
 In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
 
-*The dream:* Goddard imagined ships made from asteroids or small moons, driven by atomic energy, carrying all of humanity's knowledge, literature and art so that "a new civilization could begin where the old ended." He guessed the passengers might change over the generations. Tsiolkovsky wrote in 1928 of thousand-year voyages aboard a kind of Noah's Ark.
+*The dream:* Robert Goddard imagined ships made from asteroids or small moons, driven by atomic energy, carrying all of humanity's knowledge, literature and art so that "a new civilization could begin where the old ended." He guessed the passengers might change over the generations. Konstantin Tsiolkovsky wrote in 1928 of thousand-year voyages aboard a kind of Noah's Ark.
 
 *What stands in the way:* With today's rockets, even the nearest star is thousands of years away. A ship would have to keep people alive, healthy and getting along for generations, with no help from home.
 
@@ -5251,7 +5251,7 @@ In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, 
 
 Taking mass off a star could slow its aging and even dim it, keeping its planets habitable longer. In 1985 physicist David Criswell proposed doing exactly that to the Sun.
 
-*The dream:* Criswell's chapter in the 1985 book Interstellar Migration and the Human Experience imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material and steadying the star.
+*The dream:* David Criswell's chapter in the 1985 book Interstellar Migration and the Human Experience imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material and steadying the star.
 
 *What stands in the way:* It would take energy and machinery on a scale no one knows how to build. For now it's a thought experiment about what a far-future civilization might do.
 
@@ -5265,9 +5265,9 @@ Taking mass off a star could slow its aging and even dim it, keeping its planets
 
 The Sun grows slowly brighter, and in about a billion years it will make Earth too hot for life as we know it. Three astronomers worked out in 2001 that steering a large asteroid past Earth about once every 6,000 years could nudge the planet outward fast enough to keep it comfortable.
 
-*The dream:* Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds, or carrying life to other stars are the only ways anything from here outlives the Sun's aging.
+*The dream:* Konstantin Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds or carrying life to other stars: those are the only ways anything from here outlives the Sun's aging.
 
-*What stands in the way:* Time and care more than physics: the asteroid plan would run for hundreds of millions of years, and a single mistake, a 100-km rock hitting Earth instead of passing it, would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
+*What stands in the way:* Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake (a 100-km rock hitting Earth instead of passing it) would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
 
 *Why it would matter:* For anyone who asks why we should go to space at all, it is the longest-range answer: Earth won't stay habitable forever.
 
@@ -5279,9 +5279,9 @@ The Sun grows slowly brighter, and in about a billion years it will make Earth t
 **Humanity spreads across the Milky Way**
 *The far future. An idea since 1918.*
 
-Even ships no faster than today's probes, hopping from star to star, could spread across the whole galaxy in a few hundred million years, astronomers calculated in 2019, a small fraction of its age. Faster ones might do it in under a million.
+Astronomers calculated in 2019 that even ships no faster than today's probes, hopping from star to star, could spread across the whole galaxy in a few hundred million years, a small fraction of its age. Faster ones might do it in under a million.
 
-*The dream:* Goddard's 1918 notes imagined expeditions sent to every part of the Milky Way where stars crowd thickly, each carrying all of human knowledge. Tsiolkovsky pictured humanity "swarming" to new suns again and again.
+*The dream:* Robert Goddard's 1918 notes imagined expeditions sent to every part of the Milky Way where stars crowd thickly, each carrying all of human knowledge. Konstantin Tsiolkovsky pictured humanity "swarming" to new suns again and again.
 
 *What stands in the way:* No one has sent anything to another star on purpose yet. Settlements would have to stand on their own for thousands of years, and a civilization would have to keep wanting to spread for millions. The same math raises an old puzzle, the Fermi paradox: if spreading is this easy, why haven't we seen anyone who did it?
 

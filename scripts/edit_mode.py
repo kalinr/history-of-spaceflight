@@ -15,7 +15,10 @@ and the apply script must agree on:
 - the "what changed" list: everything that changed in the data since the current edit
   round began (data/edits/round.json), field by field, with the old text. The build
   writes it to assets/edit-changes.js, and edit mode highlights those pieces on the pages
-  so Kalin can review the round where he made his edits.
+  so Kalin can review the round where he made his edits. An event added after the round
+  began is listed as added; if round.json has a `later_base` commit that already holds
+  the event, its changes since that commit are listed too, with the old text (the polish
+  pass on the future events, 2026-12-20, was made after they were drafted mid-round).
 
 Run on its own, it prints the current round's changes:
 
@@ -217,19 +220,27 @@ def video_changes(old_items, new_items):
     return out
 
 
-def changes_since(base, events_now, videos_now, web_ids, kalin_keys=()):
+def changes_since(base, events_now, videos_now, web_ids, kalin_keys=(), later_base=None):
     """The round's changes as a list of dicts, in timeline order. `by` is "kalin" for the
-    edits apply_edits.py applied from his batch, "claude" for everything else."""
+    edits apply_edits.py applied from his batch, "claude" for everything else. An event
+    that isn't in `base` is listed as added, plus its changes since `later_base` if that
+    commit has it."""
     old_events = events_at(base)
     if old_events is None:
         return None
+    later_events = (events_at(later_base) or {}) if later_base else {}
     old_videos = videos_at(base)
     kalin = set(kalin_keys)
     items = []
     for ev in events_now:
         ev_id = ev["id"]
         old = old_events.get(ev_id)
-        found = event_changes(old, ev) if old else [{"f": "event", "kind": "added", "old": None, "new": ev["title"]}]
+        if old:
+            found = event_changes(old, ev)
+        else:
+            found = [{"f": "event", "kind": "added", "old": None, "new": ev["title"]}]
+            if ev_id in later_events:
+                found += event_changes(later_events[ev_id], ev)
         found += video_changes(old_videos.get(ev_id), videos_now.get(ev_id))
         for c in found:
             ident = c.get("ref") or c.get("yt") or (("-" + c["gone"]) if c.get("gone") else c.get("fp") or "")
@@ -250,7 +261,8 @@ def write_changes_js(assets, events_now, videos_now, web_ids):
     rnd = load_round()
     data = None
     if rnd:
-        items = changes_since(rnd["base"], events_now, videos_now, set(web_ids), rnd.get("kalin") or [])
+        items = changes_since(rnd["base"], events_now, videos_now, set(web_ids), rnd.get("kalin") or [],
+                              rnd.get("later_base"))
         if items is not None:
             data = {"round": rnd["id"], "base": rnd["base"][:7], "started": rnd.get("started"), "items": items}
     text = ("// What changed in the data since the current edit round began (scripts/edit_mode.py).\n"
@@ -269,7 +281,8 @@ def main():
         print("No edit round yet (data/edits/round.json).")
         return
     events = load_events()
-    items = changes_since(rnd["base"], events, load_videos(), {e["id"] for e in events}, rnd.get("kalin") or [])
+    items = changes_since(rnd["base"], events, load_videos(), {e["id"] for e in events}, rnd.get("kalin") or [],
+                          rnd.get("later_base"))
     if items is None:
         sys.exit(f"git can't show the round's base commit {rnd['base']}")
     print(f"Round {rnd['id']} (since {rnd['base'][:7]}): {len(items)} changes")

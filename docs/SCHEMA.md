@@ -222,7 +222,7 @@ YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, k
 `data/edits/` records Kalin's edits from the pages' edit mode (PLAN, Phase 3, "Edit mode"). It isn't read by any output except the edit mode itself:
 
 - `batches/<time>-pages.json`: each batch as Kalin sent it (`<time>-claude.json` for Claude's follow-ups). Format `hsf-edits/1`: `made`, `from` (`pages` or `claude`) and `edits`, one entry per piece: `ev` (event id), `f` (the piece: `title`, `teaser`, `goal`, `cause`, `meaning`, `moments`, `quote`, `quote-credit`, `image`, `film`, `doc`, `video`, `source`, `section`, `event`, `gallery`, `moments-order`, `add-moment`, `note`, `page`), `fp` (the fingerprint of its text when the page was built), `ref` or `yt` for media and videos, `was` (the text he saw), and what he wants: `text`, `ask`, `rule`, `remove`, `hero`, `order`, `start`/`end`, `tier`, `add` (+ `source`), or for notes `selector` and `snippet`.
-- `round.json`: the current round, the commit it started from (`base`), its batches, and the change keys of what Kalin's own edits changed (`kalin`), so the pages can say "your edit" or "Claude".
+- `round.json`: the current round, the commit it started from (`base`), its batches, and the change keys of what Kalin's own edits changed (`kalin`), so the pages can say "your edit" or "Claude". Optional `later_base`: a later commit for events added after the round began; the pages list such an event as added and also show its changes since that commit, with the old text (set by hand when a pass over new events comes mid-round, as with the future events' polish, 2026-12-20). A new round drops it.
 - `rounds/<round>.md`: each round's reports, with Claude's checklist.
 
 ## Actor codes

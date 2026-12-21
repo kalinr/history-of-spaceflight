@@ -1895,11 +1895,11 @@ DTEND;VALUE=DATE:19780602
 RRULE:FREQ=YEARLY
 SUMMARY:1978: Two NASA scientists warn that colliding satellites could wrap
   Earth in a belt of debris
-DESCRIPTION:Each crash would make fragments that cause more crashes\, until
-  a miniature asteroid belt circled Earth. Donald Kessler published the mat
- h without his managers’ permission\, and a friend at NORAD gave the idea
-  its name: the Kessler syndrome.\n\nhttps://www.kalinflash.com/spaceflight
- /1978-06-01-kessler-debris-warning/
+DESCRIPTION:Each crash would scatter fragments that cause more crashes\, un
+ til a miniature asteroid belt circled Earth. Donald Kessler published the 
+ math without his managers’ permission\, and a friend at NORAD named it t
+ he Kessler syndrome.\n\nhttps://www.kalinflash.com/spaceflight/1978-06-01-
+ kessler-debris-warning/
 URL:https://www.kalinflash.com/spaceflight/1978-06-01-kessler-debris-warnin
  g/
 TRANSP:TRANSPARENT
@@ -4451,10 +4451,10 @@ RRULE:FREQ=YEARLY
 SUMMARY:2021: Russia blows up one of its own dead satellites with a missile
  \, and the space station crew takes shelter
 DESCRIPTION:The seven people on the space station\, two of them Russian cos
- monauts\, were woken and sent into the capsules that could carry them home
-  in case the debris hit. The test left more than 1\,500 trackable fragment
- s\, and likely hundreds of thousands too small to track.\n\nhttps://www.ka
- linflash.com/spaceflight/2021-11-15-russia-asat-test/
+ monauts\, were woken and sent to the capsules that could carry them home i
+ f the debris hit. The test left more than 1\,500 trackable fragments and l
+ ikely hundreds of thousands too small to track.\n\nhttps://www.kalinflash.
+ com/spaceflight/2021-11-15-russia-asat-test/
 URL:https://www.kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4773,10 +4773,10 @@ SUMMARY:2025: A data-center chip reaches orbit\, and the first AI model tra
  ined in space learns to talk like Shakespeare
 DESCRIPTION:Within weeks\, the fridge-sized satellite’s NVIDIA H100\, abo
  ut a hundred times more powerful than any computer flown before\, had trai
- ned a small language model on the complete works of Shakespeare. Google’
- s Gemma model aboard opened its first message from orbit with “Greetings
- \, Earthlings!”\n\nhttps://www.kalinflash.com/spaceflight/2025-11-02-sta
- rcloud-1/
+ ned a small language model on the complete works of Shakespeare. A copy of
+  Google’s Gemma model\, also aboard\, opened its first message from orbi
+ t with “Greetings\, Earthlings!”\n\nhttps://www.kalinflash.com/spacefl
+ ight/2025-11-02-starcloud-1/
 URL:https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
 TRANSP:TRANSPARENT
 END:VEVENT

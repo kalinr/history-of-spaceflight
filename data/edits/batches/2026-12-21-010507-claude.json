@@ -1,0 +1,31 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-21T01:05:07Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "future-asteroid-mining",
+   "f": "teaser",
+   "fp": "a68f281f",
+   "was": "AstroForge's first spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.",
+   "text": "AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.",
+   "page": "future-asteroid-mining/"
+  },
+  {
+   "ev": "future-mars-city",
+   "f": "teaser",
+   "fp": "d3e193b3",
+   "was": "Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix ever came out under his name.",
+   "text": "Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix came out in his lifetime.",
+   "page": "future-mars-city/"
+  },
+  {
+   "ev": "future-interstellar-probe",
+   "f": "goal",
+   "fp": "d05928a2",
+   "was": "Yuri Milner announced Starshot in 2016, with Stephen Hawking and former astronaut Mae Jemison beside him. The aim was to fly past the nearest stars within a generation and send home a look at the Earth-sized planet known to circle Proxima Centauri.",
+   "text": "Yuri Milner announced Starshot in April 2016, with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation. Four months later astronomers found an Earth-sized planet circling Proxima Centauri, and sending home a look at it became Starshot's main aim.",
+   "page": "future-interstellar-probe/"
+  }
+ ]
+}
