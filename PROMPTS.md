@@ -548,3 +548,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-21: Calendar in the header, a menu on phones
 
 > I like the calendar page. I feel like it's cool enough to have a link at the top of the page but you make a good point that there's too many on mobile. what if we collapsed them into a hamburger or something on mobile?
+
+> awesome. looks good. can you now remove the teachers and calendar links from the footer
