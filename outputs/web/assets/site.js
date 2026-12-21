@@ -281,3 +281,30 @@
     }
   }
 }
+
+// The header's Menu button (Kalin, 2026-12-21). At 720px and narrower, style.css folds the
+// header links behind this button, but only once the "js" class is on <html> (set at the top
+// of every page), so without JavaScript they stay out. Open, they drop down under the header
+// as a list. Escape, a tap anywhere outside the header, or widening the window closes it.
+{
+  const head = document.querySelector(".masthead");
+  const btn = head && head.querySelector(".menu-btn");
+  if (btn) {
+    const isOpen = () => head.classList.contains("is-open");
+    const set = open => {
+      head.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    };
+    btn.addEventListener("click", () => set(!isOpen()));
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape" || !isOpen()) return;
+      const inside = head.contains(document.activeElement);
+      set(false);
+      if (inside) btn.focus();
+    });
+    document.addEventListener("click", e => { if (isOpen() && !head.contains(e.target)) set(false); });
+    matchMedia("(max-width: 720px)").addEventListener("change", e => { if (!e.matches) set(false); });
+    // Coming back with the browser's Back button can restore the page as it was left, menu open.
+    addEventListener("pageshow", e => { if (e.persisted) set(false); });
+  }
+}

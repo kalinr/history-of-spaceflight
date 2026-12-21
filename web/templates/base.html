@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script>{# lets the CSS fold the header links into a Menu button before the page draws; without JavaScript they stay out #}
 <title>{% block title %}{{ site.title }}{% endblock %}</title>
 {% if draft %}
 <meta name="claude:search" content="A timeline of the history of spaceflight: one illustrated page per event, with the date, the nation or organization behind it, why it mattered, human moments, archival photos with credits and licenses, and sources. Browse by decade or by story thread.">
@@ -30,15 +31,24 @@
 {% if draft %}
 <p class="draft-banner">Private draft. It also shows images tagged “Needs permission”, which stay off the public site until permission is granted.</p>
 {% endif %}
+{#- The header's links. On narrow screens they fold into a Menu button (style.css and
+    site.js, "The header's Menu button"). The link for the page you're on (or its section, for a
+    thread or a lesson) gets aria-current, which also marks it on screen. -#}
+{%- macro nav_link(url, label, path) -%}
+{%- set here = page_here or "" -%}
+<a href="{{ url }}"{% if here == path %} aria-current="page"{% elif path and here.startswith(path) %} aria-current="true"{% endif %}>{{ label }}</a>
+{%- endmacro %}
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="{{ home }}">{{ site.title }}</a>
-    <nav aria-label="Site">
-      <a href="{{ home }}">Timeline</a>
-      <a href="{{ threads_url }}">Threads</a>
-      <a href="{{ right_now_url }}">Right now</a>
-      <a href="{{ this_week_url }}">This week</a>
-      <a href="{{ teachers_url }}">For teachers</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+    <nav id="site-nav" aria-label="Site">
+      {{ nav_link(home, "Timeline", "") }}
+      {{ nav_link(threads_url, "Threads", "threads/") }}
+      {{ nav_link(right_now_url, "Right now", "right-now/") }}
+      {{ nav_link(this_week_url, "This week", "this-week/") }}
+      {{ nav_link(calendar_url, "Calendar", "calendar/") }}
+      {{ nav_link(teachers_url, "For teachers", "teachers/") }}
       {% if site.home %}<a class="site-home" href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
     </nav>
   </div>

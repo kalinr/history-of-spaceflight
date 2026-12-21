@@ -544,3 +544,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-20: GitHub Pages preview
 
 > can we turn on github pages for this project? I'm not familiar with it so you might need to walk me through it. that will allow me to just go look at each build on the web without having to upload it to my website, right?
+
+## 2026-12-21: Calendar in the header, a menu on phones
+
+> I like the calendar page. I feel like it's cool enough to have a link at the top of the page but you make a good point that there's too many on mobile. what if we collapsed them into a hamburger or something on mobile?

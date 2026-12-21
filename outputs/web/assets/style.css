@@ -86,13 +86,36 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .wordmark { font-weight: 600; font-size: 20px; letter-spacing: .01em; }
 .masthead nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; }
 .masthead nav a { color: var(--on-band-soft); padding-block: 8px; }
-.masthead nav a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; }
-/* On a phone the nav gets a row of its own under the wordmark. Six links don't fit one row
-   there, so the link to Kalin's site leaves the header (it's in the footer too). The other five
-   (with This week, Kalin 2026-12-19) fit one row down to a 360px screen at 14px with 10px gaps,
-   spread across the row; narrower than that they wrap to two. */
-@media (max-width: 480px) { .masthead nav .site-home { display: none; } }
-@media (max-width: 440px) { .masthead nav { width: 100%; justify-content: space-between; gap: 4px 10px; font-size: 14px; } }
+.masthead nav a:hover, .masthead nav a[aria-current] { color: #fff; text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; }
+/* The header's Menu button (Kalin, 2026-12-21). The seven links (Calendar joined them that day)
+   need about 620px at 16px. Wider than 720px they show: beside the wordmark from about 930px,
+   on a row of their own under it below that. At 720px and narrower they fold behind a Menu
+   button beside the wordmark, and open as a list under it (site.js, "The header's Menu button").
+   Only when site.js can run: the "js" class on <html> is set by a line at the top of every
+   page, so without JavaScript the links just wrap under the wordmark as before. */
+.menu-btn { display: none; }
+@media (max-width: 720px) {
+  .js .masthead .wrap { gap: 8px 12px; }
+  .js .menu-btn { display: inline-flex; align-items: center; gap: 9px; margin-inline-start: auto; min-height: 40px;
+    padding: 0 12px; background: none; color: var(--on-band); border: 1px solid rgba(255,255,255,.35); border-radius: 4px;
+    font: 500 16px/1 var(--sans); cursor: pointer; }
+  .js .menu-btn:hover { border-color: #fff; }
+  .js .masthead nav { display: none; }
+  .js .masthead.is-open nav { display: flex; flex-direction: column; width: 100%; gap: 0; font-size: 18px;
+    border-block: 1px solid rgba(255,255,255,.2); }
+  .js .masthead.is-open nav a { padding-block: 12px; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .js .masthead.is-open nav a:last-child { border-bottom: 0; }
+}
+@media (max-width: 359px) { .js .wordmark { font-size: 18px; } }
+/* three bars that turn into an X while the menu is open */
+.menu-icon, .menu-icon::before, .menu-icon::after { display: block; width: 18px; height: 2px; border-radius: 1px; background: currentColor; }
+.menu-icon { position: relative; }
+.menu-icon::before, .menu-icon::after { content: ""; position: absolute; left: 0; transition: transform .2s; }
+.menu-icon::before { top: -6px; }
+.menu-icon::after { top: 6px; }
+.menu-btn[aria-expanded="true"] .menu-icon { background: transparent; }
+.menu-btn[aria-expanded="true"] .menu-icon::before { transform: translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .menu-icon::after { transform: translateY(-6px) rotate(-45deg); }
 
 .colophon { background: var(--limb-deep); color: var(--on-band-soft); font: 15px/1.6 var(--sans); padding-block: 40px 56px; margin-top: 72px; }
 .colophon p { max-width: 70ch; margin: 0 0 10px; }
