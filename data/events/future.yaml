@@ -44,6 +44,10 @@
     problems with the vehicle. Today's Starship still carries well under the 100 to 200
     tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an
     open question.
+  meaning: >-
+    If fuel can be moved in orbit, how far a ship can go stops depending on how big a
+    rocket can be built and starts depending on how often rockets can fly. Spaceflight
+    would work more like shipping, with filling stations along the way.
   sources:
     - title: Ars Technica, NASA's new Moon plan is taking shape, but some big questions remain (2026)
       url: https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/
@@ -83,9 +87,8 @@
   threads: [opening-space-to-everyone]
   tier: 4
   teaser: >-
-    Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first
-    step toward replacing the International Space Station. Its first launch target was August
-    2025.
+    Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the
+    first step toward replacing the International Space Station.
   goal: >-
     Vast, a company in Long Beach, California, wants to show it can safely design,
     build, test and run space stations, starting with Haven-1, a standalone station for
@@ -146,6 +149,9 @@
     It needs three heavy rockets launched within days of one another, something NASA has
     never tried. It will also be the first time Blue Origin has flown a crew cabin in
     orbit.
+  meaning: >-
+    Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17
+    left the Moon in 1972.
   quotes:
     - text: "Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon."
       speaker: Jeremy Parsons
@@ -159,6 +165,8 @@
       url: https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/
     - title: Ars Technica, NASA's new Moon plan is taking shape, but some big questions remain (2026)
       url: https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/
+    - title: "NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow"
+      url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
   verified: true
   media:
     - ref: nasa:KSC-20261203-PH-CSH01-0010
@@ -240,6 +248,9 @@
     The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while
     parachute and separation tests go on. Two more uncrewed flights must follow it
     before a crew can fly.
+  meaning: >-
+    India would become the fourth country to launch people into space on its own, after
+    the Soviet Union, the United States and China.
   sources:
     - title: Press Information Bureau, Gaganyaan mission and Bharatiya Antariksh Station (2026)
       url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6
@@ -249,6 +260,8 @@
       url: https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/
     - title: The Space Road, Who are the Gaganyaan astronauts? (2026)
       url: https://thespaceroad.com/articles/gaganyaan-astronauts/
+    - title: "PIB, India's maiden human space mission Gaganyaan will be launched in 2023 (2021)"
+      url: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1779647&lang=2&reg=48
   verified: true
   notes: >-
     Rakesh Sharma flew on Soyuz T-11 in 1984 and Shukla on Crew Dragon (Axiom-4) in 2025, both in
@@ -280,11 +293,17 @@
   cause: >-
     Delays have pushed its launch four years past the original 2023 target, and astronomers
     outside China are still waiting to learn how they'll get its data.
+  meaning: >-
+    Space telescopes usually fly until something breaks. Like Hubble, whose last service
+    call was in 2009, Xuntian is built to be fixed and upgraded by astronauts, so it
+    could keep getting better for years.
   sources:
     - title: Space.com, China previews how powerful its new Xuntian space telescope will be ahead of 2027 launch (2026)
       url: https://www.space.com/astronomy/china-previews-how-powerful-its-new-xuntian-space-telescope-will-be-ahead-of-2027-launch-video
     - title: Aerospace America, China's space telescope aims to unlock cosmic mysteries (2026)
       url: https://aerospaceamerica.aiaa.org/chinas-space-telescope-aims-to-unlock-cosmic-mysteries-will-international-science-benefit/
+    - title: "NASA History, 15 Years Ago, STS-125, the final Hubble servicing mission"
+      url: https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/
   verified: true
   notes: >-
     2-meter mirror. The 2027 date is from the CSST Collaboration's 2026 overview paper; no CMSA
@@ -316,11 +335,17 @@
   cause: >-
     China pulled it from its 2026 launch window in August 2026 without giving a reason. The 2027
     date comes from its international partners, not from China.
+  meaning: >-
+    NASA's first crew back on the Moon is to land in the same south polar region where
+    China is building its research station, so what Chang'e-7 finds will help decide how
+    people live there.
   sources:
     - title: azmth, What is China doing on the Moon right now? (as of 2026-12-07)
       url: https://azmth.space/answers/china-moon-mission
     - title: CNSA (Xinhua), International Lunar Research Station attracts more partners (2025)
       url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670178/content.html
+    - title: "NASA, NASA shares plans to accelerate Artemis, return to Moon (2026)"
+      url: https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/
   verified: false
   notes: >-
     Mission details and the delay come from azmth, a secondary source; check against CNSA before
@@ -349,9 +374,17 @@
   cause: >-
     Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on
     an Ariane 6 in the second quarter of 2027.
+  meaning: >-
+    ESA says no planet-hunting space telescope has yet been able to spot Earth-like
+    planets in the habitable zones of Sun-like stars. PLATO is built to start answering
+    how common worlds like ours are, and which deserve a closer look for signs of life.
   sources:
     - title: ESA, ESA's highlights for 2026 (updated November 2026)
       url: https://www.esa.int/articles/news-media/esa-s-highlights-for-2026
+    - title: "ESA, Top five mysteries Plato will investigate (2023)"
+      url: https://www.esa.int/articles/about-us/directorates/science/plato/top-five-mysteries-plato-will-investigate
+    - title: "ESA Science & Technology, PLATO science goals"
+      url: https://sci.esa.int/web/plato/-/42277-science
   verified: true
   notes: Ready for launch Q2 2027 (ESA's 2026 highlights, updated November 2026).
 
@@ -387,6 +420,11 @@
     nothing can be fixed by hand, and every satellite adds to crowded orbits. Google's
     project lead, Travis Beals, doesn't expect computing in space to beat the ground on
     cost for more than five years.
+  meaning: >-
+    It would make orbit part of the machinery behind everyday life on the ground, as
+    weather and navigation satellites already are, and fill low orbit with far more
+    satellites than have ever flown. That's also why it bears on the debris cascade
+    further down this timeline.
   sources:
     - title: "Orbit Economics, SpaceX Starmind: FCC approval for 1 million satellites (2026)"
       url: https://orbiteconomics.com/spacex-starmind/
@@ -433,11 +471,17 @@
     Origin's lander needs four New Glenn launches. Some things a crew needs won't be
     tested on the Moon at all: Starship's elevator, which lowers astronauts about 15
     stories to the ground, will be checked in a lab instead.
+  meaning: >-
+    They would be the first craft built to carry people to land on the Moon in more than
+    half a century, and every problem they find with no one aboard is one a crew won't
+    meet.
   sources:
     - title: Ars Technica, NASA's new Moon plan is taking shape, but some big questions remain (2026)
       url: https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/
     - title: ThePrint, Musk says SpaceX has a "decent shot" at landing astronauts on the Moon by end of 2028 (2026)
       url: https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/
+    - title: "NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow"
+      url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
   verified: true
   media:
     - ref: nasa:11 03 24 artemis 3 on surface
@@ -497,6 +541,10 @@
     The landers set the pace: Starship needs refueling it hasn't yet demonstrated, and
     each lander must first make an uncrewed landing. NASA also hasn't decided whether
     its SLS rocket will fly with a new upper stage or the last of its old ones.
+  meaning: >-
+    For more than half a century, the only people to walk on another world were the
+    twelve men of Apollo. Artemis IV would hand the Moon to a generation that has only
+    seen moonwalks in old footage, with the stated aim of staying.
   sources:
     - title: NASA, NASA shares plans to accelerate Artemis, return to Moon (2026)
       url: https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/
@@ -504,6 +552,8 @@
       url: https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/
     - title: NASA, Artemis III mission to test future Moon lander operations (2026)
       url: https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/
+    - title: "NASA Science, Moon exploration (12 astronauts walked on the Moon, 1969-1972)"
+      url: https://science.nasa.gov/moon/exploration/
   verified: true
   notes: >-
     When this flies, set `until` on Apollo 17's counter ("since anyone walked on the Moon"). The
@@ -593,6 +643,11 @@
     It has to be ready for a Mars launch window in December 2028 that won't move, and
     NASA says that deadline forces decisions decades of study never did. The United
     States hasn't flown a reactor in space in about 60 years.
+  meaning: >-
+    Sunlight fades with distance, so solar panels give less and less the farther a
+    spacecraft goes from the Sun; a reactor doesn't care. Proving one can drive a
+    spacecraft would open the outer solar system, and long crewed trips, to far more
+    power.
   sources:
     - title: NASA, America underway in space on nuclear power (2026)
       url: https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf
@@ -660,6 +715,10 @@
     Everything a Moon landing needs, plus more: refueling in orbit many times over, a landing in
     Mars's thin air, and launch windows that open only about every two years. In February 2026
     SpaceX moved its Mars work behind the Moon.
+  meaning: >-
+    No spacecraft built to carry people has ever landed on another planet. Even an empty
+    Starship on Mars would be the first step from robots exploring Mars to people living
+    there.
   sources:
     - title: Space.com, SpaceX's Starship just turned 10 years old. When will it go to Mars? (2026)
       url: https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars
@@ -703,6 +762,12 @@
     Nothing can delay Apophis. Only the spacecraft can miss it: Ramses must launch in
     spring 2028, less than three and a half years after its contract was signed, a very
     short time to build a deep-space probe.
+  meaning: >-
+    Soon after its discovery in 2004, early calculations gave Apophis a 2.7 percent
+    chance of hitting Earth in 2029, until more observations ruled it out, along with
+    any risk for at least a century. Instead of a threat, its flyby is a free experiment
+    in how a rock this size behaves, the kind of knowledge we'd need to push one aside
+    someday.
   sources:
     - title: NASA JPL, Apophis 2029 (Goldstone radar planning)
       url: https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html
@@ -712,6 +777,10 @@
       url: https://www.esa.int/el/articles/about-us/directorates/operations/first-switch-on-for-esa-jaxa-ramses-asteroid-mission
     - title: University of Bern, RAMSES mission overview (CHANCES instrument)
       url: https://chances.unibe.ch/instrument__mission/mission_overview/index_eng.html
+    - title: "NASA JPL, Scientists planning now for asteroid flyby a decade away (2019)"
+      url: https://www.jpl.nasa.gov/news/scientists-planning-now-for-asteroid-flyby-a-decade-away/
+    - title: "NASA JPL, NASA analysis: Earth is safe from asteroid Apophis for 100-plus years (2021)"
+      url: https://www.jpl.nasa.gov/news/nasa-analysis-earth-is-safe-from-asteroid-apophis-for-100-plus-years/
   verified: true
   notes: >-
     Sizes vary by source: JPL "> 300 m", Bern "roughly 375 m", the brainstorm's 340 m. JPL: it
@@ -773,6 +842,10 @@
   cause: >-
     It's already on its way, launched in October 2023, so only a failure during the cruise could
     stop it.
+  meaning: >-
+    Psyche could be part or all of the iron core of a world that never finished forming.
+    No one can drill down to Earth's own metal core, so this may be the closest look we
+    ever get at the heart of a rocky planet like ours.
   sources:
     - title: NASA Science, Psyche mission overview
       url: https://science.nasa.gov/mission/psyche/mission-overview/
@@ -841,6 +914,10 @@
     By its own count, NASA spent more than $200 million on surface reactors from 2000 on
     without getting one near flight. Proposals for this one were due on 21 December
     2026.
+  meaning: >-
+    Power is the difference between visiting the Moon and living there. Apollo 17's
+    crew, the last to go, stayed about 75 hours; a base with a reactor could stay for
+    years.
   sources:
     - title: NASA, NASA seeks partners to design first nuclear reactor for the Moon (2026)
       url: https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/
@@ -848,6 +925,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf
     - title: NASA, America underway in space on nuclear power (2026)
       url: https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf
+    - title: "NASA, 50 Years Ago, Apollo 17 Lands at Taurus-Littrow"
+      url: https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/
   verified: true
   notes: >-
     The 2025 directive asked for at least 100 kW; the 2026 request is for 20 kW. NASA's March 2026
@@ -908,6 +987,10 @@
     None of the craft has flown with a crew: the Mengzhou capsule's first uncrewed orbital flight
     is expected in the first half of 2027, and an uncrewed landing of the Lanyue lander comes
     before the crewed one.
+  meaning: >-
+    Two countries walking on the Moon within a few years of each other would turn it
+    from a place visited in the past into one shared in the present, with the questions
+    about rules and room that sharing brings.
   sources:
     - title: Xinhua, China's lunar exploration program advances via successful tests of new rocket, spaceship (2026)
       url: https://english.news.cn/20260211/7b5dd00e1480414c9d529d252be7962a/c.html
@@ -944,6 +1027,11 @@
   cause: >-
     Both are already on the way (Juice launched in 2023, Europa Clipper in 2024), so
     only a failure on the long cruise could stop them.
+  meaning: >-
+    Europa's ocean may hold more than twice as much water as all of Earth's oceans
+    combined. If either spacecraft finds the ingredients for life there, places that
+    could support life may be common in the solar system, even far from the Sun's
+    warmth.
   sources:
     - title: NASA Science, Europa Clipper
       url: https://science.nasa.gov/mission/europa-clipper/
@@ -1037,9 +1125,15 @@
   cause: >-
     The Government Accountability Office warned that if commercial stations aren't ready
     in time, the United States could be left without a place of its own in orbit.
+  meaning: >-
+    It would close the home that showed former rivals could become partners, lived in
+    without a break since November 2000. What replaces it, in orbit and between those
+    countries, is still open.
   sources:
     - title: "GAO, GAO-26-107805: NASA faces impending decisions for replacing the ISS (2026)"
       url: https://www.gao.gov/assets/gao-26-107805.pdf
+    - title: "NASA History, Space Station 20th, Expedition 1 Arrives at the ISS"
+      url: https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/
   verified: true
   notes: >-
     Partners: the U.S., Russia, Europe, Japan and Canada. People have lived aboard without a break
@@ -1087,6 +1181,10 @@
   cause: >-
     It's on its way, launched on 20 October 2026. Next it must reach Mars in summer 2027 and land
     twice on a small moon whose gravity is barely there.
+  meaning: >-
+    Phobos's dust may hold bits of Mars blasted off by impacts throughout its history,
+    including fragile rocks that never survive the trip to Earth as meteorites. Those
+    grains could show how Mars's surface changed over time in ways no meteorite can.
   sources:
     - title: JAXA, Launch result of the Martian Moons eXploration (MMX) spacecraft (2026)
       url: https://global.jaxa.jp/press/2026/10/20261020-1_e.html
@@ -1096,6 +1194,8 @@
       url: https://sj.jst.go.jp/stories/2026/s1204-01p.html
     - title: ESA, MMX lifts off to Mars's moon Phobos (2026)
       url: https://www.esa.int/media/about-us/directorates/science/space-science/mmx-lifts-off-to-mars-s-moon-phobos
+    - title: "JAXA ISAS, Fujiya et al., Scientific importance of the sample analyses of Phobos regolith (2021)"
+      url: https://curation.isas.jaxa.jp/symposium/abstract/2021/S6-3_Fujiya.pdf
   verified: true
   notes: >-
     JAXA gives the return as fiscal 2031. China's Tianwen-3 also aims to return Mars samples
@@ -1127,11 +1227,18 @@
   cause: >-
     Some of its key technologies are still being developed. Before the trip home it
     needs a landing, the first launch ever made from Mars, and a meeting in Mars orbit.
+  meaning: >-
+    The only pieces of Mars on Earth so far are meteorites, and the argument over
+    whether one of them, ALH84001, holds signs of life has never been settled. Rock
+    gathered on purpose, from a known place, is the best chance of finding out whether
+    life ever began on Mars.
   sources:
     - title: Xinhua (gov.cn), Chinese scientist details first planned Mars sample-return mission Tianwen-3 (2025)
       url: https://english.www.gov.cn/news/202507/23/content_WS68803af3c6d0868f4e8f45d3.html
     - title: CNSA (China Daily), China celebrates Space Day with a sneak peek at Tianwen 3's tech (2026)
       url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c10743241/content.html
+    - title: "NASA Technical Reports Server, ALH84001 review"
+      url: https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf
   verified: true
   notes: >-
     Five components: lander, ascender, service capsule, orbiter and reentry module (CNSA). Three
@@ -1164,6 +1271,11 @@
     Physics: the plutonium keeps decaying. NASA says engineering data could keep coming for some
     years after the science stops, and the probes could stay within reach of the Deep Space
     Network until about 2036.
+  meaning: >-
+    For half a century they have carried our questions farther than anything else, and
+    since 2012 they have sent back the only measurements ever made in interstellar
+    space. When they go quiet, nothing we've made will speak to us from out there until
+    another probe makes the decades-long trip.
   moments:
     - "When Voyager 1 went quiet for 48 hours in October 2026, mission manager Kareem Badaruddin said that at this point in the mission the team has to \"expect the unexpected.\""
   sources:
@@ -1175,6 +1287,8 @@
       url: https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/
     - title: NASA JPL, NASA engineers help prolong Voyager 2's science mission (2026)
       url: https://www.jpl.nasa.gov/news/nasa-engineers-help-prolong-voyager-2s-science-mission/
+    - title: "NASA Science, Voyager interstellar mission"
+      url: https://science.nasa.gov/mission/voyager/interstellar-mission/
   verified: true
   notes: >-
     Dated by NASA's "through about 2036" for staying in range of the Deep Space Network; the science
@@ -1243,6 +1357,11 @@
   cause: >-
     It has already slipped more than two years from the plan it was chosen with in 2019, and its
     cost has roughly doubled, to $3.35 billion. Its instruments are still being fitted.
+  meaning: >-
+    Titan is the only place besides Earth known to have rain, rivers, lakes and seas,
+    though of methane and ethane instead of water. Ingenuity showed powered flight works
+    on another world; Dragonfly would make it a way to explore, reaching ground no rover
+    could drive to.
   sources:
     - title: NASA Science, Dragonfly
       url: https://science.nasa.gov/mission/dragonfly/
@@ -1250,6 +1369,10 @@
       url: https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-rotorcraft-mission-to-saturns-moon-titan-confirmed/
     - title: NASA Science, NASA's Dragonfly gears up to probe Titan, element by element (2026)
       url: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
+    - title: "NASA Science, Titan facts"
+      url: https://science.nasa.gov/saturn/moons/titan/facts/
+    - title: "NASA, NASA's Ingenuity Mars helicopter succeeds in historic first flight (2021)"
+      url: https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/
   verified: true
   notes: >-
     One flight every one to two Titan days (a "Tsol" is about 16 Earth days); planned 3.3-year
@@ -1315,6 +1438,10 @@
   cause: >-
     It has never been tried, and the cubes must float so freely that nothing but the shape of
     space-time moves them. LISA Pathfinder showed in the 2010s that the technique could work.
+  meaning: >-
+    Almost everything astronomy knows has come from light, which can't reach us through
+    thick dust or from the universe's first moments. Gravitational waves pass through
+    everything, so LISA could pick up events no telescope will ever see.
   sources:
     - title: ESA, Capturing the ripples of spacetime, LISA gets go-ahead (2024)
       url: https://www.esa.int/articles/about-us/directorates/science/lisa/capturing-the-ripples-of-spacetime-lisa-gets-go-ahead
@@ -1377,6 +1504,11 @@
   cause: >-
     It isn't approved for building yet. After a redesign to cut its cost in 2022 and
     2023, it's due to be proposed for adoption in 2027.
+  meaning: >-
+    Earth's air blocks X-rays, so the hottest, most violent parts of the universe can
+    only be seen from space. NewAthena would show how black holes and the hot gas
+    between galaxies, invisible from the ground, shaped the galaxies we can see, our own
+    among them.
   sources:
     - title: ESA, NewAthena factsheet
       url: https://www.esa.int/missions/about-us/directorates/science/newathena-factsheet
@@ -1413,6 +1545,10 @@
   cause: >-
     It's still a concept: launch is expected in the 2040s at the earliest, the design (a mirror 6
     to 8 meters across) isn't settled, and early in 2026 a budget hold froze new spending on it.
+  meaning: >-
+    It's built to take on one of the oldest questions people have asked: are we alone?
+    Even a "no" from 25 worlds would tell us something about how rare a planet like
+    Earth may be.
   sources:
     - title: NASA Science, Habitable Worlds Observatory
       url: https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/
@@ -1574,6 +1710,11 @@
     No one knows yet how much ice there is or how hard it is to dig: only about 3.5 percent of the
     cold traps show ice at the surface, and they are some of the coldest, darkest places in the
     solar system.
+  meaning: >-
+    It would be the first time people lived off the land on another world, the step that
+    turns an expedition into a settlement.
+  moments:
+    - "The impact made no flash anyone could see right away, but a month later the mission's lead scientist, Anthony Colaprete, told reporters: \"Indeed, yes, we found water.\""
   sources:
     - title: "Watson, Murray and Brown, The behavior of volatiles on the lunar surface (1961)"
       url: https://authors.library.caltech.edu/records/x4pdh-e3f38
@@ -1583,6 +1724,8 @@
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6130389/
     - title: Cilliers, Hadler and Rasera, Toward the utilisation of resources in space (npj Microgravity, 2023)
       url: https://www.nature.com/articles/s41526-023-00274-3
+    - title: "CBC News, NASA's moon crash reveals 'lots of water' (2009)"
+      url: https://www.cbc.ca/news/science/nasa-s-moon-crash-reveals-lots-of-water-1.788340
   verified: true
   notes: >-
     LCROSS struck Cabeus crater on 9 October 2009; 155 +/- 12 kg of water vapor and ice in view.
@@ -1642,6 +1785,12 @@
     No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its
     solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its
     target or land on it.
+  meaning: >-
+    Metal for building in space wouldn't have to be lifted out of Earth's gravity.
+    AstroForge's chief executive, Matt Gialich, says the company's vision is to take all
+    precious-metal mining off Earth, which he calls "hugely environmentally damaging."
+  moments:
+    - "AstroForge gave its frank public account of the lost mission a title with a wink: \"Odin't.\""
   sources:
     - title: "NASA TT F-237, Collected works of K. E. Tsiolkovskiy, vol. II: Reactive flying machines (translation)"
       url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf
@@ -1655,6 +1804,8 @@
       url: https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/
     - title: Space.com, Asteroid-mining company AstroForge gets 1st-ever FCC license for commercial deep-space mission (2024)
       url: https://www.space.com/space-exploration/tech/asteroid-mining-company-astroforge-gets-1st-ever-fcc-license-for-commercial-deep-space-mission
+    - title: "Scripps News, The quest to mine precious metals in space (2024)"
+      url: https://www.kpax.com/the-quest-to-mine-precious-metals-in-space
   verified: true
   notes: >-
     Tsiolkovsky's asteroid rings are in "The Exploration of the Universe with Reaction Machines"
@@ -1710,12 +1861,18 @@
   cause: >-
     A station has to be big to turn slowly enough not to make people dizzy: the smaller
     the wheel, the faster it must spin. No crewed station has ever spun.
+  meaning: >-
+    Nearly every plan for living off Earth for good, from O'Neill's space cities to
+    generation ships, depends on it, because no one knows how little gravity people can
+    live with for a lifetime.
   quotes:
     - text: "There is an artificial gravity field. It makes the camera move back very rapidly."
       speaker: Dick Gordon
       context: aboard Gemini 11, 14 September 1966
       source: NASA, Sept. 14, 1966, Gemini XI artificial gravity experiment
       url: https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/
+  moments:
+    - "On a day off in June 1973, the first Skylab crew ran laps around the ring of storage lockers inside the station until they could stand upright on them, winning Pete Conrad a bet with friends in Houston. Flight controllers noticed the whole station start to turn."
   sources:
     - title: NASA, Sept. 14, 1966, Gemini XI artificial gravity experiment
       url: https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/
@@ -1725,6 +1882,10 @@
       url: https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf
     - title: NASA History Division, News and Notes 34-4, The centrifugal space station comes full circle (2017)
       url: https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf
+    - title: "NASA SP-4208, Living and Working in Space: A History of Skylab, chapter 15"
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm
+    - title: "Joseph P. Allen, Scientists in space, Physics Education (1973)"
+      url: https://doi.org/10.1088/0031-9120/8/7/002
   verified: true
   notes: >-
     Gemini 11's spin gave about 0.00015 g (NASA); a NASA history chapter gives 0.0005 g. Vast
@@ -1784,6 +1945,10 @@
     Launching collectors big enough to matter has always been too expensive, and the
     technology is still at the experiment stage. MAPLE's signal was far too weak to
     deliver usable power, and its team found heat a key weakness.
+  meaning: >-
+    Its supporters hope for clean power around the clock, with no fuel to burn and no
+    weather to stop it. Caltech's Ali Hajimiri imagines beaming it to remote regions and
+    to "areas devastated by war or natural disaster."
   moments:
     - "Donald Kessler's warning about space debris grew out of NASA's studies of giant solar power stations in orbit: in 1976 he was asked what would happen if one broke apart."
   sources:
@@ -1793,6 +1958,8 @@
       url: https://chic.caltech.edu/wp-content/uploads/2024/11/MAPLE.pdf
     - title: "Donald Kessler, A Partial History of Orbital Debris: A Personal View"
       url: https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf
+    - title: "Caltech, In a first, Caltech's Space Solar Power Demonstrator wirelessly transmits power in space (2023)"
+      url: https://www.caltech.edu/about/news/in-a-first-caltechs-space-solar-power-demonstrator-wirelessly-transmits-power-in-space
   verified: true
   notes: >-
     MAPLE launched 3 January 2023; beam-to-Earth detections on 23 May, 30 June and 28 July 2023.
@@ -1824,6 +1991,11 @@
   cause: >-
     It needs a working base on the Moon, a big power supply, and something in space to catch the
     loads, none of which exists yet.
+  meaning: >-
+    It would make the Moon, not Earth, the quarry and the launch pad for whatever people
+    build in space.
+  moments:
+    - "The MIT students who built the 1977 model, with Gerard O'Neill and Henry Kolm, used about $3,000 worth of scrounged parts. It ran several times a day at a Princeton conference that May, while crews from NOVA and the BBC filmed."
   sources:
     - title: "ISFDB, Arthur C. Clarke, Electromagnetic launching as a major contribution to space-flight (1950)"
       url: https://www.isfdb.org/cgi-bin/title.cgi?1393767=
@@ -1831,6 +2003,10 @@
       url: https://settlement.nss.org/spaceresvol2/electromag.html
     - title: "Arnold et al., Mass drivers I: electrical design (NASA SP-428, 1979)"
       url: https://settlement.nss.org/spaceres/III-1.html
+    - title: "Snow and Kolm, Electromagnetic launch of lunar material (NASA NTRS, 1992)"
+      url: https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf
+    - title: "Space Studies Institute, G. K. O'Neill newsletter, 12 June 1977"
+      url: https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/
   verified: true
   notes: >-
     The MIT model ("Mass Driver 1") was built in 1977 under Henry Kolm at the Francis Bitter
@@ -1863,6 +2039,11 @@
     six years still made healthy pups, but deep-space radiation does more damage. No one
     knows how a human pregnancy would go away from Earth's gravity, and there are
     ethical questions too, about whether people should try.
+  meaning: >-
+    It would mark the moment people stopped visiting space and started living there: the
+    first person whose home, from birth, is somewhere other than Earth.
+  moments:
+    - "In 1994 four medaka fish flew on Columbia with Japanese astronaut Chiaki Mukai and became the first vertebrates to mate in space. Mukai spotted the first baby fish to hatch in orbit; eight hatched before landing."
   sources:
     - title: Wakayama and Wakayama, The challenges and prospects of mammalian reproduction in extraterrestrial environments (2026)
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13286714/
@@ -1872,6 +2053,10 @@
       url: https://www.nature.com/articles/s41526-025-00535-3
     - title: Ruden and Rappolee, A review of the first two space embryo studies (2024)
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11654910/
+    - title: "NASA RP-1405, Second International Microgravity Laboratory (IML-2) final report"
+      url: https://ntrs.nasa.gov/api/citations/19970035095/downloads/19970035095.pdf
+    - title: "JAXA, Mukai's medaka experiment (FAQ, in Japanese)"
+      url: https://humans-in-space.jaxa.jp/faq/detail/000550.html
   verified: true
   notes: >-
     No "since" year: no clear first dreamer found. China's 2020 satellite study grew 3,400 mouse
@@ -1902,6 +2087,12 @@
     Mars's air is less than 1 percent as thick as Earth's, and today's technology can't
     thicken it. Ships can leave for Mars only about once every two years. And no one
     knows yet whether people could raise healthy children there.
+  meaning: >-
+    Supporters see a second home as insurance: no single disaster on Earth could end the
+    human story. It would also be the first home where no one could ever step outside
+    without a pressure suit.
+  moments:
+    - "In von Braun's novel, Mars is run by a leader elected for five years with the title \"Elon.\" The book stayed unpublished until 2006."
   sources:
     - title: "NASA, Humans to Mars: fifty years of mission planning, 1950-2000 (SP-2001-4521)"
       url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf
@@ -1915,6 +2106,8 @@
       url: https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars
     - title: NASA, Mars terraforming not possible using present-day technology (2018)
       url: https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/
+    - title: "Snopes, Unpacking claim famed rocket scientist 'predicted' in 1953 that Elon Musk would be leader of Mars (2025)"
+      url: https://www.snopes.com/news/2025/02/04/musk-leader-mars/
   verified: true
   notes: >-
     Its appendix came out as Das Marsprojekt (1952) and The Mars Project (1953); a ghostwritten
@@ -1977,6 +2170,10 @@
   cause: >-
     Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended
     on mining the Moon and cheap launches, neither of which came.
+  meaning: >-
+    It flips the usual question. Instead of searching for a planet to live on, people
+    would build the world they want, choosing its weather, its gravity and its
+    landscape.
   moments:
     - "NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge across a bay like San Francisco's."
   sources:
@@ -2081,6 +2278,11 @@
     The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own
     weight, and carbon nanotubes, the best hope, have so far been made only about half a meter
     long.
+  meaning: >-
+    Getting to orbit would stop being a violent, costly event and become more like a
+    long elevator ride, something ordinary people might one day do.
+  moments:
+    - "Yuri Artsutanov first described his cable in the youth section of the newspaper Komsomolskaya Pravda, on 31 July 1960, under the headline \"To the Cosmos by Electric Train.\""
   sources:
     - title: Chen et al., History of the tether concept and tether missions, a review (2013)
       url: https://doi.org/10.1155/2013/502973
@@ -2092,6 +2294,10 @@
       url: https://arxiv.org/abs/1609.00709
     - title: Pearson et al., The lunar space elevator (IAC, 2004)
       url: https://doi.org/10.2514/6.iac-04-iaa.3.8.3.07
+    - title: "International Space Elevator Consortium, Space elevator history"
+      url: https://www.isec.org/history
+    - title: "International Space Elevator Consortium, newsletter in memory of Yuri Artsutanov (February 2019)"
+      url: https://www.isec.org/space-elevator-newsletter-2019-february
   verified: true
   notes: >-
     Artsutanov's piece ran in Komsomolskaya Pravda on 31 July 1960. Isaacs and colleagues
@@ -2137,6 +2343,10 @@
     Distance: 550 times Earth's distance from the Sun is more than three times as far as Voyager 1
     has gone in half a century. And each telescope can study only the one star system directly
     behind the Sun from where it sits.
+  meaning: >-
+    For the Pale Blue Dot, Voyager 1 looked back from about 6 billion km, and Earth
+    filled less than a pixel. Out at the Sun's focus, a telescope could do the opposite,
+    turning a world light-years away into a picture of a place.
   sources:
     - title: "Von Eshleman, Gravitational lens of the Sun: its potential for observations and communications over interstellar distances (Science, 1979)"
       url: https://www.science.org/doi/10.1126/science.205.4411.1133
@@ -2146,6 +2356,8 @@
       url: https://academic.oup.com/mnras/article/515/4/6122/6652111
     - title: NASA Science, Where are Voyager 1 and Voyager 2 now?
       url: https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/
+    - title: "NASA Science, Voyager 1's Pale Blue Dot"
+      url: https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/
   verified: true
   notes: >-
     The focus begins at about 548 AU. Voyager 1 was about 16.1 billion miles (about 173 AU) away in
@@ -2192,6 +2404,12 @@
     The lasers would need about 100 gigawatts, and laser power would have to get
     thousands of times cheaper. Sails thinner than plastic wrap would have to survive
     40,000 g. People who worked on it now talk of 30 to 50 years of hard work.
+  meaning: >-
+    It would be the first thing people have ever sent to another star on purpose, and
+    the first close look at a planet circling another sun. A trip of about 20 years
+    would put the stars within a single career.
+  moments:
+    - "Yuri Milner announced Starshot 55 years to the day after Yuri Gagarin's flight, calling it the next great leap. Stephen Hawking added: \"Sooner or later, we must look to the stars.\""
   sources:
     - title: Scientific American, How a billionaire's plan to reach another star fell apart (2025)
       url: https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/
@@ -2199,6 +2417,8 @@
       url: https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html
     - title: "Breakthrough Initiatives, Target: Proxima b"
       url: https://breakthroughinitiatives.org/target/3
+    - title: "Breakthrough Initiatives, Milner and Hawking announce Breakthrough Starshot (2016)"
+      url: https://breakthroughinitiatives.org/news/4
   verified: true
   notes: >-
     Worden: "We have put the program on hold and are working to transition portions to others"
@@ -2248,6 +2468,10 @@
     Mars has lost most of its early air to space, and what's left isn't enough. NASA says
     terraforming isn't possible with today's technology, and that any attempt lies very far in the
     future.
+  meaning: >-
+    It would be the largest project people have ever attempted: changing a whole
+    planet's climate on purpose. It would also raise a hard question: if Mars has life
+    of its own, even microbes, should we change its world?
   sources:
     - title: NASA, Mars terraforming not possible using present-day technology (2018)
       url: https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/
@@ -2315,6 +2539,11 @@
   cause: >-
     With today's rockets, even the nearest star is thousands of years away. A ship would have to
     keep people alive, healthy and getting along for generations, with no help from home.
+  meaning: >-
+    It would ask more of people than any voyage ever has: the ones who leave would never
+    arrive, and the ones who arrive would never have seen Earth.
+  moments:
+    - "If atomic energy couldn't be tamed, Robert Goddard wondered whether travelers could be dried out and frozen for the voyage, with the pilot woken every 10,000 years to check the course."
   sources:
     - title: Smithsonian National Air and Space Museum, Robert Goddard, secret space visionary (2026)
       url: https://www.airandspace.si.edu/stories/editorial/robert-goddard-secret-space-visionary
@@ -2352,6 +2581,9 @@
   cause: >-
     It would take energy and machinery on a scale no one knows how to build. For now it's a thought
     experiment about what a far-future civilization might do.
+  meaning: >-
+    It's the one answer to the brightening Sun that doesn't mean leaving home. A
+    civilization that could do it would be thinking in billions of years.
   sources:
     - title: Lingam and Loeb, Constraints on the abundance of 0.01c stellar engines in the Milky Way (2020)
       url: https://arxiv.org/abs/2009.08874
@@ -2417,6 +2649,8 @@
       source: NASA TT F-237, Collected works of K. E. Tsiolkovskiy, vol. II (translation)
       url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf
       note: "Usually quoted as \"Earth is the cradle of humanity, but one cannot live in the cradle forever\" and dated to a 1911 letter; this is NASA's translation of the passage in his 1911-12 article."
+  moments:
+    - "Its authors noted a side effect: the passing rock would probably pull the Moon away from Earth, unless some of the flybys were spent herding it along too."
   sources:
     - title: "Korycansky, Laughlin and Adams, Astronomical engineering: a strategy for modifying planetary orbits (2001)"
       url: https://arxiv.org/abs/astro-ph/0102126
@@ -2485,6 +2719,12 @@
     their own for thousands of years, and a civilization would have to keep wanting to spread for
     millions. The same math raises an old puzzle, the Fermi paradox: if spreading is this easy, why
     haven't we seen anyone who did it?
+  meaning: >-
+    Life from one small planet would no longer depend on any one star: whatever happened
+    to Earth, the story would go on. And if no one else has done it, we might be the
+    first to try.
+  moments:
+    - "The puzzle began over lunch at Los Alamos around 1950, when Enrico Fermi suddenly asked Edward Teller, Herbert York and Emil Konopinski, \"Where is everybody?\" They laughed, because they all knew at once that he meant beings from other worlds."
   sources:
     - title: "Carroll-Nellenback, Frank, Wright and Scharf, The Fermi paradox and the Aurora effect (Astronomical Journal, 2019)"
       url: https://iopscience.iop.org/article/10.3847/1538-3881/ab31a3
@@ -2494,6 +2734,8 @@
       url: https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/
     - title: "NASA TT F-237, Collected works of K. E. Tsiolkovskiy, vol. II: Reactive flying machines (translation)"
       url: https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf
+    - title: "Eric M. Jones, \"Where is everybody?\" An account of Fermi's question (Los Alamos, LA-10311-MS, 1985)"
+      url: https://www.osti.gov/biblio/5746675
   verified: true
   notes: >-
     Kalin's far-future pick (2026-12-20). Hart and Tipler estimated about 650,000 years to cross

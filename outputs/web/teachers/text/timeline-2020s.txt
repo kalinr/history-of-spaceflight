@@ -341,11 +341,12 @@ Threads: Looking back at Earth, Opening space to everyone
 
 ## 2 November 2025 | United States (Starcloud, with NVIDIA): A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare
 Page: https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
-In short: Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful than any computer flown before, had trained a small language model on the complete works of Shakespeare. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
+In short: The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful than any computer flown before. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
 What they wanted: Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found in them, a kilobyte instead of hundreds of gigabytes.
 Why it mattered: It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
 Moments:
 - Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
+- Within weeks of launch, the H100 had trained a small language model on the complete works of Shakespeare.
 People: Philip Johnston, Ezra Feilden, Adi Oltean
 Threads: Opening space to everyone
 

@@ -344,7 +344,7 @@ What they wanted: Donald Kessler had spent years working out how often meteoroid
 Why it mattered: It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
 Moments:
 - Donald Kessler's interest began in 1963, when his first boss, Burton Cour-Palais, asked him, then a young co-op student, to work out the danger meteoroids posed to a crewed mission to Mars.
-- John Gabbard of NORAD, who unofficially kept a record of satellite breakups, called the cascade the "Kessler syndrome" while talking to a reporter about the paper. The name stuck.
+- Donald Kessler's friend at NORAD, John Gabbard, kept an unofficial record of satellite breakups. The name came up when Gabbard talked to a reporter about the paper, and it stuck.
 - Donald Kessler said he never meant a cascade over days or months, as films show it, but a danger that rises slowly over decades.
 Voices:
 - "I was convinced that it couldn't not be bad." (Donald Kessler, in 2025, remembering why he did the math)

@@ -4771,12 +4771,11 @@ DTEND;VALUE=DATE:20251103
 RRULE:FREQ=YEARLY
 SUMMARY:2025: A data-center chip reaches orbit\, and the first AI model tra
  ined in space learns to talk like Shakespeare
-DESCRIPTION:Within weeks\, the fridge-sized satellite’s NVIDIA H100\, abo
- ut a hundred times more powerful than any computer flown before\, had trai
- ned a small language model on the complete works of Shakespeare. A copy of
-  Google’s Gemma model\, also aboard\, opened its first message from orbi
- t with “Greetings\, Earthlings!”\n\nhttps://www.kalinflash.com/spacefl
- ight/2025-11-02-starcloud-1/
+DESCRIPTION:The fridge-sized satellite’s NVIDIA H100 was about a hundred 
+ times more powerful than any computer flown before. A copy of Google’s G
+ emma model\, also aboard\, opened its first message from orbit with “Gre
+ etings\, Earthlings!”\n\nhttps://www.kalinflash.com/spaceflight/2025-11-
+ 02-starcloud-1/
 URL:https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
 TRANSP:TRANSPARENT
 END:VEVENT

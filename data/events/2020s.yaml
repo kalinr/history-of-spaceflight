@@ -3058,9 +3058,8 @@
   threads: [opening-space-to-everyone]
   tier: 4
   teaser: >-
-    Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more
-    powerful than any computer flown before, had trained a small language model on the
-    complete works of Shakespeare. A copy of Google's Gemma model, also aboard, opened
+    The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful
+    than any computer flown before. A copy of Google's Gemma model, also aboard, opened
     its first message from orbit with "Greetings, Earthlings!"
   goal: >-
     Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI
@@ -3075,6 +3074,7 @@
     permission to launch up to a million computing satellites.
   moments:
     - "Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth."
+    - "Within weeks of launch, the H100 had trained a small language model on the complete works of Shakespeare."
   sources:
     - title: IEEE Spectrum, Nvidia sends a powerful GPU to space (2025)
       url: https://spectrum.ieee.org/nvidia-h100-space

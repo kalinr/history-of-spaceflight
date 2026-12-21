@@ -1699,7 +1699,7 @@ Each crash would scatter fragments that cause more crashes, until a miniature as
 > “I was convinced that it couldn't not be bad.” — Donald Kessler, in 2025, remembering why he did the math  
 
 - Donald Kessler's interest began in 1963, when his first boss, Burton Cour-Palais, asked him, then a young co-op student, to work out the danger meteoroids posed to a crewed mission to Mars.
-- John Gabbard of NORAD, who unofficially kept a record of satellite breakups, called the cascade the "Kessler syndrome" while talking to a reporter about the paper. The name stuck.
+- Donald Kessler's friend at NORAD, John Gabbard, kept an unofficial record of satellite breakups. The name came up when Gabbard talked to a reporter about the paper, and it stuck.
 - Donald Kessler said he never meant a cascade over days or months, as films show it, but a danger that rises slowly over decades.
 
 <sub>Tier 4 PDF · Threads: The junk we leave behind, Hard truths · Sources: [agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JA083iA06p02637) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19780057167) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/KesSym.html) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/a-conversation-with-donald-kessler/)</sub>
@@ -4450,13 +4450,14 @@ Shubhanshu Shukla became the first Indian aboard the space station and the first
 ### 2 November 2025 · United States · Starcloud, with NVIDIA
 **A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare**
 
-Within weeks, the fridge-sized satellite's NVIDIA H100, about a hundred times more powerful than any computer flown before, had trained a small language model on the complete works of Shakespeare. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
+The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful than any computer flown before. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
 
 *What they wanted:* Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found in them, a kilobyte instead of hundreds of gigabytes.
 
 *Why it mattered:* It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
 
 - Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
+- Within weeks of launch, the H100 had trained a small language model on the complete works of Shakespeare.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spectrum.ieee.org](https://spectrum.ieee.org/nvidia-h100-space) · [blogs.nvidia.com](https://blogs.nvidia.com/blog/starcloud/) · [cnbc.com](https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html) · [starcloud.com](https://www.starcloud.com/starcloud-1) · [orbiteconomics.com](https://orbiteconomics.com/spacex-starmind/)</sub>
 
@@ -4645,7 +4646,7 @@ Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun
 **The first commercial space station goes into orbit**
 *Coming up, as of 20 December 2026.*
 
-Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station. Its first launch target was August 2025.
+Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
 
 *What they want:* Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
 
@@ -4665,6 +4666,8 @@ No spacecraft has ever handed another a big load of supercold fuel in orbit, and
 
 *What stands in the way:* The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still carries well under the 100 to 200 tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.
 
+*Why it would matter:* If fuel can be moved in orbit, how far a ship can go stops depending on how big a rocket can be built and starts depending on how often rockets can fly. Spaceflight would work more like shipping, with filling stations along the way.
+
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/)</sub>
 
 ### 2027 · United States · NASA + European Space Agency
@@ -4677,9 +4680,11 @@ Artemis III was supposed to be the Moon landing. Instead, three spacecraft launc
 
 *What stands in the way:* It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
 
+*Why it would matter:* Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17 left the Moon in 1972.
+
 > “Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon.” — Jeremy Parsons, NASA's Artemis program manager, October 2026  
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/)</sub>
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/)</sub>
 
 ### 2027 (its partners' date) · China · CNSA
 **China sends a hopper into a dark crater at the Moon's south pole to look for ice *(unverified)***
@@ -4691,7 +4696,9 @@ Future Moon bases want polar ice to drink, breathe and burn. The hopper is one o
 
 *What stands in the way:* China pulled it from its 2026 launch window in August 2026 without giving a reason. The 2027 date comes from its international partners, not from China.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [azmth.space](https://azmth.space/answers/china-moon-mission) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670178/content.html)</sub>
+*Why it would matter:* NASA's first crew back on the Moon is to land in the same south polar region where China is building its research station, so what Chang'e-7 finds will help decide how people live there.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [azmth.space](https://azmth.space/answers/china-moon-mission) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10670178/content.html) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/)</sub>
 
 ### 2027 (India's target) · India · ISRO
 **India launches its own astronauts on its own rocket**
@@ -4703,7 +4710,9 @@ Indians have flown on Soviet and American spacecraft. Gaganyaan would carry thre
 
 *What stands in the way:* The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6) · [ndtv.com](https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826) · [flightglobal.com](https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/) · [thespaceroad.com](https://thespaceroad.com/articles/gaganyaan-astronauts/)</sub>
+*Why it would matter:* India would become the fourth country to launch people into space on its own, after the Soviet Union, the United States and China.
+
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6) · [ndtv.com](https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826) · [flightglobal.com](https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/) · [thespaceroad.com](https://thespaceroad.com/articles/gaganyaan-astronauts/) · [pib.gov.in](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1779647&lang=2&reg=48)</sub>
 
 ### First flights from 2027 · United States · SpaceX, Google, Starcloud, Blue Origin, NVIDIA
 **The first data centers go into orbit**
@@ -4714,6 +4723,8 @@ In November 2026 the FCC let SpaceX launch up to a million computing satellites,
 *What they want:* The companies behind them say AI's data centers are straining power grids and water supplies on Earth, and they want to move that computing into orbit. SpaceX's Starmind plan covers up to 1,000,000 satellites, and NVIDIA says its Kyber Galaxy, built with SpaceX, launches in 2027. Starcloud has filed for 88,000 satellites and Blue Origin for 51,600. Google plans two linked Suncatcher satellites in 2027 and rack-sized ones on a New Glenn in early 2029.
 
 *What stands in the way:* Heat is the hardest problem: in a vacuum, chips can shed heat only through radiators, which are among the heaviest parts of a satellite. Radiation flips bits, nothing can be fixed by hand, and every satellite adds to crowded orbits. Google's project lead, Travis Beals, doesn't expect computing in space to beat the ground on cost for more than five years.
+
+*Why it would matter:* It would make orbit part of the machinery behind everyday life on the ground, as weather and navigation satellites already are, and fill low orbit with far more satellites than have ever flown. That's also why it bears on the debris cascade further down this timeline.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [orbiteconomics.com](https://orbiteconomics.com/spacex-starmind/) · [thespacewiki.com](https://thespacewiki.com/wiki/project_suncatcher) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/) · [npr.org](https://www.npr.org/2026/10/01/nx-s1-5983697/project-suncatcher-google-ai-data-center-space) · [techcrunch.com](https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/)</sub>
 
@@ -4727,7 +4738,9 @@ Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong s
 
 *What stands in the way:* Delays have pushed its launch four years past the original 2023 target, and astronomers outside China are still waiting to learn how they'll get its data.
 
-<sub>Tier 4 PDF · Sources: [space.com](https://www.space.com/astronomy/china-previews-how-powerful-its-new-xuntian-space-telescope-will-be-ahead-of-2027-launch-video) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/chinas-space-telescope-aims-to-unlock-cosmic-mysteries-will-international-science-benefit/)</sub>
+*Why it would matter:* Space telescopes usually fly until something breaks. Like Hubble, whose last service call was in 2009, Xuntian is built to be fixed and upgraded by astronauts, so it could keep getting better for years.
+
+<sub>Tier 4 PDF · Sources: [space.com](https://www.space.com/astronomy/china-previews-how-powerful-its-new-xuntian-space-telescope-will-be-ahead-of-2027-launch-video) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/chinas-space-telescope-aims-to-unlock-cosmic-mysteries-will-international-science-benefit/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/)</sub>
 
 ### 2027 · European Space Agency
 **Europe's PLATO goes looking for rocky planets around stars like the Sun**
@@ -4739,7 +4752,9 @@ Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hun
 
 *What stands in the way:* Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in the second quarter of 2027.
 
-<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/articles/news-media/esa-s-highlights-for-2026)</sub>
+*Why it would matter:* ESA says no planet-hunting space telescope has yet been able to spot Earth-like planets in the habitable zones of Sun-like stars. PLATO is built to start answering how common worlds like ours are, and which deserve a closer look for signs of life.
+
+<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/articles/news-media/esa-s-highlights-for-2026) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/plato/top-five-mysteries-plato-will-investigate) · [sci.esa.int](https://sci.esa.int/web/plato/-/42277-science)</sub>
 
 ### Late 2027 or early 2028 · United States · SpaceX and Blue Origin, for NASA
 **Starship and Blue Moon each land on the Moon with no one aboard**
@@ -4751,7 +4766,9 @@ Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode on
 
 *What stands in the way:* Starship can't go without orbital refueling, which SpaceX hasn't shown yet, and Blue Origin's lander needs four New Glenn launches. Some things a crew needs won't be tested on the Moon at all: Starship's elevator, which lowers astronauts about 15 stories to the ground, will be checked in a lab instead.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/)</sub>
+*Why it would matter:* They would be the first craft built to carry people to land on the Moon in more than half a century, and every problem they find with no one aboard is one a crew won't meet.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/)</sub>
 
 ### By the end of 2028 · United States · NASA
 **People walk on the Moon again, for the first time since 1972**
@@ -4763,7 +4780,9 @@ Two of the four astronauts are to spend about four days near the Moon's south po
 
 *What stands in the way:* The landers set the pace: Starship needs refueling it hasn't yet demonstrated, and each lander must first make an uncrewed landing. NASA also hasn't decided whether its SLS rocket will fly with a new upper stage or the last of its old ones.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/)</sub>
+*Why it would matter:* For more than half a century, the only people to walk on another world were the twelve men of Apollo. Artemis IV would hand the Moon to a generation that has only seen moonwalks in old footage, with the stated aim of staying.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [science.nasa.gov](https://science.nasa.gov/moon/exploration/)</sub>
 
 ### Late 2028 at the earliest · United States · SpaceX
 **The first Starship heads for Mars, with no one aboard**
@@ -4774,6 +4793,8 @@ Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said
 *What they want:* SpaceX was founded to make humans a multiplanetary species. It wants uncrewed Starships to land on Mars first, proving the landing and delivering cargo ahead of crews and, eventually, a self-sustaining city.
 
 *What stands in the way:* Everything a Moon landing needs, plus more: refueling in orbit many times over, a landing in Mars's thin air, and launch windows that open only about every two years. In February 2026 SpaceX moved its Mars work behind the Moon.
+
+*Why it would matter:* No spacecraft built to carry people has ever landed on another planet. Even an empty Starship on Mars would be the first step from robots exploring Mars to people living there.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [theprint.in](https://theprint.in/feature/elon-musk-spacex-astronauts-on-moon-2028/3119707/)</sub>
 
@@ -4787,6 +4808,8 @@ It's built around the power and propulsion module NASA made for the Gateway, its
 
 *What stands in the way:* It has to be ready for a Mars launch window in December 2028 that won't move, and NASA says that deadline forces decisions decades of study never did. The United States hasn't flown a reactor in space in about 60 years.
 
+*Why it would matter:* Sunlight fades with distance, so solar panels give less and less the farther a spacecraft goes from the Sun; a reactor doesn't care. Proving one can drive a spacecraft would open the outer solar system, and long crewed trips, to far more power.
+
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/)</sub>
 
 ### 13 April 2029 · European Space Agency · Ramses + Japan · JAXA + United States · NASA (OSIRIS-APEX)
@@ -4799,7 +4822,9 @@ A rock more than 300 meters across will pass about 32,000 km above the ground, i
 
 *What stands in the way:* Nothing can delay Apophis. Only the spacecraft can miss it: Ramses must launch in spring 2028, less than three and a half years after its contract was signed, a very short time to build a deep-space probe.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [echo.jpl.nasa.gov](https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html) · [esa.int](https://www.esa.int/cs/articles/ramses-esa-s-mission-to-asteroid-apophis) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/operations/first-switch-on-for-esa-jaxa-ramses-asteroid-mission) · [chances.unibe.ch](https://chances.unibe.ch/instrument__mission/mission_overview/index_eng.html)</sub>
+*Why it would matter:* Soon after its discovery in 2004, early calculations gave Apophis a 2.7 percent chance of hitting Earth in 2029, until more observations ruled it out, along with any risk for at least a century. Instead of a threat, its flyby is a free experiment in how a rock this size behaves, the kind of knowledge we'd need to push one aside someday.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [echo.jpl.nasa.gov](https://echo.jpl.nasa.gov/asteroids/apophis.2029.goldstone.planning.html) · [esa.int](https://www.esa.int/cs/articles/ramses-esa-s-mission-to-asteroid-apophis) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/operations/first-switch-on-for-esa-jaxa-ramses-asteroid-mission) · [chances.unibe.ch](https://chances.unibe.ch/instrument__mission/mission_overview/index_eng.html) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/scientists-planning-now-for-asteroid-flyby-a-decade-away/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-analysis-earth-is-safe-from-asteroid-apophis-for-100-plus-years/)</sub>
 
 ### August 2029 · United States · NASA
 **NASA's Psyche reaches a world made largely of metal**
@@ -4810,6 +4835,8 @@ It will be the first close look at an asteroid with more metal than rock or ice.
 *What they want:* The spacecraft is to orbit the asteroid Psyche for about two years, photographing and mapping it and working out what it's made of.
 
 *What stands in the way:* It's already on its way, launched in October 2023, so only a failure during the cruise could stop it.
+
+*Why it would matter:* Psyche could be part or all of the iron core of a world that never finished forming. No one can drill down to Earth's own metal core, so this may be the closest look we ever get at the heart of a rocky planet like ours.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/psyche/mission-overview/)</sub>
 
@@ -4823,6 +4850,8 @@ It would make China the second country to put people on the Moon. The rocket, ca
 
 *What stands in the way:* None of the craft has flown with a crew: the Mengzhou capsule's first uncrewed orbital flight is expected in the first half of 2027, and an uncrewed landing of the Lanyue lander comes before the crewed one.
 
+*Why it would matter:* Two countries walking on the Moon within a few years of each other would turn it from a place visited in the past into one shared in the present, with the questions about rules and room that sharing brings.
+
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [english.news.cn](https://english.news.cn/20260211/7b5dd00e1480414c9d529d252be7962a/c.html) · [azmth.space](https://azmth.space/answers/china-moon-mission) · [english.news.cn](https://english.news.cn/20240905/9ceea75f433a488ead1689d2847dab4a/c.html)</sub>
 
 ### 2030 · United States · NASA, with the Department of Energy
@@ -4835,7 +4864,9 @@ Nights on the Moon last about two weeks, too long for batteries. NASA wants a 20
 
 *What stands in the way:* By its own count, NASA spent more than $200 million on surface reactors from 2000 on without getting one near flight. Proposals for this one were due on 21 December 2026.
 
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf)</sub>
+*Why it would matter:* Power is the difference between visiting the Moon and living there. Apollo 17's crew, the last to go, stayed about 75 hours; a base with a reactor could stay for years.
+
+<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/)</sub>
 
 ### April 2030 and July 2031 · United States · NASA + European Space Agency
 **Two spacecraft reach Jupiter to explore its ocean moons**
@@ -4846,6 +4877,8 @@ Europa Clipper will use the moon Ganymede as a brake on the way in, then swoop p
 *What they want:* NASA built Europa Clipper to find out whether Europa, with its ocean under the ice, has conditions that could support life. ESA's Juice is to study Jupiter and three of its icy moons, Ganymede, Callisto and Europa, for at least three years.
 
 *What stands in the way:* Both are already on the way (Juice launched in 2023, Europa Clipper in 2024), so only a failure on the long cruise could stop them.
+
+*Why it would matter:* Europa's ocean may hold more than twice as much water as all of Earth's oceans combined. If either spacecraft finds the ingredients for life there, places that could support life may be common in the solar system, even far from the Sun's warmth.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/europa-clipper/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/press-kits/europa-clipper/mission/) · [esa.int](https://www.esa.int/ga/articles/about-us/directorates/science/juice/juice-factsheet) · [science.nasa.gov](https://science.nasa.gov/mission/juice/)</sub>
 
@@ -4859,7 +4892,9 @@ A SpaceX-built tug will push the station that former rivals spent more than a de
 
 *What stands in the way:* The Government Accountability Office warned that if commercial stations aren't ready in time, the United States could be left without a place of its own in orbit.
 
-<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [gao.gov](https://www.gao.gov/assets/gao-26-107805.pdf)</sub>
+*Why it would matter:* It would close the home that showed former rivals could become partners, lived in without a break since November 2000. What replaces it, in orbit and between those countries, is still open.
+
+<sub>Tier 4 PDF · Threads: Rivals to partners · Sources: [gao.gov](https://www.gao.gov/assets/gao-26-107805.pdf) · [nasa.gov](https://www.nasa.gov/history/space-station-20th-expedition-1-arrives-at-the-international-space-station/)</sub>
 
 ### 2031 · Japan · JAXA
 **Japan's MMX brings home samples from the Martian moon Phobos**
@@ -4871,7 +4906,9 @@ Its capsule, carrying at least 10 grams of Phobos, is to land in the Australian 
 
 *What stands in the way:* It's on its way, launched on 20 October 2026. Next it must reach Mars in summer 2027 and land twice on a small moon whose gravity is barely there.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2026/10/20261020-1_e.html) · [mmx.jaxa.jp](https://www.mmx.jaxa.jp/en/) · [sj.jst.go.jp](https://sj.jst.go.jp/stories/2026/s1204-01p.html) · [esa.int](https://www.esa.int/media/about-us/directorates/science/space-science/mmx-lifts-off-to-mars-s-moon-phobos)</sub>
+*Why it would matter:* Phobos's dust may hold bits of Mars blasted off by impacts throughout its history, including fragile rocks that never survive the trip to Earth as meteorites. Those grains could show how Mars's surface changed over time in ways no meteorite can.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [global.jaxa.jp](https://global.jaxa.jp/press/2026/10/20261020-1_e.html) · [mmx.jaxa.jp](https://www.mmx.jaxa.jp/en/) · [sj.jst.go.jp](https://sj.jst.go.jp/stories/2026/s1204-01p.html) · [esa.int](https://www.esa.int/media/about-us/directorates/science/space-science/mmx-lifts-off-to-mars-s-moon-phobos) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/symposium/abstract/2021/S6-3_Fujiya.pdf)</sub>
 
 ### Around 2031 · China · CNSA
 **China brings rock home from Mars**
@@ -4883,7 +4920,9 @@ China plans to drill 2 meters down, deeper than anyone has sampled Mars, and to 
 
 *What stands in the way:* Some of its key technologies are still being developed. Before the trip home it needs a landing, the first launch ever made from Mars, and a meeting in Mars orbit.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [english.www.gov.cn](https://english.www.gov.cn/news/202507/23/content_WS68803af3c6d0868f4e8f45d3.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10743241/content.html)</sub>
+*Why it would matter:* The only pieces of Mars on Earth so far are meteorites, and the argument over whether one of them, ALH84001, holds signs of life has never been settled. Rock gathered on purpose, from a known place, is the best chance of finding out whether life ever began on Mars.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [english.www.gov.cn](https://english.www.gov.cn/news/202507/23/content_WS68803af3c6d0868f4e8f45d3.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10743241/content.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20000085548/downloads/20000085548.pdf)</sub>
 
 ### Late 2034 · United States · NASA, Johns Hopkins APL
 **NASA's Dragonfly starts flying across Saturn's moon Titan**
@@ -4895,7 +4934,9 @@ About once every 16 Earth days, the rotorcraft is to fly miles through Titan's s
 
 *What stands in the way:* It has already slipped more than two years from the plan it was chosen with in 2019, and its cost has roughly doubled, to $3.35 billion. Its instruments are still being fitted.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/dragonfly/) · [science.nasa.gov](https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-rotorcraft-mission-to-saturns-moon-titan-confirmed/) · [science.nasa.gov](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)</sub>
+*Why it would matter:* Titan is the only place besides Earth known to have rain, rivers, lakes and seas, though of methane and ethane instead of water. Ingenuity showed powered flight works on another world; Dragonfly would make it a way to explore, reaching ground no rover could drive to.
+
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/dragonfly/) · [science.nasa.gov](https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-rotorcraft-mission-to-saturns-moon-titan-confirmed/) · [science.nasa.gov](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/) · [science.nasa.gov](https://science.nasa.gov/saturn/moons/titan/facts/) · [nasa.gov](https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/)</sub>
 
 ### 2035 · European Space Agency
 **LISA starts listening for gravitational waves from space**
@@ -4906,6 +4947,8 @@ Three spacecraft 2.5 million km apart will bounce lasers between gold-platinum c
 *What they want:* ESA wants the first gravitational-wave observatory in space, to hear what detectors on the ground can't: the slow ripples from giant black holes merging at the centers of galaxies, tens of thousands of pairs of stars in our own galaxy, and perhaps echoes from the earliest moments of the universe.
 
 *What stands in the way:* It has never been tried, and the cubes must float so freely that nothing but the shape of space-time moves them. LISA Pathfinder showed in the 2010s that the technique could work.
+
+*Why it would matter:* Almost everything astronomy knows has come from light, which can't reach us through thick dust or from the universe's first moments. Gravitational waves pass through everything, so LISA could pick up events no telescope will ever see.
 
 <sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/articles/about-us/directorates/science/lisa/capturing-the-ripples-of-spacetime-lisa-gets-go-ahead) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/lisa/lisa-factsheet) · [science.esa.int](https://www.science.esa.int/web/cm25/lisa)</sub>
 
@@ -4919,9 +4962,11 @@ Their plutonium power drops by about 4 watts a year. When it runs out, the two f
 
 *What stands in the way:* Physics: the plutonium keeps decaying. NASA says engineering data could keep coming for some years after the science stops, and the probes could stay within reach of the Deep Space Network until about 2036.
 
+*Why it would matter:* For half a century they have carried our questions farther than anything else, and since 2012 they have sent back the only measurements ever made in interstellar space. When they go quiet, nothing we've made will speak to us from out there until another probe makes the decades-long trip.
+
 - When Voyager 1 went quiet for 48 hours in October 2026, mission manager Kareem Badaruddin said that at this point in the mission the team has to "expect the unexpected."
 
-<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/) · [science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-engineers-help-prolong-voyager-2s-science-mission/)</sub>
+<sub>Tier 4 PDF · Threads: Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/) · [science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/nasa-engineers-help-prolong-voyager-2s-science-mission/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/interstellar-mission/)</sub>
 
 ### Late 2030s · European Space Agency
 **NewAthena, the largest X-ray observatory ever built, goes up**
@@ -4932,6 +4977,8 @@ It's meant to map gas millions of degrees hot in the space between galaxies, and
 *What they want:* ESA wants NewAthena to answer how ordinary matter gathers into galaxies and clusters, and how black holes grow and shape what's around them. It's designed to beat any X-ray mission so far by more than ten times in several ways, and to turn quickly toward sudden events, such as those LISA is to hear.
 
 *What stands in the way:* It isn't approved for building yet. After a redesign to cut its cost in 2022 and 2023, it's due to be proposed for adoption in 2027.
+
+*Why it would matter:* Earth's air blocks X-rays, so the hottest, most violent parts of the universe can only be seen from space. NewAthena would show how black holes and the hot gas between galaxies, invisible from the ground, shaped the galaxies we can see, our own among them.
 
 <sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/science/newathena-factsheet) · [the-athena-x-ray-observatory.eu](https://www.the-athena-x-ray-observatory.eu/en/mission/status-and-milestones)</sub>
 
@@ -4944,6 +4991,8 @@ Its main job: take pictures of about 25 possibly habitable planets around other 
 *What they want:* NASA wants its next great observatory after Roman to be the first telescope designed from the start to search for signs of life on planets around other stars. It will need a coronagraph to block a star's glare well enough to see a faint planet beside it. Roman's coronagraph, which worked in its first test in December 2026, is a step toward that.
 
 *What stands in the way:* It's still a concept: launch is expected in the 2040s at the earliest, the design (a mirror 6 to 8 meters across) isn't settled, and early in 2026 a budget hold froze new spending on it.
+
+*Why it would matter:* It's built to take on one of the oldest questions people have asked: are we alone? Even a "no" from 25 worlds would tell us something about how rare a planet like Earth may be.
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/) · [phys.org](https://phys.org/news/2026-10-nasa-team-habitable-worlds-observatory.html) · [nsf-gov-resources.nsf.gov](https://nsf-gov-resources.nsf.gov/files/2026-AAAC-Annual-Report.pdf) · [spacenews.com](https://spacenews.com/senate-appropriations-bill-wants-to-speed-up-work-on-habitable-worlds-observatory/) · [nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)</sub>
 
@@ -4978,7 +5027,11 @@ In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole
 
 *What stands in the way:* No one knows yet how much ice there is or how hard it is to dig: only about 3.5 percent of the cold traps show ice at the surface, and they are some of the coldest, darkest places in the solar system.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [authors.library.caltech.edu](https://authors.library.caltech.edu/records/x4pdh-e3f38) · [science.org](https://www.science.org/doi/10.1126/science.1186986) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6130389/) · [nature.com](https://www.nature.com/articles/s41526-023-00274-3)</sub>
+*Why it would matter:* It would be the first time people lived off the land on another world, the step that turns an expedition into a settlement.
+
+- The impact made no flash anyone could see right away, but a month later the mission's lead scientist, Anthony Colaprete, told reporters: "Indeed, yes, we found water."
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [authors.library.caltech.edu](https://authors.library.caltech.edu/records/x4pdh-e3f38) · [science.org](https://www.science.org/doi/10.1126/science.1186986) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6130389/) · [nature.com](https://www.nature.com/articles/s41526-023-00274-3) · [cbc.ca](https://www.cbc.ca/news/science/nasa-s-moon-crash-reveals-lots-of-water-1.788340)</sub>
 
 ### Someday · United States · AstroForge
 **The first metal mined from an asteroid comes home**
@@ -4990,7 +5043,11 @@ AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and wa
 
 *What stands in the way:* No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its target or land on it.
 
-<sub>Tier 6 Book · Sources: [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf) · [astroforge.com](https://www.astroforge.com/updates-collection/odint-mission-debrief) · [astroforge.com](https://www.astroforge.com/odin-mission) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/) · [space.com](https://www.space.com/space-exploration/tech/asteroid-mining-company-astroforge-gets-1st-ever-fcc-license-for-commercial-deep-space-mission)</sub>
+*Why it would matter:* Metal for building in space wouldn't have to be lifted out of Earth's gravity. AstroForge's chief executive, Matt Gialich, says the company's vision is to take all precious-metal mining off Earth, which he calls "hugely environmentally damaging."
+
+- AstroForge gave its frank public account of the lost mission a title with a wink: "Odin't."
+
+<sub>Tier 6 Book · Sources: [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf) · [astroforge.com](https://www.astroforge.com/updates-collection/odint-mission-debrief) · [astroforge.com](https://www.astroforge.com/odin-mission) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/) · [space.com](https://www.space.com/space-exploration/tech/asteroid-mining-company-astroforge-gets-1st-ever-fcc-license-for-commercial-deep-space-mission) · [kpax.com](https://www.kpax.com/the-quest-to-mine-precious-metals-in-space)</sub>
 
 ### Someday · United States · NASA
 **The first space station that spins to make its own gravity**
@@ -5002,9 +5059,13 @@ The first artificial gravity in space was a camera drifting to the back of Gemin
 
 *What stands in the way:* A station has to be big to turn slowly enough not to make people dizzy: the smaller the wheel, the faster it must spin. No crewed station has ever spun.
 
+*Why it would matter:* Nearly every plan for living off Earth for good, from O'Neill's space cities to generation ships, depends on it, because no one knows how little gravity people can live with for a lifetime.
+
 > “There is an artificial gravity field. It makes the camera move back very rapidly.” — Dick Gordon, aboard Gemini 11, 14 September 1966  
 
-<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf)</sub>
+- On a day off in June 1973, the first Skylab crew ran laps around the ring of storage lockers inside the station until they could stand upright on them, winning Pete Conrad a bet with friends in Houston. Flight controllers noticed the whole station start to turn.
+
+<sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm) · [doi.org](https://doi.org/10.1088/0031-9120/8/7/002)</sub>
 
 ### Someday · United States · Caltech
 **Power stations in orbit beam sunlight down to Earth**
@@ -5016,9 +5077,11 @@ In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from or
 
 *What stands in the way:* Launching collectors big enough to matter has always been too expensive, and the technology is still at the experiment stage. MAPLE's signal was far too weak to deliver usable power, and its team found heat a key weakness.
 
+*Why it would matter:* Its supporters hope for clean power around the clock, with no fuel to burn and no weather to stop it. Caltech's Ali Hajimiri imagines beaming it to remote regions and to "areas devastated by war or natural disaster."
+
 - Donald Kessler's warning about space debris grew out of NASA's studies of giant solar power stations in orbit: in 1976 he was asked what would happen if one broke apart.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [science.org](https://www.science.org/doi/10.1126/science.162.3856.857) · [chic.caltech.edu](https://chic.caltech.edu/wp-content/uploads/2024/11/MAPLE.pdf) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [science.org](https://www.science.org/doi/10.1126/science.162.3856.857) · [chic.caltech.edu](https://chic.caltech.edu/wp-content/uploads/2024/11/MAPLE.pdf) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf) · [caltech.edu](https://www.caltech.edu/about/news/in-a-first-caltechs-space-solar-power-demonstrator-wirelessly-transmits-power-in-space)</sub>
 
 ### Someday · United Kingdom + United States · Space Studies Institute
 **A mass driver on the Moon flings cargo into space without rockets**
@@ -5030,7 +5093,11 @@ With no air and weak gravity, the Moon is the perfect place for an electric trac
 
 *What stands in the way:* It needs a working base on the Moon, a big power supply, and something in space to catch the loads, none of which exists yet.
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [isfdb.org](https://www.isfdb.org/cgi-bin/title.cgi?1393767=) · [settlement.nss.org](https://settlement.nss.org/spaceresvol2/electromag.html) · [settlement.nss.org](https://settlement.nss.org/spaceres/III-1.html)</sub>
+*Why it would matter:* It would make the Moon, not Earth, the quarry and the launch pad for whatever people build in space.
+
+- The MIT students who built the 1977 model, with Gerard O'Neill and Henry Kolm, used about $3,000 worth of scrounged parts. It ran several times a day at a Princeton conference that May, while crews from NOVA and the BBC filmed.
+
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [isfdb.org](https://www.isfdb.org/cgi-bin/title.cgi?1393767=) · [settlement.nss.org](https://settlement.nss.org/spaceresvol2/electromag.html) · [settlement.nss.org](https://settlement.nss.org/spaceres/III-1.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf) · [ssi.org](https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/)</sub>
 
 ### Someday · Japan · University of Yamanashi + China
 **The first child is born off Earth**
@@ -5042,7 +5109,11 @@ No mammal has ever been conceived, carried and born in space. Mouse embryos have
 
 *What stands in the way:* Radiation and low gravity. Freeze-dried mouse sperm kept on the space station for six years still made healthy pups, but deep-space radiation does more damage. No one knows how a human pregnancy would go away from Earth's gravity, and there are ethical questions too, about whether people should try.
 
-<sub>Tier 6 Book · Threads: Who gets to go · Sources: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286714/) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13394675/) · [nature.com](https://www.nature.com/articles/s41526-025-00535-3) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11654910/)</sub>
+*Why it would matter:* It would mark the moment people stopped visiting space and started living there: the first person whose home, from birth, is somewhere other than Earth.
+
+- In 1994 four medaka fish flew on Columbia with Japanese astronaut Chiaki Mukai and became the first vertebrates to mate in space. Mukai spotted the first baby fish to hatch in orbit; eight hatched before landing.
+
+<sub>Tier 6 Book · Threads: Who gets to go · Sources: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286714/) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13394675/) · [nature.com](https://www.nature.com/articles/s41526-025-00535-3) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11654910/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19970035095/downloads/19970035095.pdf) · [humans-in-space.jaxa.jp](https://humans-in-space.jaxa.jp/faq/detail/000550.html)</sub>
 
 ### Someday · United States · SpaceX
 **A city on Mars**
@@ -5054,7 +5125,11 @@ Wernher von Braun planned the first Mars expedition on paper in 1948, in his spa
 
 *What stands in the way:* Mars's air is less than 1 percent as thick as Earth's, and today's technology can't thicken it. Ships can leave for Mars only about once every two years. And no one knows yet whether people could raise healthy children there.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/)</sub>
+*Why it would matter:* Supporters see a second home as insurance: no single disaster on Earth could end the human story. It would also be the first home where no one could ever step outside without a pressure suit.
+
+- In von Braun's novel, Mars is run by a leader elected for five years with the title "Elon." The book stayed unpublished until 2006.
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [snopes.com](https://www.snopes.com/news/2025/02/04/musk-leader-mars/)</sub>
 
 ### Someday · United States
 **Whole cities built in space, spinning to make gravity**
@@ -5065,6 +5140,8 @@ It began as a question for Princeton freshmen in 1969: is a planet's surface the
 *The dream:* Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
 
 *What stands in the way:* Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended on mining the Moon and cheap launches, neither of which came.
+
+*Why it would matter:* It flips the usual question. Instead of searching for a planet to live on, people would build the world they want, choosing its weather, its gravity and its landscape.
 
 - NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge across a bay like San Francisco's.
 
@@ -5080,7 +5157,11 @@ Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tow
 
 *What stands in the way:* The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter long.
 
-<sub>Tier 6 Book · Threads: The dreamers · Sources: [doi.org](https://doi.org/10.1155/2013/502973) · [science.org](https://www.science.org/doi/10.1126/science.158.3803.946) · [sciencepolicyjournal.org](https://www.sciencepolicyjournal.org/uploads/5/4/3/4/5434385/johnson_jspg_v22.pdf) · [arxiv.org](https://arxiv.org/abs/1609.00709) · [doi.org](https://doi.org/10.2514/6.iac-04-iaa.3.8.3.07)</sub>
+*Why it would matter:* Getting to orbit would stop being a violent, costly event and become more like a long elevator ride, something ordinary people might one day do.
+
+- Yuri Artsutanov first described his cable in the youth section of the newspaper Komsomolskaya Pravda, on 31 July 1960, under the headline "To the Cosmos by Electric Train."
+
+<sub>Tier 6 Book · Threads: The dreamers · Sources: [doi.org](https://doi.org/10.1155/2013/502973) · [science.org](https://www.science.org/doi/10.1126/science.158.3803.946) · [sciencepolicyjournal.org](https://www.sciencepolicyjournal.org/uploads/5/4/3/4/5434385/johnson_jspg_v22.pdf) · [arxiv.org](https://arxiv.org/abs/1609.00709) · [doi.org](https://doi.org/10.2514/6.iac-04-iaa.3.8.3.07) · [isec.org](https://www.isec.org/history) · [isec.org](https://www.isec.org/space-elevator-newsletter-2019-february)</sub>
 
 ### Someday · United States · NASA JPL
 **A telescope far beyond Pluto uses the Sun itself as a lens**
@@ -5092,7 +5173,9 @@ The Sun's gravity bends starlight to a focus that begins about 550 times as far 
 
 *What stands in the way:* Distance: 550 times Earth's distance from the Sun is more than three times as far as Voyager 1 has gone in half a century. And each telescope can study only the one star system directly behind the Sun from where it sits.
 
-<sub>Tier 4 PDF · Sources: [science.org](https://www.science.org/doi/10.1126/science.205.4411.1133) · [arxiv.org](https://arxiv.org/pdf/2002.11871) · [academic.oup.com](https://academic.oup.com/mnras/article/515/4/6122/6652111) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)</sub>
+*Why it would matter:* For the Pale Blue Dot, Voyager 1 looked back from about 6 billion km, and Earth filled less than a pixel. Out at the Sun's focus, a telescope could do the opposite, turning a world light-years away into a picture of a place.
+
+<sub>Tier 4 PDF · Sources: [science.org](https://www.science.org/doi/10.1126/science.205.4411.1133) · [arxiv.org](https://arxiv.org/pdf/2002.11871) · [academic.oup.com](https://academic.oup.com/mnras/article/515/4/6122/6652111) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/)</sub>
 
 ### Someday · United States · Breakthrough Initiatives
 **A probe reaches another star**
@@ -5104,7 +5187,11 @@ Breakthrough Starshot's plan was a fleet of chips weighing about as much as a pa
 
 *What stands in the way:* The lasers would need about 100 gigawatts, and laser power would have to get thousands of times cheaper. Sails thinner than plastic wrap would have to survive 40,000 g. People who worked on it now talk of 30 to 50 years of hard work.
 
-<sub>Tier 6 Book · Threads: New worlds · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [heise.de](https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/target/3)</sub>
+*Why it would matter:* It would be the first thing people have ever sent to another star on purpose, and the first close look at a planet circling another sun. A trip of about 20 years would put the stars within a single career.
+
+- Yuri Milner announced Starshot 55 years to the day after Yuri Gagarin's flight, calling it the next great leap. Stephen Hawking added: "Sooner or later, we must look to the stars."
+
+<sub>Tier 6 Book · Threads: New worlds · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [heise.de](https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/target/3) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/news/4)</sub>
 
 ### Someday · United States
 **Mars is warmed and given air thick enough for water to flow again**
@@ -5115,6 +5202,8 @@ In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in
 *The dream:* Carl Sagan and two colleagues argued in 1973 that Mars has two stable climates, today's and one with air about as thick as Earth's, and that changing how much sunlight its polar caps reflect might tip it from one to the other. Supporters of terraforming hope a warmer Mars would let people live and work there without pressure suits.
 
 *What stands in the way:* Mars has lost most of its early air to space, and what's left isn't enough. NASA says terraforming isn't possible with today's technology, and that any attempt lies very far in the future.
+
+*Why it would matter:* It would be the largest project people have ever attempted: changing a whole planet's climate on purpose. It would also raise a hard question: if Mars has life of its own, even microbes, should we change its world?
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [nature.com](https://www.nature.com/articles/s41550-018-0529-6) · [science.nasa.gov](https://science.nasa.gov/resource/terraforming-the-martian-atmosphere/) · [doi.org](https://doi.org/10.1126/science.181.4104.1045)</sub>
 
@@ -5128,6 +5217,10 @@ In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, 
 
 *What stands in the way:* With today's rockets, even the nearest star is thousands of years away. A ship would have to keep people alive, healthy and getting along for generations, with no help from home.
 
+*Why it would matter:* It would ask more of people than any voyage ever has: the ones who leave would never arrive, and the ones who arrive would never have seen Earth.
+
+- If atomic energy couldn't be tamed, Robert Goddard wondered whether travelers could be dried out and frozen for the voyage, with the pilot woken every 10,000 years to check the course.
+
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/robert-goddard-secret-space-visionary) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [gizmodo.com](https://gizmodo.com/robert-goddards-secret-plan-for-the-future-of-humankin-1491133393) · [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/)</sub>
 
 ### Someday · United States
@@ -5139,6 +5232,8 @@ Taking mass off a star could slow its aging and even dim it, keeping its planets
 *The dream:* David Criswell's chapter in the 1985 book Interstellar Migration and the Human Experience imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material and steadying the star.
 
 *What stands in the way:* It would take energy and machinery on a scale no one knows how to build. For now it's a thought experiment about what a far-future civilization might do.
+
+*Why it would matter:* It's the one answer to the brightening Sun that doesn't mean leaving home. A civilization that could do it would be thinking in billions of years.
 
 <sub>Tier 4 PDF · Sources: [arxiv.org](https://arxiv.org/abs/2009.08874) · [en.wikipedia.org](https://en.wikipedia.org/wiki/Stellar_engine)</sub>
 
@@ -5158,6 +5253,8 @@ The Sun grows slowly brighter, and in about a billion years it will make Earth t
 
 > “A planet may be the cradle of the intelligence, but one can not live for ever in a cradle.” — Konstantin Tsiolkovsky, in The Exploration of the Universe with Reaction Machines, 1911-12 *(Usually quoted as "Earth is the cradle of humanity, but one cannot live in the cradle forever" and dated to a 1911 letter; this is NASA's translation of the passage in his 1911-12 article.)*  
 
+- Its authors noted a side effect: the passing rock would probably pull the Moon away from Earth, unless some of the flybys were spent herding it along too.
+
 <sub>Tier 6 Book · Sources: [arxiv.org](https://arxiv.org/abs/astro-ph/0102126) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [esa.int](https://www.esa.int/articles/konstantin-tsiolkovsky)</sub>
 
 ### In millions of years · Everyone on Earth
@@ -5170,4 +5267,8 @@ Astronomers calculated in 2019 that even ships no faster than today's probes, ho
 
 *What stands in the way:* No one has sent anything to another star on purpose yet. Settlements would have to stand on their own for thousands of years, and a civilization would have to keep wanting to spread for millions. The same math raises an old puzzle, the Fermi paradox: if spreading is this easy, why haven't we seen anyone who did it?
 
-<sub>Tier 6 Book · Sources: [iopscience.iop.org](https://iopscience.iop.org/article/10.3847/1538-3881/ab31a3) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19810061288) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf)</sub>
+*Why it would matter:* Life from one small planet would no longer depend on any one star: whatever happened to Earth, the story would go on. And if no one else has done it, we might be the first to try.
+
+- The puzzle began over lunch at Los Alamos around 1950, when Enrico Fermi suddenly asked Edward Teller, Herbert York and Emil Konopinski, "Where is everybody?" They laughed, because they all knew at once that he meant beings from other worlds.
+
+<sub>Tier 6 Book · Sources: [iopscience.iop.org](https://iopscience.iop.org/article/10.3847/1538-3881/ab31a3) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19810061288) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [osti.gov](https://www.osti.gov/biblio/5746675)</sub>

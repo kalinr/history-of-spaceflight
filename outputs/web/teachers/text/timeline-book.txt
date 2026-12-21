@@ -1678,6 +1678,9 @@ Not yet happened: Someday. An idea since 1961.
 In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg of water. Split into hydrogen and oxygen, that water is rocket fuel.
 The dream: In 1961 three Caltech scientists, Kenneth Watson, Bruce Murray and Harrison Brown, showed that water could collect and last as ice in "cold traps," craters near the Moon's poles that never see sunlight. Planners want to mine it for drinking water, air and propellant, so ships could fill up at the Moon instead of carrying everything up out of Earth's deep gravity.
 What stands in the way: No one knows yet how much ice there is or how hard it is to dig: only about 3.5 percent of the cold traps show ice at the surface, and they are some of the coldest, darkest places in the solar system.
+Why it would matter: It would be the first time people lived off the land on another world, the step that turns an expedition into a settlement.
+Moments:
+- The impact made no flash anyone could see right away, but a month later the mission's lead scientist, Anthony Colaprete, told reporters: "Indeed, yes, we found water."
 People: Kenneth Watson, Bruce Murray, Harrison Brown
 Threads: New worlds
 
@@ -1687,6 +1690,9 @@ Not yet happened: Someday. An idea since 1911.
 In short: AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
 The dream: In 1911 Konstantin Tsiolkovsky imagined people breaking up small asteroids to build homes in rings around the Sun, and called asteroids the first bodies astronauts would reach. Companies like AstroForge want to mine metal-rich asteroids for platinum-group metals, and in the process open deep space to everyday commercial work.
 What stands in the way: No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its target or land on it.
+Why it would matter: Metal for building in space wouldn't have to be lifted out of Earth's gravity. AstroForge's chief executive, Matt Gialich, says the company's vision is to take all precious-metal mining off Earth, which he calls "hugely environmentally damaging."
+Moments:
+- AstroForge gave its frank public account of the lost mission a title with a wink: "Odin't."
 People: Konstantin Tsiolkovsky, Matthew Gialich
 
 ## Someday | United States (NASA): The first space station that spins to make its own gravity
@@ -1695,6 +1701,9 @@ Not yet happened: Someday. An idea since 1883.
 In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
 The dream: Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating.
 What stands in the way: A station has to be big to turn slowly enough not to make people dizzy: the smaller the wheel, the faster it must spin. No crewed station has ever spun.
+Why it would matter: Nearly every plan for living off Earth for good, from O'Neill's space cities to generation ships, depends on it, because no one knows how little gravity people can live with for a lifetime.
+Moments:
+- On a day off in June 1973, the first Skylab crew ran laps around the ring of storage lockers inside the station until they could stand upright on them, winning Pete Conrad a bet with friends in Houston. Flight controllers noticed the whole station start to turn.
 Voices:
 - "There is an artificial gravity field. It makes the camera move back very rapidly." (Dick Gordon, aboard Gemini 11, 14 September 1966)
 People: Konstantin Tsiolkovsky, Herman Potočnik, Wernher von Braun, Pete Conrad, Dick Gordon
@@ -1705,6 +1714,9 @@ Not yet happened: Someday. An idea since 1950.
 In short: With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that accelerated its load at tens of g's.
 The dream: Arthur C. Clarke proposed an electromagnetic launcher on the Moon in 1950. Gerard O'Neill revived the idea in the 1970s as the way to build his space settlements: a mass driver would hurl raw lunar material, a few kilograms at a time, to a construction site in space, far more cheaply than lifting it from Earth.
 What stands in the way: It needs a working base on the Moon, a big power supply, and something in space to catch the loads, none of which exists yet.
+Why it would matter: It would make the Moon, not Earth, the quarry and the launch pad for whatever people build in space.
+Moments:
+- The MIT students who built the 1977 model, with Gerard O'Neill and Henry Kolm, used about $3,000 worth of scrounged parts. It ran several times a day at a Princeton conference that May, while crews from NOVA and the BBC filmed.
 People: Arthur C. Clarke, Gerard K. O'Neill, Henry Kolm
 Threads: The dreamers
 
@@ -1714,6 +1726,9 @@ Not yet happened: Someday.
 In short: No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and in some the cluster of inner cells split in two, a hint that twins could be more common off Earth.
 The dream: If people are to live on the Moon, on Mars or in space for generations, they will have to be able to have children there. Researchers such as Teruhiko and Sayaka Wakayama in Japan have spent years testing what space does to mouse sperm and embryos, to learn whether it can be done safely.
 What stands in the way: Radiation and low gravity. Freeze-dried mouse sperm kept on the space station for six years still made healthy pups, but deep-space radiation does more damage. No one knows how a human pregnancy would go away from Earth's gravity, and there are ethical questions too, about whether people should try.
+Why it would matter: It would mark the moment people stopped visiting space and started living there: the first person whose home, from birth, is somewhere other than Earth.
+Moments:
+- In 1994 four medaka fish flew on Columbia with Japanese astronaut Chiaki Mukai and became the first vertebrates to mate in space. Mukai spotted the first baby fish to hatch in orbit; eight hatched before landing.
 People: Teruhiko Wakayama, Sayaka Wakayama
 Threads: Who gets to go
 
@@ -1723,6 +1738,9 @@ Not yet happened: Someday. An idea since 1948.
 In short: Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix came out in his lifetime.
 The dream: Elon Musk founded SpaceX to make humans a multiplanetary species. Its plan is a self-sustaining city on Mars, reached by fleets of refueled Starships. In February 2026 SpaceX put a "self-growing city" on the Moon first, as the faster step.
 What stands in the way: Mars's air is less than 1 percent as thick as Earth's, and today's technology can't thicken it. Ships can leave for Mars only about once every two years. And no one knows yet whether people could raise healthy children there.
+Why it would matter: Supporters see a second home as insurance: no single disaster on Earth could end the human story. It would also be the first home where no one could ever step outside without a pressure suit.
+Moments:
+- In von Braun's novel, Mars is run by a leader elected for five years with the title "Elon." The book stayed unpublished until 2006.
 People: Wernher von Braun, Elon Musk
 Threads: New worlds
 
@@ -1732,6 +1750,7 @@ Not yet happened: Someday. An idea since 1974.
 In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell miles across could hold soil and air, with gravity like Earth's.
 The dream: Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
 What stands in the way: Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended on mining the Moon and cheap launches, neither of which came.
+Why it would matter: It flips the usual question. Instead of searching for a planet to live on, people would build the world they want, choosing its weather, its gravity and its landscape.
 Moments:
 - NASA's artists Rick Guidice and Don Davis painted the settlements' insides as green, sunny suburbs, one with a suspension bridge across a bay like San Francisco's.
 People: Gerard K. O'Neill, Rick Guidice, Don Davis
@@ -1743,6 +1762,9 @@ Not yet happened: Someday. An idea since 1895.
 In short: Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
 The dream: In 1960 Yuri Artsutanov described lowering a cable from a satellite in geostationary orbit to the ground, balanced by a counterweight farther out, so that cargo could climb to space without rockets. Arthur C. Clarke made it famous in his 1979 novel The Fountains of Paradise.
 What stands in the way: The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter long.
+Why it would matter: Getting to orbit would stop being a violent, costly event and become more like a long elevator ride, something ordinary people might one day do.
+Moments:
+- Yuri Artsutanov first described his cable in the youth section of the newspaper Komsomolskaya Pravda, on 31 July 1960, under the headline "To the Cosmos by Electric Train."
 People: Konstantin Tsiolkovsky, Yuri Artsutanov, Arthur C. Clarke, Jerome Pearson
 Threads: The dreamers
 
@@ -1752,6 +1774,9 @@ Not yet happened: Someday. An idea since 2016.
 In short: Breakthrough Starshot's plan was a fleet of chips weighing about as much as a paperclip, pushed by lasers on the ground to a fifth of the speed of light so they would reach Alpha Centauri in about 20 years. By 2025 it was on hold, a few million dollars into a $100 million pledge.
 The dream: Yuri Milner announced Starshot in April 2016, with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation. Four months later astronomers found an Earth-sized planet circling Proxima Centauri, and sending home a look at it became Starshot's main aim.
 What stands in the way: The lasers would need about 100 gigawatts, and laser power would have to get thousands of times cheaper. Sails thinner than plastic wrap would have to survive 40,000 g. People who worked on it now talk of 30 to 50 years of hard work.
+Why it would matter: It would be the first thing people have ever sent to another star on purpose, and the first close look at a planet circling another sun. A trip of about 20 years would put the stars within a single career.
+Moments:
+- Yuri Milner announced Starshot 55 years to the day after Yuri Gagarin's flight, calling it the next great leap. Stephen Hawking added: "Sooner or later, we must look to the stars."
 People: Yuri Milner, Stephen Hawking, Mae Jemison, Pete Worden
 Threads: New worlds
 
@@ -1761,6 +1786,9 @@ Not yet happened: Someday. An idea since 1918.
 In short: In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
 The dream: Robert Goddard imagined ships made from asteroids or small moons, driven by atomic energy, carrying all of humanity's knowledge, literature and art so that "a new civilization could begin where the old ended." He guessed the passengers might change over the generations. Konstantin Tsiolkovsky wrote in 1928 of thousand-year voyages aboard a kind of Noah's Ark.
 What stands in the way: With today's rockets, even the nearest star is thousands of years away. A ship would have to keep people alive, healthy and getting along for generations, with no help from home.
+Why it would matter: It would ask more of people than any voyage ever has: the ones who leave would never arrive, and the ones who arrive would never have seen Earth.
+Moments:
+- If atomic energy couldn't be tamed, Robert Goddard wondered whether travelers could be dried out and frozen for the voyage, with the pilot woken every 10,000 years to check the course.
 People: Robert Goddard, Konstantin Tsiolkovsky
 Threads: The dreamers
 Note: sources disagree on part of this story.
@@ -1772,6 +1800,8 @@ In short: The Sun grows slowly brighter, and in about a billion years it will ma
 The dream: Konstantin Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds or carrying life to other stars: those are the only ways anything from here outlives the Sun's aging.
 What stands in the way: Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake (a 100-km rock hitting Earth instead of passing it) would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
 Why it would matter: For anyone who asks why we should go to space at all, it is the longest-range answer: Earth won't stay habitable forever.
+Moments:
+- Its authors noted a side effect: the passing rock would probably pull the Moon away from Earth, unless some of the flybys were spent herding it along too.
 Voices:
 - "A planet may be the cradle of the intelligence, but one can not live for ever in a cradle." (Konstantin Tsiolkovsky, in The Exploration of the Universe with Reaction Machines, 1911-12)
 People: Konstantin Tsiolkovsky, Donald Korycansky, Gregory Laughlin, Fred Adams
@@ -1782,4 +1812,7 @@ Not yet happened: The far future. An idea since 1918.
 In short: Astronomers calculated in 2019 that even ships no faster than today's probes, hopping from star to star, could spread across the whole galaxy in a few hundred million years, a small fraction of its age. Faster ones might do it in under a million.
 The dream: Robert Goddard's 1918 notes imagined expeditions sent to every part of the Milky Way where stars crowd thickly, each carrying all of human knowledge. Konstantin Tsiolkovsky pictured humanity "swarming" to new suns again and again.
 What stands in the way: No one has sent anything to another star on purpose yet. Settlements would have to stand on their own for thousands of years, and a civilization would have to keep wanting to spread for millions. The same math raises an old puzzle, the Fermi paradox: if spreading is this easy, why haven't we seen anyone who did it?
+Why it would matter: Life from one small planet would no longer depend on any one star: whatever happened to Earth, the story would go on. And if no one else has done it, we might be the first to try.
+Moments:
+- The puzzle began over lunch at Los Alamos around 1950, when Enrico Fermi suddenly asked Edward Teller, Herbert York and Emil Konopinski, "Where is everybody?" They laughed, because they all knew at once that he meant beings from other worlds.
 People: Robert Goddard, Konstantin Tsiolkovsky, Carl Sagan
