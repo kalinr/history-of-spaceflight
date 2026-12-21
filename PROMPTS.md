@@ -540,3 +540,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-20: Pictures and videos for the future events
 
 > Pull kalinr/history-of-spaceflight and read CLAUDE.md and PLAN. Let's do pictures and videos for the future events: starter picks for the 16 future events with no pictures (NASA first, then ESA, JAXA, ISRO and Commons through the Commons relay in the desktop app's browser), people shots from docs/notes/people-to-find-future.md, then a Watch row for the Coming up events. Background is in docs/notes/future-events-2026-12-20.md and polish-pass-future-2026-12-20.md.
+
+## 2026-12-20: GitHub Pages preview
+
+> can we turn on github pages for this project? I'm not familiar with it so you might need to walk me through it. that will allow me to just go look at each build on the web without having to upload it to my website, right?

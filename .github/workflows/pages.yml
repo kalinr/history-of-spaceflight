@@ -1,0 +1,64 @@
+# Publishes outputs/web as a preview site on GitHub Pages (Kalin, 2026-12-20):
+#   https://kalinr.github.io/history-of-spaceflight/
+#
+# The real site is still www.kalinflash.com/spaceflight/, uploaded by FTP. This copy is
+# a preview of the newest build: it redeploys by itself whenever a push changes
+# outputs/web/, so every rebuild can be looked at (YouTube players included) before
+# uploading. It never rebuilds anything; it serves the committed folder as it is.
+#
+# The preview is always kept out of search engines (a robots noindex tag on every
+# page, even after site.yaml's noindex is turned off at launch), and its canonical
+# links still point at kalinflash.com, so it never competes with the real site.
+#
+# Needs Settings > Pages > Source set to "GitHub Actions" (done once, by Kalin).
+# Run it by hand from the Actions tab: "Publish preview to GitHub Pages" > Run workflow.
+
+name: Publish preview to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ["outputs/web/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; a newer push waits for the running one rather than cutting it off.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the built site only
+        uses: actions/checkout@v5
+        with:
+          sparse-checkout: outputs/web
+
+      - name: Keep the preview out of search engines
+        run: |
+          find outputs/web -name '*.html' -print0 | while IFS= read -r -d '' f; do
+            if grep -q '<meta name="robots"' "$f"; then
+              sed -i -E 's|<meta name="robots" content="[^"]*">|<meta name="robots" content="noindex, nofollow">|' "$f"
+            else
+              sed -i '0,/<head>/s|<head>|<head>\n<meta name="robots" content="noindex, nofollow">|' "$f"
+            fi
+          done
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: outputs/web
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
