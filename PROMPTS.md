@@ -615,3 +615,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > I like this idea of having one deck with four different games. Can you build that out into a new top-level page? it should have a printable set of cards, I'm guessing four to a standard page, and sets of clear instructions for the four different card games--the summaries were difficult for me to visualize and run through in my head. double check that the four will legitimately work as games. any questions for me?
 
 (Claude asked four questions. Kalin's answers: fatal accidents are in the deck with a stand-down rule; both card sizes, with a switch; the deck ends with Someday and far-future cards; the link goes in the header as "Card game".)
+
+## 2026-12-22: A red box on every printed sheet
+
+> Looks good so far except I see in the PDF export of the cards there is a weird rectangle with a red border at the bottom of every page that is blocking some of the content on the lower cards on each page
+
+(It was edit mode's tray, which is fixed to the bottom of the screen and so printed on every sheet. The card game's pages now leave edit mode off the paper.)

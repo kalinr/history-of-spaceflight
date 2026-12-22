@@ -28,6 +28,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] **Play the four games.** They were checked by computer players only. *Suggestion: print the pocket deck, start with Two Directions, and say what was confusing or dull.*
 - [ ] **The 100 events and their suits are Claude's picks**, and so are the short names on the cards. Eight cards aren't book events (Verne, Goddard, the V-2, SLIM, SRTM, the Iridium-Cosmos collision, The Day the Earth Smiled, Starlink). *Suggestion: leave them until you've played; swaps are one line each in `data/card-game/deck.yaml`.*
 - [ ] **Names:** the suits (People, Moon, Worlds, Earth, Orbit) and the games (Two Directions, Launch Schedule, Programs, Telemetry). *Suggestion: keep, unless one grates.*
+- [ ] **Edit mode prints on paper.** With edit mode on, its tray prints at the bottom of every page of anything printed from the site (teacher handouts and cards, event pages). The card game's pages now hide it themselves; `web/static/edit.css` has no print rules. *Suggestion: add one print rule there that hides `.hsf-ui` and the outlines, in whichever chat is working on edit mode.*
 - [ ] **A link from For teachers?** Programs is easy to teach and plays with every hand face up. *Suggestion: yes, one line on the teacher page, once you've tried it. That page belongs to the feedback chat.*
 
 ### Everything else

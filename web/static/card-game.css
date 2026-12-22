@@ -290,6 +290,14 @@ body[data-size=large] .cg-size-large { display: block; }
 /* ------------------------------------------------------------ printing the hub and the rules */
 
 @media print {
+  /* Edit mode (edit.js) stays on from page to page, and its tray is fixed to the bottom of
+     the screen. A fixed box prints on every sheet, over the bottom row of cards. Nothing
+     of edit mode belongs on paper: not the tray or panel, not its outlines or highlights. */
+  .hsf-ui, .hsf-tray, .hsf-panel { display: none !important; }
+  body.cg [data-f], body.cg .hsf-editing { outline: none !important; }
+  body.cg .hsf-pending, body.cg .hsf-pending .caption { background-color: transparent !important; }
+  body.cg .hsf-asked { box-shadow: none !important; }
+
   .cg .page-head { background: none; color: #000; padding: 0 0 10px; }
   .cg .page-head .lede, .cg .page-head .cg-meta { color: #222; }
   .cg .page-head .back, .cg-actions, .cg-tabs { display: none !important; }
