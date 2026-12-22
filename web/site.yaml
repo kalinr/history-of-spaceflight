@@ -24,6 +24,22 @@ future_intros:
 # The timeline's cover picture: this event's hero image.
 cover_event: 1968-12-24-apollo-8-earthrise
 
+# The picture beside each thread on the Threads page: that event's main picture. A thread
+# not listed here gets its first book event with one.
+thread_pictures:
+  dreamers: 1955-03-09-disney-man-in-space
+  who-gets-to-go: 1984-07-25-savitskaya-spacewalk
+  looking-back-at-earth: 1972-12-07-blue-marble
+  the-fallen: 1967-04-24-soyuz-1-komarov
+  animals-who-went-first: 1957-11-03-sputnik-2-laika
+  hard-truths: 1944-06-20-mw-18014-first-object-in-space
+  machines-that-outlived-their-missions: 2004-01-24-opportunity-lands
+  rivals-to-partners: 1995-06-29-shuttle-mir-docking
+  new-worlds: 1997-07-04-mars-pathfinder
+  gifts-to-earth: 1987-09-16-ozone-montreal-protocol
+  opening-space-to-everyone: 2004-10-04-spaceshipone
+  orbital-debris: future-debris-cascade
+
 author: Kalin Ringkvist
 repo: https://github.com/kalinr/history-of-spaceflight
 # The feedback form (Kalin, 2026-12-22; docs/automation/feedback.md): a Google Form that

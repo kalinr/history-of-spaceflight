@@ -523,7 +523,7 @@ class Site:
             if not members:
                 continue
             thread_list.append({"id": tid, "name": info["name"], "description": info["description"],
-                                "count": len(members),
+                                "count": len(members), "picture": self.thread_picture(tid, views1),
                                 "url": f"{tid}/index.html" if self.args.explicit_index else f"{tid}/"})
             self.write(f"threads/{tid}", "thread.html", **self.common(
                 2, f"threads/{tid}/", thread={"name": info["name"], "description": info["description"]},
@@ -586,6 +586,15 @@ class Site:
                  "pct": round(100 * counts.get(y, 0) / top) if counts.get(y) else 0,
                  "decade_start": y % 10 == 0}
                 for y in range(lo // 10 * 10, hi + 1)]
+
+    def thread_picture(self, tid, views):
+        """The picture beside a thread on the Threads page: the main picture of the event named
+        in site.yaml (thread_pictures), or else of the thread's first book event that has one."""
+        members = [v for v in views if any(t["id"] == tid for t in v["threads"])
+                   and v["hero"] and v["hero"]["cleared"] and v["hero"].get("local")]
+        want = (self.config.get("thread_pictures") or {}).get(tid)
+        members.sort(key=lambda v: (v["id"] != want, v["tier"] != 6))   # stable: stays in date order
+        return members[0]["hero"] if members else None
 
     def cover(self, views):
         """The timeline's cover picture: the configured event's hero (Earthrise)."""

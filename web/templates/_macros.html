@@ -33,7 +33,7 @@
 {% endmacro %}
 
 {% macro row(ev, anchor=true, first_of_year=false) %}
-<article class="row{% if not ev.hero %} no-thumb{% endif %}{% if ev.future %} future future-{{ ev.future.kind }}{% endif %}"{% if first_of_year and ev.year and not ev.future %} id="y{{ ev.year }}"{% endif %} data-ev="{{ ev.id }}">
+<article class="row{% if not ev.hero %} no-thumb{% endif %}{% if ev.tier == 6 %} key{% endif %}{% if ev.future %} future future-{{ ev.future.kind }}{% endif %}"{% if first_of_year and ev.year and not ev.future %} id="y{{ ev.year }}"{% endif %} data-ev="{{ ev.id }}">
   <time class="when"{% if ev.iso %} datetime="{{ ev.iso }}"{% endif %}>{{ ev.date }}</time>
   <div class="dot" aria-hidden="true"></div>
   <div class="body">

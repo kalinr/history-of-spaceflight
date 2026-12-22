@@ -21,6 +21,7 @@ arithmetic (keep them in step): an age in calendar years, months and days, where
 from 31 January is the last of February, and whole days for a note's {days}.
 """
 
+import re
 from datetime import date
 
 KEYS = {"from", "label", "note", "right_now", "until"}
@@ -80,13 +81,18 @@ def note_text(c, today):
     return note.replace("{days}", f"{(end - start).days:,}").replace("{years}", str(age(start, end)[0]))
 
 
+def keep(s):
+    """A number and its unit stay on one line ("4 months"). site.js does the same."""
+    return re.sub(r"(\d) ", "\\1\u00a0", s)
+
+
 def view(c, today, fmt_day):
     """What the templates need. fmt_day turns a date into the site's style ("18 December 2026")."""
     big, rest = figure(c, today)
     return {
         "from": as_day(c["from"]).isoformat(),
         "until": as_day(c["until"]).isoformat() if c.get("until") else None,
-        "big": big, "rest": rest, "label": c["label"],
+        "big": keep(big), "rest": keep(rest), "label": c["label"],
         "note": note_text(c, today), "note_tpl": c.get("note") or "",
         "asof": fmt_day(today), "right_now": c.get("right_now"),
     }

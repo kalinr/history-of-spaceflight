@@ -654,3 +654,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > go ahead and update the rules with your four items
 
 (The four: narrower target dates, older news a page missed, testing source links in quarterly runs, and news that belongs in the history files.)
+
+## 2026-12-22: Visual design pass
+
+> Let's do a visual design pass on this. What can we do to make things look better without making anything less understandable or usable?

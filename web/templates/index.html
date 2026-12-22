@@ -14,7 +14,7 @@
     </div>
     {% if cover %}
     <figure class="cover-pic">
-      <a href="{{ cover.event.url }}"><img src="{{ cover.image.src }}" srcset="{{ cover.image.srcset }}" sizes="(min-width: 900px) 55vw, 100vw"
+      <a href="{{ cover.event.url }}"><img src="{{ cover.image.src }}" srcset="{{ cover.image.srcset }}" sizes="100vw"
         width="{{ cover.image.width }}" height="{{ cover.image.height }}" alt="{{ cover.image.caption }}" fetchpriority="high"></a>
       <figcaption>{{ cover.image.caption }} {{ ui.credit(cover.image) }}</figcaption>
     </figure>

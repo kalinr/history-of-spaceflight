@@ -14,7 +14,8 @@
   <ul class="thread-list">
   {% for t in threads %}
     <li>
-      <a href="{{ t.url }}"><span class="name">{{ t.name }}</span> <span class="count">{{ t.count }} event{{ 's' if t.count != 1 }}</span></a>
+      {% if t.picture %}<a class="thread-pic" href="{{ t.url }}" tabindex="-1" aria-hidden="true"><img src="{{ t.picture.src }}" alt="" loading="lazy" decoding="async" width="{{ t.picture.width }}" height="{{ t.picture.height }}"></a>{% endif %}
+      <a class="thread-name" href="{{ t.url }}"><span class="name">{{ t.name }}</span> <span class="count">{{ t.count }} event{{ 's' if t.count != 1 }}</span></a>
       <p>{{ t.description }}</p>
     </li>
   {% endfor %}

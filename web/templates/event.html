@@ -188,8 +188,9 @@
   </section>
 </article>
 
+{%- macro near_pic(e) %}{% if e.hero and e.hero.cleared %}<img src="{{ e.hero.src }}" alt="" loading="lazy" decoding="async"{% if e.hero.width %} width="{{ e.hero.width }}" height="{{ e.hero.height }}"{% endif %}>{% endif %}{% endmacro %}
 <nav class="wrap neighbours" aria-label="Earlier and later events">
-  {% if prev %}<a class="prev" href="{{ prev.url }}"><span class="dir">Earlier</span><time{% if prev.iso %} datetime="{{ prev.iso }}"{% endif %}>{{ prev.date }}</time><span class="t">{{ prev.title }}</span></a>{% else %}<span></span>{% endif %}
-  {% if next %}<a class="next" href="{{ next.url }}"><span class="dir">Later</span><time{% if next.iso %} datetime="{{ next.iso }}"{% endif %}>{{ next.date }}</time><span class="t">{{ next.title }}</span></a>{% endif %}
+  {% if prev %}<a class="prev" href="{{ prev.url }}">{{ near_pic(prev) }}<span class="words"><span class="dir">Earlier</span><time{% if prev.iso %} datetime="{{ prev.iso }}"{% endif %}>{{ prev.date }}</time><span class="t">{{ prev.title }}</span></span></a>{% else %}<span></span>{% endif %}
+  {% if next %}<a class="next" href="{{ next.url }}"><span class="words"><span class="dir">Later</span><time{% if next.iso %} datetime="{{ next.iso }}"{% endif %}>{{ next.date }}</time><span class="t">{{ next.title }}</span></span>{{ near_pic(next) }}</a>{% endif %}
 </nav>
 {% endblock %}

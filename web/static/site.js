@@ -258,7 +258,7 @@
       return [y, m, days(addMonths(a, 12 * y + m), b)];
     };
     const num = v => v.toLocaleString("en-US");
-    const plural = (v, unit) => `${num(v)} ${unit}${v === 1 ? "" : "s"}`;
+    const plural = (v, unit) => `${num(v)}\u00a0${unit}${v === 1 ? "" : "s"}`;  // a number and its unit stay on one line
     const figure = parts => {
       if (!parts.length) return ["0", "days"];
       if (parts.length === 1) return [parts[0], ""];
