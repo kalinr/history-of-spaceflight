@@ -1,0 +1,5 @@
+# What the site build needs (scripts/build_text.py and build_web.py). Pinned so a build on
+# GitHub (.github/workflows/pages.yml) and one on any computer give the same pages.
+PyYAML==6.0.3
+Jinja2==3.1.6
+Pillow==13.0.0

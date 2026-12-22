@@ -1,47 +1,104 @@
-# Publishes outputs/web as a preview site on GitHub Pages (Kalin, 2026-12-20):
+# Builds the site after every push that could change it, commits the result, and publishes
+# it as a preview (Kalin, 2026-12-20 and 2026-12-22):
 #   https://kalinr.github.io/history-of-spaceflight/
 #
-# The real site is still www.kalinflash.com/spaceflight/, uploaded by FTP. This copy is
-# a preview of the newest build: it redeploys by itself whenever a push changes
-# outputs/web/, so every rebuild can be looked at (YouTube players included) before
-# uploading. It never rebuilds anything; it serves the committed folder as it is.
+# Why here: several chats push to main at once, and built pages were what they fought over.
+# So chats push sources only, and this is the one place that builds. It always builds the
+# newest main, so it doesn't matter which chat pushed last. See CLAUDE.md, "Several chats
+# at once".
 #
-# The preview is always kept out of search engines (a robots noindex tag on every
-# page, even after site.yaml's noindex is turned off at launch), and its canonical
-# links still point at kalinflash.com, so it never competes with the real site.
+# What it commits: outputs/web/ and the text timelines, as github-actions[bot], and only
+# when they really changed. Kalin pulls that and uploads outputs/web/ by FTP; the real site
+# is still www.kalinflash.com/spaceflight/. (Commits made with the workflow's own token
+# don't start workflows, so this can't set itself off again. That's also why publishing
+# happens in this same run.)
+#
+# The preview is always kept out of search engines (a robots noindex tag on every page, even
+# after site.yaml's noindex is turned off at launch), and its canonical links still point at
+# kalinflash.com, so it never competes with the real site.
+#
+# If the data doesn't pass its checks, the run fails: nothing is committed, and the preview
+# stays as it was.
 #
 # Needs Settings > Pages > Source set to "GitHub Actions" (done once, by Kalin).
-# Run it by hand from the Actions tab: "Publish preview to GitHub Pages" > Run workflow.
+# Run it by hand from the Actions tab: "Build and publish the site" > Run workflow.
 
-name: Publish preview to GitHub Pages
+name: Build and publish the site
 
 on:
   push:
     branches: [main]
-    paths: ["outputs/web/**"]
+    paths:
+      - "data/**"
+      - "web/**"
+      - "scripts/**"
+      - "outputs/**"
+      - "requirements.txt"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-# One deploy at a time; a newer push waits for the running one rather than cutting it off.
+# One run at a time; a newer push waits for the running one rather than cutting it off.
 concurrency:
   group: pages
   cancel-in-progress: false
 
+env:
+  TZ: America/New_York        # the date on the text timelines is Kalin's, not UTC's
+
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 20
+    permissions:
+      contents: write         # to commit the built pages
     steps:
-      - name: Check out the built site only
-        uses: actions/checkout@v5
+      # Full history: "What changed" in edit mode compares the data with the round's first commit.
+      - uses: actions/checkout@v5
         with:
-          sparse-checkout: outputs/web
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build the pages and commit them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # If a chat pushes while this is building, the push below is refused. Built files are
+          # never merged: start over from the newest main instead.
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            from="$(git log -1 --format='%h')"
+            python3 scripts/build_text.py
+            python3 scripts/build_web.py
+
+            # The text timelines carry the day they were made. A new date alone isn't a change.
+            for f in outputs/timeline.md outputs/timeline-no-prologue.md; do
+              if [ -z "$(git diff -I'generated 20[0-9-]* from' -- "$f")" ]; then git checkout -q -- "$f"; fi
+            done
+
+            git add -A outputs
+            if git diff --cached --quiet; then
+              echo "Nothing to commit: the pages already match $from." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            count="$(git diff --cached --name-only | wc -l)"
+            git commit -q -m "Build the site from $from ($count files)"
+            if git push -q origin HEAD:main; then
+              echo "Built from $from: $count files changed." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            echo "Another push came in first; building again (try $try)."
+          done
+          echo "Couldn't push the built pages after five tries." >&2
+          exit 1
 
       - name: Keep the preview out of search engines
         run: |
@@ -53,11 +110,21 @@ jobs:
             fi
           done
 
-      - uses: actions/configure-pages@v5
-
       - uses: actions/upload-pages-artifact@v4
         with:
           path: outputs/web
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
 
       - name: Deploy
         id: deployment

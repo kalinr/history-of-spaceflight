@@ -586,3 +586,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > so far I've been doing things mostly one at a time in this project to avoid merge conflicts. But is there a way that I can do multiple things at once, such as have you working on images in one chat, the card game in another and maybe even like the feedback and updates automation in a third?
 
 > yeah, please replace the one chat rule. would it make it easier if you did not have to rebuild all the pages in every chat? we could figure out a way to do that only when the last chat is done?
+
+> yeah, the automatic github build sounds like the most convenient for both of us

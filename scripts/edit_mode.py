@@ -175,16 +175,18 @@ def event_changes(old, new):
     oq = {str(q["text"]): q for q in old.get("quotes") or []}
     nq = {str(q["text"]): q for q in new.get("quotes") or []}
     out += _list_changes(new["id"], "quote", list(oq), list(nq))
-    for text in set(oq) & set(nq):
+    # Lists, not sets, from here on: a set's order changes from run to run, and every build
+    # then rewrote edit-changes.js with nothing new in it.
+    for text in [t for t in nq if t in oq]:
         if _credit(oq[text]) != _credit(nq[text]):
             out.append({"f": "quote-credit", "kind": "changed", "old": _credit(oq[text]),
                         "new": _credit(nq[text]), "fp": fp(text)})
     om, nm = _shown_media(old), _shown_media(new)
-    for ref in om.keys() - nm.keys():
+    for ref in [r for r in om if r not in nm]:
         out.append({"f": "image", "ref": ref, "kind": "removed", "old": om[ref].get("caption") or ref, "new": None})
-    for ref in nm.keys() - om.keys():
+    for ref in [r for r in nm if r not in om]:
         out.append({"f": "image", "ref": ref, "kind": "added", "old": None, "new": nm[ref].get("caption") or ref})
-    for ref in nm.keys() & om.keys():
+    for ref in [r for r in nm if r in om]:
         a, b = om[ref], nm[ref]
         if " ".join(str(a.get("caption") or "").split()) != " ".join(str(b.get("caption") or "").split()):
             out.append({"f": "image", "ref": ref, "kind": "changed", "old": a.get("caption"), "new": b.get("caption"),
@@ -203,11 +205,11 @@ def event_changes(old, new):
 def video_changes(old_items, new_items):
     out = []
     ov, nv = _shown_videos(old_items), _shown_videos(new_items)
-    for yt in ov.keys() - nv.keys():
+    for yt in [y for y in ov if y not in nv]:
         out.append({"f": "video", "yt": yt, "kind": "removed", "old": ov[yt].get("caption") or ov[yt].get("title"), "new": None})
-    for yt in nv.keys() - ov.keys():
+    for yt in [y for y in nv if y not in ov]:
         out.append({"f": "video", "yt": yt, "kind": "added", "old": None, "new": nv[yt].get("caption") or nv[yt].get("title")})
-    for yt in nv.keys() & ov.keys():
+    for yt in [y for y in nv if y in ov]:
         a, b = ov[yt], nv[yt]
         for key in ("caption", "start", "end"):
             if str(a.get(key) or "") != str(b.get(key) or ""):
@@ -250,7 +252,8 @@ def changes_since(base, events_now, videos_now, web_ids, kalin_keys=(), later_ba
                      label=LABELS.get(c["f"], c["f"]), by="kalin" if mine else "claude")
             c.pop("gone", None)
             items.append(c)
-    for ev_id in old_events.keys() - {ev["id"] for ev in events_now}:
+    ids_now = {ev["id"] for ev in events_now}
+    for ev_id in [i for i in old_events if i not in ids_now]:
         items.append({"ev": ev_id, "event": str(old_events[ev_id]["title"]), "page": None, "f": "event",
                       "label": "Whole event", "kind": "removed", "old": ev_id, "new": None, "by": "claude"})
     return items

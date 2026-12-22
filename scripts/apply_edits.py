@@ -49,8 +49,8 @@ Every run also:
 Claude's own fixes can go through here too: a batch with "from": "claude" and the same
 entries (ev, f, fp, text ...) continues the round.
 
-Then: work through the checklist, run build_text.py --check, and commit (the pages are built
-separately: CLAUDE.md, "Several chats at once").
+Then: work through the checklist, run build_text.py --check, commit and push. GitHub builds the
+pages (CLAUDE.md, "Several chats at once").
 """
 
 import argparse
@@ -700,7 +700,7 @@ def main():
     with rep.open("a", encoding="utf-8") as fh:
         fh.write(text + "\n")
     print(f"Saved {batch_file.relative_to(DATA.parent)}; report in {rep.relative_to(DATA.parent)}.")
-    print("Next: the checklist, then build_text.py --check, then commit. Pages wait for the site build (CLAUDE.md).")
+    print("Next: the checklist, then build_text.py --check, then commit and push. GitHub builds the pages (CLAUDE.md).")
 
 
 if __name__ == "__main__":
