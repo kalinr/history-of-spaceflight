@@ -225,11 +225,12 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `future-dragonfly-titan`: the photo of Dragonfly's structure hanging in a ground-vibration test (May 2026) was picked from its description; its thumbnail didn't load on the contact sheet. It's on the page now; take a look. Dragonfly's lead picture is now APL's art of it flying over Titan, in place of Cassini's Titan.
 - [ ] `future-plato`: "ESA Plato mission visualisation" is CC BY-SA 4.0 on Commons, but its source is ESA's Plato key visual (CC BY-SA 3.0 IGO); recorded as 3.0 IGO, with a `license_note`.
 
-**From Kalin's first batch of people pictures *(2026-12-21)*:**
+**From Kalin's first two batches of people pictures *(2026-12-21)*:**
 
 - [ ] `future-terraforming-mars`: the photo of Sagan with the Viking lander is "public domain, NASA/JPL" on Commons, but NASA's own page credits "Cosmos: A Personal Voyage/Druyan-Sagan Associates, Inc.", and the Library of Congress lists a 1980 photo of the scene by Bill Ray. Recorded as `unknown`, so it shows with the tag and stays out of the book. *Suggestion: keep it on the web with the tag, or ask Druyan-Sagan Associates.*
 - [x] `2024-01-19-slim-moon` *Done 2026-12-21 (Kalin: "go for it"): the whole photo is on the page.* Was: the picture of Hitoshi Kuninaka is 121 px wide. It's a crop from commons:20180725uchu03.jpg (800x556, same license), where he's speaking to the prime minister and a group of children. *Suggestion: use the whole photo.*
 - [ ] `future-debris-cascade`: neither picture shows people tracking debris (one crew monitors "space effects", the other flew satellites), and the captions don't say they do. Swap them if a photo of the 18th or 19th Space Defense Squadron turns up.
+- [ ] `2019-04-11-beresheet`: the photo of Morris Kahn with President Rivlin is CC BY-SA on Commons as the uploader's own work, but its description names Alon Hadar as the photographer. The page credits Hadar. *Suggestion: fine for the web; before the book, ask SpaceIL or Hadar to confirm.*
 
 ### Future events *(2026-12-20)*
 

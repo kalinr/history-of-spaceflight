@@ -217,7 +217,16 @@
       subject: people
       wanted: Yuichi Tsuda, the project manager, in December 2020
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuichi+Tsuda&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/89/20201217kenshoshiki01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:20201217kenshoshiki01.jpg
+      credit: 首相官邸 (Prime Minister's Office of Japan)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2000
+      height: 1383
+      caption: Project manager Yuichi Tsuda (left) receives the Prime Minister's commendation for the Hayabusa2 team from Yoshihide Suga in Tokyo, 17 December 2020, eleven days after the capsule landed.
+      note: Kalin's pick, from edit mode (commons:20201217kenshoshiki01.jpg). The commendation went to the whole project team (Jiji, 17 December 2020).
+      selected: true
 
 - id: 2020-12-16-change-5
   date: 2020-12-16
@@ -309,9 +318,10 @@
       license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
       width: 1800
       height: 2400
-      caption: A full-size model of the lander and ascent stage at an exhibition in 2024.
+      caption: A full-size model of the whole Chang'e 5 spacecraft in Zhuhai, 2024.
+      note: "Off the page since 2026-12-21: the same model from nearly the same side as Kalin's pick (commons:Chang'e-5 mockup at ZHAL 01.jpg). Its old caption named only the lander and ascent stage."
       picked_by: claude
-      selected: true
+      selected: false
     - ref: wanted:change5-surface
       type: image
       subject: craft
@@ -324,6 +334,45 @@
       wanted: The recovery crew with the capsule in the snow of Inner Mongolia, or people looking at its Moon rocks on show
       where: "CNSA and Xinhua photos (check terms) ; Commons: https://commons.wikimedia.org/w/index.php?search=Chang%27e+5&title=Special:MediaSearch&type=image ; Commons has models and the launch, but no people"
       selected: false
+    - ref: commons:Chang'e-5 mockup at CSTM 02.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Chang%27e-5_mockup_at_CSTM_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e-5_mockup_at_CSTM_02.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2400
+      height: 1600
+      caption: A full-size model of the lander, its little flag out and the ascent stage on top, at the China Science and Technology Museum in Beijing, June 2023.
+      note: Kalin's pick, from edit mode. Model. No people in it, so the recovery crew is still on the list
+      selected: true
+    - ref: commons:Chang'e-5 mockup at ZHAL 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/85/Chang%27e-5_mockup_at_ZHAL_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e-5_mockup_at_ZHAL_01.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1800
+      height: 2400
+      caption: "The whole spacecraft stacked for the trip, as a full-size model in Zhuhai in February 2024: ascent stage and lander on top, and the orbiter that carried the return capsule below."
+      note: Kalin's pick, from edit mode. Model
+      selected: true
+    - ref: commons:Chang-e-5-assembly-CG-1-Cropped.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Chang-e-5-assembly-CG-1-Cropped.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang-e-5-assembly-CG-1-Cropped.jpg
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1355
+      height: 904
+      caption: Chang'e 5 leaving its Long March 5 rocket, in a computer simulation from November 2020 (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. Computer graphic
+      selected: true
 
 - id: 2021-02-09-hope-mars
   date: 2021-02-09
@@ -411,7 +460,16 @@
       subject: people
       wanted: Sarah Al Amiri and the young Emirati team in the control room in Dubai at orbit insertion
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Sarah+Al+Amiri&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Sustaining_the_Space_Economy_%2848177030097%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sustaining_the_Space_Economy_(48177030097).jpg
+      credit: Sikarin Fon Thanachaiary / World Economic Forum
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4198
+      height: 2799
+      caption: Sarah Al Amiri, who led Hope's science team, at a World Economic Forum session on the space economy in Dalian, China, 2 July 2019, a year before the launch.
+      note: Kalin's pick, from edit mode (commons:Sustaining the Space Economy (48177030097).jpg).
+      selected: true
 
 - id: 2021-02-18-perseverance-lands
   date: 2021-02-18

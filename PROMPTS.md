@@ -574,3 +574,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Okay, I'm back. 1) I saved something to downloads. not sure what 2) go for it
 
 (2 was: swap the small crop of Hitoshi Kuninaka on the SLIM page for the whole photo.)
+
+## 2026-12-21: More pictures from edit mode
+
+> some new images, except sorry, I think most are duplicates from the previous chat because I forgot to clear the tray
+
+(with a batch of 23 edits from the "Pictures to find" page: 19 repeats and links for 4 new shots)

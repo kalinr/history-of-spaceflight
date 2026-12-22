@@ -3255,13 +3255,31 @@
       subject: people
       wanted: President Reuven Rivlin's party for the launch
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Beresheet+team&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/89/Reuven_Rivlin_hosting_the_launch_event_of_the_%C2%ABBeresheet_2%C2%BB_project%2C_December_2020_%28GPOHA1_5819%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_launch_event_of_the_%C2%ABBeresheet_2%C2%BB_project,_December_2020_(GPOHA1_5819).jpg
+      credit: Haim Zach / Government Press Office of Israel
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3000
+      height: 1949
+      caption: Twenty months after the crash, President Reuven Rivlin hosts SpaceIL in Jerusalem to begin a second try, Beresheet 2, 9 December 2020. Kfir Damari, one of the three founders, is in the group.
+      note: Kalin's pick, from edit mode (commons:Reuven Rivlin hosting the launch event of the «Beresheet 2» project, December 2020 (GPOHA1 5819).jpg). The start of Beresheet 2, not the 2019 launch party; Commons lists who is in it.
+      selected: true
     - ref: wanted:morris-kahn
       type: image
       subject: people
       wanted: Morris Kahn, who gave the founders their first check
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Morris+Kahn&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cd/%D7%94%D7%A0%D7%A9%D7%99%D7%90_%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1_%D7%A7%D7%90%D7%94%D7%9F_%D7%A2%D7%9D_%D7%93%D7%92%D7%9D_%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D7%94%D7%A0%D7%A9%D7%99%D7%90_%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1_%D7%A7%D7%90%D7%94%D7%9F_%D7%A2%D7%9D_%D7%93%D7%92%D7%9D_%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg
+      credit: Alon Hadar (uploaded by Oshratsl)
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout; the uploader marked it as their own work, but the description names Alon Hadar as the photographer"
+      width: 3000
+      height: 2002
+      caption: President Reuven Rivlin and Morris Kahn, SpaceIL's chairman and a main donor, with a model of the lander in Jerusalem as the team announced its launch contract, 7 October 2015.
+      note: Kalin's pick, from edit mode; he pasted it under Rivlin's shot, but it shows Morris Kahn, so it fills this one (commons:הנשיא ומוריס קאהן עם דגם החללית.jpg). Commons says October 2015; Globes and Israel's foreign ministry date the event to the 7th.
+      selected: true
 
 - id: 2019-09-25-hazzaa-al-mansouri
   date: 2019-09-25
