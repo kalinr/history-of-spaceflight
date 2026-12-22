@@ -647,3 +647,10 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-22: Automatic upload to kalinflash.com
 
 > did you say we can set github to automatically push the build to kalinflash.com/spaceflight? can we set that up?
+
+## 2026-12-22: Answers to the first mission check
+
+> yes to all 5 items. The ship was just caught a few minutes ago for item 5. I think we should add a new entry and maybe delete the previous ship catching entry (bring it down to tier 0)
+> go ahead and update the rules with your four items
+
+(The four: narrower target dates, older news a page missed, testing source links in quarterly runs, and news that belongs in the history files.)

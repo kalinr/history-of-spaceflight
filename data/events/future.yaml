@@ -96,11 +96,11 @@
 
 - id: future-haven-1
   date: 2027-01-01
-  date_precision: quarter
+  date_precision: year
   future:
     kind: planned
     as_of: 2026-12-22
-    when: Early 2027
+    when: "2027"
   title: The first commercial space station goes into orbit
   actors:
     - country: US
@@ -120,7 +120,8 @@
     with people aboard without a break by the end of 2030.
   cause: >-
     Building a station from scratch has taken longer than planned: Vast's target moved from
-    August 2025 to May 2026 to the first quarter of 2027. Haven-1 still has to finish integration
+    August 2025 to May 2026 to the first quarter of 2027, and by December 2026 the company was
+    saying only 2027. Haven-1 still has to finish integration
     and a round of environmental tests at NASA's Neil Armstrong Test Facility.
   meaning: >-
     If it flies, it begins the change NASA is counting on: renting room on privately owned
@@ -128,6 +129,8 @@
   moments:
     - "Inside, Vast swapped the usual bare metal for fire-resistant maple wood slats and gave each crew room an inflatable sleep system about the size of a queen bed. Its design chief, Hillary Coe, says veteran astronauts who visit laugh and wish they'd had one."
   sources:
+    - title: Vast, Haven Station (Haven-1 "targeted to launch in 2027"; read December 2026)
+      url: https://www.vastspace.com/haven-station
     - title: Vast, Vast advances Haven-1 into integration phase (2026)
       url: https://www.vastspace.com/updates/vast-advances-haven-1-into-integration-phase
     - title: Vast, Vast submits proposal to NASA's Commercial LEO Destinations program (2026)
@@ -144,6 +147,7 @@
       url: https://www.wired.com/story/the-worlds-first-commercial-space-station-looks-like-a-luxury-hotel-inside/
   verified: true
   notes: >-
+    Label changed from Early 2027 to 2027 on 2026-12-22 (Kalin); Vast has announced no delay.
     Vast's 2026-01-20 update says ready to launch Q1 2027; its 2026-12-15 update says "2027".
     Axiom and Starlab stations come later.
   media:
@@ -189,12 +193,12 @@
       selected: false
 
 - id: future-artemis-iii
-  date: 2027-01-01
-  date_precision: year
+  date: 2027-04-01
+  date_precision: quarter
   future:
     kind: planned
     as_of: 2026-12-22
-    when: "2027"
+    when: Mid-2027
   title: Four astronauts test two Moon landers in Earth orbit
   actors:
     - country: US
@@ -231,6 +235,8 @@
   moments:
     - "Frank Rubio already holds the American record for a single spaceflight, 371 days, after a coolant leak in the Soyuz that carried him up stretched a six-month stay into a year."
   sources:
+    - title: SpacePolicyOnline, NASA is full steam ahead on Artemis III, IV and V (2026)
+      url: https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/
     - title: NASA, Artemis III mission to test future Moon lander operations (2026)
       url: https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/
     - title: NASA, NASA shares plans to accelerate Artemis, return to Moon (2026)
@@ -244,6 +250,10 @@
     - title: "NASA, Astronaut Frank Rubio"
       url: https://www.nasa.gov/humans-in-space/astronauts/frank-rubio/
   verified: true
+  notes: >-
+    Label changed from 2027 to Mid-2027 on 2026-12-22 (Kalin): NASA's leaders at the 23 October
+    briefing. The date is the quarter that holds June 2027, the month in NASA's March 2026 plan, so
+    it sorts in the right place; NASA itself has named no quarter.
   media:
     - ref: nasa:KSC-20261203-PH-CSH01-0010
       type: image
@@ -384,13 +394,17 @@
   cause: >-
     The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while
     parachute and separation tests go on. Two more uncrewed flights must follow it
-    before a crew can fly.
+    before a crew can fly. In October 2026 the director of ISRO's propulsion complex,
+    Narayanan Appu, spaced those flights about six months apart and put the crewed one in
+    mid-2028.
   meaning: >-
     India would become the fourth country to launch people into space on its own, after
     the Soviet Union, the United States and China.
   moments:
     - "At his farewell on the space station in July 2025, Shubhanshu Shukla echoed Rakesh Sharma's words from 1984: India, he said, still looks \"saare jahan se achha,\" better than all the world."
   sources:
+    - title: "The Times of India, 95% of initial phase tests for Gaganyaan complete, ISRO official (2026)"
+      url: https://timesofindia.indiatimes.com/city/coimbatore/95-of-initial-phase-tests-for-gaganyaan-human-spaceflight-programme-complete-isro-official/articleshow/134712399.cms
     - title: Press Information Bureau, Gaganyaan mission and Bharatiya Antariksh Station (2026)
       url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6
     - title: NDTV, ISRO conducts key parachute tests for Gaganyaan mission, 1st flight likely in 2027 (2026)
@@ -405,6 +419,8 @@
       url: https://www.hindustantimes.com/india-news/india-still-looks-saare-jahan-se-accha-from-space-shukla-101752433245141.html
   verified: true
   notes: >-
+    2027 stays as India's stated target (PIB, 5 August 2026); mid-2028 added to the cause
+    2026-12-22 (Kalin).
     Rakesh Sharma flew on Soyuz T-11 in 1984 and Shukla on Crew Dragon (Axiom-4) in 2025, both in
     the timeline. FlightGlobal gives three crew, a 400 km orbit and three days. Spellings of the
     names differ between PIB and ISRO; these follow PIB.
@@ -1190,10 +1206,11 @@
     for landing sites and buried water.
   goal: >-
     NASA wants to be the first to use a fission reactor to drive a spacecraft beyond
-    Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run
-    electric thrusters on its power, then deliver the Skyfall helicopters, which carry
-    cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar
-    Reactor-1 on the Moon.
+    Earth orbit. Once it has left Earth orbit, SR-1 Freedom is to start its
+    reactor and run electric thrusters on its power for a first stretch, then shut it
+    down and cruise to Mars on solar power. There it is to deliver the Skyfall
+    helicopters, which carry cameras and ground-penetrating radar, and start the reactor
+    again. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
   cause: >-
     It has to be ready for a Mars launch window in December 2028 that won't move, and
     NASA says that deadline forces decisions decades of study never did. The United
@@ -1206,6 +1223,8 @@
   moments:
     - "The only reactor the United States has flown in space, SNAP-10A, ran for 43 days in 1965 before an electrical failure in its spacecraft, not the reactor, shut it down. It's still circling Earth."
   sources:
+    - title: "NASA, Teams lock in mission architecture for NASA's SR-1 Freedom (2026)"
+      url: https://www.nasa.gov/directorates/rtmd/space-reactors-division/nasa-locks-in-sr1-freedom-mission-architecture/
     - title: NASA, America underway in space on nuclear power (2026)
       url: https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf
     - title: NASA, NASA, Energy Department advance new era of nuclear-powered exploration (2026)
@@ -1220,6 +1239,8 @@
       url: https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/
   verified: true
   notes: >-
+    Goal rewritten 2026-12-22 (Kalin) from NASA's 24 November update: reactor first, solar cruise,
+    reactor again at Mars. NASA's March plan had the reactor starting within 48 hours of launch.
     More than 20 kW from a Brayton power converter (NASA). The Gateway was paused in March 2026
     (notes; confirm the date from NASA). Cleanup pass, 2026-12-20: NASA announced on 24 March
     2026 that it intends to pause Gateway in its current form (NASA release 26-025).

@@ -4684,6 +4684,25 @@
 # ---- Future events (2026-12-20): Isaac Arthur for the Someday and far-future events, as the
 # brainstorm suggested. Found with Exa from isaacarthur.net, YouTube's own pages and episode
 # transcripts; none watched yet.
+2026-12-22-starship-double-catch:
+  - url: https://www.youtube.com/watch?v=sFiXKKPK6lo
+    title: "Starship launch and Super Heavy landing, 21 December 2026"
+    channel: "SciNews"
+    caption: "The launch and the first catch, in two minutes."
+    duration: "2:15"
+    published: 2026-12-21
+    kind: footage
+    picked_by: claude
+    note: "Booster only. Add one of the ship's catch once good ones are up."
+  - url: https://www.youtube.com/watch?v=a6FhNg7XhXE
+    title: "Why SpaceX Lost The Booster But Caught The Ship"
+    channel: "What about it!?"
+    caption: "The try before this one: how November's flight lost its booster and caught its ship."
+    duration: "22:30"
+    published: 2026-11-15
+    picked_by: claude
+    note: "Also on the November entry, which is now tier 0."
+
 future-starship-propellant-transfer:
   - url: https://www.youtube.com/watch?v=yXdtgnFMqfU&t=379s
     title: Starship Orbital Refueling

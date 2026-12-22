@@ -2941,7 +2941,7 @@
   notes: >-
     The host was Kate Tice. Musk called it "science fiction without the fiction part" (AP). The
     ship splashed down in the Indian Ocean as planned. Super Heavy was caught again on later
-    flights; the upper stage was first caught in Nov 2026 (see that entry).
+    flights; the upper stage was first caught in Nov 2026 (2026-12-22-starship-double-catch tells it).
   media:
     - ref: commons:Starship Booster Landing on Mechzilla (54064036815).jpg
       type: image
@@ -4307,7 +4307,7 @@
   craft: Starship (Flight 15, Ship 42)
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 0
   teaser: >-
     Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back
     through reentry and was plucked out of the air by the same arms that catch its booster.
@@ -4341,6 +4341,8 @@
   verified: true
   date_note: "Launched 13 Nov 2026; the ship was caught 22.5 hours later, at 4:20 p.m. EST on 14 Nov."
   notes: >-
+    Cut to tier 0 (Kalin, 2026-12-22): five weeks later Flight 16 caught both halves, so that event
+    tells the story now (2026-12-22-starship-double-catch), with this one's moments and quote in it.
     Flight 14 (28 Sept 2026) was the first to reach orbit. "Largest rocket ever flown" is
     widely stated (BBC: 124 m tall). Orbital propellant transfer, needed for the Moon lander,
     has not yet been shown.
@@ -4880,4 +4882,87 @@
       subject: people
       wanted: The Tianwen-2 team, or the astronomers in Hawaii who found the asteroid and helped name it
       where: CNSA and Xinhua photos (check terms) ; University of Hawaii Institute for Astronomy (ask); nothing free on Commons
+      selected: false
+
+- id: 2026-12-22-starship-double-catch
+  date: 2026-12-22
+  title: Starship becomes the first orbital rocket to come home whole
+  actors:
+    - country: US
+      org: SpaceX
+  craft: Starship (Flight 16, Booster 23 and Ship 43)
+  people: [Kate Tice, Dan Huot]
+  categories: [first, turning-point]
+  threads: [opening-space-to-everyone]
+  tier: 6
+  teaser: >-
+    The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship
+    released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.
+  goal: >-
+    SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after
+    launch, then, after the ship had released 24 Starlink satellites and spent most of a
+    day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that
+    would make Starship rapidly reusable and open the door to airline-like flight rates.
+    Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon
+    landings would need many tanker flights to refuel the lander in orbit.
+  meaning: >-
+    Every rocket that had reached orbit before left some part of itself behind. One 2026 study
+    estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of
+    what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet
+    done; the space shuttle was meant to be cheap and routine too, until its heat shield proved
+    so hard to refurbish.
+  quotes:
+    - text: "There it is, the holy grail..."
+      speaker: Kate Tice, SpaceX
+      context: on the webcast, as the ship settled into the arms
+      source: Space.com, Starship Flight 16 live updates (2026)
+      url: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+    - text: "Plummeting through fire to be snatched out of the air by steel."
+      speaker: Dan Huot, SpaceX
+      context: on the webcast of the first ship catch, five weeks earlier
+      source: Space.com, SpaceX catches Starship upper stage for 1st time ever (2026)
+      url: https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14
+  moments:
+    - "The first try, on Flight 15 in November, got only half the rocket back. The booster ran low on fuel, diverted to the Gulf and blew up over the water. The ship made it: employees went outside to watch it drop through the clouds, and the webcast played \"Baby Come Back\" as it settled into the arms."
+    - "The booster came home one engine short. One of the three center engines it needed for landing didn't light, and the others made up for it."
+    - "Three of the satellites it released carried cameras and looked back at the ship's heat shield, to check it was safe to bring home over Mexico and Texas. An early look found two of its nearly 19,000 tiles missing."
+    - "Both catches used the same tower, so crews had less than a day to lower the booster, drain it and roll it away before the ship came back."
+  sources:
+    - title: Scientific American, SpaceX catches an entire Starship for the first time (2026)
+      url: https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/
+    - title: AP News, SpaceX scores its first double catch of Starship (2026)
+      url: https://apnews.com/article/starship-spacex-elon-musk-rocket-40de4c4b968b6d17f1c874b0c1ea680d
+    - title: Space.com, Starship Flight 16 live updates (2026)
+      url: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+    - title: Space.com, SpaceX launches Starship Flight 16 megarocket, catches booster (2026)
+      url: https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites
+    - title: CNBC, SpaceX wraps Starship test flight with recovery of booster and rocket (2026)
+      url: https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html
+    - title: "SpaceX, Starship Flight 16 (2026)"
+      url: https://www.spacex.com/launches/starship-flight-16
+    - title: Space.com, SpaceX catches Starship upper stage for 1st time ever (2026)
+      url: https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14
+    - title: "Space.com, Double-catch drama, why Starship's Flight 15 is so important to SpaceX (2026)"
+      url: https://www.space.com/space-exploration/launches-spacecraft/double-catch-drama-why-starships-flight-15-is-so-important-to-spacex
+  verified: true
+  date_note: "Launched 21 Dec 2026, 4:13 p.m. EST, and the booster was caught six and a half minutes later; the ship was caught at about 2:45 p.m. EST on 22 Dec."
+  notes: >-
+    Written within an hour of the catch, from same-day reports; look again in January for what
+    SpaceX says about the ship's condition and reuse. "Whole" leaves out the satellites it carried.
+    Tile counts differ: Space.com says nearly 19,000 on the ship, Spaceflight Now more than 20,000.
+    The goal, two moments and Huot's quote come from the November entry
+    (2026-11-14-starship-ship-catch, now tier 0). The cost study is in PNAS Nexus (2026), by way of
+    Scientific American: about $1,000 a kilogram against roughly $3,000 on a Falcon 9.
+  media:
+    - ref: wanted:starter
+      type: image
+      subject: craft
+      wanted: The ship held in the tower's arms after coming back from orbit, the booster in the same arms the day before, the reentry glow
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+Flight+16&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:catch-crowd
+      type: image
+      subject: people
+      wanted: The crowds at Starbase and South Padre Island, or SpaceX's workers, watching either catch
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+spectators&title=Special:MediaSearch&type=image ; SpaceX photos need permission"
       selected: false

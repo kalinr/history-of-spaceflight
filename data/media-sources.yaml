@@ -1850,6 +1850,10 @@ events:
     short: Tianwen-2
     commons_cat: Tianwen-2
     look_for: Tianwen-2's pictures of Kamoʻoalewa, the Long March 3B launch (CNSA; check terms)
+  2026-12-22-starship-double-catch:
+    short: Double catch
+    commons: [Starship Flight 16, Starship tower catch, Starship ship catch]
+    look_for: The ship and the booster in the tower's arms, the reentry glow, the crowds at Starbase and South Padre Island
   # ---- Added 2026-12-20 with the future events (Kalin): the four history additions, then the future.
   1978-06-01-kessler-debris-warning:
     short: Kessler's warning
