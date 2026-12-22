@@ -200,7 +200,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 
 /* One unbroken line down each decade. On a phone the picture sits beside the title and the
    words run the full width under both. The biggest events (.key: the ones picked for the
-   book, tier 6) get a larger picture and title, so a long decade can be skimmed. */
+   book, tier 6) get a larger picture and a solid dot, so a long decade can be skimmed. Every
+   title is the same size (Kalin, 2026-12-22). */
 .row { --pad: 16px; display: grid; grid-template-columns: 22px minmax(0, 1fr) 104px; grid-template-rows: auto auto 1fr auto;
   grid-template-areas: "dot when thumb" "dot title thumb" "dot actors thumb" "dot text text"; column-gap: 14px; padding-block: var(--pad); }
 .row .when { grid-area: when; font: 500 15px/1.3 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -211,7 +212,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .row.key .dot::after { background: var(--blue); }
 .row:target .dot::after, .row:hover .dot::after { background: var(--flame); border-color: var(--flame); }
 .row .body { display: contents; }
-.row h3 { grid-area: title; font-size: 20px; font-weight: 600; line-height: 1.16; margin: 4px 0 6px; }
+.row h3 { grid-area: title; font-size: clamp(20px, 2.2vw, 24px); font-weight: 600; line-height: 1.16; margin: 4px 0 6px; }
 .row .actors { grid-area: actors; align-self: start; }
 .row h3 a { color: var(--ink); text-decoration: none; }
 .row h3 a:hover { text-decoration: underline; text-decoration-color: var(--flame); }
@@ -221,7 +222,6 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .row .thumb img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; border-radius: 3px; background: var(--night); }
 .row.no-thumb { grid-template-areas: "dot when when" "dot title title" "dot actors actors" "dot text text"; }
 @media (max-width: 759px) {
-  .row.key h3 { font-size: 24px; }
   .row.key:not(.no-thumb) { grid-template-rows: none; grid-template-areas: "dot when when" "dot thumb thumb" "dot title title" "dot actors actors" "dot text text"; }
   .row.key .thumb { margin: 8px 0 10px; }
   .row.key .thumb img { aspect-ratio: 16 / 9; }
@@ -232,10 +232,6 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   .row .when { text-align: right; padding-top: 6px; font-size: 16px; }
   .row .dot::before { left: 13px; }
   .row .dot::after { left: 7px; top: 9px; }
-  .row h3 { font-size: 21px; }
-  .row.key h3 { font-size: clamp(24px, 2.3vw, 29px); }
-  .row.key .when { padding-top: 9px; }
-  .row.key .dot::after { top: 12px; }
   .row .thumb { justify-self: end; width: 62%; }
   .row.key .thumb { width: 100%; }
   .row .thumb img { aspect-ratio: 4 / 3; }

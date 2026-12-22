@@ -658,3 +658,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-22: Visual design pass
 
 > Let's do a visual design pass on this. What can we do to make things look better without making anything less understandable or usable?
+
+(Claude made a preview on a branch.)
+
+> I like all your changes except the different title text sizes. can you bring those back so they are all consistent and then go ahead and apply your changes across the whole site
