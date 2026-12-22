@@ -4924,22 +4924,6 @@ URL:https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:everything-2026-11-14-starship-ship-catch@www.kalinflash.com
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-RRULE:FREQ=YEARLY
-SUMMARY:2026: Starship’s upper stage comes back from orbit and is caught 
- by its tower
-DESCRIPTION:Six weeks after Starship first reached orbit\, the ship circled
-  Earth 14 times\, fell back through reentry and was plucked out of the air
-  by the same arms that catch its booster. Both halves of the largest rocke
- t ever flown had now been caught\, though not yet on one flight.\n\nhttps:
- //www.kalinflash.com/spaceflight/2026-11-14-starship-ship-catch/
-URL:https://www.kalinflash.com/spaceflight/2026-11-14-starship-ship-catch/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:everything-2026-11-18-voyager-1-light-day@www.kalinflash.com
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261118
@@ -5017,6 +5001,21 @@ DESCRIPTION:Kamoʻoalewa\, a rock less than 100 meters long that shadows Ea
  the crater Giordano Bruno\; the samples it brings home could tell.\n\nhttp
  s://www.kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/
 URL:https://www.kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:everything-2026-12-22-starship-double-catch@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+RRULE:FREQ=YEARLY
+SUMMARY:2026: Starship becomes the first orbital rocket to come home whole
+DESCRIPTION:The booster was back in the launch tower’s arms six and a hal
+ f minutes after liftoff. The ship released its satellites\, circled Earth 
+ 14 times and dropped into the same arms the next afternoon.\n\nhttps://www
+ .kalinflash.com/spaceflight/2026-12-22-starship-double-catch/
+URL:https://www.kalinflash.com/spaceflight/2026-12-22-starship-double-catch
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1674,15 +1674,20 @@ Voices:
 People: Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen
 Threads: Who gets to go, Looking back at Earth, The dreamers
 
-## 14 November 2026 | United States (SpaceX): Starship's upper stage comes back from orbit and is caught by its tower
-Page: https://www.kalinflash.com/spaceflight/2026-11-14-starship-ship-catch/
-In short: Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back through reentry and was plucked out of the air by the same arms that catch its booster. Both halves of the largest rocket ever flown had now been caught, though not yet on one flight.
-What they wanted: Flight 15 was SpaceX's first attempt to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 26 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit. The ship was to come home over Mexico and Texas only if checks in orbit, including a look at its heat shield by three of the new satellites, showed it was safe.
+## 22 December 2026 | United States (SpaceX): Starship becomes the first orbital rocket to come home whole
+Page: https://www.kalinflash.com/spaceflight/2026-12-22-starship-double-catch/
+In short: The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.
+What they wanted: SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 24 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit.
+Why it mattered: Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
 Moments:
-- Employees went outside to watch it drop through the clouds, and the webcast played "Baby Come Back" as it settled into the arms.
-- The booster, meant to be caught first, ran low on fuel, diverted to the Gulf and blew up over the water.
+- The first try, on Flight 15 in November, got only half the rocket back. The booster ran low on fuel, diverted to the Gulf and blew up over the water. The ship made it: employees went outside to watch it drop through the clouds, and the webcast played "Baby Come Back" as it settled into the arms.
+- The booster came home one engine short. One of the three center engines it needed for landing didn't light, and the others made up for it.
+- Three of the satellites it released carried cameras and looked back at the ship's heat shield, to check it was safe to bring home over Mexico and Texas. An early look found two of its nearly 19,000 tiles missing.
+- Both catches used the same tower, so crews had less than a day to lower the booster, drain it and roll it away before the ship came back.
 Voices:
-- "Plummeting through fire to be snatched out of the air by steel." (Dan Huot, SpaceX, on the webcast)
+- "There it is, the holy grail..." (Kate Tice, SpaceX, on the webcast, as the ship settled into the arms)
+- "Plummeting through fire to be snatched out of the air by steel." (Dan Huot, SpaceX, on the webcast of the first ship catch, five weeks earlier)
+People: Kate Tice, Dan Huot
 Threads: Opening space to everyone
 
 ## Someday | United States (NASA); China (CNSA): The first rocket fueled with ice from the Moon

@@ -4602,20 +4602,6 @@ Asked to write about being in space, the Gemma model running on a Google TPU ans
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/) · [techcrunch.com](https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/) · [npr.org](https://www.npr.org/2026/10/01/nx-s1-5983697/project-suncatcher-google-ai-data-center-space)</sub>
 
-### 14 November 2026 · United States · SpaceX
-**Starship's upper stage comes back from orbit and is caught by its tower**
-
-Six weeks after Starship first reached orbit, the ship circled Earth 14 times, fell back through reentry and was plucked out of the air by the same arms that catch its booster. Both halves of the largest rocket ever flown had now been caught, though not yet on one flight.
-
-*What they wanted:* Flight 15 was SpaceX's first attempt to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 26 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit. The ship was to come home over Mexico and Texas only if checks in orbit, including a look at its heat shield by three of the new satellites, showed it was safe.
-
-> “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast  
-
-- Employees went outside to watch it drop through the clouds, and the webcast played "Baby Come Back" as it settled into the arms.
-- The booster, meant to be caught first, ran low on fuel, diverted to the Gulf and blew up over the water.
-
-<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14) · [bbc.com](https://www.bbc.com/news/articles/ckregdgnl0xpo) · [cnbc.com](https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/double-catch-drama-why-starships-flight-15-is-so-important-to-spacex)</sub>
-
 ### 18 November 2026 · United States · NASA / JPL
 **Voyager 1 becomes the first spacecraft one light-day from Earth**
 
@@ -4683,27 +4669,30 @@ Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [news.cgtn.com](https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html) · [spacenews.com](https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/) · [link.springer.com](https://link.springer.com/article/10.1007/s11214-026-01268-9) · [reuters.com](https://www.reuters.com/science/china-launches-mission-retrieve-asteroid-samples-2025-05-28/) · [planetary.org](https://www.planetary.org/planetary-radio/2026-tianwen-2)</sub>
 
+### 22 December 2026 · United States · SpaceX
+**Starship becomes the first orbital rocket to come home whole**
+
+The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.
+
+*What they wanted:* SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 24 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit.
+
+*Why it mattered:* Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
+
+> “There it is, the holy grail...” — Kate Tice, SpaceX, on the webcast, as the ship settled into the arms  
+> “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast of the first ship catch, five weeks earlier  
+
+- The first try, on Flight 15 in November, got only half the rocket back. The booster ran low on fuel, diverted to the Gulf and blew up over the water. The ship made it: employees went outside to watch it drop through the clouds, and the webcast played "Baby Come Back" as it settled into the arms.
+- The booster came home one engine short. One of the three center engines it needed for landing didn't light, and the others made up for it.
+- Three of the satellites it released carried cameras and looked back at the ship's heat shield, to check it was safe to bring home over Mexico and Texas. An early look found two of its nearly 19,000 tiles missing.
+- Both catches used the same tower, so crews had less than a day to lower the booster, drain it and roll it away before the ship came back.
+
+<sub>Tier 6 Book · Threads: Opening space to everyone · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/) · [apnews.com](https://apnews.com/article/starship-spacex-elon-musk-rocket-40de4c4b968b6d17f1c874b0c1ea680d) · [space.com](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites) · [cnbc.com](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html) · [spacex.com](https://www.spacex.com/launches/starship-flight-16) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/double-catch-drama-why-starships-flight-15-is-so-important-to-spacex)</sub>
+
 ---
 
 *Today. Everything after this hasn't happened yet.*
 
 ## Coming up
-
-### Early 2027 · United States · Vast
-**The first commercial space station goes into orbit**
-*Coming up, as of 22 December 2026.*
-
-Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
-
-*What they want:* Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
-
-*What stands in the way:* Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
-
-*Why it would matter:* If it flies, it begins the change NASA is counting on: renting room on privately owned stations instead of running its own.
-
-- Inside, Vast swapped the usual bare metal for fire-resistant maple wood slats and gave each crew room an inflatable sleep system about the size of a queen bed. Its design chief, Hillary Coe, says veteran astronauts who visit laugh and wish they'd had one.
-
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [vastspace.com](https://www.vastspace.com/updates/vast-advances-haven-1-into-integration-phase) · [vastspace.com](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program) · [leonarddavid.com](https://www.leonarddavid.com/vast-progress-reported-on-pathway-to-commercial-space-station/) · [orbiteconomics.com](https://orbiteconomics.com/space-stations/haven-1/) · [gao.gov](https://www.gao.gov/assets/gao-26-107805.pdf) · [vastspace.com](https://www.vastspace.com/updates/vast-unveils-its-final-haven-1-space-station-design) · [wired.com](https://www.wired.com/story/the-worlds-first-commercial-space-station-looks-like-a-luxury-hotel-inside/)</sub>
 
 ### Early 2027 · United States · SpaceX
 **Two Starships dock in orbit and pump rocket fuel from one to the other**
@@ -4720,24 +4709,6 @@ No spacecraft has ever handed another a big load of supercold fuel in orbit, and
 - Spacecraft have moved fuel in orbit before: in 1978 the Soviet freighter Progress 1 refueled the Salyut 6 station, after cosmonauts Yuri Romanenko and Georgi Grechko had unpacked its mail, newspapers and fresh fruit.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-progress-1-begins-the-era-of-space-station-resupply/)</sub>
-
-### 2027 · United States · NASA + European Space Agency
-**Four astronauts test two Moon landers in Earth orbit**
-*Coming up, as of 22 December 2026.*
-
-Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
-
-*What they want:* In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
-
-*What stands in the way:* It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
-
-*Why it would matter:* Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17 left the Moon in 1972.
-
-> “Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon.” — Jeremy Parsons, NASA's Artemis program manager, October 2026  
-
-- Frank Rubio already holds the American record for a single spaceflight, 371 days, after a coolant leak in the Soyuz that carried him up stretched a six-month stay into a year.
-
-<sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/news-release/record-setting-nasa-astronaut-crewmates-return-from-space-mission/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/frank-rubio/)</sub>
 
 ### Probably 2027 · China · CNSA
 **China sends a hopper into a dark crater at the Moon's south pole to look for ice**
@@ -4763,13 +4734,29 @@ Indians have flown on Soviet and American spacecraft. Gaganyaan would carry thre
 
 *What they want:* ISRO wants to show that India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla. Shukla has already flown to the space station, on Axiom-4 in 2025.
 
-*What stands in the way:* The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly.
+*What stands in the way:* The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly. In October 2026 the director of ISRO's propulsion complex, Narayanan Appu, spaced those flights about six months apart and put the crewed one in mid-2028.
 
 *Why it would matter:* India would become the fourth country to launch people into space on its own, after the Soviet Union, the United States and China.
 
 - At his farewell on the space station in July 2025, Shubhanshu Shukla echoed Rakesh Sharma's words from 1984: India, he said, still looks "saare jahan se achha," better than all the world.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6) · [ndtv.com](https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826) · [flightglobal.com](https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/) · [thespaceroad.com](https://thespaceroad.com/articles/gaganyaan-astronauts/) · [pib.gov.in](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1779647&lang=2&reg=48) · [hindustantimes.com](https://www.hindustantimes.com/india-news/india-still-looks-saare-jahan-se-accha-from-space-shukla-101752433245141.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [timesofindia.indiatimes.com](https://timesofindia.indiatimes.com/city/coimbatore/95-of-initial-phase-tests-for-gaganyaan-human-spaceflight-programme-complete-isro-official/articleshow/134712399.cms) · [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&lang=1&reg=6) · [ndtv.com](https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826) · [flightglobal.com](https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyaan-mission/) · [thespaceroad.com](https://thespaceroad.com/articles/gaganyaan-astronauts/) · [pib.gov.in](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1779647&lang=2&reg=48) · [hindustantimes.com](https://www.hindustantimes.com/india-news/india-still-looks-saare-jahan-se-accha-from-space-shukla-101752433245141.html)</sub>
+
+### 2027 · United States · Vast
+**The first commercial space station goes into orbit**
+*Coming up, as of 22 December 2026.*
+
+Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
+
+*What they want:* Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
+
+*What stands in the way:* Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027, and by December 2026 the company was saying only 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
+
+*Why it would matter:* If it flies, it begins the change NASA is counting on: renting room on privately owned stations instead of running its own.
+
+- Inside, Vast swapped the usual bare metal for fire-resistant maple wood slats and gave each crew room an inflatable sleep system about the size of a queen bed. Its design chief, Hillary Coe, says veteran astronauts who visit laugh and wish they'd had one.
+
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [vastspace.com](https://www.vastspace.com/haven-station) · [vastspace.com](https://www.vastspace.com/updates/vast-advances-haven-1-into-integration-phase) · [vastspace.com](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program) · [leonarddavid.com](https://www.leonarddavid.com/vast-progress-reported-on-pathway-to-commercial-space-station/) · [orbiteconomics.com](https://orbiteconomics.com/space-stations/haven-1/) · [gao.gov](https://www.gao.gov/assets/gao-26-107805.pdf) · [vastspace.com](https://www.vastspace.com/updates/vast-unveils-its-final-haven-1-space-station-design) · [wired.com](https://www.wired.com/story/the-worlds-first-commercial-space-station-looks-like-a-luxury-hotel-inside/)</sub>
 
 ### First flights from 2027 · United States · SpaceX, Google, Starcloud, Blue Origin, NVIDIA
 **The first data centers go into orbit**
@@ -4818,6 +4805,24 @@ Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hun
 - Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. "The following years taught me how optimistic I had been."
 
 <sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/science/plato) · [esa.int](https://www.esa.int/articles/news-media/esa-s-highlights-for-2026) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/plato/top-five-mysteries-plato-will-investigate) · [sci.esa.int](https://sci.esa.int/web/plato/-/42277-science) · [fys.kuleuven.be](https://fys.kuleuven.be/ster/news/2024/tenth-camera-of-the-future-plato-space-telescope-ready-for-integration-on-the-spacecraft)</sub>
+
+### Mid-2027 · United States · NASA + European Space Agency
+**Four astronauts test two Moon landers in Earth orbit**
+*Coming up, as of 22 December 2026.*
+
+Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
+
+*What they want:* In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
+
+*What stands in the way:* It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
+
+*Why it would matter:* Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17 left the Moon in 1972.
+
+> “Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon.” — Jeremy Parsons, NASA's Artemis program manager, October 2026  
+
+- Frank Rubio already holds the American record for a single spaceflight, 371 days, after a coolant leak in the Soyuz that carried him up stretched a six-month stay into a year.
+
+<sub>Tier 4 PDF · Sources: [spacepolicyonline.com](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) · [nasa.gov](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) · [arstechnica.com](https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/) · [nasa.gov](https://www.nasa.gov/news-release/record-setting-nasa-astronaut-crewmates-return-from-space-mission/) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/frank-rubio/)</sub>
 
 ### Late 2027 or early 2028 · United States · SpaceX and Blue Origin, for NASA
 **Starship and Blue Moon each land on the Moon with no one aboard**
@@ -4873,7 +4878,7 @@ Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said
 
 It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
 
-*What they want:* NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run electric thrusters on its power, then deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
+*What they want:* NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Once it has left Earth orbit, SR-1 Freedom is to start its reactor and run electric thrusters on its power for a first stretch, then shut it down and cruise to Mars on solar power. There it is to deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar, and start the reactor again. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
 
 *What stands in the way:* It has to be ready for a Mars launch window in December 2028 that won't move, and NASA says that deadline forces decisions decades of study never did. The United States hasn't flown a reactor in space in about 60 years.
 
@@ -4881,7 +4886,7 @@ It's built around the power and propulsion module NASA made for the Gateway, its
 
 - The only reactor the United States has flown in space, SNAP-10A, ran for 43 days in 1965 before an electrical failure in its spacecraft, not the reactor, shut it down. It's still circling Earth.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [energy.gov](https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview) · [energy.gov](https://www.energy.gov/etec/articles/lasting-legacy-snap-program-laid-critical-groundwork-space-nuclear-power-systems) · [nasa.gov](https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/directorates/rtmd/space-reactors-division/nasa-locks-in-sr1-freedom-mission-architecture/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2026/03/america-underway-in-space-on-nuclear-power.pdf) · [nasa.gov](https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/) · [nasa.gov](https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/) · [energy.gov](https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview) · [energy.gov](https://www.energy.gov/etec/articles/lasting-legacy-snap-program-laid-critical-groundwork-space-nuclear-power-systems) · [nasa.gov](https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/)</sub>
 
 ### 13 April 2029 · European Space Agency · Ramses + Japan · JAXA + United States · NASA (OSIRIS-APEX)
 **The asteroid Apophis skims past Earth, closer than many satellites, as spacecraft watch**

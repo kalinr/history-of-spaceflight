@@ -11,17 +11,6 @@ The text is in the public domain (CC0): copy it, change it, share it. Pictures o
 pages keep their own licenses, shown beside each one.
 Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
 
-## Early 2027 | United States (Vast): The first commercial space station goes into orbit
-Page: https://www.kalinflash.com/spaceflight/future-haven-1/
-Not yet happened: Coming up, as of 22 December 2026.
-In short: Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
-What they want: Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
-What stands in the way: Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
-Why it would matter: If it flies, it begins the change NASA is counting on: renting room on privately owned stations instead of running its own.
-Moments:
-- Inside, Vast swapped the usual bare metal for fire-resistant maple wood slats and gave each crew room an inflatable sleep system about the size of a queen bed. Its design chief, Hillary Coe, says veteran astronauts who visit laugh and wish they'd had one.
-Threads: Opening space to everyone
-
 ## Early 2027 | United States (SpaceX): Two Starships dock in orbit and pump rocket fuel from one to the other
 Page: https://www.kalinflash.com/spaceflight/future-starship-propellant-transfer/
 Not yet happened: Coming up, as of 22 December 2026.
@@ -32,19 +21,6 @@ Why it would matter: If fuel can be moved in orbit, how far a ship can go stops 
 Moments:
 - Spacecraft have moved fuel in orbit before: in 1978 the Soviet freighter Progress 1 refueled the Salyut 6 station, after cosmonauts Yuri Romanenko and Georgi Grechko had unpacked its mail, newspapers and fresh fruit.
 Threads: Opening space to everyone
-
-## 2027 | United States (NASA); European Space Agency: Four astronauts test two Moon landers in Earth orbit
-Page: https://www.kalinflash.com/spaceflight/future-artemis-iii/
-Not yet happened: Coming up, as of 22 December 2026.
-In short: Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
-What they want: In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
-What stands in the way: It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
-Why it would matter: Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17 left the Moon in 1972.
-Moments:
-- Frank Rubio already holds the American record for a single spaceflight, 371 days, after a coolant leak in the Soyuz that carried him up stretched a six-month stay into a year.
-Voices:
-- "Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon." (Jeremy Parsons, NASA's Artemis program manager, October 2026)
-People: Randy Bresnik, Frank Rubio, Andre Douglas, Luca Parmitano
 
 ## Probably 2027 | China (CNSA): China sends a hopper into a dark crater at the Moon's south pole to look for ice
 Page: https://www.kalinflash.com/spaceflight/future-change-7/
@@ -62,12 +38,23 @@ Page: https://www.kalinflash.com/spaceflight/future-gaganyaan-crewed/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Indians have flown on Soviet and American spacecraft. Gaganyaan would carry three of them on an Indian rocket, in an Indian capsule, for up to three days in orbit.
 What they want: ISRO wants to show that India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla. Shukla has already flown to the space station, on Axiom-4 in 2025.
-What stands in the way: The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly.
+What stands in the way: The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly. In October 2026 the director of ISRO's propulsion complex, Narayanan Appu, spaced those flights about six months apart and put the crewed one in mid-2028.
 Why it would matter: India would become the fourth country to launch people into space on its own, after the Soviet Union, the United States and China.
 Moments:
 - At his farewell on the space station in July 2025, Shubhanshu Shukla echoed Rakesh Sharma's words from 1984: India, he said, still looks "saare jahan se achha," better than all the world.
 People: Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla
 Threads: Who gets to go
+
+## 2027 | United States (Vast): The first commercial space station goes into orbit
+Page: https://www.kalinflash.com/spaceflight/future-haven-1/
+Not yet happened: Coming up, as of 22 December 2026.
+In short: Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
+What they want: Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
+What stands in the way: Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027, and by December 2026 the company was saying only 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
+Why it would matter: If it flies, it begins the change NASA is counting on: renting room on privately owned stations instead of running its own.
+Moments:
+- Inside, Vast swapped the usual bare metal for fire-resistant maple wood slats and gave each crew room an inflatable sleep system about the size of a queen bed. Its design chief, Hillary Coe, says veteran astronauts who visit laugh and wish they'd had one.
+Threads: Opening space to everyone
 
 ## First flights from 2027 | United States (SpaceX, Google, Starcloud, Blue Origin, NVIDIA): The first data centers go into orbit
 Page: https://www.kalinflash.com/spaceflight/future-orbital-data-centers/
@@ -99,6 +86,19 @@ What stands in the way: Not much, by the standards of this list: ESA says the sp
 Why it would matter: ESA says no planet-hunting space telescope has yet been able to spot Earth-like planets in the habitable zones of Sun-like stars. PLATO is built to start answering how common worlds like ours are, and which deserve a closer look for signs of life.
 Moments:
 - Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. "The following years taught me how optimistic I had been."
+
+## Mid-2027 | United States (NASA); European Space Agency: Four astronauts test two Moon landers in Earth orbit
+Page: https://www.kalinflash.com/spaceflight/future-artemis-iii/
+Not yet happened: Coming up, as of 22 December 2026.
+In short: Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
+What they want: In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
+What stands in the way: It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
+Why it would matter: Astronauts would be inside a Moon lander's cabin for the first time since Apollo 17 left the Moon in 1972.
+Moments:
+- Frank Rubio already holds the American record for a single spaceflight, 371 days, after a coolant leak in the Soyuz that carried him up stretched a six-month stay into a year.
+Voices:
+- "Every piece of this mission in Earth orbit is designed to reduce risk before we put astronauts back on the Moon." (Jeremy Parsons, NASA's Artemis program manager, October 2026)
+People: Randy Bresnik, Frank Rubio, Andre Douglas, Luca Parmitano
 
 ## Late 2027 or early 2028 | United States (SpaceX and Blue Origin, for NASA): Starship and Blue Moon each land on the Moon with no one aboard
 Page: https://www.kalinflash.com/spaceflight/future-uncrewed-moon-landings/
@@ -137,7 +137,7 @@ Threads: New worlds
 Page: https://www.kalinflash.com/spaceflight/future-sr-1-freedom/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
-What they want: NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run electric thrusters on its power, then deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
+What they want: NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Once it has left Earth orbit, SR-1 Freedom is to start its reactor and run electric thrusters on its power for a first stretch, then shut it down and cruise to Mars on solar power. There it is to deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar, and start the reactor again. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
 What stands in the way: It has to be ready for a Mars launch window in December 2028 that won't move, and NASA says that deadline forces decisions decades of study never did. The United States hasn't flown a reactor in space in about 60 years.
 Why it would matter: Sunlight fades with distance, so solar panels give less and less the farther a spacecraft goes from the Sun; a reactor doesn't care. Proving one can drive a spacecraft would open the outer solar system, and long crewed trips, to far more power.
 Moments:
