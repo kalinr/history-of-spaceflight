@@ -555,15 +555,14 @@
     return { ok: true, text: `Page on ${host}: Claude will look for the picture on it` };
   }
 
-  const out = (label, url, hint) => h("a", { class: "hsf-go", href: url, target: "_blank", rel: "noopener", title: hint || null, text: label });
-  const byName = n => [
-    out("NASA", `https://images.nasa.gov/search?q=${encodeURIComponent(n)}&media=image`),
-    out("Commons", `https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(n)}&title=Special:MediaSearch&type=image`)];
+  // A search button. `n` is how many pictures it finds (scripts/check_searches.py); empty ones never get here.
+  const out = ([label, hint, url, n]) => h("a", { class: "hsf-go", href: url, target: "_blank", rel: "noopener", title: hint || null },
+    label, n ? h("span", { class: "hsf-n", title: `${n.toLocaleString("en-US")} found`, text: n > 999 ? "999+" : String(n) }) : null);
 
   // One shot to find (or, with no shot, "any other picture" for the event). Saves as you type.
   function shotCard(ev, shot) {
     const ref = shot ? shot.ref : "", key = findKey(ev.id, ref);
-    const links = h("textarea", { rows: "1", class: "hsf-paste", placeholder: "Paste picture links here (as many as you like)", "aria-label": `Links for: ${shot ? shot.wanted : "any other picture"}` });
+    const links = h("textarea", { rows: "4", class: "hsf-paste", placeholder: "Paste picture links here (as many as you like)", "aria-label": `Links for: ${shot ? shot.wanted : "any other picture"}` });
     const note = h("input", { type: "text", placeholder: "Note for Claude (optional)", "aria-label": "Note for Claude" });
     const gone = shot ? h("input", { type: "checkbox" }) : null;
     const list = h("ul", { class: "hsf-links" });
@@ -576,7 +575,7 @@
         if (img) img.onerror = () => img.remove();
         return h("li", { class: r.ok ? "ok" : "bad" }, img, h("span", { text: `${r.ok ? "✓" : "✗"} ${r.text}` }));
       }));
-      links.rows = Math.min(8, Math.max(1, urls().length));
+      links.rows = Math.min(10, Math.max(4, urls().length + 1));
       card.classList.toggle("done", shotDone(ev.id, ref));
       card.classList.toggle("gone", !!gone && gone.checked);
     };
@@ -602,13 +601,13 @@
     if (gone) gone.addEventListener("change", save);
     card.append(...(shot ? [
       h("p", { class: "hsf-what" }, shot.people ? null : h("span", { class: "hsf-kind", text: "not people" }), shot.wanted),
-      h("p", { class: "hsf-gos" }, shot.links.map(([l, hint, u]) => out(l, u, hint)), shot.rest ? h("span", { class: "hsf-hint", text: shot.rest }) : null),
+      h("p", { class: "hsf-gos" }, shot.links.map(out), shot.rest ? h("span", { class: "hsf-hint", text: shot.rest }) : null),
     ] : [
       h("p", { class: "hsf-what", text: ev.shots.length ? "Any other picture for this event" : "Any picture for this event" }),
       ev.look ? h("p", { class: "hsf-hint", text: ev.look }) : null,
-      h("p", { class: "hsf-gos" }, ev.searches.map(([l, hint, u]) => out(l, u, hint))),
+      h("p", { class: "hsf-gos" }, ev.searches.map(out)),
       ev.names.length ? h("p", { class: "hsf-gos hsf-names" }, h("span", { class: "hsf-l", text: "By name:" }),
-        ev.names.map(n => h("span", { class: "hsf-name" }, n, " ", byName(n)))) : null,
+        ev.names.map(([n, links]) => h("span", { class: "hsf-name" }, n, " ", links.map(out)))) : null,
     ]).filter(Boolean), links, list, h("div", { class: "hsf-shot-foot" }, note, gone ? h("label", { class: "hsf-check" }, gone, " Not needed") : null));
     card.hsfSync();
     return card;
