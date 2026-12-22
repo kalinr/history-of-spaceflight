@@ -11,8 +11,9 @@
   threads: []
   tier: 4
   teaser: >-
-    The blockhouse was a tarpaper shack, and the service tower was built from painters'
-    scaffolding.
+    The launch crew worked from a wooden shed behind a wall of sand, and the service
+    tower was painters' scaffolding on wheels. Army mattresses caught the cables as they
+    fell away from the rocket.
   goal: >-
     White Sands in New Mexico worked for rockets fired straight up, but the military
     needed to test missiles that flew long distances, which meant flying them over the
@@ -36,8 +37,12 @@
       url: https://www3.nasa.gov/centers/kennedy/pdf/284959main_AmSpaceport08.pdf
     - title: Cliff Lethbridge, Primitive and Makeshift, Bumper Myth Versus Bumper Reality (Spaceline)
       url: https://www.spaceline.org/?p=7374
+    - title: Cliff Lethbridge, Launch Pad 3 Supports the First Launch from Cape Canaveral (Spaceline)
+      url: https://www.spaceline.org/history-cape-canaveral/first-launch-cape-canaveral/launch-pad-3-supports-the-first-launch-from-cape-canaveral/
+    - title: Stanley Starr and T. Steinrock, The Launch of Bumper 8 from the Cape (2001)
+      url: https://www.researchgate.net/publication/23834367_The_Launch_of_Bumper_8_from_the_Cape_The_End_of_an_Era_and_the_Beginning_of_Another
   verified: true
-  notes: "The upper stage separated but failed to ignite. Since then the Eastern Range has seen thousands of launches."
+  notes: "The upper stage separated but failed to ignite. Since then the Eastern Range has seen thousands of launches. The pad was permanent and well built (underground rooms, water deluge); only the blockhouse and tower were makeshift."
   media:
     - ref: nasa:66p-0631
       type: image
@@ -228,7 +233,8 @@
   meaning: >-
     Before any satellite had flown, a Disney TV special mixed animation with real
     engineering to show how humans might travel to space. It helped turn science fiction
-    into something the public expected to happen.
+    into something the public expected to happen. Counting a rerun that June, an
+    estimated 42 million people saw it.
   quotes:
     - text: "Disney has close to 100,000,000 Americans believing."
       speaker: Scholer Bangs
@@ -246,12 +252,17 @@
       url: https://www.waltdisney.org/blog/well-ward-theyre-following-our-script
     - title: "D23, Man in Space, Disney's First TV Trip to Tomorrowland (2016)"
       url: https://d23.com/man-in-space-disneys-first-tv-trip-to-tomorrowland/
+    - title: NASA SP-4221, T. A. Heppenheimer, The Space Shuttle Decision, ch. 1
+      url: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4221.pdf
+    - title: Annie Platoff, Eyes on the Red Planet, Human Mars Mission Planning, 1952-1970 (NASA, 2001)
+      url: https://escholarship.org/uc/item/0dx7866r
   verified: true
   notes: >-
-    First of three Disney space specials (1955–57). When Apollo 8 orbited the Moon in 1968,
-    von Braun reportedly called director Ward Kimball to say they were following "our
-    script". Don't use the often-told story that Eisenhower asked for a copy; sources call
-    it apocryphal. The audience is sometimes estimated at 42 million; verify before using.
+    First of three Disney space specials (1955–57). When Apollo 8 orbited the Moon in
+    1968, von Braun reportedly called director Ward Kimball to say they were following
+    "our script". Don't use the often-told story that Eisenhower asked for a copy;
+    sources call it apocryphal. The 42 million audience estimate covers the March
+    showing and the June 1955 rerun (Platoff, NASA, 2001).
   media:
     - ref: nasa:9131097
       type: image
@@ -844,8 +855,8 @@
     Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere
     whose orbit would reveal the Earth's shape and the density of the upper air, and a
     test of whether solar cells could keep a spacecraft running. Its designers had
-    shrunk it to 6.4 inches and 4 pounds (they called it the "grapefruit") to give an
-    untried rocket a better chance of reaching orbit.
+    shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit,
+    to give an untried rocket a better chance of reaching orbit.
   moments:
     - "Nikita Khrushchev mocked it as \"the grapefruit satellite.\""
     - "The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won."
@@ -867,12 +878,15 @@
       url: https://spectrum.ieee.org/photovoltaics-in-satellites
     - title: Smithsonian Air & Space, In the Museum, Second, But Still Up
       url: https://www.smithsonianmag.com/air-space-magazine/in-the-museum-second-but-still-up-26955962/
+    - title: NASA TN D-495, Vanguard I Satellite Structure and Separation Mechanism (1961)
+      url: https://ntrs.nasa.gov/api/citations/19980228199/downloads/19980228199.pdf
+    - title: Air & Cosmos, 65 years ago, Vanguard 1 (2023)
+      url: https://aircosmosinternational.com/article/65-years-ago-vanguard-1-the-second-american-artificial-satellite-3705
   verified: true
   notes: >-
     Launched on St. Patrick's Day. Transmitted until 1964 on solar power, when
-    battery-powered satellites of the day lasted only weeks. To check (polish pass,
-    2026-12-19; open-questions): the goal's "4 pounds" against NSSDCA's 1.47 kg (about
-    3.2 lb).
+    battery-powered satellites of the day lasted only weeks. The ball weighed 3.2 lb
+    (NASA TN D-495, 1961); the often-quoted 4 lb includes the separation mechanism.
   media:
     - ref: nasa:9139356
       type: image
@@ -1265,7 +1279,7 @@
       source: NASA, Mercury Seven press conference transcript (9 April 1959)
       url: https://www.nasa.gov/wp-content/uploads/static/history/40thmerc7/presscon.pdf
   moments:
-    - "Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine."
+    - "Their wives were thrust into the spotlight too. The seven men and their wives sold LIFE magazine the exclusive rights to their personal stories for $500,000, in a deal NASA had cleared."
   sources:
     - title: NASA, 60 Years Ago, NASA Introduces Mercury 7 Astronauts
       url: https://www.nasa.gov/history/60-years-ago-nasa-introduces-mercury-7-astronauts/
@@ -1277,14 +1291,17 @@
       url: https://www.nasa.gov/history/project-mercury-overview-objectives-and-guidelines/
     - title: NASA, Project Mercury Overview, Astronaut Selection
       url: https://www.nasa.gov/history/project-mercury-overview-astronaut-selection/
+    - title: NASA SP-4201, This New Ocean, A History of Project Mercury
+      url: https://ntrs.nasa.gov/api/citations/19990026158/downloads/19990026158.pdf
+    - title: NASA SP-4219, ch. 7, The Project Mercury Astronauts and the Collier Trophy
+      url: https://www.nasa.gov/history/SP-4219/Chapter7.html
   verified: true
   notes: >-
     For the "who gets to go" thread: requiring military jet test pilots shut out women
     and, in practice, people of color. Pick this up with the women of the Lovelace
-    "Mercury 13" tests and Ed Dwight. Their wives were swept into the spotlight too,
-    through NASA's LIFE magazine deal. To check (polish pass, 2026-12-19;
-    open-questions): the LIFE contract was the astronauts' own deal, approved by NASA,
-    not "NASA's exclusive deal" as the moment says.
+    "Mercury 13" tests and Ed Dwight. The LIFE contract (5 August 1959) was the
+    astronauts' and their wives' own, arranged through Leo DeOrsey and cleared by NASA
+    (This New Ocean, pp. 237-238).
   media:
     - ref: nasa:6413212
       type: image
@@ -1657,10 +1674,11 @@
       url: https://kosmo-museum.ru/kosmo_news/shampanskoe-za-foto-lunnogo-zatylka
   verified: true
   notes: >-
-    29 photos covering about 70% of the far side, developed on board and transmitted as the
-    probe swung back toward Earth. One crater seen in the first image was later named for
-    Tsiolkovsky (a link back to the prologue). Image rights belong to Roscosmos and may not
-    be public domain; check before use.
+    29 photos covering about 70% of the far side, developed on board and transmitted as
+    the probe swung back toward Earth. One crater seen in the first image was later
+    named for Tsiolkovsky (a link back to the prologue). The far-side picture's rights:
+    NSSDCA says not necessarily public domain; Commons (File:Luna 3 moon.jpg) kept it as
+    public domain after a review in 2019.
   media:
     - ref: commons:Luna 3 - Flickr - brewbooks.jpg
       type: image

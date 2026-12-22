@@ -1095,7 +1095,8 @@
     opened. Behind it all was a design choice: the capsule could carry three people only
     if they left their pressure suits behind.
   meaning: >-
-    Since then, every cosmonaut has worn a pressure suit for launch and landing.
+    They are still the only people known to have died in space itself. Since then, every
+    cosmonaut has worn a pressure suit for launch and landing.
   moments:
     - "At their state funeral, American astronaut Tom Stafford represented the President of the United States."
     - "They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble."
@@ -1106,8 +1107,10 @@
       url: https://www.nasa.gov/wp-content/uploads/2023/03/decompression-mishaps-and-lea-suit-technical-brief-ochmo.pdf
     - title: RussianSpaceWeb, Soyuz-11 crew lost at landing (Anatoly Zak)
       url: https://www.russianspaceweb.com/soyuz11-accident.html
+    - title: World Air Sports Federation (FAI), History of Manned Spaceflight, Human Cost
+      url: https://www.fai.org/page/icare-history-human-cost
   verified: true
-  notes: "Often described as the only people to have died in space (above 100 km); confirm that wording with a source. Astronaut Tom Stafford represented the U.S. president at their state funeral."
+  notes: "The only people to have died in space, above 100 km (FAI). Astronaut Tom Stafford represented the U.S. president at their state funeral."
   media:
     - ref: nasa:as15-88-11894
       type: image
@@ -1366,7 +1369,8 @@
     earlier, to become the first spacecraft to orbit another planet.
   meaning: >-
     Mars stopped being a world glimpsed in quick flybys and became a place under steady
-    watch.
+    watch. Its pictures also revealed a canyon system nearly as long as the United
+    States is wide, now called Valles Marineris.
   moments:
     - "One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes."
   sources:
@@ -1379,7 +1383,7 @@
     - title: Astronomy, 50 years on Mars (Jim Bell, 2021)
       url: https://www.astronomy.com/science/50-years-on-mars/
   verified: true
-  notes: "The global dust storm and the volcanoes appearing through it are now sourced (NASA, 50 Years Ago, Mariner 9 Enters Mars Orbit). Valles Marineris still needs a source before it's used."
+  notes: "The global dust storm and the volcanoes appearing through it are now sourced (NASA, 50 Years Ago, Mariner 9 Enters Mars Orbit). Valles Marineris is in the same piece."
   media:
     - ref: nasa:PIA02999
       type: image
@@ -2123,6 +2127,7 @@
     the crew's flight was postponed while engineers scrambled for a fix.
   moments:
     - "While they assembled the sunshade, the crew kept retreating into their command module to escape the heat."
+    - "Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk."
   sources:
     - title: NASA, Skylab 2, "We can fix anything!"
       url: https://www.nasa.gov/history/skylab-2-we-can-fix-anything/
@@ -2134,12 +2139,14 @@
       url: https://www.nasa.gov/history/skylab-americas-first-space-station/
     - title: NASA Investigation Board, The Initial Flight Anomalies of Skylab 1 (1973)
       url: https://ntrs.nasa.gov/api/citations/19930015503/downloads/19930015503.pdf
+    - title: NASA, Former Astronaut Joseph P. Kerwin
+      url: https://www.nasa.gov/joseph-p-kerwin/
   verified: true
   notes: >-
-    Joseph Kerwin was the first American physician in space (verify). They later freed
-    the jammed solar wing on a spacewalk. Took in `1973-05-14-skylab-launch` (now tier
-    2) in the tier audit, 2026-12-17 (Kalin): its `cause` and what Skylab was for are on
-    the rescue, now retitled.
+    Joseph Kerwin was the first American physician in space (NASA). They later freed the
+    jammed solar wing on a spacewalk. Took in `1973-05-14-skylab-launch` (now tier 2) in
+    the tier audit, 2026-12-17 (Kalin): its `cause` and what Skylab was for are on the
+    rescue, now retitled.
   media:
     - ref: nasa:sl2-07-651
       type: image
@@ -3575,8 +3582,10 @@
       url: https://bnrnews.bg/en/post/130861/46-years-ago-today-georgi-ivanov-became-the-first-bulgarian-cosmonaut
     - title: Britannica, Georgi Ivanov
       url: https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553
+    - title: TASS and Pravda reports on Soyuz 33 (April 1979, in Russian), in Exploration of Space in the USSR 1979
+      url: https://epizodsspace.airbase.ru/bibl/osvoen-kosm-pr-sssr/1979/02.html
   verified: true
-  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 10 April 1979 at 20:34 Moscow time with Nikolai Rukavishnikov (call sign Saturn); the main engine shut down three seconds into a burn about 3-4 km from Salyut 6; the backup didn't stop at 188 seconds and Rukavishnikov cut it by hand at 213; landed 12 April after 31 orbits (1 day 23 h 1 min). Miteva calls it the first failure of a main engine in orbit on a crewed flight. Landing site: Radio Bulgaria says 320 km southeast of Dzhezkazgan, Miteva 120 km. Ivanov says a fuel pump failed (Capital); Soyuz 34 went up uncrewed as a fresh lifeboat for the station. Interviews in Bulgarian translated by Claude. A candidate for the web (the failure and the hand-flown return would catch a reader); offered to Kalin 2026-12-19."
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 10 April 1979 at 20:34 Moscow time with Nikolai Rukavishnikov (call sign Saturn); the main engine shut down three seconds into a burn about 3-4 km from Salyut 6; the backup didn't stop at 188 seconds and Rukavishnikov cut it by hand at 213; landed 12 April after 31 orbits (1 day 23 h 1 min). Miteva calls it the first failure of a main engine in orbit on a crewed flight. Landing site: 320 km southeast of Dzhezkazgan (TASS, 1979; Miteva's 120 is a typo). Ivanov says a fuel pump failed (Capital); Soyuz 34 went up uncrewed as a fresh lifeboat for the station. Interviews in Bulgarian translated by Claude. A candidate for the web (the failure and the hand-flown return would catch a reader); offered to Kalin 2026-12-19."
 
 - id: 1979-07-11-skylab-falls
   date: 1979-07-11
@@ -3614,6 +3623,7 @@
       url: https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/
   moments:
     - "A San Francisco newspaper offered $10,000 for the first piece of Skylab. Stan Thornton, a 17-year-old from Esperance, bagged up charred bits from his backyard and caught the next plane, with no passport and only a shaving kit. He got the prize."
+    - "As a joke, an Esperance ranger wrote NASA a $400 ticket for littering. NASA never paid. In 2009 Scott Barley, a radio host in Barstow, California, raised the money from his listeners and settled the bill."
   sources:
     - title: NASA, 45 Years Ago, Skylab Reenters Earth's Atmosphere
       url: https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/
@@ -3623,8 +3633,12 @@
       url: https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/
     - title: NASA SP-4208, Living and Working in Space, Chapter 19
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch19.htm
+    - title: ABC News (Australia), A space station crash landed over Esperance 40 years ago (2019)
+      url: https://www.abc.net.au/news/2019-07-12/four-decades-on-from-skylabs-descent-from-space/11249626
+    - title: Esperance Express, Littering fine paid (2009, archived)
+      url: https://web.archive.org/web/20120722025053/http:/www.esperanceexpress.com.au/news/local/news/general/littering-fine-paid/1488319.aspx?storypage=1
   verified: true
-  notes: "'The surprise is over... Skylab is on the planet Earth' (flight director Charles Harlan). The popular story that Esperance fined NASA for littering needs a source before it's used."
+  notes: "'The surprise is over... Skylab is on the planet Earth' (flight director Charles Harlan). The littering fine was real but tongue-in-cheek (ABC News, 2019; Esperance Express, 2009)."
   media:
     - ref: nasa:sl4-143-4706
       type: image

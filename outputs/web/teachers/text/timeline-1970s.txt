@@ -112,7 +112,7 @@ Page: https://www.kalinflash.com/spaceflight/1971-06-30-soyuz-11/
 In short: Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev still strapped in their seats.
 What they wanted: Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
 What went wrong: The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
-Why it mattered: Since then, every cosmonaut has worn a pressure suit for launch and landing.
+Why it mattered: They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 Moments:
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 - They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
@@ -148,7 +148,7 @@ Threads: Opening space to everyone
 Page: https://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
 In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.
 What they wanted: Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
-Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 Moments:
 - One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
 Threads: New worlds
@@ -211,6 +211,7 @@ What went wrong: About a minute after launch, air got under the meteoroid shield
 Why it mattered: Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973 with its sun shield torn away, one solar wing ripped off and the other jammed, and the crew's flight was postponed while engineers scrambled for a fix.
 Moments:
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
+- Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk.
 People: Pete Conrad, Joseph Kerwin, Paul Weitz
 
 ## 4 December 1973 | United States (NASA): Pioneer 10 makes the first flyby of Jupiter
@@ -368,6 +369,7 @@ What they wanted: In 1978 a small team of flight controllers woke Skylab after f
 What went wrong: Skylab was expected to last until about 1983, when an early Space Shuttle could carry up a rocket to boost it higher. But the Sun turned more active than predicted, heating and thickening the upper air and dragging the station down faster, while Shuttle delays pushed the rescue flight past the station's last months. In December 1978 NASA gave up and worked on aiming the fall away from cities.
 Moments:
 - A San Francisco newspaper offered $10,000 for the first piece of Skylab. Stan Thornton, a 17-year-old from Esperance, bagged up charred bits from his backyard and caught the next plane, with no passport and only a shaving kit. He got the prize.
+- As a joke, an Esperance ranger wrote NASA a $400 ticket for littering. NASA never paid. In 2009 Scott Barley, a radio host in Barstow, California, raised the money from his listeners and settled the bill.
 Voices:
 - "The surprise is over. No more suspense. Skylab is on the planet Earth." (Charles Harlan, Skylab flight director, at the news conference afterward)
 

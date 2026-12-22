@@ -560,3 +560,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Or otherwise, if that sounds problematic for whatever reason, we can do your one page idea, or maybe you should make both and i can try them both out?
 
 > [Want me to write suggested people shots for those 135 pages, starting with the book events?] Sure, go ahead
+
+## 2026-12-21: The 87 fact checks
+
+> I heard there was like 87 facts to check that you can do without me? can you go ahead and do that?

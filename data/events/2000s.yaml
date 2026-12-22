@@ -130,8 +130,8 @@
     outstrip the planet, so heavy industry should move to space. The company's name
     refers to Earth as our "blue origin."
   moments:
-    - "Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets."
-    - "The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site."
+    - "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby."
+    - "The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos."
   sources:
     - title: Engadget, Blue Origin has been trying to get off this planet for 20 years (2020)
       url: https://www.engadget.com/blue-origin-celebrates-its-20th-anniversary-163055108.html
@@ -145,11 +145,16 @@
       url: https://www.geekwire.com/2016/interview-jeff-bezos/
     - title: Blue Origin, About Blue
       url: https://www.blueorigin.com/about-blue
+    - title: Newsweek, Bezos in Space (May 2003)
+      url: https://www.newsweek.com/bezos-space-137111
+    - title: Seattle Times, Amazon CEO gives us peek into space plans (14 January 2005, archived)
+      url: https://web.archive.org/web/20111019100226/http:/seattletimes.nwsource.com/html/businesstechnology/2002150764_blueorigin14m.html
   verified: true
   notes: >-
-    Registered at first under another name (Blue Operations LLC, per Engadget). Its first test
-    flight, of the Goddard vehicle, was 13 Nov 2006, with no announcement. A primary-source
-    record of the founding date (Washington state filing) would be better than Engadget.
+    Registered at first under another name (Blue Operations LLC, per Engadget). Its
+    first test flight, of the Goddard vehicle, was 13 Nov 2006, with no announcement. A
+    primary-source record of the founding date (Washington state filing) would be better
+    than Engadget; Newsweek (2003) saw the state records and gives 2000.
   media:
     - ref: commons:Blue Origin Charon Test Vehicle - Flickr - brewbooks.jpg
       type: image
@@ -1132,6 +1137,7 @@
     - "The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior."
     - "Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21."
     - "The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk."
+    - "The launch had been three days away. The VLS never flew again, and Brazil ended the program in 2016."
   sources:
     - title: Brazilian Air Force, Report of the investigation of the VLS-1 V03 accident (2004, in Portuguese)
       url: https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf
@@ -1147,11 +1153,16 @@
       url: https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls1
     - title: Agência Espacial Brasileira, VLS-1 (in Portuguese)
       url: https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/transporte-espacial/vls-1
+    - title: Folha Online, Explosion at Alcântara kills 21 civilians (2003, in Portuguese)
+      url: https://www1.folha.uol.com.br/folha/ciencia/ult306u9899.shtml
+    - title: Folha de S.Paulo, 20 years after Alcântara, Brazil is still far from having its own launcher (2023, in Portuguese)
+      url: https://www1.folha.uol.com.br/ciencia/2023/11/20-anos-apos-tragedia-de-alcantara-brasil-segue-longe-de-ter-lancador-proprio.shtml
   verified: true
   notes: >-
-    To confirm before the web page: launch was reportedly planned for 25 Aug, and the VLS
-    program was later cancelled. Cause: most likely an electrostatic discharge set off the detonator of
-    booster A; the report also faults the absence of a mechanical safety device.
+    Launch was planned for 25 August (Folha, 2003); the VLS program was cancelled in
+    2016 (Folha, 2023). Cause: most likely an electrostatic discharge set off the
+    detonator of booster A; the report also faults the absence of a mechanical safety
+    device.
   media:
     - ref: commons:07 03 2023 - Visita ao Centro de Lançamento de Alcântara - CLA (52734199715).jpg
       type: image
@@ -1918,6 +1929,10 @@
     complex its organic molecules had grown. No one knew whether it would come down on
     solid ground or in a sea of liquid methane and ethane, so its surface instruments
     were built to measure either, even the depth of a liquid.
+  meaning: >-
+    Scientists concluded that the channels had probably been cut by liquid methane
+    falling as rain. Titan has river channels, canyons and flood plains to rival
+    Earth's.
   moments:
     - "In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it."
     - "On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data."
@@ -1937,11 +1952,13 @@
       url: https://sci.esa.int/web/cassini-huygens/-/31193-instruments
     - title: ESA, ESA to search for life, but not as we know it (2002)
       url: https://www.esa.int/el/articles/about-us/directorates/science/cassini-huygens/esa-to-search-for-life-but-not-as-we-know-it
+    - title: "ESA, Revealing Titan's rugged surface (2007)"
+      url: https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/revealing-titan-s-rugged-surface
   verified: true
   notes: >-
-    Landed 11:38 UTC after a 2 h 28 min descent. The 2018 review asked for this as a headline.
-    The crème brûlée line was John Zarnecki's; later read as hitting a pebble. The channels are thought
-    to be carved by liquid methane; add an ESA results source before saying so.
+    Landed 11:38 UTC after a 2 h 28 min descent. The 2018 review asked for this as a
+    headline. The crème brûlée line was John Zarnecki's; later read as hitting a pebble.
+    The channels were probably cut by liquid methane rain (ESA, 2007).
   media:
     - ref: nasa:PIA07232
       type: image
@@ -2342,10 +2359,12 @@
       url: https://www.jhuapl.edu/news/news-releases/060203-clyde-tombaugh-100th-birthday-new-horizons
     - title: NASA, Science Plan (2007), New Horizons and NEAR
       url: https://science.nasa.gov/wp-content/uploads/2023/04/Science_Plan_07_0.pdf
+    - title: IAU, 2006 General Assembly, Result of the IAU Resolution votes (24 August 2006, Prague)
+      url: https://iauarchive.eso.org/news/pressreleases/detail/iau0603/
   verified: true
   notes: >-
-    IAU vote: 24 Aug 2006 in Prague (date from memory; NASA source says only "August 2006").
-    The Pluto flyby (14 Jul 2015) belongs in the 2010s as a likely tier 5 (tier 1 on the old 1–3 scale).
+    IAU vote: 24 Aug 2006 in Prague (IAU press release iau0603). The Pluto flyby (14 Jul
+    2015) belongs in the 2010s as a likely tier 5 (tier 1 on the old 1–3 scale).
   media:
     - ref: nasa:KSC-06pd0107
       type: image
@@ -2395,8 +2414,9 @@
       selected: false
 
 - id: 2006-06-rocket-lab-founded
-  date: 2006-06-01
-  date_precision: month
+  date: 2006-06-29
+  date_precision: day
+  date_note: "The day the company was registered in New Zealand."
   from_2018: L99
   title: Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
   actors:
@@ -2425,11 +2445,12 @@
       url: https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/
     - title: National Business Review, 10 things about Rocket Lab (2017)
       url: https://www.nbr.co.nz/10-things-about-rocket-lab/
+    - title: New Zealand Companies Register, Rocket Lab Limited (company 1835428), via Company Hub
+      url: https://www.companyhub.nz/companyDetails.cfm?nzbn=9429034019108
   verified: true
   notes: >-
-    The 2018 date (30 June 2006) is unconfirmed; Rocket Lab says June 2006, so month precision.
-    The New Zealand Companies Office record (company 1835428) would settle the day. Ātea-1
-    sounding rocket: 30 Nov 2009, Great Mercury Island.
+    Registered 29 June 2006 (New Zealand Companies Register, company 1835428); the 2018
+    list said 30 June. Ātea-1 sounding rocket: 30 Nov 2009, Great Mercury Island.
   media:
     - ref: wanted:starter
       type: image
@@ -2484,6 +2505,7 @@
   moments:
     - "Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class."
     - "Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft."
+    - "The idea began at NASA, as an inflatable module for the space station called TransHab. After Congress cancelled it, Robert Bigelow licensed NASA's patents and built his own."
   sources:
     - title: Bigelow Aerospace, Genesis program
       url: https://bigelowaerospace.com/pages/genesis/
@@ -2491,12 +2513,14 @@
       url: https://www.space.com/2618-exclusive-bigelow-orbital-module-launched-space.html
     - title: Space.com, Bigelow's second orbital module launches into space (2007)
       url: https://www.space.com/4007-bigelow-orbital-module-launches-space.html
+    - title: NASA, Houston We Have a Podcast, BEAM and Expandable Spacecraft (2018)
+      url: https://www.nasa.gov/podcasts/houston-we-have-a-podcast/beam-and-expandable-spacecraft/
   verified: true
   notes: >-
     Merges 2018 L102 (Genesis II, 28 June 2007) into this entry; logged in cuts.md. The
-    idea descends from NASA's cancelled TransHab design (not yet sourced). Bigelow's BEAM
-    module was attached to the ISS in 2016 (2010s batch). Bigelow made his fortune in hotels
-    (Budget Suites of America); source before using.
+    idea descends from NASA's cancelled TransHab design (NASA podcast, 2018). Bigelow's
+    BEAM module was attached to the ISS in 2016 (2010s batch). Bigelow made his fortune
+    in hotels (Budget Suites of America); source before using.
   media:
     - ref: commons:Model, Space Station, Bigelow Aerospace, 1-30 - DPLA - 0381d014e27efd6e15ece9a84db97808 (page 1).jpg
       type: image
@@ -3033,6 +3057,7 @@
     space between Earth and Moon.
   moments:
     - "Along with its first picture of the lunar surface, it beamed back a voice recording and the patriotic song \"Ode to the Motherland\" from lunar orbit."
+    - "The probe is named for Chang'e, the goddess of Chinese legend who flew to the Moon."
   sources:
     - title: CNSA, China's first lunar exploration project a complete success (in Chinese)
       url: https://www.cnsa.gov.cn/n6758823/n6758844/n6760209/n6760215/c6809239/content.html
@@ -3044,13 +3069,14 @@
       url: https://www.cnsa.gov.cn/n6758824/n6759009/n6759040/n6759287/c6795802/content.html
     - title: "NASA NSSDCA (archived), Chang'e 1"
       url: https://web.archive.org/web/20111019040220/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=2007-051A
+    - title: "CNSA, China's second moon orbiter Chang'e-2 goes to outer space (2011)"
+      url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6478796/content.html
   verified: true
   notes: >-
     Entered lunar orbit 5–7 Nov 2007; first image 26 Nov 2007; full lunar map Nov 2008;
     crashed into the Moon on purpose 1 Mar 2009. Named for the moon goddess of Chinese
-    legend (common knowledge; source before using). Moved off the web to tier 2 in the
-    tier audit, 2026-12-17 (Kalin): China's Moon program has four more web events; this
-    one has no hook.
+    legend (CNSA). Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin):
+    China's Moon program has four more web events; this one has no hook.
   media:
     - ref: wanted:starter
       type: image
@@ -3945,10 +3971,14 @@
       url: https://www.nasa.gov/news-release/nasa-retires-kepler-space-telescope-passes-planet-hunting-torch/
     - title: NASA History, 10 Years Ago, Kepler planet finder is launched (2019)
       url: https://www.nasa.gov/history/10-years-ago-kepler-planet-finder-is-launched/
+    - title: NASA release 01-254, NASA selects missions to explore two large asteroids and search for Earth-like planets (21 December 2001)
+      url: https://nssdc.gsfc.nasa.gov/planetary/text/discovery_pr_20011221.txt
   verified: true
   notes: >-
     Launched 6 Mar 2009 US time (7 Mar UTC). Fewer than 400 exoplanets known at launch.
-    Retired 30 Oct 2018. Its original name was FRESIP.
+    Retired 30 Oct 2018. Its original name was FRESIP. Selected 21 December 2001 (NASA
+    release 01-254), after a concept study picked on 4 January 2001; accounts giving
+    2000 are wrong.
   media:
     - ref: nasa:PIA11188
       type: image

@@ -402,7 +402,8 @@
     Lisichka.
   meaning: >-
     Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a
-    day in a prototype of the capsule Gagarin would fly, and they came home alive.
+    day in a prototype of the capsule Gagarin would fly, and became the first living
+    things to go into orbit and come home alive.
   moments:
     - "For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit."
     - "They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those \"too French and bourgeois\" and ordered proper Russian names."
@@ -417,11 +418,13 @@
       url: https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/
     - title: Gagarin Museum (Gzhatsk), Belka, Strelka and others (in Russian, 2025)
       url: https://museumgagarin.ru/news/belka_strelka_i_drugie_otryad_chetveronogikh_kosmonavtov_prodolzhenie/
+    - title: NASA Goddard, StarChild, First living thing to return from space
+      url: https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question49.html
   verified: true
   notes: >-
-    The previous attempt (28 July 1960, dogs Bars and Lisichka) exploded on launch, killing
-    both. The 2018 list calls these the first animals to orbit and return safely; that's
-    widely stated, but find an explicit source before the web page says it.
+    The previous attempt (28 July 1960, dogs Bars and Lisichka) exploded on launch,
+    killing both. The first living things to orbit and return safely (NASA StarChild;
+    Smithsonian Air & Space, 2010).
   media:
     - ref: commons:Armen Gurdzhian with Belka and Strelka.jpg
       type: image
@@ -847,7 +850,8 @@
       speaker: Yuri Gagarin, at liftoff
       source: Vostok 1 communications
   moments:
-    - "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\""
+    - "Three minutes after liftoff, as the nose cone fell away, he reported that he could see the Earth. A minute later he was watching small clouds and the shadows they cast: \"Beautiful. What beauty!\""
+    - "The girl in the field was five-year-old Rumiya Nurskanova, planting potatoes with her grandmother, Anna Takhtarova. When her grandmother went to look at the spaceship, Rumiya stayed behind to guard the potatoes from a calf. At that moment, she said years later, they mattered more than Gagarin."
   sources:
     - title: ESA, The flight of Vostok 1
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1
@@ -857,13 +861,20 @@
       url: https://www.newscientist.com/article/1959063-yuri-gagarin-108-minutes-in-space/
     - title: NASA SP-2006-4702, Human-Machine Issues in the Soviet Space Program (Slava Gerovitch)
       url: https://web.mit.edu/slava/homepage/articles/Gerovitch-Human-Machine-Issues.pdf
+    - title: Gagarin Cosmonaut Training Center, timeline of the flight with the radio transcript (in Russian)
+      url: https://www.gctc.ru/main.php?id=925
+    - title: "Vzglyad-info, Rumiya Nurskanova, 'At that moment the potatoes mattered more than Gagarin' (2016, in Russian)"
+      url: https://www.vzsar.ru/news/2016/04/06/rymiya-nyrskanova--na-tot-moment-kartoshka-byla-vajnee-gagarina.html
+    - title: Vesti.ru, Meeting Gagarin, the memories of the girl Rita (2011, in Russian)
+      url: https://www.vesti.ru/article/2041433
   verified: true
   notes: >-
-    In orbit he radioed that he could see the Earth and called it beautiful. He ejected at
-    about 7 km and landed apart from his capsule, near Engels in the Saratov region. ESA
-    says a farmer and her daughter met him; New Scientist names Anna Takhtarova and "a
-    girl" (often said to be her granddaughter, so verify). Gagarin died in a jet crash on
-    27 Mar 1968, aged 34; his ashes are in the Kremlin wall.
+    In orbit he radioed that he could see the Earth and called it beautiful. He ejected
+    at about 7 km and landed apart from his capsule, near Engels in the Saratov region.
+    ESA says a farmer and her daughter met him; New Scientist names Anna Takhtarova and
+    "a girl" (her granddaughter, Rumiya Nurskanova, aged five; Gagarin called her Rita).
+    Gagarin died in a jet crash on 27 Mar 1968, aged 34; his ashes are in the Kremlin
+    wall.
   media:
     - ref: commons:Vostok 1 after landing.jpg
       type: image
@@ -1255,6 +1266,7 @@
       url: https://www.nasa.gov/history/mercury-seven-astronaut-biographies/
   moments:
     - "Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap."
+    - "In the water Gus Grissom sank lower and lower. He had forgotten to close the air inlet on his suit, and as the air leaked out he wished he could dump the two rolls of dimes he was carrying as gifts for friends' children."
   sources:
     - title: NASA, Mercury Crewed Flights Summary
       url: https://www.nasa.gov/missions/project-mercury/mercury-crewed-flights-summary/
@@ -1266,8 +1278,12 @@
       url: https://www.smithsonianmag.com/air-space-magazine/home-on-the-plains-9971794/
     - title: NASA, Liberty Bell 7 Recovery Evaluation and Nondestructive Testing (TM-1999-209824)
       url: https://ntrs.nasa.gov/api/citations/20000025483/downloads/20000025483.pdf
+    - title: "NASA History, 40th Anniversary of Mercury 7, Virgil Ivan \"Gus\" Grissom (archived)"
+      url: https://web.archive.org/web/20201115205718/https:/history.nasa.gov/40thmerc7/grissom.htm
+    - title: NASA SP-4201, This New Ocean, ch. 11
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch11-8.htm
   verified: true
-  notes: "Popular details (the hatch blowing early, his suit filling with water, the capsule raised from the seafloor in 1999) need a source before they go in the full entry."
+  notes: "The hatch, the leaking suit and the 1999 recovery are all sourced on the page (2026-12-21)."
   media:
     - ref: nasa:6116424
       type: image
@@ -3147,7 +3163,7 @@
     - title: Smithsonian National Air and Space Museum, Walking in Space, Our Favorite Facts about the First U.S. Spacewalk (Jennifer Levasseur, 2015)
       url: https://airandspace.si.edu/stories/editorial/walking-space-our-favorite-facts-about-first-us-spacewalk
   verified: true
-  notes: "Even closing the hatch afterward was a struggle for both men. White's often-quoted reluctance to come back in needs a source before it's used."
+  notes: "Even closing the hatch afterward was a struggle for both men. White's reluctance to come back in is sourced by the quote (NASA SP-4507)."
   media:
     - ref: nasa:s65-27331
       type: image
@@ -4914,7 +4930,7 @@
     - "It was the only death in the X-15's 199 flights."
     - "In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory."
     - "In 2004 a memorial was raised where his cockpit came down in the Mojave Desert."
-    - "Riding under the B-52 before the drop, Adams told the control room, \"I am just a tourist,\" then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean."
+    - "Riding under the B-52 before the drop, by the flight's radio transcript, Michael Adams told the control room, \"I am just a tourist,\" then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean."
     - "When he radioed \"I'm in a spin, Pete,\" the controllers, who had no display of his heading, saw only slow pitching and rolling. One reaction, the record says, was disbelief: a feeling that he might be overstating it."
   sources:
     - title: NASA Armstrong, Remembers Pilots Who Lost Their Lives
@@ -4933,8 +4949,10 @@
       url: https://ntrs.nasa.gov/api/citations/20160000579/downloads/20160000579.pdf
     - title: Check-Six, X-15-3 flight 3-65 radio transcript (from the 1968 accident board report)
       url: https://www.check-six.com/Crash_Sites/X-15_Report/Radio_transcript.htm
+    - title: NASA/TM-2014-218538, A Comprehensive Analysis of the X-15 Flight 3-65 Accident
+      url: https://ntrs.nasa.gov/api/citations/20140013264/downloads/20140013264.pdf
   verified: true
-  notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo. The pre-drop radio lines in the moments ('just a tourist', the father ship) come from Check-Six's transcription of the 1968 accident board report; check against the report before the book (moments pass, 2026-12-17)."
+  notes: "Added 2026-12-12. NASA calls him the first in-flight fatality of the space program. The flight reached 81 km, above the US 50-mile line but below 100 km. NASA blames a failure in the adaptive flight control system plus distraction and possible vertigo. The pre-drop radio lines in the moments ('just a tourist', the father ship) come from Check-Six's transcription of the 1968 accident board report; NASA says the report isn't available outside the agency (TM-2014-218538), but Check-Six's transcript matches the lines NASA quotes from it (2026-12-21)."
   media:
     - ref: commons:X-15 ship 3 on lakebed at Edwards Air Force Base.jpg
       type: image
@@ -5330,7 +5348,7 @@
     was deciding whether to send Apollo 8 to the Moon.
   moments:
     - "A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive."
-    - "On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. \"Why else would they have transmitted the human voice that we recorded?\" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan."
+    - "On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. \"Why else would they have transmitted the human voice that we recorded?\" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. Jodrell Bank still says it could have been either a recording or a live relay. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan."
   sources:
     - title: NASA Solar System Exploration (archived), Zond 5 In Depth
       url: https://web.archive.org/web/20181221015504/https:/solarsystem.nasa.gov/missions/zond-5/in-depth/
@@ -5346,8 +5364,10 @@
       url: https://time.com/archive/6632911/space-evaluating-zond/
     - title: Moskovsky Komsomolets, Pavel Popovich, They called me a space hooligan (2008, in Russian)
       url: https://www.mk.ru/editions/daily/article/2008/04/11/45689-menya-nazyivali-kosmicheskim-huliganom.html
+    - title: University of Manchester, Jodrell Bank releases audio archive of Soviet Zond 6 mission (2018)
+      url: https://www.manchester.ac.uk/about/news/jodrell-bank-observatory-release-50-year-old-audio-archive-of-soviet-zond-6-lunar-mission/
   verified: true
-  notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came. Voice (moments pass, 2026-12-17): Popovich says he spoke live from Yevpatoria through a jumper wire; Jodrell Bank and Bochum took it for a tape recording. He also misremembers the president (Nixon; it was Johnson) and dates Borman's visit a month later (it was July 1969). The moment credits it to him; check Siddiqi before the book."
+  notes: "A mannequin with radiation detectors rode in the pilot's seat. A test for a crewed Soviet flight around the Moon that never came. Voice (moments pass, 2026-12-17): Popovich says he spoke live from Yevpatoria through a jumper wire; Jodrell Bank and Bochum took it for a tape recording. He also misremembers the president (Nixon; it was Johnson) and dates Borman's visit a month later (it was July 1969). The moment credits it to him and says it's unsettled: New Scientist (1993) says tape, Sven Grahn says a relay from Yevpatoria, Jodrell Bank (2018) says either."
   media:
     - ref: commons:Zond-5 descent module.jpg
       type: image
@@ -6120,6 +6140,7 @@
     launches failed, and the program was cancelled in 1974.
   moments:
     - "Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive."
+    - "When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded."
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
       url: https://airandspace.si.edu/stories/editorial/building-moon-rocket
@@ -6134,9 +6155,10 @@
   verified: true
   notes: >-
     All four N1 launches failed, and the program was cancelled in 1974. The 2018 claim
-    of "largest non-nuclear explosion ever" is often repeated but unverified here, so it
-    stays out until it's sourced. Took in `1969-02-21-n1-first-launch` (now tier 2) in
-    the tier audit, 2026-12-17 (Kalin): its story is in the second launch's `meaning`.
+    of "largest non-nuclear explosion ever" is a myth: as much as 85 percent of the
+    propellant never detonated (RussianSpaceWeb), and the Halifax explosion of 1917 was
+    far larger. Keep it out. Took in `1969-02-21-n1-first-launch` (now tier 2) in the
+    tier audit, 2026-12-17 (Kalin): its story is in the second launch's `meaning`.
   media:
     - ref: commons:KH-8 N1.jpg
       type: image

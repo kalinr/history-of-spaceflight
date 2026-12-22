@@ -490,14 +490,20 @@
     A military transport pilot with 1,680 flying hours, she flew with two crewmates to
     China's first small space lab, Tiangong-1, on the country's first crewed docking
     mission.
+  moments:
+    - "She launched 49 years to the day after Valentina Tereshkova, the first woman in space."
+    - "As a child, the first time she rode a bus with her mother, she decided it would be wonderful to be a bus conductor, because she could ride every day."
   sources:
     - title: China Manned Space, Liu Yang
       url: https://www.cmse.gov.cn/col/col113/index.html
+    - title: The Planetary Society, Shenzhou-9 reaches orbit (2012)
+      url: https://www.planetary.org/articles/shenzhou-9-safely-reaches
+    - title: "BBC News, Profile of Liu Yang, China's first woman astronaut (2012)"
+      url: https://www.bbc.com/news/science-environment-18471236
   verified: true
   notes: >-
-    Add an independent source (BBC, 16 June 2012). Launched 49 years to the day after
-    Valentina Tereshkova (via Wikipedia; confirm before using). She flew again on Shenzhou 14
-    (2022). No human moment yet.
+    Launched 49 years to the day after Valentina Tereshkova (The Planetary Society). She
+    flew again on Shenzhou 14 (2022).
 
 - id: 2012-08-05-curiosity-lands
   date: 2012-08-05
@@ -532,12 +538,13 @@
       url: https://www.jpl.nasa.gov/videos/curiositys-seven-minutes-of-terror/
     - title: National Academy of Engineering, The Bridge, Science and Engineering Collaboration in the Design and Operation of the Curiosity Mars Rover (Rob Manning and John Grotzinger)
       url: https://www.nae.edu/File.aspx?id=260487
+    - title: NASA JPL, NASA rover finds conditions once suited for ancient life on Mars (2013)
+      url: https://www.jpl.nasa.gov/news/nasa-rover-finds-conditions-once-suited-for-ancient-life-on-mars/
   verified: true
   date_note: "10:32 p.m. PDT on 5 Aug 2012 (6 Aug UTC)."
   notes: >-
-    The "ancient lake" finding (announced 2013, from the Yellowknife Bay mudstone) needs its
-    own NASA source before publishing; candidate: JPL release "NASA rover finds conditions
-    once suited for ancient life on Mars" (12 Mar 2013). Still driving in 2026.
+    The "ancient lake" finding (announced 2013, from the Yellowknife Bay mudstone) is
+    sourced to JPL (12 March 2013). Still driving in 2026.
   media:
     - ref: nasa:PIA19808
       type: image
@@ -747,6 +754,7 @@
     intercontinental missile.
   moments:
     - "In April, with dozens of foreign reporters invited in, the regime had to admit a failure on the spot. This time it waited about an hour and a half, until it was sure, before announcing success."
+    - "Pyongyang said the satellite was beaming revolutionary songs to Earth. Astronomers who listened heard nothing. It was tumbling, and had probably failed on the way up or soon after."
   sources:
     - title: BBC News, North Korea defies warnings in rocket launch success (2012)
       url: https://www.bbc.com/news/world-asia-20690338
@@ -762,8 +770,10 @@
       url: https://www.armscontrol.org/act/2013-02/prelude-icbm-putting-north-koreas-unha-3-launch-context
     - title: Associated Press, North Koreans dance in the streets, celebrating rocket launch (via Global News, 2012)
       url: https://globalnews.ca/news/318363/north-koreans-dance-in-the-streets-celebrating-rocket-launch/
+    - title: "BBC News, North Korea satellite 'tumbling in space' (2012)"
+      url: https://www.bbc.com/news/world-asia-20769324
   verified: true
-  notes: "Added 2026-12-12. The Arms Control Association (Elleman, 2013) says the satellite never stabilized and never transmitted; not yet in the teaser. Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
+  notes: "Added 2026-12-12. The Arms Control Association (Elleman, 2013) says the satellite never stabilized and never transmitted; now a moment (BBC, 2012). Kept as tier 3 because every nation's first belongs, and the weapons link is part of the honest story."
   media:
     - ref: commons:North Korean Unha-3 rocket at launch pad.jpg
       type: image
@@ -846,9 +856,10 @@
       url: https://web.archive.org/web/20141103234848/http://chrishadfield.ca/space-oddity/
   verified: true
   notes: >-
-    Viewed more than 75 million times (speaker biography; find a neutral count). Posted 12 May
-    2013, the day before he left the station. "Most public astronaut" paraphrases the
-    Guardian's framing; soften if challenged.
+    About 56.5 million YouTube views in July 2026 (The Music Man); the 75 million in his
+    speaker biography isn't supported. Posted 12 May 2013, the day before he left the
+    station. "Most public astronaut" paraphrases the Guardian's framing; soften if
+    challenged.
   media:
     - ref: nasa:201305140010HQ
       type: image
@@ -945,6 +956,7 @@
       url: https://www.jpl.nasa.gov/news/cassini-probe-to-take-photo-of-earth-from-deep-space/
   moments:
     - "Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile."
+    - "The same day, NASA's MESSENGER spacecraft, searching for small moons around Mercury, caught Earth and the Moon as two bright specks too."
   sources:
     - title: NASA JPL, PIA17172, The Day the Earth Smiled (2013)
       url: https://www.jpl.nasa.gov/images/pia17172-the-day-the-earth-smiled/
@@ -954,11 +966,13 @@
       url: https://www.jpl.nasa.gov/news/cassini-probe-to-take-photo-of-earth-from-deep-space/
     - title: NASA JPL, NASA Cassini spacecraft provides new view of Saturn and Earth (2013)
       url: https://www.jpl.nasa.gov/news/nasa-cassini-spacecraft-provides-new-view-of-saturn-and-earth/
+    - title: NASA, NASA releases images of Earth taken by distant spacecraft (2013)
+      url: https://www.nasa.gov/news-release/nasa-releases-images-of-earth-taken-by-distant-spacecraft/
   verified: true
   notes: >-
-    The 2018 review asked for this as a headline; it echoes the Pale Blue Dot (1990). Earth
-    frames taken 21:27–21:42 UTC. NASA's MESSENGER photographed Earth from Mercury the same
-    day (source needed).
+    The 2018 review asked for this as a headline; it echoes the Pale Blue Dot (1990).
+    Earth frames taken 21:27–21:42 UTC. NASA's MESSENGER photographed Earth from Mercury
+    the same day (NASA, 2013).
   media:
     - ref: nasa:PIA17172
       type: image
@@ -1117,6 +1131,7 @@
   moments:
     - "Many of the scientists cheering in the Bangalore control room were women, and young."
     - "The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one."
+    - "Built to last six months, the orbiter worked for almost eight years. ISRO lost touch with it after a long eclipse in April 2022."
   sources:
     - title: BBC News, India's first Mars satellite 'Mangalyaan' enters orbit (2014)
       url: https://www.bbc.com/news/science-environment-28268186
@@ -1128,10 +1143,12 @@
       url: https://www.isro.gov.in/ISRO_EN/MOM.html
     - title: ISRO, Mars Orbiter Mission, Mission Objectives
       url: https://www.isro.gov.in/mission_objective_C25.html
+    - title: NDTV (PTI), Mars Orbiter is non-recoverable, mission attained end of life, says ISRO (2022)
+      url: https://www.ndtv.com/india-news/mars-orbiter-is-non-recoverable-mission-attained-end-of-life-says-isro-3400723
   verified: true
   notes: >-
-    Launched 5 Nov 2013. Planned for six months; contact lost in 2022 (source needed). The
-    2018 review listed it for this decade.
+    Launched 5 Nov 2013. Planned for six months; contact lost in April 2022 (ISRO, via
+    PTI). The 2018 review listed it for this decade.
   media:
     - ref: commons:Successful launch of Mangalyaan - celebration at koorachundu gp.jpg
       type: image
@@ -1205,7 +1222,7 @@
     times without checking that the safeguards worked.
   moments:
     - "Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself."
-    - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018."
+    - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018."
   sources:
     - title: NTSB, In-flight breakup during test flight, SpaceShipTwo (AAR-15/02)
       url: https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf
@@ -1213,10 +1230,13 @@
       url: https://spacepolicyonline.com/news/ntsb-scaleds-failure-to-protect-against-human-error-led-to-loss-of-spaceshiptwo/
     - title: NTSB, SpaceShipTwo board meeting, Human Factors and Organizational Issues (2015)
       url: https://www.ntsb.gov/news/events/Documents/2015_spaceship2_BMG_HumanPerformancePresentation.pdf
+    - title: "Space.com, Virgin Galactic's SpaceShipTwo reaches space for 1st time (13 December 2018)"
+      url: https://www.space.com/42716-virgin-galactic-spaceshiptwo-unity-reaches-space.html
   verified: true
   notes: >-
-    NTSB probable cause: Scaled Composites' failure to protect against a single human error.
-    The VSS Unity date (13 Dec 2018) needs its own source.
+    NTSB probable cause: Scaled Composites' failure to protect against a single human
+    error. VSS Unity reached 51.4 miles on 13 December 2018 (Space.com), below the 100
+    km line.
   media:
     - ref: commons:The three noses of SpaceShipTwo and White Knight Two.jpg
       type: image
@@ -1316,9 +1336,11 @@
       url: https://www.esa.int/articles/about-us/directorates/science/rosetta/more-about-rosetta
     - title: ESA, Why study comets? (2004)
       url: https://www.esa.int/articles/about-us/directorates/science/rosetta/why-study-comets
+    - title: ESA, Lander search area (2015)
+      url: https://www.esa.int/media/lander-search-area
   verified: true
   notes: >-
-    Rosetta arrived 6 Aug 2014. "Washing-machine-sized" is a common description; source it.
+    Rosetta arrived 6 Aug 2014. "Washing-machine-sized" is ESA's own comparison (2015).
     The 2018 review asked for this as a headline.
   media:
     - ref: nasa:PIA21068
@@ -1940,7 +1962,7 @@
       url: https://www.nasa.gov/blogs/spacestation/2016/06/06/beam-open-for-the-first-time/
   verified: true
   date_note: "Launched 8 Apr 2016 (the 2018 date); attached 16 Apr; expanded 28 May; first entered 6 June."
-  notes: "The first expansion attempt, on 26 May, stalled (source needed). Extended to the end of the station's life in 2018."
+  notes: "The first expansion attempt, on 26 May, stalled (NASA, ISS Daily Summary Report). Extended to the end of the station's life in 2018."
   media:
     - ref: nasa:iss047e061107
       type: image
@@ -2025,6 +2047,7 @@
   moments:
     - "Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed."
     - "The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited."
+    - "It was the second Falcon 9 lost in 14 months. In June 2015 one had come apart on its way to the space station, and there too the trouble was a helium bottle inside an oxygen tank."
   sources:
     - title: NBC News, SpaceX rocket explosion destroys Facebook internet satellite (2016)
       url: https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261
@@ -2040,11 +2063,14 @@
       url: https://spacenews.com/facebook-and-eutelsat-lease-ka-band-capacity-to-help-connect-africa/
     - title: Spaceflight Now, SpaceX rocket and Israeli satellite destroyed in launch pad explosion (2016)
       url: https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/
+    - title: NASA, SpaceX CRS-7 Accident Investigation Report, public summary (2018)
+      url: https://www.nasa.gov/wp-content/uploads/2018/03/public_summary_nasa_irt_spacex_crs-7_final.pdf
   verified: true
   notes: >-
-    No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); source
-    before mentioning. Moved off the web to tier 2 in the tier audit, 2026-12-17
-    (Kalin): a pad explosion with no one hurt, in a long run of SpaceX events.
+    No one was hurt. Falcon 9 had also failed in flight in June 2015 (CRS-7); sourced to
+    NASA's investigation (2018). Moved off the web to tier 2 in the tier audit,
+    2026-12-17 (Kalin): a pad explosion with no one hurt, in a long run of SpaceX
+    events.
   media:
     - ref: wanted:starter
       type: image
@@ -2263,6 +2289,7 @@
   moments:
     - "The first flight, named \"It's a Test,\" was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box."
     - "The second flight was named \"Still Testing.\""
+    - "Hidden aboard the second flight was Peter Beck's own surprise: the Humanity Star, a mirrored ball meant to get people everywhere to look up. Some astronomers called it \"space graffiti.\" It burned up two months later."
   sources:
     - title: Rocket Lab, Rocket Lab completes post-flight analysis for Electron 'It's a Test' (2017)
       url: https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/
@@ -2274,12 +2301,16 @@
       url: https://spaceflightnow.com/2017/05/20/small-satellite-launcher-set-for-first-orbital-test-flight/
     - title: "Spaceflight Now, Maiden flight of Rocket Lab's small satellite launcher reaches space (2017)"
       url: https://spaceflightnow.com/2017/05/25/maiden-flight-of-rocket-labs-small-satellite-launcher-reaches-space/
+    - title: "The Verge, Rocket Lab's disco ball satellite has plunged back to Earth (2018)"
+      url: https://www.theverge.com/2018/3/22/17144208/rocket-lab-humanity-star-satellite-new-zealand-astronomy
+    - title: "The Guardian, 'Space graffiti', astronomers angry over launch of fake star into sky (2018)"
+      url: https://www.theguardian.com/world/2018/jan/26/space-graffiti-astronomers-angry-over-launch-of-fake-star-into-sky
   verified: true
   notes: >-
-    The 2018 wording called it a "$6 million" rocket; Spaceflight Now (2017) gives $4.9 million
-    a flight, now in the goal. The second flight
-    secretly carried the "Humanity Star," a reflective sphere astronomers criticized as light
-    pollution (source needed).
+    The 2018 wording called it a "$6 million" rocket; Spaceflight Now (2017) gives $4.9
+    million a flight, now in the goal. The second flight secretly carried the "Humanity
+    Star," a reflective sphere astronomers criticized as light pollution (The Verge, The
+    Guardian, 2018).
   media:
     - ref: commons:CAPSTONE-LAUNCH.jpg
       type: image
@@ -2559,6 +2590,9 @@
     a great deal of money to help pay for a city on Mars, he said. The two test
     satellites, Tintin A and B, were to check the spacecraft's design and its links with
     test stations on the ground before SpaceX began building the network.
+  meaning: >-
+    By late November 2026 more than 11,000 Starlink satellites were working in orbit,
+    nearly two out of every three active satellites.
   moments:
     - "Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights."
     - "The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework."
@@ -2577,11 +2611,13 @@
       url: https://spacenews.com/spacex-opening-seattle-plant-to-build-4000-broadband-satellites/
     - title: "The Seattle Times, SpaceX launch brings Elon Musk's broadband-internet satellite plan closer to reality (2018)"
       url: https://www.seattletimes.com/business/spacex-launch-brings-elon-musks-broadband-internet-satellite-plan-closer-to-reality/
+    - title: Jonathan McDowell, Space Statistics, active satellites (as of 26 November 2026)
+      url: https://www.planet4589.org/space/stats/acdec.html
   verified: true
   notes: >-
-    Add a current satellite count in the 2020s batch (well over half of all active satellites
-    by the mid-2020s, from memory). Musk said the name came from the novel The Fault in Our
-    Stars. Musk first said helping billions of people was the greater
+    11,177 working Starlinks out of 17,316 active satellites on 26 November 2026
+    (Jonathan McDowell); update before the book. Musk said the name came from the novel
+    The Fault in Our Stars. Musk first said helping billions of people was the greater
     good, then asked his team to make the satellites less reflective.
   media:
     - ref: commons:Starlink Overpass Composite (47943839008).jpg
@@ -2660,6 +2696,7 @@
     little work between flights.
   moments:
     - "At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night."
+    - "In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1."
   sources:
     - title: SpaceX, Bangabandhu Satellite-1 mission
       url: https://www.spacex.com/launches/bangabandhusatellite1
@@ -2669,12 +2706,14 @@
       url: https://www.thedailystar.net/science/bangladesh-first-commercial-satellite-bangabandhu-1-open-doors-huge-opportunities-1575277
     - title: SpaceNews, SpaceX launches Bangladeshi satellite on debut Block 5 Falcon 9 mission (2018)
       url: https://spacenews.com/spacex-launches-bangladeshi-satellite-on-debut-block-5-falcon-9-mission/
+    - title: BSS, Bangabandhu Satellite-I renamed as Bangladesh Satellite-I (2025)
+      url: https://www.bssnews.net/news/251757
   verified: true
   notes: >-
-    Launched 4:14 p.m. EDT 11 May 2018 (SpaceX). Wikipedia says Bangladesh became the 57th
-    country to operate its own satellite, and that the satellite was renamed Bangladesh
-    Satellite-1 after the 2024 change of government; find primary sources. The anthem and
-    Dhaka University details (BSS, via the Dhaka Tribune) were added in the 2010s teaser batch.
+    Launched 4:14 p.m. EDT 11 May 2018 (SpaceX). Renamed Bangladesh Satellite-1 in early
+    2025 (BSS). "57th country with its own satellite" has no primary source; keep it
+    out. The anthem and Dhaka University details (BSS, via the Dhaka Tribune) were added
+    in the 2010s teaser batch.
   media:
     - ref: commons:Bangabandhu Satellite-1 Mission (42025499722).jpg
       type: image
@@ -2845,9 +2884,10 @@
   threads: [hard-truths, rivals-to-partners]
   tier: 4
   teaser: >-
-    One of the four strap-on boosters failed to separate cleanly and smashed into the core
-    stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the
-    Kazakh steppe, a reminder that the escape tower is there for a reason.
+    One of the four strap-on boosters failed to separate cleanly and smashed into the
+    core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down
+    on the Kazakh steppe, the first crew since 1983 to be saved by a Soyuz escape
+    system.
   goal: >-
     Nick Hague and Aleksey Ovchinin were on their way to join the Expedition 57 crew on
     the International Space Station.
@@ -2859,7 +2899,8 @@
     failure had caused a Soyuz accident in 1986.
   moments:
     - "At the top of their arc, before the fall back to Earth, Hague looked out the window at the curve of the planet and the black of space: a bittersweet, fleeting moment, he said, knowing how close he had come."
-    - "Both men flew again on Soyuz MS-12 the following spring and reached the station."
+    - "Both men flew again on Soyuz MS-12 the following March and reached the station."
+    - "The rocket had dropped its escape tower only seconds earlier, as planned. Small motors on the shroud around the capsule pulled the two men clear instead."
   sources:
     - title: NASA, NASA statement on Soyuz MS-10 launch abort (2018)
       url: https://www.nasa.gov/news-release/nasa-statement-on-soyuz-ms-10-launch-abort/
@@ -2873,10 +2914,17 @@
       url: https://www.russianspaceweb.com/soyuz-ms-10.html
     - title: CBS News, NASA astronaut Nick Hague unfazed by frightening Soyuz launch abort (2018)
       url: https://www.cbsnews.com/news/nasa-astronaut-nick-hague-unfazed-by-frightening-soyuz-launch-abort/
+    - title: PBS News (AP), U.S., Russian astronauts safe after emergency landing (2018)
+      url: https://www.pbs.org/newshour/nation/u-s-russian-astronauts-safe-after-emergency-landing
+    - title: NASASpaceFlight, Soyuz MS-10 abort caused by sensor failure at booster separation (2018)
+      url: https://www.nasaspaceflight.com/2018/11/soyuz-ms-10-abort-sensor-failure-booster-separation/
+    - title: NASA, NASA astronauts Hague, Koch arrive safely at space station (2019)
+      url: https://www.nasa.gov/news-release/nasa-astronauts-hague-koch-arrive-safely-at-space-station/
   verified: true
   notes: >-
-    Likely the first crewed launch abort since Soyuz T-10-1 (Sept 1983, in the 1980s file);
-    source before saying so. MS-12 launched 14 Mar 2019 (from memory).
+    The first Russian launch failure with a crew since Soyuz T-10-1 (Sept 1983; AP). The
+    escape tower had been jettisoned at T+114.6 s; the shroud's motors fired at about
+    T+122 s (RussianSpaceWeb, NASASpaceFlight). MS-12 launched 14 Mar 2019 (NASA).
   media:
     - ref: nasa:NHQ201810110066
       type: image
@@ -3058,6 +3106,7 @@
   moments:
     - "A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it."
     - "In July 2019, as the drivers were about to put Yutu-2 down for its midday nap, Yu Tianyi of the drive team spotted something in a small crater with a color and sheen unlike the soil around it. The team called in the scientists and changed the rover's route to look. Reported as \"gel-like,\" it turned out to be rock glass melted by an impact."
+    - "In December 2019 Yutu-2 became the longest-working rover on the Moon, passing a record the Soviet Lunokhod 1 had held since 1971."
   sources:
     - title: Science, Chinese spacecraft successfully lands on moon's far side (2019)
       url: https://www.science.org/content/article/chinese-spacraft-successfully-lands-moons-far-side-and-sends-pictures-back-home
@@ -3073,10 +3122,12 @@
       url: https://www.newsweek.com/gel-like-subsance-moon-china-rover-1457179
     - title: Space.com, Chinese scientists reveal analysis of weird substance found by Yutu 2 (2020)
       url: https://www.space.com/moon-far-side-yutu-2-rover-weird-substance-analysis.html
+    - title: CNSA, Yutu-2 becomes the longest-working lunar rover (2019, in Chinese)
+      url: https://www.cnsa.gov.cn/n6758823/n6758838/c6808513/content.html
   verified: true
   notes: >-
     Touchdown 10:26 a.m. Beijing time. Queqiao launched May 2018. Yutu-2 became the
-    longest-working lunar rover (source needed); it hasn't moved since March 2024.
+    longest-working lunar rover (CNSA, 2019); it hasn't moved since March 2024.
   media:
     - ref: nasa:01_m1303619844lr_closC5A1C
       type: image
@@ -3152,10 +3203,12 @@
       url: https://www.planetary.org/articles/software-command-doomed-beresheet
     - title: "The Times of Israel, 5-6 attempts to restart Israeli moon lander's engine failed (2019)"
       url: https://www.timesofisrael.com/5-6-attempts-to-restart-israeli-moon-landers-engine-failed-investigation-finds/
+    - title: WIRED, A crashed Israeli lunar lander spilled tardigrades on the Moon (2019)
+      url: https://www.wired.com/story/a-crashed-israeli-lunar-lander-spilled-tardigrades-on-the-moon/
   verified: true
   notes: >-
-    "Thousands" of tardigrades is from memory (Space Review doesn't give a count); trim to
-    "tardigrades" if unsourced. Beresheet means Genesis. Major donor Morris Kahn gave $40M.
+    "Thousands" of tardigrades: WIRED (2019). Beresheet means Genesis. Major donor
+    Morris Kahn gave $40M.
   media:
     - ref: commons:Spacecraft 03.jpg
       type: image

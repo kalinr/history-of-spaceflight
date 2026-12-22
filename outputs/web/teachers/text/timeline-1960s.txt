@@ -59,7 +59,7 @@ Threads: Gifts to Earth
 Page: https://www.kalinflash.com/spaceflight/1960-08-19-belka-and-strelka/
 In short: One of Strelka's puppies later became a Cold War gift to President Kennedy's children.
 What they wanted: This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
-Why it mattered: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive.
+Why it mattered: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
 Moments:
 - For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
 - They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
@@ -116,7 +116,8 @@ Page: https://www.kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
 In short: The 27-year-old pilot circled the Earth once in 108 minutes. He parachuted into a farm field and told a frightened woman and a girl not to be afraid: he was a friend who had just come from space.
 What they wanted: The Soviet Union wanted a man in orbit before America's Mercury astronauts, chosen two years earlier, could get there. No one knew whether a person could think clearly in weightlessness, and Khrushchev himself asked whether the cosmonaut would stay stable, so Vostok was built to fly itself. Its manual controls were locked, with the code in a sealed envelope for an emergency; two people quietly told Gagarin the code before launch anyway.
 Moments:
-- Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
+- Three minutes after liftoff, as the nose cone fell away, he reported that he could see the Earth. A minute later he was watching small clouds and the shadows they cast: "Beautiful. What beauty!"
+- The girl in the field was five-year-old Rumiya Nurskanova, planting potatoes with her grandmother, Anna Takhtarova. When her grandmother went to look at the spaceship, Rumiya stayed behind to guard the potatoes from a calf. At that moment, she said years later, they mattered more than Gagarin.
 Voices:
 - "Poyekhali! (Let's go!)" (Yuri Gagarin, at liftoff)
 People: Yuri Gagarin, Sergei Korolev, Gherman Titov
@@ -152,6 +153,7 @@ What they wanted: Gus Grissom's flight was meant to repeat Shepard's and prove i
 What went wrong: As Grissom waited for the helicopter, the new hatch blew off and water poured in. A review board found he had not set it off, but with the capsule on the ocean floor, engineers had nothing to examine. Grissom spent weeks trying to make it happen again in other capsules and never could.
 Moments:
 - Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.
+- In the water Gus Grissom sank lower and lower. He had forgotten to close the air inlet on his suit, and as the air leaked out he wished he could dump the two rolls of dimes he was carrying as gifts for friends' children.
 Voices:
 - "I was just laying there minding my own business when, POW, the hatch went." (Gus Grissom, at the press conference after the flight)
 People: Gus Grissom
@@ -594,7 +596,7 @@ Moments:
 - It was the only death in the X-15's 199 flights.
 - In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory.
 - In 2004 a memorial was raised where his cockpit came down in the Mojave Desert.
-- Riding under the B-52 before the drop, Adams told the control room, "I am just a tourist," then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.
+- Riding under the B-52 before the drop, by the flight's radio transcript, Michael Adams told the control room, "I am just a tourist," then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.
 - When he radioed "I'm in a spin, Pete," the controllers, who had no display of his heading, saw only slow pitching and rolling. One reaction, the record says, was disbelief: a feeling that he might be overstating it.
 People: Michael J. Adams
 Threads: The fallen
@@ -637,7 +639,7 @@ In short: Two steppe tortoises, with fruit flies, mealworms and seeds, beat ever
 What they wanted: Zond was the Soviet ship meant to carry two cosmonauts around the Moon, ahead of the Americans. Zond 5 flew the whole route without a crew to rehearse exactly that mission, and its success showed Washington how close the Soviets were, just as NASA was deciding whether to send Apollo 8 to the Moon.
 Moments:
 - A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive.
-- On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. "Why else would they have transmitted the human voice that we recorded?" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.
+- On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. "Why else would they have transmitted the human voice that we recorded?" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. Jodrell Bank still says it could have been either a recording or a live relay. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.
 Threads: The animals who went first
 
 ## 11 October 1968 | United States (NASA): Apollo 7, the first crewed Apollo flight
@@ -689,6 +691,7 @@ What went wrong: A quarter of a second before liftoff, the oxygen pump of engine
 Why it mattered: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 Moments:
 - Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
+- When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.
 
 ## 20 July 1969 | United States (NASA): Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon
 Page: https://www.kalinflash.com/spaceflight/1969-07-20-apollo-11-moon-landing/

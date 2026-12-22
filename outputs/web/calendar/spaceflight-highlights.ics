@@ -1019,9 +1019,9 @@ RRULE:FREQ=YEARLY
 SUMMARY:1981: Columbia makes the first Space Shuttle flight
 DESCRIPTION:Twenty years to the day after Gagarin\, two men rode a winged s
  paceship on the first launch of a rocket that had never flown\, something 
- no crew has done since. Two days later it glided onto a desert lakebed lik
- e an airplane\, ready to fly again.\n\nhttps://www.kalinflash.com/spacefli
- ght/1981-04-12-sts-1/
+ no crew bound for orbit has done since. Two days later it glided onto a de
+ sert lakebed like an airplane\, ready to fly again.\n\nhttps://www.kalinfl
+ ash.com/spaceflight/1981-04-12-sts-1/
 URL:https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1303,8 +1303,8 @@ DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:19921116
 DTEND;VALUE=DATE:19921117
 RRULE:FREQ=YEARLY
-SUMMARY:1992: A privately sponsored Russian capsule full of gifts splashes 
- down off the coast of Washington State
+SUMMARY:1992: A privately sponsored Russian capsule full of gifts lifts off
+  for America
 DESCRIPTION:Russians dreamed of a normal breakfast with plenty of eggs\, sa
  id Gennady Alferenko\, but what the country had now was “more rockets th
  an eggs.” So\, a year after the Soviet Union fell\, his citizens’ foun
@@ -1401,11 +1401,11 @@ DTEND;VALUE=DATE:19970705
 RRULE:FREQ=YEARLY
 SUMMARY:1997: Mars Pathfinder bounces onto Mars on airbags and sends out th
  e first rover
-DESCRIPTION:Wrapped in airbags\, the lander bounced about 15 times before r
- olling to a stop. The little six-wheeled Sojourner then rolled down a ramp
-  to study rocks named Barnacle Bill and Yogi\, and kept going 12 times lon
- ger than planned.\n\nhttps://www.kalinflash.com/spaceflight/1997-07-04-mar
- s-pathfinder/
+DESCRIPTION:Wrapped in airbags\, the lander bounced at least 15 times befor
+ e rolling to a stop. The little six-wheeled Sojourner then rolled down a r
+ amp to study rocks named Barnacle Bill and Yogi\, and kept going 12 times 
+ longer than planned.\n\nhttps://www.kalinflash.com/spaceflight/1997-07-04-
+ mars-pathfinder/
 URL:https://www.kalinflash.com/spaceflight/1997-07-04-mars-pathfinder/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1639,6 +1639,21 @@ DESCRIPTION:The fastest spacecraft ever launched passed the Moon’s orbit
  onomers voted Pluto a dwarf planet\, and New Horizons flew on anyway.\n\nh
  ttps://www.kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
 URL:https://www.kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:highlights-2006-06-rocket-lab-founded@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20060629
+DTEND;VALUE=DATE:20060630
+RRULE:FREQ=YEARLY
+SUMMARY:2006: Peter Beck founds Rocket Lab in New Zealand to build small\, 
+ cheap rockets
+DESCRIPTION:A self-taught engineer from Invercargill who never went to univ
+ ersity set out to launch small satellites cheaply. In 2009 Rocket Lab beca
+ me the first private company in the Southern Hemisphere to reach space.\n\
+ nhttps://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
+URL:https://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

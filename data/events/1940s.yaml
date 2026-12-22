@@ -441,10 +441,11 @@
       url: https://www.pbs.org/wgbh/americanexperience/features/spacemen-heavens
   verified: true
   notes: >-
-    Corrects 2018 L11, which called Gordo (1958) the first monkey in space. NASA's history
-    describes Albert I's flight (11 June 1948) as a space launch, but that flight is
-    generally reported to have stayed below 100 km, which is why Albert II is credited as
-    the first. Verify Albert I's altitude if we ever feature him.
+    Corrects 2018 L11, which called Gordo (1958) the first monkey in space. NASA's
+    history describes Albert I's flight (11 June 1948) as a space launch, but that
+    flight is generally reported to have stayed below 100 km, which is why Albert II is
+    credited as the first. Albert I's V-2 reached 39 miles (White Sands Missile Range
+    Museum) or 37 (Air Force history, 1958), well below space.
   media:
     - ref: commons:Albert II V2 launch.jpg
       type: image

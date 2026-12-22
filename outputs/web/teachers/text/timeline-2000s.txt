@@ -25,8 +25,8 @@ Page: https://www.kalinflash.com/spaceflight/2000-09-08-blue-origin-founded/
 In short: Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to build orbiting colonies for two or three million people, and in the end move everyone off Earth and leave it as a national park. "The whole idea is to preserve the earth," he said.
 What they wanted: Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He has said he was obsessed with space from the age of five, when he watched Neil Armstrong walk on the Moon, and that the first step is much cheaper access to space, through rockets that can be reused again and again. His reason, as he explained in 2016, is to save Earth rather than leave it: in time, he argues, humanity's growing need for energy will outstrip the planet, so heavy industry should move to space. The company's name refers to Earth as our "blue origin."
 Moments:
-- Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets.
-- The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.
+- In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby.
+- The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos.
 People: Jeff Bezos
 Threads: Opening space to everyone
 
@@ -135,6 +135,7 @@ Moments:
 - The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
 - The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
+- The launch had been three days away. The VLS never flew again, and Brazil ended the program in 2016.
 Threads: The fallen
 Content notes: People die
 
@@ -213,6 +214,7 @@ Threads: Opening space to everyone
 Page: https://www.kalinflash.com/spaceflight/2005-01-14-huygens-titan/
 In short: After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon, among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed what looked like drainage channels and a shoreline.
 What they wanted: Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.
+Why it mattered: Scientists concluded that the channels had probably been cut by liquid methane falling as rain. Titan has river channels, canyons and flood plains to rival Earth's.
 Moments:
 - In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
 - On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
@@ -261,7 +263,7 @@ Moments:
 People: Clyde Tombaugh, Alan Stern, Patricia Tombaugh
 Threads: New worlds, The dreamers
 
-## June 2006 | New Zealand (Rocket Lab): Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
+## 29 June 2006 | New Zealand (Rocket Lab): Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
 Page: https://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
 In short: A self-taught engineer from Invercargill who never went to university set out to launch small satellites cheaply. In 2009 Rocket Lab became the first private company in the Southern Hemisphere to reach space.
 What they wanted: Peter Beck founded Rocket Lab in Auckland as a center for advanced space systems, and its first work was engines and sounding rockets. One of its founding principles, he said later, was that making space accessible would take an orbital rocket that could be built in large numbers and sold at prices no one else could match. That rocket became Electron, announced in 2014 to give small satellites frequent launches of their own, to the orbits they needed.
@@ -279,6 +281,7 @@ Why it mattered: Robert Bigelow's company launched a one-third-scale module that
 Moments:
 - Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class.
 - Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft.
+- The idea began at NASA, as an inflatable module for the space station called TransHab. After Congress cancelled it, Robert Bigelow licensed NASA's patents and built his own.
 People: Robert Bigelow
 Threads: Opening space to everyone
 

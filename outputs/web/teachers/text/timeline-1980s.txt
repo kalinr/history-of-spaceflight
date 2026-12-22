@@ -85,8 +85,9 @@ Content notes: People die
 
 ## 12 April 1981 | United States (NASA): Columbia makes the first Space Shuttle flight
 Page: https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
-In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
+In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew bound for orbit has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
 What they wanted: NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
+Why it mattered: Columbia did fly again, that November. It was the first time a crewed spacecraft had gone back to orbit.
 Moments:
 - Rolling to a stop, John Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
@@ -98,7 +99,7 @@ Page: https://www.kalinflash.com/spaceflight/1982-03-01-venera-13/
 In short: In heat hot enough to melt lead and pressure like the deep sea, it drilled into the ground and photographed orange rocks under an orange sky. Built to last 32 minutes, it kept talking for 127.
 What they wanted: Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
 Moments:
-- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus.
+- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus. Don Mitchell, who has restored the landers' pictures, thinks the probe may still have pushed through to the rock.
 Threads: New worlds
 
 ## 19 August 1982 | Soviet Union: Svetlana Savitskaya becomes the second woman in space
@@ -114,7 +115,7 @@ Threads: Who gets to go
 ## 9 September 1982 | United States (Space Services Inc. of America): Conestoga I becomes the first privately funded rocket to reach space
 Page: https://www.kalinflash.com/spaceflight/1982-09-09-conestoga-1/
 In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
-What they wanted: Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
+What they wanted: Space Services Inc., a two-year-old Houston company founded by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
 Moments:
 - Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
 - Hours before launch, the company's first and keenest investor, Toddie Lee Wynne, whose cattle ranch on Matagorda Island was the launch site, died of a heart attack. The flags flew at half-mast, the crew asked for a moment of silence, and before leaving the pad the pad chief, Hal Geise, wrote on the rocket: "God bless Toddie Lee Wynne."
@@ -204,7 +205,7 @@ Page: https://www.kalinflash.com/spaceflight/1983-11-28-spacelab-1/
 In short: Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the U.S., Canada and Japan.
 What they wanted: In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
 Moments:
-- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.
+- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space. Among those he reached were King Hussein of Jordan and Senator Barry Goldwater.
 People: Ulf Merbold, Byron Lichtenberg, Owen Garriott, Robert Parker, John Young, Brewster Shaw
 Threads: Who gets to go
 
@@ -284,7 +285,7 @@ Page: https://www.kalinflash.com/spaceflight/1984-10-30-commercial-space-launch-
 In short: Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
 What they wanted: President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
 Moments:
-- The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
+- Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
 People: Ronald Reagan, Elizabeth Dole, Jennifer Dorn
 Threads: Opening space to everyone
 
@@ -423,6 +424,7 @@ What went wrong: As the ship passed from night into day, sunlight confused the i
 Moments:
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
 - Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
+- Vladimir Lyakhov told it his own way. A warning light showed that the engine section would be cast off in about two minutes. He asked mission control for permission to cancel, heard only silence, and cancelled it himself with little more than a minute left.
 People: Abdul Ahad Mohmand, Vladimir Lyakhov
 Threads: Who gets to go
 

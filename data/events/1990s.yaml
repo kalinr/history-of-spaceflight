@@ -29,8 +29,8 @@
     crashed onto the lunar surface in 1993.
   moments:
     - "Hiten is named for a flying, music-playing angel from Buddhist art."
-    - "The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun."
-    - "Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. He was clearing out his office, he later recalled, when an engineer knocked to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno looked at the ceiling and silently said thank you."
+    - "The radio on its tiny orbiter had failed before release, so a telescope in Japan watched for the flash of the orbiter's motor, and caught it. Japan counts it as having reached lunar orbit. NASA says nobody knows whether it later hit the Moon or drifted off around the Sun."
+    - "Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. Then an engineer came to his office to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno later recalled that he looked at the ceiling and silently said thank you."
   sources:
     - title: ISAS/JAXA, HITEN
       url: https://www.isas.jaxa.jp/en/missions/spacecraft/past/hiten.html
@@ -46,14 +46,18 @@
       url: https://www.newscientist.com/article/1887521-turning-point-the-angel-that-flew-to-the-moon/
     - title: The Planetary Report, vol. 12 no. 3, Edward Belbruno (1992; archive copy)
       url: https://epizodyspace.ru/bibl/inostr-yazyki/the_planetary_report/1992/tpr-1992-v12n3.pdf
+    - title: "ISAS, History of Japan's space development, the lunar orbiter experiment (in Japanese)"
+      url: https://www.isas.jaxa.jp/j/japan_s_history/chapter06/03/04.shtml
+    - title: ISAS, Shinya Matsuura on Hiten and Hagoromo, SLIM special issue (in Japanese)
+      url: https://www.isas.jaxa.jp/feature/special_issues/slim/slim_01.html
   verified: true
   notes: >-
-    Japan was the third nation (after the USSR and US) to achieve a lunar flyby, orbit and
-    impact. First aerobraking by a deep-space probe: 19 Mar 1991. Lunar impact 10 Apr 1993
-    UTC (11 Apr in Japan). Belbruno's two accounts differ on where the knock came: New
-    Scientist (2007) has him clearing out his JPL office after being let go; The Planetary
-    Report (1992) has him already at Pomona College when James Miller walked in. The moment
-    says "he later recalled" (moments pass, 2026-12-17).
+    Japan was the third nation (after the USSR and US) to achieve a lunar flyby, orbit
+    and impact. First aerobraking by a deep-space probe: 19 Mar 1991. Lunar impact 10
+    Apr 1993 UTC (11 Apr in Japan). Belbruno's two accounts differ on where the knock
+    came: New Scientist (2007) has him clearing out his JPL office after being let go;
+    The Planetary Report (1992) has him already at Pomona College when James Miller
+    walked in. The moment no longer says which office (2026-12-21).
   media:
     - ref: commons:MUSES-A Hiten Sagamihara city museum05.jpg
       type: image
@@ -460,6 +464,7 @@
     - "Home again, he described himself as a bundle of appetites, starting with beer and cigarettes."
     - "Soviet space reporters were furious that the first journalist in space would be a foreigner whose network could pay in dollars, and asked to fly one of their own first."
     - "Looking down at Earth, he said, set him thinking about the most basic human activity, eating. In 1995 he left TBS to farm in the mountains of Fukushima, until the 2011 nuclear disaster contaminated his mushrooms and forced him out."
+    - "The $12 million bought only the ride. Tokyo Broadcasting System spent about $25 million more on the project, and the rocket flew covered in the logos of nine sponsors, a diaper maker among them."
   sources:
     - title: UPI, Soviets launch Japanese reporter (1990)
       url: https://www.upi.com/Archives/1990/12/02/Soviets-launch-Japanese-reporter/9130660114000/
@@ -471,12 +476,14 @@
       url: https://www.upi.com/Archives/1989/03/30/Soviet-reporters-irked-at-flight-of-Japanese-journalist/7874607237200/
     - title: The Japan Times, Toyohiro Akiyama, cautionary tales from one not afraid to risk all (2013)
       url: https://www.japantimes.co.jp/life/2013/08/03/people/toyohiro-akiyama-cautionary-tales-from-one-not-afraid-to-risk-all/
+    - title: Los Angeles Times (AP), Ballyhoo on Japan space venture comes under fire (1990)
+      url: https://www.latimes.com/archives/la-xpm-1990-12-03-mn-4440-story.html
   verified: true
   notes: >-
-    Figures vary: about $12M is the most cited price for the seat; some reports put TBS's total
-    spend near $35M. His first words from orbit were reportedly "I'm looking out the window
-    now." The New York Times called him a "space antihero." He later became an organic
-    farmer, and died in August 2026.
+    Figures vary: about $12M is the most cited price for the seat; AP (1990) gives $12M
+    for the fare plus $25M more on the project, about $37M in all. His first words from
+    orbit were reportedly "I'm looking out the window now." The New York Times called
+    him a "space antihero." He later became an organic farmer, and died in August 2026.
   media:
     - ref: commons:Почтовый конверт первого дня - Совместный космический полёт СССР-ЯПОНИЯ, 1990.jpg
       type: image
@@ -969,7 +976,7 @@
 - id: 1992-11-16-europe-america-500
   date: 1992-11-16
   from_2018: L76
-  title: A privately sponsored Russian capsule full of gifts splashes down off the coast of Washington State
+  title: A privately sponsored Russian capsule full of gifts lifts off for America
   actors:
     - country: RU
       org: Foundation for Social Inventions / TsSKB-Progress
@@ -1019,9 +1026,10 @@
   date_note: "Launched from Plesetsk just after midnight Moscow time on 16 Nov 1992 (15 Nov in the US); splashed down 22 Nov."
   notes: >-
     Corrects the 2018 wording ("first private rocket launch"). Conestoga I (9 Sept 1982,
-    already in the 1980s file) was the first privately funded rocket to reach space. This was
-    a promotional flight on a state-built Soyuz, sponsored by a private foundation. The quote
-    is Gennady Alferenko's, in UPI.
+    already in the 1980s file) was the first privately funded rocket to reach space.
+    This was a promotional flight on a state-built Soyuz, sponsored by a private
+    foundation, the Foundation for Social Inventions (Social Innovations was its U.S.
+    sister). The quote is Gennady Alferenko's, in UPI.
   media:
     - ref: commons:Resurs 500 Raumkapsel.jpg
       type: image
@@ -1280,7 +1288,7 @@
 
 - id: 1995-02-03-sts63-collins-pilot
   date: 1995-02-03
-  title: Eileen Collins becomes the first woman to pilot a space shuttle, with seven of the Mercury 13 watching
+  title: Eileen Collins becomes the first woman to pilot a space shuttle, with eight of the Mercury 13 watching
   actors:
     - country: US
       org: NASA
@@ -1291,9 +1299,9 @@
   threads: [who-gets-to-go, rivals-to-partners]
   tier: 4
   teaser: >-
-    More than 30 years after a group of women pilots passed astronaut tests and were never
-    allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within
-    37 feet of Mir, a rehearsal for docking.
+    More than 30 years after a group of women pilots passed astronaut tests and were
+    never allowed to fly, Collins invited the survivors to her launch. Discovery then
+    flew to within 33 feet of Mir, a rehearsal for docking.
   goal: >-
     STS-63 was a dress rehearsal for docking with Mir: Discovery was to fly up close to
     the Russian station, hold there and back away, testing the approach, the radio links
@@ -1308,8 +1316,8 @@
       speaker: Alexander Viktorenko, Mir commander, answering Discovery
       source: NASA, 30 Years Ago, STS-63
   moments:
-    - "Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came."
-    - "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too."
+    - "Of the eleven Mercury 13 women then living, eight came to the launch as Eileen Collins's guests. Seven posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman."
+    - "With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go \"one centimeter closer.\""
     - "Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window."
     - "On the same flight, physician Bernard Harris became the first African American to walk in space."
   sources:
@@ -1325,10 +1333,14 @@
       url: https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-nasas-first-female-shuttle-commander/
     - title: "NASA History, Margaret Weitekamp, Lovelace's Woman in Space Program"
       url: https://www.nasa.gov/history/lovelaces-woman-in-space-program/
+    - title: NASA, James D. Wetherbee oral history (6 August 1998)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/oral-histories/wetherb.pdf
   verified: true
   notes: >-
-    "Mercury 13" is a later nickname; the women were never part of NASA's program. Russian
-    cosmonaut Vladimir Titov flew aboard Discovery.
+    "Mercury 13" is a later nickname; the women were never part of NASA's program.
+    Russian cosmonaut Vladimir Titov flew aboard Discovery. Closest approach was 33 feet
+    between the ships; the often-quoted 37 (NASA's mission page) was the laser's slant
+    distance to its target (Wetherbee, NASA oral history, 1998).
   media:
     - ref: nasa:sts063-s-007
       type: image
@@ -1407,11 +1419,13 @@
       url: https://www.wired.com/2010/03/0322cosmonaut-space-record/
     - title: New Mexico Museum of Space History, Valeri Polyakov
       url: https://nmspacemuseum.dca.nm.gov/inductee/valeri-vladimirovich-polyakov/
+    - title: Space.com, Pakistani astronaut becomes 1st international visitor to Tiangong (25 November 2026), on the standing record
+      url: https://www.space.com/space-exploration/human-spaceflight/pakistani-astronaut-becomes-1st-international-visitor-to-chinas-tiangong-space-station-photos
   verified: true
   date_note: "On Mir from 8 Jan 1994 to 22 Mar 1995: 437 days, 17 hours, 58 minutes."
   notes: >-
-    Re-check before publishing that the single-flight record still stands (it did as of
-    mid-2026; Frank Rubio's 371 days is the US record).
+    The single-flight record still stood on 25 November 2026 (Space.com; Frank Rubio's
+    371 days is the US record).
   media:
     - ref: nasa:sts063-712-068
       type: image
@@ -1643,6 +1657,8 @@
   actors:
     - country: US
       org: NASA / JPL
+    - country: DE
+      org: Messerschmitt-Bölkow-Blohm (propulsion module)
   craft: Galileo orbiter and probe
   categories: [science, first]
   threads: [new-worlds, machines-that-outlived-their-missions]
@@ -1671,8 +1687,8 @@
       url: https://ntrs.nasa.gov/api/citations/19930014196/downloads/19930014196.pdf
   verified: true
   notes: >-
-    Launched 18 Oct 1989 from shuttle Atlantis. Antenna failed to deploy 11 Apr 1991. Germany
-    supplied the propulsion module (not yet sourced, so no German actor line for now).
+    Launched 18 Oct 1989 from shuttle Atlantis. Antenna failed to deploy 11 Apr 1991.
+    Germany supplied the propulsion module (built by MBB; JPL press kit, 1995).
   media:
     - ref: nasa:PIA00502
       type: image
@@ -1826,7 +1842,7 @@
     American builder pointed them to the right one, help that a U.S. congressional
     investigation later examined as a possible transfer of rocket know-how.
   moments:
-    - "Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before."
+    - "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash."
     - "According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen."
   sources:
     - title: Smithsonian Air & Space, Disaster at Xichang
@@ -2026,11 +2042,15 @@
       url: https://www.texasmonthly.com/news-politics/it-came-from-outer-space/
     - title: National Association of Science Writers, The blow-by-blow story of NASA, AAAS, Stanford and the Martian meteorite
       url: https://www.nasw.org/sites/default/files/sciencewriters/html/spr00tex/martian.htm
+    - title: Allan Treiman, Uninhabitable and Potentially Habitable Environments on Mars, Evidence from ALH 84001, Astrobiology (2021)
+      url: https://pubmed.ncbi.nlm.nih.gov/33857382/
+    - title: "Andrew Steele, The ALH 84001 Debate in Context with Viking's Results, Astrobiology (2026)"
+      url: https://journals.sagepub.com/doi/10.1177/15311074261463036
   verified: disputed
   notes: >-
-    Disputed: whether the features are biological. The event (the announcement) is certain;
-    the claim is not, and that is the point of the entry. "Most scientists came to doubt it"
-    is a fair summary of the literature but should be checked against a recent review.
+    Disputed: whether the features are biological. The event (the announcement) is
+    certain; the claim is not, and that is the point of the entry. "Most scientists came
+    to doubt it" is confirmed by recent reviews (Treiman, 2021; Steele, 2026).
   media:
     - ref: commons:ALH84001 (S85-39565).jpg
       type: image
@@ -2117,6 +2137,7 @@
   moments:
     - "Her daughter kept her supplied with books, and one ended on a cliffhanger with no second volume aboard. Her emails home made playful threats about it."
     - "She read Dickens on Mir and admitted she missed M&Ms."
+    - "When she passed Elena Kondakova's record for the longest spaceflight by a woman, Yuri Glazkov, deputy commander of the cosmonaut training center, chuckled that she hadn't taken it from Russia: \"We have offered this record to you.\""
   sources:
     - title: NASA SP-4225, NASA-2, Shannon Lucid
       url: https://www.nasa.gov/history/SP-4225/nasa2/nasa2.htm
@@ -2124,11 +2145,12 @@
       url: https://www.nasa.gov/history/SP-4225/documentation/lucid-letters/letter1.htm
     - title: NASA SP-4225, STS-79
       url: https://www.nasa.gov/history/SP-4225/sts79/sts-79.htm
+    - title: Deseret News (AP), Cosmonauts sing praises of astronaut stuck on Mir (1996)
+      url: https://www.deseret.com/1996/9/16/19266130/cosmonauts-sing-praises-of-astronaut-stuck-on-mir/
   verified: true
   notes: >-
-    Launched to Mir 22 Mar 1996 on STS-76. Possible extra moment to confirm: a Russian
-    official told her the record was being offered to her. Not the only woman with the
-    Congressional Space Medal of Honor (Chawla and Clark received it posthumously).
+    Launched to Mir 22 Mar 1996 on STS-76. Not the only woman with the Congressional
+    Space Medal of Honor (Chawla and Clark received it posthumously).
 
 - id: 1997-02-24-mir-fire
   date: 1997-02-24
@@ -2346,9 +2368,9 @@
   threads: [new-worlds, machines-that-outlived-their-missions]
   tier: 6
   teaser: >-
-    Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little
-    six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi,
-    and kept going 12 times longer than planned.
+    Wrapped in airbags, the lander bounced at least 15 times before rolling to a stop.
+    The little six-wheeled Sojourner then rolled down a ramp to study rocks named
+    Barnacle Bill and Yogi, and kept going 12 times longer than planned.
   goal: >-
     Pathfinder was one of the first missions in NASA's new Discovery program: small,
     fast, and built under a strict cost cap. Its main job was to prove a cheap way to
@@ -2389,6 +2411,8 @@
       url: https://www.nasa.gov/history/25-years-of-continuous-robotic-mars-exploration-from-pathfinder-to-perseverance/
     - title: NASA JPL, Why no one under 20 has experienced a day without NASA at Mars (2017)
       url: https://www.jpl.nasa.gov/news/why-no-one-under-20-has-experienced-a-day-without-nasa-at-mars/
+    - title: NASA Technical Reports Server, Golombek, The Mars Pathfinder mission and science results (1999)
+      url: https://ntrs.nasa.gov/citations/20000012707
   verified: true
   notes: >-
     Spelling: JPL's 1995 release says Ambroise; NASA's 2021 history piece says Ambrose.
@@ -3161,11 +3185,15 @@
       url: https://chandra.si.edu/about/deployment.html
     - title: "NASA, Eileen Collins Broke Barriers as America's First Female Space Shuttle Commander (2024)"
       url: https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/eileen-m-collins/eileen-collins-broke-barriers-as-americas-first-female-space-shuttle-commander/
+    - title: "Chandra X-ray Center, Chandra Users' Committee, program update (5 November 2026)"
+      url: https://asc.cfa.harvard.edu/cdo/cuc/cuc_file26/nov5/MWeber_ProgramUpdate.pdf
   verified: true
   notes: >-
-    Combines L83 (Chandra) with Collins as commander, as suggested in the 2018 review. The
-    flight director was John Shannon. Michel Tognini flew for CNES. Chandra's future budget
-    has been under threat in the 2020s; check status before publishing.
+    Combines L83 (Chandra) with Collins as commander, as suggested in the 2018 review.
+    The flight director was John Shannon. Michel Tognini flew for CNES. Chandra was
+    still operating in November 2026, with $63 million from Congress for 2026 and a move
+    to a minimum-cost mission by September 2027 (Chandra X-ray Center). Recheck before
+    the book.
   media:
     - ref: nasa:sts093-705-020
       type: image

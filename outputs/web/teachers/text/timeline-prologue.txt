@@ -72,9 +72,9 @@ Moments:
 People: Fritz Lang, Hermann Oberth
 Threads: The dreamers
 
-## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The Soviet Union's first liquid-fueled rocket flies, launched by Sergei Korolev's amateur group
+## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group
 Page: https://www.kalinflash.com/spaceflight/1933-08-17-gird-09/
-In short: Young enthusiasts rushed their rocket to a forest outside Moscow in a rented truck before its liquid oxygen could boil away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.
+In short: Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters over a forest outside Moscow. Twenty-four years later he launched Sputnik.
 What they wanted: GIRD's members, mostly young engineers and students, wanted to build engines for rocket planes and, in the end, to fly to other planets. Their founder, Friedrich Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense society, was so thin that members joked GIRD stood for "Group of Engineers Working for Nothing." The GIRD-09 was their first test of whether one of their engines could fly.
 Moments:
 - The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: "Examination passed."
@@ -82,6 +82,8 @@ Moments:
 - The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier.
 - Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars.
 - So many well-wishers came to the first launch attempt, on 11 August, that nearly 30 people crammed into GIRD's only truck, holding the rocket on their laps.
+- Its fuel was gasoline thickened to a jelly, which made the rocket a hybrid. The engineer Nikolai Efremov had been given the first jar of the stuff in Baku, and smuggled it back to Moscow by train wrapped in his spare clothes. GIRD's first fully liquid-fueled rocket flew that autumn.
+- The historian Asif Siddiqi describes the young engineers rushing their rocket to the woods in a rented truck before its liquid oxygen could evaporate. A more detailed account has them filling the oxygen tank at the launch stand.
 Voices:
 - "Forward to Mars!" (Friedrich Tsander, his rallying cry to the GIRD team)
 People: Mikhail Tikhonravov, Sergei Korolev, Friedrich Tsander

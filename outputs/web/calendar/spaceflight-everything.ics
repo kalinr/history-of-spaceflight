@@ -50,13 +50,12 @@ DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:19330817
 DTEND;VALUE=DATE:19330818
 RRULE:FREQ=YEARLY
-SUMMARY:1933: The Soviet Union’s first liquid-fueled rocket flies\, launc
- hed by Sergei Korolev’s amateur group
-DESCRIPTION:Young enthusiasts rushed their rocket to a forest outside Mosco
- w in a rented truck before its liquid oxygen could boil away\, and it clim
- bed about 400 meters. Twenty-four years later their leader\, Sergei Korole
- v\, launched Sputnik.\n\nhttps://www.kalinflash.com/spaceflight/1933-08-17
- -gird-09/
+SUMMARY:1933: The first Soviet rocket to burn liquid oxygen flies\, launche
+ d by Sergei Korolev’s amateur group
+DESCRIPTION:Sergei Korolev lit the parachute’s fuse with a match\, ran fo
+ r the blockhouse\, and saw the rocket climb about 400 meters over a forest
+  outside Moscow. Twenty-four years later he launched Sputnik.\n\nhttps://w
+ ww.kalinflash.com/spaceflight/1933-08-17-gird-09/
 URL:https://www.kalinflash.com/spaceflight/1933-08-17-gird-09/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,9 +173,10 @@ DTSTART;VALUE=DATE:19500724
 DTEND;VALUE=DATE:19500725
 RRULE:FREQ=YEARLY
 SUMMARY:1950: The first rocket launch from Cape Canaveral
-DESCRIPTION:The blockhouse was a tarpaper shack\, and the service tower was
-  built from painters’ scaffolding.\n\nhttps://www.kalinflash.com/spacefl
- ight/1950-07-24-first-launch-cape-canaveral/
+DESCRIPTION:The launch crew worked from a wooden shed behind a wall of sand
+ \, and the service tower was painters’ scaffolding on wheels. Army mattr
+ esses caught the cables as they fell away from the rocket.\n\nhttps://www.
+ kalinflash.com/spaceflight/1950-07-24-first-launch-cape-canaveral/
 URL:https://www.kalinflash.com/spaceflight/1950-07-24-first-launch-cape-can
  averal/
 TRANSP:TRANSPARENT
@@ -2074,9 +2074,9 @@ RRULE:FREQ=YEARLY
 SUMMARY:1981: Columbia makes the first Space Shuttle flight
 DESCRIPTION:Twenty years to the day after Gagarin\, two men rode a winged s
  paceship on the first launch of a rocket that had never flown\, something 
- no crew has done since. Two days later it glided onto a desert lakebed lik
- e an airplane\, ready to fly again.\n\nhttps://www.kalinflash.com/spacefli
- ght/1981-04-12-sts-1/
+ no crew bound for orbit has done since. Two days later it glided onto a de
+ sert lakebed like an airplane\, ready to fly again.\n\nhttps://www.kalinfl
+ ash.com/spaceflight/1981-04-12-sts-1/
 URL:https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2816,8 +2816,8 @@ DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:19921116
 DTEND;VALUE=DATE:19921117
 RRULE:FREQ=YEARLY
-SUMMARY:1992: A privately sponsored Russian capsule full of gifts splashes 
- down off the coast of Washington State
+SUMMARY:1992: A privately sponsored Russian capsule full of gifts lifts off
+  for America
 DESCRIPTION:Russians dreamed of a normal breakfast with plenty of eggs\, sa
  id Gennady Alferenko\, but what the country had now was “more rockets th
  an eggs.” So\, a year after the Soviet Union fell\, his citizens’ foun
@@ -2865,10 +2865,10 @@ DTSTART;VALUE=DATE:19950203
 DTEND;VALUE=DATE:19950204
 RRULE:FREQ=YEARLY
 SUMMARY:1995: Eileen Collins becomes the first woman to pilot a space shutt
- le\, with seven of the Mercury 13 watching
+ le\, with eight of the Mercury 13 watching
 DESCRIPTION:More than 30 years after a group of women pilots passed astrona
  ut tests and were never allowed to fly\, Collins invited the survivors to 
- her launch. Discovery then flew to within 37 feet of Mir\, a rehearsal for
+ her launch. Discovery then flew to within 33 feet of Mir\, a rehearsal for
   docking.\n\nhttps://www.kalinflash.com/spaceflight/1995-02-03-sts63-colli
  ns-pilot/
 URL:https://www.kalinflash.com/spaceflight/1995-02-03-sts63-collins-pilot/
@@ -3038,11 +3038,11 @@ DTEND;VALUE=DATE:19970705
 RRULE:FREQ=YEARLY
 SUMMARY:1997: Mars Pathfinder bounces onto Mars on airbags and sends out th
  e first rover
-DESCRIPTION:Wrapped in airbags\, the lander bounced about 15 times before r
- olling to a stop. The little six-wheeled Sojourner then rolled down a ramp
-  to study rocks named Barnacle Bill and Yogi\, and kept going 12 times lon
- ger than planned.\n\nhttps://www.kalinflash.com/spaceflight/1997-07-04-mar
- s-pathfinder/
+DESCRIPTION:Wrapped in airbags\, the lander bounced at least 15 times befor
+ e rolling to a stop. The little six-wheeled Sojourner then rolled down a r
+ amp to study rocks named Barnacle Bill and Yogi\, and kept going 12 times 
+ longer than planned.\n\nhttps://www.kalinflash.com/spaceflight/1997-07-04-
+ mars-pathfinder/
 URL:https://www.kalinflash.com/spaceflight/1997-07-04-mars-pathfinder/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3509,6 +3509,21 @@ DESCRIPTION:The fastest spacecraft ever launched passed the Moon’s orbit
  onomers voted Pluto a dwarf planet\, and New Horizons flew on anyway.\n\nh
  ttps://www.kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
 URL:https://www.kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:everything-2006-06-rocket-lab-founded@www.kalinflash.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20060629
+DTEND;VALUE=DATE:20060630
+RRULE:FREQ=YEARLY
+SUMMARY:2006: Peter Beck founds Rocket Lab in New Zealand to build small\, 
+ cheap rockets
+DESCRIPTION:A self-taught engineer from Invercargill who never went to univ
+ ersity set out to launch small satellites cheaply. In 2009 Rocket Lab beca
+ me the first private company in the Southern Hemisphere to reach space.\n\
+ nhttps://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
+URL:https://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4215,9 +4230,9 @@ SUMMARY:2018: A Soyuz rocket fails two minutes after launch\, and its crew
  rides the escape system home unhurt
 DESCRIPTION:One of the four strap-on boosters failed to separate cleanly an
  d smashed into the core stage. Nick Hague and Aleksey Ovchinin’s capsule
-  was pulled clear and came down on the Kazakh steppe\, a reminder that the
-  escape tower is there for a reason.\n\nhttps://www.kalinflash.com/spacefl
- ight/2018-10-11-soyuz-ms-10-abort/
+  was pulled clear and came down on the Kazakh steppe\, the first crew sinc
+ e 1983 to be saved by a Soyuz escape system.\n\nhttps://www.kalinflash.com
+ /spaceflight/2018-10-11-soyuz-ms-10-abort/
 URL:https://www.kalinflash.com/spaceflight/2018-10-11-soyuz-ms-10-abort/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4820,11 +4835,11 @@ DTEND;VALUE=DATE:20251128
 RRULE:FREQ=YEARLY
 SUMMARY:2025: A Soyuz launch wrecks Russia’s only crew pad\, and a spare 
  from the 1970s saves it
-DESCRIPTION:The launch itself went perfectly\, but a 17-tonne service platf
- orm that hadn’t been locked down was blasted into the flame trench\, lea
- ving Russia unable to launch crews or cargo to the station. It took until 
- March 2026 to fly again.\n\nhttps://www.kalinflash.com/spaceflight/2025-11
- -27-baikonur-pad-damage/
+DESCRIPTION:The launch itself went perfectly\, but a 19-meter-long service 
+ platform that hadn’t been locked down was blasted into the flame trench\
+ , leaving Russia unable to launch crews or cargo to the station. It took u
+ ntil March 2026 to fly again.\n\nhttps://www.kalinflash.com/spaceflight/20
+ 25-11-27-baikonur-pad-damage/
 URL:https://www.kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4978,7 +4993,7 @@ DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 RRULE:FREQ=YEARLY
-SUMMARY:2026: Pakistan’s first astronaut becomes the first foreigner to v
+SUMMARY:2026: The first Pakistani in orbit becomes the first foreigner to v
  isit China’s space station
 DESCRIPTION:Since China’s first crewed flight in 2003\, every one of its 
  astronauts had been Chinese. Muhammad Zeeshan Ali flew to Tiangong as a pa

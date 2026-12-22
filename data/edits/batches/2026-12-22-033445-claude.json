@@ -1,0 +1,296 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-22T03:34:45Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1958-03-17-vanguard-1",
+   "f": "goal",
+   "fp": "790daf99",
+   "was": "Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds (they called it the \"grapefruit\") to give an untried rocket a better chance of reaching orbit.",
+   "text": "Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.",
+   "page": "1958-03-17-vanguard-1/"
+  },
+  {
+   "ev": "1982-09-09-conestoga-1",
+   "f": "goal",
+   "fp": "3f806e4e",
+   "was": "Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.",
+   "text": "Space Services Inc., a two-year-old Houston company founded by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.",
+   "page": "1982-09-09-conestoga-1/"
+  },
+  {
+   "ev": "1984-10-30-commercial-space-launch-act",
+   "f": "moments",
+   "fp": "bf4adf2c",
+   "was": "The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read \"I Survived the 1st Matagorda Space Shot.\"",
+   "text": "Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read \"I Survived the 1st Matagorda Space Shot.\"",
+   "page": "1984-10-30-commercial-space-launch-act/"
+  },
+  {
+   "ev": "1959-04-09-mercury-seven",
+   "f": "moments",
+   "fp": "af164c55",
+   "was": "Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine.",
+   "text": "Their wives were thrust into the spotlight too. The seven men and their wives sold LIFE magazine the exclusive rights to their personal stories for $500,000, in a deal NASA had cleared.",
+   "page": "1959-04-09-mercury-seven/"
+  },
+  {
+   "ev": "1933-08-17-gird-09",
+   "f": "title",
+   "fp": "5ccd9477",
+   "was": "The Soviet Union's first liquid-fueled rocket flies, launched by Sergei Korolev's amateur group",
+   "text": "The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group",
+   "page": "1933-08-17-gird-09/"
+  },
+  {
+   "ev": "1933-08-17-gird-09",
+   "f": "teaser",
+   "fp": "d90eb4f9",
+   "was": "Young enthusiasts rushed their rocket to a forest outside Moscow in a rented truck before its liquid oxygen could boil away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.",
+   "text": "Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters over a forest outside Moscow. Twenty-four years later he launched Sputnik.",
+   "page": "1933-08-17-gird-09/"
+  },
+  {
+   "ev": "1950-07-24-first-launch-cape-canaveral",
+   "f": "teaser",
+   "fp": "f58a967f",
+   "was": "The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.",
+   "text": "The launch crew worked from a wooden shed behind a wall of sand, and the service tower was painters' scaffolding on wheels. Army mattresses caught the cables as they fell away from the rocket.",
+   "page": "1950-07-24-first-launch-cape-canaveral/"
+  },
+  {
+   "ev": "1961-04-12-gagarin-vostok-1",
+   "f": "moments",
+   "fp": "eb4884e0",
+   "was": "Three minutes after liftoff he radioed: \"I can see Earth… Beautiful, so beautiful!\"",
+   "text": "Three minutes after liftoff, as the nose cone fell away, he reported that he could see the Earth. A minute later he was watching small clouds and the shadows they cast: \"Beautiful. What beauty!\"",
+   "page": "1961-04-12-gagarin-vostok-1/"
+  },
+  {
+   "ev": "1982-03-01-venera-13",
+   "f": "moments",
+   "fp": "e73eaa5b",
+   "was": "Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus.",
+   "text": "Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus. Don Mitchell, who has restored the landers' pictures, thinks the probe may still have pushed through to the rock.",
+   "page": "1982-03-01-venera-13/"
+  },
+  {
+   "ev": "1968-09-18-zond-5",
+   "f": "moments",
+   "fp": "211d2652",
+   "was": "On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. \"Why else would they have transmitted the human voice that we recorded?\" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.",
+   "text": "On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. \"Why else would they have transmitted the human voice that we recorded?\" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. Jodrell Bank still says it could have been either a recording or a live relay. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.",
+   "page": "1968-09-18-zond-5/"
+  },
+  {
+   "ev": "1967-11-15-michael-adams-x15",
+   "f": "moments",
+   "fp": "149ec225",
+   "was": "Riding under the B-52 before the drop, Adams told the control room, \"I am just a tourist,\" then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.",
+   "text": "Riding under the B-52 before the drop, by the flight's radio transcript, Michael Adams told the control room, \"I am just a tourist,\" then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.",
+   "page": "1967-11-15-michael-adams-x15/"
+  },
+  {
+   "ev": "1990-01-24-hiten",
+   "f": "moments",
+   "fp": "38c84352",
+   "was": "The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun.",
+   "text": "The radio on its tiny orbiter had failed before release, so a telescope in Japan watched for the flash of the orbiter's motor, and caught it. Japan counts it as having reached lunar orbit. NASA says nobody knows whether it later hit the Moon or drifted off around the Sun.",
+   "page": "1990-01-24-hiten/"
+  },
+  {
+   "ev": "1990-01-24-hiten",
+   "f": "moments",
+   "fp": "933f997e",
+   "was": "Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. He was clearing out his office, he later recalled, when an engineer knocked to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno looked at the ceiling and silently said thank you.",
+   "text": "Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. Then an engineer came to his office to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno later recalled that he looked at the ceiling and silently said thank you.",
+   "page": "1990-01-24-hiten/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "title",
+   "fp": "5fbfacf5",
+   "was": "Eileen Collins becomes the first woman to pilot a space shuttle, with seven of the Mercury 13 watching",
+   "text": "Eileen Collins becomes the first woman to pilot a space shuttle, with eight of the Mercury 13 watching",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "teaser",
+   "fp": "490a24d2",
+   "was": "More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 37 feet of Mir, a rehearsal for docking.",
+   "text": "More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 33 feet of Mir, a rehearsal for docking.",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "moments",
+   "fp": "4fbeae59",
+   "was": "Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.",
+   "text": "Of the eleven Mercury 13 women then living, eight came to the launch as Eileen Collins's guests. Seven posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "moments",
+   "fp": "9c4ddec6",
+   "was": "With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.",
+   "text": "With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go \"one centimeter closer.\"",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1996-02-15-xichang-long-march-crash",
+   "f": "moments",
+   "fp": "c3b770c3",
+   "was": "Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before.",
+   "text": "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.",
+   "page": "1996-02-15-xichang-long-march-crash/"
+  },
+  {
+   "ev": "1997-07-04-mars-pathfinder",
+   "f": "teaser",
+   "fp": "72ed802c",
+   "was": "Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.",
+   "text": "Wrapped in airbags, the lander bounced at least 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.",
+   "page": "1997-07-04-mars-pathfinder/"
+  },
+  {
+   "ev": "2020-12-16-change-5",
+   "f": "moments",
+   "fp": "ee03aecd",
+   "was": "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. Just choosing the fiber took the team more than a year, testing twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.",
+   "text": "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.",
+   "page": "2020-12-16-change-5/"
+  },
+  {
+   "ev": "1992-11-16-europe-america-500",
+   "f": "title",
+   "fp": "da1a9beb",
+   "was": "A privately sponsored Russian capsule full of gifts splashes down off the coast of Washington State",
+   "text": "A privately sponsored Russian capsule full of gifts lifts off for America",
+   "page": "1992-11-16-europe-america-500/"
+  },
+  {
+   "ev": "2025-11-27-baikonur-pad-damage",
+   "f": "teaser",
+   "fp": "0ba716eb",
+   "was": "The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.",
+   "text": "The launch itself went perfectly, but a 19-meter-long service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.",
+   "page": "2025-11-27-baikonur-pad-damage/"
+  },
+  {
+   "ev": "2025-11-27-baikonur-pad-damage",
+   "f": "image",
+   "ref": "nasa:NHQ202511270067",
+   "fp": "fd1d88bb",
+   "was": "Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 17-tonne service platform into the flame trench below.",
+   "text": "Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 19-meter-long service platform into the flame trench below.",
+   "page": "2025-11-27-baikonur-pad-damage/"
+  },
+  {
+   "ev": "2000-09-08-blue-origin-founded",
+   "f": "moments",
+   "fp": "0d8b76b8",
+   "was": "Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets.",
+   "text": "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby.",
+   "page": "2000-09-08-blue-origin-founded/"
+  },
+  {
+   "ev": "2000-09-08-blue-origin-founded",
+   "f": "moments",
+   "fp": "e8c2a0ca",
+   "was": "The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.",
+   "text": "The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos.",
+   "page": "2000-09-08-blue-origin-founded/"
+  },
+  {
+   "ev": "1955-03-09-disney-man-in-space",
+   "f": "meaning",
+   "fp": "fa735945",
+   "was": "Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.",
+   "text": "Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen. Counting a rerun that June, an estimated 42 million people saw it.",
+   "page": "1955-03-09-disney-man-in-space/"
+  },
+  {
+   "ev": "1960-08-19-belka-and-strelka",
+   "f": "meaning",
+   "fp": "d8efbacd",
+   "was": "Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive.",
+   "text": "Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.",
+   "page": "1960-08-19-belka-and-strelka/"
+  },
+  {
+   "ev": "1971-06-30-soyuz-11",
+   "f": "meaning",
+   "fp": "174b5881",
+   "was": "Since then, every cosmonaut has worn a pressure suit for launch and landing.",
+   "text": "They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.",
+   "page": "1971-06-30-soyuz-11/"
+  },
+  {
+   "ev": "1971-11-14-mariner-9",
+   "f": "meaning",
+   "fp": "ecd8b5f9",
+   "was": "Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.",
+   "text": "Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.",
+   "page": "1971-11-14-mariner-9/"
+  },
+  {
+   "ev": "1981-04-12-sts-1",
+   "f": "teaser",
+   "fp": "5e2009d2",
+   "was": "Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.",
+   "text": "Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew bound for orbit has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.",
+   "page": "1981-04-12-sts-1/"
+  },
+  {
+   "ev": "1983-11-28-spacelab-1",
+   "f": "moments",
+   "fp": "bb8bd9f9",
+   "was": "In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.",
+   "text": "In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space. Among those he reached were King Hussein of Jordan and Senator Barry Goldwater.",
+   "page": "1983-11-28-spacelab-1/"
+  },
+  {
+   "ev": "2014-10-31-spaceshiptwo-crash",
+   "f": "moments",
+   "fp": "ff411420",
+   "was": "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.",
+   "text": "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018.",
+   "page": "2014-10-31-spaceshiptwo-crash/"
+  },
+  {
+   "ev": "2018-10-11-soyuz-ms-10-abort",
+   "f": "teaser",
+   "fp": "4ccdf125",
+   "was": "One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, a reminder that the escape tower is there for a reason.",
+   "text": "One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, the first crew since 1983 to be saved by a Soyuz escape system.",
+   "page": "2018-10-11-soyuz-ms-10-abort/"
+  },
+  {
+   "ev": "2018-10-11-soyuz-ms-10-abort",
+   "f": "moments",
+   "fp": "74ffce47",
+   "was": "Both men flew again on Soyuz MS-12 the following spring and reached the station.",
+   "text": "Both men flew again on Soyuz MS-12 the following March and reached the station.",
+   "page": "2018-10-11-soyuz-ms-10-abort/"
+  },
+  {
+   "ev": "2021-09-15-inspiration4",
+   "f": "moments",
+   "fp": "88bbe7e4",
+   "was": "Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis.",
+   "text": "Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.",
+   "page": "2021-09-15-inspiration4/"
+  },
+  {
+   "ev": "2026-11-25-shenzhou-24-pakistan",
+   "f": "title",
+   "fp": "2be19917",
+   "was": "Pakistan's first astronaut becomes the first foreigner to visit China's space station",
+   "text": "The first Pakistani in orbit becomes the first foreigner to visit China's space station",
+   "page": "2026-11-25-shenzhou-24-pakistan/"
+  }
+ ]
+}

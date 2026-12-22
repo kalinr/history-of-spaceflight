@@ -70,46 +70,50 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ## Fact checks before the book
 
+*2026-12-21: all 87 checks in the three lists below are settled; summary in `docs/notes/fact-checks-2026-12-21.md`. Still open here: the image checks, the future events' videos and upkeep, and this one:*
+
+- [ ] **Last look before printing** *(2026-12-21)*: three things that were true in December 2026 and will date: Starlink's satellite count (`2018-02-22-starlink`), Chandra's funding (`1999-07-23-chandra-collins`) and whether Voyager 1 is sending science data again (`2026-11-18-voyager-1-light-day`).
+
 ### Conflicts between sources
 
-- [ ] `1958-03-17-vanguard-1` *(polish pass, 2026-12-19, from memory)*: the goal says "6.4 inches and 4 pounds"; NSSDCA gives 1.47 kg (about 3.2 lb). Check the event's source and fix if it's a rounding slip.
-- [ ] `1982-09-09-conestoga-1` and `1984-10-30-commercial-space-launch-act` *(polish pass, 2026-12-19)*: Space Services is "run by" David Hannah on one page and "run by" Deke Slayton on the other. As far as Claude knows, Hannah founded and chaired it and Slayton was its president; word both pages that way once checked.
-- [ ] `1959-04-09-mercury-seven` *(polish pass, 2026-12-19, from memory)*: the moment calls the LIFE magazine contract "NASA's exclusive deal"; it was the astronauts' own deal for their personal stories, which NASA approved. Check and reword.
-- [ ] `2009-03-06-kepler`: NASA's 2015 story on Bill Borucki's retirement says the mission was accepted in 2000; NASA's 2024 history of Kepler says selected in 2001 (Borucki to Discover, 2012: funded in January 2000 against two rivals, approved officially in 2001). The event gives no year yet; settle it before adding one *(found 2026-12-18 while researching cause-and-effect links)*.
-- [ ] `1933-08-17-gird-09`: GIRD-09 burned liquid oxygen with jellied gasoline, a hybrid; its title calls it liquid-fueled, which some historians give to GIRD-X instead. Retitle if needed.
-- [ ] `1933-08-17-gird-09`: the teaser has the team racing the rocket to the woods "before its liquid oxygen boiled away"; RussianSpaceWeb's detailed account has the oxygen loaded at the launch stand, after the trip. Check the teaser's source *(moments pass, 2026-12-17)*.
-- [ ] `1950-07-24-first-launch-cape-canaveral`: the teaser's tarpaper blockhouse and painters' scaffolding come from NASA's caption; Cliff Lethbridge (Spaceline) argues Pad 3 was neither primitive nor makeshift (underground rooms, a water deluge system). Fine for the web; the book could note both *(moments pass, 2026-12-17)*.
-- [ ] `1958-03-17-vanguard-1`: the goal calls "grapefruit" the designers' own nickname; the new moment gives it as Khrushchev's jab (NRL). Check the goal's source; both may be true *(moments pass, 2026-12-17)*.
-- [ ] `1961-04-12-gagarin-vostok-1`: the moment quotes him three minutes after liftoff, "I can see Earth… Beautiful, so beautiful!" The declassified transcript has him seeing Earth as the fairing came off (09:10 Moscow time), then the clouds and their shadows, "Beautiful. What beauty!" (about 09:11). None of the event's sources has it; cite the 2011 stenogram and match the wording *(moments pass, 2026-12-17)*.
-- [ ] `1982-03-01-venera-13`: the new moment tells Siddiqi's version (NASA, *Beyond Earth*): Venera 14's soil probe tested an ejected camera cover instead of the ground. Don Mitchell's account has the probe landing inside the cap and perhaps still reaching rock. Check before the book; say "reportedly" if it stays unsettled *(moments pass, 2026-12-17)*.
-- [ ] `1968-09-18-zond-5`: Pavel Popovich says the voice Jodrell Bank heard was his, spoken live from Yevpatoria through a jumper wire; Jodrell Bank and Bochum's director took it for a tape. Popovich also names the wrong president (Nixon; it was Johnson) and puts Borman's visit a month later (it was July 1969). The moment credits the story to him; check Siddiqi's *Challenge to Apollo* before the book *(moments pass, facts session, 2026-12-17)*.
-- [ ] `1967-11-15-michael-adams-x15`: the moment's pre-drop radio lines ("I am just a tourist", the father ship) come from Check-Six's transcription of the 1968 accident board report, not the report itself. Check against the report before the book *(moments pass, facts session, 2026-12-17)*.
-- [ ] `1990-01-24-hiten`: Belbruno's two accounts differ on where the engineer's knock came: New Scientist (2007) has him clearing out his JPL office after being let go; The Planetary Report (1992) has him already at Pomona College when James Miller walked into his office. The moment says "he later recalled" *(moments pass, facts session, 2026-12-17)*.
-- [ ] `1980-03-26-arianespace`: ESA's own history (SP-1235, vol. II) dates the founding to 16 March 1980; the event uses 26 March, from ESA's archive page.
-- [ ] `1990-01-24-hiten`: ISAS says Hagoromo was put into lunar orbit; NASA Science says contact was lost at release and nobody knows whether it hit the Moon or escaped. The moment follows NASA *(moments audit, 2026-12-17)*.
-- [ ] `1990-12-02-akiyama`: the teaser has TBS paying a reported $12 million; the New York Times obituary (2026) calls the whole venture a $35 million stunt. Probably the fare against the total cost; say which in the book *(moments audit, 2026-12-17)*.
-- [ ] `1995-02-03-sts63-collins-pilot`: NASA's photo shows seven of the Mercury 13 at the pad; Weitekamp's NASA history says eight of the eleven then living came to the launch. The moment gives both *(moments audit, 2026-12-17)*.
-- [ ] `1996-02-15-xichang-long-march-crash`: Air & Space says the village beside the launch center vanished; Chen Lan (The Space Review) found the nearest village, Mayelin, still there and growing. The moment gives both, attributed; check which village Air & Space meant *(moments audit, 2026-12-17)*.
-- [ ] `1997-07-04-mars-pathfinder`: the teaser says the lander bounced about 15 times; NASA/JPL's 2022 podcast says at least 16 *(moments audit, 2026-12-17)*.
-- [ ] `2020-12-16-change-5`: choosing the flag's fiber took more than a year (Xinhua / People's Daily Overseas); Wuhan Textile University says its team's work on the flag ran eight years. The moment uses only the year for choosing the fiber *(moments audit, 2026-12-17)*.
-- [ ] `2024-02-22-odysseus-im-1`: CTO Tim Crain put the software rework at an hour and a half (SpaceNews, The Space Review); CEO Steve Altemus said about 45 minutes in a later podcast (Masters of Scale). The moment follows Crain *(moments audit, 2026-12-17)*.
-- [ ] `1992-11-16-europe-america-500`: dated at the launch (16 November) but titled for the splashdown (22 November, Museum of Flight); the sponsor is the Foundation for Social Inventions in the actor line, Social Innovations in UPI.
-- [ ] `1995-02-03-sts63-collins-pilot`: closest approach to Mir was 37 feet by NASA's mission page (as the event says), 33 feet in a 2025 NASA history piece (the planned distance).
+- [x] `1958-03-17-vanguard-1` *(polish pass, 2026-12-19, from memory)*: the goal says "6.4 inches and 4 pounds"; NSSDCA gives 1.47 kg (about 3.2 lb). Check the event's source and fix if it's a rounding slip. *Settled 2026-12-21: 3.25 lb by NASA's own report on the satellite (TN D-495); the 4 lb in NASA's Vanguard history includes the separation device. The goal now says a little over 3 pounds.*
+- [x] `1982-09-09-conestoga-1` and `1984-10-30-commercial-space-launch-act` *(polish pass, 2026-12-19)*: Space Services is "run by" David Hannah on one page and "run by" Deke Slayton on the other. As far as Claude knows, Hannah founded and chaired it and Slayton was its president; word both pages that way once checked. *Settled 2026-12-21: Hannah was founder and chairman (Christian Science Monitor, 1982); Slayton was vice chairman and president (NASA, Rice University). Both pages now say so.*
+- [x] `1959-04-09-mercury-seven` *(polish pass, 2026-12-19, from memory)*: the moment calls the LIFE magazine contract "NASA's exclusive deal"; it was the astronauts' own deal for their personal stories, which NASA approved. Check and reword. *Settled 2026-12-21: the seven and their wives sold their own stories for $500,000 through Leo DeOrsey, and NASA's legal and public relations chiefs cleared it (This New Ocean). The moment is rewritten.*
+- [x] `2009-03-06-kepler`: NASA's 2015 story on Bill Borucki's retirement says the mission was accepted in 2000; NASA's 2024 history of Kepler says selected in 2001 (Borucki to Discover, 2012: funded in January 2000 against two rivals, approved officially in 2001). The event gives no year yet; settle it before adding one *(found 2026-12-18 while researching cause-and-effect links)*. *Settled 2026-12-21: selected on 21 December 2001 (NASA release 01-254); January 2001 was the shortlist for a concept study. The page's 2001 is right; source added.*
+- [x] `1933-08-17-gird-09`: GIRD-09 burned liquid oxygen with jellied gasoline, a hybrid; its title calls it liquid-fueled, which some historians give to GIRD-X instead. Retitle if needed. *Settled 2026-12-21: a hybrid, by RussianSpaceWeb and the Gagarin Museum, which calls GIRD-X, that autumn, the first fully liquid one. Retitled "The first Soviet rocket to burn liquid oxygen flies", with a moment on the jellied gasoline.*
+- [x] `1933-08-17-gird-09`: the teaser has the team racing the rocket to the woods "before its liquid oxygen boiled away"; RussianSpaceWeb's detailed account has the oxygen loaded at the launch stand, after the trip. Check the teaser's source *(moments pass, 2026-12-17)*. *Settled 2026-12-21: the rush is Asif Siddiqi's account (Air & Space, 2007); RussianSpaceWeb's step-by-step account has the oxygen loaded at the stand. The teaser now uses Korolev's match and the run to the blockhouse, and a moment gives both accounts.*
+- [x] `1950-07-24-first-launch-cape-canaveral`: the teaser's tarpaper blockhouse and painters' scaffolding come from NASA's caption; Cliff Lethbridge (Spaceline) argues Pad 3 was neither primitive nor makeshift (underground rooms, a water deluge system). Fine for the web; the book could note both *(moments pass, 2026-12-17)*. *Settled 2026-12-21: both are partly right. The pad itself was solid concrete with underground rooms; the blockhouse was a wooden shed covered in roofing felt behind a sand bank, and the tower was painters' scaffolding on wheels (Spaceline; Starr, 2001). The teaser now describes exactly that.*
+- [x] `1958-03-17-vanguard-1`: the goal calls "grapefruit" the designers' own nickname; the new moment gives it as Khrushchev's jab (NRL). Check the goal's source; both may be true *(moments pass, 2026-12-17)*. *Settled 2026-12-21: no source has the designers coining it. NASA's history uses the word in quotation marks, and the press was using it by December 1957, before Khrushchev. The goal now only compares the size; Khrushchev's jab stays a moment.*
+- [x] `1961-04-12-gagarin-vostok-1`: the moment quotes him three minutes after liftoff, "I can see Earth… Beautiful, so beautiful!" The declassified transcript has him seeing Earth as the fairing came off (09:10 Moscow time), then the clouds and their shadows, "Beautiful. What beauty!" (about 09:11). None of the event's sources has it; cite the 2011 stenogram and match the wording *(moments pass, 2026-12-17)*. *Settled 2026-12-21: reworded to match the transcript (Gagarin Cosmonaut Training Center): Earth at 09:10 as the fairing came off, the clouds, shadows and "Beautiful. What beauty!" at 09:11. Source added.*
+- [x] `1982-03-01-venera-13`: the new moment tells Siddiqi's version (NASA, *Beyond Earth*): Venera 14's soil probe tested an ejected camera cover instead of the ground. Don Mitchell's account has the probe landing inside the cap and perhaps still reaching rock. Check before the book; say "reportedly" if it stays unsettled *(moments pass, 2026-12-17)*. *Settled 2026-12-21: unsettled by any Soviet source found, so the moment now gives both: NASA's chronicle, and Don Mitchell's view that the probe may still have reached the rock.*
+- [x] `1968-09-18-zond-5`: Pavel Popovich says the voice Jodrell Bank heard was his, spoken live from Yevpatoria through a jumper wire; Jodrell Bank and Bochum's director took it for a tape. Popovich also names the wrong president (Nixon; it was Johnson) and puts Borman's visit a month later (it was July 1969). The moment credits the story to him; check Siddiqi's *Challenge to Apollo* before the book *(moments pass, facts session, 2026-12-17)*. *Settled 2026-12-21: historians still differ: a tape (New Scientist, 1993) or a live relay (Sven Grahn), and Jodrell Bank says it could be either. The moment credits the story to Popovich and now says so. Siddiqi's *Challenge to Apollo* couldn't be reached.*
+- [x] `1967-11-15-michael-adams-x15`: the moment's pre-drop radio lines ("I am just a tourist", the father ship) come from Check-Six's transcription of the 1968 accident board report, not the report itself. Check against the report before the book *(moments pass, facts session, 2026-12-17)*. *Settled 2026-12-21: the 1968 report isn't public (NASA said so in 2014), so it can't be checked directly. Check-Six's transcript matches the lines NASA has quoted from the report, so the lines stay, credited to the flight's radio transcript.*
+- [x] `1990-01-24-hiten`: Belbruno's two accounts differ on where the engineer's knock came: New Scientist (2007) has him clearing out his JPL office after being let go; The Planetary Report (1992) has him already at Pomona College when James Miller walked into his office. The moment says "he later recalled" *(moments pass, facts session, 2026-12-17)*. *Settled 2026-12-21: no way to settle where he was, so the moment no longer says; both of his accounts have an engineer coming to his office.*
+- [x] `1980-03-26-arianespace`: ESA's own history (SP-1235, vol. II) dates the founding to 16 March 1980; the event uses 26 March, from ESA's archive page. *Settled 2026-12-21: 26 March, by ESA's key dates, Air & Cosmos and Arianespace's first CEO; SP-1235's 16 March looks like a slip. No change; source added.*
+- [x] `1990-01-24-hiten`: ISAS says Hagoromo was put into lunar orbit; NASA Science says contact was lost at release and nobody knows whether it hit the Moon or escaped. The moment follows NASA *(moments audit, 2026-12-17)*. *Settled 2026-12-21: its radio failed on 21 February, before release, not after, and its motor's firing was photographed from the Kiso Observatory (ISAS). Japan counts it as having reached lunar orbit; NASA says its end is unknown. The moment is rewritten.*
+- [x] `1990-12-02-akiyama`: the teaser has TBS paying a reported $12 million; the New York Times obituary (2026) calls the whole venture a $35 million stunt. Probably the fare against the total cost; say which in the book *(moments audit, 2026-12-17)*. *Settled 2026-12-21: $12 million was the fare; the whole project cost about $37 million (AP, December 1990). A new moment says so.*
+- [x] `1995-02-03-sts63-collins-pilot`: NASA's photo shows seven of the Mercury 13 at the pad; Weitekamp's NASA history says eight of the eleven then living came to the launch. The moment gives both *(moments audit, 2026-12-17)*. *Settled 2026-12-21: no conflict: eight of the eleven then living came, and seven were in the photo. The title now says eight, and the moment explains.*
+- [x] `1996-02-15-xichang-long-march-crash`: Air & Space says the village beside the launch center vanished; Chen Lan (The Space Review) found the nearest village, Mayelin, still there and growing. The moment gives both, attributed; check which village Air & Space meant *(moments audit, 2026-12-17)*. *Settled 2026-12-21: Air & Space's report rests on one witness, Bruce Campbell, on a later visit. Chen Lan has Mayelin still there but another village, Bayi, moved after the crash, which may explain it. The moment now gives all three.*
+- [x] `1997-07-04-mars-pathfinder`: the teaser says the lander bounced about 15 times; NASA/JPL's 2022 podcast says at least 16 *(moments audit, 2026-12-17)*. *Settled 2026-12-21: "at least 15" (NASA's mission scientists; the instrument stopped recording while it was still bouncing). Teaser fixed.*
+- [x] `2020-12-16-change-5`: choosing the flag's fiber took more than a year (Xinhua / People's Daily Overseas); Wuhan Textile University says its team's work on the flag ran eight years. The moment uses only the year for choosing the fiber *(moments audit, 2026-12-17)*. *Settled 2026-12-21: both are right: about eight years in all, more than one of them choosing the fiber. The moment now gives both.*
+- [x] `2024-02-22-odysseus-im-1`: CTO Tim Crain put the software rework at an hour and a half (SpaceNews, The Space Review); CEO Steve Altemus said about 45 minutes in a later podcast (Masters of Scale). The moment follows Crain *(moments audit, 2026-12-17)*. *Settled 2026-12-21: Crain's figure, given at the press conference the day after landing and carried by several outlets, stays. No change.*
+- [x] `1992-11-16-europe-america-500`: dated at the launch (16 November) but titled for the splashdown (22 November, Museum of Flight); the sponsor is the Foundation for Social Inventions in the actor line, Social Innovations in UPI. *Settled 2026-12-21: retitled for the launch, to match the date. The Russian sponsor was the Foundation for Social Inventions; Social Innovations was Alferenko's U.S. sister foundation.*
+- [x] `1995-02-03-sts63-collins-pilot`: closest approach to Mir was 37 feet by NASA's mission page (as the event says), 33 feet in a 2025 NASA history piece (the planned distance). *Settled 2026-12-21: 33 feet. Commander Jim Wetherbee explained in 1998 that the 37 reported was the laser's slanting distance to its target. Teaser and moment fixed.*
 - [x] `2021-09-15-inspiration4`: the goal says the flight helped raise more than $240 million for St. Jude; a moment says more than $250 million. Pick one, from St. Jude. *Settled 2026-12-17: St. Jude's own page says more than $250 million against a $200 million goal; the goal now says so. The moment now repeats the goal, so it's on the polish list.*
-- [ ] `2025-11-27-baikonur-pad-damage`: the service cabin weighs 17 tonnes in the teaser and in NASASpaceFlight (March 2026), about 20 in Ars Technica, 144 tons in NASASpaceFlight (November 2025).
+- [x] `2025-11-27-baikonur-pad-damage`: the service cabin weighs 17 tonnes in the teaser and in NASASpaceFlight (March 2026), about 20 in Ars Technica, 144 tons in NASASpaceFlight (November 2025). *Settled 2026-12-21: 17 tonnes is the weight of one of the new cabin's 19-meter trusses (Roscosmos, via Kommersant and RussianSpaceWeb), not the cabin. The whole cabin is given as 144 tons (NASASpaceFlight). The teaser and a caption now give its length.*
 - [x] `2026-11-25-shenzhou-24-pakistan`: SUPARCO calls Shenzhou-24 Tang Hongbo's second flight; the moment counts his third visit to Tiangong (Shenzhou-12, -17 and -24). Check against China Manned Space. *Settled 2026-12-17: Xinhua (24 and 25 November 2026) calls it his third flight and makes him the first to visit Tiangong three times; SUPARCO's timeline is wrong. No change.*
-- [ ] `1979-04-10-georgi-ivanov`: Soyuz 33's landing site was 320 km southeast of Dzhezkazgan (Radio Bulgaria) or 120 km (Miteva's paper, which may be a typo). The event doesn't state it yet *(added 2026-12-19)*.
-- [ ] `1981-05-14-dumitru-prunariu`: often called the last Interkosmos flight to Salyut 6 and the last flight of the original Soyuz spacecraft; find a source before using it *(added 2026-12-19)*.
-- [ ] `1988-09-06-soyuz-tm-5-stranded`: who stopped the countdown to cast off the engine module. The Atlantic (2010) says Mohmand did; the Observer (2026) and James Oberg's retelling say Mohmand spotted it and Lyakhov shut the system down. The teaser follows the second; Oberg's "Secrets of Soyuz" (Launchspace, 1999) or a Russian account would settle it.
+- [x] `1979-04-10-georgi-ivanov`: Soyuz 33's landing site was 320 km southeast of Dzhezkazgan (Radio Bulgaria) or 120 km (Miteva's paper, which may be a typo). The event doesn't state it yet *(added 2026-12-19)*. *Settled 2026-12-21: 320 km (TASS, 12 April 1979); 120 is a typo. Not on the page; source added.*
+- [x] `1981-05-14-dumitru-prunariu`: often called the last Interkosmos flight to Salyut 6 and the last flight of the original Soyuz spacecraft; find a source before using it *(added 2026-12-19)*. *Settled 2026-12-21: confirmed by NASA's Mir Hardware Heritage: the last guest crew to Salyut 6, and the last flight of the two-seat Soyuz. Added as "Why it mattered".*
+- [x] `1988-09-06-soyuz-tm-5-stranded`: who stopped the countdown to cast off the engine module. The Atlantic (2010) says Mohmand did; the Observer (2026) and James Oberg's retelling say Mohmand spotted it and Lyakhov shut the system down. The teaser follows the second; Oberg's "Secrets of Soyuz" (Launchspace, 1999) or a Russian account would settle it. *Settled 2026-12-21: Lyakhov shut it down; Russian accounts all agree. By his own account he saw the warning light himself and acted without permission. The teaser stays, and a new moment gives his side.*
 
 ### Data to update
 
 - [x] `2012-12-12-north-korea-satellite`: the Arms Control Association (2013) says the satellite never stabilized or transmitted; the `notes` said that was never established. *(Notes updated 2026-12-17.)*
-- [ ] `2012-12-12-north-korea-satellite`: add the failed satellite to the teaser? (A small editorial call; Claude will propose wording in the polish pass.)
+- [x] `2012-12-12-north-korea-satellite`: add the failed satellite to the teaser? (A small editorial call; Claude will propose wording in the polish pass.) *Settled 2026-12-21: added as a moment rather than to the teaser, which already does its job: Pyongyang said it was broadcasting songs, and astronomers heard nothing (BBC).*
 - [x] `2017-05-25-electron-first-launch`: the `notes` said the 2018 list's "$6 million" price wasn't checked; Spaceflight Now (2017) gives $4.9 million. *(Notes updated 2026-12-17.)*
-- [ ] `2000-09-08-blue-origin-founded`: the Van Horn Advocate moment has no date and may be later than the 2003 land purchases. Date it, and keep the two apart until then.
-- [ ] `2025-11-13-new-glenn-landing`: the first launch losing its booster (January 2025) is in the `notes` but unsourced; the ship's name, Jacklyn, for Bezos's mother, is from memory.
-- [ ] `1980-09-18-tamayo-mendez`: the goal's sugar-crystal experiment (Azúcar) is sourced to MEK, a Czech spaceflight encyclopedia; cite Altshuler et al., "Cuban Techno-physical Experiments in Space" (Springer, 2014) for the book.
+- [x] `2000-09-08-blue-origin-founded`: the Van Horn Advocate moment has no date and may be later than the 2003 land purchases. Date it, and keep the two apart until then. *Settled 2026-12-21: he walked in on Monday 10 January 2005; the land was bought in 2004. The secret had come out in May 2003 through Newsweek, not through the land deals, as the page said. Both moments fixed.*
+- [x] `2025-11-13-new-glenn-landing`: the first launch losing its booster (January 2025) is in the `notes` but unsourced; the ship's name, Jacklyn, for Bezos's mother, is from memory. *Settled 2026-12-21: both sourced (Blue Origin and SpaceNews on the lost booster; The Maritime Executive on the name). The ship's name is now a moment.*
+- [x] `1980-09-18-tamayo-mendez`: the goal's sugar-crystal experiment (Azúcar) is sourced to MEK, a Czech spaceflight encyclopedia; cite Altshuler et al., "Cuban Techno-physical Experiments in Space" (Springer, 2014) for the book. *Settled 2026-12-21: Altshuler's chapter is cited, along with a 1987 paper by the Cuban experimenters themselves on the sugar crystals grown on that flight.*
 - [x] `1986-02-11-feynman-o-ring`: the clamp moment said he bought "the clamp" at a hardware store. *(Corrected 2026-12-17 from his own account in Physics Today: those clamps were too big for the glass, and the small one came from NASA's medical department.)*
 - [x] `2019-10-18-all-woman-spacewalk`: the spacesuit story was a paraphrase of Reuters. *(Checked 2026-12-17 against NASA's 25 March 2019 release and its Tumblr explainer; the story is now the teaser, and NASA's side, a spare that needed 12 hours of crew time, is a moment.)*
 
@@ -118,78 +122,78 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 Each needs a source before it's used, or comes out.
 
 **Prologue to 1950s**
-- [ ] `1949-06-14-albert-ii`: Albert I's altitude, if he's ever featured.
-- [ ] `1955-03-09-disney-man-in-space`: the audience of 42 million.
-- [ ] `1959-10-07-luna-3-far-side`: image rights for the far-side picture (Roscosmos; may not be public domain).
+- [x] `1949-06-14-albert-ii`: Albert I's altitude, if he's ever featured. *Settled 2026-12-21: 39 miles (White Sands Missile Range Museum) or 37 (the Air Force's own 1958 history): well short of space either way. Not on the page.*
+- [x] `1955-03-09-disney-man-in-space`: the audience of 42 million. *Settled 2026-12-21: sourced to two NASA histories; it counts the June rerun. Added to "Why it mattered".*
+- [x] `1959-10-07-luna-3-far-side`: image rights for the far-side picture (Roscosmos; may not be public domain). *Settled 2026-12-21: NASA says the picture is "not necessarily in the public domain"; Commons reviewed it in 2019 and kept it as public domain. The page doesn't show it yet; it could be added from Commons with that noted.*
 
 **1960s**
-- [ ] `1960-08-19-belka-and-strelka`: "the first animals to orbit and return safely" needs an explicit source before the web page says it.
-- [ ] `1961-04-12-gagarin-vostok-1`: the girl with Anna Takhtarova, often said to be her granddaughter.
-- [ ] `1961-07-21-grissom-liberty-bell-7`: the hatch blowing early, his suit filling with water, the capsule raised in 1999.
-- [ ] `1965-06-03-ed-white-first-american-spacewalk`: White's reluctance to come back in.
-- [ ] `1969-07-03-n1-explodes-on-pad`: "largest non-nuclear explosion ever."
+- [x] `1960-08-19-belka-and-strelka`: "the first animals to orbit and return safely" needs an explicit source before the web page says it. *Settled 2026-12-21: confirmed by NASA (StarChild) and the Smithsonian. Now in "Why it mattered".*
+- [x] `1961-04-12-gagarin-vostok-1`: the girl with Anna Takhtarova, often said to be her granddaughter. *Settled 2026-12-21: her granddaughter Rumiya ("Rita") Nurskanova, then five, who has told the story herself. She has her own moment now: she stayed to guard the potatoes from a calf.*
+- [x] `1961-07-21-grissom-liberty-bell-7`: the hatch blowing early, his suit filling with water, the capsule raised in 1999. *Settled 2026-12-21: all sourced. The hatch and the 1999 recovery were already on the page; the leaking suit is now a moment (NASA biography; This New Ocean).*
+- [x] `1965-06-03-ed-white-first-american-spacewalk`: White's reluctance to come back in. *Settled 2026-12-21: already settled by the page's own quote, "It's the saddest moment of my life", from NASA's Walking to Olympus.*
+- [x] `1969-07-03-n1-explodes-on-pad`: "largest non-nuclear explosion ever." *Settled 2026-12-21: not true, so it stays out. Up to 85 percent of the fuel never detonated (RussianSpaceWeb); Halifax in 1917 was far bigger. The drizzle of unburned kerosene is a new moment.*
 
 **1970s**
-- [ ] `1971-06-30-soyuz-11`: "the only people to have died in space (above 100 km)."
-- [ ] `1971-11-14-mariner-9`: Valles Marineris.
-- [ ] `1973-05-25-skylab-2-rescue`: Joseph Kerwin as the first American physician in space.
-- [ ] `1979-07-11-skylab-falls`: Esperance fining NASA for littering.
+- [x] `1971-06-30-soyuz-11`: "the only people to have died in space (above 100 km)." *Settled 2026-12-21: confirmed (World Air Sports Federation). Now in "Why it mattered".*
+- [x] `1971-11-14-mariner-9`: Valles Marineris. *Settled 2026-12-21: sourced by NASA's anniversary piece, already on the page's list. Now in "Why it mattered".*
+- [x] `1973-05-25-skylab-2-rescue`: Joseph Kerwin as the first American physician in space. *Settled 2026-12-21: confirmed (NASA biography; U.S. Navy Medicine). The first doctor of any country was Boris Yegorov, in 1964. Now a moment.*
+- [x] `1979-07-11-skylab-falls`: Esperance fining NASA for littering. *Settled 2026-12-21: true, as a joke: a ranger's $400 ticket, never paid by NASA, settled in 2009 by a California radio host (ABC News; Esperance Express). Now a moment.*
 
 **1980s**
-- [ ] `1981-04-12-sts-1`: "never flown with a crew before" (recheck against Starship); STS-2 as the first reuse of a crewed orbital spacecraft (date and wording).
-- [ ] `1983-11-28-spacelab-1`: whether King Hussein and Barry Goldwater actually reached Owen Garriott by ham radio.
+- [x] `1981-04-12-sts-1`: "never flown with a crew before" (recheck against Starship); STS-2 as the first reuse of a crewed orbital spacecraft (date and wording). *Settled 2026-12-21: still true: Starship's early flights carried no one, and Artemis II rode SLS's second flight. The teaser now says "bound for orbit", since SpaceShipOne flew crewed from the start. STS-2, on 12 November 1981, was the first time a crewed spacecraft went back to orbit (NASA); now "Why it mattered".*
+- [x] `1983-11-28-spacelab-1`: whether King Hussein and Barry Goldwater actually reached Owen Garriott by ham radio. *Settled 2026-12-21: he did reach both (ARRL; AMSAT). Added to the ham radio moment.*
 
 **1990s**
-- [ ] `1995-03-22-polyakov-437-days`: that the single-flight record still stands.
-- [ ] `1995-12-07-galileo-jupiter`: Germany's propulsion module (for a German actor line).
+- [x] `1995-03-22-polyakov-437-days`: that the single-flight record still stands. *Settled 2026-12-21: it does (Space.com, 25 November 2026). Source added.*
+- [x] `1995-12-07-galileo-jupiter`: Germany's propulsion module (for a German actor line). *Settled 2026-12-21: confirmed: built by Messerschmitt-Bölkow-Blohm and provided by Germany (JPL press kit, 1995). Germany added to the page's flags.*
 - [x] `1996-02-15-xichang-long-march-crash`: a second source for the two engineers' names. *(2026-12-17: the moment now credits Chen Lan, per Kalin's decision on unconfirmed reports; a second source would still let the label go.)*
-- [ ] `1996-08-07-alh84001`: "most scientists came to doubt it," against a recent review.
-- [ ] `1996-09-26-shannon-lucid`: a Russian official telling her the record was being offered to her.
-- [ ] `1999-07-23-chandra-collins`: Chandra's budget status in the 2020s.
+- [x] `1996-08-07-alh84001`: "most scientists came to doubt it," against a recent review. *Settled 2026-12-21: confirmed by two recent reviews: all the purported signs "incorrect or ambiguous" (Treiman, 2021), and consensus turned against it (Steele, 2026).*
+- [x] `1996-09-26-shannon-lucid`: a Russian official telling her the record was being offered to her. *Settled 2026-12-21: it was Gen. Yuri Glazkov, speaking to reporters rather than to her: "We have offered this record to you" (AP; NASA SP-4225). Now a moment.*
+- [x] `1999-07-23-chandra-collins`: Chandra's budget status in the 2020s. *Settled 2026-12-21: still working well in November 2026. Congress gave it $63 million for 2026, and it moves to a leaner operation by the end of September 2027. The page's "still working" stands.*
 
 **2000s**
-- [ ] `2003-08-22-alcantara-vls`: the planned launch date of 25 August, and the later cancellation of the VLS program.
-- [ ] `2005-01-14-huygens-titan`: an ESA results source for channels carved by liquid methane.
-- [ ] `2006-01-19-new-horizons-pluto`: the IAU vote date (24 August 2006, Prague).
-- [ ] `2006-06-rocket-lab-founded`: the founding date (30 June 2006 in the 2018 list).
-- [ ] `2006-07-12-genesis-i`: the idea's descent from NASA's TransHab.
-- [ ] `2007-10-24-change-1`: Chang'e as the moon goddess of Chinese legend.
+- [x] `2003-08-22-alcantara-vls`: the planned launch date of 25 August, and the later cancellation of the VLS program. *Settled 2026-12-21: both confirmed (Folha, 2003 and 2023); the program ended in 2016. Now a moment.*
+- [x] `2005-01-14-huygens-titan`: an ESA results source for channels carved by liquid methane. *Settled 2026-12-21: ESA (2007): the channels' shape suggests liquid methane falling as rain. Now "Why it mattered".*
+- [x] `2006-01-19-new-horizons-pluto`: the IAU vote date (24 August 2006, Prague). *Settled 2026-12-21: confirmed by the IAU's own release. Source added; the page only says August.*
+- [x] `2006-06-rocket-lab-founded`: the founding date (30 June 2006 in the 2018 list). *Settled 2026-12-21: registered on 29 June 2006 (New Zealand Companies Register), so the page now has the exact day, and it joins the calendar feeds. The 2018 list was a day off.*
+- [x] `2006-07-12-genesis-i`: the idea's descent from NASA's TransHab. *Settled 2026-12-21: confirmed by NASA's own BEAM managers: Bigelow licensed the patents after Congress cancelled TransHab. Now a moment.*
+- [x] `2007-10-24-change-1`: Chang'e as the moon goddess of Chinese legend. *Settled 2026-12-21: confirmed by China's space agency. Now a moment.*
 - [x] `2008-02-11-columbus-lab`: the Columbus Control Centre in Oberpfaffenhofen, now in the goal from ESA. *(Notes updated 2026-12-17, along with the stale "needs a human moment".)*
 
 **2010s**
-- [ ] `2012-06-16-liu-yang`: launched 49 years to the day after Tereshkova.
-- [ ] `2012-08-05-curiosity-lands`: a NASA source for the ancient lake (candidate: JPL, 12 March 2013).
-- [ ] `2013-05-12-hadfield-space-oddity`: a neutral view count (75 million comes from a speaker biography).
-- [ ] `2013-07-19-day-the-earth-smiled`: MESSENGER photographing Earth from Mercury the same day.
-- [ ] `2014-09-24-mangalyaan`: contact lost in 2022.
-- [ ] `2014-10-31-spaceshiptwo-crash`: VSS Unity reaching space on 13 December 2018.
-- [ ] `2014-11-12-philae-comet-landing`: "washing-machine-sized."
-- [ ] `2016-04-16-beam`: the stalled first expansion attempt on 26 May.
-- [ ] `2016-09-01-amos-6-explosion`: the June 2015 CRS-7 failure.
-- [ ] `2017-05-25-electron-first-launch`: the Humanity Star on the second flight.
-- [ ] `2018-02-22-starlink`: a current satellite count.
-- [ ] `2018-05-11-bangabandhu-1`: Bangladesh as the 57th country with its own satellite (Banglapedia and BTRC say so; find a primary source), and its 2024 renaming.
-- [ ] `2018-10-11-soyuz-ms-10-abort`: the first crewed launch abort since Soyuz T-10-1; MS-12's launch date.
-- [ ] `2019-01-03-change-4-far-side`: Yutu-2 as the longest-working lunar rover.
-- [ ] `2019-04-11-beresheet`: "thousands" of tardigrades (trim to "tardigrades" if unsourced).
+- [x] `2012-06-16-liu-yang`: launched 49 years to the day after Tereshkova. *Settled 2026-12-21: confirmed (The Planetary Society). Now a moment, with a second one from the BBC's profile, the event's first human moment: she once wanted to be a bus conductor.*
+- [x] `2012-08-05-curiosity-lands`: a NASA source for the ancient lake (candidate: JPL, 12 March 2013). *Settled 2026-12-21: sourced to the JPL release of 12 March 2013.*
+- [x] `2013-05-12-hadfield-space-oddity`: a neutral view count (75 million comes from a speaker biography). *Settled 2026-12-21: about 56.5 million on YouTube in July 2026 (The Music Man; Wikipedia agrees). No source backs the 75 million in his speaker biography. Not on the page.*
+- [x] `2013-07-19-day-the-earth-smiled`: MESSENGER photographing Earth from Mercury the same day. *Settled 2026-12-21: confirmed by NASA. Now a moment.*
+- [x] `2014-09-24-mangalyaan`: contact lost in 2022. *Settled 2026-12-21: confirmed by ISRO: lost after a long eclipse in April 2022. Now a moment.*
+- [x] `2014-10-31-spaceshiptwo-crash`: VSS Unity reaching space on 13 December 2018. *Settled 2026-12-21: confirmed (Space.com), at 51.4 miles: space by the U.S. definition, not the 100 km line. The moment now says so.*
+- [x] `2014-11-12-philae-comet-landing`: "washing-machine-sized." *Settled 2026-12-21: ESA uses it too: about a meter across, the size of a household washing machine.*
+- [x] `2016-04-16-beam`: the stalled first expansion attempt on 26 May. *Settled 2026-12-21: already sourced on the page to NASA's station report for 26 May 2016.*
+- [x] `2016-09-01-amos-6-explosion`: the June 2015 CRS-7 failure. *Settled 2026-12-21: sourced to NASA's investigation, which found that a helium bottle in an oxygen tank was to blame there too. Now a moment.*
+- [x] `2017-05-25-electron-first-launch`: the Humanity Star on the second flight. *Settled 2026-12-21: confirmed (The Verge; The Guardian). Now a moment.*
+- [x] `2018-02-22-starlink`: a current satellite count. *Settled 2026-12-21: 11,177 working out of 17,316 active satellites on 26 November 2026 (Jonathan McDowell). Now "Why it mattered", dated.*
+- [x] `2018-05-11-bangabandhu-1`: Bangladesh as the 57th country with its own satellite (Banglapedia and BTRC say so; find a primary source), and its 2024 renaming. *Settled 2026-12-21: the renaming is confirmed (BSS, 4 March 2025) and now a moment. No primary source turned up for "57th country", so it stays off the page.*
+- [x] `2018-10-11-soyuz-ms-10-abort`: the first crewed launch abort since Soyuz T-10-1; MS-12's launch date. *Settled 2026-12-21: the first launch failure with a crew for Russia since September 1983 (AP); MS-12 launched on 14 March 2019 (NASA). Checking also showed that the escape tower had already dropped away, so the teaser's "escape tower" was wrong: smaller motors on the shroud did the job. Fixed, with a moment.*
+- [x] `2019-01-03-change-4-far-side`: Yutu-2 as the longest-working lunar rover. *Settled 2026-12-21: confirmed by China's space agency (December 2019). Now a moment.*
+- [x] `2019-04-11-beresheet`: "thousands" of tardigrades (trim to "tardigrades" if unsourced). *Settled 2026-12-21: "thousands" is right (WIRED, which broke the story). Source added.*
 
 **2020s**
-- [ ] `2020-05-30-crew-dragon-demo-2`: the sons' toy dinosaur as the zero-g indicator.
-- [ ] `2020-12-06-hayabusa2-returns`: amino acids and water-bearing minerals in the Ryugu samples.
-- [ ] `2021-04-29-tiangong-tianhe`: the Long March 5B core stage's uncontrolled fall.
-- [ ] `2021-05-14-zhurong-mars`: worked about a year, then never woke from winter hibernation.
-- [ ] `2021-07-20-wally-funk`: Branson's flight nine days earlier; Funk's death in 2025.
-- [ ] `2021-09-15-inspiration4`: "metal rods in her leg" (reword to match St. Jude or FAI); Isaacman as NASA administrator.
-- [ ] `2023-04-20-starship-first-flight`: the pad's concrete and debris, and the scrutiny that followed.
-- [ ] `2023-05-21-rayyanah-barnawi`: Sara Sabry's 2022 suborbital flight.
-- [ ] `2024-02-22-odysseus-im-1`: IM-2 tipping over in March 2025.
-- [ ] `2024-10-14-europa-clipper`: whether the December 2026 Earth flyby happened.
-- [ ] `2026-07-10-long-march-10b-net-catch`: Zhuque-3's booster recovery on 18 August 2026.
-- [ ] `2026-08-30-roman-telescope`: the mirror donated by a U.S. intelligence agency.
-- [ ] `2026-11-18-voyager-1-light-day`: whether the data problem was fixed.
-- [ ] `2026-11-21-bepicolombo-mercury`: the name, for Giuseppe "Bepi" Colombo.
-- [ ] `2026-11-25-shenzhou-24-pakistan`: Namira Salim's 2023 suborbital flight, which makes Ali the first Pakistani in orbit.
-- [ ] `2026-12-05-tianwen-2-kamooalewa`: the capsule's landing date.
+- [x] `2020-05-30-crew-dragon-demo-2`: the sons' toy dinosaur as the zero-g indicator. *Settled 2026-12-21: confirmed (collectSPACE). Now a moment: Tremor, the sequined Apatosaurus.*
+- [x] `2020-12-06-hayabusa2-returns`: amino acids and water-bearing minerals in the Ryugu samples. *Settled 2026-12-21: confirmed (JAXA and *Science*, 2023), with uracil besides (*Nature Communications*). Now "Why it mattered".*
+- [x] `2021-04-29-tiangong-tianhe`: the Long March 5B core stage's uncontrolled fall. *Settled 2026-12-21: confirmed (SpaceNews). Now a moment.*
+- [x] `2021-05-14-zhurong-mars`: worked about a year, then never woke from winter hibernation. *Settled 2026-12-21: confirmed: 358 days, then silence from May 2022 (Reuters; Live Science). Now a moment.*
+- [x] `2021-07-20-wally-funk`: Branson's flight nine days earlier; Funk's death in 2025. *Settled 2026-12-21: Branson flew on 11 July 2021 (AP). Funk didn't die in 2025: she died on 8 July 2026, at 87, the last of the Mercury 13 (collectSPACE; Smithsonian). Now a moment.*
+- [x] `2021-09-15-inspiration4`: "metal rods in her leg" (reword to match St. Jude or FAI); Isaacman as NASA administrator. *Settled 2026-12-21: reworded from St. Jude: an artificial knee and a titanium rod in her thigh. Isaacman was sworn in as NASA administrator on 18 December 2025 (NASA). Now a moment.*
+- [x] `2023-04-20-starship-first-flight`: the pad's concrete and debris, and the scrutiny that followed. *Settled 2026-12-21: confirmed by the U.S. Fish and Wildlife Service (CNBC, SpaceNews). Now a moment.*
+- [x] `2023-05-21-rayyanah-barnawi`: Sara Sabry's 2022 suborbital flight. *Settled 2026-12-21: confirmed: Blue Origin's NS-22, 4 August 2022 (Space for Humanity, which arranged her seat). In the notes only.*
+- [x] `2024-02-22-odysseus-im-1`: IM-2 tipping over in March 2025. *Settled 2026-12-21: confirmed by NASA (6 March 2025). Now a moment.*
+- [x] `2024-10-14-europa-clipper`: whether the December 2026 Earth flyby happened. *Settled 2026-12-21: it happened, on 3 December 2026, 2,006 miles up (NASA). Now a moment, with the crescent Earth it photographed on the way out.*
+- [x] `2026-07-10-long-march-10b-net-catch`: Zhuque-3's booster recovery on 18 August 2026. *Settled 2026-12-21: confirmed (Xinhua, Reuters, SpaceNews); 19 August in China. Now a moment.*
+- [x] `2026-08-30-roman-telescope`: the mirror donated by a U.S. intelligence agency. *Settled 2026-12-21: confirmed by NASA: from the National Reconnaissance Office. Now a moment.*
+- [x] `2026-11-18-voyager-1-light-day`: whether the data problem was fixed. *Settled 2026-12-21: partly fixed: engineering data came back on 8 December 2026, thanks to records of a similar failure in 1981 (NASA). Science data was still off at last report. Now a moment.*
+- [x] `2026-11-21-bepicolombo-mercury`: the name, for Giuseppe "Bepi" Colombo. *Settled 2026-12-21: confirmed by ESA. Now a moment.*
+- [x] `2026-11-25-shenzhou-24-pakistan`: Namira Salim's 2023 suborbital flight, which makes Ali the first Pakistani in orbit. *Settled 2026-12-21: confirmed (Virgin Galactic): October 2023, the first Pakistani in space. So the title's "Pakistan's first astronaut" was wrong; it now says "The first Pakistani in orbit", and Salim has a moment.*
+- [x] `2026-12-05-tianwen-2-kamooalewa`: the capsule's landing date. *Settled 2026-12-21: planned for November 2027 (Reuters); 29 November by the mission timeline, which CNSA hasn't confirmed. Now a moment.*
 
 ### Image checks from the starter picks *(2026-12-17)*
 
@@ -237,7 +241,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 
 ## Gaps
 
-- [ ] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book.
+- [x] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book. *Rechecked 2026-12-21: both still belong. Two recent reviews find no accepted sign of life in ALH84001, and Xichang's toll is still unconfirmed.*
 - [x] **59 events at tier 4 and up with no moment** (see "A moments pass" above). *Done 2026-12-17 in the moments pass: every web event now has at least one moment; see `docs/notes/moments-pass-2026-12-17.md`.*
 - [x] **38 web events whose only moments were plain facts** (Laika, Luna 2 and 3, Apollo 13, Viking 1, Mir, Webb's launch, DART, Roman and the rest). *Done 2026-12-17, the moments pass's facts session: each now has a human moment; list in `docs/notes/moments-pass-2026-12-17.md`.*
 
@@ -260,6 +264,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 
 Possible moments, quotes and events noticed along the way. Nothing is wrong if these stay unused.
 
+- [ ] `1959-10-07-luna-3-far-side`: the page about the first pictures of the far side doesn't show one. Commons has it (File:Luna 3 moon.jpg) as public domain after a 2019 review; NASA's copy says "not necessarily in the public domain". Worth adding as the main picture, with that in its `license_note` *(2026-12-21)*.
 - [ ] `2013-05-12-hadfield-space-oddity`: the video came down after a year to honor the license from Bowie's publisher, then went back up under a new agreement; Hadfield wondered whose copyright law applies on a station built by 15 countries.
 - [ ] `2007-11-07-kaguya-earthrise`: Kaguya's project scientist watched Apollo 11 as a student (JAXA interview; his name doesn't load in the page's text).
 - [ ] `1998-11-20-zarya`: the launch-day mood at Baikonur, or who chose the name.

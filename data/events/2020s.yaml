@@ -28,6 +28,7 @@
     - "Once in orbit they named the capsule Endeavour, after the shuttle each of them had first flown."
     - "Doug Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011."
     - "Their splashdown in the Gulf of Mexico was the first for American astronauts since Apollo–Soyuz in 1975."
+    - "The two crewmates' families gathered up all the toy dinosaurs from both houses, and Bob Behnken's and Doug Hurley's young sons voted on which one would fly. Tremor, a sequined Apatosaurus, floated up to show the crew had reached weightlessness."
   sources:
     - title: NASA, NASA astronauts launch from America in historic test flight of SpaceX Crew Dragon (2020)
       url: https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/
@@ -39,12 +40,14 @@
       url: https://www.nasa.gov/humans-in-space/commercial-space/commercial-crew-program/commercial-crew-program-overview/
     - title: NASA, DM-2 mission page
       url: https://www.nasa.gov/specials/dm2/index.html
+    - title: "collectSPACE, SpaceX stowaway revealed by crew as sons' dinosaur toy Tremor (2020)"
+      url: https://www.collectspace.com/news/news-053120a-spacex-dragon-tremor-dinosaur-doll.html
   verified: true
   notes: >-
     Launched 3:22 p.m. EDT 30 May; docked 31 May; splashed down 2 Aug 2020. "Ever since"
-    is true for US crews through 2026, alongside Soyuz seat swaps; Boeing's Starliner flew a
-    crew only once (2024). Their sons' toy dinosaur rode along as the zero-g indicator
-    (source needed).
+    is true for US crews through 2026, alongside Soyuz seat swaps; Boeing's Starliner
+    flew a crew only once (2024). Their sons' toy dinosaur, Tremor, was the zero-g
+    indicator (collectSPACE).
   media:
     - ref: nasa:NHQ202005300044
       type: image
@@ -144,6 +147,10 @@
     the technology that had nearly failed on Hayabusa dependable, and to try something
     new, firing a copper projectile to blast a crater and collect fresh rock from
     beneath the surface.
+  meaning: >-
+    In the grains scientists found minerals altered by water, 15 kinds of amino acids,
+    and uracil, one of the building blocks of RNA. The raw materials of life really do
+    travel on asteroids.
   moments:
     - "The capsule streaked over the Australian desert like a shooting star before dawn."
     - "Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest."
@@ -158,11 +165,18 @@
       url: https://www.isas.jaxa.jp/en/missions/spacecraft/current/hayabusa2.html
     - title: JAXA ISAS, Hayabusa2 fact sheet
       url: https://www.isas.jaxa.jp/visit/pdf/en/Hayabusa2_1_2.pdf
+    - title: JAXA, Hayabusa2 initial analysis, organic molecules in samples of Ryugu (2023)
+      url: https://global.jaxa.jp/press/2023/02/20230224-1_e.html
+    - title: Oba et al., Uracil in the carbonaceous asteroid (162173) Ryugu, Nature Communications (2023)
+      url: https://www.nature.com/articles/s41467-023-36904-3
+    - title: Naraoka et al., Soluble organic molecules in samples of Ryugu, Science (2023)
+      url: https://www.science.org/doi/10.1126/science.abn9033
   verified: true
   date_note: "Touched down about 2:54 a.m. JST on 6 Dec 2020 (5 Dec UTC)."
   notes: >-
-    Second touchdown with subsurface sampling: 11 July 2019. Goal was 0.1 g, so roughly 54
-    times. Ryugu samples later showed amino acids and water-bearing minerals (source needed).
+    Second touchdown with subsurface sampling: 11 July 2019. Goal was 0.1 g, so roughly
+    54 times. Ryugu samples later showed amino acids and water-bearing minerals (JAXA;
+    Science, 2023).
   media:
     - ref: commons:Earth seen by Hayabusa2.jpg
       type: image
@@ -230,7 +244,7 @@
     brought back, and dating them could show how long the Moon's volcanoes stayed
     active.
   moments:
-    - "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. Just choosing the fiber took the team more than a year, testing twenty or thirty candidates for one whose red wouldn't fade in raw sunlight."
+    - "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight."
     - "The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove."
   sources:
     - title: CNSA, China's Chang'e-5 retrieves 1,731 grams of moon samples (2020)
@@ -249,6 +263,8 @@
       url: http://www.xinhuanet.com/politics/2020-12/06/c_1126826351.htm
     - title: "Wuhan Textile University, Chang'e-5 fabric national flag developed by WTU (2020)"
       url: https://english.wtu.edu.cn/info/1018/1408.htm
+    - title: "Wuhan Textile University, the Chang'e 5 fabric flag shown on the Moon (2020, in Chinese)"
+      url: https://news.wtu.edu.cn/info/1002/26495.htm
   verified: true
   date_note: "Capsule landed early on 17 Dec 2020, Beijing time (16 Dec UTC)."
   notes: >-
@@ -645,6 +661,7 @@
   moments:
     - "Liu Yang, China's first woman in space, was one of the three astronauts aboard when the last module was moved into place in November 2022."
     - "Before Shenzhou-13 took her up for six months in October 2021, Wang Yaping promised her five-year-old daughter she would pick stars in space and bring them home for her classmates. That November, from the station, she became the first Chinese woman to walk in space."
+    - "The rocket's 30-meter core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris."
   sources:
     - title: China Manned Space, Core module Tianhe
       url: https://en.cmse.gov.cn/missions/CMTH/
@@ -664,11 +681,13 @@
       url: https://news.cgtn.com/news/2021-10-15/Meet-Wang-Yaping-the-first-woman-to-enter-China-s-new-space-station-14nzLry8msw/index.html
     - title: China Manned Space, Wang Yaping, my daughter asked me to pick stars for her in space (2021, in Chinese)
       url: https://www.cmse.gov.cn/hty/htydt/202110/t20211029_48994.html
+    - title: SpaceNews, Long March 5B falls into Indian Ocean after world follows rocket reentry (2021)
+      url: https://spacenews.com/long-march-5b-falls-into-indian-ocean-after-world-follows-rocket-reentry/
   verified: true
   notes: >-
-    "Kept out" refers to US law barring NASA cooperation with China (the 2011 Wolf Amendment),
-    sourced to CSIS in the 2020s teaser batch. The Long March 5B core stage fell back uncontrolled after
-    launch, drawing criticism (source needed).
+    "Kept out" refers to US law barring NASA cooperation with China (the 2011 Wolf
+    Amendment), sourced to CSIS in the 2020s teaser batch. The Long March 5B core stage
+    fell back uncontrolled after launch, drawing criticism (SpaceNews, 2021).
   media:
     - ref: commons:Launch of Tianhe Core Module.jpg
       type: image
@@ -756,6 +775,7 @@
   moments:
     - "To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander."
     - "When the landing was confirmed, the mission's chief designer, Zhang Rongqiao, was filmed in tears before he hurried out of the room. Asked about it months later, he waved it off: when you see that kind of work done, he said, you can't help but cry."
+    - "Zhurong explored for about a year, then shut down for the Martian winter in May 2022 and never woke. The mission's chief designer, Zhang Rongqiao, blamed dust on its solar panels."
   sources:
     - title: The Planetary Society, Tianwen-1 and Zhurong
       url: https://www.planetary.org/space-missions/tianwen-1
@@ -769,11 +789,15 @@
       url: https://news.cgtn.com/news/2021-12-30/Reporter-s-diary-Meeting-the-chief-designer-of-China-s-Mars-mission-16pwhCVVbY4/index.html
     - title: "Nature's 10 (2021), Zhang Rongqiao, Mars explorer (reprinted by CNSA)"
       url: https://www.cnsa.gov.cn/english/n6465652/n6465653/c6813005/content.html
+    - title: "Reuters, China's Mars rover likely idled by sunlight-blocking dust, designer says (2023)"
+      url: https://www.reuters.com/technology/space/china-breaks-silence-over-status-stationary-martian-rover-2023-04-25/
+    - title: Live Science, China finally admits its hibernating Mars rover may never wake up (2023)
+      url: https://www.livescience.com/space/space-exploration/china-finally-admits-its-hibernating-mars-rover-may-never-wake-up
   verified: true
   notes: >-
-    Tianwen means "questions to heaven." Landed on Utopia Planitia, near Viking 2's site;
-    planned for three months, worked about a year before a winter hibernation it never woke
-    from (source needed before adding). Selfie released 11 June 2021.
+    Tianwen means "questions to heaven." Landed on Utopia Planitia, near Viking 2's
+    site; planned for three months, worked about a year before a winter hibernation it
+    never woke from (Reuters, Live Science, 2023). Selfie released 11 June 2021.
   media:
     - ref: nasa:PIA24914
       type: image
@@ -845,6 +869,7 @@
   moments:
     - "The same flight carried the youngest person to fly in space, Oliver Daemen, 18, the first paying customer."
     - "During a short hold on the pad, Jeff Bezos said, she got impatient: they were burning daylight, so let's go. In space she called out, \"Oh my word, look at the world!\" Waiting at the landing site was one of the 3,000 or more pilots she had taught."
+    - "Wally Funk died at home in Texas on 8 July 2026, at 87, the last of the thirteen."
   sources:
     - title: Blue Origin, Blue Origin safely launches four commercial astronauts to space and back (2021)
       url: https://www.blueorigin.com/news/first-human-flight-updates
@@ -862,11 +887,17 @@
       url: https://www.space.com/wally-funk-blue-origin-new-shepard-launch-reaction
     - title: "NPR, 'Who wants a Skittle?' and other things overheard on Jeff Bezos' trip to space (2021)"
       url: https://www.npr.org/2021/07/20/1018367152/jeff-bezos-skittle-blue-origin-space-overheard
+    - title: "collectSPACE, Wally Funk, last of the 'Mercury 13' and oldest woman in space, dies at 87 (2026)"
+      url: https://www.collectspace.com/news/news-070926a-wally-funk-mercury-13-civilian-astronaut-obtiuary.html
+    - title: Smithsonian National Air and Space Museum, Remembering Wally Funk (2026)
+      url: https://airandspace.si.edu/stories/editorial/remembering-aviator-and-commercial-astronaut-wally-funk
   verified: true
   notes: >-
     Nine days earlier (11 July 2021) Richard Branson flew on Virgin Galactic's VSS Unity
-    (source needed). Funk was among the seven Mercury 13 women Eileen Collins invited to STS-63
-    in 1995. Funk died in 2025 (from memory; verify before adding).
+    (AP,
+    https://apnews.com/article/virgin-galactic-launch-richard-branson-37fd721264b1421f8a1223ee5e5626e3).
+    Funk was among the seven Mercury 13 women Eileen Collins invited to STS-63 in 1995.
+    Funk died on 8 July 2026.
   media:
     - ref: wanted:wally-funk
       type: image
@@ -909,10 +940,11 @@
     to raise money for St. Jude Children's Research Hospital. Its goal was $200 million;
     it raised more than $250 million.
   moments:
-    - "Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis."
+    - "Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis."
     - "Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft."
     - "The flight raised more than $250 million for St. Jude."
     - "The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight."
+    - "Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA."
   sources:
     - title: St. Jude Children's Research Hospital, Inspiration4
       url: https://www.stjude.org/get-involved/other-ways/inspiration4.html
@@ -926,12 +958,18 @@
       url: https://apnews.com/article/spacex-flight-giveaway-baa1d7e0be43b95044535af7e7e63c88
     - title: The Guardian, SpaceX flight winner gives ticket to friend because he exceeded weight limit (2022)
       url: https://www.theguardian.com/science/2022/jan/31/spacex-winner-gives-ticket-away-kyle-hippchen
+    - title: St. Jude, Inspiration4, Hayley Arceneaux returns to St. Jude (2021)
+      url: https://www.stjude.org/inspire/news/inspiration4-hayley-arceneaux-returns-to-st-jude-and-shes-still-floating-on-air.html
+    - title: St. Jude, Hayley Arceneaux, Mission of a Lifetime (2021)
+      url: https://www.stjude.org/inspire/series/storied-lives/st-jude-cancer-survivor-hayley-arceneaux-hope-inspiration4-worlds-first-all-civilian-space-flight.html
+    - title: NASA, NASA welcomes 15th administrator Jared Isaacman (2025)
+      url: https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/
   verified: true
   date_note: "Launched 8:02 p.m. EDT 15 Sept 2021 (16 Sept UTC); splashed down 18 Sept."
   notes: >-
-    "Metal rods in her leg" is from memory (St. Jude says limb-saving surgery; FAI says she
-    flew with a prosthetic); reword to match a source. Isaacman later commanded Polaris Dawn
-    (2024) and became NASA administrator (verify for the 2025 entries).
+    Arceneaux's prosthesis is worded from St. Jude's own stories. Isaacman later
+    commanded Polaris Dawn (2024) and became NASA administrator (sworn in 18 December
+    2025; NASA).
   media:
     - ref: commons:Inspiration4 (2002855385).jpg
       type: image
@@ -1746,6 +1784,7 @@
     into the air. The FAA required 63 fixes.
   moments:
     - "Employees watching at headquarters cheered as it exploded. \"Everything after clearing the tower was icing on the cake,\" the webcast host said."
+    - "The liftoff hurled chunks of concrete and metal thousands of feet from the pad, started a 3.5-acre fire in the state park next door and dropped pulverized concrete as far as 6.5 miles away. Federal wildlife officers found no dead birds or other animals."
   sources:
     - title: Space.com, SpaceX's 1st Starship launches on epic test flight, explodes high in sky (2023)
       url: https://www.space.com/spacex-starship-first-space-launch
@@ -1763,11 +1802,15 @@
       url: https://spaceflightnow.com/2023/04/11/spacex-readying-starship-rocket-for-around-the-world-test-flight-as-soon-as-next-week/
     - title: CNN, Elon Musk sets low expectations before first SpaceX launch of Starship (2023)
       url: https://amp.cnn.com/cnn/2023/04/16/world/starship-spacex-launch-test-orbit-scn/index.html
+    - title: CNBC, SpaceX Starship explosion caused 3.5-acre fire, U.S. FWS says (2023)
+      url: https://www.cnbc.com/2023/04/26/spacex-starship-explosion-caused-3point5-acre-fire-us-fws-says-.html
+    - title: SpaceNews, Fish and Wildlife Service documents damage from Starship launch (2023)
+      url: https://spacenews.com/fish-and-wildlife-service-documents-damage-from-starship-launch/
   verified: true
   notes: >-
-    The launch also pulverized the concrete under the pad and threw debris across the area,
-    drawing FAA and environmental scrutiny (source needed). Later flights: booster catch (Oct
-    2024) and beyond, below.
+    The launch also pulverized the concrete under the pad and threw debris across the
+    area, drawing FAA and environmental scrutiny (CNBC, SpaceNews, Reuters, April 2023).
+    Later flights: booster catch (Oct 2024) and beyond, below.
   media:
     - ref: commons:StarshipLaunch.jpg
       type: image
@@ -1833,7 +1876,7 @@
     - title: AP News, SpaceX sends Saudi astronauts, including nation's 1st woman in space (2023)
       url: https://apnews.com/article/spacex-private-launch-saudi-arabia-3caf2f6538f3fe6059dfb84e6f627517
   verified: true
-  notes: "Added 2026-12-12. Not claimed as the first Arab woman in space: Egypt's Sara Sabry flew a suborbital New Shepard flight in 2022 (unverified here). Needs a human moment."
+  notes: "Added 2026-12-12. Not claimed as the first Arab woman in space: Egypt's Sara Sabry flew a suborbital New Shepard flight on 4 August 2022 (Space for Humanity, https://spaceforhumanity.org/crew/cas). Needs a human moment."
 
 - id: 2023-08-23-chandrayaan-3
   date: 2023-08-23
@@ -2258,6 +2301,7 @@
   moments:
     - "The team found the dead lasers a day early only because the orbit looked wrong and they switched one on to check; otherwise, said CTO Tim Crain, they'd have learned about five minutes before landing. Reworking the software to read NASA's lasers instead would normally take a month, he said. His team did it in an hour and a half."
     - "When CEO Steve Altemus told Crain they would have to land without rangefinders, he said Crain's face went absolutely white. \"It was like a punch in the stomach.\""
+    - "A year later the company's second lander, Athena, came down even closer to the south pole, and also ended up on its side."
   sources:
     - title: SpaceNews, IM-1 lunar lander tipped over on its side (2024)
       url: https://spacenews.com/im-1-lunar-lander-tipped-over-on-its-side/
@@ -2275,10 +2319,12 @@
       url: https://www.nasa.gov/missions/artemis/clps/six-nasa-instruments-will-fly-to-moon-on-intuitive-machines-lander/
     - title: The Space Review, The phases of lunar lander success, revisited (Jeff Foust, 2024)
       url: https://www.thespacereview.com/article/4749/1
+    - title: NASA, NASA receives some data before Intuitive Machines ends lunar mission (2025)
+      url: https://www.nasa.gov/news-release/nasa-receives-some-data-before-intuitive-machines-ends-lunar-mission/
   verified: true
   notes: >-
-    Landed near Malapert A, about 80 degrees south. Also flew art and student payloads. Its
-    successor IM-2 also tipped over (March 2025; source needed). The 2018 review listed it.
+    Landed near Malapert A, about 80 degrees south. Also flew art and student payloads.
+    Its successor IM-2 also tipped over (6 March 2025; NASA). The 2018 review listed it.
   media:
     - ref: nasa:KSC-20240215-PH-KLS01_0085
       type: image
@@ -2837,6 +2883,7 @@
     question of whether we are alone.
   moments:
     - "Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching the spacecraft go, the poet laureate, Ada Limón, wiped away a tear, unsure if it was all okay until everyone started clapping."
+    - "On 3 December 2026 it swung past Earth, about 2,000 miles up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth."
   sources:
     - title: NASA Science, 'In Praise of Mystery, A Poem for Europa' (2024)
       url: https://science.nasa.gov/blogs/europa-clipper/2024/10/14/in-praise-of-mystery-a-poem-for-europa/
@@ -2850,10 +2897,14 @@
       url: https://science.nasa.gov/mission/europa-clipper/mission-science/
     - title: NASA Science, Europa Clipper Message in a Bottle
       url: https://science.nasa.gov/mission/europa-clipper/message-in-a-bottle/
+    - title: NASA Science, Europa Clipper successfully completes Earth gravity assist (3 December 2026)
+      url: https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/
+    - title: "NASA JPL, Europa Clipper snaps Earth images on way to Jupiter's icy moon (2026)"
+      url: https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/
   verified: true
   notes: >-
-    Echoes the Pioneer plaque and the Golden Record. Earth flyby planned Dec 2026; check
-    whether it happened before publishing. Don't quote the poem (copyright).
+    Echoes the Pioneer plaque and the Golden Record. Earth flyby: 3 December 2026
+    (NASA). Don't quote the poem (copyright).
   media:
     - ref: nasa:KSC-20241014-PH-AJN01_0022
       type: image
@@ -3244,6 +3295,7 @@
     the cold, thin-aired world it is today.
   moments:
     - "Blue Origin had named the booster Never Tell Me the Odds. Its CEO said afterward that the odds had turned out to be perfect."
+    - "The landing ship is called Jacklyn, after Jeff Bezos's mother. He surprised her with the name in 2020, writing that his boosters would come home to her, just as her children always had."
   sources:
     - title: Blue Origin, New Glenn launches NASA's ESCAPADE, lands fully reusable booster (2025)
       url: https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster
@@ -3255,11 +3307,17 @@
       url: https://escapade.ssl.berkeley.edu/about/
     - title: NASA Science, ESCAPADE
       url: https://science.nasa.gov/mission/escapade/
+    - title: Blue Origin, New Glenn reaches orbit (16 January 2025)
+      url: https://www.blueorigin.com/news/new-glenn-ng-1-mission
+    - title: SpaceNews, New Glenn reaches orbit on first launch (2025)
+      url: https://spacenews.com/new-glenn-reaches-orbit-on-first-launch/
+    - title: The Maritime Executive, Jeff Bezos names rocket-landing ship in honor of his mother (2020)
+      url: https://maritime-executive.com/article/jeff-bezos-names-rocket-landing-ship-in-honor-of-his-mother
   verified: true
   notes: >-
-    First launch 16 Jan 2025 reached orbit but lost its booster. Ship: Jacklyn, named for
-    Bezos's mother. (Jacklyn naming is from memory; source before using.) ESCAPADE waited in a
-    loiter orbit and left for Mars after Earth flybys on 7 and 9 Nov 2026.
+    First launch 16 Jan 2025 reached orbit but lost its booster. Ship: Jacklyn, named
+    for Bezos's mother. ESCAPADE waited in a loiter orbit and left for Mars after Earth
+    flybys on 7 and 9 Nov 2026.
   media:
     - ref: nasa:KSC-20251113-PH-BLU01_0009
       type: image
@@ -3387,9 +3445,9 @@
   threads: [hard-truths, machines-that-outlived-their-missions]
   tier: 4
   teaser: >-
-    The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked
-    down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to
-    the station. It took until March 2026 to fly again.
+    The launch itself went perfectly, but a 19-meter-long service platform that hadn't
+    been locked down was blasted into the flame trench, leaving Russia unable to launch
+    crews or cargo to the station. It took until March 2026 to fly again.
   cause: >-
     Before launch, the service cabin is rolled into a shelter beneath the pad and locked
     in place. That day it was not properly secured, and as the rocket rose, the
@@ -3412,12 +3470,16 @@
       url: https://www.nasaspaceflight.com/2025/11/site-31-accident/
     - title: "RussianSpaceWeb, Russia's only pad for crew launches suffers major damage in 2025"
       url: https://www.russianspaceweb.com/baikonur-r7-31-2025-accident.html
+    - title: Kommersant, Service cabin for crewed launches restored at Baikonur (2026, in Russian)
+      url: https://www.kommersant.ru/doc/8478947
   verified: true
   notes: >-
-    Site 31/6 is Russia's only pad set up for crewed Soyuz and Progress flights. The crew
-    (Sergey Kud-Sverchkov, Sergei Mikayev, NASA's Chris Williams) reached the ISS safely. First
-    launch after repairs: Progress MS-33, 22 March 2026. Site 1 (Gagarin's Start) was retired
-    in 2019.
+    Site 31/6 is Russia's only pad set up for crewed Soyuz and Progress flights. The
+    crew (Sergey Kud-Sverchkov, Sergei Mikayev, NASA's Chris Williams) reached the ISS
+    safely. First launch after repairs: Progress MS-33, 22 March 2026. Site 1 (Gagarin's
+    Start) was retired in 2019. The cabin: 19 by 17 meters and 144 tons
+    (NASASpaceFlight, 2025); 17 tonnes is one truss; Ars Technica's 20 came from an
+    unnamed source.
   media:
     - ref: nasa:NHQ202511270063
       type: image
@@ -3443,7 +3505,7 @@
       license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
       width: 4718
       height: 3132
-      caption: Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 17-tonne service platform into the flame trench below.
+      caption: Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 19-meter-long service platform into the flame trench below.
       picked_by: claude
       selected: true
     - ref: nasa:NHQ202511270068
@@ -3727,6 +3789,7 @@
   moments:
     - "The recovery ship is 144 meters long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad."
     - "\"Dead center,\" said Chen Mingbo, the chairman of CASC, as the stage hung in the net."
+    - "Less than six weeks later the private company LandSpace set a Zhuque-3 booster down on its legs in the desert, China's second recovery and its first on land."
   sources:
     - title: Xinhua, China achieves first-ever controlled rocket recovery in Long March-10B maiden flight (2026)
       url: https://english.news.cn/20260710/3ad9cf3d515642f0ba3922040b9a28c6/c.html
@@ -3738,10 +3801,15 @@
       url: https://news.cgtn.com/news/2026-07-11/China-invents-a-new-way-to-recover-rockets-with-Long-March-10B-success-1OFHg6iVums/p.html
     - title: SpaceNews, China becomes second country to recover orbital booster with Long March 10B (2026)
       url: https://spacenews.com/china-becomes-second-country-to-recover-orbital-booster-with-long-march-10b/
+    - title: Xinhua, China launches Zhuque-3, achieving its first rocket recovery on land (2026)
+      url: https://english.news.cn/20260819/328279e310354f758346271b2e83103c/c.html
+    - title: "Reuters, China's LandSpace lands rocket booster (2026)"
+      url: https://www.reuters.com/science/landspace-nails-rocket-booster-landing-first-chinas-private-launchers-2026-08-18/
   verified: true
   notes: >-
-    Launched from the Hainan commercial site at 12:15 p.m. local time. Zhuque-3 (LandSpace)
-    recovered a booster on 18 Aug 2026 (Wikipedia; source before adding).
+    Launched from the Hainan commercial site at 12:15 p.m. local time. Zhuque-3
+    (LandSpace) recovered a booster on 19 Aug 2026, Beijing time (18 Aug UTC; Xinhua,
+    Reuters).
   media:
     - ref: commons:Long March 10 mockup - NMC.jpg
       type: image
@@ -3810,6 +3878,7 @@
   moments:
     - "It is named for Nancy Grace Roman, NASA's first chief astronomer, known as the mother of Hubble, who argued for telescopes above the atmosphere and for sharing their data widely."
     - "Dominic Benford, Roman's program scientist, had worked on it for more than 20 years; his twins were born about when he began, and at 21 they came to Florida to watch. He compared it to sending a child off to college. At liftoff he tore off his microphone and ran out of the broadcast set to see it, tears running down his face."
+    - "Its main mirror was a hand-me-down from the National Reconnaissance Office, the agency that runs America's spy satellites. Engineers reshaped it to look at the universe instead."
   sources:
     - title: NASA, Nancy Grace Roman Space Telescope press kit (2026)
       url: https://assets.science.nasa.gov/content/dam/science/missions/rst/education/aug%20Roman%20Press%20Kit-508compliant.pdf
@@ -3819,11 +3888,14 @@
       url: https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/
     - title: NASA, Curious Universe podcast, Roman series, Liftoff! (2026)
       url: https://www.nasa.gov/podcasts/curious-universe/roman-launch-podcast/
+    - title: "NASA, Telescope for NASA's Roman mission complete (2024)"
+      url: https://www.nasa.gov/missions/roman-space-telescope/telescope-for-nasas-roman-mission-complete-delivered-to-goddard/
   verified: true
   notes: >-
-    First images unveiled 7 Dec 2026 at the AGU meeting; the largest has more than 10 billion
-    pixels, and a Milky Way core mosaic holds 300 million stars. Roman (1925-2018). The
-    telescope reused a mirror donated by a US intelligence agency (from memory; source first).
+    First images unveiled 7 Dec 2026 at the AGU meeting; the largest has more than 10
+    billion pixels, and a Milky Way core mosaic holds 300 million stars. Roman
+    (1925-2018). The telescope reused a mirror from the National Reconnaissance Office
+    (NASA, 2024).
   media:
     - ref: nasa:NHQ202608300017
       type: image
@@ -4044,6 +4116,7 @@
     - "The probe crossed the mark during a glitch: no science data had come down for four days. Engineers confirmed the milestone from its bare carrier signal and the math of its path."
     - "To keep it going, engineers had swapped three devices aboard for lower-power ones earlier that year, a risky fix to stretch a 50-year-old nuclear battery."
     - "On the eve of the milestone, NASA's science chief Nicky Fox, Ann Druyan and the Voyager scientist Merav Opher lit the Empire State Building gold, and it stayed lit until the probe crossed the line at 5:16 the next morning. Opher's first thought, she said, was that she wished she could hug Ed Stone, who had led Voyager's science for 50 years and died two years earlier."
+    - "Voyager 1 began sending engineering data again on 8 December. The team had found the fault, a scrambled list of settings, with help from records of a similar failure in 1981."
   sources:
     - title: NASA, NASA's Voyager 1 makes history reaching one light-day from Earth (2026)
       url: https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/
@@ -4053,12 +4126,15 @@
       url: https://www.bostonglobe.com/2026/11/18/metro/bu-astronomy-professor-celebrates-voyager-1-passing-one-light-year/
     - title: Space.com, Voyager 1 team, unbowed by communications glitch, celebrates 1-light-day milestone (2026)
       url: https://www.space.com/space-exploration/voyager/voyager-1-team-unbowed-by-communications-glitch-celebrates-epic-1-light-day-distance-milestone
+    - title: NASA Science, Voyager 1 sending data to Earth again (10 December 2026)
+      url: https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/
   verified: true
   date_note: "Crossed at 2:16 a.m. PST on 18 Nov 2026; JPL heard the signal 24 hours later."
   notes: >-
-    Bookends Voyager 1's launch (1977), Pale Blue Dot (1990) and interstellar crossing (2012).
-    Both Voyagers lose about 4 watts a year; the 50th launch anniversaries are in summer 2027.
-    Check whether the data problem was fixed before publishing.
+    Bookends Voyager 1's launch (1977), Pale Blue Dot (1990) and interstellar crossing
+    (2012). Both Voyagers lose about 4 watts a year; the 50th launch anniversaries are
+    in summer 2027. Engineering data resumed 8 December 2026; science data was still off
+    when NASA reported it on 10 December. Recheck before the book.
   media:
     - ref: nasa:NHQ202611170012
       type: image
@@ -4148,6 +4224,7 @@
     Earth included, came to be.
   moments:
     - "The braking burn cut off early from a software glitch and the spacecraft fell into safe mode. Around 1 a.m. in Darmstadt, flight dynamics came on the voice loop: \"We confirm Mercury orbit capture!\""
+    - "It is named for the Italian mathematician Giuseppe \"Bepi\" Colombo, who worked out why Mercury turns three times for every two trips around the Sun, and showed NASA how to send Mariner 10 past it three times."
   sources:
     - title: ESA, BepiColombo safely in Mercury orbit despite unexpected challenge (2026)
       url: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
@@ -4159,11 +4236,13 @@
       url: https://www.science.esa.int/web/cm25/bepicolombo
     - title: ESA, BepiColombo overview (2003)
       url: https://www.esa.int/articles/about-us/directorates/science/bepicolombo-overview
+    - title: ESA, BepiColombo fact sheet
+      url: https://sci.esa.int/web/bepicolombo/-/47346-fact-sheet
   verified: true
   notes: >-
-    Launched Oct 2018. The burn reached about 77% of its planned speed change. Orbiters to
-    separate 9-10 Dec 2026; science begins April 2027. Named for Giuseppe "Bepi" Colombo
-    (from memory). Voice-loop line is from ESA (government source).
+    Launched Oct 2018. The burn reached about 77% of its planned speed change. Orbiters
+    to separate 9-10 Dec 2026; science begins April 2027. Named for Giuseppe "Bepi"
+    Colombo (ESA). Voice-loop line is from ESA (government source).
   media:
     - ref: commons:The BepiColombo spacecraft during Mercury orbit insertion ESA402725.jpg
       type: image
@@ -4326,7 +4405,7 @@
 
 - id: 2026-11-25-shenzhou-24-pakistan
   date: 2026-11-25
-  title: Pakistan's first astronaut becomes the first foreigner to visit China's space station
+  title: The first Pakistani in orbit becomes the first foreigner to visit China's space station
   actors:
     - country: CN
       org: CMSA
@@ -4353,6 +4432,7 @@
   moments:
     - "Commander Tang Hongbo became the first person to visit Tiangong three times. Muhammad Zeeshan Ali's own experiment grows photosynthetic cyanobacteria in orbit."
     - "When Tang came home from his second flight, his mother told him he was amazing and hoped he would go again. Two years later he did, and said that when he left a small mountain village in Hunan 30 years before, he never imagined flying three times."
+    - "The first Pakistani in space was Namira Salim, who took a short flight on Virgin Galactic's spaceplane in October 2023."
   sources:
     - title: Xinhua, China launches Shenzhou-24 with first foreign astronaut on board (2026)
       url: https://english.news.cn/20261125/3ecfd338c3c44c4896a7a4fa4bf96b5b/c.html
@@ -4368,11 +4448,14 @@
       url: https://astronaut.suparco.gov.pk/timeline
     - title: Xinhua, Profile, Always ready, Tang Hongbo embarks on his third space mission (2026)
       url: http://english.news.cn/20261125/8552800a89a04f1aa87e337dc88a2074/c.html
+    - title: Virgin Galactic, Astronaut bio, Namira Salim
+      url: https://www.virgingalactic.com/astronaut-bio-namira-salim
   verified: true
   notes: >-
-    The Soviet guest-cosmonaut (Interkosmos) flights are in the 1970s-80s files. Ali returns on
-    Shenzhou-23; Zhu Yangzhu stays for China's first year-long mission. Namira Salim flew
-    suborbital on Virgin Galactic in 2023, so Ali is the first Pakistani in orbit (source needed).
+    The Soviet guest-cosmonaut (Interkosmos) flights are in the 1970s-80s files. Ali
+    returns on Shenzhou-23; Zhu Yangzhu stays for China's first year-long mission.
+    Namira Salim flew suborbital on Virgin Galactic in 2023, so Ali is the first
+    Pakistani in orbit, not in space (Virgin Galactic).
   media:
     - ref: commons:东风4B与神舟二十四号任务.jpg
       type: image
@@ -4420,6 +4503,7 @@
     easy to reach and stays close enough to Earth for good communications.
   moments:
     - "Its Hawaiian name means an oscillating celestial fragment. Matching its complex spin made the touch-and-go one of the riskiest steps of the mission."
+    - "If all goes to plan, it leaves the asteroid in April 2027 and drops its capsule of samples to Earth that November."
   sources:
     - title: CGTN, China's Tianwen-2 probe collects its first asteroid samples (2026)
       url: https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html
@@ -4427,11 +4511,16 @@
       url: https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/
     - title: Space Science Reviews, Tianwen-2 mission of China's planetary exploration program (2026)
       url: https://link.springer.com/article/10.1007/s11214-026-01268-9
+    - title: Reuters, China launches mission to retrieve asteroid samples (2025)
+      url: https://www.reuters.com/science/china-launches-mission-retrieve-asteroid-samples-2025-05-28/
+    - title: The Planetary Society, Planetary Radio, Tianwen-2, China closes in on Kamoʻoalewa (2026)
+      url: https://www.planetary.org/planetary-radio/2026-tianwen-2
   verified: true
   notes: >-
-    Launched 29 May 2025; arrived July 2026 (CGTN says 1 July; other reports say 4 July). Leaves
-    for Earth April 2027 (CGTN); capsule landing date not yet sourced. Afterward the spacecraft
-    heads for comet 311P.
+    Launched 29 May 2025; arrived July 2026 (CGTN says 1 July; other reports say 4
+    July). Leaves for Earth April 2027 (CGTN); capsule landing planned for 29 November
+    2027 (mission timeline, via The Planetary Society; Reuters says November). Afterward
+    the spacecraft heads for comet 311P.
   media:
     - ref: commons:Tianwen-2 mockup 01.jpg
       type: image

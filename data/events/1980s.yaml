@@ -113,6 +113,8 @@
       url: https://www.esa.int/articles/about-us/who-we-are/history/the-origins-of-ariane
     - title: NASA History Division News and Notes, Richard Barnes, Symphonie Launch Negotiations
       url: https://www.nasa.gov/wp-content/uploads/2023/11/nltr23-1.pdf
+    - title: Air & Cosmos, 40 years ago, the birth of Arianespace (2020, in French)
+      url: https://air-cosmos.com/article/il-y-a-40-ans-naissait-arianespace-premier-oprateur-de-transport-spatial-priv-22826
   verified: true
   notes: >-
     Corrects the 2018 wording ("ESA creates Arianespace"): it was a French company set
@@ -357,6 +359,10 @@
       url: http://news.bbc.co.uk/hi/spanish/misc/newsid_4305000/4305772.stm
     - title: Granma, A cada rato sueño con el cosmos (2010, in Spanish)
       url: https://www.granma.cu/granmad/2010/09/17/nacional/artic02.html
+    - title: Alamino and Falcón, Influence of microgravity on crystallization front topography, Acta Crystallographica A (1987)
+      url: https://doi.org/10.1107/s0108767387082369
+    - title: Altshuler et al., Cuban Techno-physical Experiments in Space, in The History of Physics in Cuba (Springer, 2014)
+      url: https://doi.org/10.1007/978-94-017-8041-4_14
   verified: true
   notes: >-
     Same year, other Interkosmos firsts not given their own entries: Bertalan Farkas (Hungary,
@@ -695,14 +701,18 @@
   tier: 6
   teaser: >-
     Twenty years to the day after Gagarin, two men rode a winged spaceship on the first
-    launch of a rocket that had never flown, something no crew has done since. Two days later
-    it glided onto a desert lakebed like an airplane, ready to fly again.
+    launch of a rocket that had never flown, something no crew bound for orbit has done
+    since. Two days later it glided onto a desert lakebed like an airplane, ready to fly
+    again.
   goal: >-
     NASA expected the reusable Shuttle to replace most of America's rockets and make
     launches cheaper and routine. STS-1 was the first of four test flights, and its
     basic aim was simple: show that Columbia could get its crew to orbit and bring them
     safely home. The flight plan was kept gentle to spare the vehicle, while sensors
     recorded how the whole stack and the heat tiles behaved.
+  meaning: >-
+    Columbia did fly again, that November. It was the first time a crewed spacecraft had
+    gone back to orbit.
   moments:
     - "Rolling to a stop, John Young asked mission control, \"Do I have to take it up to the hangar, Joe?\" The capcom, Joe Allen, said they would dust it off first."
     - "Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965."
@@ -722,12 +732,15 @@
       url: https://www.nasa.gov/mission/sts-1/
     - title: RussianSpaceWeb, Buran reusable shuttle
       url: https://www.russianspaceweb.com/buran.html
+    - title: "NASA, 40 Years Ago, Two Weeks until Columbia's Return to Space on STS-2 (2021)"
+      url: https://www.nasa.gov/history/40-years-ago-two-weeks-until-space-shuttle-columbias-return-to-space-on-sts-2/
   verified: true
   notes: >-
     About 600,000 people watched the launch. Columbia lost 16 heat tiles and 148 were
     damaged. The "never flown with a crew before" claim is from Smithsonian Air & Space
-    (2003); recheck against Starship before publishing. Columbia flew again on STS-2 in
-    November 1981, the first reuse of a crewed orbital spacecraft (verify date and wording).
+    (2003); still true of orbital rockets in December 2026. Columbia flew again on STS-2
+    in November 1981, the first reuse of a crewed orbital spacecraft (12 November 1981;
+    NASA).
   media:
     - ref: nasa:S81-30503
       type: image
@@ -800,6 +813,10 @@
     Hours before launch a spacesuit buckle cut his thumb. His commander told him to say nothing, since
     a medical problem could get them swapped for the backup crew, so he hid the blood under his glove
     and kept it on all the way to orbit.
+  meaning: >-
+    His was the last guest crew to visit Salyut 6 and the last flight of the two-seat
+    Soyuz. It closed the first round of flights that had taken nine Soviet-bloc
+    countries into space, one citizen at a time.
   moments:
     - "On the bus to the rocket the crew doctor handed them a bunch of green onions wrapped in newspaper. Vladimir Kovalyonok, two months aboard Salyut 6, had told his wife he craved fresh onions, and she had ordered the doctor to get some up to him. Prunariu stuffed them into the pocket on his right shin."
     - "When the last stage fell away, the only sound left in the cabin was the ticking of the onboard clock. Leonid Popov told him not to look out the window straight away, perhaps worried the sight would make him sick."
@@ -811,8 +828,10 @@
       url: https://www.rri.ro/en/features-and-reports/the-history-show/dumitru-prunariu-the-first-romanian-in-outer-space-id131257.html
     - title: ESA, European astronauts in space
       url: https://www.esa.int/ro/articles/about-us/directorates/human-and-robotic-exploration/astronauts/european-astronauts-in-space
+    - title: NASA RP-1357, David S. F. Portree, Mir Hardware Heritage, Part 1, Soyuz
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
   verified: true
-  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 14 May 1981 at 20:17 Bucharest time with Leonid Popov; docked with Salyut 6 (Kovalyonok and Savinykh aboard); landed 22 May. Popov also carried a stainless-steel flask for the station crew (same interview). Later vice-chair of ESA's International Relations Committee and president of the Association of Space Explorers' European section (Global Times/Xinhua, 2016). Often called the last Interkosmos flight to Salyut 6 and the last flight of the original Soyuz; unchecked. The interview is in Romanian, translated by Claude."
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 14 May 1981 at 20:17 Bucharest time with Leonid Popov; docked with Salyut 6 (Kovalyonok and Savinykh aboard); landed 22 May. Popov also carried a stainless-steel flask for the station crew (same interview). Later vice-chair of ESA's International Relations Committee and president of the Association of Space Explorers' European section (Global Times/Xinhua, 2016). The last guest crew to Salyut 6 and the last flight of the two-seat Soyuz (Portree, NASA RP-1357). The interview is in Romanian, translated by Claude."
 
 - id: 1982-03-01-venera-13
   date: 1982-03-01
@@ -835,7 +854,7 @@
     into a sealed chamber for analysis, and a seismometer. Two experiments that had
     failed on the previous pair of landers, in 1978, were tried again.
   moments:
-    - "Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus."
+    - "Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus. Don Mitchell, who has restored the landers' pictures, thinks the probe may still have pushed through to the rock."
   sources:
     - title: NASA NSSDCA, Venera 13 Descent Craft (archived)
       url: https://web.archive.org/web/20130226040742/http:/nssdc.gsfc.nasa.gov/nmc/masterCatalog.do?sc=1981-106D
@@ -845,12 +864,15 @@
       url: https://web.archive.org/web/20200728154021/https:/solarsystem.nasa.gov/missions/venera-13/in-depth/
     - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi, 2018)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: "azmth, Venera 13 and 14 (2026), comparing Siddiqi's and Mitchell's accounts"
+      url: https://azmth.space/venus/missions/venera-13-14
   verified: true
   notes: >-
     About 457 °C and 84 Earth atmospheres (NSSDCA). Possible moment, disputed: its twin
-    Venera 14 landed four days later, and Siddiqi's NASA chronicle Beyond Earth says its soil
-    probe came down on an ejected lens cap and tested that instead; Don Mitchell thinks the
-    probe may still have reached the rock. Use only with that caveat.
+    Venera 14 landed four days later, and Siddiqi's NASA chronicle Beyond Earth says its
+    soil probe came down on an ejected lens cap and tested that instead; Don Mitchell
+    thinks the probe may still have reached the rock. The moment gives both views; no
+    report by the probe's own team was found (2026-12-21).
   media:
     - ref: commons:Surface of Venus from Venera 13.jpg
       type: image
@@ -1012,7 +1034,7 @@
     it carried 40 pounds of water into space. Running the countdown was Mercury astronaut
     Deke Slayton.
   goal: >-
-    Space Services Inc., a two-year-old Houston company run by real-estate developer
+    Space Services Inc., a two-year-old Houston company founded by real-estate developer
     David Hannah, wanted to sell cheap rides to companies that hoped to put their own
     satellites up without the government's help. Conestoga I was a test: after an
     earlier rocket blew up in 1981, the plan was an orbital flight within two years and
@@ -1041,14 +1063,17 @@
       url: https://www.texasmonthly.com/news-politics/mr-hannahs-rocket/
     - title: "UPI, Wynne's memory rode with the rocket (1982)"
       url: https://www.upi.com/Archives/1982/09/10/Wynnes-memory-rode-with-the-rocket/1913400478400/
+    - title: Christian Science Monitor, Short hop for Conestoga I (1982)
+      url: https://www.csmonitor.com/1982/0914/091462.html
+    - title: Rice University, Woodson Research Center, Space Services, Inc. records
+      url: https://archives.library.rice.edu/repositories/2/resources/509
   verified: true
   notes: >-
     Settles the 2018 review's L76 question: this, not the 1992 Russian "Europe-America
     500" flight, is usually called the first privately funded rocket to reach space.
-    Matagorda Island, Texas. Sources give the peak as 160 to 195 miles. To check (polish
-    pass, 2026-12-19; open-questions): "run by real-estate developer David Hannah" here,
-    but the Launch Act's moment says Deke Slayton ran Space Services. Hannah founded and
-    chaired it; Slayton was its president.
+    Matagorda Island, Texas. Sources give the peak as 160 to 195 miles. David Hannah
+    founded and chaired Space Services; Deke Slayton was its vice chairman and president
+    (checked 2026-12-21).
   media:
     - ref: wanted:starter
       type: image
@@ -1722,7 +1747,7 @@
     start for work in orbit, a shirt-sleeves lab that could be fitted out differently
     for each flight.
   moments:
-    - "In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space."
+    - "In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space. Among those he reached were King Hussein of Jordan and Senator Barry Goldwater."
   sources:
     - title: ESA, Spacelab 1 factsheet
       url: https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/spacelab-1-factsheet
@@ -1736,10 +1761,12 @@
       url: https://www.esa.int/articles/about-us/who-we-are/history/spacelab-1-40-years-on
     - title: ESA, How we made Spacelab (2023)
       url: https://www.esa.int/articles/how-we-made-spacelab
+    - title: ARRL, Amateur Radio in Space Pioneer Owen Garriott, W5LFL, SK (2019)
+      url: https://www.arrl.org/news/amateur-radio-in-space-pioneer-astronaut-owen-garriott-w5lfl-sk
   verified: true
   notes: >-
-    First six-person crew. King Hussein of Jordan and Senator Barry Goldwater, both hams, were
-    expected to try to reach Garriott; confirm they did before saying so.
+    First six-person crew. King Hussein of Jordan and Senator Barry Goldwater, both
+    hams, did talk with Garriott (ARRL, AMSAT).
   media:
     - ref: nasa:8439892
       type: image
@@ -2430,7 +2457,7 @@
     would make American launches stronger and more efficient, and keep the country in
     the lead.
   moments:
-    - "The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read \"I Survived the 1st Matagorda Space Shot.\""
+    - "Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read \"I Survived the 1st Matagorda Space Shot.\""
   sources:
     - title: Reagan Library, Statement on Signing the Commercial Space Launch Act
       url: https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act
@@ -2446,6 +2473,8 @@
       url: https://archives.museumofflight.org/repositories/2/resources/152
     - title: Rice University, Woodson Research Center, Space Services, Inc. records
       url: https://archives.library.rice.edu/repositories/2/resources/509
+    - title: "NASA History, 40th Anniversary of Mercury 7, Donald K. \"Deke\" Slayton (archived)"
+      url: https://web.archive.org/web/20201115205713/https:/history.nasa.gov/40thmerc7/slayton.htm
   verified: true
   notes: >-
     Corrects the 2018 framing ("so NASA can start outsourcing"): the Act set up
@@ -3792,6 +3821,7 @@
   moments:
     - "Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: \"Errors were made by the commander.\""
     - "Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down."
+    - "Vladimir Lyakhov told it his own way. A warning light showed that the engine section would be cast off in about two minutes. He asked mission control for permission to cancel, heard only silence, and cancelled it himself with little more than a minute left."
   sources:
     - title: Los Angeles Times, High Drama in Space (1988)
       url: https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1778-story.html
@@ -3813,11 +3843,15 @@
       url: https://www.latimes.com/archives/la-xpm-1988-09-08-mn-2132-story.html
     - title: Cayman Compass (AP), First Afghan cosmonaut for Soviet space station (February 1988)
       url: https://www.caymancompass.com/1988/02/19/first-afghan-cosmanaut-for-soviet-space-station
+    - title: "Sergei Chebanenko, The Cosmic Heights of Vladimir Lyakhov (2018, in Russian), quoting Lyakhov's own account"
+      url: https://epizodyspace.ru/bibl/chebanenko/kosmicheskie/chebanenko_kosmicheskie_2018.pdf
   verified: true
   notes: >-
-    Accounts differ on who stopped the countdown: The Atlantic (2010) says Mohmand did; the
-    Observer (2026) and Oberg's retelling say Mohmand spotted it and Lyakhov shut the system
-    down. The teaser follows the second. Mohmand died on 21 June 2026 (Observer obituary).
+    Accounts differ on who stopped the countdown: The Atlantic (2010) says Mohmand did;
+    the Observer (2026) and Oberg's retelling say Mohmand spotted it and Lyakhov shut
+    the system down. The teaser follows the second; Russian accounts agree that Lyakhov
+    cancelled it, and his own (Novosti Kosmonavtiki, 1998, quoted by Chebanenko) doesn't
+    mention Mohmand noticing. Mohmand died on 21 June 2026 (Observer obituary).
   media:
     - ref: wanted:lyakhov-mohmand
       type: image

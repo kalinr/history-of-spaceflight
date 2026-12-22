@@ -84,6 +84,7 @@ In short: After claiming orbits in 1998 and 2009 that no one could ever detect, 
 What they wanted: North Korea said Kwangmyongsong-3 was an Earth-observation satellite, to watch forests and natural disasters, help plan crop planting and forecast the weather, and to broadcast hymns to its late leaders Kim Il Sung and Kim Jong Il. It called the launch its right to peaceful activity in space. It came eight months after the same kind of rocket failed in April, and about a year after Kim Jong Il's death. The United States, South Korea and Japan called it a disguised test of long-range missile technology, which UN resolutions had banned for North Korea after its nuclear tests: a rocket that can reach orbit uses much the same technology as an intercontinental missile.
 Moments:
 - In April, with dozens of foreign reporters invited in, the regime had to admit a failure on the spot. This time it waited about an hour and a half, until it was sure, before announcing success.
+- Pyongyang said the satellite was beaming revolutionary songs to Earth. Astronomers who listened heard nothing. It was tumbling, and had probably failed on the way up or soon after.
 Threads: Hard truths
 Content notes: War and weapons
 
@@ -103,6 +104,7 @@ In short: Hidden in Saturn's shadow, Cassini turned toward home and caught Earth
 What they wanted: Cassini's cameras can't look near the Sun without damage, so its imaging team, led by Carolyn Porco, searched the rest of the mission's flight plan for a time when Saturn would hide the Sun and nothing would block the view of Earth. From Saturn's shadow, the rings lit from behind show their finest dust, such as the E ring fed by the geysers of Enceladus, so scientists wanted a new backlit mosaic of the whole system. It would also catch Earth in natural color, as human eyes would see it. Porco wanted to repeat a 2006 view of Earth among the rings "only better," this time as an event for everyone on the planet.
 Moments:
 - Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile.
+- The same day, NASA's MESSENGER spacecraft, searching for small moons around Mercury, caught Earth and the Moon as two bright specks too.
 Voices:
 - "This time, I wanted to turn the entire event into an opportunity for everyone around the globe to savor the uniqueness of our planet and the preciousness of the life on it." (Carolyn Porco, Cassini imaging team lead, a month before the picture)
 People: Carolyn Porco
@@ -126,6 +128,7 @@ What they wanted: ISRO said plainly that the main goal was technological: to sho
 Moments:
 - Many of the scientists cheering in the Bangalore control room were women, and young.
 - The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one.
+- Built to last six months, the orbiter worked for almost eight years. ISRO lost touch with it after a long eclipse in April 2022.
 People: Narendra Modi
 Threads: Opening space to everyone, New worlds
 
@@ -136,7 +139,7 @@ What they wanted: Virgin Galactic planned to fly members of the public on short 
 What went wrong: The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock couldn't doom the ship on the way down. Copilot Michael Alsbury unlocked it at Mach 0.82, under time pressure and heavy vibration. Scaled's safety analysis had assumed trained pilots would never make that mistake, so nothing in the design prevented it or warned against it. The FAA had waived the rules on human-error hazards three times without checking that the safeguards worked.
 Moments:
 - Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
-- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.
+- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018.
 People: Michael Alsbury, Peter Siebold
 Threads: The fallen, Hard truths, Opening space to everyone
 Content notes: People die
@@ -239,6 +242,7 @@ What they wanted: Small satellites, such as the CubeSats companies were launchin
 Moments:
 - The first flight, named "It's a Test," was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.
 - The second flight was named "Still Testing."
+- Hidden aboard the second flight was Peter Beck's own surprise: the Humanity Star, a mirrored ball meant to get people everywhere to look up. Some astronomers called it "space graffiti." It burned up two months later.
 People: Peter Beck
 Threads: Opening space to everyone
 
@@ -268,6 +272,7 @@ Threads: Opening space to everyone, The dreamers
 Page: https://www.kalinflash.com/spaceflight/2018-02-22-starlink/
 In short: Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019 and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned that the bright, moving dots could threaten their view of the universe.
 What they wanted: Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through user dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money to help pay for a city on Mars, he said. The two test satellites, Tintin A and B, were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
+Why it mattered: By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
 Moments:
 - Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
@@ -280,6 +285,7 @@ What they wanted: Bangladesh was paying foreign satellite operators about $14 mi
 Why it mattered: The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
 Moments:
 - At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
+- In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1.
 Threads: Opening space to everyone
 
 ## 12 August 2018 | United States (NASA / Johns Hopkins APL): NASA launches a probe to touch the Sun, with the scientist it is named for watching
@@ -293,12 +299,13 @@ Threads: New worlds
 
 ## 11 October 2018 | Russia (Roscosmos); United States (NASA): A Soyuz rocket fails two minutes after launch, and its crew rides the escape system home unhurt
 Page: https://www.kalinflash.com/spaceflight/2018-10-11-soyuz-ms-10-abort/
-In short: One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, a reminder that the escape tower is there for a reason.
+In short: One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, the first crew since 1983 to be saved by a Soyuz escape system.
 What they wanted: Nick Hague and Aleksey Ovchinin were on their way to join the Expedition 57 crew on the International Space Station.
 What went wrong: During final assembly at Baikonur, the rod of a separation sensor on one booster was bent by almost 7 degrees. When the boosters dropped away, the damaged sensor never sent its signal, so a vent on that booster's nose didn't open to push it clear, and it struck the core stage's fuel tank. Investigators found the same kind of sensor failure had caused a Soyuz accident in 1986.
 Moments:
 - At the top of their arc, before the fall back to Earth, Hague looked out the window at the curve of the planet and the black of space: a bittersweet, fleeting moment, he said, knowing how close he had come.
-- Both men flew again on Soyuz MS-12 the following spring and reached the station.
+- Both men flew again on Soyuz MS-12 the following March and reached the station.
+- The rocket had dropped its escape tower only seconds earlier, as planned. Small motors on the shroud around the capsule pulled the two men clear instead.
 People: Nick Hague, Aleksey Ovchinin
 Threads: Hard truths, Rivals to partners
 
@@ -309,6 +316,7 @@ What they wanted: Chang'e 4 was built as an identical backup for Chang'e 3, and 
 Moments:
 - A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it.
 - In July 2019, as the drivers were about to put Yutu-2 down for its midday nap, Yu Tianyi of the drive team spotted something in a small crater with a color and sheen unlike the soil around it. The team called in the scientists and changed the rover's route to look. Reported as "gel-like," it turned out to be rock glass melted by an impact.
+- In December 2019 Yutu-2 became the longest-working rover on the Moon, passing a record the Soviet Lunokhod 1 had held since 1971.
 People: Xie Gengxin
 Threads: New worlds, Opening space to everyone
 

@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## 24 July 1950 | United States (Army): The first rocket launch from Cape Canaveral
 Page: https://www.kalinflash.com/spaceflight/1950-07-24-first-launch-cape-canaveral/
-In short: The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.
+In short: The launch crew worked from a wooden shed behind a wall of sand, and the service tower was painters' scaffolding on wheels. Army mattresses caught the cables as they fell away from the rocket.
 What they wanted: White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
 Why it mattered: On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 Moments:
@@ -36,7 +36,7 @@ Content notes: Animals die
 Page: https://www.kalinflash.com/spaceflight/1955-03-09-disney-man-in-space/
 In short: When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
 What they wanted: Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series and had no old films to fill them, so he asked animator Ward Kimball for "science-factual" programs about the future. Wernher von Braun had his own reason to sign on: he was struggling to convince the military to build big rockets, and television reached far more people than his magazine articles had.
-Why it mattered: Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
+Why it mattered: Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen. Counting a rerun that June, an estimated 42 million people saw it.
 Moments:
 - Walt Disney wanted jokes alongside the science so the show wouldn't turn dry, and von Braun pitched gags about weightlessness. An animated everyman floated, slept and played a game of pool in space, all for laughs.
 Voices:
@@ -101,7 +101,7 @@ People: James Van Allen, William Pickering, Wernher von Braun
 ## 17 March 1958 | United States (Naval Research Laboratory (Project Vanguard)): Vanguard 1, the first solar-powered satellite and now the oldest object in orbit
 Page: https://www.kalinflash.com/spaceflight/1958-03-17-vanguard-1/
 In short: A six-inch sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.
-What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds (they called it the "grapefruit") to give an untried rocket a better chance of reaching orbit.
+What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.
 Moments:
 - Nikita Khrushchev mocked it as "the grapefruit satellite."
 - The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won.
@@ -146,7 +146,7 @@ In short: Asked whether they expected to come back, every one of the seven raise
 What they wanted: Project Mercury's aims were simple to state: put a man in orbit, find out whether he could work there, and bring him and his capsule home safely. No one knew what kind of person was right for the job. With President Eisenhower's agreement, NASA chose from military test pilots, people used to the newest and most dangerous aircraft, which also made the search far simpler.
 Why it mattered: Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for.
 Moments:
-- Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine.
+- Their wives were thrust into the spotlight too. The seven men and their wives sold LIFE magazine the exclusive rights to their personal stories for $500,000, in a deal NASA had cleared.
 Voices:
 - "We have gone about as far as we can on this globe." (Deke Slayton, answering a reporter's question about why they volunteered, at the press conference)
 - "…it probably would be the nearest to Heaven I will ever get and I wanted to make the most of it." (John Glenn, repeating, as a joke, what he'd told someone else about why he signed up)

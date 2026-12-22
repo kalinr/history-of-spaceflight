@@ -72,9 +72,9 @@ Moments:
 People: Fritz Lang, Hermann Oberth
 Threads: The dreamers
 
-## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The Soviet Union's first liquid-fueled rocket flies, launched by Sergei Korolev's amateur group
+## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group
 Page: https://www.kalinflash.com/spaceflight/1933-08-17-gird-09/
-In short: Young enthusiasts rushed their rocket to a forest outside Moscow in a rented truck before its liquid oxygen could boil away, and it climbed about 400 meters. Twenty-four years later their leader, Sergei Korolev, launched Sputnik.
+In short: Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters over a forest outside Moscow. Twenty-four years later he launched Sputnik.
 What they wanted: GIRD's members, mostly young engineers and students, wanted to build engines for rocket planes and, in the end, to fly to other planets. Their founder, Friedrich Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense society, was so thin that members joked GIRD stood for "Group of Engineers Working for Nothing." The GIRD-09 was their first test of whether one of their engines could fly.
 Moments:
 - The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: "Examination passed."
@@ -82,6 +82,8 @@ Moments:
 - The group's guiding spirit, Friedrich Tsander, had died of typhoid fever months earlier.
 - Short of silver for soldering, GIRD's members melted down their own spoons, forks and samovars.
 - So many well-wishers came to the first launch attempt, on 11 August, that nearly 30 people crammed into GIRD's only truck, holding the rocket on their laps.
+- Its fuel was gasoline thickened to a jelly, which made the rocket a hybrid. The engineer Nikolai Efremov had been given the first jar of the stuff in Baku, and smuggled it back to Moscow by train wrapped in his spare clothes. GIRD's first fully liquid-fueled rocket flew that autumn.
+- The historian Asif Siddiqi describes the young engineers rushing their rocket to the woods in a rented truck before its liquid oxygen could evaporate. A more detailed account has them filling the oxygen tank at the launch stand.
 Voices:
 - "Forward to Mars!" (Friedrich Tsander, his rallying cry to the GIRD team)
 People: Mikhail Tikhonravov, Sergei Korolev, Friedrich Tsander
@@ -164,7 +166,7 @@ Content notes: Animals die
 
 ## 24 July 1950 | United States (Army): The first rocket launch from Cape Canaveral
 Page: https://www.kalinflash.com/spaceflight/1950-07-24-first-launch-cape-canaveral/
-In short: The blockhouse was a tarpaper shack, and the service tower was built from painters' scaffolding.
+In short: The launch crew worked from a wooden shed behind a wall of sand, and the service tower was painters' scaffolding on wheels. Army mattresses caught the cables as they fell away from the rocket.
 What they wanted: White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
 Why it mattered: On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 Moments:
@@ -187,7 +189,7 @@ Content notes: Animals die
 Page: https://www.kalinflash.com/spaceflight/1955-03-09-disney-man-in-space/
 In short: When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's director, Ward Kimball, to say they were "following our script."
 What they wanted: Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series and had no old films to fill them, so he asked animator Ward Kimball for "science-factual" programs about the future. Wernher von Braun had his own reason to sign on: he was struggling to convince the military to build big rockets, and television reached far more people than his magazine articles had.
-Why it mattered: Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen.
+Why it mattered: Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen. Counting a rerun that June, an estimated 42 million people saw it.
 Moments:
 - Walt Disney wanted jokes alongside the science so the show wouldn't turn dry, and von Braun pitched gags about weightlessness. An animated everyman floated, slept and played a game of pool in space, all for laughs.
 Voices:
@@ -252,7 +254,7 @@ People: James Van Allen, William Pickering, Wernher von Braun
 ## 17 March 1958 | United States (Naval Research Laboratory (Project Vanguard)): Vanguard 1, the first solar-powered satellite and now the oldest object in orbit
 Page: https://www.kalinflash.com/spaceflight/1958-03-17-vanguard-1/
 In short: A six-inch sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.
-What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and 4 pounds (they called it the "grapefruit") to give an untried rocket a better chance of reaching orbit.
+What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.
 Moments:
 - Nikita Khrushchev mocked it as "the grapefruit satellite."
 - The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won.
@@ -297,7 +299,7 @@ In short: Asked whether they expected to come back, every one of the seven raise
 What they wanted: Project Mercury's aims were simple to state: put a man in orbit, find out whether he could work there, and bring him and his capsule home safely. No one knew what kind of person was right for the job. With President Eisenhower's agreement, NASA chose from military test pilots, people used to the newest and most dangerous aircraft, which also made the search far simpler.
 Why it mattered: Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for.
 Moments:
-- Their wives were thrust into the spotlight too, through NASA's exclusive deal with LIFE magazine.
+- Their wives were thrust into the spotlight too. The seven men and their wives sold LIFE magazine the exclusive rights to their personal stories for $500,000, in a deal NASA had cleared.
 Voices:
 - "We have gone about as far as we can on this globe." (Deke Slayton, answering a reporter's question about why they volunteered, at the press conference)
 - "…it probably would be the nearest to Heaven I will ever get and I wanted to make the most of it." (John Glenn, repeating, as a joke, what he'd told someone else about why he signed up)
@@ -390,7 +392,7 @@ Threads: Gifts to Earth
 Page: https://www.kalinflash.com/spaceflight/1960-08-19-belka-and-strelka/
 In short: One of Strelka's puppies later became a Cold War gift to President Kennedy's children.
 What they wanted: This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
-Why it mattered: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and they came home alive.
+Why it mattered: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
 Moments:
 - For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
 - They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
@@ -447,7 +449,8 @@ Page: https://www.kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
 In short: The 27-year-old pilot circled the Earth once in 108 minutes. He parachuted into a farm field and told a frightened woman and a girl not to be afraid: he was a friend who had just come from space.
 What they wanted: The Soviet Union wanted a man in orbit before America's Mercury astronauts, chosen two years earlier, could get there. No one knew whether a person could think clearly in weightlessness, and Khrushchev himself asked whether the cosmonaut would stay stable, so Vostok was built to fly itself. Its manual controls were locked, with the code in a sealed envelope for an emergency; two people quietly told Gagarin the code before launch anyway.
 Moments:
-- Three minutes after liftoff he radioed: "I can see Earth… Beautiful, so beautiful!"
+- Three minutes after liftoff, as the nose cone fell away, he reported that he could see the Earth. A minute later he was watching small clouds and the shadows they cast: "Beautiful. What beauty!"
+- The girl in the field was five-year-old Rumiya Nurskanova, planting potatoes with her grandmother, Anna Takhtarova. When her grandmother went to look at the spaceship, Rumiya stayed behind to guard the potatoes from a calf. At that moment, she said years later, they mattered more than Gagarin.
 Voices:
 - "Poyekhali! (Let's go!)" (Yuri Gagarin, at liftoff)
 People: Yuri Gagarin, Sergei Korolev, Gherman Titov
@@ -483,6 +486,7 @@ What they wanted: Gus Grissom's flight was meant to repeat Shepard's and prove i
 What went wrong: As Grissom waited for the helicopter, the new hatch blew off and water poured in. A review board found he had not set it off, but with the capsule on the ocean floor, engineers had nothing to examine. Grissom spent weeks trying to make it happen again in other capsules and never could.
 Moments:
 - Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.
+- In the water Gus Grissom sank lower and lower. He had forgotten to close the air inlet on his suit, and as the air leaked out he wished he could dump the two rolls of dimes he was carrying as gifts for friends' children.
 Voices:
 - "I was just laying there minding my own business when, POW, the hatch went." (Gus Grissom, at the press conference after the flight)
 People: Gus Grissom
@@ -925,7 +929,7 @@ Moments:
 - It was the only death in the X-15's 199 flights.
 - In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory.
 - In 2004 a memorial was raised where his cockpit came down in the Mojave Desert.
-- Riding under the B-52 before the drop, Adams told the control room, "I am just a tourist," then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.
+- Riding under the B-52 before the drop, by the flight's radio transcript, Michael Adams told the control room, "I am just a tourist," then asked why nobody called it the father ship. Pete Knight, the flight's controller, told him to keep it clean.
 - When he radioed "I'm in a spin, Pete," the controllers, who had no display of his heading, saw only slow pitching and rolling. One reaction, the record says, was disbelief: a feeling that he might be overstating it.
 People: Michael J. Adams
 Threads: The fallen
@@ -968,7 +972,7 @@ In short: Two steppe tortoises, with fruit flies, mealworms and seeds, beat ever
 What they wanted: Zond was the Soviet ship meant to carry two cosmonauts around the Moon, ahead of the Americans. Zond 5 flew the whole route without a crew to rehearse exactly that mission, and its success showed Washington how close the Soviets were, just as NASA was deciding whether to send Apollo 8 to the Moon.
 Moments:
 - A life-size mannequin rode in the pilot's seat to measure the radiation a cosmonaut would receive.
-- On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. "Why else would they have transmitted the human voice that we recorded?" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.
+- On the way home, Jodrell Bank and an observatory in Bochum heard a Russian voice calling out instrument readings. "Why else would they have transmitted the human voice that we recorded?" Bernard Lovell asked, sure that cosmonauts would follow. Pavel Popovich later said it was his doing: with a jumper wire linking the probe's receiver to its transmitter, he had spoken from the control center in Yevpatoria as if approaching the Moon. Jodrell Bank still says it could have been either a recording or a live relay. As he told it, when Frank Borman later visited the Soviet Union, he shook his fist at Popovich and called him a space hooligan.
 Threads: The animals who went first
 
 ## 11 October 1968 | United States (NASA): Apollo 7, the first crewed Apollo flight
@@ -1020,6 +1024,7 @@ What went wrong: A quarter of a second before liftoff, the oxygen pump of engine
 Why it mattered: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 Moments:
 - Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
+- When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.
 
 ## 20 July 1969 | United States (NASA): Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon
 Page: https://www.kalinflash.com/spaceflight/1969-07-20-apollo-11-moon-landing/
@@ -1145,7 +1150,7 @@ Page: https://www.kalinflash.com/spaceflight/1971-06-30-soyuz-11/
 In short: Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev still strapped in their seats.
 What they wanted: Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
 What went wrong: The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
-Why it mattered: Since then, every cosmonaut has worn a pressure suit for launch and landing.
+Why it mattered: They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 Moments:
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 - They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
@@ -1181,7 +1186,7 @@ Threads: Opening space to everyone
 Page: https://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
 In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.
 What they wanted: Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
-Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch.
+Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 Moments:
 - One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
 Threads: New worlds
@@ -1244,6 +1249,7 @@ What went wrong: About a minute after launch, air got under the meteoroid shield
 Why it mattered: Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973 with its sun shield torn away, one solar wing ripped off and the other jammed, and the crew's flight was postponed while engineers scrambled for a fix.
 Moments:
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
+- Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk.
 People: Pete Conrad, Joseph Kerwin, Paul Weitz
 
 ## 4 December 1973 | United States (NASA): Pioneer 10 makes the first flyby of Jupiter
@@ -1401,6 +1407,7 @@ What they wanted: In 1978 a small team of flight controllers woke Skylab after f
 What went wrong: Skylab was expected to last until about 1983, when an early Space Shuttle could carry up a rocket to boost it higher. But the Sun turned more active than predicted, heating and thickening the upper air and dragging the station down faster, while Shuttle delays pushed the rescue flight past the station's last months. In December 1978 NASA gave up and worked on aiming the fall away from cities.
 Moments:
 - A San Francisco newspaper offered $10,000 for the first piece of Skylab. Stan Thornton, a 17-year-old from Esperance, bagged up charred bits from his backyard and caught the next plane, with no passport and only a shaving kit. He got the prize.
+- As a joke, an Esperance ranger wrote NASA a $400 ticket for littering. NASA never paid. In 2009 Scott Barley, a radio host in Barstow, California, raised the money from his listeners and settled the bill.
 Voices:
 - "The surprise is over. No more suspense. Skylab is on the planet Earth." (Charles Harlan, Skylab flight director, at the news conference afterward)
 
@@ -1500,8 +1507,9 @@ Content notes: People die
 
 ## 12 April 1981 | United States (NASA): Columbia makes the first Space Shuttle flight
 Page: https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
-In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
+In short: Twenty years to the day after Gagarin, two men rode a winged spaceship on the first launch of a rocket that had never flown, something no crew bound for orbit has done since. Two days later it glided onto a desert lakebed like an airplane, ready to fly again.
 What they wanted: NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
+Why it mattered: Columbia did fly again, that November. It was the first time a crewed spacecraft had gone back to orbit.
 Moments:
 - Rolling to a stop, John Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
@@ -1513,7 +1521,7 @@ Page: https://www.kalinflash.com/spaceflight/1982-03-01-venera-13/
 In short: In heat hot enough to melt lead and pressure like the deep sea, it drilled into the ground and photographed orange rocks under an orange sky. Built to last 32 minutes, it kept talking for 127.
 What they wanted: Venera 13 and its twin, Venera 14, launched five days apart in 1981, were built to study Venus's atmosphere on the way down and its surface once they landed. Each lander carried cameras for color panoramas, a drill to bring a sample of the ground into a sealed chamber for analysis, and a seismometer. Two experiments that had failed on the previous pair of landers, in 1978, were tried again.
 Moments:
-- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus.
+- Its twin, Venera 14, landed four days later. By the account in NASA's chronicle, one of the camera covers it had just thrown off fell right where its soil probe pressed down, so it measured the cover instead of Venus. Don Mitchell, who has restored the landers' pictures, thinks the probe may still have pushed through to the rock.
 Threads: New worlds
 
 ## 19 August 1982 | Soviet Union: Svetlana Savitskaya becomes the second woman in space
@@ -1529,7 +1537,7 @@ Threads: Who gets to go
 ## 9 September 1982 | United States (Space Services Inc. of America): Conestoga I becomes the first privately funded rocket to reach space
 Page: https://www.kalinflash.com/spaceflight/1982-09-09-conestoga-1/
 In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
-What they wanted: Space Services Inc., a two-year-old Houston company run by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
+What they wanted: Space Services Inc., a two-year-old Houston company founded by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
 Moments:
 - Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
 - Hours before launch, the company's first and keenest investor, Toddie Lee Wynne, whose cattle ranch on Matagorda Island was the launch site, died of a heart attack. The flags flew at half-mast, the crew asked for a moment of silence, and before leaving the pad the pad chief, Hal Geise, wrote on the rocket: "God bless Toddie Lee Wynne."
@@ -1619,7 +1627,7 @@ Page: https://www.kalinflash.com/spaceflight/1983-11-28-spacelab-1/
 In short: Europe built the laboratory in Columbia's cargo bay, and West German physicist Ulf Merbold became the first person from outside the United States to fly on an American spacecraft. Working around the clock in shifts, six people ran more than 70 experiments for scientists in Europe, the U.S., Canada and Japan.
 What they wanted: In 1973 Europe agreed to build Spacelab for NASA's Shuttle; in return, European astronauts would fly with it. Earlier space science had squeezed experiments into craft built mainly for travel. Spacelab was the first spacecraft designed from the start for work in orbit, a shirt-sleeves lab that could be fitted out differently for each flight.
 Moments:
-- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space.
+- In his spare time Owen Garriott called ham radio operators around the world on a handheld radio designed and built by the ham radio club at a Motorola plant in Florida, the first time a ham had transmitted from space. Among those he reached were King Hussein of Jordan and Senator Barry Goldwater.
 People: Ulf Merbold, Byron Lichtenberg, Owen Garriott, Robert Parker, John Young, Brewster Shaw
 Threads: Who gets to go
 
@@ -1699,7 +1707,7 @@ Page: https://www.kalinflash.com/spaceflight/1984-10-30-commercial-space-launch-
 In short: Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
 What they wanted: President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
 Moments:
-- The company behind Conestoga, Space Services, was run by Deke Slayton, one of the original Mercury Seven. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
+- Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
 People: Ronald Reagan, Elizabeth Dole, Jennifer Dorn
 Threads: Opening space to everyone
 
@@ -1838,6 +1846,7 @@ What went wrong: As the ship passed from night into day, sunlight confused the i
 Moments:
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
 - Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
+- Vladimir Lyakhov told it his own way. A warning light showed that the engine section would be cast off in about two minutes. He asked mission control for permission to cancel, heard only silence, and cancelled it himself with little more than a minute left.
 People: Abdul Ahad Mohmand, Vladimir Lyakhov
 Threads: Who gets to go
 
@@ -1900,8 +1909,8 @@ What they wanted: Hiten was a test flight for Japan's future trips to the Moon a
 Why it mattered: The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
 Moments:
 - Hiten is named for a flying, music-playing angel from Buddhist art.
-- The tiny orbiter it released near the Moon went silent soon after. Nobody knows whether it circled the Moon, hit it or drifted off around the Sun.
-- Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. He was clearing out his office, he later recalled, when an engineer knocked to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno looked at the ceiling and silently said thank you.
+- The radio on its tiny orbiter had failed before release, so a telescope in Japan watched for the flash of the orbiter's motor, and caught it. Japan counts it as having reached lunar orbit. NASA says nobody knows whether it later hit the Moon or drifted off around the Sun.
+- Edward Belbruno had been let go by JPL that January, his boss telling him his low-energy routes would never be useful. Then an engineer came to his office to ask whether he could save a Japanese spacecraft stuck in Earth orbit with little fuel. Belbruno later recalled that he looked at the ceiling and silently said thank you.
 Threads: Opening space to everyone, New worlds
 
 ## 14 February 1990 | United States (NASA / JPL): Voyager 1 looks back from 6 billion kilometers and photographs Earth as a pale blue dot
@@ -1949,6 +1958,7 @@ Moments:
 - Home again, he described himself as a bundle of appetites, starting with beer and cigarettes.
 - Soviet space reporters were furious that the first journalist in space would be a foreigner whose network could pay in dollars, and asked to fly one of their own first.
 - Looking down at Earth, he said, set him thinking about the most basic human activity, eating. In 1995 he left TBS to farm in the mountains of Fukushima, until the 2011 nuclear disaster contaminated his mushrooms and forced him out.
+- The $12 million bought only the ride. Tokyo Broadcasting System spent about $25 million more on the project, and the rocket flew covered in the logos of nine sponsors, a diaper maker among them.
 People: Toyohiro Akiyama
 Threads: Opening space to everyone, Who gets to go
 
@@ -2008,7 +2018,7 @@ Moments:
 People: Mae Jemison, Mamoru Mohri, Jan Davis, Mark Lee
 Threads: Who gets to go, The dreamers
 
-## 16 November 1992 | Russia (Foundation for Social Inventions / TsSKB-Progress): A privately sponsored Russian capsule full of gifts splashes down off the coast of Washington State
+## 16 November 1992 | Russia (Foundation for Social Inventions / TsSKB-Progress): A privately sponsored Russian capsule full of gifts lifts off for America
 Page: https://www.kalinflash.com/spaceflight/1992-11-16-europe-america-500/
 In short: Russians dreamed of a normal breakfast with plenty of eggs, said Gennady Alferenko, but what the country had now was "more rockets than eggs." So, a year after the Soviet Union fell, his citizens' foundation sent a spy-satellite capsule around the Earth for a week, loaded with gifts and messages for Americans.
 What they wanted: Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big in the new Russia, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The flight's name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion it aimed at was not of industry but of people.
@@ -2044,13 +2054,13 @@ Moments:
 People: Carolyn Shoemaker, Eugene Shoemaker, David Levy, Heidi Hammel
 Threads: New worlds, Gifts to Earth
 
-## 3 February 1995 | United States (NASA); Russia: Eileen Collins becomes the first woman to pilot a space shuttle, with seven of the Mercury 13 watching
+## 3 February 1995 | United States (NASA); Russia: Eileen Collins becomes the first woman to pilot a space shuttle, with eight of the Mercury 13 watching
 Page: https://www.kalinflash.com/spaceflight/1995-02-03-sts63-collins-pilot/
-In short: More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 37 feet of Mir, a rehearsal for docking.
+In short: More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 33 feet of Mir, a rehearsal for docking.
 What they wanted: STS-63 was a dress rehearsal for docking with Mir: Discovery was to fly up close to the Russian station, hold there and back away, testing the approach, the radio links and the procedures the docking flights would need. The crew also ran 20 experiments in a Spacehab module, flew the SPARTAN-204 ultraviolet telescope on its own for two days and tested spacesuit changes on a spacewalk. Eileen Collins, the pilot, set her sights on the shuttle when NASA's first astronaut class with women visited her Air Force base in 1978: "I wanted to be part of our nation's space program," she said. "It's the greatest adventure on this planet, or off the planet, for that matter."
 Moments:
-- Seven of the Mercury 13 posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. NASA's history of their program says eight of the eleven then living came.
-- With the two ships hanging 37 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too.
+- Of the eleven Mercury 13 women then living, eight came to the launch as Eileen Collins's guests. Seven posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.
+- With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go "one centimeter closer."
 - Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window.
 - On the same flight, physician Bernard Harris became the first African American to walk in space.
 Voices:
@@ -2091,7 +2101,7 @@ Moments:
 People: Michel Mayor, Didier Queloz
 Threads: New worlds
 
-## 7 December 1995 | United States (NASA / JPL): Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna
+## 7 December 1995 | United States (NASA / JPL); Germany (Messerschmitt-Bölkow-Blohm (propulsion module)): Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna
 Page: https://www.kalinflash.com/spaceflight/1995-12-07-galileo-jupiter/
 In short: The first spacecraft to orbit a giant planet did its work through a small backup antenna after its main dish failed to open. Clever data compression still saved about 70 percent of the planned science.
 What they wanted: Galileo was sent to study Jupiter for years instead of hours: its atmosphere, its four big moons and its huge magnetic field. A probe was to fall into the clouds and measure them directly for at least an hour, while the orbiter made repeated close passes of Io, Europa, Ganymede and Callisto.
@@ -2117,7 +2127,7 @@ In short: The first Long March 3B tipped over and hit the ground 22 seconds afte
 What they wanted: The launch was the first commercial flight of the Long March 3B, the largest rocket China had yet built, sold abroad by the state company China Great Wall Industry Corporation. It was to put Intelsat 708, a communications satellite built in the United States by Space Systems/Loral, into orbit for Intelsat, the world's largest commercial satellite operator.
 What went wrong: A tiny bond between gold and aluminum wires in a power module of the rocket's guidance platform had deteriorated, cutting current to one of the platform's motors, so the rocket lost its sense of direction moments after liftoff. Chinese engineers first blamed a different part. An outside review committee set up by the satellite's American builder pointed them to the right one, help that a U.S. congressional investigation later examined as a possible transfer of rocket know-how.
 Moments:
-- Air & Space reported that the village beside the launch center later vanished entirely, and that there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before.
+- Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.
 - According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 People: Qian Zhiying, Yang Linzhen
 Threads: The fallen, Hard truths
@@ -2173,7 +2183,7 @@ Threads: Hard truths, Rivals to partners
 
 ## 4 July 1997 | United States (NASA / JPL): Mars Pathfinder bounces onto Mars on airbags and sends out the first rover
 Page: https://www.kalinflash.com/spaceflight/1997-07-04-mars-pathfinder/
-In short: Wrapped in airbags, the lander bounced about 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.
+In short: Wrapped in airbags, the lander bounced at least 15 times before rolling to a stop. The little six-wheeled Sojourner then rolled down a ramp to study rocks named Barnacle Bill and Yogi, and kept going 12 times longer than planned.
 What they wanted: Pathfinder was one of the first missions in NASA's new Discovery program: small, fast, and built under a strict cost cap. Its main job was to prove a cheap way to land on Mars, falling straight in with a parachute, small rockets and airbags. Sojourner rode along as a technology experiment, to show that a rover could carry instruments to the rocks.
 Moments:
 - Twelve-year-old Valerie Ambroise of Bridgeport, Connecticut, won the naming contest with an essay about Sojourner Truth. The rover landed 170 years to the day after Truth gained her freedom.
@@ -2287,8 +2297,8 @@ Page: https://www.kalinflash.com/spaceflight/2000-09-08-blue-origin-founded/
 In short: Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to build orbiting colonies for two or three million people, and in the end move everyone off Earth and leave it as a national park. "The whole idea is to preserve the earth," he said.
 What they wanted: Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He has said he was obsessed with space from the age of five, when he watched Neil Armstrong walk on the Moon, and that the first step is much cheaper access to space, through rockets that can be reused again and again. His reason, as he explained in 2016, is to save Earth rather than leave it: in time, he argues, humanity's growing need for energy will outstrip the planet, so heavy industry should move to space. The company's name refers to Earth as our "blue origin."
 Moments:
-- Bezos broke the silence by walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he had bought 165,000 acres nearby to test rockets.
-- The public didn't learn it existed until 2003, when Bezos started buying ranch land in West Texas for a test site.
+- In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby.
+- The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos.
 People: Jeff Bezos
 Threads: Opening space to everyone
 
@@ -2397,6 +2407,7 @@ Moments:
 - The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
 - The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
+- The launch had been three days away. The VLS never flew again, and Brazil ended the program in 2016.
 Threads: The fallen
 Content notes: People die
 
@@ -2475,6 +2486,7 @@ Threads: Opening space to everyone
 Page: https://www.kalinflash.com/spaceflight/2005-01-14-huygens-titan/
 In short: After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon, among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed what looked like drainage channels and a shoreline.
 What they wanted: Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.
+Why it mattered: Scientists concluded that the channels had probably been cut by liquid methane falling as rain. Titan has river channels, canyons and flood plains to rival Earth's.
 Moments:
 - In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
 - On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
@@ -2523,7 +2535,7 @@ Moments:
 People: Clyde Tombaugh, Alan Stern, Patricia Tombaugh
 Threads: New worlds, The dreamers
 
-## June 2006 | New Zealand (Rocket Lab): Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
+## 29 June 2006 | New Zealand (Rocket Lab): Peter Beck founds Rocket Lab in New Zealand to build small, cheap rockets
 Page: https://www.kalinflash.com/spaceflight/2006-06-rocket-lab-founded/
 In short: A self-taught engineer from Invercargill who never went to university set out to launch small satellites cheaply. In 2009 Rocket Lab became the first private company in the Southern Hemisphere to reach space.
 What they wanted: Peter Beck founded Rocket Lab in Auckland as a center for advanced space systems, and its first work was engines and sounding rockets. One of its founding principles, he said later, was that making space accessible would take an orbital rocket that could be built in large numbers and sold at prices no one else could match. That rocket became Electron, announced in 2014 to give small satellites frequent launches of their own, to the orbits they needed.
@@ -2541,6 +2553,7 @@ Why it mattered: Robert Bigelow's company launched a one-third-scale module that
 Moments:
 - Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class.
 - Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft.
+- The idea began at NASA, as an inflatable module for the space station called TransHab. After Congress cancelled it, Robert Bigelow licensed NASA's patents and built his own.
 People: Robert Bigelow
 Threads: Opening space to everyone
 
@@ -2781,6 +2794,7 @@ In short: After claiming orbits in 1998 and 2009 that no one could ever detect, 
 What they wanted: North Korea said Kwangmyongsong-3 was an Earth-observation satellite, to watch forests and natural disasters, help plan crop planting and forecast the weather, and to broadcast hymns to its late leaders Kim Il Sung and Kim Jong Il. It called the launch its right to peaceful activity in space. It came eight months after the same kind of rocket failed in April, and about a year after Kim Jong Il's death. The United States, South Korea and Japan called it a disguised test of long-range missile technology, which UN resolutions had banned for North Korea after its nuclear tests: a rocket that can reach orbit uses much the same technology as an intercontinental missile.
 Moments:
 - In April, with dozens of foreign reporters invited in, the regime had to admit a failure on the spot. This time it waited about an hour and a half, until it was sure, before announcing success.
+- Pyongyang said the satellite was beaming revolutionary songs to Earth. Astronomers who listened heard nothing. It was tumbling, and had probably failed on the way up or soon after.
 Threads: Hard truths
 Content notes: War and weapons
 
@@ -2800,6 +2814,7 @@ In short: Hidden in Saturn's shadow, Cassini turned toward home and caught Earth
 What they wanted: Cassini's cameras can't look near the Sun without damage, so its imaging team, led by Carolyn Porco, searched the rest of the mission's flight plan for a time when Saturn would hide the Sun and nothing would block the view of Earth. From Saturn's shadow, the rings lit from behind show their finest dust, such as the E ring fed by the geysers of Enceladus, so scientists wanted a new backlit mosaic of the whole system. It would also catch Earth in natural color, as human eyes would see it. Porco wanted to repeat a 2006 view of Earth among the rings "only better," this time as an event for everyone on the planet.
 Moments:
 - Carolyn Porco asked everyone to step outside at the right minute, think about our planet's isolation, and smile.
+- The same day, NASA's MESSENGER spacecraft, searching for small moons around Mercury, caught Earth and the Moon as two bright specks too.
 Voices:
 - "This time, I wanted to turn the entire event into an opportunity for everyone around the globe to savor the uniqueness of our planet and the preciousness of the life on it." (Carolyn Porco, Cassini imaging team lead, a month before the picture)
 People: Carolyn Porco
@@ -2823,6 +2838,7 @@ What they wanted: ISRO said plainly that the main goal was technological: to sho
 Moments:
 - Many of the scientists cheering in the Bangalore control room were women, and young.
 - The deputy operations director compared it to hitting a golf ball from Bangalore to London and getting a hole in one.
+- Built to last six months, the orbiter worked for almost eight years. ISRO lost touch with it after a long eclipse in April 2022.
 People: Narendra Modi
 Threads: Opening space to everyone, New worlds
 
@@ -2833,7 +2849,7 @@ What they wanted: Virgin Galactic planned to fly members of the public on short 
 What went wrong: The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock couldn't doom the ship on the way down. Copilot Michael Alsbury unlocked it at Mach 0.82, under time pressure and heavy vibration. Scaled's safety analysis had assumed trained pilots would never make that mistake, so nothing in the design prevented it or warned against it. The FAA had waived the rules on human-error hazards three times without checking that the safeguards worked.
 Moments:
 - Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
-- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space in December 2018.
+- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018.
 People: Michael Alsbury, Peter Siebold
 Threads: The fallen, Hard truths, Opening space to everyone
 Content notes: People die
@@ -2936,6 +2952,7 @@ What they wanted: Small satellites, such as the CubeSats companies were launchin
 Moments:
 - The first flight, named "It's a Test," was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.
 - The second flight was named "Still Testing."
+- Hidden aboard the second flight was Peter Beck's own surprise: the Humanity Star, a mirrored ball meant to get people everywhere to look up. Some astronomers called it "space graffiti." It burned up two months later.
 People: Peter Beck
 Threads: Opening space to everyone
 
@@ -2965,6 +2982,7 @@ Threads: Opening space to everyone, The dreamers
 Page: https://www.kalinflash.com/spaceflight/2018-02-22-starlink/
 In short: Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019 and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned that the bright, moving dots could threaten their view of the universe.
 What they wanted: Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through user dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money to help pay for a city on Mars, he said. The two test satellites, Tintin A and B, were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
+Why it mattered: By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
 Moments:
 - Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
@@ -2977,6 +2995,7 @@ What they wanted: Bangladesh was paying foreign satellite operators about $14 mi
 Why it mattered: The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
 Moments:
 - At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
+- In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1.
 Threads: Opening space to everyone
 
 ## 12 August 2018 | United States (NASA / Johns Hopkins APL): NASA launches a probe to touch the Sun, with the scientist it is named for watching
@@ -2990,12 +3009,13 @@ Threads: New worlds
 
 ## 11 October 2018 | Russia (Roscosmos); United States (NASA): A Soyuz rocket fails two minutes after launch, and its crew rides the escape system home unhurt
 Page: https://www.kalinflash.com/spaceflight/2018-10-11-soyuz-ms-10-abort/
-In short: One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, a reminder that the escape tower is there for a reason.
+In short: One of the four strap-on boosters failed to separate cleanly and smashed into the core stage. Nick Hague and Aleksey Ovchinin's capsule was pulled clear and came down on the Kazakh steppe, the first crew since 1983 to be saved by a Soyuz escape system.
 What they wanted: Nick Hague and Aleksey Ovchinin were on their way to join the Expedition 57 crew on the International Space Station.
 What went wrong: During final assembly at Baikonur, the rod of a separation sensor on one booster was bent by almost 7 degrees. When the boosters dropped away, the damaged sensor never sent its signal, so a vent on that booster's nose didn't open to push it clear, and it struck the core stage's fuel tank. Investigators found the same kind of sensor failure had caused a Soyuz accident in 1986.
 Moments:
 - At the top of their arc, before the fall back to Earth, Hague looked out the window at the curve of the planet and the black of space: a bittersweet, fleeting moment, he said, knowing how close he had come.
-- Both men flew again on Soyuz MS-12 the following spring and reached the station.
+- Both men flew again on Soyuz MS-12 the following March and reached the station.
+- The rocket had dropped its escape tower only seconds earlier, as planned. Small motors on the shroud around the capsule pulled the two men clear instead.
 People: Nick Hague, Aleksey Ovchinin
 Threads: Hard truths, Rivals to partners
 
@@ -3006,6 +3026,7 @@ What they wanted: Chang'e 4 was built as an identical backup for Chang'e 3, and 
 Moments:
 - A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it.
 - In July 2019, as the drivers were about to put Yutu-2 down for its midday nap, Yu Tianyi of the drive team spotted something in a small crater with a color and sheen unlike the soil around it. The team called in the scientists and changed the rover's route to look. Reported as "gel-like," it turned out to be rock glass melted by an impact.
+- In December 2019 Yutu-2 became the longest-working rover on the Moon, passing a record the Soviet Lunokhod 1 had held since 1971.
 People: Xie Gengxin
 Threads: New worlds, Opening space to everyone
 
@@ -3041,6 +3062,7 @@ Moments:
 - Once in orbit they named the capsule Endeavour, after the shuttle each of them had first flown.
 - Doug Hurley had piloted the last shuttle flight, and on the station he collected the flag his crew had left there in 2011.
 - Their splashdown in the Gulf of Mexico was the first for American astronauts since Apollo–Soyuz in 1975.
+- The two crewmates' families gathered up all the toy dinosaurs from both houses, and Bob Behnken's and Doug Hurley's young sons voted on which one would fly. Tremor, a sequined Apatosaurus, floated up to show the crew had reached weightlessness.
 People: Robert Behnken, Douglas Hurley
 Threads: Opening space to everyone
 
@@ -3048,6 +3070,7 @@ Threads: Opening space to everyone
 Page: https://www.kalinflash.com/spaceflight/2020-12-06-hayabusa2-returns/
 In short: Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times its goal. Then it flew on toward another asteroid.
 What they wanted: Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as "where did we come from?": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.
+Why it mattered: In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
 Moments:
 - The capsule streaked over the Australian desert like a shooting star before dawn.
 - Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest.
@@ -3059,7 +3082,7 @@ Page: https://www.kalinflash.com/spaceflight/2020-12-16-change-5/
 In short: In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.
 What they wanted: Chang'e 5 was the last of the three steps China had set for its robotic Moon program (orbit, land and return), and it had to master a run of firsts for China: drilling and sealing samples automatically, launching from the Moon, docking in lunar orbit with no one aboard, and hitting Earth's atmosphere at nearly the speed needed to escape it. Its designers, led by Hu Hao, said the mission would also lay foundations for landing people on the Moon. Scientists chose a site in the northern Ocean of Storms, near Mons Rümker, because its lava plains looked younger than any rock ever brought back, and dating them could show how long the Moon's volcanoes stayed active.
 Moments:
-- Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. Just choosing the fiber took the team more than a year, testing twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.
+- Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.
 - The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove.
 Threads: New worlds, Opening space to everyone
 
@@ -3100,6 +3123,7 @@ What they wanted: China approved its human spaceflight program in 1992 with a th
 Moments:
 - Liu Yang, China's first woman in space, was one of the three astronauts aboard when the last module was moved into place in November 2022.
 - Before Shenzhou-13 took her up for six months in October 2021, Wang Yaping promised her five-year-old daughter she would pick stars in space and bring them home for her classmates. That November, from the station, she became the first Chinese woman to walk in space.
+- The rocket's 30-meter core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.
 Threads: Opening space to everyone
 
 ## 14 May 2021 | China (CNSA): China lands the Zhurong rover on Mars, on its first attempt
@@ -3109,6 +3133,7 @@ What they wanted: Tianwen-1, named for "Questions to Heaven," a poem by Qu Yuan 
 Moments:
 - To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
 - When the landing was confirmed, the mission's chief designer, Zhang Rongqiao, was filmed in tears before he hurried out of the room. Asked about it months later, he waved it off: when you see that kind of work done, he said, you can't help but cry.
+- Zhurong explored for about a year, then shut down for the Martian winter in May 2022 and never woke. The mission's chief designer, Zhang Rongqiao, blamed dust on its solar panels.
 Threads: New worlds, Opening space to everyone
 
 ## 20 July 2021 | United States (Blue Origin): Wally Funk, passed over in the 1960s because she was a woman, flies to space at 82
@@ -3118,6 +3143,7 @@ What they wanted: Wally Funk had wanted to go to space since the early 1960s, wh
 Moments:
 - The same flight carried the youngest person to fly in space, Oliver Daemen, 18, the first paying customer.
 - During a short hold on the pad, Jeff Bezos said, she got impatient: they were burning daylight, so let's go. In space she called out, "Oh my word, look at the world!" Waiting at the landing site was one of the 3,000 or more pilots she had taught.
+- Wally Funk died at home in Texas on 8 July 2026, at 87, the last of the thirteen.
 Voices:
 - "I want to go again, fast." (Wally Funk, after landing)
 People: Wally Funk, Jeff Bezos, Mark Bezos, Oliver Daemen
@@ -3128,10 +3154,11 @@ Page: https://www.kalinflash.com/spaceflight/2021-09-15-inspiration4/
 In short: For three days, four people with no government behind them circled Earth higher than the space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude as a child and went back to work there as a physician assistant.
 What they wanted: Jared Isaacman, a payments-company founder and pilot, bought the flight and used it to raise money for St. Jude Children's Research Hospital. Its goal was $200 million; it raised more than $250 million.
 Moments:
-- Arceneaux, with metal rods in her leg from her childhood surgery, became the first person to fly in space with a prosthesis.
+- Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
 - The flight raised more than $250 million for St. Jude.
 - The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
+- Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA.
 People: Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski
 Threads: Who gets to go, Opening space to everyone
 
@@ -3221,6 +3248,7 @@ What they wanted: Starship was built to be the first fully reusable rocket, both
 What went wrong: Propellant leaking in the booster's outer engine bays caught fire and set off explosions there, which cut the flight computer's link to most of the engines and the actuators that steer them. The rocket lost control and tumbled. Its self-destruct system then took an unexpectedly long time to break it apart, which the investigation blamed on shortcomings in how that system was designed and tested. At liftoff the launch pad's foundation had also given way, throwing sand and debris into the air. The FAA required 63 fixes.
 Moments:
 - Employees watching at headquarters cheered as it exploded. "Everything after clearing the tower was icing on the cake," the webcast host said.
+- The liftoff hurled chunks of concrete and metal thousands of feet from the pad, started a 3.5-acre fire in the state park next door and dropped pulverized concrete as far as 6.5 miles away. Federal wildlife officers found no dead birds or other animals.
 Threads: Opening space to everyone, The dreamers
 
 ## 23 August 2023 | India (ISRO): India lands Chandrayaan-3 near the Moon's south pole, four years after its last lander crashed
@@ -3271,6 +3299,7 @@ What went wrong: The lander's laser rangefinders, which were to measure its heig
 Moments:
 - The team found the dead lasers a day early only because the orbit looked wrong and they switched one on to check; otherwise, said CTO Tim Crain, they'd have learned about five minutes before landing. Reworking the software to read NASA's lasers instead would normally take a month, he said. His team did it in an hour and a half.
 - When CEO Steve Altemus told Crain they would have to land without rangefinders, he said Crain's face went absolutely white. "It was like a punch in the stomach."
+- A year later the company's second lander, Athena, came down even closer to the south pole, and also ended up on its side.
 Voices:
 - "That was a risk as a company that we acknowledged and took that risk." (Mike Hansen, Intuitive Machines' head of navigation systems, on skipping the laser test)
 People: Steve Altemus
@@ -3338,6 +3367,7 @@ In short: NASA's largest planetary spacecraft set off on a 1.8-billion-mile trip
 What they wanted: Beneath Europa's ice there seems to be a salty ocean holding more water than all of Earth's oceans, and scientists have long counted it among the best places in the solar system to look for life. Europa Clipper was not built to find life but to find out whether the moon could host it: how thick the ice is, how deep and salty the ocean is, whether water and surface material pass between them, and what the moon is made of, over 49 close flybys. NASA's Message in a Bottle campaign invited people everywhere to sign their names to Ada Limón's poem, to share in the mission's question of whether we are alone.
 Moments:
 - Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching the spacecraft go, the poet laureate, Ada Limón, wiped away a tear, unsure if it was all okay until everyone started clapping.
+- On 3 December 2026 it swung past Earth, about 2,000 miles up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth.
 People: Ada Limón
 Threads: New worlds, The dreamers
 
@@ -3378,6 +3408,7 @@ In short: After reaching orbit on its first try in January, the giant rocket sen
 What they wanted: Blue Origin built New Glenn, with a first stage designed to land on a ship and fly again, to underpin its plans for a lasting human presence on the Moon and in orbit. This flight's cargo was NASA's ESCAPADE: two small, identical orbiters built for less than $80 million to watch from two places at once how the solar wind strips away the Martian atmosphere, part of how a planet that once had liquid water became the cold, thin-aired world it is today.
 Moments:
 - Blue Origin had named the booster Never Tell Me the Odds. Its CEO said afterward that the odds had turned out to be perfect.
+- The landing ship is called Jacklyn, after Jeff Bezos's mother. He surprised her with the name in 2020, writing that his boosters would come home to her, just as her children always had.
 Threads: Opening space to everyone
 
 ## 25 November 2025 | China (CMSA): A cracked window strands a lifeboat, and China flies its first emergency launch to bring a new one
@@ -3392,7 +3423,7 @@ Threads: Hard truths
 
 ## 27 November 2025 | Russia (Roscosmos): A Soyuz launch wrecks Russia's only crew pad, and a spare from the 1970s saves it
 Page: https://www.kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/
-In short: The launch itself went perfectly, but a 17-tonne service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
+In short: The launch itself went perfectly, but a 19-meter-long service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
 What went wrong: Before launch, the service cabin is rolled into a shelter beneath the pad and locked in place. That day it was not properly secured, and as the rocket rose, the difference in pressure between the exhaust-filled space under the rocket and the cabin's shelter pulled it out and threw it into the trench. In January 2026 Igor Barmin, head of Roscosmos's ground infrastructure division, blamed human error by the pad crew and said several of them were under criminal investigation. Unconfirmed reports from Baikonur, published by RussianSpaceWeb, say the crew tried as many as five times to lock the cabin before being ordered off the pad, and that the launch went ahead anyway, perhaps so as not to disappoint officials and some 3,000 paying visitors.
 Moments:
 - The replacement came from spare service cabins left over from refurbishment plans in the 1970s. More than 150 workers modified and installed one in under two months.
@@ -3428,6 +3459,7 @@ What they wanted: The Long March 10B was built for China's commercial launch mar
 Moments:
 - The recovery ship is 144 meters long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.
 - "Dead center," said Chen Mingbo, the chairman of CASC, as the stage hung in the net.
+- Less than six weeks later the private company LandSpace set a Zhuque-3 booster down on its legs in the desert, China's second recovery and its first on land.
 Threads: Opening space to everyone
 
 ## 30 August 2026 | United States (NASA): The Nancy Grace Roman Space Telescope launches to map the universe in wide angle
@@ -3437,6 +3469,7 @@ What they wanted: Roman was built to survey huge stretches of sky in infrared li
 Moments:
 - It is named for Nancy Grace Roman, NASA's first chief astronomer, known as the mother of Hubble, who argued for telescopes above the atmosphere and for sharing their data widely.
 - Dominic Benford, Roman's program scientist, had worked on it for more than 20 years; his twins were born about when he began, and at 21 they came to Florida to watch. He compared it to sending a child off to college. At liftoff he tore off his microphone and ran out of the broadcast set to see it, tears running down his face.
+- Its main mirror was a hand-me-down from the National Reconnaissance Office, the agency that runs America's spy satellites. Engineers reshaped it to look at the universe instead.
 Threads: New worlds, The dreamers
 
 ## 30 October 2026 | United States (Google, with Planet): Google's first AI satellite sends down its first answer from orbit: a haiku
@@ -3468,6 +3501,7 @@ Moments:
 - The probe crossed the mark during a glitch: no science data had come down for four days. Engineers confirmed the milestone from its bare carrier signal and the math of its path.
 - To keep it going, engineers had swapped three devices aboard for lower-power ones earlier that year, a risky fix to stretch a 50-year-old nuclear battery.
 - On the eve of the milestone, NASA's science chief Nicky Fox, Ann Druyan and the Voyager scientist Merav Opher lit the Empire State Building gold, and it stayed lit until the probe crossed the line at 5:16 the next morning. Opher's first thought, she said, was that she wished she could hug Ed Stone, who had led Voyager's science for 50 years and died two years earlier.
+- Voyager 1 began sending engineering data again on 8 December. The team had found the fault, a scrambled list of settings, with help from records of a similar failure in 1981.
 Voices:
 - "Voyager 1 will become humanity's silent ambassador to the stars." (Suzanne Dodd, Voyager project manager)
 - "We may never know where its journey will ultimately lead, but it will venture on, an enduring affirmation that humanity was here and we yearned to explore." (Ray Jayawardhana, president of Caltech, on the light-day milestone)
@@ -3480,6 +3514,7 @@ In short: Nine planetary flybys and years of electric thrust slowed the spacecra
 What they wanted: Mercury was the least explored rocky planet, because orbiting it means braking hard against the pull of the Sun, which makes it harder for an orbiter to reach than Saturn. ESA and JAXA sent two orbiters to study it whole: how a planet forms so close to its star, its large iron core, why so small a planet has a magnetic field, the ice in its polar craters, its thin exosphere and why its surface is so dark. They would also test Einstein's general relativity by tracking the spacecraft precisely. Scientists hoped Mercury would help explain how all the rocky planets, Earth included, came to be.
 Moments:
 - The braking burn cut off early from a software glitch and the spacecraft fell into safe mode. Around 1 a.m. in Darmstadt, flight dynamics came on the voice loop: "We confirm Mercury orbit capture!"
+- It is named for the Italian mathematician Giuseppe "Bepi" Colombo, who worked out why Mercury turns three times for every two trips around the Sun, and showed NASA how to send Mariner 10 past it three times.
 Threads: New worlds, Rivals to partners
 
 ## 25 November 2026 | European Space Agency; Japan (JAXA (thermal camera)): Europe's Hera arrives to inspect the asteroid humanity pushed
@@ -3493,13 +3528,14 @@ Voices:
 People: Patrick Michel, Ian Carnelli
 Threads: Gifts to Earth
 
-## 25 November 2026 | China (CMSA); Pakistan: Pakistan's first astronaut becomes the first foreigner to visit China's space station
+## 25 November 2026 | China (CMSA); Pakistan: The first Pakistani in orbit becomes the first foreigner to visit China's space station
 Page: https://www.kalinflash.com/spaceflight/2026-11-25-shenzhou-24-pakistan/
 In short: Since China's first crewed flight in 2003, every one of its astronauts had been Chinese. Muhammad Zeeshan Ali flew to Tiangong as a payload specialist, opening China's station to other countries much as Soviet Soyuz flights once carried guest cosmonauts.
 What they wanted: In February 2025 China's human spaceflight agency signed an agreement with Pakistan's space agency, SUPARCO, under which China would, for the first time, select and train a foreign astronaut. China said it hoped the deal would set an example for more developing countries to join human spaceflight. Two Pakistanis trained alongside Chinese astronauts in Beijing, and one was to fly as a payload specialist running Pakistan's own experiments, chosen from more than 300 proposals: a graphene radiation shield and a self-healing composite mounted outside, quinoa seeds exposed to space to breed hardier crops, and microalgae grown inside for oxygen and food.
 Moments:
 - Commander Tang Hongbo became the first person to visit Tiangong three times. Muhammad Zeeshan Ali's own experiment grows photosynthetic cyanobacteria in orbit.
 - When Tang came home from his second flight, his mother told him he was amazing and hoped he would go again. Two years later he did, and said that when he left a small mountain village in Hunan 30 years before, he never imagined flying three times.
+- The first Pakistani in space was Namira Salim, who took a short flight on Virgin Galactic's spaceplane in October 2023.
 People: Muhammad Zeeshan Ali, Tang Hongbo, Wu Yi
 Threads: Who gets to go, Opening space to everyone
 
@@ -3509,6 +3545,7 @@ In short: Kamoʻoalewa, a rock less than 100 meters long that shadows Earth arou
 What they wanted: Tianwen-2, the second of four planned Chinese deep-space missions, was to bring back samples of Kamoʻoalewa, a tiny asteroid that has shadowed Earth around the Sun as a "quasi-satellite" for about a century, and then fly on to study 311P, an object in the main asteroid belt that sheds dust like a comet. Its designers also used it to test what China will need to bring rock home from Mars, such as a high-speed reentry capsule and long-distance rendezvous, and systems that can last for years in weak sunlight for later trips toward Jupiter. Kamoʻoalewa was picked partly because it is easy to reach and stays close enough to Earth for good communications.
 Moments:
 - Its Hawaiian name means an oscillating celestial fragment. Matching its complex spin made the touch-and-go one of the riskiest steps of the mission.
+- If all goes to plan, it leaves the asteroid in April 2027 and drops its capsule of samples to Earth that November.
 Threads: New worlds
 
 ## Early 2027 | United States (Vast): The first commercial space station goes into orbit
