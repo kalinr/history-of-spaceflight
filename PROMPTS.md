@@ -635,3 +635,11 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > Okay, I sent one feedback form.
 > While youre in there, can you change the feedback links so that they open in a new tab
+
+## 2026-12-22: Saying it was made with Claude
+
+> do you think we should have a little more transparency that we built this whole thing with claude AI? Should we add a line in the footer?
+
+(Claude suggested a footer line, a longer note on the teacher page, and the same note in the book.)
+
+> yeah, that all sounds reasonable. go for it

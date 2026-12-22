@@ -274,6 +274,8 @@ Kalin found SpaceSnaps (spacesnaps.com), the closest thing to this project onlin
 - **Calendar feeds** *(Kalin, 2026-12-18; built 2026-12-19)*: an output of its own at `/calendar/`. See Phase 8.
 - **Video link** *(parked; Kalin, 2026-12-17: web first)*: each event page could link to its moment in the *Icarus* video, and the video's description back to the pages.
 
+- **Made with Claude, said plainly** *(Kalin, 2026-12-22)*: every page's footer says the site was researched, written and built with Claude, and the teacher page has a longer note ("This site was written with AI too", under the [CHECK] explanation) on who did what. Say "written", not just "built", and don't claim a person checked every fact.
+
 ### For teachers *(Kalin, 2026-12-17)*
 
 Kalin asked how the timeline could serve teachers: a link on the pages with instructions, prompts a teacher could paste into their own AI app ("assuming computer illiteracy") to turn it into a lesson, and sample lessons with notes on customizing them. He liked all of the brainstorm's ideas and asked for them built, untested by teachers ("we may have to go in blind"). What was built, and the judgment calls, are in `docs/notes/teachers-2026-12-17.md`.
@@ -410,6 +412,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 - The most selective version: its size is set by the `book` rule in `data/outputs.yaml` plus per-event exceptions.
 - Likely shares layout and print styles with the PDF (Phase 4). Trim size, page count and printing service are to be decided.
 - **Image licenses** *(2026-12-17)*: the site and PDF accept NC licenses, but a book that's sold, even at cost, is a gray area under them, and "License unknown" images can't go in at all. Open question in `docs/notes/open-questions.md`; Claude's suggestion is public domain, CC0, CC BY and CC BY-SA only (plus written permissions).
+- **Say it was made with Claude** *(Kalin, 2026-12-22)*: the book carries the same note as the site's footer and teacher page (Phase 3, "Setting the site apart"). Amazon KDP requires publishers to declare AI-generated text, and counts text an AI wrote as AI-generated even after heavy editing (https://kdp.amazon.com/en_US/help/topic/G200672390), so answer yes for text when publishing there.
 
 ## Phase 7: Tweet series
 
