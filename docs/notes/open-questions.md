@@ -214,7 +214,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `2026-12-05-tianwen-2-kamooalewa`: the picture of Kamoʻoalewa from 300 meters is tagged public domain on Commons ("PD-because", credited to the China National Space Administration), so it's recorded as `unknown` until CNSA's terms are checked.
 - [ ] `2010-12-08-dragon-first-orbit`: the lead picture is a flown Dragon hanging in SpaceX's headquarters (2012). It may be the second Dragon (the first to reach the station), not the one from December 2010; the caption doesn't claim which.
 - [ ] `1962-04-26-ariel-1`: "Starfish prime 35mm frame" is credited to the US Department of Defense but licensed CC BY-SA 4.0 by its uploader; DoD photos are usually public domain. Recorded as Commons gives it.
-- [ ] New Shepard boosters on four people events (`2021-07-20-wally-funk`, `2021-10-13-shatner`, `2024-05-19-ed-dwight`, `2025-12-20-michaela-benthaus`): the only free pictures are of a flown booster shown at Oshkosh in 2017, so each page has one, captioned as the type of rocket they flew. Swap in a photo of their own flight if a free one turns up.
+- [ ] New Shepard boosters on four people events (`2021-07-20-wally-funk`, `2021-10-13-shatner`, `2024-05-19-ed-dwight`, `2025-12-20-michaela-benthaus`): the only free pictures are of a flown booster shown at Oshkosh in 2017, so each page has one, captioned as the type of rocket they flew. Swap in a photo of their own flight if a free one turns up. *(2026-12-21: Ed Dwight's and Michaela Benthaus's pages now lead with Kalin's photos of them; Funk and Shatner still have only the booster.)*
 - [x] Licenses SCHEMA has no value for: Korea's KOGL Type 1 (attribution only; KARI's photos of Nuri on Commons) and the GPL (the classic 1999 SETI@home screensaver screenshot). Both are usable under Kalin's rules. *Suggestion: add `KOGL-1` and `GPL-2.0` to SCHEMA's list, then add those pictures.* *Done 2026-12-19 (Kalin): both are in SCHEMA and the scripts (both count as free for the book), Nuri has two KARI photos (its launch on the first flight, the hero, and the rocket raised on the pad) plus KARI's CC BY film of the June 2022 launch, and SETI@home has the classic version 3.08 program.*
 
 **From the future events' starter picks *(2026-12-20)*:**
@@ -224,6 +224,12 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [ ] `future-haven-1`: the second picture is a Commons contributor's 3D render, not Vast's (its caption says so). Swap it for Vast's own picture of the real Haven-1 if Vast agrees.
 - [ ] `future-dragonfly-titan`: the photo of Dragonfly's structure hanging in a ground-vibration test (May 2026) was picked from its description; its thumbnail didn't load on the contact sheet. It's on the page now; take a look. Dragonfly's lead picture is now APL's art of it flying over Titan, in place of Cassini's Titan.
 - [ ] `future-plato`: "ESA Plato mission visualisation" is CC BY-SA 4.0 on Commons, but its source is ESA's Plato key visual (CC BY-SA 3.0 IGO); recorded as 3.0 IGO, with a `license_note`.
+
+**From Kalin's first batch of people pictures *(2026-12-21)*:**
+
+- [ ] `future-terraforming-mars`: the photo of Sagan with the Viking lander is "public domain, NASA/JPL" on Commons, but NASA's own page credits "Cosmos: A Personal Voyage/Druyan-Sagan Associates, Inc.", and the Library of Congress lists a 1980 photo of the scene by Bill Ray. Recorded as `unknown`, so it shows with the tag and stays out of the book. *Suggestion: keep it on the web with the tag, or ask Druyan-Sagan Associates.*
+- [ ] `2024-01-19-slim-moon`: the picture of Hitoshi Kuninaka is 121 px wide. It's a crop from commons:20180725uchu03.jpg (800x556, same license), where he's speaking to the prime minister and a group of children. *Suggestion: use the whole photo.*
+- [ ] `future-debris-cascade`: neither picture shows people tracking debris (one crew monitors "space effects", the other flew satellites), and the captions don't say they do. Swap them if a photo of the 18th or 19th Space Defense Squadron turns up.
 
 ### Future events *(2026-12-20)*
 

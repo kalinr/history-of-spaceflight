@@ -564,3 +564,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-21: The 87 fact checks
 
 > I heard there was like 87 facts to check that you can do without me? can you go ahead and do that?
+
+## 2026-12-21: First pictures from edit mode
+
+> new images
+
+(with a batch of 19 edits from the "Pictures to find" page: links for 18 events)

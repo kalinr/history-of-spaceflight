@@ -1,0 +1,289 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-22T04:13:46.153Z",
+ "from": "pages",
+ "where": "https://kalinr.github.io/history-of-spaceflight/find-pictures/",
+ "edits": [
+  {
+   "key": "future-terraforming-mars|find|wanted:sagan-jakosky",
+   "ev": "future-terraforming-mars",
+   "event": "Mars is warmed and given air thick enough for water to flow again",
+   "page": "future-terraforming-mars/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:sagan-jakosky",
+   "was": "Carl Sagan, who worked out how it might be done, or Bruce Jakosky, who showed how much air Mars has lost",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Sagan_large.jpg",
+    "https://commons.wikimedia.org/wiki/File:Murray-sagan.jpg"
+   ],
+   "at": "2026-12-22T03:51:52.678Z"
+  },
+  {
+   "key": "future-solar-lens-telescope|find|wanted:maccone-drake",
+   "ev": "future-solar-lens-telescope",
+   "event": "A telescope far beyond Pluto uses the Sun itself as a lens",
+   "page": "future-solar-lens-telescope/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:maccone-drake",
+   "was": "Claudio Maccone, who has pushed for it for decades, or Frank Drake, who told him about it",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Claudio_Maccone_on_March_14_2017_at_age_69.jpg",
+    "https://commons.wikimedia.org/wiki/File:Frank_Drake_and_Steve_Jurvetson_(cropped).jpg"
+   ],
+   "at": "2026-12-22T03:54:40.483Z"
+  },
+  {
+   "key": "future-debris-cascade|find|wanted:debris-trackers",
+   "ev": "future-debris-cascade",
+   "event": "Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on",
+   "page": "future-debris-cascade/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:debris-trackers",
+   "was": "The people who watch for collisions, at their screens",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Combined_Space_Operations_Center_-_Combat_Delta_1-5_Operators_Monitoring_Space_Effects_Displays_(9718607).jpg",
+    "https://commons.wikimedia.org/wiki/File:Straight_on_medium_close-up_of_USAF_AIRMAN_First_Class_Mary_Colin,_a_Satellite_Systems_Controller_with_the_4th_Space_Operations_Squadron_(SOPS),_Schriever_Air_Force_Base,_Colorado._-_DPLA_-_46ebd7f2a4e49d14c9fca8809a0aa757.jpeg"
+   ],
+   "at": "2026-12-22T03:56:36.623Z"
+  },
+  {
+   "key": "future-voyagers-fall-silent|find|wanted:voyager-team-2026",
+   "ev": "future-voyagers-fall-silent",
+   "event": "The Voyagers fall silent",
+   "page": "future-voyagers-fall-silent/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:voyager-team-2026",
+   "was": "The Voyager team at JPL in 2026, such as mission manager Kareem Badaruddin",
+   "links": [
+    "https://www.jpl.nasa.gov/images/pia26820-technicians-prepare-electra-lite-radio-for-nasas-perseverance/"
+   ],
+   "at": "2026-12-22T03:57:49.786Z"
+  },
+  {
+   "key": "future-lisa|find|wanted:pathfinder-team",
+   "ev": "future-lisa",
+   "event": "LISA starts listening for gravitational waves from space",
+   "page": "future-lisa/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:pathfinder-team",
+   "was": "The LISA Pathfinder launch team at ESA's control center",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_team_at_ESOC_ready_for_liftoff_(23358299641).jpg",
+    "https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23412078311).jpg",
+    "https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23198798680).jpg",
+    "https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23198873140).jpg"
+   ],
+   "at": "2026-12-22T03:58:58.691Z"
+  },
+  {
+   "key": "future-lisa|find|wanted:danzmann",
+   "ev": "future-lisa",
+   "event": "LISA starts listening for gravitational waves from space",
+   "page": "future-lisa/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:danzmann",
+   "was": "Karsten Danzmann, one of the leaders of the search for these waves",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Nobelpreis_f%C3%BCr_Physik_Livestream_im_AEI_Hannover_Karsten_Danzmann_Portrait.jpg"
+   ],
+   "at": "2026-12-22T03:59:39.346Z"
+  },
+  {
+   "key": "future-dragonfly-titan|find|wanted:dragonfly-team",
+   "ev": "future-dragonfly-titan",
+   "event": "NASA's Dragonfly starts flying across Saturn's moon Titan",
+   "page": "future-dragonfly-titan/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:dragonfly-team",
+   "was": "Elizabeth \"Zibi\" Turtle, Dragonfly's principal investigator, and the APL team with the rotorcraft",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Dragonfly_(spacecraft)#/media/File:2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Dragonfly_(spacecraft)#/media/File:Df-aerial.jpg/2"
+   ],
+   "at": "2026-12-22T04:01:00.600Z"
+  },
+  {
+   "key": "future-tianwen-3|find|wanted:tianwen-3-people",
+   "ev": "future-tianwen-3",
+   "event": "China brings rock home from Mars",
+   "page": "future-tianwen-3/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:tianwen-3-people",
+   "was": "Liu Jizhong, Tianwen-3's chief designer, or the team with test hardware",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:The_Tianwen-3_payload_development_project_has_been_launched1.png"
+   ],
+   "at": "2026-12-22T04:02:35.989Z"
+  },
+  {
+   "key": "future-mmx-phobos-samples|find|wanted:idefix-team",
+   "ev": "future-mmx-phobos-samples",
+   "event": "Japan's MMX brings home samples from the Martian moon Phobos",
+   "page": "future-mmx-phobos-samples/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:idefix-team",
+   "was": "The German and French engineers with Idefix, the rover",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Stephan_Ulamec_and_Patrick_Michel_on_21_June_2023_in_Flagstaff,_Arizona,_USA..jpg",
+    "https://commons.wikimedia.org/wiki/File:MMX_Rover_%22IDEFIX%22_crash-pads_and_solar_panels.jpg"
+   ],
+   "at": "2026-12-22T04:03:37.663Z"
+  },
+  {
+   "key": "future-moon-reactor|find|wanted:krusty-people",
+   "ev": "future-moon-reactor",
+   "event": "A nuclear reactor starts making electricity on the Moon",
+   "page": "future-moon-reactor/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:krusty-people",
+   "was": "The engineers with KRUSTY, the little test reactor, or with NASA Glenn's lunar power unit",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Kilopower_experiment.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kilopower_moon_render_1_2018.jpg"
+   ],
+   "at": "2026-12-22T04:04:58.080Z"
+  },
+  {
+   "key": "future-haven-1|find|wanted:haven-1-people",
+   "ev": "future-haven-1",
+   "event": "The first commercial space station goes into orbit",
+   "page": "future-haven-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:haven-1-people",
+   "was": "Vast's team with Haven-1, or Haven-1's first crew once named",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Haven-1-station-render-noearth.jpg",
+    "https://commons.wikimedia.org/wiki/File:Vast_Haven-1_mockup_interior.jpg"
+   ],
+   "at": "2026-12-22T04:07:19.049Z"
+  },
+  {
+   "key": "2026-11-25-shenzhou-24-pakistan|find|wanted:zeeshan-ali",
+   "ev": "2026-11-25-shenzhou-24-pakistan",
+   "event": "The first Pakistani in orbit becomes the first foreigner to visit China's space station",
+   "page": "2026-11-25-shenzhou-24-pakistan/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:zeeshan-ali",
+   "was": "Muhammad Zeeshan Ali in training and aboard Tiangong with Tang Hongbo and Wu Yi, and the launch from Jiuquan (CMSA; check terms)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Shenzhou-24#/media/File:Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success,_Two_Astronaut_Crews_Meet_in_Space.png"
+   ],
+   "at": "2026-12-22T04:07:59.481Z"
+  },
+  {
+   "key": "2026-11-25-hera-dimorphos|find|wanted:patrick-michel",
+   "ev": "2026-11-25-hera-dimorphos",
+   "event": "Europe's Hera arrives to inspect the asteroid humanity pushed",
+   "page": "2026-11-25-hera-dimorphos/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:patrick-michel",
+   "was": "Patrick Michel, the mission's chief scientist",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:PatrickMichel_OCA.jpg"
+   ],
+   "at": "2026-12-22T04:08:25.816Z"
+  },
+  {
+   "key": "2025-12-20-michaela-benthaus|find|wanted:benthaus",
+   "ev": "2025-12-20-michaela-benthaus",
+   "event": "Michaela Benthaus becomes the first wheelchair user to fly to space",
+   "page": "2025-12-20-michaela-benthaus/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:benthaus",
+   "was": "Michaela Benthaus floating in the capsule, and before the flight",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Michaela_Benthaus,_Book_Fair_2026,_Frankfurt_(20261010-P1098185).jpg"
+   ],
+   "at": "2026-12-22T04:09:26.801Z"
+  },
+  {
+   "key": "2025-11-25-shenzhou-22-emergency-launch|find|wanted:shenzhou-20-crew",
+   "ev": "2025-11-25-shenzhou-22-emergency-launch",
+   "event": "A cracked window strands a lifeboat, and China flies its first emergency launch to bring a new one",
+   "page": "2025-11-25-shenzhou-22-emergency-launch/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:shenzhou-20-crew",
+   "was": "Chen Dong and the Shenzhou-20 crew, home in the ship meant for the crew who relieved them",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B81.png",
+    "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B82.png",
+    "https://commons.wikimedia.org/wiki/File:Shenzhou_20_astronaut_Wang_Jie_after_landing_aboard_Shenzhou_21.png",
+    "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%8F%B7%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F_%E8%B5%96%E5%B2%B3%E8%B0%A6%EF%BC%9A%E5%A4%A7%E9%99%86%E8%88%AA%E5%A4%A9%E6%8A%80%E6%9C%AF%E5%B7%B2%E7%BB%8F%E9%9D%9E%E5%B8%B8%E6%88%90%E7%86%9F_%E5%83%8F%E2%80%9C%E4%B8%8A%E7%8F%AD%E4%B8%8B%E7%8F%AD%E2%80%9D%E4%B8%80%E6%A0%B7%E7%A8%B31.png"
+   ],
+   "at": "2026-12-22T04:10:24.966Z"
+  },
+  {
+   "key": "2025-11-02-starcloud-1|find|wanted:philip-johnston",
+   "ev": "2025-11-02-starcloud-1",
+   "event": "A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare",
+   "page": "2025-11-02-starcloud-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:philip-johnston",
+   "was": "Philip Johnston at Starcloud",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Philip_Johnston_at_Starcloud_in_2025.png"
+   ],
+   "at": "2026-12-22T04:10:39.777Z"
+  },
+  {
+   "key": "2025-03-02-blue-ghost|find|wanted:firefly-team",
+   "ev": "2025-03-02-blue-ghost",
+   "event": "Firefly's Blue Ghost makes the first fully successful commercial Moon landing, and films a sunset",
+   "page": "2025-03-02-blue-ghost/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:firefly-team",
+   "was": "Ray Allensworth, Firefly's spacecraft program director, and the team",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Firefly_Aerospace_Hosts_Guardian_Nexus_(8885717).jpg",
+    "https://commons.wikimedia.org/wiki/File:Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_(7447066).jpg",
+    "https://commons.wikimedia.org/wiki/File:Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_(7447068).jpg"
+   ],
+   "at": "2026-12-22T04:12:22.970Z"
+  },
+  {
+   "key": "2024-05-19-ed-dwight|find|wanted:ed-dwight",
+   "ev": "2024-05-19-ed-dwight",
+   "event": "Ed Dwight, America's first Black astronaut candidate, finally flies to space at 90",
+   "page": "2024-05-19-ed-dwight/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:ed-dwight",
+   "was": "Ed Dwight stepping out of the capsule after NS-25, or with his sculptures",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Captain_Edward_J._Dwight_Jr._in_US_Air_Force.jpg"
+   ],
+   "at": "2026-12-22T04:12:57.832Z"
+  },
+  {
+   "key": "2024-01-19-slim-moon|find|wanted:kuninaka",
+   "ev": "2024-01-19-slim-moon",
+   "event": "Japan's SLIM lands on the Moon within meters of its target, but on its nose",
+   "page": "2024-01-19-slim-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:kuninaka",
+   "was": "Hitoshi Kuninaka, who gave the mission a bare pass: 60 out of 100",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Hitoshi_Kuninaka.jpg"
+   ],
+   "at": "2026-12-22T04:13:38.827Z"
+  }
+ ]
+}

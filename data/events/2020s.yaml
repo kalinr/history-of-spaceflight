@@ -2203,7 +2203,16 @@
       subject: people
       wanted: "Hitoshi Kuninaka, who gave the mission a bare pass: 60 out of 100"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Kuninaka+JAXA&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Hitoshi_Kuninaka.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hitoshi_Kuninaka.jpg
+      credit: 首相官邸 (Prime Minister's Office of Japan)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 121
+      height: 401
+      caption: Hitoshi Kuninaka, head of JAXA's space science institute, speaks at the Japanese prime minister's office, 25 July 2018.
+      note: "Kalin's pick, from edit mode. Only 121 px wide: a crop from commons:20180725uchu03.jpg (800x556), which would look much better (commons:Hitoshi Kuninaka.jpg)."
+      selected: true
 
 - id: 2024-02-21-varda-w1
   date: 2024-02-21
@@ -2438,7 +2447,6 @@
       width: 3456
       height: 4608
       caption: A New Shepard booster at Oshkosh in 2017, the kind of rocket that finally took Ed Dwight to space in 2024.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:ed-dwight
@@ -2446,7 +2454,17 @@
       subject: people
       wanted: Ed Dwight stepping out of the capsule after NS-25, or with his sculptures
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Ed_Dwight ; NASA Images: https://images.nasa.gov/search?q=Ed%20Dwight"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/26/Captain_Edward_J._Dwight_Jr._in_US_Air_Force.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Captain_Edward_J._Dwight_Jr._in_US_Air_Force.jpg
+      credit: United States Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USAF, PD-USGov-Military-Air Force"
+      width: 1335
+      height: 2000
+      caption: Ed Dwight as an Air Force captain, around 1960, more than 60 years before he flew to space.
+      note: Kalin's pick, from edit mode (commons:Captain Edward J. Dwight Jr. in US Air Force.jpg).
+      hero: true
+      selected: true
 
 - id: 2024-06-05-starliner-crew-flight-test
   date: 2024-06-05
@@ -3061,7 +3079,42 @@
       subject: people
       wanted: Ray Allensworth, Firefly's spacecraft program director, and the team
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Firefly+Aerospace&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Firefly%20Blue%20Ghost"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/18/Firefly_Aerospace_Hosts_Guardian_Nexus_%288885717%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Firefly_Aerospace_Hosts_Guardian_Nexus_(8885717).jpg
+      credit: U.S. Space Force photo by Staff Sgt. Joshua LeRoi
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 3446
+      height: 2295
+      caption: A Firefly employee talks to U.S. Space Force visitors at Vandenberg, California, on 11 February 2025, while Blue Ghost was on its way to the Moon.
+      note: Kalin's pick, from edit mode (commons:Firefly Aerospace Hosts Guardian Nexus (8885717).jpg).
+      selected: true
+    - ref: commons:Firefly Control Room- Static Fire Preparation from Vandenberg (7447066).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_%287447066%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_(7447066).jpg
+      credit: U.S. Space Force photo by Rocio Romo
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 5422
+      height: 3665
+      caption: Firefly's control room before a test firing of its Alpha rocket at Vandenberg, California, 8 August 2022.
+      note: Kalin's pick, from edit mode. The Alpha rocket's team, two and a half years before Blue Ghost
+      selected: true
+    - ref: commons:Firefly Control Room- Static Fire Preparation from Vandenberg (7447068).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_%287447068%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Firefly_Control_Room-_Static_Fire_Preparation_from_Vandenberg_(7447068).jpg
+      credit: U.S. Space Force photo by Rocio Romo
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 5612
+      height: 3947
+      caption: A Firefly employee watches the company's Alpha rocket on its pad before a test firing at Vandenberg, California, 8 August 2022.
+      note: Kalin's pick, from edit mode. The Alpha rocket's team, two and a half years before Blue Ghost
+      selected: true
 
 - id: 2025-04-01-fram2-polar-orbit
   date: 2025-04-01
@@ -3270,7 +3323,16 @@
       subject: people
       wanted: Philip Johnston at Starcloud
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Philip+Johnston+Starcloud&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4e/Philip_Johnston_at_Starcloud_in_2025.png
+      source_page: https://commons.wikimedia.org/wiki/File:Philip_Johnston_at_Starcloud_in_2025.png
+      credit: Onanisland123
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 797
+      height: 725
+      caption: Philip Johnston at Starcloud in 2025.
+      note: Kalin's pick, from edit mode. Small, so web only (commons:Philip Johnston at Starcloud in 2025.png).
+      selected: true
 
 - id: 2025-11-13-new-glenn-landing
   date: 2025-11-13
@@ -3432,7 +3494,55 @@
       subject: people
       wanted: Chen Dong and the Shenzhou-20 crew, home in the ship meant for the crew who relieved them
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shenzhou-20+crew&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/Shenzhou_20_astronaut_Wang_Jie_after_landing_aboard_Shenzhou_21.png
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_20_astronaut_Wang_Jie_after_landing_aboard_Shenzhou_21.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout; the uploader removed on-screen text and a watermark"
+      width: 900
+      height: 1600
+      caption: Wang Jie of the Shenzhou-20 crew after landing on 14 November 2025 in Shenzhou-21, the ship meant for the crew who relieved him (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. The third of his four links, but the one that shows the crew coming home, so it fills the shot (commons:Shenzhou 20 astronaut Wang Jie after landing aboard Shenzhou 21.png).
+      selected: true
+    - ref: commons:神二十航天员首次亮相1.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B81.png
+      source_page: https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B81.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 666
+      height: 958
+      caption: Wang Jie salutes as the Shenzhou-20 crew meets the press on 23 April 2025, the day before their launch (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. Small, so web only
+      selected: true
+    - ref: commons:神二十航天员首次亮相2.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f9/%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B82.png
+      source_page: https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E4%BA%8C%E5%8D%81%E8%88%AA%E5%A4%A9%E5%91%98%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B82.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 669
+      height: 1062
+      caption: Chen Zhongrui salutes at the Shenzhou-20 crew's meeting with the press, 23 April 2025 (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. Small, so web only
+      selected: true
+    - ref: commons:神舟二十号发射成功 赖岳谦：大陆航天技术已经非常成熟 像“上班下班”一样稳1.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5c/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%8F%B7%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F_%E8%B5%96%E5%B2%B3%E8%B0%A6%EF%BC%9A%E5%A4%A7%E9%99%86%E8%88%AA%E5%A4%A9%E6%8A%80%E6%9C%AF%E5%B7%B2%E7%BB%8F%E9%9D%9E%E5%B8%B8%E6%88%90%E7%86%9F_%E5%83%8F%E2%80%9C%E4%B8%8A%E7%8F%AD%E4%B8%8B%E7%8F%AD%E2%80%9D%E4%B8%80%E6%A0%B7%E7%A8%B31.png
+      source_page: https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%8F%B7%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F_%E8%B5%96%E5%B2%B3%E8%B0%A6%EF%BC%9A%E5%A4%A7%E9%99%86%E8%88%AA%E5%A4%A9%E6%8A%80%E6%9C%AF%E5%B7%B2%E7%BB%8F%E9%9D%9E%E5%B8%B8%E6%88%90%E7%86%9F_%E5%83%8F%E2%80%9C%E4%B8%8A%E7%8F%AD%E4%B8%8B%E7%8F%AD%E2%80%9D%E4%B8%80%E6%A0%B7%E7%A8%B31.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 675
+      height: 765
+      caption: The Long March 2F carrying the Shenzhou-20 crew lifts off from Jiuquan, April 2025 (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. Small, so web only
+      selected: true
 
 - id: 2025-11-27-baikonur-pad-damage
   date: 2025-11-27
@@ -3592,7 +3702,17 @@
       subject: people
       wanted: Michaela Benthaus floating in the capsule, and before the flight
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Michaela+Benthaus&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Michaela_Benthaus%2C_Book_Fair_2026%2C_Frankfurt_%2820261010-P1098185%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michaela_Benthaus,_Book_Fair_2026,_Frankfurt_(20261010-P1098185).jpg
+      credit: Matti Blume
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: CC-Layout, Cc-by-sa-2.0+, GFDL"
+      width: 2333
+      height: 3110
+      caption: Michaela Benthaus at the Frankfurt Book Fair on 10 October 2026, almost ten months after her flight.
+      note: Kalin's pick, from edit mode (commons:Michaela Benthaus, Book Fair 2026, Frankfurt (20261010-P1098185).jpg).
+      hero: true
+      selected: true
     - ref: commons:NewShepard1.jpg
       type: image
       subject: craft
@@ -3604,7 +3724,6 @@
       width: 3024
       height: 4032
       caption: A New Shepard booster at Oshkosh in 2017, the type of rocket Michaela Benthaus flew on in December 2025.
-      hero: true
       picked_by: claude
       selected: true
 
@@ -4401,7 +4520,16 @@
       subject: people
       wanted: Patrick Michel, the mission's chief scientist
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Patrick+Michel+astronomer&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b1/PatrickMichel_OCA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:PatrickMichel_OCA.jpg
+      credit: Actarus77
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5422
+      height: 3034
+      caption: Patrick Michel, Hera's chief scientist, at the Côte d'Azur Observatory in September 2020.
+      note: Kalin's pick, from edit mode (commons:PatrickMichel OCA.jpg).
+      selected: true
 
 - id: 2026-11-25-shenzhou-24-pakistan
   date: 2026-11-25
@@ -4474,9 +4602,22 @@
     - ref: wanted:zeeshan-ali
       type: image
       subject: people
-      wanted: Muhammad Zeeshan Ali in training and aboard Tiangong with Tang Hongbo and Wu Yi, and the launch from Jiuquan (CMSA; check terms)
+      wanted: Muhammad Zeeshan Ali in training and aboard Tiangong with Tang Hongbo and Wu Yi (CMSA; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Shenzhou-24"
       selected: false
+    - ref: commons:Shenzhou-24 Manned Spacecraft Launch a Complete Success, Two Astronaut Crews Meet in Space.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success%2C_Two_Astronaut_Crews_Meet_in_Space.png
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success,_Two_Astronaut_Crews_Meet_in_Space.png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1257
+      height: 892
+      caption: Shenzhou-24 lifts off from Jiuquan in November 2026 with Muhammad Zeeshan Ali, Tang Hongbo and Wu Yi aboard (a frame from China News Service's video).
+      note: Kalin's pick, from edit mode. No people in it, so the crew is still on the list
+      selected: true
 
 - id: 2026-12-05-tianwen-2-kamooalewa
   date: 2026-12-05

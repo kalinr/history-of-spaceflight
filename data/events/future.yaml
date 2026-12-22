@@ -1500,6 +1500,32 @@
       wanted: The engineers with KRUSTY, the little test reactor, or with NASA Glenn's lunar power unit
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=fission%20surface%20power ; Commons: https://commons.wikimedia.org/w/index.php?search=Kilopower&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Kilopower experiment.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Kilopower_experiment.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kilopower_experiment.jpg
+      credit: NASA Glenn
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 5568
+      height: 3712
+      caption: A NASA prototype of Kilopower, the small reactor design tested in Nevada as KRUSTY, September 2017.
+      note: Kalin's pick, from edit mode. No people in it, so the KRUSTY engineers are still on the list
+      selected: true
+    - ref: commons:Kilopower moon render 1 2018.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/Kilopower_moon_render_1_2018.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kilopower_moon_render_1_2018.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 6000
+      height: 6000
+      caption: An artist's idea of a Kilopower reactor on the Moon, with a radiator like an umbrella to shed its heat, 2018.
+      note: Kalin's pick, from edit mode. Artist's concept
+      selected: true
 
 - id: future-china-moonwalk
   date: 2030-01-01
@@ -1884,7 +1910,29 @@
       subject: people
       wanted: The German and French engineers with Idefix, the rover
       where: "DLR's pictures (CC BY-NC-ND 3.0) and CNES (ask) ; Commons: https://commons.wikimedia.org/w/index.php?search=Idefix+rover+DLR&title=Special:MediaSearch&type=image ; Commons has the rover but no people"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Stephan_Ulamec_and_Patrick_Michel_on_21_June_2023_in_Flagstaff%2C_Arizona%2C_USA..jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Stephan_Ulamec_and_Patrick_Michel_on_21_June_2023_in_Flagstaff,_Arizona,_USA..jpg
+      credit: MANARAJu
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1478
+      height: 1108
+      caption: Stephan Ulamec and Patrick Michel, who lead the Idefix rover's science together, celebrate its new name in Flagstaff, Arizona, 21 June 2023.
+      note: Kalin's pick, from edit mode (commons:Stephan Ulamec and Patrick Michel on 21 June 2023 in Flagstaff, Arizona, USA..jpg).
+      selected: true
+    - ref: commons:MMX Rover "IDEFIX" crash-pads and solar panels.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9e/MMX_Rover_%22IDEFIX%22_crash-pads_and_solar_panels.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:MMX_Rover_%22IDEFIX%22_crash-pads_and_solar_panels.jpg
+      credit: Ebottlaender
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5184
+      height: 3456
+      caption: The crash pads that are to protect Idefix's folded solar panels when the rover is dropped onto Phobos, September 2023.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: future-tianwen-3
   date: 2031-01-01
@@ -2077,8 +2125,8 @@
     - ref: wanted:voyager-team-2026
       type: image
       subject: people
-      wanted: The Voyager team at JPL in 2026, such as mission manager Kareem Badaruddin
-      where: "JPL's Voyager news pictures (NASA, mostly public domain): https://www.jpl.nasa.gov/images?search=Voyager ; NASA Images: https://images.nasa.gov/search?q=Voyager%20team"
+      wanted: The Voyager team at JPL, with mission manager Kareem Badaruddin, cheering when Voyager 1 answered in April 2024, or the team in 2026
+      where: "The team in April 2024 (NASA, public domain): https://images.nasa.gov/details/PIA26275 ; JPL's Voyager pictures (NASA, mostly public domain): https://www.jpl.nasa.gov/images/?query=Voyager+team"
       selected: false
 
 - id: future-dragonfly-titan
@@ -2273,13 +2321,70 @@
       subject: people
       wanted: The LISA Pathfinder launch team at ESA's control center
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=LISA+Pathfinder+launch+team&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6c/LISA_Pathfinder_launch_team_at_ESOC_ready_for_liftoff_%2823358299641%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_team_at_ESOC_ready_for_liftoff_(23358299641).jpg
+      credit: ESA/Kris Siewert
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (ESA's Flickr); the file page also gives ESA's own terms as CC BY-SA 3.0 IGO"
+      width: 5692
+      height: 3795
+      caption: The LISA Pathfinder team at ESA's operations center in Darmstadt, Germany, at the last briefing before launch, 30 November 2015.
+      note: Kalin's pick, from edit mode (commons:LISA Pathfinder launch team at ESOC ready for liftoff (23358299641).jpg).
+      selected: true
     - ref: wanted:danzmann
       type: image
       subject: people
       wanted: Karsten Danzmann, one of the leaders of the search for these waves
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Karsten+Danzmann&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Nobelpreis_f%C3%BCr_Physik_Livestream_im_AEI_Hannover_Karsten_Danzmann_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Nobelpreis_f%C3%BCr_Physik_Livestream_im_AEI_Hannover_Karsten_Danzmann_Portrait.jpg
+      credit: Axel Hindemith
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout; restrictions: personality"
+      width: 881
+      height: 966
+      caption: Karsten Danzmann in Hanover in October 2017, at a livestream of the Nobel Prize in Physics, given that year for detecting gravitational waves.
+      note: Kalin's pick, from edit mode (commons:Nobelpreis für Physik Livestream im AEI Hannover Karsten Danzmann Portrait.jpg).
+      selected: true
+    - ref: commons:LISA Pathfinder launch (23412078311).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a8/LISA_Pathfinder_launch_%2823412078311%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23412078311).jpg
+      credit: ESA/K. Siewert
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (ESA's Flickr); the description gives ESA's own terms as CC BY-SA 3.0 IGO"
+      width: 5760
+      height: 3840
+      caption: At work in ESA's control center in Darmstadt on the day LISA Pathfinder launched, 3 December 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:LISA Pathfinder launch (23198798680).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/98/LISA_Pathfinder_launch_%2823198798680%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23198798680).jpg
+      credit: ESA/K. Siewert
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (ESA's Flickr); the description gives ESA's own terms as CC BY-SA 3.0 IGO"
+      width: 5760
+      height: 3840
+      caption: Flight controllers at their consoles in Darmstadt, procedures open on the desk, on LISA Pathfinder's launch day, 3 December 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:LISA Pathfinder launch (23198873140).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/56/LISA_Pathfinder_launch_%2823198873140%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LISA_Pathfinder_launch_(23198873140).jpg
+      credit: ESA/K. Siewert
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (ESA's Flickr); the description gives ESA's own terms as CC BY-SA 3.0 IGO"
+      width: 5760
+      height: 3840
+      caption: A lighter moment in the Darmstadt control room on LISA Pathfinder's launch day, 3 December 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: future-newathena
   date: 2039-01-01
@@ -2606,13 +2711,35 @@
       subject: people
       wanted: The people who watch for collisions, at their screens
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Combined+Space+Operations+Center+operators&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Combined_Space_Operations_Center_-_Combat_Delta_1-5_Operators_Monitoring_Space_Effects_Displays_%289718607%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Combined_Space_Operations_Center_-_Combat_Delta_1-5_Operators_Monitoring_Space_Effects_Displays_(9718607).jpg
+      credit: U.S. Space Force photo by David Dozoretz
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Space Force, PD-USSF"
+      width: 4000
+      height: 2667
+      caption: Space Force operators at a display of Earth and the orbits around it, at the Combined Space Operations Center in Vandenberg, California, 28 May 2026.
+      note: Kalin's pick, from edit mode. The source says they monitor "space effects", not collisions, so the caption doesn't claim it (commons:Combined Space Operations Center - Combat Delta 1-5 Operators Monitoring Space Effects Displays (9718607).jpg).
+      selected: true
     - ref: wanted:kessler
       type: image
       subject: people
       wanted: Donald Kessler, who saw it coming
       where: NASA's Orbital Debris Program Office (ask); nothing free on Commons
       selected: false
+    - ref: commons:Straight on medium close-up of USAF AIRMAN First Class Mary Colin, a Satellite Systems Controller with the 4th Space Operations Squadron (SOPS), Schriever Air Force Base, Colorado. - DPLA - 46ebd7f2a4e49d14c9fca8809a0aa757.jpeg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Straight_on_medium_close-up_of_USAF_AIRMAN_First_Class_Mary_Colin%2C_a_Satellite_Systems_Controller_with_the_4th_Space_Operations_Squadron_%28SOPS%29%2C_Schriever_Air_Force_Base%2C_Colorado._-_DPLA_-_46ebd7f2a4e49d14c9fca8809a0aa757.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Straight_on_medium_close-up_of_USAF_AIRMAN_First_Class_Mary_Colin,_a_Satellite_Systems_Controller_with_the_4th_Space_Operations_Squadron_(SOPS),_Schriever_Air_Force_Base,_Colorado._-_DPLA_-_46ebd7f2a4e49d14c9fca8809a0aa757.jpeg
+      credit: U.S. Air Force/TSgt Scott Wagers (National Archives)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military"
+      width: 2980
+      height: 1980
+      caption: Airman First Class Mary Colin, a satellite controller with the 4th Space Operations Squadron in Colorado, October 1998.
+      note: Kalin's pick, from edit mode. Her squadron flew satellites rather than tracking debris. The title says Schriever, Colorado; the archive's record lists Vandenberg as the base
+      selected: true
 
 # ------------------------------------------------------------------ Someday
 
@@ -3520,7 +3647,29 @@
       subject: people
       wanted: Claudio Maccone, who has pushed for it for decades, or Frank Drake, who told him about it
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Claudio+Maccone&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Frank+Drake&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Claudio_Maccone_on_March_14_2017_at_age_69.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Claudio_Maccone_on_March_14_2017_at_age_69.jpg
+      credit: Nicolo.antonietti
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2108
+      height: 2811
+      caption: Claudio Maccone in 2017. He has pushed for a mission to the Sun's focus since the 1990s.
+      note: Kalin's pick, from edit mode (commons:Claudio Maccone on March 14 2017 at age 69.jpg).
+      selected: true
+    - ref: commons:Frank Drake and Steve Jurvetson (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/Frank_Drake_and_Steve_Jurvetson_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frank_Drake_and_Steve_Jurvetson_(cropped).jpg
+      credit: Steve Jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 1001
+      height: 808
+      caption: Frank Drake, the SETI pioneer who told Claudio Maccone about the idea in 1987, photographed in 2019.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: future-interstellar-probe
   future:
@@ -3678,7 +3827,29 @@
       subject: people
       wanted: Carl Sagan, who worked out how it might be done, or Bruce Jakosky, who showed how much air Mars has lost
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Carl+Sagan+Viking&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Bruce%20Jakosky"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/Sagan_large.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sagan_large.jpg
+      credit: "Cosmos: A Personal Voyage/Druyan-Sagan Associates, Inc."
+      license: unknown
+      license_note: "Commons calls it a public-domain NASA/JPL photo, but NASA's own page credits Cosmos: A Personal Voyage/Druyan-Sagan Associates (https://www.nasa.gov/image-article/sagan-viking/), and the Library of Congress lists a 1980 photo of the same scene by Bill Ray (https://www.loc.gov/item/cosmos000105/), so it's probably not NASA's to give away"
+      width: 3678
+      height: 2468
+      caption: Carl Sagan with a model of the Viking lander in Death Valley, California, in a picture from his 1980 series Cosmos.
+      note: Kalin's pick, from edit mode. Rights in doubt, see license_note (commons:Sagan large.jpg).
+      selected: true
+    - ref: commons:Murray-sagan.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/Murray-sagan.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Murray-sagan.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 400
+      height: 291
+      caption: Bruce Murray and Carl Sagan study a map of Mars in Murray's office in 1976, when Sagan was in Pasadena to work on the Viking mission.
+      note: Kalin's pick, from edit mode. Small, so web only
+      selected: true
 
 - id: future-generation-ship
   future:

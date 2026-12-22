@@ -265,6 +265,9 @@ def write_changes_js(assets, events_now, videos_now, web_ids):
                               rnd.get("later_base"))
         if items is not None:
             data = {"round": rnd["id"], "base": rnd["base"][:7], "started": rnd.get("started"), "items": items}
+        else:      # a shallow clone (`git clone --depth 1`): it left the pages' list empty on 2026-12-21
+            print(f"WARNING: \"What changed\" will be empty: this clone doesn't have the round's first commit, "
+                  f"{rnd['base'][:7]}. Run `git fetch --unshallow origin main`, then build again.", file=sys.stderr)
     text = ("// What changed in the data since the current edit round began (scripts/edit_mode.py).\n"
             "// Edit mode highlights these on the pages. Rewritten by every build.\n"
             "window.HSF_CHANGES = " + json.dumps(data, ensure_ascii=False, default=str, indent=None) + ";\n")
