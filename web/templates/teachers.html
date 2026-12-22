@@ -257,7 +257,7 @@
 
 <section class="wrap teach-sec" id="feedback" aria-labelledby="feedback-h">
   <h2 id="feedback-h">Tell us how it went</h2>
-  <p>This is a new part of the site, made without a classroom to test it in. If you use anything here, we'd love to hear what worked, what didn't and what you wish it had.{% if feedback_url %} <a href="{{ feedback_url }}">Send feedback</a>{% if not has_form %} (on GitHub, which needs a free account){% endif %}.{% endif %}</p>
+  <p>This is a new part of the site, made without a classroom to test it in. If you use anything here, we'd love to hear what worked, what didn't and what you wish it had.{% if feedback_url %} <a href="{{ feedback_url }}" target="_blank" rel="noopener">Send feedback</a>{% if not has_form %} (on GitHub, which needs a free account){% endif %}.{% endif %}</p>
 </section>
 
 <script type="application/json" id="builder-config">{{ builder | tojson }}</script>

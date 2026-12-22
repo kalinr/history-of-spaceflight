@@ -632,3 +632,6 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > I'll wait a couple hours to see if the starship is caught today before responding to the mission check
 
 (with the link to the new feedback form)
+
+> Okay, I sent one feedback form.
+> While youre in there, can you change the feedback links so that they open in a new tab

@@ -2,7 +2,7 @@
 
 *(Kalin, 2026-12-22: a Google Form instead of a new Gmail account.)* Every page's "Report it" link and the teacher page's "Send feedback" open one Google Form. Answers land in a Google Sheet in Kalin's Drive, and once a week a scheduled run of Claude reads the new ones. The rules below are the run's full instructions.
 
-**Status (2026-12-22):** Kalin made the form and the site's links open it (`feedback_form` in `web/site.yaml`). The Sheet's address is in the scheduled task, not here, because this repo is public. Next: a test answer, one supervised run, then the weekly schedule.
+**Status (2026-12-22):** Kalin made the form and the site's links open it (`feedback_form` in `web/site.yaml`). The Sheet's address is in the scheduled task, not here, because this repo is public. The links open in a new tab. Kalin sent a test answer the same day.
 
 ## The form
 
@@ -23,7 +23,7 @@
 **If a question changes:** wording and help text are free to change. The seven choices are matched word for word by the teacher link (`teacher_kind` in `web/site.yaml`), and deleting and remaking question 1 or 2 changes its entry number there.
 
 ## The weekly run
-1. Read `CLAUDE.md`, then `docs/automation/feedback-log.md` for the last answer handled. Read the Sheet through the Google Drive connector and take only the newer rows. Read no other file in Drive.
+1. Read `CLAUDE.md`, then `docs/automation/feedback-log.md` for the last answer handled. Get the Sheet through the Google Drive connector's file download, as CSV: the plain read can return only a sample of the rows. Take only the rows newer than the log's last one (times are Kalin's, Eastern). Read no other file in Drive.
 2. No new rows: say so in one sentence and stop. Don't commit anything.
 3. Skip spam and empty answers without looking into them. Only count them.
 4. Check each claim against the page's data and sources, then sort it below.
