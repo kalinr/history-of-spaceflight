@@ -12,6 +12,9 @@
 // chat with Claude, who runs scripts/apply_edits.py on them. Nothing here writes to the
 // site or the repo.
 //
+// "Find pictures" (Kalin, 2026-12-21) shows the shots still missing on each event page, with
+// searches and a box for links; /find-pictures/ lists them all.
+//
 // "What changed" highlights the pieces the data changed since the current edit round began
 // (assets/edit-changes.js, written by the build from scripts/edit_mode.py), with the old
 // text in the panel, so a round can be reviewed where it was asked for.
@@ -21,7 +24,8 @@
   window.HSF_EDIT = true;
 
   const ASSETS = ((document.currentScript && document.currentScript.src) || "").replace(/edit\.js(\?.*)?$/, "");
-  const K = { edits: "hsf-edits-v1", last: "hsf-edits-last", on: "hsf-edit-on", changes: "hsf-show-changes", outlines: "hsf-outlines" };
+  const K = { edits: "hsf-edits-v1", last: "hsf-edits-last", on: "hsf-edit-on", changes: "hsf-show-changes", outlines: "hsf-outlines",
+    finder: "hsf-finder-open", findFilter: "hsf-find-filter" };
   const EMPTY_FP = "da39a3ee";
   const FORMAT = "hsf-edits/1";
   const TIERS = [[6, "6 Book"], [5, "5 Video"], [4, "4 PDF"], [3, "3 Web"], [2, "2 Text (leaves the web)"], [1, "1 Tweets (leaves the web)"], [0, "0 Not used (leaves the web)"]];
@@ -30,7 +34,7 @@
     summary: "Summary", craft: "Craft", people: "People", date: "Date", moments: "Moment", quote: "Quote",
     "quote-credit": "Quote credit", image: "Picture", film: "Film", doc: "Read more link", video: "Video",
     source: "Source", section: "Section", event: "Whole event", gallery: "Picture order",
-    "moments-order": "Moment order", "add-moment": "New moment", note: "Note", page: "Page note", tier: "Tier",
+    "moments-order": "Moment order", "add-moment": "New moment", note: "Note", page: "Page note", tier: "Tier", find: "Pictures found",
   };
   // Pieces scripts/apply_edits.py writes itself; other wording goes to Claude to apply by hand.
   const AUTO_WORDING = new Set(["title", "teaser", "goal", "cause", "meaning", "craft", "moments", "quote", "image", "film", "doc", "video"]);
@@ -63,7 +67,7 @@
   const find = key => data.edits.find(e => e.key === key);
   const drop = key => { data.edits = data.edits.filter(e => e.key !== key); };
   const hasAction = e => e.text != null || e.ask || e.remove || e.hero || e.order || e.start != null ||
-    e.end != null || e.tier != null || e.add || e.rule;
+    e.end != null || e.tier != null || e.add || e.rule || (e.links && e.links.length);
   const put = e => {
     drop(e.key);
     if (hasAction(e)) { e.at = new Date().toISOString(); data.edits.push(e); }
@@ -99,6 +103,7 @@
   const eventTitle = ev => {
     if (!ev) return "";
     const t = document.querySelector(`[data-ev="${CSS.escape(ev)}"] [data-f="title"]`);
+    if (!t && findEvent(ev)) return findEvent(ev).title;
     return t ? (t.dataset.hsfOrig || t.textContent).trim() : ev;
   };
   // Where a piece's visible text lives (a caption inside a figure, a link inside a heading).
@@ -263,6 +268,7 @@
       }
     }
     renderEventBar();
+    syncFinder();
     refreshTray();
   };
 
@@ -476,9 +482,15 @@
     for (const c of showChanges ? CHANGES.filter(c => c.ev === ev && ["tier", "gallery", "video-order", "event"].includes(c.f)) : []) {
       notes.push(`${c.label} ${c.kind} this round (${c.by === "kalin" ? "you" : "Claude"}): ${short(c.old, 40)} → ${short(c.new, 40)}`);
     }
-    bar.replaceChildren(
+    bar.replaceChildren(...[
       h("strong", { text: "Edit · whole event" }),
       h("button", { type: "button", text: `Tier ${art.dataset.tier} / note for Claude…`, onclick: () => openEditor(bar, { f: "event", key: `${ev}|event|`, ev, orig: "", fp: undefined }) }),
+      h("button", { type: "button", "data-a": "find", text: "Find pictures…", onclick: () => {
+        const f = art.querySelector("hsf-finder");
+        if (!f) return;
+        f.querySelector("details").open = true;
+        f.scrollIntoView({ block: "start" });
+      } }),
       missing.length ? h("span", { class: "hsf-l", text: "Add:" }) : null,
       ...missing.map(f => h("button", { type: "button", text: LABELS[f], onclick: () => {
         // Show the empty section where it would go, then edit it there.
@@ -487,8 +499,218 @@
         const p = art.querySelector(`[data-f="${f}"]`);
         if (p) { p.scrollIntoView({ block: "center" }); openEditor(p); }
       } })),
-      notes.length ? h("span", { class: "hsf-evnotes", text: notes.join(" · ") }) : null);
+      notes.length ? h("span", { class: "hsf-evnotes", text: notes.join(" · ") }) : null].filter(Boolean));
   }
+
+  // ------------------------------------------------------------ finding pictures
+  // The shots still to find, with searches and a box for links (Kalin, 2026-12-21): above the
+  // pictures on every event page, and all together on /find-pictures/. The data is
+  // assets/find-pictures.js, written by scripts/find_pictures.py. What's pasted saves itself
+  // into the tray as `find` entries; scripts/finds_to_spec.py reads the links from the batch.
+  const FIND_PAGE = "find-pictures/";
+  let FIND = null;
+  const findEvent = id => FIND && FIND.events.find(x => x.id === id);
+  const findKey = (ev, ref) => `${ev}|find|${ref || ""}`;
+  const shotDone = (ev, ref) => {
+    const e = find(findKey(ev, ref));
+    return !!e && (!!e.remove || (e.links || []).some(u => readLink(u, findEvent(ev)).ok));
+  };
+  const decode = s => { try { return decodeURIComponent(s); } catch { return s; } };
+
+  // What a pasted link is, in step with classify() in scripts/finds_to_spec.py. `ok` false
+  // means there's no picture in it, so the shot doesn't count as found.
+  function readLink(raw, ev) {
+    let u = raw;
+    const inner = u.match(/^https?:\/\/(?:www\.)?google\.[a-z.]+\/imgres\?.*?\bimgurl=([^&]+)/);
+    if (inner) u = decode(inner[1]);
+    const bad = text => ({ ok: false, text });
+    let host = "";
+    try { host = new URL(u).hostname.replace(/^www\./, ""); } catch { return bad("Not a link"); }
+    if (/^(google\.[a-z.]+|bing\.com|duckduckgo\.com)$/.test(host)) return bad("A web search page. Open the picture's own page and paste that.");
+    if (/gstatic\.com$/.test(host)) return bad("Google's tiny copy. Open the picture's own page and paste that.");
+    if (host === "spacesnaps.com") return bad("SpaceSnaps is a finder only. Paste the same picture from NASA or Commons.");
+    const have = ref => ev && ev.have.some(x => x.toLowerCase() === ref.toLowerCase());
+    const already = { ok: false, text: "Already on this page" };
+    let m = u.match(/^https?:\/\/images\.nasa\.gov\/details[/-]([^?#\s]+)/) || u.match(/^https?:\/\/images-assets\.nasa\.gov\/(?:image|video)\/([^/?#\s]+)\//);
+    if (m) {
+      const id = decode(m[1]);
+      if (have("nasa:" + id) || have("https://images.nasa.gov/details/" + id)) return already;
+      return { ok: true, text: `NASA ${id}`, thumb: `https://images-assets.nasa.gov/image/${encodeURIComponent(id)}/${encodeURIComponent(id)}~thumb.jpg` };
+    }
+    if (host === "images.nasa.gov") return bad("NASA's search page. Click the picture, then paste that page's address.");
+    m = u.match(/\/media\/File:([^?#\s]+?)(?:\/\d+)?$/) || u.match(/^https?:\/\/commons\.(?:m\.)?wikimedia\.org\/wiki\/File:([^?#\s]+)/) ||
+      u.match(/^https?:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?\w\/\w\w\/([^/?#]+)/);
+    if (m) {
+      const name = decode(m[1]).replace(/_/g, " ");
+      if (have("commons:" + name) || have("https://commons.wikimedia.org/wiki/File:" + name.replace(/ /g, "_"))) return already;
+      return { ok: true, text: `Commons: ${short(name, 60)}`, thumb: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(name)}?width=250` };
+    }
+    if (/^commons\.(m\.)?wikimedia\.org$/.test(host)) return bad("A Commons search or category page. Open the picture's own page (its address has File: in it) and paste that.");
+    if (ev && ev.have.includes(u)) return already;
+    if (host === "archive.org") return { ok: true, text: "Internet Archive" };
+    if (host === "loc.gov") return { ok: true, text: "Library of Congress" };
+    if (host === "flickr.com") return /\/photos\/[^/]+\/\d+/.test(u) ? { ok: true, text: "Flickr photo" } : bad("Not a single Flickr photo. Open the photo and paste its address.");
+    if (/\.(jpe?g|png|gif|webp|tiff?)([?#/]|$)/i.test(u)) return { ok: true, text: `Picture on ${host}: shown as "License unknown" unless Claude can trace it`, thumb: u };
+    return { ok: true, text: `Page on ${host}: Claude will look for the picture on it` };
+  }
+
+  const out = (label, url, hint) => h("a", { class: "hsf-go", href: url, target: "_blank", rel: "noopener", title: hint || null, text: label });
+  const byName = n => [
+    out("NASA", `https://images.nasa.gov/search?q=${encodeURIComponent(n)}&media=image`),
+    out("Commons", `https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(n)}&title=Special:MediaSearch&type=image`)];
+
+  // One shot to find (or, with no shot, "any other picture" for the event). Saves as you type.
+  function shotCard(ev, shot) {
+    const ref = shot ? shot.ref : "", key = findKey(ev.id, ref);
+    const links = h("textarea", { rows: "1", class: "hsf-paste", placeholder: "Paste picture links here (as many as you like)", "aria-label": `Links for: ${shot ? shot.wanted : "any other picture"}` });
+    const note = h("input", { type: "text", placeholder: "Note for Claude (optional)", "aria-label": "Note for Claude" });
+    const gone = shot ? h("input", { type: "checkbox" }) : null;
+    const list = h("ul", { class: "hsf-links" });
+    const card = h("div", { class: `hsf-shot${shot ? "" : " hsf-any"}`, "data-key": key });
+    const urls = () => links.value.split(/\s+/).filter(Boolean);
+    const show = () => {
+      list.replaceChildren(...urls().map(u => {
+        const r = readLink(u, ev);
+        const img = r.thumb ? h("img", { src: r.thumb, alt: "", loading: "lazy", referrerpolicy: "no-referrer" }) : null;
+        if (img) img.onerror = () => img.remove();
+        return h("li", { class: r.ok ? "ok" : "bad" }, img, h("span", { text: `${r.ok ? "✓" : "✗"} ${r.text}` }));
+      }));
+      links.rows = Math.min(8, Math.max(1, urls().length));
+      card.classList.toggle("done", shotDone(ev.id, ref));
+      card.classList.toggle("gone", !!gone && gone.checked);
+    };
+    const save = () => {
+      const good = [...new Set(urls().filter(u => /^https?:\/\//.test(u)))];
+      put({ key, ev: ev.id, f: "find", page: `${ev.id}/`, label: LABELS.find, event: straight(ev.title), ref: ref || undefined,
+            was: shot ? shot.wanted : undefined, links: good.length ? good : undefined,
+            ask: note.value.trim() || undefined, remove: gone && gone.checked ? true : undefined });
+      show();
+      countFinder();
+    };
+    // Back to what the tray holds (another tab, a cleared tray), unless it's being typed in.
+    card.hsfSync = () => {
+      if (card.contains(document.activeElement) && /^(TEXTAREA|INPUT)$/.test(document.activeElement.tagName)) return;
+      const e = find(key) || {};
+      links.value = (e.links || []).join("\n");
+      note.value = e.ask || "";
+      if (gone) gone.checked = !!e.remove;
+      show();
+    };
+    links.addEventListener("input", save);
+    note.addEventListener("input", save);
+    if (gone) gone.addEventListener("change", save);
+    card.append(...(shot ? [
+      h("p", { class: "hsf-what" }, shot.people ? null : h("span", { class: "hsf-kind", text: "not people" }), shot.wanted),
+      h("p", { class: "hsf-gos" }, shot.links.map(([l, hint, u]) => out(l, u, hint)), shot.rest ? h("span", { class: "hsf-hint", text: shot.rest }) : null),
+    ] : [
+      h("p", { class: "hsf-what", text: ev.shots.length ? "Any other picture for this event" : "Any picture for this event" }),
+      ev.look ? h("p", { class: "hsf-hint", text: ev.look }) : null,
+      h("p", { class: "hsf-gos" }, ev.searches.map(([l, hint, u]) => out(l, u, hint))),
+      ev.names.length ? h("p", { class: "hsf-gos hsf-names" }, h("span", { class: "hsf-l", text: "By name:" }),
+        ev.names.map(n => h("span", { class: "hsf-name" }, n, " ", byName(n)))) : null,
+    ]).filter(Boolean), links, list, h("div", { class: "hsf-shot-foot" }, note, gone ? h("label", { class: "hsf-check" }, gone, " Not needed") : null));
+    card.hsfSync();
+    return card;
+  }
+
+  const peopleLine = ev => `${ev.pics} picture${ev.pics === 1 ? "" : "s"} here, ${ev.ppl || "none"} of people`;
+  const toFind = (ev, all) => ev.shots.filter(s => (all || s.people) && !shotDone(ev.id, s.ref));
+  const syncFinder = () => { document.querySelectorAll(".hsf-shot").forEach(c => c.hsfSync && c.hsfSync()); countFinder(); };
+  let countFinder = () => {};
+
+  // On an event's page: above its pictures.
+  function renderFinder() {
+    const art = document.querySelector("article[data-ev][data-tier]");
+    const ev = art && findEvent(art.dataset.ev);
+    if (!ev || art.querySelector("hsf-finder")) return;
+    const box = h("details", {}, h("summary", {}, h("strong", { text: "Find pictures" }), " ", h("span", { class: "hsf-sum" })));
+    box.open = get(K.finder, true);
+    box.addEventListener("toggle", () => set(K.finder, box.open));
+    const next = h("a", { class: "hsf-next" });
+    box.append(h("div", { class: "hsf-shots" }, ev.shots.map(s => shotCard(ev, s)), shotCard(ev, null)),
+      h("p", { class: "hsf-finder-foot" }, next, h("a", { href: pageHref(FIND_PAGE), text: "All missing shots on one page" }),
+        h("span", { class: "hsf-hint", text: "Links save as you paste. Send them with Copy for Claude, like any edit." })));
+    // Its own tag name, so the notes' selectors (cssPath counts tags) don't shift.
+    const el = h("hsf-finder", { class: "hsf-ui wrap" }, box);
+    const band = art.querySelector(".gallery-band");
+    if (band) band.before(el); else art.querySelector(".event-grid").after(el);
+    countFinder = () => {
+      const left = toFind(ev, true).length;
+      box.querySelector(".hsf-sum").textContent = `${left ? `${left} to find · ` : ""}${peopleLine(ev)}`;
+      const i = FIND.events.indexOf(ev), after = FIND.events.slice(i + 1).find(x => toFind(x).length);
+      next.hidden = !after;
+      if (after) { next.href = pageHref(`${after.id}/`) + "#find"; next.textContent = `Next page missing a people shot: ${after.date}, ${short(after.title, 60)} →`; }
+      const jump = art.querySelector(".hsf-evbar [data-a=find]");
+      if (jump) jump.textContent = left ? `Find pictures (${left})…` : "Find pictures…";
+    };
+    countFinder();
+    if (location.hash === "#find") { box.open = true; el.scrollIntoView({ block: "start" }); }
+  }
+
+  // The one page: every missing shot, book events first.
+  function renderFindPage() {
+    const root = document.querySelector("#find-root");
+    if (!root) return;
+    const F = Object.assign({ show: "people", order: "book", era: "", todo: true }, get(K.findFilter, {}));
+    const eras = [...new Set(FIND.events.map(e => e.era))];
+    const pick = (name, label, options) => {
+      const s = h("select", {}, options.map(([v, t]) => h("option", { value: v, text: t })));
+      s.value = F[name];
+      s.onchange = () => { F[name] = s.value; set(K.findFilter, F); draw(); };
+      return h("label", {}, h("span", { class: "hsf-l", text: label }), s);
+    };
+    const todo = h("input", { type: "checkbox" });
+    todo.checked = F.todo;
+    todo.onchange = () => { F.todo = todo.checked; set(K.findFilter, F); draw(); };
+    const count = h("p", { class: "hsf-count-line", role: "status" });
+    const list = h("div", { class: "hsf-find-list" });
+    root.replaceChildren(h("div", { class: "hsf-ui hsf-find-bar" },
+      pick("show", "Show", [["people", "Shots of people to find"], ["none", "Pages with no picture of people"], ["shots", "Every shot to find"], ["all", "Every page"]]),
+      pick("order", "Order", [["book", "Book events first"], ["only", "Book events only"], ["date", "By date"]]),
+      pick("era", "Era", [["", "All"], ...eras.map(e => [e, e])]),
+      h("label", { class: "hsf-check" }, todo, " Hide what I've done"), count), list);
+    countFinder = () => {
+      const all = FIND.events.flatMap(e => e.shots.filter(s => s.people).map(s => [e, s]));
+      const done = all.filter(([e, s]) => shotDone(e.id, s.ref)).length;
+      const book = all.filter(([e, s]) => e.tier === 6 && !shotDone(e.id, s.ref)).length;
+      count.textContent = `${list.childElementCount} page${list.childElementCount === 1 ? "" : "s"} listed. Of ${all.length} shots of people, ${done} done, ${all.length - done} to go (${book} for the book).`;
+    };
+    const draw = () => {
+      let evs = FIND.events.filter(e => (!F.era || e.era === F.era) && (F.order !== "only" || e.tier === 6));
+      const shotsOf = e => e.shots.filter(s => (F.show !== "people" || s.people) && !(F.todo && shotDone(e.id, s.ref)));
+      evs = evs.filter(e => F.show === "all" || (F.show === "none" ? !e.ppl && !(F.todo && data.edits.some(x => x.f === "find" && x.ev === e.id && shotDone(e.id, x.ref))) : shotsOf(e).length));
+      if (F.order === "book") evs = [...evs.filter(e => e.tier === 6), ...evs.filter(e => e.tier !== 6)];
+      const src = t => /^https?:/.test(t) ? t : ROOT + t;
+      list.replaceChildren(...evs.map(e => h("section", { class: "hsf-ui hsf-find-ev" },
+        h("div", { class: "hsf-find-head" },
+          e.thumb ? h("img", { src: src(e.thumb), alt: "", loading: "lazy" }) : h("span", { class: "hsf-nopic", text: "No picture" }),
+          h("div", {}, h("span", { class: "hsf-ev", text: `${e.date}${e.tier === 6 ? " · Book" : ""}` }),
+            h("h2", {}, h("a", { href: pageHref(`${e.id}/`), text: e.title })), h("span", { class: "hsf-ev", text: peopleLine(e) }))),
+        h("div", { class: "hsf-shots" }, shotsOf(e).map(s => shotCard(e, s)), more(e)))));
+      if (!evs.length) list.append(h("p", { class: "hsf-ui", text: "Nothing left to find with these settings." }));
+      countFinder();
+    };
+    // "Any other picture" stays folded unless it's all there is, or already used.
+    const more = e => {
+      const box = h("details", { class: "hsf-more" }, h("summary", { text: "Other searches, or any other picture" }));
+      const fill = () => { if (!box.querySelector(".hsf-shot")) box.append(shotCard(e, null)); };
+      if (F.show === "none" && !e.shots.some(s => s.people) || find(findKey(e.id, ""))) { box.open = true; fill(); }
+      box.addEventListener("toggle", fill);
+      return box;
+    };
+    draw();
+  }
+
+  const loadFinder = () => {
+    if (PAGE !== FIND_PAGE && !document.querySelector("article[data-ev][data-tier]")) return;
+    const s = h("script", { src: ASSETS + "find-pictures.js" });
+    s.onload = () => {
+      FIND = window.HSF_FIND;
+      if (!FIND) return;
+      if (PAGE === FIND_PAGE) renderFindPage(); else renderFinder();
+    };
+    document.head.append(s);
+  };
 
   // ------------------------------------------------------------ notes on anything
   let picking = false;
@@ -550,7 +772,7 @@
     return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}`;
   };
   const KEEP = ["key", "ev", "event", "page", "f", "label", "ref", "yt", "s", "fp", "was", "text", "ask", "rule", "remove", "hero",
-                "order", "was_order", "start", "end", "tier", "add", "source", "selector", "snippet", "element", "at"];
+                "order", "was_order", "start", "end", "tier", "add", "links", "source", "selector", "snippet", "element", "at"];
   const tidy = e => Object.fromEntries(KEEP.filter(k => e[k] !== undefined && e[k] !== null && e[k] !== "").map(k => [k, e[k]])
     .concat(e.text === "" ? [["text", ""]] : []));
   const batchJSON = () => {
@@ -602,7 +824,9 @@
   const describe = e => {
     const bits = [];
     if (e.tier != null) bits.push(`tier → ${e.tier}`);
-    if (e.remove) bits.push("remove");
+    const good = (e.links || []).filter(u => readLink(u, findEvent(e.ev)).ok).length;
+    if (e.links) bits.push(`${good} link${good === 1 ? "" : "s"}${good < e.links.length ? ` (${e.links.length - good} not usable)` : ""}${e.was ? ` for “${short(e.was, 60)}”` : ""}`);
+    if (e.remove) bits.push(e.f === "find" ? `not needed: “${short(e.was, 60)}”` : "remove");
     if (e.hero) bits.push("make main picture");
     if (e.order) bits.push("new order");
     if (e.start != null || e.end != null) bits.push(`times ${e.start || "–"} to ${e.end || "–"}`);
@@ -681,6 +905,7 @@
       h("ul", {},
         li("Click anything outlined to edit it: type your own wording, ask Claude for a change, or both."),
         li("Pictures: caption, remove, make main picture, move left or right. Videos: caption, start and stop times, remove. Moments: remove, move, and add new ones from the Moments heading."),
+        li("Find pictures, above the pictures: the shots still missing, with searches. Paste links to the pictures you like; they save as you paste. Pictures to find, down here, lists every missing shot on one page."),
         li("The bar under the event's title sets its tier, takes a note about the whole event, and adds a missing section."),
         li("Note on… then click anything else (or Alt+click it) for a note on any part of any page, design included. Page note is for the page as a whole."),
         li("Yellow = your wording, blue = a note for Claude, red = to remove, green = changed in the current round."),
@@ -695,7 +920,7 @@
   function refreshTray() {
     if (!tray) return;
     const keys = new Set(targets().map(keyOf));
-    const here = data.edits.filter(e => e.page === PAGE || keys.has(e.key)).length;
+    const here = data.edits.filter(e => e.page === PAGE || keys.has(e.key) || (PAGE === FIND_PAGE && e.f === "find")).length;
     tray.querySelector(".hsf-count").textContent =
       `${data.edits.length} edit${data.edits.length === 1 ? "" : "s"}${data.edits.length ? ` (${here} here)` : ""}`;
     const ch = tray.querySelector("[data-a=changes]");
@@ -713,6 +938,7 @@
       b("note", "Note on…", () => setPicking(!picking), "Then click anything on the page"),
       b("page", "Page note", openPageNote),
       b("changes", "What changed", showChangesList),
+      b("finder", "Pictures to find", () => { location.href = pageHref(FIND_PAGE); }, "Every missing shot on one page"),
       b("outlines", "Outlines", () => { const v = !body.classList.contains("hsf-outlines"); body.classList.toggle("hsf-outlines", v); set(K.outlines, v); }),
       b("help", "?", showHelp, "How edit mode works"),
       b("exit", "Exit", () => window.HSF_EDIT_TOGGLE()));
@@ -727,6 +953,21 @@
   buildTray();
   renderAll();
   loadChanges();
+  loadFinder();
+  // Another tab of the site changed the tray: take its version, so neither overwrites the other.
+  window.addEventListener("storage", e => {
+    if (e.key !== K.edits) return;
+    data = get(K.edits, { edits: [] });
+    if (!data || !Array.isArray(data.edits)) data = { edits: [] };
+    renderAll();
+  });
+  // The one page of missing shots always has edit mode on, and turns it on for the pages it links to.
+  if (PAGE === FIND_PAGE) {
+    try { localStorage.setItem(K.on, "1"); localStorage.setItem("hsf-edit-unlocked", "1"); } catch { /* storage refused */ }
+  }
   // site.js calls this when E is pressed while edit mode is on.
-  window.HSF_EDIT_TOGGLE = () => { try { localStorage.setItem(K.on, "0"); } catch { /* */ } location.reload(); };
+  window.HSF_EDIT_TOGGLE = () => {
+    try { localStorage.setItem(K.on, "0"); } catch { /* storage refused */ }
+    if (PAGE === FIND_PAGE) location.href = pageHref(""); else location.reload();
+  };
 })();

@@ -5,8 +5,14 @@ Turn the links Kalin pasted into the image map into a draft spec for media_add.p
     python3 scripts/finds_to_spec.py finds.json > spec.yaml    # then edit captions, then:
     python3 scripts/media_add.py spec.yaml --append
 
+    python3 scripts/finds_to_spec.py data/edits/batches/<batch>.json > spec.yaml   # links from edit mode
+
 finds.json is the image map's `finds` collection as Claude read it with the artifact
-tools: {"<event id>": "<the links, one per line>"} (a list of links works too).
+tools: {"<event id>": "<the links, one per line>"} (a list of links works too). Or it's a
+batch from the pages' edit mode (Kalin, 2026-12-21; PLAN, Phase 3, "Finding pictures in edit
+mode"), whose `find` entries hold the links Kalin pasted under each shot to find: the first
+new link of a shot gets `fill: wanted:<slug>`, so media_add.py puts it into that item, and
+his note is printed above it.
 
 For each link it works out what it is (a NASA Image Library page, a Commons file in any of
 its URL forms, an Internet Archive item, a Library of Congress item, or some other site),
@@ -47,7 +53,15 @@ def classify(u):
     u = u.strip()
     if not u.startswith("http"):
         return None
-    m = re.match(r"https://images\.nasa\.gov/details/([^?#\s]+)", u)
+    if re.match(r"https?://(?:www\.)?google\.[a-z.]+/imgres", u):     # Google Images: the picture's own address is inside
+        inner = urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
+        u = (inner.get("imgurl") or inner.get("imgrefurl") or [""])[0]
+    if re.match(r"https?://(?:www\.)?(google\.[a-z.]+|bing\.com|duckduckgo\.com)/", u) or not u:
+        return "skip", "a web search page, not a picture"
+    if re.match(r"https?://images\.nasa\.gov/(search|\?|$)", u):
+        return "skip", "a NASA search page, not a picture"
+    m = (re.match(r"https?://images\.nasa\.gov/details[/-]([^?#\s]+)", u)
+         or re.match(r"https?://images-assets\.nasa\.gov/(?:image|video)/([^/?#\s]+)/", u))
     if m:
         return "nasa", urllib.parse.unquote(m.group(1))
     m = (re.search(r"/media/File:([^?#\s]+?)(?:/\d+)?$", u)
@@ -193,6 +207,24 @@ def web_item(url):
             "_title": "", "_description": ""}
 
 
+def nasa_any_case(ident):
+    """A NASA Image Library item. Its IDs are case-sensitive (S70-15530 but s70-35368), so try
+    the other cases before giving up; one bad link mustn't stop the rest."""
+    why = "not found"
+    for i in dict.fromkeys((ident, ident.lower(), ident.upper())):
+        try:
+            return nasa_item(i)
+        except Exception as e:
+            why = str(e)[:80]
+    return {"ref": f"nasa:{ident}", "_error": f"not found in NASA's library ({why})"}
+
+
+def from_batch(batch):
+    """[(event id, the wanted shot's ref or None, Kalin's note, links)] from an edit-mode batch."""
+    return [(e["ev"], e.get("ref"), " ".join(str(e.get("ask") or "").split()), e["links"])
+            for e in batch.get("edits") or [] if e.get("f") == "find" and e.get("links")]
+
+
 def draft_caption(e):
     title = re.sub(r"\.(jpe?g|png|tiff?|ogv|webm|mp4)$", "", (e.get("_title") or ""), flags=re.I).strip()
     desc = re.sub(r"\s+", " ", e.get("_description") or "").strip()
@@ -207,19 +239,26 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("finds")
     a = ap.parse_args()
-    finds = json.loads(Path(a.finds).read_text(encoding="utf-8"))
-    existing = {}
+    text = Path(a.finds).read_text(encoding="utf-8")
+    finds = json.loads(text[text.index("{"): text.rindex("}") + 1])
+    shots = from_batch(finds) if finds.get("format") else [
+        (ev_id, None, "", links.splitlines() if isinstance(links, str) else links) for ev_id, links in finds.items()]
+    pick = "Kalin's pick, from edit mode" if finds.get("format") else "Kalin's pick from the image map"
+    existing, open_shots = {}, {}
     for p in (DATA / "events").glob("*.yaml"):
         for ev in yaml.safe_load(p.read_text(encoding="utf-8")) or []:
-            existing[ev["id"]] = {m["ref"] for m in ev.get("media") or []} | {m.get("url") for m in ev.get("media") or []}
+            existing[ev["id"]] = {str(m.get(k)).lower() for m in ev.get("media") or [] for k in ("ref", "url", "source_page")}
+            open_shots[ev["id"]] = {m["ref"] for m in ev.get("media") or [] if m.get("wanted") and not m.get("url")}
 
-    plan = {}
-    for ev_id, links in finds.items():
+    plan, seen_in = {}, {}
+    for ev_id, fill, said, links in shots:
         if ev_id not in existing:
             print(f"# unknown event {ev_id}, skipped", file=sys.stderr)
             continue
-        links = links.splitlines() if isinstance(links, str) else links
-        seen = set()
+        if fill and fill not in open_shots.get(ev_id, ()):
+            print(f"# {ev_id}: {fill} isn't waiting for a picture any more, so its links are added as new pictures", file=sys.stderr)
+            fill = None
+        seen = seen_in.setdefault(ev_id, set())
         for u in links:
             c = classify(u)
             if not c:
@@ -233,21 +272,23 @@ def main():
                    "flickr": "flickr:" + "/".join(re.search(r"/photos/([^/]+)/(\d+)", val).groups()) if kind == "flickr" else None,
                    "document": "doc:" + re.sub(r"^https?://(www\.)?", "", val).rstrip("/") if kind == "document" else None,
                    }.get(kind)
-            if (ref and ref in existing[ev_id]) or u.strip() in existing[ev_id] or (ref or u) in seen:
+            page = f"https://images.nasa.gov/details/{val}" if kind == "nasa" else None   # a filled shot keeps its wanted: ref
+            if existing[ev_id] & {x.lower() for x in (ref, u.strip(), page) if x} or (ref or u) in seen:
+                print(f"# {ev_id}: already there, skipped {u.strip()[:100]}", file=sys.stderr)
                 continue
             seen.add(ref or u)
-            plan.setdefault(ev_id, []).append((kind, val, u.strip()))
+            plan.setdefault(ev_id, []).append((kind, val, u.strip(), fill, said))
 
-    commons = sorted({v for items in plan.values() for k, v, _ in items if k == "commons"})
+    commons = sorted({v for items in plan.values() for k, v, *_ in items if k == "commons"})
     looked = {e["ref"]: e for e in (commons_items(commons) if commons else [])}
     cache_path = Path("/tmp/media_lookup_cache.json")
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     out = {}
     for ev_id, items in plan.items():
-        rows = []
-        for kind, val, u in items:
+        rows, filled = [], set()
+        for kind, val, u, fill, said in items:
             if kind == "nasa":
-                e = cache.get(f"nasa:{val}") or nasa_item(val)
+                e = cache.get(f"nasa:{val}") or nasa_any_case(val)
             elif kind == "commons":
                 e = looked.get(f"commons:{val}", {"ref": f"commons:{val}", "_error": "not found"})
             elif kind == "archive":
@@ -270,21 +311,25 @@ def main():
             if e.get("type") == "document":
                 rows.append({"ref": e["ref"], "type": "document", "subject": "other", "url": e["url"],
                              "credit": e["credit"], "caption": e["_title"], "selected": True,
-                             "note": "Kalin's pick from the image map.",
-                             "_comment": f"document | {e['_title']} {e.get('_description', '')}"})
+                             "note": f"{pick}.",
+                             "_comment": f"document | {e['_title']} {e.get('_description', '')}" + (f" | KALIN'S NOTE: {said}" if said else "")})
                 cache[e["ref"]] = e
                 continue
             row = {"ref": e["ref"], "subject": subject, "caption": draft_caption(e),
-                   "note": "Kalin's pick from the image map.", "selected": True,
+                   "note": f"{pick}.", "selected": True,
                    "_comment": re.sub(r"\s+", " ", f"{e.get('type')} {e.get('width')}x{e.get('height')} {e.get('license')} | "
-                                      f"{e.get('_title', '')[:80]} | {e.get('_description', '')[:300]}")}
+                                      f"{e.get('_title', '')[:80]} | {e.get('_description', '')[:300]}"
+                                      + (f" | KALIN'S NOTE: {said}" if said else ""))}
+            if fill and fill not in filled:     # the shot's first picture fills it; the rest are extra pictures
+                filled.add(fill)
+                row["fill"] = fill
             if not e["ref"].startswith(("nasa:", "commons:")):  # media_add can't look these up: carry every field
                 row.update({k: v for k, v in e.items() if not k.startswith("_") and k not in row})
             rows.append(row)
         out[ev_id] = rows
     cache_path.write_text(json.dumps(cache, ensure_ascii=False))
 
-    print("# Draft spec from the image map. Rewrite each caption in our own words and check the subjects,")
+    print("# Draft spec from Kalin's links. Rewrite each caption in our own words and check the subjects,")
     print("# then: python3 scripts/media_add.py <this file> --append\n")
     for ev_id, rows in out.items():
         print(f"{ev_id}:")

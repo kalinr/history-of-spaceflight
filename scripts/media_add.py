@@ -28,7 +28,9 @@ Each listed event's whole `media` list is replaced, so a spec is the full candid
 for its events, unless --append is given: then the spec's items are added to the event's
 media (an item with the same ref is replaced), and an item given as `{ref: ..., drop: true}`
 removes the event's item with that ref (for example a `wanted:starter` placeholder once
-starter picks have filled it). `selected` starts false unless the spec says otherwise;
+starter picks have filled it), and an item with `fill: wanted:<slug>` goes into that wanted
+item, which keeps its ref and what was wanted and gains the picture (SCHEMA, "Media items").
+`selected` starts false unless the spec says otherwise;
 the review page sets it (media_review.py).
 Spec files are scratch: the YAML in data/events is the record.
 """
@@ -77,6 +79,17 @@ def resolve(spec):
     return out
 
 
+def fill_shot(event_id, row, media):
+    """A found picture as its wanted item: the item keeps `ref`, `wanted` and `where`, and
+    gains the rest. The picture's own ref goes in the note, since the item's ref isn't it."""
+    shot = next((m for m in media if m["ref"] == row["fill"]), None)
+    if shot is None:
+        raise SystemExit(f"{event_id}: no item {row['fill']} to fill")
+    out = {**shot, **{k: v for k, v in row.items() if k not in ("ref", "fill")}}
+    out["note"] = f"{str(row.get('note') or '').rstrip('. ')} ({row['ref']}).".strip()
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("spec")
@@ -91,11 +104,18 @@ def main():
                    for e in (yaml.safe_load(p.read_text(encoding="utf-8")) or [])}
         for event_id, rows in resolved.items():
             drop = {r["ref"] for r in rows if r.get("drop")}
-            new = {r["ref"]: r for r in rows if not r.get("drop")}
+            new = {}
+            for r in rows:
+                if r.get("fill"):
+                    r = fill_shot(event_id, r, current.get(event_id, []))
+                if not r.get("drop"):
+                    new[r["ref"]] = r
             kept = [new.pop(m["ref"]) if m["ref"] in new else m for m in current.get(event_id, [])
                     if m["ref"] not in drop]
             resolved[event_id] = kept + list(new.values())
     else:
+        if any(r.get("fill") for rows in resolved.values() for r in rows):
+            raise SystemExit("`fill` needs --append")
         resolved = {k: [r for r in rows if not r.get("drop")] for k, rows in resolved.items()}
     for event_id, rows in resolved.items():
         path = next((p for p, t in files.items() if f"\n- id: {event_id}\n" in "\n" + t), None)

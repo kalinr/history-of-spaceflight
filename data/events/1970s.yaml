@@ -140,6 +140,8 @@
       url: https://www.nasa.gov/wp-content/uploads/2024/11/mattinglytk-11-6-01.pdf
     - title: NASA, 50 years ago, Apollo 13 and German measles (2020)
       url: https://www.nasa.gov/history/50-years-ago-apollo-13-and-german-measles/
+    - title: Apollo Flight Journal, Apollo 13 photography index (W. David Woods)
+      url: https://apollojournals.org/afj/ap13fj/a13-photoindex.html
   verified: true
   notes: "Corrects 2018 ('rescued three days later'). The lunar module was built for two men for two days and kept three alive for four. Ed Smylie's team designed the scrubber fix using only copies of items on board."
   media:
@@ -157,17 +159,134 @@
       hero: true
       picked_by: claude
       selected: true
-    - ref: nasa:AS13-59-8562
+    - ref: nasa:S69-60662
       type: image
-      subject: craft
-      url: https://images-assets.nasa.gov/image/AS13-59-8562/AS13-59-8562~orig.jpg
-      source_page: https://images.nasa.gov/details/AS13-59-8562
+      subject: other
+      url: https://images-assets.nasa.gov/image/S69-60662/S69-60662~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-60662
       credit: NASA
       license: public-domain
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
-      width: 4078
-      height: 4062
-      caption: Aquarius, the lunar module that served as the crew's lifeboat, drifting away after they let it go. 17 April 1970.
+      width: 3969
+      height: 3969
+      caption: "The Apollo 13 patch: the horses of the sun god Apollo gallop past the Moon above \"Ex Luna, Scientia,\" Latin for \"From the Moon, Knowledge.\" December 1969."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S69-62224
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-62224/S69-62224~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-62224
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4104
+      height: 3283
+      caption: "The crew that was supposed to fly: Jim Lovell, Ken Mattingly and Fred Haise, December 1969. Exposure to German measles cost Mattingly his seat days before launch."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S70-36485
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-36485/S70-36485~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-36485
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6462
+      height: 8078
+      caption: "The crew that flew: Jim Lovell, Jack Swigert, who took Mattingly's place, and Fred Haise. April 1970."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S70-31774
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S70-31774/S70-31774~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-31774
+      credit: NASA/Teledyne Ryan Aeronautical
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4566
+      height: 3514
+      caption: "The landing that never happened: a March 1970 painting of Lovell and Haise at work near Fra Mauro."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S70-34902
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-34902/S70-34902~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-34902
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4039
+      height: 2626
+      caption: Hours after the explosion, Mission Control works the problem. Ken Mattingly, grounded days earlier, stands at left beside Vance Brand; seated are Deke Slayton, Jack Lousma and John Young. 14 April 1970.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: flickr:projectapolloarchive/21906147332
+      type: image
+      subject: people
+      url: https://live.staticflickr.com/5778/21906147332_9ac86eb13b_b.jpg
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21906147332/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 979
+      caption: Jim Lovell at his station in the lunar module Aquarius, the crew's lifeboat.
+      note: "Kalin's pick from the image map. Flickr's 1024 px copy; the book needs the full scan. AS13-59-8484. The Apollo Flight Journal, the Lunar Surface Journal and NASA's caption say Lovell in the lunar module; the Lunar and Planetary Institute's atlas says Swigert in the command module. The frame is on its side: the top of the cabin is at the left."
+      selected: true
+    - ref: flickr:projectapolloarchive/21354572363
+      type: image
+      subject: space
+      url: https://live.staticflickr.com/5652/21354572363_229bd32bc5_b.jpg
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21354572363/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 979
+      height: 1024
+      caption: The far side of the Moon slides past the darkened command module, seen from the lunar module's window. The big crater is Chaplygin.
+      note: Kalin's pick from the image map. Flickr's 1024 px copy; the book needs the full scan. AS13-62-8912, identified from the Apollo Flight Journal's photo index.
+      selected: true
+    - ref: flickr:projectapolloarchive/21847911589
+      type: image
+      subject: space
+      url: https://live.staticflickr.com/631/21847911589_83f8963516_b.jpg
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21847911589/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 979
+      height: 1024
+      caption: "Craters on the far side of the Moon as Apollo 13 swung around it. The large one at lower right is Marconi, 73 km across."
+      note: Kalin's pick from the image map. Flickr's 1024 px copy; the book needs the full scan. AS13-60-8608, identified from the Apollo Flight Journal's photo index. Underexposed in the original.
+      selected: true
+    - ref: nasa:as13-60-8703
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/as13-60-8703/as13-60-8703~orig.jpg
+      source_page: https://images.nasa.gov/details/as13-60-8703
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4036
+      height: 4096
+      caption: The Moon they never landed on, looking back on the way home.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:as13-60-8588
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as13-60-8588/as13-60-8588~orig.jpg
+      source_page: https://images.nasa.gov/details/as13-60-8588
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4095
+      caption: Earth from Apollo 13 on the way home.
       picked_by: claude
       selected: true
     - ref: nasa:s70-35368
@@ -184,6 +303,58 @@
       note: Team shot
       picked_by: claude
       selected: true
+    - ref: nasa:S70-35369
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-35369/S70-35369~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-35369
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3997
+      height: 2638
+      caption: "The last full day of the trip home: flight directors Glynn Lunney and Gerry Griffin talk it through with Jim McDivitt, Deke Slayton and flight surgeon Willard Hawkins. 16 April 1970."
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:7010516
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/7010516/7010516~orig.jpg
+      source_page: https://images.nasa.gov/details/7010516
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1878
+      caption: Another look at the wrecked service module, its side panel gone. The crew saw the damage only when they cast it off, hours before splashdown.
+      note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:AS13-59-8562
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/AS13-59-8562/AS13-59-8562~orig.jpg
+      source_page: https://images.nasa.gov/details/AS13-59-8562
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4078
+      height: 4062
+      caption: Aquarius, the lunar module that served as the crew's lifeboat, drifting away after they let it go. 17 April 1970.
+      picked_by: claude
+      selected: true
+    - ref: flickr:projectapolloarchive/21731259369
+      type: image
+      subject: craft
+      url: https://live.staticflickr.com/584/21731259369_ba078e3ed5_b.jpg
+      source_page: https://www.flickr.com/photos/projectapolloarchive/21731259369/
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: NASA photo; the Project Apollo Archive marks its scans public domain
+      width: 1024
+      height: 979
+      caption: Aquarius a moment after the crew let it go. It was built to land on the Moon; it brought them home instead.
+      note: Kalin's pick from the image map. Flickr's 1024 px copy; the book needs the full scan. AS13-59-8563, the frame after AS13-59-8562.
+      selected: true
     - ref: nasa:S70-35638
       type: image
       subject: craft
@@ -196,6 +367,34 @@
       height: 4069
       caption: Odyssey comes down safely in the South Pacific, four miles from the recovery ship. 17 April 1970.
       picked_by: claude
+      selected: true
+    - ref: nasa:s70-35144
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s70-35144/s70-35144~orig.jpg
+      source_page: https://images.nasa.gov/details/s70-35144
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3417
+      height: 2257
+      caption: Thumbs up and applause in Mission Control as the crew is recovered. 17 April 1970.
+      note: Kalin's pick from the image map. Team shot. NASA's caption says only "MCC during recovery"; the date is the splashdown's.
+      selected: true
+    - ref: wanted:crew-on-iwo-jima
+      type: image
+      subject: people
+      wanted: Lovell, Swigert and Haise on the deck of USS Iwo Jima after recovery
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2013%20crew%20Iwo%20Jima"
+      url: https://images-assets.nasa.gov/image/S70-35614/S70-35614~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-35614
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3677
+      height: 2416
+      caption: Fred Haise, Jim Lovell and Jack Swigert step out of the helicopter onto USS Iwo Jima. 17 April 1970.
+      note: Kalin's pick from the image map (nasa:S70-35614).
       selected: true
     - ref: nasa:S70-15530
       type: image
@@ -211,25 +410,32 @@
       note: Crowd shot
       picked_by: claude
       selected: true
-    - ref: nasa:as13-60-8588
+    - ref: nasa:S70-15526
       type: image
-      subject: earth
-      url: https://images-assets.nasa.gov/image/as13-60-8588/as13-60-8588~orig.jpg
-      source_page: https://images.nasa.gov/details/as13-60-8588
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-15526/S70-15526~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-15526
       credit: NASA
       license: public-domain
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
-      width: 4095
-      height: 4095
-      caption: Earth from Apollo 13 on the way home.
-      picked_by: claude
+      width: 3142
+      height: 2502
+      caption: Fred Haise, Jim Lovell, President Nixon and Jack Swigert face the flag at Hickam Air Force Base, Hawaii, the day after splashdown. The crew has just received the Presidential Medal of Freedom.
+      note: Kalin's pick from the image map.
       selected: true
-    - ref: wanted:crew-on-iwo-jima
+    - ref: nasa:s70-35601
       type: image
       subject: people
-      wanted: Lovell, Swigert and Haise on the deck of USS Iwo Jima after recovery
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2013%20crew%20Iwo%20Jima"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s70-35601/s70-35601~orig.jpg
+      source_page: https://images.nasa.gov/details/s70-35601
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5867
+      height: 2417
+      caption: The crowd in Houston as President Nixon awards the Medal of Freedom to the people who brought the crew home, the Mission Operations Team. 18 April 1970.
+      note: Kalin's pick from the image map. Crowd shot.
+      selected: true
     - ref: wanted:kranz-console
       type: image
       subject: people
@@ -448,8 +654,26 @@
       url: https://web.archive.org/web/20121025052203/http:/ucsdnews.ucsd.edu/newsrel/science/04-26SovietReflector.asp
     - title: NASA Science, Old Moon Rover Beams Surprising Laser Flashes to Earth (2010, archived)
       url: https://web.archive.org/web/20100703142850/https:/science.nasa.gov/science-news/science-at-nasa/2010/03jun_oldrover/
+    - title: NASA, Long-Lived Mars Opportunity Rover Sets Off-World Driving Record (2014)
+      url: https://www.nasa.gov/press/2014/july/nasa-s-long-lived-mars-opportunity-rover-sets-off-world-driving-record/
   verified: true
   media:
+    - ref: wanted:whole-rover
+      type: image
+      subject: craft
+      wanted: A whole Lunokhod (the Lavochkin museum copy or another), and the rover's own panoramas
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lunokhod+museum&title=Special:MediaSearch&type=image"
+      url: https://upload.wikimedia.org/wikipedia/commons/7/79/Soviet_moonrover.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Soviet_moonrover.JPG
+      credit: Petar Milošević
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 3648
+      height: 2736
+      caption: A full-size model of Lunokhod 1. The lid opened by day to charge the rover from the Sun and closed at night to keep it warm.
+      note: Kalin's pick from the image map (commons:Soviet moonrover.JPG).
+      hero: true
+      selected: true
     - ref: commons:Lunokhod suspension system.jpg
       type: image
       subject: craft
@@ -462,7 +686,6 @@
       height: 1728
       caption: The wheels and suspension of a Lunokhod rover, the eight-wheeled machine that drove the Moon by remote control.
       note: "Starter pick made from the file's title and description: Commons wouldn't serve a thumbnail, so Claude hasn't seen it yet"
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Lunokhod 1 - Control panel - Fragment B.jpg
@@ -492,12 +715,19 @@
       caption: Luna 17, the lander that delivered Lunokhod 1, still sitting on the Sea of Rains, photographed by NASA's Lunar Reconnaissance Orbiter in 2010.
       picked_by: claude
       selected: true
-    - ref: wanted:whole-rover
+    - ref: nasa:PIA18414
       type: image
-      subject: craft
-      wanted: A whole Lunokhod (the Lavochkin museum copy or another), and the rover's own panoramas
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lunokhod+museum&title=Special:MediaSearch&type=image"
-      selected: false
+      subject: place
+      url: https://images-assets.nasa.gov/image/PIA18414/PIA18414~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA18414
+      credit: NASA/JPL-Caltech/Cornell/Arizona State Univ.
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3609
+      height: 3130
+      caption: "Lunokhod's name reached Mars: in 2014 NASA's Opportunity rover team, about to break Lunokhod 2's driving record, named this small crater after it."
+      note: Kalin's pick from the image map. The crater is Lunokhod 2 Crater, about 20 feet across, on the rim of Endeavour Crater; false color. It honors the second rover, not this one.
+      selected: true
     - ref: wanted:drivers
       type: image
       subject: people

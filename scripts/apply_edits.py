@@ -20,6 +20,11 @@ diff shows exactly what changed:
 - the main picture (hero), the order of the pictures and of the moments
 - a video's start and stop times, an event's tier
 - new moments (appended; Claude then checks them and adds a source)
+- a shot to find that Kalin marked "not needed" (its `wanted` item goes; Git keeps it)
+
+Links Kalin pasted under "Find pictures" (Kalin, 2026-12-21) need credits, licenses and
+captions, so they're left for Claude with the commands to run: finds_to_spec.py reads them
+straight from the saved batch.
 
 What it leaves for Claude, as a checklist in the round's report: every "Ask Claude" note,
 notes on anything else on a page (design included), wording for pieces it doesn't write
@@ -242,6 +247,9 @@ class Batch:
         if self.block(ev) is None:
             self.conflict(e, None, f"there's no event {ev} in the data")
             return
+        if f == "find":
+            self.find_shot(e)
+            return
         handler = {
             **{k: self.text_field for k in TEXT},
             "moments": self.moment, "quote": self.quote,
@@ -373,6 +381,25 @@ class Batch:
             what.append("made the main picture")
         if what:
             self.did(e, "; ".join(what), change_key(ev, "image", e.get("ref")))
+
+    def find_shot(self, e):
+        """Under a shot to find (or, with no ref, for the event): links to pictures, a note, or "not needed"."""
+        ev = e["ev"]
+        if e.get("links") or e.get("ask"):
+            self.leave(e, "find")
+            if e.get("links") and e.get("ref"):
+                self.kalin.append(change_key(ev, "image", e["ref"]))     # once filled, it shows as his
+        if e.get("remove"):
+            it = self.find_item(e, "media", None, attr="ref")
+            if it is None:
+                self.already.append(e)
+            elif it[3].get("url") or not it[3].get("wanted"):
+                self.conflict(e, None, "that shot has been found since the page was built")
+            else:
+                block = self.block(ev)
+                del block[it[0]:it[1]]
+                drop_empty_list(block, "media")
+                self.did(e, f"taken off the shots to find: \"{short(it[3]['wanted'], 80)}\"", change_key(ev, "find", e.get("ref")))
 
     def order(self, e):
         ev, block = e["ev"], self.block(e["ev"])
@@ -553,6 +580,10 @@ def todo_line(e, kind, detail):
     if kind == "new-moment":
         src = f" He gave this source: {e['source']}" if e.get("source") else " No source given."
         return f"{where(e)}: Kalin added a moment: \"{e['add']}\". Check it and add a source.{src}"
+    if kind == "find":
+        shot = f" for \"{short(e.get('was'), 100)}\" (`{e['ref']}`)" if e.get("ref") else ""
+        got = f"Kalin found {len(e['links'])} picture{'s' if len(e['links']) != 1 else ''}{shot}: {' '.join(e['links'])}" if e.get("links") else f"About the shots to find{shot}."
+        return f"{where(e)}: {got}" + (f" His note: \"{e['ask']}\"" if e.get("ask") else "")
     if kind == "tier0":
         return f"{where(e)}: Kalin set tier 0. Add a one-line reason in `notes`."
     if kind == "conflict":
@@ -585,6 +616,11 @@ def report(batch, meta, b, changed, problems):
             lines += bits
     lines += ["", f"For Claude ({len(b.todo)}):"]
     lines += [f"- [ ] {todo_line(e, kind, detail)}" for e, kind, detail in b.todo] or ["- nothing"]
+    if any(kind == "find" and e.get("links") for e, kind, _ in b.todo):
+        lines += ["", "To bring the pictures in (PLAN, Phase 3, \"Finding pictures in edit mode\"):",
+                  f"`python3 scripts/finds_to_spec.py data/edits/batches/{meta['name']}.json > /tmp/spec.yaml`, rewrite the captions "
+                  "and check the subjects, then `python3 scripts/media_add.py /tmp/spec.yaml --append`, `build_text.py`, "
+                  "`fetch_media.py --ids ...` and `build_web.py`."]
     if b.rules:
         lines += ["", f"Rules to add to VISION, then sweep the timeline ({len(b.rules)}):"]
         lines += [f"- [ ] From {where(e)}, {piece(e)}: " +

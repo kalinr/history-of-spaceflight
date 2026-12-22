@@ -550,3 +550,11 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > I like the calendar page. I feel like it's cool enough to have a link at the top of the page but you make a good point that there's too many on mobile. what if we collapsed them into a hamburger or something on mobile?
 
 > awesome. looks good. can you now remove the teachers and calendar links from the footer
+
+## 2026-12-21: What's next; pictures found from edit mode
+
+> What's pending for us to do still in this project? not counting the automating of feedback and updates, what should we work on next?
+
+> Okay, can you go ahead and add the missing photos that I'd added in the sheet.
+> for me adding images, what if you were to update the edit mode in the pages so that somewhere in edit mode I had access to your suggested people searches so I could add them as I go through the pages?
+> Or otherwise, if that sounds problematic for whatever reason, we can do your one page idea, or maybe you should make both and i can try them both out?

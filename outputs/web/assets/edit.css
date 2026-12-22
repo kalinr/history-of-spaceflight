@@ -72,3 +72,55 @@ body.hsf-on .hsf-changed { outline: 3px solid #1a9e4b !important; outline-offset
 .hsf-list ul { margin: 0; padding-left: 18px; }
 .hsf-list li { margin: 3px 0; }
 .hsf-list a { color: #1e46b4; }
+
+/* finding pictures: above an event's pictures, and all together on /find-pictures/ */
+hsf-finder { display: block; margin-block: 20px; font: 15px/1.45 system-ui, sans-serif; color: #141821; }
+hsf-finder > details { background: #fff8e6; border: 1px dashed #e8471d; padding: 10px 12px; }
+hsf-finder summary { cursor: pointer; }
+hsf-finder .hsf-sum { color: #555d6e; margin-left: 6px; }
+.hsf-shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 10px; margin-top: 10px; align-items: start; }
+.hsf-shot { background: #fff; border: 1px solid #ccd; border-left: 4px solid #e8471d; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.hsf-shot.hsf-any { border-left-color: #aab; }
+.hsf-shot.done { border-left-color: #1a9e4b; background: #f3faf5; }
+.hsf-shot.gone { opacity: .55; }
+.hsf-shot p { margin: 0; }
+.hsf-what { font-weight: 600; }
+.hsf-kind { font-size: 12px; font-weight: 600; background: #e4e7ee; color: #3b4355; border-radius: 3px; padding: 1px 6px; margin-right: 6px; }
+.hsf-gos { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.hsf-ui a.hsf-go { font-size: 13px; line-height: 1.3; padding: 4px 9px; border: 1px solid #2a6df4; border-radius: 4px; color: #1e46b4; background: #fff; text-decoration: none; }
+.hsf-ui a.hsf-go:hover { background: #e8effe; }
+.hsf-ui a.hsf-go:visited { color: #6a3d9a; border-color: #b9a3d3; }
+.hsf-name { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 13px; margin-right: 8px; }
+.hsf-name a.hsf-go { padding: 2px 6px; font-size: 12px; }
+.hsf-shot textarea, .hsf-shot input[type=text], .hsf-find-bar select { font: 14px/1.45 system-ui, sans-serif; padding: 6px 8px; border: 1px solid #99a;
+  border-radius: 4px; width: 100%; box-sizing: border-box; color: #141821; background: #fff; }
+.hsf-shot textarea { resize: vertical; white-space: pre; overflow-x: auto; }
+.hsf-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.hsf-links li { display: flex; gap: 8px; align-items: center; font-size: 13px; overflow-wrap: anywhere; }
+.hsf-links li.ok { color: #14693a; }
+.hsf-links li.bad { color: #a3261b; }
+.hsf-links img { width: 96px; height: 72px; object-fit: cover; background: #dde; flex: none; }
+.hsf-shot-foot { display: flex; gap: 10px; align-items: center; }
+.hsf-shot-foot .hsf-check { flex: none; font-size: 13px; }
+.hsf-finder-foot { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 0; align-items: baseline; }
+.hsf-finder-foot a, .hsf-find-ev h2 a { color: #1e46b4; }
+.hsf-finder-foot a[hidden] { display: none; }
+
+.find-page { padding-block: 20px 120px; font: 15px/1.45 system-ui, sans-serif; color: #141821; }
+.hsf-find-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-end; background: #fff8e6;
+  border: 1px dashed #e8471d; padding: 10px 12px; }
+.hsf-find-bar > label { display: flex; flex-direction: column; gap: 2px; }
+.hsf-find-bar > .hsf-check { flex-direction: row; padding-bottom: 6px; }
+.hsf-find-bar .hsf-count-line { margin: 0; flex-basis: 100%; color: #555d6e; }
+.hsf-find-ev { border-top: 1px solid #ccd; padding: 16px 0; content-visibility: auto; contain-intrinsic-size: auto 260px; }
+.hsf-find-head { display: flex; gap: 12px; align-items: center; }
+.hsf-find-head img, .hsf-nopic { width: 112px; height: 78px; object-fit: cover; flex: none; background: #dde; }
+.hsf-nopic { display: grid; place-items: center; font-size: 12px; color: #555d6e; }
+.hsf-find-ev h2 { font-size: 19px; line-height: 1.25; margin: 0; }
+.hsf-more { grid-column: 1 / -1; }
+.hsf-more > summary { cursor: pointer; font-size: 13px; color: #1e46b4; }
+.hsf-more > .hsf-shot { margin-top: 8px; }
+@media (max-width: 700px) {
+  .hsf-find-bar { position: static; }
+  .hsf-find-bar > label { flex: 1 1 40%; }
+}

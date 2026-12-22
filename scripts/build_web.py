@@ -59,6 +59,7 @@ import counters  # live counters on event pages and the home page (Kalin, 2026-1
 import right_now  # the "Right now" page: live counters and how far we've gone (Kalin, 2026-12-18)
 import this_week  # "This week in spaceflight": the week's anniversaries, for teachers (Kalin, 2026-12-19)
 import calendar_feed  # calendar feeds (.ics) and the build-your-own page (PLAN, Phase 8; Kalin, 2026-12-19)
+import find_pictures  # the pictures still to find, for edit mode, and the page listing them (Kalin, 2026-12-21)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -520,6 +521,8 @@ class Site:
         calendar_pages = calendar_feed.build(self, views1)
 
         self.write_sitemap(views0, thread_list, list(teacher_pages) + now_pages + week_pages + calendar_pages)
+        # Pictures still to find, for edit mode, and the page that lists them all (not in the sitemap).
+        self.report["to_find"] = find_pictures.build(self, views0)
         # Edit mode's "what changed" list: the data's changes since the edit round began
         # (data/edits/round.json), with the old text. Only loaded in edit mode.
         self.report["changes"] = write_changes_js(self.out / "assets", self.all_events, self.videos,
@@ -600,6 +603,9 @@ def main():
     print(f"  {report['local']} media files served from the site")
     if report.get("changes"):
         print(f"  {report['changes']} changes in the current edit round (edit mode shows them)")
+    todo = report["to_find"]
+    print(f"  {todo['shots']} shots still to find, {todo['people']} of people ({todo['book']} for the book); "
+          f"{todo['no_people']} pages have no picture of people")
     if report["tagged"]:
         print(f"  {report['tagged']} images shown with a license tag (unknown{' or restricted' if args.draft else ''})")
     if report["left_out"]:

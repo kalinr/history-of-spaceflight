@@ -49,7 +49,7 @@ LABELS = {
     "date": "Date", "tier": "Tier", "moments": "Moment", "quote": "Quote", "quote-credit": "Quote credit",
     "image": "Picture", "film": "Film", "doc": "Read more link", "video": "Video", "source": "Source",
     "gallery": "Picture order", "moments-order": "Moment order", "event": "Whole event",
-    "section": "Section", "note": "Note", "page": "Page note",
+    "section": "Section", "note": "Note", "page": "Page note", "find": "Pictures found",
 }
 TEXT_FIELDS = ["title", "teaser", "goal", "cause", "meaning", "summary", "craft"]
 

@@ -931,7 +931,7 @@
       type: image
       subject: people
       wanted: Crowds filling Red Square to welcome Gagarin on 14 April 1961
-      where: Commons search "RIAN archive" with "1961" or "Gagarin" (RIA Novosti donation, CC BY-SA 3.0)
+      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Gagarin+1961&title=Special:MediaSearch&type=image"
       note: A crowd shot I couldn't find; Commons search was rate-limited.
       selected: false
     - ref: wanted:nasa-reacts
