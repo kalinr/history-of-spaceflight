@@ -60,7 +60,7 @@
   <div class="wrap">
     <p>Written for everyone: the text is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), so you can copy, translate or remix it freely. Every image keeps its own license, shown beside it.</p>
     <p>Built from open data. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork.</p>
-    {% if report_url %}<p>Spot a mistake on this page? <a href="{{ report_url }}">Report it on GitHub</a>.</p>{% endif %}
+    {% if report_url %}<p>Spot a mistake on this page? <a href="{{ report_url }}">Report it{% if not has_form %} on GitHub{% endif %}</a>.</p>{% endif %}
     {% if site.home %}<p>A project by {{ site.author }} at <a href="{{ site.home.url }}">{{ site.home.name }}</a>.</p>{% endif %}
   </div>
 </footer>

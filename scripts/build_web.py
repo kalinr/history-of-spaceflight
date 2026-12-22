@@ -436,20 +436,36 @@ class Site:
         label = ((extra.get("ev") or {}).get("title") or (extra.get("thread") or {}).get("name")
                  or extra.get("page_title") or ("Threads" if page_path == "threads/" else "the timeline"))
         base["report_url"] = self.report_url(page_path, label)
+        base["has_form"] = bool(self.feedback_form_url())
         base.update(extra)
         return base
 
     def report_url(self, page_path, label):
-        """A link that opens a new GitHub issue on the "Problem on a page" form
+        """Where "Report it" goes: the feedback form with the page's address filled in, once
+        site.yaml has the form (Kalin, 2026-12-22). Until then,
+        a link that opens a new GitHub issue on the "Problem on a page" form
         (.github/ISSUE_TEMPLATE/page-problem.yml) with the page's address and title filled in,
         so a reader can report a mistake in two clicks (Kalin, 2026-12-17). The query keys are
         the form's field ids. None if site.yaml has no repo."""
+        form = self.feedback_form_url(page=self.absolute(page_path))
+        if form:
+            return form
         repo = (self.config.get("repo") or "").rstrip("/")
         if not repo:
             return None
         return f"{repo}/issues/new?" + urlencode({"template": "page-problem.yml",
                                                   "title": f"Problem on: {label}",
                                                   "page": self.absolute(page_path)})
+
+    def feedback_form_url(self, page=None, kind=None):
+        """The Google Form (site.yaml, feedback_form) with its answers filled in, or None if
+        there's no form yet. Shared by report_url and the teacher page (teachers.py)."""
+        form = self.config.get("feedback_form") or {}
+        if not form.get("url"):
+            return None
+        filled = {form.get("page_entry"): page, form.get("kind_entry"): kind}
+        query = {k: v for k, v in filled.items() if k and v}
+        return form["url"] + ("?" + urlencode({"usp": "pp_url", **query}) if query else "")
 
     def write(self, page_path, template, **context):
         dest = self.out / page_path / "index.html"

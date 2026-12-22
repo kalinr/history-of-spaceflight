@@ -588,3 +588,13 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > yeah, please replace the one chat rule. would it make it easier if you did not have to rebuild all the pages in every chat? we could figure out a way to do that only when the last chat is done?
 
 > yeah, the automatic github build sounds like the most convenient for both of us
+
+## 2026-12-22: Automatic feedback and mission checks
+
+> let's talk about the feedback automation, and I guess we can roll in the future events update scheduling. How should we do that? Should I just make another gmail account, give you access to that, then post it on the site? Will we have to deal with lots of spam that way? I don't want to burn through all your tokens just filtering spam.
+> Or do you have other ideas in mind to make this work?
+> And I have never actually set you up to schedule anything before. what should I know to get started in that? I assume I can just schedule you to once a quarter or so to check on updates to missions, and once a week to check the email? then we just set up standards for when you can just make a change if you're confident or send the change to me for review if you're not? something like that?
+
+(Claude suggested a Google Form instead of Gmail, and monthly rather than quarterly mission checks.)
+
+> yeah, that all sounds good. go ahead with the google form and monthly mission checks

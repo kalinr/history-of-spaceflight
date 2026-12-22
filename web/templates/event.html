@@ -184,7 +184,7 @@
     <ol>
     {% for s in ev.sources %}<li data-f="source" data-fp="{{ ev.sources_fp[loop.index0] }}"><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
     </ol>
-    {% if report_url %}<p class="report">Spot a mistake? <a href="{{ report_url }}">Report it</a> (needs a free GitHub account).</p>{% endif %}
+    {% if report_url %}<p class="report">Spot a mistake? <a href="{{ report_url }}">Report it</a>{% if not has_form %} (needs a free GitHub account){% endif %}.</p>{% endif %}
   </section>
 </article>
 

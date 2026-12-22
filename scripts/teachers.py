@@ -433,7 +433,12 @@ def rel(site, path):
 
 
 def feedback_url(site):
-    """A new GitHub issue on the teacher-feedback form (.github/ISSUE_TEMPLATE/teacher-feedback.yml)."""
+    """The feedback form with the teachers' answer picked (site.yaml, feedback_form), or, until
+    there is one, a new GitHub issue on the teacher-feedback form (.github/ISSUE_TEMPLATE/)."""
+    form = site.feedback_form_url(page=site.absolute("teachers/"),
+                                  kind=(site.config.get("feedback_form") or {}).get("teacher_kind"))
+    if form:
+        return form
     repo = (site.config.get("repo") or "").rstrip("/")
     return f"{repo}/issues/new?template=teacher-feedback.yml" if repo else None
 
