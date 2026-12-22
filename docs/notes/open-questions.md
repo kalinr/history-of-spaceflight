@@ -21,6 +21,15 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 - [ ] **Artemis III: "2027" or "Mid-2027"?** *(mission check, 2026-12-22; `future-artemis-iii`)*: NASA's pages say 2027, but its leaders said mid-2027 at their 23 October briefing ([SpacePolicyOnline](https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/)). *Suggestion: change the label to "Mid-2027".*
 - [ ] **Starship's first full recovery?** *(mission check, 2026-12-22; not in the future file)*: Flight 16 launched on 21 December and its booster was caught; the ship's catch was planned for 22 December, after this check ran. Catching both would be the first full recovery of an orbital rocket ([Space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites)). *Suggestion: if the ship was caught too, add it to the timeline, as its own event or as a line on `2026-11-14-starship-ship-catch`.*
 
+### The card game
+
+*(2026-12-22; details in `docs/notes/card-game-2026-12-22.md`.)*
+
+- [ ] **Play the four games.** They were checked by computer players only. *Suggestion: print the pocket deck, start with Two Directions, and say what was confusing or dull.*
+- [ ] **The 100 events and their suits are Claude's picks**, and so are the short names on the cards. Eight cards aren't book events (Verne, Goddard, the V-2, SLIM, SRTM, the Iridium-Cosmos collision, The Day the Earth Smiled, Starlink). *Suggestion: leave them until you've played; swaps are one line each in `data/card-game/deck.yaml`.*
+- [ ] **Names:** the suits (People, Moon, Worlds, Earth, Orbit) and the games (Two Directions, Launch Schedule, Programs, Telemetry). *Suggestion: keep, unless one grates.*
+- [ ] **A link from For teachers?** Programs is easy to teach and plays with every hand face up. *Suggestion: yes, one line on the teacher page, once you've tried it. That page belongs to the feedback chat.*
+
 ### Everything else
 
 - [x] **Unconfirmed reports.** *Decided 2026-12-17 (Kalin): keep them, even in the book, as long as they're clearly labeled. Rule added to VISION, "Truth over legend"; the three cases are in the data, each credited and with any denial: Baikonur's `cause`, a Falcon Heavy moment, and Xichang's moment now credits Chen Lan.* Was: So far, a claim with one unnamed source or a public denial stays out until a second source turns up. Three cases now: the Baikonur pad crew reportedly trying several times to lock the service cabin and launching anyway (`2025-11-27-baikonur-pad-damage`, RussianSpaceWeb); Lori Garver's claim that SpaceX offered Falcon Heavy's first payload slot free to NASA and the Air Force, which the Air Force denies (`2018-02-06-falcon-heavy`); the names of two engineers killed at Xichang (`1996-02-15-xichang-long-march-crash`). *Suggestion: keep leaving them out of the book; on the web, a clearly labeled "reportedly" is fine if you want the color.*

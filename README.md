@@ -36,6 +36,7 @@ Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
 | `scripts/fetch_media.py` | Downloads the selected images and video into the gitignored `media/` folder and makes web-sized copies |
 | `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `outputs/web/`. Templates and styles in `web/`, settings in `web/site.yaml` |
 | `scripts/teachers.py`, `data/teachers/` | The teacher pages (`/teachers/`): lesson builder and AI prompts, sample lessons, worksheets, printable cards, and the downloads (the timeline as text, `data/events.json` and `.csv`). Run by `build_web.py` |
+| `scripts/card_game.py`, `data/card-game/` | The card game (`/card-game/`): a printable deck of 100 events and four cooperative games, with their rules. `scripts/card_game_playtest/` holds the simulators that checked the rules. Run by `build_web.py` |
 | `data/content-notes.yaml` | The hard-topic labels events can carry in `content_notes` (people die, war and weapons...), for teachers |
 | [`outputs/web/`](outputs/web/) | Generated web pages, ready to upload (with web-sized copies of the images in `img/`; each image's credit and license is on its page) |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |

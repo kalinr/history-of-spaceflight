@@ -603,3 +603,15 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > When doing the people search, the majority of the search links provided came up with no results. they weren't broken or anything, just no results. Is there any way we can improve on that?
 > Also, can you update the "paste image links here" textbox so that its taller, so it's maybe three or four lines tall?
+
+## 2026-12-21: A card game?
+
+> what if we turned the timeline into a cooperative card game. We could take 50 to 100 or so of the events, make cards for them and then create a game where the goal is to assemble them in order, preferrably a cooperative game for 1-6 players but I don't need to be strict on that. but I can't think of how the rules might work. can you brainstorm up a couple ideas for this?
+
+> Okay, those were interesting. how about some ideas that don't involve needing to know the order, like it's just a simple ordered deck of cards that happen to have space events on them
+
+## 2026-12-22: One deck, four games
+
+> I like this idea of having one deck with four different games. Can you build that out into a new top-level page? it should have a printable set of cards, I'm guessing four to a standard page, and sets of clear instructions for the four different card games--the summaries were difficult for me to visualize and run through in my head. double check that the four will legitimately work as games. any questions for me?
+
+(Claude asked four questions. Kalin's answers: fatal accidents are in the deck with a stand-down rule; both card sizes, with a switch; the deck ends with Someday and far-future cards; the link goes in the header as "Card game".)

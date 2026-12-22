@@ -1,0 +1,1123 @@
+# The card game's pages (Kalin, 2026-12-22): the hub at /card-game/, the print page and the
+# four games' rules. Built by scripts/card_game.py; the deck itself is in deck.yaml.
+#
+# Writing rules for the rules:
+# - Name cards by their key in braces: {apollo-11} shows the card's number and name,
+#   {apollo-11:n} just its number, {apollo-11:suit} its suit and suit number ("Moon 8"),
+#   {apollo-11:name} just its name. Never type a card's number: it can change when the
+#   deck does.
+# - **bold** and *italic* work. Everything else is plain text.
+# - A figure is a list of zones. Each zone has a `kind` that the build checks:
+#     forward / back   a pile: every card must be legal on the one before it
+#     program          one suit, suit numbers in a row
+#     trow             a Telemetry row: one suit, numbers climbing
+#     grid             rows of cards; rows and columns must climb (unless `broken: true`)
+#     row              anything else (a hand, the proposals): not checked
+#   In a zone, "key*" marks the card being talked about, "key~" a card turned sideways,
+#   "key!" a card that is lost or discarded, "." an empty place (".*" the one in question)
+#   and "?" a card seen from the back.
+# - `checks` lists the facts an example's wording leans on (higher, apart, neighbours,
+#   between, only_between, suit, memorial, decade, stuck). If a deck change makes one
+#   false, the build stops and says so.
+# - Numbers in `tested` come from scripts/card_game_playtest/; rerun it after any rule change.
+
+title: One deck, four games
+lead: >-
+  A hundred moments from the history of spaceflight as a deck of cards, and four
+  cooperative games to play with it. Print the deck, cut it out, and work together to
+  put the Space Age in order.
+
+sample_card: apollo-11
+
+deck:
+  heading: The deck
+  text:
+    - >-
+      There are 100 cards, numbered 1 to 100 in the order things happened. {verne} is the
+      first and {galaxy} is the last. Nobody needs to know any dates: every game runs on
+      the numbers printed on the cards, and the history comes along for the ride.
+    - >-
+      The cards come in five suits of 20. Inside its suit, each card has a second, smaller
+      number from 1 to 20, again in the order things happened.
+  anatomy:
+    - label: The number
+      text: Its place in time, from 1 to 100. Two of the games use nothing else.
+    - label: Suit and suit number
+      text: >-
+        Which of the five suits the card belongs to, and its place in that suit from 1 to 20.
+        {apollo-11:name} is the eighth Moon card, so it is {apollo-11:suit}.
+    - label: Decade and date
+      text: When it happened. One game gives hints by decade. The six future cards say "Future".
+    - label: Flags
+      text: Who did it.
+    - label: Name and story
+      text: >-
+        A short name, then the line from the timeline. Read it out when the card first
+        hits the table. That is where the history gets in.
+  last_cards: >-
+    The last six cards haven't happened yet: {moon-ice}, {first-child}, {mars-city},
+    {elevator}, {the-sun} and {galaxy}. They play like any other card.
+
+memorial:
+  heading: Memorial cards
+  text:
+    - >-
+      Six cards carry a black band. Each one is an accident that killed people:
+      {nedelin}, {apollo-1}, {komarov}, {soyuz-11}, {challenger} and {columbia}.
+    - >-
+      They play like any other card. Then something stops for a turn, the way the real
+      programs stopped flying after each of these days. The rules of each game call this a
+      **stand-down**. Nobody scores for a memorial card and nobody is punished for one.
+
+need:
+  heading: What you need
+  items:
+    - The 100 cards, printed and cut out. Twelve sheets of paper at pocket size.
+    - >-
+      About a dozen coins, buttons or beans for tokens. Launch Schedule uses 5 and
+      Telemetry uses 11. The other two games need only the cards.
+    - One to six players. Telemetry needs at least two.
+
+aloud:
+  heading: One habit for every game
+  text: >-
+    When a card goes face up on the table for the first time, whoever played it reads its
+    name and its story aloud. The games work without this. They are better with it.
+
+tested:
+  heading: Were these games tested?
+  text:
+    - >-
+      Not by people yet. Each game has been played thousands of times by computer players
+      that follow the rules exactly and play a sensible, unimaginative game. That shows
+      each game can be won and can be lost, never jams, and doesn't come down to luck
+      alone. It also changed the rules: two of the four games didn't work as first
+      sketched, and the numbers on the rules pages (hand sizes, debris limits) were set
+      this way.
+    - >-
+      It can't show whether a game is fun, or how a real table will do. People who talk
+      to each other should beat players who can't.
+  repo_note: The simulators and their results are in the project's repository.
+
+free:
+  heading: Free to use
+  text: >-
+    The rules and the card text are in the public domain (CC0). Print them, change them,
+    sell nothing. Each picture keeps its own license; the credits are listed on the
+    print page and print with the cards.
+
+print:
+  lead: >-
+    The whole deck, laid out for a home printer. Pick a size, print, and cut along the lines.
+  sizes:
+    poker:
+      name: Pocket size
+      detail: Nine to a page, at playing-card size (2.5 by 3.5 inches), so they fit card sleeves. Best for playing.
+    large:
+      name: Large
+      detail: Four to a page, with room for a human moment and the picture credit on every card. Best for reading, and for classrooms.
+  steps:
+    - >-
+      **Paper.** Letter or A4, upright. Card stock is best. Plain paper works if you slip
+      each card into a card sleeve with an old playing card behind it.
+    - >-
+      **Printer settings.** Scale 100 percent (sometimes called "Actual size"), margins
+      "Default", background graphics on. Print one sheet first and measure a card: a
+      pocket card is 2.5 inches (63.5 mm) wide.
+    - >-
+      **Cut** along the gray lines. Scissors are fine; a paper trimmer is faster.
+    - >-
+      **Backs are optional.** Three of the games don't care what the backs look like.
+      Telemetry does: you hold your cards facing away, so nobody should be able to read
+      them from behind. Card stock or sleeves solve that. Or print the back sheet on the
+      other side of every page.
+  extras_note: >-
+    After the cards come four pile markers for Two Directions and a reference card for
+    each game. At pocket size they share the last sheet with card 100.
+
+extras:
+  forward:
+    title: Forward
+    line: Numbers climb.
+    rule: Each card higher than the last. Or exactly 10 lower.
+  back:
+    title: Looking back
+    line: Numbers fall.
+    rule: Each card lower than the last. Or exactly 10 higher.
+
+checks:
+  - {memorial: nedelin}
+  - {memorial: apollo-1}
+  - {memorial: komarov}
+  - {memorial: soyuz-11}
+  - {memorial: challenger}
+  - {memorial: columbia}
+  - {number: [verne, 1]}
+  - {number: [galaxy, 100]}
+  - {rank: [apollo-11, 8]}
+  - {suit: [apollo-11, moon]}
+
+games:
+
+  # ---------------------------------------------------------------- Two Directions
+  - id: two-directions
+    name: Two Directions
+    players: 1 to 6 players
+    time: 20 to 30 minutes
+    needs: Only the cards. The four pile markers that print with them help.
+    idea: >-
+      Four piles. Two only climb and two only fall. Together, get all 100 cards onto them.
+    feel: >-
+      The simplest of the four, and the tensest. Start here.
+    based_on: >-
+      The four piles and the ten-jump come from *The Game* by Steffen Benndorf (2015).
+      The stand-down and the hand sizes are new.
+    goal: Play every card in the deck onto the four piles.
+
+    setup:
+      steps:
+        - >-
+          Lay the four pile markers in a row: two **Forward** and two **Looking Back**.
+          A pile will grow below each one. (No markers? Remember that the two piles on
+          the left climb and the two on the right fall.)
+        - >-
+          Shuffle all 100 cards. Deal each player a hand: **11 cards** if you are
+          playing alone, **9 each** for two players, **8 each** for three to six.
+        - Put the rest face down as the draw pile.
+        - >-
+          Look at your own cards and keep them to yourself. (Playing alone, lay them
+          out face up.)
+        - Whoever looked at the Moon most recently goes first. Play goes clockwise.
+      figure:
+        alt: Four empty piles in a row, a draw pile, and a hand of nine cards.
+        caption: >-
+          Ready for two players. Nothing is on the piles yet, and this is one player's
+          hand of nine.
+        zones:
+          - {kind: forward, label: Forward, cards: ["."]}
+          - {kind: forward, label: Forward, cards: ["."]}
+          - {kind: back, label: Looking back, cards: ["."]}
+          - {kind: back, label: Looking back, cards: ["."]}
+          - {kind: row, label: Draw pile, cards: ["?"], count: 82 cards}
+          - {kind: row, wide: true, label: Your hand, cards: [sputnik, luna-3, glenn, apollo-8, viking, ride, zarya, pluto, artemis-2]}
+
+    turn:
+      intro: On your turn, do these two things in order.
+      steps:
+        - title: Play at least two cards
+          text:
+            - >-
+              One at a time, put a card from your hand face up on any of the four piles.
+              After two you may stop, or keep going for as long as you have cards that
+              are allowed.
+          points:
+            - On a **Forward** pile, each card must have a **higher** number than the card it covers.
+            - On a **Looking Back** pile, each card must have a **lower** number than the card it covers.
+            - The first card on a pile can be any card at all.
+        - title: Draw back up
+          text:
+            - Draw until you hold as many cards as you were dealt. Then it is the next player's turn.
+      after:
+        - >-
+          **When the draw pile runs out**, keep playing without drawing. From then on you
+          only have to play **one** card on your turn. A player with no cards left is skipped.
+
+    rules:
+      - title: The ten-jump
+        text:
+          - >-
+            There is one way to send a pile back the way it came. A card that is
+            **exactly ten away in the wrong direction** may always be played: exactly ten
+            lower on a Forward pile, or exactly ten higher on a Looking Back pile.
+          - >-
+            Two cards that are ten apart are a gift. Play the far one first, then jump back
+            with the other.
+        figure:
+          alt: A Forward pile with three cards, the last one ten lower than the one before.
+          caption: >-
+            A Forward pile shows {apollo-13}. You play {viking}, which is higher. Then
+            {dfh-1} goes on top, because {dfh-1:n} is exactly ten less than {viking:n}.
+            Two cards are out of your hand and the pile has only moved from
+            {apollo-13:n} to {dfh-1:n}.
+          zones:
+            - {kind: forward, label: Forward, cards: [apollo-13, "viking*", "dfh-1*"]}
+
+      - title: Memorial cards and the stand-down
+        text:
+          - >-
+            Six cards have a black band: {nedelin}, {apollo-1}, {komarov}, {soyuz-11},
+            {challenger} and {columbia}. Play one like any other card. Then **turn it
+            sideways**. That pile is on stand-down:
+        points:
+          - Nobody may play on that pile for the rest of your turn, or at any time during the next player's turn.
+          - The next player has to play only **one** card, not two.
+          - When the next player's turn is over, turn the card upright. The pile is open again.
+        more:
+          - >-
+            Playing alone, the next player is you: on your next turn that pile is closed
+            and one card is enough.
+          - A memorial card is usually best as the last card you play in a turn.
+        figure:
+          alt: A Forward pile whose top card is turned sideways.
+          caption: >-
+            {challenger} has just gone onto a Forward pile, and it lies sideways. The
+            next player has three piles to choose from and needs to play only one card.
+          zones:
+            - {kind: forward, label: "Forward (on stand-down)", cards: [ride, bluford, "challenger~"]}
+            - {kind: forward, label: Forward, cards: [viking]}
+            - {kind: back, label: Looking back, cards: [pluto]}
+            - {kind: back, label: Looking back, cards: [dragon]}
+
+      - title: What you can say
+        text:
+          - >-
+            Talk as much as you like, with one limit: **never say a number, and never name
+            a card in your hand.**
+        say:
+          - "\"Please leave the left Forward pile alone.\""
+          - "\"I can jump this pile back.\""
+          - "\"I've got something very close for that one.\""
+        dont:
+          - "\"I have 47.\""
+          - "\"Does anyone have something under 30?\""
+          - "\"I'm holding Apollo 13.\""
+
+    end:
+      text:
+        - "**You win** when all 100 cards are on the piles."
+        - >-
+          **The game ends early** when the player whose turn it is can't play the cards
+          they have to: two cards, or one if the draw pile is gone or a stand-down is on.
+          Count the cards left in everyone's hands and in the draw pile. That is your
+          score, and lower is better.
+      scale:
+        - ["0", A perfect record. All of history is on the table.]
+        - ["1 to 9", A strong game.]
+        - ["10 to 24", A fair flight. You'll do better next time.]
+        - ["25 or more", Scrubbed. Shuffle and go again.]
+      figure:
+        alt: Four piles and a hand of three cards, none of which can be played.
+        caption: >-
+          Stuck. {remek}, {mccandless} and {yang} are all lower than both Forward piles
+          and higher than both Looking Back piles, and none is exactly ten away from a
+          top card. The game ends here.
+        zones:
+          - {kind: forward, label: Forward, cards: [webb]}
+          - {kind: forward, label: Forward, cards: [catch]}
+          - {kind: back, label: Looking back, cards: [transit]}
+          - {kind: back, label: Looking back, cards: [tereshkova]}
+          - {kind: row, wide: true, label: Your hand, cards: [remek, mccandless, yang]}
+
+    example:
+      title: Two turns, card by card
+      intro: Ana and Ben are playing. Each was dealt nine cards.
+      steps:
+        - text:
+            - >-
+              **Ana goes first.** All four piles are empty. Low cards belong on Forward
+              piles and high cards on Looking Back piles, because that leaves the most
+              room for everything in between.
+          figure:
+            alt: Ana's hand of nine cards.
+            zones:
+              - {kind: row, wide: true, label: Ana's hand, cards: [sputnik, luna-3, glenn, apollo-8, viking, ride, zarya, pluto, artemis-2]}
+        - text:
+            - >-
+              She plays {sputnik} to start a Forward pile and {artemis-2} to start a
+              Looking Back pile. That is her two cards. She adds {luna-3} on top of
+              {sputnik}, because it uses up so little of the pile. Then she stops, and
+              draws three cards to get back to nine.
+            - "She says: \"I left the other Forward pile empty. Somebody start it low.\""
+          figure:
+            alt: The piles after Ana's turn.
+            zones:
+              - {kind: forward, label: Forward, cards: [sputnik, "luna-3*"]}
+              - {kind: forward, label: Forward, cards: ["."]}
+              - {kind: back, label: Looking back, cards: ["artemis-2*"]}
+              - {kind: back, label: Looking back, cards: ["."]}
+        - text:
+            - >-
+              **Ben's turn.** He holds {tiros} and {corona}, which sit right on top of
+              Ana's {luna-3}. He plays both there, then starts the second Looking Back
+              pile with {elevator}. Three cards played, three drawn.
+            - >-
+              He keeps {mccandless} and {hubble} for later. Nothing on the table is close
+              to them yet.
+          figure:
+            alt: The piles after Ben's turn.
+            zones:
+              - {kind: forward, label: Forward, cards: [sputnik, luna-3, "tiros*", "corona*"]}
+              - {kind: forward, label: Forward, cards: ["."]}
+              - {kind: back, label: Looking back, cards: [artemis-2]}
+              - {kind: back, label: Looking back, cards: ["elevator*"]}
+              - {kind: row, wide: true, label: "Ben's hand, before he draws", cards: [gps, mccandless, hubble, opportunity, dragon, webb]}
+
+    levels:
+      - name: Standard
+        text: Hands of 11 alone, 9 each for two players, 8 each for three to six.
+      - name: Harder
+        text: One card fewer in every hand (10, 8 and 7).
+      - name: Hardest
+        text: Two cards fewer (9, 7 and 6). Expect to lose most games.
+
+    questions:
+      - q: Can I play more than two cards?
+        a: Yes, as many as you like, even your whole hand. You still draw back up afterward.
+      - q: Do I have to play somewhere if I can?
+        a: You have to play your two cards if any two plays are possible. You may not pass to save a pile.
+      - q: Can two piles be on stand-down at once?
+        a: Yes, if two memorial cards are played on different piles in one turn. The next player still needs only one card.
+      - q: Does the ten-jump work on top of a memorial card?
+        a: Yes, once its stand-down is over. A memorial card can also be the card that makes the jump.
+
+    tested:
+      text: >-
+        Computer players, about 3,000 games for each number of players. They talk to each
+        other only in the simplest way ("leave that pile alone").
+      rows:
+        - [Standard hands, "All 100 cards played in 37 to 51 percent of games; fewer than ten left in more than 85 percent."]
+        - [One card fewer, "All 100 played in 19 to 26 percent of games."]
+        - [Two cards fewer, "All 100 played in 3 to 9 percent of games."]
+        - [Without the ten-jump, "All 100 played in about 1 game in 1,000. The jump is what makes the game possible."]
+        - [What the stand-down costs, "With four players, 45 percent wins as written and 49 percent with no memorial rule at all."]
+
+    reference:
+      - "**Hands:** 11 alone, 9 for two, 8 for three to six."
+      - "**Your turn:** play 2 or more cards, then draw back up."
+      - "**Forward** piles climb. **Looking Back** piles fall."
+      - "**Ten-jump:** a card exactly 10 the wrong way is allowed."
+      - "**Memorial card:** turn it sideways. That pile rests through the next turn, and the next player needs only 1 card."
+      - "**Draw pile gone:** play 1 or more."
+      - "Never say a number."
+      - "**Win:** all 100 cards played."
+
+    checks:
+      - {higher: [viking, apollo-13]}
+      - {apart: [viking, dfh-1, 10]}
+      - {higher: [dfh-1, apollo-13]}
+      - {memorial: challenger}
+      - {stuck: {forward: [webb, catch], back: [transit, tereshkova], hand: [remek, mccandless, yang]}}
+      - {higher: [tiros, luna-3]}
+      - {higher: [corona, tiros]}
+      - {higher: [artemis-2, pluto]}
+      - {not_memorial: viking}
+      - {not_memorial: dfh-1}
+
+  # ---------------------------------------------------------------- Launch Schedule
+  - id: launch-schedule
+    name: Launch Schedule
+    players: 1 to 6 players
+    time: 15 to 20 minutes
+    needs: The cards and 5 debris tokens (coins or buttons).
+    idea: >-
+      A five-by-five grid of launch windows. Numbers have to climb along every row and
+      down every column. Fill all 25 windows before the debris piles up.
+    feel: >-
+      A quiet puzzle you solve together. Good alone, and the shortest of the four.
+    based_on: >-
+      A grid where numbers must climb is the idea behind *Lucky Numbers* by Michael
+      Schacht (2012). Here everyone shares one grid, and scrubbed launches leave debris.
+    goal: Fill all 25 windows of the grid.
+
+    setup:
+      steps:
+        - >-
+          Clear a space for five rows of five cards. It starts empty. Each empty place is
+          a **launch window**.
+        - >-
+          Shuffle all 100 cards. Deal **3 cards each** if one or two are playing, or
+          **2 cards each** for three to six.
+        - Put the rest face down as the draw pile. Put 5 debris tokens to one side.
+        - Keep your cards to yourself. (Playing alone, lay them face up.)
+      grid_rule:
+        title: The one rule of the grid
+        text:
+          - >-
+            **Numbers climb.** Along every row they go up from left to right. Down every
+            column they go up from top to bottom. Empty windows in between don't matter.
+          - >-
+            A card **fits** a window if the grid still climbs with it there: it is higher
+            than every card to its left in that row and above it in that column, and lower
+            than every card to its right and below it.
+          - So low cards end up toward the top left corner and high cards toward the bottom right.
+        figure:
+          alt: A five-by-five grid with fifteen cards placed and ten empty windows.
+          caption: >-
+            A game in progress. Read along any row or down any column, skipping the empty
+            windows, and the numbers only go up.
+          zones:
+            - kind: grid
+              label: The grid
+              rows:
+                - [first-photo, transit, mariner-4, ".", zarya]
+                - [luna-2, rice, ".", sts-1, "."]
+                - [gagarin, ".", pioneer-10, ".", cassini]
+                - [".", luna-16, ".", yang, "."]
+                - [apollo-13, ".", 51-peg, ".", mars-city]
+
+    turn:
+      intro: On your turn, do **one** of these three things. You can't pass.
+      steps:
+        - title: Schedule
+          text:
+            - Put a card from your hand face up in an empty window where it fits. Then draw a card.
+        - title: Reschedule
+          text:
+            - >-
+              Swap a card from your hand with a card that is already in the grid. Your card
+              has to fit that window. Take the old card into your hand. Don't draw.
+        - title: Scrub
+          text:
+            - >-
+              Discard a card from your hand, face up and off to the side. Put one debris
+              token in the middle of the table. Then draw a card.
+
+    rules:
+      - title: Why reschedule?
+        text:
+          - >-
+            A swap doesn't fill a window, but it can open one. The card you pick up
+            often fits a window that nothing in your hand could reach.
+        figure:
+          alt: A full grid except for one window, and a hand of three cards.
+          caption: >-
+            One window is left. It needs a card higher than {sts-1} and {pioneer-10} and
+            lower than {yang} and {cassini}. You hold {laika}, {collision} and
+            {change-6}, and none of them fits.
+          zones:
+            - kind: grid
+              label: The grid
+              rows:
+                - [first-photo, transit, mariner-4, salyut, zarya]
+                - [luna-2, rice, apollo-8, sts-1, dragon]
+                - [gagarin, luna-9, pioneer-10, ".*", cassini]
+                - [syncom, luna-16, remek, yang, webb]
+                - [apollo-13, blue-marble, 51-peg, tianhe, mars-city]
+            - {kind: row, wide: true, label: Your hand, cards: [laika, collision, change-6]}
+        figure2:
+          alt: The same grid after a swap.
+          caption: >-
+            So you reschedule: {collision} takes the place of {yang}, where it fits, and
+            {yang} comes into your hand. The empty window used to need a card lower than
+            {yang:n}. Now it needs one lower than {collision:n}, and {yang:name} is. On
+            your next turn you schedule it and the grid is full.
+          zones:
+            - kind: grid
+              label: The grid
+              rows:
+                - [first-photo, transit, mariner-4, salyut, zarya]
+                - [luna-2, rice, apollo-8, sts-1, dragon]
+                - [gagarin, luna-9, pioneer-10, ".*", cassini]
+                - [syncom, luna-16, remek, "collision*", webb]
+                - [apollo-13, blue-marble, 51-peg, tianhe, mars-city]
+            - {kind: row, wide: true, label: Your hand, cards: [laika, "yang*", change-6]}
+
+      - title: Watch the diagonals
+        text:
+          - >-
+            A card only has to agree with its own row and its own column, so a low card
+            can legally go below and to the right of a high one. Don't do it. The windows
+            between them then need a card that is higher than the high one and lower than
+            the low one, and no such card exists.
+        figure:
+          alt: A corner of a grid with a high card up and left of a low card.
+          caption: >-
+            {luna-3} is legal here: it shares no row or column with {hubble}. But each
+            highlighted window now needs a card higher than {hubble:n} and lower than
+            {luna-3:n}. Nothing will ever fit until someone reschedules one of the two.
+          zones:
+            - kind: grid
+              broken: true
+              label: One corner of a grid
+              rows:
+                - [hubble, ".*"]
+                - [".*", luna-3]
+
+      - title: Memorial cards and the stand-down
+        text:
+          - >-
+            When a memorial card goes into the grid, by scheduling or rescheduling, its
+            **row stands down**: the next player may not schedule or reschedule anything
+            in that row. Lay a spare token beside the row to mark it, and take the token
+            away when the next player's turn is over.
+          - Playing alone, the next player is you.
+          - Later on, a memorial card can be rescheduled like any other card.
+
+      - title: What you can say
+        text:
+          - >-
+            The same limit as in Two Directions: **never say a number, and never name a
+            card in your hand.**
+        say:
+          - "\"Save the top left corner for me.\""
+          - "\"I can fix the hole in row three.\""
+          - "\"Nothing big in the middle yet, please.\""
+        dont:
+          - "\"I have 28.\""
+          - "\"Who has something in the fifties?\""
+
+    end:
+      text:
+        - "**You win** when all 25 windows are full."
+        - "**You lose** the moment the **fifth** debris token goes down."
+        - The draw pile can't run out in this game.
+
+    example:
+      title: One hand, three choices
+      intro: >-
+        Take the grid from the picture under "Set up". It is your turn, and you hold these
+        three cards.
+      steps:
+        - text:
+            - >-
+              {apollo-8} fits the first window in row 4: it is higher than {gagarin}
+              above it, lower than {apollo-13} below it, and lower than {luna-16} to its
+              right. It also fits the gap in row 2, between {rice} and {sts-1}.
+            - >-
+              {tianhe} fits the last window in row 4, between {cassini} above and
+              {mars-city} below.
+            - >-
+              {collision} fits the last window in row 2, between {zarya} above and
+              {cassini} below.
+          figure:
+            alt: The grid from the setup picture with one window marked, and a hand of three cards.
+            zones:
+              - kind: grid
+                label: The grid
+                rows:
+                  - [first-photo, transit, mariner-4, ".", zarya]
+                  - [luna-2, rice, ".", sts-1, "."]
+                  - [gagarin, ".", pioneer-10, ".", cassini]
+                  - [".*", luna-16, ".", yang, "."]
+                  - [apollo-13, ".", 51-peg, ".", mars-city]
+              - {kind: row, wide: true, label: Your hand, cards: ["apollo-8*", collision, tianhe]}
+        - text:
+            - >-
+              All three are good, and you may only do one. The window in row 4 is the
+              tight one: it takes only the numbers between {gagarin:n} and {apollo-13:n},
+              and you happen to hold one. Schedule {apollo-8:name} there, draw a card, and
+              tell the table: "I can also fill the end of row 2 and the end of row 4. Leave
+              them to me."
+
+    levels:
+      - name: Standard
+        text: The fifth debris token ends the game.
+      - name: Easier
+        text: Play with 7 tokens. The seventh ends the game.
+      - name: Harder
+        text: Play with 3 tokens. The third ends the game.
+
+    questions:
+      - q: Nothing in my hand fits anywhere. Do I have to scrub?
+        a: You have to do one of the three things. If a swap is legal you may reschedule instead, and sometimes that gets you a card you can use.
+      - q: Can I reschedule a card onto a window that is on stand-down?
+        a: No. Nothing goes into that row during the next player's turn, by scheduling or by swapping.
+      - q: What happens to scrubbed cards?
+        a: They are out of the game. Leave them face up so everyone can see what is gone.
+
+    tested:
+      text: >-
+        Computer players, 500 games for each number of players. These players can't talk
+        to each other at all, so a table that plans out loud should do better.
+      rows:
+        - [Standard, "The grid was filled in 48 to 64 percent of games, in about 30 turns."]
+        - [Easier, "61 to 75 percent."]
+        - [Harder, "33 to 50 percent."]
+        - [Without rescheduling, "5 to 11 percent. The first sketch of this game had no swap, and it was a slog. That is why the swap is in the rules."]
+
+    reference:
+      - "**Hands:** 3 each for one or two players, 2 each for three to six."
+      - "**The grid:** numbers climb left to right along rows and top to bottom down columns."
+      - "**Your turn, one of:** Schedule (place a card, then draw). Reschedule (swap with a card in the grid; no draw). Scrub (discard, add debris, draw)."
+      - "**Memorial card:** its row rests during the next player's turn."
+      - "**Win:** all 25 windows full. **Lose:** the fifth debris."
+      - "Never say a number."
+
+    checks:
+      - {between: [apollo-8, gagarin, apollo-13]}
+      - {higher: [luna-16, apollo-8]}
+      - {between: [apollo-8, rice, sts-1]}
+      - {between: [apollo-8, mariner-4, pioneer-10]}
+      - {between: [tianhe, cassini, mars-city]}
+      - {higher: [tianhe, yang]}
+      - {between: [collision, zarya, cassini]}
+      - {higher: [collision, sts-1]}
+      - {between: [collision, remek, webb]}
+      - {between: [collision, sts-1, tianhe]}
+      - {between: [yang, sts-1, collision]}
+      - {between: [yang, pioneer-10, cassini]}
+      - {higher: [sts-1, laika]}
+      - {higher: [change-6, cassini]}
+      - {higher: [hubble, luna-3]}
+
+  # ---------------------------------------------------------------- Programs
+  - id: programs
+    name: Programs
+    players: 1 to 6 players
+    time: 20 to 30 minutes
+    needs: Only the cards.
+    idea: >-
+      Build a program in every suit: a row of cards whose suit numbers run in order.
+      Get all five suits flying before the budget runs out.
+    feel: >-
+      The one that feels most like running a space agency. Everyone's cards are face up,
+      so it is easy to teach and good with children.
+    based_on: >-
+      Runs of cards in one suit are as old as rummy. The shared programs, the proposals
+      and the budget cut are new.
+    goal: Get all five suits flying, each with a program of five cards.
+
+    setup:
+      steps:
+        - >-
+          Shuffle all 100 cards. Deal **3 cards each** (5 if you are playing alone).
+          Lay your cards **face up** in front of you. This is a planning game, and everyone
+          should see everything.
+        - >-
+          Turn 5 cards face up in a row in the middle. These are the **proposals**. The
+          card on the left end is the oldest.
+        - Put the rest face down beside them. This pile is the **budget**.
+        - Leave room on the table for programs.
+      figure:
+        alt: A budget pile, five proposals and two players' hands of three cards.
+        caption: Ready for two players.
+        zones:
+          - {kind: row, label: Budget, cards: ["?"], count: 89 cards}
+          - {kind: row, label: "Proposals (oldest on the left)", cards: [gps, apollo-11, mir, huygens, ride]}
+          - {kind: row, label: Ana's hand, cards: [apollo-12, landsat, neptune]}
+          - {kind: row, label: Ben's hand, cards: [apollo-13, pathfinder, sputnik]}
+      program_rule:
+        title: What a program is
+        text:
+          - >-
+            A **program** is a row of cards from one suit whose **suit numbers** run in
+            order with none missing. Use the small number beside the suit mark, not the
+            big number in the corner.
+          - A suit is **flying** once it has a program of **five** cards.
+        figure:
+          alt: Three Moon cards in a row.
+          caption: >-
+            A program of three: {apollo-11:suit}, {apollo-12:suit} and {apollo-13:suit}.
+            It could grow at either end, with {apollo-8} or {luna-16}.
+          zones:
+            - {kind: program, label: A Moon program, cards: [apollo-11, apollo-12, apollo-13]}
+
+    turn:
+      intro: On your turn, do these four things in order.
+      steps:
+        - title: Take a proposal
+          text:
+            - >-
+              Choose any one of the five face-up cards and put it with your hand. Slide the
+              others left to close the gap, and turn a new card from the budget onto the
+              right end.
+        - title: Build
+          text:
+            - Do any of these, as often as you like and in any order.
+          points:
+            - "**Start a program.** Lay two cards from your hand side by side on the table. They must be the same suit, with suit numbers next to each other."
+            - "**Add to a program.** Put a card from your hand on either end of any program on the table, if its suit number is the next one along."
+            - "**Hand off**, once per turn. Give one card from your hand to another player. You can't give to a player who already holds five."
+        - title: Check your hand
+          text:
+            - If you hold more than 5 cards (more than 8 if you are playing alone), discard down to that number.
+        - title: The budget cut
+          text:
+            - >-
+              Discard the proposal on the left end, the oldest one. Slide the rest left and
+              turn a new card from the budget onto the right end.
+      after:
+        - >-
+          **The budget is the clock.** Two cards leave it every turn. If you ever have to
+          turn a card from the budget and it is empty, the money has run out and the game
+          is over.
+
+    rules:
+      - title: Memorial cards and the stand-down
+        text:
+          - >-
+            While a memorial card lies among the proposals, its suit is on **stand-down**:
+            nobody may start a program in that suit, or add to one.
+          - >-
+            The stand-down ends when someone takes the card into their hand, or when the
+            budget cut removes it. In a hand or in a program, a memorial card is an
+            ordinary card.
+          - >-
+            Five of the six memorial cards are People cards, so People is the hardest suit
+            to get flying. Taking a memorial card is often worth a turn: it ends the
+            stand-down, and the card may fit your program.
+        figure:
+          alt: Five proposals, one of them a memorial card, above a People program.
+          caption: >-
+            {columbia} has been turned up among the proposals. Until someone takes it or
+            it is cut, nothing can be added to the People program, not even {ride},
+            which belongs on its left end.
+          zones:
+            - {kind: row, label: Proposals, cards: [mir, huygens, salyut, "columbia*", blue-marble]}
+            - {kind: program, label: A People program, cards: [bluford, mccandless]}
+            - {kind: row, label: Ana's hand, cards: [landsat, neptune, ride]}
+
+      - title: Small print
+        points:
+          - Programs belong to everyone. Anyone may add to any program, on their own turn.
+          - You play cards only on your own turn.
+          - A program may be started with more than two cards, as long as their suit numbers run in order.
+          - A suit can have more than one program. Only one of them has to reach five cards. If two programs in a suit grow until they meet, push them together into one.
+          - Discarded and cut cards are out of the game. Keep them face up so everyone can see what is gone.
+
+    end:
+      text:
+        - "**You win** at once when all five suits are flying."
+        - "**You lose** when the budget runs out."
+        - If you win, your score is the number of cards left in the budget.
+
+    example:
+      title: Three turns, card by card
+      intro: Ana and Ben are playing. The table looks like the setup picture above.
+      steps:
+        - text:
+            - >-
+              **Ana's turn.** Among the proposals is {apollo-11}, which is
+              {apollo-11:suit}. She holds {apollo-12}, which is {apollo-12:suit}. Those
+              are neighbours.
+            - >-
+              *Take:* she takes {apollo-11:name}. The proposals slide left and a new card is
+              turned up on the right: {columbia:name}, a memorial card. People is on
+              stand-down, though nobody has a People program yet.
+            - "*Build:* she lays {apollo-11:name} and {apollo-12:name} side by side. A Moon program has started."
+            - >-
+              *Budget cut:* {gps:name}, the oldest proposal, is discarded. Another new card
+              is turned up: {blue-marble:name}.
+          figure:
+            alt: The table after Ana's turn.
+            zones:
+              - {kind: row, label: Proposals, cards: [mir, huygens, ride, columbia, blue-marble]}
+              - {kind: program, label: Moon program, cards: ["apollo-11*", "apollo-12*"]}
+              - {kind: row, label: Ana's hand, cards: [landsat, neptune]}
+              - {kind: row, label: Ben's hand, cards: [apollo-13, pathfinder, sputnik]}
+        - text:
+            - >-
+              **Ben's turn.** He notices that {blue-marble} is {blue-marble:suit} and
+              Ana holds {landsat}, which is {landsat:suit}. That card is for her. It sits
+              at the right end of the proposals, so it won't be cut before her turn. He
+              leaves it.
+            - >-
+              *Take:* he takes {huygens:name} ({huygens:suit}). He already holds
+              {pathfinder:name} ({pathfinder:suit}), and only one card is missing between
+              them. The new card turned up is exactly that one: {opportunity:name}.
+            - "*Build:* he adds {apollo-13:name} to the right end of the Moon program. Three cards now."
+            - "*Budget cut:* {mir:name} is discarded, and {salyut:name} is turned up."
+          figure:
+            alt: The table after Ben's turn.
+            zones:
+              - {kind: row, label: Proposals, cards: [ride, columbia, blue-marble, opportunity, salyut]}
+              - {kind: program, label: Moon program, cards: [apollo-11, apollo-12, "apollo-13*"]}
+              - {kind: row, label: Ana's hand, cards: [landsat, neptune]}
+              - {kind: row, label: Ben's hand, cards: [pathfinder, "huygens*", sputnik]}
+        - text:
+            - >-
+              **Ana's turn.** She takes {blue-marble:name} and lays it beside
+              {landsat:name}: an Earth program. The budget cut removes {ride:name}, and two
+              new proposals have come up along the way.
+            - >-
+              On his next turn Ben will take {opportunity:name} and lay down three Worlds
+              cards at once. After four turns, three suits have programs, and nobody has
+              had to hand off a card yet.
+          figure:
+            alt: The table after Ana's second turn.
+            zones:
+              - {kind: row, label: Proposals, cards: [columbia, opportunity, salyut, dart, falcon-1]}
+              - {kind: program, label: Moon program, cards: [apollo-11, apollo-12, apollo-13]}
+              - {kind: program, label: Earth program, cards: ["landsat*", "blue-marble*"]}
+              - {kind: row, label: Ana's hand, cards: [neptune]}
+              - {kind: row, label: Ben's hand, cards: [pathfinder, huygens, sputnik]}
+        - text:
+            - >-
+              **When to hand off.** Suppose Ben, not the proposals, had been holding
+              {blue-marble:name}. A program has to start from one hand, so on his turn he
+              would hand it to Ana, and on hers she would lay the pair down.
+
+    levels:
+      - name: First game
+        text: A suit is flying with a program of four cards.
+      - name: Standard
+        text: Programs of five.
+      - name: Hard
+        text: Programs of six.
+
+    solo:
+      - Deal yourself 5 cards. Your hand limit is 8. There is nobody to hand off to; everything else is the same.
+
+    questions:
+      - q: Do I have to take a proposal?
+        a: Yes, every turn, even if you don't want any of them. Take the one you'd least like to see cut.
+      - q: May I add to a program and then hand off, or the other way round?
+        a: Yes. Building is free-form. Only the hand-off is limited, to one card per turn.
+      - q: My program is stuck because the cards on both sides of it are gone.
+        a: Start another program in that suit. Only one program per suit needs to reach five cards.
+      - q: Does a stand-down stop me taking cards of that suit?
+        a: No. You can take them and hold them. You just can't put them on the table until the stand-down ends.
+
+    tested:
+      text: >-
+        Computer players, 2,000 games for each number of players. They never take a
+        memorial card just to end a stand-down, which people will.
+      rows:
+        - [Standard (programs of five), "Won 47 to 66 percent of games, in about 40 turns, with about six budget cards to spare."]
+        - [First game (four), "82 to 90 percent."]
+        - [Hard (six), "14 to 26 percent."]
+        - [The first sketch, "A program had to be laid down three cards at once. Four players won 16 percent of the time, so programs now start with two cards and grow on the table."]
+
+    reference:
+      - "**Deal** 3 each (5 alone), face up. Five proposals. The rest is the budget."
+      - "**1 Take** a proposal; refill."
+      - "**2 Build:** start a program with two neighbours of one suit; add to either end of any program; hand one card to a teammate."
+      - "**3 Hand limit** 5 (8 alone)."
+      - "**4 Budget cut:** discard the oldest proposal; refill."
+      - "**Memorial card** among the proposals: its suit can't be built until the card is taken or cut."
+      - "**Win:** a program of five in every suit. **Lose:** the budget runs out."
+
+    checks:
+      - {neighbours: [apollo-11, apollo-12]}
+      - {neighbours: [apollo-12, apollo-13]}
+      - {neighbours: [apollo-8, apollo-11]}
+      - {neighbours: [apollo-13, luna-16]}
+      - {neighbours: [landsat, blue-marble]}
+      - {neighbours: [pathfinder, opportunity]}
+      - {neighbours: [opportunity, huygens]}
+      - {neighbours: [mccandless, bluford]}
+      - {memorial: columbia}
+      - {suit: [columbia, people]}
+      - {neighbours: [ride, bluford]}
+      - {higher: [bluford, ride]}
+      - {suit: [huygens, worlds]}
+      - {same_suit: [huygens, pathfinder]}
+
+  # ---------------------------------------------------------------- Telemetry
+  - id: telemetry
+    name: Telemetry
+    players: 2 to 6 players
+    time: 30 to 40 minutes
+    needs: The cards, 8 comms tokens and 3 debris tokens. Coins for one and buttons for the other work well.
+    idea: >-
+      You can't see your own cards, but everyone else can. With a few words of telemetry,
+      help each other launch cards onto five rows, one for each suit, without flying one
+      into the middle of a row.
+    feel: >-
+      The deepest of the four, and the only one with hidden cards. Play another game
+      first to get to know the deck.
+    based_on: >-
+      Holding your cards backwards and paying for hints come from *Hanabi* by Antoine
+      Bauza (2010). Rows that grow at both ends and hints by decade are new.
+    goal: Launch as many cards as you can. Your score is the number of cards in the five rows.
+
+    setup:
+      steps:
+        - >-
+          Shuffle all 100 cards. Count out **50** face down as the draw pile (**60** if
+          five or six are playing). Put the rest back in the box without looking at them.
+        - >-
+          Deal from the draw pile: **5 cards each** for two or three players, **4 cards
+          each** for four to six.
+        - >-
+          **Pick up your cards facing away from you**, so everyone can see their fronts
+          except you. From now on you never look at the fronts of your own cards.
+        - Put the 8 comms tokens in the middle. Keep the 3 debris tokens to one side.
+        - Leave room for five rows of cards, one for each suit.
+      figure:
+        alt: Three hands of four cards. Two are face up and the third shows only card backs.
+        caption: >-
+          What you see at a table of three. Bea and Carlos can't see their own cards. You
+          can't see yours.
+        zones:
+          - {kind: row, label: Bea's hand, cards: [apollo-11, viking, telstar, ride]}
+          - {kind: row, label: Carlos's hand, cards: [apollo-4, gps, mir, pluto]}
+          - {kind: row, label: Your hand, cards: ["?", "?", "?", "?"]}
+
+    turn:
+      intro: On your turn, do **one** of these three things.
+      steps:
+        - title: Send telemetry
+          text:
+            - >-
+              Move one comms token out of the middle: it is spent. Then choose **one**
+              teammate and tell them about **one suit** or **one decade**, by pointing at
+              every card in their hand that matches.
+            - "\"These two are Moon.\" Or: \"This one is from the 1960s.\""
+          points:
+            - You must point at every card that matches, and at least one card has to match.
+            - Say nothing else about the cards.
+            - The decade is printed on every card. The six future cards count as one decade, "the future".
+            - With no comms tokens left in the middle, you can't send telemetry.
+        - title: Archive a card
+          text:
+            - >-
+              Discard one card from your hand, face up. Move one spent comms token back to
+              the middle, if any are spent. Draw a card, without looking at its front.
+        - title: Launch a card
+          text:
+            - Take one card from your hand and turn it over.
+          points:
+            - If its suit has no row yet, it starts that row.
+            - Otherwise it must go on an **end** of its suit's row. It goes on the **left end** if its number is lower than every card in the row, or on the **right end** if it is higher than every card.
+            - If it belongs somewhere **in the middle**, it has missed its window. Discard it and take one debris token.
+            - Either way, draw a card without looking at its front.
+          figure:
+            alt: A Moon row of two cards, and three Moon cards that might be launched.
+            caption: >-
+              The Moon row holds {luna-9} and {apollo-8}. {apollo-11} would go on the
+              right end and {luna-2} on the left end. {apollo-4} belongs between the two
+              cards already there, so launching it loses it.
+            zones:
+              - {kind: trow, label: The Moon row, cards: [luna-9, apollo-8]}
+              - {kind: row, label: Left end, cards: [luna-2]}
+              - {kind: row, label: Right end, cards: [apollo-11]}
+              - {kind: row, label: Lost, cards: ["apollo-4!"]}
+
+    rules:
+      - title: Rows grow outward
+        text:
+          - >-
+            A row can start anywhere and then grows at both ends. Everything between its
+            two end cards is shut out for good. So the widest rows come from growing them
+            one neighbour at a time, and a card far from the row is a card to hold back
+            or to archive.
+      - title: Memorial cards and the stand-down
+        text:
+          - >-
+            When a memorial card is launched onto a row, launches stand down: **the next
+            player may not launch.** They send telemetry or archive a card.
+      - title: Keeping track
+        text:
+          - >-
+            Arrange your cards any way that helps you remember what you've been told.
+            Slide the Moon cards to one side, or tip a card you know is from the 1970s.
+          - >-
+            Anyone may look through the discards at any time. Working out what your card
+            can't be is half the game.
+      - title: What you can say
+        text:
+          - >-
+            Only telemetry may carry information about the cards in a hand. No hints, no
+            groans, no meaningful coughs. You may always talk about what is on the table
+            and how many tokens are left.
+
+    end:
+      text:
+        - "**The game ends at once** when the third debris token is taken."
+        - >-
+          **Otherwise**, when the last card is drawn from the draw pile, every player gets
+          one more turn, including the player who drew it. Nobody draws in that last round.
+        - Count the cards in the five rows. That is your score.
+      scale:
+        - ["Under 15", Scrubbed. Back to the simulator.]
+        - ["15 to 19", A suborbital hop.]
+        - ["20 to 24", Orbit.]
+        - ["25 to 29", A Moon landing.]
+        - ["30 or more", The Grand Tour.]
+
+    example:
+      title: One round at a table of three
+      intro: You, Bea and Carlos are a few turns in.
+      steps:
+        - text:
+            - >-
+              **Your turn.** Bea is holding {apollo-11}. It would go straight onto the
+              right end of the Moon row, and she has no idea.
+          figure:
+            alt: Two rows on the table and three hands.
+            zones:
+              - {kind: trow, label: The Moon row, cards: [luna-9, apollo-8]}
+              - {kind: trow, label: The Earth row, cards: [tiros]}
+              - {kind: row, label: Bea's hand, cards: ["apollo-11*", viking, telstar, ride]}
+              - {kind: row, label: Carlos's hand, cards: [apollo-4, gps, mir, pluto]}
+              - {kind: row, label: Your hand, cards: ["?", "?", "?", "?"]}
+        - text:
+            - "You spend a comms token and point at it: \"This one is Moon.\""
+            - >-
+              Now Bea thinks. Her Moon card is safe unless it belongs between {luna-9:name}
+              and {apollo-8:name}. Only one Moon card does, {apollo-4}, and she can see it
+              in Carlos's hand. So hers is safe, whichever end it goes on.
+        - text:
+            - >-
+              **Bea's turn.** She launches it. {apollo-11:n} is higher than {apollo-8:n},
+              so it goes on the right end. She draws a card.
+          figure:
+            alt: The Moon row with a third card on its right end.
+            zones:
+              - {kind: trow, label: The Moon row, cards: [luna-9, apollo-8, "apollo-11*"]}
+              - {kind: trow, label: The Earth row, cards: [tiros]}
+        - text:
+            - >-
+              **Carlos's turn.** He looks at your hand, spends a token and points at two
+              of your cards: "These two are from the 1970s."
+            - >-
+              You don't know their suits, and you don't need to. Every card on the table is
+              from the 1960s, so a card from the 1970s is higher than all of them. Whatever
+              suit it is, it goes on the right end of its row or starts a new one. Either
+              card is safe to launch now.
+            - >-
+              Only one of them is safe for certain, though. If both are the same suit and you
+              launch the later one first, the other will belong in the middle. Launch one,
+              then think again.
+        - text:
+            - >-
+              **What a miss looks like.** If Carlos had gambled on his first card instead,
+              he would have turned over {apollo-4}. It belongs between {luna-9:name} and
+              {apollo-8:name}: lost, and one debris token.
+
+    levels:
+      - name: A first game
+        text: >-
+          Play the first round with every hand face up on the table, and talk through what
+          each piece of telemetry would tell its owner. Then shuffle and play for real.
+      - name: After that
+        text: There is one setting. Your score is the measure, and it has a long way to climb.
+
+    questions:
+      - q: Can I tell someone they have no Moon cards?
+        a: No. Telemetry has to point at one card or more.
+      - q: Is launching into an empty row always safe?
+        a: Yes. Any card can start its suit's row. Whether it is wise to start a row in the middle of the suit is another matter.
+      - q: I know one of my cards can never be launched. What do I do with it?
+        a: Archive it. That is the cheapest way to win back a comms token.
+      - q: Do we get a token back for anything else?
+        a: No. Only archiving brings tokens back.
+      - q: Can one person play this alone?
+        a: No. Someone else has to be able to see your cards.
+
+    tested:
+      text: >-
+        Computer players, 400 games for each number of players. They launch what they
+        know is safe and use none of the habits a practiced team would invent, so read
+        these as a first evening's scores.
+      rows:
+        - [Two to four players (50 cards), "Most scores fell between 16 and 23, with a best of 28."]
+        - [Five or six players (60 cards), "Most scores fell between 18 and 25, with a best of 29."]
+        - [If everyone could see every card, "About 35. That is the room there is to get better."]
+        - [More or fewer comms tokens, "With 6, 8 or 10 tokens the average moved by less than a point, so there is no easy or hard setting."]
+        - [The first sketch, "Rows grew only to the right, and scores stuck around 13. Letting rows grow at both ends is what made the game work."]
+
+    reference:
+      - "**Draw pile:** 50 cards (60 for five or six players). **Hands:** 5 each for two or three, 4 each for four to six, held facing out."
+      - "**Your turn, one of:**"
+      - "**Telemetry:** spend a comms token; one teammate; one suit or one decade; point at every match."
+      - "**Archive:** discard a card, get a token back, draw."
+      - "**Launch:** onto the left or right end of its suit's row. In the middle: lost, take a debris. Draw."
+      - "**After a memorial card is launched,** the next player may not launch."
+      - "**Ends:** the third debris, or one more turn each after the last card is drawn."
+      - "**Score:** cards in the rows."
+
+    checks:
+      - {higher: [apollo-11, apollo-8]}
+      - {higher: [luna-9, luna-2]}
+      - {between: [apollo-4, luna-9, apollo-8]}
+      - {only_between: [apollo-4, luna-9, apollo-8]}
+      - {same_suit: [luna-2, luna-9]}
+      - {same_suit: [apollo-11, luna-9]}
+      - {decade: [luna-9, 1960]}
+      - {decade: [apollo-8, 1960]}
+      - {decade: [apollo-11, 1960]}
+      - {decade: [tiros, 1960]}
+      - {decade: [viking, 1970]}
+      - {suit: [tiros, earth]}

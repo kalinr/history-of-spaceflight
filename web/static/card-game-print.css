@@ -1,0 +1,30 @@
+/* Printing the cards (web/templates/card_game_print.html). Only that page loads this file,
+   because the page margins here are tighter than the rest of the site's: three pocket
+   cards are 10.5 inches tall, which leaves a quarter inch above and below on letter paper.
+
+   What prints is decided by the button pressed (card-game.js sets data-printing on <body>):
+     (nothing)  cards, extras and the picture credits, at the size showing
+     test       the first sheet of cards
+     backs      one sheet of backs, to print on the other side of every page
+     extras     the extras alone */
+
+@media print {
+  @page { margin: .2in .4in; }
+  .cg-sheets { background: none; padding: 0; overflow: visible; }
+  .cg-sheet { box-shadow: none; margin: 0 auto; break-after: page; break-inside: avoid; }
+  .grp-backs { display: none; }
+
+  body[data-printing=test] .cg-sheet:not(.is-first),
+  body[data-printing=test] .grp-credits,
+  body[data-printing=extras] .cg-sheet:not(.grp-extras),
+  body[data-printing=extras] .grp-credits,
+  body[data-printing=backs] .cg-sheet:not(.grp-backs),
+  body[data-printing=backs] .grp-credits { display: none; }
+  body[data-printing=backs] .grp-backs { display: grid; }
+
+  .cg-credits { padding-top: .2in; }
+  .cg-credits h2 { font-size: 16pt; }
+  .cg-credits p { font-size: 8.5pt; }
+  .cg-credit-list { font-size: 7.4pt; line-height: 1.3; columns: 2; column-gap: .3in; }
+  .cg-credit-list a { color: inherit; text-decoration: none; }
+}

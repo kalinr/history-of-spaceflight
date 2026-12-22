@@ -146,6 +146,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
 - [ ] **Phase 7: Tweet series.** About one event a day *(added 2026-12-12; order not decided)*
 - [x] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web, plus a build-your-own page whose downloads won't update *(planned, Kalin, 2026-12-18; built 2026-12-19 at `/calendar/`; in the header since 2026-12-21, with a Menu button for the header links on phones; next: Kalin subscribes once the site is uploaded)*
+- [x] **Phase 9: The card game.** One deck of 100 events and four cooperative games, at `/card-game/` *(Kalin, 2026-12-22; see "Phase 9" below and `docs/notes/card-game-2026-12-22.md`)*. Next: Kalin prints a deck and plays; nothing has been tried by people yet.
 
 ## Decisions *(2026-12-12)*
 
@@ -450,6 +451,16 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
   - The builder: a static page with a script that reads `/data/events.json` (already built for the teacher pages) and writes the `.ics` in the browser, with the same titles, links and yearly repeat as the main feeds; reuse the lesson builder's event picking where it fits. Downloads need the real site: they're blocked in claude.ai previews. Considered and set aside (2026-12-18): ready-made feeds per thread, and a server script (PHP on GoDaddy) for custom picks that update; the second would be the first part of the site that isn't plain files.
 
 ---
+
+## Phase 9: The card game
+
+*(Kalin, 2026-12-21: "what if we turned the timeline into a cooperative card game." Built 2026-12-22: "I like this idea of having one deck with four different games. Can you build that out into a new top-level page?")*
+
+- **What's built:** `/card-game/` (in the header as "Card game"), `/card-game/print/` (100 cards at pocket size, nine to a page, or large, four to a page, with pile markers, reference cards, backs and picture credits) and a rules page for each game: Two Directions, Launch Schedule, Programs (1-6 players) and Telemetry (2-6). All cooperative. Cards are numbered 1-100 in timeline order, in five suits of 20, with six memorial cards whose rule in every game is a one-turn stand-down (Kalin's call).
+- **Where it lives:** `data/card-game/deck.yaml` (the cards) and `games.yaml` (all text and rules), `scripts/card_game.py` (run by `build_web.py`), `web/templates/card_game*.html`, `web/static/card-game*.css` and `card-game.js`. It only reads `data/events/`.
+- **Checked by simulation, not by people:** `scripts/card_game_playtest/` plays each game thousands of times; two of the four were redesigned because of it. Rerun after any rule change and update the tables in `games.yaml`.
+- **Changing the deck:** swap a line in `deck.yaml`, keep 100 cards and 20 per suit, bump `version`. The rules' examples name cards by key and check themselves, so the build says if a swap breaks one.
+- Design, decisions, sources and what's open: `docs/notes/card-game-2026-12-22.md`.
 
 ## Working efficiently
 

@@ -60,6 +60,7 @@ import right_now  # the "Right now" page: live counters and how far we've gone (
 import this_week  # "This week in spaceflight": the week's anniversaries, for teachers (Kalin, 2026-12-19)
 import calendar_feed  # calendar feeds (.ics) and the build-your-own page (PLAN, Phase 8; Kalin, 2026-12-19)
 import find_pictures  # the pictures still to find, for edit mode, and the page listing them (Kalin, 2026-12-21)
+import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -161,6 +162,8 @@ class Site:
         problems += right_now.check(right_now.load(), {ev["id"] for ev in events})
         problems += this_week.check(this_week.load())
         problems += calendar_feed.check(calendar_feed.load(), outputs)
+        # The card game's deck and rules (data/card-game/): every card needs a web page to link to.
+        problems += card_game.check(card_game.load(), events, {ev["id"] for ev in events if included(ev, "web", outputs)})
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -427,6 +430,7 @@ class Site:
             "right_now_url": self.link(depth, "right-now/"),
             "this_week_url": self.link(depth, "this-week/"),
             "calendar_url": self.link(depth, "calendar/"),
+            "card_game_url": self.link(depth, "card-game/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p),
@@ -535,8 +539,11 @@ class Site:
         week_pages = this_week.build(self, views1)
         # Calendar feeds: two subscribable .ics files and a build-your-own page (data/calendar.yaml).
         calendar_pages = calendar_feed.build(self, views1)
+        # The card game: the deck to print and four games' rules (data/card-game/, scripts/card_game.py).
+        card_pages = card_game.build(self, views1, views2)
 
-        self.write_sitemap(views0, thread_list, list(teacher_pages) + now_pages + week_pages + calendar_pages)
+        self.write_sitemap(views0, thread_list,
+                           list(teacher_pages) + now_pages + week_pages + calendar_pages + card_pages)
         # Pictures still to find, for edit mode, and the page that lists them all (not in the sitemap).
         self.report["to_find"] = find_pictures.build(self, views0)
         # Edit mode's "what changed" list: the data's changes since the edit round began

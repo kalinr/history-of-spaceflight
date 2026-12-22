@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% import "_card_game.html" as cg with context %}
+{#- One game's rules (scripts/card_game.py; text in data/card-game/games.yaml). -#}
+{% block title %}{{ game.name }}: how to play | {{ site.title }}{% endblock %}
+{% block description %}{{ game.idea | striptags | trim }}{% endblock %}
+{% block og_title %}{{ game.name }}: a card game from the History of Spaceflight deck{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('card-game.css') }}">{% endblock %}
+{% block body_class %}cg cg-rules{% endblock %}
+{% block main %}
+{{ cg.marks() }}
+<header class="page-head">
+  <div class="wrap">
+    <a class="back" href="{{ card_game_home }}{{ ix }}">The card game</a>
+    <h1>{{ game.name }}</h1>
+    <p class="lede">{{ game.idea }}</p>
+    <p class="cg-meta">{{ game.players }} · {{ game.time }} · {{ game.needs }}</p>
+  </div>
+</header>
+
+<div class="wrap cg-page">
+  <nav class="cg-tabs no-print" aria-label="The four games">
+    {% for g in game_links %}<a href="{{ g.url }}{{ ix }}"{% if g.id == game.id %} aria-current="page"{% endif %}>{{ g.name }}</a>{% endfor %}
+    <a class="cg-tab-print" href="{{ print_url }}{{ ix }}">Print the cards</a>
+  </nav>
+
+  <div class="cg-layout">
+    <aside class="cg-ref" aria-labelledby="ref-h">
+      <h2 id="ref-h">At a glance</h2>
+      <ul>{% for line in game.reference %}<li>{{ line }}</li>{% endfor %}</ul>
+      <p class="no-print js-only" hidden><button type="button" class="btn" data-cg-print="rules">Print these rules</button></p>
+    </aside>
+
+    <div class="cg-body">
+      <section class="cg-sec" aria-labelledby="goal-h">
+        <h2 id="goal-h">The goal</h2>
+        <p class="cg-goal">{{ game.goal }}</p>
+      </section>
+
+      <section class="cg-sec" aria-labelledby="setup-h">
+        <h2 id="setup-h">Set up</h2>
+        <ol class="cg-steps">{% for step in game.setup.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+        {% if game.setup.figure %}{{ cg.figure(game.setup.figure) }}{% endif %}
+        {% for key in ("grid_rule", "program_rule") %}{% if game.setup[key] %}{% set r = game.setup[key] %}
+        <div class="cg-rule">
+          <h3>{{ r.title }}</h3>
+          {{ cg.paras(r.text) }}
+          {% if r.figure %}{{ cg.figure(r.figure) }}{% endif %}
+        </div>
+        {% endif %}{% endfor %}
+      </section>
+
+      <section class="cg-sec" aria-labelledby="turn-h">
+        <h2 id="turn-h">On your turn</h2>
+        <p>{{ game.turn.intro }}</p>
+        <ol class="cg-turn">
+          {% for step in game.turn.steps %}
+          <li>
+            <h3>{{ step.title }}</h3>
+            {{ cg.paras(step.text) }}
+            {% if step.points %}<ul class="cg-points">{% for p in step.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+            {% if step.figure %}{{ cg.figure(step.figure) }}{% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+        {% if game.turn.after %}{{ cg.paras(game.turn.after, "cg-after") }}{% endif %}
+      </section>
+
+      {% for r in game.rules %}
+      <section class="cg-sec" aria-labelledby="rule-{{ loop.index }}">
+        <h2 id="rule-{{ loop.index }}">{{ r.title }}</h2>
+        {% if r.text %}{{ cg.paras(r.text) }}{% endif %}
+        {% if r.points %}<ul class="cg-points">{% for p in r.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+        {% if r.more %}{{ cg.paras(r.more) }}{% endif %}
+        {% if r.say %}
+        <div class="cg-say">
+          <div class="ok"><h3>Fine to say</h3><ul>{% for x in r.say %}<li>{{ x }}</li>{% endfor %}</ul></div>
+          {% if r.dont %}<div class="not"><h3>Not allowed</h3><ul>{% for x in r.dont %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endif %}
+        </div>
+        {% endif %}
+        {% if r.figure %}{{ cg.figure(r.figure) }}{% endif %}
+        {% if r.figure2 %}{{ cg.figure(r.figure2) }}{% endif %}
+      </section>
+      {% endfor %}
+
+      <section class="cg-sec" aria-labelledby="end-h">
+        <h2 id="end-h">How it ends</h2>
+        {{ cg.paras(game.end.text) }}
+        {% if game.end.scale %}
+        <table class="cg-scale">
+          <tbody>{% for row in game.end.scale %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td></tr>{% endfor %}</tbody>
+        </table>
+        {% endif %}
+        {% if game.end.figure %}{{ cg.figure(game.end.figure) }}{% endif %}
+      </section>
+
+      {% if game.example %}
+      <section class="cg-sec cg-example" aria-labelledby="ex-h">
+        <h2 id="ex-h">{{ game.example.title }}</h2>
+        <p>{{ game.example.intro }}</p>
+        <ol class="cg-walk">
+          {% for step in game.example.steps %}
+          <li>
+            {{ cg.paras(step.text) }}
+            {% if step.figure %}{{ cg.figure(step.figure) }}{% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+
+      <section class="cg-sec" aria-labelledby="levels-h">
+        <h2 id="levels-h">Easier and harder</h2>
+        <dl class="cg-levels">
+          {% for l in game.levels %}<dt>{{ l.name }}</dt><dd>{{ l.text }}</dd>
+          {% endfor %}
+        </dl>
+        {% if game.solo %}<h3>Playing alone</h3>{{ cg.paras(game.solo) }}{% endif %}
+      </section>
+
+      {% if game.questions %}
+      <section class="cg-sec" aria-labelledby="q-h">
+        <h2 id="q-h">Questions that come up</h2>
+        <dl class="cg-qa">
+          {% for q in game.questions %}<dt>{{ q.q }}</dt><dd>{{ q.a }}</dd>
+          {% endfor %}
+        </dl>
+      </section>
+      {% endif %}
+
+      <section class="cg-sec cg-tested no-print" aria-labelledby="t-h">
+        <h2 id="t-h">How this game was checked</h2>
+        <p>{{ game.tested.text }}</p>
+        <table class="cg-scale">
+          <tbody>{% for row in game.tested.rows %}<tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td></tr>{% endfor %}</tbody>
+        </table>
+        <p>No people have played it yet. If you do, <a href="{{ report_url }}">tell us how it went</a>.</p>
+        <p class="cg-based">{{ game.based_on }}</p>
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}

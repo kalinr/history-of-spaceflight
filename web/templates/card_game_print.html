@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% import "_card_game.html" as cg with context %}
+{#- The cards to print (scripts/card_game.py). Every card is laid out twice, as sheets of
+    nine and as sheets of four; the page shows and prints one size at a time. Without
+    JavaScript it shows and prints the pocket size. -#}
+{% block title %}Print the cards | {{ site.title }}{% endblock %}
+{% block description %}The History of Spaceflight card game: 100 cards to print at home, nine or four to a page, with pile markers, reference cards and backs.{% endblock %}
+{% block og_title %}Print the History of Spaceflight card game{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('card-game.css') }}">
+<link rel="stylesheet" href="{{ asset('card-game-print.css') }}">{% endblock %}
+{% block body_class %}cg cg-print{% endblock %}
+{% block main %}
+{{ cg.marks() }}
+<header class="page-head no-print">
+  <div class="wrap">
+    <a class="back" href="{{ card_game_home }}{{ ix }}">The card game</a>
+    <h1>Print the cards</h1>
+    <p class="lede">{{ page.lead }}</p>
+  </div>
+</header>
+
+<div class="wrap cg-page no-print">
+  <div class="cg-print-top">
+    <form class="cg-print-form js-only" hidden aria-label="Print options">
+      <fieldset>
+        <legend>Size</legend>
+        {% for size in ("poker", "large") %}
+        <label class="check"><input type="radio" name="size" value="{{ size }}"{% if size == "poker" %} checked{% endif %}>
+          <span><b>{{ page.sizes[size].name }}.</b> {{ page.sizes[size].detail }} {{ sheets[size] | length }} sheets.</span></label>
+        {% endfor %}
+      </fieldset>
+      <div class="cg-print-buttons">
+        <button type="button" class="btn primary" data-cg-print="all">Print the cards</button>
+        <button type="button" class="btn" data-cg-print="test">Print one sheet to test</button>
+        <button type="button" class="btn" data-cg-print="backs">Print the backs</button>
+        <button type="button" class="btn" data-cg-print="extras">Print only the markers and reference cards</button>
+      </div>
+      <p class="cg-print-count" role="status" aria-live="polite"><span data-cg-count>{{ sheets.poker | length }} sheets to cut out, then the picture credits.</span></p>
+    </form>
+    <noscript><p class="note">Printing this page gives you the pocket size: {{ sheets.poker | length }} sheets of nine, then the picture credits. The large size and the backs need JavaScript.</p></noscript>
+    <div class="cg-print-how">
+      <h2>Before you print</h2>
+      <ol class="cg-steps">{% for step in page.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+      <p>{{ page.extras_note }}</p>
+      <p class="cg-version">Deck version {{ deck_version }}. If the deck changes, this number goes up, and cards printed from different versions shouldn't be mixed.</p>
+    </div>
+  </div>
+</div>
+
+<div class="cg-sheets" data-sizes='{"poker": {{ sheets.poker | length }}, "large": {{ sheets.large | length }}}'>
+{% for size in ("poker", "large") %}
+  <div class="cg-size cg-size-{{ size }}">
+    {% for sheet in sheets[size] %}
+    <section class="cg-sheet cg-sheet-{{ size }}{% if sheet.cards %} grp-cards{% endif %}{% if sheet.extras %} grp-extras{% endif %}{% if loop.first %} is-first{% endif %}" aria-label="Sheet {{ loop.index }} of {{ sheets[size] | length }}">
+      {% for c in sheet.cards %}{{ cg.card(c, size) }}{% endfor %}
+      {% for e in sheet.extras %}{{ cg.extra(e, extras, size) }}{% endfor %}
+    </section>
+    {% endfor %}
+    <section class="cg-sheet cg-sheet-{{ size }} grp-backs" aria-label="Card backs">
+      {% for i in range(per_sheet[size]) %}{{ cg.back(size) }}{% endfor %}
+    </section>
+  </div>
+{% endfor %}
+</div>
+
+<div class="wrap cg-page grp-credits">
+  <section class="cg-credits" aria-labelledby="credits-h">
+    <h2 id="credits-h">Picture credits</h2>
+    <p>The card text is in the public domain (CC0). Each picture keeps its own license. History of Spaceflight card game, deck version {{ deck_version }}: {{ site.base_url }}card-game/</p>
+    <ol class="cg-credit-list">
+      {% for c in credits %}
+      <li value="{{ c.n }}"><a href="{{ c.url }}">{{ c.name }}</a>{% if c.picture %}: {{ c.picture.credit | trim('.') }}.
+        {% if c.picture.license_url %}<a href="{{ c.picture.license_url }}" rel="license">{{ c.picture.license }}</a>{% else %}{{ c.picture.license }}{% endif %}.
+        {% if c.picture.source_page %}<a class="no-print" href="{{ c.picture.source_page }}">Source</a>{% endif %}{% else %}: no picture.{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </section>
+</div>
+{% endblock %}

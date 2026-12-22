@@ -1,0 +1,166 @@
+# The card game's deck (Kalin, 2026-12-22): 100 events as playing cards, for the four games
+# on /card-game/. Built by scripts/card_game.py; rules and page text are in games.yaml.
+#
+# The cards' facts, pictures and teasers come from data/events/ (read only). This file
+# says which events are cards, which suit each belongs to, a short name that fits a card,
+# and which cards are memorial cards. The build sorts the cards by date and numbers them
+# 1-100; inside a suit they are numbered 1-20 the same way. So swapping a card can shift
+# the numbers after it: bump `version` whenever the cards or their order change, since a
+# deck someone has already printed then no longer matches.
+#
+# The games need exactly 100 cards, 20 in each suit (the check enforces it). To swap a
+# card, replace its line with another event of the same suit; `key` is a short handle the
+# rules' examples use (games.yaml), so keep it unique. `image: <media ref>` picks a
+# picture other than the event's lead picture. Pictures with an unknown or restricted
+# license never go on cards.
+
+version: 1
+
+# The five suits. Suits are for the games; they are not the site's threads, which overlap
+# and are very uneven in size. `mark` names the symbol drawn in scripts/card_game.py.
+suits:
+  people:
+    name: People
+    about: Who went, and what it cost.
+    mark: person
+    color: "#b3261e"
+  moon:
+    name: Moon
+    about: Every step toward our nearest world, and back to it.
+    mark: moon
+    color: "#5b6270"
+  worlds:
+    name: Worlds
+    about: The planets, comets and stars beyond the Moon.
+    mark: planet
+    color: "#7a3fa0"
+  earth:
+    name: Earth
+    about: Looking back at home, and what space gave back to it.
+    mark: earth
+    color: "#0a7d5a"
+  orbit:
+    name: Orbit
+    about: Rockets, shuttles and stations. Getting up there, and staying.
+    mark: rocket
+    color: "#1e46b4"
+
+# Memorial cards: fatal accidents. In every game, playing one puts something on stand-down
+# for a turn (games.yaml). No points, no penalty tokens.
+memorial:
+  - 1960-10-24-nedelin-disaster
+  - 1967-01-27-apollo-1-fire
+  - 1967-04-24-soyuz-1-komarov
+  - 1971-06-30-soyuz-11
+  - 1986-01-28-challenger
+  - 2003-02-01-columbia
+
+# The cards, listed by suit in date order (the build does the sorting and numbering).
+cards:
+  # People
+  - {id: 1957-11-03-sputnik-2-laika, suit: people, key: laika, name: "Laika orbits the Earth"}
+  - {id: 1961-04-12-gagarin-vostok-1, suit: people, key: gagarin, name: "Yuri Gagarin, first in space"}
+  - {id: 1962-02-20-glenn-friendship-7, suit: people, key: glenn, name: "John Glenn orbits the Earth"}
+  - {id: 1963-06-16-tereshkova-vostok-6, suit: people, key: tereshkova, name: "Valentina Tereshkova"}
+  - {id: 1965-03-18-leonov-first-spacewalk, suit: people, key: leonov, name: "The first spacewalk"}
+  # the crew themselves, in October 1966, rather than the 2017 tribute that leads the event's page
+  - {id: 1967-01-27-apollo-1-fire, suit: people, key: apollo-1, name: "Apollo 1", image: "commons:Apollo 1 crew waiting to enter CM for altitude chamber test at KSC 10.18.66.jpg"}
+  - {id: 1967-04-24-soyuz-1-komarov, suit: people, key: komarov, name: "Vladimir Komarov, Soyuz 1"}
+  - {id: 1971-06-30-soyuz-11, suit: people, key: soyuz-11, name: "Soyuz 11"}
+  - {id: 1978-03-02-vladimir-remek, suit: people, key: remek, name: "Vladimír Remek"}
+  - {id: 1983-06-18-sally-ride, suit: people, key: ride, name: "Sally Ride"}
+  - {id: 1983-08-30-guion-bluford, suit: people, key: bluford, name: "Guion Bluford"}
+  - {id: 1984-02-07-mccandless-mmu, suit: people, key: mccandless, name: "Bruce McCandless flies free"}
+  - {id: 1986-01-28-challenger, suit: people, key: challenger, name: "Challenger"}
+  - {id: 2001-04-28-dennis-tito, suit: people, key: tito, name: "Dennis Tito, first space tourist"}
+  - {id: 2003-02-01-columbia, suit: people, key: columbia, name: "Columbia"}
+  - {id: 2003-10-15-yang-liwei, suit: people, key: yang, name: "Yang Liwei"}
+  - {id: 2021-07-20-wally-funk, suit: people, key: funk, name: "Wally Funk flies at 82"}
+  - {id: 2021-09-15-inspiration4, suit: people, key: inspiration4, name: "Inspiration4"}
+  - {id: future-first-child-born-off-earth, suit: people, key: first-child, name: "The first child born off Earth"}
+  - {id: future-settling-the-galaxy, suit: people, key: galaxy, name: "Across the Milky Way"}
+  # Moon
+  - {id: 1865-verne-from-the-earth-to-the-moon, suit: moon, key: verne, name: "From the Earth to the Moon"}
+  - {id: 1959-09-13-luna-2-impacts-moon, suit: moon, key: luna-2, name: "Luna 2 reaches the Moon"}
+  - {id: 1959-10-07-luna-3-far-side, suit: moon, key: luna-3, name: "Luna 3: the far side"}
+  - {id: 1962-09-12-kennedy-rice-speech, suit: moon, key: rice, name: "\"We choose to go to the Moon\""}
+  - {id: 1966-02-03-luna-9, suit: moon, key: luna-9, name: "Luna 9 lands softly on the Moon"}
+  - {id: 1967-11-09-apollo-4, suit: moon, key: apollo-4, name: "Apollo 4: the Saturn V flies"}
+  - {id: 1968-12-24-apollo-8-earthrise, suit: moon, key: apollo-8, name: "Apollo 8: Earthrise"}
+  - {id: 1969-07-20-apollo-11-moon-landing, suit: moon, key: apollo-11, name: "Apollo 11: the first Moon walk"}
+  - {id: 1969-11-19-apollo-12, suit: moon, key: apollo-12, name: "Apollo 12"}
+  - {id: 1970-04-13-apollo-13, suit: moon, key: apollo-13, name: "Apollo 13"}
+  - {id: 1970-09-20-luna-16-sample-return, suit: moon, key: luna-16, name: "Luna 16 brings Moon soil home"}
+  - {id: 1970-11-17-lunokhod-1, suit: moon, key: lunokhod, name: "Lunokhod 1 drives on the Moon"}
+  - {id: 1972-12-14-apollo-17-last-moonwalk, suit: moon, key: apollo-17, name: "Apollo 17: the last Moon walk"}
+  - {id: 2009-09-24-water-on-the-moon, suit: moon, key: moon-water, name: "Water on the Moon"}
+  - {id: 2019-01-03-change-4-far-side, suit: moon, key: change-4, name: "Chang'e 4 on the far side"}
+  - {id: 2023-08-23-chandrayaan-3, suit: moon, key: chandrayaan-3, name: "Chandrayaan-3"}
+  - {id: 2024-01-19-slim-moon, suit: moon, key: slim, name: "SLIM lands on its nose"}
+  - {id: 2024-06-25-change-6-far-side-samples, suit: moon, key: change-6, name: "Chang'e 6: far-side samples"}
+  - {id: 2026-04-01-artemis-ii, suit: moon, key: artemis-2, name: "Artemis II"}
+  - {id: future-lunar-ice-fuel, suit: moon, key: moon-ice, name: "A rocket fueled with Moon ice"}
+  # Worlds
+  - {id: 1962-12-14-mariner-2-venus, suit: worlds, key: mariner-2, name: "Mariner 2 flies past Venus"}
+  - {id: 1965-07-14-mariner-4-mars, suit: worlds, key: mariner-4, name: "Mariner 4: Mars up close"}
+  - {id: 1973-12-04-pioneer-10-jupiter, suit: worlds, key: pioneer-10, name: "Pioneer 10 passes Jupiter"}
+  - {id: 1976-07-20-viking-1, suit: worlds, key: viking, name: "Viking 1 lands on Mars"}
+  - {id: 1977-08-20-voyager-golden-record, suit: worlds, key: voyagers, name: "The Voyagers and the golden record"}
+  - {id: 1989-08-25-voyager-2-neptune, suit: worlds, key: neptune, name: "Voyager 2 reaches Neptune"}
+  - {id: 1990-04-24-hubble-launch, suit: worlds, key: hubble, name: "The Hubble Space Telescope"}
+  - {id: 1995-10-06-51-pegasi-b, suit: worlds, key: 51-peg, name: "A planet around another sun"}
+  - {id: 1996-01-15-hubble-deep-field, suit: worlds, key: deep-field, name: "The Hubble Deep Field"}
+  - {id: 1997-07-04-mars-pathfinder, suit: worlds, key: pathfinder, name: "Mars Pathfinder"}
+  - {id: 2004-01-24-opportunity-lands, suit: worlds, key: opportunity, name: "Opportunity on Mars"}
+  # the lead picture has wide white margins of its own, which a card can't crop well
+  - {id: 2005-01-14-huygens-titan, suit: worlds, key: huygens, name: "Huygens lands on Titan", image: "nasa:PIA08118"}
+  - {id: 2010-06-13-hayabusa-returns, suit: worlds, key: hayabusa, name: "Hayabusa comes home"}
+  - {id: 2012-08-25-voyager-1-interstellar, suit: worlds, key: interstellar, name: "Voyager 1 leaves the Sun's bubble"}
+  - {id: 2014-11-12-philae-comet-landing, suit: worlds, key: philae, name: "Philae lands on a comet"}
+  - {id: 2015-07-14-new-horizons-pluto, suit: worlds, key: pluto, name: "New Horizons at Pluto"}
+  - {id: 2017-09-15-cassini-grand-finale, suit: worlds, key: cassini, name: "Cassini's grand finale"}
+  - {id: 2021-04-19-ingenuity-first-flight, suit: worlds, key: ingenuity, name: "Ingenuity flies on Mars"}
+  - {id: 2022-07-12-jwst-first-images, suit: worlds, key: webb, name: "Webb's first pictures"}
+  - {id: future-mars-city, suit: worlds, key: mars-city, name: "A city on Mars"}
+  # Earth
+  - {id: 1946-10-24-first-photo-of-earth-from-space, suit: earth, key: first-photo, name: "First photos of Earth from space"}
+  - {id: 1958-01-31-explorer-1, suit: earth, key: explorer-1, name: "Explorer 1"}
+  - {id: 1958-12-19-score-eisenhower-christmas-message, suit: earth, key: first-voice, name: "The first voice from space"}
+  - {id: 1960-04-01-tiros-1, suit: earth, key: tiros, name: "TIROS-1, the first weather satellite"}
+  - {id: 1960-04-13-transit-1b, suit: earth, key: transit, name: "Transit 1B: navigation from space"}
+  - {id: 1960-08-11-discoverer-13-corona, suit: earth, key: corona, name: "Corona: film caught in midair"}
+  - {id: 1962-07-10-telstar, suit: earth, key: telstar, name: "Telstar: live TV across the ocean"}
+  - {id: 1964-10-10-syncom-3-tokyo-olympics, suit: earth, key: syncom, name: "Syncom 3 and the Tokyo Olympics"}
+  - {id: 1972-07-23-landsat-1, suit: earth, key: landsat, name: "Landsat 1"}
+  - {id: 1972-12-07-blue-marble, suit: earth, key: blue-marble, name: "The Blue Marble"}
+  - {id: 1978-02-22-first-gps-satellite, suit: earth, key: gps, name: "The first GPS satellite"}
+  - {id: 1982-09-10-cospas-sarsat-first-rescue, suit: earth, key: rescue, name: "The first satellite-aided rescue"}
+  - {id: 1987-09-16-ozone-montreal-protocol, suit: earth, key: ozone, name: "The ozone hole and the treaty"}
+  - {id: 1990-02-14-pale-blue-dot, suit: earth, key: pale-blue-dot, name: "The Pale Blue Dot"}
+  - {id: 2000-02-11-srtm, suit: earth, key: srtm, name: "Endeavour maps the Earth"}
+  - {id: 2009-02-10-iridium-cosmos-collision, suit: earth, key: collision, name: "Two satellites collide"}
+  - {id: 2013-07-19-day-the-earth-smiled, suit: earth, key: earth-smiled, name: "The Day the Earth Smiled"}
+  - {id: 2018-02-22-starlink, suit: earth, key: starlink, name: "Starlink begins"}
+  - {id: 2022-09-26-dart, suit: earth, key: dart, name: "DART moves an asteroid"}
+  - {id: future-life-outlives-the-sun, suit: earth, key: the-sun, name: "Life escapes a brightening Sun"}
+  # Orbit
+  - {id: 1926-03-16-goddard-first-liquid-rocket, suit: orbit, key: goddard, name: "The first liquid-fuel rocket"}
+  - {id: 1944-06-20-mw-18014-first-object-in-space, suit: orbit, key: v2, name: "A V-2 reaches space"}
+  - {id: 1957-10-04-sputnik-1, suit: orbit, key: sputnik, name: "Sputnik 1"}
+  - {id: 1960-10-24-nedelin-disaster, suit: orbit, key: nedelin, name: "The Baikonur launch pad disaster"}
+  - {id: 1970-04-24-dong-fang-hong-1, suit: orbit, key: dfh-1, name: "China's first satellite"}
+  - {id: 1971-04-19-salyut-1, suit: orbit, key: salyut, name: "Salyut 1, the first space station"}
+  - {id: 1975-07-17-apollo-soyuz-handshake, suit: orbit, key: apollo-soyuz, name: "Apollo-Soyuz: the handshake"}
+  - {id: 1979-12-24-ariane-1, suit: orbit, key: ariane, name: "Ariane 1"}
+  - {id: 1981-04-12-sts-1, suit: orbit, key: sts-1, name: "The first Space Shuttle flight"}
+  - {id: 1986-02-20-mir, suit: orbit, key: mir, name: "Mir"}
+  - {id: 1998-11-20-zarya, suit: orbit, key: zarya, name: "Zarya, the station's first piece"}
+  - {id: 2000-11-02-expedition-1, suit: orbit, key: expedition-1, name: "Expedition 1 moves in"}
+  - {id: 2008-09-28-falcon-1-orbit, suit: orbit, key: falcon-1, name: "Falcon 1 reaches orbit"}
+  - {id: 2011-07-21-last-shuttle-flight, suit: orbit, key: last-shuttle, name: "The last shuttle landing"}
+  - {id: 2012-05-25-dragon-reaches-iss, suit: orbit, key: dragon, name: "Dragon reaches the station"}
+  - {id: 2015-12-21-falcon-9-lands, suit: orbit, key: falcon-9, name: "A Falcon 9 booster lands"}
+  - {id: 2020-05-30-crew-dragon-demo-2, suit: orbit, key: demo-2, name: "Crew Dragon flies astronauts"}
+  - {id: 2021-04-29-tiangong-tianhe, suit: orbit, key: tianhe, name: "Tiangong's first module"}
+  - {id: 2024-10-13-starship-booster-catch, suit: orbit, key: catch, name: "The tower catches a booster"}
+  - {id: future-space-elevator, suit: orbit, key: elevator, name: "A space elevator"}

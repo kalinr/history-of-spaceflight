@@ -1,0 +1,97 @@
+{#- The card game's shared pieces (scripts/card_game.py): the suit marks, a full card at
+    either print size, the small cards used in the rules' pictures, and those pictures. -#}
+
+{# The five suit marks, drawn once per page and reused with <use>. #}
+{% macro marks() %}
+<style>{% for s in suits %}.s-{{ s.id }}{--suit:{{ s.color }}}{% endfor %}</style>
+<svg class="cg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="mk-person" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.2a9.3 9.3 0 0 1 9.3 9.3c0 3.4-1.8 6.4-4.5 8v2.3H7.2v-2.3a9.3 9.3 0 0 1-4.5-8A9.3 9.3 0 0 1 12 2.2zM9 8.5a3 3 0 0 0-3 3v1a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-1a3 3 0 0 0-3-3H9z"/></symbol>
+  <symbol id="mk-moon" viewBox="0 0 24 24"><path d="M21 14.9A9.6 9.6 0 1 1 9.1 3a7.6 7.6 0 0 0 11.9 11.9z"/></symbol>
+  <symbol id="mk-planet" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.6" ry="3.4" transform="rotate(-18 12 12)" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5.6"/></symbol>
+  <symbol id="mk-earth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.6 3 3.6 15 0 18M12 3c-3.6 3-3.6 15 0 18"/></g></symbol>
+  <symbol id="mk-rocket" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5c3 2.4 4.6 6 4.6 10.2v4.800H7.4v-4.800C7.4 7.5 9 3.9 12 1.500zM12 7.800a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.800z"/><path d="M6.2 12.600l-3 4.200v3.400l3-1.800zM17.8 12.600l3 4.200v3.400l-3-1.800zM9.9 17.900h4.200L12 22.800z"/></symbol>
+</svg>
+{% endmacro %}
+
+{% macro mark(name) %}<svg class="mk" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mk-{{ name }}"/></svg>{% endmacro %}
+
+{# One playing card. size: "poker" (2.5 x 3.5 in, nine to a page) or "large" (3.75 x 5 in, four to a page). #}
+{% macro card(c, size="poker") %}
+<article class="pc pc-{{ size }} s-{{ c.suit }}{% if c.memorial %} mem{% endif %}{% if c.future %} fut{% endif %}{% if c.teaser_len > 235 %} long{% endif %}">
+  <header class="pc-top">
+    <div class="pc-idx"><span class="pc-n">{{ c.n }}</span><span class="pc-sr">{{ mark(c.mark) }}<b>{{ c.rank }}</b></span></div>
+    <div class="pc-when">
+      <span class="pc-decade">{{ c.decade_label }}</span>
+      <span class="pc-date">{{ c.date }}</span>
+      <span class="pc-flags">{% for a in c.flags %}{% if a.flag %}<img src="{{ a.flag }}" alt="{{ a.name }}">{% else %}<span class="pc-noflag">{{ a.name }}</span>{% endif %}{% endfor %}</span>
+    </div>
+  </header>
+  <div class="pc-pic">{% if c.picture %}<img src="{{ c.picture.src }}" alt="" loading="eager" decoding="async">{% endif %}{% if c.memorial %}<span class="pc-mem">In memory</span>{% endif %}</div>
+  <div class="pc-suit">{{ mark(c.mark) }}<span>{{ c.suit_name }}</span><b>{{ c.rank }}</b><i>of 20</i></div>
+  <h3 class="pc-name">{{ c.name }}</h3>
+  <p class="pc-teaser">{{ c.teaser if size == "large" else c.teaser_short }}</p>
+  {% if size == "large" and c.moment %}<p class="pc-moment">{{ c.moment }}</p>{% endif %}
+  {% if size == "large" and c.picture and c.picture.credit %}<p class="pc-credit">Picture: {{ c.picture.credit | trim('.') }}{% if c.picture.license %}, {{ c.picture.license }}{% endif %}</p>{% endif %}
+</article>
+{% endmacro %}
+
+{# The back of a card. #}
+{% macro back(size="poker") %}
+<div class="pc pc-{{ size }} pc-back"><div class="pc-back-in"><span class="pc-back-mark">{{ mark("rocket") }}</span><span class="pc-back-title">History of<br>Spaceflight</span><span class="pc-back-sub">the card game</span></div></div>
+{% endmacro %}
+
+{# The extras: the pile markers for Two Directions and a reference card for each game. #}
+{% macro extra(e, extras, size="poker") %}
+{% if e.kind == "marker" %}
+{% set m = extras[e.dir] %}
+<div class="pc pc-{{ size }} pc-x pc-marker dir-{{ e.dir }}">
+  <span class="arrow" aria-hidden="true">{% if e.dir == "forward" %}▲{% else %}▼{% endif %}</span>
+  <h3>{{ m.title }}</h3>
+  <p class="line">{{ m.line }}</p>
+  <p class="rule">{{ m.rule }}</p>
+  <span class="for">Two Directions</span>
+</div>
+{% else %}
+<div class="pc pc-{{ size }} pc-x pc-ref">
+  <h3>{{ e.name }}</h3>
+  <p class="who">{{ e.players }}</p>
+  <ul>{% for line in e.lines %}<li>{{ line }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% endmacro %}
+
+{# One place in a rules picture: a small card, an empty place, or a card seen from the back. #}
+{% macro slot(s) %}
+{% if s.empty %}<span class="mc mc-empty{% if s.hl %} hl{% endif %}"><span class="sr">empty</span></span>
+{%- elif s.back %}<span class="mc mc-back{% if s.hl %} hl{% endif %}"><span class="sr">a face-down card</span></span>
+{%- elif s.card %}{% set c = s.card %}<span class="mc s-{{ c.suit }}{% if c.memorial %} mem{% endif %}{% if s.hl %} hl{% endif %}{% if s.side %} side{% endif %}{% if s.gone %} gone{% endif %}"><span class="mc-top"><b class="mc-n">{{ c.n }}</b><span class="mc-sr">{{ mark(c.mark) }}<span class="sr">{{ c.suit_name }} </span>{{ c.rank }}</span></span><span class="mc-name">{{ c.name }}</span>{% if c.memorial %}<span class="mc-mem">In memory</span>{% endif %}</span>
+{%- endif %}
+{% endmacro %}
+
+{% macro figure(f) %}
+<figure class="fig">
+  <div class="fig-table"{% if f.alt %} role="group" aria-label="{{ f.alt }}"{% endif %}>
+  {% for z in f.zones %}
+    <div class="zone zone-{{ z.kind }}{% if z.wide %} wide{% endif %}">
+      {% if z.label %}<p class="zone-label">{{ z.label }}{% if z.kind == "forward" %} <span class="dir" aria-hidden="true">▲</span>{% elif z.kind == "back" %} <span class="dir" aria-hidden="true">▼</span>{% endif %}</p>{% endif %}
+      {% if z.kind == "grid" %}
+      <div class="zone-cells" style="--cols: {{ z.rows[0] | length }}">
+        {% for row in z.rows %}{% for s in row %}{{ slot(s) }}{% endfor %}{% endfor %}
+      </div>
+      {% else %}
+      <div class="zone-cards">{% for s in z.slots %}{{ slot(s) }}{% endfor %}{% if z.count %}<span class="zone-count">{{ z.count }}</span>{% endif %}</div>
+      {% endif %}
+      {% if z.note %}<p class="zone-note">{{ z.note }}</p>{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  {% if f.caption %}<figcaption>{{ f.caption }}</figcaption>{% endif %}
+</figure>
+{% endmacro %}
+
+{# Paragraphs: a string, or a list of strings. #}
+{% macro paras(text, cls="") %}
+{% if text is string %}<p{% if cls %} class="{{ cls }}"{% endif %}>{{ text }}</p>
+{% else %}{% for p in text %}<p{% if cls %} class="{{ cls }}"{% endif %}>{{ p }}</p>
+{% endfor %}{% endif %}
+{% endmacro %}
