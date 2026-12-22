@@ -626,6 +626,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > can you iterate on the rule explanations on the four card game pages. I found the instructions a little hard to follow. Can you read through them as if you were a 12 year old or a drunk person and give feedback, then iterate on the wording and test again. Do that a couple times and just try to improve on the clarity on the card game rules wording.
 
+## 2026-12-22: The feedback form
+
 > here's the new sheet. I think I got it set up the way you wanted.
 > I'll wait a couple hours to see if the starship is caught today before responding to the mission check
 
