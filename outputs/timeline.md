@@ -4808,7 +4808,7 @@ Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun
 
 ### Early 2027 · United States · Vast
 **The first commercial space station goes into orbit**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
 
@@ -4824,7 +4824,7 @@ Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as
 
 ### Early 2027 · United States · SpaceX
 **Two Starships dock in orbit and pump rocket fuel from one to the other**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 No spacecraft has ever handed another a big load of supercold fuel in orbit, and every Starship trip to the Moon or Mars depends on it. NASA plans on as many as 20 tanker launches for each Starship Moon landing; Elon Musk says six to eight.
 
@@ -4840,7 +4840,7 @@ No spacecraft has ever handed another a big load of supercold fuel in orbit, and
 
 ### 2027 · United States · NASA + European Space Agency
 **Four astronauts test two Moon landers in Earth orbit**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
 
@@ -4858,7 +4858,7 @@ Artemis III was supposed to be the Moon landing. Instead, three spacecraft launc
 
 ### Probably 2027 · China · CNSA
 **China sends a hopper into a dark crater at the Moon's south pole to look for ice**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Future Moon bases want polar ice to drink, breathe and burn. The hopper is one of the mission's four spacecraft, built to go where sunlight never reaches.
 
@@ -4874,7 +4874,7 @@ Future Moon bases want polar ice to drink, breathe and burn. The hopper is one o
 
 ### 2027 (India's target) · India · ISRO
 **India launches its own astronauts on its own rocket**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Indians have flown on Soviet and American spacecraft. Gaganyaan would carry three of them on an Indian rocket, in an Indian capsule, for up to three days in orbit.
 
@@ -4890,7 +4890,7 @@ Indians have flown on Soviet and American spacecraft. Gaganyaan would carry thre
 
 ### First flights from 2027 · United States · SpaceX, Google, Starcloud, Blue Origin, NVIDIA
 **The first data centers go into orbit**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 In November 2026 the FCC let SpaceX launch up to a million computing satellites, with deadlines running to 2040, though so far the license covers only their backup control radios. The bet is that sunshine in orbit will one day power AI more cheaply than anything on the ground.
 
@@ -4906,7 +4906,7 @@ In November 2026 the FCC let SpaceX launch up to a million computing satellites,
 
 ### 2027 · China · China Manned Space Agency
 **China's Xuntian telescope starts surveying the sky beside its space station**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong station so it can dock there for repairs and upgrades.
 
@@ -4920,25 +4920,25 @@ Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong s
 
 <sub>Tier 4 PDF · Sources: [space.com](https://www.space.com/astronomy/china-previews-how-powerful-its-new-xuntian-space-telescope-will-be-ahead-of-2027-launch-video) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/chinas-space-telescope-aims-to-unlock-cosmic-mysteries-will-international-science-benefit/) · [nasa.gov](https://www.nasa.gov/history/15-years-ago-sts-125-the-final-hubble-servicing-mission/) · [english.cas.cn](https://english.cas.cn/newsroom/news--archives/2022/cas-in-media/202205/t20220507_1125013.shtml)</sub>
 
-### 2027 · European Space Agency
+### April 2027 · European Space Agency
 **Europe's PLATO goes looking for rocky planets around stars like the Sun**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hunting for worlds like Earth in orbits out to the zone where water could stay liquid.
 
 *What they want:* ESA wants PLATO (PLAnetary Transits and Oscillations of stars) to find terrestrial planets around Sun-like stars, in orbits as far out as their habitable zones. It is also to measure the planets' sizes and discover moons and rings around them.
 
-*What stands in the way:* Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in the second quarter of 2027.
+*What stands in the way:* Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in April 2027.
 
 *Why it would matter:* ESA says no planet-hunting space telescope has yet been able to spot Earth-like planets in the habitable zones of Sun-like stars. PLATO is built to start answering how common worlds like ours are, and which deserve a closer look for signs of life.
 
 - Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. "The following years taught me how optimistic I had been."
 
-<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/articles/news-media/esa-s-highlights-for-2026) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/plato/top-five-mysteries-plato-will-investigate) · [sci.esa.int](https://sci.esa.int/web/plato/-/42277-science) · [fys.kuleuven.be](https://fys.kuleuven.be/ster/news/2024/tenth-camera-of-the-future-plato-space-telescope-ready-for-integration-on-the-spacecraft)</sub>
+<sub>Tier 4 PDF · Sources: [esa.int](https://www.esa.int/missions/about-us/directorates/science/plato) · [esa.int](https://www.esa.int/articles/news-media/esa-s-highlights-for-2026) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/plato/top-five-mysteries-plato-will-investigate) · [sci.esa.int](https://sci.esa.int/web/plato/-/42277-science) · [fys.kuleuven.be](https://fys.kuleuven.be/ster/news/2024/tenth-camera-of-the-future-plato-space-telescope-ready-for-integration-on-the-spacecraft)</sub>
 
 ### Late 2027 or early 2028 · United States · SpaceX and Blue Origin, for NASA
 **Starship and Blue Moon each land on the Moon with no one aboard**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode one down. This time NASA wants each company's lander to land and take off again empty before anyone rides it.
 
@@ -4954,7 +4954,7 @@ Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode on
 
 ### By the end of 2028 · United States · NASA
 **People walk on the Moon again, for the first time since 1972**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Two of the four astronauts are to spend about four days near the Moon's south pole, where no one has ever walked. NASA hasn't yet picked whose lander will take them down: SpaceX's Starship or Blue Origin's Blue Moon.
 
@@ -4970,7 +4970,7 @@ Two of the four astronauts are to spend about four days near the Moon's south po
 
 ### Late 2028 at the earliest · United States · SpaceX
 **The first Starship heads for Mars, with no one aboard**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said it would "probably" happen within five or six years, after SpaceX made a city on the Moon its first priority.
 
@@ -4986,7 +4986,7 @@ Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said
 
 ### December 2028 · United States · NASA, with the Department of Energy
 **The first spacecraft driven by a nuclear reactor sets out for Mars**
-*Coming up, as of 20 December 2026.*
+*Coming up, as of 22 December 2026.*
 
 It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
 
@@ -5213,7 +5213,7 @@ Its main job: take pictures of about 25 possibly habitable planets around other 
 
 ### Slowly, over decades · European Space Agency + United States · FCC + Japan · Astroscale
 **Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on**
-*Could happen, as of 20 December 2026.*
+*Could happen, as of 22 December 2026.*
 
 If every satellite suddenly lost the ability to steer, say in a huge solar storm, researchers estimate the first collision would come within about five and a half days, against 164 days in 2018. A cascade wouldn't trap us on Earth, but over decades it could make the busiest orbits too dangerous to use.
 

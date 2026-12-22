@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## Early 2027 | United States (Vast): The first commercial space station goes into orbit
 Page: https://www.kalinflash.com/spaceflight/future-haven-1/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
 What they want: Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
 What stands in the way: Building a station from scratch has taken longer than planned: Vast's target moved from August 2025 to May 2026 to the first quarter of 2027. Haven-1 still has to finish integration and a round of environmental tests at NASA's Neil Armstrong Test Facility.
@@ -24,7 +24,7 @@ Threads: Opening space to everyone
 
 ## Early 2027 | United States (SpaceX): Two Starships dock in orbit and pump rocket fuel from one to the other
 Page: https://www.kalinflash.com/spaceflight/future-starship-propellant-transfer/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: No spacecraft has ever handed another a big load of supercold fuel in orbit, and every Starship trip to the Moon or Mars depends on it. NASA plans on as many as 20 tanker launches for each Starship Moon landing; Elon Musk says six to eight.
 What they want: SpaceX plans to launch two Starships, one from Florida and one from Texas, dock them in low orbit, and move what NASA's lander manager, Steve Creech, calls a "meaningful" amount of methane and liquid oxygen from one to the other. Without refueling, a Starship can't leave low Earth orbit. With it, the same ship is meant to land people on the Moon and, later, on Mars. The test will also show how much propellant boils away in the transfer, which sets how many tanker flights each mission needs.
 What stands in the way: The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still carries well under the 100 to 200 tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.
@@ -35,7 +35,7 @@ Threads: Opening space to everyone
 
 ## 2027 | United States (NASA); European Space Agency: Four astronauts test two Moon landers in Earth orbit
 Page: https://www.kalinflash.com/spaceflight/future-artemis-iii/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
 What they want: In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.
 What stands in the way: It needs three heavy rockets launched within days of one another, something NASA has never tried. It will also be the first time Blue Origin has flown a crew cabin in orbit.
@@ -48,7 +48,7 @@ People: Randy Bresnik, Frank Rubio, Andre Douglas, Luca Parmitano
 
 ## Probably 2027 | China (CNSA): China sends a hopper into a dark crater at the Moon's south pole to look for ice
 Page: https://www.kalinflash.com/spaceflight/future-change-7/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Future Moon bases want polar ice to drink, breathe and burn. The hopper is one of the mission's four spacecraft, built to go where sunlight never reaches.
 What they want: Chang'e-7 carries an orbiter, a lander, a rover and a hopper to survey the south pole region, where China plans the first part of its International Lunar Research Station. Its search for water ice in permanently shadowed craters is meant to show whether a base there could live off the land.
 What stands in the way: China called off the launch hours before its August 2026 window, saying only that the mission didn't meet the conditions for launch. It hasn't announced a new date; SpaceNews reported that it could slip into 2027.
@@ -59,7 +59,7 @@ Threads: New worlds
 
 ## 2027 (India's target) | India (ISRO): India launches its own astronauts on its own rocket
 Page: https://www.kalinflash.com/spaceflight/future-gaganyaan-crewed/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Indians have flown on Soviet and American spacecraft. Gaganyaan would carry three of them on an Indian rocket, in an Indian capsule, for up to three days in orbit.
 What they want: ISRO wants to show that India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla. Shukla has already flown to the space station, on Axiom-4 in 2025.
 What stands in the way: The first uncrewed test, G1, was due in late 2026 but has slipped into 2027 while parachute and separation tests go on. Two more uncrewed flights must follow it before a crew can fly.
@@ -71,7 +71,7 @@ Threads: Who gets to go
 
 ## First flights from 2027 | United States (SpaceX, Google, Starcloud, Blue Origin, NVIDIA): The first data centers go into orbit
 Page: https://www.kalinflash.com/spaceflight/future-orbital-data-centers/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: In November 2026 the FCC let SpaceX launch up to a million computing satellites, with deadlines running to 2040, though so far the license covers only their backup control radios. The bet is that sunshine in orbit will one day power AI more cheaply than anything on the ground.
 What they want: The companies behind them say AI's data centers are straining power grids and water supplies on Earth, and they want to move that computing into orbit. SpaceX's Starmind plan covers up to 1,000,000 satellites, and NVIDIA says its Kyber Galaxy, built with SpaceX, launches in 2027. Starcloud has filed for 88,000 satellites and Blue Origin for 51,600. Google plans two linked Suncatcher satellites in 2027 and rack-sized ones on a New Glenn in early 2029.
 What stands in the way: Heat is the hardest problem: in a vacuum, chips can shed heat only through radiators, which are among the heaviest parts of a satellite. Radiation flips bits, nothing can be fixed by hand, and every satellite adds to crowded orbits. Google's project lead, Travis Beals, doesn't expect computing in space to beat the ground on cost for more than five years.
@@ -82,7 +82,7 @@ Threads: Opening space to everyone
 
 ## 2027 | China (China Manned Space Agency): China's Xuntian telescope starts surveying the sky beside its space station
 Page: https://www.kalinflash.com/spaceflight/future-xuntian/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong station so it can dock there for repairs and upgrades.
 What they want: Xuntian (the name means "surveying the heavens") is China's first flagship space telescope, built to map a large share of the sky. Chinese scientists say its data policy will follow the usual international practice and that they welcome astronomers abroad to use it.
 What stands in the way: Delays have pushed its launch four years past the original 2023 target, and astronomers outside China are still waiting to learn how they'll get its data.
@@ -90,19 +90,19 @@ Why it would matter: Space telescopes usually fly until something breaks. Like H
 Moments:
 - Li Ran, one of its project scientists, explained its wide view with a flock of sheep: "Hubble may see a sheep but the CSST sees thousands."
 
-## 2027 | European Space Agency: Europe's PLATO goes looking for rocky planets around stars like the Sun
+## April 2027 | European Space Agency: Europe's PLATO goes looking for rocky planets around stars like the Sun
 Page: https://www.kalinflash.com/spaceflight/future-plato/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hunting for worlds like Earth in orbits out to the zone where water could stay liquid.
 What they want: ESA wants PLATO (PLAnetary Transits and Oscillations of stars) to find terrestrial planets around Sun-like stars, in orbits as far out as their habitable zones. It is also to measure the planets' sizes and discover moons and rings around them.
-What stands in the way: Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in the second quarter of 2027.
+What stands in the way: Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on an Ariane 6 in April 2027.
 Why it would matter: ESA says no planet-hunting space telescope has yet been able to spot Earth-like planets in the habitable zones of Sun-like stars. PLATO is built to start answering how common worlds like ours are, and which deserve a closer look for signs of life.
 Moments:
 - Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. "The following years taught me how optimistic I had been."
 
 ## Late 2027 or early 2028 | United States (SpaceX and Blue Origin, for NASA): Starship and Blue Moon each land on the Moon with no one aboard
 Page: https://www.kalinflash.com/spaceflight/future-uncrewed-moon-landings/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode one down. This time NASA wants each company's lander to land and take off again empty before anyone rides it.
 What they want: NASA requires SpaceX and Blue Origin each to fly an uncrewed landing before a crewed one, and later added a takeoff from the Moon to the test. Blue Moon is to land and climb all the way back to where it would meet Orion. Starship is to land, lift off and land a second time. Elon Musk said in December 2026 that SpaceX expects its uncrewed landings in 2028.
 What stands in the way: Starship can't go without orbital refueling, which SpaceX hasn't shown yet, and Blue Origin's lander needs four New Glenn launches. Some things a crew needs won't be tested on the Moon at all: Starship's elevator, which lowers astronauts about 15 stories to the ground, will be checked in a lab instead.
@@ -113,7 +113,7 @@ Threads: Opening space to everyone
 
 ## By the end of 2028 | United States (NASA): People walk on the Moon again, for the first time since 1972
 Page: https://www.kalinflash.com/spaceflight/future-artemis-iv/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Two of the four astronauts are to spend about four days near the Moon's south pole, where no one has ever walked. NASA hasn't yet picked whose lander will take them down: SpaceX's Starship or Blue Origin's Blue Moon.
 What they want: NASA wants Americans back on the lunar surface in 2028, as the start of an enduring presence there. It says it must move with urgency as strategic competitors pursue a permanent presence beyond Earth. The first moonwalks will use a lighter "Sortie" spacesuit from Axiom, about half the weight of its main suit, so NASA can move faster on the earliest landings.
 What stands in the way: The landers set the pace: Starship needs refueling it hasn't yet demonstrated, and each lander must first make an uncrewed landing. NASA also hasn't decided whether its SLS rocket will fly with a new upper stage or the last of its old ones.
@@ -124,7 +124,7 @@ Threads: New worlds
 
 ## Late 2028 at the earliest | United States (SpaceX): The first Starship heads for Mars, with no one aboard
 Page: https://www.kalinflash.com/spaceflight/future-first-starship-to-mars/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said it would "probably" happen within five or six years, after SpaceX made a city on the Moon its first priority.
 What they want: SpaceX was founded to make humans a multiplanetary species. It wants uncrewed Starships to land on Mars first, proving the landing and delivering cargo ahead of crews and, eventually, a self-sustaining city.
 What stands in the way: Everything a Moon landing needs, plus more: refueling in orbit many times over, a landing in Mars's thin air, and launch windows that open only about every two years. In February 2026 SpaceX moved its Mars work behind the Moon.
@@ -135,7 +135,7 @@ Threads: New worlds
 
 ## December 2028 | United States (NASA, with the Department of Energy): The first spacecraft driven by a nuclear reactor sets out for Mars
 Page: https://www.kalinflash.com/spaceflight/future-sr-1-freedom/
-Not yet happened: Coming up, as of 20 December 2026.
+Not yet happened: Coming up, as of 22 December 2026.
 In short: It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
 What they want: NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Within 48 hours of launch, SR-1 Freedom is to start its reactor and run electric thrusters on its power, then deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
 What stands in the way: It has to be ready for a Mars launch window in December 2028 that won't move, and NASA says that deadline forces decisions decades of study never did. The United States hasn't flown a reactor in space in about 60 years.
@@ -288,7 +288,7 @@ Threads: New worlds
 
 ## Slowly, over decades | European Space Agency; United States (FCC); Japan (Astroscale): Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on
 Page: https://www.kalinflash.com/spaceflight/future-debris-cascade/
-Not yet happened: Could happen, as of 20 December 2026.
+Not yet happened: Could happen, as of 22 December 2026.
 In short: If every satellite suddenly lost the ability to steer, say in a huge solar storm, researchers estimate the first collision would come within about five and a half days, against 164 days in 2018. A cascade wouldn't trap us on Earth, but over decades it could make the busiest orbits too dangerous to use.
 How we're trying to stop it: The main fix is to stop leaving junk behind: the FCC now requires the satellites it licenses in low orbit to come down within five years of their missions ending, instead of the old 25-year guideline. More than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, which aims for no new debris by 2030. Since 2022 the United States, and a vote of the UN General Assembly, have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.
 What could set it off: One collision between two big objects, like the 2009 crash of a working Iridium satellite into a dead Cosmos, or another weapons test like China's in 2007 or Russia's in 2021. Researchers say the band from 520 to 1,000 km may already be past the point where debris keeps multiplying on its own, and the number of satellites keeps climbing.
