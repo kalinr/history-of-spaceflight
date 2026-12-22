@@ -570,3 +570,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > new images
 
 (with a batch of 19 edits from the "Pictures to find" page: links for 18 events)
+
+> Okay, I'm back. 1) I saved something to downloads. not sure what 2) go for it
+
+(2 was: swap the small crop of Hitoshi Kuninaka on the SLIM page for the whole photo.)

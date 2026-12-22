@@ -2203,15 +2203,15 @@
       subject: people
       wanted: "Hitoshi Kuninaka, who gave the mission a bare pass: 60 out of 100"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Kuninaka+JAXA&title=Special:MediaSearch&type=image"
-      url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Hitoshi_Kuninaka.jpg
-      source_page: https://commons.wikimedia.org/wiki/File:Hitoshi_Kuninaka.jpg
+      url: https://upload.wikimedia.org/wikipedia/commons/0/03/20180725uchu03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:20180725uchu03.jpg
       credit: 首相官邸 (Prime Minister's Office of Japan)
       license: CC-BY-4.0
       license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
-      width: 121
-      height: 401
-      caption: Hitoshi Kuninaka, head of JAXA's space science institute, speaks at the Japanese prime minister's office, 25 July 2018.
-      note: "Kalin's pick, from edit mode. Only 121 px wide: a crop from commons:20180725uchu03.jpg (800x556), which would look much better (commons:Hitoshi Kuninaka.jpg)."
+      width: 800
+      height: 556
+      caption: Hitoshi Kuninaka (standing, right), head of JAXA's space science institute, briefs Prime Minister Shinzo Abe and a group of children on the Hayabusa2 asteroid mission, Tokyo, 25 July 2018.
+      note: Kalin's pick, from edit mode; the whole photo in place of the 121 px crop he first linked (Kalin, 2026-12-21). Small, so web only (commons:20180725uchu03.jpg).
       selected: true
 
 - id: 2024-02-21-varda-w1

@@ -228,7 +228,7 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 **From Kalin's first batch of people pictures *(2026-12-21)*:**
 
 - [ ] `future-terraforming-mars`: the photo of Sagan with the Viking lander is "public domain, NASA/JPL" on Commons, but NASA's own page credits "Cosmos: A Personal Voyage/Druyan-Sagan Associates, Inc.", and the Library of Congress lists a 1980 photo of the scene by Bill Ray. Recorded as `unknown`, so it shows with the tag and stays out of the book. *Suggestion: keep it on the web with the tag, or ask Druyan-Sagan Associates.*
-- [ ] `2024-01-19-slim-moon`: the picture of Hitoshi Kuninaka is 121 px wide. It's a crop from commons:20180725uchu03.jpg (800x556, same license), where he's speaking to the prime minister and a group of children. *Suggestion: use the whole photo.*
+- [x] `2024-01-19-slim-moon` *Done 2026-12-21 (Kalin: "go for it"): the whole photo is on the page.* Was: the picture of Hitoshi Kuninaka is 121 px wide. It's a crop from commons:20180725uchu03.jpg (800x556, same license), where he's speaking to the prime minister and a group of children. *Suggestion: use the whole photo.*
 - [ ] `future-debris-cascade`: neither picture shows people tracking debris (one crew monitors "space effects", the other flew satellites), and the captions don't say they do. Swap them if a photo of the 18th or 19th Space Defense Squadron turns up.
 
 ### Future events *(2026-12-20)*
