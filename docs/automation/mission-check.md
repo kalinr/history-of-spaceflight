@@ -43,6 +43,6 @@ The run's last message, for Kalin to read on his phone:
 2. **Changed**: one line per event, old date to new.
 3. If there's nothing for him, say so in one sentence.
 
-End with a reminder that `outputs/web/` needs uploading, only if a page changed by more than its "last checked" day.
+GitHub uploads the pages to kalinflash.com after the build (`docs/automation/upload.md`). If that run failed or says "Not set up yet", and a page changed by more than its "last checked" day, end by saying the live site doesn't have the change yet.
 
 When Kalin answers in that chat, do what he approved and take the item off the list. For a mission that flew, that means moving it to its decade file as SCHEMA describes ("When one happens"), with a real moment.

@@ -8,8 +8,8 @@
 # at once".
 #
 # What it commits: outputs/web/ and the text timelines, as github-actions[bot], and only
-# when they really changed. Kalin pulls that and uploads outputs/web/ by FTP; the real site
-# is still www.kalinflash.com/spaceflight/. (Commits made with the workflow's own token
+# when they really changed. Then upload.yml sends outputs/web/ to the real site, which
+# is www.kalinflash.com/spaceflight/. (Commits made with the workflow's own token
 # don't start workflows, so this can't set itself off again. That's also why publishing
 # happens in this same run.)
 #

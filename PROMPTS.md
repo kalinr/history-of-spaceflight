@@ -643,3 +643,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (Claude suggested a footer line, a longer note on the teacher page, and the same note in the book.)
 
 > yeah, that all sounds reasonable. go for it
+
+## 2026-12-22: Automatic upload to kalinflash.com
+
+> did you say we can set github to automatically push the build to kalinflash.com/spaceflight? can we set that up?

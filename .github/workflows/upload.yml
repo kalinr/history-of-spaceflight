@@ -1,0 +1,59 @@
+# Uploads the built site to www.kalinflash.com/spaceflight/ after every successful build
+# (Kalin, 2026-12-22). Only the files that changed are sent. How it works, and what it
+# refuses to do, is at the top of scripts/upload_site.py; setup and fixes are in
+# docs/automation/upload.md.
+#
+# It's separate from "Build and publish the site" so a slow or failed upload never holds up
+# the builds or the preview. It uploads outputs/web/ as committed, so the preview's noindex
+# tag isn't in it: web/site.yaml decides that for the real site.
+#
+# Needs three repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD. Without them it
+# does nothing and passes. By hand: Actions tab, "Upload to kalinflash.com", Run workflow.
+
+name: Upload to kalinflash.com
+
+on:
+  workflow_run:
+    workflows: ["Build and publish the site"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only: connect and count, change nothing"
+        type: boolean
+        default: false
+      everything:
+        description: "Send every file again, not just the changed ones"
+        type: boolean
+        default: false
+
+# One upload at a time; never cut one off halfway.
+concurrency:
+  group: upload
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      # The newest main, which has the pages the build just committed.
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Upload what changed
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          SITE_URL: https://www.kalinflash.com/spaceflight/
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+          EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
+        run: python3 scripts/upload_site.py $DRY_RUN $EVERYTHING
