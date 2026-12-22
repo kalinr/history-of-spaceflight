@@ -2,7 +2,7 @@
 
 *(Kalin, 2026-12-22: a Google Form instead of a new Gmail account.)* Every page's "Report it" link and the teacher page's "Send feedback" open one Google Form. Answers land in a Google Sheet in Kalin's Drive, and once a week a scheduled run of Claude reads the new ones. The rules below are the run's full instructions.
 
-**Status (2026-12-22):** Kalin made the form and the site's links open it (`feedback_form` in `web/site.yaml`). The Sheet's address is in the scheduled task, not here, because this repo is public. The links open in a new tab. Kalin sent a test answer the same day.
+**Status (2026-12-22):** Kalin made the form and the site's links open it (`feedback_form` in `web/site.yaml`). The Sheet's address is in the scheduled task, not here, because this repo is public. The links open in a new tab. The weekly task, "Spaceflight feedback check", runs on Sundays at 7:35 pm Eastern; its first run, on a test answer from Kalin, worked the same day.
 
 ## The form
 

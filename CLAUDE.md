@@ -18,7 +18,7 @@ Kalin runs several chats on this repo at the same time. Assume another one is pu
 | Card game | its own new folders; only reads the events | `data/events/` |
 | Feedback and updates | `.github/`, its own scripts, `data/events/future.yaml`, the feedback links in `web/` and `data/teachers/` | the other event files |
 
-**The automatic checks** *(Kalin, 2026-12-22)* are scheduled runs that push on their own, by the rules in `docs/automation/`: the monthly mission check (`future.yaml` only) and, once its form exists, the weekly feedback check, which may fix typos and dead links in any event file.
+**The automatic checks** *(Kalin, 2026-12-22)* are scheduled runs that push on their own, by the rules in `docs/automation/`: the monthly mission check (`future.yaml` only) and the weekly feedback check, which may fix typos and dead links in any event file.
 
 If your job needs a change in another chat's area, tell Kalin before making it. **Edit-mode batches all go to one chat**, because they feed one shared round (`data/edits/round.json`); if one is pasted into another chat, say so before applying it.
 
