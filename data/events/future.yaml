@@ -17,7 +17,7 @@
   date_precision: quarter
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: Early 2027
   title: Two Starships dock in orbit and pump rocket fuel from one to the other
   actors:
@@ -99,7 +99,7 @@
   date_precision: quarter
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: Early 2027
   title: The first commercial space station goes into orbit
   actors:
@@ -193,7 +193,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: "2027"
   title: Four astronauts test two Moon landers in Earth orbit
   actors:
@@ -298,7 +298,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: 2027 (India's target)
   title: India launches its own astronauts on its own rocket
   actors:
@@ -427,7 +427,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: "2027"
   title: China's Xuntian telescope starts surveying the sky beside its space station
   actors:
@@ -519,7 +519,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: Probably 2027
   title: China sends a hopper into a dark crater at the Moon's south pole to look for ice
   actors:
@@ -637,11 +637,11 @@
 
 - id: future-plato
   date: 2027-04-01
-  date_precision: quarter
+  date_precision: month
   future:
     kind: planned
-    as_of: 2026-12-20
-    when: "2027"
+    as_of: 2026-12-22
+    when: April 2027
   title: Europe's PLATO goes looking for rocky planets around stars like the Sun
   actors:
     - country: ESA
@@ -657,7 +657,7 @@
     also to measure the planets' sizes and discover moons and rings around them.
   cause: >-
     Not much, by the standards of this list: ESA says the spacecraft should be ready to launch on
-    an Ariane 6 in the second quarter of 2027.
+    an Ariane 6 in April 2027.
   meaning: >-
     ESA says no planet-hunting space telescope has yet been able to spot Earth-like
     planets in the habitable zones of Sun-like stars. PLATO is built to start answering
@@ -665,6 +665,8 @@
   moments:
     - "Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. \"The following years taught me how optimistic I had been.\""
   sources:
+    - title: "ESA, Plato (mission page, launch planned for April 2027; read December 2026)"
+      url: https://www.esa.int/missions/about-us/directorates/science/plato
     - title: ESA, ESA's highlights for 2026 (updated November 2026)
       url: https://www.esa.int/articles/news-media/esa-s-highlights-for-2026
     - title: "ESA, Top five mysteries Plato will investigate (2023)"
@@ -674,7 +676,9 @@
     - title: "KU Leuven Institute of Astronomy, Tenth camera of the future PLATO space telescope ready for integration (2024)"
       url: https://fys.kuleuven.be/ster/news/2024/tenth-camera-of-the-future-plato-space-telescope-ready-for-integration-on-the-spacecraft
   verified: true
-  notes: Ready for launch Q2 2027 (ESA's 2026 highlights, updated November 2026).
+  notes: >-
+    Ready for launch Q2 2027 (ESA's 2026 highlights, updated November 2026). Mission check,
+    2026-12-22: target narrowed from Q2 2027 to April 2027, the launch date on ESA's mission page.
   media:
     - ref: commons:Plato’s 26 eyes peer into space (artist impression) ESA521591.jpg
       type: image
@@ -741,7 +745,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: First flights from 2027
   title: The first data centers go into orbit
   actors:
@@ -852,7 +856,7 @@
   date_precision: quarter
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: Late 2027 or early 2028
   title: Starship and Blue Moon each land on the Moon with no one aboard
   actors:
@@ -935,7 +939,7 @@
   date_precision: year
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: By the end of 2028
   title: People walk on the Moon again, for the first time since 1972
   actors:
@@ -1041,7 +1045,7 @@
   date_precision: month
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: December 2028
   title: The first spacecraft driven by a nuclear reactor sets out for Mars
   actors:
@@ -1136,7 +1140,7 @@
   date_precision: quarter
   future:
     kind: planned
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     when: Late 2028 at the earliest
   title: The first Starship heads for Mars, with no one aboard
   actors:
@@ -2597,7 +2601,7 @@
 - id: future-debris-cascade
   future:
     kind: possible
-    as_of: 2026-12-20
+    as_of: 2026-12-22
     order: 10
     when: Slowly, over decades
   title: Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on
