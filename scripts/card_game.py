@@ -305,7 +305,7 @@ def check_games(games, deck):
                 problems.append(f"{where}: {{{key}}} names a card that isn't in the deck")
     for game in games.get("games") or []:
         gid = game.get("id", "?")
-        for field in ("id", "name", "players", "time", "idea", "setup", "turn", "end", "reference"):
+        for field in ("id", "name", "players", "time", "idea", "goal", "short", "cards", "setup", "turn", "end", "reference"):
             if not game.get(field):
                 problems.append(f"{where}: game {gid}: missing '{field}'")
         for i, fig in enumerate(figures_in(game), 1):

@@ -466,6 +466,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 - **Checked by simulation, not by people:** `scripts/card_game_playtest/` plays each game thousands of times; two of the four were redesigned because of it. Rerun after any rule change and update the tables in `games.yaml`.
 - **Changing the deck:** swap a line in `deck.yaml`, keep 100 cards and 20 per suit, bump `version`. The rules' examples name cards by key and check themselves, so the build says if a swap breaks one.
 - Design, decisions, sources and what's open: `docs/notes/card-game-2026-12-22.md`.
+- **Rules reworded for clarity** *(Kalin, 2026-12-22)*: three readings as a 12-year-old and as someone a few drinks in; the rules play the same. `docs/notes/card-game-rules-readings-2026-12-22.md`.
 
 ## Working efficiently
 

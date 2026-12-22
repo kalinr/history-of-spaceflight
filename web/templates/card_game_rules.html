@@ -32,8 +32,15 @@
 
     <div class="cg-body">
       <section class="cg-sec" aria-labelledby="goal-h">
-        <h2 id="goal-h">The goal</h2>
+        <h2 id="goal-h">The short version</h2>
         <p class="cg-goal">{{ game.goal }}</p>
+        <ul class="cg-points cg-short">{% for line in game.short %}<li>{{ line }}</li>{% endfor %}</ul>
+      </section>
+
+      <section class="cg-sec" aria-labelledby="cards-h">
+        <h2 id="cards-h">Reading a card</h2>
+        <div class="cg-read">{{ cg.figure(game.cards.figure) }}<div><p>{{ game.cards.text }}</p>
+          {% if game.cards.show_suits %}<ul class="cg-suit-key" aria-label="The five suits">{% for s in suits %}<li class="s-{{ s.id }}">{{ cg.mark(s.mark) }} {{ s.name }}</li>{% endfor %}</ul>{% endif %}</div></div>
       </section>
 
       <section class="cg-sec" aria-labelledby="setup-h">
@@ -44,7 +51,9 @@
         <div class="cg-rule">
           <h3>{{ r.title }}</h3>
           {{ cg.paras(r.text) }}
+          {% if r.points %}<ul class="cg-points">{% for p in r.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
           {% if r.figure %}{{ cg.figure(r.figure) }}{% endif %}
+          {% if r.figure2 %}{{ cg.figure(r.figure2) }}{% endif %}
         </div>
         {% endif %}{% endfor %}
       </section>
@@ -52,12 +61,13 @@
       <section class="cg-sec" aria-labelledby="turn-h">
         <h2 id="turn-h">On your turn</h2>
         <p>{{ game.turn.intro }}</p>
-        <ol class="cg-turn">
+        <ol class="cg-turn{% if game.turn.choose %} cg-choose{% endif %}">
           {% for step in game.turn.steps %}
           <li>
             <h3>{{ step.title }}</h3>
             {{ cg.paras(step.text) }}
             {% if step.points %}<ul class="cg-points">{% for p in step.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+            {% if step.after %}{{ cg.paras(step.after) }}{% endif %}
             {% if step.figure %}{{ cg.figure(step.figure) }}{% endif %}
           </li>
           {% endfor %}
@@ -101,6 +111,8 @@
           {% for step in game.example.steps %}
           <li>
             {{ cg.paras(step.text) }}
+            {% if step.points %}<ul class="cg-points">{% for p in step.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+            {% if step.after %}{{ cg.paras(step.after) }}{% endif %}
             {% if step.figure %}{{ cg.figure(step.figure) }}{% endif %}
           </li>
           {% endfor %}

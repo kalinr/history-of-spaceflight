@@ -621,3 +621,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Looks good so far except I see in the PDF export of the cards there is a weird rectangle with a red border at the bottom of every page that is blocking some of the content on the lower cards on each page
 
 (It was edit mode's tray, which is fixed to the bottom of the screen and so printed on every sheet. The card game's pages now leave edit mode off the paper.)
+
+## 2026-12-22: Card game rules a tired person can follow
+
+> can you iterate on the rule explanations on the four card game pages. I found the instructions a little hard to follow. Can you read through them as if you were a 12 year old or a drunk person and give feedback, then iterate on the wording and test again. Do that a couple times and just try to improve on the clarity on the card game rules wording.
