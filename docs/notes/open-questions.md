@@ -33,6 +33,8 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ### Everything else
 
+- [ ] **Was Bangabandhu-1 Bangladesh's first satellite?** *(2026-12-22; `2018-05-11-bangabandhu-1`)*: the title says so, but the small BRAC Onnesha, from BRAC University, went into orbit from the space station on 7 July 2017, ten months earlier. Kalin's new picture on the page shows that event. *Suggestion: change "its first satellite" to "its first communications satellite".*
+
 - [x] **Unconfirmed reports.** *Decided 2026-12-17 (Kalin): keep them, even in the book, as long as they're clearly labeled. Rule added to VISION, "Truth over legend"; the three cases are in the data, each credited and with any denial: Baikonur's `cause`, a Falcon Heavy moment, and Xichang's moment now credits Chen Lan.* Was: So far, a claim with one unnamed source or a public denial stays out until a second source turns up. Three cases now: the Baikonur pad crew reportedly trying several times to lock the service cabin and launching anyway (`2025-11-27-baikonur-pad-damage`, RussianSpaceWeb); Lori Garver's claim that SpaceX offered Falcon Heavy's first payload slot free to NASA and the Air Force, which the Air Force denies (`2018-02-06-falcon-heavy`); the names of two engineers killed at Xichang (`1996-02-15-xichang-long-march-crash`). *Suggestion: keep leaving them out of the book; on the web, a clearly labeled "reportedly" is fine if you want the color.*
 - [x] **Xichang can't name its dead.** *Decided 2026-12-17 (Kalin): the exception is fine; added to VISION, "Teasers".* Was: VISION says losses keep the names in the teaser, but China never released them. *Suggestion: allow the exception (the teaser already says the toll was never confirmed); if the two engineers' names are confirmed, add them.*
 - [x] **A moments pass.** *Decided 2026-12-17: Kalin will run it in a separate chat; the prompt is in PLAN, Phase 3.* Was: 73 events at tier 4 and up have no moment, partly because the teaser pass moved some events' only moment into the teaser. VISION aims for one on every PDF event. *Suggestion: do it together with the voices hunt, a decade at a time, before the `summary` paragraphs.* The events are listed under "Gaps" below.
@@ -218,6 +220,8 @@ Each needs a source before it's used, or comes out.
 - [x] `2026-12-05-tianwen-2-kamooalewa`: the capsule's landing date. *Settled 2026-12-21: planned for November 2027 (Reuters); 29 November by the mission timeline, which CNSA hasn't confirmed. Now a moment.*
 
 ### Image checks from the starter picks *(2026-12-17)*
+
+- [ ] **Gemini 8 on the ship's deck** *(2026-12-22; `wanted:crew` on `1966-03-16-gemini-8-first-docking`, NASA s66-18609)*: NASA's caption puts Scott on the left and Armstrong on the right, which looks reversed. Our caption leaves the positions out; check before the book.
 
 Each is also in the item's `note`. None blocks the web pages; settle them before the book.
 

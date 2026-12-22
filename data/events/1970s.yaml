@@ -2207,7 +2207,133 @@
       subject: people
       wanted: Conrad, Kerwin and Weitz at work on board, or the spacewalk to free the solar wing
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Skylab%202%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/SL2-X9-730/SL2-X9-730~orig.jpg
+      source_page: https://images.nasa.gov/details/SL2-X9-730
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3916
+      height: 2664
+      caption: Joe Kerwin blows a floating ball of water through a straw aboard Skylab. 1 June 1973.
+      note: Kalin's pick, from edit mode. The fourth of his links; it's on board, so it fills the shot (nasa:SL2-X9-730).
+      selected: true
+    - ref: nasa:7042918
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/7042918/7042918~orig.jpg
+      source_page: https://images.nasa.gov/details/7042918
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2092
+      caption: Pete Conrad grins after a hot shower on the station his crew had just rescued. June 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S73-25902
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S73-25902/S73-25902~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-25902
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4726
+      height: 6876
+      caption: Paul Weitz, Conrad and Kerwin (left to right) before launch, with the rocket that would carry Skylab behind them. 4 May 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S73-17859
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S73-17859/S73-17859~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-17859
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3481
+      height: 2430
+      caption: Weitz in the Skylab trainer, looking over the crew's off-duty gear, which ran to tape decks, playing cards and darts. January 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s73-25399
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s73-25399/s73-25399~orig.jpg
+      source_page: https://images.nasa.gov/details/s73-25399
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3538
+      height: 4395
+      caption: Conrad, kneeling, helps Weitz into his suit. The man behind them wears a mask so the crew won't catch anything before launch. 8 May 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S73-26046
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S73-26046/S73-26046~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-26046
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5702
+      height: 5718
+      caption: Workers fold another improvised sunshade, shaped like a sail, four days after Skylab was damaged. 18 May 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S73-26380
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S73-26380/S73-26380~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-26380
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5718
+      height: 5742
+      caption: Technicians in Houston fit the poles to the parasol two days before it flew. 23 May 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S73-27096
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S73-27096/S73-27096~orig.jpg
+      source_page: https://images.nasa.gov/details/S73-27096
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4256
+      height: 9456
+      caption: The rescue crew lifts off, mirrored in the water. 25 May 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sl3-114-1683
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sl3-114-1683/sl3-114-1683~orig.jpg
+      source_page: https://images.nasa.gov/details/sl3-114-1683
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6444
+      height: 6287
+      caption: "Skylab as the second crew found it: the solar wing the first crew freed, and their parasol behind the telescope's struts. 28 July 1973."
+      note: Kalin's pick, from edit mode. Taken by the next crew (Skylab 3).
+      selected: true
+    - ref: nasa:7200359
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/7200359/7200359~orig.jpg
+      source_page: https://images.nasa.gov/details/7200359
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2931
+      caption: Jack Lousma of the second crew outside Skylab, where they put up a sturdier sunshade on two poles. Summer 1973.
+      note: Kalin's pick, from edit mode. The next crew (Skylab 3). NASA's date, 14 July 1973, is before they launched.
+      selected: true
 
 - id: 1973-12-04-pioneer-10-jupiter
   date: 1973-12-04
@@ -2457,13 +2583,36 @@
       subject: people
       wanted: Vasily Lazarev and Oleg Makarov
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vasily+Lazarev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Oleg+Makarov+cosmonaut&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/7/79/Valery_Rozhdestvensky_and_Vasily_Lazarev_on_DK_ZIL.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Valery_Rozhdestvensky_and_Vasily_Lazarev_on_DK_ZIL.jpg
+      credit: S. Koptsov / Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1600
+      height: 800
+      caption: Valery Rozhdestvensky (left) and Vasily Lazarev, in uniform, meet the public at a Moscow factory's palace of culture, four years after Lazarev's aborted flight. 8 December 1979.
+      note: Kalin's pick, from edit mode. The second of his two links; a photo rather than a drawing, so it fills the shot. Makarov is on the stamp (commons:Valery Rozhdestvensky and Vasily Lazarev on DK ZIL.jpg).
+      hero: true
+      selected: true
     - ref: wanted:capsule-or-rocket
       type: image
       subject: craft
       wanted: The descent capsule after it came down in the Altai mountains, or a Soyuz rocket of the time
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+18a&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:USSR stamp Soyuz-T-3 1981 10k.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c9/USSR_stamp_Soyuz-T-3_1981_10k.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:USSR_stamp_Soyuz-T-3_1981_10k.jpg
+      credit: USSR Post, designed by G. Komlev
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 622
+      height: 449
+      caption: Oleg Makarov (left) on a 1981 Soviet stamp for Soyuz T-3, the last of his flights, with Leonid Kizim and Gennady Strekalov.
+      note: Kalin's pick, from edit mode. 622x449, so web only.
+      selected: true
 
 - id: 1975-04-19-aryabhata
   date: 1975-04-19

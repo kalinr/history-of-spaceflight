@@ -2785,7 +2785,16 @@
       subject: people
       wanted: Komarov, Feoktistov and Yegorov together in their light flight suits, with no spacesuits, before or after the flight
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Voskhod&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Voskhod_1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/RIAN_archive_888102_Soviet_cosmonauts.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_888102_Soviet_cosmonauts.jpg
+      credit: "RIA Novosti archive, image #888102 / Alexander Mokletsov"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 1024
+      height: 850
+      caption: "All three of the Voskhod 1 crew among their fellow cosmonauts in 1965: Vladimir Komarov at far left, Konstantin Feoktistov in the dark suit at front, and Boris Yegorov in the dark suit behind."
+      note: Kalin's pick, from edit mode. His link was a small crop of this photo that shows only Gagarin; this is the whole picture. Months after the flight, not in flight suits (commons:RIAN archive 888102 Soviet cosmonauts.jpg).
+      selected: true
 
 - id: 1964-10-31-theodore-freeman
   date: 1964-10-31
@@ -2827,7 +2836,6 @@
       width: 3000
       height: 2234
       caption: A NASA T-38 Talon, the kind of jet trainer astronauts flew. Freeman's was brought down by a goose. Photographed in 2006.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:KSC-20180125-PH_KLS01_0204
@@ -2848,7 +2856,17 @@
       subject: people
       wanted: Theodore Freeman, selected with the third astronaut group in 1963
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Theodore%20Freeman"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S64-31476/S64-31476~orig.jpg
+      source_page: https://images.nasa.gov/details/S64-31476
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5304
+      height: 6630
+      caption: Theodore Freeman in his NASA portrait, 1964, the year he died.
+      note: Kalin's pick, from edit mode (nasa:S64-31476).
+      hero: true
+      selected: true
 
 - id: 1965-03-18-leonov-first-spacewalk
   date: 1965-03-18
@@ -3012,7 +3030,107 @@
       subject: people
       wanted: Grissom and Young, and the corned beef sandwich story
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%203%20Grissom%20Young"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S65-14547/S65-14547~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-14547
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2382
+      height: 3000
+      caption: Gus Grissom (left) and John Young during a flight simulation, a month before launch. 26 February 1965.
+      note: Kalin's pick, from edit mode. No sandwich in it (nasa:S65-14547).
+      selected: true
+    - ref: nasa:S64-19430
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S64-19430/S64-19430~orig.jpg
+      source_page: https://images.nasa.gov/details/S64-19430
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2395
+      height: 3000
+      caption: Grissom (left) and Young in their spacesuits, almost a year before they flew. 13 April 1964.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-13244
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-13244/s65-13244~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-13244
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4520
+      height: 3700
+      caption: Grissom (left) and Young in Molly Brown, testing its radios at the Cape. 6 January 1965.
+      note: Kalin's pick, from edit mode. He pasted it under Gemini 6A and 7, but NASA's description says it's Gemini 3.
+      selected: true
+    - ref: nasa:s65-14454
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-14454/s65-14454~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-14454
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4000
+      height: 5078
+      caption: A technician adjusts Grissom's suit while Young looks on, during practice at getting out of the capsule at sea. Gulf of Mexico, 23 February 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-20636
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-20636/s65-20636~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-20636
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4636
+      height: 5793
+      caption: Young (left) and Grissom leave the launch pad after a rehearsal in the capsule. 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-20994
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-20994/s65-20994~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-20994
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4618
+      height: 5805
+      caption: "Launch morning: one of the crew walks to the ramp at Pad 19 while the other is still in the van. 23 March 1965."
+      note: Kalin's pick, from edit mode. He pasted it under See and Bassett, but NASA's description says it's Gemini 3.
+      selected: true
+    - ref: nasa:s65-19225
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-19225/s65-19225~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-19225
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3900
+      height: 4939
+      caption: Young, nearer the camera, and Grissom seen through the capsule's window just before the hatches closed. 23 March 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-22621
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-22621/s65-22621~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-22621
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4308
+      height: 2804
+      caption: Vice President Hubert Humphrey (right) greets flight controllers at the Cape during the mission. 23 March 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-04-06-early-bird
   date: 1965-04-06
@@ -3176,7 +3294,6 @@
       width: 4554
       height: 3642
       caption: The hand-held maneuvering gun White used to steer himself on the first American spacewalk.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:S65-29639
@@ -3210,7 +3327,43 @@
       subject: people
       wanted: White floating over Earth, photographed by McDivitt (S65-30431 and the others from that roll)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Edward%20White%20floating%20space&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%20IV%20EVA&page=1&media=image&yearStart=1920&yearEnd=2030"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S65-32928/S65-32928~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-32928
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2981
+      caption: Ed White over the Earth on the first American spacewalk. 3 June 1965.
+      note: Kalin's pick, from edit mode (nasa:S65-32928).
+      hero: true
+      selected: true
+    - ref: nasa:S65-32924
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S65-32924/S65-32924~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-32924
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2946
+      caption: White at the end of his coiling tether, which he tugged on to move around once his gas gun ran dry. 3 June 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-30429
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-30429/s65-30429~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-30429
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4080
+      height: 4062
+      caption: White close up, the Sun glinting off his gold-plated visor. 3 June 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-07-14-mariner-4-mars
   date: 1965-07-14
@@ -3513,7 +3666,94 @@
       subject: people
       wanted: Schirra and Stafford, Borman and Lovell, and the 'Jingle Bells' harmonica and bells (now at the Smithsonian)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%206%20crew ; Smithsonian: https://airandspace.si.edu/search-results?edan_q=gemini%20harmonica"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s65-19406/s65-19406~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-19406
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4778
+      height: 3768
+      caption: Tom Stafford (left) and Wally Schirra on the day they were named as the Gemini 6 crew. 6 April 1965.
+      note: Kalin's pick, from edit mode. The harmonica and bells are still not pictured (nasa:s65-19406).
+      selected: true
+    - ref: nasa:s65-59927
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-59927/s65-59927~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-59927
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4296
+      height: 2827
+      caption: Breakfast on Gemini 7's launch day. Jim Lovell sits at the front left and Frank Borman across from him, with Schirra, who would chase them into orbit, beside Lovell. 4 December 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s66-45580
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-45580/s66-45580~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-45580
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5795
+      height: 5795
+      caption: Lovell at the Gemini simulator, training for his next flight, Gemini 12. 6 September 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-10119
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-10119/s65-10119~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-10119
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4548
+      height: 4590
+      caption: Stafford (left) and Schirra practice getting out of a floating Gemini capsule. 1 February 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S65-57964
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S65-57964/S65-57964~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-57964
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2380
+      caption: Schirra (leading) and Stafford walk away from the pad after their target, an Agena, failed to reach orbit. 25 October 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S65-59977
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S65-59977/S65-59977~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-59977
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1970
+      height: 3000
+      caption: Stafford goes over a chart with Alan Shepard before the launch that finally worked. 15 December 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-61886
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-61886/s65-61886~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-61886
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4411
+      height: 3459
+      caption: Navy divers help Stafford and Schirra open the hatches after splashdown in the Atlantic. 16 December 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-01-14-korolev-dies
   date: 1966-01-14
@@ -3592,7 +3832,16 @@
       subject: people
       wanted: Korolev himself (with Gagarin, or at work at Baikonur), and his state funeral in Red Square in January 1966
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Korolev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolyov"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_(cropped).jpg
+      credit: Unknown photographer / Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 501
+      height: 698
+      caption: Sergei Korolev, in a portrait cropped from one of him with his wife, Nina. Undated.
+      note: Kalin's pick, from edit mode. 501 px wide, so web only; the uncropped portrait with Nina is commons:Нина и Сергей Королевы.jpg (1600x800) (commons:Нина и Сергей Королевы (cropped).jpg).
+      selected: true
     - ref: wanted:korolev-house
       type: image
       subject: place
@@ -3747,7 +3996,16 @@
       subject: people
       wanted: The two dogs after landing with the doctors who cared for them, or the press conference where they were shown off
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Veterok_and_Ugolyok ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Veterok&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Rymdhundarna_Veterok_och_Ugoljok_%2816493301588%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Rymdhundarna_Veterok_och_Ugoljok_(16493301588).jpg
+      credit: Yu. V. Afonin / Roscosmos
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 1032
+      height: 1300
+      caption: Veterok and Ugolyok in the arms of a woman whose name isn't given with the photo. 1966.
+      note: Kalin's pick, from edit mode. The source doesn't say whether it's before or after the flight (commons:Rymdhundarna Veterok och Ugoljok (16493301588).jpg).
+      selected: true
 
 - id: 1966-02-28-see-and-bassett
   date: 1966-02-28
@@ -3789,7 +4047,6 @@
       width: 4453
       height: 4476
       caption: "The target See and Bassett would have chased. Their backups, Tom Stafford and Gene Cernan, flew Gemini 9 in their place and found its nose shroud stuck half open: an 'angry alligator.' 3 June 1966."
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:see-bassett
@@ -3797,7 +4054,43 @@
       subject: people
       wanted: Elliot See and Charles Bassett, the Gemini 9 prime crew
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%209%20prime%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s66-15622/s66-15622~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-15622
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2376
+      caption: Elliot See (seated left) and Charles Bassett, the Gemini 9 crew, with the backups who would fly in their place, Tom Stafford (standing left) and Gene Cernan. January 1966.
+      note: Kalin's pick, from edit mode (nasa:s66-15622).
+      hero: true
+      selected: true
+    - ref: nasa:s66-23592
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-23592/s66-23592~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-23592
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3701
+      height: 4715
+      caption: Stafford, then the backup commander, gets to know the Gemini 9 capsule at the McDonnell plant in St. Louis, 20 days before See and Bassett died there. 8 February 1966.
+      note: Kalin's pick, from edit mode. NASA's caption calls him prime crew, which he became after the crash.
+      selected: true
+    - ref: nasa:s66-29559
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-29559/s66-29559~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-29559
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2812
+      height: 4284
+      caption: Cernan training in the Gulf of Mexico for the flight he and Stafford took over. 9 April 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-03-01-venera-3
   date: 1966-03-01
@@ -3964,7 +4257,42 @@
       subject: people
       wanted: Armstrong and Scott after the emergency splashdown in the Pacific
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%208%20recovery"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s66-18609/s66-18609~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-18609
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 4095
+      caption: Neil Armstrong and David Scott at the rail of the USS Leonard F. Mason as it reaches Okinawa, the day after their emergency landing. 17 March 1966.
+      note: Kalin's pick, from edit mode. NASA's caption puts Scott on the left; the caption leaves positions out, to check (nasa:s66-18609).
+      selected: true
+    - ref: nasa:s66-18602
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-18602/s66-18602~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-18602
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4536
+      height: 4536
+      caption: Armstrong and Scott wait in the Pacific with their hatches open, and the divers who had parachuted in to help them. 16 March 1966.
+      note: Kalin's pick, from edit mode. NASA's caption says Navy divers; the event's source says Air Force pararescuers, and a raft is marked USAF.
+      selected: true
+    - ref: nasa:s66-18613
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s66-18613/s66-18613~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-18613
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5800
+      height: 5800
+      caption: The capsule is hoisted aboard the USS Leonard F. Mason. 16 March 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-04-03-luna-10
   date: 1966-04-03
@@ -4104,7 +4432,29 @@
       subject: people
       wanted: Caltech people reacting to the news that Surveyor 1 was on the Moon, or JPL's team at their consoles
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Surveyor+1+1966&title=Special:MediaSearch&type=image ; JPL Archives (ask) for the team"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/CalTech_people_reacting_to_news_that_Surveyor_1_was_on_the_moon.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:CalTech_people_reacting_to_news_that_Surveyor_1_was_on_the_moon.jpg
+      credit: Los Angeles Times
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 3925
+      height: 2587
+      caption: Caltech scientists and engineers react to the news that Surveyor 1 is on the Moon. June 1966.
+      note: Kalin's pick, from edit mode (commons:CalTech people reacting to news that Surveyor 1 was on the moon.jpg).
+      selected: true
+    - ref: commons:Surveyor NASA lunar lander.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Surveyor_NASA_lunar_lander.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Surveyor_NASA_lunar_lander.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 781
+      height: 867
+      caption: A full-size mock-up of Surveyor on Earth. 1966.
+      note: Kalin's pick, from edit mode. 781x867, so web only.
+      selected: true
 
 - id: 1966-08-23-lunar-orbiter-1-earth-from-moon
   date: 1966-08-23
@@ -4171,7 +4521,16 @@
       subject: people
       wanted: Lee Scherer, one of the three who talked Boeing into turning the camera toward Earth
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Lee%20Scherer"
-      selected: false
+      url: https://images-assets.nasa.gov/image/KSC-75PC-0037/KSC-75PC-0037~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-75PC-0037
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Lee Scherer in 1975, as director of Kennedy Space Center, nine years after he helped talk Boeing into the picture.
+      note: Kalin's pick, from edit mode (nasa:KSC-75PC-0037).
+      selected: true
 
 - id: 1966-09-08-star-trek-premieres
   date: 1966-09-08
@@ -4284,7 +4643,17 @@
       subject: people
       wanted: The signing in Washington, London and Moscow; the treaty text
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Outer_Space_Treaty"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Signing_Outer_Space_Treaty.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg
+      credit: ITU Pictures
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 1200
+      height: 807
+      caption: The Outer Space Treaty is signed at the White House. 27 January 1967.
+      note: Kalin's pick, from edit mode (commons:Signing Outer Space Treaty.jpg).
+      hero: true
+      selected: true
 
 - id: 1967-01-27-apollo-1-fire
   date: 1967-01-27
@@ -4523,7 +4892,6 @@
       width: 3598
       height: 3667
       caption: The Apollo 12 emblem. Its four stars are for the three crew and for Williams, who would have flown with them. 1969.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:williams
@@ -4531,7 +4899,56 @@
       subject: people
       wanted: Clifton C. Williams
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Clifton%20Williams%20astronaut"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S64-31711/S64-31711~orig.jpg
+      source_page: https://images.nasa.gov/details/S64-31711
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: C. C. Williams in his NASA portrait, 1964.
+      note: Kalin's pick, from edit mode (nasa:S64-31711).
+      hero: true
+      selected: true
+    - ref: nasa:s65-18063
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-18063/s65-18063~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-18063
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2818
+      height: 4326
+      caption: Williams at a console in Houston's new Mission Control during Gemini 3. 23 March 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s66-28636
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-28636/s66-28636~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-28636
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4146
+      height: 4146
+      caption: Williams trains in brief weightlessness aboard a diving KC-135, as backup pilot for Gemini 10. 1 April 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:as15-88-11894
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/as15-88-11894/as15-88-11894~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-88-11894
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3904
+      height: 3894
+      caption: The plaque and small figure Apollo 15 left on the Moon in 1971 for 14 astronauts and cosmonauts who had died. Williams's name is the last on the list.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1967-10-18-venera-4
   date: 1967-10-18
@@ -4888,13 +5305,16 @@
       subject: people
       wanted: Stewart Brand, who asked why we hadn't seen a photograph of the whole Earth yet
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Stewart+Brand&title=Special:MediaSearch&type=image"
-      selected: false
-    - ref: wanted:verner-suomi
-      type: image
-      subject: people
-      wanted: Verner Suomi, who invented the camera, at the University of Wisconsin
-      where: "University of Wisconsin SSEC Library (ask; not checked): https://library.ssec.wisc.edu/digital-collections/research-history/sscc-1966/"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Stewart_Brand_-Sausalito%2C_California%2C_USA_-at_home-14Dec2010.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Stewart_Brand_-Sausalito,_California,_USA_-at_home-14Dec2010.jpg
+      credit: cellanr
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout; restrictions: personality"
+      width: 2592
+      height: 1936
+      caption: Stewart Brand, who had asked why we hadn't seen a photograph of the whole Earth yet, at home in Sausalito, California. 2010.
+      note: Kalin's pick, from edit mode (commons:Stewart Brand -Sausalito, California, USA -at home-14Dec2010.jpg).
+      selected: true
 
 - id: 1967-11-15-michael-adams-x15
   date: 1967-11-15
@@ -4965,7 +5385,6 @@
       width: 5100
       height: 4000
       caption: X-15 number 3 on the lakebed at Edwards in 1962, the airplane that broke apart with Adams five years later.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Michael J Adams Memorial Wide Shot.jpg
@@ -5012,7 +5431,56 @@
       subject: people
       wanted: Michael Adams with the X-15
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Michael%20Adams%20X-15 ; Commons: https://commons.wikimedia.org/w/index.php?search=Michael+J.+Adams+X-15&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/ECN-1651/ECN-1651~orig.jpg
+      source_page: https://images.nasa.gov/details/ECN-1651
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2365
+      caption: Michael Adams beside X-15 number 1. He made his first flight in the program in October 1966.
+      note: Kalin's pick, from edit mode (nasa:ECN-1651).
+      hero: true
+      selected: true
+    - ref: commons:Michael Adams with his parasol.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2f/Michael_Adams_with_his_parasol.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_Adams_with_his_parasol.jpg
+      credit: U.S. Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Air Force"
+      width: 403
+      height: 500
+      caption: Adams on the wet lakebed with his helmet and an umbrella, after days of bad weather had kept him from his first X-15 flight. 4 October 1966.
+      note: Kalin's pick, from edit mode. 403x500, so web only.
+      selected: true
+    - ref: commons:Michael Adams X-15 crash site.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Michael_Adams_X-15_crash_site.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_Adams_X-15_crash_site.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 500
+      height: 347
+      caption: Firefighters at the wreck of the X-15 in the desert. November 1967.
+      note: Kalin's pick, from edit mode. 500x347, so web only.
+      selected: true
+    - ref: commons:Michael J Adams Memorial.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Michael_J_Adams_Memorial.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_J_Adams_Memorial.jpg
+      credit: Sevgonlernassau
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 4032
+      height: 3024
+      caption: The memorial at the crash site, with paths that form an X.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1967-11-29-wresat
   date: 1967-11-29
@@ -5140,7 +5608,6 @@
       width: 4480
       height: 6720
       caption: A wreath at the Space Mirror Memorial after a tribute to Lawrence on the 50th anniversary of his death. His name was added to the memorial in 1997. 8 December 2017.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:lawrence
@@ -5148,7 +5615,56 @@
       subject: people
       wanted: Robert Lawrence (Air Force photos are public domain)
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Robert+Henry+Lawrence+Jr.&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/92/James_A._Abrahamson%2C_Robert_T._Herres%2C_Robert_H._Lawrence%2C_Jr.%2C_and_Donald_H._Peterson.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:James_A._Abrahamson,_Robert_T._Herres,_Robert_H._Lawrence,_Jr.,_and_Donald_H._Peterson.jpg
+      credit: Los Angeles Times
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 5359
+      height: 5355
+      caption: Robert Lawrence (second from right) with James Abrahamson, Robert Herres and Donald Peterson, the other new astronauts of the Air Force's Manned Orbiting Laboratory. July 1967.
+      note: Kalin's pick, from edit mode. The second of his four links; the largest, so it fills the shot (commons:James A. Abrahamson, Robert T. Herres, Robert H. Lawrence, Jr., and Donald H. Peterson.jpg).
+      hero: true
+      selected: true
+    - ref: commons:Robertlawrence.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Robertlawrence.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Robertlawrence.jpg
+      credit: U.S. Air Force
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Air Force"
+      width: 184
+      height: 239
+      caption: Lawrence in his Air Force portrait.
+      note: Kalin's pick, from edit mode. Only 184 px wide; a larger black-and-white portrait from the same sitting is commons:Maj. Robert H. Lawrence Jr..jpg (450x664).
+      selected: true
+    - ref: commons:Major Robert Henry Lawrence.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/73/Major_Robert_Henry_Lawrence.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Major_Robert_Henry_Lawrence.jpg
+      credit: JenniferNM
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1706
+      height: 3096
+      caption: The statue of Lawrence with his test pilot's helmet, put up in 2025 at Bradley University, where he graduated.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Air Force Space Command Celebrates Black History Month- Major Robert Henry Lawrence Jr (6893025).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Air_Force_Space_Command_Celebrates_Black_History_Month-_Major_Robert_Henry_Lawrence_Jr_%286893025%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Air_Force_Space_Command_Celebrates_Black_History_Month-_Major_Robert_Henry_Lawrence_Jr_(6893025).jpg
+      credit: U.S. Air Force graphic by Jacob Mosolf
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-Military-Air Force"
+      width: 8000
+      height: 5000
+      caption: A tribute to Lawrence made by Air Force Space Command for Black History Month. February 2019.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1968-01-22-apollo-5
   date: 1968-01-22
@@ -5318,7 +5834,16 @@
       subject: people
       wanted: A crew laying flowers at the Kremlin wall where Gagarin's ashes lie, as crews do before launch (NASA has Expedition 52's visit in 2017), or Gagarin's funeral in Red Square in 1968
       where: "Commons (NASA, public domain): https://commons.wikimedia.org/wiki/File:Expedition_52_Red_Square_Visit_(NHQ201707100035).jpg ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Gagarin+funeral&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Soyuz_TMA-15M_crew_member_Samantha_Cristoforetti_lays_flowers_at_the_Kremlin_Wall.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TMA-15M_crew_member_Samantha_Cristoforetti_lays_flowers_at_the_Kremlin_Wall.jpg
+      credit: NASA/Stephanie Stoll
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4896
+      height: 3264
+      caption: Samantha Cristoforetti lays flowers at the Kremlin wall, where Gagarin's ashes lie, before her own flight to space. 6 November 2014.
+      note: Kalin's pick, from edit mode. He pasted it under Gagarin and Seryogin, but it's the crew visit that the other shot asks for, so it fills that one (commons:Soyuz TMA-15M crew member Samantha Cristoforetti lays flowers at the Kremlin Wall.jpg).
+      selected: true
     - ref: wanted:gagarin-seryogin
       type: image
       subject: people

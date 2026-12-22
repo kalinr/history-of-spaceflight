@@ -872,7 +872,6 @@
       width: 4328
       height: 3123
       caption: The Soyuz TMA-07M capsule bringing Chris Hadfield home kicks up dust as it lands in Kazakhstan on 14 May 2013, local time, two days after his "Space Oddity" video went online.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:201305140001HQ
@@ -919,7 +918,56 @@
       subject: people
       wanted: Hadfield with his guitar, a still from the "Space Oddity" video or one of NASA's photos of him playing in the cupola
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Hadfield%20guitar"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss034e009786/iss034e009786~orig.jpg
+      source_page: https://images.nasa.gov/details/iss034e009786
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Chris Hadfield plays his guitar in the station's cupola on Christmas Day 2012, less than five months before the video.
+      note: Kalin's pick, from edit mode (nasa:iss034e009786).
+      hero: true
+      selected: true
+    - ref: nasa:iss034e009801
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss034e009801/iss034e009801~orig.jpg
+      source_page: https://images.nasa.gov/details/iss034e009801
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2848
+      height: 4288
+      caption: Hadfield playing with the Earth below him. 25 December 2012.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss034e010295
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss034e010295/iss034e010295~orig.jpg
+      source_page: https://images.nasa.gov/details/iss034e010295
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2832
+      height: 4256
+      caption: Hadfield in the light from the cupola's windows. 25 December 2012.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss034e010504
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss034e010504/iss034e010504~orig.jpg
+      source_page: https://images.nasa.gov/details/iss034e010504
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: "Christmas Eve on the station: Hadfield on guitar with Evgeny Tarelkin and, behind the camera, Roman Romanenko. Kevin Ford is half hidden at left. 24 December 2012."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2013-07-19-day-the-earth-smiled
   date: 2013-07-19
@@ -1556,7 +1604,6 @@
       width: 4928
       height: 3280
       caption: The red romaine ready for harvest in the Veggie chamber aboard the station, on its 32nd day, 9 August 2015.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:KSC-20150726-PH-NAS01_0014
@@ -1603,7 +1650,30 @@
       subject: people
       wanted: Scott Kelly, Kjell Lindgren and Kimiya Yui harvesting and tasting the lettuce on 10 August 2015
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Veg-01%20plant%20harvest"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss044e045825/iss044e045825~orig.jpg
+      source_page: https://images.nasa.gov/details/iss044e045825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: Kjell Lindgren (left) and Scott Kelly taste the first of the lettuce. 10 August 2015.
+      note: Kalin's pick, from edit mode. The second of his two links; it shows the tasting, so it fills the shot. NASA files it under 11 August (nasa:iss044e045825).
+      hero: true
+      selected: true
+    - ref: nasa:iss040e009124
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss040e009124/iss040e009124~orig.jpg
+      source_page: https://images.nasa.gov/details/iss040e009124
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: "A year earlier, Steve Swanson harvests the first crop. Nobody got to eat it: it went back to Earth to be checked for safety. 10 June 2014."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2015-11-23-new-shepard-lands
   date: 2015-11-23
@@ -1865,7 +1935,6 @@
       width: 3460
       height: 3885
       caption: The Soyuz TMA-16M carrying Scott Kelly, Mikhail Kornienko and Gennady Padalka lifts off from Baikonur on 28 March 2015, local time, the start of the year in space.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:201503280004HQ
@@ -1913,13 +1982,62 @@
       subject: people
       wanted: Scott and Mark Kelly together, the identical twins at the heart of the study
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Scott%20Kelly%20Mark%20Kelly"
-      selected: false
+      url: https://images-assets.nasa.gov/image/jsc2015e004192/jsc2015e004192~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2015e004192
+      credit: Robert Markowitz - NASA - Johnso
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5252
+      height: 4202
+      caption: Mark and Scott Kelly talk to reporters about the year ahead. 19 January 2015.
+      note: Kalin's pick, from edit mode (nasa:jsc2015e004192).
+      hero: true
+      selected: true
     - ref: wanted:kelly-landing
       type: image
       subject: people
       wanted: Scott Kelly and Mikhail Kornienko just out of the capsule after landing in Kazakhstan on 2 March 2016, local time (NASA/Bill Ingalls; may be only on NASA HQ's Flickr)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Scott%20Kelly%20landing"
       selected: false
+    - ref: nasa:201503260024HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201503260024HQ/201503260024HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201503260024HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3427
+      height: 2455
+      caption: Mark (left) bumps fists with Scott through the quarantine glass in Baikonur, two days before the launch. 26 March 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:201503260020HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201503260020HQ/201503260020HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201503260020HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo; the description names Roscosmos only as the cosmonauts' agency
+      width: 3717
+      height: 2959
+      caption: Mark takes a picture of his brother at the crew's last press conference. 26 March 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss045e028258
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss045e028258/iss045e028258~orig.jpg
+      source_page: https://images.nasa.gov/details/iss045e028258
+      credit: NASA/Scott Kelly
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: Scott gives himself a flu shot in orbit for the Twins Study. 24 September 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2016-04-16-beam
   date: 2016-04-16
@@ -2009,7 +2127,16 @@
       subject: people
       wanted: The first time an astronaut floated inside BEAM, on 6 June 2016, and the crews who later used it as a storage room
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=BEAM%20ingress"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss048e069952/iss048e069952~orig.jpg
+      source_page: https://images.nasa.gov/details/iss048e069952
+      credit: NASA/Takuya Onishi
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4928
+      height: 3280
+      caption: Kate Rubins inside BEAM. September 2016.
+      note: Kalin's pick, from edit mode. Three months after Jeff Williams first went in (nasa:iss048e069952).
+      selected: true
 
 - id: 2016-09-01-amos-6-explosion
   date: 2016-09-01
@@ -2774,6 +2901,19 @@
       wanted: "Dhaka celebrating the launch: fireworks, speeches, students watching"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bangladesh+satellite+launch&title=Special:MediaSearch&type=image ; Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Bangabandhu+satellite&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10"
       selected: false
+    - ref: commons:Minister Yeafesh Osman speech BRAC University auditorium Bangladesh first nano-satellite BRAC Onnesha launch 2017-07-07 (PID-0048586).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/33/Minister_Yeafesh_Osman_speech_BRAC_University_auditorium_Bangladesh_first_nano-satellite_BRAC_Onnesha_launch_2017-07-07_%28PID-0048586%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Minister_Yeafesh_Osman_speech_BRAC_University_auditorium_Bangladesh_first_nano-satellite_BRAC_Onnesha_launch_2017-07-07_(PID-0048586).jpg
+      credit: Press Information Department, Bangladesh
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-BDGov-PID"
+      width: 1746
+      height: 850
+      caption: "Ten months earlier: science minister Yeafesh Osman speaks at BRAC University in Dhaka as its tiny BRAC Onnesha, the country's first nanosatellite, goes into orbit from the space station. 7 July 2017."
+      note: Kalin's pick, from edit mode. A different satellite, so the night of the launch is still on the list.
+      selected: true
 
 - id: 2018-08-12-parker-solar-probe
   date: 2018-08-12
