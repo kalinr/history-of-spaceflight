@@ -91,15 +91,16 @@ Threads: The dreamers
 
 ## 27 June 1938 | Soviet Union: Sergei Korolev is arrested in Stalin's purges and sent to the Gulag
 Page: https://www.kalinflash.com/spaceflight/1938-06-27-korolev-arrested/
-In short: Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken jaw and teeth lost to scurvy, and told his family never to ask him about it.
+In short: Denounced by colleagues, the engineer who would one day launch Sputnik and Gagarin was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with a broken jaw and teeth lost to scurvy, and told his family never to ask him about it.
 What they wanted: Sergei Korolev was working toward flying rockets with people aboard. At RNII, the military rocket institute that took over his amateur group GIRD, he worked on rocket-powered missiles and gliders, building toward his RP-318, the country's first rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.
+What went wrong: Korolev was accused of joining a secret anti-Soviet group at his institute and sabotaging its rockets. The charges were false. One said he had destroyed his own rocket plane, which was sitting undamaged in the courtyard. Stalin's secret police were purging the institute, and Korolev was already under suspicion for his ties to two executed commanders, including its patron, Marshal Tukhachevsky. Two of the institute's leaders named him in forced confessions and were shot. Valentin Glushko, its leading engine designer, named him too after his own arrest. Korolev was beaten until he signed a confession, then sentenced to ten years.
 Moments:
 - The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight.
 - He got out of the camps because Andrei Tupolev, a famous aircraft designer who was also a prisoner, requested him for a prison design bureau.
 - His daughter recalled that on his first night home he told the adults everything once, then said never to ask him again.
 People: Sergei Korolev, Kseniia Koroleva, Valentin Glushko, Andrei Tupolev
 Threads: Hard truths
-Content notes: Prison and persecution, Forced labor
+Content notes: People die, Prison and persecution, Forced labor
 
 ## 20 June 1944 | Nazi Germany: A V-2 test rocket becomes the first human-made object to reach space
 Page: https://www.kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object-in-space/
