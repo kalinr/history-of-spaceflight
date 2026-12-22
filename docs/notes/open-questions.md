@@ -222,6 +222,7 @@ Each needs a source before it's used, or comes out.
 
 ### Image checks from the starter picks *(2026-12-17)*
 
+- [ ] **Oberth and von Braun in Huntsville** *(2026-12-22; `nasa:9131100` on `1923-oberth-rocket-into-interplanetary-space`)*: NASA and Commons list it as public domain, but NASA's caption says Hank Walker took it for LIFE (27 February 1956). It shows with a "License unknown" tag; settle the rights before the book, or leave it out there.
 - [ ] **Gemini 8 on the ship's deck** *(2026-12-22; `wanted:crew` on `1966-03-16-gemini-8-first-docking`, NASA s66-18609)*: NASA's caption puts Scott on the left and Armstrong on the right, which looks reversed. Our caption leaves the positions out; check before the book.
 
 Each is also in the item's `note`. None blocks the web pages; settle them before the book.

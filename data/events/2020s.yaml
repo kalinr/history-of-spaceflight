@@ -4208,13 +4208,44 @@
       subject: people
       wanted: Nancy Grace Roman, the mother of Hubble
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Nancy%20Grace%20Roman"
-      selected: false
+      url: https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_037/GSFC_20170331_2017-11028_037~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20170331_2017-11028_037
+      credit: NASA/GSFC/Bill Hrybyk
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2550
+      height: 3300
+      caption: Nancy Grace Roman, the mother of Hubble, holds a crystal model of it on a visit to NASA's Goddard Space Flight Center in 2017. She was in her nineties.
+      note: Kalin's pick, from edit mode (nasa:GSFC_20170331_2017-11028_037).
+      selected: true
     - ref: wanted:benford
       type: image
       subject: people
       wanted: Dominic Benford, who ran off the broadcast set to see it go
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Dominic%20Benford"
-      selected: false
+      url: https://images-assets.nasa.gov/image/NHQ202608060012/NHQ202608060012~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202608060012
+      credit: NASA/Keegan Barber
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: Dominic Benford, the telescope's program scientist, takes questions from the public at NASA Headquarters three weeks before the launch, 6 August 2026.
+      note: Kalin's pick, from edit mode (nasa:NHQ202608060012).
+      selected: true
+    - ref: nasa:GSFC_20170331_2017-11028_014
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/GSFC_20170331_2017-11028_014/GSFC_20170331_2017-11028_014~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20170331_2017-11028_014
+      credit: NASA/GSFC/Bill Hrybyk
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3300
+      height: 2550
+      caption: Roman on the same visit in 2017, with the gold mirror of the James Webb Space Telescope behind her.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2026-10-30-suncatcher-haiku
   date: 2026-10-30
@@ -4444,6 +4475,19 @@
       wanted: Suzanne Dodd and the Voyager team at JPL when the signal came in, and the Deep Space Network dish that heard it
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%201%20light-day"
       selected: false
+    - ref: nasa:NHQ202611170008
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202611170008/NHQ202611170008~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202611170008
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5182
+      height: 7043
+      caption: Nicky Fox, NASA's science chief (left), and Ann Druyan, creative director of the Golden Record, with a copy of the record after lighting the Empire State Building gold, 17 November 2026.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2026-11-21-bepicolombo-mercury
   date: 2026-11-21

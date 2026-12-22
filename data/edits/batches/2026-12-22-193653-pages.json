@@ -1,0 +1,312 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-22T19:36:53.139Z",
+ "from": "pages",
+ "where": "https://kalinr.github.io/history-of-spaceflight/1944-06-20-mw-18014-first-object-in-space/",
+ "edits": [
+  {
+   "key": "2026-08-30-roman-telescope|find|wanted:benford",
+   "ev": "2026-08-30-roman-telescope",
+   "event": "The Nancy Grace Roman Space Telescope launches to map the universe in wide angle",
+   "page": "2026-08-30-roman-telescope/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:benford",
+   "was": "Dominic Benford, who ran off the broadcast set to see it go",
+   "links": [
+    "https://images.nasa.gov/details/NHQ202608060012"
+   ],
+   "at": "2026-12-22T08:17:57.654Z"
+  },
+  {
+   "key": "2026-08-30-roman-telescope|find|wanted:nancy-grace-roman",
+   "ev": "2026-08-30-roman-telescope",
+   "event": "The Nancy Grace Roman Space Telescope launches to map the universe in wide angle",
+   "page": "2026-08-30-roman-telescope/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:nancy-grace-roman",
+   "was": "Nancy Grace Roman, the mother of Hubble",
+   "links": [
+    "https://images.nasa.gov/details/GSFC_20170331_2017-11028_037",
+    "https://images.nasa.gov/details/GSFC_20170331_2017-11028_014"
+   ],
+   "at": "2026-12-22T08:18:24.549Z"
+  },
+  {
+   "key": "2026-11-18-voyager-1-light-day|find|wanted:voyager-light-day-team",
+   "ev": "2026-11-18-voyager-1-light-day",
+   "event": "Voyager 1 becomes the first spacecraft one light-day from Earth",
+   "page": "2026-11-18-voyager-1-light-day/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:voyager-light-day-team",
+   "was": "Suzanne Dodd and the Voyager team at JPL when the signal came in, and the Deep Space Network dish that heard it",
+   "links": [
+    "https://images.nasa.gov/details/NHQ202611170008"
+   ],
+   "at": "2026-12-22T08:18:46.733Z"
+  },
+  {
+   "key": "future-artemis-iii|find|wanted:artemis-iii-crew",
+   "ev": "future-artemis-iii",
+   "event": "Four astronauts test two Moon landers in Earth orbit",
+   "page": "future-artemis-iii/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:artemis-iii-crew",
+   "was": "Randy Bresnik, Frank Rubio, Andre Douglas and Luca Parmitano together",
+   "links": [
+    "https://images.nasa.gov/details/KSC-20261117-PH-KLS02_0040",
+    "https://images.nasa.gov/details/NHQ202612080032",
+    "https://images.nasa.gov/details/NHQ20260609_admin_0012",
+    "https://images.nasa.gov/details/NHQ20260903_admin_0001",
+    "https://images.nasa.gov/details/NHQ20260609_admin_0009"
+   ],
+   "at": "2026-12-22T08:20:05.047Z"
+  },
+  {
+   "key": "future-gaganyaan-crewed|find|wanted:gaganyaan-astronauts",
+   "ev": "future-gaganyaan-crewed",
+   "event": "India launches its own astronauts on its own rocket",
+   "page": "future-gaganyaan-crewed/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:gaganyaan-astronauts",
+   "was": "The four astronaut-designates (Prashanth Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla) in training, or Shukla aboard the space station in 2025",
+   "links": [
+    "https://images.nasa.gov/details/iss073e0252954",
+    "https://images.nasa.gov/details/iss073e0252429",
+    "https://images.nasa.gov/details/iss073e0249606",
+    "https://images.nasa.gov/details/iss073e0249461",
+    "https://images.nasa.gov/details/iss073e0511059"
+   ],
+   "at": "2026-12-22T08:21:39.776Z"
+  },
+  {
+   "key": "future-orbital-data-centers|find|wanted:data-center-people",
+   "ev": "future-orbital-data-centers",
+   "event": "The first data centers go into orbit",
+   "page": "future-orbital-data-centers/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:data-center-people",
+   "was": "Technicians in a data center on the ground, the work that would move to orbit",
+   "remove": true,
+   "at": "2026-12-22T08:21:52.583Z"
+  },
+  {
+   "key": "future-plato|find|wanted:plato-people",
+   "ev": "future-plato",
+   "event": "Europe's PLATO goes looking for rocky planets around stars like the Sun",
+   "page": "future-plato/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:plato-people",
+   "was": "Pierre Royer and the camera team at KU Leuven, or engineers fitting the cameras to PLATO's optical bench",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Plato_detaches_from_Ariane_6_(artist_impression)_ESA521569.jpg"
+   ],
+   "at": "2026-12-22T08:22:17.739Z"
+  },
+  {
+   "key": "1923-oberth-rocket-into-interplanetary-space|find|wanted:oberth-kegelduese",
+   "ev": "1923-oberth-rocket-into-interplanetary-space",
+   "event": "Hermann Oberth publishes \"The Rocket into Interplanetary Space\"",
+   "page": "1923-oberth-rocket-into-interplanetary-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:oberth-kegelduese",
+   "was": "Oberth with members of the German rocket society at the Kegeldüse engine test in Berlin, 1930, with 18-year-old Wernher von Braun beside him",
+   "links": [
+    "https://images-assets.nasa.gov/image/6517791/6517791~medium.jpg"
+   ],
+   "at": "2026-12-22T19:23:28.648Z"
+  },
+  {
+   "key": "1923-oberth-rocket-into-interplanetary-space|find|wanted:oberth-book",
+   "ev": "1923-oberth-rocket-into-interplanetary-space",
+   "event": "Hermann Oberth publishes \"The Rocket into Interplanetary Space\"",
+   "page": "1923-oberth-rocket-into-interplanetary-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:oberth-book",
+   "was": "The 1923 book itself, \"Die Rakete zu den Planetenräumen\" (a first edition's cover or title page, or its drawings of the Model B rocket)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Photo_of_Hermann_Oberth_-_GPN-2003-00099.jpg"
+   ],
+   "at": "2026-12-22T19:23:45.538Z"
+  },
+  {
+   "key": "1923-oberth-rocket-into-interplanetary-space|find|",
+   "ev": "1923-oberth-rocket-into-interplanetary-space",
+   "event": "Hermann Oberth publishes \"The Rocket into Interplanetary Space\"",
+   "page": "1923-oberth-rocket-into-interplanetary-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/9131100"
+   ],
+   "at": "2026-12-22T19:24:12.906Z"
+  },
+  {
+   "key": "1926-03-16-goddard-first-liquid-rocket|find|wanted:goddard-with-rocket",
+   "ev": "1926-03-16-goddard-first-liquid-rocket",
+   "event": "Robert Goddard launches the world's first liquid-fueled rocket",
+   "page": "1926-03-16-goddard-first-liquid-rocket/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:goddard-with-rocket",
+   "was": "Goddard standing beside the rocket in its launch frame on 16 March 1926, the famous photo taken by his wife, Esther",
+   "links": [
+    "https://images-assets.nasa.gov/image/9132833/9132833~medium.jpg"
+   ],
+   "at": "2026-12-22T19:24:48.663Z"
+  },
+  {
+   "key": "1926-03-16-goddard-first-liquid-rocket|find|",
+   "ev": "1926-03-16-goddard-first-liquid-rocket",
+   "event": "Robert Goddard launches the world's first liquid-fueled rocket",
+   "page": "1926-03-16-goddard-first-liquid-rocket/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e002211",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e002214",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e002202",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e002212"
+   ],
+   "at": "2026-12-22T19:25:58.535Z"
+  },
+  {
+   "key": "1929-10-15-frau-im-mond-countdown|find|wanted:lang-on-set",
+   "ev": "1929-10-15-frau-im-mond-countdown",
+   "event": "Fritz Lang's film \"Woman in the Moon\" invents the launch countdown",
+   "page": "1929-10-15-frau-im-mond-countdown/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:lang-on-set",
+   "was": "Fritz Lang directing on the set, with Oberth or Willy Ley if possible",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Frau_im_Mond#/media/File:Frau_im_Mond_-_Gerda_Maurus_&_Willy_Fritsch.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Frau_im_Mond#/media/File:Frau_im_Mond_-_Fritz_Rasp,_Willy_Fritsch,_Klaus_Pohl,_Gustav_von_Wangenheim,_Gerda_Maurus.jpg"
+   ],
+   "at": "2026-12-22T19:26:43.299Z"
+  },
+  {
+   "key": "1929-10-15-frau-im-mond-countdown|find|wanted:frau-launch-scene",
+   "ev": "1929-10-15-frau-im-mond-countdown",
+   "event": "Fritz Lang's film \"Woman in the Moon\" invents the launch countdown",
+   "page": "1929-10-15-frau-im-mond-countdown/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:frau-launch-scene",
+   "was": "The launch scene, with the rocket rolled out of its hangar and lowered into a water tank, and the countdown title cards; or the 1929 poster",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Willy_Fritsch.jpg",
+    "https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Klaus_Pohl.jpg"
+   ],
+   "at": "2026-12-22T19:27:11.997Z"
+  },
+  {
+   "key": "1929-10-15-frau-im-mond-countdown|find|",
+   "ev": "1929-10-15-frau-im-mond-countdown",
+   "event": "Fritz Lang's film \"Woman in the Moon\" invents the launch countdown",
+   "page": "1929-10-15-frau-im-mond-countdown/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Gustl_Stark-Gstettenbaur.jpg"
+   ],
+   "at": "2026-12-22T19:27:35.746Z"
+  },
+  {
+   "key": "1933-08-17-gird-09|find|wanted:gird-team",
+   "ev": "1933-08-17-gird-09",
+   "event": "The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group",
+   "page": "1933-08-17-gird-09/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:gird-team",
+   "was": "The GIRD team with their rocket at Nakhabino in August 1933 (Korolev, Tikhonravov and the others)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:BIOG00023_GIRD-X.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GIRD.jpg/120px-GIRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-22T19:28:21.236Z"
+  },
+  {
+   "key": "1933-08-17-gird-09|find|",
+   "ev": "1933-08-17-gird-09",
+   "event": "The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group",
+   "page": "1933-08-17-gird-09/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D1%80%D0%B42.jpg"
+   ],
+   "at": "2026-12-22T19:29:15.947Z"
+  },
+  {
+   "key": "1938-06-27-korolev-arrested|find|wanted:korolev-1938",
+   "ev": "1938-06-27-korolev-arrested",
+   "event": "Sergei Korolev is arrested in Stalin's purges and sent to the Gulag",
+   "page": "1938-06-27-korolev-arrested/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:korolev-1938",
+   "was": "Korolev's NKVD photographs from 1938, or Korolev with his wife Kseniia and daughter Natalia before the arrest",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_(cropped).jpg"
+   ],
+   "at": "2026-12-22T19:29:41.872Z"
+  },
+  {
+   "key": "1944-06-20-mw-18014-first-object-in-space|find|wanted:dora-prisoners",
+   "ev": "1944-06-20-mw-18014-first-object-in-space",
+   "event": "A V-2 test rocket becomes the first human-made object to reach space",
+   "page": "1944-06-20-mw-18014-first-object-in-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:dora-prisoners",
+   "was": "The prisoners who built the V-2, or survivors at the memorial (the memorial site's archive and the U.S. Army's 1945 photos; avoid the photos of the dead)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:World_War_II_Memorial_of_the_Mittelbau-Dora_concentration_camp.jpg"
+   ],
+   "at": "2026-12-22T19:31:38.660Z"
+  },
+  {
+   "key": "1944-06-20-mw-18014-first-object-in-space|find|wanted:peenemunde-team",
+   "ev": "1944-06-20-mw-18014-first-object-in-space",
+   "event": "A V-2 test rocket becomes the first human-made object to reach space",
+   "page": "1944-06-20-mw-18014-first-object-in-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:peenemunde-team",
+   "was": "The Peenemünde launch team at Test Stand VII, or Dornberger and von Braun at Peenemünde",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-Anh.030-02,_Peenem%C3%BCnde,_Dornberger,_Olbricht,_Brandt,_v._Braun.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B2047-47,_Peenem%C3%BCnde,_Werkstatt.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0273-43BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0259-43_BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0269-43_BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg"
+   ],
+   "at": "2026-12-22T19:35:18.313Z"
+  },
+  {
+   "key": "1944-06-20-mw-18014-first-object-in-space|find|",
+   "ev": "1944-06-20-mw-18014-first-object-in-space",
+   "event": "A V-2 test rocket becomes the first human-made object to reach space",
+   "page": "1944-06-20-mw-18014-first-object-in-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/9248166",
+    "https://images.nasa.gov/details/9801787",
+    "https://commons.wikimedia.org/wiki/Category:Mittelwerk_interior_%281943%E2%80%931945%29#/media/File:Bundesarchiv_Bild_146-1991-076-02A,_Niedersachswerfen,_Produktion_von_V1_-_V2.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Mittelbau-Dora_memorial_site_-_tunnel_system#/media/File:(V-2)_rocket_engines_in_an_assembly_workshop_at_the_Mittelwerke_underground_secret_factory_in_a_mountain_range_near_Nordhause_1944._(48479649481).jpg"
+   ],
+   "at": "2026-12-22T19:36:40.089Z"
+  }
+ ]
+}

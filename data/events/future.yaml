@@ -257,7 +257,6 @@
       height: 5464
       caption: Technicians at work on the Artemis III Orion spacecraft at Kennedy Space Center after fitting its backshell panels, December 2026.
       note: Team shot.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:Artemis III Con Ops
@@ -291,7 +290,69 @@
       subject: people
       wanted: Randy Bresnik, Frank Rubio, Andre Douglas and Luca Parmitano together
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bresnik%20Rubio%20Douglas%20Parmitano"
-      selected: false
+      url: https://images-assets.nasa.gov/image/NHQ202612080032/NHQ202612080032~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202612080032
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 7527
+      height: 4814
+      caption: "The Artemis III crew: Andre Douglas, Luca Parmitano, Randy Bresnik and Frank Rubio (left to right) at the Italian embassy in Washington, 8 December 2026."
+      note: Kalin's pick, from edit mode (nasa:NHQ202612080032).
+      hero: true
+      selected: true
+    - ref: nasa:NHQ20260609_admin_0009
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ20260609_admin_0009/NHQ20260609_admin_0009~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ20260609_admin_0009
+      credit: NASA/John Kraus
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 5143
+      height: 3429
+      caption: Bresnik, Parmitano, Rubio and Douglas (left to right) on stage in Houston the day they were named as the crew, 9 June 2026.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ20260609_admin_0012
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ20260609_admin_0012/NHQ20260609_admin_0012~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ20260609_admin_0012
+      credit: NASA/John Kraus
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 7002
+      height: 4668
+      caption: A child dressed as an astronaut watches the crew on stage after the announcement, 9 June 2026.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ20260903_admin_0001
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ20260903_admin_0001/NHQ20260903_admin_0001~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ20260903_admin_0001
+      credit: NASA/John Kraus
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: The crew shake hands with SpaceX workers at Launch Complex 39A in Florida, 3 September 2026.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-20261117-PH-KLS02_0040
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-20261117-PH-KLS02_0040/KSC-20261117-PH-KLS02_0040~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20261117-PH-KLS02_0040
+      credit: NASA/Kim Shiflett
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 8192
+      height: 5464
+      caption: The crew (in blue, on the small stage at right) talk to the people preparing their mission in the Vehicle Assembly Building at Kennedy Space Center, 17 November 2026.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: future-gaganyaan-crewed
   date: 2027-01-01
@@ -359,7 +420,6 @@
       width: 6000
       height: 4000
       caption: Gaganyaan's parachutes lower a test capsule into the Bay of Bengal during ISRO's second integrated air-drop test, April 2026.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:TVD1 launch 04.jpg
@@ -420,7 +480,69 @@
       subject: people
       wanted: The four astronaut-designates (Prashanth Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shukla) in training, or Shukla aboard the space station in 2025
       where: "NASA Images (Shukla on Axiom Mission 4): https://images.nasa.gov/search?q=Shubhanshu%20Shukla ; Commons (ISRO and PIB, GODL-India): https://commons.wikimedia.org/w/index.php?search=Gaganyaan+astronaut-designates&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss073e0252429/iss073e0252429~orig.jpg
+      source_page: https://images.nasa.gov/details/iss073e0252429
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: Shubhanshu Shukla, one of the astronauts chosen for Gaganyaan, in front of India's flag on the space station during a call with Prime Minister Narendra Modi, 28 June 2025.
+      note: Kalin's pick, from edit mode (nasa:iss073e0252429).
+      hero: true
+      selected: true
+    - ref: nasa:iss073e0252954
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss073e0252954/iss073e0252954~orig.jpg
+      source_page: https://images.nasa.gov/details/iss073e0252954
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: Shukla at work on a muscle experiment in the station's Kibo laboratory, with his commander, Peggy Whitson, 28 June 2025.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss073e0249461
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss073e0249461/iss073e0249461~orig.jpg
+      source_page: https://images.nasa.gov/details/iss073e0249461
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: Shukla (front row, third from left) with his Axiom Mission 4 crewmates and the station's crew on the day he arrived, 26 June 2025.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss073e0511059
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss073e0511059/iss073e0511059~orig.jpg
+      source_page: https://images.nasa.gov/details/iss073e0511059
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: "Hands joined around an airlock: Shukla's crew and four of the station's astronauts, from India, Hungary, Poland, Japan and the United States, 3 July 2025."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss073e0249606
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss073e0249606/iss073e0249606~orig.jpg
+      source_page: https://images.nasa.gov/details/iss073e0249606
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo (the other agencies in its record are the people or craft shown), not copyrighted in the US (NASA media usage guidelines)
+      width: 8256
+      height: 5504
+      caption: The SpaceX Dragon carrying Shukla and his crewmates nears the space station above the coast of Madagascar, 26 June 2025.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: future-xuntian
   date: 2027-01-01
@@ -739,6 +861,19 @@
       wanted: Pierre Royer and the camera team at KU Leuven, or engineers fitting the cameras to PLATO's optical bench
       where: "ESA (CC BY-SA 3.0 IGO) on Commons: https://commons.wikimedia.org/w/index.php?search=Plato+cameras+ESA&title=Special:MediaSearch&type=image ; KU Leuven news"
       selected: false
+    - ref: commons:Plato detaches from Ariane 6 (artist impression) ESA521569.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Plato_detaches_from_Ariane_6_%28artist_impression%29_ESA521569.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Plato_detaches_from_Ariane_6_(artist_impression)_ESA521569.jpg
+      credit: ESA, CC BY-SA 3.0 IGO
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags, ESA"
+      width: 3840
+      height: 2160
+      caption: PLATO leaving the last stage of its Ariane 6 rocket, in an ESA artist's view (2026).
+      note: Kalin's pick, from edit mode. Artist's concept
+      selected: true
 
 - id: future-orbital-data-centers
   date: 2027-01-01
@@ -843,12 +978,6 @@
       subject: craft
       wanted: A real orbital computing satellite, such as Starcloud-1 with its H100 module or Google's Suncatcher prototype built with Planet
       where: "Starcloud and Google or Planet press pictures (ask): https://www.starcloud.com ; https://research.google/blog/"
-      selected: false
-    - ref: wanted:data-center-people
-      type: image
-      subject: people
-      wanted: Technicians in a data center on the ground, the work that would move to orbit
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=data+center+technician&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: future-uncrewed-moon-landings

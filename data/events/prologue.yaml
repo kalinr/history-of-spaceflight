@@ -280,7 +280,6 @@
       width: 4416
       height: 3312
       caption: Oberth's house in Mediaș, Transylvania, where he taught school after the book came out, now a museum with a rocket in the yard.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Zenithrakete.JPG
@@ -320,7 +319,43 @@
       subject: people
       wanted: Oberth with members of the German rocket society at the Kegeldüse engine test in Berlin, 1930, with 18-year-old Wernher von Braun beside him
       where: "NASA Images (public domain): https://images.nasa.gov/details/6517791 ; Commons: https://commons.wikimedia.org/wiki/File:Oberth,_von_Braun,_etc._1930_VFR_german_rocket_society.jpg"
-      selected: false
+      url: https://images-assets.nasa.gov/image/6517791/6517791~orig.jpg
+      source_page: https://images.nasa.gov/details/6517791
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2281
+      caption: Hermann Oberth (just right of the rocket) with members of the German rocket society in 1930, when his Kegeldüse rocket engine was tested in Berlin. The teenager second from the right is Wernher von Braun.
+      note: Kalin's pick, from edit mode. NASA says the occasion is "believed to be" the engine's certification (nasa:6517791).
+      hero: true
+      selected: true
+    - ref: commons:Photo of Hermann Oberth - GPN-2003-00099.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Photo_of_Hermann_Oberth_-_GPN-2003-00099.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Photo_of_Hermann_Oberth_-_GPN-2003-00099.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2994
+      height: 4493
+      caption: Hermann Oberth in later life. Of the three great founders of rocketry, only he lived to see people fly in space.
+      note: Kalin's pick, from edit mode. Undated.
+      selected: true
+    - ref: nasa:9131100
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9131100/9131100~orig.jpg
+      source_page: https://images.nasa.gov/details/9131100
+      credit: Hank Walker / LIFE, via NASA
+      license: unknown
+      license_note: NASA's library and Commons list it as public domain, but NASA's own caption says Hank Walker took it for LIFE (27 February 1956 issue), so the magazine may hold the rights. Check before the book.
+      width: 2277
+      height: 3000
+      caption: Oberth (front) in Huntsville, Alabama, in February 1956, working for his former assistant Wernher von Braun (seated on the desk, right). Around them are Ernst Stuhlinger, General Holger Toftoy and Robert Lusser.
+      note: Kalin's pick, from edit mode. NASA photo; see the license note.
+      selected: true
 
 - id: 1926-03-16-goddard-first-liquid-rocket
   date: 1926-03-16
@@ -399,7 +434,6 @@
       width: 1955
       height: 3000
       caption: A working replica of the 1926 rocket, built by engineers at NASA's Marshall Space Flight Center for the centennial of flight, firing in a copy of Goddard's launch frame. 2003.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:9138033
@@ -446,7 +480,69 @@
       subject: people
       wanted: Goddard standing beside the rocket in its launch frame on 16 March 1926, the famous photo taken by his wife, Esther
       where: "NASA Images (public domain): https://images.nasa.gov/details/9132833 ; Commons: https://commons.wikimedia.org/wiki/File:Goddard_and_Rocket.jpg"
-      selected: false
+      url: https://images-assets.nasa.gov/image/9132833/9132833~orig.jpg
+      source_page: https://images.nasa.gov/details/9132833
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2318
+      height: 3000
+      caption: Robert Goddard beside his rocket in its launch frame at his aunt's farm in Auburn, Massachusetts, 16 March 1926.
+      note: Kalin's pick, from edit mode (nasa:9132833).
+      hero: true
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002214
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002214/GSFC_20171208_Archive_e002214~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002214
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3654
+      height: 4679
+      caption: Goddard at his workbench. Undated.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002211
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002211/GSFC_20171208_Archive_e002211~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002211
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3672
+      height: 4644
+      caption: Goddard with one of his later, bigger rockets in his workshop at Roswell, New Mexico, October 1935.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002212
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002212/GSFC_20171208_Archive_e002212~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002212
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3482
+      height: 4445
+      caption: Goddard at work on a rocket. Undated.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002202
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002202/GSFC_20171208_Archive_e002202~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002202
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3294
+      height: 5403
+      caption: "Goddard's 22-foot rocket in its launch tower near Roswell in 1940, with his crew at work: Nils Ljungquist on the ground, Al Kisk at the rocket and Charles Mansur at the top."
+      note: Kalin's pick, from edit mode. NASA gives only first initials for the crew.
+      selected: true
 
 - id: 1929-10-15-frau-im-mond-countdown
   date: 1929-10-15
@@ -527,6 +623,71 @@
       wanted: Fritz Lang directing on the set, with Oberth or Willy Ley if possible
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Frau_im_Mond (Bundesarchiv Bild 102-08538, CC BY-SA 3.0 de)"
       selected: false
+    - ref: commons:Frau im Mond - Willy Fritsch.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Frau_im_Mond_-_Willy_Fritsch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Willy_Fritsch.jpg
+      credit: Horst von Harbou
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-expired-text, PD-old-70-expired, PD-old-X-expired, PD-old-text"
+      width: 1640
+      height: 1230
+      caption: Willy Fritsch as the rocket's builder, Wolf Helius, lying on a bunk and reaching for the controls. A publicity still, 1929.
+      note: Kalin's pick, from edit mode. Horst von Harbou died in 1953, so it should be public domain in Germany and the US; check before the book.
+      selected: true
+    - ref: commons:Frau im Mond - Gerda Maurus & Willy Fritsch.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/49/Frau_im_Mond_-_Gerda_Maurus_%26_Willy_Fritsch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Gerda_Maurus_%26_Willy_Fritsch.jpg
+      credit: Horst von Harbou
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-expired-text, PD-old-70-expired, PD-old-X-expired, PD-old-text"
+      width: 1200
+      height: 900
+      caption: Gerda Maurus as the astronomy student Friede Velten, the woman in the Moon of the title, with Willy Fritsch.
+      note: Kalin's pick, from edit mode. Horst von Harbou died in 1953, so it should be public domain in Germany and the US; check before the book.
+      selected: true
+    - ref: commons:Frau im Mond - Fritz Rasp, Willy Fritsch, Klaus Pohl, Gustav von Wangenheim, Gerda Maurus.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Frau_im_Mond_-_Fritz_Rasp%2C_Willy_Fritsch%2C_Klaus_Pohl%2C_Gustav_von_Wangenheim%2C_Gerda_Maurus.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Fritz_Rasp,_Willy_Fritsch,_Klaus_Pohl,_Gustav_von_Wangenheim,_Gerda_Maurus.jpg
+      credit: Horst von Harbou
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-expired-text, PD-old-70-expired, PD-old-X-expired, PD-old-text"
+      width: 544
+      height: 477
+      caption: "The film's Moon crew in the cabin: Fritz Rasp, Willy Fritsch, Klaus Pohl, Gustav von Wangenheim and Gerda Maurus, with Gustl Gstettenbaur as the stowaway on the floor."
+      note: Kalin's pick, from edit mode. Horst von Harbou died in 1953, so it should be public domain in Germany and the US; check before the book. Small (544 px wide), so web only.
+      selected: true
+    - ref: commons:Frau im Mond - Klaus Pohl.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Frau_im_Mond_-_Klaus_Pohl.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Klaus_Pohl.jpg
+      credit: Horst von Harbou
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-expired-text, PD-old-70-expired, PD-old-X-expired, PD-old-text"
+      width: 544
+      height: 408
+      caption: Klaus Pohl as Professor Manfeldt, whose theory of gold on the Moon sets off the voyage.
+      note: Kalin's pick, from edit mode. Horst von Harbou died in 1953, so it should be public domain in Germany and the US; check before the book. Small (544 px wide), so web only.
+      selected: true
+    - ref: commons:Frau im Mond - Gustl Stark-Gstettenbaur.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Frau_im_Mond_-_Gustl_Stark-Gstettenbaur.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Frau_im_Mond_-_Gustl_Stark-Gstettenbaur.jpg
+      credit: Horst von Harbou
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-US-expired-text, PD-old-X-expired, PD-old-auto-expired, PD-old-text"
+      width: 390
+      height: 544
+      caption: Gustl Gstettenbaur as Gustav, the boy who stows away with his science fiction magazines, in midair in the cabin.
+      note: Kalin's pick, from edit mode. Horst von Harbou died in 1953, so it should be public domain in Germany and the US; check before the book. Small (544 px tall), so web only.
+      selected: true
 
 - id: 1933-08-17-gird-09
   date: 1933-08-17
@@ -594,7 +755,6 @@
       width: 1656
       height: 3888
       caption: Copies of the GIRD-09 (left) and the later GIRD-X at the Museum of Cosmonautics and Rocket Technology in St. Petersburg.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Гирд4.jpg
@@ -641,7 +801,43 @@
       subject: people
       wanted: The GIRD team with their rocket at Nakhabino in August 1933 (Korolev, Tikhonravov and the others)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:GIRD"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c6/BIOG00023_GIRD-X.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BIOG00023_GIRD-X.jpg
+      credit: San Diego Air and Space Museum
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-SDASM"
+      width: 550
+      height: 728
+      caption: The GIRD team at Nakhabino with their next rocket, the GIRD-X, on 25 November 1933, three months after the GIRD-09 flew. Sergei Korolev stands at far left.
+      note: Kalin's pick, from edit mode. The museum's record names Gagarin by mistake; the Smithsonian's copy (SI 73-7133) names Korolev, and Russian archives give the date and the rest of the names. Small (550 px wide), so web only (commons:BIOG00023 GIRD-X.jpg).
+      hero: true
+      selected: true
+    - ref: commons:GIRD.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/49/GIRD.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:GIRD.jpg
+      credit: Unknown photographer
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-Russia"
+      width: 564
+      height: 387
+      caption: GIRD members in 1931. Korolev sits in the middle of the front row, with Friedrich Tsander, the group's guiding spirit, at far right.
+      note: Kalin's pick, from edit mode. Small (564 px wide), so web only.
+      selected: true
+    - ref: commons:Гирд2.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/%D0%93%D0%B8%D1%80%D0%B42.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D1%80%D0%B42.jpg
+      credit: Denm81
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3072
+      height: 2304
+      caption: The 1966 memorial stone at Nakhabino, with a copy of the GIRD-09 on its launch stand behind it. 2015.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1938-06-27-korolev-arrested
   date: 1938-06-27
@@ -766,6 +962,19 @@
       wanted: Korolev's NKVD photographs from 1938, or Korolev with his wife Kseniia and daughter Natalia before the arrest
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolyov"
       selected: false
+    - ref: commons:Нина и Сергей Королевы (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_(cropped).jpg
+      credit: Unknown photographer / Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 501
+      height: 698
+      caption: Sergei Korolev years after the camps. Undated.
+      note: Kalin's pick, from edit mode. Also on 1966-01-14-korolev-dies. Cropped from a portrait with his second wife, Nina, so it is from after the war. 501 px wide, so web only.
+      selected: true
 
 - id: 1944-06-20-mw-18014-first-object-in-space
   date: 1944-06-20
@@ -879,4 +1088,104 @@
       subject: people
       wanted: The Peenemünde launch team at Test Stand VII, or Dornberger and von Braun at Peenemünde
       where: "Commons (Bundesarchiv, CC BY-SA 3.0 de): https://commons.wikimedia.org/w/index.php?search=Bundesarchiv+Peenem%C3%BCnde&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Bundesarchiv_Bild_146-1978-Anh.030-02%2C_Peenem%C3%BCnde%2C_Dornberger%2C_Olbricht%2C_Brandt%2C_v._Braun.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-Anh.030-02,_Peenem%C3%BCnde,_Dornberger,_Olbricht,_Brandt,_v._Braun.jpg
+      credit: Bundesarchiv, Bild 146-1978-Anh.030-02
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 797
+      height: 558
+      caption: Wernher von Braun, in the dark suit, with army officers at Peenemünde on 21 March 1941. Walter Dornberger, who ran the rocket program, is at far left, next to General Friedrich Olbricht.
+      note: Kalin's pick, from edit mode. 797 px wide, so web only (commons:Bundesarchiv Bild 146-1978-Anh.030-02, Peenemünde, Dornberger, Olbricht, Brandt, v. Braun.jpg).
+      selected: true
+    - ref: commons:Bundesarchiv RH8II Bild-B0269-43 BSM, Peenemünde, Zwangsarbeiter.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Bundesarchiv_RH8II_Bild-B0269-43_BSM%2C_Peenem%C3%BCnde%2C_Zwangsarbeiter.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0269-43_BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg
+      credit: Bundesarchiv, RH8II Bild-B0269-43 BSM
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 800
+      height: 564
+      caption: Soviet forced laborers or prisoners at a workbench in Peenemünde, where the V-2 was developed.
+      note: Kalin's pick, from edit mode. The archive dates it 1940, which is too early for Soviet prisoners (Germany invaded in June 1941), so the caption gives no date. 800 px wide, so web only.
+      selected: true
+    - ref: commons:Bundesarchiv RH8II Bild-B0259-43 BSM, Peenemünde, Zwangsarbeiter.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Bundesarchiv_RH8II_Bild-B0259-43_BSM%2C_Peenem%C3%BCnde%2C_Zwangsarbeiter.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0259-43_BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg
+      credit: Bundesarchiv, RH8II Bild-B0259-43 BSM
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 800
+      height: 558
+      caption: Soviet laborers or prisoners working under guard in a Peenemünde workshop.
+      note: "Kalin's pick, from edit mode. Date as for B0269: the archive's 1940 is too early. 800 px wide, so web only."
+      selected: true
+    - ref: commons:Bundesarchiv RH8II Bild-B0273-43BSM, Peenemünde, Zwangsarbeiter.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Bundesarchiv_RH8II_Bild-B0273-43BSM%2C_Peenem%C3%BCnde%2C_Zwangsarbeiter.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B0273-43BSM,_Peenem%C3%BCnde,_Zwangsarbeiter.jpg
+      credit: Bundesarchiv, RH8II Bild-B0273-43BSM
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 800
+      height: 550
+      caption: A Soviet forced laborer or prisoner at a drawing board in Peenemünde.
+      note: "Kalin's pick, from edit mode. Date as for B0269: the archive's 1940 is too early. 800 px wide, so web only."
+      selected: true
+    - ref: commons:World War II Memorial of the Mittelbau-Dora concentration camp.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/86/World_War_II_Memorial_of_the_Mittelbau-Dora_concentration_camp.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:World_War_II_Memorial_of_the_Mittelbau-Dora_concentration_camp.jpg
+      credit: redbird / Wikimedia Commons
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-3.0-migrated, GFDL"
+      width: 331
+      height: 394
+      caption: People gather for a remembrance ceremony behind Jürgen von Woyski's statue of prisoners at the Mittelbau-Dora memorial.
+      note: Kalin's pick, from edit mode. Crowd shot. 331 px wide, so web only.
+      selected: true
+    - ref: commons:Bundesarchiv RH8II Bild-B2047-47, Peenemünde, Werkstatt.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/70/Bundesarchiv_RH8II_Bild-B2047-47%2C_Peenem%C3%BCnde%2C_Werkstatt.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_RH8II_Bild-B2047-47,_Peenem%C3%BCnde,_Werkstatt.jpg
+      credit: Bundesarchiv, RH8II Bild-B2047-47
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 800
+      height: 570
+      caption: A workshop at Peenemünde with V-2 parts and nose cones, 1942.
+      note: Kalin's pick, from edit mode. 800 px wide, so web only.
+      selected: true
+    - ref: commons:Bundesarchiv Bild 146-1991-076-02A, Niedersachswerfen, Produktion von V1 - V2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/21/Bundesarchiv_Bild_146-1991-076-02A%2C_Niedersachswerfen%2C_Produktion_von_V1_-_V2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1991-076-02A,_Niedersachswerfen,_Produktion_von_V1_-_V2.jpg
+      credit: Bundesarchiv, Bild 146-1991-076-02A
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0 de; templates: Cc-by-sa-3.0-de, Cc-by-sa-layout, Cc-country-flags"
+      width: 800
+      height: 513
+      caption: The Mittelwerk's underground assembly line after the Allies took it in 1945. The weapon on the line is a V-1 flying bomb, built in the same tunnels as the V-2.
+      note: Kalin's pick, from edit mode. 800 px wide, so web only.
+      selected: true
+    - ref: nasa:9801787
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9801787/9801787~orig.jpg
+      source_page: https://images.nasa.gov/details/9801787
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 558
+      height: 1200
+      caption: A cutaway drawing of the V-2, or A-4 as its engineers called it.
+      note: Kalin's pick, from edit mode.
+      selected: true
