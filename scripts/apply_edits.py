@@ -49,7 +49,8 @@ Every run also:
 Claude's own fixes can go through here too: a batch with "from": "claude" and the same
 entries (ev, f, fp, text ...) continues the round.
 
-Then: work through the checklist, run build_text.py and build_web.py, and commit.
+Then: work through the checklist, run build_text.py --check, and commit (the pages are built
+separately: CLAUDE.md, "Several chats at once").
 """
 
 import argparse
@@ -619,8 +620,8 @@ def report(batch, meta, b, changed, problems):
     if any(kind == "find" and e.get("links") for e, kind, _ in b.todo):
         lines += ["", "To bring the pictures in (PLAN, Phase 3, \"Finding pictures in edit mode\"):",
                   f"`python3 scripts/finds_to_spec.py data/edits/batches/{meta['name']}.json > /tmp/spec.yaml`, rewrite the captions "
-                  "and check the subjects, then `python3 scripts/media_add.py /tmp/spec.yaml --append`, `build_text.py`, "
-                  "`fetch_media.py --ids ...` and `build_web.py`."]
+                  "and check the subjects, then `python3 scripts/media_add.py /tmp/spec.yaml --append`, `build_text.py --check` "
+                  "and `fetch_media.py --ids ...`, and commit the new pictures (CLAUDE.md, \"Several chats at once\")."]
     if b.rules:
         lines += ["", f"Rules to add to VISION, then sweep the timeline ({len(b.rules)}):"]
         lines += [f"- [ ] From {where(e)}, {piece(e)}: " +
@@ -699,7 +700,7 @@ def main():
     with rep.open("a", encoding="utf-8") as fh:
         fh.write(text + "\n")
     print(f"Saved {batch_file.relative_to(DATA.parent)}; report in {rep.relative_to(DATA.parent)}.")
-    print("Next: the checklist, then build_text.py and build_web.py, then commit.")
+    print("Next: the checklist, then build_text.py --check, then commit. Pages wait for the site build (CLAUDE.md).")
 
 
 if __name__ == "__main__":

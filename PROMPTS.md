@@ -580,3 +580,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > some new images, except sorry, I think most are duplicates from the previous chat because I forgot to clear the tray
 
 (with a batch of 23 edits from the "Pictures to find" page: 19 repeats and links for 4 new shots)
+
+## 2026-12-22: Several chats at once
+
+> so far I've been doing things mostly one at a time in this project to avoid merge conflicts. But is there a way that I can do multiple things at once, such as have you working on images in one chat, the card game in another and maybe even like the feedback and updates automation in a third?
+
+> yeah, please replace the one chat rule. would it make it easier if you did not have to rebuild all the pages in every chat? we could figure out a way to do that only when the last chat is done?

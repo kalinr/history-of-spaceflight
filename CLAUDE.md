@@ -7,6 +7,35 @@
 
 Load only the `data/events/<decade>.yaml` files you need for the current task.
 
+## Several chats at once *(Kalin, 2026-12-22; replaces "work in one chat at a time")*
+Kalin runs several chats on this repo at the same time. Assume another one is pushing while you work.
+
+**Stay in your own area.** The job Kalin gave you decides which files are yours. The split as of 2026-12-22:
+
+| Chat | Works in | Leaves alone |
+|---|---|---|
+| Pictures and edits | `data/events/`, `data/videos.yaml`, edit-mode batches (`data/edits/`) | `web/`, page-building scripts |
+| Card game | its own new folders; only reads the events | `data/events/` |
+| Feedback and updates | `.github/`, its own scripts, `data/events/future.yaml`, the feedback links in `web/` and `data/teachers/` | the other event files |
+
+If your job needs a change in another chat's area, tell Kalin before making it. **Edit-mode batches all go to one chat**, because they feed one shared round (`data/edits/round.json`); if one is pasted into another chat, say so before applying it.
+
+**Don't commit built files.** Commit sources only. `outputs/` is built once, when Kalin asks for it, so two chats never conflict over hundreds of generated pages.
+- Check data with `python3 scripts/build_text.py --check`, which writes nothing.
+- To look at pages, build to the gitignored scratch folder: `python3 scripts/build_web.py --out build/web-check`.
+- **New pictures are the one exception:** their web copies in `outputs/web/img/` come from downloads that no other chat has, so commit those files, and only those. After `fetch_media.py`: `python3 scripts/build_web.py`, then `git add --ignore-removal outputs/web/img && git restore outputs && git clean -fdq outputs`. (Don't copy from `media/web/` by hand: it can hold `restricted` pictures, which the build leaves out.)
+- When you finish, tell Kalin the pages will show the change after the next build.
+
+**Building the site.** When Kalin says "build the site" (in any chat, normally once the other chats have pushed):
+1. `git pull --rebase origin main`, with full history (`git fetch --unshallow origin main` in a shallow clone), or "What changed" comes out empty.
+2. `python3 scripts/build_text.py`, then `python3 scripts/build_web.py` (about 10 seconds).
+3. Commit `outputs/` on its own and push. The GitHub Pages preview updates by itself, and Kalin pulls and uploads as usual.
+4. If the push is refused because another chat pushed first, never merge built files: drop your build commit, pull, and build again.
+
+**Shared logs.** `PROMPTS.md` merges by itself (`.gitattributes`). `docs/PLAN.md` and `docs/notes/open-questions.md` don't: keep a batch's details in its own file in `docs/notes/`, touch those two only in your last commit before pushing, and add short new lines rather than rewriting long ones. If they conflict, keep both sides.
+
+**Pushing.** `git pull --rebase origin main`, `build_text.py --check` again, then push. Never force-push.
+
 ## Rules
 - **Data is the source of truth.** The text doc, web pages, PDF, print book, video storyboard and tweets are generated from `data/events/*.yaml`, each picking its events through `scripts/selection.py`. Don't hand-write content in the outputs that isn't in the data.
 - **Never edit `data/original-2018.txt`.** It's the historical record of where the project started.
@@ -17,16 +46,16 @@ Load only the `data/events/<decade>.yaml` files you need for the current task.
 - **Every media item needs credit and license** recorded before it's used. Any license that fits Kalin's non-commercial use is fine (NC included); record it exactly. All-rights-reserved images need permission (see PLAN, Phase 2). Full-size image files never go in Git; the web-sized copies in `outputs/web/img/` are committed with the pages (see PLAN, Phase 3, "Size").
 - **SpaceSnaps (spacesnaps.com) is a finder only** *(Kalin, 2026-12-17)*: use it to spot pictures, then record the original from NASA's library or Commons. Never take its files (its own restorations, with no photo ID) or its wording, and don't count it as a source for facts. See PLAN, Phase 2, "The image map".
 - **Research tools:** Kalin prefers the Exa connector for discovery searches; use web search and fetch to verify.
-- **Run `python3 scripts/build_text.py`** after any data change. It validates the data, regenerates `outputs/`, and must pass before committing.
-- **Web pages:** when the web set or its media changes, run `python3 scripts/build_web.py` and commit `outputs/web/`. It builds every web event, with pictures or not (*Kalin, 2026-12-15*). Kalin pulls the repo and uploads that folder himself, so no zips (*Kalin, 2026-12-14*). Run `python3 scripts/fetch_media.py` first only for newly picked images. Drafts (`--draft`) stay in gitignored `build/`, never in the repo, because they show `restricted` images that need permission. Public pages show `unknown` images with a "License unknown" tag (*Kalin, 2026-12-14*; `show_unknown_licenses` in `web/site.yaml`). Videos aren't downloaded: they play from their own host, in Commons' or the Internet Archive's player or straight from NASA's file (*Kalin, 2026-12-15*).
+- **Run `python3 scripts/build_text.py --check`** after any data change. It validates the data and must pass before committing. (Without `--check` it also rewrites the text timelines in `outputs/`; that belongs to the site build.)
+- **Web pages:** `python3 scripts/build_web.py` builds `outputs/web/`, but only when Kalin asks for a build (see "Several chats at once"). It builds every web event, with pictures or not (*Kalin, 2026-12-15*). Kalin pulls the repo and uploads that folder himself, so no zips (*Kalin, 2026-12-14*). Run `python3 scripts/fetch_media.py` first only for newly picked images. Drafts (`--draft`) stay in gitignored `build/`, never in the repo, because they show `restricted` images that need permission. Public pages show `unknown` images with a "License unknown" tag (*Kalin, 2026-12-14*; `show_unknown_licenses` in `web/site.yaml`). Videos aren't downloaded: they play from their own host, in Commons' or the Internet Archive's player or straight from NASA's file (*Kalin, 2026-12-15*).
 - **YouTube videos** *(Kalin, 2026-12-17)*: the Watch row on event pages comes from `data/videos.yaml` (SCHEMA, "Videos to watch"; rules in VISION). Find them with Exa; use a video's chapters for start times; mark anything you couldn't check in `note`, since Claude can't watch videos. YouTube isn't reachable from Claude's workspace. See PLAN, Phase 3, "Watch row".
 - **For teachers** *(Kalin, 2026-12-17)*: the teacher pages, lesson builder, sample lessons and downloads are built from `data/teachers/` by `scripts/teachers.py` (run by `build_web.py`). Lessons name events by id and take their facts from the data. **When you add or change a web event, check whether it needs `content_notes`** (SCHEMA, "Content notes"). See PLAN, Phase 3, "For teachers".
-- **Calendar feeds** *(Kalin, 2026-12-18; built 2026-12-19)*: `scripts/calendar_feed.py` (run by `build_web.py`) writes two subscribable `.ics` files, highlights (the book) and everything (the web), and the `/calendar/` page with its build-your-own form (`web/static/calendar.js`), from `data/calendar.yaml`. They update with every normal rebuild; nothing to do by hand. Keep the Python and JavaScript formats in step. See PLAN, Phase 8.
-- **Edit mode batches** *(Kalin, 2026-12-18)*: Kalin edits from the pages (`?edit`) and pastes a batch of JSON into the chat. Save it to a file and run `python3 scripts/apply_edits.py <file>`; it applies his wording and the rest it can, starts an edit round, and writes a checklist of his notes for you to `data/edits/rounds/`. Work through it, rebuild, commit. See PLAN, Phase 3, "Edit mode".
+- **Calendar feeds** *(Kalin, 2026-12-18; built 2026-12-19)*: `scripts/calendar_feed.py` (run by `build_web.py`) writes two subscribable `.ics` files, highlights (the book) and everything (the web), and the `/calendar/` page with its build-your-own form (`web/static/calendar.js`), from `data/calendar.yaml`. They update with every site build; nothing to do by hand. Keep the Python and JavaScript formats in step. See PLAN, Phase 8.
+- **Edit mode batches** *(Kalin, 2026-12-18)*: Kalin edits from the pages (`?edit`) and pastes a batch of JSON into the chat. Save it to a file and run `python3 scripts/apply_edits.py <file>`; it applies his wording and the rest it can, starts an edit round, and writes a checklist of his notes for you to `data/edits/rounds/`. Work through it, check, commit. See PLAN, Phase 3, "Edit mode".
 - **Pictures Kalin finds** *(2026-12-21)*: edit mode shows every event's missing shots and searches ("Find pictures" on the page, or all of them on `/find-pictures/`), and his links arrive in the same batch. After `apply_edits.py`, run `finds_to_spec.py` on the saved batch. See PLAN, Phase 3, "Finding pictures in edit mode".
 - **Starter picks:** Claude can pick 3–5 starter images per event from contact sheets (`scripts/starter_sheets.py`), marked `picked_by: claude`, with people shots left as `wanted` items for Kalin. See PLAN, Phase 2, "Starter picks".
 - **Commons from the browser** *(2026-12-18)*: Commons refuses Claude's workspace, so when Kalin has the Claude desktop app open, run Commons through its built-in browser with `scripts/commons_relay.js`, save the bundle to his Downloads, and read it with `COMMONS_RELAY=build/commons-relay` (`scripts/commons_relay.py`). See PLAN, Phase 2, "The Commons relay".
-- **New links in the image map:** follow PLAN, Phase 2, "Syncing from the image map". Work in one chat at a time, and `git pull` before starting, since more than one chat pushes to this repo.
+- **New links in the image map:** follow PLAN, Phase 2, "Syncing from the image map".
 - **Open questions go in `docs/notes/open-questions.md`**: anything unsettled (a fact to check, a conflict between sources, a call only Kalin can make) gets a checkbox there, as well as in the batch's own notes and the event's `notes`. Tick items when they're settled, with the date and what changed (*Kalin, 2026-12-17*).
 - **Commit after each batch** (for example, one era) with a clear message, and update the status in `docs/PLAN.md`.
 - **Log Kalin's prompts** that set direction in `PROMPTS.md` (date + text).

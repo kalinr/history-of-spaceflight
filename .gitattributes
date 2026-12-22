@@ -1,2 +1,4 @@
 # Calendar files keep the CRLF line endings iCalendar requires (scripts/calendar_feed.py).
 *.ics -text
+# Several chats log prompts at once: keep both sides' entries instead of conflicting (Kalin, 2026-12-22).
+PROMPTS.md merge=union
