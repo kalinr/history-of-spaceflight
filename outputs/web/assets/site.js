@@ -207,7 +207,8 @@
   const read = k => { try { return localStorage.getItem(k); } catch { return null; } };
   const write = (k, v) => { try { localStorage.setItem(k, v); } catch { /* storage refused */ } };
   const params = new URLSearchParams(location.search);
-  let on = read(KEY) === "1";
+  // The page of pictures still to find (/find-pictures/) is nothing but edit mode, so it's always on there.
+  let on = read(KEY) === "1" || document.body.dataset.page === "find-pictures/";
   if (params.has("edit")) {
     on = params.get("edit") !== "off";
     write(KEY, on ? "1" : "0");
@@ -220,7 +221,8 @@
   const load = () => {
     if (window.HSF_EDIT || !script) return;
     const s = document.createElement("script");
-    s.src = script.src.replace(/site\.js(\?.*)?$/, "edit.js");
+    // Never from the browser's cache: right after an update, an old edit.js wouldn't match the new pages.
+    s.src = script.src.replace(/site\.js(\?.*)?$/, "edit.js?t=" + Date.now());
     document.body.append(s);
   };
   if (on) load();

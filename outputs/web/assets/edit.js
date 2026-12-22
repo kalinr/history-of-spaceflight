@@ -24,6 +24,7 @@
   window.HSF_EDIT = true;
 
   const ASSETS = ((document.currentScript && document.currentScript.src) || "").replace(/edit\.js(\?.*)?$/, "");
+  const FRESH = "?t=" + Date.now();      // edit mode's own files skip the browser's cache (see site.js)
   const K = { edits: "hsf-edits-v1", last: "hsf-edits-last", on: "hsf-edit-on", changes: "hsf-show-changes", outlines: "hsf-outlines",
     finder: "hsf-finder-open", findFilter: "hsf-find-filter" };
   const EMPTY_FP = "da39a3ee";
@@ -166,7 +167,7 @@
       (!c.ref && !c.yt && c.f === f && c.fp && c.fp === n.dataset.fp)));
   };
   const loadChanges = () => {
-    const s = h("script", { src: ASSETS + "edit-changes.js" });
+    const s = h("script", { src: ASSETS + "edit-changes.js" + FRESH });
     s.onload = () => {
       const c = window.HSF_CHANGES;
       CHANGES = (c && c.items) || [];
@@ -703,7 +704,7 @@
 
   const loadFinder = () => {
     if (PAGE !== FIND_PAGE && !document.querySelector("article[data-ev][data-tier]")) return;
-    const s = h("script", { src: ASSETS + "find-pictures.js" });
+    const s = h("script", { src: ASSETS + "find-pictures.js" + FRESH });
     s.onload = () => {
       FIND = window.HSF_FIND;
       if (!FIND) return;
@@ -946,7 +947,7 @@
   }
 
   // ------------------------------------------------------------ start
-  const css = h("link", { rel: "stylesheet", href: ASSETS + "edit.css" });
+  const css = h("link", { rel: "stylesheet", href: ASSETS + "edit.css" + FRESH });
   document.head.append(css);
   body.classList.add("hsf-on");
   if (get(K.outlines, true)) body.classList.add("hsf-outlines");

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {#- Pictures to find (Kalin, 2026-12-21; scripts/find_pictures.py): every missing shot on one page,
-    for Kalin. edit.js fills #find-root from assets/find-pictures.js. Always noindex, not in the
+    for Kalin. site.js always loads edit.js here, which fills #find-root from assets/find-pictures.js. Always noindex, not in the
     sitemap, and linked only from edit mode. -#}
 {% block title %}Pictures to find | {{ site.title }}{% endblock %}
 {% block description %}A work page: the pictures this timeline still needs.{% endblock %}

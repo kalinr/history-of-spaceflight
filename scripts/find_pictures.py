@@ -169,7 +169,7 @@ def build(site, views0):
     (site.out / "assets" / "find-pictures.js").write_text(text, encoding="utf-8")
     # noindex always, and not returned for the sitemap: it's a work page.
     site.write(PAGE.rstrip("/"), "find_pictures.html", **{
-        **site.common(1, PAGE, page_title="Pictures to find", page_scripts=["edit.js"]), "noindex": True, "report_url": None})
+        **site.common(1, PAGE, page_title="Pictures to find"), "noindex": True, "report_url": None})
     return tally(entries)
 
 
