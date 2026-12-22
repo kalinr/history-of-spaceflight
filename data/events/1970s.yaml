@@ -41,7 +41,7 @@
       type: image
       subject: people
       wanted: The launch team of the University of Tokyo's Institute of Space and Aeronautical Science at Uchinoura
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Lambda+4S+Uchinoura&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Hideo+Itokawa&title=Special:MediaSearch&type=image ; ISAS/JAXA photo archive (ask)"
       selected: false
     - ref: commons:Ohsumi Artificial Satellite - National Museum of Nature and Science, Tokyo - DSC07396.JPG
       type: image
@@ -606,7 +606,7 @@
       type: image
       subject: people
       wanted: The recovery team with the capsule in Kazakhstan, or scientists opening the sample
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Luna+16&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
 
 - id: 1970-11-17-lunokhod-1
@@ -732,7 +732,7 @@
       type: image
       subject: people
       wanted: The crews who drove it from the control center near Simferopol
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Lunokhod&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
 
 - id: 1970-12-12-uhuru
@@ -865,7 +865,7 @@
       type: image
       subject: people
       wanted: The Venera team, or the faint signal record that proved the capsule survived
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
 
 - id: 1971-02-05-apollo-14
@@ -1130,13 +1130,13 @@
       type: image
       subject: people
       wanted: Dobrovolsky, Volkov and Patsayev
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Soyuz-11&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+11+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Vladislav+Volkov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Viktor+Patsayev&title=Special:MediaSearch&type=image"
       selected: false
     - ref: wanted:funeral
       type: image
       subject: people
       wanted: The state funeral in Moscow, where Tom Stafford was a pallbearer for the United States
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+funeral+Soyuz-11&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
     - ref: wanted:capsule
       type: image
@@ -2456,7 +2456,7 @@
       type: image
       subject: people
       wanted: Vasily Lazarev and Oleg Makarov
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Lazarev+Makarov&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vasily+Lazarev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Oleg+Makarov+cosmonaut&title=Special:MediaSearch&type=image"
       selected: false
     - ref: wanted:capsule-or-rocket
       type: image
@@ -2527,7 +2527,7 @@
       type: image
       subject: people
       wanted: U. R. Rao and the team that built it in sheds in Peenya, Bangalore
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=U+R+Rao+Aryabhata&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Udupi+Ramachandra+Rao&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Aryabhata+satellite&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1975-05-30-esa-founded
@@ -2888,7 +2888,7 @@
       type: image
       subject: people
       wanted: The Viking team at JPL watching the first picture come in
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Viking%201%20JPL%20team"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Viking+JPL+1976&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Viking+lander+Sagan&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Viking%20first%20picture&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 1976-09-17-shuttle-enterprise-named
@@ -3032,7 +3032,7 @@
       type: image
       subject: people
       wanted: Carl Sagan, Ann Druyan, Frank Drake or Linda Salzman Sagan, who chose what went on the record
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Golden%20Record%20Sagan ; Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Golden+Record+committee&title=Special:MediaSearch&type=image"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ann%20Druyan&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Golden%20Record&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Ann+Druyan&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Golden+Record&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1978-01-astronaut-class-of-1978
@@ -3158,7 +3158,7 @@
       type: image
       subject: people
       wanted: Romanenko and Grechko unloading the first cargo ship on Salyut 6
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Salyut-6&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuri+Romanenko&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Georgi+Grechko&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1978-02-22-first-gps-satellite
@@ -3311,13 +3311,13 @@
       type: image
       subject: people
       wanted: Remek with Gubarev, in training or on board Salyut 6
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Remek&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Remek+Gubarev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Aleksei+Gubarev&title=Special:MediaSearch&type=image"
       selected: false
     - ref: wanted:prague
       type: image
       subject: people
       wanted: The welcome in Czechoslovakia after the flight
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Remek+1978&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladim%C3%ADr+Remek&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1978-06-01-kessler-debris-warning
@@ -3549,7 +3549,7 @@
       type: image
       subject: people
       wanted: Linda Morabito, the JPL navigation engineer who spotted the first plume
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Linda%20Morabito"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Linda+Morabito&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1979-04-10-georgi-ivanov

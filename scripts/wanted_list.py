@@ -16,6 +16,8 @@ from pathlib import Path
 
 import yaml
 
+from find_pictures import nasa_url
+
 ROOT = Path(__file__).resolve().parent.parent
 URL = re.compile(r"https?://\S+")
 
@@ -39,7 +41,7 @@ def main():
             out.append(f"**{when} · {ev['title']}** (`{ev['id']}`)")
             for m in wanted:
                 # each URL becomes a link in place, so "Commons: <url> ; ESA: <url>" keeps its labels
-                where = URL.sub(lambda u: f"[search]({u.group(0)})", m.get("where", "")).replace(" ; ", "; ")
+                where = URL.sub(lambda u: f"[search]({nasa_url(u.group(0))})", m.get("where", "")).replace(" ; ", "; ")
                 out.append(f"- {m['wanted'].rstrip('.')}. {where}")
             out.append("")
     print("\n".join(out))

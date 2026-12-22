@@ -1024,7 +1024,7 @@
       type: image
       subject: people
       wanted: Carolyn Porco, the imaging team leader who asked the world to step outside and smile
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Carolyn%20Porco"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Carolyn+Porco&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Wave%20at%20Saturn&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 2013-12-14-change-3-yutu
@@ -2564,7 +2564,7 @@
       type: image
       subject: people
       wanted: The crowds on the Space Coast's beaches and causeways watching the first launch, and SpaceX employees cheering the twin landing
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Falcon%20Heavy%20spectators"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Falcon%20Heavy%20guests&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 2018-02-22-starlink

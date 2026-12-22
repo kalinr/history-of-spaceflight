@@ -207,7 +207,7 @@ events:
     short: Vanguard TV3
     nasa: Vanguard
     nasa_years: [1957, 1958]
-    commons_cat: Vanguard TV3
+    commons_cat: Vanguard TV3 at the National Air and Space Museum
     commons: Vanguard TV3 explosion 1957
     newsreels: Vanguard explodes
     look_for: The rocket collapsing in flames on the pad (Navy and newsreel footage), the satellite beeping in the weeds; newspaper headlines ("Flopnik") need permission
@@ -245,7 +245,7 @@ events:
   1959-05-28-able-and-baker:
     short: Able and Baker
     nasa: [Jupiter AM-18, Able Baker]
-    commons_cat: Able and Baker
+    commons_cat: Miss Baker
     look_for: The monkeys in their couches before launch, the Jupiter launch, Baker after recovery; Able's preserved body is at the Smithsonian
   1959-08-14-explorer-6-first-photo-from-orbit:
     short: Explorer 6
@@ -276,7 +276,7 @@ events:
     rian: Belka Strelka
   1960-10-24-nedelin-disaster:
     short: Nedelin disaster
-    commons_cat: Nedelin catastrophe
+    commons_cat: Mitrofan Ivanovich Nedelin
   1961-02-22-hector-the-rat:
     short: Hector the rat
     commons: Hector rat Veronique rocket
@@ -511,7 +511,7 @@ events:
         license: ISRO's photos; its terms aren't stated, so ask ISRO
   1975-05-30-esa-founded:
     short: ESA founded
-    commons_cat: [COS-B, ESA Headquarters, European Space Research Organisation]
+    commons_cat: [COS-B, European Space Agency Headquarters, European Space Research Organisation]
     esa_kw: Historic Photo Archive
     look_for: The signing of the ESA Convention in Paris on 30 May 1975, and the Brussels conference in April that agreed it
     extra:
@@ -682,7 +682,7 @@ events:
     look_for: Walker at the McDonnell Douglas experiment in the middeck, the crew soaked after the pad abort, Discovery's first launch
   1985-06-17-sultan-bin-salman:
     short: Sultan bin Salman
-    commons_cat: [STS-51-G, Arabsat (satellite)]
+    commons_cat: [STS-51-G, Arabsat]
     nasa: [STS-51G, 51-G Discovery]
     look_for: Discovery's STS-51-G launch and landing, the Arabsat and Morelos satellites leaving the bay, Sultan bin Salman at the window and with the crew (people shots for Kalin)
   1985-09-11-ice-comet:
@@ -853,7 +853,7 @@ events:
   1961-01-31-ham:
     short: Ham
     nasa: [Ham chimpanzee, Mercury-Redstone 2]
-    commons_cat: Ham (chimpanzee)
+    commons_cat: Ham (Pan troglodytes)
     look_for: Ham in his couch, Ham with the apple after recovery, the launch
   1961-03-23-valentin-bondarenko:
     short: Bondarenko
@@ -871,7 +871,7 @@ events:
   1961-11-29-enos-orbit:
     short: Enos
     nasa: [Mercury-Atlas 5, MA-5, Enos]
-    commons_cat: Enos (chimpanzee)
+    commons_cat: Enos (Pan troglodytes)
     look_for: Enos in his couch, the Atlas launch
   1962-03-07-oso-1:
     short: OSO-1
@@ -936,7 +936,7 @@ events:
     look_for: Korolev, his funeral, his house-museum in Moscow
   1966-02-22-kosmos-110:
     short: Veterok and Ugolyok
-    commons_cat: [Veterok and Ugolyok, Kosmos 110]
+    commons_cat: Veterok and Ugolyok
     look_for: The two dogs after landing
   1966-02-28-see-and-bassett:
     short: See and Bassett
@@ -1146,7 +1146,7 @@ events:
   1990-12-08-galileo-finds-life-on-earth:
     short: Galileo sees Earth
     nasa: [Galileo Earth 1990, Galileo Earth Moon]
-    commons_cat: Galileo (spacecraft)
+    commons_cat: Galileo mission
     look_for: Galileo's pictures of Earth and the Moon, Carl Sagan and the team who wrote the Nature paper
   1991-05-18-helen-sharman:
     short: Helen Sharman
@@ -1160,7 +1160,7 @@ events:
   1992-04-23-cobe-ripples:
     short: COBE
     nasa: [COBE, Cosmic Background Explorer]
-    commons_cat: Cosmic Background Explorer
+    commons_cat: COBE
     look_for: The all-sky map of the ripples, the satellite, John Mather and George Smoot at the announcement
   1992-09-12-mae-jemison:
     short: Mae Jemison
@@ -1205,7 +1205,7 @@ events:
   1995-12-07-galileo-jupiter:
     short: Galileo at Jupiter
     nasa: [Galileo probe Jupiter, Galileo spacecraft Jupiter]
-    commons_cat: Galileo (spacecraft)
+    commons_cat: Galileo mission
     look_for: The probe, Europa's ice, Io, the team at JPL and Ames on arrival day
   1996-01-15-hubble-deep-field:
     short: Hubble Deep Field
@@ -1243,7 +1243,7 @@ events:
   1997-10-15-cassini-launch:
     short: Cassini launch
     nasa: [Cassini launch 1997, Cassini Huygens spacecraft]
-    commons_cat: Cassini–Huygens
+    commons_cat: Cassini-Huygens
     look_for: The night launch on a Titan IV, the spacecraft being stacked, the signature disc
   1998-06-25-soho-lost-and-found:
     short: SOHO
@@ -1304,7 +1304,7 @@ events:
   2000-11-02-expedition-1:
     short: Expedition 1
     nasa: [Expedition 1 ISS, Soyuz TM-31]
-    commons_cat: Expedition 1
+    commons_cat: ISS Expedition 1
     look_for: The station as it was in 2000, the Soyuz launch from Baikonur, Shepherd, Gidzenko and Krikalev opening the hatch
   2001-02-10-destiny-lab:
     short: Destiny
@@ -1314,7 +1314,7 @@ events:
   2001-02-12-near-shoemaker-eros:
     short: NEAR at Eros
     nasa: [NEAR Shoemaker Eros, asteroid Eros NEAR]
-    commons_cat: NEAR Shoemaker
+    commons_cat: NEAR
     look_for: Eros up close, the last pictures on the way down, the APL team who improvised the landing
   2001-03-23-mir-deorbited:
     short: Mir's end
@@ -1365,7 +1365,7 @@ events:
   2004-06-30-cassini-saturn:
     short: Cassini at Saturn
     nasa: [Cassini Saturn orbit insertion, Cassini Saturn rings]
-    commons_cat: Cassini–Huygens
+    commons_cat: Cassini-Huygens
     look_for: Saturn and its rings, the arrival night at JPL, the first close-up views of the rings
   2004-10-04-spaceshipone:
     short: SpaceShipOne
@@ -1382,7 +1382,7 @@ events:
   2005-07-04-deep-impact:
     short: Deep Impact
     nasa: [Deep Impact Tempel 1, Deep Impact impactor]
-    commons_cat: Deep Impact (spacecraft)
+    commons_cat: Deep Impact (flyby probe)
     look_for: The impact flash, the comet's nucleus, the team at JPL, the names on the impactor's disc
   2005-07-26-return-to-flight:
     short: Return to flight
@@ -1455,7 +1455,7 @@ events:
   2008-06-19-phoenix-ice:
     short: Phoenix ice
     nasa: [Phoenix Mars Lander ice, Phoenix Mars Lander]
-    commons_cat: Phoenix (spacecraft)
+    commons_cat: Phoenix mission
     look_for: The before-and-after pictures of the ice chunks in the trench "Dodo-Goldilocks", the lander under its parachute, the Arizona team
   2008-09-27-shenzhou-7-spacewalk:
     short: Shenzhou 7
@@ -1506,7 +1506,7 @@ events:
     look_for: Itokawa up close, the reentry seen from NASA's DC-8, the capsule on the Woomera ground, the JAXA team at Sagamihara. JAXA photos need permission.
   2010-12-08-dragon-first-orbit:
     short: First Dragon
-    commons_cat: [COTS Demo Flight 1, SpaceX Dragon C101]
+    commons_cat: [Dragon C1, SpaceX Dragon C101]
     nasa: [SpaceX Dragon 2010, COTS demonstration]
     look_for: The launch from Cape Canaveral, the capsule bobbing in the Pacific after splashdown, the wheel of cheese. SpaceX's photos on Commons are mostly CC0.
   2011-07-21-last-shuttle-flight:
@@ -1517,12 +1517,12 @@ events:
   2012-05-25-dragon-reaches-iss:
     short: Dragon at the station
     nasa: [Dragon Canadarm2 2012, SpaceX COTS 2 launch]
-    commons_cat: SpaceX COTS Demo Flight 2
+    commons_cat: Dragon C2+
     look_for: Dragon in the arm's grip, the night launch, the controllers in Houston and Hawthorne at capture, Don Pettit and André Kuipers at the arm controls
   2012-08-05-curiosity-lands:
     short: Curiosity
     nasa: [Curiosity landing, Curiosity sky crane, Curiosity self-portrait]
-    commons_cat: Curiosity (rover)
+    commons_cat: Curiosity rover
     look_for: Curiosity under its parachute seen by HiRISE, its first pictures, the JPL room erupting at touchdown, the self-portraits on Mount Sharp
   2012-08-25-voyager-1-interstellar:
     short: Voyager 1 out
@@ -1536,7 +1536,7 @@ events:
   2013-05-12-hadfield-space-oddity:
     short: Space Oddity
     nasa: [Expedition 35 Earth, Expedition 35 Soyuz landing]
-    commons_cat: Expedition 35
+    commons_cat: ISS Expedition 35
     look_for: Hadfield with his guitar in the cupola (NASA and CSA), his Earth photos, the landing in Kazakhstan two days after the video
   2013-07-19-day-the-earth-smiled:
     short: The Day the Earth Smiled
@@ -1549,7 +1549,7 @@ events:
     look_for: Yutu on the surface seen from the lander and the lander seen from Yutu (CNSA and the Chinese Academy of Sciences; check terms), LRO's picture of the lander from orbit (NASA/GSFC/Arizona State)
   2014-09-24-mangalyaan:
     short: Mangalyaan
-    commons_cat: [Mars Orbiter Mission, Mangalyaan]
+    commons_cat: Mars Orbiter Mission
     look_for: The control room in Bangalore at orbit insertion, the PSLV launch, MOM's first full-disc picture of Mars. ISRO photos need permission.
   2014-10-31-spaceshiptwo-crash:
     short: SpaceShipTwo crash
@@ -1582,7 +1582,7 @@ events:
   2016-03-01-scott-kelly-year-in-space:
     short: Year in space
     nasa: [Expedition 43 Launch, Kelly Earth observation, Expedition 45 Earth]
-    commons_cat: ISS year-long mission
+    commons_cat: ISS Expedition 43
     look_for: Scott and Mark Kelly together, the March 2016 landing in Kazakhstan, Kelly's Earth photos
   2016-04-16-beam:
     short: BEAM
@@ -1608,12 +1608,12 @@ events:
   2017-09-15-cassini-grand-finale:
     short: Cassini's end
     nasa: [Cassini End of Mission, Cassini Grand Finale, Cassini Saturn final]
-    commons_cat: Cassini–Huygens
+    commons_cat: Cassini-Huygens
     look_for: The last picture of the impact site, the JPL room at loss of signal, Saturn's rings from inside the gap
   2018-02-06-falcon-heavy:
     short: Falcon Heavy
     nasa: [Falcon Heavy Demo Flight, Falcon Heavy]
-    commons_cat: Falcon Heavy test flight
+    commons_cat: Falcon Heavy Flight 1
     look_for: The liftoff, the two boosters landing side by side, Starman with Earth behind (SpaceX, CC0), the crowds on the Space Coast
   2018-02-22-starlink:
     short: Starlink
@@ -1922,7 +1922,7 @@ events:
   future-first-starship-to-mars:
     short: Starship to Mars
     nasa: [Mars Hubble, SpaceX Starship, Starship Mars]
-    commons_cat: [SpaceX Starship, SpaceX Starship integrated flight test 9, SpaceX Starship integrated flight test 10]
+    commons_cat: SpaceX Starship
     commons: Starship launch Starbase
     look_for: SpaceX's Mars Starship art (CC BY-NC 2.0 on Flickr)
   future-apophis-flyby:
@@ -1940,13 +1940,13 @@ events:
     look_for: NASA's concept art of a reactor on the Moon
   future-china-moonwalk:
     short: China's moonwalk
-    commons_cat: [Mengzhou spacecraft, Mengzhou, Long March 10, Long March 10 series, Lanyue Lunar Lander, Chinese crewed lunar lander]
+    commons_cat: [Mengzhou spacecraft, Mengzhou, Long March 10, Long March 10 series, Lanyue Lunar Lander]
     commons: [Mengzhou spacecraft, Lanyue lunar lander]
     look_for: Long March 10 and Mengzhou tests, the Lanyue lander mockup (CMSA; check terms)
   future-jupiter-ocean-moons:
     short: Jupiter's moons
     nasa: [Europa Clipper, Europa Galileo mosaic, Ganymede Juno]
-    commons_cat: Jupiter Icy Moons Explorer
+    commons_cat: JUICE (spacecraft)
     look_for: Europa and Ganymede up close (Galileo, Juno; NASA), both spacecraft
   future-iss-deorbit:
     short: ISS comes down

@@ -1128,7 +1128,7 @@
       type: image
       subject: people
       wanted: William Shatner talking to Jeff Bezos just after stepping out of the capsule
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shatner+Blue+Origin&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=William+Shatner&title=Special:MediaSearch&type=image"
       selected: false
     - ref: commons:New Shepard booster at Oshkosh Airventure 2017 02 (36143645465).jpg
       type: image
@@ -2320,7 +2320,7 @@
       type: image
       subject: craft
       wanted: The W-1 capsule on the Utah range after landing, and the crystals it grew (Varda; need permission)
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Varda+capsule&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Varda+Space&title=Special:MediaSearch&type=image ; Varda's own photos (needs permission)"
       selected: false
     - ref: wanted:varda-team
       type: image
@@ -3040,7 +3040,7 @@
       type: image
       subject: people
       wanted: Ada Limón at the launch, reading "In Praise of Mystery"
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ada%20Lim%C3%B3n"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ada%20Limon&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Ada+Lim%C3%B3n&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 2025-03-02-blue-ghost
@@ -3938,7 +3938,7 @@
       type: image
       subject: people
       wanted: The crowds and the crew's families at the launch, and Mission Control in Houston during the flyby
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20launch%20spectators"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Artemis+II+launch+watching&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20watch&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20families&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20II%20flyby%20mission%20control&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 2026-07-10-long-march-10b-net-catch

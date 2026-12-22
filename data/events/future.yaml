@@ -1244,7 +1244,7 @@
       type: image
       subject: people
       wanted: Crowds on South Padre Island or the beach at Boca Chica watching a Starship launch
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+launch+spectators&title=Special:MediaSearch&type=image ; NASA Images"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+launch+South+Padre+Island&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: future-apophis-flyby
@@ -1620,7 +1620,7 @@
       type: image
       subject: people
       wanted: Chinese astronauts training for the Moon, or the Wangyu moonwalking suit being shown
-      where: "Commons (China News Service frames, CC BY): https://commons.wikimedia.org/w/index.php?search=Wangyu+spacesuit&title=Special:MediaSearch&type=image ; CMSA and Xinhua (check terms)"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Chinese+astronaut+training&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Wang+Yaping&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: future-jupiter-ocean-moons
@@ -2456,7 +2456,7 @@
       type: image
       subject: people
       wanted: The X-ray optics team at ESA with the silicon pore optics, or Günther Hasinger
-      where: "ESA on Commons (CC BY-SA 3.0 IGO): https://commons.wikimedia.org/w/index.php?search=silicon+pore+optics&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=G%C3%BCnther+Hasinger&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=X-ray+mirror+ESA&title=Special:MediaSearch&type=image"
       selected: false
     - ref: commons:XMM-Newton shows million-degree gas in Abell 2390 ESA279341.jpg
       type: image

@@ -960,7 +960,7 @@
       type: image
       subject: people
       wanted: Gagarin with Sergei Korolev
-      where: Commons, Category:Yuri Gagarin and Category:Sergei Korolev
+      where: Commons, Category:Yuri Gagarin and Category:Sergei Korolyov
       selected: false
     - ref: wanted:moscow-crowds
       type: image
@@ -1485,7 +1485,7 @@
       type: image
       subject: other
       wanted: Enos in his couch or after recovery
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=chimpanzee%20Enos ; Commons: https://commons.wikimedia.org/wiki/Category:Enos_(chimpanzee)"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=chimpanzee%20Enos ; Commons: https://commons.wikimedia.org/wiki/Category:Enos_(Pan_troglodytes)"
       selected: false
     - ref: wanted:enos-handler
       type: image
@@ -3209,7 +3209,7 @@
       type: image
       subject: people
       wanted: White floating over Earth, photographed by McDivitt (S65-30431 and the others from that roll)
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ed%20White%20spacewalk"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Edward%20White%20floating%20space&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%20IV%20EVA&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 1965-07-14-mariner-4-mars
@@ -4612,7 +4612,7 @@
       type: image
       subject: people
       wanted: The Venera 4 team at the control center in Yevpatoria, or scientists reading the data from the descent
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
 
 - id: 1967-11-09-apollo-4

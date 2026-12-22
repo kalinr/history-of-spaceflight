@@ -862,7 +862,7 @@
       type: image
       subject: space
       wanted: COBE's own all-sky map of the ripples (DMR, 1992), and the satellite itself or its launch on a Delta rocket from Vandenberg in November 1989. NASA's image library has almost nothing on COBE; NASA's LAMBDA archive and Commons do
-      where: "LAMBDA (NASA): https://lambda.gsfc.nasa.gov/product/cobe/ ; Commons: https://commons.wikimedia.org/wiki/Category:Cosmic_Background_Explorer"
+      where: "LAMBDA (NASA): https://lambda.gsfc.nasa.gov/product/cobe/ ; Commons: https://commons.wikimedia.org/wiki/Category:COBE"
       selected: false
     - ref: wanted:cobe-announcement
       type: image
@@ -1949,7 +1949,7 @@
       type: image
       subject: other
       wanted: The announcement under the Gateway Arch in St. Louis, Peter Diamandis, the trophy
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ansari_X_Prize"
+      where: "Commons: https://commons.wikimedia.org/wiki/Category:Ansari_X-Prize"
       selected: false
     - ref: wanted:diamandis
       type: image

@@ -598,3 +598,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (Claude suggested a Google Form instead of Gmail, and monthly rather than quarterly mission checks.)
 
 > yeah, that all sounds good. go ahead with the google form and monthly mission checks
+
+## 2026-12-22: People searches that come up empty
+
+> When doing the people search, the majority of the search links provided came up with no results. they weren't broken or anything, just no results. Is there any way we can improve on that?
+> Also, can you update the "paste image links here" textbox so that its taller, so it's maybe three or four lines tall?

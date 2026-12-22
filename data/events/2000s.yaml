@@ -505,7 +505,7 @@
       type: image
       subject: people
       wanted: The Johns Hopkins Applied Physics Laboratory team who improvised the landing, cheering when the signal kept coming after touchdown
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=NEAR%20Shoemaker%20APL"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Robert+W+Farquhar&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Robert%20Farquhar&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 2001-03-23-mir-deorbited
@@ -1319,7 +1319,7 @@
       type: image
       subject: people
       wanted: Yang climbing out and waving after landing in Inner Mongolia
-      where: Commons, Category:Shenzhou 5 (China News Service video frames, CC BY 3.0)
+      where: Commons, Category:Shenzhou-5 (China News Service video frames, CC BY 3.0)
       selected: false
     - ref: wanted:shenzhou5-launch
       type: image
@@ -1532,7 +1532,7 @@
       type: image
       subject: people
       wanted: The rover team at JPL on landing night, 3 January 2004, and Steve Squyres, the mission's principal scientist
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Spirit%20landing%20JPL%20team"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Steve%20Squyres&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Mars%20Exploration%20Rover%20team&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Steve+Squyres&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 2004-01-24-opportunity-lands
@@ -1735,7 +1735,7 @@
       type: image
       subject: people
       wanted: The Cassini team at JPL on arrival night, 30 June 2004, waiting for the engine burn to end, and Carolyn Porco's imaging team
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cassini%20Saturn%20orbit%20insertion%20JPL"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Carolyn+Porco&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Charles+Elachi&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Cassini%20team%20JPL&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 2004-10-04-spaceshipone
@@ -2738,7 +2738,7 @@
       type: image
       subject: space
       wanted: Maps of the Fengyun-1C debris cloud, a satellite of the same type. NASA's image library had nothing that fit
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:2007_Chinese_anti-satellite_missile_test"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Fengyun-1C+debris&title=Special:MediaSearch&type=image"
       selected: false
     - ref: wanted:debris-trackers
       type: image

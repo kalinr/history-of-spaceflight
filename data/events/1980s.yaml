@@ -650,7 +650,7 @@
       type: image
       subject: people
       wanted: John Bjornstad, Forrest Cole and Nick Mullon, or the memorial to them
-      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Columbia+1981+nitrogen+accident&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); NASA Kennedy's history office (ask)"
       selected: false
 
 - id: 1981-03-22-jugderdemidiin-gurragchaa
@@ -926,7 +926,7 @@
       type: image
       subject: people
       wanted: The scientists at the Space Research Institute (IKI) or the control center as the first color pictures came in
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Venera&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Roald+Sagdeev&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1982-06-24-chretien
@@ -1268,7 +1268,7 @@
       type: image
       subject: craft
       wanted: The IRAS satellite itself, built by the Netherlands, Britain and the United States
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=IRAS%20satellite ; Commons: https://commons.wikimedia.org/wiki/Category:IRAS"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=IRAS%20satellite ; Commons: https://commons.wikimedia.org/wiki/Category:Infrared_Astronomical_Satellite"
       selected: false
     - ref: wanted:george-alcock
       type: image
@@ -1604,7 +1604,7 @@
       type: image
       subject: people
       wanted: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
-      where: "Commons: https://commons.wikimedia.org/wiki/Category:Stanislav_Petrov"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Stanislav+Petrov+memorial&title=Special:MediaSearch&type=image"
       selected: false
     - ref: commons:2023 Warszawa Ogród Sprawiedliwych, Stanisław Jewgrafowicz Pietrow.jpg
       type: image
@@ -1720,7 +1720,7 @@
       type: image
       subject: people
       wanted: Vladimir Titov and Gennady Strekalov, the crew the escape tower saved
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Strekalov&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Gennady+Strekalov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Titov+cosmonaut&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1983-11-28-spacelab-1
@@ -2557,7 +2557,7 @@
       type: image
       subject: people
       wanted: Joe Allen flying the jet backpack to the Palapa B2 satellite
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-51A%20Allen%20MMU"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=51A%20Allen&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Palapa%20B-2%20Allen&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Joseph+P.+Allen+astronaut&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1985-06-08-salyut-7-rescue
@@ -3116,7 +3116,7 @@
       type: image
       subject: people
       wanted: The Voyager team at JPL during the Uranus encounter, days before Challenger was lost
-      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%20Uranus%20JPL%201986"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Edward+Stone&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Ed%20Stone%20Voyager&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%202%20Uranus%20encounter&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
 
 - id: 1986-01-28-challenger
@@ -4121,7 +4121,7 @@
       type: image
       subject: people
       wanted: Mission control in Moscow or Baikonur watching the automatic landing
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Buran+1988&title=Special:MediaSearch&type=image"
+      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
       selected: false
 
 - id: 1988-12-21-titov-manarov-year
@@ -4210,7 +4210,7 @@
       type: image
       subject: people
       wanted: Titov and Manarov on Mir, or carried from their capsule after landing in Kazakhstan on 21 December 1988
-      where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Manarov&title=Special:MediaSearch&type=image"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Musa+Manarov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Titov+cosmonaut&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1989-08-25-voyager-2-neptune
