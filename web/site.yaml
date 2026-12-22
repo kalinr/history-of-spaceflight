@@ -28,12 +28,12 @@ author: Kalin Ringkvist
 repo: https://github.com/kalinr/history-of-spaceflight
 # The feedback form (Kalin, 2026-12-22; docs/automation/feedback.md): a Google Form that
 # every page's "Report it" link and the teacher page's "Send feedback" open. The entry
-# numbers are the form's fields, from its "Get pre-filled link". While url is empty, the
-# links go to the GitHub issue forms in .github/ISSUE_TEMPLATE/ instead.
+# numbers are the form's fields; they change if a question is deleted and made again. If
+# url is empty, the links go to the GitHub issue forms in .github/ISSUE_TEMPLATE/ instead.
 feedback_form:
-  url: ""                   # https://docs.google.com/forms/d/e/.../viewform
-  page_entry: ""            # entry.123456789, the "Which page?" question
-  kind_entry: ""            # entry.123456789, the "What is it about?" question
+  url: https://docs.google.com/forms/d/e/1FAIpQLSfhi8cDs8nUGELuRsPPEKC7FDMbqW6g29134uA1luBFpFwbFg/viewform
+  page_entry: entry.915547375     # "Which page?"
+  kind_entry: entry.121413776     # "What is it about?"
   teacher_kind: How a lesson or activity went    # the answer the teacher page picks
 
 home:

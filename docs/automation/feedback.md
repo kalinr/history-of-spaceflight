@@ -2,7 +2,7 @@
 
 *(Kalin, 2026-12-22: a Google Form instead of a new Gmail account.)* Every page's "Report it" link and the teacher page's "Send feedback" open one Google Form. Answers land in a Google Sheet in Kalin's Drive, and once a week a scheduled run of Claude reads the new ones. The rules below are the run's full instructions.
 
-**Status (2026-12-22):** waiting for the form. Until `feedback_form` in `web/site.yaml` has its address, the links go to the GitHub issue forms. The weekly task isn't scheduled yet.
+**Status (2026-12-22):** Kalin made the form and the site's links open it (`feedback_form` in `web/site.yaml`). The Sheet's address is in the scheduled task, not here, because this repo is public. Next: a test answer, one supervised run, then the weekly schedule.
 
 ## The form
 
@@ -20,7 +20,7 @@
 
 **Settings:** anyone with the link can answer; email addresses not collected; "Limit to 1 response" off (it makes people sign in); no file uploads (same reason). In Responses: link to a new Sheet, and turn on email notifications for new responses.
 
-**Connecting it:** from the form's "Pre-fill form", with `PAGE` as the page and "How a lesson or activity went" picked, the copied link holds the form's address and both entry numbers for `web/site.yaml`.
+**If a question changes:** wording and help text are free to change. The seven choices are matched word for word by the teacher link (`teacher_kind` in `web/site.yaml`), and deleting and remaking question 1 or 2 changes its entry number there.
 
 ## The weekly run
 1. Read `CLAUDE.md`, then `docs/automation/feedback-log.md` for the last answer handled. Read the Sheet through the Google Drive connector and take only the newer rows. Read no other file in Drive.
