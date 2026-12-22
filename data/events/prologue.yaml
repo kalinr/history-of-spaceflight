@@ -653,10 +653,10 @@
   people: [Sergei Korolev, Kseniia Koroleva, Valentin Glushko, Andrei Tupolev]
   categories: [turning-point]
   threads: [hard-truths]
-  content_notes: [imprisonment, forced-labor]
+  content_notes: [deaths, imprisonment, forced-labor]
   tier: 4
   teaser: >-
-    Denounced by a colleague, the engineer who would one day launch Sputnik and Gagarin
+    Denounced by colleagues, the engineer who would one day launch Sputnik and Gagarin
     was sent to dig gold in Kolyma, the most feared part of the Gulag. He survived with
     a broken jaw and teeth lost to scurvy, and told his family never to ask him about
     it.
@@ -665,6 +665,15 @@
     military rocket institute that took over his amateur group GIRD, he worked on
     rocket-powered missiles and gliders, building toward his RP-318, the country's first
     rocket-powered aircraft. It still hadn't made a rocket flight when he was arrested.
+  cause: >-
+    Korolev was accused of joining a secret anti-Soviet group at his institute and
+    sabotaging its rockets. The charges were false. One said he had destroyed his own
+    rocket plane, which was sitting undamaged in the courtyard. Stalin's secret police
+    were purging the institute, and Korolev was already under suspicion for his ties to
+    two executed commanders, including its patron, Marshal Tukhachevsky. Two of the
+    institute's leaders named him in forced confessions and were shot. Valentin Glushko,
+    its leading engine designer, named him too after his own arrest. Korolev was beaten
+    until he signed a confession, then sentenced to ten years.
   moments:
     - "The police would not let his wife, Kseniia, walk him down to the car. She said her golden hair went gray overnight."
     - "He got out of the camps because Andrei Tupolev, a famous aircraft designer who was also a prisoner, requested him for a prison design bureau."
@@ -678,13 +687,23 @@
       url: https://www.esa.int/articles/about-us/who-we-are/history/sergei-korolev-father-of-the-soviet-union-s-success-in-space
     - title: BBC News, The man who mined the stars (2007)
       url: http://news.bbc.co.uk/2/hi/europe/6255475.stm
+    - title: "Novaya Gazeta, excerpt from Yaroslav Golovanov's biography of Korolev (2020, in Russian)"
+      url: https://novayagazeta.ru/amp/articles/2020/04/12/84849-poymite-vy-uzhe-vreditel
+    - title: Kommersant (Ogonyok), Nikolai Yamskoy, Who tortured Korolev (2006, in Russian)
+      url: https://www.kommersant.ru/doc/2296431
   verified: true
   notes: >-
     Added 2026-12-12. Siddiqi: Moscow prisons Jun 1938 to Aug 1939, Kolyma gold mines Aug to
     Dec 1939, then prison design bureaus; freed July 1944. ESA says Glushko's testimony led
     to the arrest. The 1966 entry mentions the arrest only in notes; this entry tells it.
     BBC's "set free in 1946" conflicts with Siddiqi's July 1944, so no release year is used
-    in the moments.
+    in the moments. 2026-12-22: cause added after a reader asked what the charges and
+    motives were, wording approved by Kalin; teaser changed from "a colleague" to
+    "colleagues". The charges, the purge, the ties to Tukhachevsky and Eideman, Glushko's
+    testimony and the sentence (27 Sep 1938) are from Siddiqi, read in excerpts. The beating
+    and Langemak's testimony against Korolev are from the two Russian press accounts, which
+    are secondary. V. Rakhmanin's account disputes how far Glushko's testimony accused
+    Korolev: it says he named him only as a victim of his own supposed sabotage.
   media:
     - ref: commons:Butyrka prison.jpg
       type: image
