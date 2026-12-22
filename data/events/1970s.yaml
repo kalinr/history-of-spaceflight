@@ -1059,6 +1059,12 @@
       wanted: Salyut 1 itself (photos from Soyuz 10, or TV frames)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Salyut_1"
       selected: false
+    - ref: wanted:soyuz-11-crew
+      type: image
+      subject: people
+      wanted: Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev together
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+11+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Dobrovolsky+Volkov+Patsayev&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1971-06-30-soyuz-11
   date: 1971-06-30
@@ -1785,6 +1791,12 @@
       wanted: The ERTS-1 satellite itself, or its Delta launch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=ERTS ; Commons: https://commons.wikimedia.org/wiki/Category:Landsat_1"
       selected: false
+    - ref: wanted:virginia-norwood
+      type: image
+      subject: people
+      wanted: Virginia Norwood, whose scanner outshone the satellite's main camera
+      where: "NASA, Virginia T. Norwood, the Mother of Landsat (check each photo's credit; not checked): https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/ ; Not on Commons or in NASA's image library"
+      selected: false
 
 - id: 1972-12-07-blue-marble
   date: 1972-12-07
@@ -1880,6 +1892,12 @@
       caption: A crescent Earth rising over the Moon's horizon, from Apollo 17 in lunar orbit. December 1972.
       picked_by: claude
       selected: true
+    - ref: wanted:apollo-17-crew
+      type: image
+      subject: people
+      wanted: Eugene Cernan, Ronald Evans and Harrison Schmitt, any of whom may have taken it
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cernan%20Evans%20Schmitt"
+      selected: false
 
 - id: 1972-12-14-apollo-17-last-moonwalk
   date: 1972-12-14
@@ -2378,6 +2396,18 @@
       caption: A mosaic of Mercury's cratered northern half.
       picked_by: claude
       selected: true
+    - ref: wanted:bruce-murray
+      type: image
+      subject: people
+      wanted: Bruce Murray, who led the camera team
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bruce+Murray+planetary&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:mariner-10-technicians
+      type: image
+      subject: people
+      wanted: Technicians getting Mariner 10 ready for launch
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mariner+10+1973&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1975-04-05-soyuz-18a-abort
   date: 1975-04-05
@@ -2738,6 +2768,12 @@
       subject: craft
       wanted: The Venera 9 lander (a museum copy) or the orbiter that relayed its picture
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Venera+9&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:venera-scientists
+      type: image
+      subject: people
+      wanted: The Soviet scientists with the first picture from Venus, such as Boris Nepoklonov, amazed by the rocks
+      where: "RussianSpaceWeb, Venera 9 and 10 (ask; not checked): https://www.russianspaceweb.com/venera75.html ; RIA Novosti and TASS photos (need permission); nothing free on Commons"
       selected: false
 
 - id: 1976-07-20-viking-1
@@ -3610,6 +3646,18 @@
       wanted: Skylab debris in the Esperance Museum, Western Australia, or the town's famous litter fine
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Esperance&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: wanted:reentry-controllers
+      type: image
+      subject: people
+      wanted: Managers and flight controllers in Houston watching Skylab come down
+      where: "NASA, 40 Years Ago, Skylab Reenters (NASA photo on the page): https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/"
+      selected: false
+    - ref: wanted:stan-thornton
+      type: image
+      subject: people
+      wanted: Stan Thornton, 17, with his bag of Skylab, or people with the wreckage in Western Australia
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Australia&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Esperance&title=Special:MediaSearch&type=image ; News photos of Thornton need permission"
+      selected: false
 
 - id: 1979-09-01-pioneer-11-saturn
   date: 1979-09-01
@@ -3687,6 +3735,12 @@
       subject: space
       wanted: Pioneer 11's own picture of Saturn and its rings (1979)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2011%20Saturn%201979"
+      selected: false
+    - ref: wanted:pioneer-saturn-team
+      type: image
+      subject: people
+      wanted: "The Pioneer team at Ames during the flyby: mission control, and Charlie Hall's daily stand-up meeting"
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%20Saturn"
       selected: false
 
 - id: 1979-12-24-ariane-1

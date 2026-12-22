@@ -137,6 +137,12 @@
       license_note: NASA media (GPN-2003-00028)
       note: Kalin's pick from the image map. Size not checked.
       selected: true
+    - ref: wanted:eisenhower-glennan
+      type: image
+      subject: people
+      wanted: Eisenhower and NASA's Keith Glennan looking at the first pictures of clouds from space
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=TIROS+Eisenhower&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1960-04-13-transit-1b
   date: 1960-04-13
@@ -208,6 +214,12 @@
       license_note: A search-result thumbnail, not a source; open the Google result to find the page the image came from
       note: Kalin's pick from the image map. Thumbnail size only.
       selected: true
+    - ref: wanted:guier-weiffenbach
+      type: image
+      subject: people
+      wanted: William Guier and George Weiffenbach, who worked it out from Sputnik's beeps with a borrowed radio, or a sailor using a Transit receiver
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Transit+satellite+navigation&title=Special:MediaSearch&type=image ; Johns Hopkins APL, Transit to Tomorrow (ask; not checked): https://www.jhuapl.edu/sites/default/files/2024-09/Transit-to-Tomorrow-eBook.pdf"
+      selected: false
 
 - id: 1960-08-11-discoverer-13-corona
   date: 1960-08-11
@@ -538,6 +550,12 @@
       caption: The launch pad during the Nedelin disaster, 24 October 1960.
       note: Kalin's pick from the image map. Tiny (194×141) and of unknown origin; Commons calls it public domain only because of its age. Check what it shows before captioning.
       selected: true
+    - ref: wanted:nedelin
+      type: image
+      subject: people
+      wanted: Marshal Mitrofan Nedelin, or people at the memorial to the dead at Baikonur
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mitrofan+Nedelin&title=Special:MediaSearch&type=image ; RussianSpaceWeb (ask; not checked): https://www.russianspaceweb.com/r16_disaster.html"
+      selected: false
 
 - id: 1961-01-31-ham
   date: 1961-01-31
@@ -708,6 +726,12 @@
       license_note: An AFP photo; AFP sells licenses
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:french-team
+      type: image
+      subject: people
+      wanted: The French doctors with one of the rats, or the crew who flew the Véronique rocket from Hammaguir in the Sahara
+      where: "ImagesDéfense, the French military's photo archive (ask; not checked): https://imagesdefense.gouv.fr/ ; Commons: https://commons.wikimedia.org/w/index.php?search=V%C3%A9ronique+rocket&title=Special:MediaSearch&type=image ; Commons has the rocket but no people"
+      selected: false
 
 - id: 1961-03-23-valentin-bondarenko
   date: 1961-03-23
@@ -1447,6 +1471,12 @@
       wanted: Enos in his couch or after recovery
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=chimpanzee%20Enos ; Commons: https://commons.wikimedia.org/wiki/Category:Enos_(chimpanzee)"
       selected: false
+    - ref: wanted:enos-handler
+      type: image
+      subject: people
+      wanted: Enos with his handler before the flight
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Enos+chimpanzee&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1961-12-12-oscar-1
   date: 1961-12-12
@@ -1511,6 +1541,12 @@
       caption: A model of OSCAR 1 at the Smithsonian's Udvar-Hazy Center.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:oscar-volunteers
+      type: image
+      subject: people
+      wanted: Lance Ginner or the other radio amateurs who built it, with the satellite
+      where: "ARRL, 50th anniversary of OSCAR 1 (ask; not checked): https://www.arrl.org/news/50th-anniversary-of-oscar-1 ; AMSAT history (ask; not checked): https://www.amsat.org/amsat-history/ ; Commons: https://commons.wikimedia.org/w/index.php?search=OSCAR+1+satellite+amateur&title=Special:MediaSearch&type=image ; Commons has the satellite but none of its builders"
+      selected: false
 
 - id: 1962-02-20-glenn-friendship-7
   date: 1962-02-20
@@ -1725,6 +1761,12 @@
       caption: Starfish Prime, the American nuclear test 400 kilometers up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.
       picked_by: claude
       selected: true
+    - ref: wanted:macmillan
+      type: image
+      subject: people
+      wanted: Harold Macmillan, who named it after Shakespeare's sprite, with President Kennedy
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Harold+Macmillan+Kennedy+1962&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1962-07-10-telstar
   date: 1962-07-10
@@ -1807,6 +1849,12 @@
       caption: "Universal Newsreel: Europe watches a Kennedy news conference live over Telstar, July 1962."
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:telstar-people
+      type: image
+      subject: people
+      wanted: The AT&T engineers who built it, or people watching its first live pictures from across the Atlantic
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Telstar+1962&title=Special:MediaSearch&type=image ; AT&T Archives (ask)"
+      selected: false
 
 - id: 1962-07-17-mercury-13-hearing
   date: 1962-07-17
@@ -2024,6 +2072,12 @@
       caption: The SBS-4 business satellite drifts away from Discovery over the clouds, August 1984.
       picked_by: claude
       selected: true
+    - ref: wanted:kennedy-signs
+      type: image
+      subject: people
+      wanted: Kennedy signing the act on 31 August 1962
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Communications+Satellite+Act&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1962-09-12-kennedy-rice-speech
   date: 1962-09-12
@@ -2182,6 +2236,12 @@
       caption: Alouette 1.
       note: Kalin's pick from the image map. Tiny (268×211).
       selected: true
+    - ref: wanted:canadian-team
+      type: image
+      subject: people
+      wanted: "The Canadian team with the satellite: John Chapman, or Colin Franklin, who said nobody ever told them it was impossible"
+      where: "Canadian Space Agency, Alouette I and II (check terms; not checked): https://www.asc-csa.gc.ca/eng/satellites/alouette.asp ; Commons: https://commons.wikimedia.org/w/index.php?search=Alouette+Canada+satellite+1962&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1962-12-14-mariner-2-venus
   date: 1962-12-14
@@ -2413,6 +2473,12 @@
       caption: The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h, scorched by hypersonic heat.
       picked_by: claude
       selected: true
+    - ref: wanted:joe-walker
+      type: image
+      subject: people
+      wanted: Joe Walker with the X-15 after a flight
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Joe%20Walker%20X-15 ; Commons: https://commons.wikimedia.org/w/index.php?search=Joseph+Walker+X-15&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1963-10-18-felicette
   date: 1963-10-18
@@ -2464,6 +2530,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:felicettes-people
+      type: image
+      subject: people
+      wanted: The French researchers with the space cats, or people around her statue in Strasbourg
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=F%C3%A9licette&title=Special:MediaSearch&type=image ; Smithsonian, Félicette gets a memorial (ask; not checked): https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/"
+      selected: false
 
 - id: 1964-07-31-ranger-7
   date: 1964-07-31
@@ -2613,6 +2685,18 @@
       caption: Syncom IV-3 (Leasat 3) leaving the shuttle Discovery, 1985.
       note: Kalin's pick from the image map. A later Syncom, deployed from the shuttle in 1985, not the Syncom 3 of 1964.
       selected: true
+    - ref: wanted:opening-ceremony
+      type: image
+      subject: people
+      wanted: "The opening ceremony in Tokyo, 10 October 1964: the bands, or Yoshinori Sakai, the last torchbearer"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=1964+Summer+Olympics+opening+ceremony&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:syncom-engineers
+      type: image
+      subject: people
+      wanted: The Hughes engineers with a Syncom satellite, such as Harold Rosen
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Syncom&title=Special:MediaSearch&type=image ; Hughes and Boeing photos (ask)"
+      selected: false
 
 - id: 1964-10-12-voskhod-1
   date: 1964-10-12
@@ -2807,6 +2891,12 @@
       caption: A 1980 Soviet souvenir sheet (catalog CPA 5064).
       note: Kalin's pick from the image map. Check what it shows before captioning it more closely.
       selected: true
+    - ref: wanted:leonov-belyayev
+      type: image
+      subject: people
+      wanted: Alexei Leonov and Pavel Belyayev in 1965
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Leonov+Belyayev+1965&title=Special:MediaSearch&type=image ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Leonov&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1965-03-23-gemini-3
   date: 1965-03-23
@@ -3192,6 +3282,12 @@
       caption: Mariner 3 or 4, the twin Mars probes.
       note: Kalin's pick from the image map. Small (640×380).
       selected: true
+    - ref: wanted:pickering-johnson
+      type: image
+      subject: people
+      wanted: JPL's William Pickering showing President Johnson the first close-up pictures of Mars
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mariner+4+Pickering+Johnson&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1965-11-26-asterix
   date: 1965-11-26
@@ -3284,6 +3380,12 @@
       caption: A model of a Diamant rocket on a roundabout in France.
       picked_by: claude
       selected: true
+    - ref: wanted:hammaguir-team
+      type: image
+      subject: people
+      wanted: The soldiers and engineers who launched it from Hammaguir, in the Algerian desert
+      where: "ImagesDéfense, the French military's photo archive (ask; not checked): https://imagesdefense.gouv.fr/ ; CNES photo library (ask) ; Nothing free turned up on Commons"
+      selected: false
 
 - id: 1965-12-15-gemini-6a-7-rendezvous
   date: 1965-12-15
@@ -3527,6 +3629,12 @@
       caption: Luna 9 at the Tsiolkovsky State Museum of the History of Cosmonautics, Kaluga.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:bernard-lovell
+      type: image
+      subject: people
+      wanted: Bernard Lovell at Jodrell Bank, whose telescope caught the pictures and gave them to the world
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bernard+Lovell&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1966-02-22-kosmos-110
   date: 1966-02-22
@@ -3728,6 +3836,12 @@
       wanted: The Venera 3 spacecraft, a museum copy of its 3MV design, or the pennant itself
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_3 ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-092A"
       selected: false
+    - ref: wanted:korolev
+      type: image
+      subject: people
+      wanted: Sergei Korolev, whose bureau built it; he died in January 1966, weeks before it reached Venus
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Sergei+Korolev&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1966-03-16-gemini-8-first-docking
   date: 1966-03-16
@@ -3885,6 +3999,12 @@
       caption: A Luna 10 mockup at the Musée de l'Air et de l'Espace, Le Bourget.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:party-congress
+      type: image
+      subject: people
+      wanted: Delegates at the Communist Party congress in Moscow hearing the Internationale from lunar orbit, or Georgy Babakin, the chief designer
+      where: "RussianSpaceWeb, Luna 10 (ask; not checked): https://www.russianspaceweb.com/luna10.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Georgy+Babakin&title=Special:MediaSearch&type=image ; RIA Novosti and TASS photos (need permission); Commons has only stamps and Babakin's grave"
+      selected: false
 
 - id: 1966-06-02-surveyor-1
   date: 1966-06-02
@@ -3963,6 +4083,12 @@
       caption: Surveyor 1, still sitting in the Ocean of Storms, seen by the Lunar Reconnaissance Orbiter. 2009.
       picked_by: claude
       selected: true
+    - ref: wanted:surveyor-team
+      type: image
+      subject: people
+      wanted: Caltech people reacting to the news that Surveyor 1 was on the Moon, or JPL's team at their consoles
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Surveyor+1+1966&title=Special:MediaSearch&type=image ; JPL Archives (ask) for the team"
+      selected: false
 
 - id: 1966-08-23-lunar-orbiter-1-earth-from-moon
   date: 1966-08-23
@@ -4024,6 +4150,12 @@
       caption: The same kind of view in color, from the Lunar Reconnaissance Orbiter half a century later. Released December 2015.
       picked_by: claude
       selected: true
+    - ref: wanted:lee-scherer
+      type: image
+      subject: people
+      wanted: Lee Scherer, one of the three who talked Boeing into turning the camera toward Earth
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Lee%20Scherer"
+      selected: false
 
 - id: 1966-09-08-star-trek-premieres
   date: 1966-09-08
@@ -4630,6 +4762,18 @@
       caption: Apollo 4's command module is lifted aboard USS Bennington after splashdown.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:cronkite
+      type: image
+      subject: people
+      wanted: Walter Cronkite, who held up his booth's shaking window with his hands. NASA has him in its Moon-gravity simulator in 1968
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Walter%20Cronkite"
+      selected: false
+    - ref: wanted:launch-control
+      type: image
+      subject: people
+      wanted: The launch team at their consoles
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Apollo+4+launch+control&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1967-11-10-ats-3-whole-earth
   date: 1967-11-10
@@ -4723,6 +4867,18 @@
       caption: Hurricane Camille in the Gulf of Mexico on 16 August 1969, seen by ATS-3 about a day before it struck the Mississippi coast.
       picked_by: claude
       selected: true
+    - ref: wanted:stewart-brand
+      type: image
+      subject: people
+      wanted: Stewart Brand, who asked why we hadn't seen a photograph of the whole Earth yet
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Stewart+Brand&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:verner-suomi
+      type: image
+      subject: people
+      wanted: Verner Suomi, who invented the camera, at the University of Wisconsin
+      where: "University of Wisconsin SSEC Library (ask; not checked): https://library.ssec.wisc.edu/digital-collections/research-history/sscc-1966/"
+      selected: false
 
 - id: 1967-11-15-michael-adams-x15
   date: 1967-11-15
@@ -4833,6 +4989,12 @@
       caption: The memorial's information board, off Trona Road.
       picked_by: claude
       selected: true
+    - ref: wanted:michael-adams
+      type: image
+      subject: people
+      wanted: Michael Adams with the X-15
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Michael%20Adams%20X-15 ; Commons: https://commons.wikimedia.org/w/index.php?search=Michael+J.+Adams+X-15&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1967-11-29-wresat
   date: 1967-11-29
@@ -4914,6 +5076,12 @@
       caption: Final preparations at the pad. The rocket was a spare from SPARTA, a joint American-Australian test program.
       picked_by: claude
       selected: true
+    - ref: wanted:wresat-team
+      type: image
+      subject: people
+      wanted: The Weapons Research Establishment and University of Adelaide team with the satellite, or the crew at Woomera
+      where: "Australia's Defence Science and Technology Group (check terms; not checked): https://www.dst.defence.gov.au/innovation/wresat-%E2%80%94-weapons-research-establishment-satellite ; National Archives of Australia (check terms; not checked): https://www.naa.gov.au/students-and-teachers/learning-resources/learning-resource-themes/war/defence-equipment-and-weapons/launch-australias-first-satellite-documentary"
+      selected: false
 
 - id: 1967-12-08-robert-lawrence
   date: 1967-12-08
@@ -5214,6 +5382,12 @@
       subject: earth
       wanted: Zond 5's picture of the whole Earth, the recovery of the capsule in the Indian Ocean, or the tortoises afterward
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Zond+5&title=Special:MediaSearch&type=image ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1968-076A"
+      selected: false
+    - ref: wanted:popovich
+      type: image
+      subject: people
+      wanted: Pavel Popovich, the cosmonaut whose voice Jodrell Bank heard coming back from the Moon
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Pavel+Popovich&title=Special:MediaSearch&type=image ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Popovich&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1968-10-11-apollo-7
@@ -6011,6 +6185,12 @@
       subject: place
       wanted: The wrecked launch complex after the explosion, as American spy satellites saw it in July 1969 (declassified CORONA or Gambit images)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:N-1_(rocket) ; USGS EarthExplorer, declassified satellite imagery"
+      selected: false
+    - ref: wanted:n1-people
+      type: image
+      subject: people
+      wanted: Vasily Mishin, the chief designer after Korolev, or the workers and families of the launch town
+      where: "Smithsonian, Building a Moon Rocket (ask; not checked): https://airandspace.si.edu/stories/editorial/building-moon-rocket ; RIA Novosti and TASS photos (need permission); nothing free on Commons"
       selected: false
 
 - id: 1969-07-20-apollo-11-moon-landing

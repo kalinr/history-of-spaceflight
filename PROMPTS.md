@@ -558,3 +558,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Okay, can you go ahead and add the missing photos that I'd added in the sheet.
 > for me adding images, what if you were to update the edit mode in the pages so that somewhere in edit mode I had access to your suggested people searches so I could add them as I go through the pages?
 > Or otherwise, if that sounds problematic for whatever reason, we can do your one page idea, or maybe you should make both and i can try them both out?
+
+> [Want me to write suggested people shots for those 135 pages, starting with the book events?] Sure, go ahead

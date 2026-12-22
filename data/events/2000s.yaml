@@ -178,6 +178,12 @@
       caption: A closer look at Charon's four jet engines.
       picked_by: claude
       selected: true
+    - ref: wanted:bezos-2005
+      type: image
+      subject: people
+      wanted: Jeff Bezos in the company's quiet early years
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jeff+Bezos+2005&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2000-11-02-expedition-1
   date: 2000-11-02
@@ -665,6 +671,12 @@
       caption: The same Soyuz, with Earth's horizon behind it.
       picked_by: claude
       selected: true
+    - ref: wanted:tito
+      type: image
+      subject: people
+      wanted: Dennis Tito aboard the station, or with Talgat Musabayev and Yuri Baturin
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Dennis%20Tito ; Commons: https://commons.wikimedia.org/w/index.php?search=Dennis+Tito&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2001-09-11-culbertson-9-11
   date: 2001-09-11
@@ -755,6 +767,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:musk-early
+      type: image
+      subject: people
+      wanted: Elon Musk talking about Mars in SpaceX's first years, at the Mars Society's conventions of 2006 and 2008
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Musk+Mars&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2002-04-25-mark-shuttleworth
   date: 2002-04-25
@@ -1162,6 +1180,18 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:families
+      type: image
+      subject: people
+      wanted: The families at the memorial in São José dos Campos
+      where: "Instituto de Aeronáutica e Espaço, tribute to the 21 (ask; not checked): https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1 ; Nothing free on Commons"
+      selected: false
+    - ref: wanted:viegas
+      type: image
+      subject: people
+      wanted: Brazil's defense minister, José Viegas, at the wrecked tower
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jos%C3%A9+Viegas+Alc%C3%A2ntara&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2003-10-15-yang-liwei
   date: 2003-10-15
@@ -1386,6 +1416,12 @@
       caption: A Beagle 2 model at the Spaceport museum in Liverpool.
       picked_by: claude
       selected: true
+    - ref: wanted:pillinger
+      type: image
+      subject: people
+      wanted: Colin Pillinger
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Colin+Pillinger&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2004-01-03-spirit-lands
   date: 2004-01-03
@@ -2255,7 +2291,7 @@
       source_page: https://images.nasa.gov/details/KSC-98pc1870
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Boeing only as the rocket's builder"
+      license_note: NASA photo; the description names Boeing only as the rocket's builder
       width: 2617
       height: 1734
       caption: The aerogel collector grid unfolded from the sample capsule in a glove box at Kennedy Space Center, December 1998.
@@ -2266,6 +2302,12 @@
       subject: craft
       wanted: The capsule lying on the ground at the Utah Test and Training Range on 15 January 2006, the recovery team, and the Stardust@home volunteers who searched the aerogel for grains from their own computers
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Stardust%20capsule ; Commons: https://commons.wikimedia.org/wiki/Category:Stardust_(spacecraft)"
+      selected: false
+    - ref: wanted:opening-the-canister
+      type: image
+      subject: people
+      wanted: Scientists opening the canister in Houston, January 2006
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Stardust%20sample%20canister"
       selected: false
 
 - id: 2006-01-19-new-horizons-pluto
@@ -2395,6 +2437,18 @@
       wanted: Peter Beck, the early Ātea sounding rockets. Rocket Lab's Flickr photos are CC BY-NC
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Rocket_Lab"
       selected: false
+    - ref: wanted:beck
+      type: image
+      subject: people
+      wanted: Peter Beck
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Beck+New+Zealand&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:mark-rocket
+      type: image
+      subject: people
+      wanted: Mark Rocket, the early director who had changed his name to that
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mark+Rocket&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2006-07-12-genesis-i
   date: 2006-07-12
@@ -2458,6 +2512,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:bigelow
+      type: image
+      subject: people
+      wanted: Robert Bigelow with one of his inflatable modules
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Robert%20Bigelow ; Commons: https://commons.wikimedia.org/w/index.php?search=Robert+Bigelow&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2006-08-18-cots
   date: 2006-08-18
@@ -2655,6 +2715,12 @@
       subject: space
       wanted: Maps of the Fengyun-1C debris cloud, a satellite of the same type. NASA's image library had nothing that fit
       where: "Commons: https://commons.wikimedia.org/wiki/Category:2007_Chinese_anti-satellite_missile_test"
+      selected: false
+    - ref: wanted:debris-trackers
+      type: image
+      subject: people
+      wanted: The U.S. military crews who track the debris and send out the warnings
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Combined+Space+Operations+Center+operators&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 2007-07-26-scaled-composites-explosion
@@ -3467,6 +3533,12 @@
       caption: A one-third-scale model of the whole Shenzhou 7 spacecraft.
       picked_by: claude
       selected: true
+    - ref: wanted:shenzhou-7-crew
+      type: image
+      subject: people
+      wanted: Zhai Zhigang, Liu Boming and Jing Haipeng, such as at their welcome in Hong Kong in 2008
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shenzhou+7+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Zhai+Zhigang&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2008-09-28-falcon-1-orbit
   date: 2008-09-28
@@ -3553,6 +3625,12 @@
       caption: An early Falcon 1 in SpaceX's factory.
       picked_by: claude
       selected: true
+    - ref: wanted:musk-2008
+      type: image
+      subject: people
+      wanted: Elon Musk in 2008, which he called the worst year of his life
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Elon+Musk+2008&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2008-12-23-crs-contract
   date: 2008-12-23
@@ -3652,6 +3730,18 @@
       caption: The capsule loaded onto a truck for the drive back to SpaceX.
       picked_by: claude
       selected: true
+    - ref: wanted:shotwell
+      type: image
+      subject: people
+      wanted: Gwynne Shotwell, who said SpaceX would have been limping without it
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Gwynne+Shotwell&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Gwynne%20Shotwell"
+      selected: false
+    - ref: wanted:gerstenmaier
+      type: image
+      subject: people
+      wanted: Bill Gerstenmaier, the NASA official behind the contract
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bill+Gerstenmaier&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2009-02-03-iran-omid
   date: 2009-02-03
@@ -3730,6 +3820,12 @@
       caption: Iranian rockets outside a museum in Tehran in 2024.
       picked_by: claude
       selected: true
+    - ref: wanted:omid-people
+      type: image
+      subject: people
+      wanted: Engineers or visitors with a model of Omid
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Omid+satellite&title=Special:MediaSearch&type=image ; Iranian news agency photos: Fars, Tasnim and Mehr are often CC BY 4.0, so check each one"
+      selected: false
 
 - id: 2009-02-10-iridium-cosmos-collision
   date: 2009-02-10
@@ -3812,6 +3908,12 @@
       caption: And after 50 minutes, the fragments already spreading along both orbits.
       picked_by: claude
       selected: true
+    - ref: wanted:hatches
+      type: image
+      subject: people
+      wanted: Dan Burbank and André Kuipers closing hatches on 24 March 2012, before the crew sheltered from a piece of the dead Cosmos
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Burbank%20Kuipers%20close%20hatch"
+      selected: false
 
 - id: 2009-03-06-kepler
   date: 2009-03-06

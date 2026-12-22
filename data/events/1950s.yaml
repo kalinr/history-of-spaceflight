@@ -193,6 +193,18 @@
       caption: Tsygan in Moscow in 1957. After his flight he spent the rest of his life at the home of Anatoly Blagonravov, who had chaired the launch commission.
       note: Claude's find (mos.ru, CC BY 4.0), not picked yet. The crew, not hardware.
       selected: false
+    - ref: wanted:korolev-with-dog
+      type: image
+      subject: people
+      wanted: Sergei Korolev with one of the dogs
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Korolev+dog&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:dog-team
+      type: image
+      subject: people
+      wanted: The doctors and handlers with a dog in its suit, such as Vladimir Yazdovsky, quoted on the page
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soviet+space+dogs&title=Special:MediaSearch&type=image ; RIA Novosti and TASS photos (need permission)"
+      selected: false
 
 - id: 1955-03-09-disney-man-in-space
   date: 1955-03-09
@@ -567,6 +579,12 @@
       caption: Laika before her orbital flight (Memorial Museum of Cosmonautics collection).
       note: Kalin's pick from the image map. The crew, not hardware.
       selected: true
+    - ref: wanted:laikas-people
+      type: image
+      subject: people
+      wanted: "The people who trained her and said goodbye: Adilya Kotovskaya, Oleg Gazenko or Vladimir Yazdovsky, best of all with a dog"
+      where: "Phys.org, 2017 story on Kotovskaya (AFP; needs permission; not checked): https://phys.org/news/2017-11-dog-star-scientist-recalls-laika.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Soviet+space+dogs&title=Special:MediaSearch&type=image ; No free photo of any of the three turned up on Commons"
+      selected: false
 
 - id: 1957-12-06-vanguard-tv3-explodes
   date: 1957-12-06
@@ -1103,6 +1121,18 @@
       caption: The Atlas on its pad on 18 December 1958, the day it put the whole missile into orbit as a talking satellite.
       picked_by: claude
       selected: true
+    - ref: wanted:eisenhower-1958
+      type: image
+      subject: people
+      wanted: President Eisenhower in 1958, the year he recorded the message
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Eisenhower+1958&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:signal-corps
+      type: image
+      subject: people
+      wanted: The Signal Corps engineers who built the talking satellite's tape recorder
+      where: "National Archives (U.S. Army photos, public domain; not checked): https://catalog.archives.gov/search?q=Project%20SCORE%20Signal%20Corps"
+      selected: false
 
 - id: 1959-01-02-luna-1
   date: 1959-01-02
@@ -1193,6 +1223,12 @@
       caption: A diagram of Luna 1 with its upper stage.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: wanted:korolev-keldysh
+      type: image
+      subject: people
+      wanted: Sergei Korolev, or Mstislav Keldysh, the mathematician behind the Soviet probes
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Sergei+Korolev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Mstislav+Keldysh&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1959-04-09-mercury-seven
   date: 1959-04-09
@@ -1565,6 +1601,18 @@
       caption: A 1967 stamp from the Republic of the Congo showing Lunik II (Luna 2) over the Moon.
       note: Kalin's pick from the image map. Small (681×541).
       selected: true
+    - ref: wanted:khrushchev-eisenhower
+      type: image
+      subject: people
+      wanted: Khrushchev with Eisenhower in Washington in September 1959, when he handed over the copy of the pennant
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Khrushchev+Eisenhower+1959&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:bernard-lovell
+      type: image
+      subject: people
+      wanted: Bernard Lovell of Jodrell Bank, who went from captaining his village cricket team to tracking the probe that evening
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bernard+Lovell&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1959-10-07-luna-3-far-side
   date: 1959-10-07

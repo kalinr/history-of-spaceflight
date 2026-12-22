@@ -236,6 +236,12 @@
       caption: Two Dragons in SpaceX's factory in August 2010, four months before the first flight.
       picked_by: claude
       selected: true
+    - ref: wanted:spacex-with-dragon
+      type: image
+      subject: people
+      wanted: SpaceX's people with a Dragon capsule, or Elon Musk showing one off
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=SpaceX+employees&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Elon%20Musk%20Dragon"
+      selected: false
 
 - id: 2011-07-21-last-shuttle-flight
   date: 2011-07-21
@@ -786,6 +792,12 @@
       caption: The ground track of Kwangmyŏngsŏng-3 Unit 2, from US tracking data, days after the launch.
       picked_by: claude
       selected: true
+    - ref: wanted:reporters
+      type: image
+      subject: people
+      wanted: The foreign reporters shown the rocket in April 2012, or people in Pyongyang that December
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Unha-3+journalists&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Pyongyang+December+2012&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2013-05-12-hadfield-space-oddity
   date: 2013-05-12
@@ -1073,6 +1085,12 @@
       wanted: Yutu on the surface seen from the lander, and the lander seen from Yutu (CNSA and the Chinese Academy of Sciences; check terms), and LRO's own December 2013 pictures of the landing site on Arizona State's LROC site
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_3"
       selected: false
+    - ref: wanted:ouyang
+      type: image
+      subject: people
+      wanted: Ouyang Ziyuan, the geochemist who spent years pressing for China's Moon program
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Ouyang+Ziyuan&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2014-09-24-mangalyaan
   date: 2014-09-24
@@ -1240,6 +1258,18 @@
       caption: The memorial to copilot Michael Alsbury at the Mojave Air and Space Port.
       picked_by: claude
       selected: true
+    - ref: wanted:alsbury
+      type: image
+      subject: people
+      wanted: Michael Alsbury, or his memorial at Mojave
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Michael+Alsbury&title=Special:MediaSearch&type=image ; Scaled Composites (ask)"
+      selected: false
+    - ref: wanted:investigators
+      type: image
+      subject: people
+      wanted: Investigators in the desert with the wreckage
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=NTSB+SpaceShipTwo&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2014-11-12-philae-comet-landing
   date: 2014-11-12
@@ -1621,6 +1651,18 @@
       caption: The same booster from below, its landing legs and fins scorched.
       picked_by: claude
       selected: true
+    - ref: wanted:booster-visitors
+      type: image
+      subject: people
+      wanted: People around the flown New Shepard booster on tour in 2017
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Blue+Origin+New+Shepard&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:bezos-2016
+      type: image
+      subject: people
+      wanted: Jeff Bezos in 2016
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jeff+Bezos+2016&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2015-12-21-falcon-9-lands
   date: 2015-12-21
@@ -2091,6 +2133,12 @@
       caption: And near Saturn's rings.
       picked_by: claude
       selected: true
+    - ref: wanted:musk-2016
+      type: image
+      subject: people
+      wanted: Elon Musk in 2016, on stage in Guadalajara if a free picture exists
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Musk+2016&title=Special:MediaSearch&type=image ; The International Astronautical Federation (ask) for the talk itself"
+      selected: false
 
 - id: 2017-03-30-falcon-9-reflight
   date: 2017-03-30
@@ -2180,6 +2228,12 @@
       caption: A tiny-planet view of the launch from the Kennedy press site, 12 seconds after liftoff.
       picked_by: claude
       selected: true
+    - ref: wanted:reflight-people
+      type: image
+      subject: people
+      wanted: SpaceX's people, or Martin Halliwell of SES, who volunteered to go first
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=SpaceX+employees&title=Special:MediaSearch&type=image ; SES press photos (ask); nothing free of Halliwell"
+      selected: false
 
 - id: 2017-05-25-electron-first-launch
   date: 2017-05-25
@@ -2254,6 +2308,12 @@
       caption: An Electron on display at the California Science Center.
       picked_by: claude
       selected: true
+    - ref: wanted:beck
+      type: image
+      subject: people
+      wanted: Peter Beck around 2018
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Beck+New+Zealand&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2017-09-15-cassini-grand-finale
   date: 2017-09-15
@@ -2564,6 +2624,12 @@
       caption: A Starlink train over the town hall in Tübingen, Germany, in April 2020.
       picked_by: claude
       selected: true
+    - ref: wanted:starlink-users
+      type: image
+      subject: people
+      wanted: "People who depend on it: Vitali and Wladimir Klitschko with a Starlink terminal in Ukraine"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starlink+terminal+Ukraine&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2018-05-11-bangabandhu-1
   date: 2018-05-11
@@ -2663,6 +2729,12 @@
       caption: The launch from Pad 39A at Kennedy.
       picked_by: claude
       selected: true
+    - ref: wanted:dhaka-celebrates
+      type: image
+      subject: people
+      wanted: "Dhaka celebrating the launch: fireworks, speeches, students watching"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bangladesh+satellite+launch&title=Special:MediaSearch&type=image ; Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Bangabandhu+satellite&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10"
+      selected: false
 
 - id: 2018-08-12-parker-solar-probe
   date: 2018-08-12
@@ -3026,6 +3098,12 @@
       wanted: Yutu-2 and its tracks, the lander seen by the rover, the first far-side panoramas (CNSA/CLEP; check terms), and the cotton sprout inside the lander's canister
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_4"
       selected: false
+    - ref: wanted:visitors
+      type: image
+      subject: people
+      wanted: Visitors looking at the Chang'e 4 lander or its rover in a Chinese museum
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Chang%27e+4+mockup&title=Special:MediaSearch&type=image ; Xinhua photos of Xie Gengxin with the cotton-plant experiment need permission"
+      selected: false
 
 - id: 2019-04-11-beresheet
   date: 2019-04-11
@@ -3119,6 +3197,18 @@
       caption: The model on display in the square, 22 February 2019.
       picked_by: claude
       selected: true
+    - ref: wanted:rivlin-party
+      type: image
+      subject: people
+      wanted: President Reuven Rivlin's party for the launch
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Beresheet+team&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:morris-kahn
+      type: image
+      subject: people
+      wanted: Morris Kahn, who gave the founders their first check
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Morris+Kahn&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2019-09-25-hazzaa-al-mansouri
   date: 2019-09-25

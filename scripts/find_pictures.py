@@ -73,6 +73,8 @@ def what_it_opens(u):
     if at.netloc == "commons.wikimedia.org":
         words = (q.get("search") or [""])[0] or unquote(at.path.rsplit("/wiki/", 1)[-1]).replace("_", " ")
         return re.sub(r"^RIAN archive ", "", re.sub(r"^(Category|File):", "", words))
+    if at.netloc == "www.flickr.com":
+        return (q.get("text") or [""])[0]
     return ""
 
 
@@ -82,7 +84,14 @@ def button(name, hint, url):
         name = "Commons category"
     if name in ("Commons search", "Category"):
         name = "Commons"
-    return [f"{name}: {more}" if more and more.lower() not in name.lower() else name, hint, url]
+    if more and more.lower() not in name.lower():
+        name = f"{name}: {more}"
+    # What Kalin should know before he clicks goes on the button; the rest is its tooltip.
+    for word, say in (("needs permission", "needs permission"), ("ask", "ask first"), ("check terms", "check terms")):
+        if re.search(rf"\b{word}\b", hint):
+            name += f" ({say})"
+            break
+    return [name, hint, url]
 
 
 def where_links(where):

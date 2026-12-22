@@ -69,6 +69,12 @@
       caption: "Plesetsk from an American spy satellite: one of its launch sites in 1967. The cosmodrome itself was a secret the Soviet Union didn't admit to until 1983."
       picked_by: claude
       selected: true
+    - ref: wanted:mirny-memorial
+      type: image
+      subject: people
+      wanted: People at the memorial to the dead in Mirny, or the memorial itself
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Plesetsk+memorial&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1980-03-26-arianespace
   date: 1980-03-26
@@ -201,6 +207,18 @@
       subject: craft
       wanted: SLV-3 on the pad at Sriharikota, the rocket in museums, Kalam and Dhawan with the team, India's stamp of the launch
       where: "Commons: https://commons.wikimedia.org/wiki/Category:SLV-3"
+      selected: false
+    - ref: wanted:satish-dhawan
+      type: image
+      subject: people
+      wanted: Satish Dhawan, who took the blame for the failure and gave Kalam the credit for the success
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Satish+Dhawan&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:kalam-team
+      type: image
+      subject: people
+      wanted: A. P. J. Abdul Kalam with the SLV-3 team around 1980
+      where: "ISRO, SLV (check terms; not checked): https://www.isro.gov.in/SLV.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Kalam+ISRO&title=Special:MediaSearch&type=image ; Commons has him only later, as president"
       selected: false
 
 - id: 1980-07-23-pham-tuan
@@ -1038,6 +1056,12 @@
       wanted: The rocket on Matagorda Island, Deke Slayton with Space Services Inc
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Conestoga_%28rocket%29"
       selected: false
+    - ref: wanted:deke-slayton
+      type: image
+      subject: people
+      wanted: Deke Slayton, who ran the countdown. Commons has him in 1981
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Deke+Slayton&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1982-09-10-cospas-sarsat-first-rescue
   date: 1982-09-10
@@ -1129,6 +1153,12 @@
       caption: "A handheld personal locator beacon, a descendant of that first rescue: it sends a distress call to the same satellites."
       picked_by: claude
       selected: true
+    - ref: wanted:beacon-rescue
+      type: image
+      subject: people
+      wanted: A rescue crew working from an emergency beacon
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=personal+locator+beacon+rescue&title=Special:MediaSearch&type=image ; News photos of Jonathan Ziegelheim need permission"
+      selected: false
 
 - id: 1983-01-25-iras
   date: 1983-01-25
@@ -1215,6 +1245,12 @@
       wanted: The IRAS satellite itself, built by the Netherlands, Britain and the United States
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=IRAS%20satellite ; Commons: https://commons.wikimedia.org/wiki/Category:IRAS"
       selected: false
+    - ref: wanted:george-alcock
+      type: image
+      subject: people
+      wanted: George Alcock, the retired schoolteacher who found the same comet through his window at home
+      where: "British Astronomical Association obituary (ask; not checked): https://britastro.org/wp-content/uploads/sites/George%20Eric%20Deacon%20Alcock%201912%20-%202000.pdf ; Commons: https://commons.wikimedia.org/w/index.php?search=George+Alcock+astronomer&title=Special:MediaSearch&type=image ; Commons has only the plaque to him in Peterborough Cathedral"
+      selected: false
 
 - id: 1983-06-13-pioneer-10-beyond-neptune
   date: 1983-06-13
@@ -1299,6 +1335,12 @@
       note: Team shot
       picked_by: claude
       selected: true
+    - ref: wanted:pioneer-team
+      type: image
+      subject: people
+      wanted: The Pioneer team at Ames, who applauded as the model on the wall crossed Neptune's line. NASA's pictures show them in 1972 and 1973, with Charlie Hall
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%20Hall ; Commons: https://commons.wikimedia.org/w/index.php?search=Charles+Hall+Pioneer&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1983-06-18-sally-ride
   date: 1983-06-18
@@ -1384,6 +1426,12 @@
       caption: STS-7 climbing above the clouds, seen from a chase plane. 18 June 1983.
       picked_by: claude
       selected: true
+    - ref: wanted:sally-ride
+      type: image
+      subject: people
+      wanted: Sally Ride on Challenger's flight deck, or with her four crewmates
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Sally%20Ride%20STS-7"
+      selected: false
 
 - id: 1983-08-30-guion-bluford
   date: 1983-08-30
@@ -1971,6 +2019,12 @@
       wanted: Landsat 5 itself, or its Delta launch from Vandenberg
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Landsat%205%20satellite ; USGS: https://www.usgs.gov/landsat-missions/landsat-5"
       selected: false
+    - ref: wanted:landsat-5-team
+      type: image
+      subject: people
+      wanted: The people who kept it alive for 29 years, or the engineers who built it
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Landsat+5+USGS&title=Special:MediaSearch&type=image ; NASA, Historic Landsat 5 Mission Ends (check credits; not checked): https://science.nasa.gov/missions/landsat/historic-landsat-5-mission-ends/"
+      selected: false
 
 - id: 1984-04-03-rakesh-sharma
   date: 1984-04-03
@@ -2407,6 +2461,12 @@
       subject: craft
       wanted: Conestoga or another of the first licensed commercial launches, or the signing
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Conestoga_(rocket) ; NASA Images: https://images.nasa.gov/search?q=commercial%20launch%201980s"
+      selected: false
+    - ref: wanted:elizabeth-dole
+      type: image
+      subject: people
+      wanted: Elizabeth Dole, Reagan's transportation secretary, whose department got the job of licensing launches
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Elizabeth+Dole+1984&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1984-11-14-satellite-salvage
@@ -3415,6 +3475,18 @@
       caption: A Soyuz docked at Mir, seen from Atlantis. 21 September 1996.
       picked_by: claude
       selected: true
+    - ref: wanted:lucid-onufrienko-usachev
+      type: image
+      subject: people
+      wanted: Shannon Lucid with Yuri Onufrienko and Yuri Usachev aboard Mir in 1996, who found they'd all grown up afraid of the same war
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Shannon%20Lucid%20Onufrienko%20Usachev"
+      selected: false
+    - ref: wanted:kizim-solovyov
+      type: image
+      subject: people
+      wanted: Leonid Kizim or Vladimir Solovyov, Mir's first crew
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Leonid+Kizim&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1986-03-14-giotto-halley
   date: 1986-03-14
@@ -3488,6 +3560,12 @@
       wanted: Giotto itself, and the rest of the 'Halley Armada' (Vega 1 and 2, Suisei, Sakigake)
       where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Missions/Giotto/(result_type)/images ; Commons: https://commons.wikimedia.org/wiki/Category:Giotto_(spacecraft)"
       selected: false
+    - ref: wanted:esoc-night
+      type: image
+      subject: people
+      wanted: ESA's control room in Darmstadt, best of all on the night of the comet, when the screens went blank
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=ESOC+control+room&title=Special:MediaSearch&type=image ; ESA, the night of the comet (check terms; not checked): https://sci.esa.int/web/giotto/-/48529-esa-remembers-the-night-of-the-comet"
+      selected: false
 
 - id: 1987-09-16-ozone-montreal-protocol
   date: 1987-09-16
@@ -3560,6 +3638,18 @@
       subject: earth
       wanted: The first satellite maps of the hole from Nimbus 7's TOMS instrument in the mid-1980s
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=TOMS%20ozone%201985 ; NASA Earth Observatory: https://earthobservatory.nasa.gov/world-of-change/Ozone"
+      selected: false
+    - ref: wanted:jonathan-shanklin
+      type: image
+      subject: people
+      wanted: Jonathan Shanklin, one of the three who found the hole
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jonathan+Shanklin&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:susan-solomon
+      type: image
+      subject: people
+      wanted: Susan Solomon, who led expeditions to Antarctica to find out what was causing it
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Susan+Solomon&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1988-09-02-phobos-1-lost
@@ -3653,6 +3743,12 @@
       wanted: Phobos 2's close-up pictures of the moon Phobos (1989), and the mission team at the Space Research Institute (IKI) in Moscow
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Phobos_program ; NSSDCA: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1988-059A"
       selected: false
+    - ref: wanted:sagdeev
+      type: image
+      subject: people
+      wanted: Roald Sagdeev, who headed the Space Research Institute in Moscow
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Roald+Sagdeev&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1988-09-06-soyuz-tm-5-stranded
   date: 1988-09-06
@@ -3722,6 +3818,13 @@
     Accounts differ on who stopped the countdown: The Atlantic (2010) says Mohmand did; the
     Observer (2026) and Oberg's retelling say Mohmand spotted it and Lyakhov shut the system
     down. The teaser follows the second. Mohmand died on 21 June 2026 (Observer obituary).
+  media:
+    - ref: wanted:lyakhov-mohmand
+      type: image
+      subject: people
+      wanted: Vladimir Lyakhov, who took part of the blame, and Abdul Ahad Mohmand
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Lyakhov&title=Special:MediaSearch&type=image ; The Observer, Mohmand's obituary (needs permission; not checked): https://observer.co.uk/profile/obituary/article/abdul-ahad-momand-the-first-afghan-astronaut ; Commons has only stamps of Mohmand"
+      selected: false
 
 - id: 1988-09-19-ofeq-1
   date: 1988-09-19
@@ -3775,6 +3878,18 @@
       subject: craft
       wanted: The Shavit launch from Palmachim, the satellite. Photos from Israel Aerospace Industries and the Ministry of Defense need permission
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Shavit_%28rocket%29"
+      selected: false
+    - ref: wanted:eshed
+      type: image
+      subject: people
+      wanted: Haim Eshed, who wanted to call it Oz, for courage
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Haim+Eshed&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:neeman
+      type: image
+      subject: people
+      wanted: Yuval Ne'eman, the physicist who founded the Israel Space Agency
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuval+Ne%27eman&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1988-09-29-sts-26
@@ -4143,3 +4258,15 @@
       caption: Neptune's rings, whose outermost clumps into strange arcs. August 1989.
       picked_by: claude
       selected: true
+    - ref: wanted:chuck-berry
+      type: image
+      subject: people
+      wanted: Chuck Berry with Carl Sagan at JPL's party that night
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Chuck+Berry+Carl+Sagan&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:ed-stone
+      type: image
+      subject: people
+      wanted: Ed Stone, Voyager's chief scientist, around the time of the flyby
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Edward+C.+Stone+Voyager&title=Special:MediaSearch&type=image"
+      selected: false

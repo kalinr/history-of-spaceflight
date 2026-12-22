@@ -95,6 +95,12 @@
       caption: Another view of the Hiten model at Sagamihara.
       picked_by: claude
       selected: true
+    - ref: wanted:belbruno
+      type: image
+      subject: people
+      wanted: Edward Belbruno, let go by JPL that January, whose route got it there
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Edward+Belbruno&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1990-02-14-pale-blue-dot
   date: 1990-02-14
@@ -499,6 +505,12 @@
       caption: Mir over the Earth, photographed from the shuttle Atlantis in 1996. Akiyama broadcast from the station for a week in December 1990.
       picked_by: claude
       selected: true
+    - ref: wanted:akiyama
+      type: image
+      subject: people
+      wanted: Toyohiro Akiyama, alone or with his Soyuz crewmates
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Toyohiro+Akiyama&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1990-12-08-galileo-finds-life-on-earth
   date: 1990-12-08
@@ -1025,6 +1037,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:sailors
+      type: image
+      subject: people
+      wanted: The sailors of the Marshal Krylov, or the crowds who met them in Seattle
+      where: "Museum of Flight archives, Resurs-500 collection (ask; not checked): https://archives.museumofflight.org/repositories/2/resources/40 ; Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Resurs+500+Seattle&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Commons has only the ship and the capsule"
+      selected: false
 
 - id: 1993-04-08-ellen-ochoa
   date: 1993-04-08
@@ -1868,6 +1886,12 @@
       caption: A Long March 3B launches from Xichang in 1997, a year after the crash.
       picked_by: claude
       selected: true
+    - ref: wanted:xichang-people
+      type: image
+      subject: people
+      wanted: People who live near the Xichang launch center. China released no pictures of the victims
+      where: "Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Xichang+launch&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Chen Lan's articles in The Space Review (ask; not checked): https://www.thespacereview.com/article/2323/1"
+      selected: false
 
 - id: 1996-05-18-x-prize
   date: 1996-05-18
@@ -1910,6 +1934,18 @@
       subject: other
       wanted: The announcement under the Gateway Arch in St. Louis, Peter Diamandis, the trophy
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Ansari_X_Prize"
+      selected: false
+    - ref: wanted:diamandis
+      type: image
+      subject: people
+      wanted: Peter Diamandis, who thought it up
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Diamandis&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:erik-lindbergh
+      type: image
+      subject: people
+      wanted: Erik Lindbergh, Charles Lindbergh's grandson, who was on the stage
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Erik+Lindbergh&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 1996-06-04-ariane-5-flight-501
@@ -2049,6 +2085,18 @@
       caption: A piece of the meteorite on display at the Smithsonian's National Museum of Natural History.
       picked_by: claude
       selected: true
+    - ref: wanted:mckay-gibson
+      type: image
+      subject: people
+      wanted: David McKay or Everett Gibson of Johnson Space Center, who made the announcement
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=David+McKay+NASA+meteorite&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Everett+Gibson&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:meteorite-hunters
+      type: image
+      subject: people
+      wanted: Meteorite hunters on the ice in Antarctica, like Roberta Score, who picked this one up
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=ANSMET&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1996-09-26-shannon-lucid
   date: 1996-09-26
@@ -2652,6 +2700,12 @@
       caption: The Atlas rocket carrying SOHO, reflected in the water before its launch in December 1995.
       picked_by: claude
       selected: true
+    - ref: wanted:soho-people
+      type: image
+      subject: people
+      wanted: The team who found it again at Goddard, or technicians with SOHO before launch
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=SOHO%201995%20technicians ; NASA and ESA, The SOHO Recovery (not checked): https://soho.nascom.nasa.gov/operations/Recovery/"
+      selected: false
 - id: 1998-10-29-john-glenn-sts95
   date: 1998-10-29
   title: John Glenn flies to space again, at 77
@@ -3056,6 +3110,12 @@
       caption: A volunteer's certificate of computation from SETI@home, counting the work their computer had done.
       picked_by: claude
       selected: true
+    - ref: wanted:werthimer
+      type: image
+      subject: people
+      wanted: Dan Werthimer or David Anderson, who started it at Berkeley
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Dan+Werthimer&title=Special:MediaSearch&type=image ; No free photo of Anderson turned up"
+      selected: false
 
 - id: 1999-07-23-chandra-collins
   date: 1999-07-23

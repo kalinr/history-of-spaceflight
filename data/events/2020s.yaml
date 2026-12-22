@@ -198,6 +198,12 @@
       wanted: Ryugu up close, the touchdown pictures, the capsule's fireball over Australia, the capsule on the Woomera ground and the black grains in their dish (JAXA, many CC BY 4.0)
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Ryugu+Hayabusa2&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: wanted:tsuda
+      type: image
+      subject: people
+      wanted: Yuichi Tsuda, the project manager, in December 2020
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuichi+Tsuda&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2020-12-16-change-5
   date: 2020-12-16
@@ -295,6 +301,12 @@
       subject: craft
       wanted: The lander on the surface with its cloth flag, the ascent stage lifting off, the capsule in the snow of Inner Mongolia, the samples (CNSA/CLEP; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_5"
+      selected: false
+    - ref: wanted:snow-recovery
+      type: image
+      subject: people
+      wanted: The recovery crew with the capsule in the snow of Inner Mongolia, or people looking at its Moon rocks on show
+      where: "CNSA and Xinhua photos (check terms) ; Commons: https://commons.wikimedia.org/w/index.php?search=Chang%27e+5&title=Special:MediaSearch&type=image ; Commons has models and the launch, but no people"
       selected: false
 
 - id: 2021-02-09-hope-mars
@@ -697,7 +709,7 @@
       width: 1600
       height: 2400
       caption: The kitchen inside a full-size model of the Tianhe module at the National Museum of China (2023).
-      note: "Model."
+      note: Model.
       picked_by: claude
       selected: true
     - ref: wanted:tiangong-complete
@@ -705,6 +717,18 @@
       subject: craft
       wanted: The finished T-shaped station seen from a departing Shenzhou, and the first crew inside (CMSA; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Tiangong_space_station"
+      selected: false
+    - ref: wanted:first-crew
+      type: image
+      subject: people
+      wanted: Nie Haisheng, Liu Boming and Tang Hongbo, the first crew to move in
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shenzhou+12+crew&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:wang-yaping
+      type: image
+      subject: people
+      wanted: Wang Yaping, who promised her daughter she'd bring home stars
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Wang+Yaping&title=Special:MediaSearch&type=image"
       selected: false
 
 - id: 2021-05-14-zhurong-mars
@@ -776,7 +800,7 @@
       width: 4032
       height: 3024
       caption: A model of Tianwen-1's orbiter with the rover that became Zhurong, at the International Astronautical Congress in Bremen, 2018.
-      note: "Model."
+      note: Model.
       picked_by: claude
       selected: true
     - ref: wanted:zhurong-selfie
@@ -784,6 +808,12 @@
       subject: craft
       wanted: Zhurong's selfie beside its lander, taken by a camera it dropped on the ground, and its first pictures from the surface (CNSA; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Zhurong_rover"
+      selected: false
+    - ref: wanted:zhang-rongqiao
+      type: image
+      subject: people
+      wanted: Zhang Rongqiao, the chief designer, in tears when it landed
+      where: "CCTV and Xinhua (need permission) ; Commons: https://commons.wikimedia.org/w/index.php?search=Zhurong+rover+mockup&title=Special:MediaSearch&type=image ; Commons has no photo of him; visitors with the rover's model would do"
       selected: false
 
 - id: 2021-07-20-wally-funk
@@ -1222,6 +1252,18 @@
       wanted: The last view of Webb drifting away from the Ariane's upper stage (Arianespace/ESA video), and the control room in Baltimore as the sunshield and mirror unfolded
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Ariane_5_flight_VA256"
       selected: false
+    - ref: wanted:jane-rigby
+      type: image
+      subject: people
+      wanted: Jane Rigby, who watched from mission control with a photo of her wife and child in front of the telescope
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Jane%20Rigby"
+      selected: false
+    - ref: wanted:webb-engineers
+      type: image
+      subject: people
+      wanted: Engineers and technicians building Webb
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Webb%20telescope%20engineers"
+      selected: false
 
 - id: 2022-06-21-nuri
   date: 2022-06-21
@@ -1284,7 +1326,7 @@
       width: 3712
       height: 6597
       caption: Nuri climbs away from the Naro Space Center on its first flight, in October 2021. The second, in June 2022, reached orbit.
-      note: "Commons files it under Flight 1 (21 October 2021); the photo's own date says 4 November 2021, probably when KARI processed it."
+      note: Commons files it under Flight 1 (21 October 2021); the photo's own date says 4 November 2021, probably when KARI processed it.
       hero: true
       picked_by: claude
       selected: true
@@ -1320,6 +1362,12 @@
       subject: craft
       wanted: Nuri launching from Naro Space Center in Goheung on 21 June 2022, and on its pad (KARI; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:KSLV-II"
+      selected: false
+    - ref: wanted:han-young-min
+      type: image
+      subject: people
+      wanted: Han Young-min, the engine chief, making a heart with his hands, or the team in the assembly building
+      where: "Korea Aerospace Research Institute photos (KOGL Type 1, free with credit, where marked) ; Commons: https://commons.wikimedia.org/w/index.php?search=KARI+Nuri&title=Special:MediaSearch&type=image ; Commons has the rocket but no people"
       selected: false
 
 - id: 2022-07-12-jwst-first-images
@@ -1652,6 +1700,18 @@
       wanted: Commander Moonikin Campos, the suited mannequin that rode in the commander's seat, and Snoopy, the plush toy that floated as the zero-g indicator
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Moonikin"
       selected: false
+    - ref: wanted:red-crew
+      type: image
+      subject: people
+      wanted: Trent Annis, Billy Cairns and Chad Garrett, the red crew who went out to the fueled rocket
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20I%20red%20crew"
+      selected: false
+    - ref: wanted:launch-control
+      type: image
+      subject: people
+      wanted: The launch team at their consoles
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Artemis%20I%20launch%20control"
+      selected: false
 
 - id: 2023-04-20-starship-first-flight
   date: 2023-04-20
@@ -1741,6 +1801,12 @@
       subject: craft
       wanted: The stack tumbling before it was destroyed, the crater under the pad, and the crowds on South Padre Island
       where: "Commons: https://commons.wikimedia.org/wiki/Category:SpaceX_Starship_integrated_flight_test_1"
+      selected: false
+    - ref: wanted:starship-crowd
+      type: image
+      subject: people
+      wanted: The crowds on South Padre Island watching it fly
+      where: "Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Starship+launch+South+Padre+Island&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Commons: https://commons.wikimedia.org/w/index.php?search=South+Padre+Island+Starship&title=Special:MediaSearch&type=image ; Few free crowd shots; news photos need permission"
       selected: false
 
 - id: 2023-05-21-rayyanah-barnawi
@@ -2089,6 +2155,12 @@
       wanted: LEV-2's picture of SLIM upside down on its nose (JAXA/Tomy/Sony/Doshisha University; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Smart_Lander_for_Investigating_Moon"
       selected: false
+    - ref: wanted:kuninaka
+      type: image
+      subject: people
+      wanted: "Hitoshi Kuninaka, who gave the mission a bare pass: 60 out of 100"
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Kuninaka+JAXA&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2024-02-21-varda-w1
   date: 2024-02-21
@@ -2139,6 +2211,12 @@
       subject: craft
       wanted: The W-1 capsule on the Utah range after landing, and the crystals it grew (Varda; need permission)
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Varda+capsule&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:varda-team
+      type: image
+      subject: people
+      wanted: Delian Asparouhov, or the crew who picked up the capsule in Utah
+      where: "Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Varda+Space&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Varda (ask); nothing free on Commons"
       selected: false
 
 - id: 2024-02-22-odysseus-im-1
@@ -2247,6 +2325,12 @@
       subject: craft
       wanted: Odysseus's own pictures on the way down and lying on its side on the surface (Intuitive Machines; check terms), and LRO's view of it from orbit
       where: "Commons: https://commons.wikimedia.org/wiki/Category:IM-1"
+      selected: false
+    - ref: wanted:altemus
+      type: image
+      subject: people
+      wanted: Steve Altemus and the team at the news conference after the landing
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Altemus%20Intuitive%20Machines"
       selected: false
 
 - id: 2024-05-19-ed-dwight
@@ -2529,6 +2613,12 @@
       subject: craft
       wanted: The lander on the far side with its flag of carved basalt, the ascent stage lifting off, the capsule in Inner Mongolia (CNSA; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_6"
+      selected: false
+    - ref: wanted:samples-on-show
+      type: image
+      subject: people
+      wanted: People looking at the far-side samples on show in 2024
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Chang%27e-6+samples&title=Special:MediaSearch&type=image ; Xinhua photos of Hu Hao and the recovery crew need permission"
       selected: false
 
 - id: 2024-09-12-polaris-dawn
@@ -2915,6 +3005,12 @@
       wanted: Blue Ghost's pictures from Mare Crisium, its shadow, Earth eclipsing the Sun and the sunset glow (Firefly; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Blue_Ghost_Mission_1"
       selected: false
+    - ref: wanted:firefly-team
+      type: image
+      subject: people
+      wanted: Ray Allensworth, Firefly's spacecraft program director, and the team
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Firefly+Aerospace&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Firefly%20Blue%20Ghost"
+      selected: false
 
 - id: 2025-04-01-fram2-polar-orbit
   date: 2025-04-01
@@ -3117,6 +3213,13 @@
   notes: >-
     Added 2026-12-20 with the future events (Kalin): the seed of the orbital data center story
     (future-orbital-data-centers). Pairs with Google's Suncatcher haiku (2026-10-30).
+  media:
+    - ref: wanted:philip-johnston
+      type: image
+      subject: people
+      wanted: Philip Johnston at Starcloud
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Philip+Johnston+Starcloud&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2025-11-13-new-glenn-landing
   date: 2025-11-13
@@ -3198,6 +3301,12 @@
       caption: The launch from Launch Complex 36 seen from the air, 13 November 2025.
       picked_by: claude
       selected: true
+    - ref: wanted:blue-origin-people
+      type: image
+      subject: people
+      wanted: Dave Limp and Jeff Bezos with Blue Origin's workers
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Isaacman%20Blue%20Origin ; Commons: https://commons.wikimedia.org/w/index.php?search=Dave+Limp&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2025-11-25-shenzhou-22-emergency-launch
   date: 2025-11-25
@@ -3260,6 +3369,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:shenzhou-20-crew
+      type: image
+      subject: people
+      wanted: Chen Dong and the Shenzhou-20 crew, home in the ship meant for the crew who relieved them
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shenzhou-20+crew&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2025-11-27-baikonur-pad-damage
   date: 2025-11-27
@@ -3654,7 +3769,7 @@
       width: 2400
       height: 1600
       caption: Models of China's Long March rockets at Zhuhai Aerospace Land, with the Long March 10 at far right (2024).
-      note: "Model."
+      note: Model.
       picked_by: claude
       selected: true
     - ref: wanted:lm10b-net
@@ -3662,6 +3777,12 @@
       subject: craft
       wanted: The booster hanging in the net on its recovery ship, and the launch from Wenchang (CASC; check terms)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Long_March_10"
+      selected: false
+    - ref: wanted:recovery-team
+      type: image
+      subject: people
+      wanted: The recovery team on the ship, or cheering as the stage hung in the net
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Long+March+10B&title=Special:MediaSearch&type=image ; CASC and Xinhua photos (check terms)"
       selected: false
 
 - id: 2026-08-30-roman-telescope
@@ -3763,6 +3884,18 @@
       wanted: Roman's first pictures from December 2026, above all the billion-pixel Carina Nebula, and Nancy Grace Roman herself, NASA's first chief astronomer
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Nancy%20Grace%20Roman"
       selected: false
+    - ref: wanted:nancy-grace-roman
+      type: image
+      subject: people
+      wanted: Nancy Grace Roman, the mother of Hubble
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Nancy%20Grace%20Roman"
+      selected: false
+    - ref: wanted:benford
+      type: image
+      subject: people
+      wanted: Dominic Benford, who ran off the broadcast set to see it go
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Dominic%20Benford"
+      selected: false
 
 - id: 2026-10-30-suncatcher-haiku
   date: 2026-10-30
@@ -3807,6 +3940,13 @@
     Added 2026-12-20 with the future events (Kalin). NPR says 15 minutes at a time, TechCrunch
     about 20; TechCrunch's correction says one of the four TPUs runs at a time. Next: two linked
     satellites in 2027 (future-orbital-data-centers).
+  media:
+    - ref: wanted:suncatcher-team
+      type: image
+      subject: people
+      wanted: Travis Beals and the Suncatcher team
+      where: Google press photos (ask); nothing free on Commons
+      selected: false
 
 - id: 2026-11-14-starship-ship-catch
   date: 2026-11-14
@@ -3860,6 +4000,12 @@
       subject: craft
       wanted: The ship held in the tower's arms after coming back from orbit, the reentry glow, the crowds at Starbase
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starship+ship+catch&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:catch-crowd
+      type: image
+      subject: people
+      wanted: SpaceX's workers outside, watching it drop through the clouds, or the crowds beyond the fence
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=SpaceX+employees&title=Special:MediaSearch&type=image ; Nothing free of that night turned up; SpaceX photos need permission"
       selected: false
 
 - id: 2026-11-18-voyager-1-light-day
@@ -4171,6 +4317,12 @@
       wanted: Hera's pictures of the flattened face of Dimorphos and its stadium-sized crater, unveiled on 25 November 2026, and the team at ESOC with Patrick Michel and Ian Carnelli (ESA, mostly CC BY-SA 3.0 IGO)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Hera_(spacecraft)"
       selected: false
+    - ref: wanted:patrick-michel
+      type: image
+      subject: people
+      wanted: Patrick Michel, the mission's chief scientist
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Patrick+Michel+astronomer&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 2026-11-25-shenzhou-24-pakistan
   date: 2026-11-25
@@ -4321,3 +4473,9 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:asteroid-finders
+      type: image
+      subject: people
+      wanted: The Tianwen-2 team, or the astronomers in Hawaii who found the asteroid and helped name it
+      where: CNSA and Xinhua photos (check terms) ; University of Hawaii Institute for Astronomy (ask); nothing free on Commons
+      selected: false

@@ -297,6 +297,12 @@
       wanted: The Blossom capsule that carried the flies and seeds, ejected from the V-2 and brought down by parachute, or its recovery in the desert
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Blossom+capsule+V-2&title=Special:MediaSearch&type=image ; NASA history, Animals in Space: https://history.nasa.gov/animals.html"
       selected: false
+    - ref: wanted:v2-team
+      type: image
+      subject: people
+      wanted: Soldiers and scientists with a rocket at White Sands in 1946–47, or Ernst Krause of the Naval Research Laboratory, quoted on the page
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=V-2+White+Sands+1946&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=V-2%20White%20Sands ; White Sands Missile Range Museum (U.S. Army photos; ask)"
+      selected: false
 
 - id: 1949-02-24-bumper-5
   date: 1949-02-24
@@ -474,4 +480,10 @@
       subject: other
       wanted: Albert II being fitted into his capsule, or James Henry and David Simons with the monkeys at Holloman and White Sands
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Albert+monkey+V-2&title=Special:MediaSearch&type=image ; NASA history, Animals in Space: https://history.nasa.gov/animals.html"
+      selected: false
+    - ref: wanted:david-simons
+      type: image
+      subject: people
+      wanted: David Simons, the Air Force doctor who sent the Alberts up, on his own balloon flight in 1957
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=David+Simons+Manhigh&title=Special:MediaSearch&type=image"
       selected: false

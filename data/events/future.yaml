@@ -87,6 +87,12 @@
       caption: Super Heavy Booster 24, the first to reach Florida, moves to Launch Complex 39A at Kennedy Space Center on 17 December 2026.
       picked_by: claude
       selected: true
+    - ref: wanted:romanenko-grechko
+      type: image
+      subject: people
+      wanted: Yuri Romanenko and Georgi Grechko, who took the first delivery of fuel in orbit, in 1978
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Grechko+Romanenko&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-haven-1
   date: 2027-01-01
@@ -834,6 +840,12 @@
       wanted: A real orbital computing satellite, such as Starcloud-1 with its H100 module or Google's Suncatcher prototype built with Planet
       where: "Starcloud and Google or Planet press pictures (ask): https://www.starcloud.com ; https://research.google/blog/"
       selected: false
+    - ref: wanted:data-center-people
+      type: image
+      subject: people
+      wanted: Technicians in a data center on the ground, the work that would move to orbit
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=data+center+technician&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-uncrewed-moon-landings
   date: 2027-10-01
@@ -911,6 +923,12 @@
       caption: NASA's plan for a landing with Blue Origin's Blue Moon Mark 2, released in October 2026.
       picked_by: claude
       selected: true
+    - ref: wanted:wheelock-whitson
+      type: image
+      subject: people
+      wanted: Doug Wheelock and Peggy Whitson in new spacesuits, trying out a full-size model of Starship's lunar airlock in 2024
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Astronauts%20Practice%20Next%20Giant%20Leap"
+      selected: false
 
 - id: future-artemis-iv
   date: 2028-01-01
@@ -1100,6 +1118,18 @@
       caption: The first of the electric thrusters built for the module, delivered to NASA Glenn in 2025. On SR-1 Freedom a nuclear reactor will power them.
       picked_by: claude
       selected: true
+    - ref: wanted:ingenuity-team
+      type: image
+      subject: people
+      wanted: JPL's Ingenuity team, whose Mars helicopter came before the ones SR-1 would carry
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ingenuity%20team"
+      selected: false
+    - ref: wanted:thruster-engineers
+      type: image
+      subject: people
+      wanted: Engineers at NASA Glenn testing a big electric thruster
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Power%20and%20Propulsion%20Element%20engineers"
+      selected: false
 
 - id: future-first-starship-to-mars
   date: 2028-10-01
@@ -1303,9 +1333,15 @@
       width: 826
       height: 485
       caption: Apophis in infrared, seen by ESA's Herschel space observatory in January 2013.
+      note: "Unselected 2026-12-20: three tiny color squares, not much to look at, and ESA's terms unchecked."
       picked_by: claude
       selected: false
-      note: "Unselected 2026-12-20: three tiny color squares, not much to look at, and ESA's terms unchecked."
+    - ref: wanted:sky-watchers
+      type: image
+      subject: people
+      wanted: People out under the stars, as millions will be that night
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=stargazing+people+night+sky&title=Special:MediaSearch&type=image ; University of Hawaii (ask) for David Tholen, who helped find and name it"
+      selected: false
 
 - id: future-psyche-arrives
   date: 2029-08-01
@@ -1455,9 +1491,15 @@
       width: 3000
       height: 2250
       caption: A fission surface power test unit at NASA Glenn, part of decades of work toward a reactor on the Moon.
+      note: "Unselected 2026-12-20: it shows a named technician (people shots are Kalin's to pick)."
       picked_by: claude
       selected: false
-      note: "Unselected 2026-12-20: it shows a named technician (people shots are Kalin's to pick)."
+    - ref: wanted:krusty-people
+      type: image
+      subject: people
+      wanted: The engineers with KRUSTY, the little test reactor, or with NASA Glenn's lunar power unit
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=fission%20surface%20power ; Commons: https://commons.wikimedia.org/w/index.php?search=Kilopower&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-china-moonwalk
   date: 2030-01-01
@@ -1654,6 +1696,12 @@
       caption: Europa's cracked ice up close, from a Juno flyby, released in 2023.
       picked_by: claude
       selected: true
+    - ref: wanted:clipper-engineers
+      type: image
+      subject: people
+      wanted: Engineers building Europa Clipper
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Europa%20Clipper%20clean%20room"
+      selected: false
 
 - id: future-iss-deorbit
   date: 2030-10-01
@@ -1714,6 +1762,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:cupola
+      type: image
+      subject: people
+      wanted: An astronaut looking down at Earth from the cupola
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=cupola%20astronaut%20Earth"
+      selected: false
 
 - id: future-mmx-phobos-samples
   date: 2031-01-01
@@ -1824,6 +1878,12 @@
       subject: craft
       wanted: MMX's launch on an H3 rocket from Tanegashima, 20 October 2026, and the team at the launch
       where: "JAXA Digital Archives (JAXA asks for an application before use): https://jda.jaxa.jp ; ISAS gallery (Government of Japan terms): https://isas-gallery.jp/tag/mmx"
+      selected: false
+    - ref: wanted:idefix-team
+      type: image
+      subject: people
+      wanted: The German and French engineers with Idefix, the rover
+      where: "DLR's pictures (CC BY-NC-ND 3.0) and CNES (ask) ; Commons: https://commons.wikimedia.org/w/index.php?search=Idefix+rover+DLR&title=Special:MediaSearch&type=image ; Commons has the rover but no people"
       selected: false
 
 - id: future-tianwen-3
@@ -2208,6 +2268,18 @@
       caption: The tiny thrusters that kept LISA Pathfinder flying around its floating test masses without touching them.
       picked_by: claude
       selected: true
+    - ref: wanted:pathfinder-team
+      type: image
+      subject: people
+      wanted: The LISA Pathfinder launch team at ESA's control center
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=LISA+Pathfinder+launch+team&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:danzmann
+      type: image
+      subject: people
+      wanted: Karsten Danzmann, one of the leaders of the search for these waves
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Karsten+Danzmann&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-newathena
   date: 2039-01-01
@@ -2529,6 +2601,18 @@
       wanted: ADRAS-J's close-up of the spent H-IIA upper stage (2024)
       where: "Astroscale (ask; its pictures aren't free to reuse): https://www.astroscale.com/en/missions/adras-j ; Commons: https://commons.wikimedia.org/w/index.php?search=ADRAS-J&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: wanted:debris-trackers
+      type: image
+      subject: people
+      wanted: The people who watch for collisions, at their screens
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Combined+Space+Operations+Center+operators&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:kessler
+      type: image
+      subject: people
+      wanted: Donald Kessler, who saw it coming
+      where: NASA's Orbital Debris Program Office (ask); nothing free on Commons
+      selected: false
 
 # ------------------------------------------------------------------ Someday
 
@@ -2609,6 +2693,12 @@
       caption: An artist's idea of PROMISE, a nuclear-powered rover NASA is developing to explore the south pole, 2026.
       picked_by: claude
       selected: true
+    - ref: wanted:colaprete
+      type: image
+      subject: people
+      wanted: Anthony Colaprete and the LCROSS team, who found the water
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Colaprete%20LCROSS"
+      selected: false
 
 - id: future-asteroid-mining
   future:
@@ -2775,6 +2865,18 @@
       caption: Wernher von Braun's 1952 wheel-shaped space station, spinning to give its crew gravity.
       picked_by: claude
       selected: true
+    - ref: wanted:conrad-gordon
+      type: image
+      subject: people
+      wanted: Pete Conrad and Dick Gordon, who first made a little gravity by spinning, showing reporters how the tether worked
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Agena%20tether ; NASA Images (public domain): https://images.nasa.gov/search?q=Gemini%2011%20Conrad%20Gordon"
+      selected: false
+    - ref: wanted:skylab-crew
+      type: image
+      subject: people
+      wanted: The first Skylab crew, who ran laps around the lockers
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Skylab%202%20crew"
+      selected: false
 
 - id: future-space-solar-power
   future:
@@ -3150,6 +3252,18 @@
       caption: Artist John J. Olson's idea of a base on Mars, 1992.
       picked_by: claude
       selected: true
+    - ref: wanted:chapea-crew
+      type: image
+      subject: people
+      wanted: The crews who lived for a year in NASA's pretend Mars house in Houston, down to the haircuts
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=CHAPEA%20crew"
+      selected: false
+    - ref: wanted:von-braun-disney
+      type: image
+      subject: people
+      wanted: Wernher von Braun with Walt Disney in 1954
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=von%20Braun%20Walt%20Disney"
+      selected: false
 
 - id: future-oneill-cylinders
   future:
@@ -3323,6 +3437,18 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:artsutanov-pearson
+      type: image
+      subject: people
+      wanted: Yuri Artsutanov and Jerome Pearson, who each thought of it alone, together in 2006
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Artsutanov&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:clarke
+      type: image
+      subject: people
+      wanted: Arthur C. Clarke, who made it famous
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Arthur+C.+Clarke&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-solar-lens-telescope
   future:
@@ -3389,6 +3515,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:maccone-drake
+      type: image
+      subject: people
+      wanted: Claudio Maccone, who has pushed for it for decades, or Frank Drake, who told him about it
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Claudio+Maccone&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Frank+Drake&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-interstellar-probe
   future:
@@ -3454,6 +3586,18 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:milner-hawking
+      type: image
+      subject: people
+      wanted: Yuri Milner or Stephen Hawking, who announced Starshot together
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuri+Milner&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Stephen+Hawking&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:jemison
+      type: image
+      subject: people
+      wanted: Mae Jemison, who leads the 100 Year Starship project
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mae+Jemison&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Mae%20Jemison"
+      selected: false
 
 - id: future-terraforming-mars
   future:
@@ -3529,6 +3673,12 @@
       caption: The edge of Mars's north polar cap, photographed by Mars Global Surveyor in 2000. Its ice holds some of the carbon dioxide terraformers hoped to release.
       picked_by: claude
       selected: true
+    - ref: wanted:sagan-jakosky
+      type: image
+      subject: people
+      wanted: Carl Sagan, who worked out how it might be done, or Bruce Jakosky, who showed how much air Mars has lost
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Carl+Sagan+Viking&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Bruce%20Jakosky"
+      selected: false
 
 - id: future-generation-ship
   future:
@@ -3642,6 +3792,12 @@
       wanted: Robert Goddard's 1918 manuscript "The Ultimate Migration" or its envelope
       where: "Clark University Archives, Robert H. Goddard Collection (ask): https://www.clarku.edu/research/archives-and-special-collections/"
       selected: false
+    - ref: wanted:goddard
+      type: image
+      subject: people
+      wanted: Robert Goddard, who imagined the sleeping pilot, at work
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=Goddard%20Roswell ; Commons: https://commons.wikimedia.org/w/index.php?search=Robert+H.+Goddard&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-star-lifting
   future:
@@ -3713,6 +3869,12 @@
       hero: true
       picked_by: claude
       selected: true
+    - ref: wanted:criswell
+      type: image
+      subject: people
+      wanted: David Criswell. NASA's one photo is a 1996 signing at the University of Houston; check that he's in it
+      where: "NASA Images (public domain): https://images.nasa.gov/search?q=David%20Criswell ; University of Houston (ask)"
+      selected: false
 
 # ------------------------------------------------------------------ The far future
 
@@ -3795,6 +3957,18 @@
       caption: The Sun on 21 June 2010, seen by NASA's Solar Dynamics Observatory.
       picked_by: claude
       selected: true
+    - ref: wanted:tsiolkovsky-family
+      type: image
+      subject: people
+      wanted: Konstantin Tsiolkovsky with his family or at work
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Konstantin+Tsiolkovsky&title=Special:MediaSearch&type=image"
+      selected: false
+    - ref: wanted:laughlin
+      type: image
+      subject: people
+      wanted: Greg Laughlin, one of the three who worked out how to move the Earth
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Gregory+Laughlin&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: future-settling-the-galaxy
   future:
@@ -3872,6 +4046,12 @@
       width: 4096
       height: 2048
       caption: The crowded center of the Milky Way in infrared, from NASA's Spitzer Space Telescope, 2013.
+      note: "Unselected 2026-12-20: a diagram more than a picture, and possibly ESA art."
       picked_by: claude
       selected: false
-      note: "Unselected 2026-12-20: a diagram more than a picture, and possibly ESA art."
+    - ref: wanted:fermi
+      type: image
+      subject: people
+      wanted: Enrico Fermi at Los Alamos, where he asked where everybody is
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Enrico+Fermi+Los+Alamos&title=Special:MediaSearch&type=image"
+      selected: false
