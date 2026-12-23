@@ -736,3 +736,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > can you update the videos so that youtube and the newsreels are shown in the same section and handled as consistently as possible between them. let's update the max number of total videos per event to 6
 
 > while you're in there, you can remove the "Picked for this event. Videos play from YouTube." text. and change "watch" to "videos"
+
+## 2026-12-23: Fifth batch of pictures
+
+> here's some more images to add
+
+(An edit-mode batch: 37 edits on 28 pages, with two notes: make the Gagarin portrait and the Kennedy signing the lead pictures.)

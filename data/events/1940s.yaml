@@ -97,7 +97,16 @@
       subject: people
       wanted: The German rocket team's group photo at Fort Bliss, Texas, in 1946 (104 men, von Braun among them)
       where: "Commons (public domain): https://commons.wikimedia.org/wiki/File:Project_Paperclip_Team_at_Fort_Bliss.jpg ; NASA Images: https://images.nasa.gov/details/8915531"
-      selected: false
+      url: https://images-assets.nasa.gov/image/8915531/8915531~orig.jpg
+      source_page: https://images.nasa.gov/details/8915531
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1310
+      caption: "The German rocket team at Fort Bliss, Texas: more than 100 engineers from Peenemünde now working for the U.S. Army, Wernher von Braun among them. 1946."
+      note: Kalin's pick, from edit mode. He pasted it under the 1947 fruit flies; it is the shot this page was waiting for, so it is on both (nasa:8915531).
+      selected: true
 
 - id: 1946-05-10-v2-cosmic-radiation
   date: 1946-05-10
@@ -302,7 +311,68 @@
       subject: people
       wanted: Soldiers and scientists with a rocket at White Sands in 1946–47, or Ernst Krause of the Naval Research Laboratory, quoted on the page
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=V-2+White+Sands+1946&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=V-2%20White%20Sands ; White Sands Missile Range Museum (U.S. Army photos; ask)"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Four_men_at_White_Sands_in_1946_with_a_WAC_Corporal_booster_rocket_293-417.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Four_men_at_White_Sands_in_1946_with_a_WAC_Corporal_booster_rocket_293-417.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 640
+      height: 490
+      caption: Four men and a small WAC Corporal rocket at White Sands, in an open shed with signs reading "Eng. Design" and "Assembly Plant." 21 May 1946.
+      note: Kalin's pick, from edit mode. A JPL rocket at the same range the summer before the flies, not their V-2. 640 px wide, so web only (commons:Four men at White Sands in 1946 with a WAC Corporal booster rocket 293-417.jpg).
+      selected: true
+    - ref: commons:ARMY BLOCKHOUSE, LAUNCH COMPLEX 33- INTERIOR, LOOKING NORTHWEST - White Sands Missile Range, V-2 Rocket Facilities, Near Headquarters Area, White Sands, Dona Ana County, NM HAER NM,7-ALMOG.V,1-B-11.tif
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/ARMY_BLOCKHOUSE%2C_LAUNCH_COMPLEX_33-_INTERIOR%2C_LOOKING_NORTHWEST_-_White_Sands_Missile_Range%2C_V-2_Rocket_Facilities%2C_Near_Headquarters_Area%2C_White_Sands%2C_Dona_Ana_County%2C_NM_HAER_NM%2C7-ALMOG.V%2C1-B-11.tif
+      source_page: https://commons.wikimedia.org/wiki/File:ARMY_BLOCKHOUSE,_LAUNCH_COMPLEX_33-_INTERIOR,_LOOKING_NORTHWEST_-_White_Sands_Missile_Range,_V-2_Rocket_Facilities,_Near_Headquarters_Area,_White_Sands,_Dona_Ana_County,_NM_HAER_NM,7-ALMOG.V,1-B-11.tif
+      credit: Historic American Engineering Record / Library of Congress
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NPS"
+      width: 5000
+      height: 3980
+      caption: Inside the blockhouse at White Sands' Launch Complex 33, built to shelter the crews who fired the V-2s. Photographed decades later, with newer equipment.
+      note: Kalin's pick, from edit mode. Photographed for the Historic American Engineering Record, which gives no date; the consoles are newer than the V-2s.
+      selected: true
+    - ref: commons:ARMY BLOCKHOUSE, LAUNCH COMPLEX 33- INTERIOR, LOOKING NORTHEAST - White Sands Missile Range, V-2 Rocket Facilities, Near Headquarters Area, White Sands, Dona Ana County, NM HAER NM,7-ALMOG.V,1-B-10.tif
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f5/ARMY_BLOCKHOUSE%2C_LAUNCH_COMPLEX_33-_INTERIOR%2C_LOOKING_NORTHEAST_-_White_Sands_Missile_Range%2C_V-2_Rocket_Facilities%2C_Near_Headquarters_Area%2C_White_Sands%2C_Dona_Ana_County%2C_NM_HAER_NM%2C7-ALMOG.V%2C1-B-10.tif
+      source_page: https://commons.wikimedia.org/wiki/File:ARMY_BLOCKHOUSE,_LAUNCH_COMPLEX_33-_INTERIOR,_LOOKING_NORTHEAST_-_White_Sands_Missile_Range,_V-2_Rocket_Facilities,_Near_Headquarters_Area,_White_Sands,_Dona_Ana_County,_NM_HAER_NM,7-ALMOG.V,1-B-10.tif
+      credit: Historic American Engineering Record / Library of Congress
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NPS"
+      width: 5000
+      height: 3997
+      caption: The other side of the control room, with the operators' curved desk.
+      note: Kalin's pick, from edit mode. Photographed for the Historic American Engineering Record, which gives no date; the consoles are newer than the V-2s.
+      selected: true
+    - ref: nasa:8915531
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8915531/8915531~orig.jpg
+      source_page: https://images.nasa.gov/details/8915531
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1310
+      caption: The German rocket engineers at Fort Bliss, Texas, who helped the U.S. Army fly its captured V-2s at White Sands. 1946.
+      note: Kalin's pick, from edit mode. Also on the 1945 page about their surrender.
+      selected: true
+    - ref: commons:Part of Rockt.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Part_of_Rockt.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Part_of_Rockt.jpg
+      credit: Devinda Vimesh
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 1912
+      height: 3228
+      caption: "A labeled cutaway of a V-2: fuel and oxygen tanks in the middle, the engine at the bottom."
+      note: Kalin's pick, from edit mode. Uploaded to Commons as "parts of a model rocket" and as the uploader's own work, but the drawing under the labels looks like the well-known V-2 cutaway.
+      selected: true
 
 - id: 1949-02-24-bumper-5
   date: 1949-02-24
@@ -391,7 +461,16 @@
       subject: people
       wanted: The Bumper team (JPL and the German group at White Sands), or the 1950 search party that found the wreckage
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bumper%20WAC ; JPL history"
-      selected: false
+      url: https://images-assets.nasa.gov/image/KSC00pp0972/KSC00pp0972~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC00pp0972
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2670
+      height: 1994
+      caption: Members of a later Bumper team with a model of their rocket. They launched Bumper 8 from Cape Canaveral in 1950, and met there again 50 years later. 24 July 2000.
+      note: Kalin's pick, from edit mode. The Bumper 8 team, not Bumper 5's; also on the Cape Canaveral page (nasa:KSC00pp0972).
+      selected: true
 
 - id: 1949-06-14-albert-ii
   date: 1949-06-14
@@ -487,4 +566,26 @@
       subject: people
       wanted: David Simons, the Air Force doctor who sent the Alberts up, on his own balloon flight in 1957
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=David+Simons+Manhigh&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Maj._David_Simons_self-photograph.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Maj._David_Simons_self-photograph.JPG
+      credit: U.S. Air Force/David G. Simons
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1800
+      height: 1430
+      caption: David Simons photographs himself near the top of his Manhigh II balloon flight, above 100,000 feet. 19 August 1957.
+      note: Kalin's pick, from edit mode (commons:Maj. David Simons self-photograph.JPG).
+      selected: true
+    - ref: commons:Simons experienced isolation in space.JPG
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/34/Simons_experienced_isolation_in_space.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Simons_experienced_isolation_in_space.JPG
+      credit: U.S. Air Force / New Mexico Museum of Space History
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 2406
+      height: 2934
+      caption: Simons sealed in the Manhigh II capsule, where he spent 11 hours before the balloon even left the ground. August 1957.
+      note: Kalin's pick, from edit mode. Signed print from the New Mexico Museum of Space History.
+      selected: true

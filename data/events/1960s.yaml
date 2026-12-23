@@ -103,6 +103,7 @@
       height: 760
       caption: A television picture of Earth from TIROS-1, April 1960.
       note: Kalin's pick from the image map. Small (589×760).
+      hero: true
       selected: true
     - ref: commons:Celebrating 60 Years of the World’s First Weather Satellite (NESDIS 2020-03-31 TIROS-image).png
       type: image
@@ -142,7 +143,16 @@
       subject: people
       wanted: Eisenhower and NASA's Keith Glennan looking at the first pictures of clouds from space
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=TIROS+Eisenhower&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/46/President_Eisenhower_and_NASA_Administrator_Glennan_examine_photographs_taken_by_TIROS-1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_NASA_Administrator_Glennan_examine_photographs_taken_by_TIROS-1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 504
+      height: 401
+      caption: President Eisenhower and NASA administrator Keith Glennan look over pictures from TIROS-1. April 1960.
+      note: Kalin's pick, from edit mode. 504 px wide, so web only (commons:President Eisenhower and NASA Administrator Glennan examine photographs taken by TIROS-1.jpg).
+      selected: true
 
 - id: 1960-04-13-transit-1b
   date: 1960-04-13
@@ -278,6 +288,22 @@
       caption: President Eisenhower inspects the capsule recovered from Discoverer 13, 15 August 1960.
       note: Kalin's pick from the image map. Small (504×396).
       selected: true
+    - ref: archive:1960-08-15_space_triumph
+      type: video
+      subject: other
+      url: https://archive.org/details/1960-08-15_space_triumph
+      source_page: https://archive.org/details/1960-08-15_space_triumph
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      width: 640
+      height: 480
+      duration: 217
+      end: "1:32"
+      still: https://archive.org/download/1960-08-15_space_triumph/1960-08-15_space_triumph.thumbs/1960-08-15_space_triumph_000090.jpg
+      caption: "Universal Newsreel: the recovered capsule and its flag are presented to President Eisenhower. 15 August 1960."
+      note: Kalin's pick, from edit mode. His link was the thumbnail; this is the film. Ends before the Echo 1 story that follows.
+      selected: true
 
 - id: 1960-08-12-echo-1
   date: 1960-08-12
@@ -327,7 +353,7 @@
       credit: NASA/NACA, Taub
       license: public-domain
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
-      caption: A 100-foot Echo balloon inflated in a hangar during tests at Langley. 1958.
+      caption: A 100-foot Echo balloon inflated in a hangar at Weeksville, North Carolina, during tests by NASA's Langley center. 1958.
       hero: true
       picked_by: claude
       selected: true
@@ -376,7 +402,81 @@
       subject: people
       wanted: People watching Echo cross the night sky, or the engineers who built it
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Echo%201%20satellite"
-      selected: false
+      url: https://images-assets.nasa.gov/image/LRC-1958-B701_P-03603/LRC-1958-B701_P-03603~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1958-B701_P-03603
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4250
+      height: 3073
+      caption: Langley engineers Edwin Kilgore, center, and Norman Crabill, right, peek inside the balloon with a colleague during inflation tests at Weeksville, North Carolina. August 1958.
+      note: Kalin's pick, from edit mode (nasa:LRC-1958-B701_P-03603).
+      selected: true
+    - ref: nasa:LRC-1958-B701_P-03598
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-1958-B701_P-03598/LRC-1958-B701_P-03598~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1958-B701_P-03598
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8000
+      height: 10267
+      caption: The empty balloon hangs from the hangar roof at Weeksville, North Carolina, ready to be inflated. August 1958.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:LRC-1958-B701_P-03600
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/LRC-1958-B701_P-03600/LRC-1958-B701_P-03600~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1958-B701_P-03600
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8000
+      height: 10284
+      caption: Half inflated, the balloon towers over two men at its base. August 1958.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:LRC-1960-B701_P-04054
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-1960-B701_P-04054/LRC-1960-B701_P-04054~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1960-B701_P-04054
+      credit: NASA, Taub
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3810
+      height: 2727
+      caption: Technicians with the folded balloon during packing tests. May 1960.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:LRC-1960-B701_P-04081
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-1960-B701_P-04081/LRC-1960-B701_P-04081~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1960-B701_P-04081
+      credit: NASA, Taub and Cross
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3040
+      height: 3847
+      caption: Technicians pleat the balloon into one long strip so it can be packed. May 1960.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:LRC-1958-B701_P-03468
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/LRC-1958-B701_P-03468/LRC-1958-B701_P-03468~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1958-B701_P-03468
+      credit: NASA/NACA, Taub
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6000
+      height: 4800
+      caption: The 100-foot balloon looks small in the giant hangar at Weeksville, North Carolina. August 1958.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1960-08-19-belka-and-strelka
   date: 1960-08-19
@@ -552,13 +652,23 @@
       height: 141
       caption: The launch pad during the Nedelin disaster, 24 October 1960.
       note: Kalin's pick from the image map. Tiny (194×141) and of unknown origin; Commons calls it public domain only because of its age. Check what it shows before captioning.
+      hero: true
       selected: true
     - ref: wanted:nedelin
       type: image
       subject: people
       wanted: Marshal Mitrofan Nedelin, or people at the memorial to the dead at Baikonur
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mitrofan+Nedelin&title=Special:MediaSearch&type=image ; RussianSpaceWeb (ask; not checked): https://www.russianspaceweb.com/r16_disaster.html"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Mitrofan_Nedelin.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mitrofan_Nedelin.jpg
+      credit: Mil.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 170
+      height: 223
+      caption: Marshal Mitrofan Nedelin, who pushed to launch on schedule and died in the explosion.
+      note: Kalin's pick, from edit mode. Tiny (170 px wide), so web only, and not the lead (commons:Mitrofan Nedelin.jpg).
+      selected: true
 
 - id: 1961-01-31-ham
   date: 1961-01-31
@@ -655,6 +765,19 @@
       note: Crowd shot
       picked_by: claude
       selected: true
+    - ref: commons:Ham the chimp (cropped).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Ham_the_chimp_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ham_the_chimp_(cropped).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1066
+      height: 1897
+      caption: Ham strapped into his flight couch before the launch. 31 January 1961.
+      note: Kalin's pick, from edit mode. He pasted it under Albert II, but it shows Ham, so it is here.
+      selected: true
 
 - id: 1961-02-22-hector-the-rat
   date: 1961-02-22
@@ -735,6 +858,45 @@
       wanted: The French doctors with one of the rats, or the crew who flew the Véronique rocket from Hammaguir in the Sahara
       where: "ImagesDéfense, the French military's photo archive (ask; not checked): https://imagesdefense.gouv.fr/ ; Commons: https://commons.wikimedia.org/w/index.php?search=V%C3%A9ronique+rocket&title=Special:MediaSearch&type=image ; Commons has the rocket but no people"
       selected: false
+    - ref: commons:Véronique rocket habitat @ Musée du Service de Santé des Armées @ Val-de-Grâce @ Paris (32732123665).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/V%C3%A9ronique_rocket_habitat_%40_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_%40_Val-de-Gr%C3%A2ce_%40_Paris_%2832732123665%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:V%C3%A9ronique_rocket_habitat_@_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_@_Val-de-Gr%C3%A2ce_@_Paris_(32732123665).jpg
+      credit: Guilhem Vellut from Paris, France
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0"
+      width: 3648
+      height: 5472
+      caption: The opened nose of a Véronique rocket, with the compartment for its animal passenger, at the French military medical museum in Paris. 2017.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Fusée VERONIQUE (8727147868).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Fus%C3%A9e_VERONIQUE_%288727147868%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fus%C3%A9e_VERONIQUE_(8727147868).jpg
+      credit: Eric Salard
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-1996, PD-1996-text"
+      width: 618
+      height: 960
+      caption: Crews ready a Véronique-AGI, the type of rocket that carried Hector, in the Algerian Sahara. About 1962.
+      note: Kalin's pick, from edit mode. Commons places it at Reggane; the Véroniques flew from Hammaguir. The French doctors are still to find.
+      selected: true
+    - ref: commons:Véronique-R-rocket-1950.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5b/V%C3%A9ronique-R-rocket-1950.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:V%C3%A9ronique-R-rocket-1950.jpg
+      credit: Unknown author Unknown author
+      license: CC0
+      license_note: "Commons: CC0"
+      width: 800
+      height: 428
+      caption: An early Véronique is moved by forklift, about ten years before Hector flew.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1961-03-23-valentin-bondarenko
   date: 1961-03-23
@@ -784,7 +946,6 @@
       width: 4608
       height: 3456
       caption: Bondarenko's grave in a city cemetery in Kharkiv, Ukraine, the city where he was born. 2013.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Пам’ятний знак на могилі космонавта Бондаренко В.В.jpg
@@ -819,7 +980,17 @@
       subject: people
       wanted: Bondarenko himself, or with the first cosmonaut group (his name was kept secret until 1986)
       where: "Commons (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Valentin_Bondarenko.jpg ; Category: https://commons.wikimedia.org/wiki/Category:Valentin_Bondarenko"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/44/Valentin_Bondarenko.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Valentin_Bondarenko.jpg
+      credit: Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 1275
+      height: 1925
+      caption: Valentin Bondarenko, the youngest of the first cosmonauts.
+      note: Kalin's pick, from edit mode (commons:Valentin Bondarenko.jpg).
+      hero: true
+      selected: true
 
 - id: 1961-04-12-gagarin-vostok-1
   date: 1961-04-12
@@ -887,7 +1058,6 @@
       height: 1536
       caption: The real Vostok 1 capsule, scorched by reentry, at the RKK Energia museum near Moscow.
       note: The only free photo of the actual capsule found; 1024 px, so web and PDF only.
-      hero: true
       selected: true
     - ref: commons:Vostok-1-musee-du-Bourget-P.jpg
       type: image
@@ -992,6 +1162,7 @@
       height: 2767
       caption: Gagarin at a press conference on his visit to Finland, 1961.
       note: Kalin's pick from the image map.
+      hero: true
       selected: true
     - ref: web:futurecdn-oPokc4
       type: image
@@ -1344,13 +1515,100 @@
       subject: people
       wanted: Grissom in his suit before the flight, or being pulled from the water
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Grissom%20Mercury"
-      selected: false
+      url: https://images-assets.nasa.gov/image/9801799/9801799~orig.jpg
+      source_page: https://images.nasa.gov/details/9801799
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 865
+      height: 1170
+      caption: Gus Grissom in his spacesuit before the flight. July 1961.
+      note: Kalin's pick, from edit mode (nasa:9801799).
+      selected: true
     - ref: wanted:recovered-1999
       type: image
       subject: craft
       wanted: Liberty Bell 7 raised from the seafloor in 1999, now at the Cosmosphere in Kansas
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Liberty_Bell_7"
       selected: false
+    - ref: commons:Grissom talks to backup John Glenn before launch 61-MR4-72.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/82/Grissom_talks_to_backup_John_Glenn_before_launch_61-MR4-72.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Grissom_talks_to_backup_John_Glenn_before_launch_61-MR4-72.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2447
+      height: 2048
+      caption: Grissom talks with his backup, John Glenn, beside Liberty Bell 7 before a launch attempt that was called off for weather. 19 July 1961.
+      note: Kalin's pick, from edit mode. Pasted under the 1999 recovery, which it does not show, so that shot is still open.
+      selected: true
+    - ref: nasa:S61-02819
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S61-02819/S61-02819~orig.jpg
+      source_page: https://images.nasa.gov/details/S61-02819
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2465
+      caption: A Marine helicopter lifts Grissom out of the Atlantic. 21 July 1961.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s61-03885
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s61-03885/s61-03885~orig.jpg
+      source_page: https://images.nasa.gov/details/s61-03885
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3724
+      height: 4686
+      caption: Grissom beside a mockup of the capsule, on a ship taking him to practice getting out in the water. 26 April 1961.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s61-03893
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s61-03893/s61-03893~orig.jpg
+      source_page: https://images.nasa.gov/details/s61-03893
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3692
+      height: 4701
+      caption: Grissom, right, during the same escape training. 26 April 1961.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S61-01490
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S61-01490/S61-01490~orig.jpg
+      source_page: https://images.nasa.gov/details/S61-01490
+      credit: NASA/N/A
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Grissom in his new spacesuit, holding his helmet. 4 April 1961.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:6104986
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6104986/6104986~orig.jpg
+      source_page: https://images.nasa.gov/details/6104986
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2316
+      caption: Officials and astronauts, Grissom and Wally Schirra among them, beside a Mercury-Redstone booster at Marshall Space Flight Center in Alabama.
+      note: Kalin's pick, from edit mode. NASA also names James Lovell, who only became an astronaut in 1962, so the caption leaves him out. No date.
+      selected: true
 
 - id: 1961-08-06-titov-vostok-2
   date: 1961-08-06
@@ -1399,7 +1657,6 @@
       width: 4016
       height: 6016
       caption: A copy of the Vostok spacecraft at the Technik Museum Speyer, Germany. Titov's ball-shaped cabin, the same as Gagarin's, was his home for 25 hours. 2024.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Address of the Central Committee of the CPSU.jpg
@@ -1433,7 +1690,43 @@
       subject: people
       wanted: Titov in his Vostok suit, or with Gagarin after the flight; and the film he shot of Earth through the window, the first pictures of Earth taken by a person in orbit
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Titov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Gherman_Titov"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/John_F._Kennedy%2C_Gherman_Titov%2C.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_Gherman_Titov,.jpg
+      credit: Cecil Stoughton, White House Photographs
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 1000
+      height: 993
+      caption: Gherman Titov, right, at the White House with President Kennedy and John Glenn. 3 May 1962.
+      note: Kalin's pick, from edit mode. The whole photo behind his link, a 220 px crop (Gherman Titov (1962).jpg) (commons:John F. Kennedy, Gherman Titov,.jpg).
+      hero: true
+      selected: true
+    - ref: commons:Vostok spacecraft.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/Vostok_spacecraft.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vostok_spacecraft.jpg
+      credit: HPH (Wikimedia Commons)
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-3.0-migrated, GFDL"
+      width: 1304
+      height: 942
+      caption: A model of the Vostok spacecraft, its round cabin at the top, at the exhibition "Russia in Space." Frankfurt, 2002.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Polytec DSC02082 (4260383566).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/27/Polytec_DSC02082_%284260383566%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Polytec_DSC02082_(4260383566).jpg
+      credit: Sergey Rodovnichenko from Moscow, Russia
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0"
+      width: 3872
+      height: 2592
+      caption: A Vostok on display at Moscow's Polytechnic Museum. 2010.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1961-11-29-enos-orbit
   date: 1961-11-29
@@ -1478,7 +1771,6 @@
       width: 3257
       height: 4095
       caption: Mercury-Atlas 5 lifts off with Enos aboard. 29 November 1961.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:enos
@@ -1486,13 +1778,58 @@
       subject: other
       wanted: Enos in his couch or after recovery
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=chimpanzee%20Enos ; Commons: https://commons.wikimedia.org/wiki/Category:Enos_(Pan_troglodytes)"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/57/Chimpanzee_Enos_before_the_flight_of_Mercury-Atlas_5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chimpanzee_Enos_before_the_flight_of_Mercury-Atlas_5.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4440
+      height: 3466
+      caption: A handler holds Enos's hands as he lies in his flight couch, ready to go into the capsule. November 1961.
+      note: Kalin's pick, from edit mode. His cropped copy of the same photo is left out (commons:Chimpanzee Enos before the flight of Mercury-Atlas 5.jpg).
+      selected: true
     - ref: wanted:enos-handler
       type: image
       subject: people
       wanted: Enos with his handler before the flight
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Enos+chimpanzee&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/19/Mercury-Atlas_5_Enos_with_handler.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mercury-Atlas_5_Enos_with_handler.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA; restrictions: personality"
+      width: 3407
+      height: 4397
+      caption: Enos in the arms of his handler before the flight. 1961.
+      note: Kalin's pick, from edit mode (commons:Mercury-Atlas 5 Enos with handler.jpg).
+      hero: true
+      selected: true
+    - ref: commons:Chimpanzee Enos.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Chimpanzee_Enos.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chimpanzee_Enos.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3461
+      height: 4379
+      caption: Enos in his spacesuit, held by tethers on his wrists. 1961.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Mercury-Atlas 5 display.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/44/Mercury-Atlas_5_display.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mercury-Atlas_5_display.jpg
+      credit: James E. Scarborough
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3740
+      height: 3168
+      caption: The capsule that carried Enos, now at the Museum of Life and Science in Durham, North Carolina. 2011.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1961-12-12-oscar-1
   date: 1961-12-12
@@ -1661,6 +1998,45 @@
       caption: Glenn in orbit, from the onboard camera.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: nasa:8772554
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8772554/8772554~orig.jpg
+      source_page: https://images.nasa.gov/details/8772554
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2344
+      height: 3000
+      caption: John Glenn in his Mercury spacesuit.
+      note: Kalin's pick, from edit mode. NASA's date, April 1959, is the day the seven were picked, not the photo's.
+      selected: true
+    - ref: nasa:s64-14861
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s64-14861/s64-14861~orig.jpg
+      source_page: https://images.nasa.gov/details/s64-14861
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3553
+      height: 5304
+      caption: Recovery crews and technicians look over Friendship 7, back at Cape Canaveral after the flight. 1962.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-2012-1474
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-2012-1474/KSC-2012-1474~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-2012-1474
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2032
+      height: 3000
+      caption: Glenn, left, and Scott Carpenter talk with people who worked on Mercury, almost 50 years to the day after the flight. 18 February 2012.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1962-03-07-oso-1
   date: 1962-03-07
@@ -1783,6 +2159,19 @@
       wanted: Harold Macmillan, who named it after Shakespeare's sprite, with President Kennedy
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Harold+Macmillan+Kennedy+1962&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Ariel 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/57/Ariel_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ariel_1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 437
+      height: 342
+      caption: An artist's view of Ariel 1 in orbit.
+      note: Kalin's pick, from edit mode. 437 px wide, so web only.
+      selected: true
 
 - id: 1962-07-10-telstar
   date: 1962-07-10
@@ -2074,7 +2463,6 @@
       width: 4122
       height: 4122
       caption: A commercial Telstar satellite leaves Discovery's cargo bay in 1984. The 1962 act set up COMSAT and the private satellite business that grew from it.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:41d-39-0068
@@ -2095,7 +2483,17 @@
       subject: people
       wanted: Kennedy signing the act on 31 August 1962
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Communications+Satellite+Act&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/President_John_F._Kennedy_Signs_Communications_Satellite_Act_of_1962_-_AR7444-E.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_Signs_Communications_Satellite_Act_of_1962_-_AR7444-E.jpg
+      credit: Abbie Rowe, White House Photographs
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1200
+      height: 926
+      caption: President Kennedy signs the act in the Oval Office. 31 August 1962.
+      note: Kalin's pick, from edit mode (commons:President John F. Kennedy Signs Communications Satellite Act of 1962 - AR7444-E.jpg).
+      hero: true
+      selected: true
 
 - id: 1962-09-12-kennedy-rice-speech
   date: 1962-09-12

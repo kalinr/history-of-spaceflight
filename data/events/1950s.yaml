@@ -90,7 +90,16 @@
       subject: people
       wanted: The Bumper 8 launch crew at the Cape in 1950, in or beside the tarpaper blockhouse; NASA also has photos of the surviving crew with a model at the 2000 anniversary
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bumper%208"
-      selected: false
+      url: https://images-assets.nasa.gov/image/KSC00pp0972/KSC00pp0972~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC00pp0972
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2670
+      height: 1994
+      caption: Members of the Bumper 8 launch team with a model of their rocket, at the 50th anniversary of the first launch from Cape Canaveral. 24 July 2000.
+      note: Kalin's pick, from edit mode. He pasted it under Bumper 5; Bumper 8 is this page's launch, so it is on both (nasa:KSC00pp0972).
+      selected: true
 
 - id: 1950-08-31-first-mouse
   date: 1950-08-31
@@ -203,7 +212,16 @@
       subject: people
       wanted: Sergei Korolev with one of the dogs
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Korolev+dog&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Sergey_Korolev_with_dog.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sergey_Korolev_with_dog.jpg
+      credit: Museum of Cosmonautics / Moscow Main Archive (mos.ru)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 3937
+      height: 5659
+      caption: Sergei Korolev with one of the space dogs.
+      note: Kalin's pick, from edit mode. mos.ru (Museum of Cosmonautics / Moscow archive) dates it 5 August 1960; Commons also links it to RIA Novosti image 16565 (commons:Sergey Korolev with dog.jpg).
+      selected: true
     - ref: wanted:dog-team
       type: image
       subject: people
@@ -494,7 +512,16 @@
       subject: people
       wanted: People in October 1957 watching for Sputnik, listening to its beep on the radio, or reading the headlines
       where: Smithsonian Institution Archives on Flickr Commons (search "Moonwatch" or "Sputnik", no known copyright restrictions); Commons search "Sputnik 1957 radio"; news agency photos (AP, Getty) would need permission
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Opvangen_radioseinen_van_Russische_kunstmaan_bij_het_radio-ontvangstcentrum_PTT_%2C_Bestanddeelnr_909-0158.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Opvangen_radioseinen_van_Russische_kunstmaan_bij_het_radio-ontvangstcentrum_PTT_,_Bestanddeelnr_909-0158.jpg
+      credit: Herbert Behrens / Anefo
+      license: CC0
+      license_note: "Commons: CC0"
+      width: 2726
+      height: 2715
+      caption: A radio operator picks up Sputnik's signal at the Dutch telephone service's receiving station in Nederhorst den Berg, four days after the launch. 8 October 1957.
+      note: Kalin's pick, from edit mode (commons:Opvangen radioseinen van Russische kunstmaan bij het radio-ontvangstcentrum PTT , Bestanddeelnr 909-0158.jpg).
+      selected: true
     - ref: commons:Sputnik 1 satellite replica.png
       type: image
       subject: craft
@@ -596,6 +623,19 @@
       wanted: "The people who trained her and said goodbye: Adilya Kotovskaya, Oleg Gazenko or Vladimir Yazdovsky, best of all with a dog"
       where: "Phys.org, 2017 story on Kotovskaya (AFP; needs permission; not checked): https://phys.org/news/2017-11-dog-star-scientist-recalls-laika.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Soviet+space+dogs&title=Special:MediaSearch&type=image ; No free photo of any of the three turned up on Commons"
       selected: false
+    - ref: commons:Posta Romana - 1959 - Laika 120 B.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Posta_Romana_-_1959_-_Laika_120_B.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Posta_Romana_-_1959_-_Laika_120_B.jpg
+      credit: Colectivul Dumitrana
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RO-exempt"
+      width: 811
+      height: 505
+      caption: A Romanian stamp honoring Laika, issued weeks after her flight. December 1957.
+      note: Kalin's pick, from edit mode. A bigger scan of the same stamp as his link (Laika Stamp.jpg, 182 px). Commons files it under both 1957 and 1959; the uploader gives 10 December 1957 and Michel 1685.
+      selected: true
 
 - id: 1957-12-06-vanguard-tv3-explodes
   date: 1957-12-06
@@ -695,6 +735,51 @@
       wanted: The Vanguard team in the blockhouse, or crowds and reporters watching the launch (newsreels; newspaper headlines like "Flopnik" need permission)
       where: "Internet Archive, Universal Newsreels (public domain): https://archive.org/search?query=Vanguard+AND+collection%3Auniversal_newsreels ; Commons: https://commons.wikimedia.org/w/index.php?search=Vanguard+1957&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: archive:1957-12-09_Satellite_A_Bust
+      type: video
+      subject: other
+      url: https://archive.org/details/1957-12-09_Satellite_A_Bust
+      source_page: https://archive.org/details/1957-12-09_Satellite_A_Bust
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      width: 640
+      height: 480
+      duration: 240
+      end: "1:17"
+      still: https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.thumbs/1957-12-09_Satellite_A_Bust_000060.jpg
+      caption: "Universal Newsreel: the rocket explodes on the pad. 9 December 1957."
+      note: Kalin's pick, from edit mode. His link was the thumbnail; this is the film. Ends before the unrelated news.
+      selected: true
+    - ref: archive:1958-02-06_Navys_Satellite
+      type: video
+      subject: other
+      url: https://archive.org/details/1958-02-06_Navys_Satellite
+      source_page: https://archive.org/details/1958-02-06_Navys_Satellite
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      width: 640
+      height: 480
+      duration: 382
+      end: "1:05"
+      still: https://archive.org/download/1958-02-06_Navys_Satellite/1958-02-06_Navys_Satellite.thumbs/1958-02-06_Navys_Satellite_000030.jpg
+      caption: "Universal Newsreel: the Navy's second try fails too, in a night launch two months later. 6 February 1958."
+      note: Kalin's pick, from edit mode. Pasted under the crowd shot, which it does not show, so that shot is still open. Ends before the unrelated news.
+      selected: true
+    - ref: commons:Vanguard tv3 launch failure.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5e/Vanguard_tv3_launch_failure.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vanguard_tv3_launch_failure.jpg
+      credit: National Aeronautics and Space Administration (NASA)
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 320
+      height: 240
+      caption: The explosion in color, from film of the launch. 6 December 1957.
+      note: Kalin's pick, from edit mode. Tiny (320×240), so web only.
+      selected: true
 
 - id: 1958-01-31-explorer-1
   date: 1958-01-31
@@ -943,6 +1028,19 @@
       caption: Universal Newsreel on the third Vanguard launch, the first to reach orbit, March 1958.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: commons:Vanguard 1 composite.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/22/Vanguard_1_composite.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vanguard_1_composite.jpg
+      credit: Hydrargyrum
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout, GFDL"
+      width: 800
+      height: 600
+      caption: A composite picture of Vanguard 1 in orbit, made from photos of the satellite on display, Earth and the stars.
+      note: Kalin's pick, from edit mode. Not a real photograph from space; the caption says so.
+      selected: true
 
 - id: 1958-07-29-nasa-created
   date: 1958-07-29
@@ -1149,6 +1247,21 @@
       wanted: The Signal Corps engineers who built the talking satellite's tape recorder
       where: "National Archives (U.S. Army photos, public domain; not checked): https://catalog.archives.gov/search?q=Project%20SCORE%20Signal%20Corps"
       selected: false
+    - ref: archive:1958-12-22_Atlas_In_Orbit
+      type: video
+      subject: other
+      url: https://archive.org/details/1958-12-22_Atlas_In_Orbit
+      source_page: https://archive.org/details/1958-12-22_Atlas_In_Orbit
+      credit: Universal Newsreels
+      license: public-domain
+      license_note: Universal Newsreels (Universal gave the library and its copyright to the US government)
+      width: 640
+      height: 480
+      duration: 219
+      still: https://archive.org/download/1958-12-22_Atlas_In_Orbit/1958-12-22_Atlas_In_Orbit.thumbs/1958-12-22_Atlas_In_Orbit_000060.jpg
+      caption: "Universal Newsreel: the secret night launch, and Eisenhower's message played from orbit. 22 December 1958."
+      note: Kalin's pick, from edit mode. His link was the thumbnail; this is the film.
+      selected: true
 
 - id: 1959-01-02-luna-1
   date: 1959-01-02
@@ -1244,7 +1357,56 @@
       subject: people
       wanted: Sergei Korolev, or Mstislav Keldysh, the mathematician behind the Soviet probes
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Sergei+Korolev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Mstislav+Keldysh&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Sergei_Korolev_portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sergei_Korolev_portrait.jpg
+      credit: Unknown artist (via NASA)
+      license: unknown
+      license_note: Commons and NASA's page list it as NASA's, but it is a drawing signed in Cyrillic; the artist isn't named
+      width: 226
+      height: 260
+      caption: A drawing of Sergei Korolev, the chief designer behind Luna 1.
+      note: Kalin's pick, from edit mode. Tiny (226 px wide), so web only (commons:Sergei Korolev portrait.jpg).
+      selected: true
+    - ref: commons:RIAN archive 470099 Gennady Ushakov, Makhmud Alikov.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4c/RIAN_archive_470099_Gennady_Ushakov%2C_Makhmud_Alikov.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_470099_Gennady_Ushakov,_Makhmud_Alikov.jpg
+      credit: "RIA Novosti archive, image #470099 / Ya. Liberchuk / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 766
+      height: 1024
+      caption: Radio hams Gennady Ushakov and Makhmud Alikov pick up Luna 1's signals. 1959.
+      note: Kalin's pick, from edit mode. He pasted it under Luna 2, but the archive's caption says Luna 1. Commons dates it 1 December 1959, long after the flight, so the caption gives only the year.
+      hero: true
+      selected: true
+    - ref: commons:The Soviet Union 1969 CPA 3731 stamp (Sergei Korolev).png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/The_Soviet_Union_1969_CPA_3731_stamp_%28Sergei_Korolev%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).png
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1253
+      height: 892
+      caption: A 1969 Soviet stamp of Korolev, whose name was kept secret until he died.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Mstislav Vsevolodovich Keldysh (1).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Mstislav_Vsevolodovich_Keldysh_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mstislav_Vsevolodovich_Keldysh_(1).jpg
+      credit: Министерство связи СССР
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 176
+      height: 239
+      caption: Mstislav Keldysh, the mathematician behind the Soviet probes, as drawn for a 1980 Soviet envelope.
+      note: Kalin's pick, from edit mode. Tiny (176 px wide), so web only.
+      selected: true
 
 - id: 1959-04-09-mercury-seven
   date: 1959-04-09
@@ -1469,7 +1631,29 @@
       subject: people
       wanted: Visitors with Miss Baker at the U.S. Space and Rocket Center in Huntsville, where she lived until 1984 (NASA has one, 0301420, with children's faces, so it's left for Kalin)
       where: "NASA Images (public domain): https://images.nasa.gov/details/0301420"
-      selected: false
+      url: https://images-assets.nasa.gov/image/0301420/0301420~orig.jpg
+      source_page: https://images.nasa.gov/details/0301420
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2196
+      caption: A young visitor watches Miss Baker in her home at the U.S. Space and Rocket Center in Huntsville, Alabama.
+      note: "Kalin's pick, from edit mode. NASA's date, June 1959, is too early: she moved to Huntsville years later (nasa:0301420)."
+      selected: true
+    - ref: nasa:9806174
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/9806174/9806174~orig.jpg
+      source_page: https://images.nasa.gov/details/9806174
+      credit: Huntsville-Madison County Public Library (via NASA)
+      license: unknown
+      license_note: NASA's library has it, but credits it as courtesy of the Huntsville/Madison County Public Library
+      width: 2309
+      height: 3000
+      caption: Miss Baker, who became a celebrity after the flight.
+      note: Kalin's pick, from edit mode. NASA gives no usable date.
+      selected: true
 
 - id: 1959-08-14-explorer-6-first-photo-from-orbit
   date: 1959-08-14
@@ -1563,6 +1747,19 @@
       note: Crowd shot.
       picked_by: claude
       selected: true
+    - ref: commons:Explorer 6 paddles up.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/39/Explorer_6_paddles_up.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Explorer_6_paddles_up.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1218
+      height: 777
+      caption: Explorer 6 on the ground with its four solar paddles open.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1959-09-13-luna-2-impacts-moon
   date: 1959-09-13
@@ -1625,13 +1822,70 @@
       subject: people
       wanted: Khrushchev with Eisenhower in Washington in September 1959, when he handed over the copy of the pennant
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Khrushchev+Eisenhower+1959&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/President_Eisenhower_and_Nikita_Khrushchev_1959.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Nikita_Khrushchev_1959.jpg
+      credit: Associated Press
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1600
+      height: 1298
+      caption: "From left: Nikita Khrushchev, Mamie Eisenhower, Nina Khrushcheva and President Eisenhower at the Soviet embassy in Washington. The woman at right isn't named. September 1959."
+      note: Kalin's pick, from edit mode. Commons calls this AP wire photo public domain because the print carries no copyright notice; its source is an eBay listing (commons:President Eisenhower and Nikita Khrushchev 1959.jpg).
+      selected: true
     - ref: wanted:bernard-lovell
       type: image
       subject: people
       wanted: Bernard Lovell of Jodrell Bank, who went from captaining his village cricket team to tracking the probe that evening
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bernard+Lovell&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b1/BernardLovell.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BernardLovell.jpg
+      credit: Jodrell Bank, University of Manchester
+      license: Attribution
+      license_note: "Commons: Attribution; templates: Attribution, Attribution only license"
+      width: 1200
+      height: 951
+      caption: Bernard Lovell, who founded the Jodrell Bank observatory and tracked Luna 2 to the Moon.
+      note: Kalin's pick, from edit mode. Jodrell Bank lets anyone use it with credit; the license value Attribution was added for it (open-questions) (commons:BernardLovell.jpg).
+      selected: true
+    - ref: commons:Photographs of President Dwight D. Eisenhower and Russian Premier Nikita Khrushchev Arriving at Camp David - DPLA - 22d2ad716857840dbff172b36bf0b5e4 (page 2).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/Photographs_of_President_Dwight_D._Eisenhower_and_Russian_Premier_Nikita_Khrushchev_Arriving_at_Camp_David_-_DPLA_-_22d2ad716857840dbff172b36bf0b5e4_%28page_2%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Photographs_of_President_Dwight_D._Eisenhower_and_Russian_Premier_Nikita_Khrushchev_Arriving_at_Camp_David_-_DPLA_-_22d2ad716857840dbff172b36bf0b5e4_(page_2).jpg
+      credit: U.S. Navy / National Archives
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 4868
+      height: 6122
+      caption: Eisenhower and Khrushchev at Camp David, twelve days after Luna 2 hit the Moon. 25 September 1959.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Luna 1 - 2 Spacecraft.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Luna_1_-_2_Spacecraft.png
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_1_-_2_Spacecraft.png
+      credit: NASA/NSSDCA (public domain)
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 650
+      height: 1040
+      caption: A model of the spacecraft. Luna 2 was nearly identical to Luna 1.
+      note: Kalin's pick, from edit mode. Also on the Luna 1 page.
+      selected: true
+    - ref: commons:RIAN archive 499563 Automatic interplanetary station ‘Luna 1’.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/41/RIAN_archive_499563_Automatic_interplanetary_station_%E2%80%98Luna_1%E2%80%99.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_499563_Automatic_interplanetary_station_%E2%80%98Luna_1%E2%80%99.jpg
+      credit: "RIA Novosti archive, image #499563 / Alexander Mokletsov / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 1024
+      height: 693
+      caption: Luna 1, Luna 2's near twin, fitted into its rocket's upper stage.
+      note: Kalin's pick, from edit mode. Also on the Luna 1 page.
+      selected: true
 
 - id: 1959-10-07-luna-3-far-side
   date: 1959-10-07
@@ -1720,4 +1974,17 @@
       height: 1901
       caption: Visitors at the Moscow Planetarium listen to a lecture on the launch, October 1959.
       note: Kalin's pick from the image map. Crowd shot (photo by A. Batanov).
+      selected: true
+    - ref: commons:Luna-3 (Memorial Museum of Astronautics).JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/86/Luna-3_%28Memorial_Museum_of_Astronautics%29.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Luna-3_(Memorial_Museum_of_Astronautics).JPG
+      credit: Armael
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3072
+      height: 2048
+      caption: A full-size mockup of Luna 3 at the Memorial Museum of Cosmonautics in Moscow. 2011.
+      note: Kalin's pick, from edit mode.
       selected: true

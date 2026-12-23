@@ -972,8 +972,21 @@
       width: 3456
       height: 4608
       caption: A flown New Shepard booster draws a crowd at the Oshkosh air show in 2017. Wally Funk rode the same type of rocket in 2021.
-      hero: true
       picked_by: claude
+      selected: true
+    - ref: commons:Seven Members of the First Lady Astronaut Trainees in 1995 - GPN-2002-000196-crop.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Seven_Members_of_the_First_Lady_Astronaut_Trainees_in_1995_-_GPN-2002-000196-crop.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Seven_Members_of_the_First_Lady_Astronaut_Trainees_in_1995_-_GPN-2002-000196-crop.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 600
+      height: 903
+      caption: Wally Funk at Kennedy Space Center in February 1995, a guest at the launch where Eileen Collins became the first woman to pilot a shuttle. Funk's own flight was 26 years away.
+      note: Kalin's pick, from edit mode. A crop of the group photo that already leads the Mercury 13 page, where he pasted it, so it is here instead. The 2021 shots are still open.
+      hero: true
       selected: true
 
 - id: 2021-09-15-inspiration4

@@ -1,0 +1,527 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T06:53:51.187Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/1962-12-14-mariner-2-venus/",
+ "edits": [
+  {
+   "key": "1947-02-20-fruit-flies|find|wanted:v2-team",
+   "ev": "1947-02-20-fruit-flies",
+   "event": "Fruit flies become the first animals sent to space and brought back alive",
+   "page": "1947-02-20-fruit-flies/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:v2-team",
+   "was": "Soldiers and scientists with a rocket at White Sands in 1946–47, or Ernst Krause of the Naval Research Laboratory, quoted on the page",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Four_men_at_White_Sands_in_1946_with_a_WAC_Corporal_booster_rocket_293-417.jpg",
+    "https://commons.wikimedia.org/wiki/File:ARMY_BLOCKHOUSE,_LAUNCH_COMPLEX_33-_INTERIOR,_LOOKING_NORTHWEST_-_White_Sands_Missile_Range,_V-2_Rocket_Facilities,_Near_Headquarters_Area,_White_Sands,_Dona_Ana_County,_NM_HAER_NM,7-ALMOG.V,1-B-11.tif",
+    "https://commons.wikimedia.org/wiki/File:ARMY_BLOCKHOUSE,_LAUNCH_COMPLEX_33-_INTERIOR,_LOOKING_NORTHEAST_-_White_Sands_Missile_Range,_V-2_Rocket_Facilities,_Near_Headquarters_Area,_White_Sands,_Dona_Ana_County,_NM_HAER_NM,7-ALMOG.V,1-B-10.tif",
+    "https://images.nasa.gov/details/8915531",
+    "https://images.nasa.gov/details/0100059"
+   ],
+   "at": "2026-12-23T06:02:47.946Z"
+  },
+  {
+   "key": "1947-02-20-fruit-flies|find|",
+   "ev": "1947-02-20-fruit-flies",
+   "event": "Fruit flies become the first animals sent to space and brought back alive",
+   "page": "1947-02-20-fruit-flies/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:V-2_%28sounding_rockets%29#/media/File:Part_of_Rockt.jpg"
+   ],
+   "at": "2026-12-23T06:03:34.756Z"
+  },
+  {
+   "key": "1949-02-24-bumper-5|find|wanted:bumper-team",
+   "ev": "1949-02-24-bumper-5",
+   "event": "Bumper 5, a small rocket riding on a captured V-2, climbs 393 kilometers, higher than anything before",
+   "page": "1949-02-24-bumper-5/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:bumper-team",
+   "was": "The Bumper team (JPL and the German group at White Sands), or the 1950 search party that found the wreckage",
+   "links": [
+    "https://images.nasa.gov/details/KSC00pp0972",
+    "https://images.nasa.gov/details/KSC-00pp0970"
+   ],
+   "at": "2026-12-23T06:04:39.082Z"
+  },
+  {
+   "key": "1949-06-14-albert-ii|find|wanted:david-simons",
+   "ev": "1949-06-14-albert-ii",
+   "event": "Albert II becomes the first monkey in space",
+   "page": "1949-06-14-albert-ii/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:david-simons",
+   "was": "David Simons, the Air Force doctor who sent the Alberts up, on his own balloon flight in 1957",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Maj._David_Simons_self-photograph.JPG",
+    "https://commons.wikimedia.org/wiki/File:Simons_experienced_isolation_in_space.JPG"
+   ],
+   "at": "2026-12-23T06:05:36.178Z"
+  },
+  {
+   "key": "1949-06-14-albert-ii|find|",
+   "ev": "1949-06-14-albert-ii",
+   "event": "Albert II becomes the first monkey in space",
+   "page": "1949-06-14-albert-ii/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Ham_the_chimp_(cropped).jpg"
+   ],
+   "at": "2026-12-23T06:06:07.847Z"
+  },
+  {
+   "key": "1951-07-22-dezik-and-tsygan|find|wanted:korolev-with-dog",
+   "ev": "1951-07-22-dezik-and-tsygan",
+   "event": "Dezik and Tsygan, the first dogs to fly to space, come home alive",
+   "page": "1951-07-22-dezik-and-tsygan/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:korolev-with-dog",
+   "was": "Sergei Korolev with one of the dogs",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sergey_Korolev_with_dog.jpg/960px-Sergey_Korolev_with_dog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   ],
+   "at": "2026-12-23T06:07:42.750Z"
+  },
+  {
+   "key": "1957-10-04-sputnik-1|find|wanted:sputnik-watchers",
+   "ev": "1957-10-04-sputnik-1",
+   "event": "Sputnik 1, the first artificial satellite, orbits the Earth",
+   "page": "1957-10-04-sputnik-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:sputnik-watchers",
+   "was": "People in October 1957 watching for Sputnik, listening to its beep on the radio, or reading the headlines",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Opvangen_radioseinen_van_Russische_kunstmaan_bij_het_radio-ontvangstcentrum_PTT_,_Bestanddeelnr_909-0158.jpg"
+   ],
+   "at": "2026-12-23T06:10:36.660Z"
+  },
+  {
+   "key": "1957-11-03-sputnik-2-laika|find|",
+   "ev": "1957-11-03-sputnik-2-laika",
+   "event": "Laika becomes the first animal to orbit the Earth, on a one-way trip",
+   "page": "1957-11-03-sputnik-2-laika/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Laika_Stamp.jpg"
+   ],
+   "at": "2026-12-23T06:12:59.081Z"
+  },
+  {
+   "key": "1957-12-06-vanguard-tv3-explodes|find|wanted:vanguard-crowd",
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "event": "America's first attempt to launch a satellite explodes on the pad",
+   "page": "1957-12-06-vanguard-tv3-explodes/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:vanguard-crowd",
+   "was": "The Vanguard team in the blockhouse, or crowds and reporters watching the launch (newsreels; newspaper headlines like \"Flopnik\" need permission)",
+   "links": [
+    "https://archive.org/details/1958-02-06_Navys_Satellite",
+    "https://commons.wikimedia.org/wiki/File:Vanguard_tv3_launch_failure.jpg"
+   ],
+   "at": "2026-12-23T06:14:01.513Z"
+  },
+  {
+   "key": "1957-12-06-vanguard-tv3-explodes|find|",
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "event": "America's first attempt to launch a satellite explodes on the pad",
+   "page": "1957-12-06-vanguard-tv3-explodes/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://archive.org/services/img/1957-12-09_Satellite_A_Bust"
+   ],
+   "at": "2026-12-23T06:15:08.342Z"
+  },
+  {
+   "key": "1958-03-17-vanguard-1|find|",
+   "ev": "1958-03-17-vanguard-1",
+   "event": "Vanguard 1, the first solar-powered satellite and now the oldest object in orbit",
+   "page": "1958-03-17-vanguard-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/58PD-06149A",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vanguard_1_composite.jpg/120px-Vanguard_1_composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-23T06:19:11.611Z"
+  },
+  {
+   "key": "1958-12-19-score-eisenhower-christmas-message|find|",
+   "ev": "1958-12-19-score-eisenhower-christmas-message",
+   "event": "The first human voice from space, a Christmas wish for peace",
+   "page": "1958-12-19-score-eisenhower-christmas-message/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://archive.org/services/img/1958-12-22_Atlas_In_Orbit"
+   ],
+   "at": "2026-12-23T06:22:36.508Z"
+  },
+  {
+   "key": "1959-01-02-luna-1|find|wanted:korolev-keldysh",
+   "ev": "1959-01-02-luna-1",
+   "event": "Luna 1 becomes the first spacecraft to escape Earth's gravity",
+   "page": "1959-01-02-luna-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:korolev-keldysh",
+   "was": "Sergei Korolev, or Mstislav Keldysh, the mathematician behind the Soviet probes",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Sergei_Korolev_portrait.jpg",
+    "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3731_stamp_(Sergei_Korolev).png",
+    "https://commons.wikimedia.org/wiki/File:Mstislav_Vsevolodovich_Keldysh_(1).jpg"
+   ],
+   "at": "2026-12-23T06:25:11.017Z"
+  },
+  {
+   "key": "1959-05-28-able-and-baker|find|wanted:miss-baker-visitors",
+   "ev": "1959-05-28-able-and-baker",
+   "event": "Able and Baker, two monkeys, fly 300 miles up and come home alive",
+   "page": "1959-05-28-able-and-baker/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:miss-baker-visitors",
+   "was": "Visitors with Miss Baker at the U.S. Space and Rocket Center in Huntsville, where she lived until 1984 (NASA has one, 0301420, with children's faces, so it's left for Kalin)",
+   "links": [
+    "https://images-assets.nasa.gov/image/0301420/0301420~medium.jpg"
+   ],
+   "at": "2026-12-23T06:26:18.775Z"
+  },
+  {
+   "key": "1959-05-28-able-and-baker|find|",
+   "ev": "1959-05-28-able-and-baker",
+   "event": "Able and Baker, two monkeys, fly 300 miles up and come home alive",
+   "page": "1959-05-28-able-and-baker/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/9806174"
+   ],
+   "at": "2026-12-23T06:26:55.253Z"
+  },
+  {
+   "key": "1959-08-14-explorer-6-first-photo-from-orbit|find|",
+   "ev": "1959-08-14-explorer-6-first-photo-from-orbit",
+   "event": "Explorer 6 takes the first picture of Earth from orbit",
+   "page": "1959-08-14-explorer-6-first-photo-from-orbit/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Explorer_6_paddles_up.jpg/120px-Explorer_6_paddles_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-23T06:27:29.142Z"
+  },
+  {
+   "key": "1959-09-13-luna-2-impacts-moon|find|wanted:khrushchev-eisenhower",
+   "ev": "1959-09-13-luna-2-impacts-moon",
+   "event": "Luna 2 becomes the first human-made object to reach the Moon",
+   "page": "1959-09-13-luna-2-impacts-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:khrushchev-eisenhower",
+   "was": "Khrushchev with Eisenhower in Washington in September 1959, when he handed over the copy of the pennant",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_Nikita_Khrushchev_1959.jpg",
+    "https://commons.wikimedia.org/wiki/File:Photographs_of_President_Dwight_D._Eisenhower_and_Russian_Premier_Nikita_Khrushchev_Arriving_at_Camp_David_-_DPLA_-_22d2ad716857840dbff172b36bf0b5e4_(page_2).jpg"
+   ],
+   "at": "2026-12-23T06:28:05.274Z"
+  },
+  {
+   "key": "1959-09-13-luna-2-impacts-moon|find|wanted:bernard-lovell",
+   "ev": "1959-09-13-luna-2-impacts-moon",
+   "event": "Luna 2 becomes the first human-made object to reach the Moon",
+   "page": "1959-09-13-luna-2-impacts-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:bernard-lovell",
+   "was": "Bernard Lovell of Jodrell Bank, who went from captaining his village cricket team to tracking the probe that evening",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:BernardLovell.jpg"
+   ],
+   "at": "2026-12-23T06:28:25.529Z"
+  },
+  {
+   "key": "1959-09-13-luna-2-impacts-moon|find|",
+   "ev": "1959-09-13-luna-2-impacts-moon",
+   "event": "Luna 2 becomes the first human-made object to reach the Moon",
+   "page": "1959-09-13-luna-2-impacts-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Luna_1_-_2_Spacecraft.png",
+    "https://commons.wikimedia.org/wiki/File:RIAN_archive_470099_Gennady_Ushakov,_Makhmud_Alikov.jpg",
+    "https://commons.wikimedia.org/wiki/File:RIAN_archive_499563_Automatic_interplanetary_station_%E2%80%98Luna_1%E2%80%99.jpg"
+   ],
+   "at": "2026-12-23T06:29:16.700Z"
+  },
+  {
+   "key": "1959-10-07-luna-3-far-side|find|",
+   "ev": "1959-10-07-luna-3-far-side",
+   "event": "Luna 3 sends back the first pictures of the far side of the Moon",
+   "page": "1959-10-07-luna-3-far-side/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Luna-3_%28Memorial_Museum_of_Astronautics%29.JPG/250px-Luna-3_%28Memorial_Museum_of_Astronautics%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-23T06:29:43.328Z"
+  },
+  {
+   "key": "1960-04-01-tiros-1|find|wanted:eisenhower-glennan",
+   "ev": "1960-04-01-tiros-1",
+   "event": "TIROS-1, the first weather satellite, sends back pictures of Earth's clouds",
+   "page": "1960-04-01-tiros-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:eisenhower-glennan",
+   "was": "Eisenhower and NASA's Keith Glennan looking at the first pictures of clouds from space",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:President_Eisenhower_and_NASA_Administrator_Glennan_examine_photographs_taken_by_TIROS-1.jpg"
+   ],
+   "at": "2026-12-23T06:30:10.825Z"
+  },
+  {
+   "key": "1960-08-11-discoverer-13-corona|find|",
+   "ev": "1960-08-11-discoverer-13-corona",
+   "event": "The first object ever brought back from orbit, and a week later the first spy-satellite film is caught in midair",
+   "page": "1960-08-11-discoverer-13-corona/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://archive.org/services/img/1960-08-15_space_triumph"
+   ],
+   "at": "2026-12-23T06:32:45.156Z"
+  },
+  {
+   "key": "1960-08-12-echo-1|find|wanted:watchers",
+   "ev": "1960-08-12-echo-1",
+   "event": "Echo 1, a 100-foot balloon, bounces voices across the continent",
+   "page": "1960-08-12-echo-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:watchers",
+   "was": "People watching Echo cross the night sky, or the engineers who built it",
+   "links": [
+    "https://images.nasa.gov/details/LRC-1958-B701_P-03598",
+    "https://images.nasa.gov/details/LRC-1958-B701_P-03600",
+    "https://images.nasa.gov/details/LRC-1958-B701_P-03603"
+   ],
+   "at": "2026-12-23T06:33:37.806Z"
+  },
+  {
+   "key": "1960-08-12-echo-1|find|",
+   "ev": "1960-08-12-echo-1",
+   "event": "Echo 1, a 100-foot balloon, bounces voices across the continent",
+   "page": "1960-08-12-echo-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/LRC-1960-B701_P-04054",
+    "https://images.nasa.gov/details/LRC-1958-B701_P-03469",
+    "https://images.nasa.gov/details/LRC-1960-B701_P-04081",
+    "https://images.nasa.gov/details/LRC-1958-B701_P-03468",
+    "https://images.nasa.gov/details/LRC-1960-B701_P-04069"
+   ],
+   "at": "2026-12-23T06:35:08.311Z"
+  },
+  {
+   "key": "1960-10-24-nedelin-disaster|find|",
+   "ev": "1960-10-24-nedelin-disaster",
+   "event": "A rocket explodes on the pad at Baikonur, killing more than 90 people, and the disaster is kept secret for decades",
+   "page": "1960-10-24-nedelin-disaster/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Mitrofan_Nedelin.jpg"
+   ],
+   "at": "2026-12-23T06:35:57.259Z"
+  },
+  {
+   "key": "1961-02-22-hector-the-rat|find|wanted:french-team",
+   "ev": "1961-02-22-hector-the-rat",
+   "event": "France sends Hector the rat to space, its first living passenger",
+   "page": "1961-02-22-hector-the-rat/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:french-team",
+   "was": "The French doctors with one of the rats, or the crew who flew the Véronique rocket from Hammaguir in the Sahara",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:V%C3%A9ronique-R-rocket-1950.jpg",
+    "https://commons.wikimedia.org/wiki/File:V%C3%A9ronique_rocket_habitat_@_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_@_Val-de-Gr%C3%A2ce_@_Paris_(32732123665).jpg",
+    "https://commons.wikimedia.org/wiki/File:Fus%C3%A9e_VERONIQUE_(8727147868).jpg"
+   ],
+   "at": "2026-12-23T06:36:57.164Z"
+  },
+  {
+   "key": "1961-03-23-valentin-bondarenko|find|wanted:bondarenko",
+   "ev": "1961-03-23-valentin-bondarenko",
+   "event": "Cosmonaut trainee Valentin Bondarenko dies in a training fire, 20 days before Gagarin's flight",
+   "page": "1961-03-23-valentin-bondarenko/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:bondarenko",
+   "was": "Bondarenko himself, or with the first cosmonaut group (his name was kept secret until 1986)",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Valentin_Bondarenko.jpg/500px-Valentin_Bondarenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241107155912"
+   ],
+   "at": "2026-12-23T06:37:22.978Z"
+  },
+  {
+   "key": "1961-04-12-gagarin-vostok-1|image|commons:Yuri Gagarin (1961) - Restoration.jpg",
+   "ev": "1961-04-12-gagarin-vostok-1",
+   "event": "Yuri Gagarin becomes the first human in space",
+   "page": "1961-04-12-gagarin-vostok-1/",
+   "f": "image",
+   "label": "Picture",
+   "ref": "commons:Yuri Gagarin (1961) - Restoration.jpg",
+   "fp": "a9c2643b",
+   "was": "Gagarin at a press conference on his visit to Finland, 1961.",
+   "ask": "can you make this the lead photo at the top",
+   "at": "2026-12-23T06:38:29.335Z"
+  },
+  {
+   "key": "1961-07-21-grissom-liberty-bell-7|find|wanted:grissom",
+   "ev": "1961-07-21-grissom-liberty-bell-7",
+   "event": "Gus Grissom's Liberty Bell 7 sinks after splashdown",
+   "page": "1961-07-21-grissom-liberty-bell-7/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:grissom",
+   "was": "Grissom in his suit before the flight, or being pulled from the water",
+   "links": [
+    "https://images.nasa.gov/details/9801799",
+    "https://images.nasa.gov/details/6104986",
+    "https://images.nasa.gov/details/S61-02819",
+    "https://images.nasa.gov/details/s61-03893",
+    "https://images.nasa.gov/details/s61-03885",
+    "https://images.nasa.gov/details/S61-01490"
+   ],
+   "at": "2026-12-23T06:41:34.310Z"
+  },
+  {
+   "key": "1961-07-21-grissom-liberty-bell-7|find|wanted:recovered-1999",
+   "ev": "1961-07-21-grissom-liberty-bell-7",
+   "event": "Gus Grissom's Liberty Bell 7 sinks after splashdown",
+   "page": "1961-07-21-grissom-liberty-bell-7/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:recovered-1999",
+   "was": "Liberty Bell 7 raised from the seafloor in 1999, now at the Cosmosphere in Kansas",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Liberty_Bell_7#/media/File:Grissom_talks_to_backup_John_Glenn_before_launch_61-MR4-72.jpg"
+   ],
+   "at": "2026-12-23T06:41:53.198Z"
+  },
+  {
+   "key": "1961-08-06-titov-vostok-2|find|wanted:titov",
+   "ev": "1961-08-06-titov-vostok-2",
+   "event": "Gherman Titov spends a full day in orbit",
+   "page": "1961-08-06-titov-vostok-2/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:titov",
+   "was": "Titov in his Vostok suit, or with Gagarin after the flight; and the film he shot of Earth through the window, the first pictures of Earth taken by a person in orbit",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Gherman_Titov_(1962).jpg"
+   ],
+   "at": "2026-12-23T06:42:35.347Z"
+  },
+  {
+   "key": "1961-08-06-titov-vostok-2|find|",
+   "ev": "1961-08-06-titov-vostok-2",
+   "event": "Gherman Titov spends a full day in orbit",
+   "page": "1961-08-06-titov-vostok-2/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Vostok_2#/media/File:Vostok_spacecraft.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Vostok_spacecraft_models#/media/File:Polytec_DSC02082_(4260383566).jpg"
+   ],
+   "at": "2026-12-23T06:43:06.835Z"
+  },
+  {
+   "key": "1961-11-29-enos-orbit|find|wanted:enos-handler",
+   "ev": "1961-11-29-enos-orbit",
+   "event": "Enos the chimpanzee orbits the Earth, clearing the way for John Glenn",
+   "page": "1961-11-29-enos-orbit/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:enos-handler",
+   "was": "Enos with his handler before the flight",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Chimpanzee_Enos_before_the_flight_of_Mercury-Atlas_5.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercury-Atlas_5_Enos_with_handler.jpg",
+    "https://commons.wikimedia.org/wiki/File:Chimpanzee_Enos.jpg",
+    "https://commons.wikimedia.org/wiki/File:Chimpanzee_Enos_before_the_flight_of_Mercury-Atlas_5_(cropped).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercury-Atlas_5_display.jpg"
+   ],
+   "at": "2026-12-23T06:44:09.007Z"
+  },
+  {
+   "key": "1962-02-20-glenn-friendship-7|find|",
+   "ev": "1962-02-20-glenn-friendship-7",
+   "event": "John Glenn becomes the first American to orbit the Earth",
+   "page": "1962-02-20-glenn-friendship-7/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/8772554",
+    "https://images.nasa.gov/details/s64-14861",
+    "https://images.nasa.gov/details/KSC-2012-1474"
+   ],
+   "at": "2026-12-23T06:47:51.595Z"
+  },
+  {
+   "key": "1962-04-26-ariel-1|find|",
+   "ev": "1962-04-26-ariel-1",
+   "event": "Britain's Ariel 1, the first satellite built by two nations, is crippled by an American nuclear test in space",
+   "page": "1962-04-26-ariel-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Ariel_1#/media/File:Ariel_1.jpg/2"
+   ],
+   "at": "2026-12-23T06:49:15.236Z"
+  },
+  {
+   "key": "1962-07-17-mercury-13-hearing|find|wanted:wally-funk-2021",
+   "ev": "1962-07-17-mercury-13-hearing",
+   "event": "Women who passed the astronaut medical tests take their case to Congress, and lose",
+   "page": "1962-07-17-mercury-13-hearing/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:wally-funk-2021",
+   "was": "Wally Funk after her 2021 flight to space, at 82",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Seven_Members_of_the_First_Lady_Astronaut_Trainees_in_1995_-_GPN-2002-000196-crop.jpg"
+   ],
+   "at": "2026-12-23T06:50:58.715Z"
+  },
+  {
+   "key": "1962-08-31-communications-satellite-act|find|wanted:kennedy-signs",
+   "ev": "1962-08-31-communications-satellite-act",
+   "event": "Kennedy signs the Communications Satellite Act",
+   "page": "1962-08-31-communications-satellite-act/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:kennedy-signs",
+   "was": "Kennedy signing the act on 31 August 1962",
+   "ask": "lets make this the lead image on this page",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_Signs_Communications_Satellite_Act_of_1962_-_AR7444-E.jpg"
+   ],
+   "at": "2026-12-23T06:52:17.177Z"
+  }
+ ]
+}
