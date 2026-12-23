@@ -687,3 +687,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > On the main page timeline, can you combine the two lists of decades? The chart and decade navigation indicator could become one, which I think would make it feel less cluttered and waste less space. Then can you remove the text "1865 to 1944. Novels, equations, the first rockets and the war that came before." then maybe reduce space just a little above and below the word "prologue"
 > I like the current vertical spacing between decades in the timeline itself until we get to 'future'. can you remove "Today. Everything after this hasn't happened yet." and also remove the wide orange line above it. then also remove the line "Built or flying, with each target date as it stood on the day its page gives. Dates like these often slip." then remove "Not anyone's plan, but a real risk, and what people are doing about it." and also "No dates yet. Real physics, and dreams far older than most people think." -  I think just the headers are explanation enough.
+
+## 2026-12-22: Contribute page and footer, shorter
+
+(A batch of six edits from edit mode on the Contribute page; his words are in `data/edits/batches/2026-12-23-024743-pages.json`. One is a rule: "We always want to get to the point as a efficiently as possible".)
+
+> some changes to the contribute page, though maybe the suggest an edit part doesn't need to be condensed as much as I thought.

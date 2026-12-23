@@ -11,6 +11,8 @@ Kalin asked whether the downloads deserve a page of their own, wanted the feedba
 
 **Contribute** (`/contribute/`): six things to send, how to suggest an edit, what helps, the pictures of people the book's events still need (from the `wanted` items, by era), and what happens next. "What happens next" promises what `docs/automation/feedback.md` does; keep them in step.
 
+*Shortened the same evening (Kalin, from edit mode: "over-explaining a lot. we don't need all these links"):* the six tiles are two short paragraphs and one "Send a note" button, which opens the form with nothing filled in; the "Suggest an edit" steps stay, with fewer words; the intro, "What happens next" and the GitHub paragraph are Kalin's wording; the paragraph about leaving an email is gone (the form's own help text still says it). The footer on every page is Kalin's wording too, with its links kept ("open data" goes to Downloads).
+
 **Suggest an edit** (`web/static/suggest.js`, `suggest.css`; loaded only when pressed, or with `?suggest`, `?suggest=fact`, `?suggest=picture`)
 - Edit mode wasn't opened to readers: it has tiers and notes for Claude, and its edits end up on the clipboard, never sent.
 - A reader edits one piece, and the Google Form opens in a new tab with the page, the old and new words, the reason and the source filled in. Nothing is sent until they press Submit there. Nothing is stored.

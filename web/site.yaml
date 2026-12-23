@@ -48,7 +48,7 @@ feedback_form:
   text_entry: entry.67300852      # "Tell us more"
   source_entry: entry.714953806   # "Do you have a source?"
   teacher_kind: How a lesson or activity went    # the answer the teacher page picks
-  # The answer picked for each kind of contribution (the Contribute page and "Suggest an edit").
+  # The answer picked for each kind of contribution ("Suggest an edit").
   # Each must match one of the form's choices word for word, or the form opens with none picked.
   kinds:
     wrong: A fact looks wrong

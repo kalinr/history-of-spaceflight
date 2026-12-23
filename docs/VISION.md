@@ -147,6 +147,11 @@ Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika
 - **One idea per sentence; two sentences max.** If it needs more, it goes in `summary` later.
 - **Drama comes from specifics and stakes,** not adjectives: who was at risk, what was unknown, what it cost.
 
+**Get to the point** *(Kalin, 2026-12-22: "We always want to get to the point as efficiently as possible")*. It started with the Contribute page, which over-explained, and holds for everything on the site:
+- Say it once, in the fewest words that are still clear. If a heading already says it, leave the sentence out.
+- Don't list every case or explain what a button will show anyway. One link or button for a job, not one per variation.
+- Cutting words never cuts facts from an event: see "Nothing is dropped" under "Teasers".
+
 **House style** *(polish pass, 2026-12-19; `docs/notes/polish-pass-2026-12-19.md`)*:
 - Quotations in double quotes (the pages curl them); single quotes only for a quote inside a quote. "Percent", not %; "U.S." with periods.
 - One idea per sentence holds in goals and causes too: split a chain of semicolons or "and ... and" into sentences rather than adding clauses.

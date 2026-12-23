@@ -85,13 +85,11 @@ def build(site, views):
         csv_size=size(site.out / "data" / "events.csv"), json_size=size(site.out / "data" / "events.json"),
         dataset=dataset(site, count)))
 
-    # "Which page?" stays empty for the reader to fill in, since these are about some other page.
-    forms = {k: site.feedback_form_url(kind=v) for k, v in kinds(site).items()}
     wanted = wanted_people(site, views)
     by_id = {v["id"]: v for v in views}
     # The event the steps invite people to try "Suggest an edit" on.
     sample = by_id.get("1957-10-04-sputnik-1") or views[0]
     site.write("contribute", "contribute.html", **site.common(
-        1, "contribute/", page_title="Contribute", forms=forms, wanted=wanted, sample=sample,
+        1, "contribute/", page_title="Contribute", form_url=site.feedback_form_url(), wanted=wanted, sample=sample,
         wanted_total=sum(len(e["shots"]) for e in wanted)))
     return ["downloads/", "contribute/"]

@@ -1,0 +1,76 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T02:47:43.923Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/contribute/",
+ "edits": [
+  {
+   "key": "note|contribute/|#main > header:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "text": "We'd like your input. You don't need an account.",
+   "selector": "#main > header:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+   "snippet": "No one person knows this whole story. If you know a piece of it, or can tell a piece of it better, we’d like your help. You don’t need an a…",
+   "element": "p",
+   "at": "2026-12-23T02:25:44.712Z"
+  },
+  {
+   "key": "note|contribute/|#ways-h",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "ask": "this whole section is over-explaining a lot. we don't need all these links. I think everything here and everything in the  \"suggest an edit, right on the page\" section can be condensed to just a couple short paragraphs.\nWe always want to get to the point as a efficiently as possible",
+   "rule": true,
+   "selector": "#ways-h",
+   "snippet": "What you can send",
+   "element": "h2",
+   "at": "2026-12-23T02:28:31.690Z"
+  },
+  {
+   "key": "note|contribute/|#next > p:nth-of-type(1)",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "text": "We go through submissions about once a week. Claude, the AI this site was written with, checks suggestions against sources. Typos and broken links get fixed automatically. The rest goes to Kalin for review.",
+   "selector": "#next > p:nth-of-type(1)",
+   "snippet": "We go through what’s come in about once a week. Claude, the AI this site was written and built with, checks each suggestion against the sou…",
+   "element": "p",
+   "at": "2026-12-23T02:32:33.384Z"
+  },
+  {
+   "key": "note|contribute/|#next > p:nth-of-type(2)",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "ask": "let's just remove this paragraph",
+   "selector": "#next > p:nth-of-type(2)",
+   "snippet": "Leave an email address if you’d like an answer. We won’t publish it, or your name. If a story is your own and you’d like your name on it, t…",
+   "element": "p",
+   "at": "2026-12-23T02:33:41.045Z"
+  },
+  {
+   "key": "note|contribute/|body > footer:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "text": "All text is public domain (CC0). Copy and use freely. Images keep their own licenses.\n\nBuilt from open data. Entire site is on GitHub, ready to fork.\n\nSend us a note or correction about this page, or see how to contribute.\n\nA project by Kalin Ringkvist at KalinFlash.com, researched, written and built with Claude, an AI made by Anthropic.",
+   "ask": "new text for the whole footer (keep the links in there though)",
+   "selector": "body > footer:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+   "snippet": "Written for everyone: the text is in the public domain (CC0), so you can copy, translate or remix it freely. Every image keeps its own lice…",
+   "element": "p",
+   "at": "2026-12-23T02:41:03.419Z"
+  },
+  {
+   "key": "note|contribute/|#builders > p:nth-of-type(1)",
+   "page": "contribute/",
+   "f": "note",
+   "label": "Note",
+   "text": "This project is open source, available on GitHub. Feel free to raise an issue, make a pull request, or fork it.",
+   "selector": "#builders > p:nth-of-type(1)",
+   "snippet": "noteThe whole project is open. The events, sources and code are on GitHub, where you can open an issue or fork it and take it somewhere new…",
+   "element": "p",
+   "at": "2026-12-23T02:47:39.513Z"
+  }
+ ]
+}
