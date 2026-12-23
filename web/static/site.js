@@ -235,6 +235,39 @@
   });
 }
 
+{
+  // 6. "Suggest an edit" (Kalin, 2026-12-22): the button near the end of every event page, or
+  //    ?suggest on the page's address (?suggest=fact and ?suggest=picture open that panel
+  //    straight away). suggest.js and suggest.css are loaded only then. Without JavaScript the
+  //    button is a plain link to the feedback form.
+  const script = document.currentScript;
+  const btn = document.querySelector("[data-suggest]");
+  if (btn && script) {
+    const start = what => {
+      if (window.HSF_SUGGEST) { window.HSF_SUGGEST(what); return; }
+      const s = document.createElement("script");
+      s.src = script.src.replace(/site\.js(\?.*)?$/, "suggest.js");
+      s.onload = () => window.HSF_SUGGEST(what);
+      s.onerror = () => { location.href = btn.href; };      // couldn't load: go to the form instead
+      document.body.append(s);
+    };
+    btn.setAttribute("role", "button");
+    btn.addEventListener("click", e => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      start("");
+    });
+    const params = new URLSearchParams(location.search);
+    if (params.has("suggest")) {
+      const what = params.get("suggest");
+      params.delete("suggest");
+      const q = params.toString();
+      try { history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash); } catch { /* file:// in some browsers */ }
+      start(what);
+    }
+  }
+}
+
 // Live counters (Kalin, 2026-12-18). An event's `counter` (scripts/counters.py) carries the
 // count as of the build day; bring it up to the reader's today. Same arithmetic as
 // counters.py, keep them in step: calendar years, months and days, where a month from
@@ -305,7 +338,7 @@
       if (inside) btn.focus();
     });
     document.addEventListener("click", e => { if (isOpen() && !head.contains(e.target)) set(false); });
-    matchMedia("(max-width: 720px)").addEventListener("change", e => { if (!e.matches) set(false); });
+    matchMedia("(max-width: 760px)").addEventListener("change", e => { if (!e.matches) set(false); });
     // Coming back with the browser's Back button can restore the page as it was left, menu open.
     addEventListener("pageshow", e => { if (e.persisted) set(false); });
   }

@@ -667,3 +667,18 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > on the timeline header, can you remove the link in the image that goes to the event. I found myself accidentally clicking it and getting confused.
 > also, the decade list starting with prologue ending with future, can you make that stretch all the way across so it fits with the rest of the content
+
+## 2026-12-22: Two-row header, Downloads, Contribute, Suggest an edit
+
+> I'm interested in a couple minor redesigns. I feel like the data download as txt, csv or .json might be interesting to more than just teachers. I was thinking we could make that a top level page? do you think it has value to enough people?
+> Also, i'd like to reword the feedback to invite people to do more than report problems. i'd like them to be able to suggest edits for wording, new facts, just about anything. what if we made a 'contribute' page or something that explained a bunch of how to contribute and even how to use the edit feature?
+> but then it feels like there's a lot of links up in the menu now so I'm not sure how we should best handle that.
+
+(Claude suggested folding the card game and calendar under a "Free stuff" page.)
+
+> I kind of like having the card game and calendar being more prominent and I kind of like having everything in the top level menu, but yeah, 10 top level links is a lot. is there any way we can make two rows look good. or do you have any other ideas?
+
+(Claude showed three layouts.)
+
+> Okay, I think I like your option A two rows pick as well. can we do it and keep the link to kalinflash.com as well?
+> I like all your other ideas. you can go ahead with those as well.

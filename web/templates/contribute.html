@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{#- Contribute (Kalin, 2026-12-22; scripts/take_part.py): how anyone can suggest wording, facts,
+    stories and pictures. Every form link has the page and the kind of contribution filled in
+    (site.yaml, feedback_form). What happens to them: docs/automation/feedback.md; keep "What
+    happens next" true to it. -#}
+{% macro form(kind) %}{{ forms[kind] or report_url }}{% endmacro %}
+{% block title %}Contribute | {{ site.title }}{% endblock %}
+{% block description %}Help tell the history of spaceflight: suggest better wording, a fact, a story, a picture or an event we missed. No account needed.{% endblock %}
+{% block og_title %}Help tell the history of spaceflight{% endblock %}
+{% block body_class %}teach part{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Contribute</h1>
+    <p class="lede">No one person knows this whole story. If you know a piece of it, or can tell a piece of it better, we’d like your help. You don’t need an account.</p>
+  </div>
+</header>
+
+<section class="wrap teach-sec" aria-labelledby="ways-h">
+  <h2 id="ways-h">What you can send</h2>
+  <div class="tiles">
+    <article>
+      <h3>Better wording</h3>
+      <p>A sentence that’s clumsy, confusing or dull, and how you’d put it. Typos count too.</p>
+      <p><a href="#edit">Suggest an edit on the page</a></p>
+    </article>
+    <article>
+      <h3>A fact</h3>
+      <p>Something we got wrong, or something worth knowing that we left out. A link to where you found it helps most.</p>
+      <p><a href="{{ form('wrong') }}" target="_blank" rel="noopener">Correct a fact</a> · <a href="{{ form('fact') }}" target="_blank" rel="noopener">Add one</a></p>
+    </article>
+    <article>
+      <h3>A story</h3>
+      <p>Were you there? Did you work on it, or watch it from a rooftop or a classroom? Small human details are what we want most: what someone said, a mistake, a joke, who noticed first.</p>
+      <p><a href="{{ form('fact') }}" target="_blank" rel="noopener">Tell us the story</a></p>
+    </article>
+    <article>
+      <h3>A picture</h3>
+      <p>We have plenty of rockets and not nearly enough people. If you know of a photo, or took one, send us a link to it.</p>
+      <p><a href="#pictures">Pictures we’re looking for</a></p>
+    </article>
+    <article>
+      <h3>A missing event</h3>
+      <p>Tell us what happened, when, and why it belongs here. We can’t fit everything, but we’d rather hear about it.</p>
+      <p><a href="{{ form('missing') }}" target="_blank" rel="noopener">Suggest an event</a></p>
+    </article>
+    <article>
+      <h3>Anything else</h3>
+      <p>How a lesson went, how the card game played, a broken link, a feature you wish the site had.</p>
+      <p><a href="{{ form('other') }}" target="_blank" rel="noopener">Send a note</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="edit" aria-labelledby="edit-h">
+  <h2 id="edit-h">Suggest an edit, right on the page</h2>
+  <p>Every event page has a <b>Suggest an edit</b> button near the end. It lets you change the words where they are:</p>
+  <ol class="steps">
+    <li>Press <b>Suggest an edit</b>. An <b>Edit</b> button appears beside each piece of the page.</li>
+    <li>Pick a piece and rewrite it your way. Add why, and a link if you have one.</li>
+    <li>Press <b>Continue</b>. Our form opens in a new tab with your suggestion already in it.</li>
+    <li>Press <b>Submit</b> on the form. Nothing reaches us until you do.</li>
+  </ol>
+  <p>You can’t break anything: the page itself doesn’t change. The same bar has buttons for adding a fact, a story or a picture.</p>
+  <p><a class="btn primary" href="{{ sample.url }}?suggest">Try it on the Sputnik page</a></p>
+</section>
+
+<section class="wrap teach-sec" id="tips" aria-labelledby="tips-h">
+  <h2 id="tips-h">What helps us use it</h2>
+  <ul class="plain">
+    <li><b>Say where it’s from.</b> A space agency, a museum, a book, a newspaper, an interview. If it’s your own memory, say so.</li>
+    <li><b>Use your own words.</b> We can’t use text copied from somewhere else. What you write for the site joins the rest of its text in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), free for anyone to use.</li>
+    <li><b>Keep it short and specific.</b> One good detail beats a paragraph.</li>
+    <li><b>Don’t soften the hard parts.</b> This timeline names the people who died and the harm that was done.</li>
+  </ul>
+</section>
+
+<section class="wrap teach-sec want-shots" id="pictures" aria-labelledby="pictures-h">
+  <h2 id="pictures-h">Pictures we’re looking for</h2>
+  <p>For each picture, we need a link to where it lives online, who took it, and whether it’s free to use. If it’s your own, tell us how you’d like to be credited. These are {{ wanted_total }} pictures of people that the biggest moments still need:</p>
+  {% for era in wanted %}
+  <details>
+    <summary>{{ era.name }} <span class="count">{{ era.shots | length }} picture{{ 's' if era.shots | length != 1 }}</span></summary>
+    <ul>
+    {% for s in era.shots %}<li>{{ s.what | sq }} <a class="on" href="../{{ s.id }}/{{ ix }}?suggest=picture">{{ s.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </details>
+  {% endfor %}
+</section>
+
+<section class="wrap teach-sec" id="next" aria-labelledby="next-h">
+  <h2 id="next-h">What happens next</h2>
+  <p>We go through what’s come in about once a week. Claude, the AI this site was written and built with, checks each suggestion against the sources. Clear typos and broken links get fixed straight away. Everything else goes to {{ site.author }}, who decides what goes in, so it can take a while, and not everything will fit.</p>
+  <p>Leave an email address if you’d like an answer. We won’t publish it, or your name. If a story is your own and you’d like your name on it, tell us so.</p>
+</section>
+
+<section class="wrap teach-sec" id="builders" aria-labelledby="builders-h">
+  <h2 id="builders-h">Or make your own version</h2>
+  <p>The whole project is open. The events, sources and code are <a href="{{ site.repo }}">on GitHub</a>, where you can open an issue or fork it and take it somewhere new, and the <a href="{{ downloads_url }}">Downloads</a> page has it as plain files. You don’t need to ask.</p>
+</section>
+{% endblock %}

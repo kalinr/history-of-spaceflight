@@ -204,6 +204,7 @@
     <li><a href="{{ d.href }}" download>{{ d.name }}</a>: {{ d.about }}</li>
   {% endfor %}
   </ul>
+  <p>These files are on the <a href="{{ downloads_url }}">Downloads</a> page too, with ideas for using them outside a classroom.</p>
   <h3>To print</h3>
   <ul class="dl-list">
     <li><a href="worksheets/{{ ix }}">Worksheets</a>: {% for w in worksheets %}{{ w.title }} ({{ w.for }}){% if not loop.last %}, {% endif %}{% endfor %}.</li>

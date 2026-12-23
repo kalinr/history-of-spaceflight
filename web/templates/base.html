@@ -31,9 +31,12 @@
 {% if draft %}
 <p class="draft-banner">Private draft. It also shows images tagged “Needs permission”, which stay off the public site until permission is granted.</p>
 {% endif %}
-{#- The header's links. On narrow screens they fold into a Menu button (style.css and
-    site.js, "The header's Menu button"). The link for the page you're on (or its section, for a
-    thread or a lesson) gets aria-current, which also marks it on screen. -#}
+{#- The header's links, in two rows that differ on purpose (Kalin, 2026-12-22): the things to
+    explore in a larger, brighter row under the site's name, and the links for people who came to do
+    something (teach, download, contribute), with KalinFlash.com, small in the top right corner.
+    On narrow screens both fold into one Menu button (style.css and site.js, "The header's Menu
+    button"). The link for the page you're on (or its section, for a thread or a lesson) gets
+    aria-current, which also marks it on screen. -#}
 {%- macro nav_link(url, label, path) -%}
 {%- set here = page_here or "" -%}
 <a href="{{ url }}"{% if here == path %} aria-current="page"{% elif path and here.startswith(path) %} aria-current="true"{% endif %}>{{ label }}</a>
@@ -43,14 +46,20 @@
     <a class="wordmark" href="{{ home }}">{{ site.title }}</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" aria-label="Site">
-      {{ nav_link(home, "Timeline", "") }}
-      {{ nav_link(threads_url, "Threads", "threads/") }}
-      {{ nav_link(right_now_url, "Right now", "right-now/") }}
-      {{ nav_link(this_week_url, "This week", "this-week/") }}
-      {{ nav_link(calendar_url, "Calendar", "calendar/") }}
-      {{ nav_link(teachers_url, "For teachers", "teachers/") }}
-      {{ nav_link(card_game_url, "Card game", "card-game/") }}
-      {% if site.home %}<a class="site-home" href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
+      <div class="nav-main">
+        {{ nav_link(home, "Timeline", "") }}
+        {{ nav_link(threads_url, "Threads", "threads/") }}
+        {{ nav_link(right_now_url, "Right now", "right-now/") }}
+        {{ nav_link(this_week_url, "This week", "this-week/") }}
+        {{ nav_link(calendar_url, "Calendar", "calendar/") }}
+        {{ nav_link(card_game_url, "Card game", "card-game/") }}
+      </div>
+      <div class="nav-more">
+        {{ nav_link(teachers_url, "For teachers", "teachers/") }}
+        {{ nav_link(downloads_url, "Downloads", "downloads/") }}
+        {{ nav_link(contribute_url, "Contribute", "contribute/") }}
+        {% if site.home %}<a class="site-home" href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}
+      </div>
     </nav>
   </div>
 </header>
@@ -60,8 +69,8 @@
 <footer class="colophon">
   <div class="wrap">
     <p>Written for everyone: the text is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), so you can copy, translate or remix it freely. Every image keeps its own license, shown beside it.</p>
-    <p>Built from open data. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork.</p>
-    {% if report_url %}<p>Spot a mistake on this page? <a href="{{ report_url }}" target="_blank" rel="noopener">Report it{% if not has_form %} on GitHub{% endif %}</a>.</p>{% endif %}
+    <p>Built from open data. <a href="{{ downloads_url }}">Download the whole timeline</a> as text, a spreadsheet or JSON. The events, sources and this site’s code are on <a href="{{ site.repo }}">GitHub</a>, ready to fork.</p>
+    {% if report_url %}<p>Know something we don’t? Suggest better wording, a fact, a story or a picture, or tell us what’s wrong: <a href="{{ report_url }}" target="_blank" rel="noopener">send a note about this page{% if not has_form %} on GitHub{% endif %}</a>, or see <a href="{{ contribute_url }}">how to contribute</a>.</p>{% endif %}
     {% if site.home %}<p>A project by {{ site.author }} at <a href="{{ site.home.url }}">{{ site.home.name }}</a>, researched, written and built with <a href="https://claude.ai/">Claude</a>, an AI made by Anthropic. Every event page lists its sources, so you can check the facts yourself.</p>{% endif %}
   </div>
 </footer>

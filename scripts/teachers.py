@@ -322,6 +322,8 @@ def build(site, views0):
             add_text(f"timeline-{d.lower()}.txt", s["name"][0].lower() + s["name"][1:],
                      [by_id[i] for i in s["ids"]], s["name"])
 
+    site.text_downloads = downloads   # the Downloads page lists them too (scripts/take_part.py)
+
     # The lesson builder's text, per event (full and short), loaded when the builder is used.
     # Each event carries what the builder filters on, so the sets don't have to list ids.
     (site.out / "teachers" / "events-ai.json").write_text(json.dumps({
@@ -415,7 +417,7 @@ def build(site, views0):
         {"name": "Spreadsheet (CSV)", "href": "../data/events.csv",
          "about": "One row per event: date, title, countries, people, threads, content notes and the main text. Opens in Google Sheets or Excel."},
         {"name": "Data (JSON)", "href": "../data/events.json",
-         "about": "Everything on the event pages, for anyone who wants to build their own timeline, app or game."},
+         "about": "All the text of the event pages, with quotes, sources and each event's main picture, for anyone who wants to build their own timeline, app or game."},
     ]
     site.write("teachers", "teachers.html", **site.common(
         1, "teachers/", lessons=lesson_cards, ideas=ideas, downloads=downloads, data_downloads=data_downloads,

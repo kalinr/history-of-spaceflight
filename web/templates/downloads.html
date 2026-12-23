@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{#- Downloads (Kalin, 2026-12-22; scripts/take_part.py): the timeline as files, for anyone. The
+    files themselves are written by scripts/teachers.py. -#}
+{% block title %}Downloads | {{ site.title }}{% endblock %}
+{% block description %}The whole history of spaceflight as plain text, a spreadsheet and JSON: {{ count }} events, free to read, chart, build on and share. No sign-up.{% endblock %}
+{% block og_title %}Download the whole timeline{% endblock %}
+{% block body_class %}teach part{% endblock %}
+{% block head %}<script type="application/ld+json">{{ dataset | safe }}</script>{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Downloads</h1>
+    <p class="lede">All {{ count }} events, as files you can question, read, chart or build on. Free, with no sign-up, and every word is yours to reuse.</p>
+  </div>
+</header>
+
+<section class="wrap teach-sec" aria-labelledby="pick-h">
+  <h2 id="pick-h">Pick a file</h2>
+  <div class="tiles">
+    <article>
+      <h3>Text</h3>
+      <p>Every event in plain words: what happened, what they wanted, what went wrong, the human moments and what people said. Made to read, or to hand to an AI app.</p>
+      <p><a class="btn primary" href="{{ texts[0].href }}" download>Whole timeline (.txt)</a> <span class="status">{{ texts[0].size }}</span></p>
+    </article>
+    <article>
+      <h3>Spreadsheet</h3>
+      <p>One row per event, with its date, countries, people, spacecraft, threads and main text. Opens in Excel, Google Sheets or Numbers, ready to sort, filter and chart.</p>
+      <p><a class="btn primary" href="../data/events.csv" download>Spreadsheet (.csv)</a> <span class="status">{{ csv_size }}</span></p>
+    </article>
+    <article>
+      <h3>Data</h3>
+      <p>The fullest version: all the text, with its quotes and sources, and each event’s main picture with its credit. For anyone making an app, a game or a timeline of their own.</p>
+      <p><a class="btn primary" href="../data/events.json" download>Data (.json)</a> <span class="status">{{ json_size }}</span></p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="ask" aria-labelledby="ask-h">
+  <h2 id="ask-h">Ask it questions</h2>
+  <p>Attach the text file to a chat in an AI app such as Claude, ChatGPT or Gemini, and ask about the whole story at once. A few to start with:</p>
+  <ul class="plain">
+    <li>Who noticed the problem that everyone else had missed?</li>
+    <li>Which missions were saved by a repair nobody had planned for?</li>
+    <li>What was happening in space the year I was born?</li>
+    <li>Write me a ten-question quiz for people who only know about Apollo.</li>
+  </ul>
+  <p>AI apps can get things wrong, so ask for the page link with each answer. Every event in the file has one, and its page lists the sources.</p>
+</section>
+
+<section class="wrap teach-sec" id="text" aria-labelledby="text-h">
+  <h2 id="text-h">The text, in smaller pieces</h2>
+  <p>The whole timeline is about as long as a novel. These cover just the biggest moments, or one stretch of time.</p>
+  <table class="dl-table">
+    <thead><tr><th scope="col">File</th><th scope="col">Events</th><th scope="col">Length</th></tr></thead>
+    <tbody>
+    {% for d in texts[1:] %}
+      <tr><td><a href="{{ d.href }}" download>{{ d.name }}</a> <span class="file">{{ d.file }}</span></td><td>{{ d.count }}</td><td>about {{ '{:,}'.format((d.words / 1000) | round(0, 'ceil') | int) }},000 words</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="wrap teach-sec" id="reuse" aria-labelledby="reuse-h">
+  <h2 id="reuse-h">What you can do with it</h2>
+  <div class="two-col">
+    <div>
+      <h3>The words: anything</h3>
+      <p>Everything written for this timeline is in the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Copy it, translate it, print it, sell it, put it in your own project. You don’t need permission, or even to give credit.</p>
+    </div>
+    <div>
+      <h3>The pictures: check each one</h3>
+      <p>Every picture keeps its own license, printed under it on its event page. Most of NASA’s are in the public domain. Others ask for a credit line, or can’t be used in anything that’s sold.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap teach-sec" id="more" aria-labelledby="more-h">
+  <h2 id="more-h">More to take with you</h2>
+  <ul class="plain">
+    <li><a href="{{ calendar_url }}">Calendar feeds</a>: every anniversary in the calendar you already use.</li>
+    <li><a href="{{ card_game_url }}">The card game</a>: 100 events as a deck to print, with four games to play together.</li>
+    <li><a href="{{ teachers_url }}">For teachers</a>: lessons, worksheets and event cards to print.</li>
+    <li><a href="{{ site.repo }}">The project on GitHub</a>: the data these files are made from and the code that builds this site. The <a href="{{ site.repo }}/blob/main/docs/SCHEMA.md">schema</a> explains every field.</li>
+  </ul>
+  <p>Made something with it? <a href="{{ report_url }}" target="_blank" rel="noopener">We’d love to see it</a>. Found something to fix? Here’s <a href="{{ contribute_url }}">how to contribute</a>.</p>
+</section>
+{% endblock %}

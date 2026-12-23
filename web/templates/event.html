@@ -184,8 +184,24 @@
     <ol>
     {% for s in ev.sources %}<li data-f="source" data-fp="{{ ev.sources_fp[loop.index0] }}"><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
     </ol>
-    {% if report_url %}<p class="report">Spot a mistake? <a href="{{ report_url }}" target="_blank" rel="noopener">Report it</a>{% if not has_form %} (needs a free GitHub account){% endif %}.</p>{% endif %}
   </section>
+
+  {#- Anyone can suggest a change (Kalin, 2026-12-22). "Suggest an edit" loads suggest.js (site.js,
+      part 6), which turns the page's text into something to click and reword, then opens the feedback
+      form filled in. Without JavaScript the button is a plain link to the form. -#}
+  {% if report_url %}
+  <aside class="wrap pitch-in no-print" aria-labelledby="pitch-h">
+    <div>
+      <h2 id="pitch-h">Know something we don’t?</h2>
+      <p>Suggest better wording, a fact, a story or a picture for this page, or tell us what’s wrong. <a href="{{ contribute_url }}">How it works</a></p>
+    </div>
+    <p class="pitch-buttons">
+      {% if suggest %}<a class="btn primary" href="{{ report_url }}" target="_blank" rel="noopener" data-suggest>Suggest an edit</a>{% endif %}
+      <a class="btn" href="{{ report_url }}" target="_blank" rel="noopener">Send a note{% if not has_form %} (needs a free GitHub account){% endif %}</a>
+    </p>
+  </aside>
+  {% if suggest %}<script type="application/json" id="suggest-config">{{ suggest | tojson }}</script>{% endif %}
+  {% endif %}
 </article>
 
 {%- macro near_pic(e) %}{% if e.hero and e.hero.cleared %}<img src="{{ e.hero.src }}" alt="" loading="lazy" decoding="async"{% if e.hero.width %} width="{{ e.hero.width }}" height="{{ e.hero.height }}"{% endif %}>{% endif %}{% endmacro %}
