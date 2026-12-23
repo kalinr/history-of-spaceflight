@@ -682,3 +682,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > Okay, I think I like your option A two rows pick as well. can we do it and keep the link to kalinflash.com as well?
 > I like all your other ideas. you can go ahead with those as well.
+
+## 2026-12-22: One chart of decades, fewer words between sections
+
+> On the main page timeline, can you combine the two lists of decades? The chart and decade navigation indicator could become one, which I think would make it feel less cluttered and waste less space. Then can you remove the text "1865 to 1944. Novels, equations, the first rockets and the war that came before." then maybe reduce space just a little above and below the word "prologue"
+> I like the current vertical spacing between decades in the timeline itself until we get to 'future'. can you remove "Today. Everything after this hasn't happened yet." and also remove the wide orange line above it. then also remove the line "Built or flying, with each target date as it stood on the day its page gives. Dates like these often slip." then remove "Not anyone's plan, but a real risk, and what people are doing about it." and also "No dates yet. Real physics, and dreams far older than most people think." -  I think just the headers are explanation enough.

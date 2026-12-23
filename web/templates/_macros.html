@@ -49,20 +49,14 @@
 </article>
 {% endmacro %}
 
-{#- Future events (Kalin, 2026-12-20): the timeline runs on past a "today" line into
-    sections for what's in the works, what could happen, Someday and the far future. -#}
+{#- Future events (Kalin, 2026-12-20): the timeline runs on past today into sections for
+    what's in the works, what could happen, Someday and the far future. Their headings and
+    dashed lines say so on their own; the "today" line is gone (Kalin, 2026-12-22). -#}
 {% macro timeline(decades) %}
 <div class="timeline">
-{% set ns = namespace(today=false) %}
 {% for decade, evs in decades %}
-  {% if evs[0].future and not ns.today %}{% set ns.today = true %}
-  <div class="today-line" id="today" role="separator" aria-label="Today">
-    <p>{{ today_line }}</p>
-  </div>
-  {% endif %}
   <section class="decade{% if evs[0].future %} future future-{{ evs[0].future.kind }}{% endif %}" id="d{{ decade|anchor }}" aria-labelledby="h{{ decade|anchor }}"{% if evs[0].future %} data-nav="future"{% endif %}>
     <h2 id="h{{ decade|anchor }}">{{ decade }}</h2>
-    {% if decade == 'Prologue' %}<p class="span">{{ evs[0].year }} to {{ evs[-1].year }}. {{ site.prologue_intro }}</p>{% endif %}
     {% if evs[0].future and (site.future_intros or {}).get(evs[0].future.kind) %}<p class="span">{{ site.future_intros[evs[0].future.kind] }}</p>{% endif %}
     {% for ev in evs %}
     {{ row(ev, first_of_year=(loop.first or evs[loop.index0 - 1].year != ev.year)) }}

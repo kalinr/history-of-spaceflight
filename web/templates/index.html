@@ -21,33 +21,23 @@
     </figure>
     {% endif %}
   </div>
-  <nav class="years wrap" aria-label="Jump to a year">
-    <ol>
-    {% for y in years %}
-      <li{% if y.decade_start %} class="decade-start"{% endif %}>
-        {% if y.count %}
-        <a href="#y{{ y.year }}" style="--h: {{ y.pct }}%" title="{{ y.year }}: {{ y.count }} event{{ 's' if y.count > 1 }}"><span class="sr">{{ y.year }}</span></a>
-        {% else %}
-        <span class="empty" title="{{ y.year }}"></span>
-        {% endif %}
-        {% if y.decade_start %}<span class="label" aria-hidden="true">{{ y.year }}</span>{% endif %}
-      </li>
-    {% endfor %}
-    </ol>
-  </nav>
 </section>
 
-<nav class="decades" aria-label="Decades">
-  <div class="wrap">
-  {% set ns = namespace(future=false) %}
-  {% for decade, evs in decades %}
-    {% if not evs[0].future %}
-    <a href="#d{{ decade }}" data-decade="{{ decade }}">{{ decade }}</a>
-    {% elif not ns.future %}{% set ns.future = true %}
-    <a href="#today" data-decade="future">Future</a>
-    {% endif %}
+{# The chart and the decade links in one (Kalin, 2026-12-22): each decade's years stand over
+   its name. It sticks by the names; the chart scrolls away. At 760px and narrower "1960s" shows as "60s". #}
+<nav class="decades" aria-label="Jump to a decade or year">
+  <ol class="wrap">
+  {% for d in strip %}
+    <li class="{{ d.kind }}">
+      <a class="name" href="#{{ d.anchor }}" data-decade="{{ d.key }}" aria-label="{{ d.label }}">{% if d.kind == 'decade' %}<span class="century">{{ d.label[:2] }}</span>{{ d.label[2:] }}{% else %}{{ d.label }}{% endif %}</a>
+      <ol class="bars">
+      {% for b in d.bars %}
+        <li>{% if b.count %}<a href="#{{ b.anchor }}" style="--h: {{ b.pct }}%" title="{{ b.label }}: {{ b.count }} event{{ 's' if b.count > 1 }}"><span class="sr">{{ b.label }}</span></a>{% else %}<span class="empty" title="{{ b.label }}"></span>{% endif %}</li>
+      {% endfor %}
+      </ol>
+    </li>
   {% endfor %}
-  </div>
+  </ol>
 </nav>
 
 <div class="wrap">

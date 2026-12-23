@@ -47,7 +47,7 @@ from urllib.parse import urlencode, urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from build_text import (MONTHS, TODAY_LINE, as_date, fmt_date, future_kind, future_label, future_status, headings,
+from build_text import (MONTHS, as_date, fmt_date, future_kind, future_label, future_status, headings,
                         load_events, load_yaml, ordered_quotes, sort_key, validate)
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
@@ -425,7 +425,6 @@ class Site:
     def common(self, depth, page_path, **extra):
         base = {
             "site": self.config, "draft": self.draft, "noindex": self.noindex,
-            "today_line": TODAY_LINE,
             "home": self.link(depth), "threads_url": self.link(depth, "threads/"),
             "teachers_url": self.link(depth, "teachers/"),
             "right_now_url": self.link(depth, "right-now/"),
@@ -516,7 +515,7 @@ class Site:
         # The timeline (site root) and the per-year strip.
         views0 = [self.event_view(ev, 0) for ev in self.events]
         self.write("", "index.html", **self.common(
-            0, "", events=views0, decades=self.decades(views0), years=self.year_strip(views0),
+            0, "", events=views0, decades=self.decades(views0), strip=self.strip(views0),
             cover=self.cover(views0), subset=len(views0) < self.web_total,
             web_total=self.web_total))
 
@@ -573,26 +572,38 @@ class Site:
             out[-1][1].append(v)
         return out
 
-    def year_strip(self, views):
-        """One bar per year from the first event to the last: height = events that year.
-        Years with events link to the first of them; the rest are empty slots, so the
-        strip shows the real shape of time (the quiet years too). The prologue isn't in
-        the strip: it would stretch it back to 1865 for eight events. The decade bar
-        links to it instead."""
+    def strip(self, views):
+        """The timeline's chart and decade links in one (Kalin, 2026-12-22): a column per
+        decade, with a bar per year over its name, as tall as the year's events. Quiet years
+        keep an empty slot, so the strip shows the real shape of time. The prologue has bars
+        only for the years it has events (from 1865 it would dwarf the rest), and Future has
+        one per section (Coming up, Could happen...), on a scale of their own."""
         counts = {}
         for v in views:
-            if v["decade"] == "Prologue" or v["future"]:
+            if not v["future"]:
+                counts[v["year"]] = counts.get(v["year"], 0) + 1
+        top, last = max(counts.values(), default=1), max(counts, default=0)
+
+        def bar(label, anchor, n, of):
+            return {"label": label, "anchor": anchor, "count": n, "pct": round(100 * n / of)}
+
+        out, future = [], []
+        for label, evs in self.decades(views):
+            anchor = f"d{section_anchor(label)}"
+            if evs[0]["future"]:
+                future.append((label, anchor, len(evs)))
                 continue
-            counts.setdefault(v["year"], 0)
-            counts[v["year"]] += 1
-        if not counts:
-            return []
-        lo, hi = min(counts), max(counts)
-        top = max(counts.values())
-        return [{"year": y, "count": counts.get(y, 0),
-                 "pct": round(100 * counts.get(y, 0) / top) if counts.get(y) else 0,
-                 "decade_start": y % 10 == 0}
-                for y in range(lo // 10 * 10, hi + 1)]
+            kind = "prologue" if label == "Prologue" else "decade"
+            start = evs[0]["year"] // 10 * 10
+            years = (sorted({v["year"] for v in evs}) if kind == "prologue"
+                     else range(start, min(start + 9, last) + 1))
+            out.append({"kind": kind, "label": label, "key": label, "anchor": anchor,
+                        "bars": [bar(y, f"y{y}", sum(v["year"] == y for v in evs), top) for y in years]})
+        if future:
+            most = max(n for *_, n in future)
+            out.append({"kind": "future", "label": "Future", "key": "future", "anchor": future[0][1],
+                        "bars": [bar(label, anchor, n, most) for label, anchor, n in future]})
+        return out
 
     def thread_picture(self, tid, views):
         """The picture beside a thread on the Threads page: the main picture of the event named
