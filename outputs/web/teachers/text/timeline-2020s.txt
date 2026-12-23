@@ -113,7 +113,6 @@ What they wanted: Jared Isaacman, a payments-company founder and pilot, bought t
 Moments:
 - Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
-- The flight raised more than $250 million for St. Jude.
 - The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
 - Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA.
 People: Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski
@@ -277,7 +276,7 @@ Threads: Who gets to go, Hard truths
 Page: https://www.kalinflash.com/spaceflight/2024-06-05-starliner-crew-flight-test/
 In short: Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their stay lasted 286 days, and they returned on a SpaceX Dragon.
 What they wanted: This was Starliner's last test before NASA would certify it to carry crews regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight was planned for 8 to 14 days.
-What went wrong: NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Five shut themselves off as Starliner neared the station. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
+What went wrong: NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
 Moments:
 - During docking, five thrusters shut themselves off and the capsule briefly lost full control of its movement. The crew and ground recovered four of them.
 - Williams set the record for the most total spacewalking time by a woman, 62 hours.
@@ -290,10 +289,9 @@ Threads: Hard truths
 ## 25 June 2024 | China (CNSA): China's Chang'e 6 brings home the first rocks from the far side of the Moon
 Page: https://www.kalinflash.com/spaceflight/2024-06-25-change-6-far-side-samples/
 In short: The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
-What they wanted: China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy and a small satellite from Pakistan.
+What they wanted: China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy, and released a small Pakistani satellite near the Moon.
 Moments:
 - It unfurled a Chinese flag woven from basalt fiber, a thread spun from volcanic rock like the Moon's own.
-- It also carried instruments from Europe, France and Italy, and released a small Pakistani satellite near the Moon.
 - Its builders called the probe "Sixth Girl." When the capsule came down on the grassland of Siziwang Banner, chief designer Hu Hao, who had fretted over her for 53 days, said his heart settled only once the search team found it working. Facing the unknown, he said, wasn't like finding tigers or snakes at the door, which you can deal with; it was like opening the door onto pitch darkness.
 Threads: New worlds, Opening space to everyone
 

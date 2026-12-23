@@ -27,7 +27,6 @@ Page: https://www.kalinflash.com/spaceflight/1990-02-14-pale-blue-dot/
 In short: Earth fills less than a single pixel, a speck caught in a band of scattered sunlight. Carl Sagan, who had pushed for the picture for years, turned it into one of the most quoted reflections on what our planet is.
 What they wanted: Carl Sagan, a member of the Voyager imaging team, first proposed turning a camera back toward Earth in 1981. He knew it would show almost nothing, and that was the point: he and others on the team wanted people to see how tiny and fragile their world is. The idea was turned down several times, because engineers were stretched and pointing so near the Sun could damage the camera. After eight years and six requests, NASA's administrator, Richard Truly, agreed, once Voyager 2 had flown past its last planet.
 Moments:
-- Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.
 - The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun.
 - Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good.
 - Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable.
@@ -225,7 +224,6 @@ Page: https://www.kalinflash.com/spaceflight/1996-01-15-hubble-deep-field/
 In short: Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length, Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions of years ago. There is no empty sky.
 What they wanted: Robert Williams wanted to look as far out, and so as far back in time, as Hubble could, at galaxies too faint for any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground couldn't. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.
 Moments:
-- Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.
 - Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
 People: Robert Williams
 Threads: New worlds

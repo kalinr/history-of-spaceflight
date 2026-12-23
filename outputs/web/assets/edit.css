@@ -125,3 +125,16 @@ hsf-finder .hsf-sum { color: #555d6e; margin-left: 6px; }
   .hsf-find-bar { position: static; }
   .hsf-find-bar > label { flex: 1 1 40%; }
 }
+
+/* Nothing of edit mode belongs on paper: not the tray, panels, tags or finder, not the
+   outlines, highlights and crossings-out (Kalin, 2026-12-22). */
+@media print {
+  /* (Pictures to find is made of these pieces, so its list still prints.) */
+  .hsf-ui:not(.hsf-find-ev, .hsf-find-ev *) { display: none !important; }
+  body.hsf-on [data-f], body.hsf-on .hsf-editing, body.hsf-on .hsf-changed, body .hsf-pickhover { outline: none !important; }
+  body.hsf-on [data-f]:hover, body .hsf-pending, body .hsf-pending .caption, body .hsf-pending .watch-caption, body .hsf-pickhover { background-color: transparent !important; }
+  body .hsf-pending, body .hsf-pending .caption, body .hsf-pending .watch-caption { color: inherit !important; }
+  body .hsf-asked { box-shadow: none !important; }
+  body .hsf-removed { opacity: 1; text-decoration: none; }
+  body .hsf-removed img { filter: none; }
+}

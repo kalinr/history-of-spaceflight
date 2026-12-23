@@ -1524,7 +1524,7 @@ Three astronauts flew up with a sunshade built partly from fishing rods, pushed 
 
 *What went wrong:* About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
 
-*Why it mattered:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973 with its sun shield torn away, one solar wing ripped off and the other jammed, and the crew's flight was postponed while engineers scrambled for a fix.
+*Why it mattered:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.
 
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 - Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk.
@@ -2493,7 +2493,6 @@ Earth fills less than a single pixel, a speck caught in a band of scattered sunl
 
 > “That's here. That's home. That's us.” — Carl Sagan  
 
-- Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.
 - The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun.
 - Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good.
 - Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable.
@@ -2737,7 +2736,6 @@ Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's le
 
 *What they wanted:* Robert Williams wanted to look as far out, and so as far back in time, as Hubble could, at galaxies too faint for any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground couldn't. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.
 
-- Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.
 - Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/hubble/hubbles-deepest-view-of-the-universe-unveils-bewildering-galaxies-across-billions-of-years/) · [science.nasa.gov](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/) · [science.nasa.gov](https://science.nasa.gov/image-detail/full-wfpc2-mosaic-full-resolution/)</sub>
@@ -3158,11 +3156,10 @@ During launch preparations, one of the rocket's first-stage motors fired without
 
 *What they wanted:* The VLS-1, the goal of a program begun in 1980, was meant to let Brazil put satellites in orbit on its own rocket. Its first two flights had failed, in 1997 when a first-stage motor didn't ignite and in 1999 when the second stage exploded. This third try, Operation São Luís, was to qualify the rocket at last and prove Alcântara ready for orbital launches. It was to carry two small satellites: INPE's SATEC, with a GPS receiver to confirm the orbit, and UNOSAT, built at the Universidade do Norte do Paraná to broadcast audio signals.
 
-*What went wrong:* Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove the cause. After a mechanical safety device kept a motor from lighting on the first VLS in 1997, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.
+*What went wrong:* Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove the cause. After a mechanical safety device kept a motor from lighting on the first VLS in 1997, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, because each team judged its own task as low-risk, and a program worn down by years of thin funding and low pay.
 
 - The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior.
 - Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21.
-- The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.
 - The launch had been three days away. The VLS never flew again, and Brazil ended the program in 2016.
 
 <sub>Tier 4 PDF · Threads: The fallen · Content notes: People die · Sources: [aereo.jor.br](https://www.aereo.jor.br/downloads/VLS-1_V03_Relatorio_Final.pdf) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9898.shtml) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/slideshow/680-homenagem-aos-herois-do-projeto-vls-1) · [gov.br](https://www.gov.br/aeb/pt-br/assuntos/noticias/legado-e-inspiracao-20-anos-da-tragedia-de-alcantara) · [md-m09.sid.inpe.br](http://md-m09.sid.inpe.br/col/sid.inpe.br/banon/2005/02.15.08.20/doc/ministros%20apresentam%20relat%F3rio%20sobre%20o%20acidente%20com%20o%20VLS.pdf) · [iae.dcta.mil.br](https://iae.dcta.mil.br/index.php/todos-os-projetos/todos-os-projetos-desenvolvidos/projetos-vls1) · [gov.br](https://www.gov.br/aeb/pt-br/acoes-e-programas/aplicacoes-espaciais/transporte-espacial/vls-1) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/folha/ciencia/ult306u9899.shtml) · [www1.folha.uol.com.br](https://www1.folha.uol.com.br/ciencia/2023/11/20-anos-apos-tragedia-de-alcantara-brasil-segue-longe-de-ter-lancador-proprio.shtml)</sub>
@@ -3683,7 +3680,7 @@ Thirty-five years after launch, about 18 billion kilometers out, the spacecraft 
 
 *What they wanted:* Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
 
-*Why it mattered:* Voyager 2 crossed in 2018, in a different place, still carrying the working plasma instrument Voyager 1 had lost in 1980. That gave humanity its first direct measurements of the matter between the stars.
+*Why it mattered:* Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 
 > “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist  
 
@@ -3871,7 +3868,6 @@ During fueling for a routine engine test, the rocket blew apart and took Israel'
 *What went wrong:* Falcon 9 stores helium for pressurizing its tanks in carbon-wrapped bottles that sit inside the liquid oxygen tank. Investigators found that the super-chilled oxygen could pool in buckles in a bottle's lining under the carbon wrap, and the helium was being loaded so cold it could even freeze the oxygen solid. When pressurized, the trapped oxygen was most likely ignited by friction or breaking fibers, and the bottle burst. From the first sign of trouble to the loss of the stage took 93 milliseconds.
 
 - Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed.
-- The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.
 - It was the second Falcon 9 lost in 14 months. In June 2015 one had come apart on its way to the space station, and there too the trouble was a helium bottle inside an oxygen tank.
 
 <sub>Tier 2 Text · Threads: Hard truths · Sources: [nbcnews.com](https://www.nbcnews.com/tech/tech-news/spacex-rocket-explodes-launch-pad-n641261) · [nbcnews.com](https://www.nbcnews.com/science/space/spacex-explains-september-explosion-says-it-ll-try-again-sunday-n702421) · [sma.nasa.gov](https://sma.nasa.gov/LaunchVehicle/assets/anomaly-updates-spacex.pdf) · [spaceflightnow.com](https://spaceflightnow.com/2017/01/02/spacex-failure-probe-complete-flights-resume-sunday-from-california/) · [nasaspaceflight.com](https://www.nasaspaceflight.com/2016/09/falcon-9-explodes-amos-6-static-fire/) · [spacenews.com](https://spacenews.com/facebook-and-eutelsat-lease-ka-band-capacity-to-help-connect-africa/) · [spaceflightnow.com](https://spaceflightnow.com/2016/09/01/spacex-rocket-and-israeli-satellite-destroyed-in-launch-pad-explosion/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/03/public_summary_nasa_irt_spacex_crs-7_final.pdf)</sub>
@@ -3953,7 +3949,7 @@ Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in M
 <sub>Tier 4 PDF · Threads: Opening space to everyone, Hard truths · Sources: [spacenews.com](https://spacenews.com/spacex-launches-pair-of-its-demo-internet-satellites-with-spanish-radar-satellite/) · [technologyreview.com](https://www.technologyreview.com/2019/05/28/135193/spacexs-starlink-satellites-are-clearly-visible-in-the-skyand-astronomers-arent-happy/) · [iau.org](https://www.iau.org/IAU/IAU/News/Ann2019/iau-statement-satellite-constellations.aspx) · [space.com](https://www.space.com/astronomy-group-worries-about-starlink-science-interference.html) · [geekwire.com](https://www.geekwire.com/2015/elon-musk-plans-get-mars-via-seattle-spacex-founder-said-private-event/) · [spacenews.com](https://spacenews.com/spacex-opening-seattle-plant-to-build-4000-broadband-satellites/) · [seattletimes.com](https://www.seattletimes.com/business/spacex-launch-brings-elon-musks-broadband-internet-satellite-plan-closer-to-reality/) · [planet4589.org](https://www.planet4589.org/space/stats/acdec.html)</sub>
 
 ### 11 May 2018 · Bangladesh + United States · SpaceX
-**Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters**
+**Bangladesh launches its first communications satellite, on the first of SpaceX's most reusable boosters**
 
 People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida, and as the rocket climbed, many began singing the national anthem.
 
@@ -3964,7 +3960,7 @@ People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida,
 - At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
 - In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/bangabandhusatellite1) · [dhakatribune.com](https://www.dhakatribune.com/bangladesh/145386/bangabandhu-1-on-its-way-to-orbit) · [thedailystar.net](https://www.thedailystar.net/science/bangladesh-first-commercial-satellite-bangabandhu-1-open-doors-huge-opportunities-1575277) · [spacenews.com](https://spacenews.com/spacex-launches-bangladeshi-satellite-on-debut-block-5-falcon-9-mission/) · [bssnews.net](https://www.bssnews.net/news/251757)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [spacex.com](https://www.spacex.com/launches/bangabandhusatellite1) · [dhakatribune.com](https://www.dhakatribune.com/bangladesh/145386/bangabandhu-1-on-its-way-to-orbit) · [thedailystar.net](https://www.thedailystar.net/science/bangladesh-first-commercial-satellite-bangabandhu-1-open-doors-huge-opportunities-1575277) · [spacenews.com](https://spacenews.com/spacex-launches-bangladeshi-satellite-on-debut-block-5-falcon-9-mission/) · [bssnews.net](https://www.bssnews.net/news/251757) · [thedailystar.net](https://www.thedailystar.net/frontpage/history-the-making-1575157) · [bracu.ac.bd](https://www.bracu.ac.bd/news/%E2%80%9Cbrac-onnesha%E2%80%9D-entered-orbit-around-earth-first-time)</sub>
 
 ### 12 August 2018 · United States · NASA / Johns Hopkins APL
 **NASA launches a probe to touch the Sun, with the scientist it is named for watching**
@@ -3973,7 +3969,7 @@ The spacecraft was built to fly through the Sun's outer atmosphere, and became b
 
 *What they wanted:* Two questions had puzzled solar physicists for decades: why the Sun's thin outer atmosphere is millions of degrees, hundreds of times hotter than its surface, and how the solar wind gets heated and flung out so fast. Answering them meant going into the corona itself, close enough that the probe needed a heat shield to survive. It was named for Eugene Parker, who predicted the solar wind in 1958.
 
-- It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off.
+- It was the first NASA mission named for a living person, and Eugene Parker was there to watch it lift off.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/) · [nasa.gov](https://www.nasa.gov/image-article/eugene-parker-watches-liftoff-of-mission-named-his-honor/) · [nae.edu](https://www.nae.edu/File.aspx?id=260487)</sub>
 
@@ -4181,7 +4177,6 @@ For three days, four people with no government behind them circled Earth higher 
 
 - Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
-- The flight raised more than $250 million for St. Jude.
 - The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
 - Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA.
 
@@ -4392,7 +4387,7 @@ Thrusters failed and helium leaked on the way to the station, and NASA judged th
 
 *What they wanted:* This was Starliner's last test before NASA would certify it to carry crews regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight was planned for 8 to 14 days.
 
-*What went wrong:* NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Five shut themselves off as Starliner neared the station. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
+*What went wrong:* NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
 
 > “A test flight, by nature, is neither safe, nor routine.” — Bill Nelson, NASA administrator, announcing that the crew would come home on a Dragon  
 
@@ -4407,10 +4402,9 @@ Thrusters failed and helium leaked on the way to the station, and NASA judged th
 
 The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
 
-*What they wanted:* China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy and a small satellite from Pakistan.
+*What they wanted:* China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy, and released a small Pakistani satellite near the Moon.
 
 - It unfurled a Chinese flag woven from basalt fiber, a thread spun from volcanic rock like the Moon's own.
-- It also carried instruments from Europe, France and Italy, and released a small Pakistani satellite near the Moon.
 - Its builders called the probe "Sixth Girl." When the capsule came down on the grassland of Siziwang Banner, chief designer Hu Hao, who had fretted over her for 53 days, said his heart settled only once the search team found it working. Facing the unknown, he said, wasn't like finding tigers or snakes at the door, which you can deal with; it was like opening the door onto pitch darkness.
 
 <sub>Tier 6 Book · Threads: New worlds, Opening space to everyone · Sources: [english.scio.gov.cn](http://english.scio.gov.cn/pressroom/2024-07/08/content_117297436.htm) · [vsso.nssdc.ac.cn](https://vsso.nssdc.ac.cn/mobile/nssdc_en/html/task/change6.html) · [unoosa.org](https://www.unoosa.org/documents/pdf/copuos/stsc/2025/ListOfTechnicalPresentations/7_Tuesday11th/1b_-_CHINA_ChangE-6_mission_Mr._Yang_Ruihong_China.pdf) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10530840/content.html) · [cnsa.gov.cn](https://www.cnsa.gov.cn/english/n6465652/n6465653/c10687632/content.html) · [news.cn](http://www.news.cn/science/20240701/6237a7027457441baeda32a9d3a28cc5/c.html)</sub>

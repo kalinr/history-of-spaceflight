@@ -68,7 +68,7 @@ Threads: New worlds, Machines that outlived their missions
 Page: https://www.kalinflash.com/spaceflight/2012-08-25-voyager-1-interstellar/
 In short: Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 What they wanted: Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
-Why it mattered: Voyager 2 crossed in 2018, in a different place, still carrying the working plasma instrument Voyager 1 had lost in 1980. That gave humanity its first direct measurements of the matter between the stars.
+Why it mattered: Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 Moments:
 - Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing "like a violin string" and gave the answer.
 - Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
@@ -278,7 +278,7 @@ Moments:
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
 Threads: Opening space to everyone, Hard truths
 
-## 11 May 2018 | Bangladesh; United States (SpaceX): Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters
+## 11 May 2018 | Bangladesh; United States (SpaceX): Bangladesh launches its first communications satellite, on the first of SpaceX's most reusable boosters
 Page: https://www.kalinflash.com/spaceflight/2018-05-11-bangabandhu-1/
 In short: People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida, and as the rocket climbed, many began singing the national anthem.
 What they wanted: Bangladesh was paying foreign satellite operators about $14 million a year for the capacity its satellite TV channels and other services used. Bangabandhu-1, named for Sheikh Mujibur Rahman, the country's founding leader, was to bring that home, carry TV and internet to remote places, from the haor wetlands and hill districts to the coast and the sea, and keep communications going in natural disasters when other networks fail. The government also planned to rent out half of its 40 transponders to neighboring countries.
@@ -293,7 +293,7 @@ Page: https://www.kalinflash.com/spaceflight/2018-08-12-parker-solar-probe/
 In short: The spacecraft was built to fly through the Sun's outer atmosphere, and became both the closest any object has come to the Sun and the fastest object people have ever made.
 What they wanted: Two questions had puzzled solar physicists for decades: why the Sun's thin outer atmosphere is millions of degrees, hundreds of times hotter than its surface, and how the solar wind gets heated and flung out so fast. Answering them meant going into the corona itself, close enough that the probe needed a heat shield to survive. It was named for Eugene Parker, who predicted the solar wind in 1958.
 Moments:
-- It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off.
+- It was the first NASA mission named for a living person, and Eugene Parker was there to watch it lift off.
 People: Eugene Parker, Nicola Fox
 Threads: New worlds
 

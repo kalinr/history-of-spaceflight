@@ -49,11 +49,13 @@
     const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:${info.prodid}`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
                    `X-WR-CALNAME:${escape(name)}`, `NAME:${escape(name)}`,
                    `X-WR-CALDESC:${escape(about)}`, `DESCRIPTION:${escape(about)}`, `URL:${url}`];
+    // When the file was made, so importing a newer download over an older one updates its events.
+    const stamp = new Date().toISOString().replace(/[-:]|\.\d+/g, "");
     for (const e of events) {
       const start = ymd(e.y, e.m, e.d);
       const end = new Date(start); end.setUTCDate(end.getUTCDate() + 1);
       const rule = e.m === 2 && e.d === 29 ? "FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=-1" : "FREQ=YEARLY";
-      lines.push("BEGIN:VEVENT", `UID:${e.id}@${host}`, `DTSTAMP:${info.stamp}`,
+      lines.push("BEGIN:VEVENT", `UID:${e.id}@${host}`, `DTSTAMP:${stamp}`, `LAST-MODIFIED:${stamp}`,
                  `DTSTART;VALUE=DATE:${fmt(start)}`, `DTEND;VALUE=DATE:${fmt(end)}`, `RRULE:${rule}`,
                  `SUMMARY:${escape(summary(e))}`, `DESCRIPTION:${escape(description(e))}`, `URL:${e.a}`,
                  "TRANSP:TRANSPARENT", "END:VEVENT");
