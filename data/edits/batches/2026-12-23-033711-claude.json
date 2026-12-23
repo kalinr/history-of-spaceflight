@@ -1,0 +1,551 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T03:37:11Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1964-10-12-voskhod-1",
+   "f": "goal",
+   "fp": "ecbf967e",
+   "was": "Word reached Nikita Khrushchev that America was building the two-seat Gemini and the three-seat Apollo, while the Soviets' own multi-seat Soyuz plainly wouldn't be ready in 1964. He told Sergei Korolev to adapt the one-seat Vostok to carry three cosmonauts at once, a quick win that pushed Soyuz further back. Korolev insisted the crew not be three pilots: beside test pilot Vladimir Komarov flew a doctor, Boris Yegorov, to study how the body coped, and an engineer, Konstantin Feoktistov, to show that engineers could fly a spacecraft as well as pilots could.",
+   "text": "Word reached Nikita Khrushchev that America was building the two-seat Gemini and the three-seat Apollo, while the Soviets' own multi-seat Soyuz wouldn't be ready in 1964. He told Sergei Korolev to make the one-seat Vostok carry three, a quick win that pushed Soyuz further back. Korolev insisted they not all be pilots: beside test pilot Vladimir Komarov flew a doctor, Boris Yegorov, to study how the body coped, and an engineer, Konstantin Feoktistov, to show that engineers could fly a spacecraft as well as pilots could.",
+   "page": "1964-10-12-voskhod-1/"
+  },
+  {
+   "ev": "1966-03-01-venera-3",
+   "f": "goal",
+   "fp": "c8cc1a0b",
+   "was": "After a string of Soviet failures, America's Mariner 2 had flown past Venus first, in 1962. For the 1965 launch window, Sergei Korolev's design bureau re-equipped spacecraft left over from its Mars attempts and sent a pair: Venera 2 to photograph Venus as it flew by, and Venera 3 to drop a capsule by parachute and radio back the temperature, pressure and makeup of the air on the way down. The capsule also carried a metal pennant with the Soviet coat of arms, meant to be left on the planet's surface.",
+   "text": "America's Mariner 2 had flown past Venus first, in 1962, after a string of Soviet failures. For the 1965 launch window, Sergei Korolev's design bureau re-equipped spacecraft left over from its Mars attempts and sent a pair: Venera 2 to photograph Venus as it flew by, and Venera 3 to drop a capsule by parachute and radio back the air's temperature, pressure and makeup. The capsule also carried a metal pennant with the Soviet coat of arms, to be left on the surface.",
+   "page": "1966-03-01-venera-3/"
+  },
+  {
+   "ev": "1967-10-18-venera-4",
+   "f": "goal",
+   "fp": "9be4c874",
+   "was": "Venera 2 and 3 had both gone silent from overheating before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so Venera 4 was built for one job: deliver a capsule into the atmosphere. Its orders were to sink as deep as its heat shield and hull allowed, try to land if it survived, and keep transmitting the whole way. Scientists had raised their estimates for the surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to match.",
+   "text": "Venera 2 and 3 had both overheated and gone silent before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so it built Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield and hull allowed, land if it survived, and transmit the whole way. Scientists had raised their estimates for the surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to match.",
+   "page": "1967-10-18-venera-4/"
+  },
+  {
+   "ev": "1967-11-15-michael-adams-x15",
+   "f": "cause",
+   "fp": "74916975",
+   "was": "An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system went into violent oscillations that tore it apart. That later study also found that three of the failures had shown warning signs on earlier flights.",
+   "text": "An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system began to oscillate violently and tore it apart. The later study also found that three of the failures had given warning signs on earlier flights.",
+   "page": "1967-11-15-michael-adams-x15/"
+  },
+  {
+   "ev": "1970-04-24-dong-fang-hong-1",
+   "f": "goal",
+   "fp": "d1c506c9",
+   "was": "In 1958 Mao Zedong declared that China would make satellites too. The scientists' first design was meant to be a real research tool, but in the turmoil of the Cultural Revolution the plan was stripped down to four requirements summed up in a slogan: get it up, track it, let people see it, let them hear it. A shiny ring on the rocket's last stage made the orbit visible to the naked eye, and the satellite played the opening of \"The East Is Red,\" relayed to every radio in China.",
+   "text": "In 1958 Mao Zedong declared that China would make satellites too. The scientists first designed a real research tool, but the turmoil of the Cultural Revolution stripped the plan down to a four-part slogan: get it up, track it, let people see it, let them hear it. A shiny ring on the rocket's last stage could be seen with the naked eye, and the satellite played the opening of \"The East Is Red,\" relayed to every radio in China.",
+   "page": "1970-04-24-dong-fang-hong-1/"
+  },
+  {
+   "ev": "1977-08-20-voyager-golden-record",
+   "f": "goal",
+   "fp": "a5093f3e",
+   "was": "Once every 175 years the outer planets line up so that one spacecraft can swing from each to the next, and the next lineup was due in the late 1970s. NASA cancelled the full \"Grand Tour\" as too expensive and paid for Jupiter and Saturn only. JPL's engineers kept Voyager 2's path open to Uranus and Neptune anyway, and quietly built it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a message for anyone who might find the craft, one that Sagan and Ann Druyan hoped would still \"speak for us\" a billion years from now.",
+   "text": "Once every 175 years the outer planets line up so that one spacecraft can swing from each to the next, and the late 1970s were such a time. NASA cancelled the full \"Grand Tour\" as too expensive and paid for Jupiter and Saturn only, but JPL's engineers kept Voyager 2's path open to Uranus and Neptune and quietly built it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a message for anyone who might find the craft. Sagan and Ann Druyan hoped it would still \"speak for us\" a billion years from now.",
+   "page": "1977-08-20-voyager-golden-record/"
+  },
+  {
+   "ev": "1979-07-11-skylab-falls",
+   "f": "goal",
+   "fp": "b7ff9aa4",
+   "was": "In 1978 a small team of flight controllers woke Skylab after four years asleep, to hold it in the attitude with the least drag and keep it up until a Shuttle could come. When that hope ended, their aim became keeping its fall away from people. With no engine to steer by, they could only change how much drag slowed it, so they picked a final orbit that crossed mostly ocean, and on the last day set the station into a slow tumble to aim its breakup at the Indian Ocean southeast of Africa.",
+   "text": "In 1978 a small team of flight controllers woke Skylab after four years asleep, to hold it in the attitude with the least drag and keep it up until a Shuttle could come. When that hope ended, their aim became keeping its fall away from people. With no engine, they could only change how much drag slowed it. They picked a final orbit that crossed mostly ocean, and on the last day set the station tumbling slowly to aim its breakup at the Indian Ocean southeast of Africa.",
+   "page": "1979-07-11-skylab-falls/"
+  },
+  {
+   "ev": "1981-03-19-columbia-technicians",
+   "f": "cause",
+   "fp": "3d454dcb",
+   "was": "Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the engine compartment during the test was kept on longer than planned. The change was written up without saying how long it would last and marked as no added hazard, so it skipped safety review. When the astronauts left the cockpit, controllers reopened the pad for normal work; the few who knew the purge was still on didn't know a crew was heading into the compartment. The board also found no rescue or breathing equipment close by.",
+   "text": "To check for a leak, engineers kept nitrogen flowing through the engine compartment longer than planned during the test. The change was written up without saying how long it would last and marked as no added hazard, so it skipped safety review. When the astronauts left the cockpit, controllers reopened the pad for normal work; the few who knew the nitrogen was still on didn't know a crew was heading in. The board also found no rescue or breathing equipment close by.",
+   "page": "1981-03-19-columbia-technicians/"
+  },
+  {
+   "ev": "1983-08-30-guion-bluford",
+   "f": "goal",
+   "fp": "63ac3e21",
+   "was": "STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, and the orbit it needed meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load, checked the new relay-satellite link that the Spacelab flight would rely on, and served as test subjects for physician William Thornton, who was studying the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.",
+   "text": "STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.",
+   "page": "1983-08-30-guion-bluford/"
+  },
+  {
+   "ev": "1984-03-01-landsat-5",
+   "f": "goal",
+   "fp": "be4e51ab",
+   "was": "Landsat 5 began as Landsat D-prime, an identical spare for Landsat 4, kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA launched the spare about a year early, with those faults fixed, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also carried extra fuel, so that a Space Shuttle crew could one day reach it for repairs.",
+   "text": "Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA fixed those faults in the spare and launched it about a year early, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for repairs.",
+   "page": "1984-03-01-landsat-5/"
+  },
+  {
+   "ev": "1985-06-17-sultan-bin-salman",
+   "f": "goal",
+   "fp": "c32ce348",
+   "was": "STS-51G was to launch three communications satellites, for Mexico, for AT&T, and for the Arab Satellite Communications Organization, whose Arabsat-1B would link its member nations, and to set loose and recover a small astronomy satellite, Spartan 1. Sultan bin Salman Al Saud, a 28-year-old Saudi prince, a pilot and an official in Saudi television, flew as Arabsat's payload specialist. He was to photograph Saudi Arabia from orbit for Saudi scientists studying its geology, sand dunes, groundwater and the Red Sea, and to film how Saudi, Kuwaiti and Algerian oils separated from water in weightlessness.",
+   "text": "STS-51G was to launch communications satellites for Mexico, for AT&T, and for the Arab Satellite Communications Organization, whose Arabsat-1B would link its member nations, and to release and recover a small astronomy satellite, Spartan 1. Sultan bin Salman Al Saud, a Saudi prince, pilot and television official, flew as Arabsat's payload specialist. He was to photograph Saudi Arabia for scientists studying its geology, sand dunes, groundwater and the Red Sea, and to film how Saudi, Kuwaiti and Algerian oils separated from water in weightlessness.",
+   "page": "1985-06-17-sultan-bin-salman/"
+  },
+  {
+   "ev": "1987-09-16-ozone-montreal-protocol",
+   "f": "goal",
+   "fp": "281a2bf6",
+   "was": "The treaty's signers set out to protect the ozone layer, and with it people's skin and eyes from the Sun's ultraviolet light, before the measurements that would pin the hole on CFCs were in. Its text called its measures precautionary: it froze the main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to eliminate them as the science developed, with a review of the evidence at least every four years so the limits could be tightened. Later meetings tightened them into a ban.",
+   "text": "The treaty's signers set out to protect the ozone layer, and with it people's skin and eyes from the Sun's ultraviolet light, before the measurements that would pin the hole on CFCs were in. Its text called its measures precautionary: it froze the main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to eliminate them. The evidence would be reviewed at least every four years so the limits could be tightened, and later meetings tightened them into a ban.",
+   "page": "1987-09-16-ozone-montreal-protocol/"
+  },
+  {
+   "ev": "1990-02-14-pale-blue-dot",
+   "f": "goal",
+   "fp": "406de3a9",
+   "was": "Carl Sagan, a member of the Voyager imaging team, first proposed in 1981 turning a camera back toward Earth. He knew it would show almost nothing, and that was the point: he and others on the team wanted people to see how tiny and fragile their world is. The team turned the idea down several times, because engineering resources were stretched and pointing so near the Sun could damage the camera. It took eight years and six requests before NASA's administrator, Richard Truly, agreed, once Voyager 2 had flown past its last planet.",
+   "text": "Carl Sagan, a member of the Voyager imaging team, first proposed turning a camera back toward Earth in 1981. He knew it would show almost nothing, and that was the point: he and others on the team wanted people to see how tiny and fragile their world is. The idea was turned down several times, because engineers were stretched and pointing so near the Sun could damage the camera. After eight years and six requests, NASA's administrator, Richard Truly, agreed, once Voyager 2 had flown past its last planet.",
+   "page": "1990-02-14-pale-blue-dot/"
+  },
+  {
+   "ev": "1990-12-08-galileo-finds-life-on-earth",
+   "f": "goal",
+   "fp": "1785492b",
+   "was": "Galileo was passing Earth only to borrow speed: after the Challenger disaster its powerful upper stage was banned from the shuttle, so it had to loop past Venus and twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens would conclude if Galileo's data were sent to them instead, and persuaded NASA to turn its instruments on Earth as if it were an unknown world. They wanted to test whether the signs scientists planned to look for on other planets would actually reveal life on the one planet known to have it.",
+   "text": "Galileo was passing Earth only to borrow speed: after the Challenger disaster its powerful upper stage was banned from the shuttle, so it had to loop past Venus and twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens would conclude from its data, and persuaded NASA to turn its instruments on Earth as if it were an unknown world. They wanted to test whether the signs scientists planned to look for on other planets would reveal life on the one planet known to have it.",
+   "page": "1990-12-08-galileo-finds-life-on-earth/"
+  },
+  {
+   "ev": "1992-11-16-europe-america-500",
+   "f": "goal",
+   "fp": "2468d133",
+   "was": "Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big in the new Russia, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The flight's name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion it aimed at was not of industry but of people.",
+   "text": "Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion was not of industry but of people.",
+   "page": "1992-11-16-europe-america-500/"
+  },
+  {
+   "ev": "1994-07-16-shoemaker-levy-9",
+   "f": "goal",
+   "fp": "c2e60ecc",
+   "was": "With more than a year's warning, astronomers set out to do something no one had done: watch two bodies in the solar system collide as it happened. Craters everywhere showed that impacts shape worlds, and scientists had only recently confirmed that Earth's own Chicxulub crater was made by one; here was a chance to see what an impact does to a planet. Comet researchers, Jupiter experts and astronomers came together, as NASA's Kelly Fast later recalled, to work out how to observe it, and lined up telescopes around the world, the Hubble Space Telescope and the Galileo, Voyager 2 and Ulysses spacecraft.",
+   "text": "With more than a year's warning, astronomers set out to do something no one had done: watch two bodies in the solar system collide. Craters everywhere showed that impacts shape worlds, and scientists had only recently confirmed that one made Earth's own Chicxulub crater; here was a chance to see it happen to a planet. Comet researchers, Jupiter experts and astronomers worked out together how to observe it, NASA's Kelly Fast later recalled, and lined up telescopes around the world, the Hubble Space Telescope and the Galileo, Voyager 2 and Ulysses spacecraft.",
+   "page": "1994-07-16-shoemaker-levy-9/"
+  },
+  {
+   "ev": "1998-06-25-soho-lost-and-found",
+   "f": "goal",
+   "fp": "9c02e92f",
+   "was": "ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give solar physicists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years of study in April 1998 and was in an extended mission when it was lost.",
+   "text": "ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give scientists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years in April 1998 and was on an extended mission when it was lost.",
+   "page": "1998-06-25-soho-lost-and-found/"
+  },
+  {
+   "ev": "1998-10-29-john-glenn-sts95",
+   "f": "goal",
+   "fp": "66b27e05",
+   "was": "John Glenn, grounded by NASA after his 1962 flight for fear of losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed the same physicals as other astronauts and the flight carried peer-reviewed science. NASA and the National Institute on Aging built a program around him to study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.",
+   "text": "John Glenn, grounded after his 1962 flight because NASA feared losing a national hero, had always dreamed of going back. As a senator, he noticed that what spaceflight does to the body resembles aging, and lobbied NASA's administrator, Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed the usual astronaut physicals and the science was peer-reviewed. NASA and the National Institute on Aging had him study bone and muscle loss, balance, sleep and the immune system, among more than 80 experiments on the flight.",
+   "page": "1998-10-29-john-glenn-sts95/"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "goal",
+   "fp": "6af8a628",
+   "was": "The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with the German and Italian space agencies supplying a second radar. Its aim was elevation maps of most of the world's land, 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.",
+   "text": "The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with a second radar from the German and Italian space agencies. Its aim was elevation maps of most of the world's land, 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.",
+   "page": "2000-02-11-srtm/"
+  },
+  {
+   "ev": "2001-04-28-dennis-tito",
+   "f": "goal",
+   "fp": "81e1a98b",
+   "was": "Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he decided it was \"now or never\" and signed with MirCorp for a trip to Mir. When Russia decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz to the new space station instead. For Russia's space agency the fare was a great deal of money: the BBC reported it was close to 15 percent of the agency's yearly budget.",
+   "text": "Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to fly in space since Yuri Gagarin did in 1961. About to turn 60 in 2000, he decided it was \"now or never\" and signed with MirCorp for a trip to Mir. When Russia decided to bring Mir down, the company Space Adventures found him a seat on a Soyuz to the new space station instead. For Russia's space agency the fare was a great deal of money, close to 15 percent of its yearly budget, the BBC reported.",
+   "page": "2001-04-28-dennis-tito/"
+  },
+  {
+   "ev": "2003-08-22-alcantara-vls",
+   "f": "cause",
+   "fp": "e96851e0",
+   "was": "Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove which cause. After the first VLS failed in 1997, when a mechanical safety device kept a motor from lighting, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.",
+   "text": "Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove the cause. After a mechanical safety device kept a motor from lighting on the first VLS in 1997, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.",
+   "page": "2003-08-22-alcantara-vls/"
+  },
+  {
+   "ev": "2003-10-15-yang-liwei",
+   "f": "goal",
+   "fp": "d2b2c8a5",
+   "was": "Shenzhou 5 was the first step of a three-step plan China's leaders approved in September 1992 as Project 921: first a crewed spacecraft, then spacewalks, docking and a small space lab, and finally a permanent space station. The officials who drew up the plan that summer listed what it was for: national strength, scientific progress, a new generation of engineers, international prestige and national pride. The flight itself, with Yang Liwei aboard, was to test the cabin with a person inside and gather data on how a taikonaut lived and stayed safe in orbit.",
+   "text": "Shenzhou 5 was the first step of a three-step plan China's leaders approved in September 1992 as Project 921: a crewed spacecraft, then spacewalks, docking and a small space lab, and finally a permanent space station. The officials who drew it up that summer listed what it was for: national strength, scientific progress, a new generation of engineers, international prestige and national pride. The flight itself was to test the cabin with a person inside and gather data on how a taikonaut lived and stayed safe in orbit.",
+   "page": "2003-10-15-yang-liwei/"
+  },
+  {
+   "ev": "2004-06-30-cassini-saturn",
+   "f": "goal",
+   "fp": "2c2c5c02",
+   "was": "Cassini's arrival began a four-year study of Saturn, its rings and its 31 known moons, with 52 close flybys planned past seven of the moons, most of them past haze-covered Titan. Scientists saw the rings and moons as a working model of the disc of gas and dust around the young Sun that formed the planets, so learning how they pull on each other could show how each planet evolved. The first measurements, taken during the arrival itself, were the closest ever made of Saturn, and its gravity and magnetic fields could reveal what lies inside it.",
+   "text": "Cassini's arrival began a four-year study of Saturn, its rings and its 31 known moons, with 52 close flybys planned past seven of them, mostly haze-covered Titan. Scientists saw the rings and moons as a working model of the disc of gas and dust around the young Sun that formed the planets, so learning how they pull on each other could show how each planet evolved. The measurements taken during the arrival were the closest ever made of Saturn, and its gravity and magnetic fields could reveal what lies inside it.",
+   "page": "2004-06-30-cassini-saturn/"
+  },
+  {
+   "ev": "2004-10-04-spaceshipone",
+   "f": "goal",
+   "fp": "7689c17b",
+   "was": "Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12; he believed affordable space travel would come from a small company with a business reason to make it, not from government. Paul Allen, the Microsoft co-founder, wanted \"to do something in rocketry that no one had done before,\" and put about $25 million into Rutan's design. Their target was the Ansari X Prize, which required reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people. Winning it would show that a small private team could fly people to space cheaply and safely.",
+   "text": "Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted \"to do something in rocketry that no one had done before,\" and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.",
+   "page": "2004-10-04-spaceshipone/"
+  },
+  {
+   "ev": "2005-01-14-huygens-titan",
+   "f": "goal",
+   "fp": "2e53cebe",
+   "was": "Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure that atmosphere's makeup, winds and temperatures on a parachute descent of two to two and a half hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether it would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments were built to measure either, even the depth of a liquid.",
+   "text": "Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.",
+   "page": "2005-01-14-huygens-titan/"
+  },
+  {
+   "ev": "2005-07-04-deep-impact",
+   "f": "goal",
+   "fp": "e3a69d27",
+   "was": "Comets are frozen leftovers from the birth of the solar system 4.6 billion years ago, but no one knew whether the material on their surfaces was the same as what lay inside. The team, led by Michael A'Hearn of the University of Maryland, wanted to find out by blasting a crater somewhere between the size of a house and the size of the Roman Colosseum, then comparing the fresh material from inside with the old surface. They hoped it would show what comets are made of and how they formed, and whether comet impacts helped set the stage for life on the early Earth.",
+   "text": "Comets are frozen leftovers from the birth of the solar system 4.6 billion years ago, but no one knew whether their surfaces matched what lay inside. The team, led by Michael A'Hearn of the University of Maryland, wanted to find out by blasting a crater, somewhere between the size of a house and the Roman Colosseum, and comparing the fresh material with the old surface. They hoped it would show what comets are made of and how they formed, and whether comet impacts helped set the stage for life on the early Earth.",
+   "page": "2005-07-04-deep-impact/"
+  },
+  {
+   "ev": "2006-07-12-genesis-i",
+   "f": "goal",
+   "fp": "39cc4770",
+   "was": "Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, modules launched packed tight and inflated in orbit. Genesis I was the first test of the idea in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing in orbit. Bigelow wanted the benefits of space development to come \"not just for the privileged few, but for all of humanity.\"",
+   "text": "Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, launched packed tight and inflated in orbit. Genesis I was the idea's first test in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing. Bigelow wanted the benefits of space to come \"not just for the privileged few, but for all of humanity.\"",
+   "page": "2006-07-12-genesis-i/"
+  },
+  {
+   "ev": "2006-08-18-cots",
+   "f": "goal",
+   "fp": "4b26f637",
+   "was": "Michael Griffin, NASA's administrator, set aside a fixed $500 million to help companies build ships to carry cargo, and perhaps crews, to the space station after the shuttle retired in 2010, freeing NASA to aim for the Moon and Mars. He had run In-Q-Tel, the CIA's venture capital fund, and had seen limited government investment in private projects work. The promise, as Griffin put it, was that once the companies had learned to build their rockets and spacecraft, \"they could have the Space Station cargo market.\" NASA also hoped to grow an American launch industry that could compete for business around the world.",
+   "text": "Michael Griffin, NASA's administrator, set aside a fixed $500 million to help companies build ships to carry cargo, and perhaps crews, to the space station after the shuttle retired in 2010, freeing NASA to aim for the Moon and Mars. He had run In-Q-Tel, the CIA's venture capital fund, and seen limited government investment in private projects work. Once the companies had learned to build their rockets and spacecraft, Griffin said, \"they could have the Space Station cargo market.\" NASA also hoped to grow an American launch industry that could compete around the world.",
+   "page": "2006-08-18-cots/"
+  },
+  {
+   "ev": "2006-09-18-anousheh-ansari",
+   "f": "goal",
+   "fp": "4bbf67dd",
+   "was": "Anousheh Ansari had wanted to go to space for as long as she could remember, and her family had put up the $10 million Ansari X Prize to open spaceflight to private companies and, she said, to everyone equally. She hoped her flight would show young people, especially women and girls in Middle Eastern countries that deny them the same chances as men, that they need not give up their dreams. She also wanted to draw more private money into space. On the station she ran four experiments for ESA, on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations for schools.",
+   "text": "Anousheh Ansari had wanted to go to space for as long as she could remember, and her family had put up the $10 million Ansari X Prize to open spaceflight to private companies and, she said, to everyone equally. She hoped her flight would show young people, especially women and girls in Middle Eastern countries that deny them the same chances as men, not to give up their dreams, and would draw more private money into space. On the station she ran four experiments for ESA, on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations for schools.",
+   "page": "2006-09-18-anousheh-ansari/"
+  },
+  {
+   "ev": "2007-11-07-kaguya-earthrise",
+   "f": "goal",
+   "fp": "34edab28",
+   "was": "SELENE, nicknamed Kaguya, was Japan's first large lunar explorer, which JAXA called the largest full-scale exploration of the Moon since Apollo. Its question was how the Moon formed and how it has changed, and its 14 instruments set out to map the surface's elements and minerals, its heights, the layers beneath it and its gravity, including on the far side. NHK, Japan's public broadcaster, asked to add a high-definition camera at its own expense, and JAXA agreed because pictures such as an Earthrise over the Moon would draw the public's interest in space and science.",
+   "text": "SELENE, nicknamed Kaguya, was Japan's first large lunar explorer, and JAXA called it the largest full-scale exploration of the Moon since Apollo. To learn how the Moon formed and changed, its 14 instruments set out to map the surface's elements and minerals, its heights, the layers beneath it and its gravity, including on the far side. NHK, Japan's public broadcaster, asked to add a high-definition camera at its own expense, and JAXA agreed because pictures such as an Earthrise would draw the public's interest in space and science.",
+   "page": "2007-11-07-kaguya-earthrise/"
+  },
+  {
+   "ev": "2008-02-11-columbus-lab",
+   "f": "goal",
+   "fp": "8d29b412",
+   "was": "Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; Europe's earlier experiments on the shuttle's Spacelab had been short-term. Inside, it held racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.",
+   "text": "Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; its earlier experiments, on the shuttle's Spacelab, had been short-term. Inside were racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.",
+   "page": "2008-02-11-columbus-lab/"
+  },
+  {
+   "ev": "2008-09-28-falcon-1-orbit",
+   "f": "goal",
+   "fp": "5ebbcae9",
+   "was": "Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded mission to land a small greenhouse on Mars. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to \"make life multi-planetary.\" Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.",
+   "text": "Elon Musk founded SpaceX in 2002 after trying to buy rockets to land a small greenhouse on Mars with private money. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to \"make life multi-planetary.\" Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.",
+   "page": "2008-09-28-falcon-1-orbit/"
+  },
+  {
+   "ev": "2010-12-08-dragon-first-orbit",
+   "f": "goal",
+   "fp": "b4586294",
+   "was": "It was the first test flight under NASA's commercial cargo program. Before Dragon could go anywhere near the space station, SpaceX had to prove that it worked in orbit: its thrusters, guidance, power, radio links, heat shield and parachutes, most of them flying for the first time, and a return from orbit that no company had ever attempted. For this first test, the company said, the main aim was simply to collect as much data as possible. Dragon and the Falcon 9's first stage were also designed to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight tenfold.",
+   "text": "This was the first test flight under NASA's commercial cargo program. Before Dragon could go near the space station, SpaceX had to prove its thrusters, guidance, power, radio links, heat shield and parachutes, most of them flying for the first time, and a return from orbit that no company had ever attempted. The main aim, the company said, was simply to collect as much data as possible. Dragon and the Falcon 9's first stage were also designed to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight tenfold.",
+   "page": "2010-12-08-dragon-first-orbit/"
+  },
+  {
+   "ev": "2011-07-21-last-shuttle-flight",
+   "f": "goal",
+   "fp": "91b6038c",
+   "was": "Atlantis's main job was to stock the space station with spare parts, food and other supplies for more than a year, carried up in the Raffaello cargo module, before the shuttles retired. It also delivered an experiment to test whether robots could refuel satellites in orbit, and brought home a failed cooling pump so engineers could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the crew to four: if Atlantis were damaged, Russian Soyuz ships could bring them home one at a time, a wait that could have kept the last of them on the station for nearly a year.",
+   "text": "Atlantis's main job was to stock the space station with more than a year of spare parts, food and other supplies, carried in the Raffaello cargo module, before the shuttles retired. It also delivered an experiment to test whether robots could refuel satellites in orbit, and brought home a failed cooling pump so engineers could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the crew to four. If Atlantis were damaged, Russian Soyuz ships could bring them home one at a time, but the last might wait on the station for nearly a year.",
+   "page": "2011-07-21-last-shuttle-flight/"
+  },
+  {
+   "ev": "2012-08-25-voyager-1-interstellar",
+   "f": "goal",
+   "fp": "29d5e0ff",
+   "was": "Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, leaving no other world within reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles in the space between the stars.",
+   "text": "Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.",
+   "page": "2012-08-25-voyager-1-interstellar/"
+  },
+  {
+   "ev": "2015-08-10-space-lettuce",
+   "f": "goal",
+   "fp": "5a07cb92",
+   "was": "Veggie, a small plant chamber lit by red, blue and green LEDs, was a first test of growing food on the space station, a step toward crews who can feed themselves far beyond the reach of supply ships. NASA's Veggie scientists, Gioia Massa and Ray Wheeler, hoped fresh produce would add nutrients, perhaps even some protection against radiation, and lift the crew's mood, since tending something green, \"a little piece of Earth,\" could ease the strain of long missions. Half of this crop was frozen and sent home for study.",
+   "text": "Veggie, a small plant chamber lit by red, blue and green LEDs, was a first test of growing food on the space station, for crews who will one day fly far beyond the reach of supply ships. NASA's Veggie scientists, Gioia Massa and Ray Wheeler, hoped fresh produce would add nutrients, perhaps even some protection against radiation. Tending something green, \"a little piece of Earth,\" could also lift the crew's mood and ease the strain of long missions. Half of this crop was frozen and sent home for study.",
+   "page": "2015-08-10-space-lettuce/"
+  },
+  {
+   "ev": "2016-04-16-beam",
+   "f": "goal",
+   "fp": "78ec8be6",
+   "was": "Expandable modules launch packed tight and swell to full size in orbit, so they take up less room on a rocket than rigid ones, and NASA was weighing them as homes for crews on long journeys toward Mars. Under a $17.8 million contract with Bigelow Aerospace, BEAM was a two-year test: would it expand safely and hold its air, and how would it handle radiation, temperature swings and debris compared with the station's aluminum modules? Crew members were to go inside only a few times a year, for a few hours at a time, to collect its data.",
+   "text": "Expandable modules launch packed tight and swell to full size in orbit, taking up less room on a rocket than rigid ones, and NASA was weighing them as homes for crews on long journeys toward Mars. Under a $17.8 million contract with Bigelow Aerospace, BEAM was a two-year test: would it expand safely and hold its air, and how would it handle radiation, temperature swings and debris compared with the station's aluminum modules? Crew members were to go inside only a few times a year, for a few hours, to collect its data.",
+   "page": "2016-04-16-beam/"
+  },
+  {
+   "ev": "2016-09-01-amos-6-explosion",
+   "f": "goal",
+   "fp": "21afb623",
+   "was": "Amos-6, built by Israel Aerospace Industries for the Israeli operator Spacecom, was to replace an aging satellite and carry television and data across Europe, the Middle East and Africa for about 15 years. Facebook and the French operator Eutelsat had leased its Ka-band capacity for five years, for Facebook's Internet.org plan to bring broadband to 14 countries in sub-Saharan Africa beyond the reach of phone and cable networks. Mark Zuckerberg said it would connect millions of people. The test that morning was a routine \"static fire,\" a rehearsal of the countdown ending in a three-second firing of the engines, two days before launch.",
+   "text": "Amos-6, built by Israel Aerospace Industries for the Israeli operator Spacecom, was to replace an aging satellite and carry television and data across Europe, the Middle East and Africa for about 15 years. Facebook and the French operator Eutelsat had leased its Ka-band capacity for five years, to bring broadband to 14 countries in sub-Saharan Africa beyond the reach of phone and cable networks, part of Facebook's Internet.org plan. Mark Zuckerberg said it would connect millions of people. The test that morning, two days before launch, was a routine \"static fire,\" a practice countdown ending in a three-second firing of the engines.",
+   "page": "2016-09-01-amos-6-explosion/"
+  },
+  {
+   "ev": "2016-09-27-musk-mars-plan",
+   "f": "goal",
+   "fp": "752be4a6",
+   "was": "Elon Musk said he wanted to make Mars seem possible, something that could happen in our lifetime. History, he argued, would split two ways: humanity stays on Earth until some eventual extinction event, or becomes \"a multi-planetary species\" with a self-sustaining city on Mars. That meant cutting the cost of the trip from an optimistic $10 billion a person, Apollo-style, to about the median price of an American house, roughly $200,000, mostly through ships and rockets that could be fully reused, refilled with propellant in orbit and fueled again on Mars.",
+   "text": "Elon Musk said he wanted to make Mars seem possible, something that could happen in our lifetime. History, he argued, would split two ways: humanity stays on Earth until some extinction event, or becomes \"a multi-planetary species\" with a self-sustaining city on Mars. That meant cutting the cost of the trip from an optimistic $10 billion a person, Apollo-style, to the median price of an American house, roughly $200,000, mostly through ships and rockets that could be fully reused, refilled in orbit and fueled again on Mars.",
+   "page": "2016-09-27-musk-mars-plan/"
+  },
+  {
+   "ev": "2017-03-30-falcon-9-reflight",
+   "f": "goal",
+   "fp": "9d017cc9",
+   "was": "The booster had launched a Dragon cargo ship to the space station in April 2016 and landed at sea. After months of inspection and refurbishment, SpaceX wanted to prove it could fly again, a step toward the \"full and rapid reusability\" Elon Musk said was needed to open up access to space. SES, a satellite operator based in Luxembourg, agreed in August 2016 to put SES-10, a satellite to carry television across Latin America and the Caribbean, on the used rocket. SES hoped reuse would bring not only cheaper launches but more rockets to choose from; SES-10 had already waited six months for a ride.",
+   "text": "The booster had landed at sea in April 2016 after launching a Dragon cargo ship to the space station. After months of inspection and refurbishment, SpaceX wanted to prove it could fly again, a step toward the \"full and rapid reusability\" Elon Musk said was needed to open up access to space. SES, a satellite operator based in Luxembourg, agreed in August 2016 to put SES-10, a television satellite for Latin America and the Caribbean, on it. SES hoped reuse would bring cheaper launches and more rockets to choose from; SES-10 had already waited six months for a ride.",
+   "page": "2017-03-30-falcon-9-reflight/"
+  },
+  {
+   "ev": "2018-02-22-starlink",
+   "f": "goal",
+   "fp": "5cd5fdbd",
+   "was": "Elon Musk announced the plan in 2015 as \"rebuilding the Internet in space\": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through user dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money to help pay for a city on Mars, he said. The two test satellites, Tintin A and B, were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.",
+   "text": "Elon Musk announced the plan in 2015 as \"rebuilding the Internet in space\": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money toward a city on Mars, he said. Tintin A and B were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.",
+   "page": "2018-02-22-starlink/"
+  },
+  {
+   "ev": "2018-11-05-voyager-2-interstellar",
+   "f": "goal",
+   "fp": "45c6ba8c",
+   "was": "Voyager 2 was also funded only for Jupiter and Saturn, but its path kept a route open to Uranus and Neptune, and NASA extended the mission to fly the longer tour. After Neptune in 1989 it headed south, below the plane of the planets, so in the Voyager Interstellar Mission it would reach the Sun's boundary in a different place from its twin. Scientists wanted a second crossing to compare, this time with a working plasma instrument, which measures the speed, density and temperature of the solar wind and could show it stopping.",
+   "text": "Voyager 2 was funded only for Jupiter and Saturn, but its path kept a route open to Uranus and Neptune, and NASA extended the mission to fly it. After Neptune in 1989 it headed south, below the plane of the planets, so it would reach the Sun's boundary in a different place from its twin. Scientists wanted a second crossing to compare, this time with a working plasma instrument, which measures the speed, density and temperature of the solar wind and could show it stopping.",
+   "page": "2018-11-05-voyager-2-interstellar/"
+  },
+  {
+   "ev": "2019-01-03-change-4-far-side",
+   "f": "goal",
+   "fp": "1fdcf590",
+   "was": "Chang'e 4 was built as an identical backup for Chang'e 3, and when that mission succeeded, China's planners sent it where no one had landed: the far side, which never faces Earth. Li Chunlai of the National Astronomical Observatories said it promised \"unique and original science\" and a chance to build China's deep-space abilities. Its target, the South Pole–Aitken basin, is the Moon's largest, deepest and oldest impact scar and may have exposed rock from the mantle. And the far side, shielded from Earth's radio noise, is an ideal place to listen to the sky at low radio frequencies.",
+   "text": "Chang'e 4 was built as an identical backup for Chang'e 3, and when that mission succeeded, China's planners sent it where no one had landed: the far side, which never faces Earth. Li Chunlai of the National Astronomical Observatories said it promised \"unique and original science\" and a chance to build China's deep-space abilities. Its target, the South Pole–Aitken basin, is the Moon's largest, deepest and oldest impact scar and may have exposed rock from the mantle. Shielded from Earth's radio noise, the far side is also an ideal place to listen to the sky at low radio frequencies.",
+   "page": "2019-01-03-change-4-far-side/"
+  },
+  {
+   "ev": "2019-10-18-all-woman-spacewalk",
+   "f": "goal",
+   "fp": "6ee9774a",
+   "was": "NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones. But after the first new batteries went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could start supplying power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.",
+   "text": "NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones. After the first new ones went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could supply power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.",
+   "page": "2019-10-18-all-woman-spacewalk/"
+  },
+  {
+   "ev": "2020-12-06-hayabusa2-returns",
+   "f": "goal",
+   "fp": "24d04a2f",
+   "was": "Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as \"where did we come from?\": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.",
+   "text": "Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as \"where did we come from?\": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.",
+   "page": "2020-12-06-hayabusa2-returns/"
+  },
+  {
+   "ev": "2021-02-09-hope-mars",
+   "f": "goal",
+   "fp": "91e5c501",
+   "was": "The United Arab Emirates set out as much to change the country as to study Mars. Timed to arrive for the nation's 50th anniversary, Hope was to build a corps of Emirati engineers and scientists and to help move an economy built on oil and finance toward science and innovation, steering young Arabs toward those careers. Its science aim was the first complete picture of Martian weather, through the day and across the seasons, from a high orbit no Mars spacecraft had used, and of how that weather drives the loss of hydrogen and oxygen, the makings of water, to space.",
+   "text": "The United Arab Emirates set out as much to change the country as to study Mars. Timed to arrive for the nation's 50th anniversary, Hope was to build a corps of Emirati engineers and scientists, steer young Arabs toward those careers, and help move an economy built on oil and finance toward science and innovation. Its science aim was the first complete picture of Martian weather, through the day and across the seasons, from a high orbit no Mars spacecraft had used, and of how that weather drives the loss of hydrogen and oxygen, the makings of water, to space.",
+   "page": "2021-02-09-hope-mars/"
+  },
+  {
+   "ev": "2021-04-29-tiangong-tianhe",
+   "f": "goal",
+   "fp": "bfa5567c",
+   "was": "China approved its human spaceflight program in 1992 with a three-step plan: crewed spaceships, then a small space laboratory, then a permanent station for research on a larger scale and over the long term. The station was to master long stays in orbit and the medicine they need, and to become a national laboratory; in 2018 China invited every member of the United Nations to fly experiments on it. It had no other way to a station of its own: since 2011 a U.S. law, the Wolf Amendment, had barred NASA from working with China without special certification, leaving no route into the International Space Station.",
+   "text": "China approved its human spaceflight program in 1992 with a three-step plan: crewed spaceships, then a small space laboratory, then a permanent station for larger, long-term research. The station was to master long stays in orbit and the medicine they need, and to become a national laboratory; in 2018 China invited every member of the United Nations to fly experiments on it. It was also China's only way to have a station: since 2011 a U.S. law, the Wolf Amendment, had barred NASA from working with China without special certification, leaving no route into the International Space Station.",
+   "page": "2021-04-29-tiangong-tianhe/"
+  },
+  {
+   "ev": "2021-05-14-zhurong-mars",
+   "f": "goal",
+   "fp": "5f6149e7",
+   "was": "Tianwen-1, named for \"Questions to Heaven,\" a poem by Qu Yuan written more than 2,000 years ago, was the first mission of China's planetary program, and its plan was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.",
+   "text": "Tianwen-1, named for \"Questions to Heaven,\" a poem Qu Yuan wrote more than 2,000 years ago, was the first mission of China's planetary program, and it was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.",
+   "page": "2021-05-14-zhurong-mars/"
+  },
+  {
+   "ev": "2021-07-20-wally-funk",
+   "f": "goal",
+   "fp": "0d96f6ea",
+   "was": "Wally Funk had wanted to go to space since the early 1960s, when, at 21, she was the youngest of the 13 women who passed the same tests as the Mercury astronauts but were never allowed to fly. \"I didn't think I'd ever get to go up,\" she said. Jeff Bezos invited her on Blue Origin's first crewed flight as his honored guest, saying no one had waited longer. For Blue Origin the flight opened its business of flying people on New Shepard: one of the four seats had been sold at auction.",
+   "text": "Wally Funk had wanted to go to space since the early 1960s, when, at 21, she was the youngest of the 13 women who passed the same tests as the Mercury astronauts but were never allowed to fly. \"I didn't think I'd ever get to go up,\" she said. Jeff Bezos invited her on Blue Origin's first crewed flight as his honored guest, saying no one had waited longer. For the company the flight opened its business of flying people on New Shepard: one of the four seats had been sold at auction.",
+   "page": "2021-07-20-wally-funk/"
+  },
+  {
+   "ev": "2021-11-15-russia-asat-test",
+   "f": "goal",
+   "fp": "de84e34a",
+   "was": "Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had hit the old satellite with \"precision worthy of a goldsmith,\" and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.",
+   "text": "Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had struck with \"precision worthy of a goldsmith,\" and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.",
+   "page": "2021-11-15-russia-asat-test/"
+  },
+  {
+   "ev": "2022-09-26-dart",
+   "f": "goal",
+   "fp": "a057ce2e",
+   "was": "NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path, the \"kinetic impactor\" method, judged the most mature of the ideas for deflecting one. An asteroid a few hundred feet across, like Dimorphos, could devastate a region if it hit. Aiming at a moonlet that circles a bigger asteroid meant the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos, and a change of 73 seconds would count as success.",
+   "text": "NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the \"kinetic impactor\" method, judged the most mature idea for deflecting one. An asteroid a few hundred feet across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.",
+   "page": "2022-09-26-dart/"
+  },
+  {
+   "ev": "2023-08-23-chandrayaan-3",
+   "f": "goal",
+   "fp": "4f03bb4d",
+   "was": "Chandrayaan-3 was a second try at what Chandrayaan-2 had missed: ISRO's three aims were a safe soft landing, a rover driving on the Moon, and experiments on the spot. Engineers rebuilt the lander from the lessons of the 2019 crash, with stronger legs, more fuel, software to cope with failed engines and sensors, and a new laser instrument to measure its speed. They aimed it at high southern latitudes because the shadowed craters near the Moon's south pole may hold water ice, a resource for future explorers and a record of the early solar system.",
+   "text": "Chandrayaan-3 was a second try at what Chandrayaan-2 had missed: a safe soft landing, a rover driving on the Moon, and experiments on the spot. ISRO's engineers rebuilt the lander from the lessons of the 2019 crash, with stronger legs, more fuel, software to cope with failed engines and sensors, and a new laser instrument to measure its speed. They aimed it at high southern latitudes because the shadowed craters near the Moon's south pole may hold water ice, a resource for future explorers and a record of the early solar system.",
+   "page": "2023-08-23-chandrayaan-3/"
+  },
+  {
+   "ev": "2023-09-24-osiris-rex-sample",
+   "f": "goal",
+   "fp": "77634115",
+   "was": "Dante Lauretta's team framed the mission around two of the oldest questions, where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.",
+   "text": "Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.",
+   "page": "2023-09-24-osiris-rex-sample/"
+  },
+  {
+   "ev": "2024-01-19-slim-moon",
+   "f": "goal",
+   "fp": "23776ccc",
+   "was": "Landers before SLIM could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters of a target, using cameras that matched the ground below to maps. It was also a test of making landers small and light, so missions to the Moon and planets could fly more often. Its target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.",
+   "text": "Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.",
+   "page": "2024-01-19-slim-moon/"
+  },
+  {
+   "ev": "2024-06-25-change-6-far-side-samples",
+   "f": "goal",
+   "fp": "054047d7",
+   "was": "China wanted the first rocks from the far side of the Moon, which differs so much from the near side in its landforms, makeup, crust and volcanic past that the reason is one of lunar science's open questions. Its target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said finding and collecting samples of different regions and ages was crucial to understanding the Moon. It also flew instruments from ESA, France and Italy and a small satellite from Pakistan.",
+   "text": "China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy and a small satellite from Pakistan.",
+   "page": "2024-06-25-change-6-far-side-samples/"
+  },
+  {
+   "ev": "2024-10-13-starship-booster-catch",
+   "f": "goal",
+   "fp": "a006d075",
+   "was": "SpaceX wanted Starship's booster to come back to the very tower it launched from, so it could be inspected, refueled and flown again quickly, without the time and trouble of trucking a booster from a landing site or a ship at sea. Rapid reuse was the heart of its plan, since a single Moon landing would take many Starship flights. The catch would be tried only if thousands of checks on the booster and the tower passed and the flight director sent a go command by hand; otherwise the booster would splash down in the Gulf of Mexico.",
+   "text": "SpaceX wanted Starship's booster to come back to the very tower it launched from, so it could be inspected, refueled and flown again quickly, without trucking it from a landing site or a ship at sea. Rapid reuse was the heart of its plan, since a single Moon landing would take many Starship flights. The catch would be tried only if thousands of checks on the booster and the tower passed and the flight director sent a go command by hand; otherwise the booster would splash down in the Gulf of Mexico.",
+   "page": "2024-10-13-starship-booster-catch/"
+  },
+  {
+   "ev": "2025-04-01-fram2-polar-orbit",
+   "f": "goal",
+   "fp": "71329a51",
+   "was": "Chun Wang, an entrepreneur and adventurer from Malta who had dreamed since childhood of both the polar regions and space, chartered the flight to be the first people to see and photograph Earth's poles from orbit, which no crew had done except from far away on the way to the Moon. He named it for the Fram, the Norwegian ship that carried explorers toward both poles (\"fram\" means forward), and said the crew would bring back data in the pioneering spirit of the polar explorers. They also ran 22 studies of human health for long missions such as a trip to Mars.",
+   "text": "Chun Wang, an entrepreneur and adventurer from Malta who had dreamed since childhood of both the polar regions and space, chartered the flight to be the first to see and photograph Earth's poles from orbit. Other crews had seen them only from far away, on the way to the Moon. He named it for the Fram (\"forward\"), the Norwegian ship that carried explorers toward both poles, and said the crew would bring back data in the explorers' pioneering spirit. They also ran 22 studies of human health for long missions such as a trip to Mars.",
+   "page": "2025-04-01-fram2-polar-orbit/"
+  },
+  {
+   "ev": "2025-11-02-starcloud-1",
+   "f": "goal",
+   "fp": "08147fa6",
+   "was": "Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found in them, a kilobyte instead of hundreds of gigabytes.",
+   "text": "Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found, a kilobyte instead of hundreds of gigabytes.",
+   "page": "2025-11-02-starcloud-1/"
+  },
+  {
+   "ev": "2025-11-25-shenzhou-22-emergency-launch",
+   "f": "goal",
+   "fp": "1839cf93",
+   "was": "Since Shenzhou-12, China has kept a spare rocket and Shenzhou ship ready at the launch site for every crewed mission, a \"rolling backup\" meant for exactly this: a crew left without a safe way home. Once the cracked window ruled out Shenzhou-20 and its crew left in Shenzhou-21, the station's next crew, Zhang Lu, Wu Fei and Zhang Hongzhang, had no lifeboat. So the standby Shenzhou-22 was launched empty on a 16-day emergency schedule, squeezed from the usual 30, to be their ride home. It also carried food, medicine, fresh fruit and vegetables, and tools to repair the cracked window.",
+   "text": "Since Shenzhou-12, China has kept a spare rocket and Shenzhou ship ready at the launch site for every crewed mission, a \"rolling backup\" meant for exactly this: a crew left without a safe way home. Once the crew of the cracked Shenzhou-20 had left in Shenzhou-21, the station's next crew, Zhang Lu, Wu Fei and Zhang Hongzhang, had no lifeboat. So Shenzhou-22 was launched empty on a 16-day emergency schedule, squeezed from the usual 30, to be their ride home. It also carried food, medicine, fresh fruit and vegetables, and tools to repair the window.",
+   "page": "2025-11-25-shenzhou-22-emergency-launch/"
+  },
+  {
+   "ev": "2026-07-10-long-march-10b-net-catch",
+   "f": "goal",
+   "fp": "b422272e",
+   "was": "The Long March 10B was built for China's commercial launch market, to put up large satellites and low-orbit internet constellations far more cheaply by flying its first stage again. CASC's engineer Hao Jinjie estimated reuse could cut launch costs by 20 to 30 percent at first, and by half or more as it matured. Its first stage is shared with the Long March 10A, the crew-rated rocket of China's planned Moon landings, so the flight also advanced the next crewed rocket. CASC planned to fly the recovered stage again before the end of 2026.",
+   "text": "The Long March 10B was built for China's commercial launch market, to put up large satellites and low-orbit internet constellations far more cheaply by flying its first stage again. CASC's engineer Hao Jinjie estimated reuse could cut launch costs by 20 to 30 percent at first, and by half or more as it matured. The rocket shares its first stage with the Long March 10A, the crew-rated rocket of China's planned Moon landings, so the flight advanced that too. CASC planned to fly the recovered stage again before the end of 2026.",
+   "page": "2026-07-10-long-march-10b-net-catch/"
+  },
+  {
+   "ev": "2026-10-30-suncatcher-haiku",
+   "f": "goal",
+   "fp": "5d0963c7",
+   "was": "Project Suncatcher is what Google calls a moonshot: a long-term research project to learn whether clusters of satellites carrying its AI chips could one day run machine learning on sunlight. In orbit, sunlight can give up to eight times the solar power it does on Earth. The prototype, built with Planet, was a minimal first test of whether the chips survive launch, radiation and heat with no air to carry it away. Project lead Travis Beals said he didn't expect computing in space to be cheaper than on the ground for more than five years.",
+   "text": "Project Suncatcher is what Google calls a moonshot: long-term research into whether clusters of satellites carrying its AI chips could one day run machine learning on sunlight, which in orbit can give up to eight times the solar power it does on Earth. The prototype, built with Planet, was a minimal first test of whether the chips survive launch, radiation and heat with no air to carry it away. Project lead Travis Beals said he didn't expect computing in space to be cheaper than on the ground for more than five years.",
+   "page": "2026-10-30-suncatcher-haiku/"
+  },
+  {
+   "ev": "2026-11-18-voyager-1-light-day",
+   "f": "goal",
+   "fp": "1139873f",
+   "was": "Long past the planets, Voyager 1 now works as part of NASA's heliophysics fleet, measuring how far the Sun's influence reaches. Its project scientist, Linda Spilker, said the open question is where the Sun's influence ends and pristine interstellar space begins. The team's aim is to keep it alive on a nuclear battery that loses about 4 watts a year, with its science instruments running until at least the 50th anniversary of its launch in the summer of 2027, and to keep listening for as long as it can still talk.",
+   "text": "Long past the planets, Voyager 1 is now part of NASA's heliophysics fleet, measuring how far the Sun's influence reaches. Its project scientist, Linda Spilker, said the open question is where that influence ends and pristine interstellar space begins. The team wants to keep it alive on a nuclear battery that loses about 4 watts a year, with its science instruments running until at least the 50th anniversary of its launch in the summer of 2027, and to keep listening for as long as it can talk.",
+   "page": "2026-11-18-voyager-1-light-day/"
+  },
+  {
+   "ev": "2026-11-21-bepicolombo-mercury",
+   "f": "goal",
+   "fp": "1571e024",
+   "was": "Mercury was the least explored rocky planet, because orbiting it means braking hard against the pull of the Sun, which makes it harder for an orbiter to reach than Saturn. ESA and JAXA sent two orbiters to study it whole: how a planet forms so close to its star, its large iron core, why so small a planet has a magnetic field, the ice in its polar craters, its thin exosphere and why its surface is so dark. They would also test Einstein's general relativity by tracking the spacecraft precisely. Scientists hoped Mercury would help explain how all the rocky planets, Earth included, came to be.",
+   "text": "Mercury was the least explored rocky planet, because orbiting it means braking hard against the pull of the Sun, which makes it harder to reach than Saturn. ESA and JAXA sent two orbiters to study it whole: how a planet forms so close to its star, its large iron core, why so small a planet has a magnetic field, the ice in its polar craters, its thin exosphere and why its surface is so dark. Precise tracking would also test Einstein's general relativity. Scientists hoped Mercury would help explain how all the rocky planets, Earth included, came to be.",
+   "page": "2026-11-21-bepicolombo-mercury/"
+  },
+  {
+   "ev": "2026-11-25-hera-dimorphos",
+   "f": "goal",
+   "fp": "b0e72b63",
+   "was": "DART proved that crashing into an asteroid could move it, but not exactly how well, since no one knew Dimorphos's mass or what the impact had done to it. ESA's Hera, Europe's half of a collaboration first conceived in the 1990s by Andrea Milani of the University of Pisa, was to measure the asteroid's mass and shifted orbit up close and examine the crater, so that striking an asteroid becomes a well-understood, repeatable way of defending Earth. Its two CubeSats, one named Milani in his memory, were to fly closer still, survey the asteroid's minerals and make the first radar soundings inside an asteroid.",
+   "text": "DART proved that crashing into an asteroid could move it, but not how well, since no one knew Dimorphos's mass or what the impact had done to it. ESA's Hera, Europe's half of a collaboration first conceived in the 1990s by Andrea Milani of the University of Pisa, was to measure the asteroid's mass and shifted orbit up close and examine the crater, to make striking an asteroid a well-understood, repeatable way of defending Earth. Its two CubeSats, one named Milani in his memory, were to fly closer still, survey the asteroid's minerals and make the first radar soundings inside an asteroid.",
+   "page": "2026-11-25-hera-dimorphos/"
+  },
+  {
+   "ev": "2026-11-25-shenzhou-24-pakistan",
+   "f": "goal",
+   "fp": "f1864fe5",
+   "was": "In February 2025 China's human spaceflight agency signed an agreement with Pakistan's space agency, SUPARCO, under which China would, for the first time, select and train a foreign astronaut. China said it hoped the deal would set an example for more developing countries to join human spaceflight. Two Pakistanis trained alongside Chinese astronauts in Beijing, and one was to fly as a payload specialist running Pakistan's own experiments, chosen from more than 300 proposals: a graphene radiation shield and a self-healing composite mounted outside, quinoa seeds exposed to space to breed hardier crops, and microalgae grown inside for oxygen and food.",
+   "text": "In February 2025 China's human spaceflight agency signed an agreement with Pakistan's, SUPARCO, to select and train a foreign astronaut for the first time. China said it hoped the deal would set an example for more developing countries to join human spaceflight. Two Pakistanis trained alongside Chinese astronauts in Beijing, and one was to fly as a payload specialist running Pakistan's own experiments, chosen from more than 300 proposals: a graphene radiation shield and a self-healing composite mounted outside, quinoa seeds exposed to space to breed hardier crops, and microalgae grown inside for oxygen and food.",
+   "page": "2026-11-25-shenzhou-24-pakistan/"
+  },
+  {
+   "ev": "future-artemis-iii",
+   "f": "goal",
+   "fp": "46feb7a5",
+   "was": "In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to undock and join up with a SpaceX Starship test article for up to two hours, without going aboard.",
+   "text": "In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to join up with a SpaceX Starship test article for up to two hours, without going aboard.",
+   "page": "future-artemis-iii/"
+  },
+  {
+   "ev": "future-debris-cascade",
+   "f": "goal",
+   "fp": "768a5b66",
+   "was": "The main fix is to stop leaving junk behind: the FCC now requires the satellites it licenses in low orbit to come down within five years of their missions ending, instead of the old 25-year guideline. More than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, which aims for no new debris by 2030. Since 2022 the United States, and a vote of the UN General Assembly, have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.",
+   "text": "The main fix is to stop leaving junk behind: the FCC now requires the satellites it licenses in low orbit to come down within five years of finishing their missions, instead of the old 25-year guideline. More than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, which aims for no new debris by 2030. Since 2022 the United States and the UN General Assembly have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.",
+   "page": "future-debris-cascade/"
+  },
+  {
+   "ev": "future-star-lifting",
+   "f": "goal",
+   "fp": "01bcfcec",
+   "was": "David Criswell first described it at a 1983 conference at Los Alamos, in a chapter published in the 1985 book Interstellar Migration and the Human Experience. He imagined a civilization so advanced it could use its own star's energy to lift gas from the star's surface, harvesting the material for building and fuel and steadying the star, which he thought could keep the Sun from ever swelling into a red giant. A 2023 study found it could add up to 3 billion years to the life of a star like the Sun, though not stop it from swelling in the end.",
+   "text": "David Criswell first described it at a 1983 conference at Los Alamos, in a chapter published in the 1985 book Interstellar Migration and the Human Experience. He imagined a civilization that could use its own star's energy to lift gas from its surface, harvesting the material for building and fuel and steadying the star, which he thought could keep the Sun from ever swelling into a red giant. A 2023 study found it could add up to 3 billion years to the life of a star like the Sun, though not stop it from swelling in the end.",
+   "page": "future-star-lifting/"
+  }
+ ]
+}

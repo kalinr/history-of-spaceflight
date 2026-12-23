@@ -591,13 +591,12 @@
     breaths. John Bjornstad died that day and Forrest Cole on April 1; Nick Mullon died of
     his injuries in 1995.
   cause: >-
-    Engineers wanted to check for a nitrogen leak, so the nitrogen flowing through the
-    engine compartment during the test was kept on longer than planned. The change was
-    written up without saying how long it would last and marked as no added hazard, so
-    it skipped safety review. When the astronauts left the cockpit, controllers reopened
-    the pad for normal work; the few who knew the purge was still on didn't know a crew
-    was heading into the compartment. The board also found no rescue or breathing
-    equipment close by.
+    To check for a leak, engineers kept nitrogen flowing through the engine compartment
+    longer than planned during the test. The change was written up without saying how
+    long it would last and marked as no added hazard, so it skipped safety review. When
+    the astronauts left the cockpit, controllers reopened the pad for normal work; the
+    few who knew the nitrogen was still on didn't know a crew was heading in. The board
+    also found no rescue or breathing equipment close by.
   moments:
     - "Two coworkers who tried to help, William Wolford and Jimmy Harper, were overcome by the nitrogen too."
     - "Three weeks later, John Young and Bob Crippen honored them from orbit: \"They believed in the space program, and it meant a lot to them.\""
@@ -1472,13 +1471,13 @@
     night launch into a rainy Florida sky and released a weather satellite for India.
   goal: >-
     STS-8's main job was to launch Insat-1B, a weather and communications satellite for
-    India, and the orbit it needed meant the shuttle had to launch and land at night,
-    both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped
-    dummy load, checked the new relay-satellite link that the Spacelab flight would rely
-    on, and served as test subjects for physician William Thornton, who was studying the
-    space sickness that had hit about a third of early shuttle astronauts. Guion
-    Bluford, from NASA's 1978 astronaut class, released the satellite and ran an
-    experiment that purified biological materials in weightlessness.
+    India, whose orbit meant the shuttle had to launch and land at night, both firsts.
+    The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load and
+    checked the new relay-satellite link that Spacelab would rely on. Physician William
+    Thornton studied them for the space sickness that had hit about a third of early
+    shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the
+    satellite and ran an experiment that purified biological materials in
+    weightlessness.
   moments:
     - "He'd hoped someone else would go first, figuring the number two spot would be more fun."
     - "Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford."
@@ -1982,13 +1981,13 @@
     disasters while the world's population grew from under 5 billion to more than 7 billion.
     Guinness lists it as the longest-operating Earth-observation satellite.
   goal: >-
-    Landsat 5 began as Landsat D-prime, an identical spare for Landsat 4, kept in
-    storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and
-    both of its direct radio links, so NASA launched the spare about a year early, with
-    those faults fixed, to keep the record of Earth's land going. Both carried the new
-    Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per
-    pixel. Landsat 5 also carried extra fuel, so that a Space Shuttle crew could one day
-    reach it for repairs.
+    Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a
+    year of its 1982 launch, Landsat 4 had lost half its power and both of its direct
+    radio links, so NASA fixed those faults in the spare and launched it about a year
+    early, to keep the record of Earth's land going. Both carried the new Thematic
+    Mapper, which saw the ground in seven bands of light at about 30 meters per pixel.
+    Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for
+    repairs.
   moments:
     - "When its solar panel drive jammed in 2005, engineers tilted the whole satellite toward the Sun on every orbit to keep its batteries charged."
     - "In 2012, with its main camera dead, they switched on an instrument that had been off for 17 years. It worked."
@@ -2683,14 +2682,13 @@
     for the Arab world. Over the week, he said, the crew went from pointing out their own
     countries to their continents to the whole Earth.
   goal: >-
-    STS-51G was to launch three communications satellites, for Mexico, for AT&T, and for
-    the Arab Satellite Communications Organization, whose Arabsat-1B would link its
-    member nations, and to set loose and recover a small astronomy satellite, Spartan 1.
-    Sultan bin Salman Al Saud, a 28-year-old Saudi prince, a pilot and an official in
-    Saudi television, flew as Arabsat's payload specialist. He was to photograph Saudi
-    Arabia from orbit for Saudi scientists studying its geology, sand dunes, groundwater
-    and the Red Sea, and to film how Saudi, Kuwaiti and Algerian oils separated from
-    water in weightlessness.
+    STS-51G was to launch communications satellites for Mexico, for AT&T, and for the
+    Arab Satellite Communications Organization, whose Arabsat-1B would link its member
+    nations, and to release and recover a small astronomy satellite, Spartan 1. Sultan
+    bin Salman Al Saud, a Saudi prince, pilot and television official, flew as Arabsat's
+    payload specialist. He was to photograph Saudi Arabia for scientists studying its
+    geology, sand dunes, groundwater and the Red Sea, and to film how Saudi, Kuwaiti and
+    Algerian oils separated from water in weightlessness.
   quotes:
     - text: "By the fifth day we were aware of only one Earth."
       speaker: Sultan bin Salman Al Saud
@@ -3616,9 +3614,8 @@
     and eyes from the Sun's ultraviolet light, before the measurements that would pin
     the hole on CFCs were in. Its text called its measures precautionary: it froze the
     main CFCs at 1986 levels and cut them in half by 1999, aiming in the end to
-    eliminate them as the science developed, with a review of the evidence at least
-    every four years so the limits could be tightened. Later meetings tightened them
-    into a ban.
+    eliminate them. The evidence would be reviewed at least every four years so the
+    limits could be tightened, and later meetings tightened them into a ban.
   moments:
     - "A popular story says NASA's computers threw the low readings out as errors. The satellite team says the values were flagged, not discarded, and that they were already checking them when the British paper came out."
     - "Before publishing, Jonathan Shanklin wrote to the satellite data center asking whether it saw the same low values. He never got an answer."

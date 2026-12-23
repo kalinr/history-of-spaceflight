@@ -21,7 +21,7 @@
     where about 95 percent of humanity lives.
   goal: >-
     The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA,
-    with the German and Italian space agencies supplying a second radar. Its aim was
+    with a second radar from the German and Italian space agencies. Its aim was
     elevation maps of most of the world's land, 30 times as precise as the best global
     maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and
     how the land changes; NIMA wanted them for military planning, flight simulators and
@@ -625,12 +625,11 @@
     ticket to space was something a private person could buy.
   goal: >-
     Dennis Tito, a former JPL engineer who made his fortune in finance, had wanted to
-    fly in space since Yuri Gagarin's flight in 1961. About to turn 60 in 2000, he
-    decided it was "now or never" and signed with MirCorp for a trip to Mir. When Russia
-    decided to bring Mir down, the company Space Adventures arranged a seat on a Soyuz
-    to the new space station instead. For Russia's space agency the fare was a great
-    deal of money: the BBC reported it was close to 15 percent of the agency's yearly
-    budget.
+    fly in space since Yuri Gagarin did in 1961. About to turn 60 in 2000, he decided it
+    was "now or never" and signed with MirCorp for a trip to Mir. When Russia decided to
+    bring Mir down, the company Space Adventures found him a seat on a Soyuz to the new
+    space station instead. For Russia's space agency the fare was a great deal of money,
+    close to 15 percent of its yearly budget, the BBC reported.
   moments:
     - "Floating through the hatch, grinning, he announced: \"I love space!\""
     - "He agreed to pay for anything he broke, and not to enter the American part of the station without an escort."
@@ -1124,12 +1123,11 @@
   cause: >-
     Investigators found strong signs that a detonator in the motor's igniter had fired
     on its own, most likely from a static discharge inside it, though they couldn't
-    prove which cause. After the first VLS failed in 1997, when a mechanical safety
-    device kept a motor from lighting, those devices had been replaced with electronic
-    relays; a mechanical lock after the detonators could have prevented the disaster.
-    The report also found no formal risk management, too many people on the tower once
-    the igniters were connected, and a program worn down by years of thin funding and
-    low pay.
+    prove the cause. After a mechanical safety device kept a motor from lighting on the
+    first VLS in 1997, those devices had been replaced with electronic relays; a
+    mechanical lock after the detonators could have prevented the disaster. The report
+    also found no formal risk management, too many people on the tower once the igniters
+    were connected, and a program worn down by years of thin funding and low pay.
   moments:
     - "The 21 were Amintas Rocha Brito, Antonio Sergio Cezarini, Carlos Alberto Pedrini, Cesar Augusto Costalonga Varejão, Daniel Faria Gonçalves, Eliseu Reinaldo Moraes Vieira, Gil Cesar Baptista Marques, Gines Ananias Garcia, Jonas Barbosa Filho, José Aparecido Pinheiro, José Eduardo de Almeida, José Eduardo Pereira II, José Pedro Claro Peres da Silva, Luis Primon de Araújo, Mário César de Freitas Levy, Massanobu Shimabukuro, Maurício Biella de Souza Valle, Roberto Tadashi Seguchi, Rodolfo Donizetti de Oliveira, Sidney Aparecido de Moraes and Walter Pereira Junior."
     - "Every 22 August at 1:26 p.m., the time of the accident, their families gather at a memorial in São José dos Campos. A name is read and a firework is lit for each of the 21."
@@ -1219,12 +1217,12 @@
     got back.
   goal: >-
     Shenzhou 5 was the first step of a three-step plan China's leaders approved in
-    September 1992 as Project 921: first a crewed spacecraft, then spacewalks, docking
-    and a small space lab, and finally a permanent space station. The officials who drew
-    up the plan that summer listed what it was for: national strength, scientific
-    progress, a new generation of engineers, international prestige and national pride.
-    The flight itself, with Yang Liwei aboard, was to test the cabin with a person
-    inside and gather data on how a taikonaut lived and stayed safe in orbit.
+    September 1992 as Project 921: a crewed spacecraft, then spacewalks, docking and a
+    small space lab, and finally a permanent space station. The officials who drew it up
+    that summer listed what it was for: national strength, scientific progress, a new
+    generation of engineers, international prestige and national pride. The flight
+    itself was to test the cabin with a person inside and gather data on how a taikonaut
+    lived and stayed safe in orbit.
   meaning: >-
     A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the
     Soviet Union and the United States as the only nations to launch people on their
@@ -1655,12 +1653,12 @@
     showed ripples in the rings like waves on a pond.
   goal: >-
     Cassini's arrival began a four-year study of Saturn, its rings and its 31 known
-    moons, with 52 close flybys planned past seven of the moons, most of them past
-    haze-covered Titan. Scientists saw the rings and moons as a working model of the
-    disc of gas and dust around the young Sun that formed the planets, so learning how
-    they pull on each other could show how each planet evolved. The first measurements,
-    taken during the arrival itself, were the closest ever made of Saturn, and its
-    gravity and magnetic fields could reveal what lies inside it.
+    moons, with 52 close flybys planned past seven of them, mostly haze-covered Titan.
+    Scientists saw the rings and moons as a working model of the disc of gas and dust
+    around the young Sun that formed the planets, so learning how they pull on each
+    other could show how each planet evolved. The measurements taken during the arrival
+    were the closest ever made of Saturn, and its gravity and magnetic fields could
+    reveal what lies inside it.
   moments:
     - "Dust grains pinging off the spacecraft as it crossed the ring plane, about 700 a second, sounded on its radio instrument like hail on a tin roof."
     - "Imaging team leader Carolyn Porco, who had worked on the mission for 14 years, called the first ring images mind-boggling."
@@ -1753,13 +1751,13 @@
     paid for any of it.
   goal: >-
     Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had
-    had since he was 12; he believed affordable space travel would come from a small
-    company with a business reason to make it, not from government. Paul Allen, the
-    Microsoft co-founder, wanted "to do something in rocketry that no one had done
-    before," and put about $25 million into Rutan's design. Their target was the Ansari
-    X Prize, which required reaching 100 kilometers twice within two weeks in a reusable
-    craft carrying the weight of three people. Winning it would show that a small
-    private team could fly people to space cheaply and safely.
+    had since he was 12. He believed affordable space travel would come from a small
+    company with a business reason, not from government. Paul Allen, the Microsoft
+    co-founder, wanted "to do something in rocketry that no one had done before," and
+    put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant
+    reaching 100 kilometers twice within two weeks in a reusable craft carrying the
+    weight of three people, would show that a small private team could fly people to
+    space cheaply and safely.
   meaning: >-
     Congress took notice. That December a new law let companies fly paying passengers as
     long as they warned them in writing that the government had not certified the
@@ -1918,14 +1916,13 @@
     among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed
     what looked like drainage channels and a shoreline.
   goal: >-
-    Titan was the only moon with a thick atmosphere, of nitrogen and methane, in which
+    Titan was the only moon with a thick atmosphere, of nitrogen and methane, where
     sunlight builds complex carbon compounds, and some scientists thought it resembled
-    the early Earth's before life began. Huygens was to measure that atmosphere's
-    makeup, winds and temperatures on a parachute descent of two to two and a half
-    hours. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how
-    complex its organic molecules had grown. No one knew whether it would come down on
-    solid ground or in a sea of liquid methane and ethane, so its surface instruments
-    were built to measure either, even the depth of a liquid.
+    the early Earth's before life began. Huygens was to measure its makeup, winds and
+    temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a
+    key question was how complex its organic molecules had grown. No one knew whether
+    the probe would come down on solid ground or in a sea of liquid methane and ethane,
+    so its surface instruments could measure either, even the depth of a liquid.
   meaning: >-
     Scientists concluded that the channels had probably been cut by liquid methane
     falling as rain. Titan has river channels, canyons and flood plains to rival
@@ -2035,12 +2032,12 @@
     of dust weaker than powder snow, rich in carbon compounds.
   goal: >-
     Comets are frozen leftovers from the birth of the solar system 4.6 billion years
-    ago, but no one knew whether the material on their surfaces was the same as what lay
-    inside. The team, led by Michael A'Hearn of the University of Maryland, wanted to
-    find out by blasting a crater somewhere between the size of a house and the size of
-    the Roman Colosseum, then comparing the fresh material from inside with the old
-    surface. They hoped it would show what comets are made of and how they formed, and
-    whether comet impacts helped set the stage for life on the early Earth.
+    ago, but no one knew whether their surfaces matched what lay inside. The team, led
+    by Michael A'Hearn of the University of Maryland, wanted to find out by blasting a
+    crater, somewhere between the size of a house and the Roman Colosseum, and comparing
+    the fresh material with the old surface. They hoped it would show what comets are
+    made of and how they formed, and whether comet impacts helped set the stage for life
+    on the early Earth.
   moments:
     - "A Russian astrologer sued NASA for $300 million, saying the impact had deformed her horoscope. A Moscow court threw the case out."
     - "A mini CD carrying 625,000 names, sent in through NASA's \"Send Your Name to a Comet\" campaign, rode on the impactor and was vaporized with it."
@@ -2488,13 +2485,13 @@
     rockets were too expensive.
   goal: >-
     Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75
-    million of his own money into expandable space habitats, modules launched packed
-    tight and inflated in orbit. Genesis I was the first test of the idea in space: did
-    the packing and expansion work, and how would the module's systems and soft walls
-    stand up to radiation and debris? The company expected six to ten small
-    demonstrators before a full-size private habitat, the BA-330, for research and
-    manufacturing in orbit. Bigelow wanted the benefits of space development to come
-    "not just for the privileged few, but for all of humanity."
+    million of his own money into expandable space habitats, launched packed tight and
+    inflated in orbit. Genesis I was the idea's first test in space: did the packing and
+    expansion work, and how would the module's systems and soft walls stand up to
+    radiation and debris? The company expected six to ten small demonstrators before a
+    full-size private habitat, the BA-330, for research and manufacturing. Bigelow
+    wanted the benefits of space to come "not just for the privileged few, but for all
+    of humanity."
   meaning: >-
     Robert Bigelow's company launched a one-third-scale module that expanded like a
     balloon once in orbit. Genesis II followed in 2007, and both kept working for over
@@ -2559,11 +2556,10 @@
     Michael Griffin, NASA's administrator, set aside a fixed $500 million to help
     companies build ships to carry cargo, and perhaps crews, to the space station after
     the shuttle retired in 2010, freeing NASA to aim for the Moon and Mars. He had run
-    In-Q-Tel, the CIA's venture capital fund, and had seen limited government investment
-    in private projects work. The promise, as Griffin put it, was that once the
-    companies had learned to build their rockets and spacecraft, "they could have the
-    Space Station cargo market." NASA also hoped to grow an American launch industry
-    that could compete for business around the world.
+    In-Q-Tel, the CIA's venture capital fund, and seen limited government investment in
+    private projects work. Once the companies had learned to build their rockets and
+    spacecraft, Griffin said, "they could have the Space Station cargo market." NASA
+    also hoped to grow an American launch industry that could compete around the world.
   moments:
     - "SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running."
     - "Rocketplane Kistler couldn't raise its share of private money and was dropped in 2007. Its investors balked because NASA couldn't promise to buy the service afterward."
@@ -2609,10 +2605,9 @@
     family had put up the $10 million Ansari X Prize to open spaceflight to private
     companies and, she said, to everyone equally. She hoped her flight would show young
     people, especially women and girls in Middle Eastern countries that deny them the
-    same chances as men, that they need not give up their dreams. She also wanted to
-    draw more private money into space. On the station she ran four experiments for ESA,
-    on radiation, bacteria, blood cells and back pain, and filmed physics demonstrations
-    for schools.
+    same chances as men, not to give up their dreams, and would draw more private money
+    into space. On the station she ran four experiments for ESA, on radiation, bacteria,
+    blood cells and back pain, and filmed physics demonstrations for schools.
   moments:
     - "Her blog began like a fairy tale, with a young girl in Tehran staring at the stars."
     - "She wrote that space smelled like a burnt almond cookie."
@@ -3092,13 +3087,13 @@
     television camera recorded the first high-definition video of Earth rising and setting
     over the lunar horizon.
   goal: >-
-    SELENE, nicknamed Kaguya, was Japan's first large lunar explorer, which JAXA called
-    the largest full-scale exploration of the Moon since Apollo. Its question was how
-    the Moon formed and how it has changed, and its 14 instruments set out to map the
-    surface's elements and minerals, its heights, the layers beneath it and its gravity,
-    including on the far side. NHK, Japan's public broadcaster, asked to add a
-    high-definition camera at its own expense, and JAXA agreed because pictures such as
-    an Earthrise over the Moon would draw the public's interest in space and science.
+    SELENE, nicknamed Kaguya, was Japan's first large lunar explorer, and JAXA called it
+    the largest full-scale exploration of the Moon since Apollo. To learn how the Moon
+    formed and changed, its 14 instruments set out to map the surface's elements and
+    minerals, its heights, the layers beneath it and its gravity, including on the far
+    side. NHK, Japan's public broadcaster, asked to add a high-definition camera at its
+    own expense, and JAXA agreed because pictures such as an Earthrise would draw the
+    public's interest in space and science.
   moments:
     - "In one clip Australia appears upside down, because the camera was looking from over the Moon's south pole."
   sources:
@@ -3145,8 +3140,8 @@
     by the public.
   goal: >-
     Columbus was the cornerstone of Europe's share in the space station and its first
-    laboratory for long-term research in orbit; Europe's earlier experiments on the
-    shuttle's Spacelab had been short-term. Inside, it held racks for biology, human
+    laboratory for long-term research in orbit; its earlier experiments, on the
+    shuttle's Spacelab, had been short-term. Inside were racks for biology, human
     physiology, materials science and fluid physics, and outside, a platform for space
     science and Earth observation, all run from a control center at Oberpfaffenhofen,
     near Munich. With it, ESA said, Europe would become an essential partner in running
@@ -3572,13 +3567,13 @@
     the Pacific and put a dummy payload into orbit. A fourth failure, Musk later said, would
     have ended the company.
   goal: >-
-    Elon Musk founded SpaceX in 2002 after trying to buy rockets for a privately funded
-    mission to land a small greenhouse on Mars. American rockets cost $65 million
-    apiece, and used Russian missiles were cheap only because they had already been
-    built. He decided the real barrier to Mars was the price of rockets, and set out to
-    cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the
-    first step: a small rocket for small satellites at about $7 million a launch, around
-    a quarter of the going rate.
+    Elon Musk founded SpaceX in 2002 after trying to buy rockets to land a small
+    greenhouse on Mars with private money. American rockets cost $65 million apiece, and
+    used Russian missiles were cheap only because they had already been built. He
+    decided the real barrier to Mars was the price of rockets, and set out to cut it,
+    with the long-term aim to "make life multi-planetary." Falcon 1 was the first step:
+    a small rocket for small satellites at about $7 million a launch, around a quarter
+    of the going rate.
   moments:
     - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
     - "The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage."

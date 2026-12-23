@@ -175,14 +175,13 @@
     sketch. It circled the planet twice and splashed down in the Pacific, a feat only
     six government space agencies had managed before.
   goal: >-
-    It was the first test flight under NASA's commercial cargo program. Before Dragon
-    could go anywhere near the space station, SpaceX had to prove that it worked in
-    orbit: its thrusters, guidance, power, radio links, heat shield and parachutes, most
-    of them flying for the first time, and a return from orbit that no company had ever
-    attempted. For this first test, the company said, the main aim was simply to collect
-    as much data as possible. Dragon and the Falcon 9's first stage were also designed
-    to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight
-    tenfold.
+    This was the first test flight under NASA's commercial cargo program. Before Dragon
+    could go near the space station, SpaceX had to prove its thrusters, guidance, power,
+    radio links, heat shield and parachutes, most of them flying for the first time, and
+    a return from orbit that no company had ever attempted. The main aim, the company
+    said, was simply to collect as much data as possible. Dragon and the Falcon 9's
+    first stage were also designed to fly again, part of SpaceX's long-term plan to cut
+    the cost of spaceflight tenfold.
   moments:
     - "The cheese rode in a canister marked Top Secret, decorated with the poster of the 1984 spoof film of that name, not the government kind."
   sources:
@@ -261,14 +260,13 @@
     U.S. soil. It waited nine years, until Atlantis's pilot, Doug Hurley, floated back
     through that hatch on SpaceX's Crew Dragon to take it home.
   goal: >-
-    Atlantis's main job was to stock the space station with spare parts, food and other
-    supplies for more than a year, carried up in the Raffaello cargo module, before the
+    Atlantis's main job was to stock the space station with more than a year of spare
+    parts, food and other supplies, carried in the Raffaello cargo module, before the
     shuttles retired. It also delivered an experiment to test whether robots could
     refuel satellites in orbit, and brought home a failed cooling pump so engineers
     could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the
-    crew to four: if Atlantis were damaged, Russian Soyuz ships could bring them home
-    one at a time, a wait that could have kept the last of them on the station for
-    nearly a year.
+    crew to four. If Atlantis were damaged, Russian Soyuz ships could bring them home
+    one at a time, but the last might wait on the station for nearly a year.
   meaning: >-
     The final crew, just four veterans, stocked the space station with a year of
     supplies and glided home before dawn. For the next nine years, the only way for
@@ -623,12 +621,12 @@
     the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
   goal: >-
     Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at
-    Saturn's moon Titan in 1980 bent its path up out of the plane of the planets,
-    leaving no other world within reach. In 1990 NASA extended the twins' journey as the
-    Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence
-    and search for the heliopause, the boundary where the solar wind gives way to
-    interstellar space. Crossing it would let them make the first direct measurements of
-    the magnetic fields and particles in the space between the stars.
+    Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with
+    no other world in reach. In 1990 NASA extended the twins' journey as the Voyager
+    Interstellar Mission, to explore the outer reaches of the Sun's influence and search
+    for the heliopause, the boundary where the solar wind gives way to interstellar
+    space. Crossing it would let them make the first direct measurements of the magnetic
+    fields and particles between the stars.
   meaning: >-
     Voyager 2 crossed in 2018, in a different place, still carrying the working plasma
     instrument Voyager 1 had lost in 1980. That gave humanity its first direct
@@ -1560,12 +1558,12 @@
     vinegar, a small first step toward crews that grow their own food on the way to Mars.
   goal: >-
     Veggie, a small plant chamber lit by red, blue and green LEDs, was a first test of
-    growing food on the space station, a step toward crews who can feed themselves far
-    beyond the reach of supply ships. NASA's Veggie scientists, Gioia Massa and Ray
-    Wheeler, hoped fresh produce would add nutrients, perhaps even some protection
-    against radiation, and lift the crew's mood, since tending something green, "a
-    little piece of Earth," could ease the strain of long missions. Half of this crop
-    was frozen and sent home for study.
+    growing food on the space station, for crews who will one day fly far beyond the
+    reach of supply ships. NASA's Veggie scientists, Gioia Massa and Ray Wheeler, hoped
+    fresh produce would add nutrients, perhaps even some protection against radiation.
+    Tending something green, "a little piece of Earth," could also lift the crew's mood
+    and ease the strain of long missions. Half of this crop was frozen and sent home for
+    study.
   quotes:
     - text: "If we're ever going to go to Mars someday, we're going to have to have a spacecraft that is much more self-sustainable with regards to its food supply."
       speaker: Scott Kelly
@@ -2046,13 +2044,13 @@
     expandable habitat people could go inside. Meant to last two years, it was still attached
     years later, used as a closet.
   goal: >-
-    Expandable modules launch packed tight and swell to full size in orbit, so they take
-    up less room on a rocket than rigid ones, and NASA was weighing them as homes for
-    crews on long journeys toward Mars. Under a $17.8 million contract with Bigelow
-    Aerospace, BEAM was a two-year test: would it expand safely and hold its air, and
-    how would it handle radiation, temperature swings and debris compared with the
-    station's aluminum modules? Crew members were to go inside only a few times a year,
-    for a few hours at a time, to collect its data.
+    Expandable modules launch packed tight and swell to full size in orbit, taking up
+    less room on a rocket than rigid ones, and NASA was weighing them as homes for crews
+    on long journeys toward Mars. Under a $17.8 million contract with Bigelow Aerospace,
+    BEAM was a two-year test: would it expand safely and hold its air, and how would it
+    handle radiation, temperature swings and debris compared with the station's aluminum
+    modules? Crew members were to go inside only a few times a year, for a few hours, to
+    collect its data.
   moments:
     - "Expanding it took more than seven hours and 25 short bursts of air."
     - "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 5 inches instead of 72, and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold."
@@ -2149,11 +2147,11 @@
     Amos-6, built by Israel Aerospace Industries for the Israeli operator Spacecom, was
     to replace an aging satellite and carry television and data across Europe, the
     Middle East and Africa for about 15 years. Facebook and the French operator Eutelsat
-    had leased its Ka-band capacity for five years, for Facebook's Internet.org plan to
-    bring broadband to 14 countries in sub-Saharan Africa beyond the reach of phone and
-    cable networks. Mark Zuckerberg said it would connect millions of people. The test
-    that morning was a routine "static fire," a rehearsal of the countdown ending in a
-    three-second firing of the engines, two days before launch.
+    had leased its Ka-band capacity for five years, to bring broadband to 14 countries
+    in sub-Saharan Africa beyond the reach of phone and cable networks, part of
+    Facebook's Internet.org plan. Mark Zuckerberg said it would connect millions of
+    people. The test that morning, two days before launch, was a routine "static fire,"
+    a practice countdown ending in a three-second firing of the engines.
   cause: >-
     Falcon 9 stores helium for pressurizing its tanks in carbon-wrapped bottles that sit
     inside the liquid oxygen tank. Investigators found that the super-chilled oxygen
@@ -2215,11 +2213,11 @@
   goal: >-
     Elon Musk said he wanted to make Mars seem possible, something that could happen in
     our lifetime. History, he argued, would split two ways: humanity stays on Earth
-    until some eventual extinction event, or becomes "a multi-planetary species" with a
+    until some extinction event, or becomes "a multi-planetary species" with a
     self-sustaining city on Mars. That meant cutting the cost of the trip from an
-    optimistic $10 billion a person, Apollo-style, to about the median price of an
-    American house, roughly $200,000, mostly through ships and rockets that could be
-    fully reused, refilled with propellant in orbit and fueled again on Mars.
+    optimistic $10 billion a person, Apollo-style, to the median price of an American
+    house, roughly $200,000, mostly through ships and rockets that could be fully
+    reused, refilled in orbit and fueled again on Mars.
   moments:
     - "Asked how he would pay for it, Musk joked in 2017 that they had considered a Kickstarter and collecting underpants."
   sources:
@@ -2304,14 +2302,13 @@
     reflown. Musk compared it to the difference between throwing away an airliner after
     every flight and flying it again.
   goal: >-
-    The booster had launched a Dragon cargo ship to the space station in April 2016 and
-    landed at sea. After months of inspection and refurbishment, SpaceX wanted to prove
-    it could fly again, a step toward the "full and rapid reusability" Elon Musk said
-    was needed to open up access to space. SES, a satellite operator based in
-    Luxembourg, agreed in August 2016 to put SES-10, a satellite to carry television
-    across Latin America and the Caribbean, on the used rocket. SES hoped reuse would
-    bring not only cheaper launches but more rockets to choose from; SES-10 had already
-    waited six months for a ride.
+    The booster had landed at sea in April 2016 after launching a Dragon cargo ship to
+    the space station. After months of inspection and refurbishment, SpaceX wanted to
+    prove it could fly again, a step toward the "full and rapid reusability" Elon Musk
+    said was needed to open up access to space. SES, a satellite operator based in
+    Luxembourg, agreed in August 2016 to put SES-10, a television satellite for Latin
+    America and the Caribbean, on it. SES hoped reuse would bring cheaper launches and
+    more rockets to choose from; SES-10 had already waited six months for a ride.
   moments:
     - "Luxembourg's SES volunteered to go first. Its technology chief said someone had to, and it wasn't just about the discount."
     - "Musk, at a loss for words on the webcast, said it had taken 15 years to get there."
@@ -2701,10 +2698,10 @@
     Elon Musk announced the plan in 2015 as "rebuilding the Internet in space":
     thousands of satellites in low orbit to carry long-distance internet traffic faster
     than fiber, and to reach sparsely populated places and poor countries with no fiber
-    at all, through user dishes cheap enough to sell anywhere. It was also meant to earn
-    a great deal of money to help pay for a city on Mars, he said. The two test
-    satellites, Tintin A and B, were to check the spacecraft's design and its links with
-    test stations on the ground before SpaceX began building the network.
+    at all, through dishes cheap enough to sell anywhere. It was also meant to earn a
+    great deal of money toward a city on Mars, he said. Tintin A and B were to check the
+    spacecraft's design and its links with test stations on the ground before SpaceX
+    began building the network.
   meaning: >-
     By late November 2026 more than 11,000 Starlink satellites were working in orbit,
     nearly two out of every three active satellites.
@@ -3131,13 +3128,12 @@
     Forty-one years after launch, it still carried something Voyager 1 lost in 1980, a working plasma
     instrument. That gave humanity its first direct measurements of the matter between the stars.
   goal: >-
-    Voyager 2 was also funded only for Jupiter and Saturn, but its path kept a route
-    open to Uranus and Neptune, and NASA extended the mission to fly the longer tour.
-    After Neptune in 1989 it headed south, below the plane of the planets, so in the
-    Voyager Interstellar Mission it would reach the Sun's boundary in a different place
-    from its twin. Scientists wanted a second crossing to compare, this time with a
-    working plasma instrument, which measures the speed, density and temperature of the
-    solar wind and could show it stopping.
+    Voyager 2 was funded only for Jupiter and Saturn, but its path kept a route open to
+    Uranus and Neptune, and NASA extended the mission to fly it. After Neptune in 1989
+    it headed south, below the plane of the planets, so it would reach the Sun's
+    boundary in a different place from its twin. Scientists wanted a second crossing to
+    compare, this time with a working plasma instrument, which measures the speed,
+    density and temperature of the solar wind and could show it stopping.
   moments:
     - "\"Working on Voyager makes me feel like an explorer,\" said John Richardson, whose MIT group built the plasma instrument in the 1970s."
   sources:
@@ -3228,8 +3224,8 @@
     never faces Earth. Li Chunlai of the National Astronomical Observatories said it
     promised "unique and original science" and a chance to build China's deep-space
     abilities. Its target, the South Pole–Aitken basin, is the Moon's largest, deepest
-    and oldest impact scar and may have exposed rock from the mantle. And the far side,
-    shielded from Earth's radio noise, is an ideal place to listen to the sky at low
+    and oldest impact scar and may have exposed rock from the mantle. Shielded from
+    Earth's radio noise, the far side is also an ideal place to listen to the sky at low
     radio frequencies.
   moments:
     - "A small sealed canister on the lander held seeds, fruit-fly eggs and yeast. A cotton seed sprouted, the first plant ever to grow on the Moon, and died when the first lunar night froze it."
@@ -3452,13 +3448,13 @@
     Jessica Meir outside together instead.
   goal: >-
     NASA had planned a run of October spacewalks to swap the station's old
-    nickel-hydrogen batteries for lithium-ion ones. But after the first new batteries
-    went in on 11 October, one of the charge-discharge units that control how the
-    batteries store solar power for the station's nights failed to switch on. Managers
-    postponed the battery work and sent Christina Koch and Jessica Meir out to replace
-    it, so the new batteries could start supplying power. NASA said it doesn't assign
-    spacewalks by gender, and its leaders used the day to look ahead to landing the
-    first woman on the Moon by 2024.
+    nickel-hydrogen batteries for lithium-ion ones. After the first new ones went in on
+    11 October, one of the charge-discharge units that control how the batteries store
+    solar power for the station's nights failed to switch on. Managers postponed the
+    battery work and sent Christina Koch and Jessica Meir out to replace it, so the new
+    batteries could supply power. NASA said it doesn't assign spacewalks by gender, and
+    its leaders used the day to look ahead to landing the first woman on the Moon by
+    2024.
   meaning: >-
     Fifty-four years after the first spacewalk, two women went outside together to
     replace a broken battery charger, the first time men weren't part of the job. Both

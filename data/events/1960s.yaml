@@ -2729,12 +2729,12 @@
     risk, and it flew the first engineer and the first physician into space.
   goal: >-
     Word reached Nikita Khrushchev that America was building the two-seat Gemini and the
-    three-seat Apollo, while the Soviets' own multi-seat Soyuz plainly wouldn't be ready
-    in 1964. He told Sergei Korolev to adapt the one-seat Vostok to carry three
-    cosmonauts at once, a quick win that pushed Soyuz further back. Korolev insisted the
-    crew not be three pilots: beside test pilot Vladimir Komarov flew a doctor, Boris
-    Yegorov, to study how the body coped, and an engineer, Konstantin Feoktistov, to
-    show that engineers could fly a spacecraft as well as pilots could.
+    three-seat Apollo, while the Soviets' own multi-seat Soyuz wouldn't be ready in
+    1964. He told Sergei Korolev to make the one-seat Vostok carry three, a quick win
+    that pushed Soyuz further back. Korolev insisted they not all be pilots: beside test
+    pilot Vladimir Komarov flew a doctor, Boris Yegorov, to study how the body coped,
+    and an engineer, Konstantin Feoktistov, to show that engineers could fly a
+    spacecraft as well as pilots could.
   moments:
     - "Korolev offered Feoktistov, one of Vostok's designers, a deal: find a way to fit three people in, and Korolev would push to put an engineer on the crew. Feoktistov found a way, and flew in it himself."
     - "Khrushchev, on vacation by the Black Sea, spoke with the crew in orbit and said he looked forward to seeing them soon. By the time they landed, he had been removed from power."
@@ -4104,13 +4104,12 @@
     Its radio had gone silent two weeks earlier, but the dead probe kept falling, and its
     lander struck Venus. It was the first human-made object to touch another planet.
   goal: >-
-    After a string of Soviet failures, America's Mariner 2 had flown past Venus first,
-    in 1962. For the 1965 launch window, Sergei Korolev's design bureau re-equipped
+    America's Mariner 2 had flown past Venus first, in 1962, after a string of Soviet
+    failures. For the 1965 launch window, Sergei Korolev's design bureau re-equipped
     spacecraft left over from its Mars attempts and sent a pair: Venera 2 to photograph
     Venus as it flew by, and Venera 3 to drop a capsule by parachute and radio back the
-    temperature, pressure and makeup of the air on the way down. The capsule also
-    carried a metal pennant with the Soviet coat of arms, meant to be left on the
-    planet's surface.
+    air's temperature, pressure and makeup. The capsule also carried a metal pennant
+    with the Soviet coat of arms, to be left on the surface.
   moments:
     - "When American and British scientists worried that it might carry Earth's microbes to Venus, the Soviet press assured them the lander had been carefully sterilized."
   sources:
@@ -4963,14 +4962,13 @@
     dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data
     ever sent from inside another planet's atmosphere.
   goal: >-
-    Venera 2 and 3 had both gone silent from overheating before reaching Venus. The
+    Venera 2 and 3 had both overheated and gone silent before reaching Venus. The
     Lavochkin design bureau, which had just taken over Soviet planetary probes from
-    Korolev's, had little more than a year before the next launch window, so Venera 4
-    was built for one job: deliver a capsule into the atmosphere. Its orders were to
-    sink as deep as its heat shield and hull allowed, try to land if it survived, and
-    keep transmitting the whole way. Scientists had raised their estimates for the
-    surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to
-    match.
+    Korolev's, had little more than a year before the next launch window, so it built
+    Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield
+    and hull allowed, land if it survived, and transmit the whole way. Scientists had
+    raised their estimates for the surface to as much as 425°C and 10 atmospheres, and
+    the capsule was redesigned to match.
   moments:
     - "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up."
   sources:
@@ -5341,9 +5339,9 @@
     weakened the plane's controls and distracted Michael Adams. The accident board found
     he let the X-15 drift far off its heading without noticing, through distraction, a
     confusing display and possibly vertigo, though a later NASA study found no evidence
-    of vertigo. As the plane fell back into thicker air, its flight-control system went
-    into violent oscillations that tore it apart. That later study also found that three
-    of the failures had shown warning signs on earlier flights.
+    of vertigo. As the plane fell back into thicker air, its flight-control system began
+    to oscillate violently and tore it apart. The later study also found that three of
+    the failures had given warning signs on earlier flights.
   moments:
     - "It was the only death in the X-15's 199 flights."
     - "In 1965 he had been chosen as an astronaut for the Air Force's Manned Orbiting Laboratory."

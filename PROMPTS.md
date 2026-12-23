@@ -706,3 +706,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (Claude offered to shorten the longest "What they wanted" and "What went wrong" sections, cutting words but no facts.)
 
 > Sure you can go ahead and start on those
+
+(Claude reported 10 percent and asked whether to go further by moving or cutting facts.)
+
+> No, I like the way you did the changes this round, even if it didn't shorten things as much as we'd hoped. We don't need to start cutting actual info.
+> How about you just continue with the simple tightening of the wording?

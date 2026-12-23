@@ -458,12 +458,12 @@
     made China the fifth nation to reach orbit on its own. Crowds filled the streets to
     hear its song on the radio, and it is still circling the Earth.
   goal: >-
-    In 1958 Mao Zedong declared that China would make satellites too. The scientists'
-    first design was meant to be a real research tool, but in the turmoil of the
-    Cultural Revolution the plan was stripped down to four requirements summed up in a
-    slogan: get it up, track it, let people see it, let them hear it. A shiny ring on
-    the rocket's last stage made the orbit visible to the naked eye, and the satellite
-    played the opening of "The East Is Red," relayed to every radio in China.
+    In 1958 Mao Zedong declared that China would make satellites too. The scientists
+    first designed a real research tool, but the turmoil of the Cultural Revolution
+    stripped the plan down to a four-part slogan: get it up, track it, let people see
+    it, let them hear it. A shiny ring on the rocket's last stage could be seen with the
+    naked eye, and the satellite played the opening of "The East Is Red," relayed to
+    every radio in China.
   quotes:
     - text: "We too shall make satellites."
       speaker: Mao Zedong
@@ -3079,12 +3079,12 @@
     Sagan's words, launching it said something very hopeful about life on this planet.
   goal: >-
     Once every 175 years the outer planets line up so that one spacecraft can swing from
-    each to the next, and the next lineup was due in the late 1970s. NASA cancelled the
-    full "Grand Tour" as too expensive and paid for Jupiter and Saturn only. JPL's
-    engineers kept Voyager 2's path open to Uranus and Neptune anyway, and quietly built
-    it to last. The golden record, chosen by a committee chaired by Carl Sagan, was a
-    message for anyone who might find the craft, one that Sagan and Ann Druyan hoped
-    would still "speak for us" a billion years from now.
+    each to the next, and the late 1970s were such a time. NASA cancelled the full
+    "Grand Tour" as too expensive and paid for Jupiter and Saturn only, but JPL's
+    engineers kept Voyager 2's path open to Uranus and Neptune and quietly built it to
+    last. The golden record, chosen by a committee chaired by Carl Sagan, was a message
+    for anyone who might find the craft. Sagan and Ann Druyan hoped it would still
+    "speak for us" a billion years from now.
   moments:
     - "While making the record, its creative director, Ann Druyan, called Carl Sagan to say she'd found the right piece of Chinese music. By the end of the call they were engaged, though they had never kissed. Two days later she had her brain waves recorded for the record while she thought, in part, about being in love."
   counter:
@@ -3753,9 +3753,9 @@
     In 1978 a small team of flight controllers woke Skylab after four years asleep, to
     hold it in the attitude with the least drag and keep it up until a Shuttle could
     come. When that hope ended, their aim became keeping its fall away from people. With
-    no engine to steer by, they could only change how much drag slowed it, so they
-    picked a final orbit that crossed mostly ocean, and on the last day set the station
-    into a slow tumble to aim its breakup at the Indian Ocean southeast of Africa.
+    no engine, they could only change how much drag slowed it. They picked a final orbit
+    that crossed mostly ocean, and on the last day set the station tumbling slowly to
+    aim its breakup at the Indian Ocean southeast of Africa.
   cause: >-
     Skylab was expected to last until about 1983, when an early Space Shuttle could
     carry up a rocket to boost it higher. But the Sun turned more active than predicted,

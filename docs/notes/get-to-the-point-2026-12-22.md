@@ -22,4 +22,8 @@ Kalin's rule from the Contribute page (VISION, "Voice"), then his notes on Downl
 - **Kept:** every named person, date, figure that matters to the story and quotation. A script compared names, numbers and quotes before and after; anything it flagged was put back or is said elsewhere on the same page (title, teaser, moments, the other section).
 - **Went:** warm-ups, repeats of the teaser, a sentence that listed what the next two sentences explained (Chang'e 3), and small asides such as "from a safe distance" (Dragon) or which part of Voyager 2 did the turning.
 - **SOHO:** "that one gyro" is now "the first gyro". After splitting a sentence, "that one" would have pointed at the wrong one.
-- **Why only 10 percent:** these sections are long because they're full of facts, not padding. Getting them under about 80 words means moving facts out (a human detail into the moments) or cutting them. That's Kalin's call (open-questions, "Get to the point").
+- **Why only 10 percent:** these sections are long because they're full of facts, not padding. Getting them under about 80 words would mean moving or cutting facts. *Decided 2026-12-22 (Kalin): no. "I like the way you did the changes this round ... We don't need to start cutting actual info."*
+
+**Second round, 90 to 107 words** *(Kalin: "just continue with the simple tightening of the wording")*: 68 sections, 6,641 words down to 6,311 (5 percent), batch `2026-12-23-033711-claude`, same rules and same check. Verne's goal, which is Kalin's own wording, was skipped.
+
+**What's left:** the 342 goals and causes under 90 words, most of them well under. The gain shrinks with the length (10 percent, then 5), so they aren't worth a pass of their own; tighten one when it's being edited anyway.

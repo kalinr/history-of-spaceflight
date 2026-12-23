@@ -122,13 +122,13 @@
     Sagan, who had pushed for the picture for years, turned it into one of the most quoted
     reflections on what our planet is.
   goal: >-
-    Carl Sagan, a member of the Voyager imaging team, first proposed in 1981 turning a
-    camera back toward Earth. He knew it would show almost nothing, and that was the
+    Carl Sagan, a member of the Voyager imaging team, first proposed turning a camera
+    back toward Earth in 1981. He knew it would show almost nothing, and that was the
     point: he and others on the team wanted people to see how tiny and fragile their
-    world is. The team turned the idea down several times, because engineering resources
-    were stretched and pointing so near the Sun could damage the camera. It took eight
-    years and six requests before NASA's administrator, Richard Truly, agreed, once
-    Voyager 2 had flown past its last planet.
+    world is. The idea was turned down several times, because engineers were stretched
+    and pointing so near the Sun could damage the camera. After eight years and six
+    requests, NASA's administrator, Richard Truly, agreed, once Voyager 2 had flown past
+    its last planet.
   quotes:
     - text: "That's here. That's home. That's us."
       speaker: Carl Sagan
@@ -540,10 +540,10 @@
     Galileo was passing Earth only to borrow speed: after the Challenger disaster its
     powerful upper stage was banned from the shuttle, so it had to loop past Venus and
     twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens
-    would conclude if Galileo's data were sent to them instead, and persuaded NASA to
-    turn its instruments on Earth as if it were an unknown world. They wanted to test
-    whether the signs scientists planned to look for on other planets would actually
-    reveal life on the one planet known to have it.
+    would conclude from its data, and persuaded NASA to turn its instruments on Earth as
+    if it were an unknown world. They wanted to test whether the signs scientists
+    planned to look for on other planets would reveal life on the one planet known to
+    have it.
   moments:
     - "Sagan's team treated life as the \"hypothesis of last resort\" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new."
   sources:
@@ -992,12 +992,12 @@
   goal: >-
     Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said
     the flight was meant to show that private Russian citizens could pull off something
-    this big in the new Russia, to win business for missile and space factories losing
-    their state orders, and to encourage Russians to think big after seven decades of
-    communism. Private investors paid, renting the launch site and a navy ship to fetch
-    the capsule. The flight's name marked 500 years since Columbus reached the Americas.
-    Ilya Baskin, a businessman who backed it, said the real conversion it aimed at was
-    not of industry but of people.
+    this big, to win business for missile and space factories losing their state orders,
+    and to encourage Russians to think big after seven decades of communism. Private
+    investors paid, renting the launch site and a navy ship to fetch the capsule. The
+    name marked 500 years since Columbus reached the Americas. Ilya Baskin, a
+    businessman who backed it, said the real conversion was not of industry but of
+    people.
   meaning: >-
     It was Russia's first commercial spacecraft and the first Russian spacecraft
     recovered at sea.
@@ -1201,13 +1201,12 @@
     that could hit Earth.
   goal: >-
     With more than a year's warning, astronomers set out to do something no one had
-    done: watch two bodies in the solar system collide as it happened. Craters
-    everywhere showed that impacts shape worlds, and scientists had only recently
-    confirmed that Earth's own Chicxulub crater was made by one; here was a chance to
-    see what an impact does to a planet. Comet researchers, Jupiter experts and
-    astronomers came together, as NASA's Kelly Fast later recalled, to work out how to
-    observe it, and lined up telescopes around the world, the Hubble Space Telescope and
-    the Galileo, Voyager 2 and Ulysses spacecraft.
+    done: watch two bodies in the solar system collide. Craters everywhere showed that
+    impacts shape worlds, and scientists had only recently confirmed that one made
+    Earth's own Chicxulub crater; here was a chance to see it happen to a planet. Comet
+    researchers, Jupiter experts and astronomers worked out together how to observe it,
+    NASA's Kelly Fast later recalled, and lined up telescopes around the world, the
+    Hubble Space Telescope and the Galileo, Voyager 2 and Ulysses spacecraft.
   moments:
     - "Heidi Hammel, who led the Hubble imaging team, said the first picture hit her like a punch in the gut: astonishment, then elation. She barely slept that week."
     - "Carolyn and Gene Shoemaker and David Levy found the comet in March 1993, already torn into a string of pieces."
@@ -2632,10 +2631,9 @@
     ESA and NASA built SOHO to answer three questions about the Sun: how its interior is
     built and moves, why its corona is heated to about a million degrees, and where the
     solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of
-    Earth, it was to give solar physicists their first uninterrupted view of the Sun,
+    Earth, it was to give scientists their first uninterrupted view of the Sun,
     listening to its interior through the ripples on its surface. It had finished its
-    planned two years of study in April 1998 and was in an extended mission when it was
-    lost.
+    planned two years in April 1998 and was on an extended mission when it was lost.
   cause: >-
     The investigation board found nothing wrong aboard SOHO, only three errors on the
     ground. To save money and gyroscope life, the team had changed its command sequences
@@ -2746,14 +2744,13 @@
     Discovery as a test subject for research on aging. No one older had ever flown in
     space.
   goal: >-
-    John Glenn, grounded by NASA after his 1962 flight for fear of losing a national
+    John Glenn, grounded after his 1962 flight because NASA feared losing a national
     hero, had always dreamed of going back. As a senator, he noticed that what
     spaceflight does to the body resembles aging, and lobbied NASA's administrator,
     Daniel Goldin, to fly him as a test subject. Goldin agreed, provided Glenn passed
-    the same physicals as other astronauts and the flight carried peer-reviewed science.
-    NASA and the National Institute on Aging built a program around him to study bone
-    and muscle loss, balance, sleep and the immune system, among more than 80
-    experiments on the flight.
+    the usual astronaut physicals and the science was peer-reviewed. NASA and the
+    National Institute on Aging had him study bone and muscle loss, balance, sleep and
+    the immune system, among more than 80 experiments on the flight.
   moments:
     - "At liftoff, Scott Carpenter repeated the words he'd spoken in 1962, \"Godspeed, John Glenn.\" The crew couldn't hear him; Glenn heard it nine and a half hours later, when mission control played it back."
     - "The same crew included Pedro Duque, the first Spanish national in space, and Japan's Chiaki Mukai on her second flight."

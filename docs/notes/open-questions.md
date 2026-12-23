@@ -24,7 +24,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ### Get to the point
 
-- [ ] **How far should the "get to the point" sweep go?** *(Kalin made it a rule from the Contribute page, 2026-12-22; VISION, "Voice")*: Contribute, Downloads, For teachers, Calendar, the card game's front page and the footer are done (2026-12-22; `docs/notes/get-to-the-point-2026-12-22.md`). The 59 longest goals and causes were tightened too, by 10 percent, without losing facts. To go further, facts have to move or go. *Suggestion: move side details that make good human moments into the moments (Izvestia's question, the ice water at dinner), and cut background that isn't about what people wanted; try ten and look at them side by side.*
+- [x] **How far should the "get to the point" sweep go?** *Decided 2026-12-22 (Kalin): tighten wording only, never cut information. The explaining pages, the footer and every goal and cause of 90 words or more are done; `docs/notes/get-to-the-point-2026-12-22.md`.*
 
 ### The feedback form
 
