@@ -1,0 +1,91 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T07:16:01.865Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/1964-10-12-voskhod-1/",
+ "edits": [
+  {
+   "key": "1963-06-16-tereshkova-vostok-6|find|",
+   "ev": "1963-06-16-tereshkova-vostok-6",
+   "event": "Valentina Tereshkova becomes the first woman in space",
+   "page": "1963-06-16-tereshkova-vostok-6/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Vostok_6#/media/File:Exploring_Space_-_The_Science_Museum_-_geograph.org.uk_-_561168.jpg",
+    "https://commons.wikimedia.org/wiki/File:RIAN_archive_16350_Tereshkova,_skiing.jpg",
+    "https://commons.wikimedia.org/wiki/File:RIAN_archive_17060_Tereshkova_giving_autographs.jpg"
+   ],
+   "at": "2026-12-23T07:01:55.488Z"
+  },
+  {
+   "key": "1963-07-19-x15-walker-space|find|wanted:joe-walker",
+   "ev": "1963-07-19-x15-walker-space",
+   "event": "The X-15 rocket plane carries Joe Walker past 100 kilometers, the first time a winged craft reaches space",
+   "page": "1963-07-19-x15-walker-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:joe-walker",
+   "was": "Joe Walker with the X-15 after a flight",
+   "ask": "make that first one the lead photo",
+   "links": [
+    "https://images.nasa.gov/details/EC68-1937",
+    "https://commons.wikimedia.org/wiki/File:Pilot_Joe_Walker_and_the_X-1A_-_GPN-2000-000095.jpg"
+   ],
+   "at": "2026-12-23T07:10:14.787Z"
+  },
+  {
+   "key": "1963-07-19-x15-walker-space|find|",
+   "ev": "1963-07-19-x15-walker-space",
+   "event": "The X-15 rocket plane carries Joe Walker past 100 kilometers, the first time a winged craft reaches space",
+   "page": "1963-07-19-x15-walker-space/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/North_American_X-15_%281961%29.jpg/120px-North_American_X-15_%281961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-23T07:11:51.799Z"
+  },
+  {
+   "key": "1964-10-10-syncom-3-tokyo-olympics|find|wanted:opening-ceremony",
+   "ev": "1964-10-10-syncom-3-tokyo-olympics",
+   "event": "Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific",
+   "page": "1964-10-10-syncom-3-tokyo-olympics/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:opening-ceremony",
+   "was": "The opening ceremony in Tokyo, 10 October 1964: the bands, or Yoshinori Sakai, the last torchbearer",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Sup_old_04_(JSDF_band_supported_Tokyo_1964_Olympic_ceremony).jpg"
+   ],
+   "at": "2026-12-23T07:13:21.421Z"
+  },
+  {
+   "key": "1964-10-10-syncom-3-tokyo-olympics|find|wanted:syncom-engineers",
+   "ev": "1964-10-10-syncom-3-tokyo-olympics",
+   "event": "Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific",
+   "page": "1964-10-10-syncom-3-tokyo-olympics/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:syncom-engineers",
+   "was": "The Hughes engineers with a Syncom satellite, such as Harold Rosen",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Syncom_II.jpg"
+   ],
+   "at": "2026-12-23T07:13:35.860Z"
+  },
+  {
+   "key": "1964-10-12-voskhod-1|find|",
+   "ev": "1964-10-12-voskhod-1",
+   "event": "Voskhod 1 carries the first crew of three, including the first doctor in space",
+   "page": "1964-10-12-voskhod-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:Voskhod_1#/media/File:Voskhod_1_Crew_Portrait.jpg",
+    "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1964_CPA_3113_stamp_(3-men_Space_Flight_of_Komarov,_Yegorov_and_Feoktistov._The_three_cosmonauts).jpg"
+   ],
+   "at": "2026-12-23T07:14:36.128Z"
+  }
+ ]
+}

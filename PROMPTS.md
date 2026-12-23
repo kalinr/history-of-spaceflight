@@ -742,3 +742,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > here's some more images to add
 
 (An edit-mode batch: 37 edits on 28 pages, with two notes: make the Gagarin portrait and the Kennedy signing the lead pictures.)
+
+> sweet thanks! okay, here's just a few more before I go to bed
+
+(A sixth batch: 6 edits on 4 pages, with one note: Joe Walker beside the X-15 leads his page.)

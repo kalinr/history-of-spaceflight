@@ -2791,6 +2791,45 @@
       caption: Valentina Tereshkova.
       note: Kalin's pick from the image map.
       selected: true
+    - ref: commons:Exploring Space - The Science Museum - geograph.org.uk - 561168.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Exploring_Space_-_The_Science_Museum_-_geograph.org.uk_-_561168.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Exploring_Space_-_The_Science_Museum_-_geograph.org.uk_-_561168.jpg
+      credit: Martin Addison
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 640
+      height: 526
+      caption: "A Czech poster of Tereshkova: \"Long live the world's first woman cosmonaut!\" On show at the Science Museum in London, 2007."
+      note: Kalin's pick, from edit mode. 640 px wide, so web only. The Commons license covers the photo; the poster's own artist isn't named.
+      selected: true
+    - ref: commons:RIAN archive 16350 Tereshkova, skiing.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4b/RIAN_archive_16350_Tereshkova%2C_skiing.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_16350_Tereshkova,_skiing.jpg
+      credit: "RIA Novosti archive, image #16350 / V. Malyshev / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 927
+      height: 1024
+      caption: Tereshkova on a ski trip, a year and a half after her flight. 11 December 1964.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:RIAN archive 17060 Tereshkova giving autographs.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4c/RIAN_archive_17060_Tereshkova_giving_autographs.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_17060_Tereshkova_giving_autographs.jpg
+      credit: "RIA Novosti archive, image #17060 / V. Malyshev / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 1024
+      height: 822
+      caption: Signing autographs at a Kremlin reception. 7 November 1964.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1963-07-19-x15-walker-space
   date: 1963-07-19
@@ -2860,7 +2899,6 @@
       width: 2400
       height: 3180
       caption: An X-15 climbs on its rocket after dropping from the B-52, leaving a contrail against the sun over the Mojave.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:X-15 Mated to B-52 Captive Flight - GPN-2000-000109.jpg
@@ -2894,7 +2932,43 @@
       subject: people
       wanted: Joe Walker with the X-15 after a flight
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Joe%20Walker%20X-15 ; Commons: https://commons.wikimedia.org/w/index.php?search=Joseph+Walker+X-15&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/EC68-1937/EC68-1937~orig.jpg
+      source_page: https://images.nasa.gov/details/EC68-1937
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Joe Walker after an earlier X-15 flight. 30 March 1961.
+      note: "Kalin's pick, from edit mode. NASA: after flight 2-14-28 (nasa:EC68-1937)."
+      hero: true
+      selected: true
+    - ref: commons:Pilot Joe Walker and the X-1A - GPN-2000-000095.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Pilot_Joe_Walker_and_the_X-1A_-_GPN-2000-000095.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pilot_Joe_Walker_and_the_X-1A_-_GPN-2000-000095.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3000
+      height: 2354
+      caption: "\"Cowboy Joe\" clowns around on another rocket plane, the X-1A, at Edwards, California. 1955."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:North American X-15 (1961).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/90/North_American_X-15_%281961%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:North_American_X-15_(1961).jpg
+      credit: San Diego Air and Space Museum Archives
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-SDASM, PD-USGov-Military-Air Force"
+      width: 550
+      height: 408
+      caption: The X-15 under the wing of its B-52, with an F-100 chase plane alongside. About 1961.
+      note: Kalin's pick, from edit mode. 550 px wide, so web only.
+      selected: true
 
 - id: 1963-10-18-felicette
   date: 1963-10-18
@@ -3106,13 +3180,36 @@
       subject: people
       wanted: "The opening ceremony in Tokyo, 10 October 1964: the bands, or Yoshinori Sakai, the last torchbearer"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=1964+Summer+Olympics+opening+ceremony&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Sup_old_04_%28JSDF_band_supported_Tokyo_1964_Olympic_ceremony%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sup_old_04_(JSDF_band_supported_Tokyo_1964_Olympic_ceremony).jpg
+      credit: Japan Ministry of Defense
+      license: CC-BY-4.0
+      license_note: "Commons: Japan's Ministry of Defense publishes it under Japan's government standard terms 2.0, compatible with CC BY 4.0; also public domain in Japan"
+      width: 473
+      height: 340
+      caption: A Japanese navy band plays at the ceremonies of the Tokyo Olympics. October 1964.
+      note: Kalin's pick, from edit mode. The ministry's caption covers both the opening and closing ceremonies. 473 px wide, so web only, and not the lead (commons:Sup old 04 (JSDF band supported Tokyo 1964 Olympic ceremony).jpg).
+      selected: true
     - ref: wanted:syncom-engineers
       type: image
       subject: people
       wanted: The Hughes engineers with a Syncom satellite, such as Harold Rosen
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Syncom&title=Special:MediaSearch&type=image ; Hughes and Boeing photos (ask)"
       selected: false
+    - ref: commons:Syncom II.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Syncom_II.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Syncom_II.jpg
+      credit: San Diego Air & Space Museum
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-SDASM"
+      width: 2000
+      height: 1602
+      caption: A picture of Syncom 2, launched in 1963, the sister satellite of the one that carried the Games.
+      note: Kalin's pick, from edit mode. It shows no engineers, so that shot is still open.
+      hero: true
+      selected: true
 
 - id: 1964-10-12-voskhod-1
   date: 1964-10-12
@@ -3194,6 +3291,32 @@
       height: 850
       caption: "All three of the Voskhod 1 crew among their fellow cosmonauts in 1965: Vladimir Komarov at far left, Konstantin Feoktistov in the dark suit at front, and Boris Yegorov in the dark suit behind."
       note: Kalin's pick, from edit mode. His link was a small crop of this photo that shows only Gagarin; this is the whole picture. Months after the flight, not in flight suits (commons:RIAN archive 888102 Soviet cosmonauts.jpg).
+      selected: true
+    - ref: commons:Voskhod 1 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Voskhod_1_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Voskhod_1_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Komarov and Feoktistov: Alexander Mokletsov Yegorov: Unknown"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-BY-SA 3.0, Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1050
+      height: 590
+      caption: "The crew, from left: Vladimir Komarov, Konstantin Feoktistov and Boris Yegorov. Three separate portraits put side by side."
+      note: "Kalin's pick, from edit mode. A Commons user's montage: two from RIA Novosti photos, Yegorov's from the Wellcome Collection."
+      selected: true
+    - ref: commons:The Soviet Union 1964 CPA 3113 stamp (3-men Space Flight of Komarov, Yegorov and Feoktistov. The three cosmonauts).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/The_Soviet_Union_1964_CPA_3113_stamp_%283-men_Space_Flight_of_Komarov%2C_Yegorov_and_Feoktistov._The_three_cosmonauts%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1964_CPA_3113_stamp_(3-men_Space_Flight_of_Komarov,_Yegorov_and_Feoktistov._The_three_cosmonauts).jpg
+      credit: Post of the Soviet Union (I. L. Levin).
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1863
+      height: 688
+      caption: A Soviet stamp of the crew, issued days after they landed. It shows them in helmets, though they flew without spacesuits.
+      note: Kalin's pick, from edit mode. Issued 17 October 1964.
       selected: true
 
 - id: 1964-10-31-theodore-freeman
