@@ -700,3 +700,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > here's some more edits on the downloads page
 > can you just add that onto the pass on those four pages?
+
+## 2026-12-22: Get to the point, the longest goals and causes
+
+(Claude offered to shorten the longest "What they wanted" and "What went wrong" sections, cutting words but no facts.)
+
+> Sure you can go ahead and start on those

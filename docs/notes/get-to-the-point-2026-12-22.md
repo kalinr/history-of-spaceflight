@@ -14,3 +14,12 @@ Kalin's rule from the Contribute page (VISION, "Voice"), then his notes on Downl
 - **Calendar:** shorter notes. The one-time-copy warning stays. The feeds' own descriptions (`blurb`) changed with it.
 - **Card game:** the front page only. "One habit for every game" became a line under "The deck"; the second print button and the simulators link are gone. "Free to use" no longer says "sell nothing", which CC0 doesn't ask.
 - **Left alone:** the four games' rules pages, reworded for first-time readers the same day (`card-game-rules-readings-2026-12-22.md`), the print page, the sample lessons and the worksheets.
+
+## The long goals and causes, the same night
+
+*(Kalin: "Sure you can go ahead and start on those".)* Every goal and cause at tier 2 and up that ran 108 words or more, or past four sentences: **59 sections on 57 events**, 6,714 words down to 6,031 (10 percent). Batch `2026-12-23-031904-claude`, in the current edit round, so "What changed" shows each beside the old text.
+
+- **Kept:** every named person, date, figure that matters to the story and quotation. A script compared names, numbers and quotes before and after; anything it flagged was put back or is said elsewhere on the same page (title, teaser, moments, the other section).
+- **Went:** warm-ups, repeats of the teaser, a sentence that listed what the next two sentences explained (Chang'e 3), and small asides such as "from a safe distance" (Dragon) or which part of Voyager 2 did the turning.
+- **SOHO:** "that one gyro" is now "the first gyro". After splitting a sentence, "that one" would have pointed at the wrong one.
+- **Why only 10 percent:** these sections are long because they're full of facts, not padding. Getting them under about 80 words means moving facts out (a human detail into the moments) or cutting them. That's Kalin's call (open-questions, "Get to the point").

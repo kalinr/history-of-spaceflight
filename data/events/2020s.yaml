@@ -243,15 +243,14 @@
     to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became
     the third country to return lunar samples, after the United States and the Soviet Union.
   goal: >-
-    Chang'e 5 was the last of the three steps China had set for its robotic Moon program
-    (orbit, land and return), and it had to master a run of firsts for China: drilling
-    and sealing samples automatically, launching from the Moon, docking in lunar orbit
-    with no one aboard, and hitting Earth's atmosphere at nearly the speed needed to
-    escape it. Its designers, led by Hu Hao, said the mission would also lay foundations
-    for landing people on the Moon. Scientists chose a site in the northern Ocean of
-    Storms, near Mons Rümker, because its lava plains looked younger than any rock ever
-    brought back, and dating them could show how long the Moon's volcanoes stayed
-    active.
+    Chang'e 5, the last of three steps in China's robotic Moon program (orbit, land and
+    return), had to master a run of firsts for China: drilling and sealing samples
+    automatically, launching from the Moon, docking in lunar orbit with no one aboard,
+    and hitting Earth's atmosphere at nearly escape speed. Its designers, led by Hu Hao,
+    said it would also lay foundations for landing people on the Moon. Scientists chose
+    a site near Mons Rümker, in the northern Ocean of Storms, because its lava plains
+    looked younger than any rock brought back before, and dating them could show how
+    long the Moon's volcanoes stayed active.
   moments:
     - "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight."
     - "The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove."
@@ -487,14 +486,13 @@
     Martian rock samples for a future mission to bring home. A small helicopter rode under its
     belly.
   goal: >-
-    Perseverance's main question was whether life ever existed on Mars. NASA sent it to
+    Perseverance's main question was whether life ever existed on Mars. NASA chose
     Jezero Crater because 3 to 4 billion years ago a river there fed a lake about the
-    size of Lake Tahoe, and its delta could have trapped and preserved signs of
-    microbial life. Proving ancient life would take laboratories too big to fly, so it
-    was the first rover built to drill intact rock cores and seal them in tubes for a
-    later NASA and ESA mission to bring home. It also carried MOXIE, a test of making
-    oxygen from the Martian air for future astronauts to breathe and to burn as rocket
-    propellant.
+    size of Lake Tahoe, and its delta could have preserved signs of microbial life.
+    Proving that would take laboratories too big to fly, so this was the first rover
+    built to drill intact rock cores and seal them in tubes for a later NASA and ESA
+    mission to bring home. It also carried MOXIE, a test of making oxygen from Martian
+    air for future astronauts to breathe and to burn as rocket propellant.
   moments:
     - "Its orange-and-white parachute hid a message in binary code. Systems engineer Ian Clark had spelled out JPL's motto, \"Dare Mighty Things,\" and a father-son team cracked it within two hours."
   sources:
@@ -1377,13 +1375,12 @@
     colleagues.
   goal: >-
     South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian
-    first stage. Since buying rocket engine technology from abroad was all but
-    impossible, Korea set out to build Nuri entirely itself, engines included. The Korea
-    Aerospace Research Institute's aim was a rocket that could put a 1.5-tonne satellite
-    into orbit 600 to 800 kilometers up, giving Korea its own satellites, rocket and
-    launch site, and so the freedom to launch when it chose. The first Nuri's third
-    stage had shut down early in 2021 because a helium tank inside it came loose. This
-    second flight carried a satellite to check the rocket's performance, a dummy
+    first stage. Buying engine technology abroad was all but impossible, so the Korea
+    Aerospace Research Institute set out to build all of Nuri at home, engines included,
+    to put a 1.5-tonne satellite into orbit 600 to 800 kilometers up. With its own
+    satellites, rocket and launch site, Korea could launch when it chose. In 2021 the
+    first Nuri's third stage had shut down early because a helium tank inside it came
+    loose. This second flight carried a satellite to check its performance, a dummy
     satellite and four university CubeSats.
   meaning: >-
     Eight months after the first Nuri fell short, the second carried satellites up from
@@ -1485,14 +1482,13 @@
     showing galaxies whose light left them when the universe was less than a billion years
     old. The patch of sky was about the size of a grain of sand held at arm's length.
   goal: >-
-    The first pictures were meant to show the world that Webb was ready for science and
-    could produce spectacular results. A committee from NASA, ESA, the Canadian Space
-    Agency and the Space Telescope Science Institute had ranked about 70 possible
-    targets in secret, years in advance, so the team could take whichever were visible
-    once the telescope was ready. Klaus Pontoppidan, an astronomer on the team that made
-    the images, wrote that a flagship paid for by the public has to inspire before it
-    can explain. SMACS 0723 was picked for the deep field because its huge mass works as
-    a lens, magnifying the faint galaxies behind it.
+    The first pictures were meant to show that Webb was ready for science and could
+    produce spectacular results. Years in advance, a committee from NASA, ESA, the
+    Canadian Space Agency and the Space Telescope Science Institute had secretly ranked
+    about 70 targets, so the team could take whichever were visible when Webb was ready.
+    A flagship paid for by the public has to inspire before it can explain, wrote Klaus
+    Pontoppidan, an astronomer on the team. SMACS 0723 was picked for the deep field
+    because its huge mass works as a lens, magnifying the faint galaxies behind it.
   quotes:
     - text: "Personally, I went and had an ugly cry."
       speaker: Jane Rigby, Webb operations project scientist, on the first sharp images
@@ -1894,22 +1890,20 @@
     separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing
     the tower as a win, and the design meant for the Moon and Mars was finally flying.
   goal: >-
-    Starship was built to be the first fully reusable rocket, both stages, to carry
-    crews and cargo to Earth orbit, the Moon and Mars. NASA had chosen it in 2021 as the
-    lander to bring astronauts back to the Moon, and Elon Musk said he had founded
-    SpaceX to build something like it. This first flight carried no payload. The plan
-    was to send the ship nearly around the world to come down north of Hawaii, while the
-    booster dropped into the Gulf of Mexico. SpaceX said success would be measured by
-    how much it learned, and Musk set expectations low: anything that didn't destroy the
-    launch mount would be a win.
+    Starship was built to be the first fully reusable rocket, both stages, carrying
+    crews and cargo to Earth orbit, the Moon and Mars. NASA had chosen it in 2021 to
+    land astronauts on the Moon, and Elon Musk said he had founded SpaceX to build
+    something like it. This first flight, with no payload, was to send the ship nearly
+    around the world to come down north of Hawaii, and the booster into the Gulf of
+    Mexico. SpaceX said success would be measured by how much it learned, and Musk set
+    expectations low: anything that didn't destroy the launch mount would be a win.
   cause: >-
-    Propellant leaking in the booster's outer engine bays caught fire and set off
-    explosions there, which cut the flight computer's link to most of the engines and
-    the actuators that steer them. The rocket lost control and tumbled. Its
-    self-destruct system then took an unexpectedly long time to break it apart, which
-    the investigation blamed on shortcomings in how that system was designed and tested.
-    At liftoff the launch pad's foundation had also given way, throwing sand and debris
-    into the air. The FAA required 63 fixes.
+    Leaking propellant caught fire in the booster's outer engine bays and set off
+    explosions that cut the flight computer's link to most of the engines and the
+    actuators that steer them. The self-destruct system then took an unexpectedly long
+    time to break the tumbling rocket apart, which the investigation blamed on how it
+    was designed and tested. At liftoff the launch pad's foundation had also given way,
+    throwing sand and debris into the air. The FAA required 63 fixes.
   moments:
     - "Employees watching at headquarters cheered as it exploded. \"Everything after clearing the tower was icing on the cake,\" the webcast host said."
     - "The liftoff hurled chunks of concrete and metal thousands of feet from the pad, started a 3.5-acre fire in the state park next door and dropped pulverized concrete as far as 6.5 miles away. Federal wildlife officers found no dead birds or other animals."
@@ -2533,15 +2527,14 @@
     sculptor of Black history, and 60 years later made the trip, the oldest person to
     reach space at the time.
   goal: >-
-    Space for Humanity, a nonprofit that sends people from all walks of life to space to
-    see Earth whole and come home as ambassadors for it, sponsored Ed Dwight's seat,
-    with help from the Jaison and Jamie Robinson Foundation. The idea grew out of the
-    documentary The Space Race, when former astronaut Leland Melvin asked him whether
-    he'd like to go up. Dwight told CBS News he wanted to fill in a part of his career
-    left unfinished, but more to satisfy the people who had wanted him to fly for 60
-    years, for whom it would be justice. He also wanted to see the small round Earth for
-    himself, and wished every candidate for national office had to circle it three
-    times.
+    Space for Humanity, a nonprofit that sends people from all walks of life to see
+    Earth whole and come home as its ambassadors, sponsored Ed Dwight's seat, with help
+    from the Jaison and Jamie Robinson Foundation. The idea grew out of the documentary
+    The Space Race, when former astronaut Leland Melvin asked if he'd like to go up.
+    Dwight told CBS News he wanted to fill in an unfinished part of his career, but more
+    to satisfy the people who had wanted him to fly for 60 years, for whom it would be
+    justice. He also wanted to see the small round Earth for himself, and wished every
+    candidate for national office had to circle it three times.
   quotes:
     - text: "I thought I didn't need it in my life. But I lied."
       speaker: Ed Dwight, after landing
@@ -2614,13 +2607,12 @@
     regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight
     was planned for 8 to 14 days.
   cause: >-
-    As Starliner approached the station, five thrusters shut themselves off. NASA's
-    investigation found that heat around the thrusters made Teflon seals in the oxidizer
-    valves swell and bulge into the flow, and let the oxidizer boil, starving the
-    thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the
-    oxidizer. The report also faulted gaps in testing and leadership and cultural
-    problems at NASA and Boeing. Engineers couldn't predict whether the thrusters would
-    hold up on the way home.
+    NASA's investigation found that heat around the thrusters made Teflon seals in the
+    oxidizer valves swell into the flow, and let the oxidizer boil, starving the
+    thrusters. Five shut themselves off as Starliner neared the station. Seven of eight
+    helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers
+    couldn't predict whether the thrusters would last the trip home. The report also
+    faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
   quotes:
     - text: "A test flight, by nature, is neither safe, nor routine."
       speaker: Bill Nelson
@@ -3019,14 +3011,13 @@
     ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada
     Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
   goal: >-
-    Beneath Europa's ice there seems to be a salty ocean holding more water than all of
-    Earth's oceans, and scientists have long counted it among the best places in the
-    solar system to look for life. Europa Clipper was not built to find life but to find
-    out whether the moon could host it: how thick the ice is, how deep and salty the
-    ocean is, whether water and surface material pass between them, and what the moon is
-    made of, over 49 close flybys. NASA's Message in a Bottle campaign invited people
-    everywhere to sign their names to Ada Limón's poem, to share in the mission's
-    question of whether we are alone.
+    Beneath Europa's ice there seems to be a salty ocean with more water than all of
+    Earth's, long counted among the best places in the solar system to look for life.
+    Europa Clipper was built not to find life but to learn, over 49 close flybys,
+    whether the moon could host it: how thick the ice is, how deep and salty the ocean
+    is, whether water and surface material pass between them, and what the moon is made
+    of. NASA's Message in a Bottle campaign invited people everywhere to sign Ada
+    Limón's poem and share in the question of whether we are alone.
   moments:
     - "Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching the spacecraft go, the poet laureate, Ada Limón, wiped away a tear, unsure if it was all okay until everyone started clapping."
     - "On 3 December 2026 it swung past Earth, about 2,000 miles up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth."
@@ -3689,14 +3680,13 @@
   cause: >-
     Before launch, the service cabin is rolled into a shelter beneath the pad and locked
     in place. That day it was not properly secured, and as the rocket rose, the
-    difference in pressure between the exhaust-filled space under the rocket and the
-    cabin's shelter pulled it out and threw it into the trench. In January 2026 Igor
-    Barmin, head of Roscosmos's ground infrastructure division, blamed human error by
-    the pad crew and said several of them were under criminal investigation. Unconfirmed
-    reports from Baikonur, published by RussianSpaceWeb, say the crew tried as many as
-    five times to lock the cabin before being ordered off the pad, and that the launch
-    went ahead anyway, perhaps so as not to disappoint officials and some 3,000 paying
-    visitors.
+    difference in pressure between the exhaust-filled space above and the shelter pulled
+    it out and threw it into the trench. In January 2026 Igor Barmin, head of
+    Roscosmos's ground infrastructure division, blamed human error by the pad crew and
+    said several were under criminal investigation. Unconfirmed reports from Baikonur,
+    published by RussianSpaceWeb, say the crew tried up to five times to lock the cabin
+    before being ordered off the pad, and that the launch went ahead anyway, perhaps so
+    as not to disappoint officials and some 3,000 paying visitors.
   moments:
     - "The replacement came from spare service cabins left over from refurbishment plans in the 1970s. More than 150 workers modified and installed one in under two months."
   sources:
@@ -3801,9 +3791,9 @@
     to space, but after her spinal cord injury she wondered whether someone who couldn't
     walk could ever fly. The accident, she said, had shown her how inaccessible the
     world still is for disabled people. She asked Hans Koenigsmann, a retired SpaceX
-    engineer she met online, whether people like her could be astronauts, and he
-    arranged the flight with Blue Origin. He and the company sponsored it, and he flew
-    beside her. Blue Origin said her flight showed that space is for everyone.
+    engineer she met online, whether people like her could be astronauts. He arranged
+    the flight with Blue Origin, sponsored it with the company and flew beside her. Blue
+    Origin said her flight showed that space is for everyone.
   moments:
     - "Before the flight she had trained on a zero-gravity research plane and completed an analog astronaut mission."
     - "She said she laughed the whole way up. Getting aboard took only a patient transfer board to slide from the hatch to her seat, and after landing Koenigsmann and the crew's trainer, Jake Mills, lifted her down the capsule's steps."
@@ -4809,13 +4799,13 @@
     by the impact that made the crater Giordano Bruno; the samples it brings home could tell.
   goal: >-
     Tianwen-2, the second of four planned Chinese deep-space missions, was to bring back
-    samples of Kamoʻoalewa, a tiny asteroid that has shadowed Earth around the Sun as a
-    "quasi-satellite" for about a century, and then fly on to study 311P, an object in
-    the main asteroid belt that sheds dust like a comet. Its designers also used it to
-    test what China will need to bring rock home from Mars, such as a high-speed reentry
-    capsule and long-distance rendezvous, and systems that can last for years in weak
-    sunlight for later trips toward Jupiter. Kamoʻoalewa was picked partly because it is
-    easy to reach and stays close enough to Earth for good communications.
+    samples of Kamoʻoalewa, a "quasi-satellite" that has shadowed Earth around the Sun
+    for about a century, and then fly on to 311P, an object in the main asteroid belt
+    that sheds dust like a comet. It would also test what China needs to bring rock home
+    from Mars, such as a high-speed reentry capsule and long-distance rendezvous, and
+    systems that can last for years in weak sunlight on later trips toward Jupiter.
+    Kamoʻoalewa was picked partly because it is easy to reach and stays close enough for
+    good communications.
   moments:
     - "Its Hawaiian name means an oscillating celestial fragment. Matching its complex spin made the touch-and-go one of the riskiest steps of the mission."
     - "If all goes to plan, it leaves the asteroid in April 2027 and drops its capsule of samples to Earth that November."

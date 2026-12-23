@@ -107,12 +107,12 @@
     the explosion, the goal became simply getting Jim Lovell, Jack Swigert and Fred
     Haise home alive; Fra Mauro went to Apollo 14.
   cause: >-
-    The tank's heater switches were rated for the spacecraft's 28 volts, but a 1965
-    change let ground equipment run them at 65. No one caught the mismatch. Before
-    launch, when the tank wouldn't empty normally, technicians ran its heaters for eight
-    hours; the switches welded shut, temperatures likely reached 1,000 °F, and the
-    wires' Teflon insulation was badly damaged. The gauge only read up to 85 °F, so
-    nobody knew. In flight, a routine stir of the tank sparked the fire.
+    The tank's heater switches were rated for 28 volts, but a 1965 change let ground
+    equipment run them at 65, and no one caught it. When the tank wouldn't empty
+    normally before launch, technicians ran its heaters for eight hours. The switches
+    welded shut and temperatures likely reached 1,000 °F, badly damaging the wires'
+    Teflon insulation, but the gauge only read up to 85 °F, so nobody knew. In flight, a
+    routine stir of the tank sparked the fire.
   quotes:
     - text: "Ah, Houston, we've had a problem here. We've had a Main B Bus Undervolt."
       speaker: Jim Lovell
@@ -3633,14 +3633,12 @@
     Linda Morabito noticed a plume rising off the edge of Io: the first active volcano
     ever seen beyond Earth.
   goal: >-
-    Voyager 1 had come to Jupiter for science, but this find came out of navigation.
-    Linda Morabito's job was to pin down where the spacecraft and Jupiter's moons really
-    were, by measuring the moons against background stars in pictures taken for the
-    purpose. The frame of Io was one of four shot looking back after the flyby,
-    low-priority work to refine the moons' orbits, and she was stretching its contrast
-    to bring out a faint star. A week earlier, Stanton Peale, Patrick Cassen and Ray
-    Reynolds had predicted in Science that tidal heating had probably melted much of Io,
-    and that the signs might show in Voyager's pictures.
+    Linda Morabito wasn't looking for volcanoes. Her job was to pin down where Voyager 1
+    and Jupiter's moons really were, by measuring the moons against background stars.
+    The frame of Io was a low-priority shot, one of four looking back after the flyby,
+    and she was stretching its contrast to bring out a faint star. A week earlier,
+    Stanton Peale, Patrick Cassen and Ray Reynolds had predicted in Science that tidal
+    heating had probably melted much of Io, and that Voyager's pictures might show it.
   moments:
     - "Project scientist Ed Stone later called it his favorite memory of the whole Voyager mission."
     - "That day at lunch, her fellow navigator Steve Synnott had happened to sit with people discussing the paper that predicted a volcanic Io."
