@@ -1,11 +1,10 @@
 // History of Spaceflight: small progressive enhancements. Every page works without this.
 {
-  // 1. Timeline: underline the decade you're reading in the sticky decade bar.
+  // 1. Timeline: underline the decade you're reading in the sticky chart of decades.
   const links = new Map(
     [...document.querySelectorAll(".decades a[data-decade]")].map(a => [a.dataset.decade, a]));
   const sections = document.querySelectorAll(".timeline .decade");
-  const bar = document.querySelector(".decades .wrap");
-  if (links.size && sections.length && bar && "IntersectionObserver" in window) {
+  if (links.size && sections.length && "IntersectionObserver" in window) {
     const visible = new Set();
     let shown = null;
     const mark = () => {
@@ -13,17 +12,10 @@
       const current = [...sections].find(s => visible.has(s));
       // Future sections (Coming up, Could happen, Someday, the far future) share one link.
       const a = current && links.get(current.dataset.nav || current.id.slice(1));
-      if (!a || a === shown) return;          // only touch the bar when the decade changes
+      if (!a || a === shown) return;          // only when the decade changes
       if (shown) shown.removeAttribute("aria-current");
       a.setAttribute("aria-current", "true");
       shown = a;
-      // On narrow screens the bar scrolls sideways: bring the current decade into it.
-      // Scroll only the bar itself. (scrollIntoView would also scroll the window to
-      // "reveal" a link inside a sticky element, which fights the reader's own scrolling.)
-      const left = a.offsetLeft - bar.offsetLeft, right = left + a.offsetWidth;
-      if (left < bar.scrollLeft || right > bar.scrollLeft + bar.clientWidth) {
-        bar.scrollLeft = left - 16;
-      }
     };
     const watcher = new IntersectionObserver(entries => {
       for (const e of entries) (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target));

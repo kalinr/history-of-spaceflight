@@ -173,15 +173,14 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   .cover-pic figcaption { padding-inline: clamp(16px, 4vw, 40px); }
 }
 @media (min-width: 900px) {
-  /* --strip: the height of the year strip, which the picture stops above */
-  .cover { --strip: 116px; --pic: min(66vw, 1400px); }
+  .cover { --pic: min(66vw, 1400px); }
   .cover-grid { display: flex; align-items: center; min-height: clamp(440px, 66vh, 720px); }
   .cover-text { position: relative; z-index: 1; width: min(46%, 34rem); padding-block: 0 56px; }
-  .cover-pic .frame { position: absolute; inset: -60px 0 var(--strip) auto; width: var(--pic); }
+  .cover-pic .frame { position: absolute; inset: -60px 0 0 auto; width: var(--pic); }
   .cover-pic img { width: 100%; height: 100%; object-position: 50% 80%;
     -webkit-mask: linear-gradient(90deg, transparent 2%, #000 46%); mask: linear-gradient(90deg, transparent 2%, #000 46%); }
   .cover-pic .frame::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(transparent, rgba(0,0,0,.82)); }   /* so the caption reads over the Moon */
-  .cover-pic figcaption { position: absolute; z-index: 1; bottom: calc(var(--strip) + 14px); margin: 0; max-width: 34ch;
+  .cover-pic figcaption { position: absolute; z-index: 1; bottom: 14px; margin: 0; max-width: 34ch;
     right: max(clamp(16px, 4vw, 40px), calc((100% - var(--wrap)) / 2 + 40px)); text-align: right; color: #fff; text-shadow: 0 0 8px #000, 0 0 3px #000, 0 0 2px #000; }
   .cover-pic .credit, .cover-pic .credit a { color: #fff; }
   .masthead { position: relative; z-index: 2; }
@@ -189,30 +188,41 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   body.home { background: linear-gradient(var(--space) 0 400px, var(--dust) 0); }
 }
 
-/* the year strip: one slot per year, bar height = events that year */
-.years { position: relative; margin-top: 24px; padding-bottom: 32px; }
-.years ol { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; height: 72px; border-bottom: 1px solid rgba(255,255,255,.35); }
-/* no fixed gap between slots: 80+ years must fit a phone, so each bar takes 70% of its slot */
-.years li { flex: 1 1 0; height: 100%; position: relative; display: flex; align-items: flex-end; justify-content: center; }
-.years a { display: block; width: 70%; height: max(14%, var(--h)); background: #7ea6ff; border-radius: 2px 2px 0 0; }
-.years a:hover, .years a:focus-visible { background: var(--flame); }
-.years .empty { width: 70%; height: 4px; background: rgba(255,255,255,.18); }
-.years .label { position: absolute; top: 100%; left: 0; margin-top: 6px; font: 500 13px/1 var(--sans); color: var(--on-band-soft); white-space: nowrap; }
-.years li.decade-start::before { content: ""; position: absolute; left: -1px; bottom: -6px; height: 6px; border-left: 1px solid rgba(255,255,255,.5); }
-@media (max-width: 600px) { .years .label { font-size: 11px; } .years li.decade-start:nth-of-type(20n+11) .label { display: none; } }
-
-/* decade bar: sticks while you scroll the timeline. Spread from edge to edge of the content
-   below it; where it doesn't fit (phones), it packs to the left and scrolls sideways. */
-.decades { position: sticky; top: 0; z-index: 5; background: var(--dust); border-bottom: 1px solid var(--rule); }
-.decades .wrap { display: flex; justify-content: space-between; gap: 4px 26px; overflow-x: auto; scrollbar-width: none; }
-.decades a { flex: none; font: 500 16px/1 var(--sans); color: var(--muted); text-decoration: none; padding: 18px 0 15px; border-bottom: 3px solid transparent; }
-.decades a:hover { color: var(--ink); }
-.decades a[aria-current] { color: var(--ink); border-bottom-color: var(--flame); }
+/* the chart and the decade links in one (Kalin, 2026-12-22): a bar per year, as tall as its
+   events, standing over the decade's name. The names stick to the top while you scroll the
+   timeline: the negative top lets just the chart (--chart, and the line under it) slide out of view. */
+.decades { --chart: 84px; position: sticky; top: calc(-1px - var(--chart)); z-index: 5; background: var(--space); }
+.decades:has(.bars a:focus-visible) { top: 0; }   /* tabbing through the years: keep them in view */
+.decades ol { list-style: none; margin-block: 0; }
+.decades > ol { display: flex; }
+.decades > ol > li { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column-reverse; }
+.decades .name { font: 500 16px/1 var(--sans); text-align: center; white-space: nowrap; color: var(--on-band-soft); text-decoration: none;
+  padding: 12px 0 15px; border-top: 1px solid rgba(255,255,255,.35); border-bottom: 3px solid transparent; }
+.decades .name:hover { color: #fff; }
+.decades .name[aria-current] { color: #fff; border-bottom-color: var(--flame); }
+.bars { display: flex; box-sizing: border-box; height: var(--chart); padding: 12px 0 0; }
+.bars li { flex: 0 0 10%; display: flex; align-items: flex-end; justify-content: center; }
+.bars a, .bars .empty { display: block; width: 70%; }
+.bars a { height: max(14%, var(--h)); background: #7ea6ff; border-radius: 2px 2px 0 0; }
+.decades li:has(> [aria-current]) .bars a { background: #c3d5ff; }
+.bars a:hover, .bars a:focus-visible, .decades li:has(> [aria-current]) .bars a:hover { background: var(--flame); }
+.bars .empty { height: 4px; background: rgba(255,255,255,.18); }
+.prologue > .bars, .future > .bars { justify-content: center; }
+.future > .bars li { flex-basis: 18%; }
+.future > .bars a { box-sizing: border-box; background: none; border: 1px solid #7ea6ff; border-bottom: 0; }
+@media (max-width: 760px) {
+  .decades > ol > .prologue { flex-grow: 2.25; }
+  .decades > ol > .future { flex-grow: 1.65; }
+  .decades .name { font-size: clamp(11.5px, 3.5vw, 15px); }
+  .decades .century { display: none; }
+}
 
 /* ------------------------------------------------------------ the timeline */
 
 .timeline { padding-top: 8px; }
 .decade h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: var(--blue); padding: 56px 0 12px; }
+.home .timeline { padding-top: 0; }
+.home .decade:first-child h2 { padding: 40px 0 4px; }   /* the prologue sits closer to the bar (Kalin, 2026-12-22) */
 .decade .span { margin: -4px 0 8px; color: var(--muted); max-width: 60ch; }
 
 /* One unbroken line down each decade. On a phone the picture sits beside the title and the
@@ -287,12 +297,9 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .disputed { font: 15px/1.5 var(--sans); color: var(--muted); }
 
 /* ------------------------------------------------------------ the future (Kalin, 2026-12-20)
-   Past a "today" line the timeline turns to what hasn't happened yet: Coming up, Could
+   Past today the timeline turns to what hasn't happened yet: Coming up, Could
    happen, Someday, the far future. Future rows hang from a dashed line with hollow dots,
    and their pages say plainly that none of it has happened. */
-.today-line { position: relative; scroll-margin-top: 72px; margin: 56px 0 8px; padding: 18px 0 18px 36px; border-top: 3px solid var(--flame); }
-.today-line::before { content: ""; position: absolute; left: 4px; top: -11px; width: 14px; height: 14px; border-radius: 50%; background: var(--flame); border: 3px solid var(--dust); }
-.today-line p { margin: 0; font: 600 clamp(19px, 2.2vw, 24px)/1.3 var(--sans); color: var(--ink); }
 .decade.future h2 { color: var(--muted); }
 .row.future .dot::before { border-left-style: dashed; }
 .row.future .dot::after, .row.future.key .dot::after { background: var(--dust); border-color: var(--muted); border-style: dashed; }
