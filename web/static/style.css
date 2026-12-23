@@ -161,10 +161,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   .cover { --strip: 116px; --pic: min(66vw, 1400px); }
   .cover-grid { display: flex; align-items: center; min-height: clamp(440px, 66vh, 720px); }
   .cover-text { position: relative; z-index: 1; width: min(46%, 34rem); padding-block: 0 56px; }
-  .cover-pic > a { position: absolute; inset: -60px 0 var(--strip) auto; width: var(--pic); }
+  .cover-pic .frame { position: absolute; inset: -60px 0 var(--strip) auto; width: var(--pic); }
   .cover-pic img { width: 100%; height: 100%; object-position: 50% 80%;
     -webkit-mask: linear-gradient(90deg, transparent 2%, #000 46%); mask: linear-gradient(90deg, transparent 2%, #000 46%); }
-  .cover-pic > a::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(transparent, rgba(0,0,0,.82)); }   /* so the caption reads over the Moon */
+  .cover-pic .frame::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(transparent, rgba(0,0,0,.82)); }   /* so the caption reads over the Moon */
   .cover-pic figcaption { position: absolute; z-index: 1; bottom: calc(var(--strip) + 14px); margin: 0; max-width: 34ch;
     right: max(clamp(16px, 4vw, 40px), calc((100% - var(--wrap)) / 2 + 40px)); text-align: right; color: #fff; text-shadow: 0 0 8px #000, 0 0 3px #000, 0 0 2px #000; }
   .cover-pic .credit, .cover-pic .credit a { color: #fff; }
@@ -185,9 +185,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .years li.decade-start::before { content: ""; position: absolute; left: -1px; bottom: -6px; height: 6px; border-left: 1px solid rgba(255,255,255,.5); }
 @media (max-width: 600px) { .years .label { font-size: 11px; } .years li.decade-start:nth-of-type(20n+11) .label { display: none; } }
 
-/* decade bar: sticks while you scroll the timeline */
+/* decade bar: sticks while you scroll the timeline. Spread from edge to edge of the content
+   below it; where it doesn't fit (phones), it packs to the left and scrolls sideways. */
 .decades { position: sticky; top: 0; z-index: 5; background: var(--dust); border-bottom: 1px solid var(--rule); }
-.decades .wrap { display: flex; gap: 4px 26px; overflow-x: auto; scrollbar-width: none; }
+.decades .wrap { display: flex; justify-content: space-between; gap: 4px 26px; overflow-x: auto; scrollbar-width: none; }
 .decades a { flex: none; font: 500 16px/1 var(--sans); color: var(--muted); text-decoration: none; padding: 18px 0 15px; border-bottom: 3px solid transparent; }
 .decades a:hover { color: var(--ink); }
 .decades a[aria-current] { color: var(--ink); border-bottom-color: var(--flame); }

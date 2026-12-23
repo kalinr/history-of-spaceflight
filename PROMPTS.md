@@ -662,3 +662,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (Claude made a preview on a branch.)
 
 > I like all your changes except the different title text sizes. can you bring those back so they are all consistent and then go ahead and apply your changes across the whole site
+
+## 2026-12-22: Timeline header: no link on the picture, decade bar full width
+
+> on the timeline header, can you remove the link in the image that goes to the event. I found myself accidentally clicking it and getting confused.
+> also, the decade list starting with prologue ending with future, can you make that stretch all the way across so it fits with the rest of the content

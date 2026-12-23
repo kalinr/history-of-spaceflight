@@ -14,8 +14,9 @@
     </div>
     {% if cover %}
     <figure class="cover-pic">
-      <a href="{{ cover.event.url }}"><img src="{{ cover.image.src }}" srcset="{{ cover.image.srcset }}" sizes="100vw"
-        width="{{ cover.image.width }}" height="{{ cover.image.height }}" alt="{{ cover.image.caption }}" fetchpriority="high"></a>
+      {# not a link: it fills the cover, so it was too easy to click by accident (Kalin, 2026-12-22) #}
+      <div class="frame"><img src="{{ cover.image.src }}" srcset="{{ cover.image.srcset }}" sizes="100vw"
+        width="{{ cover.image.width }}" height="{{ cover.image.height }}" alt="{{ cover.image.caption }}" fetchpriority="high"></div>
       <figcaption>{{ cover.image.caption }} {{ ui.credit(cover.image) }}</figcaption>
     </figure>
     {% endif %}
