@@ -146,7 +146,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
   - [x] **Edit mode** *(Kalin, 2026-12-18; see "Edit mode" below)*: Kalin fine-tunes everything from the pages themselves. `?edit` on any page's address turns it on; he clicks a piece and types his own wording, a note for Claude, or both, and pastes the tray into a chat; `scripts/apply_edits.py` writes it into the data and lists the rest for Claude, and "What changed" on the pages shows the round's changes with the old text. **First batch (2026-12-19):** Kalin's test, 6 edits on the Verne, Tsiolkovsky and Goddard pages, applied cleanly (no conflicts); round `2026-12-19-214144` in `data/edits/rounds/`. **Next:** more batches.
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
-- [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*
+- [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*. *Six sample spreads made and liked, then parked (Kalin, 2026-12-23) until the pictures and another pass on the book's events are done: `docs/book-sample/README.md`*
 - [ ] **Phase 7: Tweet series.** About one event a day *(added 2026-12-12; order not decided)*
 - [x] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web, plus a build-your-own page whose downloads won't update *(planned, Kalin, 2026-12-18; built 2026-12-19 at `/calendar/`; in the header since 2026-12-21, with a Menu button for the header links on phones; next: Kalin subscribes once the site is uploaded)*
 - [x] **Phase 9: The card game.** One deck of 100 events and four cooperative games, at `/card-game/` *(Kalin, 2026-12-22; see "Phase 9" below and `docs/notes/card-game-2026-12-22.md`)*. Next: Kalin prints a deck and plays; nothing has been tried by people yet.
@@ -416,6 +416,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 
 ## Phase 6: Print book
 
+- **Sample spreads and style** *(Kalin, 2026-12-23: liked, parked)*: start from `docs/book-sample/README.md`, which has the layouts, the style, the page shape and what to do when this resumes.
 - The most selective version: its size is set by the `book` rule in `data/outputs.yaml` plus per-event exceptions.
 - Likely shares layout and print styles with the PDF (Phase 4). Trim size, page count and printing service are to be decided.
 - **Image licenses** *(2026-12-17)*: the site and PDF accept NC licenses, but a book that's sold, even at cost, is a gray area under them, and "License unknown" images can't go in at all. Open question in `docs/notes/open-questions.md`; Claude's suggestion is public domain, CC0, CC BY and CC BY-SA only (plus written permissions).

@@ -719,3 +719,14 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (Claude listed what's left and offered four small fixes: calendar change dates, repeated text, edit mode on printed pages, and Bangabandhu-1's title.)
 
 > Sure, make those four fixes
+
+## 2026-12-22 and 23: The print book's look
+
+> How should we approach the pdf book output? I'd like it to be a bit more stylized than the web pages with a focus on the images. Maybe images should overlap a bit. I dunno. I also don't want each page to feel like it's set up with the exact same formula. What do you think?
+
+(Claude suggested a small family of layouts chosen by the pictures, and offered six sample spreads.)
+
+> Sure let's see it
+
+> oh sweet, those designs are fantastic. I wasn't expecting it to be horizontal, but I think I like it like that. Is that just a standard printer paper size, just horizontal? So it'll be easy enough to print them on KDP or some other print on demand service?
+> but let's put a pin in this for now. i need to finish finding images and then do another pass on deciding which items belong in the book, then we will come back to this.
