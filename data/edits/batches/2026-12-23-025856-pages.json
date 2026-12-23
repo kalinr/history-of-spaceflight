@@ -1,0 +1,63 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T02:58:56.463Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/downloads/",
+ "edits": [
+  {
+   "key": "note|downloads/|#pick-h",
+   "page": "downloads/",
+   "f": "note",
+   "label": "Note",
+   "ask": "I think all three item descriptions use a few too many words. I almost don't think we need descriptions at all since people should already know everything we're saying there.",
+   "selector": "#pick-h",
+   "snippet": "Pick a file",
+   "element": "h2",
+   "at": "2026-12-23T02:51:34.589Z"
+  },
+  {
+   "key": "note|downloads/|#ask-h",
+   "page": "downloads/",
+   "f": "note",
+   "label": "Note",
+   "ask": "I think we should get rid of the whole ask it questions section. I think people already know what they're going to do with the data.",
+   "selector": "#ask-h",
+   "snippet": "Ask it questions",
+   "element": "h2",
+   "at": "2026-12-23T02:52:42.567Z"
+  },
+  {
+   "key": "note|downloads/|#text > p:nth-of-type(1)",
+   "page": "downloads/",
+   "f": "note",
+   "label": "Note",
+   "ask": "this subtext can be deleted. doesn't add anything.",
+   "selector": "#text > p:nth-of-type(1)",
+   "snippet": "The whole timeline is about as long as a novel. These cover just the biggest moments, or one stretch of time.",
+   "element": "p",
+   "at": "2026-12-23T02:53:22.673Z"
+  },
+  {
+   "key": "note|downloads/|#reuse-h",
+   "page": "downloads/",
+   "f": "note",
+   "label": "Note",
+   "ask": "I think we can simplify this as well, down to two or three sentences total",
+   "selector": "#reuse-h",
+   "snippet": "What you can do with it",
+   "element": "h2",
+   "at": "2026-12-23T02:54:20.320Z"
+  },
+  {
+   "key": "note|downloads/|#more-h",
+   "page": "downloads/",
+   "f": "note",
+   "label": "Note",
+   "ask": "we can delete this section too\nbut I do want to still have that \"we'd love to see it\" link somewhere but we don't need the \"how to contribute\" link there at the end since it's already at the top",
+   "selector": "#more-h",
+   "snippet": "More to take with you",
+   "element": "h2",
+   "at": "2026-12-23T02:56:26.373Z"
+  }
+ ]
+}

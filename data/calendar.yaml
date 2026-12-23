@@ -13,9 +13,7 @@
 # Page text lives here; the event text (title, teaser) comes from the events.
 
 title: Spaceflight in your calendar
-lead: >-
-  Every anniversary on this timeline, in the calendar you already use. Subscribe once and each
-  event shows up on its day, every year, with a link to its page.
+lead: Every anniversary on this timeline, in your own calendar, every year.
 
 feeds:
   - id: highlights
@@ -23,38 +21,28 @@ feeds:
     file: spaceflight-highlights.ics
     follows: book
     heading: Highlights
-    blurb: >-
-      The biggest steps, the ones picked for the book. About one every three days, so it stays
-      a pleasant surprise.
+    blurb: The biggest events, about one every three days.
   - id: everything
     name: "History of Spaceflight: everything"
     file: spaceflight-everything.ics
     follows: web
     heading: Everything
-    blurb: >-
-      Every event on the timeline that has an exact date. Some days have several, many have none.
+    blurb: Every event with an exact date.
 
 # Under the two feeds.
 subscribe_notes:
+  - When events are added or corrected here, your calendar updates by itself, usually within about a day.
+  - Events are all-day and marked as free time, with no alerts.
   - >-
-    Subscribing keeps the calendar up to date by itself: when an event is added or corrected
-    here, your calendar picks it up the next time it checks, which can be a few hours or about a
-    day later.
-  - >-
-    The anniversaries are all-day events marked as free time, with no alerts, and you can hide or
-    remove the calendar whenever you like.
-  - >-
-    Google Calendar's phone app can't subscribe to a calendar. Use the Google Calendar button on a
-    computer once, and the calendar shows on your phone from then on.
+    Google Calendar's phone app can't subscribe. Use the button on a computer once, and the
+    calendar shows up on your phone too.
 
 builder:
   heading: Build your own
-  intro: >-
-    Want only some of them? Pick threads, countries or single events, and your browser makes a
-    calendar file to download and add to your calendar.
+  intro: Pick threads, countries or single events, and download them as a calendar file.
   warning: >-
-    A file you make here is a one-time copy: it won't update when the timeline changes. For a
-    calendar that keeps itself current, subscribe to one of the two above.
+    This file is a one-time copy: it won't update when the timeline changes. For a calendar that
+    does, subscribe to one of the two above.
   default_name: My spaceflight anniversaries
   # How to add the downloaded file, one line per app.
   how:
@@ -64,11 +52,9 @@ builder:
       text: open the file and pick the calendar to add it to.
     - app: Google Calendar
       text: >-
-        on a computer, open Settings, then Import & export, and import the file. Make a new
-        calendar for it first, so you can remove them all at once by deleting that calendar.
+        on a computer, open Settings, then Import & export. Import into a new calendar, so you
+        can remove everything at once by deleting it.
     - app: Outlook
       text: in the calendar, choose Add calendar, then Upload from file.
 
-note: >-
-  Anniversaries fall on the calendar date of the event. Events known only to the month or year
-  aren't included.
+note: Events known only to the month or year aren't included.

@@ -693,3 +693,10 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 (A batch of six edits from edit mode on the Contribute page; his words are in `data/edits/batches/2026-12-23-024743-pages.json`. One is a rule: "We always want to get to the point as a efficiently as possible".)
 
 > some changes to the contribute page, though maybe the suggest an edit part doesn't need to be condensed as much as I thought.
+
+## 2026-12-22: Get to the point, on four more pages
+
+(Claude offered to do For teachers, Downloads, Calendar and Card game next. Kalin sent five notes on Downloads: `data/edits/batches/2026-12-23-025856-pages.json`.)
+
+> here's some more edits on the downloads page
+> can you just add that onto the pass on those four pages?

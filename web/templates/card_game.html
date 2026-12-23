@@ -25,7 +25,6 @@
         {% for a in page.deck.anatomy %}<li><b>{{ a.label }}.</b> {{ a.text }}</li>
         {% endfor %}
       </ol>
-      <p>{{ page.deck.last_cards }}</p>
     </div>
     {% if sample %}
     <div class="cg-sample">
@@ -56,7 +55,7 @@
 
   <section class="cg-sec" id="games" aria-labelledby="games-h">
     <h2 id="games-h">The four games</h2>
-    <p class="cg-intro">All four are cooperative: you win or lose together. Each has its own page with pictures of the table, a turn played out card by card, and a summary to print.</p>
+    <p class="cg-intro">All four are cooperative: you win or lose together.</p>
     <ul class="cg-games">
       {% for g in games %}
       <li>
@@ -75,24 +74,17 @@
     <div>
       <h2 id="need-h">{{ page.need.heading }}</h2>
       <ul class="cg-list">{% for item in page.need["items"] %}<li>{{ item }}</li>{% endfor %}</ul>
-      <p><a class="btn primary" href="{{ print_url }}{{ ix }}">Print the cards</a></p>
-    </div>
-    <div>
-      <h2>{{ page.aloud.heading }}</h2>
-      <p>{{ page.aloud.text }}</p>
-    </div>
-  </section>
-
-  <section class="cg-sec cg-two" aria-labelledby="tested-h">
-    <div>
-      <h2 id="tested-h">{{ page.tested.heading }}</h2>
-      {{ cg.paras(page.tested.text) }}
-      {% if site.repo %}<p>{{ page.tested.repo_note }} <a href="{{ site.repo }}/tree/main/scripts/card_game_playtest">The simulators</a> · <a href="{{ site.repo }}/blob/main/docs/notes/card-game-2026-12-22.md">How the games were designed and checked</a></p>{% endif %}
     </div>
     <div>
       <h2>{{ page.free.heading }}</h2>
       <p>{{ page.free.text }}</p>
     </div>
+  </section>
+
+  <section class="cg-sec" aria-labelledby="tested-h">
+    <h2 id="tested-h">{{ page.tested.heading }}</h2>
+    {{ cg.paras(page.tested.text) }}
+    {% if site.repo %}<p><a href="{{ site.repo }}/blob/main/docs/notes/card-game-2026-12-22.md">How the games were designed and checked</a></p>{% endif %}
   </section>
 </div>
 {% endblock %}

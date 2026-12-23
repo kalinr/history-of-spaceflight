@@ -415,9 +415,9 @@ def build(site, views0):
     builder["prompts"]["steps"] = [flat(s) for s in prompts["steps"]]
     data_downloads = [
         {"name": "Spreadsheet (CSV)", "href": "../data/events.csv",
-         "about": "One row per event: date, title, countries, people, threads, content notes and the main text. Opens in Google Sheets or Excel."},
+         "about": "one row per event, for Google Sheets or Excel."},
         {"name": "Data (JSON)", "href": "../data/events.json",
-         "about": "All the text of the event pages, with quotes, sources and each event's main picture, for anyone who wants to build their own timeline, app or game."},
+         "about": "the most complete, with sources and pictures."},
     ]
     site.write("teachers", "teachers.html", **site.common(
         1, "teachers/", lessons=lesson_cards, ideas=ideas, downloads=downloads, data_downloads=data_downloads,

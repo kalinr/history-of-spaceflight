@@ -24,7 +24,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ### Get to the point
 
-- [ ] **How far should the "get to the point" sweep go?** *(Kalin made it a rule from the Contribute page, 2026-12-22; VISION, "Voice")*: the rule is written down, but only the Contribute page and the footer have been shortened. *Suggestion: do the explaining pages first (For teachers, Downloads, Calendar, Card game), then the events, starting with the goals and causes longer than four sentences.*
+- [ ] **How far should the "get to the point" sweep go?** *(Kalin made it a rule from the Contribute page, 2026-12-22; VISION, "Voice")*: Contribute, Downloads, For teachers, Calendar, the card game's front page and the footer are done (2026-12-22; `docs/notes/get-to-the-point-2026-12-22.md`). The events aren't. *Suggestion: start with the goals and causes longer than four sentences, cutting words but no facts.*
 
 ### The feedback form
 
