@@ -628,9 +628,9 @@
     space. Crossing it would let them make the first direct measurements of the magnetic
     fields and particles between the stars.
   meaning: >-
-    Voyager 2 crossed in 2018, in a different place, still carrying the working plasma
-    instrument Voyager 1 had lost in 1980. That gave humanity its first direct
-    measurements of the matter between the stars.
+    Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had
+    lost, still working. That gave humanity its first direct measurements of the matter
+    between the stars.
   quotes:
     - text: "'Are we there yet?' Yes, we are."
       speaker: Ed Stone, Voyager project scientist
@@ -2162,7 +2162,6 @@
     milliseconds.
   moments:
     - "Mark Zuckerberg, visiting Africa that week, said he was deeply disappointed."
-    - "The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited."
     - "It was the second Falcon 9 lost in 14 months. In June 2015 one had come apart on its way to the space station, and there too the trouble was a helium bottle inside an oxygen tank."
   sources:
     - title: NBC News, SpaceX rocket explosion destroys Facebook internet satellite (2016)
@@ -2782,7 +2781,7 @@
 - id: 2018-05-11-bangabandhu-1
   date: 2018-05-11
   from_2018: L131
-  title: Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters
+  title: Bangladesh launches its first communications satellite, on the first of SpaceX's most reusable boosters
   actors:
     - country: BD
     - country: US
@@ -2820,12 +2819,18 @@
       url: https://spacenews.com/spacex-launches-bangladeshi-satellite-on-debut-block-5-falcon-9-mission/
     - title: BSS, Bangabandhu Satellite-I renamed as Bangladesh Satellite-I (2025)
       url: https://www.bssnews.net/news/251757
+    - title: The Daily Star, New era begins (2018)
+      url: https://www.thedailystar.net/frontpage/history-the-making-1575157
+    - title: BRAC University, BRAC Onnesha entered orbit around Earth for the first time (2017)
+      url: https://www.bracu.ac.bd/news/%E2%80%9Cbrac-onnesha%E2%80%9D-entered-orbit-around-earth-first-time
   verified: true
   notes: >-
     Launched 4:14 p.m. EDT 11 May 2018 (SpaceX). Renamed Bangladesh Satellite-1 in early
     2025 (BSS). "57th country with its own satellite" has no primary source; keep it
     out. The anthem and Dhaka University details (BSS, via the Dhaka Tribune) were added
     in the 2010s teaser batch.
+    Title says "first communications satellite" since 2026-12-22: BRAC University's 1 kg
+    BRAC Onnesha was in orbit ten months earlier, on 7 July 2017 (BRAC University).
   media:
     - ref: commons:Bangabandhu Satellite-1 Mission (42025499722).jpg
       type: image
@@ -2921,7 +2926,7 @@
     into the corona itself, close enough that the probe needed a heat shield to survive.
     It was named for Eugene Parker, who predicted the solar wind in 1958.
   moments:
-    - "It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off."
+    - "It was the first NASA mission named for a living person, and Eugene Parker was there to watch it lift off."
   sources:
     - title: NASA Science, 10 things to know about Parker Solar Probe
       url: https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe/

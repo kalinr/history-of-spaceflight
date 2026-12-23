@@ -711,3 +711,11 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > No, I like the way you did the changes this round, even if it didn't shorten things as much as we'd hoped. We don't need to start cutting actual info.
 > How about you just continue with the simple tightening of the wording?
+
+## 2026-12-22: What's left, and four small fixes
+
+> What else is left to do on this project?
+
+(Claude listed what's left and offered four small fixes: calendar change dates, repeated text, edit mode on printed pages, and Bangabandhu-1's title.)
+
+> Sure, make those four fixes

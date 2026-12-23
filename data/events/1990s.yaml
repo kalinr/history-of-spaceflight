@@ -134,7 +134,6 @@
       speaker: Carl Sagan
       source: Pale Blue Dot (1994)
   moments:
-    - "Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed."
     - "The sunbeam Earth seems to float in is a reflection inside the camera, a happy accident of pointing so close to the Sun."
     - "Thirty-four minutes after the Earth frames were taken, Voyager 1's cameras were switched off for good."
     - "Candy Hansen, the scientist who first picked Earth out of the specks in the frame, said it struck her how special the planet looked, and how vulnerable."
@@ -1772,7 +1771,6 @@
     patch of sky, away from the Milky Way and bright stars, where Hubble could stare
     without interruption.
   moments:
-    - "Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble."
     - "Looking at the result, Williams said he wondered whether they were somehow seeing their own origins."
   sources:
     - title: NASA Science, Hubble's Deepest View of the Universe Unveils Bewildering Galaxies (1996)

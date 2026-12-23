@@ -18,9 +18,12 @@ Each event is an all-day event on its date in its own year, repeating yearly wit
 no "N years ago" in the title (Kalin: no upkeep). Title "1969: <title>", description the teaser
 and the page's address. Only events with an exact day (date_precision day) are included.
 
-The files are deterministic: DTSTAMP is fixed (STAMP below) and events are in date order, so
-an .ics only changes in Git when its events do. UIDs are built from the feed and event id, so
-an edited event updates in people's calendars instead of appearing twice. The builder's file
+Each event says when it last changed (DTSTAMP and LAST-MODIFIED), because a calendar app may
+skip an event whose date isn't newer than its own copy's. A build compares each event with the
+last committed .ics: the same words keep their old date, anything new or edited gets the
+build's (see Revisions). So an .ics still only changes in Git when its events do. UIDs are
+built from the feed and event id, so an edited event updates in people's calendars instead of
+appearing twice. The builder's file
 uses the event id alone, so importing a newer download over an older one updates rather than
 doubles in apps that match by UID.
 
@@ -32,18 +35,16 @@ and prints what each feed would hold.
 """
 
 import json
+import re
+import subprocess
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "calendar.yaml"
 
-# DTSTAMP is required on every event. A fixed value keeps the files identical from build to
-# build; calendar apps replace a subscribed calendar's events on each refresh and don't need it
-# to change. (The day the feeds were first built.)
-STAMP = "20261219T000000Z"
 PRODID = "-//History of Spaceflight//Calendar feeds//EN"
 
 
@@ -103,7 +104,7 @@ def ics(lines):
     return "".join(fold(line) + "\r\n" for line in lines)
 
 
-def calendar_lines(name, description, url, events, uid_prefix, host):
+def calendar_lines(name, description, url, events, uid_prefix, host, revisions):
     """The whole VCALENDAR as unfolded lines. `events` are entries from items()."""
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:{PRODID}", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
              f"X-WR-CALNAME:{escape(name)}", f"NAME:{escape(name)}"]
@@ -115,7 +116,7 @@ def calendar_lines(name, description, url, events, uid_prefix, host):
     # keeps its own schedule).
     lines += ["REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     for e in events:
-        lines += event_lines(e, uid_prefix, host)
+        lines += event_lines(e, uid_prefix, host, revisions)
     lines.append("END:VCALENDAR")
     return lines
 
@@ -130,22 +131,58 @@ def description(e):
     return f"{e['v']}\n\n{e['a']}"
 
 
-def event_lines(e, uid_prefix, host):
+def event_lines(e, uid_prefix, host, revisions):
     d = date(e["y"], e["m"], e["d"])
     end = d + timedelta(days=1)
     # A 29 February event repeats on the last day of February, so it shows in ordinary years too.
     rule = "FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=-1" if (e["m"], e["d"]) == (2, 29) else "FREQ=YEARLY"
-    return ["BEGIN:VEVENT",
-            f"UID:{uid_prefix}{e['id']}@{host}",
-            f"DTSTAMP:{STAMP}",
-            f"DTSTART;VALUE=DATE:{d:%Y%m%d}",
-            f"DTEND;VALUE=DATE:{end:%Y%m%d}",
-            f"RRULE:{rule}",
-            f"SUMMARY:{escape(summary(e))}",
-            f"DESCRIPTION:{escape(description(e))}",
-            f"URL:{e['a']}",
-            "TRANSP:TRANSPARENT",       # free time: an anniversary shouldn't block anyone's day
-            "END:VEVENT"]
+    lines = ["BEGIN:VEVENT",
+             f"UID:{uid_prefix}{e['id']}@{host}",
+             f"DTSTART;VALUE=DATE:{d:%Y%m%d}",
+             f"DTEND;VALUE=DATE:{end:%Y%m%d}",
+             f"RRULE:{rule}",
+             f"SUMMARY:{escape(summary(e))}",
+             f"DESCRIPTION:{escape(description(e))}",
+             f"URL:{e['a']}",
+             "TRANSP:TRANSPARENT",       # free time: an anniversary shouldn't block anyone's day
+             "END:VEVENT"]
+    stamp = revisions.stamp(lines)
+    return lines[:2] + [f"DTSTAMP:{stamp}", f"LAST-MODIFIED:{stamp}"] + lines[2:]
+
+
+# ---------------------------------------------------------------- when each event last changed
+
+class Revisions:
+    """The date each event in one feed last changed, worked out from the last committed copy of
+    the file (Git, not the folder: build_web.py empties the folder first). An event with the
+    same lines as last time keeps its date; a new or edited one gets `now`. Without Git or an
+    earlier file, everything gets `now`, which is safe: calendars just take every event again."""
+
+    def __init__(self, previous, now):
+        self.now = now
+        self.last = {}                              # UID line: (its other lines, its date)
+        text = re.sub(r"\r?\n[ \t]", "", previous or "")
+        for block in re.findall(r"BEGIN:VEVENT\r?\n(.*?)END:VEVENT", text, re.S):
+            lines = block.splitlines()
+            # Files from before 2026-12-22 have no LAST-MODIFIED, only one fixed DTSTAMP that
+            # hid edits, so their events all count as changed once.
+            when = next((x.split(":", 1)[1] for x in lines if x.startswith("LAST-MODIFIED:")), None)
+            if when:
+                self.last[lines[0]] = (self.words(lines), when)
+
+    @staticmethod
+    def words(lines):
+        return [x for x in lines if not x.startswith(("DTSTAMP:", "LAST-MODIFIED:", "BEGIN:", "END:"))]
+
+    def stamp(self, lines):
+        before = self.last.get(next(x for x in lines if x.startswith("UID:")))
+        return before[1] if before and before[0] == self.words(lines) else self.now
+
+
+def committed(file):
+    """The last committed copy of a feed, or None."""
+    r = subprocess.run(["git", "show", f"HEAD:outputs/web/calendar/{file}"], cwd=ROOT, capture_output=True)
+    return r.stdout.decode("utf-8") if r.returncode == 0 else None
 
 
 # ---------------------------------------------------------------- the events
@@ -201,11 +238,12 @@ def build(site, views):
     folder.mkdir(parents=True, exist_ok=True)
     page_url = site.absolute("calendar/")
 
+    now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     feeds = []
     for feed in data["feeds"]:
         chosen = [e for e in entries if feed["follows"] in e["o"]]
         lines = calendar_lines(feed["name"], " ".join(feed["blurb"].split()), page_url, chosen,
-                               f"{feed['id']}-", host)
+                               f"{feed['id']}-", host, Revisions(committed(feed["file"]), now))
         (folder / feed["file"]).write_bytes(ics(lines).encode("utf-8"))
         url = feed_url(site, feed)
         feeds.append({**feed, "count": len(chosen), "days": len({(e["m"], e["d"]) for e in chosen}),
@@ -225,7 +263,7 @@ def build(site, views):
     payload = {
         # The builder works out each event's page as base + id + "/" (URL:) and rel + id + "/"
         # + ix (its link on this page), so the addresses aren't repeated 300 times.
-        "host": host, "stamp": STAMP, "prodid": PRODID, "page": page_url,
+        "host": host, "prodid": PRODID, "page": page_url,
         "base": site.absolute(""), "rel": "../", "ix": "index.html" if site.args.explicit_index else "",
         "threads": [[t, info["name"]] for t, info in site.threads.items() if t in used_threads],
         "countries": [[c, site.actors[c].get("name", c)]

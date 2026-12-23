@@ -1,0 +1,111 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-23T04:56:54Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1973-05-25-skylab-2-rescue",
+   "f": "meaning",
+   "fp": "f4ce437f",
+   "was": "Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973 with its sun shield torn away, one solar wing ripped off and the other jammed, and the crew's flight was postponed while engineers scrambled for a fix.",
+   "text": "Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.",
+   "page": "1973-05-25-skylab-2-rescue/"
+  },
+  {
+   "ev": "1990-02-14-pale-blue-dot",
+   "f": "moments",
+   "fp": "26e47387",
+   "was": "Sagan first proposed turning Voyager's camera back toward home in 1981. It took years of asking before NASA agreed.",
+   "page": "1990-02-14-pale-blue-dot/",
+   "remove": true
+  },
+  {
+   "ev": "1996-01-15-hubble-deep-field",
+   "f": "moments",
+   "fp": "5d1dcac1",
+   "was": "Robert Williams, director of the Space Telescope Science Institute, spent his own discretionary telescope time on the gamble.",
+   "page": "1996-01-15-hubble-deep-field/",
+   "remove": true
+  },
+  {
+   "ev": "2003-08-22-alcantara-vls",
+   "f": "cause",
+   "fp": "6f17b452",
+   "was": "Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove the cause. After a mechanical safety device kept a motor from lighting on the first VLS in 1997, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, and a program worn down by years of thin funding and low pay.",
+   "text": "Investigators found strong signs that a detonator in the motor's igniter had fired on its own, most likely from a static discharge inside it, though they couldn't prove the cause. After a mechanical safety device kept a motor from lighting on the first VLS in 1997, those devices had been replaced with electronic relays; a mechanical lock after the detonators could have prevented the disaster. The report also found no formal risk management, too many people on the tower once the igniters were connected, because each team judged its own task as low-risk, and a program worn down by years of thin funding and low pay.",
+   "page": "2003-08-22-alcantara-vls/"
+  },
+  {
+   "ev": "2003-08-22-alcantara-vls",
+   "f": "moments",
+   "fp": "08cf059e",
+   "was": "The investigation found that far too many people were on the tower at once, because each team judged its own task as low-risk.",
+   "page": "2003-08-22-alcantara-vls/",
+   "remove": true
+  },
+  {
+   "ev": "2012-08-25-voyager-1-interstellar",
+   "f": "meaning",
+   "fp": "4aa722b1",
+   "was": "Voyager 2 crossed in 2018, in a different place, still carrying the working plasma instrument Voyager 1 had lost in 1980. That gave humanity its first direct measurements of the matter between the stars.",
+   "text": "Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.",
+   "page": "2012-08-25-voyager-1-interstellar/"
+  },
+  {
+   "ev": "2016-09-01-amos-6-explosion",
+   "f": "moments",
+   "fp": "ce40112a",
+   "was": "The cause was supercold helium tanks inside the oxygen tank: oxygen got trapped between layers of their wrapping and ignited.",
+   "page": "2016-09-01-amos-6-explosion/",
+   "remove": true
+  },
+  {
+   "ev": "2018-05-11-bangabandhu-1",
+   "f": "title",
+   "fp": "f4827215",
+   "was": "Bangladesh launches its first satellite, on the first of SpaceX's most reusable boosters",
+   "text": "Bangladesh launches its first communications satellite, on the first of SpaceX's most reusable boosters",
+   "page": "2018-05-11-bangabandhu-1/"
+  },
+  {
+   "ev": "2018-08-12-parker-solar-probe",
+   "f": "moments",
+   "fp": "0f82ef83",
+   "was": "It was the first NASA mission named for a living person. Eugene Parker, who had predicted the solar wind in 1958, watched it lift off.",
+   "page": "2018-08-12-parker-solar-probe/",
+   "text": "It was the first NASA mission named for a living person, and Eugene Parker was there to watch it lift off."
+  },
+  {
+   "ev": "2021-09-15-inspiration4",
+   "f": "moments",
+   "fp": "dbf28add",
+   "was": "The flight raised more than $250 million for St. Jude.",
+   "page": "2021-09-15-inspiration4/",
+   "remove": true
+  },
+  {
+   "ev": "2024-06-05-starliner-crew-flight-test",
+   "f": "cause",
+   "fp": "fc2bdfc8",
+   "was": "NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Five shut themselves off as Starliner neared the station. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.",
+   "text": "NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.",
+   "page": "2024-06-05-starliner-crew-flight-test/"
+  },
+  {
+   "ev": "2024-06-25-change-6-far-side-samples",
+   "f": "goal",
+   "fp": "3a49c768",
+   "was": "China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy and a small satellite from Pakistan.",
+   "text": "China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy, and released a small Pakistani satellite near the Moon.",
+   "page": "2024-06-25-change-6-far-side-samples/"
+  },
+  {
+   "ev": "2024-06-25-change-6-far-side-samples",
+   "f": "moments",
+   "fp": "2a8d2d15",
+   "was": "It also carried instruments from Europe, France and Italy, and released a small Pakistani satellite near the Moon.",
+   "page": "2024-06-25-change-6-far-side-samples/",
+   "remove": true
+  }
+ ]
+}

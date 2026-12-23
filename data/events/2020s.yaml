@@ -998,7 +998,6 @@
   moments:
     - "Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis."
     - "Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft."
-    - "The flight raised more than $250 million for St. Jude."
     - "The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight."
     - "Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA."
   sources:
@@ -2609,10 +2608,10 @@
   cause: >-
     NASA's investigation found that heat around the thrusters made Teflon seals in the
     oxidizer valves swell into the flow, and let the oxidizer boil, starving the
-    thrusters. Five shut themselves off as Starliner neared the station. Seven of eight
-    helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers
-    couldn't predict whether the thrusters would last the trip home. The report also
-    faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
+    thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the
+    oxidizer. Engineers couldn't predict whether the thrusters would last the trip home.
+    The report also faulted gaps in testing and leadership and cultural problems at NASA
+    and Boeing.
   quotes:
     - text: "A test flight, by nature, is neither safe, nor routine."
       speaker: Bill Nelson
@@ -2726,10 +2725,9 @@
     deepest and oldest impact scar on the Moon, whose rocks might include material from
     deep inside. Ge Ping of China's lunar program said samples of different regions and
     ages were crucial to understanding the Moon. The mission also flew instruments from
-    ESA, France and Italy and a small satellite from Pakistan.
+    ESA, France and Italy, and released a small Pakistani satellite near the Moon.
   moments:
     - "It unfurled a Chinese flag woven from basalt fiber, a thread spun from volcanic rock like the Moon's own."
-    - "It also carried instruments from Europe, France and Italy, and released a small Pakistani satellite near the Moon."
     - "Its builders called the probe \"Sixth Girl.\" When the capsule came down on the grassland of Siziwang Banner, chief designer Hu Hao, who had fretted over her for 53 days, said his heart settled only once the search team found it working. Facing the unknown, he said, wasn't like finding tigers or snakes at the door, which you can deal with; it was like opening the door onto pitch darkness."
   sources:
     - title: China State Council Information Office, SCIO briefing on the Chang'e-6 mission (2024)
