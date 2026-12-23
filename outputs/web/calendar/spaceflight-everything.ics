@@ -5,10 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:History of Spaceflight: everything
 NAME:History of Spaceflight: everything
-X-WR-CALDESC:Every event on the timeline that has an exact date. Some days 
- have several\, many have none.
-DESCRIPTION:Every event on the timeline that has an exact date. Some days h
- ave several\, many have none.
+X-WR-CALDESC:Every event with an exact date.
+DESCRIPTION:Every event with an exact date.
 URL:https://www.kalinflash.com/spaceflight/calendar/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D

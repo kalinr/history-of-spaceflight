@@ -5,10 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:History of Spaceflight: highlights
 NAME:History of Spaceflight: highlights
-X-WR-CALDESC:The biggest steps\, the ones picked for the book. About one ev
- ery three days\, so it stays a pleasant surprise.
-DESCRIPTION:The biggest steps\, the ones picked for the book. About one eve
- ry three days\, so it stays a pleasant surprise.
+X-WR-CALDESC:The biggest events\, about one every three days.
+DESCRIPTION:The biggest events\, about one every three days.
 URL:https://www.kalinflash.com/spaceflight/calendar/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
