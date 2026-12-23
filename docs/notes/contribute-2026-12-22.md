@@ -17,6 +17,6 @@ Kalin asked whether the downloads deserve a page of their own, wanted the feedba
 - An address over 7,000 characters (long text, or non-Latin letters, which take six or more characters each) is too long to fill in, so the text is copied to paste instead. A 7,130-character one was tried on the real form and arrived whole.
 - Without JavaScript the button is a plain link to the form.
 
-**Contributions are CC0**: said on the Contribute page and in the panel. It isn't on the form itself yet (open-questions, "The feedback form").
+**Contributions are CC0**: said on the Contribute page and in the panel. Kalin added it to the form's description the same day, with three new choices: "Better wording", "A new fact or story" and "A picture to add".
 
 **Checked:** 390, 770, 1000 and 1440px wide with no sideways scrolling; the whole suggest flow at each; edit mode still works; no script errors. No form answers were submitted.

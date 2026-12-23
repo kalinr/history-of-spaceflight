@@ -57,9 +57,9 @@ feedback_form:
   # Each must match one of the form's choices word for word, or the form opens with none picked.
   kinds:
     wrong: A fact looks wrong
-    wording: A typo or unclear wording
-    fact: Something else             # a new fact, a human moment, a memory
-    picture: Something else
+    wording: Better wording
+    fact: A new fact or story        # a new fact, a human moment, a memory
+    picture: A picture to add        # a new one; a change to one already on a page goes as "other"
     missing: An event that's missing
     other: Something else
 

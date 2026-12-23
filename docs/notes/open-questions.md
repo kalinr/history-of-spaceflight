@@ -24,7 +24,7 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ### The feedback form
 
-- [ ] **Add three choices to "What is it about?"** *(2026-12-22)*: "Better wording", "A new fact or story" and "A picture to add". Adding breaks nothing; until then those suggestions arrive as "A typo or unclear wording" or "Something else". *Suggestion: add them, then have Claude update `kinds` in `web/site.yaml`. Also add to the form's description: "What you write for the site joins its text in the public domain (CC0)."*
+- [x] **Add three choices to "What is it about?"** *Done 2026-12-22 (Kalin added them and the CC0 line; `kinds` in `web/site.yaml` uses them).* Was: *(2026-12-22)*: "Better wording", "A new fact or story" and "A picture to add". Adding breaks nothing; until then those suggestions arrive as "A typo or unclear wording" or "Something else". *Suggestion: add them, then have Claude update `kinds` in `web/site.yaml`. Also add to the form's description: "What you write for the site joins its text in the public domain (CC0)."*
 
 ### The card game
 

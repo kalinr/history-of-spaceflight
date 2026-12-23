@@ -165,7 +165,7 @@
         ["change", "What should change?", "", "area", ""],
         SOURCE,
       ], a => a.change
-        ? { kind: f === "source" || f === "quote" ? "wrong" : "picture", source: a.source, text: join([`Suggested edit: ${name}`, said, a.change, ref]) }
+        ? { kind: f === "source" || f === "quote" ? "wrong" : "other", source: a.source, text: join([`Suggested edit: ${name}`, said, a.change, ref]) }
         : { problem: "Tell us what should change." });
     }
     now = n;

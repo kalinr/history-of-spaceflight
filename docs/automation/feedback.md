@@ -13,7 +13,7 @@
 | # | Question | Type | Required | Help text or choices |
 |---|---|---|---|---|
 | 1 | Which page? | Short answer | no | Filled in for you if you came from a page. |
-| 2 | What is it about? | Multiple choice | yes | A fact looks wrong · A typo or unclear wording · A broken link, picture or video · A picture's credit or license · An event that's missing · How a lesson or activity went · Something else |
+| 2 | What is it about? | Multiple choice | yes | A fact looks wrong · A typo or unclear wording · A broken link, picture or video · A picture's credit or license · An event that's missing · How a lesson or activity went · Better wording · A new fact or story · A picture to add · Something else |
 | 3 | Tell us more | Paragraph | yes | For a mistake: what the page says, and what it should say. For a lesson: the grade and subject, what you used, what worked and what didn't. |
 | 4 | Do you have a source? | Short answer | no | A link that backs it up, if you have one. |
 | 5 | Your email | Short answer | no | Only if you'd like a reply. We won't publish it. |
