@@ -319,7 +319,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .story-part { margin-top: 36px; }
 .story-part p { margin: 0; max-width: 64ch; }
 .moments { margin-top: 40px; }
-.story-part h2, .moments h2, .gallery-band h2, .films h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
+.story-part h2, .moments h2, .gallery-band h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
 .moments ul { list-style: none; margin: 0; padding: 0; }
 .moments li { position: relative; padding: 0 0 0 30px; margin: 0 0 18px; max-width: 64ch; }
 .moments li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--blue); }
@@ -347,26 +347,19 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .pic.missing .frame { min-height: 140px; display: grid; place-items: center; color: #c9d0de; font: 15px/1.4 var(--sans); padding: 20px; text-align: center; }
 .pic.missing img { display: none; }
 
-.films { padding-top: 40px; }
-.film { margin: 0 0 28px; max-width: 900px; }
-.film video { width: 100%; background: var(--night); border-radius: 3px; }
-.film-frame { width: 100%; background: var(--night); border-radius: 3px; overflow: hidden; }
-.film-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
-.film figcaption { margin-top: 10px; font-size: 15px; }
-.film-link { display: inline-block; font: 500 17px/1 var(--sans); padding: 14px 18px; border: 2px solid var(--link); border-radius: 3px; text-decoration: none; }
-.film-link:hover { border-color: var(--flame); }
-
-/* the Watch row: YouTube explainers and footage (data/videos.yaml). One row on the night
-   side, however many videos; more than three scroll sideways. Cards are links to YouTube;
-   site.js plays them on the page in a pop-out (dialog) or above the row. */
+/* Videos: YouTube's (data/videos.yaml) and our own films, as the same cards on the night side,
+   three to a row and at most six. On a phone they stay one row high and scroll sideways.
+   Cards are links to the video's own site; site.js plays them on the page in a pop-out
+   (dialog) or above the row. */
 .watch-band { background: var(--night); color: #fff; padding-block: 34px 30px; margin-top: 40px; }
-.watch-band h2 { font-size: 22px; color: #fff; }
-.watch-note { font: 14px/1.4 var(--sans); color: #a9b2c6; margin: 6px 0 18px; }
-.watch-row { list-style: none; margin: 0 -6px; padding: 6px 6px 10px; scroll-padding-inline: 6px; display: grid; grid-auto-flow: column;
-  grid-auto-columns: minmax(250px, calc((100% - 56px) / 3)); gap: 28px; overflow-x: auto;
-  scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #3a4560 transparent; }
-.watch-row > li { scroll-snap-align: start; }
-@media (max-width: 700px) { .watch-row { grid-auto-columns: 80%; gap: 16px; } }
+.watch-band h2 { font-size: 22px; color: #fff; margin-bottom: 14px; }
+.watch-row { list-style: none; margin: 0; padding: 0 0 10px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; }
+@media (min-width: 900px) { .watch-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .watch-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; gap: 16px; margin: 0 -6px; padding: 6px 6px 10px;
+    overflow-x: auto; scroll-padding-inline: 6px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #3a4560 transparent; }
+  .watch-row > li { scroll-snap-align: start; }
+}
 .watch-card { display: block; color: #fff; text-decoration: none; }
 .watch-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #1c2438; border-radius: 3px; overflow: hidden; }
 .watch-thumb img { width: 100%; height: 100%; object-fit: cover; }
@@ -381,7 +374,10 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .watch-caption { display: block; margin-top: 10px; font-size: 16px; line-height: 1.4; }
 .watch-card:hover .watch-caption { text-decoration: underline; text-decoration-color: var(--flame); text-underline-offset: .18em; }
 .watch-meta { display: block; margin-top: 4px; font: 13px/1.45 var(--sans); color: #a9b2c6; }
-.watch-yt { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; padding: 6px 11px 6px 9px;
+.watch-more { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 10px 0 0; }
+.watch-more .uncleared { margin: 0; }
+.watch-license { font: 13px/1.45 var(--sans); color: #a9b2c6; }
+.watch-yt { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px 6px 9px;
   font: 500 13px/1 var(--sans); color: #fff; text-decoration: none; border: 1px solid rgba(255, 255, 255, .4); border-radius: 3px; }
 .watch-yt:hover, .watch-yt:focus-visible { border-color: var(--flame); background: rgba(232, 71, 29, .18); }
 .watch-card[aria-current] .watch-thumb { outline: 3px solid var(--flame); outline-offset: 3px; }
@@ -401,7 +397,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .watch-x:hover, .watch-x:focus-visible { background: var(--flame); border-color: var(--flame); }
 .watch-band .watch-player { max-width: 960px; margin: 0 0 26px; }
 .watch-screen { aspect-ratio: 16 / 9; background: #000; border-radius: 3px; overflow: hidden; }
-.watch-screen iframe { display: block; width: 100%; height: 100%; border: 0; }
+.watch-screen iframe, .watch-screen video { display: block; width: 100%; height: 100%; border: 0; object-fit: contain; }
+.watch-failed { height: 100%; margin: 0; display: grid; place-items: center; padding: 20px; text-align: center; font: 16px/1.5 var(--sans); color: #c9d0de; }
 .watch-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 12px; font: 15px/1.4 var(--sans); }
 .watch-now { flex: 1 1 320px; margin: 0; }
 .watch-now .c { display: block; font: 17px/1.4 var(--serif); }

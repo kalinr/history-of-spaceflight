@@ -21,7 +21,7 @@
     title: ["Title", true], teaser: ["Opening", true], summary: ["Summary", true], goal: ["What they wanted", true],
     cause: ["What went wrong", true], meaning: ["Why it mattered", true], craft: ["Craft", true], people: ["People", true],
     date: ["Date", true], moments: ["Moment", true], quote: ["Quote", false], image: ["Picture", false],
-    film: ["Film", false], video: ["Video", false], doc: ["Link", false], source: ["Source", false],
+    film: ["Video", false], video: ["Video", false], doc: ["Link", false], source: ["Source", false],
   };
   // Browsers and Google both cope with addresses this long. Past it, the message is copied instead.
   const LONGEST = 7000;
@@ -45,9 +45,9 @@
   let on = false, bar = null, panel = null, now = null, back = null;
   const pieces = new Map();       // element -> { f, name, words, text }
 
-  // The words of a piece: a caption for a picture, film or video, otherwise its text.
+  // The words of a piece: a caption for a picture or video, otherwise its text.
   const wordsOf = (n, f) => {
-    const t = f === "image" || f === "film" ? n.querySelector(".caption") : f === "video" ? n.querySelector(".watch-caption") : n;
+    const t = f === "image" ? n.querySelector(".caption") : f === "video" || f === "film" ? n.querySelector(".watch-caption") : n;
     return t ? tidy(t.textContent) : "";
   };
 
