@@ -85,30 +85,46 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 /* ------------------------------------------------------------ masthead + footer */
 
 .masthead { background: var(--space); color: var(--on-band); }
-.masthead .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; min-height: 60px; padding-block: 10px; }
+/* Two rows (Kalin, 2026-12-22): the site's name with the smaller links (.nav-more) at the right,
+   and under them the things to explore (.nav-main), larger and brighter, so the second row reads
+   as the main menu and not as links that ran out of room. The nav itself is display: contents,
+   so its two groups sit on the header's grid. */
+.masthead .wrap { display: grid; grid-template: "mark more" auto "main main" auto / auto 1fr; align-items: center; gap: 0 24px; padding-block: 12px 10px; }
 .masthead a { color: inherit; text-decoration: none; font-family: var(--sans); }
-.wordmark { font-weight: 600; font-size: 20px; letter-spacing: .01em; }
-.masthead nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; }
-.masthead nav a { color: var(--on-band-soft); padding-block: 8px; }
+.wordmark { grid-area: mark; font-weight: 600; font-size: 24px; line-height: 1.3; letter-spacing: .01em; }
+.masthead nav { display: contents; }
+.nav-main, .nav-more { display: flex; flex-wrap: wrap; }
+.nav-main { grid-area: main; gap: 0 30px; font-size: 18px; font-weight: 500; }
+.nav-more { grid-area: more; justify-content: flex-end; gap: 0 20px; font-size: 15px; }
+.masthead nav a { padding-block: 8px; }
+.nav-main a { color: var(--on-band); }
+.nav-more a { color: var(--on-band-soft); }
+/* the way out to Kalin's main site, set apart from this site's own pages */
+.nav-more .site-home { position: relative; margin-inline-start: 21px; }
+.nav-more .site-home::before { content: ""; position: absolute; inset-inline-start: -21px; top: 50%; height: 16px; margin-top: -8px; border-inline-start: 1px solid rgba(255,255,255,.35); }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: #fff; text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; }
-/* The header's Menu button (Kalin, 2026-12-21). The seven links (Calendar joined them that day)
-   need about 620px at 16px. Wider than 720px they show: beside the wordmark from about 930px,
-   on a row of their own under it below that. At 720px and narrower they fold behind a Menu
-   button beside the wordmark, and open as a list under it (site.js, "The header's Menu button").
-   Only when site.js can run: the "js" class on <html> is set by a line at the top of every
-   page, so without JavaScript the links just wrap under the wordmark as before. */
+/* The header's Menu button (Kalin, 2026-12-21). At 760px and narrower the two rows don't fit, so
+   all the links fold behind a Menu button beside the wordmark and open as one list under it,
+   explore links first (site.js, "The header's Menu button"; keep its width in step). Only when
+   site.js can run: the "js" class on <html> is set by a line at the top of every page, so
+   without JavaScript the links just wrap under the wordmark. */
 .menu-btn { display: none; }
-@media (max-width: 720px) {
-  .js .masthead .wrap { gap: 8px 12px; }
+@media (max-width: 760px) {
+  .masthead .wrap { grid-template: "mark" auto "main" auto "more" auto / 1fr; }
+  .wordmark { font-size: 20px; }
+  .nav-more { justify-content: flex-start; }
+  .js .masthead .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 12px; min-height: 60px; padding-block: 10px; }
   .js .menu-btn { display: inline-flex; align-items: center; gap: 9px; margin-inline-start: auto; min-height: 40px;
     padding: 0 12px; background: none; color: var(--on-band); border: 1px solid rgba(255,255,255,.35); border-radius: 4px;
     font: 500 16px/1 var(--sans); cursor: pointer; }
   .js .menu-btn:hover { border-color: #fff; }
   .js .masthead nav { display: none; }
-  .js .masthead.is-open nav { display: flex; flex-direction: column; width: 100%; gap: 0; font-size: 18px;
-    border-block: 1px solid rgba(255,255,255,.2); }
+  .js .masthead.is-open nav { display: block; width: 100%; border-block: 1px solid rgba(255,255,255,.2); }
+  .js .nav-main, .js .nav-more { flex-direction: column; gap: 0; font-size: 18px; font-weight: 400; }
   .js .masthead.is-open nav a { padding-block: 12px; border-bottom: 1px solid rgba(255,255,255,.12); }
-  .js .masthead.is-open nav a:last-child { border-bottom: 0; }
+  .js .masthead.is-open .nav-more a:last-child { border-bottom: 0; }
+  .js .nav-more .site-home { margin-inline-start: 0; }
+  .js .nav-more .site-home::before { display: none; }
 }
 @media (max-width: 359px) { .js .wordmark { font-size: 18px; } }
 /* three bars that turn into an X while the menu is open */
@@ -401,7 +417,14 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .sources { padding-top: 24px; font-size: 15px; }
 .sources ol { margin: 0; padding-left: 1.4em; }
 .sources li { margin-bottom: 6px; }
-.sources .report { margin: 14px 0 0; font: 14px/1.5 var(--sans); color: var(--muted); }
+
+/* "Know something we don't?", near the end of every event page (Kalin, 2026-12-22) */
+.pitch-in { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 40px; }
+.pitch-in::before { content: ""; flex: 0 0 100%; height: 1px; background: var(--rule); margin-bottom: 14px; }
+.pitch-in > div { flex: 1 1 380px; }
+.pitch-in h2 { font-size: 24px; }
+.pitch-in p { margin: 6px 0 0; max-width: 62ch; }
+.pitch-in .pitch-buttons { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 0; }
 
 .neighbours { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px;
   background: linear-gradient(var(--rule), var(--rule)) content-box no-repeat top / 100% 1px; }
@@ -518,6 +541,22 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .dl-table .file { color: var(--muted); font-size: 13px; margin-left: 6px; }
 .dl-list { padding-left: 1.2em; max-width: 70ch; }
 .dl-list li { margin-bottom: 8px; }
+
+/* Downloads and Contribute (scripts/take_part.py) share the teacher page's pieces */
+.part .teach-sec > p, .part .teach-sec > ul, .part .teach-sec > ol { max-width: 70ch; }
+.part .tiles { margin-top: 20px; }
+.part .tiles article { display: flex; flex-direction: column; padding-bottom: 22px; }
+.part .tiles p:last-child { margin: auto 0 0; }
+.part .steps { padding-left: 1.3em; }
+.part .steps li, .part .plain li { margin-bottom: 8px; }
+.part .plain { padding-left: 1.2em; }
+.want-shots details { border-top: 1px solid var(--rule); padding: 12px 0; }
+.want-shots details:last-child { border-bottom: 1px solid var(--rule); }
+.want-shots summary { cursor: pointer; font: 600 19px/1.3 var(--sans); }
+.want-shots .count { font: 400 15px/1 var(--sans); color: var(--muted); margin-left: 6px; }
+.want-shots ul { list-style: none; margin: 12px 0 4px; padding: 0; display: grid; gap: 14px 48px; }
+@media (min-width: 860px) { .want-shots ul { grid-template-columns: 1fr 1fr; } }
+.want-shots .on { display: block; font: 14px/1.4 var(--sans); color: var(--muted); }
 
 .hard-grid { display: grid; gap: 10px 32px; }
 @media (min-width: 860px) { .hard-grid { grid-template-columns: 1fr 1fr; align-items: start; } }
