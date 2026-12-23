@@ -53,7 +53,7 @@ from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commo
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
 from selection import included, load_outputs
-from videos import check_videos, load_videos, video_views
+from videos import check_videos, film_view, load_videos, video_views
 import teachers  # the teacher pages and downloads (Kalin, 2026-12-17)
 import counters  # live counters on event pages and the home page (Kalin, 2026-12-18)
 import right_now  # the "Right now" page: live counters and how far we've gone (Kalin, 2026-12-18)
@@ -156,9 +156,9 @@ class Site:
         events = load_events()
         self.all_events = events
         problems = validate(events, self.actors, self.threads, outputs)
-        # YouTube videos for each page's Watch row (data/videos.yaml, Kalin 2026-12-17).
+        # YouTube videos for each page's Videos section (data/videos.yaml, Kalin 2026-12-17).
         self.videos = load_videos()
-        problems += check_videos(self.videos, {ev["id"] for ev in events})
+        problems += check_videos(self.videos, events)
         # The "Right now" page's data (data/right-now.yaml).
         problems += right_now.check(right_now.load(), {ev["id"] for ev in events})
         problems += this_week.check(this_week.load())
@@ -396,10 +396,9 @@ class Site:
             "sources": ev["sources"], "verified": ev.get("verified"),
             "hero": hero,
             "gallery": [m for m in media if m["kind"] == "image" and m is not hero],
-            "films": [m for m in media if m["kind"] in ("video", "embed", "link")],
             "docs": [m for m in media if m["kind"] == "document"],
-            # Explainers and footage on YouTube: the Watch row, under Pictures.
-            "videos": self.video_list(ev["id"]),
+            # YouTube videos, then the event's own films: the Videos section, under Pictures.
+            "videos": self.video_list(ev, media),
             # A live count in the sidebar, e.g. time since anyone walked on the Moon (scripts/counters.py).
             "counter": counters.view(ev["counter"], self.today, self.fmt_day) if ev.get("counter") else None,
             "prologue": ev.get("prologue", False),
@@ -413,12 +412,14 @@ class Site:
             "sources_fp": [fp(s.get("url")) for s in ev["sources"]],
         }
 
-    def video_list(self, ev_id):
-        """The Watch row's videos, each with its caption's fingerprint for edit mode."""
-        views = video_views(self.videos.get(ev_id))
+    def video_list(self, ev, media):
+        """The Videos section: YouTube's, then the films in the event's `media` (newsreels, NASA's
+        and Commons' films), all in one shape (Kalin, 2026-12-23). `fp` is for edit mode."""
+        views = video_views(self.videos.get(ev["id"]))
         for v in views:
             v["fp"] = fp(v["caption"])
-        return views
+        items = {m.get("ref"): m for m in ev.get("media") or []}
+        return views + [film_view(items[m["ref"]], m) for m in media if m["kind"] in ("video", "embed", "link")]
 
     # ------------------------------------------------------------ pages
 

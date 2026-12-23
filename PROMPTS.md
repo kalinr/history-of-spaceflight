@@ -730,3 +730,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > oh sweet, those designs are fantastic. I wasn't expecting it to be horizontal, but I think I like it like that. Is that just a standard printer paper size, just horizontal? So it'll be easy enough to print them on KDP or some other print on demand service?
 > but let's put a pin in this for now. i need to finish finding images and then do another pass on deciding which items belong in the book, then we will come back to this.
+
+## 2026-12-23: One Videos section
+
+> can you update the videos so that youtube and the newsreels are shown in the same section and handled as consistently as possible between them. let's update the max number of total videos per event to 6
+
+> while you're in there, you can remove the "Picked for this event. Videos play from YouTube." text. and change "watch" to "videos"

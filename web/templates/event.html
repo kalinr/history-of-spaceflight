@@ -103,8 +103,8 @@
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
         {% endif %}
         {% if ev.videos %}
-        <dt>Watch</dt>
-        <dd><a class="to-watch" href="#watch"><span class="mini-play" aria-hidden="true"></span>{{ ev.videos | length }} video{{ 's' if ev.videos | length > 1 }} below</a></dd>
+        <dt>Videos</dt>
+        <dd><a class="to-watch" href="#videos"><span class="mini-play" aria-hidden="true"></span>{{ ev.videos | length }} below</a></dd>
         {% endif %}
       </dl>
     </aside>
@@ -122,49 +122,32 @@
   {% endif %}
 
   {% if ev.videos %}
-  {#- The Watch row (data/videos.yaml): explainers and footage on YouTube. Each card is a
-      plain link to YouTube, so it works with no script; site.js plays it on the page
-      instead, in a pop-out or above the row (site.yaml video_player). No YouTube code or
-      cookies load until a reader clicks: the thumbnails are plain images. -#}
-  <section class="watch-band" id="watch" aria-labelledby="watch-h" data-player="{{ site.video_player or 'popout' }}">
+  {#- Videos (scripts/videos.py): YouTube's, then our own films (newsreels, NASA's and Commons'
+      films), all as the same cards. Each card is a plain link to the video on its own site, so it
+      works with no script; site.js plays it on the page instead, in a pop-out or above the row
+      (site.yaml video_player). Nothing but the thumbnails loads until a reader clicks. -#}
+  <section class="watch-band" id="videos" aria-labelledby="videos-h" data-player="{{ site.video_player or 'popout' }}">
     <div class="wrap">
-      <h2 id="watch-h" data-f="section" data-s="watch">Watch</h2>
-      <p class="watch-note">Picked for this event. Videos play from YouTube.</p>
+      <h2 id="videos-h" data-f="section" data-s="videos">Videos</h2>
       <ul class="watch-row">
         {% for v in ev.videos %}
-        <li data-f="video" data-yt="{{ v.id }}" data-fp="{{ v.fp }}"{% if not v.caption %} data-nocap{% endif %}>
-          <a class="watch-card" href="{{ v.watch }}" target="_blank" rel="noopener" title="{{ v.title }} ({{ v.channel }})"
-             data-yt="{{ v.id }}" data-title="{{ v.title }}"{% if v.start %} data-start="{{ v.start }}"{% endif %}{% if v.end %} data-end="{{ v.end }}"{% endif %}>
-            <span class="watch-thumb"><img src="{{ v.thumb }}" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="watch-play" aria-hidden="true"></span>{% if v.badge %}<span class="watch-badge">{{ v.badge }}</span>{% endif %}</span>
-            <span class="watch-caption">{{ v.caption or v.title }}</span>
+        <li data-f="{{ v.f }}" {% if v.f == 'film' %}data-ref="{{ v.ref }}"{% else %}data-yt="{{ v.id }}"{% endif %} data-fp="{{ v.fp }}"{% if not v.caption %} data-nocap{% endif %}>
+          <a class="watch-card" href="{{ v.watch }}" target="_blank" rel="noopener"{% if v.title %} title="{{ v.title }} ({{ v.channel }})" data-title="{{ v.title }}"{% endif %}
+             {%- if v.playable %} data-play{% endif %}{% if v.f == 'video' %} data-yt="{{ v.id }}"{% endif %}{% if v.files %} data-files="{{ v.files | tojson | forceescape }}"{% endif %}{% if v.embed %} data-embed="{{ v.embed }}"{% endif %}
+             {%- if v.start %} data-start="{{ v.start }}"{% endif %}{% if v.end %} data-end="{{ v.end }}"{% endif %} data-site="{{ v.site }}">
+            <span class="watch-thumb{% if not v.thumb %} no-thumb{% endif %}">{% if v.thumb %}<img src="{{ v.thumb }}" alt="" width="480" height="360" loading="lazy" decoding="async">{% endif %}<span class="watch-play" aria-hidden="true"></span>{% if v.badge %}<span class="watch-badge">{{ v.badge }}</span>{% endif %}</span>
+            <span class="watch-caption">{{ v.caption or v.title or 'Film' }}</span>
             <span class="watch-meta">{{ v.meta }}</span>
           </a>
-          {# Outside the card's link (links can't nest): always opens YouTube itself. #}
-          <a class="watch-yt" href="{{ v.watch }}" target="_blank" rel="noopener"><span class="mini-play" aria-hidden="true"></span>Play on YouTube</a>
+          {# Outside the card's link (links can't nest): always opens the video's own site. #}
+          <p class="watch-more">
+            <a class="watch-yt" href="{{ v.watch }}" target="_blank" rel="noopener"><span class="mini-play" aria-hidden="true"></span>Play on {{ v.site }}</a>
+            {% if v.license %}{% if not v.cleared %}<span class="uncleared">{{ v.license }}</span>{% elif v.license_url %}<a class="watch-license" href="{{ v.license_url }}" rel="license">{{ v.license }}</a>{% else %}<span class="watch-license">{{ v.license }}</span>{% endif %}{% endif %}
+          </p>
         </li>
         {% endfor %}
       </ul>
     </div>
-  </section>
-  {% endif %}
-  {% if ev.films %}
-  <section class="wrap films" aria-labelledby="film-h">
-    <h2 id="film-h" data-f="section" data-s="films">Film</h2>
-    {% for f in ev.films %}
-    <figure class="film{% if not f.cleared %} not-cleared{% endif %}" data-f="film" data-ref="{{ f.ref }}" data-fp="{{ f.fp }}"{% if not f.caption %} data-nocap{% endif %}>
-      {% if f.kind == 'embed' %}
-      <div class="film-frame" style="aspect-ratio: {{ f.ratio }}"><iframe src="{{ f.src }}" title="{{ f.caption or 'Film' }}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
-      {% elif f.kind == 'video' %}
-      <video controls preload="{{ 'none' if f.poster else 'metadata' }}" playsinline src="{{ f.src }}"{% if f.poster %} poster="{{ f.poster }}"{% endif %}{% if f.width %} width="{{ f.width }}" height="{{ f.height }}"{% endif %}></video>
-      {% else %}
-      <a class="film-link" href="{{ f.href }}">Watch on {{ f.host }}</a>
-      {% endif %}
-      <figcaption>
-        {% if f.caption %}<span class="caption">{{ f.caption }}</span>{% endif %}
-        {{ ui.credit(f) }}
-      </figcaption>
-    </figure>
-    {% endfor %}
   </section>
   {% endif %}
 

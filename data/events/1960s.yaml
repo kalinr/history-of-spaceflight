@@ -1215,6 +1215,7 @@
       width: 640
       height: 360
       duration: 0:02:05
+      still: https://images-assets.nasa.gov/video/President%20Kennedy%20Challenges%20NASA%20to%20Go%20to%20the%20Moon/President%20Kennedy%20Challenges%20NASA%20to%20Go%20to%20the%20Moon~medium_2.jpg
       caption: Kennedy's challenge to Congress, on film.
       note: Kalin's pick from the image map. 640×360.
       selected: true
@@ -1229,6 +1230,7 @@
       width: 640
       height: 480
       duration: 225
+      still: https://archive.org/download/1962-09-13_Kennedy_Tour/1962-09-13_Kennedy_Tour.thumbs/1962-09-13_Kennedy_Tour_000030.jpg
       caption: "Universal Newsreel: on a tour of the space centers, Kennedy calls for a U.S. lead in space, September 1962."
       note: Kalin's pick from the image map. From the same week as the Rice speech, so it may fit that event better.
       selected: true
@@ -1840,12 +1842,13 @@
       subject: other
       url: https://upload.wikimedia.org/wikipedia/commons/8/80/1962-07-12_A_Day_in_History.ogv
       source_page: https://commons.wikimedia.org/wiki/File:1962-07-12_A_Day_in_History.ogv
-      credit: Production Company Universal Studios
+      credit: Universal Newsreels
       license: CC0
       license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
       width: 400
       height: 300
       duration: 197
+      still: 20
       caption: Universal Newsreel on Telstar's first transatlantic pictures, July 1962.
       note: "Kalin's pick from the image map. Also on the Internet Archive: https://archive.org/details/1962-07-12_A_Day_in_History"
       selected: true
@@ -1860,6 +1863,7 @@
       width: 640
       height: 480
       duration: 77
+      still: https://archive.org/download/1962-07-23_Kennedy_on_Telstar/1962-07-23_Kennedy_on_Telstar.thumbs/1962-07-23_Kennedy_on_Telstar_000065.jpg
       caption: "Universal Newsreel: Europe watches a Kennedy news conference live over Telstar, July 1962."
       note: Kalin's pick from the image map.
       selected: true
@@ -5161,6 +5165,7 @@
       width: 1450
       height: 1080
       duration: 38
+      still: 9
       caption: "Onboard film: the interstage ring falls away from the Saturn V."
       note: Kalin's pick from the image map.
       selected: true
@@ -5175,6 +5180,7 @@
       width: 1920
       height: 1080
       duration: 181
+      still: 45
       caption: "Onboard film: the Saturn V's stages separate."
       note: Kalin's pick from the image map.
       selected: true
@@ -6102,6 +6108,7 @@
       width: 678
       height: 442
       duration: 793
+      still: 198
       caption: NASA's film report on Apollo 7.
       note: Kalin's pick from the image map.
       selected: true
@@ -6361,8 +6368,8 @@
       height: 486
       duration: "1:33:55"
       caption: "Compilation film: CBS's special report on Apollo 8, and the Apollo 12 crew leaving the White Room."
-      note: Kalin's pick from the image map.
-      selected: true
+      note: Kalin's pick from the image map. Hidden here 2026-12-23 to keep the page to six videos; still on Apollo 12.
+      selected: false
     - ref: nasa:NHQ201812110002
       type: image
       subject: people
@@ -6387,6 +6394,7 @@
       width: 1920
       height: 1080
       duration: 0:06:14
+      still: https://images-assets.nasa.gov/video/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20(Official%20NASA%20Video)/Earthrise%20-%20A%20Conversation%20with%20Apollo%208%20Astronaut%20Bill%20Anders%20(Official%20NASA%20Video)~large_3.jpg
       caption: "Earthrise: Bill Anders talks about taking the photograph (NASA video)."
       note: Kalin's pick from the image map.
       selected: true
@@ -6409,12 +6417,13 @@
       subject: craft
       url: https://upload.wikimedia.org/wikipedia/commons/1/17/Apollo8Launch.ogv
       source_page: https://commons.wikimedia.org/wiki/File:Apollo8Launch.ogv
-      credit: Unknown author Unknown author
+      credit: NASA
       license: public-domain
       license_note: "Commons: Public domain; templates: PD-USGov-NASA"
       width: 320
       height: 240
       duration: 230
+      still: 92
       caption: Apollo 8's launch.
       note: Kalin's pick from the image map. Tiny (320×240).
       selected: true
@@ -6946,6 +6955,7 @@
       width: 1280
       height: 720
       duration: 72
+      still: 29
       caption: A New Look at the Apollo 11 Landing Site (NASA, from Lunar Reconnaissance Orbiter data).
       note: Kalin's pick from the image map.
       selected: true
@@ -6960,6 +6970,7 @@
       width: 320
       height: 240
       duration: 270
+      still: 216
       caption: The 16 mm film of Apollo 11's final approach and landing.
       note: Kalin's pick from the image map. Tiny (320×240).
       selected: true
@@ -7059,6 +7070,7 @@
       width: 1920
       height: 1080
       duration: 0:03:05
+      still: https://images-assets.nasa.gov/video/NHQ_2019_1114_Apollo%2012%20-%20The%20Pinpoint%20Mission/NHQ_2019_1114_Apollo%2012%20-%20The%20Pinpoint%20Mission~large_5.jpg
       caption: "Apollo 12: The Pinpoint Mission (NASA video)."
       note: Kalin's pick from the image map.
       selected: true
@@ -7073,6 +7085,7 @@
       width: 720
       height: 486
       duration: "1:33:55"
+      still: https://images-assets.nasa.gov/video/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520/KSC-1969-MH-NAS01-0001-Apollo_8_Review_Apollo_12_C7_Exit_White_Room-B_520~medium_5.jpg
       caption: "Compilation film: CBS's special report on Apollo 8, and the Apollo 12 crew leaving the White Room."
       note: Kalin's pick from the image map.
       selected: true

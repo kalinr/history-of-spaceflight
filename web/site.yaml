@@ -72,8 +72,8 @@ show_unknown_licenses: true
 # run, so a half-built version doesn't get indexed; set to false at launch.
 noindex: true
 
-# How a video in an event page's Watch row plays when it's clicked (Kalin, 2026-12-17):
+# How a video in an event page's Videos section plays when it's clicked (Kalin, 2026-12-17):
 # popout (a player over the page) or inline (a player that opens above the row). Any page
 # can try the other with ?player=inline or ?player=popout on its address. Without
-# JavaScript, or opened straight from disk, the cards just open YouTube.
+# JavaScript, or opened straight from disk, the cards just open the video's own site.
 video_player: popout

@@ -18,7 +18,7 @@ LICENSE_RE = re.compile(
 
 # Order fields are written in. Anything else goes after these, before `selected`.
 FIELD_ORDER = ["ref", "type", "subject", "wanted", "where", "url", "source_page", "credit",
-               "license", "license_note", "width", "height", "duration", "caption", "note",
+               "license", "license_note", "width", "height", "duration", "start", "end", "still", "caption", "note",
                "hero", "selected"]
 
 
@@ -190,6 +190,12 @@ def set_item_fields(text, event_id, ref, fields):
 VIDEO_EXT = re.compile(r"\.(ogv|webm|mp4|mov|m4v|mpe?g)$", re.I)
 
 
+def commons_video(url):
+    """("6/62", "1957-10-07_New_Moon.ogv") for a video file on Commons, else None."""
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(\w/\w\w)/([^/?#]+)$", url or "")
+    return m.groups() if m and VIDEO_EXT.search(m.group(2)) else None
+
+
 def video_embed(item):
     """How a web page shows a video without a copy of its own (Kalin, 2026-12-15):
     ("iframe", url) for the host's own player (Commons, the Internet Archive), ("video", url)
@@ -197,9 +203,9 @@ def video_embed(item):
     Both hosts invite embedding; credit and license still go beside the player."""
     import urllib.parse
     url = item.get("url") or ""
-    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/\w/\w\w/([^/?#]+)$", url)
-    if m and VIDEO_EXT.search(m.group(1)):
-        return "iframe", f"https://commons.wikimedia.org/wiki/File:{m.group(1)}?embedplayer=yes"
+    commons = commons_video(url)
+    if commons:
+        return "iframe", f"https://commons.wikimedia.org/wiki/File:{commons[1]}?embedplayer=yes"
     m = re.match(r"https://archive\.org/(?:details|embed)/([^/?#]+)", url)
     if m:
         return "iframe", f"https://archive.org/embed/{m.group(1)}"

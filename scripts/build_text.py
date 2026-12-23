@@ -490,7 +490,7 @@ def main():
     events = load_events()
 
     problems = validate_outputs(outputs) + validate(events, actors, threads, outputs)
-    problems += check_videos(load_videos(), {ev["id"] for ev in events})   # data/videos.yaml
+    problems += check_videos(load_videos(), events)   # data/videos.yaml
     if args.output and args.output not in outputs:
         problems.append(f"--output: unknown output {args.output!r} (choose from {', '.join(outputs)})")
     if problems:

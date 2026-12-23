@@ -47,7 +47,7 @@ LABELS = {
     "title": "Title", "teaser": "Teaser", "goal": "What they wanted", "cause": "What went wrong",
     "meaning": "Why it mattered", "summary": "Summary", "craft": "Craft", "people": "People",
     "date": "Date", "tier": "Tier", "moments": "Moment", "quote": "Quote", "quote-credit": "Quote credit",
-    "image": "Picture", "film": "Film", "doc": "Read more link", "video": "Video", "source": "Source",
+    "image": "Picture", "film": "Video", "doc": "Read more link", "video": "Video", "source": "Source",
     "gallery": "Picture order", "moments-order": "Moment order", "event": "Whole event",
     "section": "Section", "note": "Note", "page": "Page note", "find": "Pictures found",
 }
@@ -191,6 +191,10 @@ def event_changes(old, new):
         if " ".join(str(a.get("caption") or "").split()) != " ".join(str(b.get("caption") or "").split()):
             out.append({"f": "image", "ref": ref, "kind": "changed", "old": a.get("caption"), "new": b.get("caption"),
                         "what": "caption"})
+        for key in ("start", "end") if b.get("type") == "video" else ():
+            if str(a.get(key) or "") != str(b.get(key) or ""):
+                out.append({"f": "image", "ref": ref, "kind": "changed", "what": key,
+                            "old": str(a.get(key) or "") or "(none)", "new": str(b.get(key) or "") or "(none)"})
         if bool(a.get("hero")) != bool(b.get("hero")):
             out.append({"f": "image", "ref": ref, "kind": "changed", "what": "main picture",
                         "old": "main picture" if a.get("hero") else "not the main picture",

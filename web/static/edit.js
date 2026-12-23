@@ -33,7 +33,7 @@
   const LABELS = {
     title: "Title", teaser: "Teaser", goal: "What they wanted", cause: "What went wrong", meaning: "Why it mattered",
     summary: "Summary", craft: "Craft", people: "People", date: "Date", moments: "Moment", quote: "Quote",
-    "quote-credit": "Quote credit", image: "Picture", film: "Film", doc: "Read more link", video: "Video",
+    "quote-credit": "Quote credit", image: "Picture", film: "Video", doc: "Read more link", video: "Video",
     source: "Source", section: "Section", event: "Whole event", gallery: "Picture order",
     "moments-order": "Moment order", "add-moment": "New moment", note: "Note", page: "Page note", tier: "Tier", find: "Pictures found",
   };
@@ -110,8 +110,8 @@
   // Where a piece's visible text lives (a caption inside a figure, a link inside a heading).
   const holder = n => {
     switch (n.dataset.f) {
-      case "image": case "film": return n.querySelector(".caption");
-      case "video": return n.querySelector(".watch-caption");
+      case "image": return n.querySelector(".caption");
+      case "video": case "film": return n.querySelector(".watch-caption");
       case "doc": case "source": return n.querySelector("a");
       case "title": return n.querySelector("a") || n;
       default: return n;
@@ -179,7 +179,7 @@
   // ------------------------------------------------------------ painting edits on the page
   const tag = (n, text, cls = "") => {
     const t = h("span", { class: `hsf-ui hsf-tag ${cls}`, text });
-    const at = n.dataset.f === "image" || n.dataset.f === "film" ? (n.querySelector("figcaption") || n) : n;
+    const at = n.dataset.f === "image" ? (n.querySelector("figcaption") || n) : n;
     at.prepend(t);
   };
   const clean = n => {
@@ -196,7 +196,7 @@
     if (e) {
       if (e.text != null) {
         let t = holder(n);
-        if (!t && (n.dataset.f === "image" || n.dataset.f === "film")) {
+        if (!t && n.dataset.f === "image") {
           const cap = n.querySelector("figcaption") || n.appendChild(h("figcaption", { class: "hsf-made" }));
           t = h("span", { class: "caption hsf-made" });
           cap.prepend(t);
@@ -301,7 +301,7 @@
     const orig = opts.orig !== undefined ? opts.orig : (n.dataset.hsfOrig || "");
     if (n && n.classList) { editing = n; n.classList.add("hsf-editing"); }
 
-    const kind = TEXT_KINDS.has(f) ? "text" : ["image", "film", "doc"].includes(f) ? "image" : f;
+    const kind = TEXT_KINDS.has(f) ? "text" : ["image", "doc"].includes(f) ? "image" : f === "film" ? "video" : f;   // film: a video in the event's media
     const parts = [];
     const head = h("div", { class: "hsf-head" },
       h("strong", { text: opts.label || (f === "section" ? `Section: ${n.textContent.trim()}` : LABELS[f] || f) }),
@@ -335,7 +335,7 @@
       parts.push(field(f === "doc" ? "Link text" : "Caption", caption, "Applied word for word."));
       remove = h("input", { type: "checkbox" });
       remove.checked = !!e.remove;
-      parts.push(h("label", { class: "hsf-check" }, remove, f === "doc" ? " Remove this link" : f === "film" ? " Remove this film" : " Remove this picture"));
+      parts.push(h("label", { class: "hsf-check" }, remove, f === "doc" ? " Remove this link" : " Remove this picture"));
       if (f === "image" && !n.hasAttribute("data-main") && !n.hasAttribute("data-hero")) {
         hero = h("input", { type: "checkbox" });
         hero.checked = !!e.hero;
@@ -365,7 +365,7 @@
     }
 
     const ask = area(e.ask || "", 3, f === "note" || f === "page" ? "What should change here?" : "An instruction for Claude (optional)");
-    const chips = h("div", { class: "hsf-chips" }, chipsFor(kind === "image" ? "image" : kind === "text" ? "text" : f === "note" || f === "page" ? "note" : f)
+    const chips = h("div", { class: "hsf-chips" }, chipsFor(["image", "video", "text"].includes(kind) ? kind : f === "note" || f === "page" ? "note" : f)
       .map(c => h("button", { type: "button", text: c, onclick: () => { ask.value = (ask.value.trim() ? ask.value.trim() + " " : "") + c + "."; ask.focus(); } })));
     if (f === "note" || f === "page") {
       wording = area(e.text != null ? e.text : "", 2, "Optional: new wording, if this is text");

@@ -153,6 +153,9 @@ media:
     width: 3000                        # pixels, as published (book needs ~3000 on the long side,
     height: 3000                       #   video at least 1920 wide, 3840 for 4K)
     duration: 62                       # seconds, video and audio only
+    start: "1:05"                      # video only, optional: play from here; `end` stops it (as in videos.yaml)
+    still: 17                          # video only, optional: the card's picture, as the second to show (Commons
+                                       #   films) or a picture's address. Without it, the host picks a frame
     caption: Earthrise, photographed by Bill Anders on 24 December 1968.
     note: Small scan, so web and PDF only.   # for Kalin: size, sensitivity, what to check
     hero: true                         # optional: the lead image (book page, PDF, video, tweet)
@@ -197,7 +200,9 @@ A counter states elapsed time only, which stays true as the years pass. Don't pu
 
 ## Videos to watch *(Phase 3, 2026-12-17)*
 
-YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, keyed by event id, not in the event's `media`. They're links to someone else's video, not media we keep or license, so they need none of the media fields; and in their own file, a chat picking videos never touches the lines a chat picking images is editing.
+Each event page's **Videos** section *(one section since 2026-12-23, Kalin; it was a Watch row and a separate Film section)* shows two kinds of video as the same cards, in the same player: YouTube videos first, then the event's own films (newsreels, NASA's and Commons' films), which are `type: video` items in its `media` with a license and credit, like pictures. **At most six per event, both kinds together** (the check enforces it).
+
+The YouTube videos live in `data/videos.yaml`, keyed by event id, not in the event's `media`. They're links to someone else's video, not media we keep or license, so they need none of the media fields; and in their own file, a chat picking videos never touches the lines a chat picking images is editing.
 
 ```yaml
 1967-01-27-apollo-1-fire:
@@ -215,7 +220,7 @@ YouTube videos for each event page's **Watch** row live in `data/videos.yaml`, k
     selected: false      # optional: keep a candidate without showing it
 ```
 
-`url`, `title` and `channel` are required; every entry should have a `caption`. At most three per event can be selected (the check enforces it); no live streams (VISION). Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
+`url`, `title` and `channel` are required; every entry should have a `caption`. No live streams (VISION). Times are `"5:43"`, `"1:02:03"`, `343` or `"5m43s"` (quote the colon forms: unquoted, YAML reads `5:43` as the number 343, which works but reads oddly). The order in the file is the order on the page. `scripts/videos.py` checks the file (`build_text.py` and `build_web.py` run the same check): event ids must exist, links must be YouTube links with a video id, `end` must come after `start`, and neither may be past `duration`.
 
 ## Edit rounds *(2026-12-18)*
 

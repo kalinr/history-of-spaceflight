@@ -53,19 +53,20 @@
 }
 
 {
-  // 4. The Watch row (data/videos.yaml): YouTube videos picked for an event.
-  //    Every card is a plain link to YouTube, so the row works with no script, and nothing
-  //    from YouTube but the thumbnails loads until a reader clicks. With the script, a
-  //    click plays the video on the page, in YouTube's no-cookie player, starting (and
-  //    stopping) at the moment picked for the event. Two ways to show it: "popout", a
-  //    player over the page, or "inline", a player that opens above the row. web/site.yaml
-  //    (video_player) picks one; ?player=inline or ?player=popout tries the other.
-  //    Opened straight from disk (file://), YouTube's player refuses to play (it wants to
-  //    know which site it's on), so there the cards stay plain links. Ctrl/Cmd-click and
-  //    middle-click also keep their usual meaning: open YouTube in a new tab.
+  // 4. Videos: YouTube's and our own films (newsreels, NASA's and Commons' films), one row of
+  //    the same cards (scripts/videos.py). Every card is a plain link to the video's own site,
+  //    so the row works with no script, and nothing but the thumbnails loads until a reader
+  //    clicks. With the script, a click plays the video on the page, starting (and stopping) at
+  //    the moment picked for the event: YouTube's in its no-cookie player (data-yt), a film
+  //    from its own files (data-files) or, failing that, in its host's player (data-embed). Two
+  //    ways to show it: "popout", a player over the page, or "inline", a player that opens
+  //    above the row. web/site.yaml (video_player) picks one; ?player=inline or ?player=popout
+  //    tries the other. Opened straight from disk (file://), YouTube's player refuses to play
+  //    (it wants to know which site it's on), so there the cards stay plain links. Ctrl/Cmd-click
+  //    and middle-click also keep their usual meaning: open the video's site in a new tab.
   const band = document.querySelector(".watch-band");
-  const cards = band ? [...band.querySelectorAll(".watch-card[data-yt]")] : [];
-  // A thumbnail that can't load (YouTube blocked here, say) leaves a plain tile with the
+  const cards = band ? [...band.querySelectorAll(".watch-card[data-play]")] : [];
+  // A thumbnail that can't load (its site blocked here, say) leaves a plain tile with the
   // play button instead of a broken-image icon.
   for (const img of document.querySelectorAll(".watch-thumb img")) {
     const hide = () => img.parentElement.classList.add("no-thumb");
@@ -84,7 +85,7 @@
     };
 
     // One player, built once: the screen, then a bar with what's playing, the
-    // previous/next buttons, a link out to YouTube and Close.
+    // previous/next buttons, a link out to the video's site and Close.
     const player = el("div", "watch-player");
     const screen = el("div", "watch-screen");
     const bar = el("div", "watch-bar");
@@ -98,7 +99,7 @@
     next.setAttribute("aria-label", "Next video");
     nav.append(prev, count, next);
     nav.hidden = cards.length < 2;
-    const out = el("a", "", "Play on YouTube");
+    const out = el("a");
     out.target = "_blank";
     out.rel = "noopener";
     const close = el("button", "", "Close");
@@ -127,27 +128,65 @@
     }
 
     let current = -1;
-    const embed = card => {
-      const q = new URLSearchParams({ autoplay: "1", rel: "0", playsinline: "1" });
-      if (card.dataset.start) q.set("start", card.dataset.start);
-      if (card.dataset.end) q.set("end", card.dataset.end);
+    const frame = (src, title) => {
       const f = el("iframe");
-      f.src = `https://www.youtube-nocookie.com/embed/${card.dataset.yt}?${q}`;
-      f.title = card.dataset.title || "Video";
+      f.src = src;
+      f.title = title;
       f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       f.allowFullscreen = true;
       f.referrerPolicy = "strict-origin-when-cross-origin";   // YouTube needs to see the site
       return f;
     };
+    const embed = card => {
+      const { yt, files, embed: host, start, end, site } = card.dataset;
+      const title = card.dataset.title || card.querySelector(".watch-caption").textContent;
+      if (yt) {
+        const q = new URLSearchParams({ autoplay: "1", rel: "0", playsinline: "1" });
+        if (start) q.set("start", start);
+        if (end) q.set("end", end);
+        return frame(`https://www.youtube-nocookie.com/embed/${yt}?${q}`, title);
+      }
+      const hostFrame = () => {                               // the Internet Archive's player takes these; Commons' ignores them
+        const u = new URL(host);
+        u.searchParams.set("autoplay", "1");
+        if (start) u.searchParams.set("start", start);
+        if (end) u.searchParams.set("end", end);
+        return frame(u.href, title);
+      };
+      if (!files) return hostFrame();
+      const v = el("video");
+      v.controls = v.autoplay = v.playsInline = true;
+      v.setAttribute("aria-label", title);
+      const part = start || end ? `#t=${start || 0}${end ? "," + end : ""}` : "";
+      for (const file of JSON.parse(files)) {
+        const s = el("source");
+        s.src = file.src + part;
+        s.type = file.type;
+        if (file.media) s.media = file.media;
+        v.append(s);
+      }
+      // The browser tries each file in turn. When the last one fails too, use the host's player.
+      v.lastChild.addEventListener("error", () => {
+        if (v.isConnected) v.replaceWith(host ? hostFrame() : el("p", "watch-failed", `This video won\u2019t play here. Play it on ${site} instead.`));
+      });
+      return v;
+    };
+    const clear = () => {
+      const v = screen.querySelector("video");
+      if (v) v.pause();                    // a video taken off the page can go on playing
+      screen.replaceChildren();            // removing a frame stops its sound
+    };
 
     const show = i => {
       current = (i + cards.length) % cards.length;
       const card = cards[current];
-      screen.replaceChildren(embed(card));
+      clear();
+      screen.append(embed(card));
       nowCaption.textContent = card.querySelector(".watch-caption").textContent;
-      nowMeta.textContent = `${card.dataset.title} \u00b7 ${card.querySelector(".watch-meta").textContent}`;
+      nowMeta.textContent = [card.dataset.title, card.querySelector(".watch-meta").textContent].filter(Boolean).join(" \u00b7 ");
       count.textContent = `${current + 1} of ${cards.length}`;
       out.href = card.href;
+      out.textContent = `Play on ${card.dataset.site}`;
       cards.forEach((c, n) => (n === current ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
       if (dialog) {
         if (!dialog.open) dialog.showModal();
@@ -159,7 +198,7 @@
     };
 
     const stop = () => {
-      screen.replaceChildren();            // removing the player stops the sound
+      clear();
       cards.forEach(c => c.removeAttribute("aria-current"));
       const card = cards[current];
       current = -1;
@@ -179,6 +218,7 @@
       dialog.addEventListener("close", stop);                 // Close, Esc, or a click outside
       dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
       dialog.addEventListener("keydown", e => {
+        if (e.target.tagName === "VIDEO") return;               // there the arrows skip through the film
         if (cards.length > 1 && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
           e.preventDefault();
           show(current + (e.key === "ArrowLeft" ? -1 : 1));

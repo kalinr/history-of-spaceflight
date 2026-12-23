@@ -367,6 +367,19 @@ class Batch:
             else:
                 set_key(block, it, "caption", scalar(new) if new else None, 6, before=("note", "hero", "selected"))
                 what.append(f"caption, {self.who}'s wording")
+        for key in ("start", "end"):        # a film's times, like a YouTube video's
+            if e.get(key) is None:
+                continue
+            raw = str(e[key]).strip()
+            try:
+                sec = seconds(raw) if raw else None
+            except ValueError:
+                self.conflict(e, None, f"can't read {raw!r} as a {key} time (use m:ss or h:mm:ss)")
+                continue
+            it = self.find_item(e, "media", None, attr="ref")
+            set_key(block, it, key, None if sec is None else f'"{clock(sec)}"', 6,
+                    before=("end", "still", "caption", "note", "selected") if key == "start" else ("still", "caption", "note", "selected"))
+            what.append(f"{key} {clock(sec) if sec is not None else 'removed'}")
         if e.get("remove"):
             it = self.find_item(e, "media", None, attr="ref")
             set_key(block, it, "selected", "false", 6)
@@ -527,7 +540,7 @@ class Batch:
             path.write_text(text, encoding="utf-8")
         events = load_events()
         problems = validate(events, load_yaml(DATA / "actors.yaml"), load_yaml(DATA / "threads.yaml"), load_outputs())
-        problems += check_videos(load_videos(), {ev["id"] for ev in events})
+        problems += check_videos(load_videos(), events)
         if problems:
             for path, original, _ in changed:
                 path.write_text(original, encoding="utf-8")

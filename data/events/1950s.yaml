@@ -833,6 +833,7 @@
       width: 640
       height: 480
       duration: 170
+      still: 42
       caption: Universal Newsreel on the launch of Explorer 1, 3 February 1958.
       note: "Kalin's pick from the image map (he found it on the Internet Archive: https://archive.org/details/1958-02-03_First_US_Satellite_Launched; this is the Commons copy, 640×480)."
       selected: true
@@ -932,12 +933,13 @@
       subject: other
       url: https://upload.wikimedia.org/wikipedia/commons/c/cf/1958-03-17_3rd_Vanguard_Successful.webm
       source_page: https://commons.wikimedia.org/wiki/File:1958-03-17_3rd_Vanguard_Successful.webm
-      credit: Production Company Universal Studios
+      credit: Universal Newsreels
       license: CC0
       license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
       width: 640
       height: 480
       duration: 70
+      still: 17
       caption: Universal Newsreel on the third Vanguard launch, the first to reach orbit, March 1958.
       note: Kalin's pick from the image map.
       selected: true

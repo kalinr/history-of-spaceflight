@@ -112,7 +112,7 @@ The `quotes` list holds what people said: the crew, mission controllers, enginee
 
 *(Kalin, 2026-12-17: "add a youtube videos section to any event where we can find a decent youtube video")*
 
-Each event page can end with a short **Watch** row of YouTube videos: people explaining the event (The Vintage Space, Scott Manley, What About It!?, Ellie in Space, Everyday Astronaut, Curious Droid...), footage, and interviews with people who were there.
+Each event page can have a **Videos** section, at most six videos *(Kalin, 2026-12-23; was three)*: newsreels and other films we can show, and YouTube videos: people explaining the event (The Vintage Space, Scott Manley, What About It!?, Ellie in Space, Everyday Astronaut, Curious Droid...), footage, and interviews with people who were there.
 - **Three at most** *(Kalin, 2026-12-17: three fill the row)*. One or two is fine, and none is better than a weak one. Prefer creators who know the subject and cite their sources (Amy Shira Teitel publishes hers). Extra candidates can stay in the file as `selected: false`.
 - **No live streams** *(Kalin, 2026-12-17)*: the summaries and highlight videos made afterwards tell it better than hours of stream. Clips of old TV coverage (Cronkite on 20 July 1969, say) are footage, not live streams, and are fine.
 - **Point at the moment.** For a long video, start (and if it helps, end) at the part about this event. A two-hour documentary can serve several events, each with its own start.
