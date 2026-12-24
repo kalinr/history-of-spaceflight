@@ -2517,24 +2517,6 @@ URL:https://www.kalinflash.com/spaceflight/1984-08-30-sts-41d-charles-walke
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:everything-1984-10-30-commercial-space-launch-act@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
-DTSTART;VALUE=DATE:19841030
-DTEND;VALUE=DATE:19841031
-RRULE:FREQ=YEARLY
-SUMMARY:1984: The Commercial Space Launch Act lets private companies launch
-  rockets under one license
-DESCRIPTION:Two years earlier\, the little Conestoga rocket had needed perm
- ission from 18 federal agencies to fly. The new law gave private launches 
- a single licensing office\, the one that still licenses commercial rockets
-  today.\n\nhttps://www.kalinflash.com/spaceflight/1984-10-30-commercial-sp
- ace-launch-act/
-URL:https://www.kalinflash.com/spaceflight/1984-10-30-commercial-space-laun
- ch-act/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:everything-1984-11-14-satellite-salvage@www.kalinflash.com
 DTSTAMP:20261223T050001Z
 LAST-MODIFIED:20261223T050001Z

@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-410 events · generated 2026-12-22 from `data/events/` · this file is generated, so edit the data, not this file.
+410 events · generated 2026-12-24 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -2324,7 +2324,7 @@ Two years earlier, the little Conestoga rocket had needed permission from 18 fed
 
 - Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast) · [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [archives.library.rice.edu](https://archives.library.rice.edu/repositories/2/resources/509) · [archive.org](https://web.archive.org/web/20201115205713/https:/history.nasa.gov/40thmerc7/slayton.htm)</sub>
+<sub>Tier 1 Tweets · Threads: Opening space to everyone · Sources: [reaganlibrary.gov](https://www.reaganlibrary.gov/archives/speech/statement-signing-commercial-space-launch-act) · [congress.gov](https://www.congress.gov/bill/98th-congress/house-bill/3942) · [faa.gov](https://www.faa.gov/sites/faa.gov/files/about/history/milestones/Commercial_Space_Industry.pdf) · [faa.gov](https://www.faa.gov/blog/cleared_for_takeoff/commercial-spaceflight-take-off) · [faa.gov](https://www.faa.gov/about/office_org/headquarters_offices/ast) · [archives.museumofflight.org](https://archives.museumofflight.org/repositories/2/resources/152) · [archives.library.rice.edu](https://archives.library.rice.edu/repositories/2/resources/509) · [archive.org](https://web.archive.org/web/20201115205713/https:/history.nasa.gov/40thmerc7/slayton.htm)</sub>
 
 ### 14 November 1984 · United States · NASA
 **Astronauts bring two stranded satellites home, and hold up a "For Sale" sign**

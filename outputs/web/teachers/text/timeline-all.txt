@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the whole timeline
-370 events, from https://www.kalinflash.com/spaceflight/
+369 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -1701,15 +1701,6 @@ Moments:
 - On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: "Gee, I thought we'd be a little higher at main engine cutoff."
 - Nobody could see the hydrogen fire burning at the back of the orbiter. The pad's water spray drenched the crew on their way out.
 People: Charles Walker, Judith Resnik, Henry Hartsfield, Michael Coats, Mike Mullane, Steven Hawley
-Threads: Opening space to everyone
-
-## 30 October 1984 | United States (Congress / Department of Transportation): The Commercial Space Launch Act lets private companies launch rockets under one license
-Page: https://www.kalinflash.com/spaceflight/1984-10-30-commercial-space-launch-act/
-In short: Two years earlier, the little Conestoga rocket had needed permission from 18 federal agencies to fly. The new law gave private launches a single licensing office, the one that still licenses commercial rockets today.
-What they wanted: President Ronald Reagan wanted private companies to build and launch their own rockets alongside NASA's space shuttle. Getting permission had been "duplicative," he said, with authority split among many agencies, so the law gave launch companies one licensing process in the Department of Transportation, run by Jennifer Dorn's Office of Commercial Space Transportation. Reagan said he hoped the new industry would make American launches stronger and more efficient, and keep the country in the lead.
-Moments:
-- Deke Slayton, one of the original Mercury Seven, became president of Space Services, the company behind Conestoga. Souvenir T-shirts from its 1982 launch read "I Survived the 1st Matagorda Space Shot."
-People: Ronald Reagan, Elizabeth Dole, Jennifer Dorn
 Threads: Opening space to everyone
 
 ## 14 November 1984 | United States (NASA): Astronauts bring two stranded satellites home, and hold up a "For Sale" sign
