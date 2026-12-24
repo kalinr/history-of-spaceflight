@@ -758,3 +758,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > more images for ya
 
 (A ninth batch, 2026-12-24: 34 edits on 17 pages, 1976 to 1982, no notes.)
+
+> more images for ya
+
+(A tenth batch, 2026-12-24: 41 edits on 22 pages, 1983 to 1987, with four notes: lead pictures for Sally Ride and Guion Bluford, "lets demote this page to tweet level" on the Commercial Space Launch Act, and "can we search for Sultan bin Salman Al Saud himself somewhere? Is that his correct name?")

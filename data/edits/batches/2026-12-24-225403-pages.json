@@ -1,0 +1,612 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-24T22:54:03.095Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/1987-09-16-ozone-montreal-protocol/",
+ "edits": [
+  {
+   "key": "1983-06-13-pioneer-10-beyond-neptune|find|wanted:pioneer-team",
+   "ev": "1983-06-13-pioneer-10-beyond-neptune",
+   "event": "Pioneer 10 passes Neptune's orbit, the first human-made object to leave the planets behind",
+   "page": "1983-06-13-pioneer-10-beyond-neptune/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:pioneer-team",
+   "was": "The Pioneer team at Ames, who applauded as the model on the wall crossed Neptune's line. NASA's pictures show them in 1972 and 1973, with Charlie Hall",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1978-A78-0077-4",
+    "https://images.nasa.gov/details/ARC-1972-A72-5621",
+    "https://images.nasa.gov/details/ARC-1973-A73-9044-2"
+   ],
+   "at": "2026-12-24T18:30:01.277Z"
+  },
+  {
+   "key": "1983-06-18-sally-ride|find|wanted:sally-ride",
+   "ev": "1983-06-18-sally-ride",
+   "event": "Sally Ride becomes the first American woman in space",
+   "page": "1983-06-18-sally-ride/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:sally-ride",
+   "was": "Sally Ride on Challenger's flight deck, or with her four crewmates",
+   "ask": "make the first one the lead",
+   "links": [
+    "https://images.nasa.gov/details/s07-31-1603",
+    "https://images.nasa.gov/details/S83-35763",
+    "https://images.nasa.gov/details/S85-41007",
+    "https://images.nasa.gov/details/S83-32568",
+    "https://images.nasa.gov/details/s83-32823",
+    "https://images.nasa.gov/details/s83-32822"
+   ],
+   "at": "2026-12-24T18:31:42.413Z"
+  },
+  {
+   "key": "1983-06-18-sally-ride|find|",
+   "ev": "1983-06-18-sally-ride",
+   "event": "Sally Ride becomes the first American woman in space",
+   "page": "1983-06-18-sally-ride/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://live.staticflickr.com/4086/5021984850_e3715280db_n.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/STS007-32-1702.jpg/250px-STS007-32-1702.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T18:32:35.019Z"
+  },
+  {
+   "key": "1983-08-30-guion-bluford|find|",
+   "ev": "1983-08-30-guion-bluford",
+   "event": "Guion Bluford becomes the first African American in space",
+   "page": "1983-08-30-guion-bluford/",
+   "f": "find",
+   "label": "Pictures found",
+   "ask": "make second one the lead",
+   "links": [
+    "https://images.nasa.gov/details/S92-48766",
+    "https://images.nasa.gov/details/s78-35290",
+    "https://images.nasa.gov/details/s84-47032",
+    "https://images.nasa.gov/details/sts053-01-034",
+    "https://images.nasa.gov/details/s90-44106"
+   ],
+   "at": "2026-12-24T18:34:44.393Z"
+  },
+  {
+   "key": "1983-09-26-petrov-false-alarm|find|",
+   "ev": "1983-09-26-petrov-false-alarm",
+   "event": "A Soviet early-warning satellite reports an American missile attack, and one officer decides it is a false alarm",
+   "page": "1983-09-26-petrov-false-alarm/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Stanislaw-jewgrafowitsch-petrow-2016.jpg"
+   ],
+   "at": "2026-12-24T18:36:34.757Z"
+  },
+  {
+   "key": "1983-09-26-soyuz-t-10-1-pad-abort|find|wanted:titov-strekalov",
+   "ev": "1983-09-26-soyuz-t-10-1-pad-abort",
+   "event": "Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad",
+   "page": "1983-09-26-soyuz-t-10-1-pad-abort/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:titov-strekalov",
+   "was": "Vladimir Titov and Gennady Strekalov, the crew the escape tower saved",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Soyuz_T-11_prime_crew_(crop).jpg",
+    "https://commons.wikimedia.org/wiki/File:1981._%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A2-3,_%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9A%D0%B8%D0%B7%D0%B8%D0%BC,_%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_T-8_Crew_Portrait.jpg",
+    "https://commons.wikimedia.org/wiki/File:STS086-367-030_-_STS-086_-_Titov_with_short-wave_radio_on_Mir_-_DPLA_-_24209ea471f13d368e70155a68e6c15c.jpg"
+   ],
+   "at": "2026-12-24T18:43:20.787Z"
+  },
+  {
+   "key": "1983-09-26-soyuz-t-10-1-pad-abort|find|",
+   "ev": "1983-09-26-soyuz-t-10-1-pad-abort",
+   "event": "Seconds before their rocket explodes, an escape tower pulls two cosmonauts off the pad",
+   "page": "1983-09-26-soyuz-t-10-1-pad-abort/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/200903230001HQ",
+    "https://images.nasa.gov/details/200903230011HQ",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_launch_pad_abort_sequence.svg"
+   ],
+   "at": "2026-12-24T18:44:12.114Z"
+  },
+  {
+   "key": "1983-11-28-spacelab-1|find|wanted:science-crew",
+   "ev": "1983-11-28-spacelab-1",
+   "event": "Spacelab 1 carries Europe's first astronaut and the first scientists from outside NASA's astronaut corps",
+   "page": "1983-11-28-spacelab-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:science-crew",
+   "was": "Ulf Merbold, Europe's first astronaut on a NASA flight, and Byron Lichtenberg at work in the lab",
+   "links": [
+    "https://images.nasa.gov/details/8440265",
+    "https://images.nasa.gov/details/S83-41190",
+    "https://images.nasa.gov/details/s09-03-075",
+    "https://images.nasa.gov/details/S83-45648"
+   ],
+   "at": "2026-12-24T18:46:12.636Z"
+  },
+  {
+   "key": "1983-11-28-spacelab-1|find|",
+   "ev": "1983-11-28-spacelab-1",
+   "event": "Spacelab 1 carries Europe's first astronaut and the first scientists from outside NASA's astronaut corps",
+   "page": "1983-11-28-spacelab-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/8438800"
+   ],
+   "at": "2026-12-24T18:55:57.620Z"
+  },
+  {
+   "key": "1984-02-07-mccandless-mmu|find|wanted:mccandless-close",
+   "ev": "1984-02-07-mccandless-mmu",
+   "event": "Bruce McCandless flies free of the shuttle on the first untethered spacewalk",
+   "page": "1984-02-07-mccandless-mmu/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mccandless-close",
+   "was": "The famous close view of McCandless in the backpack over Earth (S84-27017)",
+   "links": [
+    "https://images.nasa.gov/details/S84-27040",
+    "https://images.nasa.gov/details/s82-27594",
+    "https://images.nasa.gov/details/S84-27020",
+    "https://images.nasa.gov/details/s84-27017"
+   ],
+   "at": "2026-12-24T18:58:21.045Z"
+  },
+  {
+   "key": "1984-02-07-mccandless-mmu|find|",
+   "ev": "1984-02-07-mccandless-mmu",
+   "event": "Bruce McCandless flies free of the shuttle on the first untethered spacewalk",
+   "page": "1984-02-07-mccandless-mmu/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/STS-41-B_crew.jpg/250px-STS-41-B_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T18:58:55.931Z"
+  },
+  {
+   "key": "1984-04-03-rakesh-sharma|find|wanted:rakesh-sharma",
+   "ev": "1984-04-03-rakesh-sharma",
+   "event": "Rakesh Sharma becomes the first Indian in space",
+   "page": "1984-04-03-rakesh-sharma/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:rakesh-sharma",
+   "was": "Rakesh Sharma in training or in orbit, or Indira Gandhi on the live call with the crew",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Rakesh_Sharma_(cropped).jpg",
+    "https://commons.wikimedia.org/wiki/File:Rakesh_Sharma.jpg"
+   ],
+   "at": "2026-12-24T18:59:50.758Z"
+  },
+  {
+   "key": "1984-07-25-savitskaya-spacewalk|find|wanted:savitskaya-spacewalk",
+   "ev": "1984-07-25-savitskaya-spacewalk",
+   "event": "Svetlana Savitskaya becomes the first woman to walk in space",
+   "page": "1984-07-25-savitskaya-spacewalk/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:savitskaya-spacewalk",
+   "was": "Savitskaya in her Orlan suit with the welding tool, or with her commander Vladimir Dzhanibekov, who went out with her",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Svetlana_Savitskaya,_7_December_2018.jpg"
+   ],
+   "at": "2026-12-24T19:01:52.382Z"
+  },
+  {
+   "key": "1984-07-25-savitskaya-spacewalk|find|",
+   "ev": "1984-07-25-savitskaya-spacewalk",
+   "event": "Svetlana Savitskaya becomes the first woman to walk in space",
+   "page": "1984-07-25-savitskaya-spacewalk/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:1985_CPA_5654.jpg",
+    "https://www.flickr.com/photos/sovietspace/54727758457/in/photolist-2ro74Un-2rWrszu"
+   ],
+   "at": "2026-12-24T19:02:39.560Z"
+  },
+  {
+   "key": "1984-08-30-sts-41d-charles-walker|find|wanted:walker",
+   "ev": "1984-08-30-sts-41d-charles-walker",
+   "event": "Discovery's first flight carries the first person to fly for a private company",
+   "page": "1984-08-30-sts-41d-charles-walker/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:walker",
+   "was": "Charles Walker of McDonnell Douglas at work with his company's experiment on board",
+   "links": [
+    "https://images.nasa.gov/details/8442983",
+    "https://images.nasa.gov/details/KSC-84PC-0560",
+    "https://images.nasa.gov/details/ksc-84pc-476",
+    "https://images.nasa.gov/details/84PC-0552"
+   ],
+   "at": "2026-12-24T19:04:02.064Z"
+  },
+  {
+   "key": "page|1984-10-30-commercial-space-launch-act/|",
+   "page": "1984-10-30-commercial-space-launch-act/",
+   "f": "page",
+   "label": "Page note",
+   "ask": "lets demote this page to tweet level",
+   "at": "2026-12-24T19:29:14.738Z"
+  },
+  {
+   "key": "1984-11-14-satellite-salvage|find|wanted:for-sale",
+   "ev": "1984-11-14-satellite-salvage",
+   "event": "Astronauts bring two stranded satellites home, and hold up a \"For Sale\" sign",
+   "page": "1984-11-14-satellite-salvage/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:for-sale",
+   "was": "Dale Gardner holding the 'For Sale' sign, with Joe Allen and the captured satellite (NASA 8451228 or 8451229)",
+   "links": [
+    "https://images.nasa.gov/details/8451228",
+    "https://images.nasa.gov/details/51a-39-063"
+   ],
+   "at": "2026-12-24T21:01:42.247Z"
+  },
+  {
+   "key": "1984-11-14-satellite-salvage|find|wanted:allen-mmu",
+   "ev": "1984-11-14-satellite-salvage",
+   "event": "Astronauts bring two stranded satellites home, and hold up a \"For Sale\" sign",
+   "page": "1984-11-14-satellite-salvage/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:allen-mmu",
+   "was": "Joe Allen flying the jet backpack to the Palapa B2 satellite",
+   "links": [
+    "https://images.nasa.gov/details/8448981",
+    "https://images.nasa.gov/details/51a-41-058"
+   ],
+   "at": "2026-12-24T21:02:06.765Z"
+  },
+  {
+   "key": "1985-06-08-salyut-7-rescue|find|wanted:salyut-7-rescuers",
+   "ev": "1985-06-08-salyut-7-rescue",
+   "event": "Two cosmonauts bring a dead, frozen space station back to life",
+   "page": "1985-06-08-salyut-7-rescue/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:salyut-7-rescuers",
+   "was": "Vladimir Dzhanibekov and Viktor Savinykh, ideally inside the frozen station in their winter hats, or Savinykh with his book about the rescue",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Salyut-7_crew.jpg/120px-Salyut-7_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_T-13_Crew_Portrait.jpg"
+   ],
+   "at": "2026-12-24T21:06:47.636Z"
+  },
+  {
+   "key": "1985-06-08-salyut-7-rescue|find|wanted:salyut-7-tank",
+   "ev": "1985-06-08-salyut-7-rescue",
+   "event": "Two cosmonauts bring a dead, frozen space station back to life",
+   "page": "1985-06-08-salyut-7-rescue/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:salyut-7-tank",
+   "was": "The fuel tank from Salyut 7 that fell in Argentina when the station came down in 1991 (Steve Jurvetson's CC BY 2.0 photo shows it held by two people)",
+   "links": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/Two_meteorites_from_Argentina_%E2%80%94_one_from_the_asteroid_belt_and_one_from_a_Russian_Space_Station_%2816116906896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+   ],
+   "at": "2026-12-24T21:07:21.295Z"
+  },
+  {
+   "key": "1985-06-17-sultan-bin-salman|find|wanted:sultan",
+   "ev": "1985-06-17-sultan-bin-salman",
+   "event": "Sultan bin Salman Al Saud becomes the first Arab and first Muslim in space",
+   "page": "1985-06-17-sultan-bin-salman/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:sultan",
+   "was": "Sultan bin Salman aboard Discovery: at the window, with the crew, or reading the Quran in orbit",
+   "links": [
+    "https://images.nasa.gov/details/S85-32877",
+    "https://images.nasa.gov/details/S85-31933"
+   ],
+   "at": "2026-12-24T21:41:27.895Z"
+  },
+  {
+   "key": "1985-06-17-sultan-bin-salman|find|",
+   "ev": "1985-06-17-sultan-bin-salman",
+   "event": "Sultan bin Salman Al Saud becomes the first Arab and first Muslim in space",
+   "page": "1985-06-17-sultan-bin-salman/",
+   "f": "find",
+   "label": "Pictures found",
+   "ask": "can we search for Sultan bin Salman Al Saud himself somewhere? Is that his correct name?",
+   "links": [
+    "https://images.nasa.gov/details/S85-31266"
+   ],
+   "at": "2026-12-24T21:43:26.601Z"
+  },
+  {
+   "key": "1985-09-11-ice-comet|find|wanted:farquhar",
+   "ev": "1985-09-11-ice-comet",
+   "event": "A NASA probe flies through a comet's tail, the first visit to a comet",
+   "page": "1985-09-11-ice-comet/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:farquhar",
+   "was": "Robert Farquhar, who worked out the route",
+   "links": [
+    "https://images.nasa.gov/details/KSC-02pp1126"
+   ],
+   "at": "2026-12-24T21:43:49.338Z"
+  },
+  {
+   "key": "1985-09-11-ice-comet|find|",
+   "ev": "1985-09-11-ice-comet",
+   "event": "A NASA probe flies through a comet's tail, the first visit to a comet",
+   "page": "1985-09-11-ice-comet/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/201009100005HQ",
+    "https://images.nasa.gov/details/201009100002HQ",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/ISEE-3.gif/250px-ISEE-3.gif?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T21:44:35.663Z"
+  },
+  {
+   "key": "1985-11-26-neri-vela|find|wanted:neri-vela",
+   "ev": "1985-11-26-neri-vela",
+   "event": "Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas",
+   "page": "1985-11-26-neri-vela/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:neri-vela",
+   "was": "Rodolfo Neri Vela aboard Atlantis, ideally with the tortillas he brought",
+   "links": [
+    "https://images.nasa.gov/details/61b-21-008",
+    "https://images.nasa.gov/details/61b-s-071",
+    "https://images.nasa.gov/details/S85-43583"
+   ],
+   "at": "2026-12-24T21:46:10.714Z"
+  },
+  {
+   "key": "1985-11-26-neri-vela|find|",
+   "ev": "1985-11-26-neri-vela",
+   "event": "Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas",
+   "page": "1985-11-26-neri-vela/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:61B-10-036_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_62d009944d7895d609f767bab4614ab5.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mexico.RodolfoNeriVela.01.jpg",
+    "https://commons.wikimedia.org/wiki/File:61B-20-015_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_430f66b27beb3fe17f88fa7e53c2ad00.jpg"
+   ],
+   "at": "2026-12-24T22:02:14.250Z"
+  },
+  {
+   "key": "1986-01-24-voyager-2-uranus|find|wanted:team",
+   "ev": "1986-01-24-voyager-2-uranus",
+   "event": "Voyager 2 makes the first and only visit to Uranus",
+   "page": "1986-01-24-voyager-2-uranus/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:team",
+   "was": "The Voyager team at JPL during the Uranus encounter, days before Challenger was lost",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Ed_Stone_Voyager_30th_anniversary_award_from_Nichelle_Nichols.jpg",
+    "https://images.nasa.gov/details/NHQ201709050007",
+    "https://images.nasa.gov/details/7994970"
+   ],
+   "at": "2026-12-24T22:04:14.642Z"
+  },
+  {
+   "key": "1986-01-28-challenger|find|wanted:crew-portrait",
+   "ev": "1986-01-28-challenger",
+   "event": "Challenger breaks apart 73 seconds after launch, killing all seven aboard",
+   "page": "1986-01-28-challenger/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:crew-portrait",
+   "was": "The official STS-51L crew portrait, all seven",
+   "links": [
+    "https://images.nasa.gov/details/8781238"
+   ],
+   "at": "2026-12-24T22:05:27.231Z"
+  },
+  {
+   "key": "1986-01-28-challenger|find|wanted:mcauliffe-training",
+   "ev": "1986-01-28-challenger",
+   "event": "Challenger breaks apart 73 seconds after launch, killing all seven aboard",
+   "page": "1986-01-28-challenger/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mcauliffe-training",
+   "was": "Christa McAuliffe in training, weightless on the KC-135 or at work in class",
+   "links": [
+    "https://images.nasa.gov/details/S86-25251",
+    "https://images.nasa.gov/details/S85-41239"
+   ],
+   "at": "2026-12-24T22:21:48.298Z"
+  },
+  {
+   "key": "1986-01-28-challenger|find|wanted:mission-control",
+   "ev": "1986-01-28-challenger",
+   "event": "Challenger breaks apart 73 seconds after launch, killing all seven aboard",
+   "page": "1986-01-28-challenger/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mission-control",
+   "was": "Flight controllers in Mission Control in the moments after",
+   "links": [
+    "https://images.nasa.gov/details/61a-s-135",
+    "https://images.nasa.gov/details/S86-28889"
+   ],
+   "at": "2026-12-24T22:22:37.593Z"
+  },
+  {
+   "key": "1986-01-28-challenger|find|",
+   "ev": "1986-01-28-challenger",
+   "event": "Challenger breaks apart 73 seconds after launch, killing all seven aboard",
+   "page": "1986-01-28-challenger/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/S85-40074",
+    "https://commons.wikimedia.org/wiki/File:Scobee-fr.jpg",
+    "https://commons.wikimedia.org/wiki/File:Michael_Smith_(NASA).jpg",
+    "https://commons.wikimedia.org/wiki/File:Judith_A._Resnik,_official_portrait.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ellison_Shoji_Onizuka_(NASA).jpg",
+    "https://commons.wikimedia.org/wiki/File:Ronald_McNair_(S78-35300).jpg",
+    "https://commons.wikimedia.org/wiki/File:Gregory_Jarvis_(NASA).jpg",
+    "https://commons.wikimedia.org/wiki/File:ChristaMcAuliffe.jpg"
+   ],
+   "at": "2026-12-24T22:28:11.935Z"
+  },
+  {
+   "key": "1986-02-11-feynman-o-ring|find|wanted:feynman",
+   "ev": "1986-02-11-feynman-o-ring",
+   "event": "Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong",
+   "page": "1986-02-11-feynman-o-ring/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:feynman",
+   "was": "Feynman at the Rogers Commission hearing on 11 February 1986, with his C-clamp and glass of ice water",
+   "links": [
+    "https://images.nasa.gov/details/S86-28889"
+   ],
+   "at": "2026-12-24T22:28:53.067Z"
+  },
+  {
+   "key": "1986-02-11-feynman-o-ring|find|",
+   "ev": "1986-02-11-feynman-o-ring",
+   "event": "Richard Feynman drops a piece of O-ring into ice water and shows the world what went wrong",
+   "page": "1986-02-11-feynman-o-ring/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/S86-30504",
+    "https://commons.wikimedia.org/wiki/File:RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg",
+    "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1988.png"
+   ],
+   "at": "2026-12-24T22:29:38.317Z"
+  },
+  {
+   "key": "1986-02-20-mir|find|wanted:lucid-onufrienko-usachev",
+   "ev": "1986-02-20-mir",
+   "event": "The Soviet Union launches the core of Mir, the first modular space station",
+   "page": "1986-02-20-mir/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:lucid-onufrienko-usachev",
+   "was": "Shannon Lucid with Yuri Onufrienko and Yuri Usachev aboard Mir in 1996, who found they'd all grown up afraid of the same war",
+   "links": [
+    "https://images.nasa.gov/details/sts076-461-004",
+    "https://images.nasa.gov/details/sts076-346-012",
+    "https://images.nasa.gov/details/sts076-345-025"
+   ],
+   "at": "2026-12-24T22:32:50.698Z"
+  },
+  {
+   "key": "1986-02-20-mir|find|wanted:kizim-solovyov",
+   "ev": "1986-02-20-mir",
+   "event": "The Soviet Union launches the core of Mir, the first modular space station",
+   "page": "1986-02-20-mir/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:kizim-solovyov",
+   "was": "Leonid Kizim or Vladimir Solovyov, Mir's first crew",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:1985_CPA_5645.jpg",
+    "https://commons.wikimedia.org/wiki/File:USSR_stamp_Soyuz-T-3_1981_10k.jpg"
+   ],
+   "at": "2026-12-24T22:33:09.616Z"
+  },
+  {
+   "key": "1986-02-20-mir|find|",
+   "ev": "1986-02-20-mir",
+   "event": "The Soviet Union launches the core of Mir, the first modular space station",
+   "page": "1986-02-20-mir/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/sts063-708-095",
+    "https://images.nasa.gov/details/STS063-708-057",
+    "https://images.nasa.gov/details/STS063-712-017",
+    "https://images.nasa.gov/details/sts084-305-018",
+    "https://images.nasa.gov/details/sts071-744-017",
+    "https://images.nasa.gov/details/sts063-712-072"
+   ],
+   "at": "2026-12-24T22:34:16.616Z"
+  },
+  {
+   "key": "1986-03-14-giotto-halley|find|wanted:esoc-night",
+   "ev": "1986-03-14-giotto-halley",
+   "event": "An international fleet meets Halley's Comet, and Giotto sees its heart",
+   "page": "1986-03-14-giotto-halley/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:esoc-night",
+   "was": "ESA's control room in Darmstadt, best of all on the night of the comet, when the screens went blank",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:ESOC_Main_Control_Room_ESA193522.jpg",
+    "https://commons.wikimedia.org/wiki/File:ESOC_Control_Room_1978_ESA374965.jpg",
+    "https://commons.wikimedia.org/wiki/File:ESOC_control_room_ESA272863.jpg"
+   ],
+   "at": "2026-12-24T22:35:08.797Z"
+  },
+  {
+   "key": "1986-03-14-giotto-halley|find|wanted:fleet",
+   "ev": "1986-03-14-giotto-halley",
+   "event": "An international fleet meets Halley's Comet, and Giotto sees its heart",
+   "page": "1986-03-14-giotto-halley/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:fleet",
+   "was": "Giotto itself, and the rest of the 'Halley Armada' (Vega 1 and 2, Suisei, Sakigake)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Giotto_Whipple_shield_ESA239195.jpg"
+   ],
+   "at": "2026-12-24T22:35:43.548Z"
+  },
+  {
+   "key": "1987-09-16-ozone-montreal-protocol|find|wanted:jonathan-shanklin",
+   "ev": "1987-09-16-ozone-montreal-protocol",
+   "event": "With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it",
+   "page": "1987-09-16-ozone-montreal-protocol/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:jonathan-shanklin",
+   "was": "Jonathan Shanklin, one of the three who found the hole",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Jonathan_Shanklin.jpg"
+   ],
+   "at": "2026-12-24T22:36:20.484Z"
+  },
+  {
+   "key": "1987-09-16-ozone-montreal-protocol|find|wanted:susan-solomon",
+   "ev": "1987-09-16-ozone-montreal-protocol",
+   "event": "With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it",
+   "page": "1987-09-16-ozone-montreal-protocol/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:susan-solomon",
+   "was": "Susan Solomon, who led expeditions to Antarctica to find out what was causing it",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Susan_Solomon-Desk_With_Globe_B.jpg"
+   ],
+   "at": "2026-12-24T22:36:34.992Z"
+  },
+  {
+   "key": "1987-09-16-ozone-montreal-protocol|find|",
+   "ev": "1987-09-16-ozone-montreal-protocol",
+   "event": "With satellites mapping a hole in the ozone layer, the world agrees to phase out the chemicals behind it",
+   "page": "1987-09-16-ozone-montreal-protocol/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_About_the_Montreal_Protocol_in_Kigali_(30319892895).jpg"
+   ],
+   "at": "2026-12-24T22:53:59.131Z"
+  }
+ ]
+}

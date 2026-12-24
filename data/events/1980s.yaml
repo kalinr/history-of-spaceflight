@@ -1691,7 +1691,16 @@
       subject: people
       wanted: The Pioneer team at Ames, who applauded as the model on the wall crossed Neptune's line. NASA's pictures show them in 1972 and 1973, with Charlie Hall
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%20Hall ; Commons: https://commons.wikimedia.org/w/index.php?search=Charles+Hall+Pioneer&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/ARC-1973-A73-9044-2/ARC-1973-A73-9044-2~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1973-A73-9044-2
+      credit: NASA/Lee Jones
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Charlie Hall, center, who ran the Pioneer project, leads one of his stand-up meetings at NASA Ames, two weeks before Pioneer 10 reached Jupiter. 21 November 1973.
+      note: Kalin's pick, from edit mode (nasa:ARC-1973-A73-9044-2).
+      selected: true
     - ref: flickr:zivilisationen_de/40500725642
       type: image
       subject: craft
@@ -1704,6 +1713,32 @@
       height: 549
       caption: Pioneer 10 between the stars, as a computer artist imagined it.
       note: Kalin's pick, from edit mode. Linked under the Jupiter flyby, but it shows Pioneer 10 after it left the planets.
+      selected: true
+    - ref: nasa:ARC-1972-A72-5621
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1972-A72-5621/ARC-1972-A72-5621~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1972-A72-5621
+      credit: NASA/Art Melliar
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Hans Mark, Charlie Hall and Clarence Syvertson of NASA Ames with a copy of the plaque Pioneer 10 carries, a message to anyone who finds it. September 1972.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ARC-1978-A78-0077-4
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1978-A78-0077-4/ARC-1978-A78-0077-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1978-A78-0077-4
+      credit: Joseph and Donna Roizen, Telegen, via NASA Ames
+      license: unknown
+      license_note: NASA's library credits the photographs to the Roizens, so their terms are unclear; settle before the book
+      width: 3072
+      height: 2048
+      caption: Charlie Hall flashes a V sign during the Jupiter encounters. He joked that the Pioneers got more than 51,000 miles to the gallon. 1973 or 1974.
+      note: Kalin's pick, from edit mode. Also on Pioneer 10's Jupiter page.
       selected: true
 
 - id: 1983-06-18-sally-ride
@@ -1761,7 +1796,6 @@
       width: 3912
       height: 3912
       caption: "Challenger over the clouds, photographed from a German satellite the crew had released: the first full picture of a shuttle in orbit. June 1983."
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:S83-35702
@@ -1795,7 +1829,108 @@
       subject: people
       wanted: Sally Ride on Challenger's flight deck, or with her four crewmates
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Sally%20Ride%20STS-7"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s07-31-1603/s07-31-1603~orig.jpg
+      source_page: https://images.nasa.gov/details/s07-31-1603
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5754
+      height: 3744
+      caption: Sally Ride aboard Challenger. June 1983.
+      note: Kalin's pick, from edit mode (nasa:s07-31-1603).
+      hero: true
+      selected: true
+    - ref: nasa:S83-35763
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S83-35763/S83-35763~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-35763
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5761
+      height: 3740
+      caption: Sally Ride on Challenger's flight deck, headset in hand. June 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: flickr:sdasmarchives/5021984850
+      type: image
+      subject: people
+      url: https://live.staticflickr.com/4086/5021984850_e3715280db_z.jpg
+      source_page: https://www.flickr.com/photos/sdasmarchives/5021984850/
+      credit: San Diego Air and Space Museum Archives
+      license: no-known-restrictions
+      license_note: "Flickr Commons: no known copyright restrictions"
+      width: 575
+      height: 383
+      caption: Sally Ride at work in her flight suit, trailing a headset cord. 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:STS007-32-1702.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5a/STS007-32-1702.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS007-32-1702.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3834
+      height: 3834
+      caption: Challenger over the edge of the Earth, seen from the satellite the crew had let go. They caught it again with the robot arm. 22 June 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S85-41007
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-41007/S85-41007~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-41007
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3756
+      height: 5706
+      caption: Sally Ride takes a break from training in Houston. May 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S83-32568
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S83-32568/S83-32568~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-32568
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3771
+      height: 5755
+      caption: Sally Ride straps in for a simulated flight, with help from suit technician Troy Stewart. 23 May 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s83-32823
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s83-32823/s83-32823~orig.jpg
+      source_page: https://images.nasa.gov/details/s83-32823
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4433
+      height: 3281
+      caption: Sally Ride and John Fabian at a mission test at Kennedy Space Center, three weeks before launch. 26 May 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s83-32822
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s83-32822/s83-32822~orig.jpg
+      source_page: https://images.nasa.gov/details/s83-32822
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8060
+      height: 6158
+      caption: Sally Ride with Anna Fisher, another of the first six women NASA picked as astronauts, at Kennedy Space Center. May 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1983-08-30-guion-bluford
   date: 1983-08-30
@@ -1846,7 +1981,6 @@
       width: 4523
       height: 4523
       caption: STS-8 lifts off in the dark, the first night launch of a shuttle, carrying Guion Bluford. 30 August 1983.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:s83-39513
@@ -1875,6 +2009,86 @@
       caption: Mission Control during the STS-8 launch. 30 August 1983.
       note: Team shot
       picked_by: claude
+      selected: true
+    - ref: nasa:s78-35290
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s78-35290/s78-35290~orig.jpg
+      source_page: https://images.nasa.gov/details/s78-35290
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3655
+      height: 4697
+      caption: Guion Bluford as a new astronaut candidate, in his 1978 portrait.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: nasa:S08-13-0361
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S08-13-0361/S08-13-0361~orig.jpg
+      source_page: https://images.nasa.gov/details/S08-13-0361
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 2679
+      caption: Guion Bluford on the treadmill aboard Challenger, helping Dr. William Thornton with a medical test. August or September 1983.
+      note: Claude's find, to go with Kalin's picks. It's the only one here from the 1983 flight.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s84-47032
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s84-47032/s84-47032~orig.jpg
+      source_page: https://images.nasa.gov/details/s84-47032
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4644
+      height: 2964
+      caption: Guion Bluford, center, with crewmates Reinhard Furrer, Wubbo Ockels, Bonnie Dunbar and Ernst Messerschmid in Germany, getting ready for his second flight. December 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s90-44106
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s90-44106/s90-44106~orig.jpg
+      source_page: https://images.nasa.gov/details/s90-44106
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2830
+      height: 4311
+      caption: Guion Bluford, half into a spacesuit, about to rehearse a spacewalk underwater for his third flight. 1990.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts053-01-034
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts053-01-034/sts053-01-034~orig.jpg
+      source_page: https://images.nasa.gov/details/sts053-01-034
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4348
+      height: 2856
+      caption: Guion Bluford photographs the Earth from Discovery on his fourth and last flight. December 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S92-48766
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S92-48766/S92-48766~orig.jpg
+      source_page: https://images.nasa.gov/details/S92-48766
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6625
+      height: 8281
+      caption: Guion Bluford before his last flight. October 1992.
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1983-09-26-petrov-false-alarm
@@ -1944,7 +2158,17 @@
       subject: people
       wanted: Stanislav Petrov, the Serpukhov-15 bunker, an Oko satellite
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Stanislav+Petrov+memorial&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/67/Stanislaw-jewgrafowitsch-petrow-2016.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Stanislaw-jewgrafowitsch-petrow-2016.jpg
+      credit: Queery-54
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 581
+      height: 636
+      caption: Stanislav Petrov in the kitchen of his apartment in Fryazino, near Moscow. July 2016.
+      note: Kalin's pick, from edit mode (commons:Stanislaw-jewgrafowitsch-petrow-2016.jpg).
+      hero: true
+      selected: true
     - ref: commons:2023 Warszawa Ogród Sprawiedliwych, Stanisław Jewgrafowicz Pietrow.jpg
       type: image
       subject: place
@@ -1956,7 +2180,6 @@
       width: 5354
       height: 4016
       caption: Petrov's memorial stone in Warsaw's Garden of the Righteous, 2023, honoring his judgment in 1983.
-      hero: true
       picked_by: claude
       selected: true
 
@@ -2060,7 +2283,95 @@
       subject: people
       wanted: Vladimir Titov and Gennady Strekalov, the crew the escape tower saved
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Gennady+Strekalov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Vladimir+Titov+cosmonaut&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Soyuz_T-10-1_Crew_Portrait_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_T-10-1_Crew_Portrait_(cropped).jpg
+      credit: "Montage : Erick Soares3 STS086-371-015 and Strekalov: NASA"
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-zero, Cc-zero"
+      width: 698
+      height: 590
+      caption: Vladimir Titov, left, and Gennady Strekalov, the two men the escape tower saved, in photos from the 1990s.
+      note: Claude's find, in place of a three-man version of the same picture (Soyuz T-8), which adds a cosmonaut who wasn't there (commons:Soyuz T-10-1 Crew Portrait (cropped).jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz T-11 prime crew (crop).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Soyuz_T-11_prime_crew_%28crop%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_T-11_prime_crew_(crop).jpg
+      credit: Indian Air Force ( GODL-India )
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 1864
+      height: 933
+      caption: Gennady Strekalov, right, was back on a rocket six months later, with Rakesh Sharma and Yury Malyshev. 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:1981. Союз Т-3, Макаров, Кизим, Стрекалов.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/1981._%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A2-3%2C_%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2%2C_%D0%9A%D0%B8%D0%B7%D0%B8%D0%BC%2C_%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1981._%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A2-3,_%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9A%D0%B8%D0%B7%D0%B8%D0%BC,_%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 2581
+      height: 1847
+      caption: Gennady Strekalov, at the back, with Oleg Makarov and Leonid Kizim on a stamp for his first flight, Soyuz T-3. 1981.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:STS086-367-030 - STS-086 - Titov with short-wave radio on Mir - DPLA - 24209ea471f13d368e70155a68e6c15c.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b1/STS086-367-030_-_STS-086_-_Titov_with_short-wave_radio_on_Mir_-_DPLA_-_24209ea471f13d368e70155a68e6c15c.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS086-367-030_-_STS-086_-_Titov_with_short-wave_radio_on_Mir_-_DPLA_-_24209ea471f13d368e70155a68e6c15c.jpg
+      credit: NASA / National Archives
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-US, PD-USGov-NASA"
+      width: 3568
+      height: 2245
+      caption: Vladimir Titov on the radio aboard Mir, 14 years after the fire on the pad. 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soyuz launch pad abort sequence.svg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/Soyuz_launch_pad_abort_sequence.svg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_launch_pad_abort_sequence.svg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 435
+      height: 452
+      caption: "How the escape works: the tower pulls the nose of the rocket away, the crew's capsule drops out, and it comes down on its parachute."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:200903230001HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/200903230001HQ/200903230001HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200903230001HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3985
+      height: 2440
+      caption: Russian engineers get a Soyuz escape tower ready at Baikonur. March 2009.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:200903230011HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/200903230011HQ/200903230011HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200903230011HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4142
+      height: 2766
+      caption: The same escape tower goes onto its Soyuz. March 2009.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1983-11-28-spacelab-1
   date: 1983-11-28
@@ -2152,7 +2463,68 @@
       subject: people
       wanted: Ulf Merbold, Europe's first astronaut on a NASA flight, and Byron Lichtenberg at work in the lab
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-9%20Merbold"
-      selected: false
+      url: https://images-assets.nasa.gov/image/8440265/8440265~orig.jpg
+      source_page: https://images.nasa.gov/details/8440265
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1988
+      caption: "Inside Spacelab, from left: Robert Parker, Byron Lichtenberg, Owen Garriott and Ulf Merbold. 1983."
+      note: Kalin's pick, from edit mode (nasa:8440265).
+      selected: true
+    - ref: nasa:s09-03-075
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s09-03-075/s09-03-075~orig.jpg
+      source_page: https://images.nasa.gov/details/s09-03-075
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo in NASA's library, not copyrighted in the US; it names ESA only as the agency Merbold flew for
+      width: 4041
+      height: 2660
+      caption: "A meal aboard Columbia: Ulf Merbold, right side up, and commander John Young, upside down. 1983."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S83-41190
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S83-41190/S83-41190~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-41190
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo in NASA's library, not copyrighted in the US; it names ESA only as the agency Merbold flew for
+      width: 3729
+      height: 2466
+      caption: Ulf Merbold in training in Houston. September 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S83-45648
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S83-45648/S83-45648~orig.jpg
+      source_page: https://images.nasa.gov/details/S83-45648
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4142
+      height: 4142
+      caption: "Back on Earth after ten days: John Young leads the crew down the stairs at Edwards Air Force Base. 8 December 1983."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:8438800
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/8438800/8438800~orig.jpg
+      source_page: https://images.nasa.gov/details/8438800
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2340
+      height: 2953
+      caption: A double exposure shows Spacelab inside Columbia's cargo bay, as if the doors were glass. 1983.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1984-01-25-reagan-space-station
   date: 1984-01-25
@@ -2307,7 +2679,68 @@
       subject: people
       wanted: The famous close view of McCandless in the backpack over Earth (S84-27017)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=McCandless%20MMU"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s84-27017/s84-27017~orig.jpg
+      source_page: https://images.nasa.gov/details/s84-27017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6852
+      height: 6904
+      caption: Bruce McCandless flies free, held by nothing but his jet backpack. 7 February 1984.
+      note: Kalin's pick, from edit mode (nasa:s84-27017).
+      selected: true
+    - ref: nasa:S84-27040
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S84-27040/S84-27040~orig.jpg
+      source_page: https://images.nasa.gov/details/S84-27040
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5000
+      height: 5000
+      caption: Bruce McCandless rides the end of Challenger's robot arm on the same spacewalk. 7 February 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S84-27020
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S84-27020/S84-27020~orig.jpg
+      source_page: https://images.nasa.gov/details/S84-27020
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3766
+      height: 5720
+      caption: "What Bruce McCandless saw: Challenger from 50 to 60 meters away, through the camera on his helmet. 7 February 1984."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s82-27594
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s82-27594/s82-27594~orig.jpg
+      source_page: https://images.nasa.gov/details/s82-27594
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4353
+      height: 2839
+      caption: Bruce McCandless shows off the spacesuit and jet backpack in Houston, two years before the flight. February 1982.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:STS-41-B crew.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f2/STS-41-B_crew.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:STS-41-B_crew.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2511
+      height: 3000
+      caption: "The crew: seated, Vance Brand and Robert Gibson; standing, Robert Stewart, Ronald McNair and Bruce McCandless. 1983."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1984-03-01-landsat-5
   date: 1984-03-01
@@ -2449,7 +2882,6 @@
       width: 3024
       height: 2016
       caption: The Soyuz T-10 capsule that brought Rakesh Sharma home, now at the Nehru Planetarium in New Delhi.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Soyuz-T-10-3.JPG
@@ -2483,7 +2915,30 @@
       subject: people
       wanted: Rakesh Sharma in training or in orbit, or Indira Gandhi on the live call with the crew
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Rakesh_Sharma ; Press Information Bureau of India archive"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Soyuz_T-11_prime_crew_%28crop%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_T-11_prime_crew_(crop).jpg
+      credit: Indian Air Force ( GODL-India )
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 1864
+      height: 933
+      caption: Rakesh Sharma, left, with his crewmates Yury Malyshev and Gennady Strekalov. 1984.
+      note: Kalin's pick, from edit mode, as the wider photo his link was cropped from (commons:Soyuz T-11 prime crew (crop).jpg).
+      hero: true
+      selected: true
+    - ref: commons:Rakesh Sharma.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Rakesh_Sharma.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Rakesh_Sharma.jpg
+      credit: Subhav Sharma
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 569
+      height: 807
+      caption: Rakesh Sharma in his Indian Air Force uniform.
+      note: Kalin's pick, from edit mode. Commons has it as the uploader's own work; the date isn't given. Check before the book.
+      selected: true
 
 - id: 1984-04-11-solar-max-repair
   date: 1984-04-11
@@ -2637,7 +3092,29 @@
       subject: people
       wanted: Savitskaya in her Orlan suit with the welding tool, or with her commander Vladimir Dzhanibekov, who went out with her
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Savitskaya&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Svetlana_Savitskaya"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3a/1985_CPA_5654.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1985_CPA_5654.jpg
+      credit: "Нет данных:"
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 463
+      height: 211
+      caption: "A 1985 stamp marks the first time a woman cosmonaut went out into open space: Svetlana Savitskaya, center, with Vladimir Dzhanibekov, who went out with her, and Igor Volk."
+      note: Kalin's pick, from edit mode (commons:1985 CPA 5654.jpg).
+      selected: true
+    - ref: commons:Svetlana Savitskaya, 7 December 2018.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Svetlana_Savitskaya%2C_7_December_2018.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Svetlana_Savitskaya,_7_December_2018.jpg
+      credit: Kremlin.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 578
+      height: 743
+      caption: Svetlana Savitskaya at a Kremlin reception, wearing her two hero's stars. 7 December 2018.
+      note: Kalin's pick, from edit mode. Also on the page about her first flight.
+      selected: true
 
 - id: 1984-08-30-sts-41d-charles-walker
   date: 1984-08-30
@@ -2720,7 +3197,69 @@
       subject: people
       wanted: Charles Walker of McDonnell Douglas at work with his company's experiment on board
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-41D%20Walker"
-      selected: false
+      url: https://images-assets.nasa.gov/image/41d-06-0013/41d-06-0013~orig.jpg
+      source_page: https://images.nasa.gov/details/41d-06-0013
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2616
+      height: 3973
+      caption: Charles Walker at work aboard Discovery on his company's experiment, which used electricity to separate biological materials. September 1984.
+      note: Claude's find, for a shot on Kalin's list (nasa:41d-06-0013).
+      picked_by: claude
+      selected: true
+    - ref: nasa:8442983
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8442983/8442983~orig.jpg
+      source_page: https://images.nasa.gov/details/8442983
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2329
+      caption: "The crew: seated, Mike Mullane, Steven Hawley, Henry Hartsfield and Michael Coats; standing, Charles Walker and Judith Resnik. 1984."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-84PC-0560
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-84PC-0560/KSC-84PC-0560~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-84PC-0560
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2400
+      caption: Michael Coats, Charles Walker, Steven Hawley, Judith Resnik, Mike Mullane and Henry Hartsfield in front of the launch pad. 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ksc-84pc-476
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ksc-84pc-476/ksc-84pc-476~orig.jpg
+      source_page: https://images.nasa.gov/details/ksc-84pc-476
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2951
+      height: 4599
+      caption: Discovery at sunset, the evening before its first launch. 29 August 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:84PC-0552
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/84PC-0552/84PC-0552~orig.jpg
+      source_page: https://images.nasa.gov/details/84PC-0552
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1834
+      height: 3000
+      caption: "Discovery's cargo bay, packed for the flight: three satellites under the folded solar array Judith Resnik would unfurl. August 1984."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1984-10-05-marc-garneau
   date: 1984-10-05
@@ -2781,7 +3320,7 @@
   people: [Ronald Reagan, Elizabeth Dole, Jennifer Dorn]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 4
+  tier: 1
   teaser: >-
     Two years earlier, the little Conestoga rocket had needed permission from 18 federal
     agencies to fly. The new law gave private launches a single licensing office, the one
@@ -2882,7 +3421,6 @@
       width: 3000
       height: 2455
       caption: "The STS-51A emblem: Discovery as a soaring eagle. 1984."
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:for-sale
@@ -2890,13 +3428,62 @@
       subject: people
       wanted: Dale Gardner holding the 'For Sale' sign, with Joe Allen and the captured satellite (NASA 8451228 or 8451229)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-51A%20For%20Sale"
-      selected: false
+      url: https://images-assets.nasa.gov/image/8451228/8451228~orig.jpg
+      source_page: https://images.nasa.gov/details/8451228
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1965
+      caption: Dale Gardner offers two used satellites for sale. Joe Allen is reflected in his visor. 14 November 1984.
+      note: Kalin's pick, from edit mode (nasa:8451228).
+      hero: true
+      selected: true
     - ref: wanted:allen-mmu
       type: image
       subject: people
       wanted: Joe Allen flying the jet backpack to the Palapa B2 satellite
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=51A%20Allen&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Palapa%20B-2%20Allen&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Joseph+P.+Allen+astronaut&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: nasa:51a-39-063
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/51a-39-063/51a-39-063~orig.jpg
+      source_page: https://images.nasa.gov/details/51a-39-063
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5142
+      height: 5446
+      caption: Dale Gardner, left, with the sign, and Joe Allen on the end of the robot arm, above the captured Westar 6. 14 November 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:51a-41-058
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/51a-41-058/51a-41-058~orig.jpg
+      source_page: https://images.nasa.gov/details/51a-41-058
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3906
+      height: 3939
+      caption: Joe Allen holds up one end of the Palapa B2 satellite while Dale Gardner clamps it into place. 12 November 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:8448981
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8448981/8448981~orig.jpg
+      source_page: https://images.nasa.gov/details/8448981
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1940
+      caption: "The crew with a bald eagle, like the one on their patch: Dale Gardner, David Walker, Anna Fisher and Joe Allen, with Frederick Hauck seated. 1984."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1985-06-08-salyut-7-rescue
   date: 1985-06-08
@@ -2952,7 +3539,6 @@
       height: 1980
       caption: A model of Salyut 7 with a Soyuz docked at the front and a Progress cargo ship at the back, outside a pavilion at Moscow's exhibition of economic achievements, three months after the rescue. September 1985.
       note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Model of a Soyuz spacecraft, 1985.JPEG
@@ -2973,13 +3559,45 @@
       subject: people
       wanted: Vladimir Dzhanibekov and Viktor Savinykh, ideally inside the frozen station in their winter hats, or Savinykh with his book about the rescue
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Dzhanibekov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-13"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Salyut-7_crew.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Salyut-7_crew.jpg
+      credit: Espace Lollini
+      license: unknown
+      license_note: "Commons and Flickr: marked public domain by the person who posted it (Espace Lollini), who doesn't say who took it"
+      width: 884
+      height: 591
+      caption: Viktor Savinykh, left, and Vladimir Dzhanibekov aboard Salyut 7. 1985.
+      note: Kalin's pick, from edit mode (commons:Salyut-7 crew.jpg).
+      hero: true
+      selected: true
     - ref: wanted:salyut-7-tank
       type: image
-      subject: craft
+      subject: people
       wanted: The fuel tank from Salyut 7 that fell in Argentina when the station came down in 1991 (Steve Jurvetson's CC BY 2.0 photo shows it held by two people)
       where: "Commons: https://commons.wikimedia.org/wiki/File:Two_meteorites_from_Argentina_%E2%80%94_one_from_the_asteroid_belt_and_one_from_a_Russian_Space_Station_(16116906896).jpg"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Two_meteorites_from_Argentina_%E2%80%94_one_from_the_asteroid_belt_and_one_from_a_Russian_Space_Station_%2816116906896%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Two_meteorites_from_Argentina_%E2%80%94_one_from_the_asteroid_belt_and_one_from_a_Russian_Space_Station_(16116906896).jpg
+      credit: Steve Jurvetson from Los Altos, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4352
+      height: 3456
+      caption: "Two things that fell on Argentina from space: a meteorite, and, on the right, a fuel tank from Salyut 7, which came down in 1991. Photographed in 2014."
+      note: Kalin's pick, from edit mode (commons:Two meteorites from Argentina — one from the asteroid belt and one from a Russian Space Station (16116906896).jpg).
+      selected: true
+    - ref: commons:Soyuz T-13 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Soyuz_T-13_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_T-13_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Dzhanibekov: Пресс-служба Президента Российской Федерации Savinykh: Svklimkin"
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 880
+      height: 810
+      caption: Vladimir Dzhanibekov, left, and Viktor Savinykh, decades after the rescue.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1985-06-11-vega-balloons
   date: 1985-06-11
@@ -3064,7 +3682,6 @@
       width: 4092
       height: 4104
       caption: Discovery lifts off on 17 June 1985 with seven people from three countries, among them Sultan bin Salman.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:51G-32-074 - STS-51G - Morelos-A deploys from the payload bay - DPLA - 4e63f14ca63a1525a5cdd46c930ed2c6.jpg
@@ -3111,7 +3728,72 @@
       subject: people
       wanted: "Sultan bin Salman aboard Discovery: at the window, with the crew, or reading the Quran in orbit"
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=51-G%20Al-Saud"
-      selected: false
+      url: https://images-assets.nasa.gov/image/51g-04-010/51g-04-010~orig.jpg
+      source_page: https://images.nasa.gov/details/51g-04-010
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5616
+      height: 3892
+      caption: "Sultan bin Salman takes notes aboard Discovery, beside a sign from home: \"Welcome to Riyadh.\" June 1985."
+      note: Claude's find, since Kalin asked for a picture of Sultan bin Salman himself (nasa:51g-04-010).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:51g-21-011
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/51g-21-011/51g-21-011~orig.jpg
+      source_page: https://images.nasa.gov/details/51g-21-011
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4224
+      height: 2794
+      caption: "All seven in orbit: in back, Sultan bin Salman, Steven Nagel, John Fabian and Patrick Baudry; in front, John Creighton, Shannon Lucid and Daniel Brandenstein. June 1985."
+      note: Claude's find, since Kalin asked for a picture of Sultan bin Salman himself.
+      picked_by: claude
+      selected: true
+    - ref: nasa:s85-33318
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s85-33318/s85-33318~orig.jpg
+      source_page: https://images.nasa.gov/details/s85-33318
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Sultan bin Salman with the American and Saudi flags. 1985.
+      note: Claude's find, since Kalin asked for a picture of Sultan bin Salman himself.
+      picked_by: claude
+      selected: true
+    - ref: nasa:S85-31933
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-31933/S85-31933~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-31933
+      credit: NASA/Otis Imboden, National Geographic
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5658
+      height: 3766
+      caption: Sultan bin Salman, right, training in Houston with Steven Nagel, left, and Daniel Brandenstein and John Creighton up front. May 1985.
+      note: Kalin's pick, from edit mode. Taken by a National Geographic photographer, though NASA's library credits it to NASA. Check before the book.
+      selected: true
+    - ref: nasa:S85-32877
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-32877/S85-32877~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-32877
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5448
+      height: 4358
+      caption: The crew a month before launch. Sultan bin Salman stands second from right, beside Patrick Baudry of France. 20 May 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1985-09-11-ice-comet
   date: 1985-09-11
@@ -3157,7 +3839,16 @@
       subject: people
       wanted: Robert Farquhar, who worked out the route
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Farquhar"
-      selected: false
+      url: https://images-assets.nasa.gov/image/201009100005HQ/201009100005HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201009100005HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3732
+      height: 2568
+      caption: Robert Farquhar, facing the camera, talks with NASA's James Green at a celebration of 25 years of comet visits. 10 September 2010.
+      note: Kalin's pick, from edit mode (nasa:201009100005HQ).
+      selected: true
     - ref: commons:ISEE-C (ISEE 3) in dynamic test chamber.jpg
       type: image
       subject: craft
@@ -3211,6 +3902,45 @@
       height: 3352
       caption: The same comet back in Earth's sky in September 2018.
       picked_by: claude
+      selected: true
+    - ref: commons:ISEE-3.gif
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9e/ISEE-3.gif
+      source_page: https://commons.wikimedia.org/wiki/File:ISEE-3.gif
+      credit: Unknown author Unknown author
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 523
+      height: 666
+      caption: ICE on its way to comet Giacobini-Zinner, as an artist pictured it.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:201009100002HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201009100002HQ/201009100002HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201009100002HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2571
+      height: 2640
+      caption: Astronomer Anita Cochran speaks at the same celebration. 10 September 2010.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-02pp1126
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-02pp1126/KSC-02pp1126~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-02pp1126
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo in NASA's library, not copyrighted in the US; it names Boeing only as the rocket's maker
+      width: 1988
+      height: 3000
+      caption: CONTOUR, a later mission of Robert Farquhar's meant to visit at least two comets, lifts off. It was lost six weeks later. 3 July 2002.
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1985-11-21-vasyutin-illness
@@ -3284,7 +4014,6 @@
       width: 4482
       height: 4476
       caption: Atlantis climbs into the night sky on 26 November 1985 with Rodolfo Neri Vela and six crewmates.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:61B-39-018 - STS-61B - MORELOS satellite deploys from payload bay of Atlantis - DPLA - 5156ad02dd7d7cbf48e4a1ac2428f3a2.jpg
@@ -3331,7 +4060,96 @@
       subject: people
       wanted: Rodolfo Neri Vela aboard Atlantis, ideally with the tortillas he brought
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=61-B%20Neri"
-      selected: false
+      url: https://images-assets.nasa.gov/image/61b-005-021/61b-005-021~orig.jpg
+      source_page: https://images.nasa.gov/details/61b-005-021
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4266
+      height: 2800
+      caption: Rodolfo Neri Vela sets up one of Mexico's experiments aboard Atlantis. 1985.
+      note: Claude's find, for a shot on Kalin's list (nasa:61b-005-021).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:61b-21-008
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/61b-21-008/61b-21-008~orig.jpg
+      source_page: https://images.nasa.gov/details/61b-21-008
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4316
+      height: 2800
+      caption: Seven people on one flight deck, through a fish-eye lens. Rodolfo Neri Vela is at the right in the back row, and Charles Walker at the left in front. 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:61B-20-015 - STS-61B - STS-61B crew activities - DPLA - 430f66b27beb3fe17f88fa7e53c2ad00.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3e/61B-20-015_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_430f66b27beb3fe17f88fa7e53c2ad00.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:61B-20-015_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_430f66b27beb3fe17f88fa7e53c2ad00.jpg
+      credit: NASA / National Archives
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-US, PD-USGov-NASA"
+      width: 3568
+      height: 2245
+      caption: Rodolfo Neri Vela reads on Atlantis's lower deck while Charles Walker, in back, works at his company's machine. 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:61B-10-036 - STS-61B - STS-61B crew activities - DPLA - 62d009944d7895d609f767bab4614ab5.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fe/61B-10-036_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_62d009944d7895d609f767bab4614ab5.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:61B-10-036_-_STS-61B_-_STS-61B_crew_activities_-_DPLA_-_62d009944d7895d609f767bab4614ab5.jpg
+      credit: NASA / National Archives
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-US, PD-USGov-NASA"
+      width: 3568
+      height: 2245
+      caption: Rodolfo Neri Vela floats feet first in front of an American flag. 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Mexico.RodolfoNeriVela.01.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/90/Mexico.RodolfoNeriVela.01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mexico.RodolfoNeriVela.01.jpg
+      credit: National Aeronautics and Space Administration (NASA)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1714
+      height: 2329
+      caption: Rodolfo Neri Vela with the flag of Mexico.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S85-43583
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-43583/S85-43583~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-43583
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3952
+      height: 2586
+      caption: The crew practices getting out of the shuttle in an emergency. October 1985.
+      note: Kalin's pick, from edit mode. NASA doesn't name the people in it.
+      selected: true
+    - ref: nasa:61b-s-071
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/61b-s-071/61b-s-071~orig.jpg
+      source_page: https://images.nasa.gov/details/61b-s-071
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3714
+      height: 3742
+      caption: "Home again: Brewster Shaw leads the crew down the steps, with Rodolfo Neri Vela last, at the top. 3 December 1985."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1986-01-12-chang-diaz
   date: 1986-01-12
@@ -3454,7 +4272,43 @@
       subject: people
       wanted: The Voyager team at JPL during the Uranus encounter, days before Challenger was lost
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Edward+Stone&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Ed%20Stone%20Voyager&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%202%20Uranus%20encounter&page=1&media=image&yearStart=1920&yearEnd=2030"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/37/Edward_Stone_speaks_to_reporters_during_Voyager_new_conference_in_1986.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Edward_Stone_speaks_to_reporters_during_Voyager_new_conference_in_1986.jpg
+      credit: NASA/JPL-Caltech
+      license: Attribution
+      license_note: "Commons: attribution only; JPL lets anyone use its pictures with credit"
+      width: 1280
+      height: 850
+      caption: Ed Stone, left, who led Voyager's science, with reporters at a news conference on what it found at Uranus. 1986.
+      note: Claude's find, for a shot on Kalin's list (commons:Edward Stone speaks to reporters during Voyager new conference in 1986.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Ed Stone Voyager 30th anniversary award from Nichelle Nichols.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/86/Ed_Stone_Voyager_30th_anniversary_award_from_Nichelle_Nichols.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ed_Stone_Voyager_30th_anniversary_award_from_Nichelle_Nichols.jpg
+      credit: NASA/JPL
+      license: Attribution
+      license_note: "Commons: attribution only; JPL lets anyone use its pictures with credit"
+      width: 507
+      height: 421
+      caption: Nichelle Nichols, Lieutenant Uhura of Star Trek, gives Ed Stone an award for 30 years with Voyager. 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ201709050007
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201709050007/NHQ201709050007~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201709050007
+      credit: NASA/Aubrey Gemignani
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3569
+      height: 5157
+      caption: Ed Stone, still Voyager's chief scientist, 40 years after launch. 5 September 2017.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1986-01-28-challenger
   date: 1986-01-28
@@ -3646,31 +4500,201 @@
       subject: people
       wanted: The official STS-51L crew portrait, all seven
       where: NASA Images, search "STS-51L crew portrait" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/S85-44253/S85-44253~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-44253
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3869
+      height: 3095
+      caption: "The crew: in front, Michael Smith, Dick Scobee and Ronald McNair; in back, Ellison Onizuka, Christa McAuliffe, Gregory Jarvis and Judith Resnik. November 1985."
+      note: Claude's find, for a shot on Kalin's list (nasa:S85-44253).
+      picked_by: claude
+      selected: true
     - ref: wanted:mcauliffe-training
       type: image
       subject: people
       wanted: Christa McAuliffe in training, weightless on the KC-135 or at work in class
       where: "NASA Images, search \"McAuliffe\" (NASA, public domain): https://images.nasa.gov/search?q=McAuliffe&page=1&media=image,video,audio&yearStart=1920&yearEnd=2026"
+      url: https://images-assets.nasa.gov/image/S86-25251/S86-25251~orig.jpg
+      source_page: https://images.nasa.gov/details/S86-25251
+      credit: NASA/Keith Meyers, The New York Times
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2614
+      height: 3979
+      caption: Christa McAuliffe catches her breath after a day of training. January 1986.
+      note: Kalin's pick, from edit mode. Taken by a New York Times photographer, though NASA's library credits it to NASA. Check before the book (nasa:S86-25251).
       selected: true
     - ref: wanted:mission-control
       type: image
       subject: people
       wanted: Flight controllers in Mission Control in the moments after
       where: NASA Images, search "51-L Mission Control" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/51L-S-002/51L-S-002~orig.jpg
+      source_page: https://images.nasa.gov/details/51L-S-002
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 2704
+      caption: Flight directors Jay Greene, front, and Lee Briscoe in Mission Control, moments after word came that something had gone wrong. 28 January 1986.
+      note: Claude's find, for a shot on Kalin's list (nasa:51L-S-002).
+      picked_by: claude
+      selected: true
     - ref: wanted:mcdonald-boisjoly
       type: image
       subject: people
       wanted: Allan McDonald or Roger Boisjoly, the Thiokol engineers who argued against launching
       where: NASA Images, search "presidential commission Challenger"; news photos would need permission
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/62/Allan_J._McDonald_in_2012.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Allan_J._McDonald_in_2012.jpg
+      credit: NASA/Sean Smith
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA, PD NASA"
+      width: 904
+      height: 680
+      caption: Allan McDonald, the Thiokol engineer who argued against launching, tells the story at a NASA center. 2012.
+      note: Claude's find, for a shot on Kalin's list (commons:Allan J. McDonald in 2012.jpg).
+      picked_by: claude
+      selected: true
     - ref: wanted:reagan-address
       type: video
       subject: people
       wanted: President Reagan's address to the nation that evening
       where: Commons (Reagan Library video, public domain)
       selected: false
+    - ref: nasa:S85-42472
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-42472/S85-42472~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-42472
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4104
+      height: 4116
+      caption: Christa McAuliffe plays weightless leapfrog over Barbara Morgan, her backup, on a training plane. 16 October 1985.
+      note: Claude's find, to go with Kalin's picks.
+      picked_by: claude
+      selected: true
+    - ref: nasa:61a-s-135
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/61a-s-135/61a-s-135~orig.jpg
+      source_page: https://images.nasa.gov/details/61a-s-135
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4027
+      height: 2614
+      caption: Christa McAuliffe, center, and Barbara Morgan in Mission Control, following a flight of Challenger. 5 November 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S85-40074
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-40074/S85-40074~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-40074
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4001
+      height: 2628
+      caption: Barbara Morgan, right, Christa McAuliffe's backup, learns about her flight clothes and kit. She flew on the shuttle in 2007. September 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Scobee-fr.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/42/Scobee-fr.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Scobee-fr.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2988
+      height: 3735
+      caption: Dick Scobee, commander.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Michael Smith (NASA).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Michael_Smith_%28NASA%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Michael_Smith_(NASA).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2781
+      height: 3476
+      caption: Michael Smith, pilot.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Judith A. Resnik, official portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Judith_A._Resnik%2C_official_portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Judith_A._Resnik,_official_portrait.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA; restrictions: personality"
+      width: 2846
+      height: 3558
+      caption: Judith Resnik, mission specialist.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Ellison Shoji Onizuka (NASA).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Ellison_Shoji_Onizuka_%28NASA%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ellison_Shoji_Onizuka_(NASA).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3262
+      height: 4108
+      caption: Ellison Onizuka, mission specialist.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Ronald McNair (S78-35300).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Ronald_McNair_%28S78-35300%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ronald_McNair_(S78-35300).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4146
+      height: 5183
+      caption: Ronald McNair, mission specialist.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Gregory Jarvis (NASA).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/86/Gregory_Jarvis_%28NASA%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gregory_Jarvis_(NASA).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 6603
+      height: 8252
+      caption: Gregory Jarvis, payload specialist.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S85-41239
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S85-41239/S85-41239~orig.jpg
+      source_page: https://images.nasa.gov/details/S85-41239
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3273
+      height: 4108
+      caption: Christa McAuliffe, payload specialist and teacher.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1986-02-11-feynman-o-ring
   date: 1986-02-11
@@ -3726,7 +4750,6 @@
       width: 2404
       height: 3000
       caption: Icicles on Challenger's launch tower on the morning of 28 January 1986. The cold that stiffened the O-rings is what Feynman showed with his glass of ice water.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:S86-30503
@@ -3761,6 +4784,59 @@
       wanted: Feynman at the Rogers Commission hearing on 11 February 1986, with his C-clamp and glass of ice water
       where: "NASA Images: https://images.nasa.gov/search?q=Rogers%20Commission ; news agencies hold most hearing photos (need permission)"
       selected: false
+    - ref: commons:Richard Feynman 1988.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Richard_Feynman_1988.png
+      source_page: https://commons.wikimedia.org/wiki/File:Richard_Feynman_1988.png
+      credit: The Big T, California Institute of Technology
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-US-1978-89"
+      width: 1560
+      height: 2152
+      caption: Richard Feynman at Caltech, in the 1986 yearbook.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: commons:RichardFeynman-PaineMansionWoods1984 copyrightTamikoThiel bw.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg
+      credit: Tamiko Thiel
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 470
+      height: 541
+      caption: Richard Feynman in the woods in Massachusetts, while he was helping design a supercomputer. 1984.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S86-28889
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S86-28889/S86-28889~orig.jpg
+      source_page: https://images.nasa.gov/details/S86-28889
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5492
+      height: 3694
+      caption: Three days after Feynman's demonstration, Sally Ride and commission chairman William Rogers study a piece of a booster at Kennedy Space Center with its director, Richard Smith. 14 February 1986.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S86-30504
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S86-30504/S86-30504~orig.jpg
+      source_page: https://images.nasa.gov/details/S86-30504
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4278
+      height: 3349
+      caption: A two-ton piece of Challenger's right booster comes ashore, with a hole burned through it. April 1986.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1986-02-20-mir
   date: 1986-02-20
@@ -3846,13 +4922,149 @@
       subject: people
       wanted: Shannon Lucid with Yuri Onufrienko and Yuri Usachev aboard Mir in 1996, who found they'd all grown up afraid of the same war
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Shannon%20Lucid%20Onufrienko%20Usachev"
-      selected: false
+      url: https://images-assets.nasa.gov/image/NM21-395-024/NM21-395-024~orig.jpg
+      source_page: https://images.nasa.gov/details/NM21-395-024
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4002
+      height: 2614
+      caption: Shannon Lucid, Yuri Usachev and Yuri Onufrienko aboard Mir. 1996.
+      note: Claude's find, for a shot on Kalin's list (nasa:NM21-395-024).
+      picked_by: claude
+      selected: true
     - ref: wanted:kizim-solovyov
       type: image
       subject: people
       wanted: Leonid Kizim or Vladimir Solovyov, Mir's first crew
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Leonid+Kizim&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/96/1985_CPA_5645_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1985_CPA_5645_(1).jpg
+      credit: Scanned and processed by Andrei Sdobnikov
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 642
+      height: 460
+      caption: Leonid Kizim, Vladimir Solovyov and Oleg Atkov, on a stamp for their 237 days aboard Salyut 7. Kizim and Solovyov became Mir's first crew the next year. 1985.
+      note: Kalin's pick, from edit mode, as a larger scan of the same stamp (commons:1985 CPA 5645 (1).jpg).
+      selected: true
+    - ref: nasa:sts076-345-025
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts076-345-025/sts076-345-025~orig.jpg
+      source_page: https://images.nasa.gov/details/sts076-345-025
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1806
+      height: 1969
+      caption: Yuri Onufrienko, front, and Yuri Usachev take stock of new food supplies with Shannon Lucid, who is mostly out of the picture. March 1996.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts076-461-004
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts076-461-004/sts076-461-004~orig.jpg
+      source_page: https://images.nasa.gov/details/sts076-461-004
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3071
+      height: 2011
+      caption: Shannon Lucid, left, talks over the handoff with Ronald Sega as Yuri Onufrienko listens. March 1996.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts076-346-012
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts076-346-012/sts076-346-012~orig.jpg
+      source_page: https://images.nasa.gov/details/sts076-346-012
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2070
+      caption: American shuttle commander Kevin Chilton shows Yuri Onufrienko, left, and Yuri Usachev his flight deck. March 1996.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:1981. Союз Т-3, Макаров, Кизим, Стрекалов.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b5/1981._%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A2-3%2C_%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2%2C_%D0%9A%D0%B8%D0%B7%D0%B8%D0%BC%2C_%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1981._%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A2-3,_%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9A%D0%B8%D0%B7%D0%B8%D0%BC,_%D0%A1%D1%82%D1%80%D0%B5%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 2581
+      height: 1847
+      caption: Leonid Kizim, center, with Oleg Makarov and Gennady Strekalov, on a stamp for his first flight. 1981.
+      note: Kalin's pick, from edit mode, as a larger scan of the same stamp.
+      selected: true
+    - ref: nasa:sts084-305-018
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts084-305-018/sts084-305-018~orig.jpg
+      source_page: https://images.nasa.gov/details/sts084-305-018
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3296
+      height: 2165
+      caption: Inside Mir's hub, where the hatches to five modules meet. May 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:STS063-712-017
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/STS063-712-017/STS063-712-017~orig.jpg
+      source_page: https://images.nasa.gov/details/STS063-712-017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5763
+      height: 5763
+      caption: Mir up close from Discovery, with a Soyuz docked at one end and a cargo ship at the other. 6 February 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts071-744-017
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts071-744-017/sts071-744-017~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-744-017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4000
+      height: 4000
+      caption: Mir from the approaching Atlantis, on the way to the first docking of a shuttle and the station. 29 June 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts063-712-072
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts063-712-072/sts063-712-072~orig.jpg
+      source_page: https://images.nasa.gov/details/sts063-712-072
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4116
+      height: 4086
+      caption: Mir over the blue and white Earth. 6 February 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:STS063-708-057
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/STS063-708-057/STS063-708-057~orig.jpg
+      source_page: https://images.nasa.gov/details/STS063-708-057
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5667
+      height: 5667
+      caption: Mir catches the sunlight above a dark Earth. 6 February 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1986-03-14-giotto-halley
   date: 1986-03-14
@@ -3925,13 +5137,71 @@
       subject: craft
       wanted: Giotto itself, and the rest of the 'Halley Armada' (Vega 1 and 2, Suisei, Sakigake)
       where: "ESA image library (ESA Standard Licence or CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Missions/Giotto/(result_type)/images ; Commons: https://commons.wikimedia.org/wiki/Category:Giotto_(spacecraft)"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Giotto_Whipple_shield_ESA239195.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Giotto_Whipple_shield_ESA239195.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 853
+      height: 1280
+      caption: Giotto before launch. Its two-layer shield had to stop comet dust hitting at 245,000 km per hour.
+      note: Kalin's pick, from edit mode (commons:Giotto Whipple shield ESA239195.jpg).
+      selected: true
     - ref: wanted:esoc-night
       type: image
       subject: people
       wanted: ESA's control room in Darmstadt, best of all on the night of the comet, when the screens went blank
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=ESOC+control+room&title=Special:MediaSearch&type=image ; ESA, the night of the comet (check terms; not checked): https://sci.esa.int/web/giotto/-/48529-esa-remembers-the-night-of-the-comet"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/20/ESOC_Control_Room_1978_ESA374965.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ESOC_Control_Room_1978_ESA374965.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 4191
+      height: 4074
+      caption: Controllers in ESA's control center in Darmstadt, Germany, eight years before the comet. 1978.
+      note: Kalin's pick, from edit mode (commons:ESOC Control Room 1978 ESA374965.jpg).
+      selected: true
+    - ref: commons:ESOC Main Control Room ESA193522.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d5/ESOC_Main_Control_Room_ESA193522.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ESOC_Main_Control_Room_ESA193522.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 576
+      height: 277
+      caption: The main control room in Darmstadt in the 1990s.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:ESOC control room ESA272863.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ec/ESOC_control_room_ESA272863.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ESOC_control_room_ESA272863.jpg
+      credit: ESA
+      license: CC-BY-SA-3.0-IGO
+      license_note: "Commons: CC BY-SA 3.0 igo; templates: Cc-by-sa-3.0-igo, Cc-by-sa-layout, Cc-country-flags"
+      width: 6048
+      height: 4032
+      caption: The same control room in 2012, still flying Europe's spacecraft.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:1986 CPA 5703.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/53/1986_CPA_5703.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1986_CPA_5703.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 3333
+      height: 1544
+      caption: A Soviet stamp for the Vega probes, which dropped balloons at Venus and then flew on to Halley. 1986.
+      note: Claude's find, to go with Kalin's picks.
+      picked_by: claude
+      selected: true
 
 - id: 1987-09-16-ozone-montreal-protocol
   date: 1987-09-16
@@ -4009,13 +5279,44 @@
       subject: people
       wanted: Jonathan Shanklin, one of the three who found the hole
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jonathan+Shanklin&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/08/Jonathan_Shanklin.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Jonathan_Shanklin.jpg
+      credit: François Guerraz
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 2873
+      height: 1915
+      caption: Jonathan Shanklin at Halley Research Station in Antarctica, where the hole was found. January 2012.
+      note: Kalin's pick, from edit mode (commons:Jonathan Shanklin.jpg).
+      selected: true
     - ref: wanted:susan-solomon
       type: image
       subject: people
       wanted: Susan Solomon, who led expeditions to Antarctica to find out what was causing it
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Susan+Solomon&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Susan_Solomon-Desk_With_Globe_B.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Susan_Solomon-Desk_With_Globe_B.jpg
+      credit: NOAA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NOAA"
+      width: 1330
+      height: 1119
+      caption: Susan Solomon, who led the expeditions that pinned down the cause. 2004.
+      note: Kalin's pick, from edit mode (commons:Susan Solomon-Desk With Globe B.jpg).
+      selected: true
+    - ref: commons:Secretary Kerry Delivers Remarks About the Montreal Protocol in Kigali (30319892895).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Secretary_Kerry_Delivers_Remarks_About_the_Montreal_Protocol_in_Kigali_%2830319892895%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_About_the_Montreal_Protocol_in_Kigali_(30319892895).jpg
+      credit: U.S. Department of State from United States
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-DOS"
+      width: 4459
+      height: 2972
+      caption: U.S. Secretary of State John Kerry in Kigali, Rwanda, at the talks that extended the Montreal Protocol to gases that warm the climate. 14 October 2016.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1988-09-02-phobos-1-lost
   date: 1988-09-02
@@ -4368,6 +5669,19 @@
       wanted: The crew walking out, and their on-orbit tribute to the Challenger seven
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-26%20crew"
       selected: false
+    - ref: nasa:8781238
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8781238/8781238~orig.jpg
+      source_page: https://images.nasa.gov/details/8781238
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2332
+      caption: "The crew: Rick Hauck, seated in front at right, with Dick Covey, David Hilmers, George Nelson and Mike Lounge. 1988."
+      note: Kalin's pick, from edit mode. He linked it for Challenger's crew; it's this one.
+      selected: true
 
 - id: 1988-11-15-buran
   date: 1988-11-15
