@@ -432,6 +432,19 @@
       wanted: The Magellan team at JPL as the first radar strips came in (August 1990), and the 1994 "Windmill" experiment and final plunge into Venus's atmosphere
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Magellan%20JPL%20team"
       selected: false
+    - ref: nasa:ARC-1991-AC91-3009
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1991-AC91-3009/ARC-1991-AC91-3009~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1991-AC91-3009
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: The northern half of Venus from Magellan's radar, with the north pole in the middle. The smooth patch there is a gap in the map. 1991.
+      note: Kalin's pick, from edit mode. Linked under Venera 9, but it's Magellan's.
+      selected: true
 
 - id: 1990-12-02-akiyama
   date: 1990-12-02
@@ -1570,7 +1583,16 @@
       subject: people
       wanted: Hoot Gibson and Vladimir Dezhurov shaking hands in the hatch on 29 June 1995, and the ten people of both crews together
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-71%20Mir%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts071-118-004/sts071-118-004~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-118-004
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5723
+      height: 3759
+      caption: Robert "Hoot" Gibson shakes hands with Vladimir Dezhurov in the hatch between Atlantis and Mir, almost 20 years after Apollo-Soyuz. 29 June 1995.
+      note: Kalin's pick, from edit mode. Linked under Apollo-Soyuz, but it's this handshake (nasa:sts071-118-004).
+      selected: true
 
 - id: 1995-10-06-51-pegasi-b
   date: 1995-10-06

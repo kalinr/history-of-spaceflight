@@ -645,8 +645,21 @@
       type: image
       subject: people
       wanted: The recovery team with the capsule in Kazakhstan, or scientists opening the sample
-      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
+      where: Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)
       selected: false
+    - ref: commons:Luna 16 Space Probe 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Luna_16_Space_Probe_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_16_Space_Probe_01.jpg
+      credit: Stolbovsky
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Russian Science Photo Competition, Russian Science Photo Competition 2022"
+      width: 6000
+      height: 4000
+      caption: Luna 16 at the Tsiolkovsky museum in Kaluga. The ball at the very top is the part that came home with the soil. 2022.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1970-11-17-lunokhod-1
   date: 1970-11-17
@@ -771,8 +784,47 @@
       type: image
       subject: people
       wanted: The crews who drove it from the control center near Simferopol
-      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
+      where: Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)
       selected: false
+    - ref: commons:Luna and Lunokhod.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/33/Luna_and_Lunokhod.png
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_and_Lunokhod.png
+      credit: Post of Soviet Union Derivative of original CPA 3986 stamp uploaded 8 August 2008 by user Butko .
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1170
+      height: 930
+      caption: Lunokhod 1 riding on its lander, Luna 17, with the ramps it would roll down still folded up. Drawn for a 1971 Soviet stamp.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:East Germany 1970 Postage Stamp - Lunokhod 1 Rover.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c8/East_Germany_1970_Postage_Stamp_-_Lunokhod_1_Rover.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:East_Germany_1970_Postage_Stamp_-_Lunokhod_1_Rover.jpg
+      credit: Deutsche Post der DDR
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-GDR stamps, PD German stamps warning"
+      width: 5670
+      height: 2264
+      caption: An East German stamp of Lunokhod 1 rolling off its lander. The words call it the first mobile Moon laboratory.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Lunokhod 1 moon rover (MMA 2011) (2).JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/76/Lunokhod_1_moon_rover_%28MMA_2011%29_%282%29.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Lunokhod_1_moon_rover_(MMA_2011)_(2).JPG
+      credit: Armael
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 3072
+      height: 2048
+      caption: A full-size model of Lunokhod 1 at the Memorial Museum of Cosmonautics in Moscow. 2011.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1970-12-12-uhuru
   date: 1970-12-12
@@ -825,7 +877,6 @@
       width: 640
       height: 790
       caption: An artist's view of Uhuru in orbit, the first satellite built to map the sky in X-rays (also called Explorer 42 and SAS-A).
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:townsend
@@ -833,13 +884,49 @@
       subject: people
       wanted: Marjorie Townsend, Uhuru's project manager, with the satellite (NASA photo, public domain)
       where: "Commons search: https://commons.wikimedia.org/w/index.php?search=Marjorie+Townsend&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8a/X-Ray_Explorer_Satellite.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:X-Ray_Explorer_Satellite.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 944
+      height: 1169
+      caption: Marjorie Townsend, who ran the project, talks with physicist Bruno Rossi beside Uhuru during tests at Goddard Space Flight Center. 1970.
+      note: Kalin's pick, from edit mode (commons:X-Ray Explorer Satellite.jpg).
+      hero: true
+      selected: true
     - ref: wanted:san-marco
       type: image
       subject: place
       wanted: The San Marco launch platform off the coast of Kenya, and its Italian and Kenyan crews
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=San+Marco+platform+Kenya&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:SAS 2.gif
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/SAS_2.gif
+      source_page: https://commons.wikimedia.org/wiki/File:SAS_2.gif
+      credit: Mrs. Marjorie R. Townsend Project Manager NASA Goddard Space Flight Center, Dr. Carl E. Fichtel Project Scientist NASA Goddard Space Flight Center, Dr. Nancy G. Roman Program Scientist NASA Headquarters
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 432
+      height: 281
+      caption: SAS-2, which followed Uhuru from the same platform off Kenya in 1972 to look at the sky in gamma rays.
+      note: Kalin's pick, from edit mode. Linked under the San Marco platform, which it doesn't show, so that shot is still to find. 432 px wide, so web only.
+      selected: true
+    - ref: commons:Drawing-Uhuru-spacecraft-fr.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Drawing-Uhuru-spacecraft-fr.png
+      source_page: https://commons.wikimedia.org/wiki/File:Drawing-Uhuru-spacecraft-fr.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1043
+      height: 727
+      caption: Uhuru's parts, labeled in French. The X-ray detectors looked out through the window in its side.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1970-12-15-venera-7
   date: 1970-12-15
@@ -904,8 +991,21 @@
       type: image
       subject: people
       wanted: The Venera team, or the faint signal record that proved the capsule survived
-      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
+      where: Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)
       selected: false
+    - ref: commons:1972 CPA 4166.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0a/1972_CPA_4166.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1241
+      height: 886
+      caption: Venera 7's capsule coming down on Venus, on a 1972 Soviet stamp by Alexei Leonov, the first spacewalker, and the artist Andrei Sokolov.
+      note: Kalin's pick, from edit mode. Identified as Venera 7 in Don Hillger's stamp list (Russia 4011); designers from StampWorld.
+      selected: true
 
 - id: 1971-02-05-apollo-14
   date: 1971-02-05
@@ -960,7 +1060,6 @@
       width: 3892
       height: 3892
       caption: Antares, the lunar module, on the Fra Mauro highlands during the first moonwalk. 5 February 1971.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:s71-18395
@@ -1020,13 +1119,162 @@
       subject: people
       wanted: Shepard on the surface (the golf shot was only filmed on TV; a frame or a surface photo of him)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2014%20Shepard"
-      selected: false
+      url: https://images-assets.nasa.gov/image/as14_66_09232/as14_66_09232~orig.jpg
+      source_page: https://images.nasa.gov/details/as14_66_09232
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1977
+      height: 2013
+      caption: Alan Shepard with the flag at Fra Mauro. The shadow in front of him is Ed Mitchell, taking the picture. 5 February 1971.
+      note: Kalin's pick, from edit mode (nasa:as14_66_09232).
+      hero: true
+      selected: true
     - ref: wanted:crew-portrait
       type: image
       subject: people
       wanted: Shepard, Roosa and Mitchell together
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2014%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S70-55635/S70-55635~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-55635
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8034
+      height: 5360
+      caption: "The Apollo 14 crew: Ed Mitchell, Alan Shepard and Stuart Roosa. December 1970."
+      note: Kalin's pick, from edit mode (nasa:S70-55635).
+      selected: true
+    - ref: nasa:S70-45232
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-45232/S70-45232~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-45232
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2644
+      height: 4009
+      caption: Alan Shepard before the flight. July 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S71-16638
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S71-16638/S71-16638~orig.jpg
+      source_page: https://images.nasa.gov/details/S71-16638
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3179
+      height: 4610
+      caption: Shepard suits up on launch day. 31 January 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S70-56287
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-56287/S70-56287~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-56287
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4092
+      height: 4110
+      caption: Shepard beside the Lunar Landing Training Vehicle, the ungainly machine astronauts flew to practice landing on the Moon. December 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S70-45555
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-45555/S70-45555~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-45555
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4577
+      height: 3184
+      caption: Shepard, in front, and Mitchell in the lunar module simulator, through a fish-eye lens. July 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S70-19764
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-19764/S70-19764~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-19764
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2802
+      height: 2802
+      caption: Mitchell and Shepard, suited up to test their lunar module in a vacuum chamber. September 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S70-51699
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S70-51699/S70-51699~orig.jpg
+      source_page: https://images.nasa.gov/details/S70-51699
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3784
+      height: 2453
+      caption: Shepard, Roosa and Mitchell on a ship in the Gulf of Mexico, about to practice climbing out of a floating capsule. October 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:9309375
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9309375/9309375~orig.jpg
+      source_page: https://images.nasa.gov/details/9309375
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2042
+      height: 3000
+      caption: Stuart Roosa has his spacesuit checked one last time before launch. 31 January 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Apollo 14 crew.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Apollo_14_crew.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_14_crew.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1960
+      height: 1472
+      caption: Roosa, Shepard and Mitchell in front of their mission emblem. December 1970.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S71-16102
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S71-16102/S71-16102~orig.jpg
+      source_page: https://images.nasa.gov/details/S71-16102
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4590
+      height: 3553
+      caption: "A Grumman artist's idea of the first moonwalk, weeks before it happened: Shepard pulls the tool cart and Mitchell carries the experiments."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:0600896
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/0600896/0600896~orig.jpg
+      source_page: https://images.nasa.gov/details/0600896
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2679
+      caption: The mission emblem, with an astronaut pin flying from the Earth to the Moon.
+      note: Kalin's pick, from edit mode. Linked under the crew portrait; the portrait of all three fills that shot.
+      selected: true
 
 - id: 1971-04-19-salyut-1
   date: 1971-04-19
@@ -1103,7 +1351,29 @@
       subject: people
       wanted: Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev together
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+11+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Dobrovolsky+Volkov+Patsayev&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Soyuz_11_crew.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_11_crew.jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 836
+      height: 448
+      caption: Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev, the first people to live on a space station. From a 1971 Soviet stamp.
+      note: Kalin's pick, from edit mode (commons:Soyuz 11 crew.jpg).
+      selected: true
+    - ref: commons:1972 CPA 4112.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/1972_CPA_4112.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1972_CPA_4112.jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1247
+      height: 889
+      caption: Salyut 1 with a Soyuz docked to it, on a Soviet stamp for Cosmonautics Day, 12 April 1972.
+      note: Kalin's pick, from edit mode. A drawing, so the shot of the station itself is still to find.
+      selected: true
 
 - id: 1971-06-30-soyuz-11
   date: 1971-06-30
@@ -1162,7 +1432,6 @@
       width: 3904
       height: 3894
       caption: The plaque Apollo 15 left on the Moon a month later. It names Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev among the fallen. August 1971.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:crew
@@ -1170,12 +1439,22 @@
       subject: people
       wanted: Dobrovolsky, Volkov and Patsayev
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Soyuz+11+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Vladislav+Volkov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Viktor+Patsayev&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Soviet_Union_1971_CPA_4060_stamp_%28Cosmonauts_Georgy_Dobrovolsky%2C_Vladislav_Volkov_and_Viktor_Patsayev%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4060_stamp_(Cosmonauts_Georgy_Dobrovolsky,_Vladislav_Volkov_and_Viktor_Patsayev).png
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1258
+      height: 895
+      caption: Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev on the stamp issued in their memory. The top line says the heroes' feat will live for centuries. October 1971.
+      note: Kalin's pick, from edit mode (commons:The Soviet Union 1971 CPA 4060 stamp (Cosmonauts Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev).png).
+      hero: true
+      selected: true
     - ref: wanted:funeral
       type: image
       subject: people
       wanted: The state funeral in Moscow, where Tom Stafford was a pallbearer for the United States
-      where: "Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)"
+      where: Nothing free found on Commons or in NASA's library (searched 2026-12-22); RIA Novosti's own archive (needs permission)
       selected: false
     - ref: wanted:capsule
       type: image
@@ -1239,7 +1518,6 @@
       width: 3000
       height: 2645
       caption: The first Lunar Roving Vehicle, parked at Hadley-Apennine. Summer 1971.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:9250827
@@ -1286,13 +1564,149 @@
       subject: people
       wanted: Scott or Irwin at work with the rover (AS15-86-11603 is the famous one of Irwin)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2015%20Irwin%20rover"
-      selected: false
+      url: https://images-assets.nasa.gov/image/as15-86-11602/as15-86-11602~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-86-11602
+      credit: NASA
+      license: public-domain
+      license_note: "NASA metadata mentions: esa; check before use"
+      width: 4096
+      height: 4096
+      caption: Jim Irwin works on the rover beside the lunar module on the first moonwalk. Dave Scott took the picture. 31 July 1971.
+      note: Kalin's pick, from edit mode (nasa:as15-86-11602).
+      hero: true
+      selected: true
     - ref: wanted:crew-portrait
       type: image
       subject: people
       wanted: Scott, Worden and Irwin together
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2015%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/7120051/7120051~orig.jpg
+      source_page: https://images.nasa.gov/details/7120051
+      credit: NASA
+      license: public-domain
+      license_note: "NASA metadata mentions: boeing; check before use"
+      width: 3000
+      height: 2186
+      caption: "The Apollo 15 crew: Dave Scott, Al Worden and Jim Irwin. 1971."
+      note: Kalin's pick, from edit mode (nasa:7120051).
+      selected: true
+    - ref: nasa:as15-82-11168
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as15-82-11168/as15-82-11168~orig.jpg
+      source_page: https://images.nasa.gov/details/as15-82-11168
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3916
+      height: 4062
+      caption: Irwin walks away from the parked rover, near the edge of Hadley Rille, on the third moonwalk. 2 August 1971.
+      note: Kalin's pick, from edit mode. NASA's title says David Scott; its description says Irwin, photographed by Scott, which fits the frame.
+      selected: true
+    - ref: nasa:7022540
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/7022540/7022540~orig.jpg
+      source_page: https://images.nasa.gov/details/7022540
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2997
+      height: 3000
+      caption: An astronaut works at the parked rover, with bootprints in front and a mountain behind. Summer 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S71-41509
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S71-41509/S71-41509~orig.jpg
+      source_page: https://images.nasa.gov/details/S71-41509
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3900
+      height: 2640
+      caption: A flight controller in Houston watches the lunar module lift off from the Moon, seen by the TV camera on the rover left behind. 2 August 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s71-29951
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s71-29951/s71-29951~orig.jpg
+      source_page: https://images.nasa.gov/details/s71-29951
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4391
+      height: 4391
+      caption: Al Worden, in front, and Dave Scott practice in the command module at Kennedy Space Center. March 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S71-30542
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S71-30542/S71-30542~orig.jpg
+      source_page: https://images.nasa.gov/details/S71-30542
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4074
+      height: 4116
+      caption: The rover and the lunar module being tested together at Kennedy Space Center. April 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:0302334
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/0302334/0302334~orig.jpg
+      source_page: https://images.nasa.gov/details/0302334
+      credit: NASA
+      license: public-domain
+      license_note: "NASA metadata mentions: boeing; check before use"
+      width: 2381
+      height: 3000
+      caption: Wernher von Braun looks out at the launch pad through binoculars from the firing room on launch day. 26 July 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S71-38189
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S71-38189/S71-38189~orig.jpg
+      source_page: https://images.nasa.gov/details/S71-38189
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4737
+      height: 3717
+      caption: A Grumman artist's idea of Irwin and Scott unfolding the rover. June 1971.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:0102627
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/0102627/0102627~orig.jpg
+      source_page: https://images.nasa.gov/details/0102627
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2244
+      caption: The second Moon car, kicking up dust on Apollo 16. April 1972.
+      note: Kalin's pick, from edit mode. Apollo 16's rover; that flight has no page of its own.
+      selected: true
+    - ref: nasa:7031833
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/7031833/7031833~orig.jpg
+      source_page: https://images.nasa.gov/details/7031833
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2964
+      height: 3000
+      caption: An Apollo 16 astronaut at work on that mission's rover. April 1972.
+      note: Kalin's pick, from edit mode. Apollo 16's rover; that flight has no page of its own.
+      selected: true
 
 - id: 1971-10-28-prospero-black-arrow
   date: 1971-10-28
@@ -1833,13 +2247,42 @@
       subject: craft
       wanted: The ERTS-1 satellite itself, or its Delta launch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=ERTS ; Commons: https://commons.wikimedia.org/wiki/Category:Landsat_1"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1e/ERTS_in_the_GE_facility.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ERTS_in_the_GE_facility.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 975
+      height: 1280
+      caption: Technicians around the satellite during tests, its solar panels open, at General Electric's plant in Valley Forge, Pennsylvania.
+      note: In place of Kalin's drawing of the satellite (commons:Landsat-1.jpg), which is only 218 px wide (commons:ERTS in the GE facility.jpg).
+      selected: true
     - ref: wanted:virginia-norwood
       type: image
       subject: people
       wanted: Virginia Norwood, whose scanner outshone the satellite's main camera
       where: "NASA, Virginia T. Norwood, the Mother of Landsat (check each photo's credit; not checked): https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/ ; Not on Commons or in NASA's image library"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Virginia_Norwood_VT-Storm-Radar-web.png
+      source_page: https://commons.wikimedia.org/wiki/File:Virginia_Norwood_VT-Storm-Radar-web.png
+      credit: US-Army employee
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 720
+      height: 906
+      caption: Virginia Norwood at a storm-detecting radar in the Army's Signal Corps laboratories in New Jersey, two decades before her scanner flew on Landsat. 1950.
+      note: Found on Commons by Claude in place of Kalin's 1963 photo, which belongs to Hughes. NASA's article says this one is used with her permission, while Commons lists it as Army work; look again before the book (commons:Virginia Norwood VT-Storm-Radar-web.png).
+      selected: true
+    - ref: web:nasa-norwood-1963
+      type: image
+      subject: people
+      url: https://assets.science.nasa.gov/dynamicimage/assets/science/missions/landsat/2021/10/VirginiaNorwood-1963web.png
+      source_page: https://science.nasa.gov/missions/landsat/virginia-t-norwood-the-mother-of-landsat/
+      credit: Hughes Aircraft Company, via NASA
+      license: restricted
+      license_note: "NASA's credit: Hughes; used with permission of Virginia Norwood (who died in 2023). Ask NASA's Landsat outreach team who to write to"
+      caption: Virginia Norwood in 1963, with a slide rule.
+      note: "Kalin's pick, from edit mode. Not shown: NASA credits Hughes and uses it with Virginia Norwood's permission. Selected so it appears if permission comes."
+      selected: true
 
 - id: 1972-12-07-blue-marble
   date: 1972-12-07
@@ -1994,7 +2437,6 @@
       width: 4078
       height: 3998
       caption: The rover beside a huge split boulder in the Taurus-Littrow valley during the last moonwalk. 13 December 1972.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:as17-134-20513
@@ -2041,13 +2483,71 @@
       subject: people
       wanted: Schmitt at the split boulder (AS17-140-21496) or Cernan on the rover
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2017%20Schmitt%20boulder"
-      selected: false
+      url: https://images-assets.nasa.gov/image/as17-140-21496/as17-140-21496~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-140-21496
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3953
+      height: 4095
+      caption: Schmitt, at left, beside the split boulder on the last moonwalk. 13 December 1972.
+      note: Kalin's pick, from edit mode (nasa:as17-140-21496).
+      selected: true
     - ref: wanted:cernan-last-words
       type: image
       subject: people
       wanted: Cernan, the last to step off the Moon
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cernan%20Apollo%2017"
-      selected: false
+      url: https://images-assets.nasa.gov/image/as17-162-24050/as17-162-24050~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-162-24050
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2027
+      caption: Gene Cernan, the last person to step off the Moon, aboard Apollo 17. December 1972.
+      note: Kalin's pick, from edit mode (nasa:as17-162-24050).
+      selected: true
+    - ref: nasa:AS17-134-20384
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/AS17-134-20384/AS17-134-20384~orig.jpg
+      source_page: https://images.nasa.gov/details/AS17-134-20384
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4145
+      height: 4145
+      caption: Harrison Schmitt and the flag, with the Earth above. Gene Cernan, taking the picture, is reflected in his visor. December 1972.
+      note: Kalin's pick, from edit mode. NASA's own copy of his Flickr link.
+      hero: true
+      selected: true
+    - ref: nasa:as17-146-22294
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/as17-146-22294/as17-146-22294~orig.jpg
+      source_page: https://images.nasa.gov/details/as17-146-22294
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 3000
+      caption: Schmitt works at a giant boulder, with the rover in front. Cernan took the picture. 13 December 1972.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S72-50438
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S72-50438/S72-50438~orig.jpg
+      source_page: https://images.nasa.gov/details/S72-50438
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7096
+      height: 5327
+      caption: "The Apollo 17 crew with a training rover and their rocket: Schmitt and Ron Evans standing, Cernan at the wheel. Autumn 1972."
+      note: Kalin's pick, from edit mode. NASA's own copy of his Commons link.
+      selected: true
 
 - id: 1973-05-14-skylab-launch
   date: 1973-05-14
@@ -2479,7 +2979,68 @@
       subject: people
       wanted: The Pioneer team at NASA Ames during the Jupiter encounter (Charles Hall, the project manager)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%20Ames"
-      selected: false
+      url: https://images-assets.nasa.gov/image/ARC-1978-A78-0077-4/ARC-1978-A78-0077-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1978-A78-0077-4
+      credit: Joseph and Donna Roizen, Telegen, via NASA Ames
+      license: unknown
+      license_note: NASA's library credits the photographs to the Roizens, so their terms are unclear; settle before the book
+      width: 3072
+      height: 2048
+      caption: Charles Hall, who ran the Pioneer project, at NASA Ames during the Jupiter encounters of 1973 and 1974.
+      note: Kalin's pick, from edit mode (nasa:ARC-1978-A78-0077-4).
+      selected: true
+    - ref: nasa:ARC-1969-A78-0077-5
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1969-A78-0077-5/ARC-1969-A78-0077-5~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1969-A78-0077-5
+      credit: Joseph and Donna Roizen, Telegen, via NASA Ames
+      license: unknown
+      license_note: NASA's library credits the photographs to the Roizens, so their terms are unclear; settle before the book
+      width: 3072
+      height: 2048
+      caption: Project scientist John Wolfe, Robert Nunamaker and Al Worden, who had flown to the Moon on Apollo 15 and now worked at Ames, during the Jupiter encounters of 1973 and 1974.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Testing Pioneer F Spacecraft - GPN-2000-001626.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Testing_Pioneer_F_Spacecraft_-_GPN-2000-001626.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Testing_Pioneer_F_Spacecraft_-_GPN-2000-001626.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2401
+      height: 2674
+      caption: Technicians prepare Pioneer 10, then called Pioneer F, for a chamber that copied the cold, vacuum and sunlight of space. January 1972.
+      note: Kalin's pick, from edit mode. The full-size copy of his Flickr link.
+      selected: true
+    - ref: commons:Pioneer 10 Trajectory.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/7/78/Pioneer_10_Trajectory.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pioneer_10_Trajectory.jpg
+      credit: NASA Ames Resarch Center (NASA-ARC)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1375
+      height: 917
+      caption: The route to Jupiter, drawn in 1970 to explain the mission, with the instruments the Pioneers would carry.
+      note: Kalin's pick, from edit mode. A bigger copy of his Flickr link.
+      selected: true
+    - ref: nasa:ARC-1972-AC72-1281
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1972-AC72-1281/ARC-1972-AC72-1281~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1972-AC72-1281
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 10 at Jupiter, painted by Rick Guidice before the launch. January 1972.
+      note: Kalin's pick, from edit mode. NASA's own copy of his Flickr link.
+      selected: true
 
 - id: 1974-03-29-mariner-10-mercury
   date: 1974-03-29
@@ -2572,13 +3133,61 @@
       subject: people
       wanted: Bruce Murray, who led the camera team
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bruce+Murray+planetary&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Bruce_Murray.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bruce_Murray.jpg
+      credit: credit NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 600
+      height: 674
+      caption: Bruce Murray, who led the camera team, in later years.
+      note: Kalin's pick, from edit mode (commons:Bruce Murray.jpg).
+      selected: true
     - ref: wanted:mariner-10-technicians
       type: image
       subject: people
       wanted: Technicians getting Mariner 10 ready for launch
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mariner+10+1973&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Murray-sagan.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/55/Murray-sagan.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Murray-sagan.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 400
+      height: 291
+      caption: Murray and his friend Carl Sagan over a map of Mars in Murray's office. 1976.
+      note: Kalin's pick, from edit mode. 400 px wide, so web only.
+      selected: true
+    - ref: commons:Spacecraft, Mariner 10, Flight Spare - DPLA - d51683543f34e7ba4e4e896359ff1245 (page 1).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/83/Spacecraft%2C_Mariner_10%2C_Flight_Spare_-_DPLA_-_d51683543f34e7ba4e4e896359ff1245_%28page_1%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Spacecraft,_Mariner_10,_Flight_Spare_-_DPLA_-_d51683543f34e7ba4e4e896359ff1245_(page_1).jpg
+      credit: Boeing Aerospace Company
+      license: public-domain
+      license_note: "Commons: Public domain; templates: CC-Layout, Cc-zero, PD-USGov-NASA"
+      width: 2000
+      height: 1061
+      caption: Mariner 10's flight spare, the backup built alongside it, now in the Smithsonian's National Air and Space Museum.
+      note: Kalin's pick, from edit mode. No technicians in it, so that shot is still to find.
+      selected: true
+    - ref: nasa:PIA02420
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA02420/PIA02420~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA02420
+      credit: NASA/JPL/Northwestern University
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 356
+      height: 311
+      caption: A crater on Mercury with terraced walls, and a field of smaller craters thrown up around it.
+      note: Kalin's pick, from edit mode. 356 px wide, so web only.
+      selected: true
 
 - id: 1975-04-05-soyuz-18a-abort
   date: 1975-04-05
@@ -2651,6 +3260,19 @@
       caption: Oleg Makarov (left) on a 1981 Soviet stamp for Soyuz T-3, the last of his flights, with Leonid Kizim and Gennady Strekalov.
       note: Kalin's pick, from edit mode. 622x449, so web only.
       selected: true
+    - ref: commons:USSR stamp Soyuz-12 1973.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7f/USSR_stamp_Soyuz-12_1973.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:USSR_stamp_Soyuz-12_1973.jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1327
+      height: 631
+      caption: Vasily Lazarev and Oleg Makarov on the stamp for Soyuz 12, the flight they made together in September 1973.
+      note: Kalin's pick, from edit mode. Not the capsule or a photo of the rocket, so that shot is still to find.
+      selected: true
 
 - id: 1975-04-19-aryabhata
   date: 1975-04-19
@@ -2715,7 +3337,29 @@
       subject: people
       wanted: U. R. Rao and the team that built it in sheds in Peenya, Bangalore
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Udupi+Ramachandra+Rao&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Aryabhata+satellite&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6f/U_R_Rao.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:U_R_Rao.jpg
+      credit: HPNadig
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 500
+      height: 375
+      caption: U. R. Rao, who led the team that built Aryabhata, years later at his desk.
+      note: Kalin's pick, from edit mode. 500 px wide, so web only (commons:U R Rao.jpg).
+      selected: true
+    - ref: commons:Stamp of India - 1975 - Colnect 372793 - Aryabhata Satellite.jpeg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/51/Stamp_of_India_-_1975_-_Colnect_372793_-_Aryabhata_Satellite.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1975_-_Colnect_372793_-_Aryabhata_Satellite.jpeg
+      credit: Post of India
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 464
+      height: 345
+      caption: India's own stamp for Aryabhata. 1975.
+      note: Kalin's pick, from edit mode. 464 px wide, so web only.
+      selected: true
 
 - id: 1975-05-30-esa-founded
   date: 1975-05-30
@@ -2840,7 +3484,6 @@
       width: 4128
       height: 4096
       caption: Soyuz 19 in orbit, photographed from Apollo. July 1975.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:AST-32-2695
@@ -2887,13 +3530,32 @@
       subject: people
       wanted: Stafford and Leonov shaking hands through the hatch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%20Soyuz%20handshake"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s75-29432/s75-29432~orig.jpg
+      source_page: https://images.nasa.gov/details/s75-29432
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4095
+      height: 2828
+      caption: Tom Stafford, in front, and Alexei Leonov shake hands through the hatch, in a frame from the film shot on board. 17 July 1975.
+      note: Kalin's pick, from edit mode (nasa:s75-29432).
+      hero: true
+      selected: true
     - ref: wanted:joint-crew
       type: image
       subject: people
       wanted: The five crew members together on board or in training
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%20Soyuz%20crew ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Soyuz-Apollo&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S75-22410/S75-22410~orig.jpg
+      source_page: https://images.nasa.gov/details/S75-22410
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 8232
+      height: 6586
+      caption: "The two crews with a model of their linked ships. Standing: Stafford and Leonov. Seated: Deke Slayton, Vance Brand and Valeri Kubasov. Early 1975."
+      note: Kalin's pick, from edit mode (nasa:S75-22410).
+      selected: true
     - ref: nasa:KSC-108-75P-0050
       type: image
       subject: people
@@ -2906,6 +3568,58 @@
       height: 2400
       caption: Valeri Kubasov inspects an Apollo command module at Kennedy Space Center, five months before the flight. February 1975.
       note: Kalin's pick, from edit mode. Linked under Apollo 10, but it's from Apollo-Soyuz.
+      selected: true
+    - ref: nasa:ast-008-499
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ast-008-499/ast-008-499~orig.jpg
+      source_page: https://images.nasa.gov/details/ast-008-499
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1948
+      height: 2916
+      caption: Vance Brand at the controls of the Apollo command module. July 1975.
+      note: Kalin's pick, from edit mode. Linked under Apollo 15, but it's from Apollo-Soyuz.
+      selected: true
+    - ref: nasa:S75-25941
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S75-25941/S75-25941~orig.jpg
+      source_page: https://images.nasa.gov/details/S75-25941
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6564
+      height: 8205
+      caption: The five men, their ships and their launches, painted by Bert Winthrop of Rockwell International. Spring 1975.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S75-27290
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/S75-27290/S75-27290~orig.jpg
+      source_page: https://images.nasa.gov/details/S75-27290
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4629
+      height: 3955
+      caption: The meeting as Davis Meltzer painted it three months ahead, with the walls cut away to show the commanders shaking hands. April 1975.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:9401759
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9401759/9401759~orig.jpg
+      source_page: https://images.nasa.gov/details/9401759
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2423
+      caption: Another artist's view of Apollo, left, and Soyuz about to dock.
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1975-10-22-venera-9
@@ -2975,13 +3689,36 @@
       subject: craft
       wanted: The Venera 9 lander (a museum copy) or the orbiter that relayed its picture
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Venera+9&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Moscow._VDNKh._Pavillion_32_Cosmos._Venera_9_Lander_P5293259_2645.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Moscow._VDNKh._Pavillion_32_Cosmos._Venera_9_Lander_P5293259_2645.jpg
+      credit: Alexxx1979
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3526
+      height: 2645
+      caption: A Venera 9 lander at the space pavilion of Moscow's VDNKh park. The ring under it took the shock of landing, and the broad disk slowed its fall. 2019.
+      note: "Starter pick: Kalin's link for this shot was Magellan's radar globe of Venus, now on Magellan's page (commons:Moscow. VDNKh. Pavillion 32 Cosmos. Venera 9 Lander P5293259 2645.jpg)."
+      picked_by: claude
+      selected: true
     - ref: wanted:venera-scientists
       type: image
       subject: people
       wanted: The Soviet scientists with the first picture from Venus, such as Boris Nepoklonov, amazed by the rocks
       where: "RussianSpaceWeb, Venera 9 and 10 (ask; not checked): https://www.russianspaceweb.com/venera75.html ; RIA Novosti and TASS photos (need permission); nothing free on Commons"
       selected: false
+    - ref: commons:Venera9superficie.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/91/Venera9superficie.png
+      source_page: https://commons.wikimedia.org/wiki/File:Venera9superficie.png
+      credit: No machine-readable author provided. KillOrDie assumed (based on copyright claims).
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-self"
+      width: 532
+      height: 322
+      caption: An artist's idea of Venera 9 on the surface of Venus.
+      note: Kalin's pick, from edit mode. No scientists in it, so that shot is still to find. 532 px wide, so web only.
+      selected: true
 
 - id: 1976-07-20-viking-1
   date: 1976-07-20
@@ -3090,6 +3827,32 @@
       wanted: The Viking team at JPL watching the first picture come in
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Viking+JPL+1976&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Viking+lander+Sagan&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Viking%20first%20picture&page=1&media=image&yearStart=1920&yearEnd=2030"
       selected: false
+    - ref: commons:Viking mission - Viking Landed Configuration.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/32/Viking_mission_-_Viking_Landed_Configuration.png
+      source_page: https://commons.wikimedia.org/wiki/File:Viking_mission_-_Viking_Landed_Configuration.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1087
+      height: 773
+      caption: "The Viking lander and its parts: cameras, weather boom, and the arm that scooped up soil for its biology lab. 1976."
+      note: Kalin's pick, from edit mode. No people in it, so the shot of the team at JPL is still to find.
+      selected: true
+    - ref: commons:Panorama-VikingLander2-1-1976.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Panorama-VikingLander2-1-1976.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Panorama-VikingLander2-1-1976.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2592
+      height: 898
+      caption: The view from Viking 1's twin, Viking 2, which landed on another part of Mars that September. 1976.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1976-09-17-shuttle-enterprise-named
   date: 1976-09-17

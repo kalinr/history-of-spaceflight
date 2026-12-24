@@ -914,16 +914,38 @@
       selected: true
     - ref: wanted:venera-13-color
       type: image
-      subject: space
+      subject: place
       wanted: A full-color version of the panoramas (Don P. Mitchell's reprocessing of the original data is the best known; check his terms) and a museum copy of the lander
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Venera_13 ; Don P. Mitchell, The Soviet Exploration of Venus: http://mentallandscape.com/C_CatalogVenus.htm"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a0/V13_vg261_262.tif
+      source_page: https://commons.wikimedia.org/wiki/File:V13_vg261_262.tif
+      credit: USSR/NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt-autocam"
+      width: 2201
+      height: 476
+      caption: One of Venera 13's color panoramas, taken through blue, green and red filters. The lander's toothed edge is at the bottom. 1 March 1982.
+      note: Kalin's pick, from edit mode. Linked under Venera 7, but it's Venera 13's (commons:V13 vg261 262.tif).
+      selected: true
     - ref: wanted:venera-13-team
       type: image
       subject: people
       wanted: The scientists at the Space Research Institute (IKI) or the control center as the first color pictures came in
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Roald+Sagdeev&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Venera 13 Venus surface images.gif
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Venera_13_Venus_surface_images.gif
+      source_page: https://commons.wikimedia.org/wiki/File:Venera_13_Venus_surface_images.gif
+      credit: Venera 13
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1080
+      height: 504
+      caption: The views from Venera 13's two cameras, which looked out from opposite sides of the lander. 1 March 1982.
+      note: Kalin's pick, from edit mode. Linked under Venera 7, but it's Venera 13's.
+      selected: true
 
 - id: 1982-06-24-chretien
   date: 1982-06-24
@@ -1362,6 +1384,19 @@
       wanted: The Pioneer team at Ames, who applauded as the model on the wall crossed Neptune's line. NASA's pictures show them in 1972 and 1973, with Charlie Hall
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2010%20Hall ; Commons: https://commons.wikimedia.org/w/index.php?search=Charles+Hall+Pioneer&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: flickr:zivilisationen_de/40500725642
+      type: image
+      subject: craft
+      url: https://live.staticflickr.com/4663/40500725642_337b5d24c9_b.jpg
+      source_page: https://www.flickr.com/photos/zivilisationen_de/40500725642/
+      credit: Posted by herberthaseneder on Flickr; artist unknown
+      license: unknown
+      license_note: Marked public domain on Flickr by the person who posted it, who doesn't say who made it
+      width: 1024
+      height: 549
+      caption: Pioneer 10 between the stars, as a computer artist imagined it.
+      note: Kalin's pick, from edit mode. Linked under the Jupiter flyby, but it shows Pioneer 10 after it left the planets.
+      selected: true
 
 - id: 1983-06-18-sally-ride
   date: 1983-06-18

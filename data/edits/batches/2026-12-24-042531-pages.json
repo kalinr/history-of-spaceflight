@@ -1,0 +1,489 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-24T04:25:31.495Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/1976-07-20-viking-1/",
+ "edits": [
+  {
+   "key": "1970-09-20-luna-16-sample-return|find|",
+   "ev": "1970-09-20-luna-16-sample-return",
+   "event": "Luna 16 brings Moon soil home with no one aboard",
+   "page": "1970-09-20-luna-16-sample-return/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Luna_16_Space_Probe_01.jpg/250px-Luna_16_Space_Probe_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T02:29:48.674Z"
+  },
+  {
+   "key": "1970-11-17-lunokhod-1|find|",
+   "ev": "1970-11-17-lunokhod-1",
+   "event": "Lunokhod 1 begins driving on the Moon",
+   "page": "1970-11-17-lunokhod-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Luna_and_Lunokhod.png",
+    "https://commons.wikimedia.org/wiki/File:East_Germany_1970_Postage_Stamp_-_Lunokhod_1_Rover.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lunokhod_1_moon_rover_(MMA_2011)_(2).JPG"
+   ],
+   "at": "2026-12-24T02:31:43.818Z"
+  },
+  {
+   "key": "1970-12-12-uhuru|find|wanted:townsend",
+   "ev": "1970-12-12-uhuru",
+   "event": "Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole",
+   "page": "1970-12-12-uhuru/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:townsend",
+   "was": "Marjorie Townsend, Uhuru's project manager, with the satellite (NASA photo, public domain)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:X-Ray_Explorer_Satellite.jpg",
+    "https://commons.wikimedia.org/wiki/File:Catalog_number_(1918)_(14595155059).jpg"
+   ],
+   "at": "2026-12-24T02:32:20.179Z"
+  },
+  {
+   "key": "1970-12-12-uhuru|find|wanted:san-marco",
+   "ev": "1970-12-12-uhuru",
+   "event": "Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole",
+   "page": "1970-12-12-uhuru/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:san-marco",
+   "was": "The San Marco launch platform off the coast of Kenya, and its Italian and Kenyan crews",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:SAS_2.gif"
+   ],
+   "at": "2026-12-24T02:32:31.049Z"
+  },
+  {
+   "key": "1970-12-12-uhuru|find|",
+   "ev": "1970-12-12-uhuru",
+   "event": "Uhuru, the first X-ray observatory in orbit, finds the first sign of a black hole",
+   "page": "1970-12-12-uhuru/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Drawing-Uhuru-spacecraft-fr.png/120px-Drawing-Uhuru-spacecraft-fr.png?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T02:32:48.769Z"
+  },
+  {
+   "key": "1970-12-15-venera-7|find|",
+   "ev": "1970-12-15-venera-7",
+   "event": "Venera 7 lands on Venus and sends a signal from the surface",
+   "page": "1970-12-15-venera-7/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1972_CPA_4166.jpg/250px-1972_CPA_4166.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "https://commons.wikimedia.org/wiki/File:Venera-7_spuskaemiy_apparat.jpg",
+    "https://commons.wikimedia.org/wiki/File:Venera_13_Venus_surface_images.gif",
+    "https://commons.wikimedia.org/wiki/File:V13_vg261_262.tif"
+   ],
+   "at": "2026-12-24T02:33:42.833Z"
+  },
+  {
+   "key": "1971-02-05-apollo-14|find|wanted:shepard-golf",
+   "ev": "1971-02-05-apollo-14",
+   "event": "Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls",
+   "page": "1971-02-05-apollo-14/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:shepard-golf",
+   "was": "Shepard on the surface (the golf shot was only filmed on TV; a frame or a surface photo of him)",
+   "links": [
+    "https://images.nasa.gov/details/S70-45232",
+    "https://images.nasa.gov/details/S71-16638",
+    "https://images.nasa.gov/details/as14_66_09232",
+    "https://images.nasa.gov/details/S70-56287",
+    "https://images.nasa.gov/details/S70-45555",
+    "https://images.nasa.gov/details/S71-16102",
+    "https://images.nasa.gov/details/S70-19764"
+   ],
+   "at": "2026-12-24T02:35:59.800Z"
+  },
+  {
+   "key": "1971-02-05-apollo-14|find|wanted:crew-portrait",
+   "ev": "1971-02-05-apollo-14",
+   "event": "Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls",
+   "page": "1971-02-05-apollo-14/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:crew-portrait",
+   "was": "Shepard, Roosa and Mitchell together",
+   "links": [
+    "https://images.nasa.gov/details/0600896",
+    "https://images.nasa.gov/details/S70-51699",
+    "https://images.nasa.gov/details/S70-55635",
+    "https://images.nasa.gov/details/9309375"
+   ],
+   "at": "2026-12-24T02:36:58.410Z"
+  },
+  {
+   "key": "1971-02-05-apollo-14|find|",
+   "ev": "1971-02-05-apollo-14",
+   "event": "Alan Shepard, grounded for five years, walks on the Moon at 47 and hits two golf balls",
+   "page": "1971-02-05-apollo-14/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Apollo_14_crew.jpg/250px-Apollo_14_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T02:37:10.938Z"
+  },
+  {
+   "key": "1971-04-19-salyut-1|find|wanted:soyuz-11-crew",
+   "ev": "1971-04-19-salyut-1",
+   "event": "Salyut 1, humanity's first space station",
+   "page": "1971-04-19-salyut-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:soyuz-11-crew",
+   "was": "Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev together",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Soyuz_11_crew.jpg",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_MS-11_backup_crew_in_front_of_the_Soyuz_spacecraft_mockup.jpg"
+   ],
+   "at": "2026-12-24T02:37:46.529Z"
+  },
+  {
+   "key": "1971-04-19-salyut-1|find|wanted:station-photo",
+   "ev": "1971-04-19-salyut-1",
+   "event": "Salyut 1, humanity's first space station",
+   "page": "1971-04-19-salyut-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:station-photo",
+   "was": "Salyut 1 itself (photos from Soyuz 10, or TV frames)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:1972_CPA_4112.jpg"
+   ],
+   "at": "2026-12-24T02:38:10.865Z"
+  },
+  {
+   "key": "1971-06-30-soyuz-11|find|wanted:crew",
+   "ev": "1971-06-30-soyuz-11",
+   "event": "The Soyuz 11 crew die on the way home from the first space station",
+   "page": "1971-06-30-soyuz-11/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:crew",
+   "was": "Dobrovolsky, Volkov and Patsayev",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4060_stamp_(Cosmonauts_Georgy_Dobrovolsky,_Vladislav_Volkov_and_Viktor_Patsayev).png",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_MS-11_backup_crew_in_front_of_the_Soyuz_spacecraft_mockup.jpg"
+   ],
+   "at": "2026-12-24T02:39:49.301Z"
+  },
+  {
+   "key": "1971-07-30-apollo-15|find|wanted:scott-irwin-rover",
+   "ev": "1971-07-30-apollo-15",
+   "event": "Apollo 15 brings the first car to the Moon, and a memorial to the fallen",
+   "page": "1971-07-30-apollo-15/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:scott-irwin-rover",
+   "was": "Scott or Irwin at work with the rover (AS15-86-11603 is the famous one of Irwin)",
+   "links": [
+    "https://images.nasa.gov/details/7120051",
+    "https://images.nasa.gov/details/S71-38189",
+    "https://images.nasa.gov/details/S71-30542",
+    "https://images.nasa.gov/details/0302334"
+   ],
+   "at": "2026-12-24T02:43:02.049Z"
+  },
+  {
+   "key": "1971-07-30-apollo-15|find|wanted:crew-portrait",
+   "ev": "1971-07-30-apollo-15",
+   "event": "Apollo 15 brings the first car to the Moon, and a memorial to the fallen",
+   "page": "1971-07-30-apollo-15/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:crew-portrait",
+   "was": "Scott, Worden and Irwin together",
+   "links": [
+    "https://images.nasa.gov/details/0102627",
+    "https://images.nasa.gov/details/7022540",
+    "https://images.nasa.gov/details/7031833",
+    "https://images.nasa.gov/details/ast-008-499",
+    "https://images.nasa.gov/details/s71-29951"
+   ],
+   "at": "2026-12-24T02:44:28.250Z"
+  },
+  {
+   "key": "1971-07-30-apollo-15|find|",
+   "ev": "1971-07-30-apollo-15",
+   "event": "Apollo 15 brings the first car to the Moon, and a memorial to the fallen",
+   "page": "1971-07-30-apollo-15/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/as15-86-11602",
+    "https://images.nasa.gov/details/S71-41509",
+    "https://images.nasa.gov/details/as15-82-11168"
+   ],
+   "at": "2026-12-24T02:45:16.519Z"
+  },
+  {
+   "key": "1972-07-23-landsat-1|find|wanted:virginia-norwood",
+   "ev": "1972-07-23-landsat-1",
+   "event": "Landsat 1 begins watching over Earth's land",
+   "page": "1972-07-23-landsat-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:virginia-norwood",
+   "was": "Virginia Norwood, whose scanner outshone the satellite's main camera",
+   "links": [
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/landsat/2021/10/VirginiaNorwood-1963web.png?w=720&h=933&fit=clip"
+   ],
+   "at": "2026-12-24T04:00:12.513Z"
+  },
+  {
+   "key": "1972-07-23-landsat-1|find|wanted:satellite",
+   "ev": "1972-07-23-landsat-1",
+   "event": "Landsat 1 begins watching over Earth's land",
+   "page": "1972-07-23-landsat-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:satellite",
+   "was": "The ERTS-1 satellite itself, or its Delta launch",
+   "links": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/38/Landsat-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+   ],
+   "at": "2026-12-24T04:01:57.648Z"
+  },
+  {
+   "key": "1972-12-14-apollo-17-last-moonwalk|find|wanted:schmitt-boulder",
+   "ev": "1972-12-14-apollo-17-last-moonwalk",
+   "event": "Apollo 17: the last people to walk on the Moon",
+   "page": "1972-12-14-apollo-17-last-moonwalk/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:schmitt-boulder",
+   "was": "Schmitt at the split boulder (AS17-140-21496) or Cernan on the rover",
+   "links": [
+    "https://images.nasa.gov/details/as17-140-21496",
+    "https://images.nasa.gov/details/as17-146-22294"
+   ],
+   "at": "2026-12-24T04:05:10.286Z"
+  },
+  {
+   "key": "1972-12-14-apollo-17-last-moonwalk|find|wanted:cernan-last-words",
+   "ev": "1972-12-14-apollo-17-last-moonwalk",
+   "event": "Apollo 17: the last people to walk on the Moon",
+   "page": "1972-12-14-apollo-17-last-moonwalk/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:cernan-last-words",
+   "was": "Cernan, the last to step off the Moon",
+   "links": [
+    "https://images.nasa.gov/details/as17-162-24050"
+   ],
+   "at": "2026-12-24T04:05:31.466Z"
+  },
+  {
+   "key": "1972-12-14-apollo-17-last-moonwalk|find|",
+   "ev": "1972-12-14-apollo-17-last-moonwalk",
+   "event": "Apollo 17: the last people to walk on the Moon",
+   "page": "1972-12-14-apollo-17-last-moonwalk/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Apollo_17_crew.jpg/500px-Apollo_17_crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "https://www.flickr.com/photos/nasacommons/31424844406/in/photolist-PSUxqb-2i2raJ4-2nZnS8b-2i2oEWq-2nZP9SR-2iLdGr5-fpHUJc-2nZtcZg-xVJH6x-fpYaoo-fpHUuK-cAyiCm-GRRkot-GRRkf2-GPxSqh-G3h7X7-GPxSw9-2nZrNa5-G3nJ7p-G3nJfv-GxFAbm-G3h7Mh-G3h7Jw-Q4nm34-2n51QpD"
+   ],
+   "at": "2026-12-24T04:12:10.468Z"
+  },
+  {
+   "key": "1973-12-04-pioneer-10-jupiter|find|wanted:ames-team",
+   "ev": "1973-12-04-pioneer-10-jupiter",
+   "event": "Pioneer 10 makes the first flyby of Jupiter",
+   "page": "1973-12-04-pioneer-10-jupiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:ames-team",
+   "was": "The Pioneer team at NASA Ames during the Jupiter encounter (Charles Hall, the project manager)",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1978-A78-0077-4",
+    "https://images.nasa.gov/details/ARC-1969-A78-0077-5"
+   ],
+   "at": "2026-12-24T04:13:23.771Z"
+  },
+  {
+   "key": "1973-12-04-pioneer-10-jupiter|find|",
+   "ev": "1973-12-04-pioneer-10-jupiter",
+   "event": "Pioneer 10 makes the first flyby of Jupiter",
+   "page": "1973-12-04-pioneer-10-jupiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://live.staticflickr.com/8892/18427352949_7f56c22138_n.jpg",
+    "https://live.staticflickr.com/4663/40500725642_337b5d24c9_w.jpg",
+    "https://live.staticflickr.com/7389/9457931897_f2b2f55bda_m.jpg",
+    "https://live.staticflickr.com/3700/9457919173_083af874c1_n.jpg"
+   ],
+   "at": "2026-12-24T04:14:37.424Z"
+  },
+  {
+   "key": "1974-03-29-mariner-10-mercury|find|wanted:bruce-murray",
+   "ev": "1974-03-29-mariner-10-mercury",
+   "event": "Mariner 10 reaches Mercury by slingshotting past Venus",
+   "page": "1974-03-29-mariner-10-mercury/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:bruce-murray",
+   "was": "Bruce Murray, who led the camera team",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Murray-sagan.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bruce_Murray.jpg"
+   ],
+   "at": "2026-12-24T04:16:09.929Z"
+  },
+  {
+   "key": "1974-03-29-mariner-10-mercury|find|wanted:mariner-10-technicians",
+   "ev": "1974-03-29-mariner-10-mercury",
+   "event": "Mariner 10 reaches Mercury by slingshotting past Venus",
+   "page": "1974-03-29-mariner-10-mercury/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mariner-10-technicians",
+   "was": "Technicians getting Mariner 10 ready for launch",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Spacecraft,_Mariner_10,_Flight_Spare_-_DPLA_-_d51683543f34e7ba4e4e896359ff1245_(page_1).jpg"
+   ],
+   "at": "2026-12-24T04:16:27.756Z"
+  },
+  {
+   "key": "1974-03-29-mariner-10-mercury|find|",
+   "ev": "1974-03-29-mariner-10-mercury",
+   "event": "Mariner 10 reaches Mercury by slingshotting past Venus",
+   "page": "1974-03-29-mariner-10-mercury/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/PIA02420"
+   ],
+   "at": "2026-12-24T04:16:45.595Z"
+  },
+  {
+   "key": "1975-04-05-soyuz-18a-abort|find|wanted:capsule-or-rocket",
+   "ev": "1975-04-05-soyuz-18a-abort",
+   "event": "A rocket fails under two cosmonauts on the way to orbit, the first time a crewed launch is aborted in flight",
+   "page": "1975-04-05-soyuz-18a-abort/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:capsule-or-rocket",
+   "was": "The descent capsule after it came down in the Altai mountains, or a Soyuz rocket of the time",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:USSR_stamp_Soyuz-12_1973.jpg"
+   ],
+   "at": "2026-12-24T04:17:38.644Z"
+  },
+  {
+   "key": "1975-04-19-aryabhata|find|wanted:team",
+   "ev": "1975-04-19-aryabhata",
+   "event": "India launches Aryabhata, its first satellite",
+   "page": "1975-04-19-aryabhata/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:team",
+   "was": "U. R. Rao and the team that built it in sheds in Peenya, Bangalore",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:U_R_Rao.jpg",
+    "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1975_-_Colnect_372793_-_Aryabhata_Satellite.jpeg"
+   ],
+   "at": "2026-12-24T04:18:58.541Z"
+  },
+  {
+   "key": "1975-07-17-apollo-soyuz-handshake|find|wanted:handshake",
+   "ev": "1975-07-17-apollo-soyuz-handshake",
+   "event": "Apollo and Soyuz dock in orbit, and rivals shake hands",
+   "page": "1975-07-17-apollo-soyuz-handshake/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:handshake",
+   "was": "Stafford and Leonov shaking hands through the hatch",
+   "links": [
+    "https://images.nasa.gov/details/s75-29432",
+    "https://images.nasa.gov/details/sts071-118-004"
+   ],
+   "at": "2026-12-24T04:20:31.525Z"
+  },
+  {
+   "key": "1975-07-17-apollo-soyuz-handshake|find|wanted:joint-crew",
+   "ev": "1975-07-17-apollo-soyuz-handshake",
+   "event": "Apollo and Soyuz dock in orbit, and rivals shake hands",
+   "page": "1975-07-17-apollo-soyuz-handshake/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:joint-crew",
+   "was": "The five crew members together on board or in training",
+   "links": [
+    "https://images.nasa.gov/details/S75-25941",
+    "https://images.nasa.gov/details/S75-22410",
+    "https://images.nasa.gov/details/S75-27290"
+   ],
+   "at": "2026-12-24T04:21:25.220Z"
+  },
+  {
+   "key": "1975-07-17-apollo-soyuz-handshake|find|",
+   "ev": "1975-07-17-apollo-soyuz-handshake",
+   "event": "Apollo and Soyuz dock in orbit, and rivals shake hands",
+   "page": "1975-07-17-apollo-soyuz-handshake/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/S73-02395",
+    "https://images.nasa.gov/details/9401759"
+   ],
+   "at": "2026-12-24T04:22:03.734Z"
+  },
+  {
+   "key": "1975-10-22-venera-9|find|wanted:venera-scientists",
+   "ev": "1975-10-22-venera-9",
+   "event": "Venera 9 sends the first photograph from the surface of another planet",
+   "page": "1975-10-22-venera-9/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:venera-scientists",
+   "was": "The Soviet scientists with the first picture from Venus, such as Boris Nepoklonov, amazed by the rocks",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Venera9superficie.png"
+   ],
+   "at": "2026-12-24T04:23:10.268Z"
+  },
+  {
+   "key": "1975-10-22-venera-9|find|wanted:lander",
+   "ev": "1975-10-22-venera-9",
+   "event": "Venera 9 sends the first photograph from the surface of another planet",
+   "page": "1975-10-22-venera-9/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:lander",
+   "was": "The Venera 9 lander (a museum copy) or the orbiter that relayed its picture",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1991-AC91-3009"
+   ],
+   "at": "2026-12-24T04:23:37.909Z"
+  },
+  {
+   "key": "1976-07-20-viking-1|find|wanted:jpl-first-picture",
+   "ev": "1976-07-20-viking-1",
+   "event": "Viking 1 makes the first successful landing on Mars",
+   "page": "1976-07-20-viking-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:jpl-first-picture",
+   "was": "The Viking team at JPL watching the first picture come in",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Viking_mission_-_Viking_Landed_Configuration.png",
+    "https://commons.wikimedia.org/wiki/File:Panorama-VikingLander2-1-1976.jpg"
+   ],
+   "at": "2026-12-24T04:24:24.927Z"
+  }
+ ]
+}
