@@ -754,3 +754,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > more images for you
 
 (An eighth batch: 33 edits on 17 pages, 1970 to 1976, no notes.)
+
+> more images for ya
+
+(A ninth batch, 2026-12-24: 34 edits on 17 pages, 1976 to 1982, no notes.)

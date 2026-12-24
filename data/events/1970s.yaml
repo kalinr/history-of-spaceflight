@@ -3041,6 +3041,19 @@
       caption: Pioneer 10 at Jupiter, painted by Rick Guidice before the launch. January 1972.
       note: Kalin's pick, from edit mode. NASA's own copy of his Flickr link.
       selected: true
+    - ref: nasa:ARC-1974-AC73-9344
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1974-AC73-9344/ARC-1974-AC73-9344~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1974-AC73-9344
+      credit: NASA/Rick Guidice
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Pioneer 10's path from Earth through the asteroid belt to Jupiter, painted by Rick Guidice.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1974-03-29-mariner-10-mercury
   date: 1974-03-29
@@ -3853,6 +3866,32 @@
       caption: The view from Viking 1's twin, Viking 2, which landed on another part of Mars that September. 1976.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: commons:Sagan large.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/Sagan_large.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sagan_large.jpg
+      credit: "Cosmos: A Personal Voyage/Druyan-Sagan Associates, Inc."
+      license: unknown
+      license_note: "Commons calls it a public-domain NASA/JPL photo, but NASA's own page credits Cosmos: A Personal Voyage/Druyan-Sagan Associates (https://www.nasa.gov/image-article/sagan-viking/), and the Library of Congress lists a 1980 photo of the same scene by Bill Ray (https://www.loc.gov/item/cosmos000105/), so it's probably not NASA's to give away"
+      width: 3678
+      height: 2468
+      caption: Carl Sagan, a member of the Viking team, with a model of the lander in Death Valley, California, in a picture from his 1980 series Cosmos.
+      note: Kalin's pick, from edit mode. Rights in doubt, see license_note. Also on future-terraforming-mars.
+      selected: true
+    - ref: commons:Viking spacecraft.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/75/Viking_spacecraft.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Viking_spacecraft.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1528
+      height: 1200
+      caption: "Viking as it traveled to Mars: the orbiter with its solar panels out, and the lander sealed inside the rounded shell."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1976-09-17-shuttle-enterprise-named
   date: 1976-09-17
@@ -3996,7 +4035,68 @@
       subject: people
       wanted: Carl Sagan, Ann Druyan, Frank Drake or Linda Salzman Sagan, who chose what went on the record
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ann%20Druyan&page=1&media=image&yearStart=1920&yearEnd=2030 ; NASA Images (public domain): https://images.nasa.gov/search?q=Golden%20Record&page=1&media=image&yearStart=1920&yearEnd=2030 ; Commons: https://commons.wikimedia.org/w/index.php?search=Ann+Druyan&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Voyager+Golden+Record&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/NHQ201709050024/NHQ201709050024~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201709050024
+      credit: NASA/Aubrey Gemignani
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4727
+      height: 3712
+      caption: Ann Druyan, the record's creative director, at the 40th anniversary of the Voyager launches. 5 September 2017.
+      note: Kalin's pick, from edit mode (nasa:NHQ201709050024).
+      selected: true
+    - ref: nasa:PIA17035
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/PIA17035/PIA17035~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17035
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1024
+      height: 1280
+      caption: Project manager John Casani with a small American flag that was sewn into the spacecraft's blankets. The Golden Record and its cover lie in front of him, and Voyager 2 stands behind. 4 August 1977.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Voyager-golden-record-etching-7-28-77 30849543195 o.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Voyager-golden-record-etching-7-28-77_30849543195_o.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Voyager-golden-record-etching-7-28-77_30849543195_o.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2346
+      height: 2178
+      caption: "Making the Golden Record: a worker holds one of the metal plates. 28 July 1977."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Voyager-golden-record-etching-7-28-77 30548567140 o.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Voyager-golden-record-etching-7-28-77_30548567140_o.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Voyager-golden-record-etching-7-28-77_30548567140_o.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2335
+      height: 2169
+      caption: Checking the engraving at the center of the nickel-plated "mother" record. 28 July 1977.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Voyager-golden-record-gold-plating-8-23-77 30217620534 o.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Voyager-golden-record-gold-plating-8-23-77_30217620534_o.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Voyager-golden-record-gold-plating-8-23-77_30217620534_o.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2828
+      height: 2172
+      caption: A gold-plated record goes under the microscope. August 1977.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1978-01-astronaut-class-of-1978
   date: 1978-01-01
@@ -4050,19 +4150,51 @@
       subject: people
       wanted: The 35 new astronaut candidates together, January 1978
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=astronaut%20candidates%201978"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d5/NASA_Astronaut_Group_8.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Group_8.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1910
+      height: 616
+      caption: All 35 of the new astronauts. January 1978.
+      note: Kalin's pick, from edit mode (commons:NASA Astronaut Group 8.jpg).
+      selected: true
     - ref: wanted:six-women
       type: image
       subject: people
       wanted: The six women of the class (Fisher, Lucid, Resnik, Ride, Seddon, Sullivan) together
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=first%20six%20women%20astronauts"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s78-25633/s78-25633~orig.jpg
+      source_page: https://images.nasa.gov/details/s78-25633
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5724
+      height: 3971
+      caption: "NASA's first women astronauts, from left: Rhea Seddon, Anna Fisher, Judith Resnik, Shannon Lucid, Sally Ride and Kathryn Sullivan. 31 January 1978."
+      note: Kalin's pick, from edit mode (nasa:s78-25633).
+      hero: true
+      selected: true
     - ref: wanted:bluford-onizuka
       type: image
       subject: people
       wanted: Guion Bluford, Fred Gregory, Ron McNair and Ellison Onizuka
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Bluford%20McNair%20Gregory"
       selected: false
+    - ref: nasa:KSC-08pd1524
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-08pd1524/KSC-08pd1524~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-08pd1524
+      credit: NASA/Jim Grossmann
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3008
+      height: 2000
+      caption: Thirty years on, a group from the class is back at Kennedy Space Center to watch a Shuttle launch. 31 May 2008.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1978-01-22-progress-1
   date: 1978-01-22
@@ -4122,7 +4254,42 @@
       subject: people
       wanted: Romanenko and Grechko unloading the first cargo ship on Salyut 6
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Yuri+Romanenko&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Georgi+Grechko&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Romanenko_and_Grechko_02.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Romanenko_and_Grechko_02.jpg
+      credit: mos.ru/Museum of Cosmonautics
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 1200
+      height: 1078
+      caption: Yuri Romanenko and Georgi Grechko, who unloaded the first cargo ship, before their launch to Salyut 6. December 1977.
+      note: Kalin's pick, from edit mode (commons:Romanenko and Grechko 02.jpg).
+      selected: true
+    - ref: commons:YuriRomanenko.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/42/YuriRomanenko.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:YuriRomanenko.jpg
+      credit: Unknown (Roscosmos, GCTC or RKK Energia)
+      license: unknown
+      license_note: "Commons says CC BY-SA 4.0, but the uploader wasn't sure who took it (Roscosmos, the cosmonaut training center or RKK Energia)"
+      width: 399
+      height: 500
+      caption: Yuri Romanenko in his flight suit.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Georgy Grechko 08.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/Georgy_Grechko_08.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Georgy_Grechko_08.jpg
+      credit: Dmitry Rozhkov
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3168
+      height: 4752
+      caption: Georgi Grechko at the launch of his memoir, Cosmonaut No. 34. April 2013.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1978-02-22-first-gps-satellite
   date: 1978-02-22
@@ -4172,7 +4339,16 @@
       subject: people
       wanted: Bradford Parkinson and the Navstar program team in the 1970s
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bradford+Parkinson+GPS&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/22/Col_Bradford_Parkinson_USAF_official_photo.png
+      source_page: https://commons.wikimedia.org/wiki/File:Col_Bradford_Parkinson_USAF_official_photo.png
+      credit: USAF
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 1100
+      height: 1288
+      caption: Colonel Bradford Parkinson, who led the program that became GPS. July 1977.
+      note: Kalin's pick, from edit mode (commons:Col Bradford Parkinson USAF official photo.png).
+      selected: true
     - ref: commons:150710-F-0000U-001.jpg
       type: image
       subject: craft
@@ -4200,6 +4376,32 @@
       height: 1960
       caption: A full-scale Block I GPS satellite in the Mark I Space Chamber in 1977.
       picked_by: claude
+      selected: true
+    - ref: commons:Bradford Parkinson.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Bradford_Parkinson.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bradford_Parkinson.jpg
+      credit: National Executive Committee for Space-Based PNT
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 220
+      height: 291
+      caption: Bradford Parkinson, by then a Stanford professor and a government adviser on GPS. 2003.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:GPS Block 1 satellite.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/96/GPS_Block_1_satellite.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:GPS_Block_1_satellite.jpg
+      credit: USAF
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Military-Air Force"
+      width: 229
+      height: 270
+      caption: One of the first generation of GPS satellites, known as Block I.
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1978-03-02-vladimir-remek
@@ -4253,7 +4455,6 @@
       width: 2048
       height: 1536
       caption: The Soyuz 28 capsule that brought Remek and Aleksei Gubarev home, now at the Kbely aviation museum in Prague.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Sojus 28 (Kbely).JPG
@@ -4275,13 +4476,62 @@
       subject: people
       wanted: Remek with Gubarev, in training or on board Salyut 6
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Remek+Gubarev&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Aleksei+Gubarev&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Soviet_Union_1978_CPA_4808_stamp_%28Soviet-Czechoslovak_Space_Flight._Soyuz_28_Rocket%2C_Soviet_Cosmonaut_Gubarev_and_Czechoslovak_Remek_on_launch_pad%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1978_CPA_4808_stamp_(Soviet-Czechoslovak_Space_Flight._Soyuz_28_Rocket,_Soviet_Cosmonaut_Gubarev_and_Czechoslovak_Remek_on_launch_pad).png
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 893
+      height: 1253
+      caption: Aleksei Gubarev and Vladimír Remek at the launch pad, on a 1978 Soviet stamp with both countries' flags.
+      note: Kalin's pick, from edit mode (commons:The Soviet Union 1978 CPA 4808 stamp (Soviet-Czechoslovak Space Flight. Soyuz 28 Rocket, Soviet Cosmonaut Gubarev and Czechoslovak Remek on launch pad).png).
+      hero: true
+      selected: true
     - ref: wanted:prague
       type: image
       subject: people
       wanted: The welcome in Czechoslovakia after the flight
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Vladim%C3%ADr+Remek&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:Soyuz 28 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Soyuz_28_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_28_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Gubarev: Albert Pushkarev (mil.ru) Remek: Frank Leuband"
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: CC-BY-SA-4.0, Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 880
+      height: 810
+      caption: "Aleksei Gubarev, left, in his cosmonaut days, and Vladimír Remek in 2007: two photos put side by side."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Vladimír Remek (2025).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/Vladim%C3%ADr_Remek_%282025%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Remek_(2025).jpg
+      credit: Jindřich Nosek (NoJin)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0"
+      width: 1024
+      height: 1280
+      caption: Vladimír Remek in April 2025, 47 years after his flight.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:1975 CPA 4446.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/89/1975_CPA_4446.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1975_CPA_4446.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1329
+      height: 630
+      caption: Remek's commander, Aleksei Gubarev, with Georgi Grechko on a stamp for their 1975 flight to Salyut 4.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1978-06-01-kessler-debris-warning
   date: 1978-06-01
@@ -4477,7 +4727,6 @@
       width: 1000
       height: 1000
       caption: Io, mottled with sulfur and lava, from Voyager 1. 4 March 1979.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:ARC-1979-A79-7099
@@ -4511,7 +4760,81 @@
       subject: people
       wanted: Linda Morabito, the JPL navigation engineer who spotted the first plume
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Linda+Morabito&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/8/88/Linda-Morabito-Voyager.png
+      source_page: https://commons.wikimedia.org/wiki/File:Linda-Morabito-Voyager.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1001
+      height: 1278
+      caption: Linda Morabito with a print of the picture that gave Io's volcanoes away, in front of a Voyager model at JPL.
+      note: Claude's find, for a shot on Kalin's list (commons:Linda-Morabito-Voyager.png).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Voyager navigation team.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Voyager_navigation_team.png
+      source_page: https://commons.wikimedia.org/wiki/File:Voyager_navigation_team.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1399
+      height: 1400
+      caption: Joe Donegan, Ed Travers, Linda Morabito and Steve Synnott in the image processing room where the first plume was found.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Voyager Navigation System Design team.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Voyager_Navigation_System_Design_team.png
+      source_page: https://commons.wikimedia.org/wiki/File:Voyager_Navigation_System_Design_team.png
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1154
+      height: 726
+      caption: "The people who steered the Voyagers: JPL's navigation team."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Linda Morabito Now.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Linda_Morabito_Now.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Linda_Morabito_Now.jpg
+      credit: ViewWikiped
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 200
+      height: 230
+      caption: Linda Morabito in 2009, thirty years after her discovery.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:201309120005HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201309120005HQ/201309120005HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201309120005HQ
+      credit: NASA/Carla Cioffi
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Ed Stone, Voyager's project scientist, with a model of the spacecraft. 12 September 2013.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ARC-1979-AC79-0143-4
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/ARC-1979-AC79-0143-4/ARC-1979-AC79-0143-4~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1979-AC79-0143-4
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Io crosses in front of Jupiter and drops its shadow on the clouds, seen by Voyager 1 on the way in. 17 January 1979.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1979-04-10-georgi-ivanov
   date: 1979-04-10
@@ -4626,13 +4949,74 @@
       subject: people
       wanted: Managers and flight controllers in Houston watching Skylab come down
       where: "NASA, 40 Years Ago, Skylab Reenters (NASA photo on the page): https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/"
-      selected: false
+      url: https://www.nasa.gov/wp-content/uploads/2019/07/skylab_reentry_mcc_jul_11_1979_s79-34355.jpg
+      source_page: https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo S79-34355, not copyrighted in the US (NASA media usage guidelines)
+      width: 985
+      height: 645
+      caption: Managers and flight controllers in Houston follow Skylab's last hours. 11 July 1979.
+      note: Kalin's pick, from edit mode (web:nasa-s79-34355).
+      selected: true
     - ref: wanted:stan-thornton
       type: image
       subject: people
       wanted: Stan Thornton, 17, with his bag of Skylab, or people with the wreckage in Western Australia
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Australia&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Skylab+Esperance&title=Special:MediaSearch&type=image ; News photos of Thornton need permission"
       selected: false
+    - ref: web:nasa-s79-34487
+      type: image
+      subject: people
+      url: https://www.nasa.gov/wp-content/uploads/2019/07/skylab_reentry_mcc_jul_11_1979_s79-34487.jpg
+      source_page: https://www.nasa.gov/history/40-years-ago-skylab-reenters-earths-atmosphere/
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo S79-34487, not copyrighted in the US (NASA media usage guidelines)
+      width: 985
+      height: 675
+      caption: Mission Control in Houston, with the TV cameras in, as Skylab came down. 11 July 1979.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Skylab O2 Tank Fragment - US Space & Rocket Center - Alabama - USA.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/be/Skylab_O2_Tank_Fragment_-_US_Space_%26_Rocket_Center_-_Alabama_-_USA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Skylab_O2_Tank_Fragment_-_US_Space_%26_Rocket_Center_-_Alabama_-_USA.jpg
+      credit: Craigboy
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 2943
+      height: 2585
+      caption: What's left of one of Skylab's oxygen tanks, found in Australia and now at the U.S. Space & Rocket Center in Alabama. 2023.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Balladonia Museum, Western Australia - Skylab wreckage 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/71/Balladonia_Museum%2C_Western_Australia_-_Skylab_wreckage_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Balladonia_Museum,_Western_Australia_-_Skylab_wreckage_01.jpg
+      credit: Chuq
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 3024
+      height: 4032
+      caption: The Skylab display, part of it replica, at the roadhouse museum in Balladonia, Western Australia, near where pieces fell. 2023.
+      note: Kalin's pick, from edit mode. Another Commons photographer (Balladonia Museum, 2017 (06).jpg) says some of the museum's Skylab pieces are replicas, so the caption calls it a display.
+      selected: true
+    - ref: commons:Skylab with unfurled solar panel - Smithsonian Air and Space Museum - 2012-05-15 (7275762722).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Skylab_with_unfurled_solar_panel_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_%287275762722%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Skylab_with_unfurled_solar_panel_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7275762722).jpg
+      credit: Tim Evanson from Cleveland Heights, Ohio, USA
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
+      width: 1250
+      height: 833
+      caption: Skylab's twin, built as a backup and never flown, at the National Air and Space Museum in Washington. 2012.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1979-09-01-pioneer-11-saturn
   date: 1979-09-01
@@ -4689,7 +5073,6 @@
       width: 3072
       height: 2048
       caption: Pioneer 11 approaching Saturn, painted by Wilson Hurley.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:9139575
@@ -4710,13 +5093,59 @@
       subject: space
       wanted: Pioneer 11's own picture of Saturn and its rings (1979)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%2011%20Saturn%201979"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/47/Saturn_and_Titan_from_Pioneer_11_-_GPN-2002-000060.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Saturn_and_Titan_from_Pioneer_11_-_GPN-2002-000060.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3000
+      height: 2044
+      caption: Saturn from Pioneer 11, six days before the flyby, with its moon Titan at upper left. 26 August 1979.
+      note: Claude's find, for a shot on Kalin's list (commons:Saturn and Titan from Pioneer 11 - GPN-2002-000060.jpg).
+      hero: true
+      picked_by: claude
+      selected: true
     - ref: wanted:pioneer-saturn-team
       type: image
       subject: people
       wanted: "The Pioneer team at Ames during the flyby: mission control, and Charlie Hall's daily stand-up meeting"
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Pioneer%20Saturn"
-      selected: false
+      url: https://images-assets.nasa.gov/image/ARC-1979-AC79-9114-57/ARC-1979-AC79-9114-57~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1979-AC79-9114-57
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Controllers at NASA Ames during the Saturn flyby. 1979.
+      note: Kalin's pick, from edit mode (nasa:ARC-1979-AC79-9114-57).
+      selected: true
+    - ref: nasa:ARC-1979-AC79-9114-45
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1979-AC79-9114-45/ARC-1979-AC79-9114-45~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1979-AC79-9114-45
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Project manager Charlie Hall's daily meeting, held standing up. 1979.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ARC-1974-A74-9030-1
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-1974-A74-9030-1/ARC-1974-A74-9030-1~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1974-A74-9030-1
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: John Simpson and James Van Allen, two of the mission's scientists, go over Pioneer 11's trip to Jupiter and Saturn. December 1974.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1979-12-24-ariane-1
   date: 1979-12-24

@@ -208,19 +208,52 @@
       subject: craft
       wanted: SLV-3 on the pad at Sriharikota, the rocket in museums, Kalam and Dhawan with the team, India's stamp of the launch
       where: "Commons: https://commons.wikimedia.org/wiki/Category:SLV-3"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Stamp_of_India_-_1981_-_Colnect_505879_-_Launch_of_Rohini_Satellite.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1981_-_Colnect_505879_-_Launch_of_Rohini_Satellite.jpeg
+      credit: Post of India
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 240
+      height: 350
+      caption: SLV-3 lifts off with Rohini, on India's 1981 stamp of the launch.
+      note: Claude's find, for a shot on Kalin's list (commons:Stamp of India - 1981 - Colnect 505879 - Launch of Rohini Satellite.jpeg).
+      picked_by: claude
+      selected: true
     - ref: wanted:satish-dhawan
       type: image
       subject: people
       wanted: Satish Dhawan, who took the blame for the failure and gave Kalam the credit for the success
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Satish+Dhawan&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/da/S_Dhawan_official_Portrait_ISRO.webp
+      source_page: https://commons.wikimedia.org/wiki/File:S_Dhawan_official_Portrait_ISRO.webp
+      credit: Indian Space Research Organisation (ISRO)
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 350
+      height: 450
+      caption: Satish Dhawan, who led India's space agency, took the blame for the 1979 failure and gave Kalam the credit in 1980.
+      note: Kalin's pick, from edit mode (commons:S Dhawan official Portrait ISRO.webp).
+      hero: true
+      selected: true
     - ref: wanted:kalam-team
       type: image
       subject: people
       wanted: A. P. J. Abdul Kalam with the SLV-3 team around 1980
       where: "ISRO, SLV (check terms; not checked): https://www.isro.gov.in/SLV.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Kalam+ISRO&title=Special:MediaSearch&type=image ; Commons has him only later, as president"
       selected: false
+    - ref: commons:02 GSLV Mk III D2 with GSAT-29 on Second Launch Pad of Satish Dhawan Space Centre, Sriharikota (SDSC SHAR).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/02_GSLV_Mk_III_D2_with_GSAT-29_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre%2C_Sriharikota_%28SDSC_SHAR%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:02_GSLV_Mk_III_D2_with_GSAT-29_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg
+      credit: Indian Space Research Organisation ( GODL-India )
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 2456
+      height: 3680
+      caption: "What SLV-3 led to: a far bigger Indian rocket, the GSLV Mk III, at the same launch site, now named for Satish Dhawan. November 2018."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1980-07-23-pham-tuan
   date: 1980-07-23
@@ -281,7 +314,6 @@
       width: 2816
       height: 2112
       caption: The real Soyuz 37 capsule at the Memorial Museum of Cosmonautics in Moscow. It carried Phạm Tuân and Viktor Gorbatko up to the Salyut 6 station; they came home in the older Soyuz 36 and left theirs for the station's crew. 2011.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:"Союз-37".jpg
@@ -302,7 +334,71 @@
       subject: people
       wanted: Phạm Tuân in his flight suit, or with his commander Viktor Gorbatko (both on Commons, CC BY 2.0 and CC BY 3.0)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_37 ; https://commons.wikimedia.org/w/index.php?search=Ph%E1%BA%A1m+Tu%C3%A2n&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5b/VICTOR_GORBATKO_%26_TU%C3%82N_PHAM_%28SOYUZ_37%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:VICTOR_GORBATKO_%26_TU%C3%82N_PHAM_(SOYUZ_37).jpg
+      credit: famille.sebile (Flickr)
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 1770
+      height: 1079
+      caption: Viktor Gorbatko, left, and Phạm Tuân, in a photo signed by both.
+      note: Kalin's pick, from edit mode (commons:VICTOR GORBATKO & TUÂN PHAM (SOYUZ 37).jpg).
+      hero: true
+      selected: true
+    - ref: commons:Phạm Tuân .JPG
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/38/Ph%E1%BA%A1m_Tu%C3%A2n_.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Ph%E1%BA%A1m_Tu%C3%A2n_.JPG
+      credit: Duyphuong
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0; templates: Cc-by-3.0, Cc-by-layout"
+      width: 2664
+      height: 4000
+      caption: Phạm Tuân, by then a retired general, in 2012.
+      note: Claude's find, in place of a smaller or wrong picture.
+      picked_by: claude
+      selected: true
+    - ref: commons:Виктор Горбатко.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%82%D0%BA%D0%BE.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%82%D0%BA%D0%BE.jpg
+      credit: Aleksandr Moklestov
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1348
+      height: 2000
+      caption: Viktor Gorbatko, Phạm Tuân's commander, in his flight suit. 1978.
+      note: Claude's find, in place of a smaller or wrong picture.
+      picked_by: claude
+      selected: true
+    - ref: commons:Gorbatko and Glazkov.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/99/Gorbatko_and_Glazkov.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gorbatko_and_Glazkov.jpg
+      credit: Post of Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 224
+      height: 312
+      caption: Viktor Gorbatko with Yuri Glazkov, on a stamp for their 1977 flight to Salyut 5.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Viktor Gorbatko 2016.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Viktor_Gorbatko_2016.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Viktor_Gorbatko_2016.jpg
+      credit: Council.gov.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1305
+      height: 1351
+      caption: Viktor Gorbatko in 2016, the year before he died.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1980-09-18-tamayo-mendez
   date: 1980-09-18
@@ -377,7 +473,6 @@
       width: 2592
       height: 4608
       caption: The Soyuz landing capsule from the Cuban flight, in the provincial museum of Guantánamo, Tamayo Méndez's home province. 2016.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Simboloj de flugo de Salut-6 en la provinca muzeo de Guantanamo.jpg
@@ -424,7 +519,30 @@
       subject: people
       wanted: Tamayo Méndez in his flight suit, or with his commander Yuri Romanenko
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Arnaldo_Tamayo_M%C3%A9ndez"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/df/Arnaldo_Tamayo_Berlin_2018_-_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Arnaldo_Tamayo_Berlin_2018_-_2.jpg
+      credit: Escla
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: Arnaldo Tamayo Méndez signing autographs in Berlin, with his cosmonaut portrait on the table. July 2018.
+      note: Kalin's pick, from edit mode (commons:Arnaldo Tamayo Berlin 2018 - 2.jpg).
+      hero: true
+      selected: true
+    - ref: commons:2022 Arnaldo Tamayo Méndez.png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/2022_Arnaldo_Tamayo_M%C3%A9ndez.png
+      source_page: https://commons.wikimedia.org/wiki/File:2022_Arnaldo_Tamayo_M%C3%A9ndez.png
+      credit: Duma.gov.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 241
+      height: 301
+      caption: Arnaldo Tamayo Méndez in November 2022, wearing his two hero's stars.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1980-09-28-cosmos-premieres
   date: 1980-09-28
@@ -469,7 +587,43 @@
       subject: people
       wanted: Sagan at JPL with the Viking and Voyager teams. Stills from the series belong to its producers and need permission
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Carl_Sagan ; NASA Images (public domain): https://images.nasa.gov/search?q=Carl%20Sagan"
-      selected: false
+      url: https://live.staticflickr.com/65535/54783731018_e093d6915a_b.jpg
+      source_page: https://www.flickr.com/photos/203502888@N04/54783731018/
+      credit: Stewart Brand
+      license: CC0
+      license_note: CC0 on Flickr, from the stewartbrandphotos account
+      width: 1024
+      height: 679
+      caption: Carl Sagan around the time of the Viking launches to Mars, five years before Cosmos. Photo by Stewart Brand, 1975.
+      note: Kalin's pick, from edit mode (flickr:203502888@N04/54783731018).
+      hero: true
+      selected: true
+    - ref: commons:Planetary society.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Planetary_society.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Planetary_society.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1437
+      height: 1521
+      caption: Carl Sagan, Bruce Murray and Louis Friedman sign the papers founding the Planetary Society, with their adviser Harry Ashmore.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Ann Druyan in 2025 03.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/48/Ann_Druyan_in_2025_03.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ann_Druyan_in_2025_03.jpg
+      credit: Christopher Michel
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 4203
+      height: 6016
+      caption: Ann Druyan, who wrote Cosmos with Carl Sagan and Steven Soter, at home. November 2025.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1980-11-12-voyager-1-saturn
   date: 1980-11-12
@@ -571,7 +725,43 @@
       subject: people
       wanted: The imaging team at JPL as the Saturn pictures came in
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Voyager%20Saturn%20JPL%201980"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/57/Bradford_A._Smith.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Bradford_A._Smith.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 483
+      height: 600
+      caption: Bradford Smith, who led Voyager's camera team, around 1980.
+      note: Claude's find, for a shot on Kalin's list (commons:Bradford A. Smith.jpg).
+      picked_by: claude
+      selected: true
+    - ref: nasa:9141932
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9141932/9141932~orig.jpg
+      source_page: https://images.nasa.gov/details/9141932
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2469
+      height: 3000
+      caption: Voyager 1 lifts off, three years before Saturn. 5 September 1977.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:PIA01364
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA01364/PIA01364~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA01364
+      credit: NASA/JPL
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1200
+      height: 1500
+      caption: Saturn from Voyager 2, which followed nine months later. 1981.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1981-03-19-columbia-technicians
   date: 1981-03-19
@@ -932,7 +1122,16 @@
       subject: people
       wanted: The scientists at the Space Research Institute (IKI) or the control center as the first color pictures came in
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Roald+Sagdeev&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/38/Roald_Sagdeev_%282013-05-30%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Roald_Sagdeev_(2013-05-30).jpg
+      credit: Tatarstan.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2583
+      height: 3419
+      caption: Roald Sagdeev, who headed Moscow's Space Research Institute when Venera 13 landed. 2013.
+      note: Kalin's pick, from edit mode (commons:Roald Sagdeev (2013-05-30).jpg).
+      selected: true
     - ref: commons:Venera 13 Venus surface images.gif
       type: image
       subject: place
@@ -1020,7 +1219,18 @@
       subject: people
       wanted: Savitskaya, the Soyuz T-7 crew, Salyut 7
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_T-7"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/ac/Savitskaya_August_1982.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Savitskaya_August_1982.jpg
+      credit: O. Kuzmin/Moscow city archive (mos.ru)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1600
+      height: 1067
+      caption: Svetlana Savitskaya during the last preparations before launch, at Baikonur. 19 August 1982.
+      note: Claude's find, for a shot on Kalin's list (commons:Savitskaya August 1982.jpg).
+      hero: true
+      picked_by: claude
+      selected: true
     - ref: commons:Restos de salyut 7.jpg
       type: image
       subject: craft
@@ -1032,8 +1242,46 @@
       width: 2048
       height: 1536
       caption: A piece of Salyut 7, the station Savitskaya visited in 1982, where it came down in Argentina in 1991.
-      hero: true
       picked_by: claude
+      selected: true
+    - ref: commons:1983 CPA 5375 (1).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/94/1983_CPA_5375_%281%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:1983_CPA_5375_(1).jpg
+      credit: Soviet Union Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 896
+      height: 1258
+      caption: "The crew on a 1983 Soviet stamp: Leonid Popov, Svetlana Savitskaya and Alexander Serebrov."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Светлана Савицкая.jpeg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F.jpeg
+      credit: Kremlin.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-3.0, Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 291
+      height: 405
+      caption: Svetlana Savitskaya receiving a state honor at the Kremlin. 31 July 2014.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Svetlana Savitskaya, 7 December 2018.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Svetlana_Savitskaya%2C_7_December_2018.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Svetlana_Savitskaya,_7_December_2018.jpg
+      credit: Kremlin.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 578
+      height: 743
+      caption: Svetlana Savitskaya at a Kremlin reception, wearing her two hero's stars. 7 December 2018.
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1982-09-09-conestoga-1
@@ -1098,13 +1346,73 @@
       subject: craft
       wanted: The rocket on Matagorda Island, Deke Slayton with Space Services Inc
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Conestoga_%28rocket%29"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Conestoga_I_prepared_for_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Conestoga_I_prepared_for_launch.jpg
+      credit: Eric Grabow
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 517
+      height: 640
+      caption: Conestoga I on Matagorda Island, Texas, the day before launch. 8 September 1982.
+      note: Claude's find, for a shot on Kalin's list (commons:Conestoga I prepared for launch.jpg).
+      hero: true
+      picked_by: claude
+      selected: true
     - ref: wanted:deke-slayton
       type: image
       subject: people
       wanted: Deke Slayton, who ran the countdown. Commons has him in 1981
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Deke+Slayton&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/Deke_Slayton_in_1981.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Deke_Slayton_in_1981.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 985
+      height: 1231
+      caption: Deke Slayton in February 1981, in his last year at NASA. He was managing the Shuttle's first test flights.
+      note: Claude's find, for a shot on Kalin's list (commons:Deke Slayton in 1981.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Deke Slayton during training for ASTP.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Deke_Slayton_during_training_for_ASTP.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Deke_Slayton_during_training_for_ASTP.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 849
+      height: 643
+      caption: Deke Slayton training for his one spaceflight, Apollo-Soyuz. 1975.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Deke Slayton in 1960s.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Deke_Slayton_in_1960s.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Deke_Slayton_in_1960s.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1476
+      height: 2048
+      caption: Deke Slayton in the 1960s, when a heart condition kept him on the ground.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Conestoga-1620.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/4/46/Conestoga-1620.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Conestoga-1620.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 188
+      height: 500
+      caption: A later, much bigger Conestoga on the pad at Wallops Island, Virginia. It was lost 46 seconds into its only flight, in October 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1982-09-10-cospas-sarsat-first-rescue
   date: 1982-09-10
@@ -3805,7 +4113,16 @@
       subject: people
       wanted: Roald Sagdeev, who headed the Space Research Institute in Moscow
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Roald+Sagdeev&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/38/Roald_Sagdeev_%282013-05-30%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Roald_Sagdeev_(2013-05-30).jpg
+      credit: Tatarstan.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2583
+      height: 3419
+      caption: Roald Sagdeev, who headed Moscow's Space Research Institute when the Phobos probes were built. 2013.
+      note: Kalin's pick, from edit mode (commons:Roald Sagdeev (2013-05-30).jpg).
+      selected: true
 
 - id: 1988-09-06-soyuz-tm-5-stranded
   date: 1988-09-06

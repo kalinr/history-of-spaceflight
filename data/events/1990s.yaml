@@ -1755,7 +1755,7 @@
       source_page: https://images.nasa.gov/details/S89-48714
       credit: NASA
       license: public-domain
-      license_note: "NASA photo, a frame from the IMAX camera flown on STS-34. The description names Lockheed, which sponsored the IMAX space films; frames used in those films may also be IMAX's, so check before the book"
+      license_note: NASA photo, a frame from the IMAX camera flown on STS-34. The description names Lockheed, which sponsored the IMAX space films; frames used in those films may also be IMAX's, so check before the book
       width: 5161
       height: 6888
       caption: Galileo and its booster leave Atlantis's payload bay on 18 October 1989, six years before reaching Jupiter. Photographed with the IMAX camera.
@@ -1767,6 +1767,19 @@
       wanted: The JPL and Ames teams on 7 December 1995 as the probe's signal came in, and the probe being prepared before launch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Galileo%20probe%20Ames"
       selected: false
+    - ref: nasa:S89-42941
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S89-42941/S89-42941~orig.jpg
+      source_page: https://images.nasa.gov/details/S89-42941
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3533
+      height: 4410
+      caption: Galileo passing Io on its way in to Jupiter, painted before launch. The umbrella-shaped antenna shown open here never fully opened in space. 1989.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1996-01-15-hubble-deep-field
   date: 1996-01-15

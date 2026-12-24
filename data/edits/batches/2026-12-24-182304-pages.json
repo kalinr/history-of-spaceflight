@@ -1,0 +1,494 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-24T18:23:04.209Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/1982-09-10-cospas-sarsat-first-rescue/",
+ "edits": [
+  {
+   "key": "1976-07-20-viking-1|find|wanted:jpl-first-picture",
+   "ev": "1976-07-20-viking-1",
+   "event": "Viking 1 makes the first successful landing on Mars",
+   "page": "1976-07-20-viking-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:jpl-first-picture",
+   "was": "The Viking team at JPL watching the first picture come in",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Sagan_large.jpg"
+   ],
+   "at": "2026-12-24T05:42:19.712Z"
+  },
+  {
+   "key": "1976-07-20-viking-1|find|",
+   "ev": "1976-07-20-viking-1",
+   "event": "Viking 1 makes the first successful landing on Mars",
+   "page": "1976-07-20-viking-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/PIA00565",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Viking_spacecraft.jpg/500px-Viking_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T05:42:52.684Z"
+  },
+  {
+   "key": "1977-08-20-voyager-golden-record|find|wanted:record-team",
+   "ev": "1977-08-20-voyager-golden-record",
+   "event": "The Voyagers launch, carrying a golden record of life on Earth",
+   "page": "1977-08-20-voyager-golden-record/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:record-team",
+   "was": "Carl Sagan, Ann Druyan, Frank Drake or Linda Salzman Sagan, who chose what went on the record",
+   "links": [
+    "https://images.nasa.gov/details/NHQ201709050024",
+    "https://commons.wikimedia.org/wiki/File:Voyager-golden-record-etching-7-28-77_30849543195_o.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voyager-golden-record-etching-7-28-77_30548567140_o.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voyager-golden-record-gold-plating-8-23-77_30217620534_o.jpg"
+   ],
+   "at": "2026-12-24T17:45:50.231Z"
+  },
+  {
+   "key": "1977-08-20-voyager-golden-record|find|",
+   "ev": "1977-08-20-voyager-golden-record",
+   "event": "The Voyagers launch, carrying a golden record of life on Earth",
+   "page": "1977-08-20-voyager-golden-record/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/PIA17035"
+   ],
+   "at": "2026-12-24T17:46:35.633Z"
+  },
+  {
+   "key": "1978-01-astronaut-class-of-1978|find|wanted:group-photo",
+   "ev": "1978-01-astronaut-class-of-1978",
+   "event": "NASA picks its first women, African American and Asian American astronauts",
+   "page": "1978-01-astronaut-class-of-1978/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:group-photo",
+   "was": "The 35 new astronaut candidates together, January 1978",
+   "links": [
+    "https://images.nasa.gov/details/s78-25633"
+   ],
+   "at": "2026-12-24T17:47:21.758Z"
+  },
+  {
+   "key": "1978-01-astronaut-class-of-1978|find|wanted:six-women",
+   "ev": "1978-01-astronaut-class-of-1978",
+   "event": "NASA picks its first women, African American and Asian American astronauts",
+   "page": "1978-01-astronaut-class-of-1978/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:six-women",
+   "was": "The six women of the class (Fisher, Lucid, Resnik, Ride, Seddon, Sullivan) together",
+   "links": [
+    "https://images.nasa.gov/details/KSC-08pd1524"
+   ],
+   "at": "2026-12-24T17:48:44.373Z"
+  },
+  {
+   "key": "1978-01-astronaut-class-of-1978|find|",
+   "ev": "1978-01-astronaut-class-of-1978",
+   "event": "NASA picks its first women, African American and Asian American astronauts",
+   "page": "1978-01-astronaut-class-of-1978/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:NASA_Astronaut_Group_8#/media/File:NASA_Astronaut_Group_8.jpg"
+   ],
+   "at": "2026-12-24T17:50:19.633Z"
+  },
+  {
+   "key": "1978-01-22-progress-1|find|wanted:unloading",
+   "ev": "1978-01-22-progress-1",
+   "event": "Progress 1, the first robot cargo ship, docks with a space station",
+   "page": "1978-01-22-progress-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:unloading",
+   "was": "Romanenko and Grechko unloading the first cargo ship on Salyut 6",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:YuriRomanenko.jpg",
+    "https://commons.wikimedia.org/wiki/File:Georgy_Grechko_08.jpg"
+   ],
+   "at": "2026-12-24T17:51:51.667Z"
+  },
+  {
+   "key": "1978-01-22-progress-1|find|wanted:progress-1",
+   "ev": "1978-01-22-progress-1",
+   "event": "Progress 1, the first robot cargo ship, docks with a space station",
+   "page": "1978-01-22-progress-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:progress-1",
+   "was": "Progress 1 itself, or Salyut 6 with a Progress docked",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Romanenko_and_Grechko_02.jpg"
+   ],
+   "at": "2026-12-24T17:52:11.348Z"
+  },
+  {
+   "key": "1978-02-22-first-gps-satellite|find|wanted:team",
+   "ev": "1978-02-22-first-gps-satellite",
+   "event": "The first GPS satellite is launched",
+   "page": "1978-02-22-first-gps-satellite/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:team",
+   "was": "Bradford Parkinson and the Navstar program team in the 1970s",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Col_Bradford_Parkinson_USAF_official_photo.png",
+    "https://commons.wikimedia.org/wiki/File:Bradford_Parkinson.jpg"
+   ],
+   "at": "2026-12-24T17:53:11.196Z"
+  },
+  {
+   "key": "1978-02-22-first-gps-satellite|find|",
+   "ev": "1978-02-22-first-gps-satellite",
+   "event": "The first GPS satellite is launched",
+   "page": "1978-02-22-first-gps-satellite/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/GPS_Block_1_satellite.jpg/120px-GPS_Block_1_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T17:53:57.681Z"
+  },
+  {
+   "key": "1978-03-02-vladimir-remek|find|wanted:remek",
+   "ev": "1978-03-02-vladimir-remek",
+   "event": "Vladimír Remek becomes the first person in space from neither superpower",
+   "page": "1978-03-02-vladimir-remek/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:remek",
+   "was": "Remek with Gubarev, in training or on board Salyut 6",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1978_CPA_4808_stamp_(Soviet-Czechoslovak_Space_Flight._Soyuz_28_Rocket,_Soviet_Cosmonaut_Gubarev_and_Czechoslovak_Remek_on_launch_pad).png",
+    "https://commons.wikimedia.org/wiki/File:Soyuz_28_Crew_Portrait.jpg"
+   ],
+   "at": "2026-12-24T17:54:39.844Z"
+  },
+  {
+   "key": "1978-03-02-vladimir-remek|find|wanted:prague",
+   "ev": "1978-03-02-vladimir-remek",
+   "event": "Vladimír Remek becomes the first person in space from neither superpower",
+   "page": "1978-03-02-vladimir-remek/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:prague",
+   "was": "The welcome in Czechoslovakia after the flight",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:1975_CPA_4446.jpg",
+    "https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Remek_(2025).jpg"
+   ],
+   "at": "2026-12-24T17:55:24.610Z"
+  },
+  {
+   "key": "1979-03-09-io-volcanoes|find|wanted:morabito",
+   "ev": "1979-03-09-io-volcanoes",
+   "event": "Voyager 1 reveals erupting volcanoes on Jupiter's moon Io",
+   "page": "1979-03-09-io-volcanoes/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:morabito",
+   "was": "Linda Morabito, the JPL navigation engineer who spotted the first plume",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Linda_Morabito_Now.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voyager_navigation_team.png",
+    "https://commons.wikimedia.org/wiki/File:Voyager_Navigation_System_Design_team.png"
+   ],
+   "at": "2026-12-24T17:59:53.760Z"
+  },
+  {
+   "key": "1979-03-09-io-volcanoes|find|",
+   "ev": "1979-03-09-io-volcanoes",
+   "event": "Voyager 1 reveals erupting volcanoes on Jupiter's moon Io",
+   "page": "1979-03-09-io-volcanoes/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/S89-42941",
+    "https://images.nasa.gov/details/7994970",
+    "https://images.nasa.gov/details/201309120005HQ"
+   ],
+   "at": "2026-12-24T18:01:21.575Z"
+  },
+  {
+   "key": "1979-07-11-skylab-falls|find|wanted:reentry-controllers",
+   "ev": "1979-07-11-skylab-falls",
+   "event": "Skylab falls back to Earth over Western Australia",
+   "page": "1979-07-11-skylab-falls/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:reentry-controllers",
+   "was": "Managers and flight controllers in Houston watching Skylab come down",
+   "links": [
+    "https://www.nasa.gov/wp-content/uploads/2019/07/skylab_reentry_mcc_jul_11_1979_s79-34487.jpg",
+    "https://www.nasa.gov/wp-content/uploads/2019/07/skylab_reentry_mcc_jul_11_1979_s79-34355.jpg"
+   ],
+   "at": "2026-12-24T18:02:55.280Z"
+  },
+  {
+   "key": "1979-07-11-skylab-falls|find|wanted:stan-thornton",
+   "ev": "1979-07-11-skylab-falls",
+   "event": "Skylab falls back to Earth over Western Australia",
+   "page": "1979-07-11-skylab-falls/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:stan-thornton",
+   "was": "Stan Thornton, 17, with his bag of Skylab, or people with the wreckage in Western Australia",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Balladonia_Museum,_Western_Australia_-_Skylab_wreckage_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Skylab_O2_Tank_Fragment_-_US_Space_%26_Rocket_Center_-_Alabama_-_USA.jpg",
+    "https://commons.wikimedia.org/wiki/File:Skylab_with_unfurled_solar_panel_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7275762722).jpg"
+   ],
+   "at": "2026-12-24T18:03:39.811Z"
+  },
+  {
+   "key": "1979-09-01-pioneer-11-saturn|find|wanted:pioneer-saturn-team",
+   "ev": "1979-09-01-pioneer-11-saturn",
+   "event": "Pioneer 11 makes the first flyby of Saturn",
+   "page": "1979-09-01-pioneer-11-saturn/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:pioneer-saturn-team",
+   "was": "The Pioneer team at Ames during the flyby: mission control, and Charlie Hall's daily stand-up meeting",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1979-AC79-9114-57",
+    "https://images.nasa.gov/details/ARC-1979-AC79-9114-45",
+    "https://images.nasa.gov/details/ARC-1974-A74-9030-1",
+    "https://images.nasa.gov/details/ARC-1974-AC73-9344"
+   ],
+   "at": "2026-12-24T18:05:08.283Z"
+  },
+  {
+   "key": "1979-09-01-pioneer-11-saturn|find|wanted:saturn-image",
+   "ev": "1979-09-01-pioneer-11-saturn",
+   "event": "Pioneer 11 makes the first flyby of Saturn",
+   "page": "1979-09-01-pioneer-11-saturn/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:saturn-image",
+   "was": "Pioneer 11's own picture of Saturn and its rings (1979)",
+   "links": [
+    "https://images.nasa.gov/details/7994970",
+    "https://images.nasa.gov/details/ARC-1969-A78-0077-5"
+   ],
+   "at": "2026-12-24T18:05:48.902Z"
+  },
+  {
+   "key": "1980-07-18-rohini-slv3|find|wanted:satish-dhawan",
+   "ev": "1980-07-18-rohini-slv3",
+   "event": "India puts a satellite in orbit on a rocket of its own",
+   "page": "1980-07-18-rohini-slv3/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:satish-dhawan",
+   "was": "Satish Dhawan, who took the blame for the failure and gave Kalam the credit for the success",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:S_Dhawan_official_Portrait_ISRO.webp"
+   ],
+   "at": "2026-12-24T18:07:15.937Z"
+  },
+  {
+   "key": "1980-07-18-rohini-slv3|find|wanted:kalam-team",
+   "ev": "1980-07-18-rohini-slv3",
+   "event": "India puts a satellite in orbit on a rocket of its own",
+   "page": "1980-07-18-rohini-slv3/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:kalam-team",
+   "was": "A. P. J. Abdul Kalam with the SLV-3 team around 1980",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:02_GSLV_Mk_III_D2_with_GSAT-29_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg"
+   ],
+   "at": "2026-12-24T18:07:32.137Z"
+  },
+  {
+   "key": "1980-07-18-rohini-slv3|find|wanted:starter",
+   "ev": "1980-07-18-rohini-slv3",
+   "event": "India puts a satellite in orbit on a rocket of its own",
+   "page": "1980-07-18-rohini-slv3/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:starter",
+   "was": "SLV-3 on the pad at Sriharikota, the rocket in museums, Kalam and Dhawan with the team, India's stamp of the launch",
+   "links": [
+    "https://commons.wikimedia.org/wiki/Category:SLV-3#/media/File:SLV-3-construction.jpg"
+   ],
+   "at": "2026-12-24T18:07:48.339Z"
+  },
+  {
+   "key": "1980-07-23-pham-tuan|find|wanted:pham-tuan",
+   "ev": "1980-07-23-pham-tuan",
+   "event": "Phạm Tuân of Vietnam becomes the first person from Asia in space",
+   "page": "1980-07-23-pham-tuan/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:pham-tuan",
+   "was": "Phạm Tuân in his flight suit, or with his commander Viktor Gorbatko (both on Commons, CC BY 2.0 and CC BY 3.0)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Viktor_Gorbatko_2016.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cosmonaut_Viktor_Gorbatko.jpg/120px-Cosmonaut_Viktor_Gorbatko.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gorbatko_and_Glazkov.jpg/120px-Gorbatko_and_Glazkov.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+   ],
+   "at": "2026-12-24T18:10:27.306Z"
+  },
+  {
+   "key": "1980-07-23-pham-tuan|find|",
+   "ev": "1980-07-23-pham-tuan",
+   "event": "Phạm Tuân of Vietnam becomes the first person from Asia in space",
+   "page": "1980-07-23-pham-tuan/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:VICTOR_GORBATKO_%26_TU%C3%82N_PHAM_(SOYUZ_37).jpg",
+    "https://commons.wikimedia.org/wiki/File:Ph%E1%BA%A1m_Anh_Tu%E1%BA%A5n.png"
+   ],
+   "at": "2026-12-24T18:11:15.968Z"
+  },
+  {
+   "key": "1980-09-18-tamayo-mendez|find|wanted:tamayo",
+   "ev": "1980-09-18-tamayo-mendez",
+   "event": "Arnaldo Tamayo Méndez of Cuba becomes the first person from Latin America, and the first of African descent, in space",
+   "page": "1980-09-18-tamayo-mendez/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:tamayo",
+   "was": "Tamayo Méndez in his flight suit, or with his commander Yuri Romanenko",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Arnaldo_Tamayo_Berlim_2018.jpg",
+    "https://commons.wikimedia.org/wiki/File:2022_Arnaldo_Tamayo_M%C3%A9ndez.png"
+   ],
+   "at": "2026-12-24T18:12:07.564Z"
+  },
+  {
+   "key": "1980-09-28-cosmos-premieres|find|wanted:starter",
+   "ev": "1980-09-28-cosmos-premieres",
+   "event": "Carl Sagan's Cosmos premieres on public television",
+   "page": "1980-09-28-cosmos-premieres/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:starter",
+   "was": "Sagan at JPL with the Viking and Voyager teams. Stills from the series belong to its producers and need permission",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG"
+   ],
+   "at": "2026-12-24T18:12:46.624Z"
+  },
+  {
+   "key": "1980-09-28-cosmos-premieres|find|",
+   "ev": "1980-09-28-cosmos-premieres",
+   "event": "Carl Sagan's Cosmos premieres on public television",
+   "page": "1980-09-28-cosmos-premieres/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://www.flickr.com/photos/203502888@N04/54783731018/",
+    "https://commons.wikimedia.org/wiki/File:Ann_Druyan_in_2025_03.jpg"
+   ],
+   "at": "2026-12-24T18:14:24.528Z"
+  },
+  {
+   "key": "1980-11-12-voyager-1-saturn|find|wanted:jpl-team",
+   "ev": "1980-11-12-voyager-1-saturn",
+   "event": "Voyager 1 explores Saturn and its haze-wrapped moon Titan",
+   "page": "1980-11-12-voyager-1-saturn/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:jpl-team",
+   "was": "The imaging team at JPL as the Saturn pictures came in",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1979-AC79-0143-4"
+   ],
+   "at": "2026-12-24T18:14:58.748Z"
+  },
+  {
+   "key": "1980-11-12-voyager-1-saturn|find|",
+   "ev": "1980-11-12-voyager-1-saturn",
+   "event": "Voyager 1 explores Saturn and its haze-wrapped moon Titan",
+   "page": "1980-11-12-voyager-1-saturn/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/PIA01364",
+    "https://images.nasa.gov/details/PIA00028",
+    "https://images.nasa.gov/details/9141932"
+   ],
+   "at": "2026-12-24T18:15:33.074Z"
+  },
+  {
+   "key": "1982-03-01-venera-13|find|wanted:venera-13-team",
+   "ev": "1982-03-01-venera-13",
+   "event": "Venera 13 sends the first color pictures from the surface of Venus",
+   "page": "1982-03-01-venera-13/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:venera-13-team",
+   "was": "The scientists at the Space Research Institute (IKI) or the control center as the first color pictures came in",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Roald_Sagdeev_(2013-05-30).jpg"
+   ],
+   "at": "2026-12-24T18:19:44.995Z"
+  },
+  {
+   "key": "1982-08-19-savitskaya-second-woman|find|wanted:starter",
+   "ev": "1982-08-19-savitskaya-second-woman",
+   "event": "Svetlana Savitskaya becomes the second woman in space",
+   "page": "1982-08-19-savitskaya-second-woman/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:starter",
+   "was": "Savitskaya, the Soyuz T-7 crew, Salyut 7",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:1983_CPA_5375_(1).jpg"
+   ],
+   "at": "2026-12-24T18:20:21.467Z"
+  },
+  {
+   "key": "1982-08-19-savitskaya-second-woman|find|",
+   "ev": "1982-08-19-savitskaya-second-woman",
+   "event": "Svetlana Savitskaya becomes the second woman in space",
+   "page": "1982-08-19-savitskaya-second-woman/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B2%D0%B8%D1%86%D0%BA%D0%B0%D1%8F.jpeg",
+    "https://commons.wikimedia.org/wiki/File:Svetlana_Savitskaya,_7_December_2018.jpg"
+   ],
+   "at": "2026-12-24T18:20:50.942Z"
+  },
+  {
+   "key": "1982-09-09-conestoga-1|find|wanted:deke-slayton",
+   "ev": "1982-09-09-conestoga-1",
+   "event": "Conestoga I becomes the first privately funded rocket to reach space",
+   "page": "1982-09-09-conestoga-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:deke-slayton",
+   "was": "Deke Slayton, who ran the countdown. Commons has him in 1981",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Deke_Slayton_in_1960s.jpg",
+    "https://commons.wikimedia.org/wiki/File:Deke_Slayton_during_training_for_ASTP.jpg"
+   ],
+   "at": "2026-12-24T18:21:47.596Z"
+  },
+  {
+   "key": "1982-09-09-conestoga-1|find|wanted:starter",
+   "ev": "1982-09-09-conestoga-1",
+   "event": "Conestoga I becomes the first privately funded rocket to reach space",
+   "page": "1982-09-09-conestoga-1/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:starter",
+   "was": "The rocket on Matagorda Island, Deke Slayton with Space Services Inc",
+   "links": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/46/Conestoga-1620.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled"
+   ],
+   "at": "2026-12-24T18:21:58.350Z"
+  }
+ ]
+}
