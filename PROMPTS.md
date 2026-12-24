@@ -746,3 +746,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > sweet thanks! okay, here's just a few more before I go to bed
 
 (A sixth batch: 6 edits on 4 pages, with one note: Joe Walker beside the X-15 leads his page.)
+
+> more images for ya
+
+(A seventh batch: 35 edits on 25 pages, 1964 to 1970, no notes.)

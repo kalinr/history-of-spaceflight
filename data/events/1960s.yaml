@@ -3390,6 +3390,19 @@
       note: Kalin's pick, from edit mode (nasa:S64-31476).
       hero: true
       selected: true
+    - ref: nasa:KSC-07PD-0181
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-07PD-0181/KSC-07PD-0181~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-07PD-0181
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3008
+      height: 2000
+      caption: The Space Mirror Memorial, which bears Freeman's name, reflected in the lake beside it during a ceremony for the Apollo 1 crew. January 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-03-18-leonov-first-spacewalk
   date: 1965-03-18
@@ -3447,13 +3460,49 @@
       height: 1711
       caption: A 1980 Soviet souvenir sheet (catalog CPA 5064).
       note: Kalin's pick from the image map. Check what it shows before captioning it more closely.
+      hero: true
       selected: true
     - ref: wanted:leonov-belyayev
       type: image
       subject: people
       wanted: Alexei Leonov and Pavel Belyayev in 1965
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Leonov+Belyayev+1965&title=Special:MediaSearch&type=image ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Leonov&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/13/Pavel_Belyayev_and_Alexey_Leonov_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pavel_Belyayev_and_Alexey_Leonov_2.jpg
+      credit: Sergeev L.V.
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0,2.5,2.0,1.0, Cc-by-sa-layout, GFDL"
+      width: 1566
+      height: 1213
+      caption: Belyayev and Leonov (front, in uniform caps) are welcomed in Vologda, the main city of Belyayev's home region. 1965.
+      note: Kalin's pick, from edit mode. From a Vologda family's own photo archive (commons:Pavel Belyayev and Alexey Leonov 2.jpg).
+      selected: true
+    - ref: commons:Pavel Belyayev and Alexey Leonov 9.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/45/Pavel_Belyayev_and_Alexey_Leonov_9.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pavel_Belyayev_and_Alexey_Leonov_9.jpg
+      credit: Sergeev L.V.
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0,2.5,2.0,1.0, Cc-by-sa-layout, GFDL"
+      width: 1415
+      height: 1014
+      caption: The two cosmonauts greet Vologda from an open car. 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soviet Union-1965-Stamp-0.10. Voskhod-2. First Spacewalk.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg
+      credit: Post of the Soviet Union
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 3778
+      height: 1392
+      caption: A Soviet stamp of the first spacewalk, issued the same year.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-03-23-gemini-3
   date: 1965-03-23
@@ -3887,6 +3936,45 @@
       caption: White close up, the Sun glinting off his gold-plated visor. 3 June 1965.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: nasa:S65-34635
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S65-34635/S65-34635~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-34635
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2984
+      height: 3000
+      caption: White outside Gemini 4 with his gas gun in his right hand and the gold-wrapped tether looped around him. 3 June 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S65-19578
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S65-19578/S65-19578~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-19578
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2131
+      caption: Jim McDivitt, nearer the camera, and White in the Gemini 4 capsule during a practice countdown. 21 May 1965.
+      note: Kalin's pick, from edit mode. NASA's caption has White at left.
+      selected: true
+    - ref: nasa:s65-30411
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-30411/s65-30411~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-30411
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5640
+      height: 3872
+      caption: "The astronauts' families at Mission Control, where they talked to the crew as it passed overhead. From left: Patricia McDivitt, Bonnie White and Patricia White, flight director Chris Kraft, and Edward White III. June 1965."
+      note: Kalin's pick, from edit mode. NASA's caption says 9 June, two days after the landing, and its record 3 June, so only the month is given.
+      selected: true
 
 - id: 1965-07-14-mariner-4-mars
   date: 1965-07-14
@@ -3934,6 +4022,7 @@
       height: 1454
       caption: The same Martian crater seen by Mariner 4 in 1965 and by Mars Global Surveyor in 1999.
       note: Kalin's pick from the image map.
+      hero: true
       selected: true
     - ref: nasa:PIA02980
       type: image
@@ -3979,7 +4068,57 @@
       subject: people
       wanted: JPL's William Pickering showing President Johnson the first close-up pictures of Mars
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mariner+4+Pickering+Johnson&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Pickering-Johnson.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Pickering-Johnson.jpg
+      credit: NASA/JPL
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 500
+      height: 294
+      caption: "President Johnson is given Mariner 4's picture number 11. From left: JPL director William Pickering, NASA's Oran Nicks, JPL project manager Jack James, Johnson and NASA chief James Webb. July 1965."
+      note: Kalin's pick, from edit mode. 500 px wide, so web only (commons:Pickering-Johnson.jpg).
+      selected: true
+    - ref: commons:Mariner photos presented to President Johnson - GPN-2000-000480.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/22/Mariner_photos_presented_to_President_Johnson_-_GPN-2000-000480.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mariner_photos_presented_to_President_Johnson_-_GPN-2000-000480.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2223
+      height: 2848
+      caption: Pickering shows President Johnson the Mariner pictures at the White House. 1965.
+      note: "Kalin's pick, from edit mode. NASA's record gives 1 January 1964, a placeholder: the pictures didn't exist before July 1965, and its number, P-5109A, follows the other photo's, P-5108B."
+      selected: true
+    - ref: commons:Mariner 4 launch.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Mariner_4_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mariner_4_launch.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 263
+      height: 400
+      caption: Mariner 4 leaves Cape Canaveral on an Atlas-Agena rocket. 28 November 1964.
+      note: Kalin's pick, from edit mode. 263 px wide, so web only.
+      selected: true
+    - ref: nasa:JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel/JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel~orig.mp4
+      source_page: https://images.nasa.gov/details/JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1080
+      duration: 0:08:38
+      still: https://images-assets.nasa.gov/video/JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel/JPL-20250710-MARINRs-0001-Mariner_4_Media_Reel~large_5.jpg
+      caption: "NASA's reel for the 60th anniversary: the launch, Mariner 4's pictures, animations of the flyby and an interview with a Mars engineer."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-11-26-asterix
   date: 1965-11-26
@@ -4078,6 +4217,32 @@
       wanted: The soldiers and engineers who launched it from Hammaguir, in the Algerian desert
       where: "ImagesDéfense, the French military's photo archive (ask; not checked): https://imagesdefense.gouv.fr/ ; CNES photo library (ask) ; Nothing free turned up on Commons"
       selected: false
+    - ref: commons:Maquette du satellite Astérix IAC 2022.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Maquette_du_satellite_Ast%C3%A9rix_IAC_2022.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Maquette_du_satellite_Ast%C3%A9rix_IAC_2022.jpg
+      credit: Artvill
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: A model of Astérix at the International Astronautical Congress in Paris. September 2022.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Diamant P6230215.JPG
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/97/Diamant_P6230215.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:Diamant_P6230215.JPG
+      credit: Captainm
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 2560
+      height: 1920
+      caption: A Diamant rocket at the Musée de l'Air et de l'Espace at Le Bourget. 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1965-12-15-gemini-6a-7-rendezvous
   date: 1965-12-15
@@ -4277,6 +4442,84 @@
       caption: Navy divers help Stafford and Schirra open the hatches after splashdown in the Atlantic. 16 December 1965.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: nasa:s65-41825
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-41825/s65-41825~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-41825
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2400
+      caption: Jim Lovell (left) and Frank Borman, the Gemini 7 crew, with a model of their spacecraft. 1 July 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-61837
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-61837/s65-61837~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-61837
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4701
+      height: 3336
+      caption: Ed White (in the helmet), Gemini 7's backup commander, with McDonnell technicians at the top of the launch pad. 27 November 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S66-17442
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S66-17442/S66-17442~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-17442
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2004
+      height: 3000
+      caption: Borman has his eyes checked a month after his 14 days in space. 19 January 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s65-61835
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s65-61835/s65-61835~orig.jpg
+      source_page: https://images.nasa.gov/details/s65-61835
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4680
+      height: 3568
+      caption: Technicians crowd around Gemini 7 as Borman and Lovell check its systems inside. 15 November 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S64-19432
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S64-19432/S64-19432~orig.jpg
+      source_page: https://images.nasa.gov/details/S64-19432
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2615
+      height: 3000
+      caption: "From left: John Young, Gus Grissom, Schirra and Stafford. The two pairs were each other's backups, on Gemini 3 and Gemini 6. 13 April 1964."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S65-63189
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S65-63189/S65-63189~orig.jpg
+      source_page: https://images.nasa.gov/details/S65-63189
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2986
+      caption: Gemini 7 from about 43 feet away, photographed from Gemini 6A. 15 December 1965.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-01-14-korolev-dies
   date: 1966-01-14
@@ -4371,6 +4614,19 @@
       wanted: The Korolev house-museum in Moscow, where he lived from 1959 until his death
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Sergei_Korolyov_Museum_(Moscow)"
       selected: false
+    - ref: commons:Sergei Korolyov personal items (2021-05-11) 01.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/6/66/Sergei_Korolyov_personal_items_%282021-05-11%29_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sergei_Korolyov_personal_items_(2021-05-11)_01.jpg
+      credit: Vyacheslav Kirillin
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5152
+      height: 3864
+      caption: The chess set laid out on its board, beside the bag, pipe and binocular case Korolev kept from his years in the Kazan prison design bureau. 2021.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-02-03-luna-9
   date: 1966-02-03
@@ -4416,13 +4672,49 @@
       height: 5944
       caption: Luna 9 at the Tsiolkovsky State Museum of the History of Cosmonautics, Kaluga.
       note: Kalin's pick from the image map.
+      hero: true
       selected: true
     - ref: wanted:bernard-lovell
       type: image
       subject: people
       wanted: Bernard Lovell at Jodrell Bank, whose telescope caught the pictures and gave them to the world
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bernard+Lovell&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b1/BernardLovell.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:BernardLovell.jpg
+      credit: Jodrell Bank, University of Manchester
+      license: Attribution
+      license_note: "Commons: Attribution; free to use with credit to Jodrell Bank, University of Manchester"
+      width: 1200
+      height: 951
+      caption: Bernard Lovell, the founder of Jodrell Bank. Undated.
+      note: Kalin's pick, from edit mode. Also on Luna 2's page. Jodrell Bank lets anyone use it with credit (commons:BernardLovell.jpg).
+      selected: true
+    - ref: commons:Sir Bernard Lovell.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Sir_Bernard_Lovell.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sir_Bernard_Lovell.jpg
+      credit: AIP Emilio Segrè Visual Archives, John Irwin Slide Collection
+      license: Attribution
+      license_note: "Commons: AIP template. The American Institute of Physics holds the copyright and gives permission to use the image with its credit line"
+      width: 2064
+      height: 2999
+      caption: Lovell at an astronomers' meeting in Sydney. 21 August 1973.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:FP2A3148 (23497692458).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/76/FP2A3148_%2823497692458%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:FP2A3148_(23497692458).jpg
+      credit: Memorial Museum of Cosmonautics, Moscow
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2000
+      height: 1473
+      caption: A copy of Luna 9's landing capsule with its four petals open, at the Memorial Museum of Cosmonautics in Moscow. 2016.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1966-02-22-kosmos-110
   date: 1966-02-22
@@ -4613,6 +4905,71 @@
       height: 4284
       caption: Cernan training in the Gulf of Mexico for the flight he and Stafford took over. 9 April 1966.
       note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Elliot seefotoğrafı.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/78/Elliot_seefoto%C4%9Fraf%C4%B1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Elliot_seefoto%C4%9Fraf%C4%B1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1408
+      height: 1958
+      caption: Elliot See in his Gemini 9 spacesuit. January 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Charles A. Bassett II - Gemini 9 (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Charles_A._Bassett_II_-_Gemini_9_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Charles_A._Bassett_II_-_Gemini_9_(cropped).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 1060
+      height: 1321
+      caption: Charles Bassett in his. January 1966.
+      note: Kalin's pick, from edit mode. A crop of the four-man portrait that leads the page (S66-15622); kept so each man has his own picture.
+      selected: true
+    - ref: nasa:s66-28108
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s66-28108/s66-28108~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-28108
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4621
+      height: 3708
+      caption: Buzz Aldrin tries on the jet backpack Cernan was to fly on Gemini 9. He joined its backup crew when Stafford and Cernan took over the mission. April 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s72-35016
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s72-35016/s72-35016~orig.jpg
+      source_page: https://images.nasa.gov/details/s72-35016
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4096
+      height: 5120
+      caption: Stafford in the early 1970s, with a globe of the Moon.
+      note: Kalin's pick, from edit mode. Kalin linked the Commons copy; this is NASA's own. NASA's caption says 1971, its record April 1972.
+      selected: true
+    - ref: nasa:s69-32614
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s69-32614/s69-32614~orig.jpg
+      source_page: https://images.nasa.gov/details/s69-32614
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6145
+      height: 7681
+      caption: Cernan in April 1969, a month before he flew around the Moon on Apollo 10.
+      note: Kalin's pick, from edit mode. Kalin linked the Commons copy; this is NASA's own. Also on Apollo 10's page.
       selected: true
 
 - id: 1966-03-01-venera-3
@@ -4815,6 +5172,45 @@
       caption: The capsule is hoisted aboard the USS Leonard F. Mason. 16 March 1966.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: nasa:9141927
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9141927/9141927~orig.jpg
+      source_page: https://images.nasa.gov/details/9141927
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2356
+      height: 3000
+      caption: Gemini 8 climbs away from Cape Kennedy on its Titan rocket. 16 March 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s66-25779
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s66-25779/s66-25779~orig.jpg
+      source_page: https://images.nasa.gov/details/s66-25779
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5680
+      height: 6692
+      caption: The Agena over the Earth, about 210 feet from Gemini 8's nose. 16 March 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:LRC-1963-B701_P-09462
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/LRC-1963-B701_P-09462/LRC-1963-B701_P-09462~orig.tif
+      source_page: https://images.nasa.gov/details/LRC-1963-B701_P-09462
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7491
+      height: 5841
+      caption: Alan Shepard visits NASA's docking simulator in Virginia, where astronauts practiced the move Gemini 8 would make first. November 1963.
+      note: Kalin's pick, from edit mode. NASA's caption says Shepard is at right, which looks doubtful, so ours doesn't say which he is.
+      selected: true
 
 - id: 1966-04-03-luna-10
   date: 1966-04-03
@@ -4864,13 +5260,49 @@
       height: 2087
       caption: A Luna 10 mockup at the Musée de l'Air et de l'Espace, Le Bourget.
       note: Kalin's pick from the image map.
+      hero: true
       selected: true
     - ref: wanted:party-congress
       type: image
       subject: people
       wanted: Delegates at the Communist Party congress in Moscow hearing the Internationale from lunar orbit, or Georgy Babakin, the chief designer
       where: "RussianSpaceWeb, Luna 10 (ask; not checked): https://www.russianspaceweb.com/luna10.html ; Commons: https://commons.wikimedia.org/w/index.php?search=Georgy+Babakin&title=Special:MediaSearch&type=image ; RIA Novosti and TASS photos (need permission); Commons has only stamps and Babakin's grave"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/23/Stamp_of_Russia_2014_GN_Babakin.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Stamp_of_Russia_2014_GN_Babakin.jpg
+      credit: Russian Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1005
+      height: 720
+      caption: Georgy Babakin, Luna 10's chief designer, on a Russian stamp for the 100th anniversary of his birth. 2014.
+      note: Kalin's pick, from edit mode (commons:Stamp of Russia 2014 GN Babakin.jpg).
+      selected: true
+    - ref: commons:Luna 10 Space Probe.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Luna_10_Space_Probe.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Luna_10_Space_Probe.jpg
+      credit: Stolbovsky
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Russian Science Photo Competition, Russian Science Photo Competition 2022"
+      width: 3545
+      height: 5318
+      caption: A copy of the part of Luna 10 that circled the Moon, at the Tsiolkovsky museum in Kaluga. 2022.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: web:russianspaceweb-cfe15580
+      type: image
+      subject: craft
+      url: https://www.russianspaceweb.com/images/spacecraft/planetary/moon/luna/e6/luna10/silo_info_1.jpg
+      source_page: https://www.russianspaceweb.com/luna10.html
+      credit: Anatoly Zak / RussianSpaceWeb.com
+      license: restricted
+      license_note: Copyright 2016 Anatoly Zak, all rights reserved (watermarked). Ask him through russianspaceweb.com
+      width: 730
+      height: 615
+      caption: Luna 10 on top of the stage that carried it to the Moon, with its parts labeled.
+      note: "Kalin's pick, from edit mode. Not shown: it's watermarked and needs Anatoly Zak's permission. Selected so it appears if he gives it."
+      selected: true
 
 - id: 1966-06-02-surveyor-1
   date: 1966-06-02
@@ -5053,6 +5485,19 @@
       caption: Lee Scherer in 1975, as director of Kennedy Space Center, nine years after he helped talk Boeing into the picture.
       note: Kalin's pick, from edit mode (nasa:KSC-75PC-0037).
       selected: true
+    - ref: commons:Lunar orbiter 1 (large).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Lunar_orbiter_1_%28large%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lunar_orbiter_1_(large).jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 750
+      height: 416
+      caption: Lunar Orbiter 1, with its four solar panels and dish antenna unfolded.
+      note: Kalin's pick, from edit mode. 750 px wide, so web only.
+      selected: true
 
 - id: 1966-09-08-star-trek-premieres
   date: 1966-09-08
@@ -5107,6 +5552,30 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       caption: Nichelle Nichols, Star Trek's Lieutenant Uhura, sings at NASA's Kennedy Center tribute to human spaceflight, 25 May 2011.
       note: Kalin's pick from the image map. Size not read (the original is a TIFF).
+      selected: true
+    - ref: nasa:201105250016HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201105250016HQ/201105250016HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201105250016HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Nichols on stage at NASA's Kennedy Center concert, below herself as Uhura on the screen. 25 May 2011.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Gene roddenberry 1976.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Gene_roddenberry_1976.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gene_roddenberry_1976.jpg
+      credit: Larry D. Moore
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout; restrictions: personality"
+      width: 422
+      height: 501
+      caption: Gene Roddenberry listens to fans after a talk at the University of Texas at Austin. About 1976.
+      note: Kalin's pick, from edit mode. 422 px wide, so web only.
       selected: true
 
 - id: 1967-01-27-outer-space-treaty
@@ -5175,6 +5644,19 @@
       caption: The Outer Space Treaty is signed at the White House. 27 January 1967.
       note: Kalin's pick, from edit mode (commons:Signing Outer Space Treaty.jpg).
       hero: true
+      selected: true
+    - ref: commons:Outer Space Treaty parties map colors updated 03012022.svg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Outer_Space_Treaty_parties_map_colors_updated_03012022.svg
+      source_page: https://commons.wikimedia.org/wiki/File:Outer_Space_Treaty_parties_map_colors_updated_03012022.svg
+      credit: Wikimedia Commons contributors, after Happenstance and Danlaycock
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 863
+      height: 443
+      caption: "Who has joined the treaty: blue countries are members, yellow ones have signed but not ratified, and red ones have done neither. As of January 2023."
+      note: Kalin's pick, from edit mode. The color key comes from the older Commons map this one updates.
       selected: true
 
 - id: 1967-01-27-apollo-1-fire
@@ -5270,6 +5752,59 @@
       height: 860
       caption: The Apollo 1 spacecraft after the fire that killed Grissom, White and Chaffee.
       note: Kalin's pick from the image map. Shows the scene of their deaths; use with care.
+      selected: true
+    - ref: nasa:S66-30236
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S66-30236/S66-30236~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-30236
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3744
+      height: 2995
+      caption: Ed White, Gus Grissom and Roger Chaffee (left to right), the Apollo 1 crew. 1 April 1966.
+      note: Kalin's pick, from edit mode. Kalin linked the Commons copy; this is NASA's own.
+      hero: true
+      selected: true
+    - ref: commons:Apollo 1 crew posing at Downey 8.22.66.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Apollo_1_crew_posing_at_Downey_8.22.66.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_1_crew_posing_at_Downey_8.22.66.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 985
+      height: 655
+      caption: Grissom, Chaffee and White (left to right) at the factory in Downey, California, before their last session in the spacecraft there. 22 August 1966.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S66-51583
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S66-51583/S66-51583~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-51583
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2395
+      caption: The crew practices getting out of the capsule in a pool in Houston. White is on the raft and Chaffee in the hatch, with Grissom still inside. June 1966.
+      note: Kalin's pick, from edit mode. Kalin linked the Commons copy; this is NASA's own.
+      selected: true
+    - ref: nasa:S66-40472
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S66-40472/S66-40472~orig.jpg
+      source_page: https://images.nasa.gov/details/S66-40472
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1976
+      caption: Chaffee, Grissom and White (left to right) look over spacecraft parts at the Downey factory. 24 June 1966.
+      note: Kalin's pick, from edit mode. Kalin linked the Commons copy; this is NASA's own.
       selected: true
 
 - id: 1967-04-24-soyuz-1-komarov
@@ -5372,6 +5907,19 @@
       caption: Komarov, cropped from a group photo of the Soviet cosmonauts.
       note: Kalin's pick from the image map. Tiny (205×216).
       selected: true
+    - ref: commons:The Soviet Union 1964 CPA 3110 stamp (3-men Space Flight of Komarov, Yegorov and Feoktistov. Vladimir Komarov (1927-1967), a Soviet test pilot, aerospace engineer, and cosmonaut).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/11/The_Soviet_Union_1964_CPA_3110_stamp_%283-men_Space_Flight_of_Komarov%2C_Yegorov_and_Feoktistov._Vladimir_Komarov_%281927-1967%29%2C_a_Soviet_test_pilot%2C_aerospace_engineer%2C_and_cosmonaut%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1964_CPA_3110_stamp_(3-men_Space_Flight_of_Komarov,_Yegorov_and_Feoktistov._Vladimir_Komarov_(1927-1967),_a_Soviet_test_pilot,_aerospace_engineer,_and_cosmonaut).jpg
+      credit: Post of the Soviet Union (Lesegri)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 967
+      height: 679
+      caption: Komarov on a stamp for his first flight, Voskhod 1. October 1964.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1967-10-05-cc-williams
   date: 1967-10-05
@@ -5469,6 +6017,19 @@
       width: 3904
       height: 3894
       caption: The plaque and small figure Apollo 15 left on the Moon in 1971 for 14 astronauts and cosmonauts who had died. Williams's name is the last on the list.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:7995383
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/7995383/7995383~orig.jpg
+      source_page: https://images.nasa.gov/details/7995383
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2229
+      height: 3000
+      caption: The crew patches of Apollo 7 through 17. Apollo 12's has a fourth star, for Williams.
       note: Kalin's pick, from edit mode.
       selected: true
 
@@ -5608,6 +6169,7 @@
       height: 3000
       caption: Apollo 4, the first Saturn V, lifts off on 9 November 1967.
       note: Kalin's pick from the image map.
+      hero: true
       selected: true
     - ref: nasa:as4-01-410
       type: image
@@ -5729,7 +6291,55 @@
       subject: people
       wanted: The launch team at their consoles
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Apollo+4+launch+control&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/7/79/Activity_in_the_Mission_Control_Room_during_launch_of_Apollo_4.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Activity_in_the_Mission_Control_Room_during_launch_of_Apollo_4.jpg
+      credit: NASA
+      license: no-known-restrictions
+      license_note: "Commons: No restrictions; templates: Fallback"
+      width: 626
+      height: 407
+      caption: Flight controllers in Houston watch the Saturn V's stages separate. 9 November 1967.
+      note: Kalin's pick, from edit mode. NASA S67-50312. Houston's team rather than the launch team at the Cape. 626 px wide, so web only (commons:Activity in the Mission Control Room during launch of Apollo 4.jpg).
+      selected: true
+    - ref: commons:Apollo launch control.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Apollo_launch_control.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Apollo_launch_control.jpg
+      credit: Daniel Schwen
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4368
+      height: 2912
+      caption: Consoles in Kennedy Space Center's launch control center, with the team's jackets over the chairs. 2008.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:as04-01-200
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as04-01-200/as04-01-200~orig.jpg
+      source_page: https://images.nasa.gov/details/as04-01-200
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4228
+      height: 4254
+      caption: The edge of the Earth from about 10,000 miles up, with Brazil, the Atlantic and West Africa. 9 November 1967.
+      note: Kalin's pick, from edit mode. Taken at 9,060 nautical miles.
+      selected: true
+    - ref: nasa:as4-01-580
+      type: image
+      subject: earth
+      url: https://images-assets.nasa.gov/image/as4-01-580/as4-01-580~orig.jpg
+      source_page: https://images.nasa.gov/details/as4-01-580
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4096
+      height: 4096
+      caption: A crescent Earth, photographed by Apollo 4's automatic camera. 9 November 1967.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1967-11-10-ats-3-whole-earth
   date: 1967-11-10
@@ -6456,6 +7066,32 @@
       wanted: Pavel Popovich, the cosmonaut whose voice Jodrell Bank heard coming back from the Moon
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Pavel+Popovich&title=Special:MediaSearch&type=image ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Popovich&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:The Soviet Union 1969 CPA 3733 stamp (Zond 5).png
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/8/82/The_Soviet_Union_1969_CPA_3733_stamp_%28Zond_5%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3733_stamp_(Zond_5).png
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1253
+      height: 897
+      caption: A Soviet stamp of Zond 5's loop around the Moon and back. April 1969.
+      note: Kalin's pick, from edit mode. It isn't one of the shots wanted here, so that one stays open.
+      selected: true
+    - ref: commons:Zond L1 drawing-color.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/71/Zond_L1_drawing-color.png
+      source_page: https://commons.wikimedia.org/wiki/File:Zond_L1_drawing-color.png
+      credit: B2322858
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1748
+      height: 1016
+      caption: A drawing of a Zond, a Soyuz without its round front cabin.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1968-10-11-apollo-7
   date: 1968-10-11
@@ -6851,19 +7487,46 @@
       subject: people
       wanted: Borman, Lovell and Anders together (a crew portrait, or in the simulator)
       where: NASA Images, search "Apollo 8 crew" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/S68-53187/S68-53187~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-53187
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6984
+      height: 6984
+      caption: Bill Anders, Jim Lovell and Frank Borman (left to right) before a ride in the centrifuge. 1 November 1968.
+      note: Kalin's pick, from edit mode (nasa:S68-53187).
+      selected: true
     - ref: wanted:crew-walkout
       type: image
       subject: people
       wanted: The crew walking out on launch morning, 21 December 1968
       where: NASA Images, search "Apollo 8 crew leaves" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/S68-55999/S68-55999~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-55999
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4711
+      height: 3361
+      caption: Borman waves as he leads Lovell and Anders to the van that will take them to the rocket. 21 December 1968.
+      note: Kalin's pick, from edit mode (nasa:S68-55999).
+      selected: true
     - ref: wanted:lovell-inflight
       type: image
       subject: people
       wanted: Jim Lovell at the navigation station during the flight
       where: NASA Images, search "Lovell Apollo VIII" (NASA, public domain)
-      selected: false
+      url: https://images-assets.nasa.gov/image/S69-35098/S69-35098~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-35098
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4417
+      height: 3097
+      caption: Lovell at the navigation station on the way around the Moon, in a frame from the crew's 16 mm film. December 1968.
+      note: Kalin's pick, from edit mode (nasa:S69-35098).
+      selected: true
     - ref: nasa:as08-13-2320
       type: image
       subject: space
@@ -6956,6 +7619,123 @@
       caption: "The Apollo Flight Journal: every Apollo flight minute by minute, with what was said"
       note: Kalin's pick from the image map.
       selected: true
+    - ref: nasa:jsc2008e049010
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/jsc2008e049010/jsc2008e049010~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2008e049010
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3041
+      caption: "The crew (standing, from left: Borman, Lovell, Anders) with their backups, Neil Armstrong, Buzz Aldrin and Fred Haise, and the rocket lit up behind them. December 1968."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:6972224
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6972224/6972224~orig.jpg
+      source_page: https://images.nasa.gov/details/6972224
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2328
+      height: 3000
+      caption: Lovell, Anders and Borman (left to right) in their spacesuits. 1968.
+      note: Kalin's pick, from edit mode. Dated from NASA's record.
+      selected: true
+    - ref: nasa:6872193
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6872193/6872193~orig.jpg
+      source_page: https://images.nasa.gov/details/6872193
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2544
+      height: 3000
+      caption: Anders, suited up for the practice countdown. December 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:6972225
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/6972225/6972225~orig.jpg
+      source_page: https://images.nasa.gov/details/6972225
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2241
+      height: 3000
+      caption: Borman, Anders and Lovell (left to right) at the Apollo simulator. November 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S68-54520
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-54520/S68-54520~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-54520
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4714
+      height: 3481
+      caption: Anders, Lovell and Borman (left to right) inside the simulator. 13 November 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S68-53283
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-53283/S68-53283~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-53283
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3985
+      height: 2614
+      caption: The crew strapped in side by side for the centrifuge. 1 November 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S68-53223
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S68-53223/S68-53223~orig.jpg
+      source_page: https://images.nasa.gov/details/S68-53223
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3901
+      height: 2614
+      caption: The crew waits in a life raft for a helicopter, practicing for splashdown. Gulf of Mexico, 19 October 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:AS08-13-2246 (21331577273).jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/6/67/AS08-13-2246_%2821331577273%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:AS08-13-2246_(21331577273).jpg
+      credit: "NASA (scan: Project Apollo Archive)"
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 4400
+      height: 4600
+      caption: Craters on the Moon, photographed by the crew from orbit. December 1968.
+      note: Kalin's pick, from edit mode. His link was a small Flickr copy; this is the full scan.
+      selected: true
+    - ref: nasa:as08-16-2584
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/as08-16-2584/as08-16-2584~orig.jpg
+      source_page: https://images.nasa.gov/details/as08-16-2584
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4122
+      height: 4122
+      caption: The rocket's third stage falls behind after sending the crew toward the Moon. 21 December 1968.
+      note: Kalin's pick, from edit mode. His link was a small Flickr copy; this is NASA's own.
+      selected: true
 
 - id: 1969-01-16-soyuz-4-5
   date: 1969-01-16
@@ -7025,6 +7805,71 @@
       wanted: The four cosmonauts, Shatalov, Volynov, Yeliseyev and Khrunov, together after the flight (a 1969 Soviet souvenir stamp sheet shows all four)
       where: "RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Shatalov&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/wiki/Category:Soyuz_4"
       selected: false
+    - ref: commons:RIAN archive 612433 Soviet Cosmonauts in Moscow's Kremlin.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cf/RIAN_archive_612433_Soviet_Cosmonauts_in_Moscow%27s_Kremlin.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:RIAN_archive_612433_Soviet_Cosmonauts_in_Moscow%27s_Kremlin.jpg
+      credit: "RIA Novosti archive, image #612433 / Alexander Mokletsov / CC-BY-SA 3.0"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, RIAN-license"
+      width: 1024
+      height: 750
+      caption: Cosmonauts in the snow at the Kremlin, with Shatalov, Yeliseyev and Khrunov among them. 1 December 1969.
+      note: Kalin's pick, from edit mode. Boris Volynov isn't in it, so the shot of all four is still open.
+      selected: true
+    - ref: commons:Soyuz45-1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/33/Soyuz45-1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz45-1.jpg
+      credit: Lunokhod 2
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 800
+      height: 600
+      caption: An illustration of Soyuz 4 and 5 docked over the Earth.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soyuz 7K-OK(A) drawing.png
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Soyuz_7K-OK%28A%29_drawing.png
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_7K-OK(A)_drawing.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1741
+      height: 1012
+      caption: NASA's drawing of the Soyuz that did the docking, with its probe at the front.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Dmitry Medvedev 12 April 2011-12.jpeg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Dmitry_Medvedev_12_April_2011-12.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_12_April_2011-12.jpeg
+      credit: Kremlin.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-3.0, Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 1100
+      height: 678
+      caption: Shatalov (right) receives the Order of Friendship from President Dmitry Medvedev, 50 years to the day after Gagarin's flight. 12 April 2011.
+      note: Kalin's pick, from edit mode. His link was a 283 px crop of this photo.
+      selected: true
+    - ref: commons:The Soviet Union 1969 CPA 3811 stamp (Vladimir Shatalov and Aleksei Yeliseyev (Soyuz 8)).png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ed/The_Soviet_Union_1969_CPA_3811_stamp_%28Vladimir_Shatalov_and_Aleksei_Yeliseyev_%28Soyuz_8%29%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1969_CPA_3811_stamp_(Vladimir_Shatalov_and_Aleksei_Yeliseyev_(Soyuz_8)).png
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 1017
+      height: 759
+      caption: Shatalov (left) and Yeliseyev on a stamp for their next flight, Soyuz 8. October 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1969-02-21-n1-first-launch
   date: 1969-02-21
@@ -7118,7 +7963,6 @@
       width: 4095
       height: 4095
       caption: Earth from Apollo 10, about 100,000 miles out, with Europe and Africa in view. May 1969.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:S69-27915
@@ -7152,13 +7996,136 @@
       subject: craft
       wanted: Snoopy, the lunar module, coming back to the command module Charlie Brown (AS10-34-5087)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2010%20lunar%20module"
-      selected: false
+      url: https://images-assets.nasa.gov/image/as10-34-5112/as10-34-5112~orig.jpg
+      source_page: https://images.nasa.gov/details/as10-34-5112
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4090
+      height: 4090
+      caption: Snoopy returns to Charlie Brown after its low pass over the Moon. 22 May 1969.
+      note: Kalin's pick, from edit mode. NASA's caption says 26 May, the day of splashdown; its record has the 22nd (nasa:as10-34-5112).
+      selected: true
     - ref: wanted:crew
       type: image
       subject: people
       wanted: Stafford, Young and Cernan
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%2010%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/S69-34329/S69-34329~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-34329
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6392
+      height: 7990
+      caption: Gene Cernan, John Young and Tom Stafford (left to right), with their rocket on the pad behind them. 13 May 1969.
+      note: Kalin's pick, from edit mode (nasa:S69-34329).
+      hero: true
+      selected: true
+    - ref: nasa:S69-35507
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-35507/S69-35507~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-35507
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3955
+      height: 2626
+      caption: "The Apollo 10 crew passes on what it learned to the Apollo 11 crew. Clockwise from left: Michael Collins, Buzz Aldrin, Cernan, Stafford, Neil Armstrong and Young. June 1969."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s69-35505
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s69-35505/s69-35505~orig.jpg
+      source_page: https://images.nasa.gov/details/s69-35505
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2973
+      height: 1967
+      caption: The same meeting from the other side of the table, six weeks before Apollo 11 launched. June 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S69-32618
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-32618/S69-32618~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-32618
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5147
+      height: 7918
+      caption: Tom Stafford, the commander. April 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s69-32616
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s69-32616/s69-32616~orig.jpg
+      source_page: https://images.nasa.gov/details/s69-32616
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6074
+      height: 7592
+      caption: John Young, who stayed in lunar orbit aboard Charlie Brown. April 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S69-32617
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-32617/S69-32617~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-32617
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5230
+      height: 7896
+      caption: Gene Cernan, the lunar module pilot. April 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s69-32614
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s69-32614/s69-32614~orig.jpg
+      source_page: https://images.nasa.gov/details/s69-32614
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6145
+      height: 7681
+      caption: Cernan again, smiling this time. April 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S69-25979
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S69-25979/S69-25979~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-25979
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3675
+      height: 4680
+      caption: Snoopy's upper half on its way to a vacuum chamber test at Kennedy Space Center. December 1968.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S69-34075
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S69-34075/S69-34075~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-34075
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4174
+      height: 4142
+      caption: Young holds up a drawing of Charlie Brown, his ship's namesake, for TV viewers on Earth. 19 May 1969.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1969-07-03-n1-explodes-on-pad
   date: 1969-07-03
@@ -7264,6 +8231,19 @@
       wanted: Vasily Mishin, the chief designer after Korolev, or the workers and families of the launch town
       where: "Smithsonian, Building a Moon Rocket (ask; not checked): https://airandspace.si.edu/stories/editorial/building-moon-rocket ; RIA Novosti and TASS photos (need permission); nothing free on Commons"
       selected: false
+    - ref: commons:Herkules N 1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Herkules_N_1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Herkules_N_1.jpg
+      credit: Eberhard Marx
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 2480
+      height: 3507
+      caption: "A drawing of the N1 with its parts labeled in German: 105 meters tall and 2,735 metric tons."
+      note: Kalin's pick, from edit mode. It doesn't show the wrecked pad, so that shot is still open.
+      selected: true
 
 - id: 1969-07-20-apollo-11-moon-landing
   date: 1969-07-20
@@ -7503,6 +8483,35 @@
       caption: "The Apollo Lunar Surface Journal: every moonwalk minute by minute, with what was said"
       note: Kalin's pick from the image map.
       selected: true
+    - ref: nasa:KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795
+      type: video
+      subject: people
+      url: https://images-assets.nasa.gov/video/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795~orig.mp4
+      source_page: https://images.nasa.gov/details/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      duration: 0:58:12
+      still: https://images-assets.nasa.gov/video/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795/KSC-20090716-MH-NAS01-0001-Apollo_11_Restored_Moonwalk-HM_795~large_4.jpg
+      caption: NASA's restored TV broadcast of the moonwalk, released for the 40th anniversary.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-19850101-MH-NAS01-0001-Apollo_11_Buzz_Aldrin_Experts-B_2141
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/KSC-19850101-MH-NAS01-0001-Apollo_11_Buzz_Aldrin_Experts-B_2141/KSC-19850101-MH-NAS01-0001-Apollo_11_Buzz_Aldrin_Experts-B_2141~orig.mp4
+      source_page: https://images.nasa.gov/details/KSC-19850101-MH-NAS01-0001-Apollo_11_Buzz_Aldrin_Experts-B_2141
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 654
+      height: 480
+      duration: 0:48:22
+      caption: Two NASA films about the mission, "Apollo 11 Moon Landing" and "Project Apollo 11."
+      note: "Kalin's pick, from edit mode. Not shown: the page is at its limit of six videos. Kalin can swap it for another."
+      selected: false
 
 - id: 1969-11-19-apollo-12
   date: 1969-11-19
@@ -7708,6 +8717,19 @@
       credit: Apollo Lunar Surface Journal (founded by Eric M. Jones)
       caption: "The Apollo Lunar Surface Journal: every moonwalk minute by minute, with what was said"
       note: Kalin's pick from the image map.
+      selected: true
+    - ref: nasa:S69-51308
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/S69-51308/S69-51308~orig.jpg
+      source_page: https://images.nasa.gov/details/S69-51308
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6510
+      height: 8240
+      caption: Apollo 12 leaves the Vehicle Assembly Building for the launch pad. 8 September 1969.
+      note: Kalin's pick, from edit mode. Linked under Apollo 8, but it's Apollo 12's rocket.
       selected: true
 
 - id: 1969-12-23-juan-the-monkey

@@ -83,6 +83,45 @@
       caption: The Lambda launcher and rocket in Ueno, Tokyo, in 2013.
       picked_by: claude
       selected: true
+    - ref: commons:Hideo Itokawa circa 1961.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Hideo_Itokawa_circa_1961.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hideo_Itokawa_circa_1961.jpg
+      credit: "Photographer unknown, published by Jiji Gaho Sha, 1 October 1961"
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-Japan-organization"
+      width: 460
+      height: 660
+      caption: Hideo Itokawa, whose team at the University of Tokyo began Japan's space program. About 1961.
+      note: Kalin's pick, from edit mode. The launch team itself is still to find. 460 px wide, so web only.
+      selected: true
+    - ref: commons:Ohsumi.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Ohsumi.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ohsumi.jpg
+      credit: Rlandmann
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1018
+      height: 1024
+      caption: "An illustration of Ohsumi in orbit: a museum copy set against a space shuttle photo of the Earth."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Lambda 4s launch.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/01/Lambda_4s_launch.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Lambda_4s_launch.jpg
+      credit: Rlandmann
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 600
+      height: 800
+      caption: An illustration of a Lambda-4S launch, made from photos of the rocket in the Tokyo museum and the exhaust of a NASA launch.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1970-04-13-apollo-13
   date: 1970-04-13
@@ -2855,6 +2894,19 @@
       wanted: The five crew members together on board or in training
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Apollo%20Soyuz%20crew ; RIA Novosti on Commons (CC BY-SA 3.0): https://commons.wikimedia.org/w/index.php?search=RIAN+archive+Soyuz-Apollo&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: nasa:KSC-108-75P-0050
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-108-75P-0050/KSC-108-75P-0050~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-108-75P-0050
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2400
+      caption: Valeri Kubasov inspects an Apollo command module at Kennedy Space Center, five months before the flight. February 1975.
+      note: Kalin's pick, from edit mode. Linked under Apollo 10, but it's from Apollo-Soyuz.
+      selected: true
 
 - id: 1975-10-22-venera-9
   date: 1975-10-22
