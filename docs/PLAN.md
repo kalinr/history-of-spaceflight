@@ -466,7 +466,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 
 ## Phase 6: Print book
 
-- **Which events, and how many pages** *(Kalin, 2026-12-25)*: 150 pages, 133 events (was 165), 8.25 x 11 in. The page plan is `data/book.yaml` (check it with `scripts/book_plan.py`); why each event is in or out is in `docs/notes/book-picks-2026-12-25.md`. The video and the highlights calendar follow it. Next: bigger pictures for 15 events, then layouts.
+- **Which events, and how many pages** *(Kalin, 2026-12-25)*: 150 pages, 133 events (was 165), 8.25 x 11 in. The page plan is `data/book.yaml` (check it with `scripts/book_plan.py`); why each event is in or out is in `docs/notes/book-picks-2026-12-25.md`. The video and the highlights calendar follow it. Next: bigger pictures for 9 events, then layouts.
 - **Sample spreads and style** *(Kalin, 2026-12-23: liked, parked)*: start from `docs/book-sample/README.md`, which has the layouts, the style, the page shape and what to do when this resumes.
 - The most selective version: its size is set by the `book` rule in `data/outputs.yaml` plus per-event exceptions.
 - Likely shares layout and print styles with the PDF (Phase 4). Trim size, page count and printing service are to be decided.

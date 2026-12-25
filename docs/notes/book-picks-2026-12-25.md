@@ -19,7 +19,8 @@ prints it with page numbers and checks it.
   about $13.00 a copy in paperback and $17.65 in hardcover. Amazon keeps 40 percent of the list price,
   so the lowest prices it would allow are about $21.67 and $29.42.
 - **Known gap:** nothing in the book covers space debris. Kessler's 1978 warning would be the one to add.
-- **Pictures:** 15 events need a bigger one for their size (`book_plan.py --pictures`).
+- **Pictures:** 9 events need a bigger one for their size (`book_plan.py --pictures`). The first count, 15,
+  measured wide pictures as if they had to fill a tall page.
 
 Kalin chose on a page with every event, its suggested size and a reason:
 https://claude.ai/artifact/BWHCdZ4ZnNL9mYD85BuPZH. It shows the suggestion, not the final plan.

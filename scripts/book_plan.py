@@ -22,18 +22,25 @@ from selection import included, load_outputs
 
 PAGES = {"spread": 2, "page": 1, "shared": 1}
 EVENTS = {"spread": 1, "page": 1, "shared": 2}
-# Pixels on the long side for 200 dots per inch: 16.5 in across a spread, 11 in up a page,
-# 8.25 in across half of one.
-PIXELS = {"spread": 3300, "page": 2200, "shared": 1650}
+# The space each size gives one picture, in inches (width, height), and the sharpness to aim for.
+# A picture is measured at the biggest it fits there uncropped, so a wide one on a page only has to be
+# sharp across 8.25 in. A spread is measured across both pages.
+SPACE = {"spread": (16.5, 11), "page": (8.25, 11), "shared": (8.25, 5.5)}
+DPI = 190
 # Pictures under these can't go in the book (PLAN, Phase 6).
 NOT_PRINTABLE = {"unknown", "restricted"}
 
 
-def best_picture(ev):
-    """Long side, in pixels, of the event's biggest printable picture (0 if there's none)."""
-    return max((max(m.get("width") or 0, m.get("height") or 0) for m in ev.get("media") or []
-                if m.get("type") == "image" and m.get("selected") and m.get("license") not in NOT_PRINTABLE),
-               default=0)
+def sharpness(ev, size):
+    """Dots per inch of the event's sharpest printable picture at this size (0 if there's none)."""
+    wide, tall = SPACE[size]
+    best = 0
+    for m in ev.get("media") or []:
+        if m.get("type") != "image" or not m.get("selected") or m.get("license") in NOT_PRINTABLE:
+            continue
+        w, h = m.get("width") or 0, m.get("height") or 0
+        best = max(best, w / wide if size == "spread" else max(w / wide, h / tall))
+    return round(best)
 
 
 def main():
@@ -61,8 +68,8 @@ def main():
             if i in seen:
                 problems.append(f"page {page}: {i} is listed twice")
             seen.add(i)
-            if i in events and (px := best_picture(events[i])) < PIXELS[size]:
-                small.append(f"page {page}: {i} ({size}): best {px} px, wants {PIXELS[size]}")
+            if i in events and (dpi := sharpness(events[i], size)) < DPI:
+                small.append(f"page {page}: {i} ({size}): {dpi} dpi at best, wants {DPI}")
         if not args.pictures:
             where = f"{page}-{page + 1}" if size == "spread" else str(page)
             print(f"{where:>8}  {size:<7} {' + '.join(events[i]['title'] for i in ids if i in events)}")
