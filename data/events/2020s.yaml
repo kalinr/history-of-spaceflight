@@ -1258,6 +1258,19 @@
       height: 4392
       caption: Wally Funk tells a story on a visit to NASA's Glenn Research Center in Ohio in 2019, two years before her flight.
       note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ202203240009
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202203240009/NHQ202203240009~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202203240009
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5253
+      height: 3349
+      caption: Eight months after her flight, Wally Funk accepts a lifetime achievement award from the Smithsonian's air and space museum, 24 March 2022.
+      note: Kalin's pick, from Claude's list.
       hero: true
       selected: true
 
@@ -3348,7 +3361,16 @@
       subject: people
       wanted: Butch Wilmore and Suni Williams aboard the station, and coming home on Crew-9 on 18 March 2025
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Crew-9%20splashdown"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss071e513842/iss071e513842~orig.jpg
+      source_page: https://images.nasa.gov/details/iss071e513842
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo taken aboard the station; the description names Boeing only as the mission
+      width: 8256
+      height: 5504
+      caption: Butch Wilmore and Suni Williams check safety gear aboard the station, 9 August 2024, two months into a stay planned for about a week.
+      note: Kalin's pick, from Claude's list (nasa:iss071e513842).
+      selected: true
     - ref: nasa:MSFC-1501512
       type: image
       subject: people
@@ -4058,6 +4080,19 @@
       height: 5719
       caption: The launch, seen from the Space Force's camera site.
       picked_by: claude
+      selected: true
+    - ref: commons:Eric Philips Polar Guide.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Eric_Philips_Polar_Guide.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Eric_Philips_Polar_Guide.jpg
+      credit: Justin Evans
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-author-FlickrPDM"
+      width: 853
+      height: 1280
+      caption: Eric Philips, the Australian polar guide on the crew.
+      note: Kalin's pick, from Claude's list. The shot of all four crew together is still open.
       selected: true
 
 - id: 2025-06-25-axiom-4

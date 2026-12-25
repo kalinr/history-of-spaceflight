@@ -3755,7 +3755,16 @@
       subject: people
       wanted: Nick Hague and Aleksey Ovchinin back with their families at Baikonur after the abort, and the rescue teams who reached them
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2057%20Hague%20Ovchinin"
-      selected: false
+      url: https://images-assets.nasa.gov/image/NHQ201810110007/NHQ201810110007~orig.tif
+      source_page: https://images.nasa.gov/details/NHQ201810110007
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names Roscosmos only as Ovchinin's agency
+      width: 4372
+      height: 3420
+      caption: Aleksey Ovchinin (left) and Nick Hague (right) hug their families in Baikonur, hours after the launch that failed, 11 October 2018.
+      note: Kalin's pick, from Claude's list (nasa:NHQ201810110007).
+      selected: true
     - ref: commons:Portrait of Astronaut Nick Hague, NASA Headquarters, 2020.jpg
       type: image
       subject: people
@@ -4247,7 +4256,6 @@
       height: 3712
       caption: Christina Koch (left) and Jessica Meir get their spacesuits ready in January 2020 for another spacewalk together, three months after their first.
       note: Kalin's pick, from edit mode (nasa:iss061e121931).
-      hero: true
       selected: true
     - ref: nasa:iss061e045472
       type: image
@@ -4339,4 +4347,18 @@
       height: 6720
       caption: Koch in front of NASA's Moon rocket in July 2021. In 2026 the same kind of rocket sent her around the Moon.
       note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss061e006501
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss061e006501/iss061e006501~orig.jpg
+      source_page: https://images.nasa.gov/details/iss061e006501
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Jessica Meir (left) and Christina Koch in the airlock three days before their spacewalk, holding the power tools they would use outside, 15 October 2019.
+      note: Kalin's pick, from Claude's list.
+      hero: true
       selected: true

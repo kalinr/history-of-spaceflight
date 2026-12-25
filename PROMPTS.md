@@ -805,3 +805,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > lets move this page down to tweet level
 
 > move this to tweet level
+
+> awesome. can you go ahead and add these images to their appropriate events
+
+(The five better people pictures Claude had listed after the fifteenth batch.)
