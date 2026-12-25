@@ -795,3 +795,13 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > since these aren't people,can you bring in like 4 of the most appropriate ones on this page?
 
 > is there a way you could get me a search for the crowd at spacex watching this landing?
+
+## 2026-12-25: More pictures
+
+> more images
+
+(A fifteenth batch, 2026-12-25: 50 edits on 33 pages, 2016 to 2026. His notes, on Varda's first capsule and Suncatcher's haiku:)
+
+> lets move this page down to tweet level
+
+> move this to tweet level

@@ -2574,6 +2574,17 @@
       caption: Kate Rubins inside BEAM. September 2016.
       note: Kalin's pick, from edit mode. Three months after Jeff Williams first went in (nasa:iss048e069952).
       selected: true
+    - ref: nasa:201301160008HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201301160008HQ/201301160008HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201301160008HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Robert Bigelow and NASA's deputy administrator, Lori Garver, beside a full-size BEAM in Las Vegas in January 2013, the day they announced it would go to the station.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2016-09-01-amos-6-explosion
   date: 2016-09-01
@@ -2728,6 +2739,19 @@
       wanted: Elon Musk in 2016, on stage in Guadalajara if a free picture exists
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Musk+2016&title=Special:MediaSearch&type=image ; The International Astronautical Federation (ask) for the talk itself"
       selected: false
+    - ref: commons:Interplanetary Transport System (29937258496).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Interplanetary_Transport_System_%2829937258496%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Interplanetary_Transport_System_(29937258496).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 1920
+      height: 818
+      caption: The giant rocket lifts off, with a tanker ship waiting on the left, in SpaceX's 2016 artwork.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2017-03-30-falcon-9-reflight
   date: 2017-03-30
@@ -2822,6 +2846,32 @@
       wanted: SpaceX's people, or Martin Halliwell of SES, who volunteered to go first
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=SpaceX+employees&title=Special:MediaSearch&type=image ; SES press photos (ask); nothing free of Halliwell"
       selected: false
+    - ref: commons:SES-10 Launch - world's first reflight of an orbital class rocket (32915198334).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e3/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2832915198334%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(32915198334).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 2000
+      height: 3000
+      caption: The used booster lifts off a second time, 30 March 2017.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:From the SpaceX hanger to the Pad (32900542964).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/From_the_SpaceX_hanger_to_the_Pad_%2832900542964%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:From_the_SpaceX_hanger_to_the_Pad_(32900542964).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 2965
+      height: 2998
+      caption: "Launch day at Pad 39A: SpaceX's hangar, with the rocket waiting at the end of the road. The hangar could hold five used boosters at a time."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2017-05-25-electron-first-launch
   date: 2017-05-25
@@ -2884,7 +2934,6 @@
       width: 3997
       height: 2998
       caption: An Electron climbs from Mahia, seen from the town of Nuhaka in 2022, five years after the first launch from the same launch site.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:RocketLab Electron California Science Center.jpg
@@ -2906,6 +2955,33 @@
       wanted: Peter Beck around 2018
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Beck+New+Zealand&title=Special:MediaSearch&type=image"
       selected: false
+    - ref: commons:TROPICS Rocket Launch (KSC-20230507-PH-RLS01 0001-reupload) (cropped).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c7/TROPICS_Rocket_Launch_%28KSC-20230507-PH-RLS01_0001-reupload%29_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:TROPICS_Rocket_Launch_(KSC-20230507-PH-RLS01_0001-reupload)_(cropped).jpg
+      credit: NASA Kennedy Space Center / Rocket Lab
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 3751
+      height: 2815
+      caption: An Electron leaves Mahia, New Zealand, in May 2023 with two small NASA satellites that study tropical storms.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: commons:Dr Dava Newman, NASA Deputy Administrator visit to New Zealand, July 11-18, 2016 (28131006552).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Dr_Dava_Newman%2C_NASA_Deputy_Administrator_visit_to_New_Zealand%2C_July_11-18%2C_2016_%2828131006552%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Dr_Dava_Newman,_NASA_Deputy_Administrator_visit_to_New_Zealand,_July_11-18,_2016_(28131006552).jpg
+      credit: US Embassy from New Zealand
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0, posted by the US Embassy in New Zealand, which credits Rocket Lab for the picture"
+      width: 5472
+      height: 3648
+      caption: NASA's deputy administrator, Dava Newman, visits Rocket Lab in July 2016, ten months before Electron first flew. The rocket's black carbon-fiber body lies in pieces beside the visitors.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2017-09-15-cassini-grand-finale
   date: 2017-09-15
@@ -3131,13 +3207,83 @@
       subject: craft
       wanted: SpaceX's pictures of Starman at the wheel of the Roadster, with Earth behind (SpaceX released them CC0)
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starman+Roadster&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Elon_Musk%27s_Tesla_Roadster_%2840110297852%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Tesla_Roadster_(40110297852).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 1920
+      height: 1080
+      caption: Starman at the wheel of the Roadster, with Earth overhead, hours after the launch.
+      note: Kalin's pick, from edit mode (commons:Elon Musk's Tesla Roadster (40110297852).jpg).
+      selected: true
     - ref: wanted:fh-crowds
       type: image
       subject: people
       wanted: The crowds on the Space Coast's beaches and causeways watching the first launch, and SpaceX employees cheering the twin landing
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Falcon%20Heavy%20guests&page=1&media=image&yearStart=1920&yearEnd=2030"
-      selected: false
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_FWM02_0006/KSC-20180206-PH_FWM02_0006~orig.JPG
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_FWM02_0006
+      credit: NASA/Frank Michaux
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 6720
+      height: 4480
+      caption: Employees, guests and reporters fill the grass and the parking lots at Kennedy Space Center, waiting for the launch, 6 February 2018.
+      note: Kalin's pick, from edit mode (nasa:KSC-20180206-PH_FWM02_0006).
+      selected: true
+    - ref: commons:Elon Musk's Tesla Roadster (40110298232).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/17/Elon_Musk%27s_Tesla_Roadster_%2840110298232%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Tesla_Roadster_(40110298232).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 1920
+      height: 1080
+      caption: Over Starman's shoulder. The dashboard screen reads "Don't Panic," from The Hitchhiker's Guide to the Galaxy.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Elon Musk's Tesla Roadster (40143096241).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/87/Elon_Musk%27s_Tesla_Roadster_%2840143096241%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Tesla_Roadster_(40143096241).jpg
+      credit: SpaceX
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 1920
+      height: 1080
+      caption: One arm on the door, Starman drives away from Earth.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-20180206-PH_FWM02_0166
+      type: image
+      subject: place
+      url: https://images-assets.nasa.gov/image/KSC-20180206-PH_FWM02_0166/KSC-20180206-PH_FWM02_0166~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20180206-PH_FWM02_0166
+      credit: NASA/Frank Michaux
+      license: public-domain
+      license_note: NASA photo by an agency photographer; the description names SpaceX only as the rocket's maker
+      width: 5472
+      height: 3648
+      caption: Falcon Heavy leaves the pad, small beside the building where the Moon rockets were put together.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Falcon-heavy-crop.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/6/60/Falcon-heavy-crop.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Falcon-heavy-crop.jpg
+      credit: spacex
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-Zero, Cc-zero, Cc-zero-SpaceX"
+      width: 961
+      height: 1289
+      caption: On the pad for the first time, 28 December 2017.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2018-02-22-starlink
   date: 2018-02-22
@@ -3237,7 +3383,31 @@
       subject: people
       wanted: "People who depend on it: Vitali and Wladimir Klitschko with a Starlink terminal in Ukraine"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Starlink+terminal+Ukraine&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/1/14/Kupiansk_after_Russian_occupation_%282022-10-09%29_12.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Kupiansk_after_Russian_occupation_(2022-10-09)_12.jpg
+      credit: rbc.ua
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: CC-Layout, Cc-by-4.0, Cc-by-layout, GFDL"
+      width: 2000
+      height: 1333
+      caption: People in Kupiansk, Ukraine, get online through a Starlink dish in October 2022. The war had left the city without power, water or phone service.
+      note: Crowd shot. Claude's find, for the open shot (commons:Kupiansk after Russian occupation (2022-10-09) 12.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Starlink dish 01.webp
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/2/25/Starlink_dish_01.webp
+      source_page: https://commons.wikimedia.org/wiki/File:Starlink_dish_01.webp
+      credit: Wikideas1
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2253
+      height: 3839
+      caption: A Starlink dish outside a house, 2024.
+      note: A free photo of the same dish Kalin linked on starlink.com, whose own picture is SpaceX's.
+      picked_by: claude
+      selected: true
 
 - id: 2018-05-11-bangabandhu-1
   date: 2018-05-11
@@ -3351,7 +3521,16 @@
       subject: people
       wanted: "Dhaka celebrating the launch: fireworks, speeches, students watching"
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bangladesh+satellite+launch&title=Special:MediaSearch&type=image ; Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Bangabandhu+satellite&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Shipping_Minister_Speech_Bangabandhu_Satellite_Launch_Dhaka_2018-06-05_%28PID-0043919%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shipping_Minister_Speech_Bangabandhu_Satellite_Launch_Dhaka_2018-06-05_(PID-0043919).jpg
+      credit: Press Information Department
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 2556
+      height: 1180
+      caption: Three weeks after the launch, shipping minister Shajahan Khan (at the microphone) speaks about the satellite at a gathering in Dhaka, 5 June 2018.
+      note: Kalin's pick, from edit mode (commons:Shipping Minister Speech Bangabandhu Satellite Launch Dhaka 2018-06-05 (PID-0043919).jpg).
+      selected: true
     - ref: commons:Minister Yeafesh Osman speech BRAC University auditorium Bangladesh first nano-satellite BRAC Onnesha launch 2017-07-07 (PID-0048586).jpg
       type: image
       subject: people
@@ -3577,6 +3756,32 @@
       wanted: Nick Hague and Aleksey Ovchinin back with their families at Baikonur after the abort, and the rescue teams who reached them
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2057%20Hague%20Ovchinin"
       selected: false
+    - ref: commons:Portrait of Astronaut Nick Hague, NASA Headquarters, 2020.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Portrait_of_Astronaut_Nick_Hague%2C_NASA_Headquarters%2C_2020.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Portrait_of_Astronaut_Nick_Hague,_NASA_Headquarters,_2020.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain"
+      width: 1920
+      height: 1280
+      caption: Nick Hague in January 2020, three months after he came home from the station, which he had reached on his second try.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:jsc2014e084155
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/jsc2014e084155/jsc2014e084155~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2014e084155
+      credit: James Blair - NASA - JSC
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4437
+      height: 2959
+      caption: Aleksey Ovchinin leans out of a mockup of the station's cupola while training in Houston, September 2014.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2018-11-05-voyager-2-interstellar
   date: 2018-11-05
@@ -3738,13 +3943,52 @@
       subject: craft
       wanted: Yutu-2 and its tracks, the lander seen by the rover, the first far-side panoramas (CNSA/CLEP; check terms), and the cotton sprout inside the lander's canister
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Chang'e_4"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/41/ChangE-4_-_PCAM_%2851216550288%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:ChangE-4_-_PCAM_(51216550288).png
+      credit: CSNA/Siyu Zhang/ Kevin M. Gill
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5323
+      height: 3264
+      caption: The lander on the far side, photographed by the Yutu-2 rover. The ramps it rolled down are still out.
+      note: Claude's find (commons:ChangE-4 - PCAM (51216550288).png).
+      hero: true
+      picked_by: claude
+      selected: true
     - ref: wanted:visitors
       type: image
       subject: people
       wanted: Visitors looking at the Chang'e 4 lander or its rover in a Chinese museum
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Chang%27e+4+mockup&title=Special:MediaSearch&type=image ; Xinhua photos of Xie Gengxin with the cotton-plant experiment need permission"
       selected: false
+    - ref: commons:Yutu-2 leaving Chang e-4-iau1901a.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/5/54/Yutu-2_leaving_Chang_e-4-iau1901a.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Yutu-2_leaving_Chang_e-4-iau1901a.jpg
+      credit: CNSA
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout, Fallback"
+      width: 2185
+      height: 1229
+      caption: Yutu-2 drives away from the lander, leaving the first tracks on the far side, January 2019.
+      note: Claude's find.
+      picked_by: claude
+      selected: true
+    - ref: commons:Chang'e 4 mockup at CSTM 01.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Chang%27e_4_mockup_at_CSTM_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Chang%27e_4_mockup_at_CSTM_01.jpg
+      credit: Shujianyang
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2400
+      height: 1600
+      caption: A full-size model of the lander and rover at the China Science and Technology Museum in Beijing, 2023.
+      note: In place of the Chang'e 5 model Kalin linked, from the same museum and photographer.
+      picked_by: claude
+      selected: true
 
 - id: 2019-04-11-beresheet
   date: 2019-04-11
@@ -3959,7 +4203,6 @@
       width: 4728
       height: 3298
       caption: At NASA headquarters, a member of Congress films the screen as Christina Koch and Jessica Meir work outside the station.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:NHQ201910180007
@@ -3995,4 +4238,105 @@
       subject: people
       wanted: Koch and Meir outside the station on 18 October 2019, or together in the airlock
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Koch%20Meir%20spacewalk"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss061e121931/iss061e121931~orig.jpg
+      source_page: https://images.nasa.gov/details/iss061e121931
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Christina Koch (left) and Jessica Meir get their spacesuits ready in January 2020 for another spacewalk together, three months after their first.
+      note: Kalin's pick, from edit mode (nasa:iss061e121931).
+      hero: true
+      selected: true
+    - ref: nasa:iss061e045472
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss061e045472/iss061e045472~orig.jpg
+      source_page: https://images.nasa.gov/details/iss061e045472
+      credit: NASA
+      license: public-domain
+      license_note: NASA photo taken aboard the station; the description names Canada's arm and ESA only in passing
+      width: 5568
+      height: 3712
+      caption: Meir (left) and Koch at the controls of the station's robotic arm, helping two crewmates on a spacewalk, 15 November 2019.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ202009160004
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202009160004/NHQ202009160004~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202009160004
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7473
+      height: 4671
+      caption: Christina Koch in Mission Control, September 2020.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ202009150005
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202009150005/NHQ202009150005~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202009150005
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6253
+      height: 3909
+      caption: Jessica Meir in Mission Control, September 2020.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:NHQ202009160006
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202009160006/NHQ202009160006~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202009160006
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7130
+      height: 4457
+      caption: Anne McClain in Mission Control, September 2020.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:jsc2026e002317
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/jsc2026e002317/jsc2026e002317~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2026e002317
+      credit: NASA/SpaceX
+      license: unknown
+      license_note: Credited SpaceX in NASA's library; whether the company keeps rights isn't stated, so it shows with the License unknown tag
+      width: 2800
+      height: 3500
+      caption: Meir in January 2026, before she commanded a SpaceX flight to the station.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss057e132459
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss057e132459/iss057e132459~orig.jpg
+      source_page: https://images.nasa.gov/details/iss057e132459
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5568
+      height: 3712
+      caption: Anne McClain aboard the station in December 2018, her first week there.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-20210714-PH-GEB01_0131
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-20210714-PH-GEB01_0131/KSC-20210714-PH-GEB01_0131~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-20210714-PH-GEB01_0131
+      credit: NASA/Glenn Benson
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4480
+      height: 6720
+      caption: Koch in front of NASA's Moon rocket in July 2021. In 2026 the same kind of rocket sent her around the Moon.
+      note: Kalin's pick, from edit mode.
+      selected: true
