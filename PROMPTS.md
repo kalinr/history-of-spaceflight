@@ -837,3 +837,13 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > yeah, go ahead and search
 
 > yes, go ahead and bring in the images you're allowed to yourself
+
+## 2026-12-25: The logo
+
+> I think we should work on making the "History of Spaceflight" text in the upper left corner into something a little more sleek, maybe turn it into kind of a logo. what thoughts do you have on that?
+
+> yeah, i like the first one too but it's not quite there. what if the dot had more of a rocket shape to it, but still simple? And what if we played with some gradients options in the orange line to make it look more like rocket exhaust?
+
+> Okay, that's awesome. the ones on the right we can use as the site icon. Can you just make the tail run a little bit longer on the left, so it points out just a tiny bit to the left of the S. should we add a similar gradient into the text itself or do you think that's overkill? maybe do it but a little more subtly than the rocket exhaust?
+
+> Yeah, lets go with Plain text no gradient, but i like the current iteration of the exhaust and rocket. Let's go with that. you can go ahead and implement.
