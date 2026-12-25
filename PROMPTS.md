@@ -847,3 +847,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Okay, that's awesome. the ones on the right we can use as the site icon. Can you just make the tail run a little bit longer on the left, so it points out just a tiny bit to the left of the S. should we add a similar gradient into the text itself or do you think that's overkill? maybe do it but a little more subtly than the rocket exhaust?
 
 > Yeah, lets go with Plain text no gradient, but i like the current iteration of the exhaust and rocket. Let's go with that. you can go ahead and implement.
+
+## 2026-12-25: Card games, and one place for downloads
+
+> in the menu, can you make 'card game' say 'card games' since there's technically more than one
+> Also in the for teachers section, we are copying the download stuff. can we instead just provide a link to the downloads page with maybe a sentence about what's there and what they can use it for

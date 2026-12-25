@@ -3,7 +3,7 @@
 Kalin still didn't like the menu after the two-row header of 2026-12-22, and proposed grouping it: ten links become five items on one row. He approved a clickable mockup.
 
 - **Events:** Timeline, Threads, Right now, This week, Calendar
-- **Games & downloads:** Card game, Downloads (Trivia when that page exists)
+- **Games & downloads:** Card games ("Card game" until later the same day; Kalin: "there's technically more than one"), Downloads (Trivia when that page exists)
 - **For teachers**, **Contribute**, and **KalinFlash.com** after a divider
 
 **Names.** "Games & downloads" was Claude's suggestion for Kalin's "Free stuff" (the whole site is free, so that name didn't say what's inside). "Events" is Kalin's choice over Claude's "Explore". Calendar moved from Kalin's second group to the first, as in the mockup he approved.

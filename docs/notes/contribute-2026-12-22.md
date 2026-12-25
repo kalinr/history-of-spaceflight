@@ -7,7 +7,7 @@ Kalin asked whether the downloads deserve a page of their own, wanted the feedba
 - The rows differ in size and brightness on purpose, so the second doesn't look like links that ran out of room.
 - 107px tall (was about 60). At 760px and narrower (was 720) everything folds behind the Menu button as one list. The width is in both `style.css` and `site.js`.
 
-**Downloads** (`/downloads/`): the text, CSV and JSON for anyone, with questions to ask an AI app, the text by decade, and what may be reused. The files stay at their old addresses (`/teachers/text/`, `/data/`), and the teacher page keeps its own list. *(Shortened the same evening: no questions, no section on more to take; see `get-to-the-point-2026-12-22.md`.)* The page describes the data for dataset search engines (schema.org); that only counts once `noindex` is off.
+**Downloads** (`/downloads/`): the text, CSV and JSON for anyone, with questions to ask an AI app, the text by decade, and what may be reused. The files stay at their old addresses (`/teachers/text/`, `/data/`), and the teacher page keeps its own list *(until 2026-12-25, Kalin: now one sentence with a link here)*. *(Shortened the same evening: no questions, no section on more to take; see `get-to-the-point-2026-12-22.md`.)* The page describes the data for dataset search engines (schema.org); that only counts once `noindex` is off.
 
 **Contribute** (`/contribute/`): six things to send, how to suggest an edit, what helps, the pictures of people the book's events still need (from the `wanted` items, by era), and what happens next. "What happens next" promises what `docs/automation/feedback.md` does; keep them in step.
 

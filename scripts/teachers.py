@@ -322,7 +322,7 @@ def build(site, views0):
             add_text(f"timeline-{d.lower()}.txt", s["name"][0].lower() + s["name"][1:],
                      [by_id[i] for i in s["ids"]], s["name"])
 
-    site.text_downloads = downloads   # the Downloads page lists them too (scripts/take_part.py)
+    site.text_downloads = downloads   # listed on the Downloads page (scripts/take_part.py), not here (Kalin, 2026-12-25)
 
     # The lesson builder's text, per event (full and short), loaded when the builder is used.
     # Each event carries what the builder filters on, so the sets don't have to list ids.
@@ -413,17 +413,11 @@ def build(site, views0):
                   "csv": {"name": "events.csv", "href": "../data/events.csv"}},
     }
     builder["prompts"]["steps"] = [flat(s) for s in prompts["steps"]]
-    data_downloads = [
-        {"name": "Spreadsheet (CSV)", "href": "../data/events.csv",
-         "about": "one row per event, for Google Sheets or Excel."},
-        {"name": "Data (JSON)", "href": "../data/events.json",
-         "about": "the most complete, with sources and pictures."},
-    ]
     site.write("teachers", "teachers.html", **site.common(
-        1, "teachers/", lessons=lesson_cards, ideas=ideas, downloads=downloads, data_downloads=data_downloads,
+        1, "teachers/", lessons=lesson_cards, ideas=ideas,
         hard=hard, notes_table=notes_table, resources=teach["resources"], simple_prompt=simple_prompt(prompts),
         builder=builder, set_groups=grouped(sets), builder_default=BUILDER_DEFAULT_SET,
-        worksheets=teach["worksheets"], feedback_url=feedback_url(site),
+        feedback_url=feedback_url(site),
         event_total=len(events), page_scripts=["teachers.js"], page_title="For teachers"))
     pages.insert(0, "teachers/")
     return pages
