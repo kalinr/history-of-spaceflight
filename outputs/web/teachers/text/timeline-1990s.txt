@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the 1990s
-33 events, from https://www.kalinflash.com/spaceflight/
+32 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -69,15 +69,6 @@ Moments:
 - The $12 million bought only the ride. Tokyo Broadcasting System spent about $25 million more on the project, and the rocket flew covered in the logos of nine sponsors, a diaper maker among them.
 People: Toyohiro Akiyama
 Threads: Opening space to everyone, Who gets to go
-
-## December 1990 | United States (NASA / JPL / Cornell University): Carl Sagan's team uses a passing spacecraft to test whether life on Earth can be detected from space
-Page: https://www.kalinflash.com/spaceflight/1990-12-08-galileo-finds-life-on-earth/
-In short: Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, methane that shouldn't last without something making it, a green pigment covering the land and radio signals no natural process produces. It became the control experiment for every search for life on another world.
-What they wanted: Galileo was passing Earth only to borrow speed: after the Challenger disaster its powerful upper stage was banned from the shuttle, so it had to loop past Venus and twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens would conclude from its data, and persuaded NASA to turn its instruments on Earth as if it were an unknown world. They wanted to test whether the signs scientists planned to look for on other planets would reveal life on the one planet known to have it.
-Moments:
-- Sagan's team treated life as the "hypothesis of last resort" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new.
-People: Carl Sagan
-Threads: Looking back at Earth
 
 ## 18 May 1991 | United Kingdom (Project Juno); Soviet Union: Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space
 Page: https://www.kalinflash.com/spaceflight/1991-05-18-helen-sharman/

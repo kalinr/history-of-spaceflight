@@ -2506,9 +2506,9 @@ A command typed at a different control center lacked a single letter, and the sp
 <sub>Tier 4 PDF · Sources: [nssdc.gsfc.nasa.gov](https://nssdc.gsfc.nasa.gov/planetary/phobos.html) · [upi.com](https://www.upi.com/Archives/1988/10/12/Soviets-give-up-on-unmanned-probe-to-Mars/5760592632000/) · [newyorker.com](https://www.newyorker.com/magazine/1990/06/11/the-planetary-community-phobos-i) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [russianspaceweb.com](https://russianspaceweb.com/phobos.html)</sub>
 
 ### 6 September 1988 · Afghanistan + Soviet Union · Interkosmos
-**The first Afghan in space is stranded in orbit for a day when his capsule won't come home**
+**The first Afghan in space is stranded in orbit for a day**
 
-Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw that the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down, and when mission control asked what he had done, he answered: "Saved our lives."
+Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down. When mission control asked what he had done, he answered: "Saved our lives."
 
 *What they wanted:* The Afghan flight was moved up to happen before Soviet troops, who began leaving in May 1988, were gone from Afghanistan. It was a gesture of support for Mohammad Najibullah's government, which was being left to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir, in a program called Shamshad, he was to photograph Afghanistan so it could be mapped in detail for the first time and searched for signs of oil and gas.
 
@@ -2670,7 +2670,7 @@ Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, metha
 
 - Sagan's team treated life as the "hypothesis of last resort" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new.
 
-<sub>Tier 4 PDF · Threads: Looking back at Earth · Sources: [nature.com](https://www.nature.com/articles/365715a0) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20040112275) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/galileo-earth-flyby/) · [nature.com](https://www.nature.com/articles/d41586-023-03240-x) · [nature.com](https://www.nature.com/articles/d41586-023-03230-z)</sub>
+<sub>Tier 1 Tweets · Threads: Looking back at Earth · Sources: [nature.com](https://www.nature.com/articles/365715a0) · [ntrs.nasa.gov](https://ntrs.nasa.gov/citations/20040112275) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/galileo-earth-flyby/) · [nature.com](https://www.nature.com/articles/d41586-023-03240-x) · [nature.com](https://www.nature.com/articles/d41586-023-03230-z)</sub>
 
 ### 18 May 1991 · United Kingdom · Project Juno + Soviet Union
 **Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space**

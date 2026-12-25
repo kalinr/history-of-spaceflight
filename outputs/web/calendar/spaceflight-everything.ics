@@ -2725,19 +2725,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-1988-09-06-soyuz-tm-5-stranded@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261225T024333Z
+LAST-MODIFIED:20261225T024333Z
 DTSTART;VALUE=DATE:19880906
 DTEND;VALUE=DATE:19880907
 RRULE:FREQ=YEARLY
-SUMMARY:1988: The first Afghan in space is stranded in orbit for a day when
-  his capsule won’t come home
+SUMMARY:1988: The first Afghan in space is stranded in orbit for a day
 DESCRIPTION:Told to leave the flying to his commander\, Abdul Ahad Mohmand 
- kept watching the displays and saw that the computer was about to cast off
-  the engine they needed to get home. Vladimir Lyakhov shut the system down
- \, and when mission control asked what he had done\, he answered: “Saved
-  our lives.”\n\nhttps://www.kalinflash.com/spaceflight/1988-09-06-soyuz-
- tm-5-stranded/
+ kept watching the displays and saw the computer was about to cast off the 
+ engine they needed to get home. Vladimir Lyakhov shut the system down. Whe
+ n mission control asked what he had done\, he answered: “Saved our lives
+ .”\n\nhttps://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stran
+ ded/
 URL:https://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stranded/
 TRANSP:TRANSPARENT
 END:VEVENT

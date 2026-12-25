@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the whole timeline
-369 events, from https://www.kalinflash.com/spaceflight/
+368 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -1830,9 +1830,9 @@ Moments:
 - Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut.
 People: Roald Sagdeev
 
-## 6 September 1988 | Afghanistan; Soviet Union (Interkosmos): The first Afghan in space is stranded in orbit for a day when his capsule won't come home
+## 6 September 1988 | Afghanistan; Soviet Union (Interkosmos): The first Afghan in space is stranded in orbit for a day
 Page: https://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stranded/
-In short: Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw that the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down, and when mission control asked what he had done, he answered: "Saved our lives."
+In short: Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down. When mission control asked what he had done, he answered: "Saved our lives."
 What they wanted: The Afghan flight was moved up to happen before Soviet troops, who began leaving in May 1988, were gone from Afghanistan. It was a gesture of support for Mohammad Najibullah's government, which was being left to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir, in a program called Shamshad, he was to photograph Afghanistan so it could be mapped in detail for the first time and searched for signs of oil and gas.
 What went wrong: As the ship passed from night into day, sunlight confused the sensor that lines a Soyuz up by Earth's warmth, and the braking engine fired seven minutes late. Vladimir Lyakhov shut it off rather than land hundreds of miles off target, possibly in China. Nobody knew that the computer was still running docking software from the Bulgarian visit in June, and a second try three hours later was cut short too. The government newspaper Izvestia broke with tradition to ask why supposedly fail-proof systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda; another, Nicholas Johnson, doubted the rush had caused it. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
 Moments:
@@ -1952,15 +1952,6 @@ Moments:
 - The $12 million bought only the ride. Tokyo Broadcasting System spent about $25 million more on the project, and the rocket flew covered in the logos of nine sponsors, a diaper maker among them.
 People: Toyohiro Akiyama
 Threads: Opening space to everyone, Who gets to go
-
-## December 1990 | United States (NASA / JPL / Cornell University): Carl Sagan's team uses a passing spacecraft to test whether life on Earth can be detected from space
-Page: https://www.kalinflash.com/spaceflight/1990-12-08-galileo-finds-life-on-earth/
-In short: Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, methane that shouldn't last without something making it, a green pigment covering the land and radio signals no natural process produces. It became the control experiment for every search for life on another world.
-What they wanted: Galileo was passing Earth only to borrow speed: after the Challenger disaster its powerful upper stage was banned from the shuttle, so it had to loop past Venus and twice past Earth to reach Jupiter. Carl Sagan and his colleagues asked what aliens would conclude from its data, and persuaded NASA to turn its instruments on Earth as if it were an unknown world. They wanted to test whether the signs scientists planned to look for on other planets would reveal life on the one planet known to have it.
-Moments:
-- Sagan's team treated life as the "hypothesis of last resort" and concluded, with a straight face, that a strong case could be made for an intelligent form of life on Earth: the pulsed radio signals. Not every Nature editor wanted to publish a paper that discovered nothing new.
-People: Carl Sagan
-Threads: Looking back at Earth
 
 ## 18 May 1991 | United Kingdom (Project Juno); Soviet Union: Helen Sharman, a chemist who answered a radio ad, becomes the first Briton in space
 Page: https://www.kalinflash.com/spaceflight/1991-05-18-helen-sharman/
