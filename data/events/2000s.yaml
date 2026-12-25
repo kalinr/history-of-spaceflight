@@ -342,7 +342,6 @@
       width: 700
       height: 467
       caption: The station over a cloudy Earth on 9 December 2000, with its first long-term crew aboard and the big new solar wings Endeavour had just delivered.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:0202506
@@ -389,7 +388,17 @@
       subject: people
       wanted: Bill Shepherd, Yuri Gidzenko and Sergei Krikalev entering the station on 2 November 2000, and the crew at work aboard (Shepherd asked to call the station Alpha)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%201%20crew"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fb/ISS-01_Expedition_1_crew_members_pose_with_a_model_of_their_home.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:ISS-01_Expedition_1_crew_members_pose_with_a_model_of_their_home.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3060
+      height: 2032
+      caption: "The first crew aboard with a model of their new home, 24 December 2000: from left, Bill Shepherd, Yuri Gidzenko and Sergei Krikalev."
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page (commons:ISS-01 Expedition 1 crew members pose with a model of their home.jpg).
+      hero: true
+      selected: true
     - ref: commons:William Shepherd.jpg
       type: image
       subject: people
@@ -795,7 +804,6 @@
       width: 3060
       height: 2035
       caption: Soyuz TM-32, the spacecraft that carried Tito up, leaving the station in October 2001.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Soyuz TM-32 departing the International Space Station.jpg
@@ -851,6 +859,20 @@
       height: 2322
       caption: Tito talks with visitors at the same event, the 40th Space Congress.
       note: Kalin's pick, from edit mode. Commons has the same photo.
+      selected: true
+    - ref: nasa:iss002-356-011
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss002-356-011/iss002-356-011~orig.jpg
+      source_page: https://images.nasa.gov/details/iss002-356-011
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2976
+      height: 1964
+      caption: Tito, left, aboard the station with cosmonauts Talgat Musabayev, center, and Yuri Baturin, who flew up with him. Spring 2001.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page.
+      hero: true
       selected: true
 
 - id: 2001-09-11-culbertson-9-11
@@ -1611,7 +1633,16 @@
       subject: people
       wanted: Brazil's defense minister, José Viegas, at the wrecked tower
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Jos%C3%A9+Viegas+Alc%C3%A2ntara&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/35/Jos%C3%A9_Viegas%2C_VLS-1_V03%2C_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Viegas,_VLS-1_V03,_2.jpg
+      credit: Victor Soares
+      license: Attribution
+      license_note: "Commons: Attribution; templates: Attribution only license"
+      width: 566
+      height: 800
+      caption: Brazil's defense minister, José Viegas, answers reporters' questions about the accident in Brasília, 25 August 2003.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page (commons:José Viegas, VLS-1 V03, 2.jpg).
+      selected: true
     - ref: commons:2003 Alcântara VLS accident.jpg
       type: image
       subject: place
@@ -2147,6 +2178,19 @@
       caption: NASA's short report from May 2004, when both rovers had outlived their 90 days.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: commons:20040115 Sp Egress-br.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3e/20040115_Sp_Egress-br.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:20040115_Sp_Egress-br.jpg
+      credit: NASA/Jet Propulsion Laboratory
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 500
+      height: 306
+      caption: Steve Squyres throws his arms up as pictures show Spirit safely off its lander, 15 January 2004.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page. Small (500 px), so web only.
+      selected: true
 
 - id: 2004-01-24-opportunity-lands
   date: 2004-01-24
@@ -2635,6 +2679,19 @@
       caption: Paul Allen, who paid for SpaceShipOne, at his airplane museum in 2013.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: commons:Family of Brian Binnie react as he launches into Space on the final SpaceShipOne Flight photo Don Ramey Logan.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/63/Family_of_Brian_Binnie_react_as_he_launches_into_Space_on_the_final_SpaceShipOne_Flight_photo_Don_Ramey_Logan.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Family_of_Brian_Binnie_react_as_he_launches_into_Space_on_the_final_SpaceShipOne_Flight_photo_Don_Ramey_Logan.jpg
+      credit: Photograph by Don Ramey Logan
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 3008
+      height: 2000
+      caption: Brian Binnie's family watch him rocket toward space on the flight that won the prize, 4 October 2004.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page. Commons dates it 3 October by the camera's clock; the flight was on 4 October.
+      selected: true
 
 - id: 2004-12-23-commercial-space-launch-amendments
   date: 2004-12-23
@@ -3110,7 +3167,16 @@
       subject: people
       wanted: Eileen Collins and her crew, Steve Robinson holding the gap filler he pulled out, and the launch-day crowds and controllers
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-114%20Robinson%20gap%20filler"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts114-s-006/sts114-s-006~orig.jpg
+      source_page: https://images.nasa.gov/details/sts114-s-006
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2066
+      height: 3000
+      caption: Eileen Collins, front right, leads her crew out to the launch pad, 26 July 2005.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page (nasa:sts114-s-006).
+      selected: true
     - ref: nasa:s114e6674
       type: image
       subject: other
@@ -3149,6 +3215,19 @@
       height: 2008
       caption: Discovery closes in on the station, 28 July 2005.
       note: Kalin's pick, from edit mode. Commons has the same photo.
+      selected: true
+    - ref: nasa:s114e6338
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s114e6338/s114e6338~orig.jpg
+      source_page: https://images.nasa.gov/details/s114e6338
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Steve Robinson photographs himself in his own visor during the third spacewalk, 3 August 2005. Discovery's heat shield tiles are reflected above him.
+      note: Kalin's pick, from edit mode. Pasted as a page note on Barbara Morgan's page.
       selected: true
 
 - id: 2006-01-15-stardust-returns
@@ -3560,19 +3639,61 @@
       subject: craft
       wanted: Peter Beck, the early Ātea sounding rockets. Rocket Lab's Flickr photos are CC BY-NC
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Rocket_Lab"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/35/200131-D-RQ659-0001.JPG
+      source_page: https://commons.wikimedia.org/wiki/File:200131-D-RQ659-0001.JPG
+      credit: Scott Andrews
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NRO"
+      width: 3000
+      height: 2000
+      caption: "What the company grew into: an Electron lifts off from Rocket Lab's own launch site on New Zealand's Mahia Peninsula, 31 January 2020."
+      note: Kalin's pick, from edit mode (commons:200131-D-RQ659-0001.JPG).
+      hero: true
+      selected: true
     - ref: wanted:beck
       type: image
       subject: people
       wanted: Peter Beck
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Beck+New+Zealand&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Peter_Beck_NZ_portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Peter_Beck_NZ_portrait.jpg
+      credit: Steve Jurvetson
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 324
+      height: 360
+      caption: Peter Beck in 2013, four years before Electron's first launch.
+      note: Kalin's pick, from edit mode. Small (324 px), so web only (commons:Peter Beck NZ portrait.jpg).
+      selected: true
     - ref: wanted:mark-rocket
       type: image
       subject: people
       wanted: Mark Rocket, the early director who had changed his name to that
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mark+Rocket&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Mark_Rocket_sm.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mark_Rocket_sm.jpg
+      credit: RocketNZ
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 450
+      height: 600
+      caption: Mark Rocket, one of the company's first directors.
+      note: Kalin's pick, from edit mode (commons:Mark Rocket sm.jpg).
+      selected: true
+    - ref: commons:A Light Saber Rocket (8677287120).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/1a/A_Light_Saber_Rocket_%288677287120%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:A_Light_Saber_Rocket_(8677287120).jpg
+      credit: Steve Jurvetson from Menlo Park, USA
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 3000
+      height: 3359
+      caption: A small rocket Beck designed, fired from a hand-held tube, being shown off in April 2013. He's the one sitting at the back.
+      note: The whole photo that Kalin's portrait of Beck was cropped from.
+      picked_by: claude
+      selected: true
 
 - id: 2006-07-12-genesis-i
   date: 2006-07-12
@@ -3636,7 +3757,6 @@
       width: 2000
       height: 1711
       caption: A Smithsonian model of the inflatable station Bigelow hoped to build from modules like Genesis I.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:bigelow
@@ -3644,7 +3764,69 @@
       subject: people
       wanted: Robert Bigelow with one of his inflatable modules
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Robert%20Bigelow ; Commons: https://commons.wikimedia.org/w/index.php?search=Robert+Bigelow&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://images-assets.nasa.gov/image/201102040002HQ/201102040002HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201102040002HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3207
+      height: 2580
+      caption: Robert Bigelow shows NASA's deputy administrator, Lori Garver, around his factory in Las Vegas, February 2011. Behind them are two of his full-size inflatable modules.
+      note: Kalin's pick, from edit mode (nasa:201102040002HQ).
+      hero: true
+      selected: true
+    - ref: nasa:201102040004HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201102040004HQ/201102040004HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201102040004HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4256
+      height: 2832
+      caption: The same tour from above. The people on the floor give the size of the modules Bigelow wanted to fly.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:201102040005HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201102040005HQ/201102040005HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201102040005HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2236
+      height: 2512
+      caption: Bigelow at the press conference after the tour.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ARC-2006-ACD06-0156-003
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/ARC-2006-ACD06-0156-003/ARC-2006-ACD06-0156-003~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-2006-ACD06-0156-003
+      credit: NASA/Tom Trower
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2397
+      height: 3563
+      caption: Bigelow watches a rover being shown at NASA's Ames center in California, August 2006, weeks after Genesis I reached orbit.
+      note: Kalin's pick, from edit mode. NASA's caption calls him "Roger" at one point; it means Robert.
+      selected: true
+    - ref: commons:CRS-8 “WHAT’S ON BOARD” SCIENCE BRIEFING ON NASA TV (26234555831).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/CRS-8_%E2%80%9CWHAT%E2%80%99S_ON_BOARD%E2%80%9D_SCIENCE_BRIEFING_ON_NASA_TV_%2826234555831%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:CRS-8_%E2%80%9CWHAT%E2%80%99S_ON_BOARD%E2%80%9D_SCIENCE_BRIEFING_ON_NASA_TV_(26234555831).jpg
+      credit: Michael Seeley from Melbourne, FL, United States
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 5476
+      height: 3651
+      caption: Bigelow in April 2016 with a model of the space station and BEAM, the inflatable room his company built for it. It flew the next day.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2006-08-18-cots
   date: 2006-08-18
@@ -3752,7 +3934,6 @@
       width: 2136
       height: 3216
       caption: Soyuz TMA-9 lifts off from Baikonur on 18 September 2006 with Ansari aboard.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:20060918_exp14_33
@@ -3788,7 +3969,83 @@
       subject: people
       wanted: Anousheh Ansari aboard the station or in the Soyuz
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Ansari"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss013e84326/iss013e84326~orig.jpg
+      source_page: https://images.nasa.gov/details/iss013e84326
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3008
+      height: 2056
+      caption: Ansari aboard the station with plants grown there, September 2006.
+      note: Kalin's pick, from edit mode (nasa:iss013e84326).
+      hero: true
+      selected: true
+    - ref: nasa:iss013e84312
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss013e84312/iss013e84312~orig.jpg
+      source_page: https://images.nasa.gov/details/iss013e84312
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2084
+      caption: On the way up in the Soyuz, in her launch suit, September 2006.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:20060918_exp14_21
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/20060918_exp14_21/20060918_exp14_21~orig.tif
+      source_page: https://images.nasa.gov/details/20060918_exp14_21
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1962
+      height: 2471
+      caption: Thumbs up during the suit checks at Baikonur on launch day, 18 September 2006.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:20060918_exp14_12
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/20060918_exp14_12/20060918_exp14_12~orig.tif
+      source_page: https://images.nasa.gov/details/20060918_exp14_12
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2664
+      height: 2493
+      caption: On the bus to suit up, still dark on launch morning.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:JSC2000-03028
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/JSC2000-03028/JSC2000-03028~orig.jpg
+      source_page: https://images.nasa.gov/details/JSC2000-03028
+      credit: NASA/Robert Markowitz
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5260
+      height: 6575
+      caption: Michael López-Alegría, who commanded the station crew she flew up with, in his official portrait from 2000.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss014e18735
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss014e18735/iss014e18735~orig.jpg
+      source_page: https://images.nasa.gov/details/iss014e18735
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3872
+      height: 2648
+      caption: The Soyuz she rode up, still docked to the station in March 2007. She had come home in the previous crew's.
+      note: In place of Kalin's iss009e05036, which shows Soyuz TMA-4 in 2004.
+      picked_by: claude
+      selected: true
 
 - id: 2007-01-11-china-asat-test
   date: 2007-01-11
@@ -3840,7 +4097,17 @@
       subject: space
       wanted: Maps of the Fengyun-1C debris cloud, a satellite of the same type. NASA's image library had nothing that fit
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Fengyun-1C+debris&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/95/Fengyun-1C_debris.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Fengyun-1C_debris.jpg
+      credit: NASA Orbital Debris Program Office
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 663
+      height: 452
+      caption: The orbits of the known pieces, in red, a month after the test. The white line is the space station's orbit.
+      note: Kalin's pick, from edit mode (commons:Fengyun-1C debris.jpg).
+      hero: true
+      selected: true
     - ref: wanted:debris-trackers
       type: image
       subject: people
@@ -3972,7 +4239,6 @@
       width: 2008
       height: 3000
       caption: Endeavour launches on 8 August 2007 with Barbara Morgan aboard.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:0701345
@@ -4019,7 +4285,69 @@
       subject: people
       wanted: Barbara Morgan teaching students from orbit
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Barbara%20Morgan%20STS-118"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s118e10126/s118e10126~orig.jpg
+      source_page: https://images.nasa.gov/details/s118e10126
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2008
+      height: 3032
+      caption: Barbara Morgan floats on Endeavour's middeck with the basil seeds she took up for students to grow, 20 August 2007.
+      note: Kalin's pick, from edit mode (nasa:s118e10126).
+      selected: true
+    - ref: nasa:s118e09271
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s118e09271/s118e09271~orig.jpg
+      source_page: https://images.nasa.gov/details/s118e09271
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Morgan with a camera on Endeavour's middeck, 18 August 2007.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: nasa:iss015e22166
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss015e22166/iss015e22166~orig.jpg
+      source_page: https://images.nasa.gov/details/iss015e22166
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Morgan on the flight deck while Endeavour was docked to the station, 12 August 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s118e07308
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s118e07308/s118e07308~orig.jpg
+      source_page: https://images.nasa.gov/details/s118e07308
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2008
+      height: 3088
+      caption: Working through a checklist, 15 August 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss015e21732
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss015e21732/iss015e21732~orig.jpg
+      source_page: https://images.nasa.gov/details/iss015e21732
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2008
+      caption: Endeavour closes in on the station, 10 August 2007, with the cargo Morgan was in charge of in its bay.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2007-10-10-muszaphar-shukor
   date: 2007-10-10
@@ -4080,7 +4408,6 @@
       width: 2106
       height: 3219
       caption: Soyuz TMA-11 launches from Baikonur on 10 October 2007, carrying Malaysia's first astronaut.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:200710080002HQ
@@ -4128,7 +4455,69 @@
       subject: people
       wanted: Sheikh Muszaphar Shukor aboard the station
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Muszaphar"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss015e35253/iss015e35253~orig.jpg
+      source_page: https://images.nasa.gov/details/iss015e35253
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Sheikh Muszaphar Shukor floats in the station's Destiny laboratory, 12 October 2007.
+      note: Kalin's pick, from edit mode (nasa:iss015e35253).
+      hero: true
+      selected: true
+    - ref: commons:Sheikh Muszaphar Shukor in the Destiny (ISS module).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Sheikh_Muszaphar_Shukor_in_the_Destiny_%28ISS_module%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Sheikh_Muszaphar_Shukor_in_the_Destiny_(ISS_module).jpg
+      credit: National Aeronautics and Space Administration (NASA)
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 3032
+      height: 2064
+      caption: Another picture from the same moment, arms wide.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:jsc2007e045198
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/jsc2007e045198/jsc2007e045198~orig.jpg
+      source_page: https://images.nasa.gov/details/jsc2007e045198
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1417
+      height: 2126
+      caption: In his launch suit in front of Malaysia's flag, during training at Star City, Russia, July 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:200710080011HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/200710080011HQ/200710080011HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200710080011HQ
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4151
+      height: 2699
+      caption: His Soyuz rolls out to the pad, 8 October 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:200804190012HQ
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/200804190012HQ/200804190012HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200804190012HQ
+      credit: NASA/Reuters/Pool
+      license: restricted
+      license_note: "NASA credits it to NASA/Reuters/Pool, so it's Reuters' photo; ask Reuters"
+      width: 3600
+      height: 2189
+      caption: The capsule he launched in, back on the Kazakh steppe on 19 April 2008. He had come home in another, 11 days after launch.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2007-10-24-change-1
   date: 2007-10-24
@@ -4344,7 +4733,121 @@
       subject: people
       wanted: Hans Schlegel and Léopold Eyharts working in Columbus, and the Columbus Control Centre at Oberpfaffenhofen in Germany
       where: "ESA (often CC BY-SA 3.0 IGO): https://www.esa.int/ESA_Multimedia/Search?SearchText=Columbus+2008 ; NASA Images (public domain): https://images.nasa.gov/search?q=Schlegel%20Columbus"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s122e008899/s122e008899~orig.jpg
+      source_page: https://images.nasa.gov/details/s122e008899
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: Hans Schlegel gets Europe's new laboratory ready for work, 15 February 2008, four days after it was attached.
+      note: Kalin's pick, from edit mode (nasa:s122e008899).
+      selected: true
+    - ref: nasa:s122e008911
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s122e008911/s122e008911~orig.jpg
+      source_page: https://images.nasa.gov/details/s122e008911
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2008
+      caption: Schlegel follows a picture guide as he installs the lab's experiment racks, 15 February 2008.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-08pd0188
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-08pd0188/KSC-08pd0188~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-08pd0188
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2008
+      caption: Schlegel puts on his helmet for launch, 7 February 2008.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss016e029897
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss016e029897/iss016e029897~orig.jpg
+      source_page: https://images.nasa.gov/details/iss016e029897
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2049
+      caption: The crew that brought Columbus up, and Dan Tani, whom they took home, pose inside it on 16 February 2008.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Hans schlegel v2.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Hans_schlegel_v2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hans_schlegel_v2.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2400
+      height: 3000
+      caption: Schlegel's official portrait, 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:LeopoldEyharts-NASA.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/LeopoldEyharts-NASA.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:LeopoldEyharts-NASA.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 5040
+      height: 6300
+      caption: Léopold Eyharts of France, who flew up with Columbus and stayed to get it running, in his portrait from 2000.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss018e044785
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss018e044785/iss018e044785~orig.jpg
+      source_page: https://images.nasa.gov/details/iss018e044785
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Koichi Wakata, the first Japanese astronaut to live on the station, in Columbus, March 2009.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:iss030e049556
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss030e049556/iss030e049556~orig.jpg
+      source_page: https://images.nasa.gov/details/iss030e049556
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Don Pettit with a glove from a sealed experiment box in Columbus, January 2012.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Das Columbus-Kontrollzentrum (Col-CC) am DLR-Standort Oberpfaffenhofen (26376038341).jpeg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/70/Das_Columbus-Kontrollzentrum_%28Col-CC%29_am_DLR-Standort_Oberpfaffenhofen_%2826376038341%29.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Das_Columbus-Kontrollzentrum_(Col-CC)_am_DLR-Standort_Oberpfaffenhofen_(26376038341).jpeg
+      credit: DLR, CC-BY 3.0
+      license: CC-BY-3.0
+      license_note: "Commons: CC BY 3.0 de; templates: Cc-by-2.0, Cc-by-3.0-de, Cc-by-layout, Cc-country-flags"
+      width: 6891
+      height: 4594
+      caption: The control center at Oberpfaffenhofen, near Munich, where Columbus is run, in 2014.
+      note: Team shot.
+      picked_by: claude
+      selected: true
 
 - id: 2008-03-14-kibo
   date: 2008-03-14
@@ -4569,6 +5072,32 @@
       wanted: The University of Arizona team in Tucson as the ice pictures came in, and Phoenix hanging under its parachute as Mars Reconnaissance Orbiter saw it on 25 May 2008
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Phoenix%20parachute%20HiRISE"
       selected: false
+    - ref: nasa:PIA09950
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA09950/PIA09950~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA09950
+      credit: NASA/JPL-Caltech/UA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1536
+      height: 1152
+      caption: The ovens Phoenix carried to heat scoops of Martian soil and ice and sniff what came off, before launch in 2007.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-07pd1070
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/KSC-07pd1070/KSC-07pd1070~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-07pd1070
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 2400
+      caption: The mission's sticker, May 2007, with its partners around the border.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2008-09-27-shenzhou-7-spacewalk
   date: 2008-09-27
@@ -4623,7 +5152,6 @@
       width: 2136
       height: 2848
       caption: The Shenzhou 7 return capsule on show in Hong Kong in December 2008, scorched from reentry.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:Shenzhou 7 Space capsule.JPG
@@ -4657,7 +5185,57 @@
       subject: people
       wanted: Zhai Zhigang, Liu Boming and Jing Haipeng, such as at their welcome in Hong Kong in 2008
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Shenzhou+7+crew&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Zhai+Zhigang&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f2/Shenzhou_7_Crew_Montage.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_7_Crew_Montage.jpg
+      credit: "Montage : User:Erick Soares3 Photographs: Johnson Lau"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1050
+      height: 590
+      caption: The crew in Hong Kong that December, in three photos side by side.
+      note: Kalin's pick, from edit mode (commons:Shenzhou 7 Crew Montage.jpg).
+      selected: true
+    - ref: commons:Shenzhou 7 EVA (1).png
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Shenzhou_7_EVA_%281%29.png
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_7_EVA_(1).png
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1366
+      height: 768
+      caption: Zhai Zhigang waves China's flag outside Shenzhou 7, 27 September 2008, in a frame from the TV pictures.
+      note: The spacewalk itself, which the page had no picture of. A frame of a China News Service video, with its logo and subtitles. Commons has it as CC BY 4.0; the footage may be state television's, so check before the book.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Zhai Zhigang (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a7/Zhai_Zhigang_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Zhai_Zhigang_(cropped).jpg
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 347
+      height: 590
+      caption: Zhai again, 13 years on, as commander of Shenzhou 13.
+      note: Kalin's pick, from edit mode. Small (347 px), so web only.
+      selected: true
+    - ref: commons:Shenzhou 13 crew in October 15.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/24/Shenzhou_13_crew_in_October_15.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Shenzhou_13_crew_in_October_15.jpg
+      credit: 中国新闻社
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 1920
+      height: 835
+      caption: The Shenzhou 13 crew, led by Zhai, at their farewell on 15 October 2021.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2008-09-28-falcon-1-orbit
   date: 2008-09-28
@@ -4749,7 +5327,27 @@
       subject: people
       wanted: Elon Musk in 2008, which he called the worst year of his life
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Elon+Musk+2008&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/5/52/OnInnovation_Interview_-_Elon_Musk_%284334977824%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:OnInnovation_Interview_-_Elon_Musk_(4334977824).jpg
+      credit: OnInnovation
+      license: CC-BY-ND-2.0
+      license_note: "Flickr: CC BY-ND 2.0 (checked 2026-12-25); Commons says CC BY-SA 2.0"
+      width: 4368
+      height: 2912
+      caption: Elon Musk at SpaceX in June 2008, five weeks before the third Falcon 1 failed.
+      note: Kalin's pick, from edit mode. No derivatives, so show it whole and uncropped (commons:OnInnovation Interview - Elon Musk (4334977824).jpg).
+      selected: true
+    - ref: nasa:201311130008HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201311130008HQ/201311130008HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201311130008HQ
+      credit: NASA/Jay Westcott
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Gwynne Shotwell, SpaceX's president, in November 2013.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2008-12-23-crs-contract
   date: 2008-12-23
@@ -4853,13 +5451,55 @@
       subject: people
       wanted: Gwynne Shotwell, who said SpaceX would have been limping without it
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Gwynne+Shotwell&title=Special:MediaSearch&type=image ; NASA Images (public domain): https://images.nasa.gov/search?q=Gwynne%20Shotwell"
-      selected: false
+      url: https://images-assets.nasa.gov/image/201311130008HQ/201311130008HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201311130008HQ
+      credit: NASA/Jay Westcott
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      caption: Gwynne Shotwell at NASA headquarters in November 2013, talking about the program that paid for Falcon 9 and Dragon.
+      note: Kalin's pick, from edit mode. He linked it on Falcon 1's page; it fits this shot too (nasa:201311130008HQ).
+      selected: true
     - ref: wanted:gerstenmaier
       type: image
       subject: people
       wanted: Bill Gerstenmaier, the NASA official behind the contract
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Bill+Gerstenmaier&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Gerstenmaier.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gerstenmaier.jpg
+      credit: Bill Ingalls
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2848
+      height: 3560
+      caption: Bill Gerstenmaier, NASA's head of space operations, in 2007.
+      note: Kalin's pick, from edit mode (commons:Gerstenmaier.jpg).
+      selected: true
+    - ref: nasa:iss033e011279
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss033e011279/iss033e011279~orig.jpg
+      source_page: https://images.nasa.gov/details/iss033e011279
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Sunita Williams and Aki Hoshide at the robotic arm's controls as they catch the first Dragon flown under the contract, 10 October 2012.
+      note: Kalin's pick, from edit mode. Linked on Dragon's first trip to the station; it shows the contract's first flight, that October.
+      selected: true
+    - ref: nasa:iss033e011160
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/iss033e011160/iss033e011160~orig.jpg
+      source_page: https://images.nasa.gov/details/iss033e011160
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: That Dragon in the arm's grip, 10 October 2012.
+      note: Kalin's pick, from edit mode. Linked on Dragon's first trip to the station; it shows the contract's first flight, that October.
+      selected: true
 
 - id: 2009-02-03-iran-omid
   date: 2009-02-03
@@ -5031,7 +5671,29 @@
       subject: people
       wanted: Dan Burbank and André Kuipers closing hatches on 24 March 2012, before the crew sheltered from a piece of the dead Cosmos
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Burbank%20Kuipers%20close%20hatch"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss030e173929/iss030e173929~orig.jpg
+      source_page: https://images.nasa.gov/details/iss030e173929
+      credit: NASA/Andre Kuipers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Dan Burbank, left, and André Kuipers prepare to close a hatch before sheltering from a piece of the dead Cosmos, 24 March 2012.
+      note: Kalin's pick, from edit mode (nasa:iss030e173929).
+      selected: true
+    - ref: nasa:iss030e173920
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/iss030e173920/iss030e173920~orig.jpg
+      source_page: https://images.nasa.gov/details/iss030e173920
+      credit: NASA/Andre Kuipers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2848
+      caption: Burbank closes another hatch as Don Pettit watches. The six then waited in their two Soyuz capsules.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2009-03-06-kepler
   date: 2009-03-06
@@ -5130,7 +5792,53 @@
       subject: people
       wanted: William Borucki, who pushed for the mission for two decades before NASA approved it, and the Kepler team at Ames; the Delta II night launch on 6 March 2009
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Borucki%20Kepler"
-      selected: false
+      url: https://images-assets.nasa.gov/image/200902190012HQ/200902190012HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200902190012HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3364
+      height: 2709
+      caption: William Borucki talks about Kepler two weeks before launch, February 2009.
+      note: Kalin's pick, from edit mode (nasa:200902190012HQ).
+      selected: true
+    - ref: nasa:PIA11733
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA11733/PIA11733~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA11733
+      credit: NASA/JPL-Caltech/Ball
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2416
+      height: 3608
+      caption: Kepler at Ball Aerospace in Colorado, with a technician beside it for size.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ksc_030609_kep_poll
+      type: video
+      subject: people
+      url: https://images-assets.nasa.gov/video/ksc_030609_kep_poll/ksc_030609_kep_poll~orig.mp4
+      source_page: https://images.nasa.gov/details/ksc_030609_kep_poll
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      still: https://images-assets.nasa.gov/video/ksc_030609_kep_poll/ksc_030609_kep_poll~large_3.jpg
+      caption: The launch director asks his team, one by one, whether they're ready to launch.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ksc_030609_kep_intvw2
+      type: video
+      subject: people
+      url: https://images-assets.nasa.gov/video/ksc_030609_kep_intvw2/ksc_030609_kep_intvw2~orig.mp4
+      source_page: https://images.nasa.gov/details/ksc_030609_kep_intvw2
+      credit: NASA or National Aeronautics and Space Administration
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      still: https://images-assets.nasa.gov/video/ksc_030609_kep_intvw2/ksc_030609_kep_intvw2~large_2.jpg
+      caption: Launch controllers applaud as Kepler separates from its rocket, then the launch director looks back at the night.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2009-05-11-hubble-final-servicing
   date: 2009-05-11
@@ -5234,7 +5942,16 @@
       subject: people
       wanted: Mike Massimino wrestling with the stuck handrail bolt, the spacewalkers at work, the last look at Hubble as Atlantis left on 19 May, and President Obama's call to the crew
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-125%20spacewalk%20Hubble"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s125e006621/s125e006621~orig.jpg
+      source_page: https://images.nasa.gov/details/s125e006621
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2098
+      caption: John Grunsfeld readies a power tool aboard Atlantis on 13 May 2009, the day before the first spacewalk.
+      note: Kalin's pick, from edit mode (nasa:s125e006621).
+      selected: true
 
 - id: 2009-05-20-iss-recycled-water
   date: 2009-05-20
@@ -5289,7 +6006,6 @@
       width: 3000
       height: 2059
       caption: Racks of the water recovery system under test at NASA's Marshall center in Huntsville, 2001. Versions of these went to the station in November 2008.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:0005602
@@ -5323,7 +6039,30 @@
       subject: people
       wanted: The Expedition 19 crew raising drink pouches of recycled water in a toast on 20 May 2009, and Mike Fincke and Sandra Magnus installing the system in November 2008
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Expedition%2019%20recycled%20water"
-      selected: false
+      url: https://images-assets.nasa.gov/image/iss019e018483/iss019e018483~orig.jpg
+      source_page: https://images.nasa.gov/details/iss019e018483
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4288
+      height: 2929
+      caption: "The toast, 20 May 2009: Koichi Wakata, Gennady Padalka and Mike Barratt, from left, with bags of the station's first recycled water."
+      note: Kalin's pick, from edit mode (nasa:iss019e018483).
+      hero: true
+      selected: true
+    - ref: nasa:0101377
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/0101377/0101377~orig.jpg
+      source_page: https://images.nasa.gov/details/0101377
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1994
+      caption: An early version of the machine that distills urine, on a bench at NASA's Marshall center.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 2009-09-24-water-on-the-moon
   date: 2009-09-24
@@ -5383,7 +6122,7 @@
       source_page: https://images.nasa.gov/details/PIA12226
       credit: ISRO/NASA/JPL-Caltech/USGS/Brown Univ.
       license: public-domain
-      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      license_note: NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions
       width: 630
       height: 390
       caption: A fresh crater on the Moon in infrared light (left) and with the signature of water marked in blue (right), from NASA's Moon Mineralogy Mapper on India's Chandrayaan-1, released 24 September 2009.
@@ -5397,7 +6136,7 @@
       source_page: https://images.nasa.gov/details/PIA12237
       credit: ISRO/NASA/JPL-Caltech/Brown Univ./USGS
       license: public-domain
-      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      license_note: NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions
       width: 1950
       height: 1950
       caption: The Moon in reflected infrared light from the Moon Mineralogy Mapper on Chandrayaan-1, 2009. The water signal was strongest toward the poles. The black stripes are gaps between the mapping passes.
@@ -5410,7 +6149,7 @@
       source_page: https://images.nasa.gov/details/PIA12158
       credit: NASA/JPL/Brown
       license: public-domain
-      license_note: "NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions"
+      license_note: NASA/JPL image from the Moon Mineralogy Mapper, a NASA instrument; ISRO is credited as Chandrayaan-1's operator. NASA lists it without restrictions
       width: 1709
       height: 669
       caption: Earth from lunar orbit, taken by the Moon Mineralogy Mapper aboard Chandrayaan-1, July 2009. Australia is at lower center.
@@ -5435,4 +6174,40 @@
       subject: people
       wanted: Chandrayaan-1's launch on a PSLV from Sriharikota on 22 October 2008 (NASA's copy, KSC-08pd3405, is probably ISRO's photo; ask ISRO), the ISRO team, and Carle Pieters and the press conference of 24 September 2009
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=water%20molecules%20on%20moon%20press%20conference ; ISRO (needs permission): https://www.isro.gov.in/"
-      selected: false
+      url: https://images-assets.nasa.gov/image/200909240016HQ/200909240016HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200909240016HQ
+      credit: NASA/Carla Cioffi
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3798
+      height: 1794
+      caption: The scientists announce the find at NASA headquarters, 24 September 2009. Carle Pieters, who led the instrument's team, is second from left.
+      note: Kalin's pick, from edit mode (nasa:200909240016HQ).
+      selected: true
+    - ref: nasa:200909240019HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/200909240019HQ/200909240019HQ~orig.tif
+      source_page: https://images.nasa.gov/details/200909240019HQ
+      credit: NASA/Carla Cioffi
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2398
+      height: 3676
+      caption: Roger Clark of the U.S. Geological Survey, one of the team, answers questions that day. He had also found signs of water in data from Cassini.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:PSLV-C11 launch1.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/79/PSLV-C11_launch1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:PSLV-C11_launch1.jpg
+      credit: Indian Space Research Organisation ( GODL-India )
+      license: GODL-India
+      license_note: "Commons: GODL-India"
+      width: 787
+      height: 1181
+      caption: Chandrayaan-1 lifts off from Sriharikota, 22 October 2008.
+      note: The launch, part of the shot Kalin was looking for.
+      picked_by: claude
+      selected: true

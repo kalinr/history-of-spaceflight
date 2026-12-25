@@ -421,6 +421,11 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
   - NASA's station and shuttle photos can have a white strip with the photo's number under them: trim it in `media/originals/` before making the web copies.
   - `images.nasa.gov/details/` links can be films: look at `media_type`. A film's first stills are often black, so pick the `still` by eye.
   - Claude added only teams, crowds and craft this time. Better pictures of named people that turned up are listed in the round file for Kalin to paste in.
+- **Fourteenth batch** *(Kalin, 2026-12-25)*: 54 edits on 30 pages, 2006 to 2015, all with local copies the same day (`spaceflight-pictures-2026-12-25c.tar`). 102 pictures and 3 films added on 35 pages (11 Claude's finds, plus three candidates already on the Falcon 9 page) and 34 shots filled, 28 of them of people, which leaves 188 people shots and 121 pages without people; what became of each link is in `data/edits/rounds/2026-12-19-214144.md`. Eleven pages have a new lead picture. Dragon's first orbit has Kalin's shorter title and goal. `outputs/web/img` is now about 0.56 GB. What it taught:
+  - Kalin can paste links for other pages in a page note; give them to `finds_to_spec.py` as a small `{"<event id>": [links]}` file.
+  - `media_add.py` marks NASA photos `license: check` when the description names SpaceX, ESA, JAXA or Reuters. Look at the credit: a NASA photographer or crew photo is public domain, "NASA/Reuters/Pool" is Reuters'.
+  - Commons can have a Flickr photo's license wrong or out of date (Musk in 2008 is CC BY-ND there): check Flickr's own page.
+  - Asked for a search, put the links in the shot's `where`: they become buttons in edit mode.
 - [x] **Local copies of the eleventh batch's 34 Commons pictures** *(done 2026-12-25 with the twelfth batch's; nothing picked loads from Commons or Flickr any more)*
 - [x] **Local copies of the eighth batch's last 17 pictures** *(done 2026-12-24 with the ninth batch's; nothing picked loads from Commons or Flickr any more)*
 - **How big the pictures will get** *(Kalin asked, 2026-12-22)*: each takes about 0.31 MB in the repo (both web copies). At Kalin's rate of 2.5 to 3 an event, all 370 pages come to about 0.6 GB; GitHub Pages allows a site of up to 1 GB.
