@@ -4893,23 +4893,6 @@ URL:https://www.kalinflash.com/spaceflight/2024-01-19-slim-moon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:everything-2024-02-21-varda-w1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
-DTSTART;VALUE=DATE:20240221
-DTEND;VALUE=DATE:20240222
-RRULE:FREQ=YEARLY
-SUMMARY:2024: A capsule lands in the Utah desert carrying medicine crystals
-  grown in a private factory in orbit
-DESCRIPTION:Inside a capsule less than a meter wide\, crystals of the antiv
- iral drug ritonavir formed in weightlessness\, where molecules settle diff
- erently than on the ground. It was a first step toward making medicines in
-  small orbiting factories\, not only on a government space station.\n\nhtt
- ps://www.kalinflash.com/spaceflight/2024-02-21-varda-w1/
-URL:https://www.kalinflash.com/spaceflight/2024-02-21-varda-w1/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:everything-2024-02-22-odysseus-im-1@www.kalinflash.com
 DTSTAMP:20261223T050001Z
 LAST-MODIFIED:20261223T050001Z
@@ -5200,22 +5183,6 @@ DESCRIPTION:Roman sees as sharply as Hubble across a field at least 100 tim
  blic as soon as it is processed.\n\nhttps://www.kalinflash.com/spaceflight
  /2026-08-30-roman-telescope/
 URL:https://www.kalinflash.com/spaceflight/2026-08-30-roman-telescope/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:everything-2026-10-30-suncatcher-haiku@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-RRULE:FREQ=YEARLY
-SUMMARY:2026: Google’s first AI satellite sends down its first answer fro
- m orbit: a haiku
-DESCRIPTION:Asked to write about being in space\, the Gemma model running o
- n a Google TPU answered as the satellite passed over Svalbard: “Blue mar
- ble below / Data streams in silent grace / Starlight feeds my core.”\n\n
- https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
-URL:https://www.kalinflash.com/spaceflight/2026-10-30-suncatcher-haiku/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
