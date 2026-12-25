@@ -770,3 +770,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > more images for ya
 
 (A twelfth batch, 2026-12-25: 33 edits on 20 pages, 1995 to 2000, no notes.)
+
+## 2026-12-25: On this day
+
+> can we add some kind of indicator in the right area on events and maybe in the timeline that indicates an event happened today and give the count of how many years ago it was

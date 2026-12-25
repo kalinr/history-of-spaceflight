@@ -349,6 +349,51 @@
   }
 }
 
+// On this day (Kalin, 2026-12-25). On an event's anniversary, by the reader's own calendar, its
+// page and its row on the timeline say so: "5 years ago today". It's worked out here, not in the
+// build, so it's right every day without one. Only events with an exact day count (a <time> with
+// a full date), and future events don't. On an event page it tops the sidebar; on narrow screens,
+// where the sidebar comes after the story, it sits under the date instead (style.css picks one).
+{
+  const now = new Date();
+  const yearsAgo = time => {                             // null unless today is the day
+    const [, y, m, d] = /^(\d{4})-(\d\d)-(\d\d)$/.exec(time.getAttribute("datetime") || "") || [];
+    if (!y || +m !== now.getMonth() + 1 || +d !== now.getDate() || +y > now.getFullYear()) return null;
+    return now.getFullYear() - y;
+  };
+  const span = (cls, text) => {
+    const s = document.createElement("span");
+    s.className = cls;
+    s.textContent = text;
+    return s;
+  };
+  const years = n => `${n}\u00a0year${n === 1 ? "" : "s"}`;
+  const tag = n => span("today-tag no-print", n ? `${years(n)} ago today` : "Today");
+
+  for (const time of document.querySelectorAll(".timeline .row:not(.future) > .when")) {
+    const n = yearsAgo(time);
+    if (n !== null) time.append(" ", tag(n));
+  }
+
+  const date = document.querySelector(".event-head .big-date");
+  const n = date && !document.querySelector(".future-note") ? yearsAgo(date) : null;
+  if (n !== null) {
+    date.after(tag(n));
+    const facts = document.querySelector(".facts");
+    facts.classList.add("is-today");
+    // A live counter from the same day (Apollo 17's) already shows these years, so it just says why.
+    const same = facts.querySelector(`[data-count-from="${date.getAttribute("datetime")}"] .counter-when`);
+    if (same && n) same.textContent = "On this day";
+    else {
+      const box = document.createElement("div");
+      box.className = "counter today-count no-print";    // set like a live counter
+      box.append(span("counter-n", n ? years(n) : "Today"));
+      if (n) box.append(" ", span("counter-rest", "ago today"));
+      facts.prepend(box);
+    }
+  }
+}
+
 // The header's Menu button (Kalin, 2026-12-21). At 720px and narrower, style.css folds the
 // header links behind this button, but only once the "js" class is on <html> (set at the top
 // of every page), so without JavaScript they stay out. Open, they drop down under the header
