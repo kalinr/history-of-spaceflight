@@ -473,7 +473,7 @@
   people: [Don Pettit, André Kuipers]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the
     station and was caught by its robotic arm. Supply runs to orbit were becoming something
@@ -1043,7 +1043,7 @@
   people: [Chris Hadfield, David Bowie]
   categories: [culture]
   threads: [dreamers, looking-back-at-earth]
-  tier: 4
+  tier: 6
   teaser: >-
     Hadfield was reluctant to sing a song in which the astronaut dies, so his son Evan
     rewrote the words to let him live. Bowie called the result possibly the most
@@ -1205,7 +1205,7 @@
   people: [Carolyn Porco]
   categories: [earth-observation, culture]
   threads: [looking-back-at-earth]
-  tier: 4
+  tier: 6
   teaser: >-
     Hidden in Saturn's shadow, Cassini turned toward home and caught Earth as a pale dot
     beneath the rings, with the Moon beside it. For the first time, the people being
@@ -1394,7 +1394,7 @@
   people: [Narendra Modi]
   categories: [first, science]
   threads: [opening-space-to-everyone, new-worlds]
-  tier: 4
+  tier: 6
   teaser: >-
     After a 24-minute engine burn and 20 agonizing minutes out of contact behind the planet,
     India's $74 million orbiter was circling Mars. No country had ever got there on its first
@@ -1508,7 +1508,7 @@
   categories: [loss, failure]
   threads: [the-fallen, hard-truths, opening-space-to-everyone]
   content_notes: [deaths]
-  tier: 6
+  tier: 4
   teaser: >-
     Thirteen seconds after release, Michael Alsbury unlocked the tail's braking "feather" too
     early, and air loads swung it open and tore the craft apart over the Mojave Desert.
@@ -2090,7 +2090,7 @@
   people: [Jeff Bezos]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set
     down on its pad at walking pace, the first rocket to reach space and land vertically. In
@@ -2663,7 +2663,7 @@
   people: [Elon Musk]
   categories: [idea, culture]
   threads: [dreamers]
-  tier: 6
+  tier: 4
   teaser: >-
     At a congress in Mexico, Musk described a rocket with 42 engines and ships carrying 100
     people each to found a million-person city on Mars. A year later he shrank it and called
@@ -2766,7 +2766,7 @@
   people: [Elon Musk, Martin Halliwell]
   categories: [first, turning-point]
   threads: [opening-space-to-everyone, machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     The booster that had launched a station cargo run a year earlier flew a satellite to
     high orbit and landed on a drone ship again, the first orbital-class rocket ever
@@ -2884,7 +2884,7 @@
   people: [Peter Beck]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Built around 3D-printed engines whose fuel pumps are driven by batteries and electric
     motors, Electron reached space on its first try and orbit on its second, in January 2018.

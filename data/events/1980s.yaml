@@ -171,7 +171,7 @@
   people: [A. P. J. Abdul Kalam, Satish Dhawan]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     A year after the first attempt tumbled into the Bay of Bengal, the little all-solid SLV-3
     rose from Sriharikota and placed Rohini in orbit. Its project director, A. P. J. Abdul
@@ -2103,7 +2103,7 @@
   categories: [turning-point]
   threads: [hard-truths]
   content_notes: [war]
-  tier: 4
+  tier: 6
   teaser: >-
     Sunlight glinting off high clouds looked to the new satellite system like five missile
     launches. Lieutenant Colonel Stanislav Petrov reasoned that no one starts a nuclear war
@@ -2536,7 +2536,7 @@
   people: [Ronald Reagan]
   categories: [policy]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     He told NASA to invite America's friends to help. It took 14 years and many redesigns
     before the first piece flew, and by then the partners included Russia: the station had
@@ -2751,7 +2751,7 @@
   craft: Landsat 5
   categories: [earth-observation]
   threads: [gifts-to-earth, machines-that-outlived-their-missions, looking-back-at-earth]
-  tier: 6
+  tier: 4
   teaser: >-
     Designed for three years, it sent home millions of images of forests, farms, cities and
     disasters while the world's population grew from under 5 billion to more than 7 billion.
@@ -2837,7 +2837,7 @@
   people: [Rakesh Sharma, Yury Malyshev, Gennady Strekalov, Indira Gandhi]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 6
   teaser: >-
     On a live link watched across India, Prime Minister Indira Gandhi asked him how India
     looked from up there. He answered with a patriotic line every schoolchild knew: "Saare
@@ -3126,7 +3126,7 @@
   people: [Charles Walker, Judith Resnik, Henry Hartsfield, Michael Coats, Mike Mullane, Steven Hawley]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology
     experiment, the first person to go to space for a private business. Judith Resnik, the
@@ -3494,7 +3494,7 @@
   people: [Vladimir Dzhanibekov, Viktor Savinykh]
   categories: [human-spaceflight]
   threads: []
-  tier: 4
+  tier: 6
   teaser: >-
     Salyut 7 had lost all power and gone silent, so Vladimir Dzhanibekov had to dock with it
     by hand. Inside, in winter gear among frost-covered walls, he and Viktor Savinykh rewired
@@ -3805,7 +3805,7 @@
   people: [Robert Farquhar]
   categories: [first, science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the
     last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the
@@ -4705,7 +4705,7 @@
   people: [Richard Feynman, Donald Kutyna, Sally Ride, William Rogers]
   categories: [science]
   threads: [hard-truths]
-  tier: 4
+  tier: 6
   teaser: >-
     In a televised hearing, the physicist squeezed a sliver of the seal's rubber in a small
     clamp, chilled it in his glass of ice water, and showed that it no longer sprang back. His
@@ -5078,7 +5078,7 @@
   people: [Gerhard Schwehm]
   categories: [first, science]
   threads: [new-worlds, rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as
     pathfinders so Giotto could aim within 600 km of the nucleus. It found a black,
@@ -5577,7 +5577,7 @@
   craft: Ofeq 1 (Shavit rocket)
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Haim Eshed, who founded and led Israel's defense satellite program, once asked a
     lecturer on a course at France's space agency whether a satellite under a ton could

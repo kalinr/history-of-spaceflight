@@ -177,7 +177,7 @@
   people: [Jeff Bezos]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to
     build orbiting colonies for two or three million people, and in the end move
@@ -764,7 +764,7 @@
   people: [Dennis Tito, Talgat Musabayev, Yuri Baturin]
   categories: [first, human-spaceflight]
   threads: [opening-space-to-everyone, who-gets-to-go]
-  tier: 6
+  tier: 4
   teaser: >-
     A 60-year-old financier who had once been a JPL engineer paid Russia a reported
     $20 million for a week in orbit, over NASA's objections. Forty years after Gagarin, a
@@ -915,7 +915,7 @@
   people: [Elon Musk, Tom Mueller, Jim Cantrell]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     SpaceX began as a plan to grow plants on Mars. When the Russians raised the price of
     a rocket to carry his greenhouse there, Elon Musk decided he could build launchers
@@ -1974,7 +1974,7 @@
   people: [Sofi Collis, Steve Squyres]
   categories: [science]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after
     agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009
@@ -2360,7 +2360,7 @@
   people: [Carolyn Porco, Charles Elachi]
   categories: [first, science]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     After seven years in flight, Cassini rose through a gap between two of Saturn's rings,
     fired its engine for 96 minutes to brake, and slipped into orbit. Its first close-ups
@@ -2920,7 +2920,7 @@
   craft: Deep Impact impactor and flyby spacecraft
   categories: [science, first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     A washing-machine-sized impactor slammed into Comet Tempel 1 in a brilliant flash, the
     first attempt to see beneath a comet's surface. The comet turned out to be a fluffy ball
@@ -3425,7 +3425,7 @@
   people: [Clyde Tombaugh, Alan Stern, Patricia Tombaugh]
   categories: [science, culture]
   threads: [new-worlds, dreamers]
-  tier: 6
+  tier: 4
   teaser: >-
     The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to
     the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and
@@ -3607,7 +3607,7 @@
   people: [Peter Beck, Mark Rocket]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     A self-taught engineer from Invercargill who never went to university set out to launch
     small satellites cheaply. In 2009 Rocket Lab became the first private company in the
@@ -3708,7 +3708,7 @@
   people: [Robert Bigelow]
   categories: [infrastructure, first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Robert Bigelow's prototype space habitats rode to orbit on converted Soviet nuclear
     missiles, fired from a silo at an active Russian missile base, because American
@@ -4199,7 +4199,7 @@
   people: [Barbara Morgan, Christa McAuliffe]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, the-fallen]
-  tier: 4
+  tier: 6
   teaser: >-
     The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after
     the disaster, and became NASA's first educator astronaut. In orbit she finally taught the
@@ -4360,7 +4360,7 @@
   people: [Sheikh Muszaphar Shukor]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go]
-  tier: 4
+  tier: 6
   teaser: >-
     How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises
     a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there
@@ -4630,7 +4630,7 @@
   people: [Hans Schlegel, Léopold Eyharts]
   categories: [infrastructure, science]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     Within five weeks, Europe's Columbus laboratory and the first piece of Japan's Kibo
     were attached, and the station held pieces from the United States, Russia, Canada,
@@ -5359,7 +5359,7 @@
   people: [Elon Musk, Bill Gerstenmaier]
   categories: [policy]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had
     never flown, and a second contract from Orbital Sciences. It saved SpaceX.
@@ -5850,7 +5850,7 @@
   people: [Mike Massimino, Michael Good, John Grunsfeld, Andrew Feustel, Megan McArthur]
   categories: [human-spaceflight, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     In five spacewalks the crew installed a new camera, repaired two instruments never meant
     to be fixed in space, and took out the corrective optics added in 1993. Hubble was still

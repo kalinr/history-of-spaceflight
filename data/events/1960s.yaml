@@ -164,7 +164,7 @@
   people: [William Guier, George Weiffenbach, Frank McClure, Richard Kershner]
   categories: [first]
   threads: [gifts-to-earth]
-  tier: 6
+  tier: 4
   teaser: >-
     Two scientists listening to Sputnik's beeps out of curiosity realized they could work out
     its orbit from the shift in pitch. A colleague turned the idea around: if you knew the
@@ -242,7 +242,7 @@
   people: [Harold Mitchell, Charles Mathison, Dwight Eisenhower]
   categories: [first, earth-observation]
   threads: [hard-truths]
-  tier: 6
+  tier: 4
   teaser: >-
     Hidden behind a cover story about science, America's first spy satellite photographed more
     of the Soviet Union in one mission than every U-2 flight combined. It showed the Soviets were
@@ -490,7 +490,7 @@
   categories: [first, animals]
   threads: [animals-who-went-first]
   content_notes: [animal-deaths]
-  tier: 6
+  tier: 4
   teaser: >-
     One of Strelka's puppies later became a Cold War gift to President Kennedy's
     children.
@@ -680,7 +680,7 @@
   people: [Ham]
   categories: [animals]
   threads: [animals-who-went-first]
-  tier: 4
+  tier: 6
   teaser: >-
     Officially he was just No. 65 until he came home alive, because NASA didn't want the
     public growing attached to a chimpanzee who might die. Once a veterinarian on the
@@ -790,7 +790,7 @@
   categories: [animals]
   threads: [animals-who-went-first]
   content_notes: [animal-deaths]
-  tier: 6
+  tier: 4
   teaser: >-
     A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara
     and was recovered in good health. Later that year France founded its space agency,
@@ -907,7 +907,7 @@
   categories: [loss]
   threads: [the-fallen, hard-truths]
   content_notes: [deaths]
-  tier: 4
+  tier: 6
   teaser: >-
     Valentin Bondarenko, at 24 the youngest of the first cosmonauts, died after a fire
     swept through the oxygen-rich test chamber where he was training. His name was kept
@@ -1841,7 +1841,7 @@
   people: [Lance Ginner]
   categories: [first, communications]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Ham radio operators built it in their basements and garages for less than $70 and hitched a
     ride on an Air Force rocket. More than 570 listeners in 28 countries reported hearing it.
@@ -2588,7 +2588,7 @@
   people: [John Chapman]
   categories: [first, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     A team with no experience building spacecraft made one designed to last a year. It
     worked for ten, mapping the electrified upper air that carries long-distance radio.
@@ -2670,7 +2670,7 @@
   people: [Carl Sagan]
   categories: [first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     Venus had been imagined as Earth's tropical twin. Mariner 2 found a furnace, confirming
     a young Carl Sagan's prediction of a runaway greenhouse effect.
@@ -2981,7 +2981,7 @@
   categories: [animals]
   threads: [animals-who-went-first, hard-truths]
   content_notes: [animal-deaths]
-  tier: 4
+  tier: 6
   teaser: >-
     A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
     she was put down for an autopsy that, scientists later admitted, taught them nothing
@@ -3137,7 +3137,7 @@
   craft: Syncom 3
   categories: [first, communications]
   threads: [gifts-to-earth]
-  tier: 6
+  tier: 4
   teaser: >-
     Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the
     opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much
@@ -3713,7 +3713,7 @@
   craft: Early Bird (Intelsat I)
   categories: [first, communications]
   threads: [gifts-to-earth, opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Global satellite communication stopped being an experiment and became a service. By the
     end of the year it had carried 80 hours of television between continents.
@@ -3816,7 +3816,7 @@
   categories: [human-spaceflight]
   threads: []
   content_notes: [deaths]
-  tier: 4
+  tier: 6
   teaser: >-
     His hand-held gas gun ran dry in three minutes, so he kept moving by tugging his tether
     and twisting his body, and stayed out 23 minutes. Less than two years later he died in
@@ -4530,7 +4530,7 @@
   categories: [loss]
   threads: [hard-truths]
   content_notes: [deaths, imprisonment]
-  tier: 4
+  tier: 6
   teaser: >-
     Sergei Korolev, the man behind Sputnik, Laika and Gagarin, had survived torture and
     a Stalin-era labor camp, and he died on an operating table at 59. Only his obituary
@@ -5042,7 +5042,7 @@
   people: [Neil Armstrong, David Scott]
   categories: [first, human-spaceflight]
   threads: []
-  tier: 4
+  tier: 6
   teaser: >-
     Soon after the triumph, a stuck thruster sent the linked spacecraft spinning wildly.
     Neil Armstrong cut loose and wrestled the capsule back under control, three years before
@@ -5222,7 +5222,7 @@
   craft: Luna 10
   categories: [first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     It was rigged to play the Internationale live from lunar orbit for the Communist
     Party Congress in Moscow. When a note went missing the next morning, controllers
@@ -5419,7 +5419,7 @@
   craft: Lunar Orbiter 1
   categories: [first, earth-observation]
   threads: [looking-back-at-earth]
-  tier: 4
+  tier: 6
   teaser: >-
     From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar
     horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years
@@ -6124,7 +6124,7 @@
   craft: Saturn V (uncrewed)
   categories: [first]
   threads: []
-  tier: 6
+  tier: 4
   teaser: >-
     NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and
     it worked. The launch was one of the loudest sounds people have ever made, and it rattled
@@ -7104,7 +7104,7 @@
   people: [Wally Schirra, Donn Eisele, Walter Cunningham]
   categories: [human-spaceflight]
   threads: []
-  tier: 6
+  tier: 4
   teaser: >-
     Twenty-one months after the fire, Apollo flew with people aboard, and from orbit the crew
     sent the first live television of Americans in space.
@@ -8136,7 +8136,7 @@
   craft: N1
   categories: [failure]
   threads: []
-  tier: 4
+  tier: 6
   teaser: >-
     Seconds after liftoff the giant came back down, destroying its launch complex and any
     Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.

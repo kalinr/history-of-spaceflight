@@ -1,5 +1,7 @@
 # Print book: sample spreads and style
 
+**The events are chosen (Kalin, 2026-12-25): see `data/book.yaml` for the page order and sizes.** Pictures are still coming.
+
 **Parked (Kalin, 2026-12-23).** He called the sample designs "fantastic". Come back to this
 after he has finished finding pictures and has made another pass on which events belong in the book.
 
@@ -43,4 +45,5 @@ Kalin approved the look as a whole. The rules below are Claude's, worked out whi
 - [ ] 0.125 in bleed at the outer edges, single pages, picture credits, the made-with-Claude note.
 - [ ] Add the icicle photo in spread 6 (NASA 51L-10147) to Challenger's pictures; it isn't in the data.
 - [ ] Pictures big enough to print. On 2026-12-22, of 165 book events, 86 had one sharp enough for two
-      pages (200 dpi), 18 had only small ones, and 8 had none that can be printed.
+      pages (200 dpi), 18 had only small ones, and 8 had none that can be printed. *Since 2026-12-25,
+      `python3 scripts/book_plan.py --pictures` lists the ones too small for the size they're given.*

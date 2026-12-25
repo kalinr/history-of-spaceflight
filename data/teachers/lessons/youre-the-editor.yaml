@@ -163,15 +163,15 @@ sheets:
     event_list:
       picks: true
       show: [date, title]
-    # How the book picks are made (VISION, "What makes the book"): Claude's draft, used for now
-    # (Kalin, 2026-12-19); change it and VISION together when he audits the book's tiers.
+    # How the book picks are made (VISION, "What makes the book"). Kalin approved the picks on
+    # 2026-12-25; the wording is Claude's. Change it and VISION together.
     after: >-
-      How I chose, from the editor: "The printed book has room for about half of the web's events,
-      and the music video uses the same set. I picked the moments that changed how people see
-      Earth, the universe or themselves, like the Pale Blue Dot and the Hubble Deep Field; the
-      turning points that started something new, like the first piece of the space station; and
-      the stories with pictures strong enough to fill a page. Most records, failures, and firsts
-      for one more country or group stay on the web, where every event still has its own page."
+      How I chose, from the editor: "The printed book has room for about a third of the web's
+      events, and the music video uses the same set. I asked three questions. Did it change what
+      came next, or how people see themselves? Would you retell it to a friend? Does it have a
+      picture worth a full page? Two strong answers got an event in, and so did one extraordinary
+      one. Being first wasn't enough by itself. When two events told the same story, I kept the
+      better one. The rest stay on the web, where every event still has its own page."
   - title: Letter to the editor
     blocks:
       - lines: 2

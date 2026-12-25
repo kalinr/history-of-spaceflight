@@ -630,7 +630,7 @@
   people: [Ian Clark, Allen Chen]
   categories: [science]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to seal up
     Martian rock samples for a future mission to bring home. A small helicopter rode under its
@@ -1640,7 +1640,7 @@
   craft: Ariane 5 / James Webb Space Telescope
   categories: [science]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two
     weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from
@@ -1849,7 +1849,7 @@
   craft: Nuri (KSLV-II)
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Before every launch, Han Young-min, who led Nuri's engine team, dreamed night after
     night that his engine blew up on the pad. When this one reached orbit the control
@@ -2439,7 +2439,7 @@
   craft: Starship / Super Heavy (Integrated Flight Test 1)
   categories: [failure, first]
   threads: [opening-space-to-everyone, dreamers]
-  tier: 6
+  tier: 4
   teaser: >-
     The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to
     separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing
@@ -2710,7 +2710,7 @@
   people: [Dante Lauretta]
   categories: [science]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025
     scientists reported 14 of the 20 amino acids life uses and all five of the bases that
@@ -3178,7 +3178,7 @@
   people: [Ed Dwight]
   categories: [human-spaceflight]
   threads: [who-gets-to-go, hard-truths]
-  tier: 4
+  tier: 6
   teaser: >-
     In the early 1960s President Kennedy pushed for a Black astronaut, and Dwight, an
     Air Force test pilot, was put forward, but NASA never chose him. He became a
@@ -3407,7 +3407,7 @@
   craft: Chang'e 6 / Queqiao-2 relay
   categories: [first, science]
   threads: [new-worlds, opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the
     Moon's largest, oldest crater, then launched them off the far side, out of direct radio
@@ -4226,7 +4226,7 @@
   craft: New Glenn
   categories: [infrastructure]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     After reaching orbit on its first try in January, the giant rocket sent NASA's twin
     ESCAPADE probes on their way to Mars and set its first stage down on a ship in the
@@ -5768,7 +5768,7 @@
   people: [Kate Tice, Dan Huot]
   categories: [first, turning-point]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship
     released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.

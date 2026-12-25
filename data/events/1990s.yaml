@@ -234,7 +234,7 @@
   people: [Loren Shriver, Charles Bolden, Bruce McCandless II, Steven Hawley, Kathryn Sullivan]
   categories: [science, failure]
   threads: [hard-truths, machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     Discovery's crew set a telescope the size of a school bus above the blur of Earth's air.
     Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and
@@ -894,7 +894,7 @@
   people: [Sergei Krikalev]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners, hard-truths]
-  tier: 4
+  tier: 6
   teaser: >-
     He launched as a Soviet citizen in May 1991 and agreed to stay on when his relief flight
     was cut. While he circled Earth, the Soviet Union broke up, his hometown of Leningrad
@@ -1122,7 +1122,7 @@
   people: [Mae Jemison, Mamoru Mohri, Jan Davis, Mark Lee]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, dreamers]
-  tier: 4
+  tier: 6
   teaser: >-
     A physician and engineer who had applied after the Challenger disaster, Jemison opened her
     shifts aboard Endeavour with Uhura's line from Star Trek: "Hailing frequencies open."
@@ -1325,7 +1325,7 @@
   people: [Gennady Alferenko]
   categories: [culture, first]
   threads: [rivals-to-partners, opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Russians dreamed of a normal breakfast with plenty of eggs, said Gennady Alferenko,
     but what the country had now was "more rockets than eggs." So, a year after the
@@ -2076,7 +2076,7 @@
   people: [Robert Gibson, Vladimir Dezhurov, Norman Thagard]
   categories: [human-spaceflight, turning-point]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vladimir Dezhurov shook
     hands in the hatch. For the first time ten people were aboard one spacecraft, and the
@@ -4030,7 +4030,7 @@
   craft: Proton / Zarya (Functional Cargo Block)
   categories: [infrastructure, turning-point]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     Built in Moscow and launched on a Russian rocket, the first piece of the station was
     paid for by the United States. Doug Drewry, NASA's manager for the module, was proud
@@ -4866,7 +4866,7 @@
   craft: Mars Climate Orbiter
   categories: [failure]
   threads: [hard-truths]
-  tier: 4
+  tier: 6
   teaser: >-
     Ground software reported thruster force in English units while the navigators assumed
     metric, so small errors piled up for months and the spacecraft flew far too low into the

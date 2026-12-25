@@ -809,3 +809,13 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > awesome. can you go ahead and add these images to their appropriate events
 
 (The five better people pictures Claude had listed after the fifteenth batch.)
+
+## 2026-12-25: What goes in the book
+
+> let's talk about how to decide what goes in the book vs doesn't. First I guess is how long should the book be? [...] how should we decide what gets included? what's most significant? what defines 'significant'? what's most interesting? what's most likely to capture attention? which have the best pictures?
+
+> I think 150 sounds fantastic
+
+> the video and highlights calendar should change to match the book
+
+> I changed a couple things, mainly bringing cosmos and disney back into the book. I'm good with the rest of your picks for now. [...] I'm not too concerned about whether they are half page or full page. feel free to remove a couple events to make things fit

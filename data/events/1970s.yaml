@@ -581,7 +581,7 @@
   craft: Luna 16
   categories: [first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     A robot landed, drilled into the Moon and launched its sample back to Earth, proof that
     machines could bring home pieces of other worlds.
@@ -1018,7 +1018,7 @@
   people: [Alan Shepard, Edgar Mitchell, Stuart Roosa, Fred Haise]
   categories: [human-spaceflight]
   threads: []
-  tier: 4
+  tier: 6
   teaser: >-
     America's first astronaut had been grounded by an inner-ear disorder until experimental surgery
     fixed it, and he became the only Mercury astronaut to walk on the Moon. Orbiting overhead, Stuart
@@ -1475,7 +1475,7 @@
   people: [David Scott, James Irwin, Alfred Worden]
   categories: [human-spaceflight, science]
   threads: [the-fallen, rivals-to-partners]
-  tier: 4
+  tier: 6
   teaser: >-
     Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down
     a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans
@@ -2641,7 +2641,7 @@
   people: [Pete Conrad, Joseph Kerwin, Paul Weitz]
   categories: [human-spaceflight]
   threads: []
-  tier: 4
+  tier: 6
   teaser: >-
     Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out
     through an airlock and saved the station. Skylab went on to host three crews studying
@@ -2883,7 +2883,7 @@
   craft: Pioneer 10
   categories: [first]
   threads: [new-worlds, machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and out
     of touch. When its signal returned, its camera built up a thin crescent one bright
@@ -3297,7 +3297,7 @@
   people: [Satish Dhawan]
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     Designed and built entirely in India and named for a famous astronomer of ancient India,
     it rode a Soviet rocket into orbit. For two decades its picture was printed on the
@@ -3381,7 +3381,7 @@
     - country: ESA
   categories: [policy]
   threads: [rivals-to-partners]
-  tier: 6
+  tier: 4
   teaser: >-
     Thirty years after a war that tore Europe apart, ten of its nations agreed to explore
     space as one.
@@ -3644,7 +3644,7 @@
   craft: Venera 9
   categories: [first]
   threads: [new-worlds]
-  tier: 4
+  tier: 6
   teaser: >-
     It lasted 53 minutes on the scorching surface of Venus, long enough to show flat rocks
     under light like a cloudy day on Earth. Its orbiter became the first spacecraft to
@@ -4415,7 +4415,7 @@
   people: [Vladimír Remek, Aleksei Gubarev]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     He flew less than ten years after Soviet tanks crushed the Prague Spring, and some
     saw his seat as a peace offering to Czechoslovakia. Remek disagreed: his country, he
@@ -4691,7 +4691,7 @@
   people: [Linda Morabito, Ed Stone]
   categories: [science]
   threads: [new-worlds]
-  tier: 4
+  tier: 6
   teaser: >-
     On a quiet Friday, the day after the reporters had gone home, navigation engineer
     Linda Morabito noticed a plume rising off the edge of Io: the first active volcano
@@ -5027,7 +5027,7 @@
   craft: Pioneer 11
   categories: [first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no
     one knew were there, and very nearly flew into one of them.
@@ -5155,7 +5155,7 @@
   craft: Ariane 1 (L01)
   categories: [first]
   threads: [opening-space-to-everyone]
-  tier: 6
+  tier: 4
   teaser: >-
     After an engine shutdown at zero and a week of delays, Europe's rocket rose from French
     Guiana on Christmas Eve. Europe no longer had to ask anyone else for a ride to orbit.

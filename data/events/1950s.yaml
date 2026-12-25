@@ -145,7 +145,7 @@
   categories: [first, animals]
   threads: [animals-who-went-first]
   content_notes: [animal-deaths]
-  tier: 6
+  tier: 4
   teaser: >-
     Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted
     home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet
@@ -932,7 +932,7 @@
   craft: Vanguard 1
   categories: [first, science]
   threads: [machines-that-outlived-their-missions]
-  tier: 6
+  tier: 4
   teaser: >-
     A six-inch sphere covered in solar cells is still circling the Earth more than 65 years
     later, the oldest human-made object in orbit. Along the way it showed that our planet
@@ -1053,7 +1053,7 @@
   people: [Dwight D. Eisenhower, Lyndon B. Johnson, T. Keith Glennan, Eilene Galloway]
   categories: [policy]
   threads: []
-  tier: 6
+  tier: 4
   teaser: >-
     Instead of handing space to the military, the United States built a civilian agency
     for exploration and peaceful research, open about its work in a way its rival was not.
@@ -1174,7 +1174,7 @@
   people: [Dwight D. Eisenhower]
   categories: [first, communications]
   threads: [gifts-to-earth]
-  tier: 6
+  tier: 4
   teaser: >-
     The world's first communications satellite played back a recorded message from
     President Eisenhower, so the first human voice to come down from orbit carried a
@@ -1272,7 +1272,7 @@
   craft: Luna 1 ("Soviet Space Rocket")
   categories: [first]
   threads: [new-worlds]
-  tier: 6
+  tier: 4
   teaser: >-
     Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the
     first human-made object to break free of Earth's gravity and the first to orbit the Sun.

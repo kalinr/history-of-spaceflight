@@ -1,0 +1,288 @@
+# The print book's page plan: which events are in it, in what order, and how much room each gets.
+#
+# Chosen with Kalin on 2026-12-25 (docs/notes/book-picks-2026-12-25.md): about 150 pages, one page
+# 8.25 x 11 in. Check it with `python3 scripts/book_plan.py`, which also prints the page numbers.
+#
+#   spread   two facing pages. Has to start on a left-hand (even) page.
+#   page     one page.
+#   shared   one page for two events.
+#   also     events that aren't in the book themselves but deserve a line on this page. Suggestions.
+#
+# An event is in the book because of its `tier` (6), not because it's listed here; the script says
+# when the two disagree. Order is by date, except where a spread needed a left-hand page: a few
+# neighbors trade places, by about a year at most. Events that share a page can be further apart.
+
+total: 150
+front: 8        # title, copyright, contents, opening words
+back: 7         # picture credits, index, the made-with-Claude note
+
+pages:
+
+  # prologue
+  - size: shared
+    events: [1865-verne-from-the-earth-to-the-moon, 1903-tsiolkovsky-rocket-equation]
+  - size: shared
+    events: [1926-03-16-goddard-first-liquid-rocket, 1929-10-15-frau-im-mond-countdown]
+  - size: page
+    events: [1944-06-20-mw-18014-first-object-in-space]
+    also: [1945-05-02-von-braun-surrenders]
+
+  # 1940s
+  - size: page
+    events: [1946-10-24-first-photo-of-earth-from-space]
+
+  # 1950s
+  - size: page
+    events: [1955-03-09-disney-man-in-space]
+  - size: spread
+    events: [1957-10-04-sputnik-1]
+  - size: page
+    events: [1957-11-03-sputnik-2-laika]
+  - size: shared
+    events: [1958-01-31-explorer-1, 1960-04-01-tiros-1]
+    also: [1957-12-06-vanguard-tv3-explodes]
+  - size: page
+    events: [1959-04-09-mercury-seven]
+    also: [1958-07-29-nasa-created]
+  - size: shared
+    events: [1959-09-13-luna-2-impacts-moon, 1959-10-07-luna-3-far-side]
+
+  # 1960s
+  - size: shared
+    events: [1960-10-24-nedelin-disaster, 1961-03-23-valentin-bondarenko]
+    also: [1980-03-18-plesetsk-disaster]
+  - size: shared
+    events: [1961-01-31-ham, 1963-10-18-felicette]
+  - size: spread
+    events: [1961-04-12-gagarin-vostok-1]
+    also: [1968-03-27-gagarin-dies]
+  - size: shared
+    events: [1961-05-05-shepard-freedom-7, 1961-05-25-kennedy-moon-goal]
+  - size: page
+    events: [1962-02-20-glenn-friendship-7]
+  - size: shared
+    events: [1962-07-10-telstar, 1966-02-03-luna-9]
+    also: [1964-10-10-syncom-3-tokyo-olympics, 1965-04-06-early-bird, 1966-04-03-luna-10]
+  - size: page
+    events: [1962-07-17-mercury-13-hearing]
+  - size: page
+    events: [1962-09-12-kennedy-rice-speech]
+  - size: page
+    events: [1963-06-16-tereshkova-vostok-6]
+  - size: spread
+    events: [1965-03-18-leonov-first-spacewalk]
+    also: [1964-10-12-voskhod-1]
+  - size: spread
+    events: [1965-06-03-ed-white-first-american-spacewalk]
+  - size: page
+    events: [1965-07-14-mariner-4-mars]
+  - size: page
+    events: [1966-01-14-korolev-dies]
+    also: [1938-06-27-korolev-arrested]
+  - size: page
+    events: [1966-03-16-gemini-8-first-docking]
+  - size: shared
+    events: [1966-08-23-lunar-orbiter-1-earth-from-moon, 1966-09-08-star-trek-premieres]
+  - size: page
+    events: [1967-01-27-apollo-1-fire]
+  - size: page
+    events: [1967-04-24-soyuz-1-komarov]
+  - size: spread
+    events: [1968-12-24-apollo-8-earthrise]
+    also: [1968-09-18-zond-5]
+  - size: spread
+    events: [1969-07-20-apollo-11-moon-landing]
+  - size: page
+    events: [1969-07-03-n1-explodes-on-pad]
+  - size: page
+    events: [1969-11-19-apollo-12]
+
+  # 1970s
+  - size: spread
+    events: [1970-04-13-apollo-13]
+  - size: shared
+    events: [1970-04-24-dong-fang-hong-1, 1970-11-17-lunokhod-1]
+  - size: shared
+    events: [1971-02-05-apollo-14, 1971-04-19-salyut-1]
+  - size: spread
+    events: [1971-07-30-apollo-15]
+  - size: page
+    events: [1971-06-30-soyuz-11]
+  - size: shared
+    events: [1972-07-23-landsat-1, 1978-02-22-first-gps-satellite]
+    also: [1960-04-13-transit-1b]
+  - size: spread
+    events: [1972-12-07-blue-marble]
+  - size: spread
+    events: [1972-12-14-apollo-17-last-moonwalk]
+  - size: page
+    events: [1973-05-25-skylab-2-rescue]
+    also: [1979-07-11-skylab-falls]
+  - size: page
+    events: [1974-03-29-mariner-10-mercury]
+  - size: page
+    events: [1975-07-17-apollo-soyuz-handshake]
+  - size: page
+    events: [1975-10-22-venera-9]
+  - size: page
+    events: [1976-07-20-viking-1]
+  - size: page
+    events: [1978-01-astronaut-class-of-1978]
+  - size: spread
+    events: [1977-08-20-voyager-golden-record]
+    also: [2026-11-18-voyager-1-light-day]
+  - size: page
+    events: [1979-03-09-io-volcanoes]
+
+  # 1980s
+  - size: page
+    events: [1980-09-28-cosmos-premieres]
+  - size: spread
+    events: [1981-04-12-sts-1]
+  - size: page
+    events: [1982-09-10-cospas-sarsat-first-rescue]
+  - size: page
+    events: [1983-09-26-petrov-false-alarm]
+  - size: page
+    events: [1983-06-18-sally-ride]
+  - size: page
+    events: [1983-08-30-guion-bluford]
+  - size: spread
+    events: [1984-02-07-mccandless-mmu]
+  - size: shared
+    events: [1984-04-03-rakesh-sharma, 1984-07-25-savitskaya-spacewalk]
+  - size: page
+    events: [1985-06-08-salyut-7-rescue]
+  - size: spread
+    events: [1986-01-28-challenger]
+    also: [1988-09-29-sts-26]
+  - size: page
+    events: [1986-02-11-feynman-o-ring]
+  - size: page
+    events: [1986-02-20-mir]
+    also: [1997-02-24-mir-fire, 1995-06-29-shuttle-mir-docking, 2001-03-23-mir-deorbited]
+  - size: page
+    events: [1987-09-16-ozone-montreal-protocol]
+  - size: page
+    events: [1989-08-25-voyager-2-neptune]
+
+  # 1990s
+  - size: spread
+    events: [1990-02-14-pale-blue-dot]
+  - size: page
+    events: [1992-03-25-krikalev-returns]
+  - size: page
+    events: [1992-09-12-mae-jemison]
+  - size: spread
+    events: [1993-12-02-hubble-repaired]
+    also: [1990-04-24-hubble-launch]
+  - size: page
+    events: [1994-07-16-shoemaker-levy-9]
+    also: [1999-07-31-shoemaker-ashes-moon]
+  - size: page
+    events: [1995-10-06-51-pegasi-b]
+    also: [2009-03-06-kepler]
+  - size: spread
+    events: [1996-01-15-hubble-deep-field]
+  - size: page
+    events: [1997-07-04-mars-pathfinder]
+  - size: shared
+    events: [1999-09-23-mars-climate-orbiter, 2001-02-12-near-shoemaker-eros]
+
+  # 2000s
+  - size: spread
+    events: [2000-11-02-expedition-1]
+    also: [1998-11-20-zarya, 1998-12-04-unity-sts88, 2008-02-11-columbus-lab]
+  - size: spread
+    events: [2003-02-01-columbia]
+    also: [1981-03-19-columbia-technicians, 2005-07-26-return-to-flight]
+  - size: spread
+    events: [2004-01-24-opportunity-lands]
+    also: [2004-01-03-spirit-lands]
+  - size: page
+    events: [2003-10-15-yang-liwei]
+  - size: page
+    events: [2004-10-04-spaceshipone]
+    also: [1996-05-18-x-prize, 2014-10-31-spaceshiptwo-crash, 2007-07-26-scaled-composites-explosion]
+  - size: page
+    events: [2005-01-14-huygens-titan]
+  - size: shared
+    events: [2007-08-08-barbara-morgan, 2007-10-10-muszaphar-shukor]
+    also: [1985-06-17-sultan-bin-salman]
+  - size: page
+    events: [2008-09-28-falcon-1-orbit]
+    also: [2002-03-14-spacex-founded, 2008-12-23-crs-contract, 2012-05-25-dragon-reaches-iss]
+  - size: shared
+    events: [2009-09-24-water-on-the-moon, 2010-06-13-hayabusa-returns]
+
+  # 2010s
+  - size: spread
+    events: [2012-08-05-curiosity-lands]
+    also: [1964-07-31-ranger-7]
+  - size: page
+    events: [2011-07-21-last-shuttle-flight]
+  - size: shared
+    events: [2012-08-25-voyager-1-interstellar, 2013-05-12-hadfield-space-oddity]
+  - size: spread
+    events: [2013-07-19-day-the-earth-smiled]
+  - size: shared
+    events: [2014-09-24-mangalyaan, 2014-11-12-philae-comet-landing]
+  - size: page
+    events: [2015-12-21-falcon-9-lands]
+    also: [2017-03-30-falcon-9-reflight]
+  - size: spread
+    events: [2015-07-14-new-horizons-pluto]
+    also: [2006-01-19-new-horizons-pluto]
+  - size: spread
+    events: [2017-09-15-cassini-grand-finale]
+  - size: spread
+    events: [2018-02-06-falcon-heavy]
+  - size: shared
+    events: [2018-08-12-parker-solar-probe, 2019-01-03-change-4-far-side]
+
+  # 2020s
+  - size: page
+    events: [2020-05-30-crew-dragon-demo-2]
+  - size: page
+    events: [2021-04-19-ingenuity-first-flight]
+    also: [2021-02-18-perseverance-lands]
+  - size: shared
+    events: [2021-04-29-tiangong-tianhe, 2021-05-14-zhurong-mars]
+  - size: page
+    events: [2021-07-20-wally-funk]
+    also: [1995-02-03-sts63-collins-pilot]
+  - size: shared
+    events: [2021-09-15-inspiration4, 2021-10-13-shatner]
+  - size: spread
+    events: [2022-07-12-jwst-first-images]
+    also: [2021-12-25-jwst-launch]
+  - size: page
+    events: [2022-09-26-dart]
+    also: [2026-11-25-hera-dimorphos]
+  - size: page
+    events: [2023-08-23-chandrayaan-3]
+  - size: shared
+    events: [2024-05-19-ed-dwight, 2024-09-12-polaris-dawn]
+    also: [1967-12-08-robert-lawrence]
+  - size: page
+    events: [2024-10-13-starship-booster-catch]
+    also: [2023-04-20-starship-first-flight]
+  - size: spread
+    events: [2026-04-01-artemis-ii]
+
+  # future
+  - size: shared
+    events: [future-lunar-ice-fuel, future-asteroid-mining]
+  - size: shared
+    events: [future-spin-gravity, future-oneill-cylinders]
+  - size: shared
+    events: [future-first-child-born-off-earth, future-mars-city]
+    also: [2016-09-27-musk-mars-plan]
+  - size: page
+    events: [future-space-elevator]
+  - size: shared
+    events: [future-interstellar-probe, future-generation-ship]
+  - size: page
+    events: [future-life-outlives-the-sun]
+  - size: spread
+    events: [future-settling-the-galaxy]
