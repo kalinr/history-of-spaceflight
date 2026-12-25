@@ -21,6 +21,11 @@ prints it with page numbers and checks it.
 - **Known gap:** nothing in the book covers space debris. Kessler's 1978 warning would be the one to add.
 - **Pictures:** 9 events need a bigger one for their size (`book_plan.py --pictures`). The first count, 15,
   measured wide pictures as if they had to fill a tall page.
+  Added the same evening for the book: the Dutch couple watching for Sputnik, Baikonur's memorial and
+  Site 41 for Nedelin, the Telstar test on a TV screen, astronomers seeing the first Shoemaker-Levy 9
+  impact, a bigger scan of the Hubble Deep Field, and Hayabusa's reentry (turned on, caption fixed).
+  Still small: Gagarin, Tereshkova and Star Trek (people photos, Kalin's to add), and a little short of
+  the mark: the Deep Field and the space station's first crew.
 
 Kalin chose on a page with every event, its suggested size and a reason:
 https://claude.ai/artifact/BWHCdZ4ZnNL9mYD85BuPZH. It shows the suggestion, not the final plan.

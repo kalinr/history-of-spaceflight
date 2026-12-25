@@ -831,3 +831,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-25: Timeline pictures, one size
 
 > Next can you make all the images on the timeline the same size? I think currently we are using different image sizes depending on if it's in the book or not.
+
+## 2026-12-25: Bigger pictures for the book
+
+> yeah, go ahead and search
+
+> yes, go ahead and bring in the images you're allowed to yourself

@@ -1726,6 +1726,20 @@
       wanted: Carolyn and Gene Shoemaker and David Levy, who found the comet at Palomar in 1993, and crowds at telescopes and planetariums watching the impacts
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Shoemaker%20Levy ; Commons: https://commons.wikimedia.org/wiki/Category:Comet_Shoemaker-Levy_9"
       selected: false
+    - ref: commons:Hubble Astronomers Watch First Impact of Comet P-Shoemaker-Levy 9 with Jupiter (1994-29-172).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/d/d8/Hubble_Astronomers_Watch_First_Impact_of_Comet_P-Shoemaker-Levy_9_with_Jupiter_%281994-29-172%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Hubble_Astronomers_Watch_First_Impact_of_Comet_P-Shoemaker-Levy_9_with_Jupiter_(1994-29-172).jpg
+      credit: NASA, STScI
+      license: public-domain
+      license_note: "Commons: Public domain (PD-Hubble)"
+      width: 3000
+      height: 1974
+      caption: Astronomers crowd around the screens as Hubble's first pictures of an impact come in, July 1994.
+      note: Claude's find for the book (2026-12-25).
+      picked_by: claude
+      selected: true
 
 - id: 1995-02-03-sts63-collins-pilot
   date: 1995-02-03
@@ -2590,9 +2604,9 @@
       width: 1771
       height: 1819
       caption: The Hubble Deep Field, released 15 January 1996. Almost every speck is a galaxy, some seen as they were more than 12 billion years ago, in a patch of sky near the Big Dipper smaller than a grain of sand held at arm's length.
-      hero: true
       picked_by: claude
-      selected: true
+      note: Off since 2026-12-25, because the 3069 px copy below replaced it.
+      selected: false
     - ref: wanted:hdf-williams-sky
       type: image
       subject: people
@@ -2621,6 +2635,21 @@
       height: 1488
       caption: The galaxy M100 before and after astronauts fixed Hubble's blurry eyesight in December 1993. Without that repair there would be no Deep Field.
       note: Kalin's pick, from edit mode. Shows no people. The same pair is on the repair's page.
+      selected: true
+    - ref: commons:HubbleDeepField.800px.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5f/HubbleDeepField.800px.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:HubbleDeepField.800px.jpg
+      credit: Robert Williams and the Hubble Deep Field Team (STScI), NASA/ESA
+      license: public-domain
+      license_note: "Commons: Public domain (PD-USGov-NASA)"
+      width: 3069
+      height: 3006
+      caption: The Hubble Deep Field, released 15 January 1996. Almost every speck is a galaxy, some seen as they were more than 12 billion years ago, in a patch of sky near the Big Dipper smaller than a grain of sand held at arm's length.
+      note: The same picture as PIA12110, 3069 px instead of 1819, for the book.
+      hero: true
+      picked_by: claude
       selected: true
 
 - id: 1996-02-15-xichang-long-march-crash

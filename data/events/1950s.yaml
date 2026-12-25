@@ -535,6 +535,20 @@
       caption: A Sputnik 1 replica at the National Air and Space Museum.
       note: Kalin's pick from the image map. Small (666×460), so web and PDF only.
       selected: true
+    - ref: commons:Russische kunstmaan passeert Nederlanders, mensen in pyama staan te kijken, Bestanddeelnr 909-0359.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/2/20/Russische_kunstmaan_passeert_Nederlanders%2C_mensen_in_pyama_staan_te_kijken%2C_Bestanddeelnr_909-0359.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Russische_kunstmaan_passeert_Nederlanders,_mensen_in_pyama_staan_te_kijken,_Bestanddeelnr_909-0359.jpg
+      credit: Harry Pot / Anefo
+      license: CC0
+      license_note: "Commons: CC0; Dutch National Archives (Nationaal Archief), Anefo collection"
+      width: 2670
+      height: 3480
+      caption: A couple in the Netherlands, out on their balcony in pajamas, watch for Sputnik passing over. 16 October 1957.
+      note: Claude's find for the book (2026-12-25).
+      picked_by: claude
+      selected: true
 
 - id: 1957-11-03-sputnik-2-laika
   date: 1957-11-03

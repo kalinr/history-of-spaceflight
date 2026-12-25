@@ -136,7 +136,9 @@
       credit: NASA
       license: public-domain
       license_note: NASA media (GPN-2003-00028)
-      note: Kalin's pick from the image map. Size not checked.
+      width: 2404
+      height: 3000
+      note: "Kalin's pick from the image map. Size from Commons' copy of the same NASA scan (commons:Television Infrared Observation Satellite TIROS - GPN-2003-00028.jpg)."
       selected: true
     - ref: wanted:eisenhower-glennan
       type: image
@@ -668,6 +670,34 @@
       height: 223
       caption: Marshal Mitrofan Nedelin, who pushed to launch on schedule and died in the explosion.
       note: Kalin's pick, from edit mode. Tiny (170 px wide), so web only, and not the lead (commons:Mitrofan Nedelin.jpg).
+      selected: true
+    - ref: commons:Памятник ракетчикам, погибших при взрыве ракеты Р-16 24 октября 1960 года (Байконур).jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/b/bc/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%87%D0%B8%D0%BA%D0%B0%D0%BC%2C_%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1%D1%88%D0%B8%D1%85_%D0%BF%D1%80%D0%B8_%D0%B2%D0%B7%D1%80%D1%8B%D0%B2%D0%B5_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D1%8B_%D0%A0-16_24_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_1960_%D0%B3%D0%BE%D0%B4%D0%B0_%28%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Памятник_ракетчикам,_погибших_при_взрыве_ракеты_Р-16_24_октября_1960_года_(Байконур).jpg
+      credit: Георгий Долгопский
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0"
+      width: 2112
+      height: 2816
+      caption: The memorial in the town of Baikonur to the people killed when the R-16 exploded. 2009.
+      note: Claude's find for the book (2026-12-25).
+      picked_by: claude
+      selected: true
+    - ref: commons:Площадка 41 космодрома Байконур - 53264174311.jpg
+      type: image
+      subject: place
+      url: https://upload.wikimedia.org/wikipedia/commons/3/33/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%BA%D0%B0_41_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%B0_%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80_-_53264174311.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Площадка_41_космодрома_Байконур_-_53264174311.jpg
+      credit: Linar Khalitov
+      license: CC-BY-SA-2.0
+      license_note: "Commons: CC BY-SA 2.0 (from Flickr, license reviewed)"
+      width: 6240
+      height: 4160
+      caption: What is left of Site 41 at Baikonur, where the rocket exploded, in 2023.
+      note: Claude's find for the book (2026-12-25).
+      picked_by: claude
       selected: true
 
 - id: 1961-01-31-ham
@@ -2262,6 +2292,20 @@
       wanted: The AT&T engineers who built it, or people watching its first live pictures from across the Atlantic
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Telstar+1962&title=Special:MediaSearch&type=image ; AT&T Archives (ask)"
       selected: false
+    - ref: commons:AT&T Telstar test.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/0/06/AT%26T_Telstar_test.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:AT&T_Telstar_test.jpg
+      credit: Thomas J. O'Halloran, U.S. News & World Report / Library of Congress
+      license: public-domain
+      license_note: "Commons: Public domain (PD-USNWR); Library of Congress, no known restrictions"
+      width: 3904
+      height: 3158
+      caption: "\"First pictures from England via Telstar\": a television screen during the first test broadcasts. 11 July 1962."
+      note: Claude's find for the book (2026-12-25).
+      picked_by: claude
+      selected: true
 
 - id: 1962-07-17-mercury-13-hearing
   date: 1962-07-17

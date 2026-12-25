@@ -60,8 +60,9 @@
       license_note: Flickr Commons "no known copyright restrictions"; a NASA Ames photo, so public domain in the US
       width: 3212
       height: 2020
-      caption: Hayabusa burns up over the Australian outback, photographed from NASA's DC-8 flying laboratory.
-      selected: false
+      caption: Hayabusa lights up the clouds as it burns up over the Woomera range in Australia, 13 June 2010.
+      note: "Turned on for the book (Kalin, 2026-12-25). The old caption said it was taken from NASA's DC-8, but it shows the ground; NASA's Image of the Day credits Ed Schilling and places it in Kingoonya."
+      selected: true
     - ref: commons:Hayabusa-6.jpg
       type: image
       subject: people
