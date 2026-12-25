@@ -4034,13 +4034,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-2010-12-08-dragon-first-orbit@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261225T210410Z
+LAST-MODIFIED:20261225T210410Z
 DTSTART;VALUE=DATE:20101208
 DTEND;VALUE=DATE:20101209
 RRULE:FREQ=YEARLY
-SUMMARY:2010: SpaceX’s Dragon orbits Earth and comes home\, the first spa
- cecraft a company has recovered from orbit
+SUMMARY:2010: SpaceX’s Dragon orbits Earth and comes home
 DESCRIPTION:Dragon carried a “humorous secret payload” that Elon Musk w
  ould reveal only if the flight worked: a wheel of Le Brouère cheese\, a t
  ribute to Monty Python’s cheese shop sketch. It circled the planet twice

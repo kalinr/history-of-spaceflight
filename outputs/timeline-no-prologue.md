@@ -3613,11 +3613,11 @@ After seven years, a fuel leak, two months of lost contact and the failure of ev
 <sub>Tier 6 Book · Threads: New worlds, Machines that outlived their missions · Sources: [isas.jaxa.jp](https://www.isas.jaxa.jp/e/topics/2010/0614.shtml) · [global.jaxa.jp](https://global.jaxa.jp/activity/pr/jaxas/pdf/jaxatoday003.pdf) · [global.jaxa.jp](https://global.jaxa.jp/article/special/hayabusareturn/kuninaka01_e.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html) · [curation.isas.jaxa.jp](https://curation.isas.jaxa.jp/en/research/hayabusa/index.html) · [isas.jaxa.jp](https://www.isas.jaxa.jp/j/topics/topics/2010/0618_3.shtml)</sub>
 
 ### 8 December 2010 · United States · SpaceX / NASA COTS
-**SpaceX's Dragon orbits Earth and comes home, the first spacecraft a company has recovered from orbit**
+**SpaceX's Dragon orbits Earth and comes home**
 
 Dragon carried a "humorous secret payload" that Elon Musk would reveal only if the flight worked: a wheel of Le Brouère cheese, a tribute to Monty Python's cheese shop sketch. It circled the planet twice and splashed down in the Pacific, a feat only six government space agencies had managed before.
 
-*What they wanted:* This was the first test flight under NASA's commercial cargo program. Before Dragon could go near the space station, SpaceX had to prove its thrusters, guidance, power, radio links, heat shield and parachutes, most of them flying for the first time, and a return from orbit that no company had ever attempted. The main aim, the company said, was simply to collect as much data as possible. Dragon and the Falcon 9's first stage were also designed to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight tenfold.
+*What they wanted:* This was the first test flight under NASA's commercial cargo program. Before Dragon could go near the space station, SpaceX had to prove its thrusters, guidance, power, radio links, heat shield and parachutes, most of them flying for the first time, and a return from orbit that no company had ever attempted. The main aim, the company said, was simply to collect as much data as possible. Dragon and the Falcon 9's first stage were also designed to fly again, part of SpaceX's long-term plan to cut the cost of spaceflight.
 
 - The cheese rode in a canister marked Top Secret, decorated with the poster of the 1984 spoof film of that name, not the government kind.
 
