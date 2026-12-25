@@ -394,7 +394,7 @@
   }
 }
 
-// The header's Menu button (Kalin, 2026-12-21). At 720px and narrower, style.css folds the
+// The header's Menu button (Kalin, 2026-12-21). At 900px and narrower, style.css folds the
 // header links behind this button, but only once the "js" class is on <html> (set at the top
 // of every page), so without JavaScript they stay out. Open, they drop down under the header
 // as a list. Escape, a tap anywhere outside the header, or widening the window closes it.
@@ -415,8 +415,37 @@
       if (inside) btn.focus();
     });
     document.addEventListener("click", e => { if (isOpen() && !head.contains(e.target)) set(false); });
-    matchMedia("(max-width: 760px)").addEventListener("change", e => { if (!e.matches) set(false); });
+    matchMedia("(max-width: 900px)").addEventListener("change", e => { if (!e.matches) set(false); });
     // Coming back with the browser's Back button can restore the page as it was left, menu open.
     addEventListener("pageshow", e => { if (e.persisted) set(false); });
+  }
+}
+
+// The header's menus, Events and Games & downloads (Kalin, 2026-12-25). On wide screens each
+// button opens its list on a click or tap, never on hover, one at a time. Escape, a click
+// anywhere else, or tabbing past the last link closes it. In the phone's Menu the buttons are
+// hidden and the lists always show (style.css), so nothing here applies.
+{
+  const btns = [...document.querySelectorAll(".masthead .nav-btn")];
+  const isOpen = b => b.getAttribute("aria-expanded") === "true";
+  // Open one button's list and close the other; with no button, close both.
+  const show = which => btns.forEach(b => b.setAttribute("aria-expanded", String(b === which)));
+  btns.forEach(b => {
+    const group = b.closest(".nav-group");
+    b.addEventListener("click", () => show(isOpen(b) ? null : b));
+    // Only when focus goes to something outside the group: a click on empty page has no
+    // relatedTarget, and the click handler below deals with that.
+    group.addEventListener("focusout", e => { if (isOpen(b) && e.relatedTarget && !group.contains(e.relatedTarget)) show(null); });
+  });
+  if (btns.length) {
+    document.addEventListener("keydown", e => {
+      const b = e.key === "Escape" && btns.find(isOpen);
+      if (!b) return;
+      const inside = b.closest(".nav-group").contains(document.activeElement);
+      show(null);
+      if (inside) b.focus();
+    });
+    document.addEventListener("click", e => { if (!e.target.closest(".nav-group")) show(null); });
+    addEventListener("pageshow", e => { if (e.persisted) show(null); });   // the Back button, as above
   }
 }

@@ -819,3 +819,11 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > the video and highlights calendar should change to match the book
 
 > I changed a couple things, mainly bringing cosmos and disney back into the book. I'm good with the rest of your picks for now. [...] I'm not too concerned about whether they are half page or full page. feel free to remove a couple events to make things fit
+
+## 2026-12-25: The header, again
+
+> let's try another header update. I still don't like the menu. How about this: timeline has a submenu that includes threads, right now and this week. A new item called "free stuff" has calendar, downloads, card game, and the new trivia page we're talking about. so then the menu has "timeline, free stuff, for teachers, contribute, and kalinflash.com" what do you think about that setup?
+
+> I like renaming "free stuff" to "games and downloads". that makes sense. so if we are not doing a hover and they have to click to bring down the menu, I feel like the first item should say "events" or something instead of "timeline" then 'timeline' is the first item in that menu
+
+> I think I like 'events' as the name. I think this looks good. I think you can go ahead and implement
