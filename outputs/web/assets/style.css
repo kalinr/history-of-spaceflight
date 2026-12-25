@@ -739,6 +739,20 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .counter-note { font: 15px/1.5 var(--serif); color: var(--muted); margin-top: 6px; }
 .facts .counter { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
 
+/* On this day (Kalin, 2026-12-25; site.js): "5 years ago today" on an event's anniversary, on its
+   timeline row and its page. The page has it twice, in the sidebar and under the date; only one
+   shows, depending on whether the sidebar is beside the story or after it. */
+.today-tag { display: inline-block; font: 600 14px/1.35 var(--sans); color: #fff; background: var(--flame); padding: 1px 7px 2px; border-radius: 3px; white-space: nowrap; }
+.row .today-tag { margin-left: 6px; }
+@media (min-width: 760px) { .row .today-tag { display: block; width: fit-content; margin: 6px 0 0 auto; } }   /* under the date */
+.event-head .today-tag { font-size: 16px; margin-top: 8px; }
+.today-count { display: none; }
+@media (min-width: 980px) {
+  .event-head .today-tag { display: none; }
+  .today-count { display: block; }
+  .facts.is-today { border-top: 4px solid var(--flame); padding-top: 12px; }
+}
+
 /* ------------------------------------------------------------ the Right now page (Kalin, 2026-12-18)
    The live counters, then "How far we've gone": a few flights, from data/right-now.yaml. */
 
