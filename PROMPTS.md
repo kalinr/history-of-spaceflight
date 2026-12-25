@@ -827,3 +827,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > I like renaming "free stuff" to "games and downloads". that makes sense. so if we are not doing a hover and they have to click to bring down the menu, I feel like the first item should say "events" or something instead of "timeline" then 'timeline' is the first item in that menu
 
 > I think I like 'events' as the name. I think this looks good. I think you can go ahead and implement
+
+## 2026-12-25: Timeline pictures, one size
+
+> Next can you make all the images on the timeline the same size? I think currently we are using different image sizes depending on if it's in the book or not.

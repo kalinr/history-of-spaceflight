@@ -32,3 +32,5 @@ The timeline is about 3 percent longer on a phone and 6 percent longer on a desk
 
 **Kalin, same day:** liked everything except the different title sizes, so every timeline title is
 one size again (the original one), and the rest went onto the whole site.
+
+**Changed 2026-12-25 (Kalin):** every timeline picture is one size, whether or not the event is in the book. It's the larger size: 3:2 at the right on wide screens (300px on a full-width page), 16:9 above the title on phones. The timeline gets about 6 percent longer on a computer and 22 percent on a phone; all at the small size would have been 13 percent shorter on a phone. Book events still have the solid dot. Thread pages use the same rows, so they changed too.
