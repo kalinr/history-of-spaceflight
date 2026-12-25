@@ -104,7 +104,16 @@
       subject: people
       wanted: Edward Belbruno, let go by JPL that January, whose route got it there
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Edward+Belbruno&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/22/Edward_Belbruno_explains_orbits_to_NYSkies_at_YMCA_W14_St_jeh.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Edward_Belbruno_explains_orbits_to_NYSkies_at_YMCA_W14_St_jeh.jpg
+      credit: Jim.henderson
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 2000
+      height: 2100
+      caption: Edward Belbruno explains orbits to an astronomy club in New York. February 2013.
+      note: Kalin's pick, from edit mode (commons:Edward Belbruno explains orbits to NYSkies at YMCA W14 St jeh.jpg).
+      selected: true
 
 - id: 1990-02-14-pale-blue-dot
   date: 1990-02-14
@@ -330,10 +339,73 @@
       selected: true
     - ref: wanted:hubble-flaw
       type: image
-      subject: people
+      subject: space
       wanted: The mirror flaw as people met it in June 1990, the blurry first pictures, the press conference, or the team at the Space Telescope Science Institute
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Hubble%20spherical%20aberration"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/d/dd/HST_WC-PC_first_light_image_%28opo9004a%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:HST_WC-PC_first_light_image_(opo9004a).jpg
+      credit: NASA / ESA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-Hubble"
+      width: 1116
+      height: 933
+      caption: Hubble's first picture, right, beside the same stars seen from a telescope in Chile. It looked sharper than the view from the ground; the flaw came to light weeks later. 20 May 1990.
+      note: Claude's find, for a shot on Kalin's list (commons:HST WC-PC first light image (opo9004a).jpg).
+      picked_by: claude
+      selected: true
+    - ref: nasa:8109563
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/8109563/8109563~orig.jpg
+      source_page: https://images.nasa.gov/details/8109563
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2334
+      caption: Engineers look over the main mirror at Perkin-Elmer in Connecticut. It had the wrong shape, and two tests that showed it were waved off. Early 1980s.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9012885
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9012885/9012885~orig.jpg
+      source_page: https://images.nasa.gov/details/9012885
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2733
+      caption: Hubble clears Discovery's cargo bay, caught by an IMAX camera. 25 April 1990.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s31-10-035
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s31-10-035/s31-10-035~orig.jpg
+      source_page: https://images.nasa.gov/details/s31-10-035
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3438
+      height: 2265
+      caption: Hubble on the end of Discovery's arm as its first solar panel starts to unroll. 25 April 1990.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-90PC-0667
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-90PC-0667/KSC-90PC-0667~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-90PC-0667
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Discovery on the pad with Hubble aboard, the day before a launch try that was called off. 9 April 1990.
+      note: Kalin's pick, from edit mode. He linked it for Mae Jemison's flight; it's this one
+      selected: true
 
 - id: 1990-08-10-magellan-venus
   date: 1990-08-10
@@ -508,7 +580,6 @@
       width: 949
       height: 682
       caption: A Soviet first-day cover for the joint USSR-Japan flight of December 1990.
-      hero: true
       picked_by: claude
       selected: true
     - ref: commons:STS076-708-038.jpg
@@ -529,7 +600,56 @@
       subject: people
       wanted: Toyohiro Akiyama, alone or with his Soyuz crewmates
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Toyohiro+Akiyama&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/40/Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png
+      source_page: https://commons.wikimedia.org/wiki/File:Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 698
+      height: 1024
+      caption: Toyohiro Akiyama in his spacesuit. 1990.
+      note: Kalin's pick, from edit mode (commons:Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png).
+      hero: true
+      selected: true
+    - ref: commons:Toyohiro Akiyama.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Toyohiro_Akiyama.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Toyohiro_Akiyama.jpg
+      credit: Terry Arthur
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-POTUS"
+      width: 1200
+      height: 800
+      caption: Toyohiro Akiyama, then his network's Washington bureau chief, interviews President Ronald Reagan. 29 April 1985.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soyuz TM-11 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/88/Soyuz_TM-11_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-11_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Afanasyev and Akiyama: NASA Maranov: UR3IRS at Russian Wikipedia"
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1050
+      height: 590
+      caption: "The crew: Viktor Afanasyev, Musa Manarov and Toyohiro Akiyama, in three separate photos put side by side."
+      note: Kalin's pick, from edit mode. He linked it for Titov and Manarov's year; it's this flight's crew
+      selected: true
+    - ref: commons:Soyuz TM-11 patch.png
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/5/59/Soyuz_TM-11_patch.png
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-11_patch.png
+      credit: Soviet space program , Glavkosmos
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 645
+      height: 855
+      caption: The flight's patch, with the network's logo, TBS, beside Glavkosmos, the Soviet agency that sold the seat. 1990.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1990-12-08-galileo-finds-life-on-earth
   date: 1990-12-08
@@ -542,7 +662,7 @@
   people: [Carl Sagan]
   categories: [science, idea]
   threads: [looking-back-at-earth]
-  tier: 4
+  tier: 1
   teaser: >-
     Swinging past Earth on its way to Jupiter, Galileo found plenty of oxygen, methane that
     shouldn't last without something making it, a green pigment covering the land and radio
@@ -713,7 +833,17 @@
       subject: people
       wanted: Helen Sharman in training at Star City or aboard Mir, the Soyuz TM-12 launch
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Helen_Sharman ; Science Museum Group collection"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/69/Dr._Helen_Sharman.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Dr._Helen_Sharman.jpg
+      credit: Anne-Katrin Purkiss
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2835
+      height: 2148
+      caption: Helen Sharman in 2015.
+      note: Kalin's pick, from edit mode (commons:Dr. Helen Sharman.jpg).
+      hero: true
+      selected: true
     - ref: commons:Soyuz TM-12 patch.png
       type: image
       subject: other
@@ -725,8 +855,33 @@
       width: 1990
       height: 1807
       caption: The Soyuz TM-12 patch, with the British and Soviet flags of Project Juno, the flight that took Sharman to Mir.
-      hero: true
       picked_by: claude
+      selected: true
+    - ref: commons:Helen Sharman's spacesuit.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Helen_Sharman%27s_spacesuit.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Helen_Sharman%27s_spacesuit.jpg
+      credit: Alan Saunders (Kaptain Kobold) from Staines, UK
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 960
+      height: 1280
+      caption: A training suit made up to look like the one Helen Sharman wore, strapped into the seat she rode to space and back. Photographed in 2006.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soyuz TM-12 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Soyuz_TM-12_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-12_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Artsebarsky: Иван Абатуров Krikalev: NASA Sharman: Anne-Katrin Purkiss"
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1050
+      height: 590
+      caption: "The crew: Anatoly Artsebarsky, Sergei Krikalev and Helen Sharman, in three later photos put side by side."
+      note: Kalin's pick, from edit mode.
       selected: true
 
 - id: 1992-03-25-krikalev-returns
@@ -862,7 +1017,7 @@
       source_page: https://images.nasa.gov/details/PIA16874
       credit: NASA/JPL-Caltech/ESA
       license: public-domain
-      license_note: "JPL graphic in NASA's library with no restrictions listed. The Planck map on the right is ESA's (ESA licenses Planck images CC BY-SA 3.0 IGO), so credit ESA and check before the book"
+      license_note: JPL graphic in NASA's library with no restrictions listed. The Planck map on the right is ESA's (ESA licenses Planck images CC BY-SA 3.0 IGO), so credit ESA and check before the book
       width: 3600
       height: 2000
       caption: "Three generations of maps of the Big Bang's afterglow: COBE's (1992, left), then WMAP's and Planck's. The blotches are the ripples, differences of about ten parts per million."
@@ -874,13 +1029,86 @@
       subject: space
       wanted: COBE's own all-sky map of the ripples (DMR, 1992), and the satellite itself or its launch on a Delta rocket from Vandenberg in November 1989. NASA's image library has almost nothing on COBE; NASA's LAMBDA archive and Commons do
       where: "LAMBDA (NASA): https://lambda.gsfc.nasa.gov/product/cobe/ ; Commons: https://commons.wikimedia.org/wiki/Category:COBE"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a3/COBE_cmb_fluctuations.png
+      source_page: https://commons.wikimedia.org/wiki/File:COBE_cmb_fluctuations.png
+      credit: The COBE datasets were developed by the NASA Goddard Space Flight Center under the guidance of the COBE Science Working Group .
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1024
+      height: 512
+      caption: COBE's own map of the ripples across the whole sky, from its first two years. Pink is slightly warmer, blue slightly cooler.
+      note: Claude's find, for a shot on Kalin's list (commons:COBE cmb fluctuations.png).
+      picked_by: claude
+      selected: true
     - ref: wanted:cobe-announcement
       type: image
       subject: people
       wanted: John Mather and George Smoot, and the April 1992 announcement at the American Physical Society meeting
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=John%20Mather"
-      selected: false
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000351/GSFC_20171208_Archive_e000351~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e000351
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2000
+      height: 1333
+      caption: John Mather in front of the James Webb Space Telescope, the project he took on after COBE. May 2016.
+      note: Kalin's pick, from edit mode (nasa:GSFC_20171208_Archive_e000351).
+      selected: true
+    - ref: commons:COBE Celebrates 35th Launch Anniversary (SVS14715 - COBE final integration 1989).jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/COBE_Celebrates_35th_Launch_Anniversary_%28SVS14715_-_COBE_final_integration_1989%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:COBE_Celebrates_35th_Launch_Anniversary_(SVS14715_-_COBE_final_integration_1989).jpg
+      credit: NASA's Scientific Visualization Studio - NASA/GSFC/David Leisawitz, University of Maryland College Park/Francis Reddy
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2880
+      height: 3534
+      caption: COBE gets a cleaning at NASA's Goddard center before it's shipped off for launch. 1989.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: commons:George Smoot.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a8/George_Smoot.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:George_Smoot.jpg
+      credit: SCZenz
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-2.5,2.0,1.0, Cc-by-sa-3.0-migrated, Cc-by-sa-layout, GFDL"
+      width: 1200
+      height: 1600
+      caption: George Smoot opens the champagne at his lab in Berkeley, the day he and John Mather won the Nobel Prize for COBE. 3 October 2006.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: nasa:201007270004HQ
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/201007270004HQ/201007270004HQ~orig.tif
+      source_page: https://images.nasa.gov/details/201007270004HQ
+      credit: NASA/Paul E. Alers
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2736
+      height: 4156
+      caption: John Mather at the National Air and Space Museum, where astronaut Piers Sellers returned a replica of his Nobel Prize that had flown on the shuttle. 27 July 2010.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:PIA25163
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/PIA25163/PIA25163~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA25163
+      credit: ESA/NASA/JPL-Caltech/GBT/WSRT/IRAM/C. Clark (STScI)
+      license: public-domain
+      license_note: "NASA's library, no restrictions listed, but part of the data and credit is ESA's: credit it in full and check before the book"
+      width: 7400
+      height: 4162
+      caption: The Andromeda galaxy, in a picture that mixes data from COBE and four other sources. Red is hydrogen gas; green and blue are cold and warmer dust. 2022.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1992-09-12-mae-jemison
   date: 1992-09-12
@@ -934,7 +1162,6 @@
       width: 3000
       height: 2362
       caption: Endeavour climbs away from Kennedy Space Center with Mae Jemison and the Spacelab-J laboratory aboard, 12 September 1992.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:9262665
@@ -982,7 +1209,110 @@
       subject: people
       wanted: Mae Jemison at work in Spacelab-J (NASA has two, 9502817 and 9502821), and the crew of seven with Mamoru Mohri, Japan's first astronaut on the shuttle
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Mae%20Jemison"
-      selected: false
+      url: https://images-assets.nasa.gov/image/STS047-37-003/STS047-37-003~orig.jpg
+      source_page: https://images.nasa.gov/details/STS047-37-003
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4096
+      height: 2700
+      caption: Mae Jemison floats in the Spacelab-J laboratory aboard Endeavour. September 1992.
+      note: Claude's find, for a shot on Kalin's list (nasa:STS047-37-003).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:S92-40463
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S92-40463/S92-40463~orig.jpg
+      source_page: https://images.nasa.gov/details/S92-40463
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 6204
+      height: 7755
+      caption: Mae Jemison in her launch suit. July 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s87-45893
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s87-45893/s87-45893~orig.jpg
+      source_page: https://images.nasa.gov/details/s87-45893
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3684
+      height: 4605
+      caption: Mae Jemison as a new astronaut candidate. October 1987.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts047-12-002
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts047-12-002/sts047-12-002~orig.jpg
+      source_page: https://images.nasa.gov/details/sts047-12-002
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5741
+      height: 3759
+      caption: "The crew in orbit: Jan Davis, Mark Lee and Mamoru Mohri in front; Curtis Brown, Jay Apt, Robert Gibson and Mae Jemison behind. September 1992."
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: nasa:sts047-s-038
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts047-s-038/sts047-s-038~orig.jpg
+      source_page: https://images.nasa.gov/details/sts047-s-038
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2602
+      height: 3985
+      caption: The crew walks out to the van for the launch pad. 12 September 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S92-31809
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S92-31809/S92-31809~orig.jpg
+      source_page: https://images.nasa.gov/details/S92-31809
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2506
+      height: 3786
+      caption: Commander Robert Gibson gets into his launch suit to practice bailing out. March 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:9264290
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/9264290/9264290~orig.jpg
+      source_page: https://images.nasa.gov/details/9264290
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1962
+      height: 3000
+      caption: Endeavour clears the tower. 12 September 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts047-s-039
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts047-s-039/sts047-s-039~orig.jpg
+      source_page: https://images.nasa.gov/details/sts047-s-039
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3935
+      height: 5911
+      caption: Endeavour from below, moments after liftoff. 12 September 1992.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1992-11-16-europe-america-500
   date: 1992-11-16
@@ -1062,6 +1392,33 @@
       wanted: The sailors of the Marshal Krylov, or the crowds who met them in Seattle
       where: "Museum of Flight archives, Resurs-500 collection (ask; not checked): https://archives.museumofflight.org/repositories/2/resources/40 ; Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Resurs+500+Seattle&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Commons has only the ship and the capsule"
       selected: false
+    - ref: commons:Soyus TMA-14 9379.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/9/91/Soyus_TMA-14_9379.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyus_TMA-14_9379.jpg
+      credit: Chris Light
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 4608
+      height: 3072
+      caption: Looking in through the hatch of the capsule that carried the gifts, at the Museum of Flight in Seattle. January 2024.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Missile range instrumentation ship "Marshal Krylov" in 1991.jpeg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Missile_range_instrumentation_ship_%22Marshal_Krylov%22_in_1991.jpeg
+      source_page: https://commons.wikimedia.org/wiki/File:Missile_range_instrumentation_ship_%22Marshal_Krylov%22_in_1991.jpeg
+      credit: Unknown author Unknown author
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, PD-USGov"
+      width: 2400
+      height: 3000
+      caption: The Marshal Krylov, the Russian navy ship that fished the capsule out of the Pacific. August 1991.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1993-04-08-ellen-ochoa
   date: 1993-04-08
@@ -1193,7 +1550,81 @@
       subject: people
       wanted: The spacewalkers (Musgrave, Hoffman, Thornton, Akers) and Claude Nicollier at the arm, and the Goddard team who built COSTAR and watched the first sharp pictures come in
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-61%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts061-05-031/sts061-05-031~orig.jpg
+      source_page: https://images.nasa.gov/details/sts061-05-031
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4025
+      height: 2628
+      caption: The whole crew squeezed onto Endeavour's flight deck, with Hubble in the cargo bay behind them. December 1993.
+      note: Kalin's pick, from edit mode (nasa:sts061-05-031).
+      selected: true
+    - ref: nasa:sts061-11-004
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts061-11-004/sts061-11-004~orig.jpg
+      source_page: https://images.nasa.gov/details/sts061-11-004
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4304
+      height: 2812
+      caption: "In front, the three who worked from inside: Claude Nicollier, Kenneth Bowersox and Richard Covey. Behind, the spacewalkers: Story Musgrave, Jeffrey Hoffman, Kathryn Thornton and Thomas Akers. December 1993."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:9312455
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9312455/9312455~orig.jpg
+      source_page: https://images.nasa.gov/details/9312455
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2329
+      caption: "The crew: seated, Kenneth Bowersox, Kathryn Thornton, Story Musgrave and Claude Nicollier; standing, Richard Covey, Jeffrey Hoffman and Thomas Akers. 1993."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts061-s-093
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts061-s-093/sts061-s-093~orig.jpg
+      source_page: https://images.nasa.gov/details/sts061-s-093
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4324
+      height: 2832
+      caption: Kevin McCluney in Mission Control watches Story Musgrave and Jeffrey Hoffman on the first spacewalk. December 1993.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts061-48-027
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts061-48-027/sts061-48-027~orig.jpg
+      source_page: https://images.nasa.gov/details/sts061-48-027
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4348
+      height: 2848
+      caption: Story Musgrave in the cargo bay as Hubble's new solar panels unroll. Jeffrey Hoffman's left hand is at lower left. 9 December 1993.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:9307455
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9307455/9307455~orig.jpg
+      source_page: https://images.nasa.gov/details/9307455
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1987
+      height: 3000
+      caption: The crew rehearses the repair underwater in Huntsville, Alabama. June 1993.
+      note: Kalin's pick, from edit mode. He linked it for Hubble's launch; it's training for this flight
+      selected: true
 
 - id: 1994-07-16-shoemaker-levy-9
   date: 1994-07-16
@@ -1363,7 +1794,6 @@
       width: 2400
       height: 3000
       caption: Discovery launches in the middle of the night with Eileen Collins in the pilot's seat, 3 February 1995.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:sts063-712-072
@@ -1397,7 +1827,110 @@
       subject: people
       wanted: Collins at the pilot's controls, and the Mercury 13 women at Kennedy Space Center for her launch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Eileen%20Collins%20STS-63"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts063-312-020/sts063-312-020~orig.jpg
+      source_page: https://images.nasa.gov/details/sts063-312-020
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5733
+      height: 3764
+      caption: Eileen Collins in the pilot's seat, as the crew tries to clear a leaking thruster before meeting Mir. February 1995.
+      note: Claude's find, for a shot on Kalin's list (nasa:sts063-312-020).
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-95PC-0277
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-95PC-0277/KSC-95PC-0277~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-95PC-0277
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2058
+      caption: "Seven of the Mercury 13 at the launch pad as Eileen Collins's guests: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman. 2 February 1995."
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: nasa:9414225
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/9414225/9414225~orig.jpg
+      source_page: https://images.nasa.gov/details/9414225
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2297
+      caption: "The crew: in front, Janice Voss, Eileen Collins, James Wetherbee and Vladimir Titov; behind, Bernard Harris and Michael Foale. 1994."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S94-41838
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S94-41838/S94-41838~orig.jpg
+      source_page: https://images.nasa.gov/details/S94-41838
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 7740
+      height: 5322
+      caption: "The crew waits to practice getting out of the shuttle in a hurry: James Wetherbee, Eileen Collins, Bernard Harris, Michael Foale, Janice Voss and Vladimir Titov. 1994."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-97PC793
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-97PC793/KSC-97PC793~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-97PC793
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2272
+      height: 1794
+      caption: Eileen Collins suits up for her second flight, again as pilot. May 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-97pc781
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-97pc781/KSC-97pc781~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-97pc781
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 1920
+      caption: Eileen Collins flies in to Kennedy Space Center in a T-38 jet for her second flight. May 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts063-712-068
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts063-712-068/sts063-712-068~orig.jpg
+      source_page: https://images.nasa.gov/details/sts063-712-068
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4218
+      height: 4212
+      caption: Mir from Discovery, with a Soyuz docked at the bottom and a Progress supply ship at the other end. 6 February 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:STS063-708-057
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/STS063-708-057/STS063-708-057~orig.jpg
+      source_page: https://images.nasa.gov/details/STS063-708-057
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5667
+      height: 5667
+      caption: Mir, a small shape beside the glare, as Discovery closed in. 6 February 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1995-03-22-polyakov-437-days
   date: 1995-03-22
@@ -1448,7 +1981,6 @@
       width: 4218
       height: 4212
       caption: Mir as Discovery approached on 6 February 1995, when Valeri Polyakov had been aboard for 13 months. The Soyuz docked at the bottom would bring him home six weeks later.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:sts063-708-095
@@ -1482,7 +2014,43 @@
       subject: people
       wanted: Polyakov looking out of Mir's window at Discovery during the STS-63 rendezvous, and his landing on 22 March 1995, when he walked from the capsule to the chair
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-63%20Mir%20window ; Commons: https://commons.wikimedia.org/wiki/Category:Valeri_Polyakov"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Cosmonaut_Polyakov_Watches_Discovery%27s_Rendezvous_With_Mir_crop.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Cosmonaut_Polyakov_Watches_Discovery%27s_Rendezvous_With_Mir_crop.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 794
+      height: 726
+      caption: Valeri Polyakov at Mir's window, watching Discovery close in, 13 months into his stay. 6 February 1995.
+      note: Kalin's pick, from edit mode (commons:Cosmonaut Polyakov Watches Discovery's Rendezvous With Mir crop.jpg).
+      hero: true
+      selected: true
+    - ref: commons:Valery Polyakov.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/8/84/Valery_Polyakov.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Valery_Polyakov.jpg
+      credit: Mil.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 482
+      height: 713
+      caption: Valeri Polyakov in his spacesuit.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Soyuz TM-18 Crew Portrait.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Soyuz_TM-18_Crew_Portrait.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_TM-18_Crew_Portrait.jpg
+      credit: "Montage : Erick Soares3 Afanasayev and Mir Crew Quarter: NASA Polyakov: Министерство обороны Российской Федерации"
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, CC-zero, Cc-zero"
+      width: 1050
+      height: 590
+      caption: "The crew he went up with: Viktor Afanasyev, Yury Usachev and Valeri Polyakov, in three separate photos put side by side."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1995-06-29-shuttle-mir-docking
   date: 1995-06-29
