@@ -3502,13 +3502,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-2003-02-01-columbia@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261225T190840Z
+LAST-MODIFIED:20261225T190840Z
 DTSTART;VALUE=DATE:20030201
 DTEND;VALUE=DATE:20030202
 RRULE:FREQ=YEARLY
-SUMMARY:2003: Space shuttle Columbia breaks apart returning to Earth\, kill
- ing its crew of seven
+SUMMARY:2003: Space shuttle Columbia breaks apart\, killing its crew of sev
+ en
 DESCRIPTION:Foam that broke off the fuel tank 82 seconds after launch punch
  ed a hole in the left wing\, and sixteen days later superheated air tore t
  he orbiter apart over Texas. Rick Husband\, William McCool\, Michael Ander

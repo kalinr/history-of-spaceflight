@@ -1091,7 +1091,7 @@ Moments:
 People: Elon Musk, Tom Mueller, Jim Cantrell
 Threads: Opening space to everyone
 
-## 1 February 2003 | United States (NASA); Israel: Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven
+## 1 February 2003 | United States (NASA); Israel: Space shuttle Columbia breaks apart, killing its crew of seven
 Page: https://www.kalinflash.com/spaceflight/2003-02-01-columbia/
 In short: Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing, and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon died 16 minutes before landing.
 What they wanted: STS-107 was a 16-day science flight, one of the last shuttle missions not going to the space station. More than 70 scientists had experiments aboard, in fields from biology to physics to Earth science, and the crew worked around the clock in two shifts. Part of the point was to keep scientists in practice for research on the station.

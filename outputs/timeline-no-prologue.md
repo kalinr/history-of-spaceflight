@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-402 events · generated 2026-12-24 from `data/events/` · this file is generated, so edit the data, not this file.
+402 events · generated 2026-12-25 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -3133,7 +3133,7 @@ He carried the Chickasaw flag, a traditional flute and an eagle feather given to
 <sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-113/) · [nasa.gov](https://www.nasa.gov/image-article/john-herrington-first-native-american-space/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/) · [ictnews.org](https://ictnews.org/archive/from-space-to-indigenous-ancestral-engineering-commander-john-herrington-charts-new-territory/) · [ictnews.org](https://ictnews.org/archive/catching-up-with-herrington/) · [ictnews.org](https://ictnews.org/archive/from-six-nations-uplink-to-chickasaw-astronaut/)</sub>
 
 ### 1 February 2003 · United States · NASA + Israel
-**Space shuttle Columbia breaks apart returning to Earth, killing its crew of seven**
+**Space shuttle Columbia breaks apart, killing its crew of seven**
 
 Foam that broke off the fuel tank 82 seconds after launch punched a hole in the left wing, and sixteen days later superheated air tore the orbiter apart over Texas. Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark and Ilan Ramon died 16 minutes before landing.
 
