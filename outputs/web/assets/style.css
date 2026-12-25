@@ -558,8 +558,6 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .dl-table td:not(:first-child), .dl-table th:not(:first-child) { white-space: nowrap; }
 .dl-table a { font-weight: 500; }
 .dl-table .file { color: var(--muted); font-size: 13px; margin-left: 6px; }
-.dl-list { padding-left: 1.2em; max-width: 70ch; }
-.dl-list li { margin-bottom: 8px; }
 
 /* Downloads and Contribute (scripts/take_part.py) share the teacher page's pieces */
 .part .teach-sec > p, .part .teach-sec > ul, .part .teach-sec > ol { max-width: 70ch; }
