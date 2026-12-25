@@ -1539,6 +1539,21 @@
       wanted: Alice Bowman and the team at the Johns Hopkins Applied Physics Laboratory when the "phone home" signal arrived on the night of 14 July 2015, and Alan Stern
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=New%20Horizons%20Pluto%20flyby%20APL"
       selected: false
+    - ref: nasa:GSFC_20150713_Dennis_Reuter_m11950_Horizons
+      type: video
+      subject: other
+      url: https://images-assets.nasa.gov/video/GSFC_20150713_Dennis_Reuter_m11950_Horizons/GSFC_20150713_Dennis_Reuter_m11950_Horizons~medium.mp4
+      source_page: https://images.nasa.gov/details/GSFC_20150713_Dennis_Reuter_m11950_Horizons
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1280
+      height: 720
+      duration: 0:01:44
+      still: https://images-assets.nasa.gov/video/GSFC_20150713_Dennis_Reuter_m11950_Horizons/GSFC_20150713_Dennis_Reuter_m11950_Horizons~large_3.jpg
+      caption: Dennis Reuter, who worked on the spacecraft's color camera, Ralph, answers four questions about Pluto the day before the flyby.
+      note: Kalin's pick, from edit mode. Pasted under the launch; moved to the flyby it's about.
+      selected: true
 
 - id: 2015-08-10-space-lettuce
   date: 2015-08-10
@@ -2566,6 +2581,19 @@
       wanted: JPL's control room at loss of signal on 15 September 2017, with Earl Maize calling the end and Julie Webster wiping away tears
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Cassini%20End%20of%20Mission"
       selected: false
+    - ref: nasa:NHQ201709150014
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ201709150014/NHQ201709150014~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ201709150014
+      credit: NASA/Joel Kowsky
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4965
+      height: 3475
+      caption: Earl Maize, Linda Spilker and Julie Webster under pictures of the Cassini team, at JPL hours after the spacecraft was gone, 15 September 2017.
+      note: Kalin's pick, from edit mode. Pasted under Cassini's arrival; moved to the day it was taken.
+      selected: true
 
 - id: 2018-02-06-falcon-heavy
   date: 2018-02-06

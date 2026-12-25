@@ -774,3 +774,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-25: On this day
 
 > can we add some kind of indicator in the right area on events and maybe in the timeline that indicates an event happened today and give the count of how many years ago it was
+
+## 2026-12-25: More pictures
+
+> more images
+
+(A thirteenth batch, 2026-12-25: 40 edits on 20 pages, 2000 to 2006, with a shorter title for Columbia's loss and no notes.)
