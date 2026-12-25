@@ -780,3 +780,6 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > more images
 
 (A thirteenth batch, 2026-12-25: 40 edits on 20 pages, 2000 to 2006, with a shorter title for Columbia's loss and no notes.)
+## 2026-12-25: Videos, second pass
+
+> can you do another pass on videos? let's see if we can find more/better youtube videos to add to our events. Then I think maybe I should go look at the ones that you wanted me to check.

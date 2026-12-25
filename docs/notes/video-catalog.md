@@ -1,5 +1,7 @@
 # Video catalog
 
+*Second pass, 2026-12-25: about 300 more videos, for every decade; see `videos-second-pass-2026-12-25.md`. The "nothing worth showing" lists below are the first pass's.*
+
 The channels Kalin likes, and which of their videos can serve which events, for the Watch row on event pages (PLAN, Phase 3, "Watch row"; rules in VISION, "Videos to watch"). Built 2026-12-17. The picks themselves live in `data/videos.yaml`; this file is where to look first when picking for a new decade.
 
 ## How it was built
