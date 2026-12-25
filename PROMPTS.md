@@ -766,3 +766,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > more images for ya
 
 (An eleventh batch, 2026-12-24: 36 edits on 18 pages, 1988 to 1995, with a new title and teaser for the Soyuz TM-5 stranding and one note: "lets drop this down to tweet level" on Galileo finding life on Earth)
+
+> more images for ya
+
+(A twelfth batch, 2026-12-25: 33 edits on 20 pages, 1995 to 2000, no notes.)

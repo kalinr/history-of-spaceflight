@@ -102,7 +102,70 @@
       subject: people
       wanted: The crew of six at work in shifts, with Gerhard Thiele of Germany and Mamoru Mohri of Japan
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-99%20crew"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts099-327-003/sts099-327-003~orig.jpg
+      source_page: https://images.nasa.gov/details/sts099-327-003
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2956
+      height: 1948
+      caption: Gerhard Thiele of Germany and Janet Kavandi check the radar's data on their shift, February 2000.
+      note: Claude's find, for a shot on Kalin's list (nasa:sts099-327-003).
+      picked_by: claude
+      selected: true
+    - ref: nasa:0400060
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/0400060/0400060~orig.jpg
+      source_page: https://images.nasa.gov/details/0400060
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2381
+      caption: "The crew. Front: Mamoru Mohri of Japan and Gerhard Thiele of Germany. Back: Janice Voss, Kevin Kregel, Dominic Gorie and Janet Kavandi. 1999."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:0400061
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/0400061/0400061~orig.jpg
+      source_page: https://images.nasa.gov/details/0400061
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1953
+      caption: The whole crew in a ring, to celebrate a map well made. February 2000.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:S99-09457
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S99-09457/S99-09457~orig.jpg
+      source_page: https://images.nasa.gov/details/S99-09457
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1996
+      height: 2069
+      caption: Dominic Gorie, Gerhard Thiele, Janice Voss and Kevin Kregel look over their gear in Houston, 11 August 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:STS099-308-019
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/STS099-308-019/STS099-308-019~orig.jpg
+      source_page: https://images.nasa.gov/details/STS099-308-019
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1868
+      height: 2910
+      caption: "Radar work went on around the clock, so the crew slept in shifts: Janice Voss and Mamoru Mohri in their bunks, February 2000."
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 2000-09-08-blue-origin-founded
   date: 2000-09-08

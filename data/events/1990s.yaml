@@ -2051,6 +2051,19 @@
       caption: "The crew he went up with: Viktor Afanasyev, Yury Usachev and Valeri Polyakov, in three separate photos put side by side."
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: nasa:s95-22116
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s95-22116/s95-22116~orig.jpg
+      source_page: https://images.nasa.gov/details/s95-22116
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5706
+      height: 3999
+      caption: Mir in November 1995, eight months after Valeri Polyakov left it, seen from Atlantis's cargo bay by an IMAX camera.
+      note: Kalin's pick, from edit mode. From STS-74, the second docking.
+      selected: true
 
 - id: 1995-06-29-shuttle-mir-docking
   date: 1995-06-29
@@ -2161,6 +2174,58 @@
       caption: Robert "Hoot" Gibson shakes hands with Vladimir Dezhurov in the hatch between Atlantis and Mir, almost 20 years after Apollo-Soyuz. 29 June 1995.
       note: Kalin's pick, from edit mode. Linked under Apollo-Soyuz, but it's this handshake (nasa:sts071-118-004).
       selected: true
+    - ref: nasa:S94-47050
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/S94-47050/S94-47050~orig.jpg
+      source_page: https://images.nasa.gov/details/S94-47050
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5736
+      height: 3758
+      caption: Crews for the shuttle and Mir flights in training together in Houston, October 1994. In front are Bonnie Dunbar, Aleksandr Poleshchuk, Yuri Onufrienko, Gennady Strekalov and Vladimir Dezhurov.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts071-122-013
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts071-122-013/sts071-122-013~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-122-013
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5184
+      height: 3352
+      caption: All ten people aboard, from the shuttle crew and both Mir crews, in a ring in Atlantis's Spacelab. Summer 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts071-s-075
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts071-s-075/sts071-s-075~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-s-075
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5963
+      height: 6017
+      caption: Atlantis pulls away from Mir, photographed by the station's new crew from their Soyuz. 4 July 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts071-741-057
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/sts071-741-057/sts071-741-057~orig.jpg
+      source_page: https://images.nasa.gov/details/sts071-741-057
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4000
+      height: 4012
+      caption: Atlantis's cargo bay and Spacelab from a window on Mir, while the two were docked. Summer 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1995-10-06-51-pegasi-b
   date: 1995-10-06
@@ -2216,12 +2281,11 @@
       source_page: https://images.nasa.gov/details/PIA20056
       credit: NASA/ESA
       license: public-domain
-      license_note: "Artist's impression released by NASA with ESA for a Hubble and Spitzer study; NASA lists it without restrictions. ESA/Hubble publishes its copies under CC BY 4.0, so credit ESA too"
+      license_note: Artist's impression released by NASA with ESA for a Hubble and Spitzer study; NASA lists it without restrictions. ESA/Hubble publishes its copies under CC BY 4.0, so credit ESA too
       width: 6000
       height: 3663
       caption: Ten hot Jupiters as an artist pictured them for a 2015 Hubble and Spitzer study. 51 Pegasi b was the first of this kind of world, a giant planet hugging its star, though it isn't one of these ten.
       note: An illustration of other planets of the same kind, not of 51 Pegasi b. Swap it for ESO's artist's impression of 51 Pegasi b (on Commons) when the Commons pass runs.
-      hero: true
       picked_by: claude
       selected: true
     - ref: wanted:51peg-observatory
@@ -2229,13 +2293,73 @@
       subject: place
       wanted: The 1.93-meter telescope at Haute-Provence Observatory and its ELODIE spectrograph, where the planet was found, and ESO's artist's impression of 51 Pegasi b (CC BY 4.0)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:51_Pegasi_b ; Commons: https://commons.wikimedia.org/wiki/Category:Observatoire_de_Haute-Provence"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f4/T193_in_observations.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:T193_in_observations.jpg
+      credit: José Rodrigues
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 5472
+      height: 3648
+      caption: The telescope that found the planet, the 1.93-meter at Haute-Provence Observatory in France, in 2018.
+      note: Kalin's pick, from edit mode (commons:T193 in observations.jpg).
+      selected: true
     - ref: wanted:mayor-queloz
       type: image
       subject: people
       wanted: Michel Mayor and Didier Queloz, in 1995 or at their 2019 Nobel Prize
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Mayor+Queloz&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Didier_Queloz_and_Michel_Mayor_at_La_Silla_%286812451755%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Didier_Queloz_and_Michel_Mayor_at_La_Silla_(6812451755).jpg
+      credit: L. Weinstein/Ciel et Espace Photos (ESO)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: Cc-by-4.0, Cc-by-layout"
+      width: 2400
+      height: 1600
+      caption: Didier Queloz (left) and Michel Mayor at La Silla Observatory in Chile, where the search went on. Published 2012.
+      note: Kalin's pick, from edit mode (commons:Didier Queloz and Michel Mayor at La Silla (6812451755).jpg).
+      hero: true
+      selected: true
+    - ref: commons:First exo 39x27 CMYK-1.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/4/49/First_exo_39x27_CMYK-1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:First_exo_39x27_CMYK-1.jpg
+      credit: NASA/JPL-CalTech
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 8102
+      height: 11695
+      caption: "\"Greetings from your first exoplanet\": NASA's travel poster for 51 Pegasi b, 2018."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Artist impression of the exoplanet 51 Pegasi b.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Artist_impression_of_the_exoplanet_51_Pegasi_b.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Artist_impression_of_the_exoplanet_51_Pegasi_b.jpg
+      credit: ESO/M. Kornmesser/Nick Risinger (skysurvey.org)
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0; templates: CC-Layout, Cc-by-4.0, Cc-by-layout"
+      width: 5000
+      height: 3144
+      caption: 51 Pegasi b and its star, as an artist pictured them in 2015.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: commons:Mayor and Queloz Nobelweek.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/4/46/Mayor_and_Queloz_Nobelweek.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mayor_and_Queloz_Nobelweek.jpg
+      credit: Astrofisch66
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3024
+      height: 4032
+      caption: Michel Mayor and Didier Queloz in Stockholm for their Nobel Prize, December 2019.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1995-12-07-galileo-jupiter
   date: 1995-12-07
@@ -2348,6 +2472,72 @@
       caption: Galileo passing Io on its way in to Jupiter, painted before launch. The umbrella-shaped antenna shown open here never fully opened in space. 1989.
       note: Kalin's pick, from edit mode.
       selected: true
+    - ref: nasa:ARC-1979-AC79-0892
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1979-AC79-0892/ARC-1979-AC79-0892~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1979-AC79-0892
+      credit: NASA/Tom Trower
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: A heating test for Galileo's probe at NASA's Ames center, 1979, 16 years before it hit Jupiter's atmosphere.
+      note: Kalin's pick, from edit mode. Shows no people, so the shot of the teams is still open.
+      selected: true
+    - ref: nasa:ARC-1981-AC81-0483-1
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/ARC-1981-AC81-0483-1/ARC-1981-AC81-0483-1~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1981-AC81-0483-1
+      credit: NASA/Marty Curry
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Galileo's probe in a wind tunnel at Ames, 1981.
+      note: Kalin's pick, from edit mode. Shows no people, so the shot of the teams is still open.
+      selected: true
+    - ref: nasa:s34-s-025
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/s34-s-025/s34-s-025~orig.jpg
+      source_page: https://images.nasa.gov/details/s34-s-025
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 4431
+      height: 4431
+      caption: Atlantis lifts off with Galileo in its cargo bay, 18 October 1989.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:PIA14414
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/PIA14414/PIA14414~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA14414
+      credit: NASA/JPL-Caltech/LEGO
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3264
+      height: 2448
+      caption: Galileo Galilei as a LEGO figure (left), with the gods Juno and Jupiter. The three flew to Jupiter on NASA's next orbiter there, Juno, launched in 2011.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:89PC-0698
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/89PC-0698/89PC-0698~orig.jpg
+      source_page: https://images.nasa.gov/details/89PC-0698
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 3000
+      caption: Technicians with Galileo at Kennedy Space Center, its big main antenna spread open. It never opened fully in space. July 1989.
+      note: Claude's find, for a shot on Kalin's list. Team shot.
+      picked_by: claude
+      selected: true
 
 - id: 1996-01-15-hubble-deep-field
   date: 1996-01-15
@@ -2408,7 +2598,30 @@
       subject: people
       wanted: Robert Williams, who spent his director's time on the gamble, and the STScI team who planned the 342 exposures; a picture showing where the field sits in the sky near the Big Dipper. NASA's June 2026 "Beyond the Deep Field" event at headquarters has photos of Hubble veterans (Dave Leckrone, Lennard Fisk)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Beyond%20the%20Deep%20Field ; Commons: https://commons.wikimedia.org/wiki/Category:Hubble_Deep_Field"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/3/32/Dr._Robert_Williams.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Dr._Robert_Williams.jpg
+      credit: STScIpubl
+      license: CC0
+      license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
+      width: 1375
+      height: 900
+      caption: Robert Williams, who gave his own telescope time to the empty patch. 2017.
+      note: Claude's find, for a shot on Kalin's list (commons:Dr. Robert Williams.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Improvement in Hubble images after SMM1.jpg
+      type: image
+      subject: space
+      url: https://upload.wikimedia.org/wikipedia/commons/1/12/Improvement_in_Hubble_images_after_SMM1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Improvement_in_Hubble_images_after_SMM1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-Hubble"
+      width: 2941
+      height: 1488
+      caption: The galaxy M100 before and after astronauts fixed Hubble's blurry eyesight in December 1993. Without that repair there would be no Deep Field.
+      note: Kalin's pick, from edit mode. Shows no people. The same pair is on the repair's page.
+      selected: true
 
 - id: 1996-02-15-xichang-long-march-crash
   date: 1996-02-15
@@ -2506,6 +2719,19 @@
       wanted: People who live near the Xichang launch center. China released no pictures of the victims
       where: "Flickr (Creative Commons and free): https://www.flickr.com/search/?text=Xichang+launch&license=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10 ; Chen Lan's articles in The Space Review (ask; not checked): https://www.thespacereview.com/article/2323/1"
       selected: false
+    - ref: flickr:snake_bill/6305063372
+      type: image
+      subject: craft
+      url: https://live.staticflickr.com/6045/6305063372_89bbdfa36e_b.jpg
+      source_page: https://www.flickr.com/photos/snake_bill/6305063372/
+      credit: 4YL6 (Flickr)
+      license: CC-BY-NC-ND-2.0
+      license_note: "Flickr: CC BY-NC-ND 2.0, so it can't be cropped or altered"
+      width: 768
+      height: 1024
+      caption: A smaller Long March 3A at Xichang the night of its launch, February 2007, eleven years after the crash.
+      note: Kalin's pick, from edit mode. Shows no people, so the shot of the neighbors is still open.
+      selected: true
 
 - id: 1996-05-18-x-prize
   date: 1996-05-18
@@ -2545,22 +2771,64 @@
   media:
     - ref: wanted:starter
       type: image
-      subject: other
+      subject: people
       wanted: The announcement under the Gateway Arch in St. Louis, Peter Diamandis, the trophy
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Ansari_X-Prize"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/2/23/Ansari_X-Prize_Check.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Ansari_X-Prize_Check.jpg
+      credit: Kbh3rd (Wikimedia Commons)
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: CC-Layout, Cc-by-sa-3.0-migrated, GFDL, GFDL-user"
+      width: 948
+      height: 572
+      caption: "The prize is finally paid: the $10 million check for SpaceShipOne's makers, with the trophy at left. Erik Lindbergh and Peter Diamandis are at either end of the row. 6 November 2004."
+      note: Claude's find, for a shot on Kalin's list (commons:Ansari X-Prize Check.jpg).
+      picked_by: claude
+      selected: true
     - ref: wanted:diamandis
       type: image
       subject: people
       wanted: Peter Diamandis, who thought it up
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Peter+Diamandis&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/6/65/XPRIZE_Chairman_%26_CEO_Dr._Peter_Diamandis_%288691213549%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:XPRIZE_Chairman_%26_CEO_Dr._Peter_Diamandis_(8691213549).jpg
+      credit: XPRIZE Foundation
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 4256
+      height: 2832
+      caption: Peter Diamandis, who thought up the prize, on stage in 2013.
+      note: Kalin's pick, from edit mode (commons:XPRIZE Chairman & CEO Dr. Peter Diamandis (8691213549).jpg).
+      hero: true
+      selected: true
     - ref: wanted:erik-lindbergh
       type: image
       subject: people
       wanted: Erik Lindbergh, Charles Lindbergh's grandson, who was on the stage
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Erik+Lindbergh&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Erik_Lindbergh.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Erik_Lindbergh.jpg
+      credit: Claude Gagnon
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 640
+      height: 480
+      caption: Erik Lindbergh with air cadets in Quebec in 2008, 80 years after his grandfather's visit.
+      note: Kalin's pick, from edit mode (commons:Erik Lindbergh.jpg).
+      selected: true
+    - ref: commons:Peter-Diamandis-Headshot.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/64/Peter-Diamandis-Headshot.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Peter-Diamandis-Headshot.jpg
+      credit: Brassfield
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 1346
+      height: 1797
+      caption: Peter Diamandis in 2011.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1996-06-04-ariane-5-flight-501
   date: 1996-06-04
@@ -2708,13 +2976,58 @@
       subject: people
       wanted: David McKay or Everett Gibson of Johnson Space Center, who made the announcement
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=David+McKay+NASA+meteorite&title=Special:MediaSearch&type=image ; Commons: https://commons.wikimedia.org/w/index.php?search=Everett+Gibson&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/c/c0/David_S_McKay1.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:David_S_McKay1.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 1228
+      height: 1536
+      caption: David McKay, who led the team that saw signs of life in the rock, about 2005.
+      note: Kalin's pick, from edit mode (commons:David S McKay1.jpg).
+      selected: true
     - ref: wanted:meteorite-hunters
       type: image
       subject: people
       wanted: Meteorite hunters on the ice in Antarctica, like Roberta Score, who picked this one up
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=ANSMET&title=Special:MediaSearch&type=image"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/9/92/Meteorite_Recovery_Antarctica.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Meteorite_Recovery_Antarctica.jpg
+      credit: Linda Martel, ANSMET
+      license: unknown
+      license_note: Commons says public domain as NASA's, from NASA's solar system site, but the picture is signed Linda Martel, ANSMET 01-02; check before the book
+      width: 768
+      height: 1024
+      caption: Meteorite hunters bag a find on the Antarctic ice, using tongs so nobody touches it. The 2001 to 2002 season.
+      note: Claude's find, for a shot on Kalin's list (commons:Meteorite Recovery Antarctica.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Everett Gibson01.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/1/15/Everett_Gibson01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Everett_Gibson01.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 512
+      height: 640
+      caption: Everett Gibson of Johnson Space Center, one of the three who began the search.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:ARC-1996-AC96-0345-1
+      type: image
+      subject: other
+      url: https://images-assets.nasa.gov/image/ARC-1996-AC96-0345-1/ARC-1996-AC96-0345-1~orig.jpg
+      source_page: https://images.nasa.gov/details/ARC-1996-AC96-0345-1
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3072
+      height: 2048
+      caption: Another side of ALH84001, with a ruler and a one-centimeter cube for scale.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1996-09-26-shannon-lucid
   date: 1996-09-26
@@ -2793,7 +3106,6 @@
       width: 3072
       height: 1980
       caption: Mir as Atlantis approached on 14 January 1997, six weeks before the fire. Jerry Linenger stayed aboard when the shuttle left.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:sts081-701-012
@@ -2827,7 +3139,83 @@
       subject: people
       wanted: The six aboard during the fire (Valery Korzun, Alexander Kaleri, Jerry Linenger, Vasily Tsibliev, Aleksandr Lazutkin, Reinhold Ewald), and an oxygen-generating canister like the one that burned
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Linenger%20Mir"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Gruppenbild_der_MIR_Besatzung_97_DLR.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gruppenbild_der_MIR_Besatzung_97_DLR.jpg
+      credit: DLR German Aerospace Center
+      license: CC-BY-2.0
+      license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
+      width: 804
+      height: 530
+      caption: "The six who fought the fire, in the weeks they shared Mir. Front: Aleksandr Kaleri, Jerry Linenger and Valery Korzun. Back: Vasily Tsibliev, Reinhold Ewald and Aleksandr Lazutkin. February 1997."
+      note: Claude's find, for a shot on Kalin's list (commons:Gruppenbild der MIR Besatzung 97 DLR.jpg).
+      picked_by: claude
+      selected: true
+    - ref: nasa:sts081-372-018
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts081-372-018/sts081-372-018~orig.jpg
+      source_page: https://images.nasa.gov/details/sts081-372-018
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2968
+      height: 1970
+      caption: Valery Korzun welcomes Jerry Linenger (right) aboard Mir in January 1997. Weeks later Linenger held on to Korzun while he fought the flames.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: nasa:s81e5101
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s81e5101/s81e5101~orig.jpg
+      source_page: https://images.nasa.gov/details/s81e5101
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: Jerry Linenger exercises aboard Atlantis on his way to Mir, 12 January 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-97PC856
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-97PC856/KSC-97PC856~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-97PC856
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2400
+      height: 1920
+      caption: "Home after four months: Jerry Linenger with his wife, Kathryn, and their son, John, 24 May 1997."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Waleri Grigorjewitsch Korsun.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Waleri_Grigorjewitsch_Korsun.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Waleri_Grigorjewitsch_Korsun.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 2664
+      height: 3360
+      caption: Valery Korzun, Mir's commander during the fire, before his next flight. November 2001.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Jerry Linenger.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Jerry_Linenger.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Jerry_Linenger.jpg
+      credit: NASA
+      license: public-domain
+      license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
+      width: 3040
+      height: 3800
+      caption: Jerry Linenger in April 1995, two years before the fire.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1997-04-21-celestis-founders-flight
   date: 1997-04-21
@@ -2952,7 +3340,56 @@
       subject: people
       wanted: Vasily Tsibliev, Aleksandr Lazutkin and Michael Foale, who sealed off Spektr while air hissed out, and the Progress M-34 cargo ship
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Foale%20Mir%201997"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts084-704-015/sts084-704-015~orig.jpg
+      source_page: https://images.nasa.gov/details/sts084-704-015
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5312
+      height: 5244
+      caption: Vasily Tsibliev, Aleksandr Lazutkin and Michael Foale (second, fourth and fifth in the front row) with Atlantis's crew, a month before the crash. May 1997.
+      note: Claude's find, for a shot on Kalin's list (nasa:sts084-704-015).
+      picked_by: claude
+      selected: true
+    - ref: nasa:s86e5358
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s86e5358/s86e5358~orig.jpg
+      source_page: https://images.nasa.gov/details/s86e5358
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2040
+      height: 3060
+      caption: Michael Foale on Mir's treadmill three months after the crash, his stay almost over. 30 September 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s97-06565
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s97-06565/s97-06565~orig.jpg
+      source_page: https://images.nasa.gov/details/s97-06565
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2217
+      height: 3000
+      caption: Michael Foale in his Russian spacesuit, 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s86e5299
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s86e5299/s86e5299~orig.jpg
+      source_page: https://images.nasa.gov/details/s86e5299
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: Michael Foale with fresh fruit that Atlantis's crew brought him, 27 September 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1997-07-04-mars-pathfinder
   date: 1997-07-04
@@ -3075,7 +3512,31 @@
       subject: people
       wanted: The Pathfinder team cheering at JPL on 4 July 1997, Donna Shirley and the rover team, and people lining up to see the pictures online (the website set traffic records)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Mars%20Pathfinder%20team%20JPL"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/a/af/Mars_Pathfinder_Rover_Team.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mars_Pathfinder_Rover_Team.jpg
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 6928
+      height: 5357
+      caption: The rover team at JPL with a model of Sojourner, December 1994, two years before launch.
+      note: Claude's find, for a shot on Kalin's list. Team shot (commons:Mars Pathfinder Rover Team.jpg).
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-96PC-1130
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-96PC-1130/KSC-96PC-1130~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-96PC-1130
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2000
+      caption: JPL technicians close up the lander's petals around Sojourner at Kennedy Space Center, fall 1996.
+      note: Claude's find, for a shot on Kalin's list. Team shot.
+      picked_by: claude
+      selected: true
 
 - id: 1997-10-15-cassini-launch
   date: 1997-10-15
@@ -3278,7 +3739,6 @@
       width: 4967
       height: 3508
       caption: SOHO and the Sun as it sees it, in an ESA illustration.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:PIA03149
@@ -3325,7 +3785,43 @@
       subject: people
       wanted: The team who found it again at Goddard, or technicians with SOHO before launch
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=SOHO%201995%20technicians ; NASA and ESA, The SOHO Recovery (not checked): https://soho.nascom.nasa.gov/operations/Recovery/"
-      selected: false
+      url: https://soho.nascom.nasa.gov/operations/Recovery/recovery_team.jpg
+      source_page: https://soho.nascom.nasa.gov/operations/Recovery/
+      credit: NASA
+      license: public-domain
+      license_note: From NASA's SOHO site, which names no photographer; taken at NASA Goddard
+      width: 1536
+      height: 1024
+      caption: The team that brought SOHO back, under a sign of thanks at NASA's Goddard center in Maryland, 1998.
+      note: Kalin's pick, from edit mode. His link was the small copy; this is the full one (nasa-web:soho-recovery-team).
+      hero: true
+      selected: true
+    - ref: nasa:KSC-95PC-1159
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-95PC-1159/KSC-95PC-1159~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-95PC-1159
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 1980
+      caption: Technicians lift SOHO out of its shipping crate at Kennedy Space Center, 1995.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:GSFC_20171208_Archive_e002115
+      type: image
+      subject: space
+      url: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002115/GSFC_20171208_Archive_e002115~orig.jpg
+      source_page: https://images.nasa.gov/details/GSFC_20171208_Archive_e002115
+      credit: NASA/GSFC/SOHO/ESA
+      license: public-domain
+      license_note: NASA media; the picture of the Sun is SOHO's (ESA and NASA), so check ESA's terms before the book
+      width: 2400
+      height: 1876
+      caption: "Why SOHO's watch matters: a storm leaves the Sun and strikes Earth's magnetic shield two to four days later. Illustration, not to scale."
+      note: Kalin's pick, from edit mode.
+      selected: true
 - id: 1998-10-29-john-glenn-sts95
   date: 1998-10-29
   title: John Glenn flies to space again, at 77
@@ -3382,7 +3878,6 @@
       width: 1520
       height: 2240
       caption: Discovery lifts off with John Glenn aboard, 36 years after his first flight, 29 October 1998.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:ksc-98pc-1587
@@ -3431,7 +3926,97 @@
       subject: people
       wanted: Glenn suiting up in 1998 beside a picture from 1962, Glenn at work in orbit as a test subject, and President Clinton watching from the roof of the Launch Control Center (the first sitting president at a shuttle launch)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=John%20Glenn%20STS-95"
-      selected: false
+      url: https://images-assets.nasa.gov/image/s98-06940/s98-06940~orig.jpg
+      source_page: https://images.nasa.gov/details/s98-06940
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1536
+      height: 1024
+      caption: John Glenn suits up for training in Houston, April 1998. He was 76.
+      note: Kalin's pick, from edit mode (nasa:s98-06940).
+      hero: true
+      selected: true
+    - ref: nasa:98_02045
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/98_02045/98_02045~orig.jpg
+      source_page: https://images.nasa.gov/details/98_02045
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1536
+      height: 1536
+      caption: John Glenn learns the shuttle's escape pole on 20 February 1998, 36 years to the day after his first flight.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s98-06948
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s98-06948/s98-06948~orig.jpg
+      source_page: https://images.nasa.gov/details/s98-06948
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1536
+      height: 1230
+      caption: John Glenn gets help with his helmet and suit before practicing an emergency escape, April 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-98pc1416
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1416/KSC-98pc1416~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1416
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1412
+      height: 2617
+      caption: "A last fit check: suit technician George Brittingham helps John Glenn at Kennedy Space Center, October 1998."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s95e5122
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s95e5122/s95e5122~orig.jpg
+      source_page: https://images.nasa.gov/details/s95e5122
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: "Halloween in orbit: two crewmates in John Glenn masks, 31 October 1998."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s95e5195
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s95e5195/s95e5195~orig.jpg
+      source_page: https://images.nasa.gov/details/s95e5195
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: John Glenn with a water dispenser aboard Discovery, 31 October 1998.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-98pc1462
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1462/KSC-98pc1462~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1462
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1784
+      height: 2617
+      caption: President Bill Clinton, Hillary Clinton, astronaut Robert Cabana and NASA's Daniel Goldin watch from the roof of the Launch Control Center. No sitting president had come to a shuttle launch before. 29 October 1998.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1998-11-20-zarya
   date: 1998-11-20
@@ -3537,6 +4122,45 @@
       wanted: The Proton rocket launching Zarya from Baikonur on 20 November 1998 (NASA's library doesn't seem to have it; Roscosmos and the news agencies do, which need permission)
       where: "Commons: https://commons.wikimedia.org/wiki/Category:Zarya ; NASA Images (public domain): https://images.nasa.gov/search?q=Zarya%20launch"
       selected: false
+    - ref: nasa:sts088-359-029
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts088-359-029/sts088-359-029~orig.jpg
+      source_page: https://images.nasa.gov/details/sts088-359-029
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3268
+      height: 2155
+      caption: James Newman, with Nancy Currie behind him, inside Zarya in December 1998, on the first visit by a crew.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s88e5086
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s88e5086/s88e5086~orig.jpg
+      source_page: https://images.nasa.gov/details/s88e5086
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: Sergei Krikalev pops up from behind Zarya's wall panels, where he and Nancy Currie replaced a faulty battery part. 11 December 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s120e006421
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s120e006421/s120e006421~orig.jpg
+      source_page: https://images.nasa.gov/details/s120e006421
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3032
+      height: 2064
+      caption: "Nine years on, Zarya is a pantry: Paolo Nespoli of Italy beside the food containers, 25 October 2007."
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1998-12-04-unity-sts88
   date: 1998-12-04
@@ -3634,7 +4258,108 @@
       subject: people
       wanted: Bob Cabana and Sergei Krikalev opening the hatch and floating into the station together on 10 December 1998, and the STS-88 spacewalkers (Jerry Ross, James Newman)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=STS-88%20Cabana%20Krikalev"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts088-332-010/sts088-332-010~orig.jpg
+      source_page: https://images.nasa.gov/details/sts088-332-010
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3280
+      height: 2155
+      caption: Sergei Krikalev and Robert Cabana plan their work at a hatch inside the new station, December 1998.
+      note: Claude's find, for a shot on Kalin's list (nasa:sts088-332-010).
+      picked_by: claude
+      selected: true
+    - ref: nasa:sts088-322-021
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts088-322-021/sts088-322-021~orig.jpg
+      source_page: https://images.nasa.gov/details/sts088-322-021
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3268
+      height: 2155
+      caption: Robert Cabana (left) and Sergei Krikalev at work in Unity, December 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:0500973
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/0500973/0500973~orig.jpg
+      source_page: https://images.nasa.gov/details/0500973
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3000
+      height: 2370
+      caption: "The crew: seated, Sergei Krikalev and Nancy Currie; behind them, Jerry Ross, Robert Cabana, Rick Sturckow and James Newman. 1998."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:s88e5170
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/s88e5170/s88e5170~orig.jpg
+      source_page: https://images.nasa.gov/details/s88e5170
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3060
+      height: 2040
+      caption: "The crew in orbit, from left: Rick Sturckow, Jerry Ross, James Newman, Nancy Currie, Robert Cabana and Sergei Krikalev. 15 December 1998."
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-97PC1784
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-97PC1784/KSC-97PC1784~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-97PC1784
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1536
+      height: 2304
+      caption: Rick Sturckow and Jerry Ross check the hardware with technicians a year before launch, December 1997.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-98pc1778
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1778/KSC-98pc1778~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1778
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1689
+      height: 2617
+      caption: Commander Robert Cabana gives a thumbs-up as he suits up, December 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-98pc1781
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1781/KSC-98pc1781~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1781
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1669
+      height: 2617
+      caption: Sergei Krikalev suits up with help from George Brittingham, December 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-98pc1782
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1782/KSC-98pc1782~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1782
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1659
+      height: 2617
+      caption: Jerry Ross in his launch suit, with astronaut Charles Precourt, December 1998.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1999-05-17-seti-at-home
   date: 1999-05-17
@@ -3733,7 +4458,30 @@
       subject: people
       wanted: Dan Werthimer or David Anderson, who started it at Berkeley
       where: "Commons: https://commons.wikimedia.org/w/index.php?search=Dan+Werthimer&title=Special:MediaSearch&type=image ; No free photo of Anderson turned up"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Dan_werthimer.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Dan_werthimer.jpg
+      credit: Lgm0001
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-self"
+      width: 241
+      height: 284
+      caption: Dan Werthimer, SETI@home's chief scientist, in 2009.
+      note: Kalin's pick, from edit mode (commons:Dan werthimer.jpg).
+      selected: true
+    - ref: commons:David P. Anderson head shot.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/a/a9/David_P._Anderson_head_shot.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:David_P._Anderson_head_shot.jpg
+      credit: Rare4 at English Wikipedia
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout, GFDL"
+      width: 1239
+      height: 1470
+      caption: David Anderson, who ran the project, in 2008.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1999-07-23-chandra-collins
   date: 1999-07-23
@@ -3800,7 +4548,6 @@
       width: 5240
       height: 5240
       caption: Chandra in Columbia's payload bay over Earth, just before it was tilted up for release on 23 July 1999, the first day of Eileen Collins's flight as commander.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:KSC-99pp0954
@@ -3847,7 +4594,123 @@
       subject: people
       wanted: Eileen Collins in the commander's seat on Columbia's flight deck, and the crew of five (with Michel Tognini of France)
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Eileen%20Collins%20STS-93"
-      selected: false
+      url: https://images-assets.nasa.gov/image/sts093-322-017/sts093-322-017~orig.jpg
+      source_page: https://images.nasa.gov/details/sts093-322-017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3268
+      height: 2155
+      caption: "The crew in orbit. Front: Eileen Collins and Michel Tognini of France. Back: Steven Hawley, Jeffrey Ashby and Catherine Coleman. July 1999."
+      note: Claude's find, for a shot on Kalin's list (nasa:sts093-322-017).
+      picked_by: claude
+      selected: true
+    - ref: nasa:KSC-99pp0946
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-99pp0946/KSC-99pp0946~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-99pp0946
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1520
+      height: 2617
+      caption: Eileen Collins waves as her suit is checked before the third launch try, the one that worked. July 1999.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: nasa:KSC-99pp0865
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-99pp0865/KSC-99pp0865~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-99pp0865
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1716
+      height: 2617
+      caption: Eileen Collins waves to her family near the launch pad, July 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-99pc0176
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-99pc0176/KSC-99pc0176~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-99pc0176
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1721
+      height: 2617
+      caption: Eileen Collins, the first woman to pilot a space shuttle and then the first to command one, 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-99pp0861
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/KSC-99pp0861/KSC-99pp0861~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-99pp0861
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1770
+      height: 2617
+      caption: The service tower rolls back from Columbia before the first launch try, July 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:KSC-99pp0627
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-99pp0627/KSC-99pp0627~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-99pp0627
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1752
+      height: 2617
+      caption: Catherine Coleman and Michel Tognini at the controls for testing Chandra, June 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:99e10019
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/99e10019/99e10019~orig.jpg
+      source_page: https://images.nasa.gov/details/99e10019
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1035
+      caption: Chandra begins to tilt out of Columbia's cargo bay, 23 July 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:99e10020
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/99e10020/99e10020~orig.jpg
+      source_page: https://images.nasa.gov/details/99e10020
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1920
+      height: 1035
+      caption: Chandra and its booster rocket drift away from Columbia, 23 July 1999.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:sts093-321-017
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/sts093-321-017/sts093-321-017~orig.jpg
+      source_page: https://images.nasa.gov/details/sts093-321-017
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3268
+      height: 2155
+      caption: Commander Eileen Collins floats in a free moment aboard Columbia, July 1999.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1999-07-31-shoemaker-ashes-moon
   date: 1999-07-31
@@ -3903,11 +4766,10 @@
       source_page: https://images.nasa.gov/details/KSC-98PC107
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Lockheed Martin only as the rocket's and spacecraft's builder"
+      license_note: NASA photo; the description names Lockheed Martin only as the rocket's and spacecraft's builder
       width: 2000
       height: 3000
       caption: Lunar Prospector's launch on an Athena II traces an arc below the Moon, 6 January 1998. Eighteen months later it crashed into a crater near the Moon's south pole with Gene Shoemaker's ashes aboard.
-      hero: true
       picked_by: claude
       selected: true
     - ref: nasa:KSC-97PC1759
@@ -3917,7 +4779,7 @@
       source_page: https://images.nasa.gov/details/KSC-97PC1759
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Lockheed Martin only as the spacecraft's builder"
+      license_note: NASA photo; the description names Lockheed Martin only as the spacecraft's builder
       width: 1536
       height: 2304
       caption: Technicians unpack Lunar Prospector, a small, cheap spacecraft built for NASA's Ames center, in Titusville, Florida, December 1997.
@@ -3955,7 +4817,45 @@
       subject: people
       wanted: Gene and Carolyn Shoemaker in the field, the small capsule of his ashes wrapped in a passage from Romeo and Juliet, and Carolyn Porco, who arranged it
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Eugene%20Shoemaker ; Commons: https://commons.wikimedia.org/wiki/Category:Eugene_Merle_Shoemaker"
-      selected: false
+      url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Gene_and_Carolyn_Shoemaker.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Gene_and_Carolyn_Shoemaker.jpg
+      credit: USGS
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-USGS"
+      width: 717
+      height: 933
+      caption: Gene and Carolyn Shoemaker with the telescope they hunted comets and asteroids with, at Palomar Observatory in California, 1994.
+      note: Claude's find, for a shot on Kalin's list. It doesn't show the capsule (commons:Gene and Carolyn Shoemaker.jpg).
+      picked_by: claude
+      selected: true
+    - ref: commons:Eugene Shoemaker.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/7/77/Eugene_Shoemaker.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Eugene_Shoemaker.jpg
+      credit: USGS
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-Interior-USGS, PD-USGov-USGS"
+      width: 1794
+      height: 2100
+      caption: Gene Shoemaker at his microscope.
+      note: Kalin's pick, from edit mode.
+      hero: true
+      selected: true
+    - ref: commons:Carolyn-porco-2016.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/30/Carolyn-porco-2016.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Carolyn-porco-2016.jpg
+      credit: Elliot Severn
+      license: CC-BY-SA-3.0
+      license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
+      width: 1231
+      height: 1420
+      caption: Carolyn Porco, who had the idea of sending her teacher's ashes, in 2016.
+      note: Claude's find, for a shot on Kalin's list.
+      picked_by: claude
+      selected: true
 
 - id: 1999-09-23-mars-climate-orbiter
   date: 1999-09-23
@@ -4019,7 +4919,7 @@
       source_page: https://images.nasa.gov/details/KSC-98pc1084
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Boeing only as the rocket's builder"
+      license_note: NASA photo; the description names Boeing only as the rocket's builder
       width: 1781
       height: 2617
       caption: Technicians check Mars Climate Orbiter on its workstand at Kennedy Space Center, September 1998.
@@ -4033,7 +4933,7 @@
       source_page: https://images.nasa.gov/details/KSC-98pc1352
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Boeing only as the rocket's builder"
+      license_note: NASA photo; the description names Boeing only as the rocket's builder
       width: 2617
       height: 1702
       caption: Mars Climate Orbiter (front) and its companion, Mars Polar Lander, shown to the press in October 1998. Both were lost at Mars within three months of each other in 1999.
@@ -4046,7 +4946,7 @@
       source_page: https://images.nasa.gov/details/KSC-98pc1816
       credit: NASA
       license: public-domain
-      license_note: "NASA photo; the description names Boeing only as the rocket's builder"
+      license_note: NASA photo; the description names Boeing only as the rocket's builder
       width: 1709
       height: 2617
       caption: The orbiter on top of its Delta II rocket at Cape Canaveral, uncovered for final work before its December 1998 launch.
@@ -4072,6 +4972,58 @@
       wanted: The JPL and Lockheed Martin navigation team, the press briefing after the loss, and the review board that traced it to pound-seconds and newton-seconds
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=Mars%20Climate%20Orbiter%20JPL"
       selected: false
+    - ref: nasa:KSC-98pc1083
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/KSC-98pc1083/KSC-98pc1083~orig.jpg
+      source_page: https://images.nasa.gov/details/KSC-98pc1083
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 2617
+      height: 1674
+      caption: Technicians lower Mars Climate Orbiter onto its workstand at Kennedy Space Center, September 1998.
+      note: Kalin's pick, from edit mode. Team shot.
+      selected: true
+    - ref: commons:Mars Climate Orbiter 2.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/1/19/Mars_Climate_Orbiter_2.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg
+      credit: NASA/JPL/Corby Waste
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-USGov-NASA"
+      width: 2200
+      height: 2000
+      caption: Mars Climate Orbiter as an artist pictured it at Mars.
+      note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: nasa:PIA13352
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA13352/PIA13352~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA13352
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 555
+      height: 582
+      caption: "The third try worked: two earlier versions of this climate instrument were lost, one with Mars Observer and one with this orbiter. This one reached Mars in 2006."
+      note: Kalin's pick, from edit mode. PDS's instrument description of the Mars Climate Sounder has the history.
+      selected: true
+    - ref: nasa:PIA17263
+      type: image
+      subject: craft
+      url: https://images-assets.nasa.gov/image/PIA17263/PIA17263~orig.jpg
+      source_page: https://images.nasa.gov/details/PIA17263
+      credit: NASA/JPL-Caltech
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 1883
+      height: 2437
+      caption: That third climate instrument at work, taking Mars's temperature from Mars Reconnaissance Orbiter. Illustration, 2013.
+      note: Kalin's pick, from edit mode.
+      selected: true
 
 - id: 1999-11-20-shenzhou-1
   date: 1999-11-20

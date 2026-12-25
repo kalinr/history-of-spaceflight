@@ -1,0 +1,479 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-25T05:53:47.614Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/2000-02-11-srtm/",
+ "edits": [
+  {
+   "key": "1995-03-22-polyakov-437-days|find|",
+   "ev": "1995-03-22-polyakov-437-days",
+   "event": "Valeri Polyakov lands after 437 days in space, the longest single spaceflight ever",
+   "page": "1995-03-22-polyakov-437-days/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/s95-22116"
+   ],
+   "at": "2026-12-25T02:45:24.159Z"
+  },
+  {
+   "key": "1995-06-29-shuttle-mir-docking|find|",
+   "ev": "1995-06-29-shuttle-mir-docking",
+   "event": "Atlantis docks with Mir, and an American and a Russian shake hands in a hatchway again",
+   "page": "1995-06-29-shuttle-mir-docking/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/S94-47050",
+    "https://images.nasa.gov/details/sts071-122-013",
+    "https://images.nasa.gov/details/sts071-s-075",
+    "https://images.nasa.gov/details/sts071-741-057"
+   ],
+   "at": "2026-12-25T02:47:04.279Z"
+  },
+  {
+   "key": "1995-10-06-51-pegasi-b|find|wanted:mayor-queloz",
+   "ev": "1995-10-06-51-pegasi-b",
+   "event": "Astronomers announce the first planet found orbiting a star like the Sun",
+   "page": "1995-10-06-51-pegasi-b/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mayor-queloz",
+   "was": "Michel Mayor and Didier Queloz, in 1995 or at their 2019 Nobel Prize",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Didier_Queloz_and_Michel_Mayor_at_La_Silla_(6812451755).jpg",
+    "https://commons.wikimedia.org/wiki/Category:51_Pegasi_b#/media/File:First_exo_39x27_CMYK-1.jpg"
+   ],
+   "at": "2026-12-25T02:59:54.724Z"
+  },
+  {
+   "key": "1995-10-06-51-pegasi-b|find|wanted:51peg-observatory",
+   "ev": "1995-10-06-51-pegasi-b",
+   "event": "Astronomers announce the first planet found orbiting a star like the Sun",
+   "page": "1995-10-06-51-pegasi-b/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:51peg-observatory",
+   "was": "The 1.93-meter telescope at Haute-Provence Observatory and its ELODIE spectrograph, where the planet was found, and ESO's artist's impression of 51 Pegasi b (CC BY 4.0)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:T193_in_observations.jpg"
+   ],
+   "at": "2026-12-25T03:10:09.858Z"
+  },
+  {
+   "key": "1995-12-07-galileo-jupiter|find|wanted:galileo-arrival-teams",
+   "ev": "1995-12-07-galileo-jupiter",
+   "event": "Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna",
+   "page": "1995-12-07-galileo-jupiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:galileo-arrival-teams",
+   "was": "The JPL and Ames teams on 7 December 1995 as the probe's signal came in, and the probe being prepared before launch",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1979-AC79-0892",
+    "https://images.nasa.gov/details/ARC-1981-AC81-0483-1"
+   ],
+   "at": "2026-12-25T03:15:03.220Z"
+  },
+  {
+   "key": "1995-12-07-galileo-jupiter|find|",
+   "ev": "1995-12-07-galileo-jupiter",
+   "event": "Galileo arrives at Jupiter and drops a probe into its clouds, despite a jammed antenna",
+   "page": "1995-12-07-galileo-jupiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/s34-s-025",
+    "https://images.nasa.gov/details/S89-42941",
+    "https://images.nasa.gov/details/PIA14414"
+   ],
+   "at": "2026-12-25T03:17:00.755Z"
+  },
+  {
+   "key": "1996-01-15-hubble-deep-field|find|wanted:hdf-williams-sky",
+   "ev": "1996-01-15-hubble-deep-field",
+   "event": "Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies",
+   "page": "1996-01-15-hubble-deep-field/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:hdf-williams-sky",
+   "was": "Robert Williams, who spent his director's time on the gamble, and the STScI team who planned the 342 exposures; a picture showing where the field sits in the sky near the Big Dipper. NASA's June 2026 \"Beyond the Deep Field\" event at headquarters has photos of Hubble veterans (Dave Leckrone, Lennard Fisk)",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Improvement_in_Hubble_images_after_SMM1.jpg"
+   ],
+   "at": "2026-12-25T03:26:26.595Z"
+  },
+  {
+   "key": "1996-02-15-xichang-long-march-crash|find|wanted:xichang-people",
+   "ev": "1996-02-15-xichang-long-march-crash",
+   "event": "A Chinese rocket veers off course and crashes into a village seconds after launch",
+   "page": "1996-02-15-xichang-long-march-crash/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:xichang-people",
+   "was": "People who live near the Xichang launch center. China released no pictures of the victims",
+   "links": [
+    "https://live.staticflickr.com/6045/6305063372_89bbdfa36e_m.jpg"
+   ],
+   "at": "2026-12-25T03:28:00.816Z"
+  },
+  {
+   "key": "1996-05-18-x-prize|find|wanted:diamandis",
+   "ev": "1996-05-18-x-prize",
+   "event": "A $10 million prize is offered for the first private spaceship",
+   "page": "1996-05-18-x-prize/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:diamandis",
+   "was": "Peter Diamandis, who thought it up",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Peter-Diamandis-Headshot.jpg",
+    "https://commons.wikimedia.org/wiki/File:XPRIZE_Chairman_%26_CEO_Dr._Peter_Diamandis_(8691213549).jpg"
+   ],
+   "at": "2026-12-25T03:30:02.263Z"
+  },
+  {
+   "key": "1996-05-18-x-prize|find|wanted:erik-lindbergh",
+   "ev": "1996-05-18-x-prize",
+   "event": "A $10 million prize is offered for the first private spaceship",
+   "page": "1996-05-18-x-prize/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:erik-lindbergh",
+   "was": "Erik Lindbergh, Charles Lindbergh's grandson, who was on the stage",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Erik_Lindbergh.jpg"
+   ],
+   "at": "2026-12-25T03:30:18.584Z"
+  },
+  {
+   "key": "1996-08-07-alh84001|find|wanted:mckay-gibson",
+   "ev": "1996-08-07-alh84001",
+   "event": "NASA scientists announce possible signs of ancient life in a meteorite from Mars",
+   "page": "1996-08-07-alh84001/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mckay-gibson",
+   "was": "David McKay or Everett Gibson of Johnson Space Center, who made the announcement",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:David_S_McKay1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Everett_Gibson01.jpg"
+   ],
+   "at": "2026-12-25T03:32:57.616Z"
+  },
+  {
+   "key": "1996-08-07-alh84001|find|",
+   "ev": "1996-08-07-alh84001",
+   "event": "NASA scientists announce possible signs of ancient life in a meteorite from Mars",
+   "page": "1996-08-07-alh84001/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/ARC-1996-AC96-0345-1"
+   ],
+   "at": "2026-12-25T03:33:59.732Z"
+  },
+  {
+   "key": "1997-02-24-mir-fire|find|wanted:mir-fire-crew",
+   "ev": "1997-02-24-mir-fire",
+   "event": "Fire breaks out aboard Mir",
+   "page": "1997-02-24-mir-fire/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mir-fire-crew",
+   "was": "The six aboard during the fire (Valery Korzun, Alexander Kaleri, Jerry Linenger, Vasily Tsibliev, Aleksandr Lazutkin, Reinhold Ewald), and an oxygen-generating canister like the one that burned",
+   "links": [
+    "https://images.nasa.gov/details/KSC-97PC856",
+    "https://images.nasa.gov/details/s81e5101",
+    "https://images.nasa.gov/details/sts081-372-018"
+   ],
+   "at": "2026-12-25T03:39:21.468Z"
+  },
+  {
+   "key": "1997-02-24-mir-fire|find|",
+   "ev": "1997-02-24-mir-fire",
+   "event": "Fire breaks out aboard Mir",
+   "page": "1997-02-24-mir-fire/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/s86e5358",
+    "https://commons.wikimedia.org/wiki/File:Waleri_Grigorjewitsch_Korsun.jpg",
+    "https://commons.wikimedia.org/wiki/File:Jerry_Linenger.jpg"
+   ],
+   "at": "2026-12-25T03:40:34.562Z"
+  },
+  {
+   "key": "1997-06-25-mir-collision|find|wanted:mir-collision-crew",
+   "ev": "1997-06-25-mir-collision",
+   "event": "A cargo ship crashes into Mir, punching a hole in the station",
+   "page": "1997-06-25-mir-collision/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mir-collision-crew",
+   "was": "Vasily Tsibliev, Aleksandr Lazutkin and Michael Foale, who sealed off Spektr while air hissed out, and the Progress M-34 cargo ship",
+   "links": [
+    "https://images.nasa.gov/details/s86e5358",
+    "https://images.nasa.gov/details/s97-06565"
+   ],
+   "at": "2026-12-25T04:06:12.887Z"
+  },
+  {
+   "key": "1997-06-25-mir-collision|find|",
+   "ev": "1997-06-25-mir-collision",
+   "event": "A cargo ship crashes into Mir, punching a hole in the station",
+   "page": "1997-06-25-mir-collision/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/s86e5299"
+   ],
+   "at": "2026-12-25T04:06:47.803Z"
+  },
+  {
+   "key": "1997-07-04-mars-pathfinder|find|wanted:pathfinder-team",
+   "ev": "1997-07-04-mars-pathfinder",
+   "event": "Mars Pathfinder bounces onto Mars on airbags and sends out the first rover",
+   "page": "1997-07-04-mars-pathfinder/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:pathfinder-team",
+   "was": "The Pathfinder team cheering at JPL on 4 July 1997, Donna Shirley and the rover team, and people lining up to see the pictures online (the website set traffic records)",
+   "links": [
+    "https://images.nasa.gov/details/PIA26596"
+   ],
+   "at": "2026-12-25T04:15:48.051Z"
+  },
+  {
+   "key": "1998-06-25-soho-lost-and-found|find|wanted:soho-people",
+   "ev": "1998-06-25-soho-lost-and-found",
+   "event": "The Sun-watching SOHO spacecraft goes silent, and is found again by radar a month later",
+   "page": "1998-06-25-soho-lost-and-found/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:soho-people",
+   "was": "The team who found it again at Goddard, or technicians with SOHO before launch",
+   "links": [
+    "https://images.nasa.gov/details/KSC-95PC-1159",
+    "https://soho.nascom.nasa.gov/operations/Recovery/recovery_team_small.jpg"
+   ],
+   "at": "2026-12-25T04:17:17.537Z"
+  },
+  {
+   "key": "1998-06-25-soho-lost-and-found|find|",
+   "ev": "1998-06-25-soho-lost-and-found",
+   "event": "The Sun-watching SOHO spacecraft goes silent, and is found again by radar a month later",
+   "page": "1998-06-25-soho-lost-and-found/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/KSC-95PC-1159",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e002115"
+   ],
+   "at": "2026-12-25T04:17:47.069Z"
+  },
+  {
+   "key": "1998-10-29-john-glenn-sts95|find|wanted:glenn-1962-1998",
+   "ev": "1998-10-29-john-glenn-sts95",
+   "event": "John Glenn flies to space again, at 77",
+   "page": "1998-10-29-john-glenn-sts95/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:glenn-1962-1998",
+   "was": "Glenn suiting up in 1998 beside a picture from 1962, Glenn at work in orbit as a test subject, and President Clinton watching from the roof of the Launch Control Center (the first sitting president at a shuttle launch)",
+   "links": [
+    "https://images.nasa.gov/details/s98-06940",
+    "https://images.nasa.gov/details/98_02045",
+    "https://images.nasa.gov/details/s98-06948"
+   ],
+   "at": "2026-12-25T04:22:09.363Z"
+  },
+  {
+   "key": "1998-10-29-john-glenn-sts95|find|",
+   "ev": "1998-10-29-john-glenn-sts95",
+   "event": "John Glenn flies to space again, at 77",
+   "page": "1998-10-29-john-glenn-sts95/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/KSC-98pc1416",
+    "https://images.nasa.gov/details/s95e5122"
+   ],
+   "at": "2026-12-25T04:23:01.319Z"
+  },
+  {
+   "key": "1998-11-20-zarya|find|",
+   "ev": "1998-11-20-zarya",
+   "event": "Zarya, the first piece of the International Space Station, launches from Kazakhstan",
+   "page": "1998-11-20-zarya/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/sts088-359-029",
+    "https://images.nasa.gov/details/s88e5086",
+    "https://images.nasa.gov/details/s120e006421"
+   ],
+   "at": "2026-12-25T04:26:44.149Z"
+  },
+  {
+   "key": "1998-12-04-unity-sts88|find|wanted:unity-hatch-opening",
+   "ev": "1998-12-04-unity-sts88",
+   "event": "Endeavour carries up the American module Unity and joins it to Zarya",
+   "page": "1998-12-04-unity-sts88/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:unity-hatch-opening",
+   "was": "Bob Cabana and Sergei Krikalev opening the hatch and floating into the station together on 10 December 1998, and the STS-88 spacewalkers (Jerry Ross, James Newman)",
+   "links": [
+    "https://images.nasa.gov/details/0500973",
+    "https://images.nasa.gov/details/s88e5170"
+   ],
+   "at": "2026-12-25T04:27:28.424Z"
+  },
+  {
+   "key": "1998-12-04-unity-sts88|find|",
+   "ev": "1998-12-04-unity-sts88",
+   "event": "Endeavour carries up the American module Unity and joins it to Zarya",
+   "page": "1998-12-04-unity-sts88/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/sts088-322-021",
+    "https://images.nasa.gov/details/KSC-97PC1784",
+    "https://images.nasa.gov/details/KSC-98pc1782",
+    "https://images.nasa.gov/details/KSC-98pc1778",
+    "https://images.nasa.gov/details/KSC-98pc1781"
+   ],
+   "at": "2026-12-25T04:37:14.647Z"
+  },
+  {
+   "key": "1999-05-17-seti-at-home|find|wanted:werthimer",
+   "ev": "1999-05-17-seti-at-home",
+   "event": "SETI@home turns millions of home computers into a search for alien signals",
+   "page": "1999-05-17-seti-at-home/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:werthimer",
+   "was": "Dan Werthimer or David Anderson, who started it at Berkeley",
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Dan_werthimer.jpg"
+   ],
+   "at": "2026-12-25T04:38:47.205Z"
+  },
+  {
+   "key": "1999-07-23-chandra-collins|find|wanted:collins-commander",
+   "ev": "1999-07-23-chandra-collins",
+   "event": "Eileen Collins becomes the first woman to command a space shuttle, launching the Chandra X-ray Observatory",
+   "page": "1999-07-23-chandra-collins/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:collins-commander",
+   "was": "Eileen Collins in the commander's seat on Columbia's flight deck, and the crew of five (with Michel Tognini of France)",
+   "links": [
+    "https://images.nasa.gov/details/KSC-99pp0946",
+    "https://images.nasa.gov/details/KSC-99pp0865",
+    "https://images.nasa.gov/details/KSC-99pp0861"
+   ],
+   "at": "2026-12-25T04:45:57.796Z"
+  },
+  {
+   "key": "1999-07-23-chandra-collins|find|",
+   "ev": "1999-07-23-chandra-collins",
+   "event": "Eileen Collins becomes the first woman to command a space shuttle, launching the Chandra X-ray Observatory",
+   "page": "1999-07-23-chandra-collins/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/KSC-99pc0176",
+    "https://images.nasa.gov/details/KSC-99pp0627",
+    "https://images.nasa.gov/details/99e10019",
+    "https://images.nasa.gov/details/99e10020"
+   ],
+   "at": "2026-12-25T04:47:24.423Z"
+  },
+  {
+   "key": "1999-07-31-shoemaker-ashes-moon|find|wanted:shoemaker-capsule",
+   "ev": "1999-07-31-shoemaker-ashes-moon",
+   "event": "Lunar Prospector crashes into the Moon carrying the ashes of Gene Shoemaker",
+   "page": "1999-07-31-shoemaker-ashes-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:shoemaker-capsule",
+   "was": "Gene and Carolyn Shoemaker in the field, the small capsule of his ashes wrapped in a passage from Romeo and Juliet, and Carolyn Porco, who arranged it",
+   "links": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Eugene_Shoemaker.jpg/500px-Eugene_Shoemaker.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail"
+   ],
+   "at": "2026-12-25T04:48:43.469Z"
+  },
+  {
+   "key": "1999-07-31-shoemaker-ashes-moon|find|",
+   "ev": "1999-07-31-shoemaker-ashes-moon",
+   "event": "Lunar Prospector crashes into the Moon carrying the ashes of Gene Shoemaker",
+   "page": "1999-07-31-shoemaker-ashes-moon/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/KSC-20170628-PH_KLS01_0090",
+    "https://images.nasa.gov/details/KSC-20170628-PH_KLS01_0061"
+   ],
+   "at": "2026-12-25T04:49:41.791Z"
+  },
+  {
+   "key": "1999-09-23-mars-climate-orbiter|find|wanted:mco-team",
+   "ev": "1999-09-23-mars-climate-orbiter",
+   "event": "Mars Climate Orbiter is lost because one team used pounds and another used newtons",
+   "page": "1999-09-23-mars-climate-orbiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:mco-team",
+   "was": "The JPL and Lockheed Martin navigation team, the press briefing after the loss, and the review board that traced it to pound-seconds and newton-seconds",
+   "links": [
+    "https://images.nasa.gov/details/NHQ202102170026"
+   ],
+   "at": "2026-12-25T04:54:02.926Z"
+  },
+  {
+   "key": "1999-09-23-mars-climate-orbiter|find|",
+   "ev": "1999-09-23-mars-climate-orbiter",
+   "event": "Mars Climate Orbiter is lost because one team used pounds and another used newtons",
+   "page": "1999-09-23-mars-climate-orbiter/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/PIA13352",
+    "https://images.nasa.gov/details/PIA17263",
+    "https://images.nasa.gov/details/KSC-98pc1083",
+    "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg"
+   ],
+   "at": "2026-12-25T04:58:11.926Z"
+  },
+  {
+   "key": "2000-02-11-srtm|find|wanted:srtm-crew",
+   "ev": "2000-02-11-srtm",
+   "event": "In eleven days, Endeavour maps the height of nearly all the land on Earth",
+   "page": "2000-02-11-srtm/",
+   "f": "find",
+   "label": "Pictures found",
+   "ref": "wanted:srtm-crew",
+   "was": "The crew of six at work in shifts, with Gerhard Thiele of Germany and Mamoru Mohri of Japan",
+   "links": [
+    "https://images.nasa.gov/details/0400060",
+    "https://images.nasa.gov/details/0400061",
+    "https://images.nasa.gov/details/S99-09457"
+   ],
+   "at": "2026-12-25T05:00:24.044Z"
+  },
+  {
+   "key": "2000-02-11-srtm|find|",
+   "ev": "2000-02-11-srtm",
+   "event": "In eleven days, Endeavour maps the height of nearly all the land on Earth",
+   "page": "2000-02-11-srtm/",
+   "f": "find",
+   "label": "Pictures found",
+   "links": [
+    "https://images.nasa.gov/details/KSC00pp0219"
+   ],
+   "at": "2026-12-25T05:53:37.927Z"
+  }
+ ]
+}

@@ -585,6 +585,19 @@
       wanted: Swati Mohan calling out the landing and the JPL team at touchdown, Allen Chen among them
       where: "NASA Images (public domain): https://images.nasa.gov/search?q=NASA%20Perseverance%20Rover%20Lands"
       selected: false
+    - ref: nasa:NHQ202102170026
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/NHQ202102170026/NHQ202102170026~orig.jpg
+      source_page: https://images.nasa.gov/details/NHQ202102170026
+      credit: NASA/Bill Ingalls
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 5818
+      height: 4315
+      caption: JPL's Bobby Braun shows a model of the container meant to carry Mars samples home, the day before landing. 17 February 2021.
+      note: Kalin's pick, from edit mode. He linked it for Mars Climate Orbiter's team; it's from this landing's briefings.
+      selected: true
 
 - id: 2021-04-19-ingenuity-first-flight
   date: 2021-04-19
