@@ -886,3 +886,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-25: Book pages, fifth batch
 
 > sure, keep going. just let me know if the chat gets too big and I should move to a new one
+
+## 2026-12-25: Book pages, sixth batch
+
+> Continue the book layouts from page 114. Start with book/README.md in the repo.

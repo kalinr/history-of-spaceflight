@@ -50,7 +50,7 @@ def curly(s):
     s = re.sub(r"(^|[\s(\[—])'", r"\1‘", s).replace("'", "’")
     s = re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
     # Keep "3 June" and "Apollo 1" on one line
-    s = re.sub(r"V-2\b|Spacelab-J|Chandrayaan-\d|empty-looking", r'<span style="white-space:nowrap">\g<0></span>', s)
+    s = re.sub(r"V-2\b|Spacelab-J|Chandrayaan-\d|empty-looking|Tianwen-\d|T-shaped|15-story|star-forming", r'<span style="white-space:nowrap">\g<0></span>', s)
     s = re.sub(rf"\b(\d{{1,2}}) (?={MONTH})", "\\1\u00a0", s)
     return re.sub(r"\b(Apollo|Gemini|Luna|Mariner|Sputnik|Voskhod|Vostok|Soyuz|Pioneer|Telstar|Orbiter) (?=\d)", "\\1\u00a0", s)
 
