@@ -930,3 +930,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > awesome. Next, i think the book builder page should be on the main book page, since currently the main book page doesn't do much other than point to the builder
 > awesome. next can we make the "read the book" button at the top open in a new tab. lets remove the other "download as a file" button on the prompt on the right. [...] the 'save as PDF' button is effectively just a print button. should we rename it or something like "print/save to pdf" or something? [...] the other thing I'm thinking about is the developer note and sample prompt at the bottom. I like the way that's done, but it's buried [...] maybe just a link to the bottom of the page that says "developer?" or "advanced customization" or something like that?
 > in the top menu, can you rename "Downloads" to "Data Downloads" and "The book" to "Picture Book"
+
+## 2026-12-26: The home page's chart and fade
+
+> lets upgrade the homepage timeline visually just a tiny bit. what do you think about moving the timeline bar chart up like 20 or 100 pixels so that about half of the taller bars overlap the earth image. then also, I feel like the color change from black to blue is a little sharp. lets see what it looks like if that transitions a little more smoothly

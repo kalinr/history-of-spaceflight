@@ -48,18 +48,19 @@
   --sans: "Jost", "Futura", "Century Gothic", "Avenir Next", system-ui, sans-serif;
   --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
   --wrap: 1240px;
+  --dusk: 0px;            /* how far the home page takes to go from black to the reading ground; dark mode only (black to cream would be a gray smear) */
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme=light]) {
     color-scheme: dark;
     --limb: #17358a; --limb-deep: #112a70; --blue: #8fa9f5; --dust: #0e1424; --panel: #151d31;
-    --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d;
+    --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: 320px;
   }
 }
 :root[data-theme=dark] {
   color-scheme: dark;
   --limb: #17358a; --limb-deep: #112a70; --blue: #8fa9f5; --dust: #0e1424; --panel: #151d31;
-  --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d;
+  --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: 320px;
 }
 
 /* ------------------------------------------------------------ base */
@@ -206,10 +207,12 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
   .cover-pic .frame { position: absolute; inset: -60px 0 0 auto; width: var(--pic); }
   .cover-pic img { width: 100%; height: 100%; object-position: 50% 80%;
     -webkit-mask: linear-gradient(90deg, transparent 2%, #000 46%); mask: linear-gradient(90deg, transparent 2%, #000 46%); }
-  .cover-pic .frame::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(transparent, rgba(0,0,0,.82)); }   /* so the caption reads over the Moon */
-  .cover-pic figcaption { position: absolute; z-index: 1; bottom: 14px; margin: 0; max-width: 34ch;
+  .cover-pic .frame::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(transparent, rgba(0,0,0,.42) 72%, rgba(0,0,0,.62) 86%, #000); }   /* so the caption reads over the Moon, and the picture has no hard edge behind the bars */
+  .cover-pic figcaption { position: absolute; z-index: 1; bottom: calc(var(--lift) + 8px); margin: 0; max-width: 60ch;
     right: max(clamp(16px, 4vw, 40px), calc((100% - var(--wrap)) / 2 + 40px)); text-align: right; color: #fff; text-shadow: 0 0 8px #000, 0 0 3px #000, 0 0 2px #000; }
   .cover-pic .credit, .cover-pic .credit a { color: #fff; }
+  /* the chart stands in the picture: its tallest bars (72px) reach halfway up into it (Kalin, 2026-12-26) */
+  .home { --lift: 48px; }
   .home .masthead { background: none; }
   body.home { background: linear-gradient(var(--space) 0 400px, var(--dust) 0); }
 }
@@ -218,7 +221,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
    events, standing over the decade's name. The names stick to the top while you scroll the
    timeline: the negative top lets just the chart (--chart, and the line under it) slide out of view. */
 .decades { --chart: 84px; position: sticky; top: calc(-1px - var(--chart)); z-index: 5; background: var(--space); }
-.decades:has(.bars a:focus-visible) { top: 0; }   /* tabbing through the years: keep them in view */
+@media (min-width: 900px) { .decades { margin-top: calc(-1 * var(--lift)); background: linear-gradient(transparent var(--lift), var(--space) 0); } }
+.decades:has(.bars a:focus-visible) { top: 0; background: var(--space); }   /* tabbing through the years: keep them in view */
 .decades ol { list-style: none; margin-block: 0; }
 .decades > ol { display: flex; }
 .decades > ol > li { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column-reverse; }
@@ -248,6 +252,11 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .timeline { padding-top: 8px; }
 .decade h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: var(--blue); padding: 56px 0 12px; }
 .home .timeline { padding-top: 0; }
+/* dark mode: the black under the chart eases into the navy ground (Kalin, 2026-12-26) */
+.decades + .wrap { position: relative; isolation: isolate; }
+.decades + .wrap::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw) auto; height: var(--dusk);
+  background: linear-gradient(var(--space), color-mix(in srgb, var(--dust) 16%, var(--space)) 25%, color-mix(in srgb, var(--dust) 50%, var(--space)) 50%,
+    color-mix(in srgb, var(--dust) 84%, var(--space)) 75%, var(--dust)); }
 .home .decade:first-child h2 { padding: 40px 0 4px; }   /* the prologue sits closer to the bar (Kalin, 2026-12-22) */
 .decade .span { margin: -4px 0 8px; color: var(--muted); max-width: 60ch; }
 
