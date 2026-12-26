@@ -900,3 +900,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > yeah, those quotes look great for now. we may come back to them later.
 > sure, lets see what you have in mind for the final page quote
 > what's next? filling out the index and credits pages at the end and figuring out a back cover?
+
+## 2026-12-25: Book, the cover
+
+> yeah, lets cut the what happened next page
+> 1 yeah that sounds good [Earthrise and the logo in front, title and rocket on the spine, a grid of faces and a short text on the back]
+> 2 sure lets start with hardcover

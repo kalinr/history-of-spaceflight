@@ -51,7 +51,15 @@ opening:
     - The words in this book, apart from the quotes, are in the public domain. Copy them, change them, use them for anything. The pictures have their own terms, listed at the back.
     - A project by Kalin Ringkvist, researched, written and built with Claude, an AI made by Anthropic.
     - kalinflash.com/spaceflight
-back: 7         # picture credits (144-145), index (146-147), a last picture (148-149), a page to write on (150)
+back: 7         # picture credits (144-145), index (146-147), a last picture (148-149), a blank page (150)
+
+# The cover (book/cover.py): Earthrise in front, people watching Artemis II leave on the back.
+cover:
+  blurb:
+    - In 1865 a novelist imagined it. A century later, people walked on the Moon.
+    - This is how it happened, and what may come next, told through the people who went, the people who sent them, and the ones who never came home.
+  author: Kalin Ringkvist
+  site: kalinflash.com/spaceflight
 
 # The words at the end of the book. The credits and the index make themselves from what's on the pages
 # (book/pages_144_150.py); the index's entries are in data/book-index.yaml.
@@ -68,7 +76,7 @@ closing:
     Pictures are in the public domain unless a license is given. Many are cropped to fit their page, and a few are
     cut out or tinted. Each story's page on kalinflash.com/spaceflight links to the originals. The Creative
     Commons (CC) licenses are at creativecommons.org/licenses, and India's (GODL) is at data.gov.in.
-  next: What happened next
+  cover_credit: "Front: NASA/Bill Anders; back: NASA/Keegan Barber"
   # Credits that read better in print than as they are in the event data.
   tidy:
     "François Pannemaker, graveur ; Henri de Montaut, dessinateur": Henri de Montaut, engraved by François Pannemaker

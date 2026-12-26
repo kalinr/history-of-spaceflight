@@ -28,4 +28,6 @@ Every event page (9 to 143) is drafted since 2026-12-25; these are the steps for
 - Page 131 paints ISRO's logo out of the sky (`no_logo`), because India's open license doesn't cover logos.
 - The opening pages (1 to 8, `pages_001_008.py`) take their quotes and notes from `data/book.yaml`, `opening`, because they aren't about one event. Their quotes shouldn't repeat any that an event page uses.
 - The end (144 to 150, `pages_144_150.py`): the credits and index are made on each build from what's on the pages. Words are in `data/book.yaml`, `closing`; index entries in `data/book-index.yaml`. The build stops if an index entry is on no page, if a picture's license doesn't allow selling, or if a Creative Commons picture has no line in `closing`, `pictures`.
-- Still to do: a cover, a print file of single pages with bleed.
+- The cover: `python3 book/cover.py`, a KDP hardcover sheet (sizes and NASA's rules for covers are in the file). It needs the two full-size pictures in `media/originals` (NASA's library: as08-14-2383 and NHQ202604010110). Amazon prints the barcode in the box at the lower right of the back.
+- Cost, checked 2026-12-25 on KDP's help pages: $5.65 + 150 x $0.08 = $17.65 to print one in the US. The lowest list price allowed is that divided by the 60% royalty rate, about $29.42, where nothing is earned.
+- Still to do: a print file of single pages with bleed.

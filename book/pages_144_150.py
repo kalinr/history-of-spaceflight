@@ -1,4 +1,4 @@
-"""Pages 144 to 150, after the last event: picture credits, index, a closing picture and a page to write on.
+"""Pages 144 to 150, after the last event: picture credits, index, a closing picture and a blank page.
 The credits and the index are made from the pages before them, so this file draws last."""
 import html, re, sys
 
@@ -75,7 +75,7 @@ def credits():
     for where, found in sorted(lines.items()):
         text = curly("; ".join(found)).replace("/", "/\u200b")
         made.append(f"<p><b>{pages(where)}</b> {text[0].upper() + text[1:]}</p>")
-    return "".join(made)
+    return f"<p><b>Cover</b> {WORDS['cover_credit']}</p>" + "".join(made)
 
 
 # ---------------------------------------------------------------- index
@@ -165,12 +165,8 @@ def p148():
 
 
 def p150():
-    # The right half is the inside of the back cover
-    a = fill(R, 0, R, 11, "#d9d9d6") + box(.6, .9, 6, WORDS["next"], "h big")
-    for k in range(12):
-        y = 2.35 + .68 * k
-        a += fill(.6, y, 1.15, .008, "#141821") + fill(2.0, y, 5.65, .008, "#141821")
-    return a + build.folio(150, "")
+    # The last page is blank (the count has to be even). The right half is the inside of the back cover.
+    return fill(R, 0, R, 11, "#d9d9d6")
 
 
 SPREADS = [(144, "", p144), (146, "", p146), (148, "", p148), (150, "", p150)]
