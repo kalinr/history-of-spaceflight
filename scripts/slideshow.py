@@ -16,7 +16,7 @@ from selection import load_outputs
 from teachers import event_sets, grouped
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT = {"set": "book", "count": 24}
+DEFAULT = {"set": "book", "count": 0}      # 0 is all of them (Kalin, 2026-12-26)
 
 
 def build(site):

@@ -53,7 +53,7 @@
         <label>How many
           <select name="count">
             {% for n in [8, 12, 16, 20, 24, 40, 60] %}<option value="{{ n }}"{% if n == default.count %} selected{% endif %}>Up to {{ n }}</option>{% endfor %}
-            <option value="0">All of them</option>
+            <option value="0"{% if not default.count %} selected{% endif %}>All of them</option>
           </select>
         </label>
         <label>Pictures of each

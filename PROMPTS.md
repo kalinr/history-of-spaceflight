@@ -942,3 +942,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > I love that slideshow idea. Let's add a new page and start building it. Let's make it customizable similar to how the book builder works
 > This is great though it's just a little confusing. This line: 24 events, 70 pictures, about 18 minutes. That line doesn't seem to update. [...] Maybe just remove that line and make sure the default slideshow matches the default drop-down setting
+> Oh I see. I was just confused and it was just working fine. Let's bring that line back and just set the default for "how many" to "all of them"
