@@ -1,0 +1,275 @@
+# The print book's index (Claude's picks, 2026-12-25). Page numbers aren't written here: the build looks
+# for each entry in the words on every page (book/pages_144_150.py), so they stay right when pages move.
+#
+#   Aldrin, Buzz: ~                a person: found by the last name
+#   White, Ed: full                a person whose last name is too common: found by "Ed White"
+#   Luna 9: ~                      no comma: found as written
+#   Comets: {find: "[Cc]omet"}     found by a pattern (a Python regular expression), longer words too
+#   Animals: {events: [...]}       a subject: the pages of these events
+#
+# The build stops if an entry is on no page.
+
+Aaron, John: full
+Adams, Elena: full
+Aldrin, Buzz: ~
+Allen, Joe: full
+Anders, Bill: ~
+Anderson, Michael: full
+Animals in space: {events: [1957-11-03-sputnik-2-laika, 1961-01-31-ham, 1963-10-18-felicette]}
+Antarctica: {find: Antarctic}
+Apollo 1: ~
+Apollo 8: ~
+Apollo 11: ~
+Apollo 12: ~
+Apollo 13: ~
+Apollo 14: {events: [1971-02-05-apollo-14]}
+Apollo 15: ~
+Apollo 17: ~
+Apollo-Soyuz: {events: [1975-07-17-apollo-soyuz-handshake]}
+Arceneaux, Hayley: ~
+Armstrong, Neil: ~
+Artemis II: {events: [2026-04-01-artemis-ii]}
+Artsutanov, Yuri: ~
+Asteroids: {find: "[Aa]steroid"}
+AstroForge: ~
+Baikonur: ~
+Bean, Alan: full
+Behnken, Bob: ~
+Berry, Chuck: full
+Bezos, Jeff: ~
+Binnie, Brian: ~
+Blue Origin: ~
+Bluford, Guion: ~
+Bondarenko, Valentin: ~
+Bowie, David: {find: Bowie}
+Bowman, Alice: ~
+Brand, Stewart: full
+Brown, David: full
+Cassini: ~
+Cernan, Gene: ~
+Chaffee, Roger: ~
+Challenger: ~
+China: ~
+Chandrayaan-1: ~
+Chandrayaan-3: ~
+Chang'e 4: {find: "Chang.e 4"}
+Chawla, Kalpana: ~
+Clark, Laurel: full
+Coleman, Bessie: full
+Coleman, Cady: full
+Collins, Eileen: full
+Collins, Michael: full
+Columbia: {find: "(?<!British )Columbia"}
+Comets: {find: "[Cc]omet"}
+Conrad, Pete: ~
+Cosmos (television series): {events: [1980-09-28-cosmos-premieres]}
+Crew Dragon: {find: Crew Dragon, events: [2020-05-30-crew-dragon-demo-2]}
+Curiosity rover: {events: [2012-08-05-curiosity-lands]}
+DART: ~
+Disney, Walt: {find: Disney}
+Dobrovolsky, Georgy: ~
+Dong Fang Hong 1: ~
+Druyan, Ann: ~
+Dwight, Ed: ~
+Dzhanibekov, Vladimir: ~
+Earth, seen from space: {events: [1946-10-24-first-photo-of-earth-from-space, 1966-08-23-lunar-orbiter-1-earth-from-moon, 1968-12-24-apollo-8-earthrise, 1972-12-07-blue-marble, 1990-02-14-pale-blue-dot, 2013-07-19-day-the-earth-smiled, 2026-04-01-artemis-ii]}
+Earthrise: ~
+Explorer 1: ~
+Falcon 1: ~
+Falcon 9: ~
+Falcon Heavy: ~
+Félicette: ~
+Fermi, Enrico: ~
+Feynman, Richard: ~
+Fisher, Anna: full
+Funk, Wally: ~
+Gagarin, Yuri: ~
+Galileo Galilei: {find: "Galileo(?! spacecraft)"}
+Galileo spacecraft: {events: [1994-07-16-shoemaker-levy-9]}
+Gandhi, Indira: ~
+Gemini 4: ~
+Gemini 8: ~
+Gemini 11: ~
+Gidzenko, Yuri: ~
+Gillis, Sarah: ~
+Glenn, John: {find: "John Glenn|Glenn’s"}
+Glover, Victor: ~
+Goddard, Robert: {find: "Goddard(?! Space)"}
+Golden Record: ~
+GPS: ~
+Grissom, Gus: ~
+Hadfield, Chris: ~
+Ham (chimpanzee): {events: [1961-01-31-ham]}
+Haise, Fred: ~
+Hansen, Jeremy: ~
+Hart, Jane: full
+Hayabusa: ~
+Hoffman, Jeffrey: ~
+Hubble Space Telescope: {find: Hubble, events: [1993-12-02-hubble-repaired, 1996-01-15-hubble-deep-field]}
+Hurley, Doug: ~
+Husband, Rick: full
+Huygens: ~
+India: ~
+Ingenuity helicopter: {find: Ingenuity}
+Inspiration4: ~
+International Space Station: {find: International Space Station, events: [2000-11-02-expedition-1]}
+Irwin, Jim: ~
+Isaacman, Jared: ~
+Jarvis, Gregory: ~
+Jemison, Mae: ~
+Johnson, Katherine: full
+Johnson, Lyndon B.: {find: Lyndon B. Johnson}
+Jupiter: ~
+Kelly, Scott: full
+Kennedy, John F.: {find: "(President|John F\\.) (John F\\. )?Kennedy"}
+Kepler, Johannes: ~
+Khrushchev, Nikita: ~
+King, Martin Luther, Jr.: {find: Martin Luther King}
+Koch, Christina: ~
+Komarov, Vladimir: ~
+Konopinski, Emil: ~
+Korolev, Sergei: ~
+Krikalev, Sergei: ~
+Laika: ~
+Landsat 1: {events: [1972-07-23-landsat-1]}
+Lang, Fritz: full
+Leonov, Alexei: ~
+Liu Yang: ~
+Lovell, Jim: ~
+Lucid, Shannon: ~
+Luna 1: ~
+Luna 2: {find: "Luna 2(?!\\d)"}
+Luna 3: ~
+Luna 9: ~
+Lunar Orbiter 1: ~
+Lunokhod 1: ~
+Maize, Earl: ~
+Malaysia: ~
+Mangalyaan: {events: [2014-09-24-mangalyaan]}
+Mariner 4: ~
+Mariner 10: ~
+Mars: {find: "Mars\\b(?! Climate| Pathfinder)|Martian"}
+Mars Climate Orbiter: ~
+Mars Pathfinder: ~
+Mayor, Michel: ~
+McAuliffe, Christa: ~
+McCandless, Bruce: ~
+McCool, William: ~
+McDivitt, Jim: ~
+McDonald, Allan: ~
+McNair, Ronald: ~
+Melvill, Mike: ~
+Memorial Museum of Cosmonautics: ~
+Menon, Anna: ~
+Mercury (planet): {events: [1974-03-29-mariner-10-mercury]}
+Mercury 13: {find: "Mercury 13", events: [1962-07-17-mercury-13-hearing]}
+Mercury Seven: ~
+Mir: {events: [1986-02-20-mir, 1992-03-25-krikalev-returns]}
+Mitchell, Ed: full
+Mittelbau-Dora: ~
+Montreal Protocol: ~
+Morabito, Linda: ~
+Morgan, Barbara: ~
+Musgrave, Story: ~
+Music: {events: [1977-08-20-voyager-golden-record, 1970-04-24-dong-fang-hong-1, 2013-05-12-hadfield-space-oddity]}
+Musk, Elon: ~
+N1 rocket: {events: [1969-07-03-n1-explodes-on-pad]}
+NEAR Shoemaker: ~
+Neptune: ~
+New Horizons: ~
+Nichols, Nichelle: ~
+Nixon, Richard: {find: Nixon}
+Norwood, Virginia: ~
+Onizuka, Ellison: ~
+Opportunity rover: {events: [2004-01-24-opportunity-lands]}
+Ozone layer: {find: "[Oo]zone"}
+Pale Blue Dot: {events: [1990-02-14-pale-blue-dot]}
+Parker, Eugene: ~
+Patsayev, Viktor: ~
+Petrov, Stanislav: ~
+Philae: ~
+Pickering, William: ~
+Planets of other stars: {events: [1995-10-06-51-pegasi-b]}
+Pluto: ~
+Polaris Dawn: ~
+Pontoppidan, Klaus: ~
+Porco, Carolyn: ~
+Proctor, Sian: {find: Proctor}
+Queloz, Didier: ~
+Ramon, Ilan: ~
+Reagan, Ronald: {find: Reagan}
+Resnik, Judith: ~
+Ride, Sally: full
+Rigby, Jane: ~
+Roosa, Stuart: ~
+Rosetta: ~
+Sagan, Carl: ~
+Salyut 1: {find: "Salyut 1", events: [1971-06-30-soyuz-11]}
+Salyut 7: ~
+Satellites that help Earth: {events: [1960-04-01-tiros-1, 1962-07-10-telstar, 1972-07-23-landsat-1, 1978-02-22-first-gps-satellite, 1982-09-10-cospas-sarsat-first-rescue, 1987-09-16-ozone-montreal-protocol]}
+Saturn: {find: "Saturn(?! V)"}
+Saturn V: ~
+Savinykh, Viktor: ~
+Savitskaya, Svetlana: ~
+Schmitt, Harrison: ~
+Scobee, Dick: ~
+Scott, David: {find: "(Dave|David) Scott"}
+Seddon, Rhea: ~
+Sharma, Rakesh: ~
+Shatner, William: ~
+Shepard, Alan: ~
+Shepherd, Bill: ~
+Shoemaker-Levy 9: {events: [1994-07-16-shoemaker-levy-9]}
+Shukor, Sheikh Muszaphar: ~
+Sivan, K.: {find: Sivan}
+Skylab: ~
+Slayton, Deke: ~
+Smith, Michael: full
+Sojourner rover: {find: Sojourner}
+Soyuz 1: {events: [1967-04-24-soyuz-1-komarov]}
+Soyuz 11: ~
+Space elevator: {find: "[Ss]pace elevator"}
+SpaceShipOne: ~
+SpaceX: ~
+Spacewalks: {find: "[Ss]pacewalk|walk in space"}
+Sputnik: {find: Sputnik, events: [1957-10-04-sputnik-1, 1957-11-03-sputnik-2-laika]}
+Squyres, Steve: ~
+Stafford, Tom: ~
+Star Trek: ~
+Starman: ~
+Starship: ~
+Sullivan, Kathryn: ~
+Sun: {events: [2018-08-12-parker-solar-probe, future-life-outlives-the-sun]}
+Surveyor 3: ~
+Swigert, Jack: ~
+Teller, Edward: ~
+Telstar: ~
+Tereshkova, Valentina: ~
+Thornton, Kathy: ~
+Tiangong: ~
+TIROS-1: ~
+Titan: ~
+Tsiolkovsky, Konstantin: ~
+V-2: ~
+Van Allen, James: {find: Van Allen}
+Venera 9: ~
+Venus: ~
+Verne, Jules: {find: Verne}
+Viking 1 and 2: {find: "Viking [12]"}
+Volkov, Vladislav: ~
+von Braun, Wernher: {find: von Braun}
+Voyager 1: ~
+Voyager 2: ~
+Water on the Moon: {events: [2009-09-24-water-on-the-moon, future-lunar-ice-fuel]}
+Webb Space Telescope: {events: [2022-07-12-jwst-first-images]}
+Webster, Julie: ~
+Weiler, Ed: ~
+Wells, H. G.: {find: H\. G\. Wells}
+White, Ed: {find: Ed White, events: [1965-06-03-ed-white-first-american-spacewalk]}
+Wiseman, Reid: ~
+Wright brothers: {find: Wright}
+Yang Liwei: ~
+York, Herbert: ~
+Young, John: full
+Yutu-2: ~
+Zhurong: ~

@@ -36,6 +36,8 @@ PAGE = 8.25          # inches; the right-hand page starts here
 E = {e["id"]: e for e in load_events()}
 MONTHS = "January February March April May June July August September October November December".split()
 report = []
+used = []            # [event, stem, x, width] of each picture on the spread being drawn, for the credits
+drawn = {}           # page number of each spread: (its HTML, its `used`)
 # White words on a dark page are set a little heavier (see .w in the CSS): ink spreads, and thin
 # strokes can fill in.
 
@@ -120,6 +122,7 @@ def cap(ev, ref, first=False):
 
 def open_picture(ev, stem, crop=None):
     im = Image.open(source(ev, stem)).convert("RGB")
+    used.append([ev, stem, None, None])
     if crop:       # left, top, right, bottom as fractions
         im = im.crop([round(v * s) for v, s in zip(crop, im.size * 2)])
     return im
@@ -130,6 +133,8 @@ def save(im, name, w, h, dpi, cls="", style="", x=0, y=0):
     kind = "png" if im.mode == "RGBA" else "jpg"
     im.save(OUT / "web" / f"{name}.{kind}", quality=88)
     report.append((round(dpi), name, w, h))
+    if used and used[-1][2] is None:
+        used[-1][2:] = x, w
     return (f'<img class="p {cls}" src="web/{name}.{kind}" '
             f'style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;{style}">')
 
@@ -211,12 +216,22 @@ CSS = """
 """
 
 
+def spreads():
+    """Every spread of the book, in order: (left page number, page style, function)."""
+    return [s for mod in sorted(f.stem for f in Path(__file__).parent.glob("pages_*.py")) for s in importlib.import_module(mod).SPREADS]
+
+
+def draw(n, make):
+    if n not in drawn:
+        used.clear()
+        page = make()
+        drawn[n] = page, [list(u) for u in used]
+    return drawn[n][0]
+
+
 def build(only=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    spreads = [s for mod in sorted(f.stem for f in Path(__file__).parent.glob("pages_*.py")) for s in importlib.import_module(mod).SPREADS]
-    if only:
-        spreads = [s for s in spreads if s[0] <= only <= s[0] + 1]
-    made = [(n, bg, draw()) for n, bg, draw in spreads]
+    made = [(n, bg, draw(n, make)) for n, bg, make in spreads() if not only or n <= only <= n + 1]
     (OUT / "book.html").write_text(
         f'<!DOCTYPE html><meta charset="utf-8"><title>History of Spaceflight</title><style>{CSS}</style>'
         + "".join(f'<section class="sp" style="{bg}">{h}</section>' for _, bg, h in made), encoding="utf-8")

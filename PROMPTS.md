@@ -894,3 +894,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-25: Book, opening pages
 
 > Okay, what should the opening pages be? Maybe just find some of the most beautiful pics we can for those pages and find some quotes of people saying why space travel is important
+
+## 2026-12-25: Book, the last pages
+
+> yeah, those quotes look great for now. we may come back to them later.
+> sure, lets see what you have in mind for the final page quote
+> what's next? filling out the index and credits pages at the end and figuring out a back cover?

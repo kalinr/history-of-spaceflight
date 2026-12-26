@@ -27,5 +27,5 @@ Every event page (9 to 143) is drafted since 2026-12-25; these are the steps for
 - Starman (page 121) is only 1920 x 1080 at its source, about 98 dpi at full page, and Vikram on the Moon (page 131) is 1125 px, about 136 dpi. Look at both on the printed proof.
 - Page 131 paints ISRO's logo out of the sky (`no_logo`), because India's open license doesn't cover logos.
 - The opening pages (1 to 8, `pages_001_008.py`) take their quotes and notes from `data/book.yaml`, `opening`, because they aren't about one event. Their quotes shouldn't repeat any that an event page uses.
-- An idea for the last page (Claude's, not decided): Goddard to H. G. Wells, 20 April 1932, on aiming at the stars: "there is always the thrill of just beginning." Source: The Papers of Robert H. Goddard, volume II (https://commons.clarku.edu/papersgoddard/8).
-- Still to do: back pages (credits, index), a print file of single pages with bleed.
+- The end (144 to 150, `pages_144_150.py`): the credits and index are made on each build from what's on the pages. Words are in `data/book.yaml`, `closing`; index entries in `data/book-index.yaml`. The build stops if an index entry is on no page, if a picture's license doesn't allow selling, or if a Creative Commons picture has no line in `closing`, `pictures`.
+- Still to do: a cover, a print file of single pages with bleed.

@@ -51,7 +51,72 @@ opening:
     - The words in this book, apart from the quotes, are in the public domain. Copy them, change them, use them for anything. The pictures have their own terms, listed at the back.
     - A project by Kalin Ringkvist, researched, written and built with Claude, an AI made by Anthropic.
     - kalinflash.com/spaceflight
-back: 7         # picture credits, index, the made-with-Claude note
+back: 7         # picture credits (144-145), index (146-147), a last picture (148-149), a page to write on (150)
+
+# The words at the end of the book. The credits and the index make themselves from what's on the pages
+# (book/pages_144_150.py); the index's entries are in data/book-index.yaml.
+closing:
+  quote:
+    text: "…there is always the thrill of just beginning."
+    speaker: Robert Goddard
+    context: to H. G. Wells, 1932
+    source: https://commons.clarku.edu/papersgoddard/8
+    notes: >-
+      Letter of 20 April 1932, in The Papers of Robert H. Goddard, volume II. He was saying there could be
+      no thought of finishing, because aiming at the stars would take generations.
+  credits_note: >-
+    Pictures are in the public domain unless a license is given. Many are cropped to fit their page, and a few are
+    cut out or tinted. Each story's page on kalinflash.com/spaceflight links to the originals. The Creative
+    Commons (CC) licenses are at creativecommons.org/licenses, and India's (GODL) is at data.gov.in.
+  next: What happened next
+  # Credits that read better in print than as they are in the event data.
+  tidy:
+    "François Pannemaker, graveur ; Henri de Montaut, dessinateur": Henri de Montaut, engraved by François Pannemaker
+    "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans": NASA/Apollo 17 crew
+    "Xinhua News Agency (新华社), 1970": Xinhua News Agency
+    "Георгий Долгопский": Georgy Dolgopsky
+    "NASA/ Donald Davis": NASA/Donald Davis
+    "NASA/JPL-CalTech": NASA/JPL-Caltech
+    "US-Army employee": U.S. Army
+    "US Air Force": U.S. Air Force
+    "United States Air Force": U.S. Air Force
+  # What a picture shows, where a page has more than one and a license asks for the name.
+  # Written as ref: words, or ref: [words, credit] where the credit in the event data is untidy.
+  pictures:
+    "commons:Mittelbau-Dora Triebwerksteil einer V2.jpg": engine part
+    "commons:Bundesarchiv RH8II Bild-B0269-43 BSM, Peenemünde, Zwangsarbeiter.jpg": forced laborers
+    "commons:Laika in 1957.jpg": Laika
+    "commons:Памятник ракетчикам, погибших при взрыве ракеты Р-16 24 октября 1960 года (Байконур).jpg": memorial
+    "1961-03-23-valentin-bondarenko/wanted:bondarenko": Bondarenko
+    "commons:Telstar 1 replica.jpg": [Telstar, Science Museum Group]
+    "commons:RIAN archive 16350 Tereshkova, skiing.jpg": [skiing, "V. Malyshev, RIA Novosti archive, image 16350"]
+    "commons:RIAN archive 17060 Tereshkova giving autographs.jpg": [autographs, "V. Malyshev, RIA Novosti archive, image 17060"]
+    "commons:Pavel Belyayev and Alexey Leonov 9.jpg": Belyayev and Leonov
+    "1966-01-14-korolev-dies/wanted:korolev": Korolev
+    "commons:Sergei Korolyov personal items (2021-05-11) 01.jpg": his belongings
+    "commons:Владимир Комаров.jpg": Komarov
+    "1975-10-22-venera-9/wanted:lander": lander
+    "1983-09-26-petrov-false-alarm/wanted:starter": Petrov
+    "1984-04-03-rakesh-sharma/wanted:rakesh-sharma": [Sharma, Indian Air Force]
+    "commons:Soyuz T-13 Crew Portrait.jpg": [the crew, "Erick Soares3, from pictures by the Russian Presidential Press Office and Svklimkin"]
+    "1987-09-16-ozone-montreal-protocol/wanted:jonathan-shanklin": Shanklin
+    "1995-10-06-51-pegasi-b/wanted:mayor-queloz": Mayor and Queloz
+    "2003-10-15-yang-liwei/wanted:yang-in-orbit": [Yang in orbit, China News Service]
+    "commons:Shenzhou-5 return capsule at NMC.jpg": capsule
+    "commons:SpaceShipOne Takeoff photo Don Ramey Logan.jpg": [takeoff, Don Ramey Logan]
+    "commons:Family of Brian Binnie react as he launches into Space on the final SpaceShipOne Flight photo Don Ramey Logan.jpg": [family, Don Ramey Logan]
+    "commons:Hayabusa Reentry (18426076679).jpg": [Hayabusa, NASA]
+    "commons:Successful launch of Mangalyaan - celebration at koorachundu gp.jpg": cake
+    "nasa:PIA21068": comet
+    "2019-01-03-change-4-far-side/wanted:starter": [Chang'e 4, "CNSA, Siyu Zhang, Kevin M. Gill"]
+    "commons:First gathering on Tiangong.jpg": Tiangong
+    "2021-05-14-zhurong-mars/wanted:zhurong-selfie": [Zhurong, China News Service]
+    "2021-10-13-shatner/wanted:shatner": Shatner
+    "2023-08-23-chandrayaan-3/wanted:chandrayaan3-surface": [Vikram, "Indian Space Research Organisation"]
+    "commons:People Observing Live Telecast Of The Chandrayaan-3 Mission Soft-landing Successfully On The Moon By The ISRO - BITM - Kolkata 20230823 162244.jpg": crowd
+    "commons:Starship Booster Landing on Mechzilla (54064036815).jpg": [booster, Steve Jurvetson]
+    "commons:SpaceX Starship before IFT-5.jpg": We are explorers
+    "commons:The sky around Alpha Centauri and Proxima Centauri (eso1629i).jpg": Alpha Centauri
 
 pages:
 
