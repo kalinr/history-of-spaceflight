@@ -565,6 +565,11 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 
 /* Downloads and Contribute (scripts/take_part.py) share the teacher page's pieces */
 .part .teach-sec > p, .part .teach-sec > ul, .part .teach-sec > ol { max-width: 70ch; }
+/* The book on Downloads: its cover beside the words, smaller on phones. */
+.the-book { display: grid; grid-template-columns: 104px 1fr; gap: 20px; align-items: center; }
+@media (min-width: 640px) { .the-book { grid-template-columns: 200px 1fr; gap: 32px; } }
+.the-book img { display: block; width: 100%; height: auto; box-shadow: 0 6px 22px rgba(0, 0, 0, .35); }
+.the-book h2 { margin-top: 0; }
 .part .tiles { margin-top: 20px; }
 .part .tiles article { display: flex; flex-direction: column; padding-bottom: 22px; }
 .part .tiles p:last-child { margin: auto 0 0; }
