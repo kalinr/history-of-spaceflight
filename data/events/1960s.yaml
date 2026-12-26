@@ -155,6 +155,19 @@
       caption: President Eisenhower and NASA administrator Keith Glennan look over pictures from TIROS-1. April 1960.
       note: Kalin's pick, from edit mode. 504 px wide, so web only (commons:President Eisenhower and NASA Administrator Glennan examine photographs taken by TIROS-1.jpg).
       selected: true
+          - ref: commons:William G. Stroud displays TIROS-I circuitry ppmsca.03126.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/b/b9/William_G._Stroud_displays_TIROS-I_circuitry_ppmsca.03126.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:William_G._Stroud_displays_TIROS-I_circuitry_ppmsca.03126.jpg
+      credit: Warren K. Leffler, U.S. News & World Report / Library of Congress
+      license: public-domain
+      license_note: "Commons: Public domain (PD-USNWR); Library of Congress, no known restrictions"
+      width: 3942
+      height: 2650
+      caption: TIROS-1's project manager, William Stroud (center left), shows its wiring to Lyndon Johnson, right. 4 April 1960.
+      note: Kalin's pick, for the book.
+      selected: true
 
 - id: 1960-04-13-transit-1b
   date: 1960-04-13
@@ -1213,6 +1226,32 @@
       license: unknown
       license_note: Probably a TASS or RIA photo; find the original
       note: Kalin's pick from the image map. Size not checked.
+      selected: true
+          - ref: commons:Гагарин перед полётом.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/5/5c/%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BF%D0%BE%D0%BB%D1%91%D1%82%D0%BE%D0%BC.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Гагарин_перед_полётом.jpg
+      credit: Russian Ministry of Defence / RIA Novosti
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0 (Mil.ru). Check before printing"
+      width: 3780
+      height: 2676
+      caption: Gagarin just before his flight, with Marshal Kirill Moskalenko and, in the hat, Sergei Korolev. 12 April 1961.
+      note: Kalin's pick, for the book.
+      selected: true
+    - ref: commons:Yuri Gagarin welcome Warsaw 1961.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Yuri_Gagarin_welcome_Warsaw_1961.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_welcome_Warsaw_1961.jpg
+      credit: Photographer unknown
+      license: public-domain
+      license_note: "Commons: Public domain (PD-Poland); from a 1977 book, Leszek Wysznacki's Warszawa od wyzwolenia do naszych dni"
+      width: 5306
+      height: 4089
+      caption: Crowds line the street as Gagarin rides through Warsaw, 1961.
+      note: Kalin's pick, for the book.
       selected: true
 
 # ---- Era 3: race to the Moon (May 1961 – Dec 1969). Written to the tightened voice rules.
@@ -2873,6 +2912,19 @@
       height: 822
       caption: Signing autographs at a Kremlin reception. 7 November 1964.
       note: Kalin's pick, from edit mode.
+      selected: true
+    - ref: commons:Greeting of Valentina Tereshkova 01.jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/6/61/Greeting_of_Valentina_Tereshkova_01.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Greeting_of_Valentina_Tereshkova_01.jpg
+      credit: B. N. Yaroslavtsev / Moscow Main Archive
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0 (Mos.ru)"
+      width: 1889
+      height: 1240
+      caption: Gagarin, Andriyan Nikolayev and Tereshkova greet the crowd on Red Square, six days after her launch. 22 June 1963.
+      note: Kalin's pick, for the book.
       selected: true
 
 - id: 1963-07-19-x15-walker-space
@@ -5620,6 +5672,32 @@
       height: 501
       caption: Gene Roddenberry listens to fans after a talk at the University of Texas at Austin. About 1976.
       note: Kalin's pick, from edit mode. 422 px wide, so web only.
+      selected: true
+          - ref: commons:Enterprise (28719375984).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Enterprise_%2828719375984%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Enterprise_(28719375984).jpg
+      credit: NASA
+      license: no-known-restrictions
+      license_note: Flickr Commons "no known copyright restrictions"; a NASA photo (S91-27436)
+      width: 6900
+      height: 6042
+      caption: Star Trek's cast and creator Gene Roddenberry at the rollout of the space shuttle Enterprise in Palmdale, California. 17 September 1976.
+      note: Kalin's pick, for the book.
+      selected: true
+    - ref: nasa:E67-16643-3
+      type: image
+      subject: people
+      url: https://images-assets.nasa.gov/image/E67-16643-3/E67-16643-3~large.jpg
+      source_page: https://images.nasa.gov/details/E67-16643-3
+      credit: NASA
+      license: public-domain
+      license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
+      width: 3641
+      height: 3641
+      caption: James Doohan, DeForest Kelley and Gene Roddenberry visit NASA's flight research center in the California desert, April 1967.
+      note: Kalin's pick, for the book. The size is the ~orig file's; use that one for print.
       selected: true
 
 - id: 1967-01-27-outer-space-treaty
