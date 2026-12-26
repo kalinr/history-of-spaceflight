@@ -344,5 +344,5 @@ Possible moments, quotes and events noticed along the way. Nothing is wrong if t
 
 ## Print book, picture licenses (2026-12-25)
 
-- [ ] The book will be sold, so its pictures must allow commercial use: no NC licenses and no "unknown" ones, unlike the web. So far pages 9 to 87 use public-domain, CC0, CC BY, CC BY-SA and India's GODL pictures. Salyut 7 (p. 77) skips the 1985 photo of Savinykh and Dzhanibekov in orbit because its license is unknown.
+- [ ] The book will be sold, so its pictures must allow commercial use: no NC licenses and no "unknown" ones, unlike the web. So far pages 9 to 113 use public-domain, CC0, CC BY, CC BY-SA and India's GODL pictures. Salyut 7 (p. 77) skips the 1985 photo of Savinykh and Dzhanibekov in orbit because its license is unknown.
 - [ ] CC BY and CC BY-SA pictures need a credit in the back pages, and CC BY-SA asks that changed versions keep the same license. Check what that means for cropped pictures in a printed book before publishing.

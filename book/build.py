@@ -50,7 +50,7 @@ def curly(s):
     s = re.sub(r"(^|[\s(\[—])'", r"\1‘", s).replace("'", "’")
     s = re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
     # Keep "3 June" and "Apollo 1" on one line
-    s = re.sub(r"V-2\b|Spacelab-J", r'<span style="white-space:nowrap">\g<0></span>', s)
+    s = re.sub(r"V-2\b|Spacelab-J|Chandrayaan-\d|empty-looking", r'<span style="white-space:nowrap">\g<0></span>', s)
     s = re.sub(rf"\b(\d{{1,2}}) (?={MONTH})", "\\1\u00a0", s)
     return re.sub(r"\b(Apollo|Gemini|Luna|Mariner|Sputnik|Voskhod|Vostok|Soyuz|Pioneer|Telstar|Orbiter) (?=\d)", "\\1\u00a0", s)
 
@@ -145,7 +145,9 @@ def pic(ev, stem, x, y, w, h, fx=.5, fy=.5, zoom=1, crop=None, cls="", style="",
     im = im.crop([round(v) for v in (l, t, l + cw, t + ch)]).resize((round(w * r), round(h * r)), Image.LANCZOS)
     if edit:
         im = edit(im)
-    return save(im, f"{ev[:10]}-{stem[:24]}-{round(w * 100)}x{round(h * 100)}", w, h, s, cls, style, x, y)
+    # Two crops of one picture need two names
+    part = "-" + "-".join(str(round(v * 1000)) for v in crop) if crop else ""
+    return save(im, f"{ev[:10]}-{stem[:24]}-{round(w * 100)}x{round(h * 100)}{part}", w, h, s, cls, style, x, y)
 
 
 def disc(ev, stem, x, y, d, cx, cy, r, style=""):
