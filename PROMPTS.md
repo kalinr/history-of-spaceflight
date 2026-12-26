@@ -920,3 +920,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > I went ahead and ordered a proof on my own so I think we're done with KDP
 > Now, should we put the PDF on the site?
 > yeah, go ahead and create the screen version of the PDF [...] I think it's fine to start adding it to the site right away
+> The first two pages of this new PDF are vertical but the rest are horizontal

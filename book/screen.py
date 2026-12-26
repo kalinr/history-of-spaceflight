@@ -6,7 +6,8 @@ The free version of the book, for reading on a screen (Kalin, 2026-12-26). The s
     python3 book/screen.py --publish   # and copy it to web/book/ with its cover; the site build puts them at /book/
 
 How it differs from the print file:
-- Facing pages are one wide page, since many pictures cross the fold. The covers and page 1 are single pages.
+- Facing pages are one wide page, since many pictures cross the fold. The covers and page 1 are laid out again
+  as wide pages, so every page has the same shape (Kalin, 2026-12-26).
 - The blank last page is left out, and there is no bleed.
 - The codes are links to their events' pages; web addresses and the index's page numbers are links too.
 - It has bookmarks: every story, by decade.
@@ -19,7 +20,7 @@ every change. GitHub refuses files over 100 MB.
 import argparse, re, shutil, subprocess, sys
 
 import build
-from build import E, REPO, curly, load_yaml, spreads
+from build import E, REPO, box, curly, fill, load_yaml, pic, spreads
 
 sys.modules["build"] = build
 FOLDER, PUBLIC = REPO / "build" / "screen", REPO / "web" / "book"
@@ -53,16 +54,33 @@ def index_links(page):
     return re.sub(r"<u>(.*?)</u>", numbers, page)
 
 
+def front():
+    """The cover's Earthrise across a wide page."""
+    from pages_001_008 import logo
+    side, up = 16.5, 4.1           # the square picture's size, and how much of its black sky is off the top
+    a = f'<div style="position:absolute;left:0;top:{-up}in">{pic("1968-12-24-apollo-8-earthrise", "nasa-as08-14-2383", 0, 0, side, side)}</div>'
+    return a + logo(.95, .9, 1.15) + box(.95, 10.05, 6, curly(BOOK["cover"]["author"]), "w", "font:500 19pt/1 Jost;text-shadow:0 0 .1in #000a")
+
+
+def title():
+    """Page 1's launch across a wide page, moved right to give the title room."""
+    from pages_001_008 import SUN, logo
+    return pic(SUN, "nasa-nhq20260830-admin-0002", 0, 0, 16.5, 11, 0, 0, 1.2) + logo(.95, .9, .95)
+
+
+def back():
+    """The back cover's words beside its picture, which is upright."""
+    a = fill(0, 0, 8.25, 11, "#062a5c") + pic("2026-04-01-artemis-ii", "artemis2-families", 8.25, 0, 8.25, 11, .5, .49)
+    words = "".join(f'<p style="margin-bottom:14pt">{curly(t)}</p>' for t in BOOK["cover"]["blurb"])
+    return a + links(box(.95, 3.1, 5.6, words + f'<p style="font:500 14pt/1 Jost;margin-top:28pt">{BOOK["cover"]["site"]}</p>', "t w", "font-size:21pt;line-height:1.42"))
+
+
 def sheets():
-    """Every page of the PDF: (label, width in inches, HTML)."""
-    import cover
-    k = 11 / (cover.H - 2 * cover.WRAP)            # what the closed book shows, made 11 in tall
-    sheet, off = cover.cover(), (cover.PANEL * k - 8.25) / 2
-    side = lambda left: (f'<div class="sp" style="width:{cover.W}in;height:{cover.H}in;left:{-left * k - off}in;top:{-cover.WRAP * k}in;'  # noqa: E731
-                         f'transform:scale({k});transform-origin:0 0">{links(sheet)}</div>')
-    yield "Front cover", 8.25, side(cover.FOLD2)
+    """Every page of the PDF: (label, HTML)."""
+    yield "Front cover", sheet(front())
+    yield "1", '<i id="p1"></i>' + sheet(title())
     for n, bg, make in spreads():
-        if n >= 150:
+        if n in (0, 150):
             continue
         page = links(build.draw(n, make))
         if n == 8:
@@ -71,12 +89,25 @@ def sheets():
             page = page.replace(print_note, note)
         if n == 146:
             page = index_links(page)
-        if n == 0:          # the left half is the inside of the cover
-            yield "1", 8.25, f'<i id="p1"></i><div class="sp" style="left:-8.25in;top:0;{bg}">{page}</div>'
-        else:
-            marks = f'<i id="p{n}"></i><i id="p{n + 1}" style="left:8.25in"></i>'
-            yield f"{n}–{n + 1}", 16.5, f'{marks}<div class="sp" style="left:0;top:0;{bg}">{page}</div>'
-    yield "Back cover", 8.25, side(cover.WRAP - .045)      # the front's black starts just before the fold
+        yield f"{n}–{n + 1}", f'<i id="p{n}"></i><i id="p{n + 1}" style="left:8.25in"></i>' + sheet(page, bg)
+    yield "Back cover", sheet(back())
+
+
+def sheet(page, bg=""):
+    return f'<div class="sp" style="left:0;top:0;{bg}">{page}</div>'
+
+
+def thumbnail(browser):
+    """The printed book's front cover, for the Downloads page."""
+    import cover
+    k = 800 / 96 / (cover.H - 2 * cover.WRAP)
+    page = FOLDER / "thumbnail.html"
+    page.write_text(f'<!DOCTYPE html><meta charset="utf-8"><style>{build.CSS}.sp{{position:absolute;width:{cover.W}in;height:{cover.H}in;'
+                    f'left:{-cover.FOLD2 * k}in;top:{-cover.WRAP * k}in;transform:scale({k});transform-origin:0 0}}</style><div class="sp">{cover.cover()}</div>', encoding="utf-8")
+    g = browser.new_page(viewport={"width": 600, "height": 800})
+    g.goto(page.as_uri())
+    g.evaluate("document.fonts.ready")
+    g.screenshot(path=str(FOLDER / "cover.jpg"), type="jpeg", quality=84)
 
 
 def bookmarks(labels):
@@ -125,13 +156,12 @@ def main():
     build.OUT, build.DPI, build.QUALITY = FOLDER, 150, 82
     FOLDER.mkdir(parents=True, exist_ok=True)
     made = list(sheets())
-    css = build.CSS.replace("@page{size:16.5in 11in;margin:0}", "@page one{size:8.25in 11in;margin:0}@page two{size:16.5in 11in;margin:0}")
-    css = css.replace(".sp{position:relative;", ".sp{position:absolute;").replace("break-after:page;", "").replace(".sp:last-child{break-after:auto}", "")
-    css += ("a{color:inherit;text-decoration:none}.pg{position:relative;height:11in;overflow:clip;contain:strict;break-after:page}.pg:last-child{break-after:auto}"
-            ".pg>i{position:absolute;left:0;top:0;width:1px;height:1px}.one{page:one;width:8.25in}.two{page:two;width:16.5in}")
+    css = build.CSS.replace(".sp{position:relative;", ".sp{position:absolute;").replace("break-after:page;", "").replace(".sp:last-child{break-after:auto}", "")
+    css += ("a{color:inherit;text-decoration:none}.pg{position:relative;width:16.5in;height:11in;overflow:clip;contain:strict;break-after:page}.pg:last-child{break-after:auto}"
+            ".pg>i{position:absolute;left:0;top:0;width:1px;height:1px}")
     page = FOLDER / "screen.html"
     page.write_text(f'<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>History of Spaceflight</title><style>{css}</style>'
-                    + "".join(f'<section class="pg {"one" if w < 9 else "two"}">{h}</section>' for _, w, h in made), encoding="utf-8")
+                    + "".join(f'<section class="pg">{h}</section>' for _, h in made), encoding="utf-8")
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
@@ -140,8 +170,9 @@ def main():
         g.goto(page.as_uri())
         g.evaluate("document.fonts.ready")
         g.pdf(path=str(FOLDER / NAME), prefer_css_page_size=True, print_background=True)
+        thumbnail(b)
         b.close()
-    finish(FOLDER / NAME, [label for label, _, _ in made])
+    finish(FOLDER / NAME, [label for label, _ in made])
     size = (FOLDER / NAME).stat().st_size
     print(len(made), "pages,", round(size / 1e6, 1), "MB")
     if args.publish:
@@ -149,10 +180,7 @@ def main():
             sys.exit("too big for GitHub; not published")
         PUBLIC.mkdir(parents=True, exist_ok=True)
         shutil.copy2(FOLDER / NAME, PUBLIC / NAME)
-        # The front cover, for the Downloads page
-        import pypdfium2
-        cover_page = pypdfium2.PdfDocument(str(FOLDER / NAME))[0]
-        cover_page.render(scale=600 / cover_page.get_width()).to_pil().convert("RGB").save(PUBLIC / "cover.jpg", quality=84)
+        shutil.copy2(FOLDER / "cover.jpg", PUBLIC / "cover.jpg")
 
 
 if __name__ == "__main__":
