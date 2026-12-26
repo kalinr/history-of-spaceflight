@@ -34,6 +34,7 @@ Image.MAX_IMAGE_PIXELS = None
 OUT = REPO / "build" / "book"
 DPI = 240            # pictures are scaled down to this at their printed size
 PAGE = 8.25          # inches; the right-hand page starts here
+QUALITY = 88         # of the JPEGs
 BLEED = 0            # inches that anything touching the spread's outer edge is carried past it (print.py sets this)
 E = {e["id"]: e for e in load_events()}
 MONTHS = "January February March April May June July August September October November December".split()
@@ -161,7 +162,7 @@ def open_picture(ev, stem, crop=None):
 def save(im, name, w, h, dpi, cls="", style="", x=0, y=0):
     (OUT / "web").mkdir(parents=True, exist_ok=True)
     kind = "png" if im.mode == "RGBA" else "jpg"
-    im.save(OUT / "web" / f"{name}.{kind}", quality=88)
+    im.save(OUT / "web" / f"{name}.{kind}", quality=QUALITY)
     report.append((round(dpi), name, w, h))
     if used and used[-1][2] is None:
         used[-1][2:] = x, w
@@ -226,7 +227,9 @@ def cutout(ev, stem, x, y, w, outline, of, style=""):
     m = m.resize(im.size, Image.LANCZOS).filter(ImageFilter.GaussianBlur(k * 1.6))
     im.putalpha(m.point(lambda v: 0 if v < 110 else 255 if v > 190 else int((v - 110) * 255 / 80)))
     im = im.crop(im.getbbox())
-    return save(im, f"{ev[:10]}-{stem[:24]}-cut", w, round(w * im.height / im.width, 3), im.width / w,
+    W, tall = im.width, round(w * im.height / im.width, 3)
+    im.thumbnail((round(w * DPI), round(tall * DPI)), Image.LANCZOS)
+    return save(im, f"{ev[:10]}-{stem[:24]}-cut", w, tall, W / w,
                 style=style, x=x, y=y)
 
 

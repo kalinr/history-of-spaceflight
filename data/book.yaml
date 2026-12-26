@@ -46,6 +46,8 @@ opening:
       source: https://www.gutenberg.org/files/44867/44867-h/44867-h.htm
   # Its own caption: the event's is about a fatal accident that month, which isn't this page's subject.
   dawn_caption: Columbia on Pad 39A at dawn in March 1981, weeks before the first shuttle flight.
+  # The first note, as the version for screens says it (book/screen.py), where the codes are links.
+  screen_note: Every story has a code. Click or tap it for more pictures, videos and sources.
   notes:
     - Every story has a code. Point your phone's camera at it for more pictures, videos and sources.
     - The words in this book, apart from the quotes, are in the public domain. Copy them, change them, use them for anything. The pictures have their own terms, listed at the back.

@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {#- Downloads (Kalin, 2026-12-22; scripts/take_part.py): the timeline as files, for anyone. The
-    files themselves are written by scripts/teachers.py. -#}
+    files themselves are written by scripts/teachers.py. The book on top is Kalin's, 2026-12-26: the
+    PDF from book/screen.py. Its link opens the PDF rather than saving it, so people can start reading. -#}
 {% block title %}Downloads | {{ site.title }}{% endblock %}
-{% block description %}The whole history of spaceflight as plain text, a spreadsheet and JSON: {{ count }} events, free to read, chart, build on and share. No sign-up.{% endblock %}
+{% block description %}{% if book %}A {{ book.pages }}-page picture book (PDF), and the{% else %}The{% endif %} whole history of spaceflight as plain text, a spreadsheet and JSON: {{ count }} events, free to read, chart, build on and share. No sign-up.{% endblock %}
 {% block og_title %}Download the whole timeline{% endblock %}
 {% block body_class %}teach part{% endblock %}
 {% block head %}<script type="application/ld+json">{{ dataset | safe }}</script>{% endblock %}
@@ -13,7 +14,16 @@
     <p class="lede">All {{ count }} events, free, with no sign-up.</p>
   </div>
 </header>
-
+{% if book %}
+<section class="wrap teach-sec the-book" id="book" aria-labelledby="book-h">
+  <a href="{{ book.href }}" tabindex="-1" aria-hidden="true"><img src="{{ book.cover }}" alt="" width="600" height="800"></a>
+  <div>
+    <h2 id="book-h">The book</h2>
+    <p>The {{ book.stories }} biggest stories, told mostly in pictures, on {{ book.pages }} pages. Best on a computer or tablet.</p>
+    <p><a class="btn primary" href="{{ book.href }}">Read the book (.pdf)</a> <span class="status">{{ book.size }}</span></p>
+  </div>
+</section>
+{% endif %}
 <section class="wrap teach-sec" aria-labelledby="pick-h">
   <h2 id="pick-h">Pick a file</h2>
   <div class="tiles">
