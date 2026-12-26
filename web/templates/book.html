@@ -19,17 +19,17 @@
 </header>
 {% if book %}
 <section class="wrap teach-sec the-book no-print" aria-labelledby="read-h">
-  <a href="{{ book.href }}" tabindex="-1" aria-hidden="true"><img src="{{ book.cover }}" alt="" width="600" height="800"></a>
+  <a href="{{ book.href }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ book.cover }}" alt="" width="600" height="800"></a>
   <div>
     <h2 id="read-h">Read it</h2>
     <p>The {{ book.stories }} biggest stories, told mostly in pictures, on {{ book.pages }} pages. Best on a computer or tablet.</p>
-    <p><a class="btn primary" href="{{ book.href }}">Read the book (.pdf)</a> <span class="status">{{ book.size }}</span></p>
+    <p><a class="btn primary" href="{{ book.href }}" target="_blank" rel="noopener">Read the book (.pdf)</a> <span class="status">{{ book.size }}</span></p>
   </div>
 </section>
 {% endif %}
 <section class="wrap teach-sec no-print" id="make" aria-labelledby="make-h">
   <h2 id="make-h">Make your own</h2>
-  <p>Choose the events and the pages lay themselves out, ready to save as a PDF.</p>
+  <p>Choose the events and the pages lay themselves out, ready to print or save as a PDF. Developers can <a href="#code">change the design too</a>.</p>
   <noscript><p class="note">The book is made in your browser, so this part needs JavaScript.</p></noscript>
   <div class="maker js-only" hidden>
     <form id="maker" class="builder">
@@ -80,7 +80,7 @@
         <li>Copy the prompt into ChatGPT, Claude, Gemini or another AI app, and answer its questions.</li>
         <li>Paste the recipe it gives you below.</li>
       </ol>
-      {{ teach.prompt_box("prompt", "", "make-a-spaceflight-book.txt") }}
+      {{ teach.prompt_box("prompt", "", "", download=False) }}
       <div class="paste">
         <label for="paste">The recipe</label>
         <textarea id="paste" spellcheck="false" placeholder="Paste your AI’s answer here"></textarea>
@@ -92,17 +92,17 @@
     </section>
   </div>
   <div class="bk-bar js-only" id="bar" hidden>
-    <button type="button" class="btn primary" id="save" disabled>Save as a PDF</button>
+    <button type="button" class="btn primary" id="save" disabled>Print or save as PDF</button>
     <button type="button" class="btn" id="view">Larger pages</button>
     <span class="status" id="maker-status" role="status" aria-live="polite">Loading the events…</span>
   </div>
-  <p class="tip js-only" hidden>Works best on a computer. In the print window, choose “Save as PDF”, and turn on background graphics if you see that option.</p>
+  <p class="tip js-only" hidden>Works best on a computer. For a PDF, choose “Save as PDF” in the print window. Turn on background graphics if you see that option.</p>
   <div class="bk-problems" id="problems"></div>
 </section>
 <div class="wrap"><div class="bk-shelf" id="pages"></div></div>
 <div class="bk-bench" id="bench" aria-hidden="true"></div>
-<section class="wrap teach-sec no-print" aria-labelledby="code-h">
-  <h2 id="code-h">Change the design too</h2>
+<section class="wrap teach-sec no-print" id="code" aria-labelledby="code-h">
+  <h2 id="code-h">For developers: change the design</h2>
   <p>The whole project is open. Give this to a coding AI, such as Claude Code, and it can change anything about the book.</p>
   {{ teach.prompt_box("code-prompt", code_prompt, "", download=False) }}
 </section>
