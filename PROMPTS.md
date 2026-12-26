@@ -935,3 +935,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > lets upgrade the homepage timeline visually just a tiny bit. what do you think about moving the timeline bar chart up like 20 or 100 pixels so that about half of the taller bars overlap the earth image. then also, I feel like the color change from black to blue is a little sharp. lets see what it looks like if that transitions a little more smoothly
 > Yeah, I like that better. can we fade to blue a little higher? lets try it fading to blue right around the top of the word "prologue"
+
+## 2026-12-26: No full screen button
+
+> can you remove the full screen button on the this week in spaceflight page? do we have any other full screen buttons anywhere? Maybe we should think about doing one, but if we do, it should be global, applying to all pages at the same time, but I don't know. is that something anyone would use?

@@ -87,19 +87,9 @@
     bar.addEventListener("click", ev => {
       const b = ev.target.closest("button");
       if (!b) return;
-      if (b.hasAttribute("data-full")) {
-        if (document.fullscreenElement) document.exitFullscreen();
-        else section.requestFullscreen().catch(() => {});
-        return;
-      }
       const n = Number(b.dataset.step);
       step = n === 0 ? 0 : step + n;
       show();
-    });
-    const full = bar.querySelector("[data-full]");
-    if (!section.requestFullscreen) full.hidden = true;
-    document.addEventListener("fullscreenchange", () => {
-      full.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
     });
     // Arrow keys change the week, for a teacher at the projector.
     document.addEventListener("keydown", ev => {
