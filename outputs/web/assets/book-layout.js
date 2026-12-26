@@ -175,10 +175,10 @@ window.BookLayout = (() => {
 
   // The event's words: what must be on the page, then what's added while it fits, best first.
   // `at` keeps them in reading order however they were added.
-  const blocks = (item, ev, set, L, words, site) => {
+  const blocks = (item, ev, set, L, { words, site, codes }) => {
     const own = item.text != null, H = ev.heads || {};
     const must = [
-      { col: "main", at: 0, html: `<div class="bk-when"><div><b${/\d/.test(ev.y || "") ? "" : ' class="word"'}>${esc(ev.y)}</b>${ev.d ? `<span>${esc(ev.d)}</span>` : ""}${ev.who ? `<span class="who">${esc(ev.who)}</span>` : ""}</div>${qr(ev.qr, site + ev.id + "/")}</div>` },
+      { col: "main", at: 0, html: `<div class="bk-when"><div><b${/\d/.test(ev.y || "") ? "" : ' class="word"'}>${esc(ev.y)}</b>${ev.d ? `<span>${esc(ev.d)}</span>` : ""}${ev.who ? `<span class="who">${esc(ev.who)}</span>` : ""}</div>${codes ? qr(ev.qr, site + ev.id + "/") : ""}</div>` },
       { col: "main", at: 1, html: `<h2>${item.title ? text(item.title) : esc(ev.title)}</h2>` },
       { col: L.few && !L.narrow ? "side" : "main", at: 2, html: own
         ? `<div class="bk-lead">${String(item.text).split(/\n\s*\n/).map(p => `<p>${text(p)}</p>`).join("")}</div>`
@@ -250,7 +250,7 @@ window.BookLayout = (() => {
     page.dataset.event = ev.id;
     if (L.narrow) page.classList.add("narrow");
     host.append(page);
-    const { must, more } = blocks(item, ev, { pics: L.pics, facing }, L, opts.words, opts.site);
+    const { must, more } = blocks(item, ev, { pics: L.pics, facing }, L, opts);
     must.forEach(b => put(page, b));
     let k = 1;
     while (!fits(page) && k > .84) scale(page, k = +(k - .04).toFixed(2));
@@ -347,7 +347,7 @@ window.BookLayout = (() => {
 
   const make = async (recipe, events, host, options = {}) => {
     const [W, H] = PAPERS[recipe.paper] || PAPERS.letter;
-    const o = { W, H, root: options.root || "", site: options.site || "", words: recipe.words, sell: recipe.sell, covers: options.covers, problems: [] };
+    const o = { W, H, root: options.root || "", site: options.site || "", words: recipe.words, sell: recipe.sell, covers: options.covers, codes: recipe.codes !== false, problems: [] };
     const known = new Map(events.map(e => [e.id, e]));
     const stop = options.stopped || (() => false);
     host.replaceChildren();
@@ -356,7 +356,7 @@ window.BookLayout = (() => {
     const stories = items.filter(i => i.ev);
 
     // The front: cover, a first page with the dedication, the contents
-    const PER = 34, lists = stories.length >= 6 ? Math.ceil(items.length / PER) : 0, front = 2 + lists;
+    const PER = 34, lists = recipe.contents !== false ? Math.ceil(items.length / PER) : 0, front = 2 + lists;
     const title = text(recipe.title || "History of Spaceflight"), long = (recipe.title || "").length;
     const big = pickCover(stories, recipe.cover, o, W / (H * .66));
     host.append(sheet(W, H, "cover", (big ? image({ p: big, x: 0, y: H * .34, w: W, h: H * .66 }, o.root) : "") +
@@ -418,7 +418,7 @@ window.BookLayout = (() => {
     const lines = credits.map(([n, p]) => `<p><b>${n}</b> ${esc(first(p.c)).slice(0, 90)}${first(p.c).length > 90 ? "…" : ""} <i>${esc(p.by.replace(/\.$/, ""))}. ${esc(p.l)}.</i></p>`);
     if (big) lines.unshift(`<p><b>Cover</b> ${esc(first(big.c)).slice(0, 90)} <i>${esc(big.by.replace(/\.$/, ""))}. ${esc(big.l)}.</i></p>`);
     const reworded = stories.some(i => i.text != null || i.title);
-    const about = `<p class="bk-about">The words from History of Spaceflight are in the public domain.${reworded ? " Some were rewritten for this book; the originals, with their sources, are behind the codes on the pages." : " Their sources are behind the codes on the pages."} Pictures keep their own licenses, and some are cropped. CC BY and CC BY-SA licenses are at creativecommons.org/licenses.</p>`;
+    const about = `<p class="bk-about">The words from History of Spaceflight are in the public domain.${reworded ? " Some were rewritten for this book; the originals, with their sources, are" : " Their sources are"} ${o.codes ? "behind the codes on the pages" : `at ${esc(o.site.replace(/^https?:\/\/(www\.)?|\/$/g, ""))}`}. Pictures keep their own licenses, and some are cropped. CC BY and CC BY-SA licenses are at creativecommons.org/licenses.</p>`;
     let col = null;
     const newCredits = head => {
       const page = sheet(W, H, "paper", `<div class="bk-col bk-credits" style="${place({ x: M, y: .62, w: W - 2 * M, h: H - 1.3 })}">${head ? `<h2>Picture credits</h2>${about}` : ""}<div class="bk-lines"></div></div><span class="bk-folio"></span>`);
