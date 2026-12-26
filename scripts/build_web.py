@@ -60,6 +60,7 @@ import right_now  # the "Right now" page: live counters and how far we've gone (
 import this_week  # "This week in spaceflight": the week's anniversaries, for teachers (Kalin, 2026-12-19)
 import calendar_feed  # calendar feeds (.ics) and the build-your-own page (PLAN, Phase 8; Kalin, 2026-12-19)
 import find_pictures  # the pictures still to find, for edit mode, and the page listing them (Kalin, 2026-12-21)
+import book_maker  # the book page and "Make your own book" (Kalin, 2026-12-26)
 import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (Kalin, 2026-12-22)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
@@ -433,6 +434,7 @@ class Site:
             "calendar_url": self.link(depth, "calendar/"),
             "card_game_url": self.link(depth, "card-game/"),
             "downloads_url": self.link(depth, "downloads/"),
+            "book_url": self.link(depth, "book/"),
             "contribute_url": self.link(depth, "contribute/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
@@ -546,11 +548,13 @@ class Site:
         calendar_pages = calendar_feed.build(self, views1)
         # Downloads and Contribute (scripts/take_part.py). After the teacher pages, which write the files.
         part_pages = take_part.build(self, views1)
+        # The book page and the book maker (data/book-maker.yaml). After take_part, which copies the book's PDF to /book/.
+        book_pages = book_maker.build(self, views1, take_part.book_info())
         # The card game: the deck to print and four games' rules (data/card-game/, scripts/card_game.py).
         card_pages = card_game.build(self, views1, views2)
 
         self.write_sitemap(views0, thread_list,
-                           list(teacher_pages) + now_pages + week_pages + calendar_pages + part_pages + card_pages)
+                           list(teacher_pages) + now_pages + week_pages + calendar_pages + part_pages + book_pages + card_pages)
         # Pictures still to find, for edit mode, and the page that lists them all (not in the sitemap).
         self.report["to_find"] = find_pictures.build(self, views0)
         # Edit mode's "what changed" list: the data's changes since the edit round began

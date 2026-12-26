@@ -82,11 +82,17 @@ def wanted_people(site, views):
 
 
 def book(site):
-    """Copy the book's PDF and cover to /book/, and return what the page says about it."""
+    """Copy the book's PDF and pictures to /book/, and return what the page says about it."""
+    if BOOK.exists():
+        shutil.copytree(BOOK, site.out / "book")
+    return book_info()
+
+
+def book_info():
+    """The book's PDF, for Downloads and for /book/ (book_maker.py), or None if it hasn't been published."""
     pdf = BOOK / "history-of-spaceflight.pdf"
     if not pdf.exists():
         return None
-    shutil.copytree(BOOK, site.out / "book")
     plan = load_yaml(ROOT / "data" / "book.yaml")
     return {"href": f"../book/{pdf.name}", "cover": "../book/cover.jpg", "size": f"{pdf.stat().st_size / 1e6:.0f} MB",
             "stories": sum(len(p["events"]) for p in plan["pages"]), "pages": plan["total"]}

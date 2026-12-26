@@ -1,0 +1,76 @@
+# The book page and "Make your own book" (Kalin, 2026-12-26), built by scripts/book_maker.py into
+# /book/ and /book/make/. The layout itself is web/static/book-layout.js. Kept short on purpose
+# (VISION, "Get to the point").
+
+# Ready-made starts on /book/: a set of events (the ids teachers.py's event_sets makes) and how many.
+starts:
+  - {set: "book", count: 24, title: "The Biggest Moments in Space"}
+  - {set: "thread:looking-back-at-earth", count: 16, title: "Looking Back at Earth"}
+  - {set: "thread:who-gets-to-go", count: 20, title: "Who Gets to Go"}
+  - {set: "thread:new-worlds", count: 24, title: "New Worlds"}
+  - {set: "thread:animals-who-went-first", count: 12, title: "The Animals Who Went First"}
+  - {set: "decade:1960s", count: 24, title: "The 1960s in Space"}
+
+# What the form starts on.
+default: {set: "book", count: 24, title: "The Biggest Moments in Space"}
+
+# Events whose main picture makes a good cover, best first. A book gets the first one it contains
+# (a recipe can name another with "cover"); without any, book-layout.js picks.
+covers:
+  - 1968-12-24-apollo-8-earthrise
+  - 1972-12-07-blue-marble
+
+# The prompt for any AI app. It works without the AI opening a link or running code: it plans the
+# book from the list below it and hands back a recipe, which the page turns into pages.
+# {make_url}, {site}, {repo}, {set}, {count} are filled by book-maker.js.
+prompt:
+  intro: >-
+    I'd like your help planning my own picture book about the history of spaceflight. A free web
+    page will lay it out for me. You choose the events and write a short "recipe", and I paste
+    the recipe into that page. Keep your instructions simple.
+  steps:
+    - >-
+      Ask me a few short questions, one at a time, and wait for each answer: who the book is for
+      (age, what they love), what it should be about, about how many events, and whether I'd like
+      a dedication or a note of my own on any page. Offer a few answers to pick from.
+    - >-
+      Suggest a title and a list of events from the list below, each with a few words on why.
+      Let me change it until I'm happy.
+    - >-
+      Ask whether to keep the words as they are or rewrite them for my reader. If you rewrite,
+      use only facts given below for that event, keep the names of anyone who died, and never
+      make up a quote.
+    - >-
+      Then give me the finished recipe in one code block, with nothing else in the block, and
+      tell me to paste it at {make_url} and press "Make this book".
+  recipe_heading: "THE RECIPE is JSON, like this:"
+  recipe: |
+    {
+      "title": "The Moon and Maya",
+      "subtitle": "An optional second line",
+      "dedication": "For Maya, who asks good questions",
+      "paper": "letter",
+      "words": "full",
+      "events": [
+        "1968-12-24-apollo-8-earthrise",
+        {"chapter": "Landing", "text": "An optional line under the chapter's name"},
+        {"id": "1969-07-20-apollo-11-moon-landing", "title": "Our own title", "text": "Our own words, about 30 to 60 of them.", "note": "Grandpa watched this one on TV."}
+      ]
+    }
+  rules:
+    - 'Every event''s id must be copied exactly from the list. An event is either just its id, or an object with "id" and any of "title", "text" and "note".'
+    - 'Leave out "title" and "text" to keep the book''s own words. "text" replaces all of the event''s words.'
+    - '"paper" is "letter" or "a4". "words" is "full" or "short" (short suits young children).'
+    - 'Chapters are optional. So are "subtitle", "dedication", "text" and "note".'
+    - "Pictures, layout, page numbers and credits are added by the page, so don't describe them."
+  more: >-
+    If you can open links, the full data for every event is at {site}data/events.json, and the
+    whole project is at {repo}.
+  list_heading: "THE EVENTS: {set}, {count} of them. All of this text is in the public domain."
+
+# For a coding AI (Claude Code, Codex...), which can change the design as well as the events.
+code_prompt: >-
+  Clone {repo} and read docs/make-your-own-book.md. I want to make my own version of the
+  spaceflight book. Ask me who it's for, what it should cover and how it should look, then
+  build it as a PDF and show me the pages. The words are in the public domain. Each picture
+  keeps its own license, so keep the credits.

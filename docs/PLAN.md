@@ -150,6 +150,7 @@ Kalin found that the candidates Claude chose in the test batch overlapped with w
 - [ ] **Phase 4: Printable PDF.** One event per page
 - [ ] **Phase 5: Music video.** Set to *Icarus* by Monkey3 (14:40)
 - [ ] **Phase 6: Print book.** The most selective version *(added 2026-12-12; order relative to other phases not decided)*. *Six sample spreads made and liked, then parked (Kalin, 2026-12-23) until the pictures and another pass on the book's events are done: `docs/book-sample/README.md`*
+  - [x] The book page and "Make your own book" *(Kalin, 2026-12-26)*: `/book/` and `/book/make/`, where any list of events lays itself out as a PDF, from a form or an AI's recipe. `docs/notes/book-page-2026-12-26.md`. Next: the print version goes on `/book/` after the proof copy's fixes; the same layout could be Phase 4's PDF
 - [ ] **Phase 7: Tweet series.** About one event a day *(added 2026-12-12; order not decided)*
 - [x] **Phase 8: Calendar feeds.** Two subscribable calendars of the anniversaries, book highlights and everything on the web, plus a build-your-own page whose downloads won't update *(planned, Kalin, 2026-12-18; built 2026-12-19 at `/calendar/`; in the header since 2026-12-21, with a Menu button for the header links on phones; next: Kalin subscribes once the site is uploaded)*
 - [x] **Phase 9: The card game.** One deck of 100 events and four cooperative games, at `/card-game/` *(Kalin, 2026-12-22; see "Phase 9" below and `docs/notes/card-game-2026-12-22.md`)*. Next: Kalin prints a deck and plays; nothing has been tried by people yet.

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{#- The book (Kalin, 2026-12-26; scripts/book_maker.py). The print version and how to order or print
+    it go here once Kalin has fixed what the proof copy shows. -#}
+{% block title %}The book | {{ site.title }}{% endblock %}
+{% block description %}The history of spaceflight as a picture book: read it free, or make your own from any events you like.{% endblock %}
+{% block og_title %}The book: read it, or make your own{% endblock %}
+{% block body_class %}teach part{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('book-maker.css') }}">{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>The book</h1>
+    <p class="lede">Read ours, or make your own. Both are free.</p>
+  </div>
+</header>
+{% if book %}
+<section class="wrap teach-sec the-book" aria-labelledby="read-h">
+  <a href="{{ book.href }}" tabindex="-1" aria-hidden="true"><img src="{{ book.cover }}" alt="" width="600" height="800"></a>
+  <div>
+    <h2 id="read-h">Read it</h2>
+    <p>The {{ book.stories }} biggest stories, told mostly in pictures, on {{ book.pages }} pages. Best on a computer or tablet.</p>
+    <p><a class="btn primary" href="{{ book.href }}">Read the book (.pdf)</a> <span class="status">{{ book.size }}</span></p>
+  </div>
+</section>
+{% endif %}
+<section class="wrap teach-sec" id="make" aria-labelledby="make-h">
+  <h2 id="make-h">Make your own</h2>
+  <p>Pick the events, add a title and a dedication, and save it as a PDF. An AI can plan it with you, or rewrite it for a six-year-old.</p>
+  <img class="bk-sample" src="sample.jpg" alt="Six pages from books made this way, each laid out differently around its pictures." width="1800" height="388">
+  <p><a class="btn primary" href="make/{{ ix }}">Make a book</a></p>
+  <h3>Or start from one of these</h3>
+  <ul class="bk-starts">
+    {% for s in starts %}<li><a class="btn" href="{{ s.url }}">{{ s.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

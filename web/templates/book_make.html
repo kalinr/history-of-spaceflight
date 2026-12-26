@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% import "_teach.html" as teach with context %}
+{#- Make your own book (Kalin, 2026-12-26; scripts/book_maker.py): the form and the AI's recipe both
+    end in book-maker.js, which has book-layout.js make the pages. -#}
+{% block title %}Make your own book | {{ site.title }}{% endblock %}
+{% block description %}Choose events from the history of spaceflight and save them as your own picture book, free, or have an AI plan it with you.{% endblock %}
+{% block body_class %}teach part{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('book-maker.css') }}">
+<style id="page-size"></style>{% endblock %}
+{% block main %}
+<header class="page-head no-print">
+  <div class="wrap">
+    <a class="back" href="{{ book_home }}">The book</a>
+    <h1>Make your own book</h1>
+    <p class="lede">Choose the events. The pages lay themselves out.</p>
+  </div>
+</header>
+<div class="wrap no-print">
+  <noscript><p class="note">This page makes the book in your browser, so it needs JavaScript.</p></noscript>
+  <div class="maker teach-sec js-only" hidden>
+    <form id="maker" class="builder">
+      <h2>Choose</h2>
+      <div class="row2">
+        <label>Events
+          <select name="set">
+            {% for grouper, members in set_groups %}
+            <optgroup label="{{ grouper }}">
+              {% for s in members %}<option value="{{ s.id }}"{% if s.id == default.set %} selected{% endif %}>{{ s.name }} ({{ s.count }})</option>{% endfor %}
+            </optgroup>
+            {% endfor %}
+          </select>
+        </label>
+        <label>How many
+          <select name="count">
+            {% for n in [8, 12, 16, 20, 24, 40, 60] %}<option value="{{ n }}"{% if n == default.count %} selected{% endif %}>Up to {{ n }}</option>{% endfor %}
+            <option value="0">All of them</option>
+          </select>
+        </label>
+      </div>
+      <details class="pick">
+        <summary>Add or remove events</summary>
+        <input type="search" id="pick-find" placeholder="Search every event" aria-label="Search every event">
+        <div class="pick-list" id="pick-list"></div>
+      </details>
+      <label>Title <input class="text" name="title" maxlength="120" value="{{ default.title }}"></label>
+      <label>Subtitle <input class="text" name="subtitle" maxlength="160"></label>
+      <label>Dedication <input class="text" name="dedication" maxlength="500"></label>
+      <div class="row2">
+        <label>Paper
+          <select name="paper"><option value="letter">Letter (8.5 × 11 in)</option><option value="a4">A4</option></select>
+        </label>
+        <label>Words
+          <select name="words"><option value="full">As many as fit</option><option value="short">A few per page</option></select>
+        </label>
+      </div>
+      <label class="check"><input type="checkbox" name="hard"> Leave out events where people or animals die, and other hard topics</label>
+      <label class="check"><input type="checkbox" name="sell"> Only pictures that allow selling the book</label>
+    </form>
+    <section aria-labelledby="ai-h">
+      <h2 id="ai-h">Or plan it with an AI</h2>
+      <p>It can pick events around any idea, sort them into chapters and rewrite the words for your reader.</p>
+      <ol class="then">
+        <li>Under Choose, pick the events it can use. The prompt lists them.</li>
+        <li>Copy the prompt into ChatGPT, Claude, Gemini or another AI app, and answer its questions.</li>
+        <li>Paste the recipe it gives you below.</li>
+      </ol>
+      {{ teach.prompt_box("prompt", "", "make-a-spaceflight-book.txt") }}
+      <div class="paste">
+        <label for="paste">The recipe</label>
+        <textarea id="paste" spellcheck="false" placeholder="Paste your AI’s answer here"></textarea>
+        <div class="actions">
+          <button type="button" class="btn primary" id="paste-go">Make this book</button>
+          <span class="status" id="paste-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="bk-bar js-only" id="bar" hidden>
+    <button type="button" class="btn primary" id="save" disabled>Save as a PDF</button>
+    <button type="button" class="btn" id="view">Larger pages</button>
+    <span class="status" id="maker-status" role="status" aria-live="polite">Loading the events…</span>
+  </div>
+  <p class="tip js-only" hidden>Works best on a computer. In the print window, choose “Save as PDF”, and turn on background graphics if you see that option.</p>
+  <div class="bk-problems" id="problems"></div>
+</div>
+<div class="wrap"><div class="bk-shelf" id="pages"></div></div>
+<div class="bk-bench" id="bench" aria-hidden="true"></div>
+<section class="wrap teach-sec no-print" aria-labelledby="code-h">
+  <h2 id="code-h">Change the design too</h2>
+  <p>The whole project is open. Give this to a coding AI, such as Claude Code, and it can change anything about the book.</p>
+  {{ teach.prompt_box("code-prompt", code_prompt, "change-the-book.txt") }}
+</section>
+<script type="application/json" id="maker-config">{{ config | tojson }}</script>
+{% endblock %}

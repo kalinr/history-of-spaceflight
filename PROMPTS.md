@@ -921,3 +921,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Now, should we put the PDF on the site?
 > yeah, go ahead and create the screen version of the PDF [...] I think it's fine to start adding it to the site right away
 > The first two pages of this new PDF are vertical but the rest are horizontal
+
+## 2026-12-26: The book page
+
+> What do you think about this idea: we have a new page for the book that has both the web book and the print book PDF and instructions on how they can custom print it themselves. Also what if there was a ready made ai prompt that points them to the repo and allows them to make their own custom builds of the book. I dunno. Is that overkill?
+> Let's actually start building out the page with the automatic layout idea now and we can add the print version later after I get the proof copy and we fix things up. Does that work?
