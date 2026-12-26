@@ -13,7 +13,44 @@
 # neighbors trade places, by about a year at most. Events that share a page can be further apart.
 
 total: 150
-front: 8        # title, copyright, contents, opening words
+front: 8        # title, three picture spreads with a quote each, how to use the book
+
+# The words on pages 1 to 8 (drafted 2026-12-25). The quotes are ones no event uses. Pictures and
+# their captions come from the events; the layout is in book/pages_001_008.py.
+opening:
+  quotes:
+    kepler:
+      text: "Give us ships, or sails fit for the breezes of heaven, and there will be people unafraid of even that vastness."
+      speaker: Johannes Kepler
+      context: writing to Galileo, 1610
+      source: https://la.wikisource.org/wiki/Ioannis_Kepleri_Dissertatio_cum_Nunctio_sidereo
+      notes: >-
+        Claude's own translation, so no translator's rights are involved. The Latin: "Da naves, aut vela
+        caelesti aurae accommoda, erunt qui ne ab illa quidem vastitate sibi metuant."
+    coleman:
+      text: "I just felt like home was bigger than we thought."
+      speaker: Cady Coleman
+      context: astronaut, on reaching space
+      source: https://insights.som.yale.edu/insights/the-joy-and-opportunity-of-living-in-space
+      notes: Yale Insights interview, 22 August 2024.
+    collins:
+      text: "It's human nature to stretch, to go, to see, to understand."
+      speaker: Michael Collins
+      context: ten years after Apollo 11
+      source: https://ntrs.nasa.gov/api/citations/19800005892/downloads/19800005892.pdf
+      notes: NASA's transcript of the anniversary press conference, 20 July 1979. He went on to call exploration an imperative, not a choice.
+    wells:
+      text: "All this world is heavy with the promise of greater things."
+      speaker: H. G. Wells
+      context: The Discovery of the Future, 1902
+      source: https://www.gutenberg.org/files/44867/44867-h/44867-h.htm
+  # Its own caption: the event's is about a fatal accident that month, which isn't this page's subject.
+  dawn_caption: Columbia on Pad 39A at dawn in March 1981, weeks before the first shuttle flight.
+  notes:
+    - Every story has a code. Point your phone's camera at it for more pictures, videos and sources.
+    - The words in this book, apart from the quotes, are in the public domain. Copy them, change them, use them for anything. The pictures have their own terms, listed at the back.
+    - A project by Kalin Ringkvist, researched, written and built with Claude, an AI made by Anthropic.
+    - kalinflash.com/spaceflight
 back: 7         # picture credits, index, the made-with-Claude note
 
 pages:

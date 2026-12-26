@@ -890,3 +890,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-25: Book pages, sixth batch
 
 > Continue the book layouts from page 114. Start with book/README.md in the repo.
+
+## 2026-12-25: Book, opening pages
+
+> Okay, what should the opening pages be? Maybe just find some of the most beautiful pics we can for those pages and find some quotes of people saying why space travel is important

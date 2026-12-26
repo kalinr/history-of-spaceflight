@@ -110,8 +110,8 @@ def overlap(lo):
         g.goto((OUT / "book.html").as_uri())
         g.evaluate("document.fonts.ready")
         for n, *what in g.evaluate(OVERLAP):
-            if 8 + 2 * n >= int(lo):
-                print(f"p{8 + 2 * n}:", " | ".join(what))
+            if 2 * n >= int(lo):
+                print(f"p{2 * n}:", " | ".join(what))
         b.close()
 
 

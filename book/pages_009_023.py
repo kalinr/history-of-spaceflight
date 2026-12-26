@@ -1,6 +1,7 @@
 """Pages 9 to 23: Jules Verne to Yuri Gagarin. Positions are inches on a 16.5 x 11 in spread."""
 from PIL import ImageOps
 
+from pages_001_008 import page8
 from build import E, box, cap, curly, cutout, disc, fill, folio, pic, qr, quote, shade, when
 
 R = 8.25             # where the right-hand page starts
@@ -11,7 +12,7 @@ def p008():
     v, t = "1865-verne-from-the-earth-to-the-moon", "1903-tsiolkovsky-rocket-equation"
     e, f = E[v], E[t]
     night = "#0d1b3a"
-    return (box(.6, 10.62, 5, "8 &nbsp; The last of the opening pages goes here.", "folio")
+    return (page8()
             # Verne: the title page, with the finished shell overlapping it
             + when(e, R + .6) + qr(e, 15.32)
             + pic(v, "arrivee", R + 3.1, 1.45, 2.55, 3.72, crop=(.03, .02, .97, .93), style="mix-blend-mode:multiply")
