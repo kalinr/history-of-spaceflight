@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js")</script><title>Slideshow | History of Spaceflight</title>
+<meta name="description" content="The history of spaceflight as a full screen slideshow for a TV or a classroom. Choose the events, the pace and the words.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.kalinflash.com/spaceflight/slideshow/">
+<meta property="og:site_name" content="History of Spaceflight">
+<meta property="og:title" content="Slideshow: the history of spaceflight, full screen">
+<meta property="og:description" content="The history of spaceflight as a full screen slideshow for a TV or a classroom. Choose the events, the pace and the words.">
+<meta property="og:url" content="https://www.kalinflash.com/spaceflight/slideshow/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/slideshow.css"></head>
+<body class="teach part slideshow" data-page="slideshow/" data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap">
+<a class="wordmark" href="../"><span class="logo"><span class="logo-top">History of</span> <span class="logo-name">Spaceflight</span><svg viewBox="0 0 172 60" aria-hidden="true" focusable="false"><linearGradient id="logo-exhaust" gradientUnits="userSpaceOnUse" x1="-4.5" y1="56" x2="115.4" y2="-36.6"><stop offset="0" stop-color="#a8230f" stop-opacity=".55"/><stop offset=".3" stop-color="#dc3d1a" stop-opacity=".9"/><stop offset=".6" stop-color="#ff5a2e"/><stop offset=".85" stop-color="#ffa03f"/><stop offset="1" stop-color="#fff0c2"/></linearGradient><path fill="url(#logo-exhaust)" d="M-4.5 56.25C30.33 56.91 65.17 57 100 57.31C125.15 57.32 155.53 54.64 167.62 28.78L164.38 27.22C153.35 51.82 123.52 54.33 100 54.69C65.17 55 30.33 55.09 -4.5 55.75Z"/><g transform="translate(166.56 26.83) rotate(25.3)"><path fill="#fff" d="M0-31C1.6-27 2.3-24 2.3-21.6L4.5-16.6 2.3-17.4V-10.5L6.2 2.2 2-.4H-2L-6.2 2.2-2.3-10.5V-17.4L-4.5-16.6-2.3-21.6C-2.3-24-1.6-27 0-31Z"/><path fill="#8790a3" d="M0-31C1.6-27 2.3-24 2.3-21.6L4.5-16.6 2.3-17.4V-10.5L6.2 2.2 2-.4H0Z"/></g></svg></span></a>    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+    <nav id="site-nav" aria-label="Site">
+      <div class="nav-group">
+        <button class="nav-btn is-here" type="button" aria-expanded="false" aria-controls="nav-events">Events</button>
+        <span class="nav-head" aria-hidden="true">Events</span>
+        <ul class="nav-list" id="nav-events" aria-label="Events">
+<li><a href="../">Timeline</a></li>
+<li><a href="../threads/">Threads</a></li>
+<li><a href="../right-now/">Right now</a></li>
+<li><a href="../this-week/">This week</a></li>
+<li><a href="../calendar/">Calendar</a></li>
+<li><a href="../slideshow/" aria-current="page">Slideshow</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <button class="nav-btn" type="button" aria-expanded="false" aria-controls="nav-games">Games &amp; downloads</button>
+        <span class="nav-head" aria-hidden="true">Games &amp; downloads</span>
+        <ul class="nav-list" id="nav-games" aria-label="Games &amp; downloads">
+<li><a href="../card-game/">Card games</a></li>
+<li><a href="../book/">Picture Book</a></li>
+<li><a href="../downloads/">Data Downloads</a></li>
+        </ul>
+      </div>
+      <a href="../teachers/">For teachers</a>
+      <a href="../contribute/">Contribute</a>
+<a class="site-home" href="https://www.kalinflash.com/">KalinFlash.com</a>    </nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <h1>Slideshow</h1>
+    <p class="lede">The timeline’s pictures, one after another. Put it on a TV or a classroom screen and let it run.</p>
+  </div>
+</header>
+<section class="wrap teach-sec" aria-label="Your slideshow">
+  <noscript><p class="note">The slideshow runs in your browser, so it needs JavaScript.</p></noscript>
+  <div class="sh-make js-only" hidden>
+    <div class="sh-main">
+      <div class="sh" id="show" role="region" aria-label="Slideshow" tabindex="-1">
+        <div class="sh-slides" id="slides"></div>
+        <div class="sh-line" aria-hidden="true"><i id="line"><svg viewBox="-7 -32 14 35"><path fill="#fff" d="M0-31C1.6-27 2.3-24 2.3-21.6L4.5-16.6 2.3-17.4V-10.5L6.2 2.2 2-.4H-2L-6.2 2.2-2.3-10.5V-17.4L-4.5-16.6-2.3-21.6C-2.3-24-1.6-27 0-31Z"/><path fill="#8790a3" d="M0-31C1.6-27 2.3-24 2.3-21.6L4.5-16.6 2.3-17.4V-10.5L6.2 2.2 2-.4H0Z"/></svg></i></div>
+        <div class="sh-controls">
+          <span id="place"></span>
+          <button type="button" data-do="back" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 4 7.5 12l8 8"/></svg></button>
+          <button type="button" data-do="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 5v14M15.5 5v14"/></svg></button>
+          <button type="button" data-do="next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 4l8 8-8 8"/></svg></button>
+          <button type="button" data-do="close" class="sh-only-full" aria-label="Close the slideshow"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn primary" id="start" disabled>Start the slideshow</button>
+        <button type="button" class="btn" id="link" disabled>Copy a link to this show</button>
+        <span class="status" id="status" role="status" aria-live="polite">Loading the events…</span>
+      </div>
+      <p class="tip keys">Space pauses it, the arrow keys step through it, and Esc closes it.</p>
+      <p class="tip touch">Tap it for the controls. Swipe to step through it.</p>
+    </div>
+    <form id="maker" class="builder">
+      <label>Events
+        <select name="set">
+          <optgroup label="A decade">
+<option value="decade:Prologue">The prologue (before 1945) (8)</option><option value="decade:1940s">The 1940s (5)</option><option value="decade:1950s">The 1950s (16)</option><option value="decade:1960s">The 1960s (67)</option><option value="decade:1970s">The 1970s (37)</option><option value="decade:1980s">The 1980s (44)</option><option value="decade:1990s">The 1990s (32)</option><option value="decade:2000s">The 2000s (40)</option><option value="decade:2010s">The 2010s (31)</option><option value="decade:2020s">The 2020s (44)</option><option value="decade:Future">The future (what hasn&#39;t happened yet) (42)</option>          </optgroup>
+          <optgroup label="A thread (a story across the decades)">
+<option value="thread:dreamers">The dreamers (30)</option><option value="thread:who-gets-to-go">Who gets to go (49)</option><option value="thread:looking-back-at-earth">Looking back at Earth (19)</option><option value="thread:the-fallen">The fallen (23)</option><option value="thread:animals-who-went-first">The animals who went first (12)</option><option value="thread:hard-truths">Hard truths (39)</option><option value="thread:machines-that-outlived-their-missions">Machines that outlived their missions (35)</option><option value="thread:rivals-to-partners">Rivals to partners (24)</option><option value="thread:new-worlds">New worlds (96)</option><option value="thread:gifts-to-earth">Gifts to Earth (20)</option><option value="thread:opening-space-to-everyone">Opening space to everyone (77)</option><option value="thread:orbital-debris">The junk we leave behind (5)</option>          </optgroup>
+          <optgroup label="Other">
+<option value="cause">Failures and losses (events with “What went wrong”) (47)</option><option value="book" selected>The biggest moments (the book picks) (133)</option><option value="all">Everything (366)</option>          </optgroup>
+        </select>
+      </label>
+      <div class="row2">
+        <label>How many
+          <select name="count">
+<option value="8">Up to 8</option><option value="12">Up to 12</option><option value="16">Up to 16</option><option value="20">Up to 20</option><option value="24" selected>Up to 24</option><option value="40">Up to 40</option><option value="60">Up to 60</option>            <option value="0">All of them</option>
+          </select>
+        </label>
+        <label>Pictures of each
+          <select name="each"><option value="1">One</option><option value="3" selected>Up to three</option><option value="8">All of them</option></select>
+        </label>
+      </div>
+      <details class="pick">
+        <summary>Add or remove events</summary>
+        <input type="search" id="pick-find" placeholder="Search every event" aria-label="Search every event">
+        <div class="pick-list" id="pick-list"></div>
+      </details>
+      <label>Opening title <input class="text" name="title" maxlength="120" value="The Biggest Moments in Space" placeholder="None: straight to the pictures"></label>
+      <div class="row2">
+        <label>Each picture stays
+          <select name="pace">
+            <option value="read" selected>Reading time</option>
+<option value="5">5 seconds</option><option value="10">10 seconds</option><option value="20">20 seconds</option><option value="30">30 seconds</option><option value="60">1 minute</option>          </select>
+        </label>
+        <label>Words
+          <select name="words"><option value="full" selected>Titles and stories</option><option value="short">Titles only</option><option value="none">None</option></select>
+        </label>
+      </div>
+      <label class="check"><input type="checkbox" name="shuffle"> Shuffle the events</label>
+      <label class="check"><input type="checkbox" name="drift" checked> Move the pictures slowly</label>
+      <label class="check"><input type="checkbox" name="loop" checked> Start over at the end</label>
+      <label class="check"><input type="checkbox" name="codes"> Show QR codes to each event’s page</label>
+      <label class="check"><input type="checkbox" name="hard"> Leave out events where people or animals die, and other hard topics</label>
+    </form>
+  </div>
+</section>
+<script type="application/json" id="show-config">{"covers": ["1968-12-24-apollo-8-earthrise", "1972-12-07-blue-marble"], "name": "History of Spaceflight", "site": "https://www.kalinflash.com/spaceflight/", "titles": {"book": "The Biggest Moments in Space", "thread:animals-who-went-first": "The Animals Who Went First", "thread:looking-back-at-earth": "Looking Back at Earth", "thread:new-worlds": "New Worlds", "thread:who-gets-to-go": "Who Gets to Go"}}</script>
+</main>
+<footer class="colophon">
+  <div class="wrap">
+    <p>All text is public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Copy and use freely. Images keep their own licenses.</p>
+    <p>Built from open data. Entire site is on <a href="https://github.com/kalinr/history-of-spaceflight">GitHub</a>, ready to fork.</p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfhi8cDs8nUGELuRsPPEKC7FDMbqW6g29134uA1luBFpFwbFg/viewform?usp=pp_url&amp;entry.915547375=https%3A%2F%2Fwww.kalinflash.com%2Fspaceflight%2Fslideshow%2F" target="_blank" rel="noopener">Send us a note or correction</a> about this page, or see <a href="../contribute/">how to contribute</a>.</p><p>A project by Kalin Ringkvist at <a href="https://www.kalinflash.com/">KalinFlash.com</a>, researched, written and built with <a href="https://claude.ai/">Claude</a>, an AI made by Anthropic.</p>  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script src="../assets/slideshow.js" defer></script>
+</body>
+</html>
