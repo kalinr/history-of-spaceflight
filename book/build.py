@@ -69,7 +69,9 @@ def paras(*texts):
 
 def when(e, x, y=.52, cls=""):
     parts, precision = str(e["date"]).split("-"), e.get("date_precision")
-    day = "" if precision == "year" or len(parts) < 3 else f"{int(parts[2])} {MONTHS[int(parts[1]) - 1]}"
+    day = "" if precision == "year" or len(parts) < 2 else MONTHS[int(parts[1]) - 1]
+    if day and precision != "month" and len(parts) > 2:
+        day = f"{int(parts[2])} {day}"
     return box(x, y, 3, f"<b>{parts[0]}</b>" + (f"<span>{day}</span>" if day else ""), "when " + cls)
 
 
@@ -146,7 +148,7 @@ def pic(ev, stem, x, y, w, h, fx=.5, fy=.5, zoom=1, crop=None, cls="", style="",
     return save(im, f"{ev[:10]}-{stem[:24]}-{round(w * 100)}x{round(h * 100)}", w, h, s, cls, style, x, y)
 
 
-def disc(ev, stem, x, y, d, cx, cy, r):
+def disc(ev, stem, x, y, d, cx, cy, r, style=""):
     """A round picture: center and radius as fractions of the picture's width."""
     im = open_picture(ev, stem)
     W = im.width
@@ -156,7 +158,7 @@ def disc(ev, stem, x, y, d, cx, cy, r):
     m = Image.new("L", (im.width * 3,) * 2, 0)
     ImageDraw.Draw(m).ellipse((2, 2, im.width * 3 - 3, im.width * 3 - 3), fill=255)
     im.putalpha(m.resize(im.size, Image.LANCZOS))
-    return save(im, f"{ev[:10]}-{stem[:24]}-disc", d, d, s, x=x, y=y)
+    return save(im, f"{ev[:10]}-{stem[:24]}-disc{round(d * 100)}", d, d, s, x=x, y=y, style=style)
 
 
 def cutout(ev, stem, x, y, w, outline, of, style=""):
@@ -209,7 +211,7 @@ CSS = """
 
 def build(only=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    spreads = [s for mod in ("pages_009_023", "pages_024_041") for s in importlib.import_module(mod).SPREADS]
+    spreads = [s for mod in sorted(f.stem for f in Path(__file__).parent.glob("pages_*.py")) for s in importlib.import_module(mod).SPREADS]
     if only:
         spreads = [s for s in spreads if s[0] <= only <= s[0] + 1]
     made = [(n, bg, draw()) for n, bg, draw in spreads]
