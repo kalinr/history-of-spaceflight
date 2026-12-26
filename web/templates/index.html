@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% import "_macros.html" as ui with context %}
+{% import "_logo.html" as art %}
 {% block body_class %}home{% endblock %}
 {% block og_image %}{% if cover %}<meta property="og:image" content="{{ cover.image.absolute }}">{% endif %}{% endblock %}
 {% block main %}
 <section class="cover">
   <div class="wrap cover-grid">
     <div class="cover-text">
-      <h1>{{ site.title }}</h1>
+      <h1>{{ art.logo(site.title) }}</h1>
       <p class="lede">{{ site.intro }}</p>
       {% if subset %}
       <p class="note">Work in progress: this test build has {{ events|length }} of the {{ web_total }} events so far.</p>

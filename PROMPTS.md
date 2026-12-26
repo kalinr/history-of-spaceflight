@@ -856,6 +856,10 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > actually, sorry, can we go with number 4. I got my numbers confused
 
+> awesome. looks good. on the homepage/timeline, what if we did not have the logo in the upper left but instead, we had a much larger version of the logo in place of the main "history of spaceflight" title?
+
+> awesome. I like how it looks on the phone. I think it should just be maybe 20 percent smaller on desktop
+
 ## 2026-12-25: Card games, and one place for downloads
 
 > in the menu, can you make 'card game' say 'card games' since there's technically more than one
