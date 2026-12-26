@@ -99,7 +99,6 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .logo-top, .logo-name { display: block; }
 .logo-top { font-size: .58em; font-weight: 400; line-height: 1.1; letter-spacing: .04em; color: var(--on-band-soft); }
 .logo svg { position: absolute; left: 0; top: 0; width: 6.143em; height: 2.143em; overflow: visible; }
-.logo-mark { display: block; width: 1.75em; height: 1.75em; }
 .masthead nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font: 500 18px/1.5 var(--sans); }
 .masthead nav a, .nav-btn { padding-block: 8px; }
 .nav-group { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; }
