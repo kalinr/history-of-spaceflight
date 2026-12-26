@@ -22,6 +22,9 @@ Kalin approved the look as a whole. The rules below are Claude's, worked out whi
 - The pictures decide the layout. Never the same layout twice in a row.
 - What stays the same: Jost and Source Serif 4 (the site's fonts), the year at the top left,
   a QR code to the event's page at the top right, small captions.
+- Black pages: keep them for pictures that are black already, and use color or paper elsewhere. Kindle
+  Direct Publishing charges by the page, not the ink, but big blacks can scuff and thin white words can
+  fill in, so white captions are set a little heavier. Order a printed proof before publishing.
 - Overlap over black sky or empty ground, never over a face. Cut-outs and round shapes (the
   Vostok panel, Venus, the mission patch) overlap better than rectangles do.
 - Little text: title, teaser, and one moment or quote, all from the data.

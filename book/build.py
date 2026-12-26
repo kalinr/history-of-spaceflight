@@ -36,14 +36,23 @@ PAGE = 8.25          # inches; the right-hand page starts here
 E = {e["id"]: e for e in load_events()}
 MONTHS = "January February March April May June July August September October November December".split()
 report = []
+# White words on a dark page are set a little heavier (see .w in the CSS): ink spreads, and thin
+# strokes can fill in.
 
 
 # ---------------------------------------------------------------- words
 
+MONTH = "(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+
+
 def curly(s):
     s = html.escape(str(s), quote=False)
     s = re.sub(r"(^|[\s(\[—])'", r"\1‘", s).replace("'", "’")
-    return re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
+    s = re.sub(r'(^|[\s(\[—])"', r"\1“", s).replace('"', "”")
+    # Keep "3 June" and "Apollo 1" on one line
+    s = s.replace("V-2", '<span style="white-space:nowrap">V-2</span>')
+    s = re.sub(rf"\b(\d{{1,2}}) (?={MONTH})", "\\1\u00a0", s)
+    return re.sub(r"\b(Apollo|Gemini|Luna|Mariner|Sputnik|Voskhod|Vostok|Soyuz|Pioneer|Telstar|Orbiter) (?=\d)", "\\1\u00a0", s)
 
 
 def sents(t):
@@ -95,7 +104,8 @@ def source(ev, stem):
 
 def media(ev, ref):
     """The data's item for a picture, by any part of its ref."""
-    found = [m for m in E[ev]["media"] if ref in m["ref"]]
+    items = E[ev]["media"]
+    found = [m for m in items if m["ref"] == ref] or [m for m in items if ref in m["ref"]]
     if len(found) != 1:
         raise SystemExit(f"{ev}: {len(found)} pictures match {ref!r}")
     return found[0]
@@ -166,6 +176,11 @@ def fill(x, y, w, h, color):
     return f'<div class="b" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;background:{color}"></div>'
 
 
+def shade(x, y, w, h, css):
+    """A soft gradient, so words stay readable over a picture."""
+    return f'<div class="b" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;background:{css}"></div>'
+
+
 def folio(left, right, lc="", rc=""):
     return box(.6, 10.62, 1, left or "", "folio " + lc) + box(14.9, 10.62, 1, right or "", "folio r " + rc)
 
@@ -187,13 +202,14 @@ CSS = """
 .q.md{font-size:19pt;line-height:1.28}.q.sm{font-size:15.5pt;line-height:1.32}
 .shout{font:700 100pt/1 Jost;color:#e8471d;letter-spacing:-.035em;white-space:nowrap}
 .said{font:500 13pt/1.3 Jost}.said i{font-style:normal;opacity:.65;font-weight:400;margin-left:6pt}
-.folio{font:500 8.5pt/1 Jost;opacity:.7}.folio.r{text-align:right}
+.c.w{font-weight:500}.s.w,.t.w{font-weight:440}
+.names p{font:400 21pt/1.6 Jost}.folio{font:500 8.5pt/1 Jost;opacity:.7}.folio.r{text-align:right}
 """
 
 
 def build(only=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    spreads = [s for mod in ("pages_009_023",) for s in importlib.import_module(mod).SPREADS]
+    spreads = [s for mod in ("pages_009_023", "pages_024_041") for s in importlib.import_module(mod).SPREADS]
     if only:
         spreads = [s for s in spreads if s[0] <= only <= s[0] + 1]
     made = [(n, bg, draw()) for n, bg, draw in spreads]

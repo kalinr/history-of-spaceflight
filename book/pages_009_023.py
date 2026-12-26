@@ -1,15 +1,10 @@
 """Pages 9 to 23: Jules Verne to Yuri Gagarin. Positions are inches on a 16.5 x 11 in spread."""
 from PIL import ImageOps
 
-from build import E, box, cap, curly, cutout, disc, fill, folio, paras, pic, qr, quote, sents, when
+from build import E, box, cap, curly, cutout, disc, fill, folio, pic, qr, quote, shade, when
 
 R = 8.25             # where the right-hand page starts
 BLACK, PAPER = "background:#000;color:#fff", ""
-
-
-def shade(x, y, w, h, css):
-    """A soft dark (or page-colored) gradient, so words stay readable over a picture."""
-    return f'<div class="b" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;background:{css}"></div>'
 
 
 def p008():

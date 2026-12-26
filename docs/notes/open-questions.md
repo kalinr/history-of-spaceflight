@@ -337,3 +337,7 @@ Possible moments, quotes and events noticed along the way. Nothing is wrong if t
 - [ ] `2023-09-24-osiris-rex-sample`: Dante Lauretta's "time capsule" line (a quote; needs its source).
 - [ ] `1933-08-17-gird-09`: a Russian popular-science book (S. Venetsky, *V mire metallov*) has Korolev's mother recalling him asking for anything silver to solder the engine, and her bringing the family's only two silver spoons. A lovely moment beside the spoons-and-samovars one, if a better source turns up.
 - [ ] Possible new events: GPS opening up fully to civilian use (`1978-02-22-first-gps-satellite`'s notes; *its 1983 start, Reagan's promise after KAL 007, is now a moment there, 2026-12-17*); the 2014 citizen-science team that took control of ISEE-3/ICE again (`1985-09-11-ice-comet`; *now a moment there, 2026-12-17, so it probably doesn't need an event of its own*); Zhuque-3, China's second booster recovery (August 2026).
+
+## Print book, black pages (2026-12-25)
+
+- [ ] Order a printed proof and check the black pages: scuffs, show-through, and whether the small white captions stay readable. KDP's help pages we found give no ink limit; its page on this wasn't found.

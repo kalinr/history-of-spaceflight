@@ -866,3 +866,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > what if we added a trivia questions page? how could we work that? like a huge list of trivia that's sortable by all sorts of categories, shown with the option to hide or not hide the answer so people could either play through them like a game or could collect them if they're running a trivia night. what are your thoughts?
 
 > Sure, go ahead (to writing 40 sample questions first)
+
+## 2026-12-25: Book pages, second batch
+
+> Nice! Those pages look awesome. i noticed many of them have black backgrounds. that isn't an issue in printing, that doesn't use up too much ink or anything? do you want to continue on with another batch of pages?
