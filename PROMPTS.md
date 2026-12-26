@@ -941,3 +941,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > can you remove the full screen button on the this week in spaceflight page? do we have any other full screen buttons anywhere? Maybe we should think about doing one, but if we do, it should be global, applying to all pages at the same time, but I don't know. is that something anyone would use?
 
 > I love that slideshow idea. Let's add a new page and start building it. Let's make it customizable similar to how the book builder works
+> This is great though it's just a little confusing. This line: 24 events, 70 pictures, about 18 minutes. That line doesn't seem to update. [...] Maybe just remove that line and make sure the default slideshow matches the default drop-down setting

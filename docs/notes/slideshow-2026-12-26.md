@@ -24,6 +24,10 @@ QR codes, leaving out hard topics. They're kept in the address after the #, so "
 **Tested:** all 1,822 slides of the whole timeline at six screen sizes: no words cut off or over a neighboring picture. Playing, pausing,
 the end, reopened links and closing, in Chromium only; not Safari, Firefox or a real TV, iPhone or clicker.
 
+**Same day, from Kalin's notes** ("This is great though it's just a little confusing"): the line with the number of events, pictures and minutes is
+gone. It did update, but most sets have more than 24 events, so switching sets left it nearly the same and it looked stuck. That spot now
+only shows loading, an empty show or an error.
+
 **Later, if Kalin wants them**
 - [ ] An AI's recipe, as the book builder has: chapters and words rewritten for an audience.
 - [ ] Music (the reader's own file), and "this week's anniversaries" as a set.

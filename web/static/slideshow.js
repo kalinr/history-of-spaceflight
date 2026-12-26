@@ -51,8 +51,9 @@
 
   const CHOICES = ["set", "count", "each", "pace", "words"], TICKS = ["shuffle", "drift", "loop", "codes", "hard"];
   const usual = {};
-  CHOICES.forEach(k => { usual[k] = f[k].value; });
-  TICKS.forEach(k => { usual[k] = f[k].checked; });
+  // the page's own defaults, not what a browser may have put back in the form after a reload
+  CHOICES.forEach(k => { usual[k] = ([...f[k].options].find(o => o.defaultSelected) || f[k].options[0]).value; });
+  TICKS.forEach(k => { usual[k] = f[k].defaultChecked; });
 
   const remember = () => {
     const q = new URLSearchParams();
@@ -107,15 +108,7 @@
       deck.unshift({ opening: title, sky: Boolean(lead), pic: (lead || big || evs[0]).pics[0], ms: 7000 });
     }
     if (!f.loop.checked && deck.length) deck.push({ ending: true });
-    return { deck, events: evs.length, pictures: deck.filter(s => s.ev).length };
-  };
-
-  const howLong = ms => {
-    const m = Math.round(ms / 60000);
-    if (m < 2) return "about a minute";
-    if (m < 90) return `about ${m} minutes`;
-    const h = Math.round(m / 30) / 2;
-    return `about ${Math.floor(h)}${h % 1 ? "½" : ""} hours`;
+    return deck;
   };
 
   // ---------------------------------------------------------------- one slide
@@ -294,7 +287,7 @@
     if (stage.requestFullscreen) stage.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
     stage.focus({ preventScroll: true });
     awake(); stir(); showPause();
-    if (f.shuffle.checked) deck = makeDeck().deck;
+    if (f.shuffle.checked) deck = makeDeck();
     ready.clear();
     go(0, { quick: true });
   };
@@ -341,13 +334,13 @@
 
   const say = t => { status.textContent = t; };
   const rebuild = keep => {
-    const was = keep ? now?.s : null, made = makeDeck();
-    deck = made.deck;
+    const was = keep ? now?.s : null;
+    deck = makeDeck();
     turn++;
     ready.clear();
     start.disabled = link.disabled = !deck.length;
     if (!deck.length) { clock?.cancel(); slides.replaceChildren(); now = null; place.textContent = ""; say("No events chosen yet."); return; }
-    say(`${made.events} event${made.events === 1 ? "" : "s"}, ${made.pictures} picture${made.pictures === 1 ? "" : "s"}, ${howLong(deck.reduce((t, s) => t + (s.ms || 0), 0))}`);
+    say("");
     // A change of look stays on the same picture
     const same = was ? deck.findIndex(s => s.pic === was.pic && s.ev === was.ev && !s.opening === !was.opening) : -1;
     go(Math.max(0, same), { quick: true });
