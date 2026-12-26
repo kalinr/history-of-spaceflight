@@ -58,16 +58,16 @@
   </div>
 </header>
 <section class="wrap teach-sec the-book no-print" aria-labelledby="read-h">
-  <a href="history-of-spaceflight.pdf" tabindex="-1" aria-hidden="true"><img src="cover.jpg" alt="" width="600" height="800"></a>
+  <a href="history-of-spaceflight.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="cover.jpg" alt="" width="600" height="800"></a>
   <div>
     <h2 id="read-h">Read it</h2>
     <p>The 133 biggest stories, told mostly in pictures, on 150 pages. Best on a computer or tablet.</p>
-    <p><a class="btn primary" href="history-of-spaceflight.pdf">Read the book (.pdf)</a> <span class="status">40 MB</span></p>
+    <p><a class="btn primary" href="history-of-spaceflight.pdf" target="_blank" rel="noopener">Read the book (.pdf)</a> <span class="status">40 MB</span></p>
   </div>
 </section>
 <section class="wrap teach-sec no-print" id="make" aria-labelledby="make-h">
   <h2 id="make-h">Make your own</h2>
-  <p>Choose the events and the pages lay themselves out, ready to save as a PDF.</p>
+  <p>Choose the events and the pages lay themselves out, ready to print or save as a PDF. Developers can <a href="#code">change the design too</a>.</p>
   <noscript><p class="note">The book is made in your browser, so this part needs JavaScript.</p></noscript>
   <div class="maker js-only" hidden>
     <form id="maker" class="builder">
@@ -126,7 +126,7 @@
   <textarea id="prompt" readonly rows="12" spellcheck="false"></textarea>
   <div class="actions">
     <button type="button" class="btn primary" data-copy="prompt">Copy the prompt</button>
-<button type="button" class="btn" data-download="prompt" data-filename="make-a-spaceflight-book.txt">Download it as a file</button>    <span class="copied" role="status" aria-live="polite"></span>
+    <span class="copied" role="status" aria-live="polite"></span>
   </div>
 </div>
 
@@ -141,17 +141,17 @@
     </section>
   </div>
   <div class="bk-bar js-only" id="bar" hidden>
-    <button type="button" class="btn primary" id="save" disabled>Save as a PDF</button>
+    <button type="button" class="btn primary" id="save" disabled>Print or save as PDF</button>
     <button type="button" class="btn" id="view">Larger pages</button>
     <span class="status" id="maker-status" role="status" aria-live="polite">Loading the events…</span>
   </div>
-  <p class="tip js-only" hidden>Works best on a computer. In the print window, choose “Save as PDF”, and turn on background graphics if you see that option.</p>
+  <p class="tip js-only" hidden>Works best on a computer. For a PDF, choose “Save as PDF” in the print window. Turn on background graphics if you see that option.</p>
   <div class="bk-problems" id="problems"></div>
 </section>
 <div class="wrap"><div class="bk-shelf" id="pages"></div></div>
 <div class="bk-bench" id="bench" aria-hidden="true"></div>
-<section class="wrap teach-sec no-print" aria-labelledby="code-h">
-  <h2 id="code-h">Change the design too</h2>
+<section class="wrap teach-sec no-print" id="code" aria-labelledby="code-h">
+  <h2 id="code-h">For developers: change the design</h2>
   <p>The whole project is open. Give this to a coding AI, such as Claude Code, and it can change anything about the book.</p>
   <div class="prompt-box">
   <div class="prompt-head">
