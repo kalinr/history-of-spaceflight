@@ -906,3 +906,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > yeah, lets cut the what happened next page
 > 1 yeah that sounds good [Earthrise and the logo in front, title and rocket on the spine, a grid of faces and a short text on the back]
 > 2 sure lets start with hardcover
+
+## 2026-12-25: Book, the print file
+
+> Okay, this looks good. what else do we need to do?
+> this wouldn't be printable on a home printer would it?
+> should we actually set this up in my KDP and order me a test print?

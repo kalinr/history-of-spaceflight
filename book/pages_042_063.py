@@ -46,8 +46,8 @@ def p046():
     a += quote(e["quotes"][0], .6, 1.45, 6.6, "w", "full") + box(.6, 7.62, 3.3, cap(s, "7010516"), "c w")
     a += box(.6, 8.5, 3.3, curly(e["title"]), "h md w") + box(4.3, 8.5, 3.4, curly(e["teaser"]), "s w", SMALL)
     a += pic(s, "nasa-s70-35638", R, 0, R, 11, .5, .4) + shade(R, 8.4, R, 2.6, "linear-gradient(transparent,#0009 80%)") + qr(e, 15.32) + box(R + .6, .62, 3.2, cap(s, "S70-35638"), "c")
-    a += box(R + .6, 8.8, 2.95, curly(e["moments"][0]), "t w") + pic(s, "crew-on-iwo", R + 4.15, 8.1, 3.5, 2.3, cls="k")
-    a += box(R + 4.15, 10.48, 3.0, cap(s, "wanted:crew-on"), "c w")
+    a += box(R + .6, 8.8, 2.95, curly(e["moments"][0]), "t w") + pic(s, "crew-on-iwo", R + 4.15, 7.95, 3.5, 2.3, cls="k")
+    a += box(R + 4.15, 10.33, 3.0, cap(s, "wanted:crew-on"), "c w")
     return a + folio(46, 47, "w", "w")
 
 

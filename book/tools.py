@@ -6,6 +6,7 @@
     python3 book/tools.py big EVENT/STEM ... named pictures larger, with a tick every tenth, for crops
     python3 book/tools.py look 114 143       previews four to a sheet: build/book/look-*.jpg (build first)
     python3 book/tools.py overlap 114        words that touch other words or run off the page (build first)
+    python3 book/tools.py originals          gets the full-size files for print (NASA's), and lists the ones still missing
     python3 book/tools.py licenses           pictures used so far that aren't plain public domain
 """
 import importlib, re, sys, unicodedata
@@ -134,7 +135,47 @@ def licenses():
             print(ev, "|", stem, "|", ", ".join(sorted(found)) or "not matched")
 
 
+def originals():
+    """Full-size files go in the gitignored media/originals. NASA's library lets this workspace download them; Commons and
+    Flickr allow only a file every ten minutes or so, so those come through Kalin's browser (PLAN, "The Commons relay")."""
+    import subprocess
+    sys.path.insert(0, str(REPO / "scripts"))
+    from fetch_media import item_name
+    sys.modules["build"] = build
+    need = {}
+    for n, _, make in build.spreads():
+        if n in (144, 146, 150):
+            continue
+        build.draw(n, make)
+        for ev, stem, _, _ in build.drawn[n][1]:
+            name = re.sub(r"-(800|1600)$", "", build.source(ev, stem).stem)
+            need[ev, name] = next(m for m in build.E[ev]["media"] if m["type"] == "image" and item_name(m, build.E[ev]) == name)
+    # The cover's picture of the crowd is on Commons in the data, but NASA's library has it too
+    need["2026-04-01-artemis-ii", "artemis2-families"] = {"url": "https://images-assets.nasa.gov/image/NHQ202604010110/NHQ202604010110~orig.jpg"}
+    missing = []
+    for (ev, name), m in need.items():
+        folder = REPO / "media/originals" / ev
+        if any((folder / (name + end)).exists() for end in (".jpg", ".png")):
+            continue
+        url = m["url"].replace("http://", "https://")
+        if "nasa.gov" not in url:
+            missing.append(f"{ev}/{name} {url}")
+            continue
+        folder.mkdir(parents=True, exist_ok=True)
+        part = folder / (name + ".part")
+        if subprocess.run(["curl", "-sfL", "--max-time", "150", "-o", str(part), url]).returncode:
+            missing.append(f"{ev}/{name} {url}")
+            continue
+        im = Image.open(part)
+        if im.format in ("JPEG", "PNG"):
+            part.rename(folder / (name + (".jpg" if im.format == "JPEG" else ".png")))
+        else:                                  # NASA's TIFFs
+            im.convert("RGB").save(folder / (name + ".jpg"), quality=95)
+            part.unlink()
+    print(len(need) - len(missing), "of", len(need), "are here. Still missing:", *missing, sep="\n")
+
+
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("info", "sheets", "big", "look", "overlap", "licenses"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("info", "sheets", "big", "look", "overlap", "originals", "licenses"):
         sys.exit(__doc__)
     globals()[sys.argv[1]](*sys.argv[2:])

@@ -19,11 +19,12 @@ sharpness at its printed size.
 
 Needs PyYAML, Pillow, numpy, qrcode, playwright and Google Chrome.
 """
-import argparse, html, importlib, os, re, sys
+import argparse, html, importlib, io, os, re, sys
 from pathlib import Path
 
+import numpy as np
 import qrcode
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageCms, ImageDraw, ImageFilter, ImageOps
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(REPO / "scripts"), str(REPO / "book")]
@@ -33,6 +34,7 @@ Image.MAX_IMAGE_PIXELS = None
 OUT = REPO / "build" / "book"
 DPI = 240            # pictures are scaled down to this at their printed size
 PAGE = 8.25          # inches; the right-hand page starts here
+BLEED = 0            # inches that anything touching the spread's outer edge is carried past it (print.py sets this)
 E = {e["id"]: e for e in load_events()}
 MONTHS = "January February March April May June July August September October November December".split()
 report = []
@@ -120,8 +122,26 @@ def cap(ev, ref, first=False):
     return curly(sents(c)[0] if first else c)
 
 
+def original(path, ev):
+    """A full-size file made to match its web copy: turned upright, in sRGB, and without the white strip
+    with the photo's number that some of NASA's full-size files have along the bottom."""
+    im = ImageOps.exif_transpose(Image.open(path))
+    profile = im.info.get("icc_profile")
+    if profile and im.mode in ("RGB", "CMYK"):
+        im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(profile)), ImageCms.createProfile("sRGB"), outputMode="RGB")
+    im = im.convert("RGB")
+    for size in ("1600", "800"):
+        copy = REPO / "outputs/web/img" / ev / f"{path.stem}-{size}.jpg"
+        if copy.exists():
+            w, h = Image.open(copy).size
+            tall = round(im.width * h / w)
+            return im.crop((0, 0, im.width, tall)) if tall < im.height * .99 else im
+    return im
+
+
 def open_picture(ev, stem, crop=None):
-    im = Image.open(source(ev, stem)).convert("RGB")
+    path = source(ev, stem)
+    im = original(path, ev) if "originals" in path.parts else Image.open(path).convert("RGB")
     used.append([ev, stem, None, None])
     if crop:       # left, top, right, bottom as fractions
         im = im.crop([round(v * s) for v, s in zip(crop, im.size * 2)])
@@ -139,6 +159,11 @@ def save(im, name, w, h, dpi, cls="", style="", x=0, y=0):
             f'style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;{style}">')
 
 
+def past_edge(x, y, w, h):
+    """How far a box should be carried past the spread's left, top, right and bottom edges: BLEED where it touches."""
+    return [BLEED * on for on in (x <= .001, y <= .001, x + w >= 2 * PAGE - .001, y + h >= 10.999)]
+
+
 def pic(ev, stem, x, y, w, h, fx=.5, fy=.5, zoom=1, crop=None, cls="", style="", edit=None):
     """A picture cropped to w x h inches around a focal point, at most DPI."""
     im = open_picture(ev, stem, crop)
@@ -147,12 +172,26 @@ def pic(ev, stem, x, y, w, h, fx=.5, fy=.5, zoom=1, crop=None, cls="", style="",
     cw, ch = w * s, h * s
     l, t = min(max(fx * W - cw / 2, 0), W - cw), min(max(fy * H - ch / 2, 0), H - ch)
     r = min(s, DPI)
-    im = im.crop([round(v) for v in (l, t, l + cw, t + ch)]).resize((round(w * r), round(h * r)), Image.LANCZOS)
-    if edit:
-        im = edit(im)
+    more = past_edge(x, y, w, h)
+    if any(more) and not edit:       # carry on with the picture itself as far as it goes, then its mirror image
+        want = [l - more[0] * s, t - more[1] * s, l + cw + more[2] * s, t + ch + more[3] * s]
+        have = [max(want[0], 0), max(want[1], 0), min(want[2], W), min(want[3], H)]
+        im = im.crop([round(v) for v in have]).resize((round((have[2] - have[0]) * r / s), round((have[3] - have[1]) * r / s)), Image.LANCZOS)
+        im = mirror_out(im, [round(abs(a - b) * r / s) for a, b in zip(want, have)])
+    else:
+        im = im.crop([round(v) for v in (l, t, l + cw, t + ch)]).resize((round(w * r), round(h * r)), Image.LANCZOS)
+        if edit:
+            im = edit(im)
+        im = mirror_out(im, [round(m * r) for m in more])
+    x, y, w, h = [round(v, 4) for v in (x - more[0], y - more[1], w + more[0] + more[2], h + more[1] + more[3])]
     # Two crops of one picture need two names
     part = "-" + "-".join(str(round(v * 1000)) for v in crop) if crop else ""
     return save(im, f"{ev[:10]}-{stem[:24]}-{round(w * 100)}x{round(h * 100)}{part}", w, h, s, cls, style, x, y)
+
+
+def mirror_out(im, pad):
+    l, t, r, b = pad
+    return Image.fromarray(np.pad(np.asarray(im), ((t, b), (l, r), (0, 0)), "reflect")) if any(pad) else im
 
 
 def disc(ev, stem, x, y, d, cx, cy, r, style=""):
@@ -182,11 +221,16 @@ def cutout(ev, stem, x, y, w, outline, of, style=""):
 
 
 def fill(x, y, w, h, color):
+    l, t, r, b = past_edge(x, y, w, h)
+    x, y, w, h = x - l, y - t, w + l + r, h + t + b
     return f'<div class="b" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;background:{color}"></div>'
 
 
 def shade(x, y, w, h, css):
     """A soft gradient, so words stay readable over a picture."""
+    l, t, r, b = past_edge(x, y, w, h)
+    css = css.replace("at 0 0", f"at {l}in {t}in")       # a corner's shadow stays where it was
+    x, y, w, h = x - l, y - t, w + l + r, h + t + b
     return f'<div class="b" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;background:{css}"></div>'
 
 
