@@ -848,6 +848,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > Yeah, lets go with Plain text no gradient, but i like the current iteration of the exhaust and rocket. Let's go with that. you can go ahead and implement.
 
+> Yeah let's have the full logo on the homepage. Also, let's see a design for the same thing but where the spaceship is shaped like the SpaceX starship
+
 ## 2026-12-25: Card games, and one place for downloads
 
 > in the menu, can you make 'card game' say 'card games' since there's technically more than one

@@ -1,12 +1,8 @@
 {#- The logo (Kalin, 2026-12-25): the site's name with a timeline under it that lifts off into a
     rocket. The words are real text in Jost; the exhaust and the rocket are SVG, so there is no
     image file. Sizes and layout are in style.css, "the logo": everything is in em, so one
-    font-size scales it all. static/icon.svg holds the rocket mark again for browser tabs;
-    change the two together. How the shapes were made: docs/notes/logo-2026-12-25.md.
-
-    logo(): the whole thing.   mark(): the rocket alone, for the home page's header, where the
-    full name stands right below in the cover's big type. -#}
+    font-size scales it all. static/icon.svg holds the rocket again, larger, for browser tabs;
+    change the two together. How the shapes were made: docs/notes/logo-2026-12-25.md. -#}
 {% macro exhaust(id, x1, y1, x2, y2) %}<linearGradient id="{{ id }}" gradientUnits="userSpaceOnUse" x1="{{ x1 }}" y1="{{ y1 }}" x2="{{ x2 }}" y2="{{ y2 }}"><stop offset="0" stop-color="#a8230f" stop-opacity=".55"/><stop offset=".3" stop-color="#dc3d1a" stop-opacity=".9"/><stop offset=".6" stop-color="#ff5a2e"/><stop offset=".85" stop-color="#ffa03f"/><stop offset="1" stop-color="#fff0c2"/></linearGradient>{% endmacro %}
 {% set rocket = "M0-20C3-15.5 3.5-10.5 3.2-7L6.6 1.5 2.5-.4H-2.5L-6.6 1.5-3.2-7C-3.5-10.5-3-15.5 0-20Z" %}
 {% macro logo(title) %}{% set words = title.rsplit(" ", 1) %}<span class="logo"><span class="logo-top">{{ words[0] }}</span> <span class="logo-name">{{ words[1] }}</span><svg viewBox="0 0 172 60" aria-hidden="true" focusable="false">{{ exhaust("logo-exhaust", -4.5, 56, 122.2, -41.9) }}<path fill="url(#logo-exhaust)" d="M-4.5 56.25C30.33 56.89 65.17 56.98 100 57.27C130.43 57.49 158.61 49.78 171.65 19.72L168.35 18.28C156.22 47.26 129.03 54.49 100 54.73C65.17 55.02 30.33 55.11 -4.5 55.75Z"/><path fill="#fff" transform="translate(170.52 17.81) rotate(23.5)" d="{{ rocket }}"/></svg></span>{% endmacro %}
-{% macro mark(title) %}<svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="{{ title }}" focusable="false">{{ exhaust("logo-exhaust", 3, 59, 31.5, 37) }}<path fill="url(#logo-exhaust)" d="M3 59.75C18.02 63.38 31.81 55.64 38.9 42.27L29.1 37.73C24.28 51.22 16.22 55.03 3 58.25Z"/><path fill="#fff" transform="translate(35.17 37.46) rotate(24.8) scale(2.15)" d="{{ rocket }}"/></svg>{% endmacro %}
