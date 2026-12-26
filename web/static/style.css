@@ -48,19 +48,21 @@
   --sans: "Jost", "Futura", "Century Gothic", "Avenir Next", system-ui, sans-serif;
   --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
   --wrap: 1240px;
-  --dusk: 0px;            /* how far the home page takes to go from black to the reading ground; dark mode only (black to cream would be a gray smear) */
+  --dusk: var(--space);   /* home page: the color halfway from black to the reading ground. Dark mode only; black to cream would be a gray smear */
+  --dusk-h: 0px;
+  --lift: 0px;            /* how far the home page's chart stands up into the picture; wide screens only */
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme=light]) {
     color-scheme: dark;
     --limb: #17358a; --limb-deep: #112a70; --blue: #8fa9f5; --dust: #0e1424; --panel: #151d31;
-    --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: 320px;
+    --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: color-mix(in srgb, var(--dust), var(--space)); --dusk-h: 52px;
   }
 }
 :root[data-theme=dark] {
   color-scheme: dark;
   --limb: #17358a; --limb-deep: #112a70; --blue: #8fa9f5; --dust: #0e1424; --panel: #151d31;
-  --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: 320px;
+  --ink: #e7eaf1; --muted: #a0a9bb; --rule: #29344f; --link: #9db7ff; --flame: #ff6a3d; --dusk: color-mix(in srgb, var(--dust), var(--space)); --dusk-h: 52px;
 }
 
 /* ------------------------------------------------------------ base */
@@ -221,8 +223,9 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
    events, standing over the decade's name. The names stick to the top while you scroll the
    timeline: the negative top lets just the chart (--chart, and the line under it) slide out of view. */
 .decades { --chart: 84px; position: sticky; top: calc(-1px - var(--chart)); z-index: 5; background: var(--space); }
-@media (min-width: 900px) { .decades { margin-top: calc(-1 * var(--lift)); background: linear-gradient(transparent var(--lift), var(--space) 0); } }
-.decades:has(.bars a:focus-visible) { top: 0; background: var(--space); }   /* tabbing through the years: keep them in view */
+.decades { margin-top: calc(-1 * var(--lift)); background: linear-gradient(transparent var(--lift), var(--space) 0 calc(var(--chart) + 1px),
+  color-mix(in srgb, var(--dusk) 28%, var(--space)) calc(var(--chart) + 24px), var(--dusk)); }
+.decades:has(.bars a:focus-visible) { top: 0; background-color: var(--space); }   /* tabbing through the years: keep them in view */
 .decades ol { list-style: none; margin-block: 0; }
 .decades > ol { display: flex; }
 .decades > ol > li { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column-reverse; }
@@ -252,11 +255,11 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .timeline { padding-top: 8px; }
 .decade h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: var(--blue); padding: 56px 0 12px; }
 .home .timeline { padding-top: 0; }
-/* dark mode: the black under the chart eases into the navy ground (Kalin, 2026-12-26) */
+/* dark mode: black eases into the navy ground from the chart's line, behind the decade names,
+   to the top of the word "Prologue" (Kalin, 2026-12-26). The bar has the first half, this the second. */
 .decades + .wrap { position: relative; isolation: isolate; }
-.decades + .wrap::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw) auto; height: var(--dusk);
-  background: linear-gradient(var(--space), color-mix(in srgb, var(--dust) 16%, var(--space)) 25%, color-mix(in srgb, var(--dust) 50%, var(--space)) 50%,
-    color-mix(in srgb, var(--dust) 84%, var(--space)) 75%, var(--dust)); }
+.decades + .wrap::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw) auto; height: var(--dusk-h);
+  background: linear-gradient(var(--dusk), color-mix(in srgb, var(--dusk) 28%, var(--dust)) 50%, var(--dust)); }
 .home .decade:first-child h2 { padding: 40px 0 4px; }   /* the prologue sits closer to the bar (Kalin, 2026-12-22) */
 .decade .span { margin: -4px 0 8px; color: var(--muted); max-width: 60ch; }
 

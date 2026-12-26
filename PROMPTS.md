@@ -934,3 +934,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-26: The home page's chart and fade
 
 > lets upgrade the homepage timeline visually just a tiny bit. what do you think about moving the timeline bar chart up like 20 or 100 pixels so that about half of the taller bars overlap the earth image. then also, I feel like the color change from black to blue is a little sharp. lets see what it looks like if that transitions a little more smoothly
+> Yeah, I like that better. can we fade to blue a little higher? lets try it fading to blue right around the top of the word "prologue"
