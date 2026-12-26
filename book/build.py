@@ -123,19 +123,29 @@ def cap(ev, ref, first=False):
 
 
 def original(path, ev):
-    """A full-size file made to match its web copy: turned upright, in sRGB, and without the white strip
-    with the photo's number that some of NASA's full-size files have along the bottom."""
+    """A full-size file made to match its web copy: turned upright, in sRGB, with the same color behind any
+    see-through parts, and without the white strip with the photo's number that some of NASA's files have
+    along the bottom."""
     im = ImageOps.exif_transpose(Image.open(path))
     profile = im.info.get("icc_profile")
     if profile and im.mode in ("RGB", "CMYK"):
         im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(profile)), ImageCms.createProfile("sRGB"), outputMode="RGB")
+    copy = next((f for size in ("1600", "800") if (f := REPO / "outputs/web/img" / ev / f"{path.stem}-{size}.jpg").exists()), None)
+    web = Image.open(copy).convert("RGB") if copy else None
+    if im.mode not in ("RGB", "L"):
+        clear = im.convert("RGBA")
+        behind = (255, 255, 255)
+        if web and clear.getchannel("A").getextrema()[0] < 255:
+            # The web copy's color where the picture is most see-through
+            alpha = np.asarray(clear.getchannel("A").resize(web.size))
+            behind = tuple(int(v) for v in np.median(np.asarray(web)[alpha == alpha.min()], axis=0))
+        im = Image.new("RGB", clear.size, behind)
+        im.paste(clear, mask=clear.getchannel("A"))
     im = im.convert("RGB")
-    for size in ("1600", "800"):
-        copy = REPO / "outputs/web/img" / ev / f"{path.stem}-{size}.jpg"
-        if copy.exists():
-            w, h = Image.open(copy).size
-            tall = round(im.width * h / w)
-            return im.crop((0, 0, im.width, tall)) if tall < im.height * .99 else im
+    if web:
+        tall = round(im.width * web.height / web.width)
+        if tall < im.height * .99:
+            im = im.crop((0, 0, im.width, tall))
     return im
 
 
