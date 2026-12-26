@@ -2,8 +2,7 @@
 """
 Downloads and Contribute (Kalin, 2026-12-22), the two small links at the top right of every page.
 
-- /downloads/: the book as a PDF (Kalin, 2026-12-26; made by book/screen.py --publish, kept in web/book/
-  and copied to /book/ here), and the timeline as text, a spreadsheet and JSON, for anyone, not just teachers.
+- /downloads/: the timeline as text, a spreadsheet and JSON, for anyone, not just teachers.
   The files themselves are written by scripts/teachers.py, at the addresses they've always had
   (/teachers/text/ and /data/), so links to them keep working.
 - /contribute/: how to suggest wording, facts, stories, pictures and missing events, with the
@@ -18,14 +17,11 @@ contribute.html; the form's address and field numbers are in web/site.yaml, feed
 """
 
 import json
-import shutil
 from pathlib import Path
 
 import find_pictures
-from build_text import load_yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-BOOK = ROOT / "web" / "book"
 
 
 def kinds(site):
@@ -81,23 +77,6 @@ def wanted_people(site, views):
     return eras
 
 
-def book(site):
-    """Copy the book's PDF and pictures to /book/, and return what the page says about it."""
-    if BOOK.exists():
-        shutil.copytree(BOOK, site.out / "book")
-    return book_info()
-
-
-def book_info():
-    """The book's PDF, for Downloads and for /book/ (book_maker.py), or None if it hasn't been published."""
-    pdf = BOOK / "history-of-spaceflight.pdf"
-    if not pdf.exists():
-        return None
-    plan = load_yaml(ROOT / "data" / "book.yaml")
-    return {"href": f"../book/{pdf.name}", "cover": "../book/cover.jpg", "size": f"{pdf.stat().st_size / 1e6:.0f} MB",
-            "stories": sum(len(p["events"]) for p in plan["pages"]), "pages": plan["total"]}
-
-
 def build(site, views):
     """Write /downloads/ and /contribute/. `views` are event views at depth 1. Returns their
     paths for the sitemap."""
@@ -105,7 +84,7 @@ def build(site, views):
     texts = [{**d, "href": "../teachers/" + d["href"], "size": size(site.out / "teachers" / d["href"])}
              for d in site.text_downloads]
     site.write("downloads", "downloads.html", **site.common(
-        1, "downloads/", page_title="Downloads", count=count, texts=texts, book=book(site),
+        1, "downloads/", page_title="Downloads", count=count, texts=texts,
         csv_size=size(site.out / "data" / "events.csv"), json_size=size(site.out / "data" / "events.json"),
         dataset=dataset(site, count)))
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-The free version of the book, for reading on a screen (Kalin, 2026-12-26). The site's Downloads page offers it.
+The free version of the book, for reading on a screen (Kalin, 2026-12-26). The site's book page, /book/, offers it.
 
     python3 book/screen.py             # build/screen/history-of-spaceflight.pdf, to look at
     python3 book/screen.py --publish   # and copy it to web/book/ with its cover; the site build puts them at /book/
@@ -98,7 +98,7 @@ def sheet(page, bg=""):
 
 
 def thumbnail(browser):
-    """The printed book's front cover, for the Downloads page."""
+    """The printed book's front cover, for the book page."""
     import cover
     k = 800 / 96 / (cover.H - 2 * cover.WRAP)
     page = FOLDER / "thumbnail.html"

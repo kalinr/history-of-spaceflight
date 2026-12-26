@@ -53,6 +53,8 @@
           <select name="words"><option value="full">As many as fit</option><option value="short">A few per page</option></select>
         </label>
       </div>
+      <label class="check"><input type="checkbox" name="contents" checked> Include a table of contents</label>
+      <label class="check"><input type="checkbox" name="codes" checked> Include QR codes to each event’s page</label>
       <label class="check"><input type="checkbox" name="hard"> Leave out events where people or animals die, and other hard topics</label>
       <label class="check"><input type="checkbox" name="sell"> Only pictures that allow selling the book</label>
     </form>
@@ -88,7 +90,7 @@
 <section class="wrap teach-sec no-print" aria-labelledby="code-h">
   <h2 id="code-h">Change the design too</h2>
   <p>The whole project is open. Give this to a coding AI, such as Claude Code, and it can change anything about the book.</p>
-  {{ teach.prompt_box("code-prompt", code_prompt, "change-the-book.txt") }}
+  {{ teach.prompt_box("code-prompt", code_prompt, "", download=False) }}
 </section>
 <script type="application/json" id="maker-config">{{ config | tojson }}</script>
 {% endblock %}

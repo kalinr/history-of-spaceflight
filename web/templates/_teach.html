@@ -89,7 +89,7 @@
 {% endmacro %}
 
 {# A box with a prompt to copy, its word count and the copy and download buttons. #}
-{% macro prompt_box(id, text, filename, label="The prompt", words=None) %}
+{% macro prompt_box(id, text, filename, label="The prompt", words=None, download=True) %}
 <div class="prompt-box">
   <div class="prompt-head">
     <label for="{{ id }}">{{ label }}</label>
@@ -98,7 +98,7 @@
   <textarea id="{{ id }}" readonly rows="12" spellcheck="false">{{ text }}</textarea>
   <div class="actions">
     <button type="button" class="btn primary" data-copy="{{ id }}">Copy the prompt</button>
-    <button type="button" class="btn" data-download="{{ id }}" data-filename="{{ filename }}">Download it as a file</button>
+    {% if download %}<button type="button" class="btn" data-download="{{ id }}" data-filename="{{ filename }}">Download it as a file</button>{% endif %}
     <span class="copied" role="status" aria-live="polite"></span>
   </div>
 </div>

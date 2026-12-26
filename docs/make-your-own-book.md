@@ -37,6 +37,7 @@ python3 book/make.py recipe.json my-book.pdf --look build/look
 - `text` replaces all of the event's words; a blank line starts a paragraph. The credits page then says some words were rewritten.
 - `cover`: the event whose picture goes on the cover. Without it, one is picked.
 - `pages`: 2 asks for a page of pictures facing the words, 1 rules it out. Without it, the biggest stories get one now and then.
+- `contents`: false leaves out the table of contents. `codes`: false leaves out the QR codes.
 - `sell`: true leaves out pictures whose license doesn't allow selling.
 
 ## How a page gets made

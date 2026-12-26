@@ -548,8 +548,8 @@ class Site:
         calendar_pages = calendar_feed.build(self, views1)
         # Downloads and Contribute (scripts/take_part.py). After the teacher pages, which write the files.
         part_pages = take_part.build(self, views1)
-        # The book page and the book maker (data/book-maker.yaml). After take_part, which copies the book's PDF to /book/.
-        book_pages = book_maker.build(self, views1, take_part.book_info())
+        # The book page and the book maker (data/book-maker.yaml).
+        book_pages = book_maker.build(self, views1)
         # The card game: the deck to print and four games' rules (data/card-game/, scripts/card_game.py).
         card_pages = card_game.build(self, views1, views2)
 

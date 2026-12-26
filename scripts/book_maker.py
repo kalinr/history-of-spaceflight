@@ -15,6 +15,7 @@ How it all works: docs/make-your-own-book.md.
 
 import json
 import re
+import shutil
 from pathlib import Path
 
 import qrcode
@@ -26,6 +27,7 @@ from teachers import event_sets, flat, grouped
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_PICTURES = 8
+BOOK = ROOT / "web" / "book"      # the book's PDF, made by book/screen.py --publish, with its cover and the sample pages
 
 
 def code(url):
@@ -80,8 +82,21 @@ def weights():
     return {i: size.get(p["size"], 2) for p in plan["pages"] for i in p["events"]}
 
 
-def build(site, views, book):
-    """Write both pages. `views` are event views; `book` is what take_part.book() says about the PDF."""
+def the_book(site):
+    """Copy the book's PDF and pictures to /book/, and return what the page says about it, or None without a PDF."""
+    if BOOK.exists():
+        shutil.copytree(BOOK, site.out / "book")
+    pdf = BOOK / "history-of-spaceflight.pdf"
+    if not pdf.exists():
+        return None
+    plan = load_yaml(ROOT / "data" / "book.yaml")
+    return {"href": pdf.name, "cover": "cover.jpg", "size": f"{pdf.stat().st_size / 1e6:.0f} MB",
+            "stories": sum(len(p["events"]) for p in plan["pages"]), "pages": plan["total"]}
+
+
+def build(site, views):
+    """Write both pages. `views` are event views."""
+    book = the_book(site)
     words = load_yaml(ROOT / "data" / "book-maker.yaml")
     outputs, weight = load_outputs(), weights()
     sets = event_sets(site, site.events, outputs)

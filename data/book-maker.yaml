@@ -61,6 +61,7 @@ prompt:
     - 'Every event''s id must be copied exactly from the list. An event is either just its id, or an object with "id" and any of "title", "text" and "note".'
     - 'Leave out "title" and "text" to keep the book''s own words. "text" replaces all of the event''s words.'
     - '"paper" is "letter" or "a4". "words" is "full" or "short" (short suits young children).'
+    - '"contents": false leaves out the table of contents, and "codes": false leaves out the QR codes that open each event''s web page.'
     - 'Chapters are optional. So are "subtitle", "dedication", "text" and "note".'
     - "Pictures, layout, page numbers and credits are added by the page, so don't describe them."
   more: >-

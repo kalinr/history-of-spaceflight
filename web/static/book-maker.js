@@ -44,7 +44,7 @@
 
   const fromForm = () => ({
     title: f.title.value.trim() || setTitle(), subtitle: f.subtitle.value.trim(), dedication: f.dedication.value.trim(),
-    paper: f.paper.value, words: f.words.value, sell: f.sell.checked, events: ticked(),
+    paper: f.paper.value, words: f.words.value, sell: f.sell.checked, contents: f.contents.checked, codes: f.codes.checked, events: ticked(),
   });
 
   // ---------------------------------------------------------------- an AI's recipe
@@ -76,13 +76,13 @@
     }
     if (!events.some(e => e.id)) throw new Error("None of the events in that recipe are on the timeline. Ask your AI to copy each id exactly from the list.");
     return { recipe: { title: str(r.title, 120) || "History of Spaceflight", subtitle: str(r.subtitle, 160), dedication: str(r.dedication, 500), cover: str(r.cover, 200),
-      paper: r.paper in BookLayout.PAPERS ? r.paper : "letter", words: r.words === "short" ? "short" : "full", sell: r.sell === true, events }, lost };
+      paper: r.paper in BookLayout.PAPERS ? r.paper : "letter", words: r.words === "short" ? "short" : "full", sell: r.sell === true, contents: r.contents !== false, codes: r.codes !== false, events }, lost };
   };
 
   const load = raw => {
     const { recipe: r, lost } = clean(typeof raw === "string" ? parse(raw) : raw);
     f.title.value = r.title; f.subtitle.value = r.subtitle || ""; f.dedication.value = r.dedication || "";
-    f.paper.value = r.paper; f.words.value = r.words; f.sell.checked = r.sell;
+    f.paper.value = r.paper; f.words.value = r.words; f.sell.checked = r.sell; f.contents.checked = r.contents; f.codes.checked = r.codes;
     tick(r.events.map(e => e.id));
     return build(r, lost.length ? [`Not on the timeline, so left out: ${lost.join(", ")}`] : []);
   };
@@ -143,7 +143,9 @@
   // ---------------------------------------------------------------- the prompt
 
   const prompt = () => {
-    const set = setOf(f.set.value), evs = set.ids.map(i => byId.get(i)).filter(e => !(f.hard.checked && e.hard));
+    const on = new Set(ticked()), all = new Set(setOf(f.set.value).ids);
+    // The whole set, for the AI to choose from, and anything added by hand
+    const evs = data.events.filter(e => on.has(e.id) || (all.has(e.id) && !(f.hard.checked && e.hard)));
     const detail = evs.length <= 70;        // enough to reword from; a long list gets the short line only
     const v = { make_url: cfg.make_url, site: cfg.site, repo: cfg.repo, set: setName(), count: evs.length };
     const line = e => {
@@ -182,17 +184,23 @@
     if (["set", "count", "hard"].includes(e.target.name)) {
       if (e.target.name === "set") name(setTitle());
       fromSet();
-      showPrompt();
     }
+    if (["set", "count", "hard"].includes(e.target.name) || list.contains(e.target)) showPrompt();
     // Words from an AI's recipe stay when only the look or the title changes
-    if (recipe?.events.some(x => x.text != null || x.chapter || x.title || x.note) && ["title", "subtitle", "dedication", "paper", "words", "sell"].includes(e.target.name)) {
+    if (recipe?.events.some(x => x.text != null || x.chapter || x.title || x.note) && ["title", "subtitle", "dedication", "paper", "words", "sell", "contents", "codes"].includes(e.target.name)) {
       const next = { ...fromForm(), cover: recipe.cover, events: recipe.events };
       clearTimeout(wait); wait = setTimeout(() => build(next), 250);
     } else again();
   });
   $("pick-find").addEventListener("input", e => {
     const q = e.target.value.trim().toLowerCase();
-    list.querySelectorAll("label").forEach(l => { l.hidden = Boolean(q) && !l.textContent.toLowerCase().includes(q); });
+    let found = 0;
+    list.querySelectorAll("label").forEach(l => {
+      l.hidden = Boolean(q) && !l.textContent.toLowerCase().includes(q);
+      found += !l.hidden;
+    });
+    list.querySelector(".pick-none").hidden = found > 0;
+    list.scrollTop = 0;
   });
 
   fetch("events.json").then(r => (r.ok ? r.json() : Promise.reject(new Error(r.status)))).then(async j => {
@@ -203,7 +211,7 @@
       l.className = "check"; i.type = "checkbox"; i.value = e.id; s.textContent = `${e.y}: ${e.title}`;
       l.append(i, s);
       return l;
-    }));
+    }), Object.assign(document.createElement("p"), { className: "pick-none", hidden: true, textContent: "No events match." }));
     const ask = new URLSearchParams(location.search), set = ask.get("set"), count = ask.get("count");
     if (set && [...f.set.options].some(o => o.value === set)) { f.set.value = set; name(setTitle()); }
     if (count && [...f.count.options].some(o => o.value === count)) f.count.value = count;
