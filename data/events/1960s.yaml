@@ -101,7 +101,7 @@
       license_note: "Commons: Public domain; templates: PD-USGov-NASA"
       width: 589
       height: 760
-      caption: A television picture of Earth from TIROS-1, April 1960.
+      caption: TIROS-1 seen from below, with its antennas reaching out.
       note: Kalin's pick from the image map. Small (589×760).
       hero: true
       selected: true
@@ -115,7 +115,7 @@
       license_note: "Commons: Public domain; templates: PD-USGov-NOAA"
       width: 497
       height: 378
-      caption: TIROS-1's first image, as NOAA showed it for the satellite's 60th anniversary.
+      caption: An artist's picture of TIROS-1 over the Earth, which NOAA showed for the satellite's 60th anniversary.
       note: Kalin's pick from the image map. Small (497×378).
       selected: true
     - ref: nasa-web:338885main_tiros-full
@@ -138,6 +138,7 @@
       license_note: NASA media (GPN-2003-00028)
       width: 2404
       height: 3000
+      caption: TIROS-1 on a vibration test at RCA in Princeton, New Jersey, where it was built. 1960.
       note: "Kalin's pick from the image map. Size from Commons' copy of the same NASA scan (commons:Television Infrared Observation Satellite TIROS - GPN-2003-00028.jpg)."
       selected: true
     - ref: wanted:eisenhower-glennan

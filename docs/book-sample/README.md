@@ -1,6 +1,6 @@
 # Print book: sample spreads and style
 
-**The events are chosen (Kalin, 2026-12-25): see `data/book.yaml` for the page order and sizes.** Pictures are still coming.
+**The events are chosen (Kalin, 2026-12-25): see `data/book.yaml` for the page order and sizes.** The real pages are being laid out in `book/` (since the same night), in this style.
 
 **Parked (Kalin, 2026-12-23).** He called the sample designs "fantastic". Come back to this
 after he has finished finding pictures and has made another pass on which events belong in the book.
