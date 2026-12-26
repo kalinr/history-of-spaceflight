@@ -854,6 +854,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > yup. I agree. lets go with number 3
 
+> actually, sorry, can we go with number 4. I got my numbers confused
+
 ## 2026-12-25: Card games, and one place for downloads
 
 > in the menu, can you make 'card game' say 'card games' since there's technically more than one
