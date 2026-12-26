@@ -181,8 +181,12 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
    the sky at the left, where the picture fades to black, so another picture (site.yaml,
    cover_event) works there too. Below 900px the words come first and the picture follows, edge to edge. */
 .cover { position: relative; background: var(--space); color: var(--on-band); }
-.cover h1 { font-size: clamp(46px, 6.6vw, 92px); font-weight: 700; line-height: 1.08; letter-spacing: -.015em; }
-.cover .lede { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; color: rgba(255,255,255,.88); max-width: 34ch; margin: 18px 0 0; }
+/* the title is the logo itself, large, and the header above it goes without one (Kalin,
+   2026-12-25). It's 6.4em wide, so 14vw fills a phone's width. Wide screens have their own,
+   smaller size below, which stops well short of the Earth. */
+.cover h1 { font-size: clamp(40px, 14vw, 92px); font-weight: 600; line-height: 1; letter-spacing: 0; }
+.home .masthead .wrap { justify-content: flex-end; }
+.cover .lede { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; color: rgba(255,255,255,.88); max-width: 34ch; margin: 26px 0 0; }
 .cover .note { font: 15px/1.5 var(--sans); color: var(--on-band-soft); margin: 20px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.25); max-width: 40ch; }
 .cover-text { padding-block: 28px 8px; }
 .cover-pic { margin: 0; }
@@ -197,6 +201,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 @media (min-width: 900px) {
   .cover { --pic: min(66vw, 1400px); }
   .cover-grid { display: flex; align-items: center; min-height: clamp(440px, 66vh, 720px); }
+  .cover h1 { font-size: clamp(59px, 6.56vw, 96px); }
   .cover-text { position: relative; z-index: 1; width: min(46%, 34rem); padding-block: 0 56px; }
   .cover-pic .frame { position: absolute; inset: -60px 0 0 auto; width: var(--pic); }
   .cover-pic img { width: 100%; height: 100%; object-position: 50% 80%;
