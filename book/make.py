@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Make a book from a recipe, on a computer with this repo: the same pages as /book/make/ on the site.
+Make a book from a recipe, on a computer with this repo: the same pages as /book/ on the site.
 
     python3 scripts/build_web.py --out build/site       # once, and again after changing the design or the data
     python3 book/make.py recipe.json my-book.pdf
@@ -26,7 +26,7 @@ def main():
     ap.add_argument("--site", default=str(REPO / "build/site"), help="a folder build_web.py made")
     ap.add_argument("--look", help="a folder for a JPEG of every page")
     args = ap.parse_args()
-    if not (Path(args.site) / "book/make/index.html").exists():
+    if not (Path(args.site) / "book/index.html").exists():
         raise SystemExit(f"No site in {args.site}. Run: python3 scripts/build_web.py --out build/site")
     recipe = json.loads(Path(args.recipe).read_text(encoding="utf-8"))
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=args.site))
@@ -38,11 +38,11 @@ def main():
         b = p.chromium.launch(executable_path=chrome, args=["--no-sandbox"] if hasattr(os, "geteuid") and os.geteuid() == 0 else [])
         page = b.new_page(viewport={"width": 1280, "height": 1100})
         page.set_default_timeout(600_000)
-        page.goto(f"http://127.0.0.1:{server.server_port}/book/make/index.html?wait")
+        page.goto(f"http://127.0.0.1:{server.server_port}/book/index.html?wait")
         page.wait_for_function("window.BookMaker")
         made = page.evaluate("r => BookMaker.load(r)", recipe)
         page.evaluate("""() => Promise.all([...document.querySelectorAll('#pages img[data-full]')].map(i => {
-            i.src = i.dataset.full; return i.decode().catch(() => {}); }))""")
+            i.loading = "eager"; i.src = i.dataset.full; return i.decode().catch(() => {}); }))""")
         print(f"{made['stories']} events, {made['pages']} pages")
         for note in page.locator("#problems p").all_inner_texts():
             print("-", note)

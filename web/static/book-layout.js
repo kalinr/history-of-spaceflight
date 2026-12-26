@@ -1,5 +1,5 @@
 // History of Spaceflight: lays out a picture book from any list of events (Kalin, 2026-12-26).
-// Used by /book/make/ (book-maker.js) and book/make.py. How it works: docs/make-your-own-book.md.
+// Used by /book/ (book-maker.js) and book/make.py. How it works: docs/make-your-own-book.md.
 //
 // BookLayout.make(recipe, events, host, options) fills `host` with finished pages. For each event it
 // lists the layouts its pictures allow, puts the ones that crop least and differ from the last page
@@ -157,7 +157,7 @@ window.BookLayout = (() => {
   const image = (b, root) => {
     const p = b.p;
     // Faces are usually above the middle
-    return `<img class="bk-pic${b.over ? " over" : ""}" src="${esc(root + p.s)}" data-full="${esc(root + p.f)}" alt="${esc(p.c)}" ` +
+    return `<img loading="lazy" class="bk-pic${b.over ? " over" : ""}" src="${esc(root + p.s)}" data-full="${esc(root + p.f)}" alt="${esc(p.c)}" ` +
       `style="${place(b)};object-position:50% ${p.p ? 30 : 50}%">`;
   };
 
@@ -234,7 +234,7 @@ window.BookLayout = (() => {
       const fit = spares.filter(p => !added.includes(p)).map(p => ({ p, h: Math.min(room, w / shape(p)) }))
         .filter(c => c.h > 1.25 && cut(c.p, w, c.h) < .2).sort((a, b) => b.h - a.h)[0];
       if (!fit) continue;
-      const node = put(page, { col: name, at: 99, html: `<div class="bk-plug"><img class="bk-pic" src="${esc(root + fit.p.s)}" data-full="${esc(root + fit.p.f)}" alt="${esc(fit.p.c)}" style="height:${fit.h.toFixed(3)}in;object-position:50% ${fit.p.p ? 30 : 50}%">${captions([fit], [])}</div>` });
+      const node = put(page, { col: name, at: 99, html: `<div class="bk-plug"><img loading="lazy" class="bk-pic" src="${esc(root + fit.p.s)}" data-full="${esc(root + fit.p.f)}" alt="${esc(fit.p.c)}" style="height:${fit.h.toFixed(3)}in;object-position:50% ${fit.p.p ? 30 : 50}%">${captions([fit], [])}</div>` });
       if (fits(page)) added.push(fit.p); else node.remove();
     }
     return added;

@@ -1,15 +1,14 @@
 # The book page and "Make your own book" (Kalin, 2026-12-26), built by scripts/book_maker.py into
-# /book/ and /book/make/. The layout itself is web/static/book-layout.js. Kept short on purpose
+# /book/. The layout itself is web/static/book-layout.js. Kept short on purpose
 # (VISION, "Get to the point").
 
-# Ready-made starts on /book/: a set of events (the ids teachers.py's event_sets makes) and how many.
-starts:
-  - {set: "book", count: 24, title: "The Biggest Moments in Space"}
-  - {set: "thread:looking-back-at-earth", count: 16, title: "Looking Back at Earth"}
-  - {set: "thread:who-gets-to-go", count: 20, title: "Who Gets to Go"}
-  - {set: "thread:new-worlds", count: 24, title: "New Worlds"}
-  - {set: "thread:animals-who-went-first", count: 12, title: "The Animals Who Went First"}
-  - {set: "decade:1960s", count: 24, title: "The 1960s in Space"}
+# Titles the form suggests for some sets (the ids teachers.py's event_sets makes); the rest use the set's name.
+titles:
+  book: The Biggest Moments in Space
+  "thread:looking-back-at-earth": Looking Back at Earth
+  "thread:who-gets-to-go": Who Gets to Go
+  "thread:new-worlds": New Worlds
+  "thread:animals-who-went-first": The Animals Who Went First
 
 # What the form starts on.
 default: {set: "book", count: 24, title: "The Biggest Moments in Space"}

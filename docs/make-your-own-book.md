@@ -1,6 +1,6 @@
 # Make your own book
 
-Any list of events from the timeline can become a picture book. The site does it at `/book/make/`; this
+Any list of events from the timeline can become a picture book. The site does it at `/book/`; this
 page is for changing how it works, and for coding AIs. *(Kalin, 2026-12-26.)*
 
 ## Make one from the command line
@@ -56,8 +56,8 @@ Text is measured on the page itself, so nothing spills. A lead that's far too lo
 |---|---|
 | Layouts, or which one wins | `LAYOUTS` and `fillPage` in `web/static/book-layout.js` |
 | Type, colors, spacing | `web/static/book-maker.css` (`tone-*` are the page colors) |
-| Paper sizes | `PAPERS` in `book-layout.js`, and the form in `web/templates/book_make.html` |
-| The ready-made starts, favorite covers, the AI prompt | `data/book-maker.yaml` |
+| Paper sizes | `PAPERS` in `book-layout.js`, and the form in `web/templates/book.html` |
+| Suggested titles, favorite covers, the AI prompt | `data/book-maker.yaml` |
 | What each event sends to the page | `record` in `scripts/book_maker.py` |
 
 ## Rules worth keeping

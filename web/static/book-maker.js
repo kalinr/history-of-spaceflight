@@ -1,4 +1,4 @@
-// History of Spaceflight: the form on /book/make/ (Kalin, 2026-12-26; scripts/book_maker.py).
+// History of Spaceflight: the builder on /book/ (Kalin, 2026-12-26; scripts/book_maker.py).
 // Everything ends up as a recipe: the form writes one, an AI's answer is one, and book-layout.js
 // turns it into pages. The PDF is the browser's own "Save as PDF" of those pages.
 {
@@ -6,7 +6,7 @@
   const cfg = JSON.parse($("maker-config").textContent), P = cfg.prompt;
   const form = $("maker"), f = form.elements, shelf = $("pages"), bench = $("bench");
   const status = $("maker-status"), problems = $("problems"), save = $("save"), list = $("pick-list");
-  const root = "../../";
+  const root = "../";
   let data = null, byId = null, recipe = null, run = 0, busy = false;
   document.querySelectorAll(".js-only").forEach(n => { n.hidden = false; });
 
@@ -40,7 +40,7 @@
   const name = title => { if (!f.title.value.trim() || f.title.value === given) f.title.value = given = title; };
   const setName = () => f.set.selectedOptions[0].textContent.replace(/ \(\d+\)$/, "");
 
-  const setTitle = () => cfg.starts[f.set.value] || (f.set.value === "all" ? "History of Spaceflight" : setName().replace(/ \(.*\)$/, ""));
+  const setTitle = () => cfg.titles[f.set.value] || (f.set.value === "all" ? "History of Spaceflight" : setName().replace(/ \(.*\)$/, ""));
 
   const fromForm = () => ({
     title: f.title.value.trim() || setTitle(), subtitle: f.subtitle.value.trim(), dedication: f.dedication.value.trim(),
@@ -116,6 +116,7 @@
     const pics = [...shelf.querySelectorAll("img[data-full]")];
     let n = 0;
     await Promise.all(pics.map(async i => {
+      i.loading = "eager";
       i.src = i.dataset.full;
       delete i.dataset.full;
       await i.decode().catch(() => {});

@@ -2,10 +2,11 @@
 """
 The book page and "Make your own book" (Kalin, 2026-12-26), run by build_web.py.
 
-    book/                  the book: read it, or make your own (the print version comes later)
-    book/make/             pick events, or paste an AI's recipe, and save the book as a PDF
-    book/make/events.json  what the layout needs: each event's words, up to eight pictures with
-                           their sizes and credits, and the code that opens its page
+    book/              the book to read, then the builder: pick events, or paste an AI's recipe, and
+                       save the book as a PDF (one page since Kalin's note, 2026-12-26). The print
+                       version goes here later.
+    book/events.json   what the layout needs: each event's words, up to eight pictures with
+                       their sizes and credits, and the code that opens its page
 
 The pages are laid out in the reader's browser by web/static/book-layout.js, so nothing has to
 be installed; web/static/book-maker.js is the form, the recipe box and the prompt. book/make.py
@@ -27,7 +28,7 @@ from teachers import event_sets, flat, grouped
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_PICTURES = 8
-BOOK = ROOT / "web" / "book"      # the book's PDF, made by book/screen.py --publish, with its cover and the sample pages
+BOOK = ROOT / "web" / "book"      # the book's PDF, made by book/screen.py --publish, with its cover
 
 
 def code(url):
@@ -95,17 +96,17 @@ def the_book(site):
 
 
 def build(site, views):
-    """Write both pages. `views` are event views."""
+    """Write the page and its data. `views` are event views."""
     book = the_book(site)
     words = load_yaml(ROOT / "data" / "book-maker.yaml")
     outputs, weight = load_outputs(), weights()
     sets = event_sets(site, site.events, outputs)
     ids = {s["id"]: s for s in sets}
-    missing = [s["set"] for s in [words["default"], *words["starts"]] if s["set"] not in ids]
+    missing = [s for s in [words["default"]["set"], *words["titles"]] if s not in ids]
     if missing:
         raise SystemExit(f"data/book-maker.yaml: no such set: {', '.join(missing)}")
 
-    folder = site.out / "book" / "make"
+    folder = site.out / "book"
     folder.mkdir(parents=True, exist_ok=True)
     events = [record(site, ev, v, outputs, weight.get(ev["id"], 1)) for ev, v in zip(site.events, views)]
     picker = [{"id": s["id"], "name": s["name"], "group": s["group"], "ids": s["ids"]} for s in sets if s["id"] != "all"]
@@ -115,14 +116,11 @@ def build(site, views):
 
     prompt = {k: ([flat(s) for s in v] if isinstance(v, list) else v if k == "recipe" else flat(v))
               for k, v in words["prompt"].items()}
-    config = {"site": site.config["base_url"], "repo": site.config["repo"], "make_url": site.absolute("book/make/"),
-              "default": words["default"], "covers": words["covers"], "starts": {s["set"]: s["title"] for s in words["starts"]}, "prompt": prompt}
+    config = {"site": site.config["base_url"], "repo": site.config["repo"], "make_url": site.absolute("book/"),
+              "default": words["default"], "covers": words["covers"], "titles": words["titles"], "prompt": prompt}
     groups = grouped([{**s, "count": len(s["ids"])} for s in picker])
     repo_prompt = flat(words["code_prompt"]).replace("{repo}", site.config["repo"])
-    starts = [{**s, "url": f"make/{site.common(1, '')['ix']}?set={s['set']}&count={s['count']}"} for s in words["starts"]]
-    site.write("book", "book.html", **site.common(1, "book/", page_title="The book", book=book, starts=starts))
-    site.write("book/make", "book_make.html", **site.common(
-        2, "book/make/", page_title="Make your own book", config=config, set_groups=groups, default=words["default"],
-        code_prompt=repo_prompt, book_home=site.link(2, "book/"),
-        page_scripts=["teachers.js", "book-layout.js", "book-maker.js"]))
-    return ["book/", "book/make/"]
+    site.write("book", "book.html", **site.common(
+        1, "book/", page_title="The book", book=book, config=config, set_groups=groups, default=words["default"],
+        code_prompt=repo_prompt, page_scripts=["teachers.js", "book-layout.js", "book-maker.js"]))
+    return ["book/"]
