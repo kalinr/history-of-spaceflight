@@ -854,3 +854,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > in the menu, can you make 'card game' say 'card games' since there's technically more than one
 > Also in the for teachers section, we are copying the download stuff. can we instead just provide a link to the downloads page with maybe a sentence about what's there and what they can use it for
+
+## 2026-12-25: Trivia
+
+> what if we added a trivia questions page? how could we work that? like a huge list of trivia that's sortable by all sorts of categories, shown with the option to hide or not hide the answer so people could either play through them like a game or could collect them if they're running a trivia night. what are your thoughts?
+
+> Sure, go ahead (to writing 40 sample questions first)

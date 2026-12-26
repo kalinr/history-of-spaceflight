@@ -1,0 +1,347 @@
+# Trivia questions. First 40 samples, written 2026-12-25 for Kalin to mark up; not on the site yet.
+#
+# event       the event the answer comes from. Its page holds the sources, so every answer must be
+#             backed by that event's own text (or by the one in "also").
+# q, a        the question, and the shortest answer a host would accept
+# accept      optional: what else counts, or what doesn't
+# story       one or two sentences read out after the answer: the reason the question is worth asking
+# level       easy | medium | hard
+# kind        what | who | why | where | which-first | quote | true-false | closest | picture
+# loss        true when people died: stays in the list, left out of automatic rounds
+# check       true when the answer could change: the monthly mission check should look at it
+#
+# Era, country and topic come from the event, so they aren't repeated here.
+
+questions:
+  - id: verne-novelist
+    event: 1865-verne-from-the-earth-to-the-moon
+    level: easy
+    kind: who
+    q: Which novelist sent three men to the Moon from Florida, a century before NASA did?
+    a: Jules Verne
+    story: He fired them from a giant cannon called the Columbiad. Apollo 11's command module was named Columbia.
+
+  - id: countdown-movie
+    event: 1929-10-15-frau-im-mond-countdown
+    level: medium
+    kind: where
+    q: Where did the first rocket launch countdown happen?
+    a: In a movie
+    accept: Fritz Lang's "Woman in the Moon" (1929)
+    story: Director Fritz Lang wanted suspense. Count up, he said, and nobody knows when the rocket will go. Count down to zero and everyone does.
+
+  - id: times-correction
+    event: 1926-03-16-goddard-first-liquid-rocket
+    level: hard
+    kind: what
+    q: In 1920 the New York Times scoffed that a rocket couldn't work in a vacuum. What finally got it to print a correction?
+    a: Apollo 11 was on its way to the Moon
+    story: The correction ran on 17 July 1969, the day after launch. Robert Goddard, the rocket pioneer it had mocked, didn't live to see it.
+
+  - id: first-animal
+    event: 1947-02-20-fruit-flies
+    also: [1949-06-14-albert-ii, 1951-07-22-dezik-and-tsygan]
+    level: medium
+    kind: which-first
+    q: "Which got to space first: a dog, a monkey or a fruit fly?"
+    a: A fruit fly
+    story: Fruit flies went up in 1947 and came back alive. A monkey followed in 1949 and two dogs in 1951.
+
+  - id: sputnik-cocktail
+    event: 1957-10-04-sputnik-1
+    level: hard
+    kind: what
+    q: In 1957, American bars advertised a "Sputnik cocktail." It was one third vodka. What was the rest?
+    a: Sour grapes
+    story: The Soviets had just beaten America into orbit, and at least the bars were honest about how it felt.
+
+  - id: luna-3-film
+    event: 1959-10-07-luna-3-far-side
+    level: hard
+    kind: where
+    q: The Soviet probe Luna 3 took the first pictures of the Moon's far side. Where did its film come from?
+    a: An American spy balloon
+    story: The balloon had drifted over the Soviet Union. Engineers there found its film could stand heat and radiation, so they sent it to the Moon.
+
+  - id: ham-number
+    event: 1961-01-31-ham
+    level: medium
+    kind: why
+    q: NASA's first space chimpanzee was officially just "No. 65" until he came home. Why?
+    a: So the public wouldn't get attached to a chimp who might die
+    story: Once a veterinarian pronounced him healthy, he got the name Ham.
+
+  - id: gagarin-potatoes
+    event: 1961-04-12-gagarin-vostok-1
+    level: hard
+    kind: what
+    q: Yuri Gagarin came down near a five-year-old girl planting potatoes. While her grandmother went to look at the spaceship, the girl stayed to guard the potatoes. From what?
+    a: A calf
+    story: At that moment, Rumiya Nurskanova said years later, the potatoes mattered more than Gagarin.
+
+  - id: light-this-candle
+    event: 1961-05-05-shepard-freedom-7
+    level: medium
+    kind: quote
+    q: Which astronaut, stuck on the pad for hours, is said to have told controllers to "light this candle"?
+    a: Alan Shepard
+    story: He then became the first American in space. The flight lasted 15 minutes.
+
+  - id: glenn-computer
+    event: 1962-02-20-glenn-friendship-7
+    level: easy
+    kind: who
+    q: Before he would orbit the Earth, John Glenn asked for one person to check the computer's math by hand. Who?
+    a: Katherine Johnson
+    story: '"If she says they''re good," he said, "then I''m ready to go."'
+
+  - id: telstar-record
+    event: 1962-07-10-telstar
+    level: hard
+    kind: what
+    q: The first record by a British group to top the American chart came out in 1962 and was named after a satellite. What was it?
+    a: '"Telstar"'
+    accept: By the Tornados
+    story: Producer Joe Meek is said to have watched the first live TV pictures from America and woken before dawn with the tune in his head.
+
+  - id: jpl-peanuts
+    event: 1964-07-31-ranger-7
+    level: medium
+    kind: what
+    q: What snack does NASA's Jet Propulsion Laboratory pass around for luck at big moments?
+    a: Peanuts
+    story: Six Ranger Moon probes in a row had failed. An engineer handed out peanuts to calm nerves on the seventh's launch day, and it worked.
+
+  - id: leonov-suit
+    event: 1965-03-18-leonov-first-spacewalk
+    level: medium
+    kind: what
+    q: On the first spacewalk, Alexei Leonov's suit swelled so much that he couldn't get back in. What did he do?
+    a: He let air out of his suit
+    story: He did it without telling the ground. Then the capsule landed far off course, and the crew spent the night in a forest surrounded by wolves.
+
+  - id: uhura-quit
+    event: 1966-09-08-star-trek-premieres
+    level: medium
+    kind: who
+    q: Nichelle Nichols, Star Trek's Lieutenant Uhura, planned to quit after the first season. Which famous fan talked her out of it?
+    a: Martin Luther King Jr.
+    story: She later helped NASA recruit its first women and minority astronauts.
+
+  - id: moon-tortoises
+    event: 1968-09-18-zond-5
+    level: medium
+    kind: what
+    q: What animals with shells flew around the Moon and back before any human did?
+    a: Tortoises
+    accept: Turtles is close enough
+    story: Two of them rode the Soviet Zond 5 in September 1968, three months before Apollo 8. They came home a tenth lighter and still hungry.
+
+  - id: christmas-genesis
+    event: 1968-12-24-apollo-8-earthrise
+    level: easy
+    kind: what
+    q: On Christmas Eve 1968, the crew of Apollo 8 read aloud to the world from lunar orbit. What were they reading?
+    a: The Book of Genesis
+    accept: The Bible
+    story: Earlier that day they had taken Earthrise, a picture that wasn't in the flight plan.
+
+  - id: magnificent-desolation
+    event: 1969-07-20-apollo-11-moon-landing
+    level: medium
+    kind: quote
+    q: Buzz Aldrin summed up the view on the Moon in two words. The second was "desolation." What was the first?
+    a: '"Magnificent"'
+    story: He and Neil Armstrong had landed with about 30 seconds of fuel left.
+
+  - id: moon-sport
+    event: 1971-02-05-apollo-14
+    level: easy
+    kind: what
+    q: What sport did Alan Shepard play on the Moon?
+    a: Golf
+    story: He fixed a six-iron head to a sample-tool handle. "That looked like a slice to me, Al," said mission control.
+
+  - id: hammer-feather
+    event: 1971-07-30-apollo-15
+    level: easy
+    kind: what
+    q: Dave Scott dropped two things side by side on the Moon, live on TV, to show Galileo was right. One was a hammer. What was the other?
+    a: A feather
+    story: With no air to slow the feather, they hit the dust together.
+
+  - id: blue-marble-flip
+    event: 1972-12-07-blue-marble
+    level: hard
+    kind: picture
+    picture: "commons:The Earth seen from Apollo 17.jpg"
+    q: This is the Blue Marble, as the world knows it. What did NASA change before releasing it?
+    a: They turned it upside down
+    accept: They put north at the top
+    story: The crew of Apollo 17 saw Antarctica at the top.
+
+  - id: golden-record-rock
+    event: 1977-08-20-voyager-golden-record
+    also: [1989-08-25-voyager-2-neptune]
+    level: medium
+    kind: what
+    q: There's only one rock song on the Golden Record that the Voyagers are carrying to the stars. Which one?
+    a: '"Johnny B. Goode"'
+    story: When Voyager 2 reached Neptune, Chuck Berry himself played at the party.
+
+  - id: petrov-five
+    event: 1983-09-26-petrov-false-alarm
+    level: medium
+    kind: why
+    q: In 1983 a Soviet satellite reported five American nuclear missiles on the way. Why did the officer on duty, Stanislav Petrov, decide it was a false alarm?
+    a: Nobody starts a nuclear war with only five missiles
+    story: The "missiles" were sunlight glinting off clouds. He got a reprimand, for mistakes in his logbook.
+
+  - id: neri-vela-tortillas
+    event: 1985-11-26-neri-vela
+    level: easy
+    kind: what
+    q: The first Mexican in space asked for a food that astronauts have eaten in orbit ever since. What is it?
+    a: Tortillas
+    story: Rodolfo Neri Vela brought them in 1985. Unlike bread, they don't make crumbs that drift into the equipment.
+
+  - id: feynman-glass
+    event: 1986-02-11-feynman-o-ring
+    level: medium
+    kind: what
+    loss: true
+    q: At a televised hearing in 1986, what did physicist Richard Feynman use to show why the shuttle Challenger was lost?
+    a: A glass of ice water
+    accept: It held a piece of the rubber O-ring that had failed
+    story: The chilled rubber didn't spring back. The clue had come quietly from Sally Ride, and her part in it stayed secret until she died.
+
+  - id: tm5-engine
+    event: 1988-09-06-soyuz-tm-5-stranded
+    level: hard
+    kind: what
+    q: In 1988 the first Afghan in space noticed that his Soyuz's computer was about to throw something away. What?
+    a: The engine they needed to get home
+    story: Abdul Ahad Mohmand had been told to leave the flying to his commander. When mission control asked what they'd done, the commander answered, "Saved our lives."
+
+  - id: krikalev-country
+    event: 1992-03-25-krikalev-returns
+    level: easy
+    kind: what
+    q: Sergei Krikalev went up to the Mir space station in 1991. What had disappeared by the time he came down?
+    a: His country, the Soviet Union
+    story: He was up there for ten months. His hometown had changed its name too, from Leningrad to St. Petersburg.
+
+  - id: sojourner-name
+    event: 1997-07-04-mars-pathfinder
+    level: medium
+    kind: who
+    q: The first rover to drive on Mars was named by a 12-year-old, after an American who escaped slavery and fought to end it. Who?
+    a: Sojourner Truth
+    story: Valerie Ambroise of Bridgeport, Connecticut, won the contest with an essay. The rover was called Sojourner.
+
+  - id: orbiter-units
+    event: 1999-09-23-mars-climate-orbiter
+    level: easy
+    kind: why
+    q: In 1999 NASA lost a Mars orbiter because two teams weren't using the same what?
+    a: Units of measurement
+    accept: One used pounds of force and the other newtons; "metric and imperial" counts
+    story: The errors piled up for months, and the spacecraft reached Mars about 170 km too low.
+
+  - id: yang-alarm-clock
+    event: 2003-10-15-yang-liwei
+    level: hard
+    kind: what
+    q: Just before he became China's first astronaut, Yang Liwei offered to teach his wife a household job that was always his. She refused. What was it?
+    a: Setting the alarm clock
+    story: He could do it himself, she told him, when he got back.
+
+  - id: opportunity-last-words
+    event: 2004-01-24-opportunity-lands
+    level: medium
+    kind: true-false
+    q: 'True or false: the Mars rover Opportunity''s last message was "My battery is low and it''s getting dark."'
+    a: "False"
+    story: That was a reporter's loose translation of its last data, and it went viral. Opportunity did get a goodbye song, Billie Holiday's "I'll Be Seeing You."
+
+  - id: hayabusa-engine
+    event: 2010-06-13-hayabusa-returns
+    level: hard
+    kind: what
+    q: Japan's Hayabusa was bringing home the first sample of an asteroid when the last of its engines failed. How did engineers get it moving again?
+    a: They wired the working halves of two broken engines together
+    story: It made it to Australia after seven years, dropped its capsule and burned up behind it like a shooting star.
+
+  - id: dragon-cheese
+    event: 2010-12-08-dragon-first-orbit
+    level: medium
+    kind: what
+    q: SpaceX's first Dragon capsule carried a secret payload in honor of Monty Python. What was it?
+    a: A wheel of cheese
+    story: It was Le Brouère, a nod to the cheese shop sketch. Elon Musk said he'd only reveal it if the flight worked.
+
+  - id: hadfield-lyrics
+    event: 2013-05-12-hadfield-space-oddity
+    level: medium
+    kind: what
+    q: When Chris Hadfield sang David Bowie's "Space Oddity" on the space station, how had the story changed?
+    a: The astronaut lives
+    story: Hadfield didn't want to sing the original from orbit, so his son Evan rewrote it. Bowie loved the result.
+
+  - id: moon-plant
+    event: 2019-01-03-change-4-far-side
+    level: hard
+    kind: what
+    q: What was the first plant to sprout on the Moon?
+    a: Cotton
+    story: It grew in a sealed canister on China's Chang'e 4 lander, on the far side, and died when the first lunar night froze it.
+
+  - id: spacewalk-suits
+    event: 2019-10-18-all-woman-spacewalk
+    level: medium
+    kind: why
+    q: The first all-woman spacewalk was planned for March 2019, then called off. Why?
+    a: Not enough spacesuits were ready in the right size
+    story: Christina Koch and Jessica Meir made it that October, when a broken battery charger needed replacing.
+
+  - id: demo-2-dinosaur
+    event: 2020-05-30-crew-dragon-demo-2
+    level: medium
+    kind: what
+    q: When SpaceX first launched astronauts, a sparkly toy floated up to show they were weightless. What kind of toy?
+    a: A dinosaur
+    story: The astronauts' two young sons gathered up all their toy dinosaurs and voted. Tremor the Apatosaurus won.
+
+  - id: ingenuity-cloth
+    event: 2021-04-19-ingenuity-first-flight
+    level: medium
+    kind: what
+    q: The first helicopter to fly on Mars carried a tiny square of cloth. Where was it from?
+    a: The Wright brothers' first airplane
+    accept: The wing of the Wright Flyer
+    story: The patch of Mars it took off from is called Wright Brothers Field.
+
+  - id: south-pole-lander
+    event: 2023-08-23-chandrayaan-3
+    level: easy
+    kind: which-first
+    q: Which country was first to land safely near the Moon's south pole?
+    a: India
+    story: Chandrayaan-3 touched down in August 2023, days after a Russian lander crashed trying for the same region.
+
+  - id: artemis-distance
+    event: 2026-04-01-artemis-ii
+    level: medium
+    kind: closest
+    check: true
+    q: In 2026 the crew of Artemis II went farther from Earth than anyone ever had. How many miles? Closest guess wins.
+    a: 252,756 miles
+    story: They broke a record Apollo 13 had held for 56 years, then asked to name a crater after their commander's late wife, Carroll.
+
+  - id: mars-leader-elon
+    event: future-mars-city
+    level: medium
+    kind: what
+    q: In a novel Wernher von Braun wrote in the 1940s, what is the title of the leader of Mars?
+    a: The Elon
+    story: He wrote it more than 20 years before Elon Musk was born. It wasn't published until 2006.
