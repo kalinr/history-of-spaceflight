@@ -1,0 +1,80 @@
+/* The slideshow (Kalin, 2026-12-26; scripts/slideshow.py, slideshow.js). .sh is the screen: a
+   preview on the page, or the whole display with .is-full. Sizes inside it are in cqmin and
+   cqmax (percent of the screen's own sides), so the preview is the show in miniature. */
+
+/* ---------------------------------------------------------------- the page */
+
+.sh-make { display: grid; gap: 40px; }
+@media (min-width: 1000px) { .sh-make { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px; align-items: start; } .sh-main { position: sticky; top: 20px; } }
+.sh-make[hidden] { display: none; }
+.sh-make .actions { margin-top: 16px; }
+.sh-make .tip { margin: 12px 0 0; }
+@media (hover: none) { .tip.keys { display: none; } }
+@media (hover: hover) { .tip.touch { display: none; } }
+.slideshow .builder select, .slideshow .builder .text, .slideshow .builder input[type=search] { display: block; width: 100%; margin-top: 4px; padding: 9px 10px;
+  font: 16px/1.3 var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--rule); border-radius: 3px; }
+.slideshow .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; align-items: end; }
+.slideshow .pick { margin-bottom: 14px; }
+.slideshow .pick summary { font: 500 16px/1.4 var(--sans); cursor: pointer; padding: 6px 0; }
+.slideshow .pick-list { max-height: 340px; overflow: auto; margin-top: 10px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--rule); border-radius: 3px; }
+.slideshow .pick-list [hidden] { display: none !important; }
+.slideshow .pick-none { margin: 0; font: 15px/1.4 var(--sans); color: var(--muted); }
+
+/* ---------------------------------------------------------------- the screen */
+
+.sh { container-type: size; position: relative; overflow: hidden; aspect-ratio: 16 / 9; width: 100%; background: #000; color: #fff; color-scheme: dark; border-radius: 3px; user-select: none; -webkit-user-select: none; }
+.sh:focus { outline: none; }
+.sh.is-full { position: fixed; inset: 0; z-index: 100; width: 100vw; height: 100vh; height: 100dvh; max-width: none; aspect-ratio: auto; border-radius: 0; touch-action: pan-y pinch-zoom; }
+.sh.is-full.idle { cursor: none; }
+.sh.is-full.idle .sl h2 a { text-decoration: none; pointer-events: none; }
+.sh-open { overflow: hidden; }
+.sh-slides { position: absolute; inset: 0; }
+
+/* --k shrinks a slide's words when they'd run too tall; slideshow.js sets it */
+.sl { --k: 1; --u: calc(1cqmin + .55cqmax); position: absolute; inset: 0; overflow: hidden; background: #000; font-size: calc(var(--u) * 1.55 * var(--k)); }
+.sh.is-full .sl { font-size: calc(max(16px, var(--u) * 1.55) * var(--k)); }
+.sl-pic { position: absolute; overflow: hidden; }
+.sl-pic img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 50% 35%; will-change: transform; }
+.sl-words { position: absolute; left: 0; bottom: 0; right: 0; padding: 0 calc(var(--u) * 3) calc(var(--u) * 3.2); }
+.sl[data-lay=fill] .sl-words { padding-top: 5em; background: linear-gradient(transparent, rgba(0,0,0,.52) 34%, rgba(0,0,0,.86)); }
+.sl.bare .sl-words { padding-top: 3em; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
+.sl p, .sl h2 { margin: 0; max-width: none; color: inherit; }
+.sl-when { font: 400 1.05em/1.2 var(--sans); }
+.sl-when b { font-weight: 600; font-size: 1.5em; margin-right: .25em; }
+.sl h2 { margin: .1em 0 0; font: 600 1.85em/1.1 var(--sans); letter-spacing: -.01em; max-width: 24em; }
+.sl h2 a { color: inherit; text-decoration: none; }
+.sl h2 a:hover { text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; }
+.sl.more h2 { font-size: 1.2em; line-height: 1.2; font-weight: 500; }
+.sl-story { margin-top: .5em !important; font: 400 1em/1.4 var(--serif); max-width: 44em !important; text-wrap: pretty; }
+.sl-credit { margin-top: .9em !important; font: 400 .56em/1.35 var(--sans); opacity: .78; }
+.sh.is-full .sl-credit { font-size: max(11px, .56em); }
+.sl-qr { position: absolute; right: calc(var(--u) * 3); bottom: calc(var(--u) * 3.2); width: calc(var(--u) * 6.4); padding: calc(var(--u) * .5); background: #fff; border-radius: 3px; }
+.sl-qr svg { display: block; width: 100%; }
+.sl.has-qr .sl-words { padding-right: calc(var(--u) * 11.5); }
+.sl.has-qr[data-lay=side] .sl-words { padding-right: calc(var(--u) * 3); }
+
+.sl.sky .sl-words { bottom: auto; top: 0; padding-block: calc(var(--u) * 3) 4em; background: linear-gradient(rgba(0,0,0,.6), transparent); }
+.sl.sky h2 { width: 44cqw; }
+.sl.opening h2 { font-size: 3.6em; line-height: 1; max-width: 12em; }
+.sl.opening .sl-story { font: 400 1.3em/1.3 var(--sans); }
+.sl.ending { display: grid; place-content: center; justify-items: center; gap: 1.4em; padding: 2em; text-align: center; }
+.sl.ending h2 { font-size: 2.2em; }
+.sl.ending .actions { margin: 0; justify-content: center; }
+.sl.ending .btn { font: 500 .85em/1 var(--sans); padding: .8em 1.1em; color: #fff; border-color: #fff; }
+
+/* how far along the show is: the logo's rocket, drawing the timeline behind it */
+.sh-line { --u: calc(1cqmin + .55cqmax); position: absolute; left: calc(var(--u) * 3); right: calc(var(--u) * 3); bottom: calc(var(--u) * 1.4); height: max(1px, var(--u) * .1); background: rgba(255,255,255,.28); }
+.sh-line i { display: block; position: relative; height: 100%; width: 0; background: #fff; transition: width 1.2s ease-in-out; }
+.sh-line svg { position: absolute; right: calc(var(--u) * -.95); top: 50%; width: calc(var(--u) * .76); height: calc(var(--u) * 1.9); transform: translateY(-50%) rotate(90deg); }
+
+.sh-controls { position: absolute; top: 0; right: 0; display: flex; align-items: center; gap: 6px; padding: 12px; font: 500 14px/1 var(--sans); transition: opacity .3s; }
+.sh-controls #place { margin-right: 6px; text-shadow: 0 0 6px #000, 0 0 2px #000; font-variant-numeric: tabular-nums; }
+.sh-controls button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; cursor: pointer; }
+.sh-controls button:hover { background: var(--limb); }
+.sh-controls svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.sh:not(.is-full) .sh-only-full { display: none; }
+.sh.is-full .sh-controls { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 16px; gap: 10px; font-size: 17px; }
+.sh.is-full .sh-controls button { width: 48px; height: 48px; }
+.sh.is-full .sh-controls svg { width: 23px; height: 23px; }
+.sh.is-full.idle .sh-controls:not(:has(:focus-visible)) { opacity: 0; pointer-events: none; }
+@media print { .sh-make { display: none !important; } }

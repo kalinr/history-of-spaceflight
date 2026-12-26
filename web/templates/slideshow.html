@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% import "_logo.html" as art %}
+{#- The slideshow (Kalin, 2026-12-26; scripts/slideshow.py). The screen on this page is the show itself:
+    it plays small as a preview, and "Start" makes the same element fill the display. slideshow.js
+    fills it; the form works like the book builder's. -#}
+{% block title %}Slideshow | {{ site.title }}{% endblock %}
+{% block description %}The history of spaceflight as a full screen slideshow for a TV or a classroom. Choose the events, the pace and the words.{% endblock %}
+{% block og_title %}Slideshow: the history of spaceflight, full screen{% endblock %}
+{% block body_class %}teach part slideshow{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('slideshow.css') }}">{% endblock %}
+{% macro icon(d) %}<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{{ d }}"/></svg>{% endmacro %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Slideshow</h1>
+    <p class="lede">The timeline’s pictures, one after another. Put it on a TV or a classroom screen and let it run.</p>
+  </div>
+</header>
+<section class="wrap teach-sec" aria-label="Your slideshow">
+  <noscript><p class="note">The slideshow runs in your browser, so it needs JavaScript.</p></noscript>
+  <div class="sh-make js-only" hidden>
+    <div class="sh-main">
+      <div class="sh" id="show" role="region" aria-label="Slideshow" tabindex="-1">
+        <div class="sh-slides" id="slides"></div>
+        <div class="sh-line" aria-hidden="true"><i id="line"><svg viewBox="-7 -32 14 35"><path fill="#fff" d="{{ art.rocket }}"/><path fill="#8790a3" d="{{ art.shaded }}"/></svg></i></div>
+        <div class="sh-controls">
+          <span id="place"></span>
+          <button type="button" data-do="back" aria-label="Previous picture">{{ icon("M15.5 4 7.5 12l8 8") }}</button>
+          <button type="button" data-do="pause" aria-label="Pause">{{ icon("M8.5 5v14M15.5 5v14") }}</button>
+          <button type="button" data-do="next" aria-label="Next picture">{{ icon("M8.5 4l8 8-8 8") }}</button>
+          <button type="button" data-do="close" class="sh-only-full" aria-label="Close the slideshow">{{ icon("M5 5l14 14M19 5 5 19") }}</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn primary" id="start" disabled>Start the slideshow</button>
+        <button type="button" class="btn" id="link" disabled>Copy a link to this show</button>
+        <span class="status" id="status" role="status" aria-live="polite">Loading the events…</span>
+      </div>
+      <p class="tip keys">Space pauses it, the arrow keys step through it, and Esc closes it.</p>
+      <p class="tip touch">Tap it for the controls. Swipe to step through it.</p>
+    </div>
+    <form id="maker" class="builder">
+      <label>Events
+        <select name="set">
+          {% for grouper, members in set_groups %}
+          <optgroup label="{{ grouper }}">
+            {% for s in members %}<option value="{{ s.id }}"{% if s.id == default.set %} selected{% endif %}>{{ s.name }} ({{ s.count }})</option>{% endfor %}
+          </optgroup>
+          {% endfor %}
+        </select>
+      </label>
+      <div class="row2">
+        <label>How many
+          <select name="count">
+            {% for n in [8, 12, 16, 20, 24, 40, 60] %}<option value="{{ n }}"{% if n == default.count %} selected{% endif %}>Up to {{ n }}</option>{% endfor %}
+            <option value="0">All of them</option>
+          </select>
+        </label>
+        <label>Pictures of each
+          <select name="each"><option value="1">One</option><option value="3" selected>Up to three</option><option value="8">All of them</option></select>
+        </label>
+      </div>
+      <details class="pick">
+        <summary>Add or remove events</summary>
+        <input type="search" id="pick-find" placeholder="Search every event" aria-label="Search every event">
+        <div class="pick-list" id="pick-list"></div>
+      </details>
+      <label>Opening title <input class="text" name="title" maxlength="120" value="{{ default.title }}" placeholder="None: straight to the pictures"></label>
+      <div class="row2">
+        <label>Each picture stays
+          <select name="pace">
+            <option value="read" selected>Reading time</option>
+            {% for s, t in [(5, "5 seconds"), (10, "10 seconds"), (20, "20 seconds"), (30, "30 seconds"), (60, "1 minute")] %}<option value="{{ s }}">{{ t }}</option>{% endfor %}
+          </select>
+        </label>
+        <label>Words
+          <select name="words"><option value="full" selected>Titles and stories</option><option value="short">Titles only</option><option value="none">None</option></select>
+        </label>
+      </div>
+      <label class="check"><input type="checkbox" name="shuffle"> Shuffle the events</label>
+      <label class="check"><input type="checkbox" name="drift" checked> Move the pictures slowly</label>
+      <label class="check"><input type="checkbox" name="loop" checked> Start over at the end</label>
+      <label class="check"><input type="checkbox" name="codes"> Show QR codes to each event’s page</label>
+      <label class="check"><input type="checkbox" name="hard"> Leave out events where people or animals die, and other hard topics</label>
+    </form>
+  </div>
+</section>
+<script type="application/json" id="show-config">{{ config | tojson }}</script>
+{% endblock %}
