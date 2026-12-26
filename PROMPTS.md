@@ -912,3 +912,10 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Okay, this looks good. what else do we need to do?
 > this wouldn't be printable on a home printer would it?
 > should we actually set this up in my KDP and order me a test print?
+
+## 2026-12-26: Book, KDP and the PDF
+
+> sure, lets do it. open up kdp
+> Okay, I picked the open source option [public domain, on KDP's rights question]
+> I went ahead and ordered a proof on my own so I think we're done with KDP
+> Now, should we put the PDF on the site?
