@@ -850,6 +850,10 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > Yeah let's have the full logo on the homepage. Also, let's see a design for the same thing but where the spaceship is shaped like the SpaceX starship
 
+> what if we do kind of a hybrid. I do like the shaded one, but you make a point about it shouldn't be too blatantly spacex, I think that's supposed to be the heat shield, but what if we made it longer/taller, maybe skinnier, and made the back flaps kind of pointier like your original, so it's sort of a cross between your original and your starship but taller, and shaded in half like you did. can you give me a few different examples of this?
+
+> yup. I agree. lets go with number 3
+
 ## 2026-12-25: Card games, and one place for downloads
 
 > in the menu, can you make 'card game' say 'card games' since there's technically more than one
