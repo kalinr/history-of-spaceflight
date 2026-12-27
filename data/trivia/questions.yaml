@@ -1,4 +1,5 @@
-# Trivia questions. First 40 samples, written 2026-12-25 for Kalin to mark up; not on the site yet.
+# Trivia questions. First 40 samples, written 2026-12-25 and marked up by Kalin on 2026-12-27; not on the
+# site yet.
 #
 # event       the event the answer comes from. Its page holds the sources, so every answer must be
 #             backed by that event's own text (or by the one in "also").
@@ -8,6 +9,7 @@
 # level       easy | medium | hard
 # kind        what | who | why | where | which-first | quote | true-false | closest | picture
 # loss        true when people died: stays in the list, left out of automatic rounds
+# cut         why it was dropped. Cut questions stay here but are never shown
 # check       true when the answer could change: the monthly mission check should look at it
 #
 # Era, country and topic come from the event, so they aren't repeated here.
@@ -65,6 +67,7 @@ questions:
 
   - id: ham-number
     event: 1961-01-31-ham
+    cut: The answer is kind of obvious (Kalin, 2026-12-27)
     level: medium
     kind: why
     q: NASA's first space chimpanzee was officially just "No. 65" until he came home. Why?
@@ -89,7 +92,7 @@ questions:
 
   - id: glenn-computer
     event: 1962-02-20-glenn-friendship-7
-    level: easy
+    level: hard
     kind: who
     q: Before he would orbit the Earth, John Glenn asked for one person to check the computer's math by hand. Who?
     a: Katherine Johnson
@@ -114,7 +117,7 @@ questions:
 
   - id: leonov-suit
     event: 1965-03-18-leonov-first-spacewalk
-    level: medium
+    level: easy
     kind: what
     q: On the first spacewalk, Alexei Leonov's suit swelled so much that he couldn't get back in. What did he do?
     a: He let air out of his suit
@@ -130,6 +133,7 @@ questions:
 
   - id: moon-tortoises
     event: 1968-09-18-zond-5
+    cut: It turns into a guessing question (Kalin, 2026-12-27)
     level: medium
     kind: what
     q: What animals with shells flew around the Moon and back before any human did?
@@ -175,7 +179,7 @@ questions:
     level: hard
     kind: picture
     picture: "commons:The Earth seen from Apollo 17.jpg"
-    q: This is the Blue Marble, as the world knows it. What did NASA change before releasing it?
+    q: This is the Blue Marble, as the world knows it. What did NASA change about the picture before releasing it?
     a: They turned it upside down
     accept: They put north at the top
     story: The crew of Apollo 17 saw Antarctica at the top.
@@ -195,7 +199,7 @@ questions:
     kind: why
     q: In 1983 a Soviet satellite reported five American nuclear missiles on the way. Why did the officer on duty, Stanislav Petrov, decide it was a false alarm?
     a: Nobody starts a nuclear war with only five missiles
-    story: The "missiles" were sunlight glinting off clouds. He got a reprimand, for mistakes in his logbook.
+    story: The "missiles" were sunlight glinting off clouds. Instead of thanks, he got a reprimand, for the mistakes he'd made in his logbook.
 
   - id: neri-vela-tortillas
     event: 1985-11-26-neri-vela
@@ -212,8 +216,8 @@ questions:
     loss: true
     q: At a televised hearing in 1986, what did physicist Richard Feynman use to show why the shuttle Challenger was lost?
     a: A glass of ice water
-    accept: It held a piece of the rubber O-ring that had failed
-    story: The chilled rubber didn't spring back. The clue had come quietly from Sally Ride, and her part in it stayed secret until she died.
+    accept: The O-ring counts too. He chilled a piece of its rubber in the water
+    story: The cold rubber didn't spring back. The clue had come quietly from Sally Ride, and her part in it stayed secret until she died.
 
   - id: tm5-engine
     event: 1988-09-06-soyuz-tm-5-stranded
@@ -323,7 +327,7 @@ questions:
 
   - id: south-pole-lander
     event: 2023-08-23-chandrayaan-3
-    level: easy
+    level: medium
     kind: which-first
     q: Which country was first to land safely near the Moon's south pole?
     a: India

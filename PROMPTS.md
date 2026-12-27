@@ -958,3 +958,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: The "Stuff" menu
 
 > in the top menu, Let's rename games and downloads to "Stuff" and move calendar and slideshow into "Stuff"
+
+## 2026-12-27: Trivia, the samples marked
+
+> [marks: cut ham-number and moon-tortoises; notes on 7, 10, 13, 15, 20, 22, 24 and 38]
+> Okay, I like these. how many of these can you realistically make with this level of quality?
