@@ -2,7 +2,7 @@
 
 Kalin still didn't like the menu after the two-row header of 2026-12-22, and proposed grouping it: ten links become five items on one row. He approved a clickable mockup.
 
-**Changed 2026-12-27 (Kalin):** "Games & downloads" is now **Stuff**, and Calendar and Slideshow moved into it from Events. Events: Timeline, Threads, Right now, This week. Stuff: Card games, Slideshow, Picture Book, Calendar, Data Downloads (that order is Claude's). The first version was:
+**Changed 2026-12-27 (Kalin):** "Games & downloads" is now **Stuff**, and Calendar and Slideshow moved into it from Events. Events: Timeline, Threads, Right now, This week. Stuff: Card games, Slideshow, Picture book, Calendar, Data downloads (that order is Claude's; those two labels lowercased the same day, Kalin). The first version was:
 
 - **Events:** Timeline, Threads, Right now, This week, Calendar
 - **Games & downloads:** Card games ("Card game" until later the same day; Kalin: "there's technically more than one"), Downloads (Trivia when that page exists)

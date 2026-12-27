@@ -965,3 +965,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Okay, I like these. how many of these can you realistically make with this level of quality?
 
 > yeah, sure, go ahead (to writing the rest, about 300 in all, in batches to mark)
+
+## 2026-12-27: Someday without countries, menu labels
+
+> the someday events have countries and flags. can you remove those for just the someday items?
+> also, in the menu, lowercase book and downloads

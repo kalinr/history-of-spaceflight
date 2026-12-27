@@ -117,6 +117,12 @@ def future_label(ev):
     return FUTURE_KINDS[kind]["label"] if kind in FUTURE_KINDS else None
 
 
+def shown_actors(ev):
+    """The countries and organizations an output shows. None for Someday ideas: they belong to
+    no one country (Kalin, 2026-12-27). The data keeps them in `actors`."""
+    return [] if future_kind(ev) == "someday" else ev["actors"]
+
+
 def sort_key(ev):
     """Timeline order: everything with a date (history, then Planned targets) by date; then
     undated Could happen, Someday and far-future events, each kind in its `future.order`.
@@ -372,7 +378,7 @@ def fmt_actors(ev, actors, emoji):
     the two letters instead ("US United States"). The web version will use SVG flags.
     """
     parts = []
-    for a in ev["actors"]:
+    for a in shown_actors(ev):
         info = actors[a["country"]]
         label = info["name"]
         if emoji and info.get("emoji"):
@@ -430,7 +436,7 @@ def render(chosen, actors, threads, outputs, emoji=False, subtitle=""):
             lines += [f"## {sec}", ""]
             current = sec
 
-        lines.append(f"### {fmt_date(ev)} · {fmt_actors(ev, actors, emoji)}")
+        lines.append("### " + " · ".join(p for p in (fmt_date(ev), fmt_actors(ev, actors, emoji)) if p))
         title = ev["title"]
         if ev["verified"] is False:
             title += " *(unverified)*"

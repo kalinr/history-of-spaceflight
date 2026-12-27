@@ -50,7 +50,7 @@ from urllib.parse import urlencode, urlparse
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from build_text import (MONTHS, as_date, fmt_date, future_kind, future_label, future_status, headings,
-                        load_events, load_yaml, ordered_quotes, sort_key, validate)
+                        load_events, load_yaml, ordered_quotes, shown_actors, sort_key, validate)
 from fetch_media import (MANIFEST, WEB as MEDIA_WEB, WEB_SIZES, WEB_WIDTH, commons_thumb, has_picked_image,
                          is_file_url, item_name)
 from media import video_embed  # noqa: E402
@@ -352,7 +352,7 @@ class Site:
 
     def actor_views(self, ev, depth):
         views = []
-        for a in ev["actors"]:
+        for a in shown_actors(ev):
             info = self.actors.get(a["country"], {})
             code = a["country"].lower()
             flag = None

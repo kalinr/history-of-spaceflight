@@ -29,7 +29,7 @@ import json
 import re
 from pathlib import Path
 
-from build_text import fmt_date, future_status, headings, is_future, load_content_notes, load_yaml, ordered_quotes
+from build_text import fmt_date, future_status, headings, is_future, load_content_notes, load_yaml, ordered_quotes, shown_actors
 from selection import included, load_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -61,7 +61,7 @@ def flat(text):
 def who(site, ev):
     """'Soviet Union (OKB-1)' style, for the text versions."""
     out = []
-    for a in ev["actors"]:
+    for a in shown_actors(ev):
         name = site.actors.get(a["country"], {}).get("name", a["country"])
         out.append(f"{name} ({a['org']})" if a.get("org") else name)
     return "; ".join(out)
@@ -70,7 +70,8 @@ def who(site, ev):
 def ai_text(site, ev, notes_table, short=False):
     """One event as plain text for an AI app (or a person). The short version keeps what a
     lesson plan needs most: the teaser, what they wanted and what went wrong."""
-    lines = [f"## {fmt_date(ev)} | {who(site, ev)}: {flat(ev['title'])}",
+    by = who(site, ev)
+    lines = [f"## {fmt_date(ev)}{f' | {by}' if by else ''}: {flat(ev['title'])}",
              f"Page: {site.absolute(ev['id'] + '/')}"]
     if is_future(ev):
         # Future events (SCHEMA, "Future events"): say plainly that it hasn't happened.
@@ -456,7 +457,7 @@ def event_record(site, ev, view, outputs):
         "future": (view.get("future") or {}).get("label"),
         "title": flat(ev["title"]),
         "actors": [{"code": a["country"], "name": site.actors.get(a["country"], {}).get("name", a["country"]),
-                    "org": a.get("org"), "flag": av["flag"]} for a, av in zip(ev["actors"], view["actors"])],
+                    "org": a.get("org"), "flag": av["flag"]} for a, av in zip(shown_actors(ev), view["actors"])],
         "craft": ev.get("craft"), "people": ev.get("people") or [],
         "categories": ev.get("categories") or [], "threads": ev.get("threads") or [],
         "book": included(ev, "book", outputs),

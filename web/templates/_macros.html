@@ -1,6 +1,7 @@
 {# Shared pieces: who did it, one picture with its credit, one row of the timeline. #}
 
 {% macro actors(list) %}
+{% if list %}
 <span class="actors">
 {% for a in list %}
   <span class="actor">
@@ -10,6 +11,7 @@
   </span>
 {% endfor %}
 </span>
+{% endif %}
 {% endmacro %}
 
 {% macro credit(m) %}
