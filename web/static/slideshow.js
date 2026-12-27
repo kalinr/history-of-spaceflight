@@ -360,7 +360,7 @@
 
   // ---------------------------------------------------------------- the form
 
-  const say = t => { status.textContent = t; };
+  const say = t => { status.textContent = slides.dataset.note = t; };
   const rebuild = keep => {
     const was = keep ? now?.s : null, made = makeDeck();
     deck = made.deck;
