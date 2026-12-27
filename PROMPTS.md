@@ -963,3 +963,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > [marks: cut ham-number and moon-tortoises; notes on 7, 10, 13, 15, 20, 22, 24 and 38]
 > Okay, I like these. how many of these can you realistically make with this level of quality?
+
+> yeah, sure, go ahead (to writing the rest, about 300 in all, in batches to mark)
