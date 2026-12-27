@@ -953,3 +953,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Why the docking ring was androgynous
 
 > https://www.youtube.com/shorts/VcaCwGFN-bU can you fact check this and if it's good, then add it to the apollo-soyuz page?
+> oh whoops, i didn't notice we already had the longer version on there. Let's delete the short and keep the moments
