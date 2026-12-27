@@ -3,10 +3,10 @@
 Claude suggested it when the full screen button came off This week; Kalin: "I love that slideshow idea [...] customizable similar to how the book builder works".
 
 `/slideshow/` (header, Events) plays the timeline's pictures full screen, for a TV or a classroom. The screen on the page is the show
-itself, playing small as a preview; "Start" makes the same element fill the display.
+itself, playing small as a preview; "Full screen" makes the same element fill the display, from the picture it's on.
 
 **Choices:** the events (the book builder's sets, how many, add or remove any), pictures of each, an opening title, how long each stays
-(reading time by the length of its words, or 5 seconds to a minute), words (titles and stories, titles only, none), shuffle, movement, loop,
+(3 seconds to a minute, or reading time, by the length of its words), words (titles and stories, titles only, none), shuffle, movement, loop,
 QR codes, leaving out hard topics. They're kept in the address after the #, so "Copy a link to this show" opens the same show anywhere.
 
 **How it works** (`web/static/slideshow.js`)
@@ -25,7 +25,8 @@ QR codes, leaving out hard topics. They're kept in the address after the #, so "
 the end, reopened links and closing, in Chromium only; not Safari, Firefox or a real TV, iPhone or clicker.
 
 **Same day, from Kalin's notes:** "How many" starts on "All of them" (it was "Up to 24"). Most sets have more than 24 events, so the line with the
-number of events, pictures and minutes hardly changed from set to set and looked stuck; he had it taken out, then put back with this.
+number of events, pictures and minutes hardly changed from set to set and looked stuck; he had it taken out, then put back with this. That night: "Start" became "Full screen" (carries on from the same picture) and "Restart", since the
+preview is already playing; 3 seconds is a choice, and 5 is the default (it was reading time). Quick pictures drift less far.
 
 **Later, if Kalin wants them**
 - [ ] An AI's recipe, as the book builder has: chapters and words rewritten for an audience.

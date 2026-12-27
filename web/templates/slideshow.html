@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% import "_logo.html" as art %}
 {#- The slideshow (Kalin, 2026-12-26; scripts/slideshow.py). The screen on this page is the show itself:
-    it plays small as a preview, and "Start" makes the same element fill the display. slideshow.js
+    it plays small as a preview, and "Full screen" makes the same element fill the display. slideshow.js
     fills it; the form works like the book builder's. -#}
 {% block title %}Slideshow | {{ site.title }}{% endblock %}
 {% block description %}The history of spaceflight as a full screen slideshow for a TV or a classroom. Choose the events, the pace and the words.{% endblock %}
@@ -28,15 +28,17 @@
           <button type="button" data-do="back" aria-label="Previous picture">{{ icon("M15.5 4 7.5 12l8 8") }}</button>
           <button type="button" data-do="pause" aria-label="Pause">{{ icon("M8.5 5v14M15.5 5v14") }}</button>
           <button type="button" data-do="next" aria-label="Next picture">{{ icon("M8.5 4l8 8-8 8") }}</button>
+          <button type="button" data-do="restart" class="sh-only-full" aria-label="Restart">{{ icon("M4.5 12a7.5 7.5 0 1 0 2.4-5.5M7 2.5v4.2h4.2") }}</button>
           <button type="button" data-do="close" class="sh-only-full" aria-label="Close the slideshow">{{ icon("M5 5l14 14M19 5 5 19") }}</button>
         </div>
       </div>
       <div class="actions">
-        <button type="button" class="btn primary" id="start" disabled>Start the slideshow</button>
+        <button type="button" class="btn primary" id="fill" disabled>Full screen</button>
+        <button type="button" class="btn" id="restart" disabled>Restart</button>
         <button type="button" class="btn" id="link" disabled>Copy a link to this show</button>
         <span class="status" id="status" role="status" aria-live="polite">Loading the events…</span>
       </div>
-      <p class="tip keys">Space pauses it, the arrow keys step through it, and Esc closes it.</p>
+      <p class="tip keys">In full screen, Space pauses it, the arrow keys step through it, and Esc closes it.</p>
       <p class="tip touch">Tap it for the controls. Swipe to step through it.</p>
     </div>
     <form id="maker" class="builder" autocomplete="off">
@@ -69,8 +71,8 @@
       <div class="row2">
         <label>Each picture stays
           <select name="pace">
-            <option value="read" selected>Reading time</option>
-            {% for s, t in [(5, "5 seconds"), (10, "10 seconds"), (20, "20 seconds"), (30, "30 seconds"), (60, "1 minute")] %}<option value="{{ s }}">{{ t }}</option>{% endfor %}
+            <option value="read">Reading time</option>
+            {% for s, t in [(3, "3 seconds"), (5, "5 seconds"), (10, "10 seconds"), (20, "20 seconds"), (30, "30 seconds"), (60, "1 minute")] %}<option value="{{ s }}"{% if s == 5 %} selected{% endif %}>{{ t }}</option>{% endfor %}
           </select>
         </label>
         <label>Words
