@@ -37,6 +37,8 @@ canonical URL, the social-preview tags and the sitemap use web/site.yaml's base_
 """
 
 import argparse
+import functools
+import hashlib
 import json
 from datetime import date
 import re
@@ -137,6 +139,17 @@ def section_anchor(label):
 
 
 # ---------------------------------------------------------------- the build
+
+@functools.lru_cache(maxsize=None)
+def version(name):
+    """'?v=1a2b3c4d', from what's in the file, so a browser never runs a script or style it saved
+    before an update with a page from after it (the slideshow went black that way, 2026-12-26).
+    Not for the two files every page loads: each change to them would rewrite all 400 pages."""
+    path = WEBSRC / "static" / name
+    if path.suffix not in (".js", ".css") or name in ("style.css", "site.js") or not path.exists():
+        return ""
+    return "?v=" + hashlib.sha256(path.read_bytes()).hexdigest()[:8]
+
 
 class Site:
     def __init__(self, args):
@@ -440,7 +453,7 @@ class Site:
             "contribute_url": self.link(depth, "contribute/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
-            "asset": lambda p: self.link(depth, "assets/" + p),
+            "asset": lambda p: self.link(depth, "assets/" + p) + version(p),
             "canonical": self.absolute(page_path),
             "page_here": page_path,          # edit mode names the page an edit was made on
         }

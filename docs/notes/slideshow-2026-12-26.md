@@ -27,6 +27,8 @@ the end, reopened links and closing, in Chromium only; not Safari, Firefox or a 
 **Same day, from Kalin's notes:** "How many" starts on "All of them" (it was "Up to 24"). Most sets have more than 24 events, so the line with the
 number of events, pictures and minutes hardly changed from set to set and looked stuck; he had it taken out, then put back with this. That night: "Start" became "Full screen" (carries on from the same picture) and "Restart", since the
 preview is already playing; 3 seconds is a choice, and 5 is the default (it was reading time). Quick pictures drift less far.
+Then "Titles only" became the default, since nobody can read a story in 5 seconds. The show was black on Kalin's phone after that update: a saved copy
+of the old script ran with the new page. Scripts and styles now carry a version in their address (`version()` in `build_web.py`).
 
 **Later, if Kalin wants them**
 - [ ] An AI's recipe, as the book builder has: chapters and words rewritten for an audience.

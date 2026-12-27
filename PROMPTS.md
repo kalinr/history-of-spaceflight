@@ -944,3 +944,4 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > This is great though it's just a little confusing. This line: 24 events, 70 pictures, about 18 minutes. That line doesn't seem to update. [...] Maybe just remove that line and make sure the default slideshow matches the default drop-down setting
 > Oh I see. I was just confused and it was just working fine. Let's bring that line back and just set the default for "how many" to "all of them"
 > Can you add an option for 3 seconds, and make the default 5 seconds [...] Since the slideshow auto plays I don't think we need the start button but instead we need a full screen and a restart button.
+> Go with 1 [show "Titles only" by default]. Hmm the show isn't starting for me now on my phone. Showing black screen
