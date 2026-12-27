@@ -970,3 +970,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > the someday events have countries and flags. can you remove those for just the someday items?
 > also, in the menu, lowercase book and downloads
+
+## 2026-12-27: Trivia, a clarity pass
+
+> can you audit the 319 trivia questions for clarity and readability in the questions, answers and the extra subtext under the answers? make sure they all make sense to a layman. Go ahead and update them to improve anything you find.

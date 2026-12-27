@@ -23,9 +23,9 @@ questions:
     event: 1865-verne-from-the-earth-to-the-moon
     level: easy
     kind: who
-    q: Which novelist sent three men to the Moon from Florida, a century before NASA did?
+    q: In an 1865 novel, three men are fired at the Moon from Florida, a century before Apollo. Who wrote it?
     a: Jules Verne
-    story: He fired them from a giant cannon called the Columbiad. Apollo 11's command module was named Columbia.
+    story: His travelers are shot from a giant cannon called the Columbiad. Apollo 11's three astronauts left from Florida too, in a ship called Columbia.
 
   - id: countdown-movie
     event: 1929-10-15-frau-im-mond-countdown
@@ -40,9 +40,9 @@ questions:
     event: 1926-03-16-goddard-first-liquid-rocket
     level: hard
     kind: what
-    q: In 1920 the New York Times scoffed that a rocket couldn't work in a vacuum. What finally got it to print a correction?
+    q: In 1920 the New York Times scoffed that a rocket couldn't work in the vacuum of space. What finally got the paper to print a correction?
     a: Apollo 11 was on its way to the Moon
-    story: The correction ran on 17 July 1969, the day after launch. Robert Goddard, the rocket pioneer it had mocked, didn't live to see it.
+    story: The correction ran on 17 July 1969, the day after launch. Robert Goddard, the rocket pioneer the paper had mocked, didn't live to see it.
 
   - id: first-animal
     event: 1947-02-20-fruit-flies
@@ -59,7 +59,7 @@ questions:
     kind: what
     q: In 1957, American bars advertised a "Sputnik cocktail." It was one third vodka. What was the rest?
     a: Sour grapes
-    story: The Soviets had just beaten America into orbit, and at least the bars were honest about how it felt.
+    story: The Soviets had just beaten America into orbit, and the bars were joking about being sore losers.
 
   - id: luna-3-film
     event: 1959-10-07-luna-3-far-side
@@ -82,17 +82,17 @@ questions:
     event: 1961-04-12-gagarin-vostok-1
     level: hard
     kind: what
-    q: Yuri Gagarin came down near a five-year-old girl planting potatoes. While her grandmother went to look at the spaceship, the girl stayed to guard the potatoes. From what?
+    q: Yuri Gagarin, the first person in space, came down near a five-year-old girl planting potatoes. Her grandmother went to look at the spaceship, but the girl stayed to guard the potatoes. From what?
     a: A calf
-    story: At that moment, Rumiya Nurskanova said years later, the potatoes mattered more than Gagarin.
+    story: The girl, Rumiya Nurskanova, said years later that at that moment the potatoes mattered more than Gagarin.
 
   - id: light-this-candle
     event: 1961-05-05-shepard-freedom-7
     level: medium
     kind: quote
-    q: Which astronaut, stuck on the pad for hours, is said to have told controllers to "light this candle"?
+    q: Which astronaut, stuck on the launch pad for hours, is said to have told mission control to "light this candle"?
     a: Alan Shepard
-    story: He then became the first American in space. The flight lasted 15 minutes.
+    story: The candle was the rocket under him. He then became the first American in space, on a flight that lasted 15 minutes.
 
   - id: glenn-computer
     event: 1962-02-20-glenn-friendship-7
@@ -100,7 +100,7 @@ questions:
     kind: who
     q: Before he would orbit the Earth, John Glenn asked for one person to check the computer's math by hand. Who?
     a: Katherine Johnson
-    story: '"If she says they''re good," he said, "then I''m ready to go."'
+    story: She was a mathematician at NASA. "If she says they're good," Glenn said of the numbers, "then I'm ready to go."
 
   - id: telstar-record
     event: 1962-07-10-telstar
@@ -117,7 +117,7 @@ questions:
     kind: what
     q: What snack does NASA's Jet Propulsion Laboratory pass around for luck at big moments?
     a: Peanuts
-    story: Six Ranger Moon probes in a row had failed. An engineer handed out peanuts to calm nerves on the seventh's launch day, and it worked.
+    story: The lab's first six Ranger probes to the Moon had all failed. On the seventh's launch day, in 1964, an engineer handed out peanuts to calm nerves, and that one worked.
 
   - id: leonov-suit
     event: 1965-03-18-leonov-first-spacewalk
@@ -125,7 +125,7 @@ questions:
     kind: what
     q: On the first spacewalk, Alexei Leonov's suit swelled so much that he couldn't get back in. What did he do?
     a: He let air out of his suit
-    story: He did it without telling the ground. Then the capsule landed far off course, and the crew spent the night in a forest surrounded by wolves.
+    story: He did it without telling mission control. Then the capsule landed far off course, and the crew spent the night in a forest surrounded by wolves.
 
   - id: uhura-quit
     event: 1966-09-08-star-trek-premieres
@@ -152,7 +152,7 @@ questions:
     q: On Christmas Eve 1968, the crew of Apollo 8 read aloud to the world from lunar orbit. What were they reading?
     a: The Book of Genesis
     accept: The Bible
-    story: Earlier that day they had taken Earthrise, a picture that wasn't in the flight plan.
+    story: Earlier that day they had taken Earthrise, the famous photo of the Earth coming up over the Moon. It wasn't in the flight plan.
 
   - id: magnificent-desolation
     event: 1969-07-20-apollo-11-moon-landing
@@ -168,13 +168,13 @@ questions:
     kind: what
     q: What sport did Alan Shepard play on the Moon?
     a: Golf
-    story: He fixed a six-iron head to a sample-tool handle. "That looked like a slice to me, Al," said mission control.
+    story: He swung the head of a six-iron golf club, stuck on the handle of a tool for picking up Moon samples. "That looked like a slice to me, Al," said mission control.
 
   - id: hammer-feather
     event: 1971-07-30-apollo-15
     level: easy
     kind: what
-    q: Dave Scott dropped two things side by side on the Moon, live on TV, to show Galileo was right. One was a hammer. What was the other?
+    q: Dave Scott dropped two things side by side on the Moon, live on TV, to show Galileo was right that heavy and light things fall at the same speed. One was a hammer. What was the other?
     a: A feather
     story: With no air to slow the feather, they hit the dust together.
 
@@ -186,16 +186,16 @@ questions:
     q: This is the Blue Marble, as the world knows it. What did NASA change about the picture before releasing it?
     a: They turned it upside down
     accept: They put north at the top
-    story: The crew of Apollo 17 saw Antarctica at the top.
+    story: The Apollo 17 crew who took it saw the Earth with Antarctica at the top.
 
   - id: golden-record-rock
     event: 1977-08-20-voyager-golden-record
     also: [1989-08-25-voyager-2-neptune]
     level: medium
     kind: what
-    q: There's only one rock song on the Golden Record that the Voyagers are carrying to the stars. Which one?
+    q: The two Voyager spacecraft are carrying a record of music from Earth to the stars. Only one rock song is on it. Which one?
     a: '"Johnny B. Goode"'
-    story: When Voyager 2 reached Neptune, Chuck Berry himself played at the party.
+    story: It's by Chuck Berry. When Voyager 2 reached Neptune in 1989, he played at NASA's party.
 
   - id: petrov-five
     event: 1983-09-26-petrov-false-alarm
@@ -218,18 +218,18 @@ questions:
     level: medium
     kind: what
     loss: true
-    q: At a televised hearing in 1986, what did physicist Richard Feynman use to show why the shuttle Challenger was lost?
+    q: At a televised hearing in 1986, what did physicist Richard Feynman use to show why the space shuttle Challenger was lost?
     a: A glass of ice water
-    accept: The O-ring counts too. He chilled a piece of its rubber in the water
-    story: The cold rubber didn't spring back. The clue had come quietly from Sally Ride, and her part in it stayed secret until she died.
+    accept: "The O-ring counts too: that's the rubber seal he dipped in the water"
+    story: He chilled a piece of the rubber that sealed the shuttle's booster rockets, and it didn't spring back. The clue had come quietly from astronaut Sally Ride, whose part in it stayed secret until she died.
 
   - id: tm5-engine
     event: 1988-09-06-soyuz-tm-5-stranded
     level: hard
     kind: what
-    q: In 1988 the first Afghan in space noticed that his Soyuz's computer was about to throw something away. What?
+    q: In 1988 the first Afghan in space noticed that the computer on his Soyuz, the ship bringing him home, was about to throw something away. What?
     a: The engine they needed to get home
-    story: Abdul Ahad Mohmand had been told to leave the flying to his commander. When mission control asked what they'd done, the commander answered, "Saved our lives."
+    story: Abdul Ahad Mohmand had been told to leave the flying to his commander, who shut the system down just in time. When mission control asked what he'd done, the commander answered, "Saved our lives."
 
   - id: krikalev-country
     event: 1992-03-25-krikalev-returns
@@ -254,7 +254,7 @@ questions:
     q: In 1999 NASA lost a Mars orbiter because two teams weren't using the same what?
     a: Units of measurement
     accept: One used pounds of force and the other newtons; "metric and imperial" counts
-    story: The errors piled up for months, and the spacecraft reached Mars about 170 km too low.
+    story: Small errors piled up for months. The spacecraft reached Mars about 100 miles too low, and nobody heard from it again.
 
   - id: yang-alarm-clock
     event: 2003-10-15-yang-liwei
@@ -276,7 +276,7 @@ questions:
     event: 2010-06-13-hayabusa-returns
     level: hard
     kind: what
-    q: Japan's Hayabusa was bringing home the first sample of an asteroid when the last of its engines failed. How did engineers get it moving again?
+    q: Japan's Hayabusa spacecraft was bringing home the first sample of an asteroid when the last of its engines failed. How did engineers get it moving again?
     a: They wired the working halves of two broken engines together
     story: It made it to Australia after seven years, dropped its capsule and burned up behind it like a shooting star.
 
@@ -284,17 +284,17 @@ questions:
     event: 2010-12-08-dragon-first-orbit
     level: medium
     kind: what
-    q: SpaceX's first Dragon capsule carried a secret payload in honor of Monty Python. What was it?
+    q: SpaceX's first Dragon capsule carried a secret payload in honor of the comedy group Monty Python. What was it?
     a: A wheel of cheese
-    story: It was Le Brouère, a nod to the cheese shop sketch. Elon Musk said he'd only reveal it if the flight worked.
+    story: It was Le Brouère, a nod to the group's cheese shop sketch. Elon Musk said he'd only reveal it if the flight worked.
 
   - id: hadfield-lyrics
     event: 2013-05-12-hadfield-space-oddity
     level: medium
     kind: what
-    q: When Chris Hadfield sang David Bowie's "Space Oddity" on the space station, how had the story changed?
+    q: When astronaut Chris Hadfield sang David Bowie's "Space Oddity" on the space station, how had the song's story changed?
     a: The astronaut lives
-    story: Hadfield didn't want to sing the original from orbit, so his son Evan rewrote it. Bowie loved the result.
+    story: In Bowie's song the astronaut is lost in space. Hadfield didn't want to sing that from orbit, so his son Evan rewrote the words, and Bowie loved the result.
 
   - id: moon-plant
     event: 2019-01-03-change-4-far-side
@@ -310,7 +310,7 @@ questions:
     kind: why
     q: The first all-woman spacewalk was planned for March 2019, then called off. Why?
     a: Not enough spacesuits were ready in the right size
-    story: Christina Koch and Jessica Meir made it that October, when a broken battery charger needed replacing.
+    story: Christina Koch and Jessica Meir finally made it that October, going outside to replace a broken battery charger.
 
   - id: demo-2-dinosaur
     event: 2020-05-30-crew-dragon-demo-2
@@ -318,7 +318,7 @@ questions:
     kind: what
     q: When SpaceX first launched astronauts, a sparkly toy floated up to show they were weightless. What kind of toy?
     a: A dinosaur
-    story: The astronauts' two young sons gathered up all their toy dinosaurs and voted. Tremor the Apatosaurus won.
+    story: The two astronauts' young sons gathered up all their toy dinosaurs and voted. Tremor the Apatosaurus won.
 
   - id: ingenuity-cloth
     event: 2021-04-19-ingenuity-first-flight
@@ -350,7 +350,7 @@ questions:
     event: future-mars-city
     level: medium
     kind: what
-    q: In a novel Wernher von Braun wrote in the 1940s, what is the title of the leader of Mars?
+    q: In a novel that rocket scientist Wernher von Braun wrote in the 1940s, what is the title of the leader of Mars?
     a: The Elon
     story: He wrote it more than 20 years before Elon Musk was born. It wasn't published until 2006.
 
@@ -363,7 +363,7 @@ questions:
     kind: what
     q: In 1903 Konstantin Tsiolkovsky published the math showing that rockets could carry people off Earth. What other flying machine first got off the ground that year?
     a: The Wright brothers' airplane
-    story: He was years ahead of anyone who could build what he described. The first satellite came 54 years later.
+    story: Nobody could build what he described yet. The first satellite came 54 years later.
 
   - id: tsiolkovsky-job
     event: 1903-tsiolkovsky-rocket-equation
@@ -391,7 +391,7 @@ questions:
     kind: closest
     q: How many seconds did the first liquid-fueled rocket flight last? Closest guess wins.
     a: Two and a half seconds
-    story: It came down in a snowy cabbage patch in Massachusetts. Forty-three years later, the same kind of rocket carried people to the Moon.
+    story: It came down in a snowy cabbage patch in Massachusetts. Forty-three years later, a giant liquid-fueled rocket carried people to the Moon.
 
   - id: premiere-rocket
     event: 1929-10-15-frau-im-mond-countdown
@@ -407,10 +407,10 @@ questions:
     review: 2
     level: medium
     kind: what
-    q: In 1933 a group of young Soviet rocket builders ran short of silver for soldering. What did they melt down?
+    q: In 1933 a group of young Soviet rocket builders ran short of silver to solder their rocket together. What did they melt down?
     a: Their own spoons and forks
-    accept: "Any silver from home: they also used samovars"
-    story: Their rocket climbed about 400 meters. One of them, Sergei Korolev, launched Sputnik 24 years later.
+    accept: "Any silver from home: they also used samovars, which are Russian tea urns"
+    story: Their rocket climbed about 1,300 feet. One of them, Sergei Korolev, launched Sputnik 24 years later.
 
   - id: first-in-space
     event: 1944-06-20-mw-18014-first-object-in-space
@@ -428,7 +428,7 @@ questions:
     review: 4
     level: hard
     kind: why
-    q: In 1946 a camera on a rocket took the first photo of Earth from space. That wasn't really why it was there. What was it for?
+    q: In 1946 a camera on a rocket took the first photo of Earth from space. But it wasn't there to take in the view. What was it for?
     a: To show which way the rocket was pointing
     accept: To track the rocket as it turned
     story: A soldier on the recovery team remembered the scientists jumping up and down like kids when they found the film intact.
@@ -449,7 +449,7 @@ questions:
     level: hard
     kind: what
     q: At the first launch from Cape Canaveral, in 1950, the crew spread out Army mattresses. What were they for?
-    a: To catch the cables as they fell off the rocket
+    a: To catch the cables that fell off the rocket at liftoff
     story: The control room was a wooden shed behind a wall of sand, and the service tower was painters' scaffolding on wheels.
 
   - id: dog-zib
@@ -469,7 +469,7 @@ questions:
     kind: who
     q: In 1955, whose TV show had rocket scientist Wernher von Braun explaining to America how people would fly in space?
     a: Walt Disney's
-    story: When Apollo 8 orbited the Moon, von Braun phoned the show's director to say they were "following our script."
+    story: When Apollo 8 orbited the Moon in 1968, von Braun phoned the show's director to say the astronauts were "following our script."
 
   - id: sputnik-seen
     event: 1957-10-04-sputnik-1
@@ -487,7 +487,7 @@ questions:
     level: medium
     kind: closest
     loss: true
-    q: Laika, the first dog in orbit, died within hours of launch in 1957. How many years did that stay hidden? Closest guess wins.
+    q: Laika, the first dog in orbit, died within hours of launch in 1957. How many years went by before the world was told? Closest guess wins.
     a: 45 years
     story: Her capsule had no way to bring her home. "The more time passes, the more I'm sorry about it," one of the scientists who trained her said later.
 
@@ -505,10 +505,10 @@ questions:
     review: 4
     level: hard
     kind: what
-    q: After America's first satellite blew up on the launch pad in 1957, what did Soviet delegates at the United Nations offer the Americans?
+    q: After America's first try at launching a satellite blew up in 1957, what did Soviet delegates at the United Nations offer the Americans?
     a: Foreign aid
-    accept: Help from their program for "backward nations"
-    story: Weeks later, a house painter in Baltimore refused to work for one of the project's engineers.
+    accept: Help from the Soviet aid program for "backward nations"
+    story: "It was a dig: that aid was meant for poor countries. The failure stung at home, too, where a house painter refused to work for one of the project's engineers."
 
   - id: grapefruit
     event: 1958-03-17-vanguard-1
@@ -524,9 +524,9 @@ questions:
     review: 2
     level: hard
     kind: who
-    q: Whose was the first human voice to come down from orbit?
+    q: Whose voice was the first to be broadcast from space?
     a: President Eisenhower's
-    story: It was a recorded Christmas message in 1958, wishing peace to all of humanity. Only 35 people knew it was coming.
+    story: A satellite played his recorded Christmas message in 1958, wishing peace to all of humanity. Only 35 people knew it was coming.
 
   - id: luna-1-sun
     event: 1959-01-02-luna-1
@@ -535,7 +535,7 @@ questions:
     kind: what
     q: In 1959 the Soviets aimed a probe at the Moon and missed. What has it been circling ever since?
     a: The Sun
-    story: Luna 1 missed by a few thousand kilometers, and became the first human-made object to break free of Earth's gravity.
+    story: Luna 1 missed by a few thousand miles, and became the first human-made object to break free of Earth's gravity.
 
   - id: glenn-hands
     event: 1959-04-09-mercury-seven
@@ -554,14 +554,14 @@ questions:
     q: Visitors to a grave in Huntsville, Alabama, leave bananas on it. Who is buried there?
     a: A monkey who flew in space
     accept: Miss Baker
-    story: She rode an Army missile 300 miles up in 1959 and lived to be 27, a celebrity to the end.
+    story: Miss Baker rode an Army missile 300 miles up in 1959 and lived to be 27, a celebrity to the end.
 
   - id: khrushchev-gift
     event: 1959-09-13-luna-2-impacts-moon
     review: 2
     level: hard
     kind: what
-    q: When Nikita Khrushchev visited America in 1959, he gave President Eisenhower a copy of something the Soviets had sent up days earlier. Where was the original?
+    q: When Soviet leader Nikita Khrushchev visited America in 1959, he gave President Eisenhower a copy of something his country had launched days earlier. Where was the original?
     a: On the Moon
     story: It was a metal ball covered in Soviet emblems. Luna 2 had just become the first spacecraft to hit the Moon.
 
@@ -570,9 +570,9 @@ questions:
     review: 3
     level: hard
     kind: what
-    q: In 1959 the Soviets launched a probe to hit the Moon, and Britain's Bernard Lovell had the telescope to prove it. What did he tell a reporter he was off to do first?
+    q: In 1959 the Soviets launched a probe to hit the Moon, and British astronomer Bernard Lovell had the telescope that could prove it did. What did he tell a reporter he was off to do first?
     a: Play cricket
-    story: He was captain of his village team. By evening a telex from Moscow with aiming directions was spilling onto his floor.
+    story: He was captain of his village team. By that evening Moscow had wired him directions for aiming his telescope, and the next night it heard the probe go silent as it hit the Moon.
 
   - id: weather-or-gagarin
     event: 1960-04-01-tiros-1
@@ -582,16 +582,16 @@ questions:
     kind: which-first
     q: "Which came first: a weather satellite in orbit or a person in orbit?"
     a: A weather satellite
-    story: TIROS-1 went up in April 1960, a year before Yuri Gagarin. Its first picture came down in a borrowed tent in Hawaii.
+    story: TIROS-1 went up in April 1960, a year before Yuri Gagarin. Its first picture was received in a borrowed tent in Hawaii.
 
   - id: doppler-sputnik
     event: 1960-04-13-transit-1b
     review: 1
     level: medium
     kind: what
-    q: Satellite navigation began with two scientists in 1957 listening, just out of curiosity, to what?
+    q: The idea behind GPS goes back to 1957, when two scientists tuned in to something just out of curiosity. What were they listening to?
     a: Sputnik's beeps
-    story: "The pitch shifted as it passed, which told them where Sputnik was. A colleague turned that around: a satellite could tell you where you are."
+    story: "The pitch of the beeps shifted as Sputnik passed, which told them where it was. A colleague turned that around: a satellite could tell you where you are."
 
   - id: corona-catch
     event: 1960-08-11-discoverer-13-corona
@@ -600,7 +600,7 @@ questions:
     kind: what
     q: America's first spy satellites dropped their film back to Earth in a capsule on a parachute. How was it picked up?
     a: A plane caught it in midair
-    story: The first crew to do it for real, snagging it with gear trailing behind the plane, needed three passes.
+    story: The first crew to catch one with film inside needed three passes to snag it with gear trailing behind their plane.
 
   - id: echo-balloon
     event: 1960-08-12-echo-1
@@ -655,7 +655,7 @@ questions:
     review: 4
     level: medium
     kind: closest
-    q: When President Kennedy asked the country to land on the Moon, how many minutes of human spaceflight did America have behind it? Closest guess wins.
+    q: When President Kennedy asked the country to land on the Moon, how many minutes had Americans spent in space so far? Closest guess wins.
     a: 15 minutes
     story: That was Alan Shepard's flight, 20 days earlier. It didn't even reach orbit.
 
@@ -664,7 +664,7 @@ questions:
     review: 1
     level: hard
     kind: what
-    q: Gus Grissom nearly drowned after splashdown in 1961. What was in his spacesuit that he wished he could dump?
+    q: Astronaut Gus Grissom nearly drowned after splashdown in 1961. What was in his spacesuit that he wished he could dump?
     a: Rolls of dimes
     accept: Coins
     story: They were souvenirs for friends' children. When the sunken capsule was raised in 1999, there were still 52 dimes inside.
@@ -683,7 +683,7 @@ questions:
     review: 3
     level: hard
     kind: where
-    q: In 1961 ham radio operators built their own satellite. It was pushed into orbit by a $1.15 spring. What store did the spring come from?
+    q: In 1961 amateur ("ham") radio operators built their own satellite. It was pushed into orbit by a $1.15 spring. What store did the spring come from?
     a: Sears
     story: They built it in basements and garages for less than $70, and it hitched a ride on an Air Force rocket.
 
@@ -733,7 +733,7 @@ questions:
     kind: what
     q: In the middle of his "We choose to go to the Moon" speech, President Kennedy made a joke about a sport. Which one?
     a: Football
-    story: "\"Why does Rice play Texas?\" he asked. He was speaking in Rice University's football stadium."
+    story: '"Why does Rice play Texas?" he asked, comparing the Moon to taking on a tough opponent. He was speaking in Rice University''s football stadium.'
 
   - id: alouette-years
     event: 1962-09-29-alouette-1
@@ -749,9 +749,9 @@ questions:
     review: 2
     level: hard
     kind: true-false
-    q: "True or false: NASA's Mariner 1 was lost because of a missing hyphen."
+    q: "True or false: NASA's Mariner 1, bound for Venus, was lost in 1962 because of a missing hyphen."
     a: "False"
-    story: It was a missing bar over one symbol in the guidance equations. The hyphen makes a better story, so that's the one people tell.
+    story: The real mistake was a small bar left off the top of one symbol in the math that guided it. The hyphen makes a better story, so that's the one people tell.
 
   - id: tereshkova-hobby
     event: 1963-06-16-tereshkova-vostok-6
@@ -761,7 +761,7 @@ questions:
     q: Valentina Tereshkova wasn't a pilot when she was picked to be the first woman in space. Which hobby got her the job?
     a: Parachuting
     accept: Skydiving
-    story: The capsule flew itself, but cosmonauts had to bail out and land on their own.
+    story: The capsule flew itself, but cosmonauts had to jump out before it landed and come down by parachute.
 
   - id: tereshkova-hours
     event: 1963-06-16-tereshkova-vostok-6
@@ -790,7 +790,7 @@ questions:
     q: In 1964 a new satellite hanging over the Pacific let Americans watch something in Japan as it happened. What?
     a: The Tokyo Olympics
     accept: The opening ceremony
-    story: It didn't reach Europe that way. The tapes crossed the Atlantic by jet.
+    story: Europe couldn't watch it live. Its tapes crossed the Atlantic by jet.
 
   - id: voskhod-suits
     event: 1964-10-12-voskhod-1
@@ -799,7 +799,7 @@ questions:
     kind: what
     q: In 1964 the Soviets squeezed three men into a capsule built for one. What safety gear did they leave behind to make room?
     a: Their spacesuits
-    accept: Ejection seats also counts
+    accept: Ejection seats count too
     story: The engineer who worked out how to fit three people in was rewarded with one of the seats.
 
   - id: voskhod-khrushchev
@@ -807,7 +807,7 @@ questions:
     review: 4
     level: hard
     kind: why
-    q: In October 1964 Nikita Khrushchev told three cosmonauts in orbit that he looked forward to seeing them soon. Why didn't he?
+    q: In October 1964 Soviet leader Nikita Khrushchev told three cosmonauts in orbit that he looked forward to seeing them soon. Why didn't he get to?
     a: He was thrown out of power before they landed
     story: He'd made the call while on vacation by the Black Sea.
 
@@ -826,7 +826,7 @@ questions:
     review: 2
     level: medium
     kind: what
-    q: What did John Young famously smuggle aboard Gemini 3?
+    q: What did astronaut John Young famously smuggle aboard his spacecraft, Gemini 3, in 1965?
     a: A sandwich
     accept: Corned beef on rye
     story: Congress was not amused. Sixteen years later, when he commanded the first shuttle flight, corned beef was on the menu.
@@ -846,7 +846,7 @@ questions:
     review: 4
     level: hard
     kind: what
-    q: In 1965 the first close-up picture of Mars arrived as long strips of printed numbers. The engineers couldn't wait for the computer. What did they do?
+    q: In 1965 the first close-up picture of Mars arrived as long strips of printed numbers. The engineers couldn't wait for the computer to turn them into a picture. What did they do?
     a: They colored it in by hand
     accept: Color by number
     story: The hand-colored picture was framed, and it still hangs at the Jet Propulsion Laboratory.
@@ -858,7 +858,7 @@ questions:
     kind: who
     q: France's first satellite was nicknamed after a comic-book hero. Which one?
     a: Asterix
-    story: Its antennas were damaged at launch, so it never said a word.
+    story: Its antennas were damaged at launch, so it never sent a signal.
 
   - id: first-song
     event: 1965-12-15-gemini-6a-7-rendezvous
@@ -867,17 +867,17 @@ questions:
     kind: what
     q: What was the first song played in space?
     a: "\"Jingle Bells\""
-    story: In December 1965 the crew of Gemini 6A reported a strange object that seemed to be signaling, then played it on a smuggled harmonica and sleigh bells.
+    story: In December 1965 the crew of Gemini 6A reported a strange object that seemed to be signaling. Then they played the song on a harmonica and sleigh bells they had smuggled aboard.
 
   - id: korolev-secret
     event: 1966-01-14-korolev-dies
     review: 3
     level: hard
     kind: what
-    q: The man behind Sputnik and Yuri Gagarin's flight was a state secret. What finally told the world his name?
+    q: The engineer behind Sputnik and Yuri Gagarin's flight was a state secret. What finally told the world his name?
     a: His obituary
     accept: His death, in 1966
-    story: Even his mother's neighbors thought he was a pilot. All she'd told them was that his work had to do with aviation.
+    story: He was Sergei Korolev. Even his mother's neighbors thought he was a pilot, because all she'd told them was that his work had to do with aviation.
 
   - id: luna-9-fax
     event: 1966-02-03-luna-9
@@ -914,17 +914,17 @@ questions:
     kind: who
     q: In 1966 a stuck thruster sent Gemini 8 spinning nearly once a second. Which astronaut, famous for something else three years later, got it back under control?
     a: Neil Armstrong
-    story: He and David Scott had just made the first docking in space. They had to come straight home.
+    story: He and David Scott had just made the first docking, joining two spacecraft together in orbit. They had to come straight home.
 
   - id: luna-10-tape
     event: 1966-04-03-luna-10
     review: 4
     level: hard
     kind: what
-    q: In 1966 a Soviet probe was supposed to play a song live from Moon orbit for a room full of Communist Party leaders. What did they really hear?
+    q: In 1966 a Soviet probe orbiting the Moon was supposed to play a song live for a room full of Communist Party leaders. What did they really hear?
     a: A recording
     accept: The tape of the night before's rehearsal
-    story: A note had gone missing that morning. The controllers kept their secret for 30 years.
+    story: That morning a note had gone missing from the probe's version. The controllers played the tape instead, and kept their secret for 30 years.
 
   - id: surveyor-foot
     event: 1966-06-02-surveyor-1
@@ -943,8 +943,8 @@ questions:
     kind: what
     q: When Gene Roddenberry pitched Star Trek to NBC, what kind of show did he compare it to?
     a: A western
-    accept: "\"Wagon Train to the stars\""
-    story: NBC turned down the first pilot as too cerebral, then did something almost unheard of and paid for a second.
+    accept: He called it "Wagon Train to the stars," after a popular TV western
+    story: NBC turned down the first pilot episode as too cerebral, then did something almost unheard of and paid for a second.
 
   - id: grissom-lemon
     event: 1967-01-27-apollo-1-fire
@@ -954,7 +954,7 @@ questions:
     loss: true
     q: Fed up with a simulator that never worked right, Apollo 1 commander Gus Grissom hung a piece of fruit on it. Which fruit?
     a: A lemon
-    story: He, Ed White and Roger Chaffee died not long after, in a fire during a test on the launch pad. Every Apollo after them had a hatch that opened in seconds.
+    story: He, Ed White and Roger Chaffee died not long after, when fire broke out in their capsule during a launch pad test and they couldn't get the hatch open. Every Apollo after them had one that opened in seconds.
 
   - id: fourth-star
     event: 1967-10-05-cc-williams
@@ -965,7 +965,7 @@ questions:
     q: Three astronauts flew on Apollo 12. Why are there four stars on their patch?
     a: The fourth is for a crewmate who died before the flight
     accept: C. C. Williams
-    story: His plane crashed while he was flying to visit his parents. Alan Bean, who took his place, left Williams's aviator wings on the Moon.
+    story: C. C. Williams's plane crashed while he was flying to visit his parents. Alan Bean, who took his place, left Williams's pilot's wings pin on the Moon.
 
   - id: cronkite-window
     event: 1967-11-09-apollo-4
@@ -990,17 +990,17 @@ questions:
     review: 3
     level: hard
     kind: what
-    q: In 1968 the Soviets sent a ship around the Moon with no people aboard. What did a British observatory hear from it that caused a stir?
+    q: In 1968 the Soviets sent a spacecraft around the Moon with nobody aboard. What did a British observatory hear from it that caused a stir?
     a: A man's voice
     accept: A Russian speaking
-    story: A cosmonaut later said he had been talking through its radio from the ground, as if he were flying it. By his account, an American astronaut shook a fist and called him a space hooligan.
+    story: A cosmonaut later said it was him, talking through its radio from the ground as if he were on board. By his account, an American astronaut later shook a fist at him and called him a space hooligan.
 
   - id: space-mail
     event: 1969-01-16-soyuz-4-5
     review: 4
     level: hard
     kind: what
-    q: In 1969 two cosmonauts walked from one spacecraft to another, carrying newspapers for the other ship's commander. What was in the news that he hadn't been able to read?
+    q: In 1969 two cosmonauts made a spacewalk from one spacecraft to another, carrying newspapers for the other ship's commander. What was in the news that he hadn't been able to read?
     a: His own launch
     story: It was the first mail delivered in space.
 
@@ -1009,9 +1009,9 @@ questions:
     review: 1
     level: easy
     kind: who
-    q: The lunar module on Apollo 10 was named after a cartoon dog. Which one?
+    q: Apollo 10's lunar module, the part built to fly down to the Moon, was named after a cartoon dog. Which one?
     a: Snoopy
-    story: When it was pulled free of the rocket, Tom Stafford announced, "Snoopy's coming out of the doghouse."
+    story: When it was pulled free of the rocket, commander Tom Stafford announced, "Snoopy's coming out of the doghouse."
 
   - id: n1-explosion
     event: 1969-07-03-n1-explodes-on-pad
@@ -1020,7 +1020,7 @@ questions:
     kind: what
     q: Seventeen days before Apollo 11 landed, what happened to the giant rocket the Soviets were counting on to reach the Moon?
     a: It blew up on the launch pad
-    story: Families in the town 35 km away had climbed onto their roofs to watch.
+    story: Families in the town 22 miles away had climbed onto their roofs to watch.
 
   - id: not-interested
     event: 1969-07-20-apollo-11-moon-landing
@@ -1029,7 +1029,7 @@ questions:
     kind: who
     q: Which president told the head of NASA in private, "I'm not that interested in space"?
     a: John F. Kennedy
-    story: It was on tape, the year after he asked for the Moon. Only beating the Soviets justified the cost, he said.
+    story: The meeting was on tape, the year after he asked the country to go to the Moon. Only beating the Soviets justified the cost, he said.
 
   - id: turning-blue
     event: 1969-07-20-apollo-11-moon-landing
@@ -1047,7 +1047,7 @@ questions:
     kind: what
     q: Apollo 12 was struck twice by something on its way up. What?
     a: Lightning
-    story: The electronics went down until a young flight controller, John Aaron, remembered an obscure switch. "I think we need to do a little more all-weather testing," Pete Conrad radioed.
+    story: The electronics went down until a young flight controller, John Aaron, remembered an obscure switch. "I think we need to do a little more all-weather testing," commander Pete Conrad radioed.
 
   - id: apollo-12-pinups
     event: 1969-11-19-apollo-12
@@ -1083,10 +1083,10 @@ questions:
     review: 1
     level: medium
     kind: what
-    q: Ken Mattingly was taken off Apollo 13 two days before launch. What illness had he been exposed to?
+    q: Astronaut Ken Mattingly was taken off Apollo 13 two days before launch. What illness had he been exposed to?
     a: German measles
     accept: Measles, rubella
-    story: He phoned his mother to ask if he'd ever had it. She didn't think so.
+    story: He phoned his mother to ask if he'd ever had it. She didn't think so, which meant he could still catch it.
 
   - id: duct-tape
     event: 1970-04-13-apollo-13
@@ -1095,7 +1095,7 @@ questions:
     kind: what
     q: The crew of Apollo 13 fixed their air supply with plastic bags, cardboard and what else?
     a: Duct tape
-    story: The lunar module was built to keep two people alive for two days. It kept three alive for four.
+    story: They had moved into their Moon lander, which was built to keep two people alive for two days. It kept three alive for four.
 
   - id: china-song
     event: 1970-04-24-dong-fang-hong-1
@@ -1114,7 +1114,7 @@ questions:
     kind: what
     q: In 1993 three tiny grains of dirt sold at auction for $442,500. Where had they come from?
     a: The Moon
-    story: A Soviet robot brought them back in 1970, and they were given to the widow of the man behind Sputnik. They sold again in 2018 for almost twice as much.
+    story: A Soviet robot brought them back in 1970, and they were given to the widow of Sergei Korolev, the man behind Sputnik. They sold again in 2018 for almost twice as much.
 
   - id: lunostop
     event: 1970-11-17-lunokhod-1
@@ -1125,7 +1125,7 @@ questions:
     q: This Soviet machine drove around the Moon by remote control in 1970. "It is Lunokhod, not Lunostop," its bosses told a geologist. What had he asked them to do?
     a: Stop
     accept: Stop and look at some rocks
-    story: They measured success in meters driven, which looked good in Pravda.
+    story: Lunokhod means "Moonwalker." Its bosses measured success by how far it drove, which looked good in the Soviet newspaper Pravda.
 
   - id: uhuru-freedom
     event: 1970-12-12-uhuru
@@ -1143,7 +1143,7 @@ questions:
     kind: what
     q: There's a "Moon tree" at the White House and others planted across the country. What makes them Moon trees?
     a: They grew from seeds that flew around the Moon
-    story: Apollo 14's Stuart Roosa, a former smoke jumper, carried hundreds of them. The seed bags burst open after the flight, but most still grew.
+    story: Astronaut Stuart Roosa, who had once parachuted into forest fires to fight them, carried hundreds of seeds on Apollo 14. The bags burst open after the flight, but most of the seeds still grew.
 
   - id: golf-shepard-age
     event: 1971-02-05-apollo-14
@@ -1153,7 +1153,7 @@ questions:
     q: Who is the oldest person ever to walk on the Moon?
     a: Alan Shepard
     accept: He was 47
-    story: He was also the first American in space. An inner-ear disorder grounded him for years in between, until surgery fixed it.
+    story: He was also the first American in space. An inner-ear disorder kept him from flying for years in between, until surgery fixed it.
 
   - id: car-or-station
     event: 1971-04-19-salyut-1
@@ -1180,8 +1180,8 @@ questions:
     review: 3
     level: medium
     kind: what
-    q: Britain is the only country to have built a rocket that could launch satellites and then done what?
-    a: Given it up
+    q: Britain built a rocket that could launch satellites, then did something no other country has done. What?
+    a: Gave it up
     accept: Cancelled it
     story: The rocket was already in the Australian desert when the government cancelled the program. The team launched it anyway, and the satellite is still in orbit.
 
@@ -1200,7 +1200,7 @@ questions:
     review: 1
     level: hard
     kind: which-first
-    q: Which planet got its first orbiting spacecraft sooner, Mars or Venus?
+    q: Which planet was first to have a spacecraft from Earth in orbit around it, Mars or Venus?
     a: Mars
     story: Mariner 9 reached Mars in 1971. Venus had to wait until 1975, even though it comes closer to us.
 
@@ -1211,7 +1211,7 @@ questions:
     kind: what
     q: In 1971 the Soviets sent a little rover to Mars, but it wasn't meant to roll. How was it supposed to get around?
     a: On skis
-    story: It would have walked on them, at the end of a cable. Its lander went silent almost as soon as it touched down.
+    story: It would have walked on them, tied to its lander by a cable. The lander went silent within seconds of touching down.
 
   - id: plaque-filth
     event: 1972-03-02-pioneer-10-plaque
@@ -1221,7 +1221,7 @@ questions:
     picture: commons:Pioneer10-plaque.jpg
     q: This plaque left Earth in 1972. What did some newspapers do to it before they'd print the picture?
     a: They erased parts of the naked people
-    story: One reader was shocked that NASA would send "this filth" beyond the solar system. Others thought the man was giving a Nazi salute.
+    story: It rides on the Pioneer 10 spacecraft as a message for any aliens who find it. One reader was shocked that NASA would send "this filth" beyond the solar system. Others thought the man was giving a Nazi salute.
 
   - id: moon-geologist
     event: 1972-12-14-apollo-17-last-moonwalk
@@ -1261,9 +1261,9 @@ questions:
     review: 3
     level: hard
     kind: what
-    q: In 1974 a spacecraft on its way to Mercury was running out of the gas it steered with. What did its engineers steer it with instead?
+    q: In 1974 a spacecraft on its way to Mercury was running out of the gas it used for steering. What did its engineers use instead?
     a: Sunlight
-    story: They tilted its solar panels so the light pushed on them like wind on a sail. It worked well enough for two more passes of Mercury.
+    story: They tilted its solar panels so the light pushed on them like wind on a sail. It worked well enough to fly past Mercury two more times.
 
   - id: soyuz-cliff
     event: 1975-04-05-soyuz-18a-abort
@@ -1344,16 +1344,16 @@ questions:
     review: 4
     level: hard
     kind: what
-    q: The Golden Record on the Voyager spacecraft includes Ann Druyan's brain waves. What was she thinking about, in part, as they were recorded?
+    q: The Golden Record, a message for aliens aboard the Voyager spacecraft, includes the brain waves of its creative director, Ann Druyan. What was she thinking about, in part, as they were recorded?
     a: Being in love
-    story: Two days earlier, she and Carl Sagan had decided over the phone to get married. They had never even kissed.
+    story: Two days earlier, she and astronomer Carl Sagan had decided over the phone to get married. They had never even kissed.
 
   - id: record-languages
     event: 1977-08-20-voyager-golden-record
     review: 1
     level: medium
     kind: closest
-    q: The Golden Record on the Voyagers says hello to anyone out there in how many languages? Closest guess wins.
+    q: The Voyager spacecraft carry a Golden Record, a message for any aliens who find it. In how many languages does it say hello? Closest guess wins.
     a: "55"
     story: It also carries music, whales, birds, surf and wind.
 
@@ -1382,7 +1382,7 @@ questions:
     review: 4
     level: hard
     kind: where
-    q: GPS was sketched out over Labor Day weekend in 1973, in a famous building that was nearly empty. Which one?
+    q: The plan for GPS was worked out over Labor Day weekend in 1973, in a famous building that was nearly empty. Which one?
     a: The Pentagon
     story: The Navy, Air Force and Army each had a system of their own. A small group combined the best of all three.
 
@@ -1393,7 +1393,7 @@ questions:
     kind: what
     q: In 1978 a NASA scientist warned about something now called the Kessler syndrome. What is it?
     a: A chain reaction of satellites and debris crashing into each other
-    story: "He published it without his managers' permission. He also says the movies get it wrong: it would take decades, not days."
+    story: "Donald Kessler published it without his managers' permission. He also said the movies get it wrong: the pileup would take decades, not days."
 
   - id: io-volcano
     event: 1979-03-09-io-volcanoes
@@ -1403,7 +1403,7 @@ questions:
     q: In 1979 an engineer found the first active volcano anyone had ever seen beyond Earth. Which planet's moon was it on?
     a: Jupiter's
     accept: Io
-    story: Linda Morabito was using the picture to work out where the spacecraft was. The reporters had all gone home the day before.
+    story: Linda Morabito was using a picture from Voyager 1 to work out where the spacecraft was. The reporters had all gone home the day before.
 
   - id: skylab-ticket
     event: 1979-07-11-skylab-falls
@@ -1429,7 +1429,7 @@ questions:
     review: 1
     level: hard
     kind: what
-    q: The man who led the project behind India's first successful satellite rocket, in 1980, went on to a very different job. What was it?
+    q: The man who led the team behind the first Indian rocket to put a satellite in orbit, in 1980, went on to a very different job. What was it?
     a: President of India
     story: When the first try failed, A. P. J. Abdul Kalam's boss faced the reporters himself and took the blame. When the second worked, he sent Kalam out to take the credit.
 
@@ -1447,19 +1447,19 @@ questions:
     review: 3
     level: medium
     kind: what
-    q: A porter at a Washington train station told Carl Sagan, "You gave me the universe." What had he just refused?
+    q: A porter at a Washington train station told astronomer Carl Sagan, "You gave me the universe." What had he just refused?
     a: A tip
     accept: Money
-    story: Sagan's TV series Cosmos had shown people around it in 1980.
+    story: Sagan's 1980 TV series, Cosmos, had taken viewers on a tour of it.
 
   - id: sagan-billions
     event: 1980-09-28-cosmos-premieres
     review: 4
     level: medium
     kind: quote
-    q: Which famous catchphrase did Carl Sagan insist he had never said?
+    q: Which famous catchphrase did astronomer Carl Sagan insist he had never said?
     a: "\"Billions and billions\""
-    story: He wrote to Johnny Carson to say so. Carson replied that even if he hadn't, he should have.
+    story: He wrote to talk show host Johnny Carson to say so. Carson replied that even if he hadn't, he should have.
 
   - id: shuttle-first-crew
     event: 1981-04-12-sts-1
@@ -1467,9 +1467,9 @@ questions:
     level: hard
     kind: what
     q: Two astronauts flew the very first space shuttle in 1981. What made their launch riskier than any crew's trip to orbit since?
-    a: The rocket had never flown before
+    a: It was the rocket's first flight ever
     accept: There was no test flight without people first
-    story: Asked to leave the shuttle on the runway after landing, John Young wanted to know if he should take it up to the hangar.
+    story: Rolling to a stop after landing, commander John Young asked, "Do I have to take it up to the hangar, Joe?"
 
   - id: shuttle-date
     event: 1981-04-12-sts-1
@@ -1485,10 +1485,10 @@ questions:
     review: 3
     level: hard
     kind: what
-    q: A Soviet lander on Venus reached down to test the ground. By one account, what was it testing instead?
+    q: A Soviet lander on Venus reached down to test the ground. By one account, what did it test by mistake?
     a: Its own lens cap
     accept: A camera cover
-    story: The cover had popped off exactly as planned, and landed exactly in the wrong place.
+    story: The cap had popped off exactly as planned, and landed in exactly the wrong place.
 
   - id: savitskaya-apron
     event: 1982-08-19-savitskaya-second-woman
@@ -1506,7 +1506,7 @@ questions:
     kind: where
     q: In 1982 the first privately paid-for rocket to reach space took off from what kind of place in Texas?
     a: A cattle ranch
-    story: It was built from spare parts, paid for by 57 investors, and loaded with 40 pounds of water.
+    story: It was built from spare parts and paid for by 57 investors. Its cargo was 40 pounds of water.
 
   - id: cospas-rescue
     event: 1982-09-10-cospas-sarsat-first-rescue
@@ -1523,10 +1523,10 @@ questions:
     review: 3
     level: hard
     kind: where
-    q: In 1983 a new space telescope and a 70-year-old retired English schoolteacher spotted the same comet. Where was he when he found it?
+    q: In 1983 a new space telescope and a 70-year-old retired English schoolteacher spotted the same comet. Where was the teacher when he found it?
     a: Inside his house
     accept: Looking through a window at the top of his stairs
-    story: It was double-glazed, too. The comet passed closer to Earth than any had since 1770.
+    story: George Alcock was looking through double glazing, too. The comet passed closer to Earth than any had since 1770.
 
   - id: ride-tampons
     event: 1983-06-18-sally-ride
@@ -1544,7 +1544,7 @@ questions:
     kind: what
     q: When Sally Ride reached orbit, she compared the launch to a ride at a theme park. Which park?
     a: Disneyland
-    story: "\"That was definitely an E ticket,\" she said. Those were the ones for the best rides."
+    story: '"That was definitely an E ticket," she said. Those were Disneyland''s tickets for its best rides.'
 
   - id: bluford-giggle
     event: 1983-08-30-guion-bluford
@@ -1572,7 +1572,8 @@ questions:
     kind: what
     q: In 1983 astronaut Owen Garriott spent his free time in orbit chatting with strangers all over the world, including the king of Jordan. How?
     a: Ham radio
-    story: It was the first time a ham had transmitted from space. The radio was built by a club at a Motorola plant in Florida.
+    accept: Amateur radio
+    story: It was the first time anyone had used ham radio from space. His set was built by a club at a Motorola plant in Florida.
 
   - id: mccandless-face
     event: 1984-02-07-mccandless-mmu
@@ -1635,9 +1636,9 @@ questions:
     review: 3
     level: medium
     kind: where
-    q: In 2014 a group of volunteers took over an old NASA spacecraft and ran it from an old fast-food restaurant. Which chain?
+    q: In 2014 a group of volunteers took over an old NASA spacecraft and ran it from a former fast-food restaurant. Which chain?
     a: McDonald's
-    story: It answered their call, and one of them did a happy dance. Its thrusters fired for the first time in 27 years, though not for long enough to change its course.
+    story: The spacecraft answered their call, and one of them did a happy dance. Its thrusters fired for the first time in 27 years, though not for long enough to change its course.
 
   - id: uranus-names
     event: 1986-01-24-voyager-2-uranus
@@ -1646,7 +1647,7 @@ questions:
     kind: who
     q: Uranus has moons named Puck, Juliet, Ophelia and Desdemona. Whose characters are they?
     a: Shakespeare's
-    story: Voyager 2 found ten new moons there in 1986. Some of its moons are named from Alexander Pope instead.
+    story: Voyager 2 found ten new moons there in 1986. A few of the planet's moons are named after characters by another English poet, Alexander Pope.
 
   - id: mcnair-sax
     event: 1986-01-28-challenger
@@ -1654,9 +1655,9 @@ questions:
     level: hard
     kind: what
     loss: true
-    q: Ron McNair planned to play a solo from the space shuttle Challenger for a concert in Houston. On what instrument?
+    q: Astronaut Ron McNair planned to play a solo from the space shuttle Challenger for a concert in Houston. On what instrument?
     a: The saxophone
-    story: Jean-Michel Jarre had written the piece for him. After McNair died with his crew, Jarre named it "Ron's Piece."
+    story: He and his six crewmates died when Challenger broke apart after launch. The French musician Jean-Michel Jarre, who had written the piece for him, called it "Ron's Piece."
 
   - id: mir-meaning
     event: 1986-02-20-mir
@@ -1665,7 +1666,7 @@ questions:
     kind: what
     q: The name of the space station Mir means two things in Russian. Name one.
     a: "\"Peace\" or \"world\""
-    story: It outlived the country that launched it, and more than a hundred people from a dozen countries stayed there.
+    story: It outlived the country that launched it, the Soviet Union. More than a hundred people from a dozen countries stayed there.
 
   - id: mir-guitar
     event: 1986-02-20-mir
@@ -1674,7 +1675,7 @@ questions:
     kind: what
     q: In 1986 two cosmonauts made the only trip ever between two space stations. They came back with 880 pounds of equipment and a musical instrument. Which one?
     a: A guitar
-    story: They were moving from the old Salyut 7 to the new Mir, and back in their own ship.
+    story: They flew from the new station, Mir, to the old one, Salyut 7, and back again.
 
   - id: mir-fear
     event: 1986-02-20-mir
@@ -1683,7 +1684,7 @@ questions:
     kind: what
     q: Over tea and cookies on Mir in 1996, an American astronaut and two cosmonauts found out they'd all been afraid of the same thing as children. What was it?
     a: A nuclear war between their countries
-    story: And here they were, Shannon Lucid wrote, living together in peace and having a great time.
+    story: The American, Shannon Lucid, wrote that now here they were, living together in peace and having a great time.
 
   - id: giotto-why
     event: 1986-03-14-giotto-halley
@@ -1692,7 +1693,7 @@ questions:
     kind: why
     q: In 1986 Europe sent a probe to Halley's Comet and named it after Giotto, an Italian painter from the Middle Ages. Why him?
     a: He had seen the comet and painted it
-    story: Giotto saw it in 1301 and turned it into the Star of Bethlehem.
+    story: Giotto saw it in 1301 and painted it as the Star of Bethlehem.
 
   - id: phobos-letter
     event: 1988-09-02-phobos-1-lost
@@ -1702,17 +1703,17 @@ questions:
     q: In 1988 the Soviets lost a probe on its way to Mars because of a typing mistake in a command. How big was the mistake?
     a: One missing letter
     accept: One character
-    story: The computer took it as an order to shut off its thrusters. It turned away from the Sun and, its boss said, "froze to death."
+    story: The computer took it as an order to shut off its thrusters. The probe turned away from the Sun, lost power and, as one of the men in charge put it, "froze to death."
 
   - id: israel-west
     event: 1988-09-19-ofeq-1
     review: 3
     level: hard
     kind: why
-    q: Most rockets launch toward the east for a free push from the Earth's spin. Israel launches its satellites west. Why?
+    q: Most rockets launch toward the east to get a free push from the Earth's spin. Israel launches its satellites west. Why?
     a: So its rockets don't fly over its neighbors
     accept: So the falling stages land in the sea
-    story: They fly out over the Mediterranean instead, and can carry less because of it.
+    story: They fly out over the Mediterranean instead. Going against the spin, they can't carry as much.
 
   - id: buran-crew
     event: 1988-11-15-buran
@@ -1771,7 +1772,7 @@ questions:
     kind: where
     q: In 1991 a picture of the Hubble Space Telescope hung on a wall of famous flops in which comedy movie?
     a: The Naked Gun 2½
-    story: A senator called the telescope a "techno-turkey." By 1994, with its vision fixed, she was showing off its pictures.
+    story: A senator called the telescope a "techno-turkey." By 1994, with its blurry vision fixed, she was showing off its pictures.
 
   - id: akiyama-smoke
     event: 1990-12-02-akiyama
@@ -1781,7 +1782,7 @@ questions:
     q: In 1990 a Japanese TV reporter became the first journalist in space. Asked what he was most looking forward to back on Earth, what did he say?
     a: "\"To smoke\""
     accept: A cigarette
-    story: Toyohiro Akiyama had to quit to be allowed to fly. He later left television to become a farmer.
+    story: Toyohiro Akiyama had to give up cigarettes to be allowed to fly. He later left television to become a farmer.
 
   - id: sharman-mars
     event: 1991-05-18-helen-sharman
@@ -1799,14 +1800,14 @@ questions:
     kind: quote
     q: Mae Jemison, the first African American woman in space, began each shift in orbit with a line from Star Trek. What was it?
     a: "\"Hailing frequencies open\""
-    story: It was Lieutenant Uhura's. The show returned the favor by giving Jemison a part in an episode.
+    story: It was the line of Lieutenant Uhura, the show's communications officer. Star Trek returned the favor by giving Jemison a part in an episode.
 
   - id: capsule-rings
     event: 1992-11-16-europe-america-500
     review: 1
     level: hard
     kind: what
-    q: In 1992 Russia landed a capsule full of gifts for Americans in the Pacific. A Russian couple in Seattle were waiting for something inside. What?
+    q: In 1992 Russia sent Americans a capsule full of gifts, which came down in the Pacific Ocean. A Russian couple in Seattle were waiting for something inside. What?
     a: Their wedding rings
     story: They planned to get married right there at the capsule. There was also a toy dog for President-elect Bill Clinton.
 
@@ -1838,7 +1839,7 @@ questions:
     check: true
     q: What's the longest anyone has spent in space in one go? Closest number of days wins.
     a: 437 days
-    story: Valeri Polyakov, a doctor, wanted to show that a body could survive a trip to Mars. When he landed, he walked from the capsule to a chair.
+    story: Valeri Polyakov, a doctor, wanted to show that a body could survive a trip to Mars. When he landed, he walked from the capsule to a chair to prove it.
 
   - id: queloz-panic
     event: 1995-10-06-51-pegasi-b
@@ -1848,7 +1849,7 @@ questions:
     q: In 1995 a graduate student found the first planet around another star like our Sun. What did he think had happened when he first saw the signal?
     a: He'd made a mistake
     accept: Something was broken
-    story: His professor, who had told him not to expect any planets, was away in Hawaii. They later shared the Nobel Prize.
+    story: Didier Queloz's professor, Michel Mayor, had told him not to expect any planets, and was away in Hawaii. They later shared the Nobel Prize.
 
   - id: galileo-trucks
     event: 1995-12-07-galileo-jupiter
@@ -1858,7 +1859,7 @@ questions:
     q: The Galileo spacecraft's main antenna jammed on the way to Jupiter. What probably caused the damage before it ever left Earth?
     a: Being driven back and forth across the country
     accept: Truck rides
-    story: Its launch was delayed for years, and the lubricant wore off on the road. It did its work through a small backup antenna.
+    story: Its launch was delayed for years, and the lubricant that should have helped the antenna unfold wore off on the road. It did its work through a small backup antenna.
 
   - id: deep-field-count
     event: 1996-01-15-hubble-deep-field
@@ -1874,7 +1875,7 @@ questions:
     review: 4
     level: medium
     kind: who
-    q: The X Prize offered $10 million to the first private team to reach space twice in two weeks. It copied a prize won in 1927 by which pilot?
+    q: The X Prize offered $10 million to the first private team to reach space twice in two weeks. It was modeled on a prize won in 1927 by which pilot?
     a: Charles Lindbergh
     story: His was for flying the Atlantic. When the X Prize was announced, its founder didn't actually have the $10 million.
 
@@ -1893,9 +1894,9 @@ questions:
     review: 2
     level: hard
     kind: what
-    q: In 1997 a crash left the space station Mir dark and tumbling. How did Michael Foale work out how fast it was spinning?
+    q: In 1997 a crash left the space station Mir dark and tumbling. How did astronaut Michael Foale work out how fast it was spinning?
     a: He held up his thumb and watched the stars go by
-    story: A cargo ship had punched a hole in the station. He and Sasha Lazutkin cut the cables in the way and sealed off the leak.
+    story: A cargo ship had punched a hole in the station. He and cosmonaut Sasha Lazutkin cut the cables blocking a hatch and closed it on the leak.
 
   - id: pathfinder-bounce
     event: 1997-07-04-mars-pathfinder
@@ -1922,7 +1923,7 @@ questions:
     kind: what
     q: A main part of the International Space Station sat for years in a Moscow factory with a different station's name on it. Which one?
     a: Mir 2
-    story: Russia had planned it as its own next station, before the two countries joined forces.
+    story: Russia had planned it as its own next station, before it joined forces with the United States.
 
   - id: iss-together
     event: 1998-12-04-unity-sts88
@@ -1941,14 +1942,14 @@ questions:
     q: Starting in 1999, more than 5 million people helped search for aliens by leaving something running on their computers. What was it?
     a: A screensaver
     accept: SETI@home
-    story: The team had hoped for 50,000 volunteers. No aliens turned up.
+    story: It sifted through radio signals from space whenever the computer sat idle. The team had hoped for 50,000 volunteers. No aliens turned up.
 
   - id: shoemaker-moon
     event: 1999-07-31-shoemaker-ashes-moon
     review: 4
     level: medium
     kind: what
-    q: Gene Shoemaker trained the Apollo astronauts but could never go to the Moon himself, for medical reasons. How did he get there in 1999?
+    q: Geologist Gene Shoemaker trained the Apollo astronauts but could never go to the Moon himself, for medical reasons. How did he get there in 1999?
     a: His ashes were on a spacecraft that crashed there
     story: His wife, Carolyn, said that when she looked at the Moon she'd wave and ask how he was doing.
 
@@ -1959,7 +1960,7 @@ questions:
     kind: what
     q: In early 2000 the United States had a better map of another planet than it had of Earth. Which planet?
     a: Venus
-    story: The shuttle Endeavour fixed that with a radar antenna on a 60-meter pole, mapping the land where about 95 percent of people live.
+    story: The space shuttle Endeavour fixed that with a radar antenna on a 200-foot pole, mapping the land where about 95 percent of people live.
 
   - id: bezos-park
     event: 2000-09-08-blue-origin-founded
@@ -1977,7 +1978,7 @@ questions:
     kind: where
     q: When the first crew moved into the International Space Station, they found a sign reading "Sanitized for your safety and health." What was it hanging on?
     a: The toilet
-    story: The shuttle crew that visited before them had left it. Someone has lived up there ever since that day.
+    story: The shuttle crew that visited before them had left it. Someone has lived on the station ever since that day.
 
   - id: alpha-name
     event: 2000-11-02-expedition-1
@@ -1994,7 +1995,7 @@ questions:
     review: 1
     level: hard
     kind: what
-    q: In 2001 a spacecraft landed on an asteroid for the first time. What was odd about it doing that?
+    q: In 2001 a spacecraft landed on an asteroid for the first time. What was surprising about that?
     a: It wasn't built to land
     story: NEAR Shoemaker was only meant to orbit. It touched down at walking pace and, to everyone's amazement, kept talking for two more weeks.
 
@@ -2003,10 +2004,10 @@ questions:
     review: 2
     level: medium
     kind: what
-    q: In 2001 Taco Bell put a giant floating target in the ocean and promised every American a free taco if something hit it. What?
+    q: In 2001 Taco Bell put a giant floating target in the ocean and promised every American a free taco if it got hit. By what?
     a: The space station Mir
     accept: A piece of it, falling from orbit
-    story: Nothing came close. In Fiji, a pilot flying home called it the best fireworks he'd ever seen.
+    story: Nothing came close. In Fiji, a pilot flying home called the station's fall the best fireworks he'd ever seen.
 
   - id: tito-price
     event: 2001-04-28-dennis-tito
@@ -2041,9 +2042,9 @@ questions:
     review: 2
     level: hard
     kind: what
-    q: John Herrington, the first Native American in space, played "Amazing Grace" on a flute aboard the space station. What did Don Pettit join in on?
+    q: John Herrington, the first Native American in space, played "Amazing Grace" on a flute aboard the space station. What did his crewmate Don Pettit play along on?
     a: A vacuum cleaner hose
-    story: Pettit had brought a didgeridoo, but it was still packed.
+    story: Pettit had brought a didgeridoo, a long Australian wind instrument, but it was still packed.
 
   - id: ramon-diary
     event: 2003-02-01-columbia
@@ -2069,7 +2070,7 @@ questions:
     review: 1
     level: hard
     kind: who
-    q: Britain's Mars lander Beagle 2 was supposed to announce its arrival with a tune by which band?
+    q: Britain's Mars lander Beagle 2 was supposed to announce its arrival with a tune by which British band?
     a: Blur
     story: It went silent on Christmas Day 2003. Twelve years later it was found sitting on Mars, landed safely, with its antenna covered by a solar panel that hadn't opened.
 
@@ -2136,14 +2137,14 @@ questions:
     q: In 2005, on the first shuttle flight after the Columbia disaster, Eileen Collins slowly flipped the shuttle over just below the space station. Why?
     a: So the station's crew could photograph its underside for damage
     accept: To check the heat shield
-    story: No one had ever tried it. A few days later an astronaut rode the robot arm under the shuttle and pulled out two loose strips by hand.
+    story: No one had ever tried it. A few days later an astronaut rode a robot arm under the shuttle and pulled out two loose strips of filler from between its heat tiles, by hand.
 
   - id: pluto-demoted
     event: 2006-01-19-new-horizons-pluto
     review: 1
     level: medium
     kind: what
-    q: In January 2006 NASA launched a spacecraft to the last planet no one had visited. What went wrong for the planet that August?
+    q: In January 2006 NASA launched a spacecraft to the last planet no one had visited. What happened to that planet in August?
     a: It stopped being a planet
     accept: Pluto was voted a dwarf planet
     story: New Horizons flew on anyway. It carried some of the ashes of Clyde Tombaugh, who discovered Pluto.
@@ -2192,16 +2193,16 @@ questions:
     level: medium
     kind: what
     q: In 2007 Malaysia gathered 150 scholars and scientists to settle a question for its first astronaut, a Muslim. What was hard about praying in orbit?
-    a: Facing Mecca while moving at 27,000 km an hour
+    a: Facing Mecca while moving at 17,000 miles an hour
     accept: When to pray, with 16 sunrises a day
-    story: "Their answer: face Mecca if you can, or else the Earth, or else any way at all."
+    story: "Muslims turn toward the holy city of Mecca to pray. The answer: face it if you can, or else the Earth, or else any way at all."
 
   - id: malaysia-jets
     event: 2007-10-10-muszaphar-shukor
     review: 3
     level: hard
     kind: what
-    q: Malaysia's first astronaut got his seat as an extra when his country bought something from Russia. What had it bought?
+    q: Malaysia's first astronaut got to fly because Russia threw in a seat when his country bought something. What had it bought?
     a: Fighter jets
     story: He was a surgeon, chosen from more than 11,000 people who applied.
 
@@ -2210,10 +2211,10 @@ questions:
     review: 4
     level: hard
     kind: why
-    q: In 2008 a NASA lander on Mars tweeted as "I," and tens of thousands of people followed it. Why did the writer drop "the spacecraft"?
-    a: It used up too many characters
+    q: In 2008 a NASA lander on Mars tweeted as if it were a person, saying "I" instead of "the spacecraft." Why did its writer do that?
+    a: '"The spacecraft" used up too many characters'
     accept: Tweets could only be 140 characters long
-    story: Its biggest news was "We have ICE!!!!!" Bright crumbs in a trench had vanished in four days, which salt couldn't do.
+    story: Tens of thousands of people followed it. Its biggest news was "We have ICE!!!!!" Bright crumbs in a trench had vanished in four days, which ice can do and salt can't.
 
   - id: fire-alarm
     event: 2008-09-27-shenzhou-7-spacewalk
@@ -2221,7 +2222,7 @@ questions:
     level: hard
     kind: why
     q: During China's first spacewalk, a fire alarm went off in the part of the ship the astronaut had just left. Why couldn't it have been a real fire?
-    a: There was no air to burn
+    a: There was no air for a fire to burn
     story: The hatch was open to space. It was a faulty sensor, and he went on to wave China's flag.
 
   - id: falcon-failures
@@ -2250,7 +2251,7 @@ questions:
     check: true
     q: Which does our galaxy have more of, stars or planets?
     a: Planets
-    story: We know because of the Kepler telescope, which stared at 150,000 stars waiting for them to dim. NASA had turned the idea down four times.
+    story: We know because of the Kepler telescope, which watched 150,000 stars for the tiny dimming when a planet passes in front. NASA had turned the idea down four times.
 
   - id: hubble-handrail
     event: 2009-05-11-hubble-final-servicing
@@ -2260,7 +2261,7 @@ questions:
     q: In 2009 Mike Massimino stripped a screw while fixing the Hubble Space Telescope, and a handrail blocked the whole repair. After four hours, what did NASA tell him to do?
     a: Just yank it off
     accept: Break it off
-    story: He had been picturing everyone blaming him for never finding life in the universe.
+    story: He had been picturing everyone blaming him because Hubble never found life in the universe.
 
   - id: first-tweet
     event: 2009-05-11-hubble-final-servicing
@@ -2314,7 +2315,7 @@ questions:
     review: 3
     level: medium
     kind: what
-    q: The Mars rover Curiosity weighed a ton, too heavy for airbags. How did it get down the last few meters?
+    q: The Mars rover Curiosity weighed a ton, too heavy for airbags. How did it get down the last stretch to the ground?
     a: It was lowered on cords from a hovering rocket
     accept: A sky crane
     story: Even its designers thought it looked crazy. The rocket then flew off and crashed a safe distance away.
@@ -2380,7 +2381,7 @@ questions:
     review: 2
     level: hard
     kind: quote
-    q: In 2015 Jeff Bezos said his company now owned "the rarest of beasts." What was it?
+    q: In 2015 Jeff Bezos said his space company now owned "the rarest of beasts." What was it?
     a: A used rocket
     story: It had just gone to space and landed on its pad, and it flew again two months later.
 
@@ -2389,9 +2390,9 @@ questions:
     review: 3
     level: hard
     kind: closest
-    q: In 2015 a Falcon 9 rocket cost about $60 million to build. About how much did it cost to fill it up? Closest guess wins.
+    q: In 2015 a Falcon 9 rocket cost about $60 million to build. About how much did it cost to fill it with fuel? Closest guess wins.
     a: $200,000
-    story: That's why Elon Musk wanted the rocket back. That December one landed in one piece for the first time.
+    story: That's why Elon Musk wanted his rockets back instead of throwing them away. That December one landed in one piece for the first time.
 
   - id: kelly-twin
     event: 2016-03-01-scott-kelly-year-in-space
@@ -2419,7 +2420,7 @@ questions:
     kind: what
     q: The company Rocket Lab named its first rocket launch "It's a Test." What did it call the second?
     a: "\"Still Testing\""
-    story: That one reached orbit. It was also hiding a shiny ball, there only to make people look up.
+    story: That one reached orbit. Hidden aboard was a shiny ball, there only to make people look up.
 
   - id: cassini-why
     event: 2017-09-15-cassini-grand-finale
@@ -2439,7 +2440,7 @@ questions:
     picture: wanted:starman
     q: This was taken in space in 2018. Whose car is it?
     a: Elon Musk's
-    story: Test flights usually carry blocks of concrete. He wanted "the silliest thing we can imagine."
+    story: Test flights usually carry something dull, like blocks of concrete. He wanted "the silliest thing we can imagine."
 
   - id: dont-panic
     event: 2018-02-06-falcon-heavy
@@ -2455,7 +2456,7 @@ questions:
     review: 2
     level: hard
     kind: who
-    q: The first two test satellites for Starlink were nicknamed after a comic-book adventurer. Which one?
+    q: The first two test satellites for Starlink, SpaceX's internet service from orbit, were nicknamed after a comic-book adventurer. Which one?
     a: Tintin
     story: SpaceX went on to launch them 60 at a time. Days after the first batch, they were filmed crossing the sky like a train of lights.
 
@@ -2466,7 +2467,7 @@ questions:
     kind: what
     q: NASA had named plenty of missions after scientists. What was different about Eugene Parker, whose name is on the probe that flies closest to the Sun?
     a: He was still alive
-    story: He was there to watch it lift off in 2018. He had predicted the solar wind 60 years before.
+    story: He was there to watch it lift off in 2018. Sixty years earlier he had predicted the solar wind, the stream of particles that blows off the Sun.
 
   - id: far-side-why
     event: 2019-01-03-change-4-far-side
@@ -2476,7 +2477,7 @@ questions:
     q: Before China did it in 2019, no one had ever landed on the far side of the Moon. What makes it so difficult?
     a: You can't talk to a spacecraft there
     accept: The Moon blocks the radio signal
-    story: China parked a relay satellite beyond the Moon first.
+    story: China first parked another satellite out beyond the Moon to pass the signals along.
 
   - id: tardigrades
     event: 2019-04-11-beresheet
@@ -2486,16 +2487,16 @@ questions:
     q: When a privately built Israeli lander crashed on the Moon in 2019, thousands of tiny animals were secretly aboard. What were they?
     a: Tardigrades
     accept: Water bears
-    story: A foundation had slipped them in, dried out, without telling the team that built the lander.
+    story: They're microscopic and famously hard to kill. A foundation had slipped them in, dried out, without telling the team that built the lander.
 
   - id: ryugu-shot
     event: 2020-12-06-hayabusa2-returns
     review: 2
     level: medium
     kind: what
-    q: Japan's Hayabusa2 wanted a sample from below the surface of an asteroid. How did it get down there?
+    q: Japan's Hayabusa2 spacecraft wanted a sample from below the surface of an asteroid. How did it get down there?
     a: It shot the asteroid and made a crater
-    story: It brought home about 5.4 grams, fifty times what it needed. Then it flew on toward another asteroid.
+    story: It brought home about a fifth of an ounce, fifty times what it needed. Then it flew on toward another asteroid.
 
   - id: uae-kids
     event: 2021-02-09-hope-mars
@@ -2542,7 +2543,7 @@ questions:
     picture: wanted:zhurong-selfie
     q: This is China's first Mars rover next to its lander. No one was there. Who took the picture?
     a: A camera the rover had put down on the ground
-    story: Zhurong drove 10 meters away, dropped it, and rolled back to pose.
+    story: Zhurong drove about 30 feet away, dropped it, and rolled back to pose.
 
   - id: funk-wait
     event: 2021-07-20-wally-funk
@@ -2587,9 +2588,9 @@ questions:
     review: 4
     level: hard
     kind: what
-    q: On Christmas Day 2021 a European rocket sent the James Webb telescope off with almost perfect aim. What did that gift to astronomers?
-    a: Extra years of life
-    accept: Extra fuel
+    q: On Christmas Day 2021 a European rocket sent the James Webb telescope off with almost perfect aim. How did that help astronomers?
+    a: The telescope will last years longer
+    accept: It saved fuel
     story: It had to spend less fuel fixing its course, so it can run well past its ten-year goal.
 
   - id: korea-inside
@@ -2599,7 +2600,7 @@ questions:
     kind: what
     q: In 2022 a broken sensor inside South Korea's rocket threatened to delay its launch by a month or two. How did they fix it so quickly?
     a: Someone climbed inside the rocket
-    story: It reached orbit. The man who built its engine had been having nightmares about it exploding.
+    story: It reached orbit. The man in charge of its engines had been having nightmares about one exploding.
 
   - id: webb-basement
     event: 2022-07-12-jwst-first-images
@@ -2609,7 +2610,7 @@ questions:
     q: The first person to see the James Webb telescope's famous first view of deep space was alone. Where was he?
     a: In his basement
     accept: At home
-    story: Klaus Pontoppidan just stared at it for about two hours.
+    story: Klaus Pontoppidan, an astronomer on the team, just stared at it for about two hours.
 
   - id: dart-target
     event: 2022-09-26-dart
@@ -2618,7 +2619,7 @@ questions:
     kind: what
     q: In 2022 NASA crashed a spacecraft on purpose, to practice saving the world. What did it hit?
     a: An asteroid
-    story: It was the first time people had deliberately moved a world. The engineer in charge said earthlings should sleep better.
+    story: The crash changed the asteroid's path, the first time people had moved a world on purpose. The engineer in charge said earthlings should sleep better.
 
   - id: moonikin
     event: 2022-11-16-artemis-i
@@ -2658,17 +2659,17 @@ questions:
     q: In 2023 NASA brought home a sample of an asteroid, then couldn't get all of it out of the container for months. What was the problem?
     a: Two stuck screws
     accept: Fasteners that wouldn't come loose
-    story: Someone had to build a special tool. The rock held 14 of the 20 amino acids that life uses.
+    story: Someone had to build a special tool. The rock held 14 of the 20 amino acids, the building blocks that life uses to make proteins.
 
   - id: slim-head
     event: 2024-01-19-slim-moon
     review: 4
     level: medium
     kind: what
-    q: In 2024 Japan made the most precise Moon landing ever tried, within a few meters of its target. What was wrong with it?
+    q: In 2024 Japan made the most precise Moon landing ever tried, within a few yards of its target. What was wrong with it?
     a: It was upside down
     accept: On its nose, tipped over
-    story: An engine nozzle fell off on the way down. The head of the project's institute gave it 60 out of 100.
+    story: An engine nozzle fell off on the way down. The head of the space agency's science institute gave the mission 60 out of 100.
 
   - id: toy-rover
     event: 2024-01-19-slim-moon
@@ -2684,9 +2685,9 @@ questions:
     review: 2
     level: hard
     kind: what
-    q: In the early 1960s Ed Dwight was put forward to be America's first Black astronaut, but NASA didn't choose him. What did he become famous for instead?
-    a: Sculpture
-    accept: He's an artist
+    q: In the early 1960s Ed Dwight was put forward to be America's first Black astronaut, but NASA didn't choose him. What did he become instead?
+    a: A sculptor
+    accept: An artist
     story: He made it to space at last in 2024. "I thought I didn't need it in my life," he said afterward. "But I lied."
 
   - id: starliner-days
@@ -2706,7 +2707,7 @@ questions:
     q: In 2024 China unfurled a flag on the far side of the Moon, woven from the same kind of stuff the Moon is made of. What was it?
     a: Rock
     accept: Basalt, volcanic rock spun into thread
-    story: The lander also brought home nearly two kilograms from a side of the Moon no one had ever sampled.
+    story: The lander also sent home more than four pounds of rock and soil from a side of the Moon no one had ever sampled.
 
   - id: space-violin
     event: 2024-09-12-polaris-dawn
@@ -2732,19 +2733,19 @@ questions:
     review: 3
     level: medium
     kind: what
-    q: The spacecraft on its way to Jupiter's moon Europa carries 2.6 million people's names and something written by America's poet laureate. What?
+    q: The spacecraft on its way to Jupiter's moon Europa carries 2.6 million people's names, plus something in Ada Limón's handwriting. What?
     a: A poem
-    accept: "\"In Praise of Mystery\" by Ada Limón"
-    story: She watched the launch with a tear in her eye.
+    accept: '"In Praise of Mystery"'
+    story: She was America's poet laureate, and watched the launch with a tear in her eye.
 
   - id: fram2-poles
     event: 2025-04-01-fram2-polar-orbit
     review: 4
     level: hard
     kind: where
-    q: In 2025 a private crew became the first people to orbit over two places on Earth. Which two?
+    q: In 2025 a private crew became the first people to orbit directly over two places on Earth. Which two?
     a: The North and South Poles
-    story: One of them, who lives in the Arctic, took a few seconds to recognize her own home.
+    story: One of them, who lives in the Arctic, took a few seconds to recognize her own home from above.
 
   - id: starcloud-hello
     event: 2025-11-02-starcloud-1
@@ -2769,9 +2770,9 @@ questions:
     review: 3
     level: medium
     kind: what
-    q: In 2025 three Chinese astronauts couldn't come home in their own ship. Something less than a millimeter wide had cracked its window. What was it?
+    q: In 2025 three Chinese astronauts couldn't come home in their own ship. Something tinier than a pinhead had cracked its window. What was it?
     a: A speck of space junk
-    story: They came home in the next crew's ship. China launched an empty one within 20 days so nobody was left without a ride.
+    story: They came home in the next crew's ship. China launched an empty one within 20 days so the crew still in orbit had a ride, too.
 
   - id: benthaus
     event: 2025-12-20-michaela-benthaus
@@ -2787,7 +2788,7 @@ questions:
     review: 1
     level: medium
     kind: what
-    q: In 2026 the crew of Artemis II used something at the Moon that you can buy for a couple of dollars and have probably worn in your backyard. What was it?
+    q: In 2026 the Artemis II astronauts, flying around the Moon, used something you can buy for a couple of dollars and may have worn in your own backyard. What was it?
     a: Eclipse glasses
     story: From behind the Moon, they watched it cover the Sun.
 
@@ -2818,7 +2819,7 @@ questions:
     check: true
     q: Voyager 1 is so far away that a radio signal moving at the speed of light takes how long to reach us? Closest guess wins.
     a: About a day
-    story: It crossed that line in November 2026, 49 years after launch. The Empire State Building was lit gold until it did.
+    story: Voyager 1 passed that distance in November 2026, 49 years after launch. The Empire State Building was lit gold until the moment it did.
 
   - id: hera-dinosaurs
     event: 2026-11-25-hera-dimorphos
@@ -2827,16 +2828,16 @@ questions:
     kind: why
     q: In 2026 Europe showed off its first close-ups of an asteroid in a hall full of dinosaur skeletons. Why there?
     a: An asteroid killed the dinosaurs
-    story: The spacecraft, Hera, was inspecting the damage from NASA's practice at knocking an asteroid off course.
+    story: The spacecraft, Hera, had gone to inspect an asteroid that NASA knocked off course in 2022, as practice for protecting the Earth.
 
   - id: baby-come-back
     event: 2026-12-22-starship-double-catch
     review: 2
     level: hard
     kind: what
-    q: In late 2026 a SpaceX Starship came down from orbit into the arms of its launch tower. The webcast played a fitting old pop song. Which one?
+    q: In late 2026 a SpaceX Starship came down from orbit and was caught by its launch tower. The webcast played a fitting old pop song. Which one?
     a: "\"Baby Come Back\""
-    story: Weeks later SpaceX caught the booster and the ship from the same flight, a day apart.
+    story: Weeks later SpaceX caught both halves of the rocket, the booster and the ship, from the same flight, a day apart.
 
   - id: haven-wood
     event: future-haven-1
@@ -2854,7 +2855,7 @@ questions:
     level: medium
     kind: why
     q: NASA's first Moon program was called Apollo. Why is the new one called Artemis?
-    a: She's Apollo's twin sister
+    a: In Greek myth, she's Apollo's twin sister
     accept: She's the Greek goddess of the Moon
     story: This time, NASA wants to land where no one has walked, near the Moon's south pole.
 
@@ -2872,7 +2873,7 @@ questions:
     review: 2
     level: medium
     kind: what
-    q: NASA tested a new laser link by beaming a video to Earth from 31 million kilometers away. What was in it?
+    q: NASA tested sending data by laser by beaming a video to Earth from 19 million miles away. What was in it?
     a: A cat
     accept: An orange tabby named Taters
     story: He was chasing a laser pointer, of course.
@@ -2883,8 +2884,8 @@ questions:
     level: hard
     kind: why
     q: NASA wants to put a nuclear reactor on the Moon. Why won't solar panels and batteries do?
-    a: The nights last about two weeks
-    story: A test reactor on Earth was called KRUSTY. Its designer said it passed with flying colors.
+    a: Nights there last about two weeks
+    story: A small test reactor on Earth was called KRUSTY. Its designer said it passed with flying colors.
 
   - id: station-end
     event: future-iss-deorbit
@@ -2903,7 +2904,7 @@ questions:
     kind: who
     q: Japan's probe to a moon of Mars is carrying a little rover called Idefix. Whose dog is it named after?
     a: Asterix's
-    accept: Dogmatix, in English
+    accept: The dog's English name is Dogmatix
     story: The rover is French and German. France's first satellite, 60 years earlier, was nicknamed Astérix.
 
   - id: next-helicopter
@@ -2913,7 +2914,7 @@ questions:
     kind: where
     q: NASA's first helicopter on another world flew on Mars. Its next one is bound for a moon of Saturn. Which one?
     a: Titan
-    story: Two scientists sketched it over dinner at a restaurant in Texas. It will hop from place to place about every 16 days.
+    story: Two scientists sketched it over dinner at a restaurant in Texas. It will hop to a new place about every 16 days.
 
   - id: odint
     event: future-asteroid-mining
@@ -2922,7 +2923,7 @@ questions:
     kind: what
     q: In 2025 a company called AstroForge lost its first asteroid probe, Odin. It published an honest report with a one-word joke for a title. What was it?
     a: "\"Odin't\""
-    story: Its first faint signal was picked up by an amateur in Germany with a dish in his yard.
+    story: It's "Odin" plus "didn't." The probe's first faint signal was picked up by an amateur radio operator in Germany.
 
   - id: fish-first
     event: future-first-child-born-off-earth
@@ -2938,7 +2939,7 @@ questions:
     review: 1
     level: hard
     kind: who
-    q: In 1918 rocket pioneer Robert Goddard wrote a plan for escaping when the Sun dies and sealed it in an envelope. He wrote that it should be read only by what kind of person?
+    q: In 1918 rocket pioneer Robert Goddard wrote a plan for how humanity could escape a dying Sun, and sealed it in an envelope. He wrote that it should be read only by what kind of person?
     a: An optimist
     story: He left it in a friend's safe, and it wasn't published until after his death.
 
@@ -2947,7 +2948,7 @@ questions:
     review: 2
     level: medium
     kind: closest
-    q: A plan called Starshot would use lasers to push tiny chips to a fifth of the speed of light. How many years would they take to reach the nearest star system? Closest guess wins.
+    q: A plan called Starshot would use lasers to push tiny spacecraft, each just a computer chip, to a fifth of the speed of light. How many years would they take to reach the nearest star system? Closest guess wins.
     a: About 20
     story: With today's rockets it would take thousands. By 2025 the plan was on hold.
 
@@ -2956,20 +2957,20 @@ questions:
     review: 3
     level: hard
     kind: what
-    q: In about a billion years the Sun will be too hot for life on Earth. In 2001 three astronomers worked out how to move the planet. What would they steer past it, again and again?
+    q: In about a billion years the Sun will make the Earth too hot for life. In 2001 three astronomers worked out how to move the planet farther away. What would they steer past it, again and again?
     a: An asteroid
     accept: A comet or any big space rock
-    story: One flyby every 6,000 years or so would do it. One mistake would sterilize the planet.
+    story: Each pass would tug the Earth outward a little, and one every 6,000 years or so would do it. One mistake would wipe out life on the planet.
 
   - id: moon-crash-ice
     event: future-lunar-ice-fuel
     review: 4
     level: medium
     kind: why
-    q: In 2009 NASA crashed an old rocket stage into the Moon on purpose. What was it hoping to splash up?
+    q: In 2009 NASA crashed an old rocket stage into the Moon on purpose. What was it hoping to find in the cloud it kicked up?
     a: Water
     accept: Ice
-    story: "It worked: about 155 kilograms of it. Split into hydrogen and oxygen, water is rocket fuel."
+    story: "It worked: there were about 340 pounds of it. Split into hydrogen and oxygen, water is rocket fuel."
 
   - id: where-is-everybody
     event: future-settling-the-galaxy
@@ -2996,7 +2997,7 @@ questions:
     kind: who
     q: Which science fiction writer made the space elevator famous in a 1979 novel?
     a: Arthur C. Clarke
-    story: The book was The Fountains of Paradise. In 1960 a Soviet engineer had described the idea as going "to the Cosmos by Electric Train."
+    story: The book was The Fountains of Paradise. In 1960 a Soviet engineer had described the idea in a newspaper, under the headline "To the Cosmos by Electric Train."
 
   - id: skylab-laps
     event: future-spin-gravity
@@ -3006,7 +3007,7 @@ questions:
     q: In 1973 the first crew to live on Skylab won a bet with friends in Houston by finding a way to do an ordinary exercise in weightlessness. Which one?
     a: Running
     accept: Jogging, running laps
-    story: They ran around the ring of storage lockers until they could stand upright on it. Flight controllers noticed the whole station start to turn.
+    story: They ran laps around a ring of storage lockers until they could stand upright on it, as if there were gravity. Flight controllers noticed the whole station start to turn.
 
   - id: sagan-venus
     event: future-terraforming-mars
