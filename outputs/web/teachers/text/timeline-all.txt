@@ -3803,7 +3803,7 @@ Moments:
 People: Donald Kessler
 Threads: The junk we leave behind
 
-## Someday | United States (NASA); China (CNSA): The first rocket fueled with ice from the Moon
+## Someday: The first rocket fueled with ice from the Moon
 Page: https://www.kalinflash.com/spaceflight/future-lunar-ice-fuel/
 Not yet happened: Someday. An idea since 1961.
 In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg of water. Split into hydrogen and oxygen, that water is rocket fuel.
@@ -3815,7 +3815,7 @@ Moments:
 People: Kenneth Watson, Bruce Murray, Harrison Brown
 Threads: New worlds
 
-## Someday | United States (AstroForge): The first metal mined from an asteroid comes home
+## Someday: The first metal mined from an asteroid comes home
 Page: https://www.kalinflash.com/spaceflight/future-asteroid-mining/
 Not yet happened: Someday. An idea since 1911.
 In short: AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
@@ -3826,7 +3826,7 @@ Moments:
 - AstroForge gave its frank public account of the lost mission a title with a wink: "Odin't."
 People: Konstantin Tsiolkovsky, Matthew Gialich
 
-## Someday | United States (NASA): The first space station that spins to make its own gravity
+## Someday: The first space station that spins to make its own gravity
 Page: https://www.kalinflash.com/spaceflight/future-spin-gravity/
 Not yet happened: Someday. An idea since 1883.
 In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
@@ -3839,7 +3839,7 @@ Voices:
 - "There is an artificial gravity field. It makes the camera move back very rapidly." (Dick Gordon, aboard Gemini 11, 14 September 1966)
 People: Konstantin Tsiolkovsky, Herman Potočnik, Wernher von Braun, Pete Conrad, Dick Gordon
 
-## Someday | United States (Caltech): Power stations in orbit beam sunlight down to Earth
+## Someday: Power stations in orbit beam sunlight down to Earth
 Page: https://www.kalinflash.com/spaceflight/future-space-solar-power/
 Not yet happened: Someday. An idea since 1968.
 In short: In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from orbit at a receiver on a Pasadena rooftop, and the receiver picked it up: the first power beamed from space to be detected on the ground.
@@ -3851,7 +3851,7 @@ Moments:
 People: Peter Glaser, Ali Hajimiri
 Threads: Gifts to Earth
 
-## Someday | United Kingdom; United States (Space Studies Institute): A mass driver on the Moon flings cargo into space without rockets
+## Someday: A mass driver on the Moon flings cargo into space without rockets
 Page: https://www.kalinflash.com/spaceflight/future-mass-driver/
 Not yet happened: Someday. An idea since 1950.
 In short: With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that accelerated its load at tens of g's.
@@ -3863,7 +3863,7 @@ Moments:
 People: Arthur C. Clarke, Gerard K. O'Neill, Henry Kolm
 Threads: The dreamers
 
-## Someday | Japan (University of Yamanashi); China: The first child is born off Earth
+## Someday: The first child is born off Earth
 Page: https://www.kalinflash.com/spaceflight/future-first-child-born-off-earth/
 Not yet happened: Someday.
 In short: No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and in some the cluster of inner cells split in two, a hint that twins could be more common off Earth.
@@ -3875,7 +3875,7 @@ Moments:
 People: Teruhiko Wakayama, Sayaka Wakayama
 Threads: Who gets to go
 
-## Someday | United States (SpaceX): A city on Mars
+## Someday: A city on Mars
 Page: https://www.kalinflash.com/spaceflight/future-mars-city/
 Not yet happened: Someday. An idea since 1948.
 In short: Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix came out in his lifetime.
@@ -3887,7 +3887,7 @@ Moments:
 People: Wernher von Braun, Elon Musk
 Threads: New worlds
 
-## Someday | United States: Whole cities built in space, spinning to make gravity
+## Someday: Whole cities built in space, spinning to make gravity
 Page: https://www.kalinflash.com/spaceflight/future-oneill-cylinders/
 Not yet happened: Someday. An idea since 1974.
 In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell miles across could hold soil and air, with gravity like Earth's.
@@ -3899,7 +3899,7 @@ Moments:
 People: Gerard K. O'Neill, Rick Guidice, Don Davis
 Threads: The dreamers
 
-## Someday | Russian Empire; Soviet Union: A space elevator, a cable from the ground to orbit
+## Someday: A space elevator, a cable from the ground to orbit
 Page: https://www.kalinflash.com/spaceflight/future-space-elevator/
 Not yet happened: Someday. An idea since 1895.
 In short: Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
@@ -3911,7 +3911,7 @@ Moments:
 People: Konstantin Tsiolkovsky, Yuri Artsutanov, Arthur C. Clarke, Jerome Pearson
 Threads: The dreamers
 
-## Someday | United States (NASA JPL): A telescope far beyond Pluto uses the Sun itself as a lens
+## Someday: A telescope far beyond Pluto uses the Sun itself as a lens
 Page: https://www.kalinflash.com/spaceflight/future-solar-lens-telescope/
 Not yet happened: Someday. An idea since 1979.
 In short: The Sun's gravity bends starlight to a focus that begins about 550 times as far from the Sun as Earth is. A telescope out there could photograph a planet around another star sharply enough to see oceans and continents.
@@ -3922,7 +3922,7 @@ Moments:
 - Claudio Maccone first heard of the idea from SETI pioneer Frank Drake in 1987 and spent decades pushing for a mission there, proposing one to ESA in 1993. "We could see the roads of their cities," he once said.
 People: Von Eshleman, Claudio Maccone, Slava Turyshev
 
-## Someday | United States (Breakthrough Initiatives): A probe reaches another star
+## Someday: A probe reaches another star
 Page: https://www.kalinflash.com/spaceflight/future-interstellar-probe/
 Not yet happened: Someday. An idea since 2016.
 In short: Breakthrough Starshot's plan was a fleet of chips weighing about as much as a paperclip, pushed by lasers on the ground to a fifth of the speed of light so they would reach Alpha Centauri in about 20 years. By 2025 it was on hold, a few million dollars into a $100 million pledge.
@@ -3934,7 +3934,7 @@ Moments:
 People: Yuri Milner, Stephen Hawking, Mae Jemison, Pete Worden
 Threads: New worlds
 
-## Someday | United States: Mars is warmed and given air thick enough for water to flow again
+## Someday: Mars is warmed and given air thick enough for water to flow again
 Page: https://www.kalinflash.com/spaceflight/future-terraforming-mars/
 Not yet happened: Someday. An idea since 1973.
 In short: In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in its ice caps, soil and rocks. Releasing every bit of it would thicken the air only to about 7 percent of Earth's.
@@ -3946,7 +3946,7 @@ Moments:
 People: Carl Sagan, Bruce Jakosky, Christopher Edwards
 Threads: New worlds
 
-## Someday | United States: A generation ship sets out for another star
+## Someday: A generation ship sets out for another star
 Page: https://www.kalinflash.com/spaceflight/future-generation-ship/
 Not yet happened: Someday. An idea since 1918.
 In short: In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
@@ -3958,7 +3958,7 @@ Moments:
 People: Robert Goddard, Konstantin Tsiolkovsky
 Threads: The dreamers
 
-## Someday | United States: Star lifting, mining a star to make it last longer
+## Someday: Star lifting, mining a star to make it last longer
 Page: https://www.kalinflash.com/spaceflight/future-star-lifting/
 Not yet happened: Someday. An idea since 1985.
 In short: Taking mass off a star could slow its aging and even dim it, keeping its planets habitable longer. In 1985 physicist David Criswell proposed doing exactly that to the Sun.

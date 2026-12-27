@@ -220,7 +220,7 @@
           `<figcaption>${esc((e.image.credit || "").replace(/\.$/, ""))}. ${esc(e.image.license)}.</figcaption></figure>`);
       }
       if (!hideDate) parts.push(`<p class="card-date">${esc(e.date_text)}</p>`);
-      if (show.has("actors")) {
+      if (show.has("actors") && e.actors.length) {
         parts.push(`<span class="actors">` + e.actors.map(a =>
           `<span class="actor">${a.flag ? `<img class="flag" src="${esc(root + a.flag)}" alt="" height="18">` : ""}` +
           `<span class="nation">${esc(a.name)}</span>${a.org ? `<span class="org">${esc(a.org)}</span>` : ""}</span>`).join("") + `</span>`);

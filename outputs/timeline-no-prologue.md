@@ -5114,7 +5114,7 @@ If every satellite suddenly lost the ability to steer, say in a huge solar storm
 
 ## Someday
 
-### Someday · United States · NASA + China · CNSA
+### Someday
 **The first rocket fueled with ice from the Moon**
 *Someday. An idea since 1961.*
 
@@ -5130,7 +5130,7 @@ In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [authors.library.caltech.edu](https://authors.library.caltech.edu/records/x4pdh-e3f38) · [science.org](https://www.science.org/doi/10.1126/science.1186986) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6130389/) · [nature.com](https://www.nature.com/articles/s41526-023-00274-3) · [cbc.ca](https://www.cbc.ca/news/science/nasa-s-moon-crash-reveals-lots-of-water-1.788340)</sub>
 
-### Someday · United States · AstroForge
+### Someday
 **The first metal mined from an asteroid comes home**
 *Someday. An idea since 1911.*
 
@@ -5146,7 +5146,7 @@ AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and wa
 
 <sub>Tier 6 Book · Sources: [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/288-tsiolkovsky-collected-works-volume-2-reactive-flying-machines-english-1948.pdf) · [tsiolkovsky.org](https://www.tsiolkovsky.org/wp-content/uploads/2021/10/286-tsiolkovsky-works-on-rocket-technology-nasa-technical-translation-english-1947.pdf) · [astroforge.com](https://www.astroforge.com/updates-collection/odint-mission-debrief) · [astroforge.com](https://www.astroforge.com/odin-mission) · [aerospaceamerica.aiaa.org](https://aerospaceamerica.aiaa.org/astroforge-preps-for-second-attempt-at-reaching-an-asteroid/) · [space.com](https://www.space.com/space-exploration/tech/asteroid-mining-company-astroforge-gets-1st-ever-fcc-license-for-commercial-deep-space-mission) · [kpax.com](https://www.kpax.com/the-quest-to-mine-precious-metals-in-space)</sub>
 
-### Someday · United States · NASA
+### Someday
 **The first space station that spins to make its own gravity**
 *Someday. An idea since 1883.*
 
@@ -5164,7 +5164,7 @@ The first artificial gravity in space was a camera drifting to the back of Gemin
 
 <sub>Tier 6 Book · Sources: [nasa.gov](https://www.nasa.gov/image-article/sept-14-1966-gemini-xi-artificial-gravity-experiment/) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-gemini-xi-achieves-one-orbit-rendezvous-record-altitude/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/20070001009/downloads/20070001009.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/01/NewsNotes-34-4-Winter-2017.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch15.htm) · [doi.org](https://doi.org/10.1088/0031-9120/8/7/002) · [vastspace.com](https://www.vastspace.com/updates/vast-announces-the-haven-1-and-vast-1-human-spaceflight-mission-launched-by-spacex-on-a-dragon-spacecraft) · [vastspace.com](https://www.vastspace.com/updates/vast-launches-with-mission-to-develop-the-worlds-first-artificial-gravity-space-stations)</sub>
 
-### Someday · United States · Caltech
+### Someday
 **Power stations in orbit beam sunlight down to Earth**
 *Someday. An idea since 1968.*
 
@@ -5180,7 +5180,7 @@ In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from or
 
 <sub>Tier 4 PDF · Threads: Gifts to Earth · Sources: [science.org](https://www.science.org/doi/10.1126/science.162.3856.857) · [chic.caltech.edu](https://chic.caltech.edu/wp-content/uploads/2024/11/MAPLE.pdf) · [aquarid.physics.uwo.ca](https://aquarid.physics.uwo.ca/kessler/History%20of%20Orbital%20Debris.pdf) · [caltech.edu](https://www.caltech.edu/about/news/in-a-first-caltechs-space-solar-power-demonstrator-wirelessly-transmits-power-in-space)</sub>
 
-### Someday · United Kingdom + United States · Space Studies Institute
+### Someday
 **A mass driver on the Moon flings cargo into space without rockets**
 *Someday. An idea since 1950.*
 
@@ -5196,7 +5196,7 @@ With no air and weak gravity, the Moon is the perfect place for an electric trac
 
 <sub>Tier 4 PDF · Threads: The dreamers · Sources: [isfdb.org](https://www.isfdb.org/cgi-bin/title.cgi?1393767=) · [settlement.nss.org](https://settlement.nss.org/spaceresvol2/electromag.html) · [settlement.nss.org](https://settlement.nss.org/spaceres/III-1.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf) · [ssi.org](https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/)</sub>
 
-### Someday · Japan · University of Yamanashi + China
+### Someday
 **The first child is born off Earth**
 *Someday.*
 
@@ -5212,7 +5212,7 @@ No mammal has ever been conceived, carried and born in space. Mouse embryos have
 
 <sub>Tier 6 Book · Threads: Who gets to go · Sources: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286714/) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13394675/) · [nature.com](https://www.nature.com/articles/s41526-025-00535-3) · [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11654910/) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19970035095/downloads/19970035095.pdf) · [humans-in-space.jaxa.jp](https://humans-in-space.jaxa.jp/faq/detail/000550.html)</sub>
 
-### Someday · United States · SpaceX
+### Someday
 **A city on Mars**
 *Someday. An idea since 1948.*
 
@@ -5228,7 +5228,7 @@ Wernher von Braun planned the first Mars expedition on paper in 1948, in his spa
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4521.pdf) · [airandspace.si.edu](https://airandspace.si.edu/stories/editorial/mars-project-wernher-von-braun-science-fiction-writer) · [repository.si.edu](https://repository.si.edu/server/api/core/bitstreams/e1cd551b-46a6-4ad9-8f4a-a2fba8bcf13f/content) · [reuters.com](https://www.reuters.com/science/musk-says-spacex-prioritise-building-self-growing-city-moon-2026-02-08/) · [space.com](https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-just-turned-10-years-old-when-will-it-go-to-mars) · [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [snopes.com](https://www.snopes.com/news/2025/02/04/musk-leader-mars/) · [science.nasa.gov](https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/)</sub>
 
-### Someday · United States
+### Someday
 **Whole cities built in space, spinning to make gravity**
 *Someday. An idea since 1974.*
 
@@ -5244,7 +5244,7 @@ It began as a question for Princeton freshmen in 1969: is a planet's surface the
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [physicstoday.aip.org](https://physicstoday.aip.org/features/the-colonization-of-space) · [ssi.org](https://ssi.org/the-life-of-gerard-k-oneill/) · [nss.org](https://nss.org/reaching-for-the-high-frontier-chapter-4/) · [settlement.nss.org](https://settlement.nss.org/75SummerStudy/preface.html) · [publicdomainreview.org](https://publicdomainreview.org/collection/space-colony-art-from-the-1970s)</sub>
 
-### Someday · Russian Empire + Soviet Union
+### Someday
 **A space elevator, a cable from the ground to orbit**
 *Someday. An idea since 1895.*
 
@@ -5260,7 +5260,7 @@ Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tow
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [doi.org](https://doi.org/10.1155/2013/502973) · [science.org](https://www.science.org/doi/10.1126/science.158.3803.946) · [sciencepolicyjournal.org](https://www.sciencepolicyjournal.org/uploads/5/4/3/4/5434385/johnson_jspg_v22.pdf) · [arxiv.org](https://arxiv.org/abs/1609.00709) · [doi.org](https://doi.org/10.2514/6.iac-04-iaa.3.8.3.07) · [isec.org](https://www.isec.org/history) · [isec.org](https://www.isec.org/space-elevator-newsletter-2019-february)</sub>
 
-### Someday · United States · NASA JPL
+### Someday
 **A telescope far beyond Pluto uses the Sun itself as a lens**
 *Someday. An idea since 1979.*
 
@@ -5276,7 +5276,7 @@ The Sun's gravity bends starlight to a focus that begins about 550 times as far 
 
 <sub>Tier 4 PDF · Sources: [science.org](https://www.science.org/doi/10.1126/science.205.4411.1133) · [arxiv.org](https://arxiv.org/pdf/2002.11871) · [academic.oup.com](https://academic.oup.com/mnras/article/515/4/6122/6652111) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) · [science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/) · [centauri-dreams.org](https://www.centauri-dreams.org/2010/03/01/seti-the-solar-sail-perspective/) · [sciencedirect.com](https://www.sciencedirect.com/science/article/abs/pii/S0094576510001025)</sub>
 
-### Someday · United States · Breakthrough Initiatives
+### Someday
 **A probe reaches another star**
 *Someday. An idea since 2016.*
 
@@ -5292,7 +5292,7 @@ Breakthrough Starshot's plan was a fleet of chips weighing about as much as a pa
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [heise.de](https://www.heise.de/en/news/Starshot-Work-on-nano-spaceships-for-flight-to-Alpha-Centauri-discontinued-10667695.html) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/target/3) · [breakthroughinitiatives.org](https://breakthroughinitiatives.org/news/4)</sub>
 
-### Someday · United States
+### Someday
 **Mars is warmed and given air thick enough for water to flow again**
 *Someday. An idea since 1973.*
 
@@ -5308,7 +5308,7 @@ In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in
 
 <sub>Tier 4 PDF · Threads: New worlds · Sources: [nasa.gov](https://www.nasa.gov/news-release/mars-terraforming-not-possible-using-present-day-technology/) · [nature.com](https://www.nature.com/articles/s41550-018-0529-6) · [science.nasa.gov](https://science.nasa.gov/resource/terraforming-the-martian-atmosphere/) · [doi.org](https://doi.org/10.1126/science.181.4104.1045) · [science.org](https://www.science.org/doi/10.1126/science.133.3456.849)</sub>
 
-### Someday · United States
+### Someday
 **A generation ship sets out for another star**
 *Someday. An idea since 1918.*
 
@@ -5324,7 +5324,7 @@ In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, 
 
 <sub>Tier 6 Book · Threads: The dreamers · Sources: [airandspace.si.edu](https://www.airandspace.si.edu/stories/editorial/robert-goddard-secret-space-visionary) · [centauri-dreams.org](https://www.centauri-dreams.org/2013/05/06/robert-goddards-interstellar-migration/) · [gizmodo.com](https://gizmodo.com/robert-goddards-secret-plan-for-the-future-of-humankin-1491133393) · [scientificamerican.com](https://www.scientificamerican.com/article/the-quiet-demise-of-breakthrough-starshot-a-billionaires-interstellar/) · [digital.sandiego.edu](https://digital.sandiego.edu/cgi/viewcontent.cgi?article=1716&context=sdlr)</sub>
 
-### Someday · United States
+### Someday
 **Star lifting, mining a star to make it last longer**
 *Someday. An idea since 1985.*
 
