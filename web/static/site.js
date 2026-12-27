@@ -421,7 +421,7 @@
   }
 }
 
-// The header's menus, Events and Games & downloads (Kalin, 2026-12-25). On wide screens each
+// The header's menus, Events and Stuff (Kalin, 2026-12-25). On wide screens each
 // button opens its list on a click or tap, never on hover, one at a time. Escape, a click
 // anywhere else, or tabbing past the last link closes it. In the phone's Menu the buttons are
 // hidden and the lists always show (style.css), so nothing here applies.

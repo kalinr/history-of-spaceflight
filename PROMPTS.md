@@ -954,3 +954,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > https://www.youtube.com/shorts/VcaCwGFN-bU can you fact check this and if it's good, then add it to the apollo-soyuz page?
 > oh whoops, i didn't notice we already had the longer version on there. Let's delete the short and keep the moments
+
+## 2026-12-27: The "Stuff" menu
+
+> in the top menu, Let's rename games and downloads to "Stuff" and move calendar and slideshow into "Stuff"

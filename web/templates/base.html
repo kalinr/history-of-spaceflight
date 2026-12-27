@@ -33,8 +33,8 @@
 <p class="draft-banner">Private draft. It also shows images tagged “Needs permission”, which stay off the public site until permission is granted.</p>
 {% endif %}
 {#- The header's links, on one row (Kalin, 2026-12-25; replaces the two rows of 2026-12-22): two
-    menus that open on a click, Events and Games & downloads, then For teachers, Contribute and
-    KalinFlash.com. A new page goes in one of the menus: add it to nav_events or nav_games.
+    menus that open on a click, Events and Stuff, then For teachers, Contribute and
+    KalinFlash.com. A new page goes in one of the menus: add it to nav_events or nav_stuff.
     Each group carries its name twice, as the button that opens its list and as a plain heading.
     The CSS shows one of them: the button on wide screens, the heading inside the phone's Menu
     (where the lists are always open) and when JavaScript is off.
@@ -62,12 +62,12 @@
   (threads_url, "Threads", "threads/"),
   (right_now_url, "Right now", "right-now/"),
   (this_week_url, "This week", "this-week/"),
-  (calendar_url, "Calendar", "calendar/"),
-  (slideshow_url, "Slideshow", "slideshow/"),
 ] -%}
-{%- set nav_games = [
+{%- set nav_stuff = [
   (card_game_url, "Card games", "card-game/"),
+  (slideshow_url, "Slideshow", "slideshow/"),
   (book_url, "Picture Book", "book/"),
+  (calendar_url, "Calendar", "calendar/"),
   (downloads_url, "Data Downloads", "downloads/"),
 ] %}
 <header class="masthead">
@@ -77,7 +77,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" aria-label="Site">
       {{ nav_group("nav-events", "Events", nav_events) }}
-      {{ nav_group("nav-games", "Games &amp; downloads" | safe, nav_games) }}
+      {{ nav_group("nav-stuff", "Stuff", nav_stuff) }}
       {{ nav_link(teachers_url, "For teachers", "teachers/") }}
       {{ nav_link(contribute_url, "Contribute", "contribute/") }}
       {% if site.home %}<a class="site-home" href="{{ site.home.url }}">{{ site.home.name }}</a>{% endif %}

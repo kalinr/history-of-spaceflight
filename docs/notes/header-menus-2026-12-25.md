@@ -2,6 +2,8 @@
 
 Kalin still didn't like the menu after the two-row header of 2026-12-22, and proposed grouping it: ten links become five items on one row. He approved a clickable mockup.
 
+**Changed 2026-12-27 (Kalin):** "Games & downloads" is now **Stuff**, and Calendar and Slideshow moved into it from Events. Events: Timeline, Threads, Right now, This week. Stuff: Card games, Slideshow, Picture Book, Calendar, Data Downloads (that order is Claude's). The first version was:
+
 - **Events:** Timeline, Threads, Right now, This week, Calendar
 - **Games & downloads:** Card games ("Card game" until later the same day; Kalin: "there's technically more than one"), Downloads (Trivia when that page exists)
 - **For teachers**, **Contribute**, and **KalinFlash.com** after a divider
@@ -15,6 +17,6 @@ Kalin still didn't like the menu after the two-row header of 2026-12-22, and pro
 - Without JavaScript the links sit out in the row after their group's name.
 - 68px tall (was 107).
 
-**To add a page:** put it in `nav_events` or `nav_games` in `base.html`.
+**To add a page:** put it in `nav_events` or `nav_stuff` in `base.html`.
 
 **Checked:** 13 widths from 320 to 1440px, always one row; mouse, keyboard and edit mode; no script errors.
