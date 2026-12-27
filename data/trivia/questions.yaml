@@ -1,4 +1,4 @@
-# Trivia questions; not on the site yet. The first 40 are samples Kalin marked up on 2026-12-27. The rest,
+# Trivia questions, for /trivia/ (scripts/trivia.py). The first 40 are samples Kalin marked up on 2026-12-27. The rest,
 # in date order, were written the same day and wait for his marks in four batches ("review").
 #
 # event       the event the answer comes from. Its page holds the sources, so every answer must be
@@ -6,8 +6,11 @@
 # q, a        the question, and the shortest answer a host would accept
 # accept      optional: what else counts, or what doesn't
 # story       one or two sentences read out after the answer: the reason the question is worth asking
+# topic       the category people pick by: dreamers | astronauts | moon | planets | rockets | stations |
+#             culture | animals. One each, whatever a player would call it. Names are in scripts/trivia.py
 # level       easy | medium | hard
 # kind        what | who | why | where | which-first | quote | true-false | closest | picture
+#             (closest questions are also the tiebreakers, so the number has to be big enough to miss)
 # loss        true when people died: stays in the list, left out of automatic rounds
 # cut         why it was dropped. Cut questions stay here but are never shown
 # review      the batch (1 to 4) this question is in while it waits for Kalin's marks. Once a batch is
@@ -16,11 +19,12 @@
 #             (left, top, right, bottom, as fractions)
 # check       true when the answer could change: the monthly mission check should look at it
 #
-# Era, country and topic come from the event, so they aren't repeated here.
+# Era and country come from the event, so they aren't repeated here.
 
 questions:
   - id: verne-novelist
     event: 1865-verne-from-the-earth-to-the-moon
+    topic: dreamers
     level: easy
     kind: who
     q: In an 1865 novel, three men are fired at the Moon from Florida, a century before Apollo. Who wrote it?
@@ -29,6 +33,7 @@ questions:
 
   - id: countdown-movie
     event: 1929-10-15-frau-im-mond-countdown
+    topic: culture
     level: medium
     kind: where
     q: Where did the first rocket launch countdown happen?
@@ -38,6 +43,7 @@ questions:
 
   - id: times-correction
     event: 1926-03-16-goddard-first-liquid-rocket
+    topic: dreamers
     level: hard
     kind: what
     q: In 1920 the New York Times scoffed that a rocket couldn't work in the vacuum of space. What finally got the paper to print a correction?
@@ -47,6 +53,7 @@ questions:
   - id: first-animal
     event: 1947-02-20-fruit-flies
     also: [1949-06-14-albert-ii, 1951-07-22-dezik-and-tsygan]
+    topic: animals
     level: medium
     kind: which-first
     q: "Which got to space first: a dog, a monkey or a fruit fly?"
@@ -55,6 +62,7 @@ questions:
 
   - id: sputnik-cocktail
     event: 1957-10-04-sputnik-1
+    topic: culture
     level: hard
     kind: what
     q: In 1957, American bars advertised a "Sputnik cocktail." It was one third vodka. What was the rest?
@@ -63,6 +71,7 @@ questions:
 
   - id: luna-3-film
     event: 1959-10-07-luna-3-far-side
+    topic: moon
     level: hard
     kind: where
     q: The Soviet probe Luna 3 took the first pictures of the Moon's far side. Where did its film come from?
@@ -80,6 +89,7 @@ questions:
 
   - id: gagarin-potatoes
     event: 1961-04-12-gagarin-vostok-1
+    topic: astronauts
     level: hard
     kind: what
     q: Yuri Gagarin, the first person in space, came down near a five-year-old girl planting potatoes. Her grandmother went to look at the spaceship, but the girl stayed to guard the potatoes. From what?
@@ -88,6 +98,7 @@ questions:
 
   - id: light-this-candle
     event: 1961-05-05-shepard-freedom-7
+    topic: astronauts
     level: medium
     kind: quote
     q: Which astronaut, stuck on the launch pad for hours, is said to have told mission control to "light this candle"?
@@ -96,6 +107,7 @@ questions:
 
   - id: glenn-computer
     event: 1962-02-20-glenn-friendship-7
+    topic: astronauts
     level: hard
     kind: who
     q: Before he would orbit the Earth, John Glenn asked for one person to check the computer's math by hand. Who?
@@ -104,6 +116,7 @@ questions:
 
   - id: telstar-record
     event: 1962-07-10-telstar
+    topic: culture
     level: hard
     kind: what
     q: The first record by a British group to top the American chart came out in 1962 and was named after a satellite. What was it?
@@ -113,6 +126,7 @@ questions:
 
   - id: jpl-peanuts
     event: 1964-07-31-ranger-7
+    topic: moon
     level: medium
     kind: what
     q: What snack does NASA's Jet Propulsion Laboratory pass around for luck at big moments?
@@ -121,6 +135,7 @@ questions:
 
   - id: leonov-suit
     event: 1965-03-18-leonov-first-spacewalk
+    topic: astronauts
     level: easy
     kind: what
     q: On the first spacewalk, Alexei Leonov's suit swelled so much that he couldn't get back in. What did he do?
@@ -129,6 +144,7 @@ questions:
 
   - id: uhura-quit
     event: 1966-09-08-star-trek-premieres
+    topic: culture
     level: medium
     kind: who
     q: Nichelle Nichols, Star Trek's Lieutenant Uhura, planned to quit after the first season. Which famous fan talked her out of it?
@@ -147,6 +163,7 @@ questions:
 
   - id: christmas-genesis
     event: 1968-12-24-apollo-8-earthrise
+    topic: moon
     level: easy
     kind: what
     q: On Christmas Eve 1968, the crew of Apollo 8 read aloud to the world from lunar orbit. What were they reading?
@@ -156,6 +173,7 @@ questions:
 
   - id: magnificent-desolation
     event: 1969-07-20-apollo-11-moon-landing
+    topic: moon
     level: medium
     kind: quote
     q: Buzz Aldrin summed up the view on the Moon in two words. The second was "desolation." What was the first?
@@ -164,6 +182,7 @@ questions:
 
   - id: moon-sport
     event: 1971-02-05-apollo-14
+    topic: moon
     level: easy
     kind: what
     q: What sport did Alan Shepard play on the Moon?
@@ -172,6 +191,7 @@ questions:
 
   - id: hammer-feather
     event: 1971-07-30-apollo-15
+    topic: moon
     level: easy
     kind: what
     q: Dave Scott dropped two things side by side on the Moon, live on TV, to show Galileo was right that heavy and light things fall at the same speed. One was a hammer. What was the other?
@@ -180,6 +200,7 @@ questions:
 
   - id: blue-marble-flip
     event: 1972-12-07-blue-marble
+    topic: moon
     level: hard
     kind: picture
     picture: "commons:The Earth seen from Apollo 17.jpg"
@@ -191,6 +212,7 @@ questions:
   - id: golden-record-rock
     event: 1977-08-20-voyager-golden-record
     also: [1989-08-25-voyager-2-neptune]
+    topic: culture
     level: medium
     kind: what
     q: The two Voyager spacecraft are carrying a record of music from Earth to the stars. Only one rock song is on it. Which one?
@@ -199,6 +221,7 @@ questions:
 
   - id: petrov-five
     event: 1983-09-26-petrov-false-alarm
+    topic: rockets
     level: medium
     kind: why
     q: In 1983 a Soviet satellite reported five American nuclear missiles on the way. Why did the officer on duty, Stanislav Petrov, decide it was a false alarm?
@@ -207,6 +230,7 @@ questions:
 
   - id: neri-vela-tortillas
     event: 1985-11-26-neri-vela
+    topic: astronauts
     level: easy
     kind: what
     q: The first Mexican in space asked for a food that astronauts have eaten in orbit ever since. What is it?
@@ -215,6 +239,7 @@ questions:
 
   - id: feynman-glass
     event: 1986-02-11-feynman-o-ring
+    topic: astronauts
     level: medium
     kind: what
     loss: true
@@ -225,6 +250,7 @@ questions:
 
   - id: tm5-engine
     event: 1988-09-06-soyuz-tm-5-stranded
+    topic: astronauts
     level: hard
     kind: what
     q: In 1988 the first Afghan in space noticed that the computer on his Soyuz, the ship bringing him home, was about to throw something away. What?
@@ -233,6 +259,7 @@ questions:
 
   - id: krikalev-country
     event: 1992-03-25-krikalev-returns
+    topic: stations
     level: easy
     kind: what
     q: Sergei Krikalev went up to the Mir space station in 1991. What had disappeared by the time he came down?
@@ -241,6 +268,7 @@ questions:
 
   - id: sojourner-name
     event: 1997-07-04-mars-pathfinder
+    topic: planets
     level: medium
     kind: who
     q: The first rover to drive on Mars was named by a 12-year-old, after an American who escaped slavery and fought to end it. Who?
@@ -249,6 +277,7 @@ questions:
 
   - id: orbiter-units
     event: 1999-09-23-mars-climate-orbiter
+    topic: planets
     level: easy
     kind: why
     q: In 1999 NASA lost a Mars orbiter because two teams weren't using the same what?
@@ -258,6 +287,7 @@ questions:
 
   - id: yang-alarm-clock
     event: 2003-10-15-yang-liwei
+    topic: astronauts
     level: hard
     kind: what
     q: Just before he became China's first astronaut, Yang Liwei offered to teach his wife a household job that was always his. She refused. What was it?
@@ -266,6 +296,7 @@ questions:
 
   - id: opportunity-last-words
     event: 2004-01-24-opportunity-lands
+    topic: planets
     level: medium
     kind: true-false
     q: 'True or false: the Mars rover Opportunity''s last message was "My battery is low and it''s getting dark."'
@@ -274,6 +305,7 @@ questions:
 
   - id: hayabusa-engine
     event: 2010-06-13-hayabusa-returns
+    topic: planets
     level: hard
     kind: what
     q: Japan's Hayabusa spacecraft was bringing home the first sample of an asteroid when the last of its engines failed. How did engineers get it moving again?
@@ -282,6 +314,7 @@ questions:
 
   - id: dragon-cheese
     event: 2010-12-08-dragon-first-orbit
+    topic: culture
     level: medium
     kind: what
     q: SpaceX's first Dragon capsule carried a secret payload in honor of the comedy group Monty Python. What was it?
@@ -290,6 +323,7 @@ questions:
 
   - id: hadfield-lyrics
     event: 2013-05-12-hadfield-space-oddity
+    topic: culture
     level: medium
     kind: what
     q: When astronaut Chris Hadfield sang David Bowie's "Space Oddity" on the space station, how had the song's story changed?
@@ -298,6 +332,7 @@ questions:
 
   - id: moon-plant
     event: 2019-01-03-change-4-far-side
+    topic: moon
     level: hard
     kind: what
     q: What was the first plant to sprout on the Moon?
@@ -306,6 +341,7 @@ questions:
 
   - id: spacewalk-suits
     event: 2019-10-18-all-woman-spacewalk
+    topic: astronauts
     level: medium
     kind: why
     q: The first all-woman spacewalk was planned for March 2019, then called off. Why?
@@ -314,6 +350,7 @@ questions:
 
   - id: demo-2-dinosaur
     event: 2020-05-30-crew-dragon-demo-2
+    topic: astronauts
     level: medium
     kind: what
     q: When SpaceX first launched astronauts, a sparkly toy floated up to show they were weightless. What kind of toy?
@@ -322,6 +359,7 @@ questions:
 
   - id: ingenuity-cloth
     event: 2021-04-19-ingenuity-first-flight
+    topic: planets
     level: medium
     kind: what
     q: The first helicopter to fly on Mars carried a tiny square of cloth. Where was it from?
@@ -331,6 +369,7 @@ questions:
 
   - id: south-pole-lander
     event: 2023-08-23-chandrayaan-3
+    topic: moon
     level: medium
     kind: which-first
     q: Which country was first to land safely near the Moon's south pole?
@@ -339,6 +378,7 @@ questions:
 
   - id: artemis-distance
     event: 2026-04-01-artemis-ii
+    topic: moon
     level: medium
     kind: closest
     check: true
@@ -348,6 +388,7 @@ questions:
 
   - id: mars-leader-elon
     event: future-mars-city
+    topic: dreamers
     level: medium
     kind: what
     q: In a novel that rocket scientist Wernher von Braun wrote in the 1940s, what is the title of the leader of Mars?
@@ -359,6 +400,7 @@ questions:
   - id: wright-same-year
     event: 1903-tsiolkovsky-rocket-equation
     review: 1
+    topic: dreamers
     level: medium
     kind: what
     q: In 1903 Konstantin Tsiolkovsky published the math showing that rockets could carry people off Earth. What other flying machine first got off the ground that year?
@@ -368,6 +410,7 @@ questions:
   - id: tsiolkovsky-job
     event: 1903-tsiolkovsky-rocket-equation
     review: 2
+    topic: dreamers
     level: hard
     kind: what
     q: Konstantin Tsiolkovsky worked out how rockets could reach space decades before anyone built one. What was his day job?
@@ -377,6 +420,7 @@ questions:
   - id: goddard-tree
     event: 1926-03-16-goddard-first-liquid-rocket
     review: 3
+    topic: dreamers
     level: medium
     kind: where
     q: At 17, Robert Goddard decided to build something that might one day fly to Mars. Where was he when the idea came to him?
@@ -387,6 +431,7 @@ questions:
   - id: goddard-seconds
     event: 1926-03-16-goddard-first-liquid-rocket
     review: 4
+    topic: dreamers
     level: medium
     kind: closest
     q: How many seconds did the first liquid-fueled rocket flight last? Closest guess wins.
@@ -396,6 +441,7 @@ questions:
   - id: premiere-rocket
     event: 1929-10-15-frau-im-mond-countdown
     review: 1
+    topic: culture
     level: medium
     kind: what
     q: For the premiere of a 1929 science fiction movie, the studio hired a real rocket scientist to pull off a publicity stunt. What was he supposed to do?
@@ -405,6 +451,7 @@ questions:
   - id: gird-spoons
     event: 1933-08-17-gird-09
     review: 2
+    topic: dreamers
     level: medium
     kind: what
     q: In 1933 a group of young Soviet rocket builders ran short of silver to solder their rocket together. What did they melt down?
@@ -415,6 +462,7 @@ questions:
   - id: first-in-space
     event: 1944-06-20-mw-18014-first-object-in-space
     review: 3
+    topic: rockets
     level: medium
     kind: what
     loss: true
@@ -426,6 +474,7 @@ questions:
   - id: first-photo-why
     event: 1946-10-24-first-photo-of-earth-from-space
     review: 4
+    topic: rockets
     level: hard
     kind: why
     q: In 1946 a camera on a rocket took the first photo of Earth from space. But it wasn't there to take in the view. What was it for?
@@ -437,6 +486,7 @@ questions:
     event: 1946-10-24-first-photo-of-earth-from-space
     also: [1958-07-29-nasa-created]
     review: 1
+    topic: rockets
     level: medium
     kind: true-false
     q: "True or false: the first photo of Earth from space is older than NASA."
@@ -446,6 +496,7 @@ questions:
   - id: canaveral-mattresses
     event: 1950-07-24-first-launch-cape-canaveral
     review: 2
+    topic: rockets
     level: hard
     kind: what
     q: At the first launch from Cape Canaveral, in 1950, the crew spread out Army mattresses. What were they for?
@@ -455,6 +506,7 @@ questions:
   - id: dog-zib
     event: 1951-07-22-dezik-and-tsygan
     review: 3
+    topic: animals
     level: hard
     kind: what
     q: A Soviet space dog named Bobik ran away before his launch, so the team grabbed a stray from near the canteen and named her ZIB. What did the initials stand for?
@@ -465,6 +517,7 @@ questions:
   - id: disney-von-braun
     event: 1955-03-09-disney-man-in-space
     review: 4
+    topic: culture
     level: easy
     kind: who
     q: In 1955, whose TV show had rocket scientist Wernher von Braun explaining to America how people would fly in space?
@@ -474,6 +527,7 @@ questions:
   - id: sputnik-seen
     event: 1957-10-04-sputnik-1
     review: 1
+    topic: rockets
     level: hard
     kind: what
     q: In 1957 people went outside to watch Sputnik cross the night sky. What were most of them really seeing?
@@ -484,6 +538,7 @@ questions:
   - id: laika-truth
     event: 1957-11-03-sputnik-2-laika
     review: 2
+    topic: animals
     level: medium
     kind: closest
     loss: true
@@ -494,6 +549,7 @@ questions:
   - id: flopnik
     event: 1957-12-06-vanguard-tv3-explodes
     review: 3
+    topic: rockets
     level: medium
     kind: what
     q: America's first try at launching a satellite rose four feet and blew up. Name one of the nicknames the newspapers gave it.
@@ -503,6 +559,7 @@ questions:
   - id: soviet-aid
     event: 1957-12-06-vanguard-tv3-explodes
     review: 4
+    topic: rockets
     level: hard
     kind: what
     q: After America's first try at launching a satellite blew up in 1957, what did Soviet delegates at the United Nations offer the Americans?
@@ -513,6 +570,7 @@ questions:
   - id: grapefruit
     event: 1958-03-17-vanguard-1
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: Soviet leader Nikita Khrushchev mocked America's tiny Vanguard 1 by comparing it to a fruit. Which one?
@@ -522,6 +580,7 @@ questions:
   - id: first-voice
     event: 1958-12-19-score-eisenhower-christmas-message
     review: 2
+    topic: rockets
     level: hard
     kind: who
     q: Whose voice was the first to be broadcast from space?
@@ -531,6 +590,7 @@ questions:
   - id: luna-1-sun
     event: 1959-01-02-luna-1
     review: 3
+    topic: moon
     level: medium
     kind: what
     q: In 1959 the Soviets aimed a probe at the Moon and missed. What has it been circling ever since?
@@ -540,6 +600,7 @@ questions:
   - id: glenn-hands
     event: 1959-04-09-mercury-seven
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: Reporters asked America's first seven astronauts to raise a hand if they expected to come back from space. All seven did. What did John Glenn do?
@@ -549,6 +610,7 @@ questions:
   - id: grave-bananas
     event: 1959-05-28-able-and-baker
     review: 1
+    topic: animals
     level: medium
     kind: who
     q: Visitors to a grave in Huntsville, Alabama, leave bananas on it. Who is buried there?
@@ -559,6 +621,7 @@ questions:
   - id: khrushchev-gift
     event: 1959-09-13-luna-2-impacts-moon
     review: 2
+    topic: moon
     level: hard
     kind: what
     q: When Soviet leader Nikita Khrushchev visited America in 1959, he gave President Eisenhower a copy of something his country had launched days earlier. Where was the original?
@@ -568,6 +631,7 @@ questions:
   - id: lovell-cricket
     event: 1959-09-13-luna-2-impacts-moon
     review: 3
+    topic: moon
     level: hard
     kind: what
     q: In 1959 the Soviets launched a probe to hit the Moon, and British astronomer Bernard Lovell had the telescope that could prove it did. What did he tell a reporter he was off to do first?
@@ -578,6 +642,7 @@ questions:
     event: 1960-04-01-tiros-1
     also: [1961-04-12-gagarin-vostok-1]
     review: 4
+    topic: rockets
     level: medium
     kind: which-first
     q: "Which came first: a weather satellite in orbit or a person in orbit?"
@@ -587,6 +652,7 @@ questions:
   - id: doppler-sputnik
     event: 1960-04-13-transit-1b
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: The idea behind GPS goes back to 1957, when two scientists tuned in to something just out of curiosity. What were they listening to?
@@ -596,6 +662,7 @@ questions:
   - id: corona-catch
     event: 1960-08-11-discoverer-13-corona
     review: 2
+    topic: rockets
     level: medium
     kind: what
     q: America's first spy satellites dropped their film back to Earth in a capsule on a parachute. How was it picked up?
@@ -605,6 +672,7 @@ questions:
   - id: echo-balloon
     event: 1960-08-12-echo-1
     review: 3
+    topic: rockets
     level: medium
     kind: picture
     picture: nasa:LRC-1958-B701_P-03469
@@ -616,6 +684,7 @@ questions:
   - id: kennedy-puppy
     event: 1960-08-19-belka-and-strelka
     review: 4
+    topic: animals
     level: medium
     kind: who
     q: Which American president's children had a puppy whose mother had been in orbit?
@@ -625,6 +694,7 @@ questions:
   - id: gagarin-word
     event: 1961-04-12-gagarin-vostok-1
     review: 1
+    topic: astronauts
     level: medium
     kind: quote
     q: What did Yuri Gagarin say as his rocket lifted off?
@@ -635,6 +705,7 @@ questions:
   - id: gagarin-landing
     event: 1961-04-12-gagarin-vostok-1
     review: 2
+    topic: astronauts
     level: hard
     kind: true-false
     q: "True or false: Yuri Gagarin landed inside his spaceship."
@@ -644,6 +715,7 @@ questions:
   - id: gagarin-envelope
     event: 1961-04-12-gagarin-vostok-1
     review: 3
+    topic: astronauts
     level: hard
     kind: where
     q: Yuri Gagarin's controls were locked, in case weightlessness scrambled his mind. Where was the code to unlock them?
@@ -653,6 +725,7 @@ questions:
   - id: kennedy-minutes
     event: 1961-05-25-kennedy-moon-goal
     review: 4
+    topic: astronauts
     level: medium
     kind: closest
     q: When President Kennedy asked the country to land on the Moon, how many minutes had Americans spent in space so far? Closest guess wins.
@@ -662,6 +735,7 @@ questions:
   - id: grissom-dimes
     event: 1961-07-21-grissom-liberty-bell-7
     review: 1
+    topic: astronauts
     level: hard
     kind: what
     q: Astronaut Gus Grissom nearly drowned after splashdown in 1961. What was in his spacesuit that he wished he could dump?
@@ -672,6 +746,7 @@ questions:
   - id: titov-overslept
     event: 1961-08-06-titov-vostok-2
     review: 2
+    topic: astronauts
     level: easy
     kind: what
     q: The second person to orbit the Earth was the first to do something in space that everyone does every day. He did it for 35 minutes too long. What was it?
@@ -681,6 +756,7 @@ questions:
   - id: oscar-sears
     event: 1961-12-12-oscar-1
     review: 3
+    topic: rockets
     level: hard
     kind: where
     q: In 1961 amateur ("ham") radio operators built their own satellite. It was pushed into orbit by a $1.15 spring. What store did the spring come from?
@@ -690,6 +766,7 @@ questions:
   - id: oscar-hi
     event: 1961-12-12-oscar-1
     review: 4
+    topic: rockets
     level: easy
     kind: what
     q: The first ham radio satellite sent just one two-letter word in Morse code, over and over. What was it?
@@ -699,6 +776,7 @@ questions:
   - id: glenn-fireflies
     event: 1962-02-20-glenn-friendship-7
     review: 1
+    topic: astronauts
     level: hard
     kind: what
     q: In 1962 John Glenn looked out of his capsule at sunrise and saw what he called a field of fireflies. What were they?
@@ -709,6 +787,7 @@ questions:
   - id: ariel-bomb
     event: 1962-04-26-ariel-1
     review: 2
+    topic: rockets
     level: hard
     kind: what
     q: Britain's first satellite was crippled ten weeks after launch, in 1962. By what?
@@ -719,6 +798,7 @@ questions:
   - id: mercury-13-rule
     event: 1962-07-17-mercury-13-hearing
     review: 3
+    topic: astronauts
     level: medium
     kind: why
     q: In the early 1960s, 13 American women passed the same medical tests as NASA's astronauts. What rule kept them out?
@@ -729,6 +809,7 @@ questions:
   - id: rice-football
     event: 1962-09-12-kennedy-rice-speech
     review: 4
+    topic: moon
     level: easy
     kind: what
     q: In the middle of his "We choose to go to the Moon" speech, President Kennedy made a joke about a sport. Which one?
@@ -738,6 +819,7 @@ questions:
   - id: alouette-years
     event: 1962-09-29-alouette-1
     review: 1
+    topic: rockets
     level: medium
     kind: closest
     q: NASA expected Canada's first satellite to last an hour or two. How many years did it work? Closest guess wins.
@@ -747,6 +829,7 @@ questions:
   - id: mariner-hyphen
     event: 1962-12-14-mariner-2-venus
     review: 2
+    topic: planets
     level: hard
     kind: true-false
     q: "True or false: NASA's Mariner 1, bound for Venus, was lost in 1962 because of a missing hyphen."
@@ -756,6 +839,7 @@ questions:
   - id: tereshkova-hobby
     event: 1963-06-16-tereshkova-vostok-6
     review: 3
+    topic: astronauts
     level: medium
     kind: what
     q: Valentina Tereshkova wasn't a pilot when she was picked to be the first woman in space. Which hobby got her the job?
@@ -766,6 +850,7 @@ questions:
   - id: tereshkova-hours
     event: 1963-06-16-tereshkova-vostok-6
     review: 4
+    topic: astronauts
     level: medium
     kind: true-false
     q: "True or false: on her one flight, the first woman in space spent more time in orbit than every American astronaut before her put together."
@@ -775,6 +860,7 @@ questions:
   - id: french-cat
     event: 1963-10-18-felicette
     review: 1
+    topic: animals
     level: medium
     kind: what
     loss: true
@@ -785,6 +871,7 @@ questions:
   - id: tokyo-1964
     event: 1964-10-10-syncom-3-tokyo-olympics
     review: 2
+    topic: rockets
     level: medium
     kind: what
     q: In 1964 a new satellite hanging over the Pacific let Americans watch something in Japan as it happened. What?
@@ -795,6 +882,7 @@ questions:
   - id: voskhod-suits
     event: 1964-10-12-voskhod-1
     review: 3
+    topic: astronauts
     level: medium
     kind: what
     q: In 1964 the Soviets squeezed three men into a capsule built for one. What safety gear did they leave behind to make room?
@@ -805,6 +893,7 @@ questions:
   - id: voskhod-khrushchev
     event: 1964-10-12-voskhod-1
     review: 4
+    topic: astronauts
     level: hard
     kind: why
     q: In October 1964 Soviet leader Nikita Khrushchev told three cosmonauts in orbit that he looked forward to seeing them soon. Why didn't he get to?
@@ -814,6 +903,7 @@ questions:
   - id: molly-brown
     event: 1965-03-23-gemini-3
     review: 1
+    topic: astronauts
     level: medium
     kind: what
     q: Gus Grissom's first capsule sank. He named his next one after a character in a Broadway musical. Which character?
@@ -824,6 +914,7 @@ questions:
   - id: space-sandwich
     event: 1965-03-23-gemini-3
     review: 2
+    topic: astronauts
     level: medium
     kind: what
     q: What did astronaut John Young famously smuggle aboard his spacecraft, Gemini 3, in 1965?
@@ -834,6 +925,7 @@ questions:
   - id: white-saddest
     event: 1965-06-03-ed-white-first-american-spacewalk
     review: 3
+    topic: astronauts
     level: medium
     kind: quote
     q: "\"It's the saddest moment of my life,\" said Ed White in 1965. What had he just been told to do?"
@@ -844,6 +936,7 @@ questions:
   - id: mariner-crayons
     event: 1965-07-14-mariner-4-mars
     review: 4
+    topic: planets
     level: hard
     kind: what
     q: In 1965 the first close-up picture of Mars arrived as long strips of printed numbers. The engineers couldn't wait for the computer to turn them into a picture. What did they do?
@@ -854,6 +947,7 @@ questions:
   - id: asterix-name
     event: 1965-11-26-asterix
     review: 1
+    topic: culture
     level: medium
     kind: who
     q: France's first satellite was nicknamed after a comic-book hero. Which one?
@@ -863,6 +957,7 @@ questions:
   - id: first-song
     event: 1965-12-15-gemini-6a-7-rendezvous
     review: 2
+    topic: culture
     level: medium
     kind: what
     q: What was the first song played in space?
@@ -872,6 +967,7 @@ questions:
   - id: korolev-secret
     event: 1966-01-14-korolev-dies
     review: 3
+    topic: dreamers
     level: hard
     kind: what
     q: The engineer behind Sputnik and Yuri Gagarin's flight was a state secret. What finally told the world his name?
@@ -882,6 +978,7 @@ questions:
   - id: luna-9-fax
     event: 1966-02-03-luna-9
     review: 4
+    topic: moon
     level: medium
     kind: what
     q: The first pictures from the surface of the Moon came out of a machine that a British telescope had borrowed from a newspaper. What machine?
@@ -892,6 +989,7 @@ questions:
     event: 1966-02-03-luna-9
     also: [1966-09-08-star-trek-premieres]
     review: 1
+    topic: culture
     level: hard
     kind: which-first
     q: "Which came first: Star Trek or the first pictures from the surface of the Moon?"
@@ -901,6 +999,7 @@ questions:
   - id: dogs-22-days
     event: 1966-02-22-kosmos-110
     review: 2
+    topic: animals
     level: medium
     kind: closest
     q: Two Soviet dogs hold the record for the longest dog trip in space. How many days were they up there? Closest guess wins.
@@ -910,6 +1009,7 @@ questions:
   - id: gemini-8-pilot
     event: 1966-03-16-gemini-8-first-docking
     review: 3
+    topic: astronauts
     level: easy
     kind: who
     q: In 1966 a stuck thruster sent Gemini 8 spinning nearly once a second. Which astronaut, famous for something else three years later, got it back under control?
@@ -919,6 +1019,7 @@ questions:
   - id: luna-10-tape
     event: 1966-04-03-luna-10
     review: 4
+    topic: moon
     level: hard
     kind: what
     q: In 1966 a Soviet probe orbiting the Moon was supposed to play a song live for a room full of Communist Party leaders. What did they really hear?
@@ -929,6 +1030,7 @@ questions:
   - id: surveyor-foot
     event: 1966-06-02-surveyor-1
     review: 1
+    topic: moon
     level: hard
     kind: what
     q: In 1966 a NASA robot landed on the Moon for the first time. What was the first thing it was told to photograph?
@@ -939,6 +1041,7 @@ questions:
   - id: trek-western
     event: 1966-09-08-star-trek-premieres
     review: 2
+    topic: culture
     level: medium
     kind: what
     q: When Gene Roddenberry pitched Star Trek to NBC, what kind of show did he compare it to?
@@ -949,6 +1052,7 @@ questions:
   - id: grissom-lemon
     event: 1967-01-27-apollo-1-fire
     review: 3
+    topic: astronauts
     level: medium
     kind: what
     loss: true
@@ -959,6 +1063,7 @@ questions:
   - id: fourth-star
     event: 1967-10-05-cc-williams
     review: 4
+    topic: astronauts
     level: hard
     kind: why
     loss: true
@@ -970,6 +1075,7 @@ questions:
   - id: cronkite-window
     event: 1967-11-09-apollo-4
     review: 1
+    topic: rockets
     level: hard
     kind: what
     q: During the first launch of the giant Saturn V rocket, in 1967, newsman Walter Cronkite was three miles away. What did he have to hold in place with his hands?
@@ -979,6 +1085,7 @@ questions:
   - id: brand-button
     event: 1967-11-10-ats-3-whole-earth
     review: 2
+    topic: rockets
     level: hard
     kind: what
     q: In 1966 a young man named Stewart Brand handed out buttons that began, "Why haven't we seen a photograph of..." Of what?
@@ -988,6 +1095,7 @@ questions:
   - id: zond-voice
     event: 1968-09-18-zond-5
     review: 3
+    topic: moon
     level: hard
     kind: what
     q: In 1968 the Soviets sent a spacecraft around the Moon with nobody aboard. What did a British observatory hear from it that caused a stir?
@@ -998,6 +1106,7 @@ questions:
   - id: space-mail
     event: 1969-01-16-soyuz-4-5
     review: 4
+    topic: astronauts
     level: hard
     kind: what
     q: In 1969 two cosmonauts made a spacewalk from one spacecraft to another, carrying newspapers for the other ship's commander. What was in the news that he hadn't been able to read?
@@ -1007,6 +1116,7 @@ questions:
   - id: snoopy
     event: 1969-05-22-apollo-10
     review: 1
+    topic: culture
     level: easy
     kind: who
     q: Apollo 10's lunar module, the part built to fly down to the Moon, was named after a cartoon dog. Which one?
@@ -1016,6 +1126,7 @@ questions:
   - id: n1-explosion
     event: 1969-07-03-n1-explodes-on-pad
     review: 2
+    topic: moon
     level: medium
     kind: what
     q: Seventeen days before Apollo 11 landed, what happened to the giant rocket the Soviets were counting on to reach the Moon?
@@ -1025,6 +1136,7 @@ questions:
   - id: not-interested
     event: 1969-07-20-apollo-11-moon-landing
     review: 3
+    topic: moon
     level: hard
     kind: who
     q: Which president told the head of NASA in private, "I'm not that interested in space"?
@@ -1034,6 +1146,7 @@ questions:
   - id: turning-blue
     event: 1969-07-20-apollo-11-moon-landing
     review: 4
+    topic: moon
     level: easy
     kind: why
     q: When Apollo 11 landed, mission control told Neil Armstrong it had "a bunch of guys about to turn blue." Why?
@@ -1043,6 +1156,7 @@ questions:
   - id: apollo-12-lightning
     event: 1969-11-19-apollo-12
     review: 1
+    topic: moon
     level: medium
     kind: what
     q: Apollo 12 was struck twice by something on its way up. What?
@@ -1052,6 +1166,7 @@ questions:
   - id: apollo-12-pinups
     event: 1969-11-19-apollo-12
     review: 2
+    topic: moon
     level: medium
     kind: what
     q: What did Apollo 12's backup crew secretly paste into the checklists the astronauts wore on their wrists on the Moon?
@@ -1061,6 +1176,7 @@ questions:
   - id: apollo-12-neighbor
     event: 1969-11-19-apollo-12
     review: 3
+    topic: moon
     level: hard
     kind: what
     q: Apollo 12 landed within walking distance of something that had been waiting on the Moon for two and a half years. What was it?
@@ -1072,6 +1188,7 @@ questions:
     event: 1970-02-11-ohsumi
     also: [1965-11-26-asterix, 1970-04-24-dong-fang-hong-1, 1971-10-28-prospero-black-arrow]
     review: 4
+    topic: rockets
     level: hard
     kind: which-first
     q: Four countries launched their first satellites on their own rockets between 1965 and 1971. Which was first, Britain, China, France or Japan?
@@ -1081,6 +1198,7 @@ questions:
   - id: mattingly-measles
     event: 1970-04-13-apollo-13
     review: 1
+    topic: moon
     level: medium
     kind: what
     q: Astronaut Ken Mattingly was taken off Apollo 13 two days before launch. What illness had he been exposed to?
@@ -1091,6 +1209,7 @@ questions:
   - id: duct-tape
     event: 1970-04-13-apollo-13
     review: 2
+    topic: moon
     level: easy
     kind: what
     q: The crew of Apollo 13 fixed their air supply with plastic bags, cardboard and what else?
@@ -1100,6 +1219,7 @@ questions:
   - id: china-song
     event: 1970-04-24-dong-fang-hong-1
     review: 3
+    topic: culture
     level: medium
     kind: what
     q: In 1970 China's first satellite sent down something that was played on every radio in the country. What was it?
@@ -1110,6 +1230,7 @@ questions:
   - id: moon-auction
     event: 1970-09-20-luna-16-sample-return
     review: 4
+    topic: moon
     level: medium
     kind: what
     q: In 1993 three tiny grains of dirt sold at auction for $442,500. Where had they come from?
@@ -1119,6 +1240,7 @@ questions:
   - id: lunostop
     event: 1970-11-17-lunokhod-1
     review: 1
+    topic: moon
     level: medium
     kind: picture
     picture: commons:Lunokhod 1 moon rover (MMA 2011) (2).JPG
@@ -1130,6 +1252,7 @@ questions:
   - id: uhuru-freedom
     event: 1970-12-12-uhuru
     review: 2
+    topic: planets
     level: medium
     kind: what
     q: In 1970 a space telescope was launched from Kenya on the country's independence day and named Uhuru. What does that mean in Swahili?
@@ -1139,6 +1262,7 @@ questions:
   - id: moon-trees
     event: 1971-02-05-apollo-14
     review: 3
+    topic: moon
     level: medium
     kind: what
     q: There's a "Moon tree" at the White House and others planted across the country. What makes them Moon trees?
@@ -1148,6 +1272,7 @@ questions:
   - id: golf-shepard-age
     event: 1971-02-05-apollo-14
     review: 4
+    topic: moon
     level: hard
     kind: who
     q: Who is the oldest person ever to walk on the Moon?
@@ -1159,6 +1284,7 @@ questions:
     event: 1971-04-19-salyut-1
     also: [1971-07-30-apollo-15]
     review: 1
+    topic: moon
     level: hard
     kind: which-first
     q: "Which came first: a car on the Moon or a space station?"
@@ -1168,6 +1294,7 @@ questions:
   - id: fallen-astronaut
     event: 1971-07-30-apollo-15
     review: 2
+    topic: moon
     level: hard
     kind: why
     loss: true
@@ -1178,6 +1305,7 @@ questions:
   - id: black-arrow
     event: 1971-10-28-prospero-black-arrow
     review: 3
+    topic: rockets
     level: medium
     kind: what
     q: Britain built a rocket that could launch satellites, then did something no other country has done. What?
@@ -1188,6 +1316,7 @@ questions:
   - id: mars-dust
     event: 1971-11-14-mariner-9
     review: 4
+    topic: planets
     level: medium
     kind: why
     q: In 1971 Mariner 9 became the first spacecraft to orbit Mars, and its cameras could see almost nothing. Why?
@@ -1198,6 +1327,7 @@ questions:
     event: 1971-11-14-mariner-9
     also: [1975-10-22-venera-9]
     review: 1
+    topic: planets
     level: hard
     kind: which-first
     q: Which planet was first to have a spacecraft from Earth in orbit around it, Mars or Venus?
@@ -1207,6 +1337,7 @@ questions:
   - id: mars-skis
     event: 1971-12-02-mars-3
     review: 2
+    topic: planets
     level: hard
     kind: what
     q: In 1971 the Soviets sent a little rover to Mars, but it wasn't meant to roll. How was it supposed to get around?
@@ -1216,6 +1347,7 @@ questions:
   - id: plaque-filth
     event: 1972-03-02-pioneer-10-plaque
     review: 3
+    topic: planets
     level: medium
     kind: picture
     picture: commons:Pioneer10-plaque.jpg
@@ -1226,6 +1358,7 @@ questions:
   - id: moon-geologist
     event: 1972-12-14-apollo-17-last-moonwalk
     review: 4
+    topic: moon
     level: easy
     kind: what
     q: On the last Moon landing, NASA finally sent a professional scientist to walk around up there. What kind?
@@ -1237,6 +1370,7 @@ questions:
     event: 1972-12-14-apollo-17-last-moonwalk
     also: [1969-07-20-apollo-11-moon-landing]
     review: 1
+    topic: moon
     level: hard
     kind: true-false
     check: true
@@ -1247,6 +1381,7 @@ questions:
   - id: skylab-parasol
     event: 1973-05-25-skylab-2-rescue
     review: 2
+    topic: stations
     level: hard
     kind: picture
     picture: nasa:sl2-07-651
@@ -1259,6 +1394,7 @@ questions:
   - id: mariner-sail
     event: 1974-03-29-mariner-10-mercury
     review: 3
+    topic: planets
     level: hard
     kind: what
     q: In 1974 a spacecraft on its way to Mercury was running out of the gas it used for steering. What did its engineers use instead?
@@ -1268,6 +1404,7 @@ questions:
   - id: soyuz-cliff
     event: 1975-04-05-soyuz-18a-abort
     review: 4
+    topic: astronauts
     level: hard
     kind: what
     q: In 1975 a failed launch dropped two cosmonauts onto a snowy mountainside, and their capsule began rolling toward a cliff. What stopped it?
@@ -1277,6 +1414,7 @@ questions:
   - id: india-toilet
     event: 1975-04-19-aryabhata
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: The team building India's first satellite was so short of space that they turned a very small room into their data-receiving station. What had it been?
@@ -1286,6 +1424,7 @@ questions:
   - id: india-rupee
     event: 1975-04-19-aryabhata
     review: 2
+    topic: rockets
     level: easy
     kind: where
     q: For two decades, millions of Indians carried a picture of their country's first satellite in their pockets. What was it printed on?
@@ -1296,6 +1435,7 @@ questions:
   - id: docking-ring
     event: 1975-07-17-apollo-soyuz-handshake
     review: 3
+    topic: astronauts
     level: hard
     kind: why
     q: When an American and a Soviet spacecraft docked in 1975, engineers replaced the old plug-and-socket design with two matching rings. What reason did one NASA engineer like to joke about?
@@ -1305,6 +1445,7 @@ questions:
   - id: brand-russian
     event: 1975-07-17-apollo-soyuz-handshake
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: On his way to meet the Soviets in space in 1975, American astronaut Vance Brand called out "We're in orbit!" What was unusual about it?
@@ -1314,6 +1455,7 @@ questions:
   - id: first-surface-photo
     event: 1975-10-22-venera-9
     review: 1
+    topic: planets
     level: medium
     kind: where
     q: The first photo ever taken on the surface of another planet came from which planet?
@@ -1323,6 +1465,7 @@ questions:
   - id: viking-july-4
     event: 1976-07-20-viking-1
     review: 2
+    topic: planets
     level: easy
     kind: why
     q: NASA wanted Viking 1 to land on Mars on 4 July 1976. What was so special about that day?
@@ -1333,6 +1476,7 @@ questions:
   - id: viking-sky
     event: 1976-07-20-viking-1
     review: 3
+    topic: planets
     level: hard
     kind: true-false
     q: "True or false: in the first color picture NASA released from the surface of Mars, the sky was blue."
@@ -1342,6 +1486,7 @@ questions:
   - id: druyan-love
     event: 1977-08-20-voyager-golden-record
     review: 4
+    topic: planets
     level: hard
     kind: what
     q: The Golden Record, a message for aliens aboard the Voyager spacecraft, includes the brain waves of its creative director, Ann Druyan. What was she thinking about, in part, as they were recorded?
@@ -1351,6 +1496,7 @@ questions:
   - id: record-languages
     event: 1977-08-20-voyager-golden-record
     review: 1
+    topic: planets
     level: medium
     kind: closest
     q: The Voyager spacecraft carry a Golden Record, a message for any aliens who find it. In how many languages does it say hello? Closest guess wins.
@@ -1360,6 +1506,7 @@ questions:
   - id: space-trash
     event: 1978-01-22-progress-1
     review: 2
+    topic: stations
     level: easy
     kind: what
     q: Since 1978, cargo ships have brought supplies to space stations. What are they filled with when they leave to burn up in the atmosphere?
@@ -1369,6 +1516,7 @@ questions:
   - id: gps-airliner
     event: 1978-02-22-first-gps-satellite
     review: 3
+    topic: rockets
     level: hard
     kind: why
     loss: true
@@ -1380,6 +1528,7 @@ questions:
   - id: gps-labor-day
     event: 1978-02-22-first-gps-satellite
     review: 4
+    topic: rockets
     level: hard
     kind: where
     q: The plan for GPS was worked out over Labor Day weekend in 1973, in a famous building that was nearly empty. Which one?
@@ -1389,6 +1538,7 @@ questions:
   - id: kessler
     event: 1978-06-01-kessler-debris-warning
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: In 1978 a NASA scientist warned about something now called the Kessler syndrome. What is it?
@@ -1398,6 +1548,7 @@ questions:
   - id: io-volcano
     event: 1979-03-09-io-volcanoes
     review: 2
+    topic: planets
     level: medium
     kind: where
     q: In 1979 an engineer found the first active volcano anyone had ever seen beyond Earth. Which planet's moon was it on?
@@ -1408,6 +1559,7 @@ questions:
   - id: skylab-ticket
     event: 1979-07-11-skylab-falls
     review: 3
+    topic: stations
     level: easy
     kind: what
     q: In 1979 the space station Skylab fell on Australia, and a local ranger wrote NASA a $400 ticket. What was it for?
@@ -1417,6 +1569,7 @@ questions:
   - id: skylab-prize
     event: 1979-07-11-skylab-falls
     review: 4
+    topic: stations
     level: medium
     kind: why
     q: In 1979 a 17-year-old Australian flew to San Francisco with no passport, a shaving kit and a bag of burnt junk from his backyard. Why?
@@ -1427,6 +1580,7 @@ questions:
   - id: kalam
     event: 1980-07-18-rohini-slv3
     review: 1
+    topic: rockets
     level: hard
     kind: what
     q: The man who led the team behind the first Indian rocket to put a satellite in orbit, in 1980, went on to a very different job. What was it?
@@ -1436,6 +1590,7 @@ questions:
   - id: tamayo
     event: 1980-09-18-tamayo-mendez
     review: 2
+    topic: astronauts
     level: hard
     kind: where
     q: The first Black person in space flew in 1980. Which country was he from?
@@ -1445,6 +1600,7 @@ questions:
   - id: sagan-tip
     event: 1980-09-28-cosmos-premieres
     review: 3
+    topic: culture
     level: medium
     kind: what
     q: A porter at a Washington train station told astronomer Carl Sagan, "You gave me the universe." What had he just refused?
@@ -1455,6 +1611,7 @@ questions:
   - id: sagan-billions
     event: 1980-09-28-cosmos-premieres
     review: 4
+    topic: culture
     level: medium
     kind: quote
     q: Which famous catchphrase did astronomer Carl Sagan insist he had never said?
@@ -1464,6 +1621,7 @@ questions:
   - id: shuttle-first-crew
     event: 1981-04-12-sts-1
     review: 1
+    topic: astronauts
     level: hard
     kind: what
     q: Two astronauts flew the very first space shuttle in 1981. What made their launch riskier than any crew's trip to orbit since?
@@ -1474,6 +1632,7 @@ questions:
   - id: shuttle-date
     event: 1981-04-12-sts-1
     review: 2
+    topic: astronauts
     level: medium
     kind: what
     q: The first space shuttle was launched exactly 20 years after another famous flight. Whose?
@@ -1483,6 +1642,7 @@ questions:
   - id: lens-cap
     event: 1982-03-01-venera-13
     review: 3
+    topic: planets
     level: hard
     kind: what
     q: A Soviet lander on Venus reached down to test the ground. By one account, what did it test by mistake?
@@ -1493,6 +1653,7 @@ questions:
   - id: savitskaya-apron
     event: 1982-08-19-savitskaya-second-woman
     review: 4
+    topic: stations
     level: medium
     kind: what
     q: In 1982 the second woman in space floated into a Soviet space station. What did the men on board hand her?
@@ -1502,6 +1663,7 @@ questions:
   - id: conestoga-ranch
     event: 1982-09-09-conestoga-1
     review: 1
+    topic: rockets
     level: medium
     kind: where
     q: In 1982 the first privately paid-for rocket to reach space took off from what kind of place in Texas?
@@ -1511,6 +1673,7 @@ questions:
   - id: cospas-rescue
     event: 1982-09-10-cospas-sarsat-first-rescue
     review: 2
+    topic: rockets
     level: hard
     kind: what
     q: In 1982 three men crashed their plane in the mountains of Canada, and a Soviet satellite helped find them. What were they doing out there?
@@ -1521,6 +1684,7 @@ questions:
   - id: alcock-window
     event: 1983-01-25-iras
     review: 3
+    topic: planets
     level: hard
     kind: where
     q: In 1983 a new space telescope and a 70-year-old retired English schoolteacher spotted the same comet. Where was the teacher when he found it?
@@ -1531,6 +1695,7 @@ questions:
   - id: ride-tampons
     event: 1983-06-18-sally-ride
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: Before Sally Ride's one-week flight, NASA's engineers asked her if 100 was the right number. Of what?
@@ -1540,6 +1705,7 @@ questions:
   - id: ride-ticket
     event: 1983-06-18-sally-ride
     review: 1
+    topic: astronauts
     level: medium
     kind: what
     q: When Sally Ride reached orbit, she compared the launch to a ride at a theme park. Which park?
@@ -1549,6 +1715,7 @@ questions:
   - id: bluford-giggle
     event: 1983-08-30-guion-bluford
     review: 2
+    topic: astronauts
     level: medium
     kind: what
     q: After Guion Bluford's launch in 1983, the crew played back the tape and heard him doing something all the way to orbit. What?
@@ -1559,6 +1726,7 @@ questions:
   - id: cosmonaut-cigarette
     event: 1983-09-26-soyuz-t-10-1-pad-abort
     review: 3
+    topic: astronauts
     level: medium
     kind: what
     q: In 1983 two cosmonauts were blasted clear of their rocket moments before it exploded. What was the first thing they asked their rescuers for?
@@ -1568,6 +1736,7 @@ questions:
   - id: garriott-ham
     event: 1983-11-28-spacelab-1
     review: 4
+    topic: stations
     level: hard
     kind: what
     q: In 1983 astronaut Owen Garriott spent his free time in orbit chatting with strangers all over the world, including the king of Jordan. How?
@@ -1578,6 +1747,7 @@ questions:
   - id: mccandless-face
     event: 1984-02-07-mccandless-mmu
     review: 1
+    topic: astronauts
     level: hard
     kind: picture
     picture: wanted:mccandless-close
@@ -1588,6 +1758,7 @@ questions:
   - id: mccandless-leap
     event: 1984-02-07-mccandless-mmu
     review: 2
+    topic: astronauts
     level: medium
     kind: quote
     q: In 1984 Bruce McCandless stepped off the space shuttle with no tether and said, "It may have been one small step for Neil, but it's..." How did it end?
@@ -1597,6 +1768,7 @@ questions:
   - id: sharma-yoga
     event: 1984-04-03-rakesh-sharma
     review: 3
+    topic: stations
     level: easy
     kind: what
     q: In 1984 the Soviets on a space station kept fit on a cycling machine. What did the first Indian in space do?
@@ -1606,6 +1778,7 @@ questions:
   - id: savitskaya-weld
     event: 1984-07-25-savitskaya-spacewalk
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: The first woman to walk in space did a job up there that colleagues had said no woman needed to do. What was it?
@@ -1615,6 +1788,7 @@ questions:
   - id: for-sale
     event: 1984-11-14-satellite-salvage
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: In 1984 two spacewalkers caught two lost satellites and posed with a sign. What did it say?
@@ -1624,6 +1798,7 @@ questions:
   - id: salyut-frozen
     event: 1985-06-08-salyut-7-rescue
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: In 1985 two cosmonauts climbed into a space station that had lost all its power. What did they have to wear inside?
@@ -1634,6 +1809,7 @@ questions:
   - id: ice-mcdonalds
     event: 1985-09-11-ice-comet
     review: 3
+    topic: planets
     level: medium
     kind: where
     q: In 2014 a group of volunteers took over an old NASA spacecraft and ran it from a former fast-food restaurant. Which chain?
@@ -1643,6 +1819,7 @@ questions:
   - id: uranus-names
     event: 1986-01-24-voyager-2-uranus
     review: 4
+    topic: planets
     level: medium
     kind: who
     q: Uranus has moons named Puck, Juliet, Ophelia and Desdemona. Whose characters are they?
@@ -1652,6 +1829,7 @@ questions:
   - id: mcnair-sax
     event: 1986-01-28-challenger
     review: 1
+    topic: astronauts
     level: hard
     kind: what
     loss: true
@@ -1662,6 +1840,7 @@ questions:
   - id: mir-meaning
     event: 1986-02-20-mir
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: The name of the space station Mir means two things in Russian. Name one.
@@ -1671,6 +1850,7 @@ questions:
   - id: mir-guitar
     event: 1986-02-20-mir
     review: 3
+    topic: stations
     level: hard
     kind: what
     q: In 1986 two cosmonauts made the only trip ever between two space stations. They came back with 880 pounds of equipment and a musical instrument. Which one?
@@ -1680,6 +1860,7 @@ questions:
   - id: mir-fear
     event: 1986-02-20-mir
     review: 4
+    topic: stations
     level: medium
     kind: what
     q: Over tea and cookies on Mir in 1996, an American astronaut and two cosmonauts found out they'd all been afraid of the same thing as children. What was it?
@@ -1689,6 +1870,7 @@ questions:
   - id: giotto-why
     event: 1986-03-14-giotto-halley
     review: 1
+    topic: planets
     level: hard
     kind: why
     q: In 1986 Europe sent a probe to Halley's Comet and named it after Giotto, an Italian painter from the Middle Ages. Why him?
@@ -1698,6 +1880,7 @@ questions:
   - id: phobos-letter
     event: 1988-09-02-phobos-1-lost
     review: 2
+    topic: planets
     level: medium
     kind: what
     q: In 1988 the Soviets lost a probe on its way to Mars because of a typing mistake in a command. How big was the mistake?
@@ -1708,6 +1891,7 @@ questions:
   - id: israel-west
     event: 1988-09-19-ofeq-1
     review: 3
+    topic: rockets
     level: hard
     kind: why
     q: Most rockets launch toward the east to get a free push from the Earth's spin. Israel launches its satellites west. Why?
@@ -1718,6 +1902,7 @@ questions:
   - id: buran-crew
     event: 1988-11-15-buran
     review: 4
+    topic: rockets
     level: medium
     kind: what
     q: In 1988 the Soviet space shuttle circled the Earth twice and landed near-perfectly in gusty wind. What was missing?
@@ -1728,8 +1913,9 @@ questions:
   - id: voyager-only
     event: 1989-08-25-voyager-2-neptune
     review: 1
+    topic: planets
     level: medium
-    kind: closest
+    kind: what
     check: true
     q: How many spacecraft have ever visited Neptune?
     a: One
@@ -1739,6 +1925,7 @@ questions:
   - id: pale-blue-cameras
     event: 1990-02-14-pale-blue-dot
     review: 2
+    topic: planets
     level: hard
     kind: what
     q: In 1990 Voyager 1 turned around and photographed the Earth as a pale blue dot. What happened to its cameras 34 minutes later?
@@ -1748,6 +1935,7 @@ questions:
   - id: pale-blue-pixels
     event: 1990-02-14-pale-blue-dot
     review: 3
+    topic: planets
     level: hard
     kind: picture
     picture: nasa:PIA23645
@@ -1759,6 +1947,7 @@ questions:
   - id: hubble-mirror
     event: 1990-04-24-hubble-launch
     review: 4
+    topic: planets
     level: easy
     kind: what
     q: The Hubble Space Telescope's first pictures were blurry. What was wrong with it?
@@ -1768,6 +1957,7 @@ questions:
   - id: hubble-flop
     event: 1990-04-24-hubble-launch
     review: 1
+    topic: culture
     level: hard
     kind: where
     q: In 1991 a picture of the Hubble Space Telescope hung on a wall of famous flops in which comedy movie?
@@ -1777,6 +1967,7 @@ questions:
   - id: akiyama-smoke
     event: 1990-12-02-akiyama
     review: 2
+    topic: astronauts
     level: medium
     kind: what
     q: In 1990 a Japanese TV reporter became the first journalist in space. Asked what he was most looking forward to back on Earth, what did he say?
@@ -1787,6 +1978,7 @@ questions:
   - id: sharman-mars
     event: 1991-05-18-helen-sharman
     review: 3
+    topic: astronauts
     level: medium
     kind: where
     q: Britain's first astronaut worked as a chemist for a company that shares its name with a planet. Which company?
@@ -1796,6 +1988,7 @@ questions:
   - id: jemison-trek
     event: 1992-09-12-mae-jemison
     review: 4
+    topic: culture
     level: hard
     kind: quote
     q: Mae Jemison, the first African American woman in space, began each shift in orbit with a line from Star Trek. What was it?
@@ -1805,6 +1998,7 @@ questions:
   - id: capsule-rings
     event: 1992-11-16-europe-america-500
     review: 1
+    topic: rockets
     level: hard
     kind: what
     q: In 1992 Russia sent Americans a capsule full of gifts, which came down in the Pacific Ocean. A Russian couple in Seattle were waiting for something inside. What?
@@ -1814,6 +2008,7 @@ questions:
   - id: jupiter-hit
     event: 1994-07-16-shoemaker-levy-9
     review: 2
+    topic: planets
     level: medium
     kind: what
     q: In 1994 telescopes around the world watched something crash into Jupiter, piece after piece, for six days. What?
@@ -1824,6 +2019,7 @@ questions:
   - id: collins-guests
     event: 1995-02-03-sts63-collins-pilot
     review: 3
+    topic: astronauts
     level: hard
     kind: who
     q: When Eileen Collins became the first woman to pilot a space shuttle, in 1995, she invited a group of older women to watch. Who were they?
@@ -1834,6 +2030,7 @@ questions:
   - id: polyakov-days
     event: 1995-03-22-polyakov-437-days
     review: 4
+    topic: stations
     level: medium
     kind: closest
     check: true
@@ -1844,6 +2041,7 @@ questions:
   - id: queloz-panic
     event: 1995-10-06-51-pegasi-b
     review: 1
+    topic: planets
     level: medium
     kind: what
     q: In 1995 a graduate student found the first planet around another star like our Sun. What did he think had happened when he first saw the signal?
@@ -1854,6 +2052,7 @@ questions:
   - id: galileo-trucks
     event: 1995-12-07-galileo-jupiter
     review: 2
+    topic: planets
     level: hard
     kind: what
     q: The Galileo spacecraft's main antenna jammed on the way to Jupiter. What probably caused the damage before it ever left Earth?
@@ -1864,6 +2063,7 @@ questions:
   - id: deep-field-count
     event: 1996-01-15-hubble-deep-field
     review: 3
+    topic: planets
     level: medium
     kind: closest
     q: In the 1990s Hubble stared for days at a patch of empty-looking sky no bigger than a pinhead held at arm's length. About how many galaxies did it find? Closest guess wins.
@@ -1873,6 +2073,7 @@ questions:
   - id: x-prize-model
     event: 1996-05-18-x-prize
     review: 4
+    topic: dreamers
     level: medium
     kind: who
     q: The X Prize offered $10 million to the first private team to reach space twice in two weeks. It was modeled on a prize won in 1927 by which pilot?
@@ -1882,6 +2083,7 @@ questions:
   - id: antarctic-meteorite
     event: 1996-08-07-alh84001
     review: 1
+    topic: planets
     level: hard
     kind: where
     q: In 1996 scientists announced possible signs of life in a rock from Mars. No one had been to Mars, so where did they get the rock?
@@ -1892,6 +2094,7 @@ questions:
   - id: foale-thumb
     event: 1997-06-25-mir-collision
     review: 2
+    topic: stations
     level: hard
     kind: what
     q: In 1997 a crash left the space station Mir dark and tumbling. How did astronaut Michael Foale work out how fast it was spinning?
@@ -1901,6 +2104,7 @@ questions:
   - id: pathfinder-bounce
     event: 1997-07-04-mars-pathfinder
     review: 3
+    topic: planets
     level: easy
     kind: what
     q: In 1997 a NASA spacecraft hit Mars and bounced at least 15 times. That was the plan. What was it wrapped in?
@@ -1910,6 +2114,7 @@ questions:
   - id: glenn-age
     event: 1998-10-29-john-glenn-sts95
     review: 4
+    topic: astronauts
     level: medium
     kind: closest
     q: How old was John Glenn when he went back to space on the shuttle? Closest guess wins.
@@ -1919,6 +2124,7 @@ questions:
   - id: mir-2-label
     event: 1998-11-20-zarya
     review: 1
+    topic: stations
     level: hard
     kind: what
     q: A main part of the International Space Station sat for years in a Moscow factory with a different station's name on it. Which one?
@@ -1928,6 +2134,7 @@ questions:
   - id: iss-together
     event: 1998-12-04-unity-sts88
     review: 2
+    topic: stations
     level: medium
     kind: why
     q: In 1998 an American and a Russian were first into the new International Space Station. They floated through the hatch side by side. Why?
@@ -1937,6 +2144,7 @@ questions:
   - id: seti-screensaver
     event: 1999-05-17-seti-at-home
     review: 3
+    topic: culture
     level: medium
     kind: what
     q: Starting in 1999, more than 5 million people helped search for aliens by leaving something running on their computers. What was it?
@@ -1947,6 +2155,7 @@ questions:
   - id: shoemaker-moon
     event: 1999-07-31-shoemaker-ashes-moon
     review: 4
+    topic: moon
     level: medium
     kind: what
     q: Geologist Gene Shoemaker trained the Apollo astronauts but could never go to the Moon himself, for medical reasons. How did he get there in 1999?
@@ -1956,6 +2165,7 @@ questions:
   - id: srtm-venus
     event: 2000-02-11-srtm
     review: 1
+    topic: planets
     level: hard
     kind: what
     q: In early 2000 the United States had a better map of another planet than it had of Earth. Which planet?
@@ -1965,6 +2175,7 @@ questions:
   - id: bezos-park
     event: 2000-09-08-blue-origin-founded
     review: 2
+    topic: dreamers
     level: hard
     kind: what
     q: As he left high school in 1982, Jeff Bezos told his local paper that everyone should one day move off the Earth. What did he want to turn the planet into?
@@ -1974,6 +2185,7 @@ questions:
   - id: toilet-sign
     event: 2000-11-02-expedition-1
     review: 3
+    topic: stations
     level: medium
     kind: where
     q: When the first crew moved into the International Space Station, they found a sign reading "Sanitized for your safety and health." What was it hanging on?
@@ -1983,6 +2195,7 @@ questions:
   - id: alpha-name
     event: 2000-11-02-expedition-1
     review: 4
+    topic: stations
     level: hard
     kind: why
     q: In 2000 the first crew of the International Space Station asked to call it "Alpha." Why did Russian officials object?
@@ -1993,6 +2206,7 @@ questions:
   - id: eros-landing
     event: 2001-02-12-near-shoemaker-eros
     review: 1
+    topic: planets
     level: hard
     kind: what
     q: In 2001 a spacecraft landed on an asteroid for the first time. What was surprising about that?
@@ -2002,6 +2216,7 @@ questions:
   - id: free-taco
     event: 2001-03-23-mir-deorbited
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: In 2001 Taco Bell put a giant floating target in the ocean and promised every American a free taco if it got hit. By what?
@@ -2012,6 +2227,7 @@ questions:
   - id: tito-price
     event: 2001-04-28-dennis-tito
     review: 3
+    topic: astronauts
     level: medium
     kind: closest
     q: In 2001 Dennis Tito became the first person to buy his own trip to space. How much did he reportedly pay? Closest guess wins.
@@ -2021,6 +2237,7 @@ questions:
   - id: mars-greenhouse
     event: 2002-03-14-spacex-founded
     review: 4
+    topic: dreamers
     level: medium
     kind: what
     q: SpaceX began with Elon Musk's plan to land something small and living on Mars, to get people excited. What was it?
@@ -2031,6 +2248,7 @@ questions:
   - id: afronaut
     event: 2002-04-25-mark-shuttleworth
     review: 1
+    topic: astronauts
     level: medium
     kind: who
     q: Which world leader nicknamed the South African space tourist Mark Shuttleworth the "Afronaut"?
@@ -2040,6 +2258,7 @@ questions:
   - id: vacuum-duet
     event: 2002-11-23-john-herrington
     review: 2
+    topic: culture
     level: hard
     kind: what
     q: John Herrington, the first Native American in space, played "Amazing Grace" on a flute aboard the space station. What did his crewmate Don Pettit play along on?
@@ -2049,6 +2268,7 @@ questions:
   - id: ramon-diary
     event: 2003-02-01-columbia
     review: 3
+    topic: astronauts
     level: hard
     kind: what
     loss: true
@@ -2059,6 +2279,7 @@ questions:
   - id: un-flag
     event: 2003-10-15-yang-liwei
     review: 4
+    topic: astronauts
     level: hard
     kind: what
     q: China's first astronaut held up two small flags in orbit. One was China's. What was the other?
@@ -2068,6 +2289,7 @@ questions:
   - id: beagle-blur
     event: 2003-12-25-beagle-2
     review: 1
+    topic: culture
     level: hard
     kind: who
     q: Britain's Mars lander Beagle 2 was supposed to announce its arrival with a tune by which British band?
@@ -2077,6 +2299,7 @@ questions:
   - id: rover-names
     event: 2004-01-03-spirit-lands
     review: 2
+    topic: planets
     level: medium
     kind: who
     q: Who came up with the names of the Mars rovers Spirit and Opportunity?
@@ -2087,6 +2310,7 @@ questions:
   - id: opportunity-years
     event: 2004-01-24-opportunity-lands
     review: 3
+    topic: planets
     level: medium
     kind: closest
     q: The Mars rover Opportunity was built to last 90 days. How many years did it keep going? Closest guess wins.
@@ -2096,6 +2320,7 @@ questions:
   - id: mms-space
     event: 2004-10-04-spaceshipone
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: At the top of the first private spaceflight, in 2004, pilot Mike Melvill opened a bag he had picked up on a whim that morning. What floated out?
@@ -2105,6 +2330,7 @@ questions:
   - id: government-zero
     event: 2004-10-04-spaceshipone
     review: 1
+    topic: rockets
     level: medium
     kind: quote
     q: After the first private spaceflight, the pilot held up a sign from the crowd. "SpaceShipOne," it said, and then a score for the other team. What did it say?
@@ -2114,6 +2340,7 @@ questions:
   - id: titan-dessert
     event: 2005-01-14-huygens-titan
     review: 2
+    topic: planets
     level: hard
     kind: what
     q: When a probe landed on Saturn's moon Titan, a scientist compared the ground to a dessert, with a crust over something softer. Which dessert?
@@ -2123,6 +2350,7 @@ questions:
   - id: horoscope-lawsuit
     event: 2005-07-04-deep-impact
     review: 3
+    topic: planets
     level: medium
     kind: why
     q: In 2005 NASA crashed a probe into a comet on purpose. Why did a Russian astrologer sue for $300 million?
@@ -2132,6 +2360,7 @@ questions:
   - id: shuttle-flip
     event: 2005-07-26-return-to-flight
     review: 4
+    topic: stations
     level: medium
     kind: why
     q: In 2005, on the first shuttle flight after the Columbia disaster, Eileen Collins slowly flipped the shuttle over just below the space station. Why?
@@ -2142,6 +2371,7 @@ questions:
   - id: pluto-demoted
     event: 2006-01-19-new-horizons-pluto
     review: 1
+    topic: planets
     level: medium
     kind: what
     q: In January 2006 NASA launched a spacecraft to the last planet no one had visited. What happened to that planet in August?
@@ -2152,6 +2382,7 @@ questions:
   - id: mark-rocket
     event: 2006-06-rocket-lab-founded
     review: 2
+    topic: dreamers
     level: medium
     kind: what
     q: One of the first directors of the New Zealand company Rocket Lab had legally changed his last name. To what?
@@ -2161,6 +2392,7 @@ questions:
   - id: bigelow-missiles
     event: 2006-07-12-genesis-i
     review: 3
+    topic: rockets
     level: hard
     kind: what
     q: In 2006 an American millionaire launched a prototype space hotel from a silo in Russia, because American rockets cost too much. What had the rocket been built for?
@@ -2171,6 +2403,7 @@ questions:
   - id: asat-own
     event: 2007-01-11-china-asat-test
     review: 4
+    topic: rockets
     level: medium
     kind: what
     q: In 2007 China fired a missile and left thousands of pieces of junk in orbit. What was the target?
@@ -2180,6 +2413,7 @@ questions:
   - id: morgan-backup
     event: 2007-08-08-barbara-morgan
     review: 1
+    topic: astronauts
     level: medium
     kind: what
     loss: true
@@ -2190,6 +2424,7 @@ questions:
   - id: mecca-orbit
     event: 2007-10-10-muszaphar-shukor
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: In 2007 Malaysia gathered 150 scholars and scientists to settle a question for its first astronaut, a Muslim. What was hard about praying in orbit?
@@ -2200,6 +2435,7 @@ questions:
   - id: malaysia-jets
     event: 2007-10-10-muszaphar-shukor
     review: 3
+    topic: astronauts
     level: hard
     kind: what
     q: Malaysia's first astronaut got to fly because Russia threw in a seat when his country bought something. What had it bought?
@@ -2209,6 +2445,7 @@ questions:
   - id: phoenix-tweets
     event: 2008-06-19-phoenix-ice
     review: 4
+    topic: planets
     level: hard
     kind: why
     q: In 2008 a NASA lander on Mars tweeted as if it were a person, saying "I" instead of "the spacecraft." Why did its writer do that?
@@ -2219,6 +2456,7 @@ questions:
   - id: fire-alarm
     event: 2008-09-27-shenzhou-7-spacewalk
     review: 1
+    topic: astronauts
     level: hard
     kind: why
     q: During China's first spacewalk, a fire alarm went off in the part of the ship the astronaut had just left. Why couldn't it have been a real fire?
@@ -2228,8 +2466,9 @@ questions:
   - id: falcon-failures
     event: 2008-09-28-falcon-1-orbit
     review: 2
+    topic: rockets
     level: medium
-    kind: closest
+    kind: what
     q: How many rockets did SpaceX lose before one finally reached orbit?
     a: Three
     story: There was almost no money left. A fourth failure, Elon Musk said later, would have ended the company.
@@ -2237,6 +2476,7 @@ questions:
   - id: love-you-guys
     event: 2008-12-23-crs-contract
     review: 3
+    topic: dreamers
     level: medium
     kind: quote
     q: In December 2008 NASA phoned Elon Musk with a contract that saved SpaceX. What did he blurt out?
@@ -2246,6 +2486,7 @@ questions:
   - id: more-planets
     event: 2009-03-06-kepler
     review: 4
+    topic: planets
     level: medium
     kind: what
     check: true
@@ -2256,6 +2497,7 @@ questions:
   - id: hubble-handrail
     event: 2009-05-11-hubble-final-servicing
     review: 1
+    topic: planets
     level: medium
     kind: what
     q: In 2009 Mike Massimino stripped a screw while fixing the Hubble Space Telescope, and a handrail blocked the whole repair. After four hours, what did NASA tell him to do?
@@ -2266,6 +2508,7 @@ questions:
   - id: first-tweet
     event: 2009-05-11-hubble-final-servicing
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: In 2009 Mike Massimino became the first person to do something from space that millions now do every day on Earth. He had to email it down first. What was it?
@@ -2276,6 +2519,7 @@ questions:
   - id: yesterdays-coffee
     event: 2009-05-20-iss-recycled-water
     review: 3
+    topic: stations
     level: easy
     kind: what
     q: In 2009 a space station crew raised a toast with what one astronaut called "yesterday's coffee." What were they drinking?
@@ -2286,6 +2530,7 @@ questions:
   - id: moon-water
     event: 2009-09-24-water-on-the-moon
     review: 4
+    topic: moon
     level: medium
     kind: what
     q: In 2009 a NASA instrument riding on India's first Moon probe found something people had been looking for up there for 40 years. What?
@@ -2295,6 +2540,7 @@ questions:
   - id: last-shuttle-flag
     event: 2011-07-21-last-shuttle-flight
     review: 1
+    topic: stations
     level: medium
     kind: what
     q: In 2011 the last space shuttle crew left something on the space station for the next astronauts launched from American soil. What was it?
@@ -2304,6 +2550,7 @@ questions:
   - id: seven-minutes
     event: 2012-08-05-curiosity-lands
     review: 2
+    topic: planets
     level: medium
     kind: quote
     q: NASA's name for the Mars rover Curiosity's landing was "the seven minutes of..." what?
@@ -2313,6 +2560,7 @@ questions:
   - id: sky-crane
     event: 2012-08-05-curiosity-lands
     review: 3
+    topic: planets
     level: medium
     kind: what
     q: The Mars rover Curiosity weighed a ton, too heavy for airbags. How did it get down the last stretch to the ground?
@@ -2323,6 +2571,7 @@ questions:
   - id: earth-smiled
     event: 2013-07-19-day-the-earth-smiled
     review: 4
+    topic: planets
     level: medium
     kind: why
     q: On 19 July 2013 people all over the world were asked to go outside, look up and smile. Why?
@@ -2332,6 +2581,7 @@ questions:
   - id: yutu-voice
     event: 2013-12-14-change-3-yutu
     review: 1
+    topic: moon
     level: hard
     kind: what
     q: When China's Moon rover Jade Rabbit broke down, millions of people were heartbroken. What had made them care so much?
@@ -2342,6 +2592,7 @@ questions:
   - id: mars-first-try
     event: 2014-09-24-mangalyaan
     review: 2
+    topic: planets
     level: medium
     kind: who
     check: true
@@ -2352,6 +2603,7 @@ questions:
   - id: philae-bounce
     event: 2014-11-12-philae-comet-landing
     review: 3
+    topic: planets
     level: medium
     kind: what
     q: In 2014 a European robot touched down on a comet for the first time. What did it do next?
@@ -2361,6 +2613,7 @@ questions:
   - id: pluto-heart
     event: 2015-07-14-new-horizons-pluto
     review: 4
+    topic: planets
     level: easy
     kind: what
     q: In 2015 the first close-up pictures of Pluto showed a bright patch in a very familiar shape. What shape?
@@ -2370,6 +2623,7 @@ questions:
   - id: space-lettuce
     event: 2015-08-10-space-lettuce
     review: 1
+    topic: stations
     level: medium
     kind: what
     q: What was the first vegetable astronauts grew on the space station and ate?
@@ -2379,6 +2633,7 @@ questions:
   - id: used-rocket
     event: 2015-11-23-new-shepard-lands
     review: 2
+    topic: rockets
     level: hard
     kind: quote
     q: In 2015 Jeff Bezos said his space company now owned "the rarest of beasts." What was it?
@@ -2388,6 +2643,7 @@ questions:
   - id: rocket-fuel-cost
     event: 2015-12-21-falcon-9-lands
     review: 3
+    topic: rockets
     level: hard
     kind: closest
     q: In 2015 a Falcon 9 rocket cost about $60 million to build. About how much did it cost to fill it with fuel? Closest guess wins.
@@ -2397,6 +2653,7 @@ questions:
   - id: kelly-twin
     event: 2016-03-01-scott-kelly-year-in-space
     review: 4
+    topic: stations
     level: medium
     kind: why
     q: NASA wanted to know what nearly a year in space does to a body. What made Scott Kelly the perfect person to send?
@@ -2406,6 +2663,7 @@ questions:
   - id: beam-inflate
     event: 2016-04-16-beam
     review: 1
+    topic: stations
     level: medium
     kind: what
     q: In 2016 the space station got a new kind of room. How is it different from all the others?
@@ -2416,6 +2674,7 @@ questions:
   - id: still-testing
     event: 2017-05-25-electron-first-launch
     review: 2
+    topic: rockets
     level: medium
     kind: what
     q: The company Rocket Lab named its first rocket launch "It's a Test." What did it call the second?
@@ -2425,6 +2684,7 @@ questions:
   - id: cassini-why
     event: 2017-09-15-cassini-grand-finale
     review: 3
+    topic: planets
     level: hard
     kind: why
     q: In 2017 NASA steered its Cassini spacecraft into Saturn on purpose. What was it protecting?
@@ -2435,6 +2695,7 @@ questions:
   - id: musk-car
     event: 2018-02-06-falcon-heavy
     review: 4
+    topic: culture
     level: easy
     kind: picture
     picture: wanted:starman
@@ -2445,6 +2706,7 @@ questions:
   - id: dont-panic
     event: 2018-02-06-falcon-heavy
     review: 1
+    topic: culture
     level: medium
     kind: what
     q: When Elon Musk launched his car into space, what two words were on the dashboard screen?
@@ -2454,6 +2716,7 @@ questions:
   - id: tintin
     event: 2018-02-22-starlink
     review: 2
+    topic: culture
     level: hard
     kind: who
     q: The first two test satellites for Starlink, SpaceX's internet service from orbit, were nicknamed after a comic-book adventurer. Which one?
@@ -2463,6 +2726,7 @@ questions:
   - id: parker-alive
     event: 2018-08-12-parker-solar-probe
     review: 3
+    topic: planets
     level: hard
     kind: what
     q: NASA had named plenty of missions after scientists. What was different about Eugene Parker, whose name is on the probe that flies closest to the Sun?
@@ -2472,6 +2736,7 @@ questions:
   - id: far-side-why
     event: 2019-01-03-change-4-far-side
     review: 4
+    topic: moon
     level: medium
     kind: why
     q: Before China did it in 2019, no one had ever landed on the far side of the Moon. What makes it so difficult?
@@ -2482,6 +2747,7 @@ questions:
   - id: tardigrades
     event: 2019-04-11-beresheet
     review: 1
+    topic: animals
     level: medium
     kind: what
     q: When a privately built Israeli lander crashed on the Moon in 2019, thousands of tiny animals were secretly aboard. What were they?
@@ -2492,6 +2758,7 @@ questions:
   - id: ryugu-shot
     event: 2020-12-06-hayabusa2-returns
     review: 2
+    topic: planets
     level: medium
     kind: what
     q: Japan's Hayabusa2 spacecraft wanted a sample from below the surface of an asteroid. How did it get down there?
@@ -2501,6 +2768,7 @@ questions:
   - id: uae-kids
     event: 2021-02-09-hope-mars
     review: 3
+    topic: planets
     level: hard
     kind: where
     q: In 2014 a country with no space agency and no planetary scientists decided to go to Mars. It got there on the first try in 2021. Which country?
@@ -2510,6 +2778,7 @@ questions:
   - id: secret-parachute
     event: 2021-02-18-perseverance-lands
     review: 4
+    topic: planets
     level: medium
     kind: what
     q: In 2021 a rover came down on Mars under a parachute with a strange orange-and-white pattern. What was the pattern?
@@ -2520,6 +2789,7 @@ questions:
   - id: ingenuity-flights
     event: 2021-04-19-ingenuity-first-flight
     review: 1
+    topic: planets
     level: medium
     kind: closest
     q: NASA hoped its little Mars helicopter would make five flights. How many did it make? Closest guess wins.
@@ -2529,6 +2799,7 @@ questions:
   - id: bring-stars
     event: 2021-04-29-tiangong-tianhe
     review: 2
+    topic: stations
     level: medium
     kind: what
     q: In 2021 Wang Yaping left her five-year-old for six months on China's space station. What did she promise to bring back for her daughter's classmates?
@@ -2538,6 +2809,7 @@ questions:
   - id: zhurong-photo
     event: 2021-05-14-zhurong-mars
     review: 3
+    topic: planets
     level: medium
     kind: picture
     picture: wanted:zhurong-selfie
@@ -2548,6 +2820,7 @@ questions:
   - id: funk-wait
     event: 2021-07-20-wally-funk
     review: 4
+    topic: astronauts
     level: medium
     kind: closest
     q: Wally Funk passed the astronaut tests in the early 1960s, but NASA wouldn't take women. How old was she when she finally got to space? Closest guess wins.
@@ -2557,6 +2830,7 @@ questions:
   - id: too-heavy
     event: 2021-09-15-inspiration4
     review: 1
+    topic: astronauts
     level: medium
     kind: why
     q: A pilot won a seat on the first all-private trip to orbit, then gave it to his old college roommate. Why didn't he go himself?
@@ -2567,6 +2841,7 @@ questions:
   - id: isaacman-job
     event: 2021-09-15-inspiration4
     review: 2
+    topic: astronauts
     level: hard
     kind: what
     q: In 2021 Jared Isaacman bought a rocket launch and took three other people to orbit. What job did he start four years later?
@@ -2576,6 +2851,7 @@ questions:
   - id: shatner
     event: 2021-10-13-shatner
     review: 3
+    topic: culture
     level: easy
     kind: who
     q: In 2021 a TV starship captain went to space for real. Who was he?
@@ -2586,6 +2862,7 @@ questions:
   - id: webb-aim
     event: 2021-12-25-jwst-launch
     review: 4
+    topic: planets
     level: hard
     kind: what
     q: On Christmas Day 2021 a European rocket sent the James Webb telescope off with almost perfect aim. How did that help astronomers?
@@ -2596,6 +2873,7 @@ questions:
   - id: korea-inside
     event: 2022-06-21-nuri
     review: 1
+    topic: rockets
     level: medium
     kind: what
     q: In 2022 a broken sensor inside South Korea's rocket threatened to delay its launch by a month or two. How did they fix it so quickly?
@@ -2605,6 +2883,7 @@ questions:
   - id: webb-basement
     event: 2022-07-12-jwst-first-images
     review: 2
+    topic: planets
     level: hard
     kind: where
     q: The first person to see the James Webb telescope's famous first view of deep space was alone. Where was he?
@@ -2615,6 +2894,7 @@ questions:
   - id: dart-target
     event: 2022-09-26-dart
     review: 3
+    topic: planets
     level: easy
     kind: what
     q: In 2022 NASA crashed a spacecraft on purpose, to practice saving the world. What did it hit?
@@ -2624,6 +2904,7 @@ questions:
   - id: moonikin
     event: 2022-11-16-artemis-i
     review: 4
+    topic: moon
     level: medium
     kind: who
     q: In 2022 NASA's new Moon ship flew around the Moon with someone in the commander's seat. Who?
@@ -2634,6 +2915,7 @@ questions:
   - id: red-crew
     event: 2022-11-16-artemis-i
     review: 1
+    topic: moon
     level: hard
     kind: what
     q: Hours before NASA's new Moon rocket first flew, three people drove out to it while it was being filled with fuel. What did they have to do?
@@ -2644,6 +2926,7 @@ questions:
   - id: starship-cheer
     event: 2023-04-20-starship-first-flight
     review: 2
+    topic: rockets
     level: medium
     kind: why
     q: In 2023 SpaceX's giant Starship flew for the first time and exploded after four minutes. Why did the crowd at headquarters cheer?
@@ -2654,6 +2937,7 @@ questions:
   - id: osiris-screws
     event: 2023-09-24-osiris-rex-sample
     review: 3
+    topic: planets
     level: medium
     kind: what
     q: In 2023 NASA brought home a sample of an asteroid, then couldn't get all of it out of the container for months. What was the problem?
@@ -2664,6 +2948,7 @@ questions:
   - id: slim-head
     event: 2024-01-19-slim-moon
     review: 4
+    topic: moon
     level: medium
     kind: what
     q: In 2024 Japan made the most precise Moon landing ever tried, within a few yards of its target. What was wrong with it?
@@ -2674,6 +2959,7 @@ questions:
   - id: toy-rover
     event: 2024-01-19-slim-moon
     review: 1
+    topic: moon
     level: hard
     kind: who
     q: In 2024 a robot the size of a tennis ball split open and crawled across the Moon. What kind of company helped Japan's space agency build it?
@@ -2683,6 +2969,7 @@ questions:
   - id: dwight-sculptor
     event: 2024-05-19-ed-dwight
     review: 2
+    topic: astronauts
     level: hard
     kind: what
     q: In the early 1960s Ed Dwight was put forward to be America's first Black astronaut, but NASA didn't choose him. What did he become instead?
@@ -2693,6 +2980,7 @@ questions:
   - id: starliner-days
     event: 2024-06-05-starliner-crew-flight-test
     review: 3
+    topic: stations
     level: medium
     kind: closest
     q: In 2024 two astronauts flew to the space station for about a week. How many days did they end up staying? Closest guess wins.
@@ -2702,6 +2990,7 @@ questions:
   - id: rock-flag
     event: 2024-06-25-change-6-far-side-samples
     review: 4
+    topic: moon
     level: hard
     kind: what
     q: In 2024 China unfurled a flag on the far side of the Moon, woven from the same kind of stuff the Moon is made of. What was it?
@@ -2712,6 +3001,7 @@ questions:
   - id: space-violin
     event: 2024-09-12-polaris-dawn
     review: 1
+    topic: culture
     level: hard
     kind: what
     q: SpaceX engineer Sarah Gillis, the youngest person ever to walk in space, also gave a concert up there. What did she play?
@@ -2721,6 +3011,7 @@ questions:
   - id: chopsticks
     event: 2024-10-13-starship-booster-catch
     review: 2
+    topic: rockets
     level: easy
     kind: what
     q: In 2024 a giant SpaceX booster flew back to its launch pad, but it never touched the ground. How did it land?
@@ -2731,6 +3022,7 @@ questions:
   - id: clipper-poem
     event: 2024-10-14-europa-clipper
     review: 3
+    topic: culture
     level: medium
     kind: what
     q: The spacecraft on its way to Jupiter's moon Europa carries 2.6 million people's names, plus something in Ada Limón's handwriting. What?
@@ -2741,6 +3033,7 @@ questions:
   - id: fram2-poles
     event: 2025-04-01-fram2-polar-orbit
     review: 4
+    topic: astronauts
     level: hard
     kind: where
     q: In 2025 a private crew became the first people to orbit directly over two places on Earth. Which two?
@@ -2750,6 +3043,7 @@ questions:
   - id: starcloud-hello
     event: 2025-11-02-starcloud-1
     review: 1
+    topic: rockets
     level: medium
     kind: quote
     q: In 2025 an AI running on a satellite sent its first message home. It began "Greetings," and then what?
@@ -2759,6 +3053,7 @@ questions:
   - id: jacklyn
     event: 2025-11-13-new-glenn-landing
     review: 2
+    topic: rockets
     level: hard
     kind: who
     q: Jeff Bezos's rockets land at sea on a ship called Jacklyn. Who is it named after?
@@ -2768,6 +3063,7 @@ questions:
   - id: window-speck
     event: 2025-11-25-shenzhou-22-emergency-launch
     review: 3
+    topic: stations
     level: medium
     kind: what
     q: In 2025 three Chinese astronauts couldn't come home in their own ship. Something tinier than a pinhead had cracked its window. What was it?
@@ -2777,6 +3073,7 @@ questions:
   - id: benthaus
     event: 2025-12-20-michaela-benthaus
     review: 4
+    topic: astronauts
     level: medium
     kind: what
     q: In 2025 engineer Michaela Benthaus flew to space, leaving behind something no astronaut before her had needed on the ground. What was it?
@@ -2786,6 +3083,7 @@ questions:
   - id: eclipse-glasses
     event: 2026-04-01-artemis-ii
     review: 1
+    topic: moon
     level: medium
     kind: what
     q: In 2026 the Artemis II astronauts, flying around the Moon, used something you can buy for a couple of dollars and may have worn in your own backyard. What was it?
@@ -2795,6 +3093,7 @@ questions:
   - id: rocket-net
     event: 2026-07-10-long-march-10b-net-catch
     review: 2
+    topic: rockets
     level: easy
     kind: what
     q: In 2026 China brought a big rocket booster home for the first time. It didn't land on legs. How did a ship at sea catch it?
@@ -2804,6 +3103,7 @@ questions:
   - id: roman-mirror
     event: 2026-08-30-roman-telescope
     review: 3
+    topic: planets
     level: hard
     kind: where
     q: The main mirror of NASA's new Roman Space Telescope is a hand-me-down. Who had it first?
@@ -2814,6 +3114,7 @@ questions:
   - id: light-day
     event: 2026-11-18-voyager-1-light-day
     review: 4
+    topic: planets
     level: medium
     kind: closest
     check: true
@@ -2824,6 +3125,7 @@ questions:
   - id: hera-dinosaurs
     event: 2026-11-25-hera-dimorphos
     review: 1
+    topic: planets
     level: medium
     kind: why
     q: In 2026 Europe showed off its first close-ups of an asteroid in a hall full of dinosaur skeletons. Why there?
@@ -2833,6 +3135,7 @@ questions:
   - id: baby-come-back
     event: 2026-12-22-starship-double-catch
     review: 2
+    topic: culture
     level: hard
     kind: what
     q: In late 2026 a SpaceX Starship came down from orbit and was caught by its launch tower. The webcast played a fitting old pop song. Which one?
@@ -2842,6 +3145,7 @@ questions:
   - id: haven-wood
     event: future-haven-1
     review: 3
+    topic: stations
     level: hard
     kind: what
     q: The private space station Haven-1 is lined with a material you'd expect in a house, not a spacecraft. What is it?
@@ -2852,6 +3156,7 @@ questions:
   - id: artemis-twin
     event: future-artemis-iv
     review: 4
+    topic: moon
     level: medium
     kind: why
     q: NASA's first Moon program was called Apollo. Why is the new one called Artemis?
@@ -2862,6 +3167,7 @@ questions:
   - id: apophis-show
     event: future-apophis-flyby
     review: 1
+    topic: culture
     level: hard
     kind: what
     q: In 2029 an asteroid called Apophis will skim past the Earth. It's named for an Egyptian god who was also the villain in a TV show its discoverers knew. Which show?
@@ -2871,6 +3177,7 @@ questions:
   - id: taters
     event: future-psyche-arrives
     review: 2
+    topic: animals
     level: medium
     kind: what
     q: NASA tested sending data by laser by beaming a video to Earth from 19 million miles away. What was in it?
@@ -2881,6 +3188,7 @@ questions:
   - id: mars-reactor-nights
     event: future-moon-reactor
     review: 3
+    topic: moon
     level: hard
     kind: why
     q: NASA wants to put a nuclear reactor on the Moon. Why won't solar panels and batteries do?
@@ -2890,6 +3198,7 @@ questions:
   - id: station-end
     event: future-iss-deorbit
     review: 4
+    topic: stations
     level: easy
     kind: where
     q: When the International Space Station finally comes down, where does NASA plan to put it?
@@ -2900,6 +3209,7 @@ questions:
   - id: idefix
     event: future-mmx-phobos-samples
     review: 1
+    topic: culture
     level: hard
     kind: who
     q: Japan's probe to a moon of Mars is carrying a little rover called Idefix. Whose dog is it named after?
@@ -2910,6 +3220,7 @@ questions:
   - id: next-helicopter
     event: future-dragonfly-titan
     review: 2
+    topic: planets
     level: medium
     kind: where
     q: NASA's first helicopter on another world flew on Mars. Its next one is bound for a moon of Saturn. Which one?
@@ -2919,6 +3230,7 @@ questions:
   - id: odint
     event: future-asteroid-mining
     review: 3
+    topic: planets
     level: hard
     kind: what
     q: In 2025 a company called AstroForge lost its first asteroid probe, Odin. It published an honest report with a one-word joke for a title. What was it?
@@ -2928,6 +3240,7 @@ questions:
   - id: fish-first
     event: future-first-child-born-off-earth
     review: 4
+    topic: animals
     level: hard
     kind: what
     q: In 1994 four animals flew on the space shuttle and became the first creatures with backbones to mate in space. What kind of animal?
@@ -2937,6 +3250,7 @@ questions:
   - id: goddard-envelope
     event: future-generation-ship
     review: 1
+    topic: dreamers
     level: hard
     kind: who
     q: In 1918 rocket pioneer Robert Goddard wrote a plan for how humanity could escape a dying Sun, and sealed it in an envelope. He wrote that it should be read only by what kind of person?
@@ -2946,6 +3260,7 @@ questions:
   - id: starshot-years
     event: future-interstellar-probe
     review: 2
+    topic: dreamers
     level: medium
     kind: closest
     q: A plan called Starshot would use lasers to push tiny spacecraft, each just a computer chip, to a fifth of the speed of light. How many years would they take to reach the nearest star system? Closest guess wins.
@@ -2955,6 +3270,7 @@ questions:
   - id: move-earth
     event: future-life-outlives-the-sun
     review: 3
+    topic: dreamers
     level: hard
     kind: what
     q: In about a billion years the Sun will make the Earth too hot for life. In 2001 three astronomers worked out how to move the planet farther away. What would they steer past it, again and again?
@@ -2965,6 +3281,7 @@ questions:
   - id: moon-crash-ice
     event: future-lunar-ice-fuel
     review: 4
+    topic: moon
     level: medium
     kind: why
     q: In 2009 NASA crashed an old rocket stage into the Moon on purpose. What was it hoping to find in the cloud it kicked up?
@@ -2975,6 +3292,7 @@ questions:
   - id: where-is-everybody
     event: future-settling-the-galaxy
     review: 1
+    topic: dreamers
     level: hard
     kind: quote
     q: Over lunch around 1950, a famous physicist suddenly asked, "Where is everybody?" Who was he?
@@ -2984,6 +3302,7 @@ questions:
   - id: elevator-eiffel
     event: future-space-elevator
     review: 2
+    topic: dreamers
     level: medium
     kind: what
     q: In 1895 the Russian rocket pioneer Konstantin Tsiolkovsky thought about a famous new landmark and imagined a tower tall enough to reach orbit. Which landmark?
@@ -2993,6 +3312,7 @@ questions:
   - id: elevator-clarke
     event: future-space-elevator
     review: 3
+    topic: dreamers
     level: hard
     kind: who
     q: Which science fiction writer made the space elevator famous in a 1979 novel?
@@ -3002,6 +3322,7 @@ questions:
   - id: skylab-laps
     event: future-spin-gravity
     review: 4
+    topic: stations
     level: medium
     kind: what
     q: In 1973 the first crew to live on Skylab won a bet with friends in Houston by finding a way to do an ordinary exercise in weightlessness. Which one?
@@ -3012,6 +3333,7 @@ questions:
   - id: sagan-venus
     event: future-terraforming-mars
     review: 1
+    topic: dreamers
     level: hard
     kind: where
     q: In 1961 Carl Sagan came up with a plan to turn another planet into a place we could live. It wasn't Mars. Which one was it?

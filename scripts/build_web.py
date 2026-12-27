@@ -65,6 +65,7 @@ import find_pictures  # the pictures still to find, for edit mode, and the page 
 import book_maker  # the book page and "Make your own book" (Kalin, 2026-12-26)
 import slideshow  # the full screen slideshow (Kalin, 2026-12-26)
 import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (Kalin, 2026-12-22)
+import trivia  # the trivia page: questions to play, read and print (Kalin, 2026-12-27)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
@@ -180,6 +181,8 @@ class Site:
         problems += calendar_feed.check(calendar_feed.load(), outputs)
         # The card game's deck and rules (data/card-game/): every card needs a web page to link to.
         problems += card_game.check(card_game.load(), events, {ev["id"] for ev in events if included(ev, "web", outputs)})
+        # The trivia questions (data/trivia/).
+        problems += trivia.check(trivia.load(), events)
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -450,6 +453,7 @@ class Site:
             "downloads_url": self.link(depth, "downloads/"),
             "book_url": self.link(depth, "book/"),
             "slideshow_url": self.link(depth, "slideshow/"),
+            "trivia_url": self.link(depth, "trivia/"),
             "contribute_url": self.link(depth, "contribute/"),
             # appended to links to folder pages written by hand in templates (--explicit-index)
             "ix": "index.html" if self.args.explicit_index else "",
@@ -567,11 +571,13 @@ class Site:
         book_pages = book_maker.build(self, views1)
         # The slideshow, which plays the events the book page just wrote (scripts/slideshow.py).
         show_pages = slideshow.build(self)
+        # Trivia: every marked question, to play, read or print (data/trivia/, scripts/trivia.py).
+        trivia_pages = trivia.build(self)
         # The card game: the deck to print and four games' rules (data/card-game/, scripts/card_game.py).
         card_pages = card_game.build(self, views1, views2)
 
         self.write_sitemap(views0, thread_list,
-                           list(teacher_pages) + now_pages + week_pages + calendar_pages + part_pages + book_pages + show_pages + card_pages)
+                           list(teacher_pages) + now_pages + week_pages + calendar_pages + part_pages + book_pages + show_pages + trivia_pages + card_pages)
         # Pictures still to find, for edit mode, and the page that lists them all (not in the sitemap).
         self.report["to_find"] = find_pictures.build(self, views0)
         # Edit mode's "what changed" list: the data's changes since the edit round began

@@ -1,0 +1,138 @@
+/* Trivia (Kalin, 2026-12-27; scripts/trivia.py, trivia.js): the filters, then one of three views
+   (Play, See them all, Trivia night), then the sheets that only print. */
+
+.trivia .teach-sec { padding-top: 34px; padding-bottom: 72px; }
+.trivia [hidden] { display: none !important; }
+
+/* ---------------------------------------------------------------- what to do, and with which questions */
+
+.tv-tabs { display: flex; gap: 8px; margin-bottom: 26px; border-bottom: 2px solid var(--rule); }
+.tv-tabs button { margin: 0 0 -2px; padding: 10px 14px 12px; border: 0; border-bottom: 4px solid transparent; background: none; color: var(--muted); font: 600 20px/1.2 var(--sans); cursor: pointer; }
+.tv-tabs button:hover { color: var(--ink); }
+.tv-tabs button[aria-pressed=true] { color: var(--ink); border-bottom-color: var(--flame); }
+.tv-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.tv-topics button { min-height: 40px; padding: 8px 14px; border: 1px solid var(--rule); border-radius: 20px; background: var(--panel); color: var(--ink); font: 500 16px/1.2 var(--sans); cursor: pointer; }
+.tv-topics button:hover { border-color: var(--flame); }
+.tv-topics button span { color: var(--muted); font-weight: 400; }
+.tv-topics button[aria-pressed=true] { background: var(--limb); border-color: var(--limb); color: #fff; }
+.tv-topics button[aria-pressed=true] span { color: rgba(255,255,255,.8); }
+.tv-topics button:disabled { opacity: .45; cursor: default; border-color: var(--rule); }
+.tv-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 16px; max-width: 860px; }
+.trivia .builder select { background: var(--panel); min-height: 42px; }
+
+/* ---------------------------------------------------------------- one question at a time */
+
+.tv-play { max-width: 860px; }
+/* under the question in Play, so the question comes first, above all on a phone (trivia.js moves them) */
+.tv-play + .tv-filters { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.tv-card { background: var(--panel); border-top: 5px solid var(--limb); border-radius: 4px; padding: clamp(22px, 4vw, 44px); min-height: 300px; display: flex; flex-direction: column; }
+.tv-card:focus { outline: none; }
+.tv-card .tq-m { margin: 0 0 12px; }
+.tv-card .tq-q { font-size: clamp(24px, 3.3vw, 34px); line-height: 1.22; margin: 0; }
+.tv-card .tq-pic { --tall: 380px; margin-bottom: 18px; }
+.tv-card .tq-a { font-size: clamp(27px, 3.6vw, 38px); }
+.tv-card .tq-s { font-size: 19px; }
+.tv-card .tq-ans { margin-top: 24px; padding: 22px 0 0; border-top: 1px solid var(--rule); }
+.tv-card .actions { margin-top: auto; padding-top: 26px; }
+.tv-card .btn { min-height: 48px; font-size: 18px; padding-inline: 22px; }
+.tv-end h2 { font-size: clamp(34px, 5vw, 54px); margin: 0 0 10px; }
+.tv-score { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-top: 12px; font: 500 16px/1.5 var(--sans); color: var(--muted); }
+.tv-link { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; text-underline-offset: .18em; cursor: pointer; }
+.tv-keys { margin-top: 6px; }
+@media (hover: none) { .tv-keys { display: none; } }
+
+/* ---------------------------------------------------------------- the list */
+
+.tv-listbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 16px; }
+.tv-listbar span { margin-right: auto; font: 600 19px/1.3 var(--sans); }
+.tv-list { max-width: 860px; }
+.tq { background: var(--panel); border-radius: 4px; margin-bottom: 10px; }
+.tq summary { display: block; padding: 16px 20px; cursor: pointer; list-style: none; }
+.tq summary::-webkit-details-marker { display: none; }
+.tq summary:hover .tq-q { text-decoration: underline; text-decoration-color: var(--flame); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.tq[open] summary { padding-bottom: 6px; }
+/* --r is the picture's width over its height; --tall is the most height it may take */
+.tq-pic { --tall: 300px; position: relative; display: block; overflow: hidden; aspect-ratio: var(--r); width: min(100%, var(--tall) * var(--r)); margin: 0 0 12px; border-radius: 3px; background: #000; }
+.tq-pic img { width: 100%; }
+.tq-q { display: block; font: 500 20px/1.32 var(--sans); text-wrap: pretty; }
+.tq-m { display: block; margin-top: 6px; font: 400 15px/1.4 var(--sans); color: var(--muted); }
+.tq-ans { padding: 6px 20px 18px; }
+.tq-ans p { margin: 0; }
+.tq-a { font: 600 23px/1.2 var(--sans); color: var(--blue); text-wrap: balance; }
+.tq-ans .tq-ok { margin-top: 4px; font: 400 16px/1.4 var(--sans); color: var(--muted); }
+.tq-ans .tq-s { margin-top: 10px; max-width: 62ch; }
+.tq-ans .tq-e { margin-top: 10px; font: 400 15px/1.45 var(--sans); }
+.tq-c { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
+.tq-add { margin-top: 14px; padding: 9px 13px; font-size: 15px; }
+.tq-add[aria-pressed=true] { background: var(--limb); border-color: var(--limb); color: #fff; }
+
+/* ---------------------------------------------------------------- the trivia night */
+
+.tv-night { display: grid; gap: 34px; margin-top: 18px; }
+@media (min-width: 960px) { .tv-night { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 52px; align-items: start; } }
+.tv-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.tv-out { padding-top: 4px; border-top: 1px solid var(--rule); margin-top: 22px; }
+.tv-out h3 { margin: 18px 0 10px; }
+.tv-out .actions { margin: 0; }
+.tv-sheet .status { margin: 0 0 12px; }
+.tv-sheet .status:empty { display: none; }
+.tv-round { background: var(--panel); border-radius: 4px; padding: 20px 24px 12px; margin-bottom: 18px; }
+.tv-round input { width: 100%; padding: 2px 0; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--ink); font: 600 25px/1.25 var(--sans); }
+.tv-round input:hover, .tv-round input:focus { border-bottom-color: var(--rule); }
+.tv-round ol { margin: 10px 0 0; padding: 0; list-style: none; counter-reset: q; }
+.tv-round li { counter-increment: q; position: relative; padding: 12px 0 12px 34px; border-top: 1px solid var(--rule); }
+.tv-round li::before { content: counter(q); position: absolute; left: 0; top: 12px; font: 600 18px/1.35 var(--sans); color: var(--blue); }
+.tv-round li p { margin: 0; }
+.tv-round .q { font: 500 18px/1.35 var(--sans); }
+.tv-round .a { margin-top: 3px; font: 400 16px/1.4 var(--sans); color: var(--muted); }
+.tv-round .a b { font-weight: 600; color: var(--blue); }
+.tv-round .do { display: flex; gap: 16px; margin-top: 4px; font: 400 15px/1.4 var(--sans); }
+.tv-round .do button { min-height: 28px; }
+
+/* ---------------------------------------------------------------- the sheets, on paper only */
+
+.tv-print { display: none; }
+@media print {
+  .trivia.printing main > :not(.tv-print) { display: none !important; }
+  .trivia.printing .tv-print { display: block; color: #000; font: 11.5pt/1.4 var(--serif); }
+  .trivia:not(.printing) .js-only { display: none !important; }
+  .tv-print h1 { font: 600 24pt/1.1 var(--sans); margin: 0 0 3pt; }
+  .tv-print .sub { font: 10pt/1.4 var(--sans); color: #444; margin: 0 0 14pt; }
+  .tv-print h2 { font: 600 17pt/1.2 var(--sans); margin: 0 0 7pt; break-after: avoid; }
+  .tv-print section { margin-bottom: 20pt; }
+  .tv-print.rounds section + section { break-before: page; }
+  .tv-print.rounds section + section.tie { break-before: auto; break-inside: avoid; }
+  /* the host's sheet: a round of eight, stories and all, on one page */
+  .tv-print.host.rounds { font-size: 10pt; line-height: 1.32; }
+  .tv-print.host.rounds h1 { font-size: 19pt; }
+  .tv-print.host.rounds .sub { margin-bottom: 9pt; }
+  .tv-print.host.rounds h2 { font-size: 15pt; margin-bottom: 5pt; }
+  .tv-print.host.rounds section { margin-bottom: 8pt; }
+  .tv-print.host.rounds li { padding-bottom: 6.5pt; }
+  .tv-print.host.rounds .q, .tv-print.host.rounds .a { font-size: 11pt; line-height: 1.28; margin-top: 0; }
+  .tv-print.host.rounds .ok { font-size: 9.5pt; line-height: 1.28; }
+  .tv-print.host.rounds .s { margin-top: 0; }
+  .tv-print.rounds section.pics ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22pt; }
+  .tv-print.rounds section.pics .tq-pic { --tall: 1.55in; }
+  .tv-print.host.rounds section.pics .tq-pic { --tall: 1.05in; }
+  .tv-print ol { list-style: none; margin: 0; padding: 0; counter-reset: p; }
+  .tv-print li { counter-increment: p; position: relative; padding: 0 0 10pt 25pt; break-inside: avoid; }
+  .tv-print li::before { content: counter(p) "."; position: absolute; left: 0; font: 600 12pt/1.35 var(--sans); }
+  .tv-print li p { margin: 0; }
+  .tv-print .q { font: 500 12.5pt/1.35 var(--sans); }
+  .tv-print .a { font: 600 12.5pt/1.35 var(--sans); margin-top: 2pt; }
+  .tv-print .ok { font: 400 10.5pt/1.35 var(--sans); color: #444; }
+  .tv-print .s { margin-top: 1pt; }
+  .tv-print .c { font: 8.5pt/1.3 var(--sans); color: #555; }
+  .tv-print .tq-pic { --tall: 2.1in; margin-bottom: 5pt; background: none; }
+  .tv-print.questions li { padding-bottom: 14pt; }
+  /* a half page per round, so each can be handed in on its own */
+  .tv-print.blank section { break-before: auto; break-inside: avoid; margin: 0 0 16pt; padding-bottom: 16pt; border-bottom: 1.5pt dashed #999; }
+  .tv-print.blank section + section { break-before: auto; }
+  .tv-print.blank .team { display: flex; gap: 18pt; font: 500 12pt/1.4 var(--sans); margin: 0 0 12pt; }
+  .tv-print.blank .team span { flex: 1; border-bottom: 1pt solid #000; }
+  .tv-print.blank .team span + span { flex: 0 0 1.3in; }
+  .tv-print.blank ol { columns: 2; column-gap: 26pt; }
+  .tv-print.blank li { height: 30pt; padding: 0 0 0 25pt; }
+  .tv-print.blank li::after { content: ""; position: absolute; left: 25pt; right: 0; bottom: 6pt; border-bottom: 1pt solid #888; }
+}

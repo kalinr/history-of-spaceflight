@@ -974,3 +974,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Trivia, a clarity pass
 
 > can you audit the 319 trivia questions for clarity and readability in the questions, answers and the extra subtext under the answers? make sure they all make sense to a layman. Go ahead and update them to improve anything you find.
+
+## 2026-12-27: The trivia page
+
+> here's a few notes though I have a lot more to go through. but lets also start filling out the trivia page and add it to the 'stuff'. what all should go in a trivia page? how should they be presented? I assume we want category selectors and stuff, an ability to print to a PDF or text file, and a way to play through them one by one? what do other trivia sites do?

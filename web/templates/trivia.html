@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{#- Trivia (Kalin, 2026-12-27; scripts/trivia.py). Every question is in the list at the bottom as plain
+    HTML, which works without JavaScript. trivia.js reads the questions from there and runs the other
+    two views, Play and Trivia night; the filters at the top hold for all three. -#}
+{% block title %}Space trivia questions and answers | {{ site.title }}{% endblock %}
+{% block description %}{{ questions | length }} space trivia questions with the story behind every answer. Play them one at a time, or make rounds for a trivia night and print the sheets.{% endblock %}
+{% block og_title %}Space trivia: {{ questions | length }} questions and the stories behind them{% endblock %}
+{% block body_class %}teach part trivia{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('trivia.css') }}">{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Trivia</h1>
+    <p class="lede">Every answer has a story. Play through them, or print a set for a trivia night.</p>
+  </div>
+</header>
+<section class="wrap teach-sec tv" id="trivia" aria-label="Trivia">
+  <div class="js-only" hidden>
+    <div class="tv-tabs" role="group" aria-label="What to do">
+      <button type="button" data-view="play" aria-pressed="true">Play</button>
+      <button type="button" data-view="list" aria-pressed="false">See them all</button>
+      <button type="button" data-view="night" aria-pressed="false">Trivia night</button>
+    </div>
+    <form class="builder tv-filters" id="filters" autocomplete="off">
+      <div class="tv-topics" role="group" aria-label="Topic">
+        <button type="button" data-topic="" aria-pressed="true">Everything <span></span></button>
+        {% for id, name in topics %}<button type="button" data-topic="{{ id }}" aria-pressed="false">{{ name }} <span></span></button>
+        {% endfor %}
+      </div>
+      <div class="tv-selects">
+        {% for id, label, options in filters %}
+        <label>{{ label }}
+          <select name="{{ id }}">{% for v, t in options %}<option value="{{ v }}">{{ t }}</option>{% endfor %}</select>
+        </label>
+        {% endfor %}
+      </div>
+    </form>
+
+    <div id="play" class="tv-play">
+      <div class="tv-card" id="card" tabindex="-1"></div>
+      <div class="tv-score"><span id="score" role="status"></span><button type="button" class="tv-link" id="again" hidden>Start over</button></div>
+      <p class="tip tv-keys">Keys: Space shows the answer. Then Y if you got it, N if you missed it.</p>
+    </div>
+
+    <div id="night" class="tv-night" hidden>
+      <form class="builder" id="maker" autocomplete="off">
+        <div class="tv-pair">
+          <label>Rounds
+            <select name="rounds">{% for n in range(1, 9) %}<option{% if n == 4 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select>
+          </label>
+          <label>Questions in each
+            <select name="each">{% for n in [5, 6, 8, 10] %}<option{% if n == 8 %} selected{% endif %}>{{ n }}</option>{% endfor %}</select>
+          </label>
+        </div>
+        <label>Each round is
+          <select name="style"><option value="mix">A mix of topics</option><option value="topic">One topic</option></select>
+        </label>
+        <label class="check" id="pics-row"><input type="checkbox" name="pics"> Make one a picture round</label>
+        <label class="check"><input type="checkbox" name="tie" checked> Add a tiebreaker</label>
+        <p class="actions"><button type="submit" class="btn primary">Make new rounds</button></p>
+        <p class="tip">Rounds start easy and get harder. They use the topic and filters above. To choose a question yourself, open it under “See them all” and add it.</p>
+        <div class="tv-out">
+          <h3>Print or save as a PDF</h3>
+          <p class="actions">
+            <button type="button" class="btn" data-print="host">Host’s sheet, with answers</button>
+            <button type="button" class="btn" data-print="questions">Questions only</button>
+            <button type="button" class="btn" data-print="blank">Blank answer sheets for teams</button>
+          </p>
+          <h3>Keep it</h3>
+          <p class="actions">
+            <button type="button" class="btn" id="night-text">Text file</button>
+            <button type="button" class="btn" id="night-link">Copy a link to these rounds</button>
+          </p>
+        </div>
+      </form>
+      <div class="tv-sheet">
+        <p class="status" id="night-status" role="status"></p>
+        <div id="rounds"></div>
+      </div>
+    </div>
+
+    <div class="tv-listbar" id="listbar" hidden>
+      <span id="list-count" role="status"></span>
+      <button type="button" class="btn" id="show-all" aria-pressed="false">Show all answers</button>
+      <button type="button" class="btn" data-list="host">Print with answers</button>
+      <button type="button" class="btn" data-list="questions">Print without</button>
+      <button type="button" class="btn" id="list-text">Text file</button>
+    </div>
+  </div>
+
+  <div class="tv-list" id="list">
+    {% for x in questions %}
+    <details class="tq" id="q-{{ x.id }}" data-id="{{ x.id }}" data-topic="{{ x.topic }}" data-level="{{ x.level }}" data-era="{{ x.era }}" data-place="{{ x.places | join(' ') }}" data-kind="{{ x.kind }}"{% if x.loss %} data-loss{% endif %}>
+      <summary>
+        {% if x.pic %}<span class="tq-pic" style="--r:{{ x.pic.ratio }}"><img src="{{ x.pic.src }}" alt="The picture this question is about" loading="lazy"{% if x.pic.style %} style="{{ x.pic.style }}"{% endif %}></span>{% endif %}
+        <span class="tq-q">{{ x.q | sq }}</span>
+        <span class="tq-m">{{ x.level_name }} · {{ x.topic_name }} · {{ x.era_name }}</span>
+      </summary>
+      <div class="tq-ans">
+        <p class="tq-a">{{ x.a | sq }}</p>
+        {% if x.accept %}<p class="tq-ok">{{ x.accept | sq }}</p>{% endif %}
+        <p class="tq-s">{{ x.story | sq }}</p>
+        <p class="tq-e">{% if x.url %}<a href="{{ x.url }}">{{ x.title | sq }}</a>{% endif %}{% if x.pic %} <span class="tq-c">Picture: {{ x.pic.credit | sq }}, {{ x.pic.license }}</span>{% endif %}</p>
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+<div id="print" class="tv-print" aria-hidden="true"></div>
+<script type="application/json" id="trivia-config">{{ config | tojson }}</script>
+{% endblock %}
