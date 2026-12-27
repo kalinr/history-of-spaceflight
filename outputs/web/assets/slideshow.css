@@ -29,6 +29,8 @@
 .sh.is-full.idle .sl h2 a { text-decoration: none; pointer-events: none; }
 .sh-open { overflow: hidden; }
 .sh-slides { position: absolute; inset: 0; }
+/* before the first picture, or if there isn't one: what the line under the screen says */
+.sh-slides:empty::after { content: attr(data-note); position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; font: 400 16px/1.4 var(--sans); opacity: .8; }
 
 /* --k shrinks a slide's words when they'd run too tall; slideshow.js sets it */
 .sl { --k: 1; --u: calc(1cqmin + .55cqmax); position: absolute; inset: 0; overflow: hidden; background: #000; font-size: calc(var(--u) * 1.55 * var(--k)); }
@@ -36,7 +38,7 @@
 .sl-pic { position: absolute; overflow: hidden; }
 .sl-pic img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 50% 35%; will-change: transform; }
 .sl-words { position: absolute; left: 0; bottom: 0; right: 0; padding: 0 calc(var(--u) * 3) calc(var(--u) * 3.2); }
-.sl[data-lay=fill] .sl-words { padding-top: 5em; background: linear-gradient(transparent, rgba(0,0,0,.52) 34%, rgba(0,0,0,.86)); }
+.sl[data-lay=fill] .sl-words { padding-top: 5em; background: linear-gradient(transparent, rgba(0,0,0,.66) 5em, rgba(0,0,0,.88)); }
 .sl.bare .sl-words { padding-top: 3em; background: linear-gradient(transparent, rgba(0,0,0,.6)); }
 .sl p, .sl h2 { margin: 0; max-width: none; color: inherit; }
 .sl-when { font: 400 1.05em/1.2 var(--sans); }
@@ -68,7 +70,7 @@
 .sh-line svg { position: absolute; right: calc(var(--u) * -.95); top: 50%; width: calc(var(--u) * .76); height: calc(var(--u) * 1.9); transform: translateY(-50%) rotate(90deg); }
 
 .sh-controls { position: absolute; top: 0; right: 0; display: flex; align-items: center; gap: 6px; padding: 12px; font: 500 14px/1 var(--sans); transition: opacity .3s; }
-.sh-controls #place { margin-right: 6px; text-shadow: 0 0 6px #000, 0 0 2px #000; font-variant-numeric: tabular-nums; }
+.sh-controls #place { margin-right: 6px; white-space: nowrap; text-shadow: 0 0 6px #000, 0 0 2px #000; font-variant-numeric: tabular-nums; }
 .sh-controls button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; cursor: pointer; }
 .sh-controls button:hover { background: var(--limb); }
 .sh-controls svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -76,5 +78,6 @@
 .sh.is-full .sh-controls { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 16px; gap: 10px; font-size: 17px; }
 .sh.is-full .sh-controls button { width: 48px; height: 48px; }
 .sh.is-full .sh-controls svg { width: 23px; height: 23px; }
+@media (max-width: 480px) { .sh.is-full .sh-controls { gap: 6px; font-size: 15px; } .sh.is-full .sh-controls button { width: 44px; height: 44px; } }
 .sh.is-full.idle .sh-controls:not(:has(:focus-visible)) { opacity: 0; pointer-events: none; }
 @media print { .sh-make { display: none !important; } }
