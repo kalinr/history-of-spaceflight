@@ -3472,6 +3472,8 @@
     different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
   moments:
     - "Reaching orbit, first-time flier Vance Brand called out \"We're in orbit!\" in Russian."
+    - "Older docking gear pushed a probe on one ship into a cone on the other, and engineers called the two halves male and female. The new docking rings matched, so either ship could take the lead and nothing blocked the way through. NASA's Caldwell Johnson used to joke about another reason: neither country wanted to play the female part with the whole world watching."
+    - "The two ships took turns. Apollo's ring did the grabbing on 17 July, and Soyuz's did it when they docked again two days later."
   sources:
     - title: NASA, Apollo-Soyuz Test Project
       url: https://www.nasa.gov/apollo-soyuz-test-project/
@@ -3483,8 +3485,14 @@
       url: https://www.nasa.gov/history/astp/overview.html
     - title: NASA, 50 Years Ago, The United States and the Soviet Union Sign a Space Cooperation Agreement
       url: https://www.nasa.gov/history/50-years-ago-the-united-states-and-the-soviet-union-sign-a-space-cooperation-agreement/
+    - title: NASA Johnson Space Center Oral History Project, Caldwell C. Johnson, 27 April 1999
+      url: https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/JohnsonCC/JohnsonCC_4-27-99.htm
+    - title: "Journal of Russian American Studies, Androgynous Coupling and the Engineering of Peace (Andrew Jenks, 2021)"
+      url: https://journals.ku.edu/jras/article/download/16029/14347
+    - title: NASA, 45 Years Ago, Historic Handshake in Space
+      url: https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/
   verified: true
-  notes: "The last flight of an Apollo spacecraft and of the Saturn IB, as the 2018 list notes. Vance Brand announced reaching orbit in Russian."
+  notes: "The last flight of an Apollo spacecraft and of the Saturn IB, as the 2018 list notes. Vance Brand announced reaching orbit in Russian. Docking moments (2026-12-27, from a Tested Short Kalin sent): the 'female role' line is Caldwell Johnson's joke as Vladimir Syromyatnikov retold it in his memoir (quoted by Jenks), so it's told as a joke; in his own NASA interviews Johnson gives practical reasons (any ship can dock with any other, and the tunnel stays clear). The Short calls the whole docking module the APAS-75; that name belongs to the docking ring on its Soyuz end. The Apollo end kept the old probe and drogue."
   media:
     - ref: nasa:ast-01-056
       type: image
