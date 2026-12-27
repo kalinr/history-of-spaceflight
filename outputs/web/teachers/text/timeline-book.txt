@@ -604,6 +604,8 @@ In short: Eighteen years after Sputnik started the race, American and Soviet cre
 What they wanted: The space treaties of 1967 and 1968 had committed both countries to rescue each other's crews, but their spacecraft couldn't connect. In the détente of the early 1970s, Nixon and Kosygin signed an agreement in 1972 to design a common docking system and test it with an Apollo and a Soyuz. Engineers also had to bridge two different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
 Moments:
 - Reaching orbit, first-time flier Vance Brand called out "We're in orbit!" in Russian.
+- Older docking gear pushed a probe on one ship into a cone on the other, and engineers called the two halves male and female. The new docking rings matched, so either ship could take the lead and nothing blocked the way through. NASA's Caldwell Johnson used to joke about another reason: neither country wanted to play the female part with the whole world watching.
+- The two ships took turns. Apollo's ring did the grabbing on 17 July, and Soyuz's did it when they docked again two days later.
 People: Thomas Stafford, Vance Brand, Deke Slayton, Alexei Leonov, Valery Kubasov
 Threads: Rivals to partners
 

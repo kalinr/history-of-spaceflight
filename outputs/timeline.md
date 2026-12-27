@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-410 events · generated 2026-12-25 from `data/events/` · this file is generated, so edit the data, not this file.
+410 events · generated 2026-12-27 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## Prologue: before 1945
 
@@ -1723,8 +1723,10 @@ Eighteen years after Sputnik started the race, American and Soviet crews docked 
 *What they wanted:* The space treaties of 1967 and 1968 had committed both countries to rescue each other's crews, but their spacecraft couldn't connect. In the détente of the early 1970s, Nixon and Kosygin signed an agreement in 1972 to design a common docking system and test it with an Apollo and a Soyuz. Engineers also had to bridge two different cabin atmospheres, Apollo's pure oxygen and Soyuz's oxygen-nitrogen mix.
 
 - Reaching orbit, first-time flier Vance Brand called out "We're in orbit!" in Russian.
+- Older docking gear pushed a probe on one ship into a cone on the other, and engineers called the two halves male and female. The new docking rings matched, so either ship could take the lead and nothing blocked the way through. NASA's Caldwell Johnson used to joke about another reason: neither country wanted to play the female part with the whole world watching.
+- The two ships took turns. Apollo's ring did the grabbing on 17 July, and Soyuz's did it when they docked again two days later.
 
-<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/) · [nasa.gov](https://www.nasa.gov/history/astp/overview.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-united-states-and-the-soviet-union-sign-a-space-cooperation-agreement/)</sub>
+<sub>Tier 6 Book · Threads: Rivals to partners · Sources: [nasa.gov](https://www.nasa.gov/apollo-soyuz-test-project/) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-soyuz-and-apollo-launch/) · [nasa.gov](https://www.nasa.gov/history/40thmerc7/) · [nasa.gov](https://www.nasa.gov/history/astp/overview.html) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-united-states-and-the-soviet-union-sign-a-space-cooperation-agreement/) · [historycollection.jsc.nasa.gov](https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/JohnsonCC/JohnsonCC_4-27-99.htm) · [journals.ku.edu](https://journals.ku.edu/jras/article/download/16029/14347) · [nasa.gov](https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/)</sub>
 
 ### 22 October 1975 · Soviet Union · Lavochkin design bureau
 **Venera 9 sends the first photograph from the surface of another planet**
