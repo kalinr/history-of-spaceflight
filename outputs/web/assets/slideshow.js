@@ -6,7 +6,7 @@
   const $ = id => document.getElementById(id);
   const cfg = JSON.parse($("show-config").textContent), root = "../";
   const form = $("maker"), f = form.elements, list = $("pick-list"), status = $("status");
-  const stage = $("show"), slides = $("slides"), line = $("line"), place = $("place"), start = $("start"), link = $("link");
+  const stage = $("show"), slides = $("slides"), line = $("line"), place = $("place"), fill = $("fill"), restart = $("restart"), link = $("link");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let data = null, byId = null;
   document.querySelectorAll(".js-only").forEach(n => { n.hidden = false; });
@@ -105,7 +105,7 @@
       const lead = cfg.covers.map(id => evs.find(e => e.id === id)).find(Boolean);
       const wide = p => p.w > p.h * 1.2 && p.fw >= 1200;
       const big = [...evs].sort((a, b) => (b.wt || 1) - (a.wt || 1)).find(e => wide(e.pics[0]));
-      deck.unshift({ opening: title, sky: Boolean(lead), pic: (lead || big || evs[0]).pics[0], ms: 7000 });
+      deck.unshift({ opening: title, sky: Boolean(lead), pic: (lead || big || evs[0]).pics[0], ms: 5000 });
     }
     if (!f.loop.checked && deck.length) deck.push({ ending: true });
     return { deck, events: evs.length, pictures: deck.filter(s => s.ev).length };
@@ -133,7 +133,7 @@
   const endSlide = () => {
     const sl = el("div", "sl ending"), row = el("div", "actions");
     sl.append(el("h2", "", `Every story is at ${cfg.site.replace(/^https?:\/\/(www\.)?|\/$/g, "")}`));
-    for (const [t, act] of [["Play it again", () => go(0)], ...(full ? [["Close", close]] : [])]) {
+    for (const [t, act] of [["Play it again", again], ...(full ? [["Close", close]] : [])]) {
       const b = el("button", "btn", t);
       b.type = "button";
       b.addEventListener("click", act);
@@ -207,7 +207,11 @@
     // The lost crews' pictures hold still
     if (!f.drift.checked || s.ev?.loss) { s.drift?.cancel(); s.drift = null; return; }
     const crops = Math.max(over[0] / w, over[1] / h) > .05;
-    const [a, b] = sky ? [at(.5, .75), at(.5, 1)] : crops ? [at(.25, .5), at(.75, .04)] : [at(.5, .15, 1), at(.5, .15, 1.07)];
+    // A picture that stays only a few seconds moves less, so it never rushes
+    const k = Math.min(1, (s.ms + 1500) / 12000);
+    const [a, b] = sky ? [at(.5, 1 - .25 * k), at(.5, 1)]
+      : crops ? [at(.5 - .25 * k, .04 + .46 * k), at(.5 + .25 * k, .04)]
+      : [at(.5, .15, 1), at(.5, .15, 1 + .07 * k)];
     const was = s.drift?.currentTime ?? 0;
     s.drift?.cancel();
     s.drift = img.animate({ transform: [a, b] }, { duration: s.ms + 1500, fill: "both" });
@@ -217,7 +221,7 @@
 
   // ---------------------------------------------------------------- playing
 
-  let deck = [], at = 0, now = null, clock = null, turn = 0, full = false, paused = calm, seen = true, ready = new Map();
+  let deck = [], at = 0, now = null, clock = null, turn = 0, full = false, paused = calm, asked = false, seen = true, ready = new Map();
   const running = () => !paused && (full || seen);
 
   const prepare = i => {
@@ -272,7 +276,12 @@
     for (const a of [clock, now?.s.drift]) if (a && a.playState !== "finished") running() ? a.play() : a.pause();
     showPause();
   };
-  const toggle = () => { paused = !paused; settle(); };
+  const toggle = () => { paused = !paused; asked = true; settle(); };
+  const again = () => {                // from the top, in a new order if they're shuffled
+    paused = false; showPause();
+    if (f.shuffle.checked) { deck = makeDeck().deck; ready.clear(); }
+    go(0, { quick: true });
+  };
   const move = d => { if (deck.length) go(at + d, { step: d, quick: true }); };
 
   // ---------------------------------------------------------------- filling the display
@@ -288,22 +297,22 @@
     if (full) still = setTimeout(() => stage.classList.add("idle"), 2500);
   };
   const open = () => {
-    full = true; paused = false;
+    full = true;
+    if (!asked) paused = false;        // it may have started paused, for a device that asks for less motion
     stage.classList.add("is-full");
     document.documentElement.classList.add("sh-open");
     // iPhones can't make a page full screen; there it fills the browser's window instead
     if (stage.requestFullscreen) stage.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
     stage.focus({ preventScroll: true });
     awake(); stir(); showPause();
-    if (f.shuffle.checked) deck = makeDeck().deck;
-    ready.clear();
-    go(0, { quick: true });
+    ready.clear();                     // the same picture, in its full size
+    go(now?.s.ending ? 0 : at, { quick: true });
   };
   const close = () => {
     if (!full) return;
     full = false;
-    // Start can't take the focus until the page is back
-    (document.fullscreenElement ? document.exitFullscreen() : Promise.resolve()).catch(() => {}).then(() => start.focus({ preventScroll: true }));
+    // The button can't take the focus until the page is back
+    (document.fullscreenElement ? document.exitFullscreen() : Promise.resolve()).catch(() => {}).then(() => fill.focus({ preventScroll: true }));
     stage.classList.remove("is-full", "idle");
     document.documentElement.classList.remove("sh-open");
     clearTimeout(still);
@@ -314,11 +323,12 @@
   };
   document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) close(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && full) awake(); });
-  start.addEventListener("click", open);
+  fill.addEventListener("click", open);
+  restart.addEventListener("click", again);
 
   stage.addEventListener("click", e => {
     const b = e.target.closest("[data-do]");
-    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, close })[b.dataset.do]();
+    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, restart: again, close })[b.dataset.do]();
   });
   stage.addEventListener("pointermove", stir);
   let from = null;
@@ -330,7 +340,7 @@
   document.addEventListener("keydown", e => {
     if (!full || e.altKey || e.ctrlKey || e.metaKey) return;
     const act = { ArrowRight: () => move(1), ArrowLeft: () => move(-1), PageDown: () => move(1), PageUp: () => move(-1), // a presenter's clicker sends PageUp and PageDown
-      Home: () => go(0, { quick: true }), Escape: close, " ": toggle }[e.key];
+      Home: again, Escape: close, " ": toggle }[e.key];
     if (!act || (e.key === " " && e.target.closest("button, a"))) return;
     e.preventDefault();
     act();
@@ -346,7 +356,7 @@
     deck = made.deck;
     turn++;
     ready.clear();
-    start.disabled = link.disabled = !deck.length;
+    fill.disabled = restart.disabled = link.disabled = !deck.length;
     if (!deck.length) { clock?.cancel(); slides.replaceChildren(); now = null; place.textContent = ""; say("No events chosen yet."); return; }
     say(`${made.events} event${made.events === 1 ? "" : "s"}, ${made.pictures} picture${made.pictures === 1 ? "" : "s"}, ${howLong(deck.reduce((t, s) => t + (s.ms || 0), 0))}`);
     // A change of look stays on the same picture
