@@ -945,3 +945,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Oh I see. I was just confused and it was just working fine. Let's bring that line back and just set the default for "how many" to "all of them"
 > Can you add an option for 3 seconds, and make the default 5 seconds [...] Since the slideshow auto plays I don't think we need the start button but instead we need a full screen and a restart button.
 > Go with 1 [show "Titles only" by default]. Hmm the show isn't starting for me now on my phone. Showing black screen
+
+## 2026-12-27: The slideshow's full screen button
+
+> maybe we should remove the restart button from the full screen view so people don't accidentally hit it. Also, I think the full screen button should be in the lower right of the player and it just toggles it [...] so no x button and no button below the player (but still have the restart button below the player).

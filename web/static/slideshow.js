@@ -133,7 +133,7 @@
   const endSlide = () => {
     const sl = el("div", "sl ending"), row = el("div", "actions");
     sl.append(el("h2", "", `Every story is at ${cfg.site.replace(/^https?:\/\/(www\.)?|\/$/g, "")}`));
-    for (const [t, act] of [["Play it again", again], ...(full ? [["Close", close]] : [])]) {
+    for (const [t, act] of [["Play it again", again], ...(full ? [["Exit full screen", close]] : [])]) {
       const b = el("button", "btn", t);
       b.type = "button";
       b.addEventListener("click", act);
@@ -306,6 +306,12 @@
     clearTimeout(still);
     if (full) still = setTimeout(() => stage.classList.add("idle"), 2500);
   };
+  const GROW = "M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5", SHRINK = "M8 3v5H3M21 8h-5V3M16 21v-5h5M3 16h5v5";
+  const showFull = () => {
+    fill.title = full ? "Exit full screen" : "Full screen";
+    fill.setAttribute("aria-label", fill.title);
+    fill.querySelector("path").setAttribute("d", full ? SHRINK : GROW);
+  };
   const open = () => {
     full = true;
     if (!asked) paused = false;        // it may have started paused, for a device that asks for less motion
@@ -314,13 +320,14 @@
     // iPhones can't make a page full screen; there it fills the browser's window instead
     if (stage.requestFullscreen) stage.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
     stage.focus({ preventScroll: true });
-    awake(); stir(); showPause();
+    awake(); stir(); showPause(); showFull();
     ready.clear();                     // the same picture, in its full size
     go(now?.s.ending ? 0 : at, { quick: true });
   };
   const close = () => {
     if (!full) return;
     full = false;
+    showFull();
     // The button can't take the focus until the page is back
     (document.fullscreenElement ? document.exitFullscreen() : Promise.resolve()).catch(() => {}).then(() => fill.focus({ preventScroll: true }));
     stage.classList.remove("is-full", "idle");
@@ -333,16 +340,18 @@
   };
   document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) close(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && full) awake(); });
-  fill.addEventListener("click", open);
   restart.addEventListener("click", again);
 
+  // A tap that only wakes the hidden controls mustn't press the one under it
+  let woke = false;
   stage.addEventListener("click", e => {
+    if (woke) { woke = false; e.preventDefault(); return; }
     const b = e.target.closest("[data-do]");
-    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, restart: again, close })[b.dataset.do]();
+    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, full: () => (full ? close() : open()) })[b.dataset.do]();
   });
   stage.addEventListener("pointermove", stir);
   let from = null;
-  stage.addEventListener("pointerdown", e => { stir(); from = e.pointerType === "touch" ? e.clientX : null; });
+  stage.addEventListener("pointerdown", e => { woke = stage.classList.contains("idle"); stir(); from = e.pointerType === "touch" ? e.clientX : null; });
   stage.addEventListener("pointerup", e => {
     if (from != null && Math.abs(e.clientX - from) > 50) move(e.clientX < from ? 1 : -1);
     from = null;

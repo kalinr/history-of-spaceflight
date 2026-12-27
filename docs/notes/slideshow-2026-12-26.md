@@ -30,6 +30,9 @@ preview is already playing; 3 seconds is a choice, and 5 is the default (it was 
 Then "Titles only" became the default, since nobody can read a story in 5 seconds. The show was black on Kalin's phone after that update: a saved copy
 of the old script ran with the new page. Scripts and styles now carry a version in their address (`version()` in `build_web.py`).
 
+**2026-12-27, from Kalin:** one full screen button in the player's lower right corner, on and off, as video players do; no X, no button for it below,
+and no Restart in full screen, where it could be hit by accident. A tap that wakes the hidden controls doesn't press them.
+
 **Later, if Kalin wants them**
 - [ ] An AI's recipe, as the book builder has: chapters and words rewritten for an audience.
 - [ ] Music (the reader's own file), and "this week's anniversaries" as a set.

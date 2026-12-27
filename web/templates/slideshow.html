@@ -28,17 +28,17 @@
           <button type="button" data-do="back" aria-label="Previous picture">{{ icon("M15.5 4 7.5 12l8 8") }}</button>
           <button type="button" data-do="pause" aria-label="Pause">{{ icon("M8.5 5v14M15.5 5v14") }}</button>
           <button type="button" data-do="next" aria-label="Next picture">{{ icon("M8.5 4l8 8-8 8") }}</button>
-          <button type="button" data-do="restart" class="sh-only-full" aria-label="Restart">{{ icon("M4.5 12a7.5 7.5 0 1 0 2.4-5.5M7 2.5v4.2h4.2") }}</button>
-          <button type="button" data-do="close" class="sh-only-full" aria-label="Close the slideshow">{{ icon("M5 5l14 14M19 5 5 19") }}</button>
+        </div>
+        <div class="sh-controls sh-corner">
+          <button type="button" data-do="full" id="fill" aria-label="Full screen" title="Full screen" disabled>{{ icon("M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5") }}</button>
         </div>
       </div>
       <div class="actions">
-        <button type="button" class="btn primary" id="fill" disabled>Full screen</button>
         <button type="button" class="btn" id="restart" disabled>Restart</button>
         <button type="button" class="btn" id="link" disabled>Copy a link to this show</button>
         <span class="status" id="status" role="status" aria-live="polite">Loading the events…</span>
       </div>
-      <p class="tip keys">In full screen, Space pauses it, the arrow keys step through it, and Esc closes it.</p>
+      <p class="tip keys">In full screen, Space pauses it and the arrow keys step through it.</p>
       <p class="tip touch">Tap it for the controls. Swipe to step through it.</p>
     </div>
     <form id="maker" class="builder" autocomplete="off">

@@ -24,6 +24,9 @@
 
 .sh { container-type: size; position: relative; overflow: hidden; aspect-ratio: 16 / 9; width: 100%; background: #000; color: #fff; color-scheme: dark; border-radius: 3px; user-select: none; -webkit-user-select: none; }
 .sh:focus { outline: none; }
+/* --corner is the room the full screen button takes; the words, line and QR code stay out of it */
+.sh { --corner: 60px; }
+.sh.is-full { --corner: calc(64px + max(16px, env(safe-area-inset-right))); }
 .sh.is-full { position: fixed; inset: 0; z-index: 100; width: 100vw; height: 100vh; height: 100dvh; max-width: none; aspect-ratio: auto; border-radius: 0; touch-action: pan-y pinch-zoom; }
 .sh.is-full.idle { cursor: none; }
 .sh.is-full.idle .sl h2 a { text-decoration: none; pointer-events: none; }
@@ -50,9 +53,10 @@
 .sl-story { margin-top: .5em !important; font: 400 1em/1.4 var(--serif); max-width: 44em !important; text-wrap: pretty; }
 .sl-credit { margin-top: .9em !important; font: 400 .56em/1.35 var(--sans); opacity: .78; }
 .sh.is-full .sl-credit { font-size: max(11px, .56em); }
-.sl-qr { position: absolute; right: calc(var(--u) * 3); bottom: calc(var(--u) * 3.2); width: calc(var(--u) * 6.4); padding: calc(var(--u) * .5); background: #fff; border-radius: 3px; }
+.sl:not([data-lay=side]) .sl-words { padding-right: max(var(--u) * 3, var(--corner)); }
+.sl-qr { position: absolute; right: max(var(--u) * 3, var(--corner)); bottom: calc(var(--u) * 3.2); width: calc(var(--u) * 6.4); padding: calc(var(--u) * .5); background: #fff; border-radius: 3px; }
 .sl-qr svg { display: block; width: 100%; }
-.sl.has-qr .sl-words { padding-right: calc(var(--u) * 11.5); }
+.sl.has-qr .sl-words { padding-right: calc(var(--corner) + var(--u) * 8); }
 .sl.has-qr[data-lay=side] .sl-words { padding-right: calc(var(--u) * 3); }
 
 .sl.sky .sl-words { bottom: auto; top: 0; padding-block: calc(var(--u) * 3) 4em; background: linear-gradient(rgba(0,0,0,.6), transparent); }
@@ -65,19 +69,22 @@
 .sl.ending .btn { font: 500 .85em/1 var(--sans); padding: .8em 1.1em; color: #fff; border-color: #fff; }
 
 /* how far along the show is: the logo's rocket, drawing the timeline behind it */
-.sh-line { --u: calc(1cqmin + .55cqmax); position: absolute; left: calc(var(--u) * 3); right: calc(var(--u) * 3); bottom: calc(var(--u) * 1.4); height: max(1px, var(--u) * .1); background: rgba(255,255,255,.28); }
+.sh-line { --u: calc(1cqmin + .55cqmax); position: absolute; left: calc(var(--u) * 3); right: max(var(--u) * 3, var(--corner)); bottom: calc(var(--u) * 1.4); height: max(1px, var(--u) * .1); background: rgba(255,255,255,.28); }
 .sh-line i { display: block; position: relative; height: 100%; width: 0; background: #fff; transition: width 1.2s ease-in-out; }
 .sh-line svg { position: absolute; right: calc(var(--u) * -.95); top: 50%; width: calc(var(--u) * .76); height: calc(var(--u) * 1.9); transform: translateY(-50%) rotate(90deg); }
 
 .sh-controls { position: absolute; top: 0; right: 0; display: flex; align-items: center; gap: 6px; padding: 12px; font: 500 14px/1 var(--sans); transition: opacity .3s; }
-.sh-controls #place { margin-right: 6px; white-space: nowrap; text-shadow: 0 0 6px #000, 0 0 2px #000; font-variant-numeric: tabular-nums; }
+.sh-controls #place { padding: .5em .8em; border-radius: 2em; background: rgba(0,0,0,.6); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .sh-controls button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; cursor: pointer; }
 .sh-controls button:hover { background: var(--limb); }
+.sh-controls button:disabled { opacity: .4; cursor: default; }
+.sh-controls #place:empty { display: none; }
+.sh-corner { top: auto; bottom: 0; }
 .sh-controls svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.sh:not(.is-full) .sh-only-full { display: none; }
 .sh.is-full .sh-controls { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 16px; gap: 10px; font-size: 17px; }
 .sh.is-full .sh-controls button { width: 48px; height: 48px; }
 .sh.is-full .sh-controls svg { width: 23px; height: 23px; }
+.sh.is-full .sh-corner { padding-bottom: max(16px, env(safe-area-inset-bottom)); }
 @media (max-width: 480px) { .sh.is-full .sh-controls { gap: 6px; font-size: 15px; } .sh.is-full .sh-controls button { width: 44px; height: 44px; } }
 .sh.is-full.idle .sh-controls:not(:has(:focus-visible)) { opacity: 0; pointer-events: none; }
 @media print { .sh-make { display: none !important; } }
