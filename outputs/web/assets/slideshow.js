@@ -224,11 +224,21 @@
   let deck = [], at = 0, now = null, clock = null, turn = 0, full = false, paused = calm, asked = false, seen = true, ready = new Map();
   const running = () => !paused && (full || seen);
 
+  // Ready to show, or not coming. decode() can fail, or never answer, for a picture that's fine
+  const loaded = img => new Promise(done => {
+    img.addEventListener("load", () => {
+      img.decode().then(() => done(true), () => done(true));
+      setTimeout(done, 1500, true);
+    });
+    img.addEventListener("error", () => done(false));
+    setTimeout(done, 20000, false);
+  });
+
   const prepare = i => {
     if (!ready.has(i)) {
       const s = deck[i], sl = s.ending ? endSlide() : picSlide(s), img = sl.querySelector("img");
       s.drift = null;
-      ready.set(i, { sl, ok: img ? img.decode().then(() => true, () => false) : Promise.resolve(true) });
+      ready.set(i, { sl, ok: img ? loaded(img) : Promise.resolve(true) });
     }
     return ready.get(i);
   };
