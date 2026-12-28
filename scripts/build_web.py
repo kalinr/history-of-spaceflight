@@ -540,13 +540,14 @@ class Site:
     def _build(self):
         shutil.copytree(WEBSRC / "static", self.out / "assets")
 
-        # Event pages, each with its neighbours in time.
+        # Event pages, each with its neighbours in time, and in each thread it's part of.
         views1 = [self.event_view(ev, 1) for ev in self.events]
+        members1 = {tid: [v for v in views1 if any(t["id"] == tid for t in v["threads"])] for tid in self.threads}
         for i, view in enumerate(views1):
             prev = views1[i - 1] if i > 0 else None
             nxt = views1[i + 1] if i + 1 < len(views1) else None
             self.write(view["id"], "event.html", **self.common(
-                1, view["id"] + "/", ev=view, prev=prev, next=nxt))
+                1, view["id"] + "/", ev=view, prev=prev, next=nxt, follow=self.follow(view, members1)))
 
         # The timeline (site root) and the per-year strip.
         views0 = [self.event_view(ev, 0) for ev in self.events]
@@ -566,7 +567,7 @@ class Site:
                                 "count": len(members), "picture": self.thread_picture(tid, views1),
                                 "url": f"{tid}/index.html" if self.args.explicit_index else f"{tid}/"})
             self.write(f"threads/{tid}", "thread.html", **self.common(
-                2, f"threads/{tid}/", thread={"name": info["name"], "description": info["description"]},
+                2, f"threads/{tid}/", thread={"id": tid, "name": info["name"], "description": info["description"]},
                 events=members, decades=self.decades(members)))
         self.write("threads", "threads.html", **self.common(1, "threads/", threads=thread_list))
 
@@ -604,6 +605,19 @@ class Site:
         return self.report
 
     # ------------------------------------------------------------ navigation data
+
+    @staticmethod
+    def follow(view, members):
+        """An event's place in each of its threads, for a reader following one (Kalin, 2026-12-28):
+        its number, how many there are, and the thread's events before and after it (None at the
+        ends). `members` has each thread's events in order, the same order as the thread's page."""
+        out = []
+        for t in view["threads"]:
+            line = members[t["id"]]
+            i = next(n for n, v in enumerate(line) if v["id"] == view["id"])
+            out.append({**t, "n": i + 1, "count": len(line), "prev": line[i - 1] if i else None,
+                        "next": line[i + 1] if i + 1 < len(line) else None})
+        return out
 
     def decades(self, views):
         """[(decade label, [event views])] in order."""

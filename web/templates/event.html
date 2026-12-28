@@ -25,6 +25,16 @@
 {% block main %}
 <article data-ev="{{ ev.id }}" data-tier="{{ ev.tier }}">
   <header class="event-head">
+    {# Following a thread (Kalin, 2026-12-28). A thread's page links here with ?thread=<its id>. The
+        pages are static, so each one is built with a line here and a nav at the end for every
+        thread it's in, all hidden. The script shows this line before the page draws, so nothing
+        jumps; site.js, "Following a thread", then swaps the nav. A thread this event isn't in
+        matches nothing, and the page stays as it was. #}
+    {% for t in follow %}
+    <p class="wrap thread-line no-print" data-thread="{{ t.id }}" hidden><a href="{{ t.url }}#{{ ev.id }}"><span class="sr">Thread: </span>{{ t.name }}, {{ t.n }} of {{ t.count }}</a> <a class="leave" href="{{ ev.url }}">Leave thread</a></p>
+    {% endfor %}
+    {% if follow %}<script>{ const t = new URLSearchParams(location.search).get("thread"); for (const p of document.querySelectorAll(".thread-line")) p.hidden = p.dataset.thread !== t; }</script>{% endif %}
+
     <div class="wrap head-grid{% if not ev.hero %} no-pic{% endif %}">
       <div class="head-text">
         {% if ev.future and ev.future.label != ev.date %}<p class="future-label future-{{ ev.future.kind }}">{{ ev.future.label }}</p>{% endif %}
@@ -99,7 +109,7 @@
         {% if ev.people %}<dt>People</dt><dd data-f="people" data-fp="{{ ev.fp.people }}">{{ ev.people | join(', ') }}</dd>{% endif %}
         {% if ev.threads %}
         <dt>Threads</dt>
-        <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
+        <dd>{% for t in ev.threads %}<a href="{{ t.url }}#{{ ev.id }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
         {% endif %}
         {% if ev.videos %}
         <dt>Videos</dt>
@@ -187,8 +197,21 @@
 </article>
 
 {%- macro near_pic(e) %}{% if e.hero and e.hero.cleared %}<img src="{{ e.hero.src }}" alt="" loading="lazy" decoding="async"{% if e.hero.width %} width="{{ e.hero.width }}" height="{{ e.hero.height }}"{% endif %}>{% endif %}{% endmacro %}
-<nav class="wrap neighbours" aria-label="Earlier and later events">
-  {% if prev %}<a class="prev" href="{{ prev.url }}">{{ near_pic(prev) }}<span class="words"><span class="dir">Earlier</span><time{% if prev.iso %} datetime="{{ prev.iso }}"{% endif %}>{{ prev.date }}</time><span class="t">{{ prev.title }}</span></span></a>{% else %}<span></span>{% endif %}
-  {% if next %}<a class="next" href="{{ next.url }}"><span class="words"><span class="dir">Later</span><time{% if next.iso %} datetime="{{ next.iso }}"{% endif %}>{{ next.date }}</time><span class="t">{{ next.title }}</span></span>{{ near_pic(next) }}</a>{% endif %}
+{%- macro near_words(e, dir) %}<span class="words"><span class="dir">{{ dir }}</span><time{% if e.iso %} datetime="{{ e.iso }}"{% endif %}>{{ e.date }}</time><span class="t">{{ e.title }}</span></span>{% endmacro %}
+<nav class="wrap neighbours" id="by-date" aria-label="Earlier and later events">
+  {% if prev %}<a class="prev" href="{{ prev.url }}">{{ near_pic(prev) }}{{ near_words(prev, "Earlier") }}</a>{% else %}<span></span>{% endif %}
+  {% if next %}<a class="next" href="{{ next.url }}">{{ near_words(next, "Later") }}{{ near_pic(next) }}</a>{% endif %}
 </nav>
+{#- The same for each of the event's threads, shown instead when the reader is following it (see the
+    top of this page). At a thread's ends the link goes to its page, or on to the other threads.
+    The div is what's hidden: a browser still holding the last style.css would show a hidden nav. #}
+{% for t in follow %}
+<div data-thread="{{ t.id }}" hidden><nav class="wrap neighbours" aria-label="Previous and next in {{ t.name }}">
+  {% if t.prev %}<a class="prev" href="{{ t.prev.url }}?thread={{ t.id }}">{{ near_pic(t.prev) }}{{ near_words(t.prev, "Previous in " ~ t.name) }}</a>
+  {% else %}<a class="prev" href="{{ t.url }}"><span class="words"><span class="dir">Start of the thread</span><span class="go">See all {{ t.count }} events</span></span></a>{% endif %}
+  {% if t.next %}<a class="next" href="{{ t.next.url }}?thread={{ t.id }}">{{ near_words(t.next, "Next in " ~ t.name) }}{{ near_pic(t.next) }}</a>
+  {% else %}<a class="next" href="{{ threads_url }}"><span class="words"><span class="dir">End of the thread</span><span class="go">Pick another thread</span></span></a>{% endif %}
+  <a class="by-date" href="{{ ev.url }}#by-date">Go by date</a>
+</nav></div>
+{% endfor %}
 {% endblock %}
