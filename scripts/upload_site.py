@@ -318,6 +318,13 @@ class Uploader:
                 self.again(folder, rmd)
 
 
+# GoDaddy's servers run Imunify360, which answers visitors from some internet addresses with a
+# small "being verified" page (status 200, needs JavaScript) before the site is asked at all. It
+# goes by address, so GitHub's machines get it now and then, and so can Discord's
+# (docs/notes/link-previews-2026-12-27.md).
+ROBOT_CHECK = b"request is being verified"
+
+
 def check_live(url):
     """Is the home page on the web the one just uploaded? A warning, never a failure."""
     want = (WEB / "index.html").read_bytes()
@@ -331,6 +338,10 @@ def check_live(url):
         return
     if got == want:
         summary(f"Checked: {url} shows the new build.")
+        check_previews(url)
+    elif ROBOT_CHECK in got:
+        summary(f"Uploaded, but {url} couldn't be checked: GoDaddy's robot check answered instead of the "
+                "site. People's browsers pass it by themselves; link previews (Discord) can't.")
     else:
         say(f"::warning::Uploaded, but {url} isn't showing exactly this build. It may be a cache at "
             "GoDaddy catching up; look at the page, and if it's still old, check the FTP account's folder.")
@@ -348,8 +359,8 @@ PREVIEW_BOTS = {
 def check_previews(url):
     """Would a link to the site get its preview card? (Kalin, 2026-12-27: Discord showed none.)
     Asks for the home page and its og:image under each bot's name, since a host can turn bots
-    away while people get in. It can't catch a block on a bot's own addresses. A warning,
-    never a failure."""
+    away while people get in. It can't catch a block on a bot's own addresses, which is what
+    GoDaddy's robot check does. A warning, never a failure."""
     def get(address, agent):
         req = urllib.request.Request(address, headers={"User-Agent": agent})
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -418,7 +429,6 @@ def run(args):
     summary(f"Uploaded {len(changed)} files ({size:.1f} MB) and deleted {len(gone)}.")
     if os.environ.get("SITE_URL"):
         check_live(os.environ["SITE_URL"])
-        check_previews(os.environ["SITE_URL"])
 
 
 def main():
