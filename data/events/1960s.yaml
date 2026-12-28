@@ -122,17 +122,18 @@
       type: image
       subject: other
       url: https://www.nasa.gov/wp-content/uploads/2019/03/338885main_tiros-full.jpg
-      source_page: https://www.nasa.gov/
+      source_page: https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/
       credit: NASA
       license: public-domain
       license_note: NASA media
-      note: Kalin's pick from the image map. Size not checked (nasa.gov isn't reachable from the workspace).
+      caption: Technicians steady TIROS-1 as it hangs from cables, its sides covered in solar cells.
+      note: "Kalin's pick from the image map. NASA's page (found 2026-12-28) says only that technicians are working on TIROS-1: no place, date or names. It seems to be going onto its rocket's top stage, but no source says so."
       selected: true
     - ref: nasa-web:436437main_GPN-2003-00028
       type: image
       subject: other
       url: https://www.nasa.gov/wp-content/uploads/2023/03/436437main_GPN-2003-00028_full.jpg
-      source_page: https://www.nasa.gov/
+      source_page: https://www.nasa.gov/image-article/tiros-nations-first-weather-satellite/
       credit: NASA
       license: public-domain
       license_note: NASA media (GPN-2003-00028)
@@ -233,12 +234,15 @@
     - ref: web:gstatic-transit
       type: image
       subject: other
-      url: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hzKCXUlYPfmeJUG-s4AD0cwPvaI_hBC2VxJRpwcdh6a7rKgZ7H1qT3c&s=10
-      source_page: https://images.google.com/
-      credit: Unknown (a Google Images thumbnail)
+      url: https://timeandnavigation.si.edu/sites/default/files/multimedia-assets/510-pl-60_52899.jpg
+      source_page: https://timeandnavigation.si.edu/multimedia-asset/the-second-transit-satellite-under-inspection
+      credit: Johns Hopkins University Applied Physics Laboratory (via the Smithsonian)
       license: unknown
-      license_note: A search-result thumbnail, not a source; open the Google result to find the page the image came from
-      note: Kalin's pick from the image map. Thumbnail size only.
+      license_note: "The Smithsonian's Time and Navigation site credits the lab and gives no license. The photo number, PL-60 52899, looks like the Air Force's at Cape Canaveral, which would make it public domain; the Space Force has a public domain photo of Transit 1B in testing (losangeles.spaceforce.mil, 2000044612) that may be this one. Not confirmed."
+      width: 800
+      height: 1000
+      caption: Engineers check Transit 1B, the second Transit satellite, before its launch. One listens in with what looks like a stethoscope. 1960.
+      note: "Kalin's pick from the image map, first found as a Google Images thumbnail. Traced to the Smithsonian 2026-12-28 (the same photo, 800x1000); the site's web copies are still made from the thumbnail."
       selected: true
     - ref: wanted:guier-weiffenbach
       type: image
@@ -585,7 +589,7 @@
       type: image
       subject: other
       url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/4705424.jpeg?936
-      source_page: https://www.esdaw.eu/
+      source_page: https://www.esdaw.eu/soviet-space-dogs.html
       credit: Unknown (found on esdaw.eu)
       license: unknown
       license_note: esdaw.eu reposts photos without saying where they came from; trace the original
@@ -596,11 +600,12 @@
       type: image
       subject: other
       url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/2925283.jpg?330
-      source_page: https://www.esdaw.eu/
+      source_page: https://www.esdaw.eu/soviet-space-dogs.html
       credit: Unknown (found on esdaw.eu)
       license: unknown
-      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951). Moved here 2026-12-15 (Kalin). Confirmed: the same two dogs in the same sitting as the mos.ru photo 'Belka and Strelka after returning from space' (CC BY 4.0), so it's a near-duplicate of a licensed pick. Small (329x226): web only."
+      license_note: "esdaw.eu reposts photos without saying where they came from. Probably a TASS photo: TASS has another of the dogs in the same vests and collars, by the same patterned curtain (Sergei Preobrazhensky and Nikolai Sitnikov, 21 August 1960, https://www.net-film.ru/en/photo-129962/)."
+      caption: Belka (left) and Strelka in the vests and collars they wore to meet the press after their flight, August 1960.
+      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951), where esdaw.eu has it too. Moved here 2026-12-15 (Kalin). Checked 2026-12-28 against TASS's photo of the press conference: same dogs, vests, collars and curtain. It isn't from the same sitting as the mos.ru photo, as this note used to say. Small (329x226): web only."
       selected: true
 
 - id: 1960-10-24-nedelin-disaster
@@ -1212,21 +1217,23 @@
       type: image
       subject: people
       url: https://cdn.mos.cms.futurecdn.net/v2/t:0,l:547,cw:1406,ch:1406,q:80,w:1406/oPokc4rVY8SB8wT77vzz84.jpg
-      source_page: https://cdn.mos.cms.futurecdn.net/
-      credit: Unknown (found on a Future plc site such as Space.com)
-      license: unknown
-      license_note: Future plc's sites credit each photo on the article page; find that article to learn the source
-      note: Kalin's pick from the image map. Size not checked.
+      source_page: https://www.space.com/16159-first-man-in-space.html
+      credit: Sovfoto/Universal Images Group via Getty Images
+      license: restricted
+      license_note: "Space.com credits Getty Images, which sells licenses per use (found 2026-12-28; it was \"unknown\" before, and shown). Free to use instead: TASS's color photo of him smiling in the same suit, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Космонавт_Юрий_Гагарин_(cropped).jpg"
+      caption: Gagarin smiles in his spacesuit, the helmet's visor open.
+      note: "Kalin's pick from the image map. Hidden from the public page since 2026-12-28, like other Getty photos. Neither Space.com nor Getty's credit gives a date."
       selected: true
     - ref: web:gw2ru-69d51010
       type: image
       subject: people
       url: https://cdn.gw2ru.com/images/2026.04/original/1280_0_69d51010dc76de041b3abd17.jpg
-      source_page: https://gw2ru.com/
-      credit: Unknown (found on gw2ru.com)
+      source_page: https://www.gw2ru.com/history/247965-yuri-gagarin-rare-photos
+      credit: Museum of Cosmonautics, Moscow (via Gateway to Russia)
       license: unknown
-      license_note: Probably a TASS or RIA photo; find the original
-      note: Kalin's pick from the image map. Size not checked.
+      license_note: "Gateway to Russia shows it courtesy of the museum and gives no license. Moscow's city site, mos.ru, shares some of the museum's pictures under CC BY 4.0; this one hasn't been found there."
+      caption: Gagarin on 12 April 1961, minutes after landing back on Earth.
+      note: "Kalin's pick from the image map. The page and its caption were found 2026-12-28."
       selected: true
     - ref: commons:Гагарин перед полётом.jpg
       type: image
