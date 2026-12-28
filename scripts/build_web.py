@@ -68,6 +68,7 @@ import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (K
 import trivia  # the trivia page: questions to play, read and print (Kalin, 2026-12-27)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 import addresses  # "Page not found", and where old addresses go now (Kalin, 2026-12-28)
+import search  # the search index, and the names to link on event pages (Kalin, 2026-12-28)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -184,6 +185,8 @@ class Site:
         problems += card_game.check(card_game.load(), events, {ev["id"] for ev in events if included(ev, "web", outputs)})
         # The trivia questions (data/trivia/).
         problems += trivia.check(trivia.load(), events)
+        # Search's extra words (web/search-words.yaml).
+        problems += search.check(search.load(), {ev["id"] for ev in events}, self.actors)
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -193,6 +196,7 @@ class Site:
         self.web_total = len(web_events)
         chosen = [ev for ev in web_events if has_picked_image(ev)] if args.with_images else web_events
         self.events = sorted(chosen, key=sort_key)   # history, then the future (SCHEMA, "Future events")
+        self.search = search.Search(search.load(), self.events, self.actors)
 
         self.env = Environment(loader=FileSystemLoader(WEBSRC / "templates"),
                                autoescape=select_autoescape(["html", "xml"]),
@@ -414,6 +418,8 @@ class Site:
             "voices": [self.quote_view(q, ev) for q in ordered_quotes(ev)],
             "actors": self.actor_views(ev, depth),
             "craft": ev.get("craft"), "people": ev.get("people") or [],
+            # The ones a search finds in other events too: linked in the sidebar (scripts/search.py).
+            "people_linked": self.search.linked[ev["id"]],
             "threads": [{"id": t, "name": self.threads[t]["name"],
                          "url": self.link(depth, f"threads/{t}/")} for t in ev.get("threads") or []],
             "sources": ev["sources"], "verified": ev.get("verified"),
@@ -572,6 +578,8 @@ class Site:
                 2, f"threads/{tid}/", thread={"name": info["name"], "description": info["description"]},
                 events=members, decades=self.decades(members)))
         self.write("threads", "threads.html", **self.common(1, "threads/", threads=thread_list))
+        # What the header's search looks through, loaded the first time someone searches (scripts/search.py).
+        self.search.write(self.out / "assets", views0, [[t["id"], t["name"]] for t in thread_list])
 
         # For teachers: the teacher page, sample lessons, worksheets, cards and the downloads
         # (data/events.json and .csv, the timeline as text for AI apps). See scripts/teachers.py.

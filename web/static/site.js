@@ -32,8 +32,8 @@
     for (const a of document.querySelectorAll("a[href]")) {
       const href = a.getAttribute("href");
       if (/^[a-z][a-z0-9+.-]*:/i.test(href) || href.startsWith("#")) continue;
-      const [path, hash] = href.split("#");
-      if (path.endsWith("/")) a.setAttribute("href", path + "index.html" + (hash ? "#" + hash : ""));
+      const [, path, rest] = /^([^?#]*)(.*)$/.exec(href);      // rest: a search (?q=), a place on the page (#)
+      if (path.endsWith("/")) a.setAttribute("href", path + "index.html" + rest);
     }
   }
 
@@ -447,5 +447,132 @@
     });
     document.addEventListener("click", e => { if (!e.target.closest(".nav-group")) show(null); });
     addEventListener("pageshow", e => { if (e.persisted) show(null); });   // the Back button, as above
+  }
+}
+
+// Search (Kalin, 2026-12-28; docs/notes/search-2026-12-28.md). The header's magnifier, the "/" key
+// and the linked names in an event's sidebar open a panel over the page, with results as you
+// type. This part is the panel and the page's address; what matches, and the list, are in
+// search.js, which is loaded with its index (scripts/search.py) the first time someone searches.
+// The address carries the search (?q=krikalev) while the panel is open, on any page, so it can be
+// linked (the home page's is the one to share), survives a reload, and comes back with the Back
+// button after a result. Opening adds a step to the browser's history, so Back also closes it.
+{
+  const script = document.currentScript;
+  const btn = document.querySelector(".search-btn");
+  if (btn && script) {
+    const home = document.body.dataset.root || "./";
+    const index = location.protocol === "file:" || home.endsWith("index.html") ? "index.html" : "";    // as in part 2, and --explicit-index
+    const href = path => home.replace(/index\.html$/, "") + path + index;
+
+    // The two files, with the day in their address, so a browser's saved copy is a day old at most.
+    const load = name => new Promise((done, failed) => {
+      const s = document.createElement("script");
+      s.src = script.src.replace(/site\.js(\?.*)?$/, `${name}?d=${new Date().toISOString().slice(0, 10)}`);
+      s.onload = done;
+      s.onerror = failed;
+      document.body.append(s);
+    });
+    let engine = null;
+    const start = () => engine ||= Promise.all([load("search-index.js"), load("search.js")])
+      .then(() => window.HSF_SEARCH(window.HSF_SEARCH_INDEX, href));
+
+    // The search in the address, "" for a panel just opened, null for none.
+    const asked = () => new URLSearchParams(location.search).get("q") ?? (history.state?.search ? "" : null);
+    const note = (how, state, q) => {
+      const u = new URL(location.href);
+      if (q) u.searchParams.set("q", q); else u.searchParams.delete("q");
+      try { history[how](state, "", u.href); } catch { /* file:// in some browsers; Safari, past 100 in 30 seconds */ }
+    };
+
+    let panel = null, input, list, count, status, later;
+    const say = line => {
+      count.textContent = line;
+      clearTimeout(later);                                    // screen readers hear it once the typing stops
+      later = setTimeout(() => { status.textContent = line; }, 500);
+    };
+    const run = () => {
+      const q = input.value;
+      if (!q.trim()) { list.replaceChildren(); say(""); return; }
+      start().then(search => {
+        if (q === input.value) { say(search.show(q, list)); list.scrollTop = 0; }
+      }, () => {
+        engine = null;                                        // the next letter tries again
+        say("Couldn\u2019t load the search. Try reloading the page.");
+      });
+    };
+    const build = () => {
+      panel = document.createElement("dialog");
+      panel.className = "search no-print";
+      panel.tabIndex = -1;
+      panel.setAttribute("aria-label", "Search");
+      panel.innerHTML = `<form class="search-bar" role="search">
+        ${btn.innerHTML}
+        <input type="text" name="q" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+          aria-label="Search events" placeholder="Name, craft, country or year">
+        <button type="button" class="search-x" aria-label="Close search"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+      </form>
+      <p class="search-count" aria-hidden="true"></p>
+      <ul class="search-list" aria-label="Results"></ul>
+      <p class="sr" role="status"></p>`;
+      document.body.append(panel);
+      [input, list, count, status] = ["input", ".search-list", ".search-count", ".sr"].map(s => panel.querySelector(s));
+      const links = () => [...list.querySelectorAll("a")];
+
+      input.addEventListener("input", () => { note("replaceState", history.state, input.value.trim()); run(); });
+      // Enter goes to the first result (and puts a phone's keyboard away); Enter there opens it.
+      panel.querySelector("form").addEventListener("submit", e => { e.preventDefault(); (links()[0] || input).focus(); });
+      panel.addEventListener("keydown", e => {
+        e.stopPropagation();                                  // the page's own keys (E, Escape, trivia's Y and N) stay out of it
+        const step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+        if (!step || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+        const all = links(), to = all.indexOf(document.activeElement) + step;
+        e.preventDefault();
+        if (to < 0) input.focus(); else if (to < all.length) all[to].focus();
+      });
+      panel.addEventListener("click", e => {
+        const a = e.target.closest("a");
+        if (e.target === panel || e.target.closest(".search-x")) panel.close();      // the panel itself: a click outside it
+        else if (a && a.pathname === location.pathname && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); panel.close(); }   // the page you're on
+      });
+      // Close, Escape or a click outside: take the search off the address too. (After the Back
+      // button it's off already.)
+      panel.addEventListener("close", () => {
+        if (document.activeElement === document.body) btn.focus({ preventScroll: true });
+        if (asked() === null) return;
+        if (history.state?.search) history.back(); else note("replaceState", null, "");
+      });
+    };
+    const open = q => {
+      if (!panel) build();
+      if (!panel.open) panel.showModal();
+      if (input.value !== q || !q) input.value = q;
+      // With a search already made, the results come first: no keyboard over them on a phone.
+      if (q) panel.focus(); else input.focus();
+      run();
+    };
+    const begin = q => {
+      if (!panel?.open) note("pushState", { search: true }, q);
+      open(q);
+    };
+
+    btn.addEventListener("click", () => begin(""));
+    document.addEventListener("click", e => {
+      const a = e.target.closest("a[data-search]");
+      if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      begin(new URL(a.href).searchParams.get("q"));
+    });
+    // Not while typing, in edit mode or "Suggest an edit", or over a video or the slideshow.
+    document.addEventListener("keydown", e => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+      if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable]")) return;
+      if (document.querySelector("dialog[open], body.hsf-on, body.sg-on, .is-full")) return;
+      e.preventDefault();
+      begin("");
+    });
+    const follow = () => { const q = asked(); if (q !== null) open(q); else if (panel?.open) panel.close(); };
+    addEventListener("popstate", follow);
+    follow();
   }
 }

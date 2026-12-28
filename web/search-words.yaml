@@ -1,0 +1,102 @@
+# Extra words for the site's search (scripts/search.py; Kalin, 2026-12-28).
+#
+# Search already looks in each event's title, teaser, craft, people, countries, organizations and
+# date. Add a word here only when people would type something that none of those say, or when a
+# famous event should come first. These words are never shown, so they aren't claims, but they do
+# count as much as the title. An event that isn't on the web (a low tier) is skipped.
+
+# What else people call an event. Commas between names.
+events:
+  1957-10-04-sputnik-1: first satellite
+  1957-11-03-sputnik-2-laika: dog, space dog
+  1959-04-09-mercury-seven: Mercury 7
+  1961-04-12-gagarin-vostok-1: first man in space
+  1962-09-12-kennedy-rice-speech: Kennedy speech, moon speech
+  1966-09-08-star-trek-premieres: Enterprise, USS Enterprise
+  1967-01-27-apollo-1-fire: disaster, accident
+  1967-04-24-soyuz-1-komarov: disaster, accident
+  1969-07-20-apollo-11-moon-landing: >-
+    first moon landing, first man on the moon, first men on the moon, one small step,
+    the Eagle has landed, lunar module, Margaret Hamilton
+  1969-11-19-apollo-12: moon landing, moonwalk
+  1970-04-13-apollo-13: Houston we have a problem
+  1970-11-17-lunokhod-1: moon rover, lunar rover
+  1971-02-05-apollo-14: moon landing
+  1971-06-30-soyuz-11: disaster, accident
+  1971-07-30-apollo-15: moon landing, moonwalk, moon rover, lunar rover, moon buggy
+  1972-12-14-apollo-17-last-moonwalk: last moon landing, last man on the moon
+  1986-01-28-challenger: Challenger disaster, Challenger explosion, space shuttle disaster, accident
+  1995-10-06-51-pegasi-b: exoplanet
+  2003-02-01-columbia: Columbia disaster, space shuttle disaster, accident, crash
+  2007-01-11-china-asat-test: anti-satellite weapon, ASAT
+  2009-02-10-iridium-cosmos-collision: debris, space junk
+  2009-03-06-kepler: exoplanets
+  2021-11-15-russia-asat-test: anti-satellite weapon, ASAT, debris, space junk
+  2022-11-16-artemis-i: Artemis 1
+  2024-10-13-starship-booster-catch: chopsticks, Mechazilla
+  2026-04-01-artemis-ii: Artemis 2
+  future-artemis-iii: Artemis 3
+  future-artemis-iv: Artemis 4
+  future-asteroid-mining: asteroid mining
+  future-mars-city: Mars colony, colonize Mars
+  future-oneill-cylinders: space colony
+  future-plato: exoplanets
+  future-terraforming-mars: terraforming, terraform
+
+# Other names for a country, by its code in data/actors.yaml.
+countries:
+  US: US, USA, America, American
+  USSR: USSR, Russia, Russian
+  RU: Russian
+  UK: UK, Britain, British, England
+  DE-NAZI: German
+  DE: German
+  FR: French
+  CN: Chinese
+  JP: Japanese
+  AE: UAE
+  ESA: ESA, Europe
+
+# Names for the same thing: an event with one of them in its title, craft, organizations or words
+# above is found by the others too.
+same:
+  - [JPL, Jet Propulsion Laboratory]
+  - [ISS, International Space Station]
+  - [JWST, James Webb Space Telescope]
+  - [SLS, Space Launch System]
+  - [debris, space debris, space junk]
+  - [walk in space, walks in space, spacewalk]
+  - [walk on the Moon, walks on the Moon, moonwalk]
+  - [lands on the Moon, land on the Moon, Moon landing]
+  - [lands on Mars, Mars landing]
+
+# First names that stand in for each other: "Tom Stafford" and "Thomas Stafford" are one man.
+first_names:
+  - [Thomas, Tom]
+  - [Eugene, Gene]
+  - [Robert, Bob]
+  - [Richard, Dick]
+  - [William, Bill]
+  - [Michael, Mike]
+  - [James, Jim]
+  - [Joseph, Joe]
+  - [Ronald, Ron]
+  - [Donald, Don]
+  - [David, Dave]
+  - [Alfred, Al]
+  - [Allen, Al]
+  - [Edgar, Ed]
+  - [Douglas, Doug]
+  - [Kathryn, Kathy]
+
+# People written two ways that the first names don't cover, or known by something else. The result
+# shows the name the event has. Middle initials don't matter.
+people:
+  - [Katherine Johnson, Hidden Figures]
+  - [Francis R. Scobee, Dick Scobee]
+  - [Clifton C. Williams, C. C. Williams]
+  - [John F. Kennedy, JFK]
+  - [Lyndon B. Johnson, LBJ]
+  - [Guion Bluford, Guy Bluford]
+  - [Harrison Schmitt, Jack Schmitt]
+  - [Suni Williams, Sunita Williams]
