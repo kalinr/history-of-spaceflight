@@ -1579,7 +1579,7 @@ Designed and built entirely in India and named for a famous astronomer of ancien
 
 *What they wanted:* The Indian Space Research Organisation's first aim was to learn to build satellites at home: to design one, operate it in orbit, track it and set up the factories and test rooms for more. In 1972 the Soviet Academy of Sciences agreed to launch an Indian-built satellite, and about 200 engineers and scientists built it in a new center at Peenya, outside Bangalore. Three science experiments went along.
 
-- U. R. Rao's team built it in industrial sheds on the edge of Bangalore, and for want of space turned a toilet into the satellite's data-receiving room.
+- U. R. Rao's team built it in industrial sheds on the edge of Bangalore, and for want of space turned a bathroom into the satellite's data-receiving room.
 - Rao's team offered three names: Aryabhata, Maitri (friendship) and Jawahar. Prime Minister Indira Gandhi chose the astronomer.
 
 <sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [ursc.gov.in](https://www.ursc.gov.in/experimental-satellites/html/aryabhata.jsp) · [ias.ac.in](https://www.ias.ac.in/article/fulltext/sadh/001/02/0117-0133) · [isro.gov.in](https://www.isro.gov.in/ISRO_EN/aryabhata_1.html) · [thenewsminute.com](https://www.thenewsminute.com/features/forty-years-after-aryabhata-isro-marches-29560) · [livemint.com](https://www.livemint.com/Politics/LeDNQvGLCBKKteyKcDVgFN/Aryabhata-launch-a-turning-point-in-Indias-space-programme.html)</sub>
