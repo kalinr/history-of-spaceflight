@@ -996,3 +996,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > this line: "Leave out questions where people or animals die, and other hard topics" we have it in a few spots. Can you list out the "other hard topics"? I'm wondering if we can find a way to list them all in this wording without taking up too much space
 > Let's go with the longer one, but yeah, go ahead and update all four
+
+## 2026-12-27: Trivia, batch 1 marks
+
+> 25 india-toilet: by toilet do you mean bathroom? maybe we should change that? batch one is good. all look good to me. just that one note

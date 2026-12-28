@@ -401,7 +401,6 @@ questions:
 
   - id: wright-same-year
     event: 1903-tsiolkovsky-rocket-equation
-    review: 1
     topic: dreamers
     level: medium
     kind: what
@@ -440,7 +439,6 @@ questions:
 
   - id: premiere-rocket
     event: 1929-10-15-frau-im-mond-countdown
-    review: 1
     topic: culture
     level: medium
     kind: what
@@ -483,7 +481,6 @@ questions:
   - id: photo-or-nasa
     event: 1946-10-24-first-photo-of-earth-from-space
     also: [1958-07-29-nasa-created]
-    review: 1
     topic: rockets
     level: medium
     kind: true-false
@@ -522,7 +519,6 @@ questions:
 
   - id: sputnik-seen
     event: 1957-10-04-sputnik-1
-    review: 1
     topic: rockets
     level: hard
     kind: what
@@ -563,7 +559,6 @@ questions:
 
   - id: grapefruit
     event: 1958-03-17-vanguard-1
-    review: 1
     topic: rockets
     level: medium
     kind: what
@@ -601,7 +596,6 @@ questions:
 
   - id: grave-bananas
     event: 1959-05-28-able-and-baker
-    review: 1
     topic: animals
     level: medium
     kind: who
@@ -641,7 +635,6 @@ questions:
 
   - id: doppler-sputnik
     event: 1960-04-13-transit-1b
-    review: 1
     topic: rockets
     level: medium
     kind: what
@@ -681,7 +674,6 @@ questions:
 
   - id: gagarin-word
     event: 1961-04-12-gagarin-vostok-1
-    review: 1
     topic: astronauts
     level: medium
     kind: quote
@@ -720,7 +712,6 @@ questions:
 
   - id: grissom-dimes
     event: 1961-07-21-grissom-liberty-bell-7
-    review: 1
     topic: astronauts
     level: hard
     kind: what
@@ -759,7 +750,6 @@ questions:
 
   - id: glenn-fireflies
     event: 1962-02-20-glenn-friendship-7
-    review: 1
     topic: astronauts
     level: hard
     kind: what
@@ -801,7 +791,6 @@ questions:
 
   - id: alouette-years
     event: 1962-09-29-alouette-1
-    review: 1
     topic: rockets
     level: medium
     kind: closest
@@ -840,7 +829,6 @@ questions:
 
   - id: french-cat
     event: 1963-10-18-felicette
-    review: 1
     topic: animals
     level: medium
     kind: what
@@ -881,7 +869,6 @@ questions:
 
   - id: molly-brown
     event: 1965-03-23-gemini-3
-    review: 1
     topic: astronauts
     level: medium
     kind: what
@@ -923,7 +910,6 @@ questions:
 
   - id: asterix-name
     event: 1965-11-26-asterix
-    review: 1
     topic: culture
     level: medium
     kind: who
@@ -963,7 +949,6 @@ questions:
   - id: trek-or-moon
     event: 1966-02-03-luna-9
     also: [1966-09-08-star-trek-premieres]
-    review: 1
     topic: culture
     level: hard
     kind: which-first
@@ -1002,7 +987,6 @@ questions:
 
   - id: surveyor-foot
     event: 1966-06-02-surveyor-1
-    review: 1
     topic: moon
     level: hard
     kind: what
@@ -1045,7 +1029,6 @@ questions:
 
   - id: cronkite-window
     event: 1967-11-09-apollo-4
-    review: 1
     topic: rockets
     level: hard
     kind: what
@@ -1084,7 +1067,6 @@ questions:
 
   - id: snoopy
     event: 1969-05-22-apollo-10
-    review: 1
     topic: culture
     level: easy
     kind: who
@@ -1123,7 +1105,6 @@ questions:
 
   - id: apollo-12-lightning
     event: 1969-11-19-apollo-12
-    review: 1
     topic: moon
     level: medium
     kind: what
@@ -1163,7 +1144,6 @@ questions:
 
   - id: mattingly-measles
     event: 1970-04-13-apollo-13
-    review: 1
     topic: moon
     level: medium
     kind: what
@@ -1203,7 +1183,6 @@ questions:
 
   - id: lunostop
     event: 1970-11-17-lunokhod-1
-    review: 1
     topic: moon
     level: medium
     kind: picture
@@ -1246,7 +1225,6 @@ questions:
   - id: car-or-station
     event: 1971-04-19-salyut-1
     also: [1971-07-30-apollo-15]
-    review: 1
     topic: moon
     level: hard
     kind: which-first
@@ -1288,7 +1266,6 @@ questions:
   - id: mars-or-venus
     event: 1971-11-14-mariner-9
     also: [1975-10-22-venera-9]
-    review: 1
     topic: planets
     level: hard
     kind: which-first
@@ -1329,7 +1306,6 @@ questions:
   - id: moonwalk-years
     event: 1972-12-14-apollo-17-last-moonwalk
     also: [1969-07-20-apollo-11-moon-landing]
-    review: 1
     topic: moon
     level: hard
     kind: true-false
@@ -1371,12 +1347,12 @@ questions:
 
   - id: india-toilet
     event: 1975-04-19-aryabhata
-    review: 1
     topic: rockets
     level: medium
     kind: what
     q: The team building India's first satellite was so short of space that they turned a very small room into their data-receiving station. What had it been?
-    a: A toilet
+    a: A bathroom
+    accept: A toilet
     story: They built the whole satellite in industrial sheds on the edge of Bangalore.
 
   - id: india-rupee
@@ -1410,7 +1386,6 @@ questions:
 
   - id: first-surface-photo
     event: 1975-10-22-venera-9
-    review: 1
     topic: planets
     level: medium
     kind: where
@@ -1449,7 +1424,6 @@ questions:
 
   - id: record-languages
     event: 1977-08-20-voyager-golden-record
-    review: 1
     topic: planets
     level: medium
     kind: closest
@@ -1489,7 +1463,6 @@ questions:
 
   - id: kessler
     event: 1978-06-01-kessler-debris-warning
-    review: 1
     topic: rockets
     level: medium
     kind: what
@@ -1529,7 +1502,6 @@ questions:
 
   - id: kalam
     event: 1980-07-18-rohini-slv3
-    review: 1
     topic: rockets
     level: hard
     kind: what
@@ -1568,7 +1540,6 @@ questions:
 
   - id: shuttle-first-crew
     event: 1981-04-12-sts-1
-    review: 1
     topic: astronauts
     level: hard
     kind: what
@@ -1608,7 +1579,6 @@ questions:
 
   - id: conestoga-ranch
     event: 1982-09-09-conestoga-1
-    review: 1
     topic: rockets
     level: medium
     kind: where
@@ -1649,7 +1619,6 @@ questions:
 
   - id: ride-ticket
     event: 1983-06-18-sally-ride
-    review: 1
     topic: astronauts
     level: medium
     kind: what
@@ -1689,7 +1658,6 @@ questions:
 
   - id: mccandless-face
     event: 1984-02-07-mccandless-mmu
-    review: 1
     topic: astronauts
     level: hard
     kind: picture
@@ -1728,7 +1696,6 @@ questions:
 
   - id: for-sale
     event: 1984-11-14-satellite-salvage
-    review: 1
     topic: rockets
     level: medium
     kind: what
@@ -1767,7 +1734,6 @@ questions:
 
   - id: mcnair-sax
     event: 1986-01-28-challenger
-    review: 1
     topic: astronauts
     level: hard
     kind: what
@@ -1807,7 +1773,6 @@ questions:
 
   - id: giotto-why
     event: 1986-03-14-giotto-halley
-    review: 1
     topic: planets
     level: hard
     kind: why
@@ -1848,7 +1813,6 @@ questions:
 
   - id: voyager-only
     event: 1989-08-25-voyager-2-neptune
-    review: 1
     topic: planets
     level: medium
     kind: what
@@ -1890,7 +1854,6 @@ questions:
 
   - id: hubble-flop
     event: 1990-04-24-hubble-launch
-    review: 1
     topic: culture
     level: hard
     kind: where
@@ -1929,7 +1892,6 @@ questions:
 
   - id: capsule-rings
     event: 1992-11-16-europe-america-500
-    review: 1
     topic: rockets
     level: hard
     kind: what
@@ -1970,7 +1932,6 @@ questions:
 
   - id: queloz-panic
     event: 1995-10-06-51-pegasi-b
-    review: 1
     topic: planets
     level: medium
     kind: what
@@ -2010,7 +1971,6 @@ questions:
 
   - id: antarctic-meteorite
     event: 1996-08-07-alh84001
-    review: 1
     topic: planets
     level: hard
     kind: where
@@ -2049,7 +2009,6 @@ questions:
 
   - id: mir-2-label
     event: 1998-11-20-zarya
-    review: 1
     topic: stations
     level: hard
     kind: what
@@ -2088,7 +2047,6 @@ questions:
 
   - id: srtm-venus
     event: 2000-02-11-srtm
-    review: 1
     topic: planets
     level: hard
     kind: what
@@ -2127,7 +2085,6 @@ questions:
 
   - id: eros-landing
     event: 2001-02-12-near-shoemaker-eros
-    review: 1
     topic: planets
     level: hard
     kind: what
@@ -2167,7 +2124,6 @@ questions:
 
   - id: afronaut
     event: 2002-04-25-mark-shuttleworth
-    review: 1
     topic: astronauts
     level: medium
     kind: who
@@ -2206,7 +2162,6 @@ questions:
 
   - id: beagle-blur
     event: 2003-12-25-beagle-2
-    review: 1
     topic: culture
     level: hard
     kind: who
@@ -2245,7 +2200,6 @@ questions:
 
   - id: government-zero
     event: 2004-10-04-spaceshipone
-    review: 1
     topic: rockets
     level: medium
     kind: quote
@@ -2284,7 +2238,6 @@ questions:
 
   - id: pluto-demoted
     event: 2006-01-19-new-horizons-pluto
-    review: 1
     topic: planets
     level: medium
     kind: what
@@ -2324,7 +2277,6 @@ questions:
 
   - id: morgan-backup
     event: 2007-08-08-barbara-morgan
-    review: 1
     topic: astronauts
     level: medium
     kind: what
@@ -2365,7 +2317,6 @@ questions:
 
   - id: fire-alarm
     event: 2008-09-27-shenzhou-7-spacewalk
-    review: 1
     topic: astronauts
     level: hard
     kind: why
@@ -2404,7 +2355,6 @@ questions:
 
   - id: hubble-handrail
     event: 2009-05-11-hubble-final-servicing
-    review: 1
     topic: planets
     level: medium
     kind: what
@@ -2445,7 +2395,6 @@ questions:
 
   - id: last-shuttle-flag
     event: 2011-07-21-last-shuttle-flight
-    review: 1
     topic: stations
     level: medium
     kind: what
@@ -2484,7 +2433,6 @@ questions:
 
   - id: yutu-voice
     event: 2013-12-14-change-3-yutu
-    review: 1
     topic: moon
     level: hard
     kind: what
@@ -2524,7 +2472,6 @@ questions:
 
   - id: space-lettuce
     event: 2015-08-10-space-lettuce
-    review: 1
     topic: stations
     level: medium
     kind: what
@@ -2562,7 +2509,6 @@ questions:
 
   - id: beam-inflate
     event: 2016-04-16-beam
-    review: 1
     topic: stations
     level: medium
     kind: what
@@ -2603,7 +2549,6 @@ questions:
 
   - id: dont-panic
     event: 2018-02-06-falcon-heavy
-    review: 1
     topic: culture
     level: medium
     kind: what
@@ -2642,7 +2587,6 @@ questions:
 
   - id: tardigrades
     event: 2019-04-11-beresheet
-    review: 1
     topic: animals
     level: medium
     kind: what
@@ -2682,7 +2626,6 @@ questions:
 
   - id: ingenuity-flights
     event: 2021-04-19-ingenuity-first-flight
-    review: 1
     topic: planets
     level: medium
     kind: closest
@@ -2721,7 +2664,6 @@ questions:
 
   - id: too-heavy
     event: 2021-09-15-inspiration4
-    review: 1
     topic: astronauts
     level: medium
     kind: why
@@ -2762,7 +2704,6 @@ questions:
 
   - id: korea-inside
     event: 2022-06-21-nuri
-    review: 1
     topic: rockets
     level: medium
     kind: what
@@ -2802,7 +2743,6 @@ questions:
 
   - id: red-crew
     event: 2022-11-16-artemis-i
-    review: 1
     topic: moon
     level: hard
     kind: what
@@ -2844,7 +2784,6 @@ questions:
 
   - id: toy-rover
     event: 2024-01-19-slim-moon
-    review: 1
     topic: moon
     level: hard
     kind: who
@@ -2884,7 +2823,6 @@ questions:
 
   - id: space-violin
     event: 2024-09-12-polaris-dawn
-    review: 1
     topic: culture
     level: hard
     kind: what
@@ -2924,7 +2862,6 @@ questions:
 
   - id: starcloud-hello
     event: 2025-11-02-starcloud-1
-    review: 1
     topic: rockets
     level: medium
     kind: quote
@@ -2962,7 +2899,6 @@ questions:
 
   - id: eclipse-glasses
     event: 2026-04-01-artemis-ii
-    review: 1
     topic: moon
     level: medium
     kind: what
@@ -3002,7 +2938,6 @@ questions:
 
   - id: hera-dinosaurs
     event: 2026-11-25-hera-dimorphos
-    review: 1
     topic: planets
     level: medium
     kind: why
@@ -3042,7 +2977,6 @@ questions:
 
   - id: apophis-show
     event: future-apophis-flyby
-    review: 1
     topic: culture
     level: hard
     kind: what
@@ -3082,7 +3016,6 @@ questions:
 
   - id: idefix
     event: future-mmx-phobos-samples
-    review: 1
     topic: culture
     level: hard
     kind: who
@@ -3121,7 +3054,6 @@ questions:
 
   - id: goddard-envelope
     event: future-generation-ship
-    review: 1
     topic: dreamers
     level: hard
     kind: who
@@ -3161,7 +3093,6 @@ questions:
 
   - id: where-is-everybody
     event: future-settling-the-galaxy
-    review: 1
     topic: dreamers
     level: hard
     kind: quote
@@ -3200,7 +3131,6 @@ questions:
 
   - id: sagan-venus
     event: future-terraforming-mars
-    review: 1
     topic: dreamers
     level: hard
     kind: where
