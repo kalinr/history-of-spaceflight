@@ -991,3 +991,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Trivia, batch 4 marks
 
 > Cut: 18 turning-blue, 21 golf-shepard-age. 7 kennedy-puppy: should be a little clearer the puppy was a gift from russia. 20 moon-auction: make this easy. [...] that's all I have for batch 4 so batch 4 can all go in
+
+## 2026-12-27: Naming the hard topics
+
+> this line: "Leave out questions where people or animals die, and other hard topics" we have it in a few spots. Can you list out the "other hard topics"? I'm wondering if we can find a way to list them all in this wording without taking up too much space
+> Let's go with the longer one, but yeah, go ahead and update all four

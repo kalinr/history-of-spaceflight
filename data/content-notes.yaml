@@ -4,6 +4,8 @@
 # rule on when to add one. Added 2026-12-17 for the teacher pages (Kalin: "set up a link
 # for teachers"). They feed the teacher pages, the lesson builder's "leave out hard
 # topics" switch and the downloads; event pages don't show them (yet).
+# The "Leave out ..." checkbox names all five (Kalin, 2026-12-27), so a new topic here goes in
+# its label too: book.html, slideshow.html, teachers.html and trivia.html in web/templates/.
 
 deaths:
   label: People die
