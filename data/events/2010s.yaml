@@ -86,7 +86,7 @@
       license_note: Commons lists CC BY 4.0, credit ISAS/JAXA; JAXA's own site terms are stricter, so confirm before the book
       width: 800
       height: 477
-      caption: The asteroid Itokawa, about 500 meters long, seen by Hayabusa's own camera.
+      caption: The asteroid Itokawa, about 500 meters (1,600 feet) long, seen by Hayabusa's own camera.
       note: Small (800 px). Larger versions are on JAXA's site, under JAXA's terms.
       selected: true
     - ref: commons:Hayabusa hover.jpg
@@ -481,12 +481,12 @@
     NASA could buy.
   goal: >-
     The flight combined two tests that SpaceX had to pass before regular cargo runs for
-    NASA could begin. First, flying 2.5 kilometers beneath the station, Dragon had to
-    show that its GPS navigation, its radio link and its ability to abort all worked.
+    NASA could begin. First, flying 2.5 km (1.6 miles) beneath the station, Dragon had
+    to show that its GPS navigation, its radio link and its ability to abort all worked.
     Only then would NASA let it close in, hold, back away on the crew's command and wait
-    to be grabbed by the station's arm. Its 460 kilograms of cargo were things the crew
-    could do without, such as extra food, water and clothing, and it was to bring 620
-    kilograms home.
+    to be grabbed by the station's arm. Its 460 kg (1,014 pounds) of cargo were things
+    the crew could do without, such as extra food, water and clothing, and it was to
+    bring 620 kg (1,367 pounds) home.
   moments:
     - "Grabbing it with the arm, Don Pettit radioed: \"looks like we've got us a dragon by the tail.\""
     - "Pettit joked that the simulation had gone really well, and they were ready to do it for real."
@@ -670,8 +670,9 @@
   tier: 6
   teaser: >-
     The landing looked crazy even to its designers: a hovering rocket stage winched the
-    one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity
-    went on to find that Gale Crater once held a lake where microbes could have lived.
+    900-kg (2,000-pound) rover down on nylon cords and flew off to crash nearby. It
+    worked, and Curiosity went on to find that Gale Crater once held a lake where
+    microbes could have lived.
   goal: >-
     Curiosity's main job was to find out whether Mars ever had places where microbes
     could have lived. It carried two onboard chemistry labs to drill and analyze rock,
@@ -837,8 +838,9 @@
   threads: [machines-that-outlived-their-missions, new-worlds]
   tier: 6
   teaser: >-
-    Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying
-    the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
+    Thirty-five years after launch, about 18 billion km (11 billion miles) out, the
+    spacecraft carrying the Golden Record crossed into the space between the stars.
+    Voyager 2 followed in 2018.
   goal: >-
     Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at
     Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with
@@ -1282,7 +1284,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 941
       height: 826
-      caption: Earth and the Moon from about 1.44 billion kilometers away, magnified. The brighter dot is Earth, 19 July 2013.
+      caption: Earth and the Moon from about 1.44 billion km (898 million miles) away, magnified. The brighter dot is Earth, 19 July 2013.
       picked_by: claude
       selected: true
     - ref: wanted:wave-at-saturn
@@ -1528,7 +1530,7 @@
     times without checking that the safeguards worked.
   moments:
     - "Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself."
-    - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018."
+    - "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 80 km (50 miles), on 13 December 2018."
   sources:
     - title: NTSB, In-flight breakup during test flight, SpaceShipTwo (AAR-15/02)
       url: https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1502.pdf
@@ -1632,9 +1634,10 @@
   threads: [new-worlds]
   tier: 6
   teaser: >-
-    After ten years and 500 million kilometers, the washing-machine-sized lander touched
-    down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed
-    crack. It still finished 80 percent of its planned science before its battery died.
+    After ten years, 500 million km (310 million miles) from home, the
+    washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired
+    and it bounced off into a shadowed crack. It still finished 80 percent of its
+    planned science before its battery died.
   goal: >-
     The European Space Agency sent Rosetta and its lander Philae to meet a comet, travel
     with it around the Sun and land on it, none of which any mission had done. Comets
@@ -1681,7 +1684,7 @@
       license_note: Rosetta OSIRIS camera image (NASA/JPL's copy, PIA21068). ESA released all OSIRIS images under CC BY-SA 4.0 in June 2018 ('Rosetta image archive complete'); credit as given
       width: 2048
       height: 2048
-      caption: Comet 67P/Churyumov-Gerasimenko from 23 km away on 29 September 2016, the day before Rosetta followed Philae down to its surface.
+      caption: Comet 67P/Churyumov-Gerasimenko from 23 km (14 miles) away on 29 September 2016, the day before Rosetta followed Philae down to its surface.
       hero: true
       picked_by: claude
       selected: true
@@ -1785,9 +1788,10 @@
   threads: [new-worlds]
   tier: 6
   teaser: >-
-    Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and
-    revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain
-    with no craters at all. Scientists had expected a dead ball of ice.
+    Nine and a half years after launch, the spacecraft swept 12,500 km (7,800 miles)
+    above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright,
+    heart-shaped plain with no craters at all. Scientists had expected a dead ball of
+    ice.
   goal: >-
     When New Horizons launched in January 2006, Pluto was the last of the nine planets
     then counted that no spacecraft had visited, and the U.S. National Academy of
@@ -2093,18 +2097,18 @@
   threads: [opening-space-to-everyone]
   tier: 4
   teaser: >-
-    The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set
-    down on its pad at walking pace, the first rocket to reach space and land vertically. In
-    January 2016 the same booster flew again.
+    The suborbital booster climbed past 100 km (62 miles), fell back through 192-km/h
+    (119-mph) crosswinds and set down on its pad at walking pace, the first rocket to
+    reach space and land vertically. In January 2016 the same booster flew again.
   goal: >-
     New Shepard, named for Alan Shepard, the first American in space, was built to carry
-    six paying passengers past 100 kilometers for a few minutes of weightlessness and a
-    view through the largest windows ever flown in space. Jeff Bezos said the deeper aim
-    was full reuse, which he called the Holy Grail of rocketry: throwing rockets away
-    after one flight is what makes spaceflight too expensive for millions of people to
-    live and work in space. He chose landing upright on rocket power because it scales
-    up to very large boosters, and Blue Origin's planned orbital rocket was to use the
-    same design for its first stage.
+    six paying passengers past 100 km (62 miles) for a few minutes of weightlessness and
+    a view through the largest windows ever flown in space. Jeff Bezos said the deeper
+    aim was full reuse, which he called the Holy Grail of rocketry: throwing rockets
+    away after one flight is what makes spaceflight too expensive for millions of people
+    to live and work in space. He chose landing upright on rocket power because it
+    scales up to very large boosters, and Blue Origin's planned orbital rocket was to
+    use the same design for its first stage.
   moments:
     - "Bezos announced that Blue Origin now owned \"the rarest of beasts, a used rocket.\""
   sources:
@@ -2502,7 +2506,7 @@
     collect its data.
   moments:
     - "Expanding it took more than seven hours and 25 short bursts of air."
-    - "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 5 inches instead of 72, and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold."
+    - "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 13 centimeters (5 inches) instead of 183 (72), and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold."
   sources:
     - title: NASA, Bigelow Expandable Activity Module (BEAM)
       url: https://www.nasa.gov/international-space-station/bigelow-expandable-activity-module-beam/
@@ -2899,7 +2903,7 @@
     flights carried only instruments, recording more than 20,000 channels of data. The
     priority, said founder Peter Beck, was to learn enough to start flying customers.
   moments:
-    - "The first flight, named \"It's a Test,\" was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box."
+    - "The first flight, named \"It's a Test,\" was cut short at 224 km (139 miles) because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box."
     - "The second flight was named \"Still Testing.\""
     - "Hidden aboard the second flight was Peter Beck's own surprise: the Humanity Star, a mirrored ball meant to get people everywhere to look up. Some astronomers called it \"space graffiti.\" It burned up two months later."
   sources:
@@ -4012,9 +4016,10 @@
   threads: [opening-space-to-everyone, hard-truths]
   tier: 4
   teaser: >-
-    A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back
-    a selfie 22 km above the surface before its main engine cut out. Israel became the
-    seventh country to orbit the Moon, and no private group had ever got that close.
+    A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent
+    back a selfie 22 km (14 miles) above the surface before its main engine cut out.
+    Israel became the seventh country to orbit the Moon, and no private group had ever
+    got that close.
   goal: >-
     In 2010 three young engineers, Yariv Bash, Kfir Damari and Yonatan Winetraub,
     decided over beers to enter the Google Lunar X Prize. The prize expired unclaimed in

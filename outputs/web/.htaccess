@@ -15,4 +15,11 @@ RewriteRule ^1990-12-08-galileo-finds-life-on-earth(/.*)?$ https://www.kalinflas
 RewriteRule ^2024-02-21-varda-w1(/.*)?$ https://www.kalinflash.com/spaceflight/#d2020s [R=301,NE,L]
 RewriteRule ^2026-10-30-suncatcher-haiku(/.*)?$ https://www.kalinflash.com/spaceflight/future-orbital-data-centers/ [R=301,NE,L]
 RewriteRule ^2026-11-14-starship-ship-catch(/.*)?$ https://www.kalinflash.com/spaceflight/2026-12-22-starship-double-catch/ [R=301,NE,L]
+
+# "Page not found". GoDaddy ignores the ErrorDocument line above and shows its own page, but leaves
+# alone a "not found" that comes from PHP (that's how WordPress's got through). So a missing address
+# goes to a small PHP file that sends our page.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ /spaceflight/not-found.php [L]
 </IfModule>

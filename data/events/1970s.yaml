@@ -11,8 +11,8 @@
   threads: [opening-space-to-everyone]
   tier: 4
   teaser: >-
-    After four straight failures and harsh public criticism, a university team's fifth try
-    put a 24-kilogram satellite into orbit.
+    After four straight failures and harsh public criticism, a university team's fifth
+    try put a 24-kg (53-pound) satellite into orbit.
   goal: >-
     Japan's space science grew out of a university: Hideo Itokawa's team at the
     University of Tokyo, which had started with pencil-sized rockets in 1955. Barred
@@ -137,10 +137,10 @@
   threads: []
   tier: 6
   teaser: >-
-    Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing
-    became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix
-    improvised from plastic bags, cardboard and duct tape, the crew made it back four days
-    later.
+    Some 320,000 km (200,000 miles) from home, an oxygen tank blew apart and a Moon
+    landing became a fight to survive. With the lunar module as a lifeboat and an
+    air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew
+    made it back four days later.
   goal: >-
     Apollo 13 was to be the third Moon landing, in the hilly Fra Mauro highlands. After
     the explosion, the goal became simply getting Jim Lovell, Jack Swigert and Fred
@@ -149,9 +149,9 @@
     The tank's heater switches were rated for 28 volts, but a 1965 change let ground
     equipment run them at 65, and no one caught it. When the tank wouldn't empty
     normally before launch, technicians ran its heaters for eight hours. The switches
-    welded shut and temperatures likely reached 1,000 °F, badly damaging the wires'
-    Teflon insulation, but the gauge only read up to 85 °F, so nobody knew. In flight, a
-    routine stir of the tank sparked the fire.
+    welded shut and temperatures likely reached 540 °C (1,000 °F), badly damaging the
+    wires' Teflon insulation, but the gauge only read up to 29 °C (85 °F), so nobody
+    knew. In flight, a routine stir of the tank sparked the fire.
   quotes:
     - text: "Ah, Houston, we've had a problem here. We've had a Main B Bus Undervolt."
       speaker: Jim Lovell
@@ -299,7 +299,7 @@
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
       width: 979
       height: 1024
-      caption: "Craters on the far side of the Moon as Apollo 13 swung around it. The large one at lower right is Marconi, 73 km across."
+      caption: Craters on the far side of the Moon as Apollo 13 swung around it. The large one at lower right is Marconi, 73 km (45 miles) across.
       note: Kalin's pick from the image map. Flickr's 1024 px copy; the book needs the full scan. AS13-60-8608, identified from the Apollo Flight Journal's photo index. Underexposed in the original.
       selected: true
     - ref: nasa:as13-60-8703
@@ -404,7 +404,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 2752
       height: 4069
-      caption: Odyssey comes down safely in the South Pacific, four miles from the recovery ship. 17 April 1970.
+      caption: Odyssey comes down safely in the South Pacific, about 6 km (4 miles) from the recovery ship. 17 April 1970.
       picked_by: claude
       selected: true
     - ref: nasa:s70-35144
@@ -597,7 +597,7 @@
       source: Smithsonian Air & Space, The Other Moon Landings (Andrew Chaikin, 2004)
       url: https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/
   moments:
-    - "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams of their returned samples."
+    - "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams (a tenth of an ounce) of their returned samples."
     - "Three grains of its soil, a gift from the Soviet state to Korolev's widow, Nina Koroleva, became the first pieces of another world ever offered for sale. She sold them through Sotheby's in 1993 for $442,500, and in 2018 they sold again for $855,000."
   sources:
     - title: NASA Science, Moon Missions
@@ -624,7 +624,7 @@
       license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
       width: 1456
       height: 2592
-      caption: Luna 16's return capsule, the small ball that carried 101 grams of Moon soil back to Earth, now in a museum.
+      caption: Luna 16's return capsule, the small ball that carried 101 grams (3.6 ounces) of Moon soil back to Earth, now in a museum.
       hero: true
       picked_by: claude
       selected: true
@@ -944,7 +944,7 @@
   goal: >-
     The aim was the first landing on Venus that a probe could survive. Learning from the
     earlier Venera capsules, engineers redesigned the lander to withstand 180 times
-    Earth's air pressure and 540 °C.
+    Earth's air pressure and 540 °C (1,000 °F).
   meaning: >-
     A capsule hardened against Venus's crushing heat parachuted down and kept
     transmitting after it hit the ground: the first message ever sent from the surface
@@ -1483,9 +1483,10 @@
   goal: >-
     Apollo 15 was the first of the longer "J" missions, built for science: about 40
     hours of moonwalking between the two astronauts, more than twice as much as before;
-    the first Lunar Roving Vehicle to carry them miles from the lander; and room to
-    bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology
-    for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
+    the first Lunar Roving Vehicle to carry them several kilometers from the lander; and
+    room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field
+    geology for a site where the Apennine Mountains meet the winding canyon of Hadley
+    Rille.
   quotes:
     - text: "Man must explore. And this is exploration at its greatest."
       speaker: David Scott, stepping onto the Moon
@@ -1813,8 +1814,8 @@
   teaser: >-
     It arrived to find Mars hidden by a dust storm that covered the planet, with only
     the south polar cap and one dark spot showing. As the dust settled, that spot and
-    two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16
-    miles above the plain around it.
+    two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26
+    km (16 miles) above the plain around it.
   goal: >-
     Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how
     its surface and air changed over time. When Mariner 8 fell into the Atlantic at
@@ -1921,7 +1922,7 @@
     electrical discharges in the dust storm had shorted its instruments.
   moments:
     - "As the first signal arrived from the surface, an engineer by the display ordered it turned down because it was too strong. Then came a gray picture with no detail, and silence. Soviet scientists judged that one picture worthless and didn't release it until the late 1980s."
-    - "Its tiny rover, a five-kilogram box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance."
+    - "Its tiny rover, a 5-kg (11-pound) box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance."
   sources:
     - title: NASA Science, Viking 1
       url: https://science.nasa.gov/mission/viking-1/
@@ -2171,9 +2172,9 @@
   threads: [gifts-to-earth, looking-back-at-earth]
   tier: 6
   teaser: >-
-    Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still
-    burning. Its successors have watched the planet's land without a break ever since,
-    tracking crops, forests, cities and disasters.
+    Within days it showed the whole of a 330-square-kilometer (81,000-acre) Alaskan
+    wildfire while it was still burning. Its successors have watched the planet's land
+    without a break ever since, tracking crops, forests, cities and disasters.
   goal: >-
     The pictures of Earth from Gemini astronauts convinced William Pecora, director of
     the U.S. Geological Survey, that satellites could keep track of the planet's land
@@ -5037,8 +5038,8 @@
   threads: [new-worlds]
   tier: 4
   teaser: >-
-    Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no
-    one knew were there, and very nearly flew into one of them.
+    Racing past Saturn at 114,000 km/h (71,000 mph), it found a ring and two moons that
+    no one knew were there, and very nearly flew into one of them.
   goal: >-
     Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past
     Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn,

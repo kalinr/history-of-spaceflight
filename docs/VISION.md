@@ -154,6 +154,8 @@ Warm, clear, specific. Short sentences. Concrete details beat adjectives: "Laika
 
 **House style** *(polish pass, 2026-12-19; `docs/notes/polish-pass-2026-12-19.md`)*:
 - Quotations in double quotes (the pages curl them); single quotes only for a quote inside a quote. "Percent", not %; "U.S." with periods.
+- **Metric first, with American units in parentheses** *(Kalin, 2026-12-28)*: "406,771 km (252,756 miles)", "14.4 km (47,400 feet)", "43 °C (109 °F)", "a 60-meter (200-foot) mast". After a figure write km, kg, km/h and mph; spell out the rest, and give big weights in metric tons (pounds). Convert to no more digits than the original has, and once per paragraph.
+- One unit only, metric: titles, and loose amounts ("thousands of kilometers", "a few meters"). Quotes, a round "ton", film sizes, g-forces, and stories where the unit is the point (Mars Climate Orbiter) stay as they are.
 - One idea per sentence holds in goals and causes too: split a chain of semicolons or "and ... and" into sentences rather than adding clauses.
 - A moment can appear on its own (a caption, a tweet), so give a person's full name there when a surname alone would leave a reader guessing.
 - Watch "then the oldest" and "the oldest person yet to fly": they can read as "hasn't flown yet". Say "at the time".

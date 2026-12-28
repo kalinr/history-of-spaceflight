@@ -17,8 +17,8 @@
   tier: 4
   teaser: >-
     When Endeavour launched, the United States had a better global map of Venus than of
-    Earth. Two radar antennas, one at the end of a 60-meter mast, measured the land
-    where about 95 percent of humanity lives.
+    Earth. Two radar antennas, one at the end of a 60-meter (200-foot) mast, measured
+    the land where about 95 percent of humanity lives.
   goal: >-
     The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA,
     with a second radar from the German and Italian space agencies. Its aim was
@@ -68,7 +68,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 700
       height: 467
-      caption: The radar antenna at the end of its 60-meter mast, sticking out from Endeavour's payload bay, 16 February 2000. The crew worked in two shifts to keep it mapping around the clock.
+      caption: The radar antenna at the end of its 60-meter (200-foot) mast, sticking out from Endeavour's payload bay, 16 February 2000. The crew worked in two shifts to keep it mapping around the clock.
       picked_by: claude
       selected: true
     - ref: nasa:PIA02727
@@ -192,7 +192,7 @@
     energy will outgrow the planet, he argues, so heavy industry should move to space.
     The company is named for Earth, our "blue origin."
   moments:
-    - "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby."
+    - "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 670 square kilometers (165,000 acres) he had bought nearby."
     - "The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos."
   sources:
     - title: Engadget, Blue Origin has been trying to get off this planet for 20 years (2020)
@@ -228,7 +228,7 @@
       license_note: "Commons: CC BY-SA 2.0; templates: Cc-by-sa-2.0, Cc-by-sa-layout"
       width: 1948
       height: 1783
-      caption: Charon, Blue Origin's first flying test vehicle, at the Museum of Flight in Seattle. It flew once, in 2005, rising to about 96 meters.
+      caption: Charon, Blue Origin's first flying test vehicle, at the Museum of Flight in Seattle. It flew once, in 2005, rising to about 96 meters (316 feet).
       picked_by: claude
       selected: true
     - ref: commons:Charon test vehicle closeup (9613570113).jpg
@@ -467,7 +467,7 @@
     Destiny became the station's main American science lab and grew its living space by
     41 percent, the start of the ISS as a working research facility.
   moments:
-    - "Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station."
+    - "Marsha Ivins used the shuttle's robotic arm to lift the 14.5-metric-ton (32,000-pound) lab out of the cargo bay, flip it end over end and fit it onto the station."
   notes: >-
     Moved off the web to tier 2 in the tier audit, 2026-12-17 (Kalin): one more station
     module; Zarya, Unity, Columbus and Kibo show the assembly.
@@ -562,7 +562,7 @@
     landing was an unplanned bonus at the end.
   moments:
     - "Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros."
-    - "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away."
+    - "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about 10 centimeters (four inches) away."
   sources:
     - title: JHU Applied Physics Laboratory, NEAR Shoemaker makes historic touchdown on Eros (2001)
       url: https://near.jhuapl.edu/news/pr/010212.htm
@@ -589,7 +589,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 760
       height: 838
-      caption: Eros, about 34 kilometers long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.
+      caption: Eros, about 34 km (21 miles) long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.
       hero: true
       picked_by: claude
       selected: true
@@ -603,7 +603,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 492
       height: 392
-      caption: The last picture NEAR Shoemaker sent on the way down, from about 120 meters up. The streaks at the bottom are where the signal broke off as it touched down, 12 February 2001.
+      caption: The last picture NEAR Shoemaker sent on the way down, from about 120 meters (390 feet) up. The streaks at the bottom are where the signal broke off as it touched down, 12 February 2001.
       note: Only 492 px, so web only; kept because it is the last picture NEAR sent.
       picked_by: claude
       selected: true
@@ -617,7 +617,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 492
       height: 392
-      caption: Boulders on Eros from 250 meters, one of the final pictures of the descent, 12 February 2001.
+      caption: Boulders on Eros from 250 meters (820 feet), one of the final pictures of the descent, 12 February 2001.
       picked_by: claude
       selected: true
     - ref: nasa:9701595
@@ -2285,7 +2285,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 2420
       height: 1838
-      caption: Opportunity's route from its landing in Eagle crater (upper left) to the rim of Endeavour crater, passing 40 kilometers of driving in July 2014.
+      caption: Opportunity's route from its landing in Eagle crater (upper left) to the rim of Endeavour crater, passing 40 km (25 miles) of driving in July 2014.
       picked_by: claude
       selected: true
     - ref: wanted:opportunity-team
@@ -2504,7 +2504,7 @@
     company with a business reason, not from government. Paul Allen, the Microsoft
     co-founder, wanted "to do something in rocketry that no one had done before," and
     put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant
-    reaching 100 kilometers twice within two weeks in a reusable craft carrying the
+    reaching 100 km (62 miles) twice within two weeks in a reusable craft carrying the
     weight of three people, would show that a small private team could fly people to
     space cheaply and safely.
   meaning: >-
@@ -2804,7 +2804,7 @@
       license_note: Huygens camera (DISR) picture, made by the University of Arizona team for NASA and ESA; NASA lists it without restrictions. ESA publishes it too, so credit ESA/NASA/JPL/University of Arizona
       width: 546
       height: 693
-      caption: The surface of Titan from Huygens after it landed on 14 January 2005, with rounded pebbles of water ice about 15 centimeters across. The color is reconstructed from the probe's measurements.
+      caption: The surface of Titan from Huygens after it landed on 14 January 2005, with rounded pebbles of water ice about 15 centimeters (6 inches) across. The color is reconstructed from the probe's measurements.
       note: Only 693 px, so web only; kept because it is the view from the surface of Titan.
       hero: true
       picked_by: claude
@@ -2832,7 +2832,7 @@
       license_note: Huygens camera (DISR) picture, made by the University of Arizona team for NASA and ESA; NASA lists it without restrictions. ESA publishes it too, so credit ESA/NASA/JPL/University of Arizona
       width: 14997
       height: 10830
-      caption: Huygens's whole view of Titan from 10 kilometers up, flattened into one map, 14 January 2005.
+      caption: Huygens's whole view of Titan from 10 km (6 miles) up, flattened into one map, 14 January 2005.
       picked_by: claude
       selected: true
     - ref: nasa:KSC-97pc729
@@ -2993,7 +2993,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 1565
       height: 1252
-      caption: The impact site seen before (left) and in 2011 (right), when the Stardust spacecraft flew past and found a crater about 150 meters wide where the probe hit.
+      caption: The impact site seen before (left) and in 2011 (right), when the Stardust spacecraft flew past and found a crater about 150 meters (490 feet) wide where the probe hit.
       picked_by: claude
       selected: true
     - ref: wanted:deep-impact-team
@@ -3243,9 +3243,10 @@
   threads: [new-worlds, opening-space-to-everyone]
   tier: 4
   teaser: >-
-    After seven years and 3 billion miles, the capsule brought home grains of Comet Wild
-    2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009
-    scientists found glycine in the samples, the first amino acid ever found in a comet.
+    After seven years and 4.6 billion km (2.9 billion miles), the capsule brought home
+    grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty
+    space. In 2009 scientists found glycine in the samples, the first amino acid ever
+    found in a comet.
   goal: >-
     Comets are thought to be among the best-preserved leftovers from the birth of the
     solar system. Stardust was sent to fly through the dust around Comet Wild 2, which
@@ -3286,7 +3287,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 2400
       height: 2400
-      caption: Comet Wild 2, about five kilometers across, with jets of dust streaming off it, from Stardust's flyby on 2 January 2004. Some of that dust came home in the capsule two years later.
+      caption: Comet Wild 2, about 5 km (3 miles) across, with jets of dust streaming off it, from Stardust's flyby on 2 January 2004. Some of that dust came home in the capsule two years later.
       picked_by: claude
       selected: true
     - ref: nasa:PIA06285
@@ -4058,9 +4059,10 @@
   content_notes: [war]
   tier: 4
   teaser: >-
-    The test shattered an old weather satellite at 850 km, high enough that thousands of
-    fragments will circle Earth for decades, crossing the paths of working satellites and
-    crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
+    The test shattered an old weather satellite at 850 km (530 miles), high enough that
+    thousands of fragments will circle Earth for decades, crossing the paths of working
+    satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons
+    tests.
   goal: >-
     China gave no warning and no explanation; 12 days later its foreign ministry said
     the "experiment" was not aimed at any country and that China opposed weapons in
@@ -4072,7 +4074,7 @@
     Chinese officials found that the United States had weighed less in the decision than
     American commentators assumed.
   moments:
-    - "Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris."
+    - "Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters (62 feet) of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris."
   sources:
     - title: NASA Orbital Debris Quarterly News 11-2, Chinese anti-satellite test creates most severe orbital debris cloud in history (2007)
       url: https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv11i2.pdf
@@ -4208,10 +4210,11 @@
     STS-118's main job was to add the S5 truss, a spacer the station needed before its
     last solar arrays, along with a platform for spare parts and a replacement for a
     failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998
-    as a full mission specialist, was the loadmaster, in charge of moving 5,000 pounds
-    of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring
-    space into classrooms and draw students toward science and engineering. Her lessons
-    were live question-and-answer sessions with students in Idaho, Virginia and Canada.
+    as a full mission specialist, was the loadmaster, in charge of moving 2,300 kg
+    (5,000 pounds) of cargo, and flew the shuttle and station robot arms. NASA flew
+    educators to bring space into classrooms and draw students toward science and
+    engineering. Her lessons were live question-and-answer sessions with students in
+    Idaho, Virginia and Canada.
   moments:
     - "She said she had thought about Christa and the Challenger crew just about every day for more than 20 years."
     - "She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves."
@@ -4362,9 +4365,9 @@
   threads: [who-gets-to-go]
   tier: 6
   teaser: >-
-    How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises
-    a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there
-    for every Muslim astronaut who follows.
+    How do you face Mecca at more than 27,000 km/h (17,000 mph), or fast from sunrise to
+    sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work
+    it out, and their guidelines are there for every Muslim astronaut who follows.
   goal: >-
     Malaysia's seat came out of a 2003 deal for 18 Russian Sukhoi Su-30MKM fighter jets:
     Russia agreed to train two Malaysians and fly one to the space station at its own
@@ -5263,7 +5266,7 @@
     of the going rate.
   moments:
     - "Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce."
-    - "The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage."
+    - "The payload was a 165-kg (364-pound) aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage."
   sources:
     - title: SpaceX (archived), Falcon 1 Flight 4 summary (2008)
       url: https://web.archive.org/web/20090719023654/http:/www.spacex.com/F1-004-summary.php
@@ -5366,11 +5369,12 @@
   goal: >-
     NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry
     everything the station needed: the Government Accountability Office counted a
-    shortfall of 40 metric tons between 2010 and 2015. NASA had meant to wait until the
-    COTS companies had proved their ships, but that would have left the station without
-    deliveries for more than two years. "We had no choice," said Bill Gerstenmaier,
-    NASA's head of space operations. Each contract called for at least 20 metric tons,
-    and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
+    shortfall of 40 metric tons (88,000 pounds) between 2010 and 2015. NASA had meant to
+    wait until the COTS companies had proved their ships, but that would have left the
+    station without deliveries for more than two years. "We had no choice," said Bill
+    Gerstenmaier, NASA's head of space operations. Each contract called for at least 20
+    metric tons (44,000 pounds), and SpaceX's Dragon would be the only ship able to
+    bring much cargo back to Earth.
   meaning: >-
     The contract grew out of a bet NASA made in 2006, when it began paying companies
     fixed sums for reaching milestones as they built their own cargo ships, acting more
@@ -5597,16 +5601,16 @@
   threads: [hard-truths, orbital-debris]
   tier: 4
   teaser: >-
-    A working American communications satellite and a dead Russian one met at about 11.6 km
-    a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how
-    crowded low orbit had become.
+    A working American communications satellite and a dead Russian one met at about 11.6
+    km (7.2 miles) a second, 790 km (490 miles) up. They broke into more than 1,800
+    tracked pieces, a warning about how crowded low orbit had become.
   cause: >-
     Close approaches were predicted constantly, and almost never acted on; many
     operators believed space was simply too big for a collision. Iridium's own analysis
-    did flag a pass of about 584 meters that day, but it didn't stand out among that
-    week's warnings, and there was no routine government screening that included the
-    satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In
-    the two years afterward, it made 41 avoidance maneuvers.
+    did flag a pass of about 584 meters (1,920 feet) that day, but it didn't stand out
+    among that week's warnings, and there was no routine government screening that
+    included the satellite's planned maneuvers. Iridium had never moved a satellite to
+    dodge one. In the two years afterward, it made 41 avoidance maneuvers.
   moments:
     - "Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed."
   sources:

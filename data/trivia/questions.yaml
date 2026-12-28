@@ -285,7 +285,7 @@ questions:
     q: In 1999 NASA lost a Mars orbiter because two teams weren't using the same what?
     a: Units of measurement
     accept: One used pounds of force and the other newtons; "metric and imperial" counts
-    story: Small errors piled up for months. The spacecraft reached Mars about 100 miles too low, and nobody heard from it again.
+    story: Small errors piled up for months. The spacecraft reached Mars about 170 km (100 miles) too low, and nobody heard from it again.
 
   - id: yang-alarm-clock
     event: 2003-10-15-yang-liwei
@@ -384,8 +384,8 @@ questions:
     level: medium
     kind: closest
     check: true
-    q: In 2026 the crew of Artemis II went farther from Earth than anyone ever had. How many miles? Closest guess wins.
-    a: 252,756 miles
+    q: In 2026 the crew of Artemis II went farther from Earth than anyone ever had. How many kilometers? Closest guess wins.
+    a: 406,771 km (252,756 miles)
     story: They broke a record Apollo 13 had held for 56 years, then asked to name a crater after their commander's late wife, Carroll.
 
   - id: mars-leader-elon
@@ -453,7 +453,7 @@ questions:
     q: In 1933 a group of young Soviet rocket builders ran short of silver to solder their rocket together. What did they melt down?
     a: Their own spoons and forks
     accept: "Any silver from home: they also used samovars, which are Russian tea urns"
-    story: Their rocket climbed about 1,300 feet. One of them, Sergei Korolev, launched Sputnik 24 years later.
+    story: Their rocket climbed about 400 meters (1,300 feet). One of them, Sergei Korolev, launched Sputnik 24 years later.
 
   - id: first-in-space
     event: 1944-06-20-mw-18014-first-object-in-space
@@ -522,7 +522,7 @@ questions:
     q: In 1957 people went outside to watch Sputnik cross the night sky. What were most of them really seeing?
     a: The rocket that launched it
     accept: The rocket's last stage
-    story: Sputnik itself was only about two feet across. The rocket stage was much bigger, and it was in orbit too.
+    story: Sputnik itself was only about 60 centimeters (two feet) across. The rocket stage was much bigger, and it was in orbit too.
 
   - id: laika-truth
     event: 1957-11-03-sputnik-2-laika
@@ -539,7 +539,7 @@ questions:
     topic: rockets
     level: medium
     kind: what
-    q: America's first try at launching a satellite rose four feet and blew up. Name one of the nicknames the newspapers gave it.
+    q: America's first try at launching a satellite rose 1.2 meters (four feet) and blew up. Name one of the nicknames the newspapers gave it.
     a: "\"Flopnik\" or \"Kaputnik\""
     story: The satellite itself was thrown clear. It lay on the beach, still beeping, until someone thought to pick it up.
 
@@ -578,7 +578,7 @@ questions:
     kind: what
     q: In 1959 the Soviets aimed a probe at the Moon and missed. What has it been circling ever since?
     a: The Sun
-    story: Luna 1 missed by a few thousand miles, and became the first human-made object to break free of Earth's gravity.
+    story: Luna 1 missed by a few thousand kilometers, and became the first human-made object to break free of Earth's gravity.
 
   - id: glenn-hands
     event: 1959-04-09-mercury-seven
@@ -597,7 +597,7 @@ questions:
     q: Visitors to a grave in Huntsville, Alabama, leave bananas on it. Who is buried there?
     a: A monkey who flew in space
     accept: Miss Baker
-    story: Miss Baker rode an Army missile 300 miles up in 1959 and lived to be 27, a celebrity to the end.
+    story: Miss Baker rode an Army missile 480 km (300 miles) up in 1959 and lived to be 27, a celebrity to the end.
 
   - id: khrushchev-gift
     event: 1959-09-13-luna-2-impacts-moon
@@ -654,7 +654,7 @@ questions:
     q: In 1960 NASA put one of these in orbit, and people could see it from their backyards. What was it for?
     a: Bouncing phone calls and radio signals across the country
     accept: Communications
-    story: Echo 1 was a silvery balloon 100 feet across. It was folded into a small canister and inflated in space.
+    story: Echo 1 was a silvery balloon 30 meters (100 feet) across. It was folded into a small canister and inflated in space.
 
   - id: kennedy-puppy
     event: 1960-08-19-belka-and-strelka
@@ -1016,7 +1016,7 @@ questions:
     topic: rockets
     level: hard
     kind: what
-    q: During the first launch of the giant Saturn V rocket, in 1967, newsman Walter Cronkite was three miles away. What did he have to hold in place with his hands?
+    q: During the first launch of the giant Saturn V rocket, in 1967, newsman Walter Cronkite was 5 km (3 miles) away. What did he have to hold in place with his hands?
     a: The window of his TV booth
     story: Bits of the ceiling were falling too. "Our building's shaking!" he told viewers.
 
@@ -1064,7 +1064,7 @@ questions:
     kind: what
     q: Seventeen days before Apollo 11 landed, what happened to the giant rocket the Soviets were counting on to reach the Moon?
     a: It blew up on the launch pad
-    story: Families in the town 22 miles away had climbed onto their roofs to watch.
+    story: Families in the town 35 km (22 miles) away had climbed onto their roofs to watch.
 
   - id: not-interested
     event: 1969-07-20-apollo-11-moon-landing
@@ -1259,7 +1259,7 @@ questions:
     q: In 1971 the Soviets sent a little rover to Mars, but it wasn't meant to roll. How was it supposed to get around?
     a: On skis
     # The size and the skis: Scientific American, "Skiing To Mars", and Wikipedia, "PrOP-M" (2026-12-27)
-    story: Picture a box the size of a hardcover book with a flat metal ski on each side. It would have gone forward in little shuffling steps, on a 50-foot cable from its lander. But the lander went silent within seconds of touching down.
+    story: Picture a box the size of a hardcover book with a flat metal ski on each side. It would have gone forward in little shuffling steps, on a 15-meter (50-foot) cable from its lander. But the lander went silent within seconds of touching down.
 
   - id: plaque-filth
     event: 1972-03-02-pioneer-10-plaque
@@ -1556,7 +1556,7 @@ questions:
     kind: where
     q: In 1982 the first privately paid-for rocket to reach space took off from what kind of place in Texas?
     a: A cattle ranch
-    story: It was built from spare parts and paid for by 57 investors. Its cargo was 40 pounds of water.
+    story: It was built from spare parts and paid for by 57 investors. Its cargo was 18 kg (40 pounds) of water.
 
   - id: cospas-rescue
     event: 1982-09-10-cospas-sarsat-first-rescue
@@ -1724,7 +1724,7 @@ questions:
     topic: stations
     level: hard
     kind: what
-    q: In 1986 two cosmonauts made the only trip ever between two space stations. They came back with 880 pounds of equipment and a musical instrument. Which one?
+    q: In 1986 two cosmonauts made the only trip ever between two space stations. They came back with 400 kg (880 pounds) of equipment and a musical instrument. Which one?
     a: A guitar
     story: They flew from the new station, Mir, to the old one, Salyut 7, and back again.
 
@@ -2012,7 +2012,7 @@ questions:
     kind: what
     q: In early 2000 the United States had a better map of another planet than it had of Earth. Which planet?
     a: Venus
-    story: The space shuttle Endeavour fixed that with a radar antenna on a 200-foot pole, mapping the land where about 95 percent of people live.
+    story: The space shuttle Endeavour fixed that with a radar antenna on a 60-meter (200-foot) pole, mapping the land where about 95 percent of people live.
 
   - id: bezos-park
     event: 2000-09-08-blue-origin-founded
@@ -2245,7 +2245,7 @@ questions:
     level: medium
     kind: what
     q: In 2007 Malaysia gathered 150 scholars and scientists to settle a question for its first astronaut, a Muslim. What was hard about praying in orbit?
-    a: Facing Mecca while moving at 17,000 miles an hour
+    a: Facing Mecca while moving at 27,000 km/h
     accept: When to pray, with 16 sunrises a day
     story: "Muslims turn toward the holy city of Mecca to pray. The answer: face it if you can, or else the Earth, or else any way at all."
 
@@ -2549,7 +2549,7 @@ questions:
     kind: what
     q: Japan's Hayabusa2 spacecraft wanted a sample from below the surface of an asteroid. How did it get down there?
     a: It shot the asteroid and made a crater
-    story: It brought home about a fifth of an ounce, fifty times what it needed. Then it flew on toward another asteroid.
+    story: It brought home about 5 grams (a fifth of an ounce), fifty times what it needed. Then it flew on toward another asteroid.
 
   - id: uae-kids
     event: 2021-02-09-hope-mars
@@ -2596,7 +2596,7 @@ questions:
     picture: wanted:zhurong-selfie
     q: This is China's first Mars rover next to its lander. No one was there. Who took the picture?
     a: A camera the rover had put down on the ground
-    story: Zhurong drove about 30 feet away, dropped it, and rolled back to pose.
+    story: Zhurong drove about 10 meters (33 feet) away, dropped it, and rolled back to pose.
 
   - id: funk-wait
     event: 2021-07-20-wally-funk
@@ -2614,7 +2614,7 @@ questions:
     kind: why
     q: A pilot won a seat on the first all-private trip to orbit, then gave it to his old college roommate. Why didn't he go himself?
     a: He was over the weight limit
-    accept: 250 pounds
+    accept: 113 kg (250 pounds)
     story: Kyle Hippchen kept it a secret until months after the flight.
 
   - id: isaacman-job
@@ -2702,7 +2702,7 @@ questions:
     q: In 2023 SpaceX's giant Starship flew for the first time and exploded after four minutes. Why did the crowd at headquarters cheer?
     a: It had cleared the launch tower
     accept: They'd only hoped to get it off the pad
-    story: "Everything after that was \"icing on the cake.\" The launch pad came off worse: chunks of it landed thousands of feet away."
+    story: "Everything after that was \"icing on the cake.\" The launch pad came off worse: chunks of it landed hundreds of meters away."
 
   - id: osiris-screws
     event: 2023-09-24-osiris-rex-sample
@@ -2719,7 +2719,7 @@ questions:
     topic: moon
     level: medium
     kind: what
-    q: In 2024 Japan made the most precise Moon landing ever tried, within a few yards of its target. What was wrong with it?
+    q: In 2024 Japan made the most precise Moon landing ever tried, within a few meters of its target. What was wrong with it?
     a: It was upside down
     accept: On its nose, tipped over
     story: An engine nozzle fell off on the way down. The head of the space agency's science institute gave the mission 60 out of 100.
@@ -2760,7 +2760,7 @@ questions:
     q: In 2024 China unfurled a flag on the far side of the Moon, woven from the same kind of stuff the Moon is made of. What was it?
     a: Rock
     accept: Basalt, volcanic rock spun into thread
-    story: The lander also sent home more than four pounds of rock and soil from a side of the Moon no one had ever sampled.
+    story: The lander also sent home almost 2 kg (more than 4 pounds) of rock and soil from a side of the Moon no one had ever sampled.
 
   - id: space-violin
     event: 2024-09-12-polaris-dawn
@@ -2926,7 +2926,7 @@ questions:
     topic: animals
     level: medium
     kind: what
-    q: NASA tested sending data by laser by beaming a video to Earth from 19 million miles away. What was in it?
+    q: NASA tested sending data by laser by beaming a video to Earth from 31 million km (19 million miles) away. What was in it?
     a: A cat
     accept: An orange tabby named Taters
     story: He was chasing a laser pointer, of course.
@@ -3023,7 +3023,7 @@ questions:
     q: In 2009 NASA crashed an old rocket stage into the Moon on purpose. What was it hoping to find in the cloud it kicked up?
     a: Water
     accept: Ice
-    story: "It worked: there were about 340 pounds of it. Split into hydrogen and oxygen, water is rocket fuel."
+    story: "It worked: there were about 155 kg (340 pounds) of it. Split into hydrogen and oxygen, water is rocket fuel."
 
   - id: where-is-everybody
     event: future-settling-the-galaxy

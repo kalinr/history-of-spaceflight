@@ -6,7 +6,8 @@
 #    (SCHEMA, "Counters"). Their wording is on the events, not here.
 # 2. "How far we've gone": a few flights that mark how far from Earth people have been.
 #    Listed from nearest to farthest. Give a distance as its source states it, in `km`,
-#    `miles` or `feet`; the build converts. `about: true` rounds it to two figures and says
+#    `miles` or `feet`; the build converts, and shows km first with miles (or the source's feet)
+#    in parentheses (Kalin, 2026-12-28). `about: true` rounds it to two figures and says
 #    "about". `when` is shown above the distance (default: `year`). `event` links a page.
 #    The first two are everyday heights for scale (Kalin, 2026-12-18).
 #
@@ -22,8 +23,8 @@ farthest:
   heading: How far we've gone
   lead: >-
     In December 1968 three people flew to the Moon, and for four years crews kept going.
-    Then, for 53 years, no one went more than 1,408 km from Earth, not even half a percent
-    of the way to the Moon, until Artemis II in April 2026.
+    Then, for 53 years, no one went more than 1,408 km (875 miles) from Earth, not even
+    half a percent of the way to the Moon, until Artemis II in April 2026.
   items:
     - when: Every day
       flight: A passenger jet

@@ -15,8 +15,10 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 *(2026-12-28; the plan is `docs/notes/site-review-2026-12-28.md`.)*
 
-- [ ] **Miles or kilometers first?** Event pages now use one or the other, never both. *Suggestion: miles, with kilometers in parentheses.*
-- [ ] **A moment about Margaret Hamilton on Apollo 11?** She led the team that wrote Apollo's flight software, which kept the landing going when the alarms sounded. *Suggestion: yes, one moment.*
+- [x] **Miles or kilometers first?** *Decided and done 2026-12-28 (Kalin): kilometers first, miles in parentheses; the rule is in VISION, "House style".* Was: Event pages now use one or the other, never both. *Suggestion: miles, with kilometers in parentheses.*
+- [x] **A moment about Margaret Hamilton on Apollo 11?** *Done 2026-12-28 (Kalin: yes, one moment). Her photo is a shot to find on the page, with links.* Was: She led the team that wrote Apollo's flight software, which kept the landing going when the alarms sounded. *Suggestion: yes, one moment.*
+- [ ] **A free photo of Gagarin in his helmet?** (2026-12-28) The one on his page turned out to be Getty's, so it's hidden. TASS's color photo of him in the same suit is CC BY 4.0 on Commons (link in the hidden picture's `license_note`). *Suggestion: yes, add TASS's.*
+- [ ] **How high did Gordo fly?** (2026-12-28; `1958-12-13-gordo`) His title says 970 kilometers (600 miles), from a 1998 NASA page. Wikipedia says 310 miles, which fits the rocket better: Able and Baker reached 300 on the same kind. *Suggestion: find a better source, then change it to about 500 kilometers.*
 
 ### Link previews
 
@@ -315,6 +317,15 @@ Each is also in the item's `note`. None blocks the web pages; settle them before
 - [x] **Four facts fixed in the polish pass** *(2026-12-20; recorded in each event's `notes`)*: the debris cascade's 2009 example (the Iridium satellite was working, not dead); Odin was AstroForge's second spacecraft, after Brokkr-1 (2023); von Braun's novel came out in 2006, so only the appendix came out "in his lifetime"; Proxima b was found four months after Starshot's announcement.
 - [x] **Moments on the future events** *(polish pass, 2026-12-20)*: 38 of 42 had none. *2026-12-20: the 11 at tier 6 (the book) now each have a sourced moment (LCROSS's "we found water", AstroForge's "Odin't", Skylab's laps around the lockers, Mass Driver 1's scrounged parts, the medaka fish, von Braun's "Elon", Artsutanov's newspaper article, Starshot on Gagarin's anniversary, Goddard's sleeping travelers, the lost Moon, Fermi's lunch). 27 Coming up events still have none.* Fold into the moments pass. *Done 2026-12-20 (Kalin: "sure, go ahead with the moments"): the other 27 now have one each, sourced; every future event has a moment. List in `docs/notes/polish-pass-future-2026-12-20.md`, "Moments on the Coming up events".*
 
+### Figures the units pass wasn't sure of
+
+*(2026-12-28; `docs/notes/units-2026-12-28.md`. For about 100 of the 150 events it changed, only the arithmetic was checked, not the original figure.)*
+
+- [ ] **Olympus Mons** (`1971-11-14-mariner-9`): 16 miles (26 km); the same NASA page also says 72,000 feet, which is 22 km.
+- [ ] **Ofeq 1** (`1988-09-19-ofeq-1`): 343 pounds (156 kg); Gunter's Space Page says 157 kg.
+- [ ] **"Earth from Apollo 11"** (a caption on `1969-07-20-apollo-11-moon-landing`): 56,000 miles; NASA's library says about 10,000 nautical miles for the same frame.
+- [ ] **Mir's weight** (a video caption): 135 metric tons; NASA's history gives 285,900 pounds, about 130.
+
 ## Gaps
 
 - [x] **Two events marked `verified: disputed`:** Xichang (the death toll) and ALH84001 (whether the features are biological). Both are disputed on purpose and say so; recheck before the book. *Rechecked 2026-12-21: both still belong. Two recent reviews find no accepted sign of life in ALH84001, and Xichang's toll is still unconfirmed.*
@@ -348,6 +359,10 @@ Possible moments, quotes and events noticed along the way. Nothing is wrong if t
 - [ ] `2023-09-24-osiris-rex-sample`: Dante Lauretta's "time capsule" line (a quote; needs its source).
 - [ ] `1933-08-17-gird-09`: a Russian popular-science book (S. Venetsky, *V mire metallov*) has Korolev's mother recalling him asking for anything silver to solder the engine, and her bringing the family's only two silver spoons. A lovely moment beside the spoons-and-samovars one, if a better source turns up.
 - [ ] Possible new events: GPS opening up fully to civilian use (`1978-02-22-first-gps-satellite`'s notes; *its 1983 start, Reagan's promise after KAL 007, is now a moment there, 2026-12-17*); the 2014 citizen-science team that took control of ISEE-3/ICE again (`1985-09-11-ice-comet`; *now a moment there, 2026-12-17, so it probably doesn't need an event of its own*); Zhuque-3, China's second booster recovery (August 2026).
+
+## Print book, longer lines (2026-12-28)
+
+- [ ] **Page 95** needs a nudge now that figures come in two units: the Mars Climate Orbiter moment sits on its caption. Pages 12, 74, 84, 108, 114, 124 and 130 gained a line and still fit. Do it with the changes from the proof, and publish `/book/` again.
 
 ## Print book, black pages (2026-12-25)
 

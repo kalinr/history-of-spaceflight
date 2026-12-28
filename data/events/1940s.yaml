@@ -156,8 +156,9 @@
   threads: [looking-back-at-earth]
   tier: 6
   teaser: >-
-    Grainy frames from a film camera 65 miles up let people see their own world from
-    above the sky for the first time: the curve of the Earth against the black of space.
+    Grainy frames from a film camera 105 km (65 miles) up let people see their own world
+    from above the sky for the first time: the curve of the Earth against the black of
+    space.
   goal: >-
     The camera wasn't there to take pictures of Earth for their own sake. Engineers
     needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed
@@ -204,7 +205,7 @@
       license_note: "Commons: Public domain"
       width: 1680
       height: 1050
-      caption: Five months later, frames from another V-2 camera were pieced together into a panorama of the American Southwest from more than 100 miles up. 7 March 1947.
+      caption: Five months later, frames from another V-2 camera were pieced together into a panorama of the American Southwest from more than 160 km (100 miles) up. 7 March 1947.
       picked_by: claude
       selected: true
     - ref: wanted:v2-13-launch
@@ -424,7 +425,7 @@
       license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
       width: 755
       height: 1257
-      caption: Bumper 5 lifts off from White Sands, the V-2 carrying a WAC Corporal that would climb to 393 km. 24 February 1949.
+      caption: Bumper 5 lifts off from White Sands, the V-2 carrying a WAC Corporal that would climb to 393 km (244 miles). 24 February 1949.
       note: 1257 px tall, so web and PDF only. "Bumper WAC - GPN-2003-00062.jpg" on Commons is the same NASA picture.
       hero: true
       picked_by: claude
@@ -485,9 +486,9 @@
   content_notes: [animal-deaths]
   tier: 4
   teaser: >-
-    A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground.
-    He was one of many animals whose lives were spent finding out whether a body like
-    ours could survive the trip.
+    A rhesus monkey rode a V-2 134 km (83 miles) up and died when his capsule struck the
+    ground. He was one of many animals whose lives were spent finding out whether a body
+    like ours could survive the trip.
   goal: >-
     Air Force doctors James Henry and David Simons wanted to know whether a living body
     could survive what a spaceflight would throw at it: the push of launch, cosmic
@@ -506,7 +507,7 @@
       source: NASA History, History of Research in Space Biology and Biodynamics (1958)
       url: https://www.nasa.gov/wp-content/uploads/static/history/afspbio/part1.htm
   moments:
-    - "David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a \"ring-side view of the heavens.\""
+    - "David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 30 km (100,000 feet), radioing that he had a \"ring-side view of the heavens.\""
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -573,7 +574,7 @@
       license_note: "Commons: Public domain"
       width: 1800
       height: 1430
-      caption: David Simons photographs himself near the top of his Manhigh II balloon flight, above 100,000 feet. 19 August 1957.
+      caption: David Simons photographs himself near the top of his Manhigh II balloon flight, above 30 km (100,000 feet). 19 August 1957.
       note: Kalin's pick, from edit mode (commons:Maj. David Simons self-photograph.JPG).
       selected: true
     - ref: commons:Simons experienced isolation in space.JPG

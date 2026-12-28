@@ -26,7 +26,7 @@
     <ul class="reach-list">
       {% for r in items %}
       <li><span class="reach-year">{{ r.when }}</span>
-        <span class="reach-km">{% if r.about %}<span class="about">about</span> {% endif %}{{ r.km }} km</span>
+        <span class="reach-km">{% if r.about %}<span class="about">about</span> {% endif %}{{ r.km }} km <span class="second">({{ r.second }})</span></span>
         <span class="reach-what">{% if r.url %}<a href="{{ r.url }}">{{ r.flight }}</a>{% else %}{{ r.flight }}{% endif %}: {{ r.line | sq }}</span></li>
       {% endfor %}
     </ul>

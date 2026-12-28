@@ -94,7 +94,7 @@ print:
   sizes:
     poker:
       name: Pocket size
-      detail: Nine to a page, at playing-card size (2.5 by 3.5 inches), so they fit card sleeves. Best for playing.
+      detail: Nine to a page, at playing-card size (63.5 by 89 mm, or 2.5 by 3.5 inches), so they fit card sleeves. Best for playing.
     large:
       name: Large
       detail: Four to a page, with room for a human moment and the picture credit on every card. Best for reading, and for classrooms.
@@ -105,7 +105,7 @@ print:
     - >-
       **Printer settings.** Scale 100 percent (sometimes called "Actual size"), margins
       "Default", background graphics on. Print one sheet first and measure a card: a
-      pocket card is 2.5 inches (63.5 mm) wide.
+      pocket card is 63.5 mm (2.5 inches) wide.
     - >-
       **Cut** along the gray lines. Scissors are fine; a paper trimmer is faster.
     - >-

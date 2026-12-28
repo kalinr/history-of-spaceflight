@@ -12,14 +12,14 @@
   threads: [new-worlds]
   tier: 2
   teaser: >-
-    Circling the Sun between Earth and Venus, a 95-pound probe made the first map of the
-    faint magnetic field stretching between the planets. It called home from a record
-    22.5 million miles away.
+    Circling the Sun between Earth and Venus, a 43-kg (95-pound) probe made the first
+    map of the faint magnetic field stretching between the planets. It called home from
+    a record 36.2 million km (22.5 million miles) away.
   goal: >-
     Pioneer 5 was as much a test as a science mission: it was to show that a probe could
-    be tracked and heard across tens of millions of miles, using the first digital radio
-    system on an American spacecraft. It had first been aimed at Venus. To reach the
-    space between Earth and Venus, it was launched backward against Earth's motion
+    be tracked and heard across tens of millions of kilometers, using the first digital
+    radio system on an American spacecraft. It had first been aimed at Venus. To reach
+    the space between Earth and Venus, it was launched backward against Earth's motion
     around the Sun, so that it would fall inward.
   sources:
     - title: NASA Science, Pioneer 5
@@ -122,17 +122,18 @@
       type: image
       subject: other
       url: https://www.nasa.gov/wp-content/uploads/2019/03/338885main_tiros-full.jpg
-      source_page: https://www.nasa.gov/
+      source_page: https://www.nasa.gov/history/launch-of-tiros-1-worlds-1st-weather-satellite-this-week-in-goddard-history-march-31-april-6/
       credit: NASA
       license: public-domain
       license_note: NASA media
-      note: Kalin's pick from the image map. Size not checked (nasa.gov isn't reachable from the workspace).
+      caption: Technicians steady TIROS-1 as it hangs from cables, its sides covered in solar cells.
+      note: "Kalin's pick from the image map. NASA's page (found 2026-12-28) says only that technicians are working on TIROS-1: no place, date or names. It seems to be going onto its rocket's top stage, but no source says so."
       selected: true
     - ref: nasa-web:436437main_GPN-2003-00028
       type: image
       subject: other
       url: https://www.nasa.gov/wp-content/uploads/2023/03/436437main_GPN-2003-00028_full.jpg
-      source_page: https://www.nasa.gov/
+      source_page: https://www.nasa.gov/image-article/tiros-nations-first-weather-satellite/
       credit: NASA
       license: public-domain
       license_note: NASA media (GPN-2003-00028)
@@ -233,12 +234,15 @@
     - ref: web:gstatic-transit
       type: image
       subject: other
-      url: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hzKCXUlYPfmeJUG-s4AD0cwPvaI_hBC2VxJRpwcdh6a7rKgZ7H1qT3c&s=10
-      source_page: https://images.google.com/
-      credit: Unknown (a Google Images thumbnail)
+      url: https://timeandnavigation.si.edu/sites/default/files/multimedia-assets/510-pl-60_52899.jpg
+      source_page: https://timeandnavigation.si.edu/multimedia-asset/the-second-transit-satellite-under-inspection
+      credit: Johns Hopkins University Applied Physics Laboratory (via the Smithsonian)
       license: unknown
-      license_note: A search-result thumbnail, not a source; open the Google result to find the page the image came from
-      note: Kalin's pick from the image map. Thumbnail size only.
+      license_note: "The Smithsonian's Time and Navigation site credits the lab and gives no license. The photo number, PL-60 52899, looks like the Air Force's at Cape Canaveral, which would make it public domain; the Space Force has a public domain photo of Transit 1B in testing (losangeles.spaceforce.mil, 2000044612) that may be this one. Not confirmed."
+      width: 800
+      height: 1000
+      caption: Engineers check Transit 1B, the second Transit satellite, before its launch. One listens in with what looks like a stethoscope. 1960.
+      note: "Kalin's pick from the image map, first found as a Google Images thumbnail. Traced to the Smithsonian 2026-12-28 (the same photo, 800x1000); the site's web copies are still made from the thumbnail."
       selected: true
     - ref: wanted:guier-weiffenbach
       type: image
@@ -274,7 +278,7 @@
     - "An Air Force colonel who hadn't been told the secret took charge of the first capsule and broke it open on the flight home to see what was inside. It was nearly empty."
     - "Eisenhower showed the capsule off at the White House. It ended up in the Smithsonian."
     - "Captain Harold Mitchell's crew snagged the falling film capsule with gear trailing from their plane on the third pass."
-    - "The very first picture was of a Soviet bomber base about 400 miles from Nome, Alaska."
+    - "The very first picture was of a Soviet bomber base about 640 km (400 miles) from Nome, Alaska."
   sources:
     - title: Smithsonian National Air and Space Museum, Discoverer 13
       url: https://airandspace.si.edu/collection-objects/discoverer-13/nasm_A19610100000
@@ -323,7 +327,7 @@
 
 - id: 1960-08-12-echo-1
   date: 1960-08-12
-  title: Echo 1, a 100-foot balloon, bounces voices across the continent
+  title: Echo 1, a 30-meter balloon, bounces voices across the continent
   actors:
     - country: US
       org: NASA
@@ -369,7 +373,7 @@
       credit: NASA/NACA, Taub
       license: public-domain
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
-      caption: A 100-foot Echo balloon inflated in a hangar at Weeksville, North Carolina, during tests by NASA's Langley center. 1958.
+      caption: A 30-meter (100-foot) Echo balloon inflated in a hangar at Weeksville, North Carolina, during tests by NASA's Langley center. 1958.
       hero: true
       picked_by: claude
       selected: true
@@ -490,7 +494,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 6000
       height: 4800
-      caption: The 100-foot balloon looks small in the giant hangar at Weeksville, North Carolina. August 1958.
+      caption: The 30-meter (100-foot) balloon looks small in the giant hangar at Weeksville, North Carolina. August 1958.
       note: Kalin's pick, from edit mode.
       selected: true
 
@@ -585,7 +589,7 @@
       type: image
       subject: other
       url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/4705424.jpeg?936
-      source_page: https://www.esdaw.eu/
+      source_page: https://www.esdaw.eu/soviet-space-dogs.html
       credit: Unknown (found on esdaw.eu)
       license: unknown
       license_note: esdaw.eu reposts photos without saying where they came from; trace the original
@@ -596,11 +600,12 @@
       type: image
       subject: other
       url: https://www.esdaw.eu/uploads/1/0/2/4/10241201/2925283.jpg?330
-      source_page: https://www.esdaw.eu/
+      source_page: https://www.esdaw.eu/soviet-space-dogs.html
       credit: Unknown (found on esdaw.eu)
       license: unknown
-      license_note: esdaw.eu reposts photos without saying where they came from; trace the original
-      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951). Moved here 2026-12-15 (Kalin). Confirmed: the same two dogs in the same sitting as the mos.ru photo 'Belka and Strelka after returning from space' (CC BY 4.0), so it's a near-duplicate of a licensed pick. Small (329x226): web only."
+      license_note: "esdaw.eu reposts photos without saying where they came from. Probably a TASS photo: TASS has another of the dogs in the same vests and collars, by the same patterned curtain (Sergei Preobrazhensky and Nikolai Sitnikov, 21 August 1960, https://www.net-film.ru/en/photo-129962/)."
+      caption: Belka (left) and Strelka in the vests and collars they wore to meet the press after their flight, August 1960.
+      note: "Kalin's pick from the image map, first placed under Dezik and Tsygan (1951), where esdaw.eu has it too. Moved here 2026-12-15 (Kalin). Checked 2026-12-28 against TASS's photo of the press conference: same dogs, vests, collars and curtain. It isn't from the same sitting as the mos.ru photo, as this note used to say. Small (329x226): web only."
       selected: true
 
 - id: 1960-10-24-nedelin-disaster
@@ -631,8 +636,8 @@
     control system sent a command that fired the second-stage engine, which burned
     straight down into the fully fueled first stage. The rules said everyone not needed
     should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20
-    meters from it, no one enforced them. The rocket had no way to be drained, and a
-    proposal to remove it from the pad had been turned down.
+    meters (50 to 65 feet) from it, no one enforced them. The rocket had no way to be
+    drained, and a proposal to remove it from the pad had been turned down.
   quotes:
     - text: "All guilty had been punished already."
       speaker: Leonid Brezhnev
@@ -836,9 +841,9 @@
   content_notes: [animal-deaths]
   tier: 4
   teaser: >-
-    A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara
-    and was recovered in good health. Later that year France founded its space agency,
-    CNES.
+    A white rat named Hector rode a French rocket about 150 km (93 miles) up from the
+    Algerian Sahara and was recovered in good health. Later that year France founded its
+    space agency, CNES.
   goal: >-
     France was building its own space program and, like the superpowers, started with
     animals. Doctors at CERMA, the French military's aviation-medicine center, wired
@@ -1212,21 +1217,23 @@
       type: image
       subject: people
       url: https://cdn.mos.cms.futurecdn.net/v2/t:0,l:547,cw:1406,ch:1406,q:80,w:1406/oPokc4rVY8SB8wT77vzz84.jpg
-      source_page: https://cdn.mos.cms.futurecdn.net/
-      credit: Unknown (found on a Future plc site such as Space.com)
-      license: unknown
-      license_note: Future plc's sites credit each photo on the article page; find that article to learn the source
-      note: Kalin's pick from the image map. Size not checked.
+      source_page: https://www.space.com/16159-first-man-in-space.html
+      credit: Sovfoto/Universal Images Group via Getty Images
+      license: restricted
+      license_note: "Space.com credits Getty Images, which sells licenses per use (found 2026-12-28; it was \"unknown\" before, and shown). Free to use instead: TASS's color photo of him smiling in the same suit, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Космонавт_Юрий_Гагарин_(cropped).jpg"
+      caption: Gagarin smiles in his spacesuit, the helmet's visor open.
+      note: "Kalin's pick from the image map. Hidden from the public page since 2026-12-28, like other Getty photos. Neither Space.com nor Getty's credit gives a date."
       selected: true
     - ref: web:gw2ru-69d51010
       type: image
       subject: people
       url: https://cdn.gw2ru.com/images/2026.04/original/1280_0_69d51010dc76de041b3abd17.jpg
-      source_page: https://gw2ru.com/
-      credit: Unknown (found on gw2ru.com)
+      source_page: https://www.gw2ru.com/history/247965-yuri-gagarin-rare-photos
+      credit: Museum of Cosmonautics, Moscow (via Gateway to Russia)
       license: unknown
-      license_note: Probably a TASS or RIA photo; find the original
-      note: Kalin's pick from the image map. Size not checked.
+      license_note: "Gateway to Russia shows it courtesy of the museum and gives no license. Moscow's city site, mos.ru, shares some of the museum's pictures under CC BY 4.0; this one hasn't been found there."
+      caption: Gagarin on 12 April 1961, minutes after landing back on Earth.
+      note: "Kalin's pick from the image map. The page and its caption were found 2026-12-28."
       selected: true
     - ref: commons:Гагарин перед полётом.jpg
       type: image
@@ -1507,7 +1514,7 @@
       source: NASA, Mercury Seven Astronaut Biographies
       url: https://www.nasa.gov/history/mercury-seven-astronaut-biographies/
   moments:
-    - "Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap."
+    - "Raised in 1999 from almost 5 km (3 miles) down, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap."
     - "In the water Gus Grissom sank lower and lower. He had forgotten to close the air inlet on his suit, and as the air leaked out he wished he could dump the two rolls of dimes he was carrying as gifts for friends' children."
   sources:
     - title: NASA, Mercury Crewed Flights Summary
@@ -2159,9 +2166,10 @@
   content_notes: [war]
   tier: 4
   teaser: >-
-    Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth
-    space with radiation and wrecked its power supply. Several other satellites were damaged too,
-    and even NASA hadn't been told the test was coming.
+    Ten weeks after launch, a 1.4-megaton nuclear test 400 km (250 miles) above the
+    Pacific filled near-Earth space with radiation and wrecked its power supply. Several
+    other satellites were damaged too, and even NASA hadn't been told the test was
+    coming.
   goal: >-
     In 1959 the United States offered to launch experiments built by scientists from
     other countries, and Britain was the first to take up the offer. British scientists
@@ -2220,7 +2228,7 @@
       license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
       width: 1840
       height: 1930
-      caption: Starfish Prime, the American nuclear test 400 kilometers up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.
+      caption: Starfish Prime, the American nuclear test 400 km (250 miles) up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.
       picked_by: claude
       selected: true
     - ref: wanted:macmillan
@@ -2679,9 +2687,9 @@
   goal: >-
     Canada wanted to understand the ionosphere, the electrified upper air that
     long-distance radio bounces off. Ground stations could only probe it from below, and
-    above about 400 km it was almost unknown, so Canadian scientists proposed a "topside
-    sounder" to probe it from above. NASA agreed to launch it if Canada built it, each
-    country paying its own way.
+    above about 400 km (250 miles) it was almost unknown, so Canadian scientists
+    proposed a "topside sounder" to probe it from above. NASA agreed to launch it if
+    Canada built it, each country paying its own way.
   moments:
     - "NASA later admitted it had been so sure the Canadian satellite would last an hour or two at most that it made no plans to use its data. \"Never once were we told that what we were doing was impossible,\" its chief electrical engineer, Colin Franklin, said at 95."
   sources:
@@ -2848,7 +2856,7 @@
       source: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
       url: https://ntrs.nasa.gov/api/citations/20180002182/downloads/20180002182.pdf
   moments:
-    - "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other."
+    - "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within 5 km (3 miles) of each other."
   sources:
     - title: NASA, Valentina Tereshkova and Sally Ride, Women Space Pioneers (John Uri)
       url: https://www.nasa.gov/wp-content/uploads/static/history/PDFs/valentina_tereshkova_and_sally_ride_women_space_pioneers_nasa.pdf
@@ -2930,7 +2938,7 @@
 
 - id: 1963-07-19-x15-walker-space
   date: 1963-07-19
-  date_note: "His second flight past 100 km, on 22 Aug 1963, reached 107.8 km (354,200 ft), the X-15's record."
+  date_note: "His second flight past 100 km (62 miles), on 22 Aug 1963, reached 108 km (354,200 feet), the X-15's record."
   title: The X-15 rocket plane carries Joe Walker past 100 kilometers, the first time a winged craft reaches space
   actors:
     - country: US
@@ -2958,7 +2966,7 @@
       source: NASA, X-15, Extending the Frontiers of Flight (Dennis Jenkins)
       url: https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf
   moments:
-    - "Only two of the X-15's 199 flights crossed 100 km, and Walker flew both."
+    - "Only two of the X-15's 199 flights crossed 100 km (62 miles), and Walker flew both."
     - "As a civilian, he never received astronaut wings in his lifetime. Decades later NASA presented them to his family."
     - "He died in 1966 when his F-104 was caught in the wake of the giant XB-70 bomber during a formation flight."
   sources:
@@ -3008,7 +3016,7 @@
       license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
       width: 5100
       height: 4000
-      caption: The X-15 rides under the wing of its B-52 mother ship in 1959. Each flight began with a drop from about 13 kilometers up.
+      caption: The X-15 rides under the wing of its B-52 mother ship in 1959. Each flight began with a drop from about 13 km (8 miles) up.
       picked_by: claude
       selected: true
     - ref: commons:Fastest Windshield on Earth (4976265598).jpg
@@ -3021,7 +3029,7 @@
       license_note: "Commons: CC BY 2.0; templates: Cc-by-2.0, Cc-by-layout"
       width: 5460
       height: 2815
-      caption: The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h, scorched by hypersonic heat.
+      caption: The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h (4,520 mph), scorched by hypersonic heat.
       picked_by: claude
       selected: true
     - ref: wanted:joe-walker
@@ -3080,9 +3088,9 @@
   content_notes: [animal-deaths]
   tier: 6
   teaser: >-
-    A former stray rode a French rocket 157 km up and parachuted home alive. Two months later
-    she was put down for an autopsy that, scientists later admitted, taught them nothing
-    useful.
+    A former stray rode a French rocket 157 km (98 miles) up and parachuted home alive.
+    Two months later she was put down for an autopsy that, scientists later admitted,
+    taught them nothing useful.
   goal: >-
     After Hector and two more rats, French researchers at CERMA wanted a larger animal
     whose brain they could compare with existing lab results, and cats were then widely
@@ -3240,12 +3248,12 @@
     opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much
     of the world's television.
   goal: >-
-    In 1962, many experts thought a satellite parked 36,000 km up, turning with the
-    Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for
-    new work after the Air Force cancelled an interceptor program, designed a light
-    satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one
-    step further and sat over a single point on the equator, with a wideband channel for
-    television.
+    In 1962, many experts thought a satellite parked 36,000 km (22,000 miles) up,
+    turning with the Earth, was still beyond reach. A small Hughes team led by Harold
+    Rosen, looking for new work after the Air Force cancelled an interceptor program,
+    designed a light satellite to prove them wrong. Syncom 2 showed it could be done;
+    Syncom 3 went one step further and sat over a single point on the equator, with a
+    wideband channel for television.
   moments:
     - "Europe saw the Games the same day by relay: Syncom 3 to California, a microwave link to Montreal, then jets carrying the tapes across the Atlantic. During the tests one session was lost when a typhoon forced the dish in Japan to be stowed."
   sources:
@@ -4234,8 +4242,8 @@
     President Charles de Gaulle wanted France to stand apart from both superpowers, with
     its own nuclear deterrent and its own way into space. The Diamant rocket grew out of
     the military ballistic-missile program, and Astérix carried no science at all: it
-    was a 42 kg test to prove the rocket could put something in orbit. Its "A" stood for
-    Armée.
+    was a 42-kg (93-pound) test to prove the rocket could put something in orbit. Its
+    "A" stood for Armée.
   meaning: >-
     Launched from the Algerian Sahara on a French rocket, a small satellite made France
     the third nation able to reach orbit on its own. It was the seed of Europe's Ariane
@@ -4375,7 +4383,7 @@
       url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
     - text: "My gosh, there is a real bright star out there!"
       speaker: Wally Schirra
-      context: on first spotting Gemini 7, 60 miles away
+      context: on first spotting Gemini 7, about 100 km (60 miles) away
       source: NASA, 55 Years Ago, The Spirit of 76
       url: https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/
   moments:
@@ -4614,7 +4622,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 3000
       height: 2986
-      caption: Gemini 7 from about 43 feet away, photographed from Gemini 6A. 15 December 1965.
+      caption: Gemini 7 from about 13 meters (43 feet) away, photographed from Gemini 6A. 15 December 1965.
       note: Kalin's pick, from edit mode.
       selected: true
 
@@ -5292,7 +5300,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 5680
       height: 6692
-      caption: The Agena over the Earth, about 210 feet from Gemini 8's nose. 16 March 1966.
+      caption: The Agena over the Earth, about 64 meters (210 feet) from Gemini 8's nose. 16 March 1966.
       note: Kalin's pick, from edit mode.
       selected: true
     - ref: nasa:LRC-1963-B701_P-09462
@@ -5518,9 +5526,9 @@
   threads: [looking-back-at-earth]
   tier: 6
   teaser: >-
-    From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar
-    horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years
-    later.
+    From 380,000 km (240,000 miles) away, a robot camera caught a thin crescent Earth
+    hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew
+    would make famous two years later.
   goal: >-
     Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so
     engineers could check them for boulders and craters. This one covered all nine
@@ -6176,10 +6184,10 @@
     Korolev's, had little more than a year before the next launch window, so it built
     Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield
     and hull allowed, land if it survived, and transmit the whole way. Scientists had
-    raised their estimates for the surface to as much as 425°C and 10 atmospheres, and
-    the capsule was redesigned to match.
+    raised their estimates for the surface to as much as 425 °C (800 °F) and 10
+    atmospheres, and the capsule was redesigned to match.
   moments:
-    - "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up."
+    - "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km (17 miles) up."
   sources:
     - title: NASA Science, Deep Space Robotic Firsts
       url: https://science.nasa.gov/deep-space-exploration/
@@ -6249,9 +6257,9 @@
   threads: []
   tier: 4
   teaser: >-
-    NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and
-    it worked. The launch was one of the loudest sounds people have ever made, and it rattled
-    the press site miles away.
+    NASA gambled on testing the whole 111-meter (363-foot) rocket at once instead of
+    stage by stage, and it worked. The launch was one of the loudest sounds people have
+    ever made, and it rattled the press site 5 km (3 miles) away.
   goal: >-
     NASA's habit was to fly a new rocket one stage at a time. George Mueller, in charge
     of human spaceflight, ordered the first Saturn V flown complete, all three stages
@@ -6265,7 +6273,7 @@
       source: NASA SP-4206, Stages to Saturn, Chapter 12
       url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch12.htm
   moments:
-    - "At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. \"Our building's shaking!\" he told viewers."
+    - "At the press site 5 km (3 miles) away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. \"Our building's shaking!\" he told viewers."
   sources:
     - title: NASA, 55 Years Ago, Apollo 4, the First Flight of the Saturn V
       url: https://www.nasa.gov/history/55-years-ago-apollo-4-the-first-flight-of-the-saturn-v/
@@ -6447,7 +6455,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 4228
       height: 4254
-      caption: The edge of the Earth from about 10,000 miles up, with Brazil, the Atlantic and West Africa. 9 November 1967.
+      caption: The edge of the Earth from about 16,800 km (10,400 miles) up, with Brazil, the Atlantic and West Africa. 9 November 1967.
       note: Kalin's pick, from edit mode. Taken at 9,060 nautical miles.
       selected: true
     - ref: nasa:as4-01-580
@@ -6476,14 +6484,16 @@
   threads: [looking-back-at-earth]
   tier: 4
   teaser: >-
-    From 36,000 km up, a weather satellite caught the whole planet in color, clouds swirling over
-    the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a
-    young activist who had asked why we'd never seen it.
+    From 36,000 km (22,000 miles) up, a weather satellite caught the whole planet in
+    color, clouds swirling over the Americas. A year later it was on the cover of the
+    first Whole Earth Catalog, an answer to a young activist who had asked why we'd
+    never seen it.
   goal: >-
-    ATS-3 was a test bed parked 36,000 km up, carrying experiments in communications,
-    navigation and weather watching. One was meteorologist Verner Suomi's spin-scan
-    camera, which used the satellite's own rotation to sweep across the Earth line by
-    line and build a color picture of the whole planet every 24 minutes.
+    ATS-3 was a test bed parked 36,000 km (22,000 miles) up, carrying experiments in
+    communications, navigation and weather watching. One was meteorologist Verner
+    Suomi's spin-scan camera, which used the satellite's own rotation to sweep across
+    the Earth line by line and build a color picture of the whole planet every 24
+    minutes.
   moments:
     - "In 1966 Stewart Brand made buttons asking, \"Why haven't we seen a photograph of the whole Earth yet?\" and mailed them to scientists and lawmakers."
     - "A military satellite, DODGE, had taken a full-disk color image a few months earlier, but it wasn't released to the public."
@@ -6585,8 +6595,9 @@
   content_notes: [deaths]
   tier: 4
   teaser: >-
-    On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on
-    the way down and broke apart. He was awarded astronaut wings after his death.
+    On Michael Adams's first flight above 80 km (50 miles), the rocket plane went into a
+    spin on the way down and broke apart. He was awarded astronaut wings after his
+    death.
   goal: >-
     Flight 3-65 was a high-altitude research flight with a crowded schedule: eight
     science objectives, from measuring the Sun's spectrum above the atmosphere and the
@@ -6758,8 +6769,8 @@
     a Redstone rocket left over, Australian scientists asked to use it rather than ship
     it home. The Weapons Research Establishment and the University of Adelaide wanted to
     extend their upper-atmosphere research, measuring the sunlight that heats the air
-    above 30 km, to better understand Southern Hemisphere weather and climate. It was
-    also a chance to show Australia could build a satellite.
+    above 30 km (19 miles), to better understand Southern Hemisphere weather and
+    climate. It was also a chance to show Australia could build a satellite.
   moments:
     - "The first attempt, the day before, was called off when a tank that kept the satellite cool in the desert heat failed to drop away."
   sources:
@@ -8050,9 +8061,9 @@
   threads: []
   tier: 4
   teaser: >-
-    Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400
-    feet over the site picked for Apollo 11. Coming home, they and John Young became the
-    fastest humans ever, at 24,791 miles an hour.
+    Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 14.4 km
+    (47,400 feet) over the site picked for Apollo 11. Coming home, they and John Young
+    became the fastest humans ever, at 39,897 km/h (24,791 mph).
   goal: >-
     Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all
     the unknowns" standing between NASA and a Moon landing. It was meant to fly every
@@ -8085,7 +8096,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 4095
       height: 4095
-      caption: Earth from Apollo 10, about 100,000 miles out, with Europe and Africa in view. May 1969.
+      caption: Earth from Apollo 10, about 160,000 km (100,000 miles) out, with Europe and Africa in view. May 1969.
       picked_by: claude
       selected: true
     - ref: nasa:S69-27915
@@ -8279,7 +8290,7 @@
     its tail fooled the safety system into shutting every engine down. All four N1
     launches failed, and the program was cancelled in 1974.
   moments:
-    - "Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive."
+    - "Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive."
     - "When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded."
   sources:
     - title: Smithsonian National Air and Space Museum, Building a Moon Rocket
@@ -8339,7 +8350,7 @@
       license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
       width: 1909
       height: 3527
-      caption: The N1 (right) beside the Saturn V that won the race, drawn to scale. Both stood over 100 m tall.
+      caption: The N1 (right) beside the Saturn V that won the race, drawn to scale. Both stood over 100 meters (330 feet) tall.
       picked_by: claude
       selected: true
     - ref: wanted:n1-pad-after
@@ -8364,7 +8375,7 @@
       license_note: "Commons: CC BY-SA 3.0; templates: Cc-by-sa-3.0, Cc-by-sa-layout"
       width: 2480
       height: 3507
-      caption: "A drawing of the N1 with its parts labeled in German: 105 meters tall and 2,735 metric tons."
+      caption: "A drawing of the N1 with its parts labeled in German: 105 meters (344 feet) tall and 2,735 metric tons (6 million pounds)."
       note: Kalin's pick, from edit mode. It doesn't show the wrecked pad, so that shot is still open.
       selected: true
 
@@ -8406,6 +8417,7 @@
     - "When Eagle landed, Mission Control radioed back: \"You got a bunch of guys about to turn blue. We're breathing again.\""
     - "They left behind a patch honoring the Apollo 1 crew."
     - "Aldrin summed up the view in two words: \"magnificent desolation.\""
+    - "The landing alarms meant Eagle's computer had more to do than it had time for, so its software dropped the lesser jobs, restarted and kept flying. When a magazine called that a foul-up, Margaret Hamilton, who led the MIT team that wrote the software, answered that blaming the computer was \"like blaming the person who spots a fire and calls the fire department.\""
   sources:
     - title: NASA, July 20, 1969, One Giant Leap For Mankind
       url: https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/
@@ -8421,8 +8433,16 @@
       url: https://www.nasa.gov/history/50-years-ago-one-small-step-one-giant-leap/
     - title: NSSDCA, Apollo 11, 30th Anniversary
       url: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html
+    - title: "Margaret Hamilton, \"Computer Got Loaded\", letter to Datamation, 1 March 1971 (Draper, Hack the Moon, archived)"
+      url: https://web.archive.org/web/20191203034856/wehackthemoon.com/people/margaret-hamilton-computer-got-loaded
+    - title: NASA, Apollo 11 Lunar Surface Journal, Program Alarms (Fred Martin of MIT, 1994)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-fm.html
+    - title: Don Eyles, Tales from the Lunar Module Guidance Computer (2004)
+      url: https://doneyles.com/LM/Tales.html
+    - title: NASA Science, Margaret Hamilton
+      url: https://science.nasa.gov/people/margaret-hamilton/
   verified: true
-  notes: "Michael Collins orbited alone in Columbia. They left a patch honoring the Apollo 1 crew. Aldrin called the view 'magnificent desolation.'"
+  notes: "Michael Collins orbited alone in Columbia. They left a patch honoring the Apollo 1 crew. Aldrin called the view 'magnificent desolation.' Margaret Hamilton (2026-12-28, Kalin said yes to one moment): the magazine was Datamation, 1 January 1971. The software was the work of many: Hal Laning designed the Executive, which runs the most important job first (Eyles); the restart protection was the programmers' shared work, asked for about a year earlier (Eyles). Hamilton says she wrote the priority displays that broke in on the astronauts with 1202 and 1201 (Computer History Museum, 2017); Eyles has Aldrin calling the code up himself, so that isn't claimed. Her lead of both on-board software teams by July 1969 is in the photo's 1969 caption."
   media:
     - ref: nasa:S69-34875
       type: image
@@ -8525,7 +8545,7 @@
       license_note: NASA photo; the Project Apollo Archive marks its scans public domain
       width: 1024
       height: 1009
-      caption: Apollo 11 rolls out to Pad 39A at a mile an hour, 20 May 1969.
+      caption: Apollo 11 rolls out to Pad 39A at about 1.6 km/h (1 mph), 20 May 1969.
       note: Kalin's pick from the image map. Flickr shows signed-out visitors only its 1024 px copy; for the book, use the full scan (Flickr sign-in) or NASA's own.
       selected: true
     - ref: nasa:as11-36-5337
@@ -8538,7 +8558,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 4240
       height: 4240
-      caption: Earth from Apollo 11, about 56,000 miles out.
+      caption: Earth from Apollo 11, about 90,000 km (56,000 miles) out.
       note: Kalin's pick from the image map.
       selected: true
     - ref: nasa:as11-40-5873
@@ -8635,6 +8655,13 @@
       caption: Two NASA films about the mission, "Apollo 11 Moon Landing" and "Project Apollo 11."
       note: "Kalin's pick, from edit mode. Not shown: the page is at its limit of six videos. Kalin can swap it for another."
       selected: false
+    - ref: wanted:margaret-hamilton-code
+      type: image
+      subject: people
+      wanted: Margaret Hamilton beside the stack of printed Apollo software, as tall as she is. MIT, 1969
+      where: "Commons (public domain, from Draper): https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg ; MIT Museum (CC BY-NC 4.0, credit Courtesy MIT Museum): https://mitmuseum.mit.edu/collections/object/GCP-00009689"
+      note: "Taken by a staff photographer of MIT's Instrumentation Laboratory (now Draper) to promote its Apollo work (MIT News, 2016); no name is given. Commons has it as public domain (published in the US before 1978 without a copyright notice) with an email on file from the rights holder. The book will be sold, so use the Commons copy there, not the MIT Museum's non-commercial one."
+      selected: false
 
 - id: 1969-11-19-apollo-12
   date: 1969-11-19
@@ -8653,11 +8680,11 @@
     John Aaron, remembered an obscure switch. Five days later the crew landed within walking
     distance of Surveyor 3, which had waited on the Moon for two and a half years.
   goal: >-
-    Apollo 11 had come down several miles from its target. If later crews were to reach
-    the places geologists most wanted to see, NASA had to show it could land exactly
-    where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander
-    waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up
-    the first of Apollo's long-running science stations.
+    Apollo 11 had come down several kilometers from its target. If later crews were to
+    reach the places geologists most wanted to see, NASA had to show it could land
+    exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot
+    lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also
+    set up the first of Apollo's long-running science stations.
   moments:
     - "Once the crisis passed, Pete Conrad radioed: \"I think we need to do a little more all-weather testing.\""
     - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
@@ -8868,9 +8895,9 @@
   threads: [animals-who-went-first]
   tier: 2
   teaser: >-
-    A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and
-    came back safe. Argentina became the fourth country to launch a living creature and
-    recover it.
+    A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km (56
+    miles) up and came back safe. Argentina became the fourth country to launch a living
+    creature and recover it.
   goal: >-
     Juan flew in the BIO project, part of Argentina's aerospace research program. The
     country's space research commission, CNIE, ran it with the Argentine Air Force, and

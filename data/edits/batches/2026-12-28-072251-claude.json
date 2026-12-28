@@ -1,0 +1,1877 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-28T07:22:51Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1946-10-24-first-photo-of-earth-from-space",
+   "f": "teaser",
+   "fp": "2d3bd62c",
+   "was": "Grainy frames from a film camera 65 miles up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.",
+   "text": "Grainy frames from a film camera 105 km (65 miles) up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.",
+   "page": "1946-10-24-first-photo-of-earth-from-space/"
+  },
+  {
+   "ev": "1946-10-24-first-photo-of-earth-from-space",
+   "f": "image",
+   "fp": "91f63c6b",
+   "was": "Five months later, frames from another V-2 camera were pieced together into a panorama of the American Southwest from more than 100 miles up. 7 March 1947.",
+   "text": "Five months later, frames from another V-2 camera were pieced together into a panorama of the American Southwest from more than 160 km (100 miles) up. 7 March 1947.",
+   "page": "1946-10-24-first-photo-of-earth-from-space/",
+   "ref": "commons:Small Steps Panorama.jpg"
+  },
+  {
+   "ev": "1946-10-24-first-photo-of-earth-from-space",
+   "f": "video",
+   "fp": "a66f4a8d",
+   "was": "The newsreel pictures: the camera that rode the V-2, and what it saw from 65 miles up.",
+   "text": "The newsreel pictures: the camera that rode the V-2, and what it saw from 105 km (65 miles) up.",
+   "page": "1946-10-24-first-photo-of-earth-from-space/",
+   "yt": "EKD-f-KLjNQ"
+  },
+  {
+   "ev": "1949-02-24-bumper-5",
+   "f": "image",
+   "fp": "aab9f639",
+   "was": "Bumper 5 lifts off from White Sands, the V-2 carrying a WAC Corporal that would climb to 393 km. 24 February 1949.",
+   "text": "Bumper 5 lifts off from White Sands, the V-2 carrying a WAC Corporal that would climb to 393 km (244 miles). 24 February 1949.",
+   "page": "1949-02-24-bumper-5/",
+   "ref": "commons:Bumper.jpg"
+  },
+  {
+   "ev": "1949-06-14-albert-ii",
+   "f": "teaser",
+   "fp": "52bf0178",
+   "was": "A rhesus monkey rode a V-2 83 miles up and died when his capsule struck the ground. He was one of many animals whose lives were spent finding out whether a body like ours could survive the trip.",
+   "text": "A rhesus monkey rode a V-2 134 km (83 miles) up and died when his capsule struck the ground. He was one of many animals whose lives were spent finding out whether a body like ours could survive the trip.",
+   "page": "1949-06-14-albert-ii/"
+  },
+  {
+   "ev": "1949-06-14-albert-ii",
+   "f": "moments",
+   "fp": "141806fc",
+   "was": "David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 100,000 feet, radioing that he had a \"ring-side view of the heavens.\"",
+   "text": "David Simons, the Air Force doctor who sent the Alberts up, later went up himself. In 1957 he spent 32 hours in a balloon gondola above 30 km (100,000 feet), radioing that he had a \"ring-side view of the heavens.\"",
+   "page": "1949-06-14-albert-ii/"
+  },
+  {
+   "ev": "1949-06-14-albert-ii",
+   "f": "image",
+   "fp": "7eb177ff",
+   "was": "David Simons photographs himself near the top of his Manhigh II balloon flight, above 100,000 feet. 19 August 1957.",
+   "text": "David Simons photographs himself near the top of his Manhigh II balloon flight, above 30 km (100,000 feet). 19 August 1957.",
+   "page": "1949-06-14-albert-ii/",
+   "ref": "wanted:david-simons"
+  },
+  {
+   "ev": "1950-07-24-first-launch-cape-canaveral",
+   "f": "goal",
+   "fp": "235af684",
+   "was": "White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.",
+   "text": "White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 32 km (20 miles) away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.",
+   "page": "1950-07-24-first-launch-cape-canaveral/"
+  },
+  {
+   "ev": "1951-07-22-dezik-and-tsygan",
+   "f": "teaser",
+   "fp": "82a239da",
+   "was": "Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.",
+   "text": "Two strays from the streets of Moscow rode a rocket about 100 km (60 miles) up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.",
+   "page": "1951-07-22-dezik-and-tsygan/"
+  },
+  {
+   "ev": "1957-10-04-sputnik-1",
+   "f": "teaser",
+   "fp": "4621fc22",
+   "was": "A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.",
+   "text": "A polished metal ball about 60 centimeters (two feet) across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.",
+   "page": "1957-10-04-sputnik-1/"
+  },
+  {
+   "ev": "1957-11-03-sputnik-2-laika",
+   "f": "cause",
+   "fp": "ac11ccaa",
+   "was": "Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.",
+   "text": "Telemetry showed her cabin reaching 43 °C (109 °F) during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.",
+   "page": "1957-11-03-sputnik-2-laika/"
+  },
+  {
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "f": "teaser",
+   "fp": "c2177849",
+   "was": "The first American answer to Sputnik rose about four feet, fell back and exploded. Newspapers called it \"Flopnik\" and \"Kaputnik\", and the sting pushed the country to try harder.",
+   "text": "The first American answer to Sputnik rose about 1.2 meters (four feet), fell back and exploded. Newspapers called it \"Flopnik\" and \"Kaputnik\", and the sting pushed the country to try harder.",
+   "page": "1957-12-06-vanguard-tv3-explodes/"
+  },
+  {
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "f": "image",
+   "fp": "110f6a48",
+   "was": "Vanguard TV3 explodes on its pad at Cape Canaveral, moments after rising about four feet. 6 December 1957.",
+   "text": "Vanguard TV3 explodes on its pad at Cape Canaveral, moments after rising about 1.2 meters (four feet). 6 December 1957.",
+   "page": "1957-12-06-vanguard-tv3-explodes/",
+   "ref": "commons:Vanguard rocket explodes.jpg"
+  },
+  {
+   "ev": "1957-12-06-vanguard-tv3-explodes",
+   "f": "video",
+   "fp": "530cf7b5",
+   "was": "The newsreel of the day: the rocket rises a few feet, sinks back and bursts into flame.",
+   "text": "The newsreel of the day: the rocket rises about a meter (a few feet), sinks back and bursts into flame.",
+   "page": "1957-12-06-vanguard-tv3-explodes/",
+   "yt": "YU7_MVADbJw"
+  },
+  {
+   "ev": "1958-03-17-vanguard-1",
+   "f": "teaser",
+   "fp": "80c0fd65",
+   "was": "A six-inch sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.",
+   "text": "A 16-centimeter (six-inch) sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.",
+   "page": "1958-03-17-vanguard-1/"
+  },
+  {
+   "ev": "1958-03-17-vanguard-1",
+   "f": "goal",
+   "fp": "92a167f1",
+   "was": "Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.",
+   "text": "Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 16.3 centimeters (6.4 inches) and 1.5 kg (3.2 pounds), about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.",
+   "page": "1958-03-17-vanguard-1/"
+  },
+  {
+   "ev": "1958-03-17-vanguard-1",
+   "f": "video",
+   "fp": "dc55de79",
+   "was": "Why a six-inch ball launched in 1958 is still up there, and what it taught us about Earth's shape.",
+   "text": "Why a 16-centimeter (six-inch) ball launched in 1958 is still up there, and what it taught us about Earth's shape.",
+   "page": "1958-03-17-vanguard-1/",
+   "yt": "xBGkIWGTWkA"
+  },
+  {
+   "ev": "1958-12-13-gordo",
+   "f": "title",
+   "fp": "d6c72dc1",
+   "was": "Gordo the squirrel monkey is lost at sea after a flight 600 miles up",
+   "text": "Gordo the squirrel monkey is lost at sea after a flight 970 kilometers up",
+   "page": "1958-12-13-gordo/"
+  },
+  {
+   "ev": "1958-12-13-gordo",
+   "f": "goal",
+   "fp": "61e3494d",
+   "was": "The Army was testing its Jupiter missile, built to carry a warhead 1,500 miles, and the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel monkey and radio down his heartbeat and breathing through launch, about eight minutes of weightlessness and a fiery reentry.",
+   "text": "The Army was testing its Jupiter missile, built to carry a warhead 2,400 km (1,500 miles), and the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel monkey and radio down his heartbeat and breathing through launch, about eight minutes of weightlessness and a fiery reentry.",
+   "page": "1958-12-13-gordo/"
+  },
+  {
+   "ev": "1958-12-19-score-eisenhower-christmas-message",
+   "f": "goal",
+   "fp": "5e62d15a",
+   "was": "ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new missile, into orbit: more than four tons, carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.",
+   "text": "ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new missile, into orbit: almost 4 metric tons (8,700 pounds), carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.",
+   "page": "1958-12-19-score-eisenhower-christmas-message/"
+  },
+  {
+   "ev": "1959-01-02-luna-1",
+   "f": "goal",
+   "fp": "c97eeace",
+   "was": "The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.",
+   "text": "The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.",
+   "page": "1959-01-02-luna-1/"
+  },
+  {
+   "ev": "1959-01-02-luna-1",
+   "f": "cause",
+   "fp": "9bb00832",
+   "was": "An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 kilometers and on into orbit around the Sun.",
+   "text": "An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.",
+   "page": "1959-01-02-luna-1/"
+  },
+  {
+   "ev": "1959-05-28-able-and-baker",
+   "f": "title",
+   "fp": "487a1b51",
+   "was": "Able and Baker, two monkeys, fly 300 miles up and come home alive",
+   "text": "Able and Baker, two monkeys, fly 480 kilometers up and come home alive",
+   "page": "1959-05-28-able-and-baker/"
+  },
+  {
+   "ev": "1959-05-28-able-and-baker",
+   "f": "teaser",
+   "fp": "641b614c",
+   "was": "Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered unharmed. Able died days later during surgery to remove an electrode; Baker lived to the age of 27.",
+   "text": "Two small monkeys rode in the nose of an Army missile 480 km (300 miles) up and were recovered unharmed. Able died days later during surgery to remove an electrode; Baker lived to the age of 27.",
+   "page": "1959-05-28-able-and-baker/"
+  },
+  {
+   "ev": "1959-08-14-explorer-6-first-photo-from-orbit",
+   "f": "teaser",
+   "fp": "b6797e9f",
+   "was": "From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the Pacific: the first picture of our planet from orbit, and the start of a long line of satellites watching over it.",
+   "text": "From 27,000 km (17,000 miles) up, a satellite sent back a blurry patch of sunlit clouds over the Pacific: the first picture of our planet from orbit, and the start of a long line of satellites watching over it.",
+   "page": "1959-08-14-explorer-6-first-photo-from-orbit/"
+  },
+  {
+   "ev": "1959-08-14-explorer-6-first-photo-from-orbit",
+   "f": "image",
+   "fp": "43e5447f",
+   "was": "The first picture of Earth taken from orbit, a crude scan of sunlit clouds over the central Pacific from about 27,000 km up. 14 August 1959.",
+   "text": "The first picture of Earth taken from orbit, a crude scan of sunlit clouds over the central Pacific from about 27,000 km (17,000 miles) up. 14 August 1959.",
+   "page": "1959-08-14-explorer-6-first-photo-from-orbit/",
+   "ref": "commons:First satellite photo - Explorer VI.jpg"
+  },
+  {
+   "ev": "1960-03-11-pioneer-5",
+   "f": "teaser",
+   "fp": "d35c88ea",
+   "was": "Circling the Sun between Earth and Venus, a 95-pound probe made the first map of the faint magnetic field stretching between the planets. It called home from a record 22.5 million miles away.",
+   "text": "Circling the Sun between Earth and Venus, a 43-kg (95-pound) probe made the first map of the faint magnetic field stretching between the planets. It called home from a record 36.2 million km (22.5 million miles) away.",
+   "page": "1960-03-11-pioneer-5/"
+  },
+  {
+   "ev": "1960-03-11-pioneer-5",
+   "f": "goal",
+   "fp": "1593798a",
+   "was": "Pioneer 5 was as much a test as a science mission: it was to show that a probe could be tracked and heard across tens of millions of miles, using the first digital radio system on an American spacecraft. It had first been aimed at Venus. To reach the space between Earth and Venus, it was launched backward against Earth's motion around the Sun, so that it would fall inward.",
+   "text": "Pioneer 5 was as much a test as a science mission: it was to show that a probe could be tracked and heard across tens of millions of kilometers, using the first digital radio system on an American spacecraft. It had first been aimed at Venus. To reach the space between Earth and Venus, it was launched backward against Earth's motion around the Sun, so that it would fall inward.",
+   "page": "1960-03-11-pioneer-5/"
+  },
+  {
+   "ev": "1960-08-11-discoverer-13-corona",
+   "f": "moments",
+   "fp": "b7d315ae",
+   "was": "The very first picture was of a Soviet bomber base about 400 miles from Nome, Alaska.",
+   "text": "The very first picture was of a Soviet bomber base about 640 km (400 miles) from Nome, Alaska.",
+   "page": "1960-08-11-discoverer-13-corona/"
+  },
+  {
+   "ev": "1960-08-12-echo-1",
+   "f": "title",
+   "fp": "5b5c4c6e",
+   "was": "Echo 1, a 100-foot balloon, bounces voices across the continent",
+   "text": "Echo 1, a 30-meter balloon, bounces voices across the continent",
+   "page": "1960-08-12-echo-1/"
+  },
+  {
+   "ev": "1960-08-12-echo-1",
+   "f": "image",
+   "fp": "0a17a65a",
+   "was": "A 100-foot Echo balloon inflated in a hangar at Weeksville, North Carolina, during tests by NASA's Langley center. 1958.",
+   "text": "A 30-meter (100-foot) Echo balloon inflated in a hangar at Weeksville, North Carolina, during tests by NASA's Langley center. 1958.",
+   "page": "1960-08-12-echo-1/",
+   "ref": "nasa:LRC-1958-B701_P-03469"
+  },
+  {
+   "ev": "1960-08-12-echo-1",
+   "f": "image",
+   "fp": "2ece8530",
+   "was": "The 100-foot balloon looks small in the giant hangar at Weeksville, North Carolina. August 1958.",
+   "text": "The 30-meter (100-foot) balloon looks small in the giant hangar at Weeksville, North Carolina. August 1958.",
+   "page": "1960-08-12-echo-1/",
+   "ref": "nasa:LRC-1958-B701_P-03468"
+  },
+  {
+   "ev": "1960-10-24-nedelin-disaster",
+   "f": "cause",
+   "fp": "d8f688e3",
+   "was": "When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.",
+   "text": "When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters (50 to 65 feet) from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.",
+   "page": "1960-10-24-nedelin-disaster/"
+  },
+  {
+   "ev": "1961-02-22-hector-the-rat",
+   "f": "teaser",
+   "fp": "db43eb6f",
+   "was": "A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara and was recovered in good health. Later that year France founded its space agency, CNES.",
+   "text": "A white rat named Hector rode a French rocket about 150 km (93 miles) up from the Algerian Sahara and was recovered in good health. Later that year France founded its space agency, CNES.",
+   "page": "1961-02-22-hector-the-rat/"
+  },
+  {
+   "ev": "1961-07-21-grissom-liberty-bell-7",
+   "f": "moments",
+   "fp": "673cd28e",
+   "was": "Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.",
+   "text": "Raised in 1999 from almost 5 km (3 miles) down, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.",
+   "page": "1961-07-21-grissom-liberty-bell-7/"
+  },
+  {
+   "ev": "1962-04-26-ariel-1",
+   "f": "teaser",
+   "fp": "46a2498f",
+   "was": "Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth space with radiation and wrecked its power supply. Several other satellites were damaged too, and even NASA hadn't been told the test was coming.",
+   "text": "Ten weeks after launch, a 1.4-megaton nuclear test 400 km (250 miles) above the Pacific filled near-Earth space with radiation and wrecked its power supply. Several other satellites were damaged too, and even NASA hadn't been told the test was coming.",
+   "page": "1962-04-26-ariel-1/"
+  },
+  {
+   "ev": "1962-04-26-ariel-1",
+   "f": "image",
+   "fp": "d9f23cd2",
+   "was": "Starfish Prime, the American nuclear test 400 kilometers up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.",
+   "text": "Starfish Prime, the American nuclear test 400 km (250 miles) up on 9 July 1962, in a 35mm frame. Its radiation crippled Ariel 1.",
+   "page": "1962-04-26-ariel-1/",
+   "ref": "commons:Starfish prime 35mm frame.jpg"
+  },
+  {
+   "ev": "1962-09-29-alouette-1",
+   "f": "goal",
+   "fp": "dbd5e68c",
+   "was": "Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km it was almost unknown, so Canadian scientists proposed a \"topside sounder\" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.",
+   "text": "Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km (250 miles) it was almost unknown, so Canadian scientists proposed a \"topside sounder\" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.",
+   "page": "1962-09-29-alouette-1/"
+  },
+  {
+   "ev": "1963-06-16-tereshkova-vostok-6",
+   "f": "moments",
+   "fp": "67f1aa99",
+   "was": "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.",
+   "text": "Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within 5 km (3 miles) of each other.",
+   "page": "1963-06-16-tereshkova-vostok-6/"
+  },
+  {
+   "ev": "1963-07-19-x15-walker-space",
+   "f": "moments",
+   "fp": "808edf23",
+   "was": "Only two of the X-15's 199 flights crossed 100 km, and Walker flew both.",
+   "text": "Only two of the X-15's 199 flights crossed 100 km (62 miles), and Walker flew both.",
+   "page": "1963-07-19-x15-walker-space/"
+  },
+  {
+   "ev": "1963-07-19-x15-walker-space",
+   "f": "image",
+   "fp": "9f42b8dc",
+   "was": "The X-15 rides under the wing of its B-52 mother ship in 1959. Each flight began with a drop from about 13 kilometers up.",
+   "text": "The X-15 rides under the wing of its B-52 mother ship in 1959. Each flight began with a drop from about 13 km (8 miles) up.",
+   "page": "1963-07-19-x15-walker-space/",
+   "ref": "commons:X-15 Mated to B-52 Captive Flight - GPN-2000-000109.jpg"
+  },
+  {
+   "ev": "1963-07-19-x15-walker-space",
+   "f": "image",
+   "fp": "fac97962",
+   "was": "The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h, scorched by hypersonic heat.",
+   "text": "The window frame and glass from X-15 number 2, the one that set the speed record of 7,274 km/h (4,520 mph), scorched by hypersonic heat.",
+   "page": "1963-07-19-x15-walker-space/",
+   "ref": "commons:Fastest Windshield on Earth (4976265598).jpg"
+  },
+  {
+   "ev": "1963-10-18-felicette",
+   "f": "teaser",
+   "fp": "555330b0",
+   "was": "A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.",
+   "text": "A former stray rode a French rocket 157 km (98 miles) up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.",
+   "page": "1963-10-18-felicette/"
+  },
+  {
+   "ev": "1964-10-10-syncom-3-tokyo-olympics",
+   "f": "goal",
+   "fp": "5c4ba110",
+   "was": "In 1962, many experts thought a satellite parked 36,000 km up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.",
+   "text": "In 1962, many experts thought a satellite parked 36,000 km (22,000 miles) up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.",
+   "page": "1964-10-10-syncom-3-tokyo-olympics/"
+  },
+  {
+   "ev": "1965-11-26-asterix",
+   "f": "goal",
+   "fp": "14582940",
+   "was": "President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42 kg test to prove the rocket could put something in orbit. Its \"A\" stood for Armée.",
+   "text": "President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42-kg (93-pound) test to prove the rocket could put something in orbit. Its \"A\" stood for Armée.",
+   "page": "1965-11-26-asterix/"
+  },
+  {
+   "ev": "1965-12-15-gemini-6a-7-rendezvous",
+   "f": "image",
+   "fp": "c86294e7",
+   "was": "Gemini 7 from about 43 feet away, photographed from Gemini 6A. 15 December 1965.",
+   "text": "Gemini 7 from about 13 meters (43 feet) away, photographed from Gemini 6A. 15 December 1965.",
+   "page": "1965-12-15-gemini-6a-7-rendezvous/",
+   "ref": "nasa:S65-63189"
+  },
+  {
+   "ev": "1966-03-16-gemini-8-first-docking",
+   "f": "image",
+   "fp": "5488f915",
+   "was": "The Agena over the Earth, about 210 feet from Gemini 8's nose. 16 March 1966.",
+   "text": "The Agena over the Earth, about 64 meters (210 feet) from Gemini 8's nose. 16 March 1966.",
+   "page": "1966-03-16-gemini-8-first-docking/",
+   "ref": "nasa:s66-25779"
+  },
+  {
+   "ev": "1966-08-23-lunar-orbiter-1-earth-from-moon",
+   "f": "teaser",
+   "fp": "71ce8aa4",
+   "was": "From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.",
+   "text": "From 380,000 km (240,000 miles) away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.",
+   "page": "1966-08-23-lunar-orbiter-1-earth-from-moon/"
+  },
+  {
+   "ev": "1967-10-18-venera-4",
+   "f": "goal",
+   "fp": "4fe361c4",
+   "was": "Venera 2 and 3 had both overheated and gone silent before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so it built Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield and hull allowed, land if it survived, and transmit the whole way. Scientists had raised their estimates for the surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to match.",
+   "text": "Venera 2 and 3 had both overheated and gone silent before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so it built Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield and hull allowed, land if it survived, and transmit the whole way. Scientists had raised their estimates for the surface to as much as 425 °C (800 °F) and 10 atmospheres, and the capsule was redesigned to match.",
+   "page": "1967-10-18-venera-4/"
+  },
+  {
+   "ev": "1967-10-18-venera-4",
+   "f": "moments",
+   "fp": "7deb5b77",
+   "was": "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up.",
+   "text": "Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km (17 miles) up.",
+   "page": "1967-10-18-venera-4/"
+  },
+  {
+   "ev": "1967-11-09-apollo-4",
+   "f": "teaser",
+   "fp": "f86e4e41",
+   "was": "NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site miles away.",
+   "text": "NASA gambled on testing the whole 111-meter (363-foot) rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site 5 km (3 miles) away.",
+   "page": "1967-11-09-apollo-4/"
+  },
+  {
+   "ev": "1967-11-09-apollo-4",
+   "f": "moments",
+   "fp": "e8dbeb67",
+   "was": "At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. \"Our building's shaking!\" he told viewers.",
+   "text": "At the press site 5 km (3 miles) away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. \"Our building's shaking!\" he told viewers.",
+   "page": "1967-11-09-apollo-4/"
+  },
+  {
+   "ev": "1967-11-09-apollo-4",
+   "f": "image",
+   "fp": "6b5acc5a",
+   "was": "The edge of the Earth from about 10,000 miles up, with Brazil, the Atlantic and West Africa. 9 November 1967.",
+   "text": "The edge of the Earth from about 16,800 km (10,400 miles) up, with Brazil, the Atlantic and West Africa. 9 November 1967.",
+   "page": "1967-11-09-apollo-4/",
+   "ref": "nasa:as04-01-200"
+  },
+  {
+   "ev": "1967-11-10-ats-3-whole-earth",
+   "f": "teaser",
+   "fp": "46b2001e",
+   "was": "From 36,000 km up, a weather satellite caught the whole planet in color, clouds swirling over the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a young activist who had asked why we'd never seen it.",
+   "text": "From 36,000 km (22,000 miles) up, a weather satellite caught the whole planet in color, clouds swirling over the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a young activist who had asked why we'd never seen it.",
+   "page": "1967-11-10-ats-3-whole-earth/"
+  },
+  {
+   "ev": "1967-11-10-ats-3-whole-earth",
+   "f": "goal",
+   "fp": "188339a9",
+   "was": "ATS-3 was a test bed parked 36,000 km up, carrying experiments in communications, navigation and weather watching. One was meteorologist Verner Suomi's spin-scan camera, which used the satellite's own rotation to sweep across the Earth line by line and build a color picture of the whole planet every 24 minutes.",
+   "text": "ATS-3 was a test bed parked 36,000 km (22,000 miles) up, carrying experiments in communications, navigation and weather watching. One was meteorologist Verner Suomi's spin-scan camera, which used the satellite's own rotation to sweep across the Earth line by line and build a color picture of the whole planet every 24 minutes.",
+   "page": "1967-11-10-ats-3-whole-earth/"
+  },
+  {
+   "ev": "1967-11-15-michael-adams-x15",
+   "f": "teaser",
+   "fp": "ad3bd682",
+   "was": "On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.",
+   "text": "On Michael Adams's first flight above 80 km (50 miles), the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.",
+   "page": "1967-11-15-michael-adams-x15/"
+  },
+  {
+   "ev": "1967-11-29-wresat",
+   "f": "goal",
+   "fp": "85e4f5f4",
+   "was": "When a joint U.S., British and Australian research program at Woomera finished with a Redstone rocket left over, Australian scientists asked to use it rather than ship it home. The Weapons Research Establishment and the University of Adelaide wanted to extend their upper-atmosphere research, measuring the sunlight that heats the air above 30 km, to better understand Southern Hemisphere weather and climate. It was also a chance to show Australia could build a satellite.",
+   "text": "When a joint U.S., British and Australian research program at Woomera finished with a Redstone rocket left over, Australian scientists asked to use it rather than ship it home. The Weapons Research Establishment and the University of Adelaide wanted to extend their upper-atmosphere research, measuring the sunlight that heats the air above 30 km (19 miles), to better understand Southern Hemisphere weather and climate. It was also a chance to show Australia could build a satellite.",
+   "page": "1967-11-29-wresat/"
+  },
+  {
+   "ev": "1969-05-22-apollo-10",
+   "f": "teaser",
+   "fp": "4946c184",
+   "was": "Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 24,791 miles an hour.",
+   "text": "Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 14.4 km (47,400 feet) over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 39,897 km/h (24,791 mph).",
+   "page": "1969-05-22-apollo-10/"
+  },
+  {
+   "ev": "1969-05-22-apollo-10",
+   "f": "image",
+   "fp": "d708069b",
+   "was": "Earth from Apollo 10, about 100,000 miles out, with Europe and Africa in view. May 1969.",
+   "text": "Earth from Apollo 10, about 160,000 km (100,000 miles) out, with Europe and Africa in view. May 1969.",
+   "page": "1969-05-22-apollo-10/",
+   "ref": "nasa:as10-34-5026"
+  },
+  {
+   "ev": "1969-07-03-n1-explodes-on-pad",
+   "f": "moments",
+   "fp": "d0eaac8f",
+   "was": "Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.",
+   "text": "Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.",
+   "page": "1969-07-03-n1-explodes-on-pad/"
+  },
+  {
+   "ev": "1969-07-03-n1-explodes-on-pad",
+   "f": "image",
+   "fp": "29de4dec",
+   "was": "The N1 (right) beside the Saturn V that won the race, drawn to scale. Both stood over 100 m tall.",
+   "text": "The N1 (right) beside the Saturn V that won the race, drawn to scale. Both stood over 100 meters (330 feet) tall.",
+   "page": "1969-07-03-n1-explodes-on-pad/",
+   "ref": "commons:N1+Saturn5.jpg"
+  },
+  {
+   "ev": "1969-07-03-n1-explodes-on-pad",
+   "f": "image",
+   "fp": "b878d67a",
+   "was": "A drawing of the N1 with its parts labeled in German: 105 meters tall and 2,735 metric tons.",
+   "text": "A drawing of the N1 with its parts labeled in German: 105 meters (344 feet) tall and 2,735 metric tons (6 million pounds).",
+   "page": "1969-07-03-n1-explodes-on-pad/",
+   "ref": "commons:Herkules N 1.jpg"
+  },
+  {
+   "ev": "1969-07-20-apollo-11-moon-landing",
+   "f": "image",
+   "fp": "40c86bd4",
+   "was": "Apollo 11 rolls out to Pad 39A at a mile an hour, 20 May 1969.",
+   "text": "Apollo 11 rolls out to Pad 39A at about 1.6 km/h (1 mph), 20 May 1969.",
+   "page": "1969-07-20-apollo-11-moon-landing/",
+   "ref": "flickr:projectapolloarchive/48274635452"
+  },
+  {
+   "ev": "1969-07-20-apollo-11-moon-landing",
+   "f": "image",
+   "fp": "6dc7e329",
+   "was": "Earth from Apollo 11, about 56,000 miles out.",
+   "text": "Earth from Apollo 11, about 90,000 km (56,000 miles) out.",
+   "page": "1969-07-20-apollo-11-moon-landing/",
+   "ref": "nasa:as11-36-5337"
+  },
+  {
+   "ev": "1969-11-19-apollo-12",
+   "f": "goal",
+   "fp": "6056121b",
+   "was": "Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.",
+   "text": "Apollo 11 had come down several kilometers from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.",
+   "page": "1969-11-19-apollo-12/"
+  },
+  {
+   "ev": "1969-12-23-juan-the-monkey",
+   "f": "teaser",
+   "fp": "36e1680c",
+   "was": "A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km up and came back safe. Argentina became the fourth country to launch a living creature and recover it.",
+   "text": "A small capuchin from the Misiones jungle rode an Argentine rocket about 90 km (56 miles) up and came back safe. Argentina became the fourth country to launch a living creature and recover it.",
+   "page": "1969-12-23-juan-the-monkey/"
+  },
+  {
+   "ev": "1970-02-11-ohsumi",
+   "f": "teaser",
+   "fp": "57db53e4",
+   "was": "After four straight failures and harsh public criticism, a university team's fifth try put a 24-kilogram satellite into orbit.",
+   "text": "After four straight failures and harsh public criticism, a university team's fifth try put a 24-kg (53-pound) satellite into orbit.",
+   "page": "1970-02-11-ohsumi/"
+  },
+  {
+   "ev": "1970-04-13-apollo-13",
+   "f": "teaser",
+   "fp": "3dbdb341",
+   "was": "Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.",
+   "text": "Some 320,000 km (200,000 miles) from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.",
+   "page": "1970-04-13-apollo-13/"
+  },
+  {
+   "ev": "1970-04-13-apollo-13",
+   "f": "cause",
+   "fp": "b6288326",
+   "was": "The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 1,000 °F, badly damaging the wires' Teflon insulation, but the gauge only read up to 85 °F, so nobody knew. In flight, a routine stir of the tank sparked the fire.",
+   "text": "The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 540 °C (1,000 °F), badly damaging the wires' Teflon insulation, but the gauge only read up to 29 °C (85 °F), so nobody knew. In flight, a routine stir of the tank sparked the fire.",
+   "page": "1970-04-13-apollo-13/"
+  },
+  {
+   "ev": "1970-04-13-apollo-13",
+   "f": "image",
+   "fp": "6334ac84",
+   "was": "Craters on the far side of the Moon as Apollo 13 swung around it. The large one at lower right is Marconi, 73 km across.",
+   "text": "Craters on the far side of the Moon as Apollo 13 swung around it. The large one at lower right is Marconi, 73 km (45 miles) across.",
+   "page": "1970-04-13-apollo-13/",
+   "ref": "flickr:projectapolloarchive/21847911589"
+  },
+  {
+   "ev": "1970-04-13-apollo-13",
+   "f": "image",
+   "fp": "2c233f62",
+   "was": "Odyssey comes down safely in the South Pacific, four miles from the recovery ship. 17 April 1970.",
+   "text": "Odyssey comes down safely in the South Pacific, about 6 km (4 miles) from the recovery ship. 17 April 1970.",
+   "page": "1970-04-13-apollo-13/",
+   "ref": "nasa:S70-35638"
+  },
+  {
+   "ev": "1970-09-20-luna-16-sample-return",
+   "f": "moments",
+   "fp": "1bfaa630",
+   "was": "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams of their returned samples.",
+   "text": "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams (a tenth of an ounce) of their returned samples.",
+   "page": "1970-09-20-luna-16-sample-return/"
+  },
+  {
+   "ev": "1970-09-20-luna-16-sample-return",
+   "f": "image",
+   "fp": "406b44cc",
+   "was": "Luna 16's return capsule, the small ball that carried 101 grams of Moon soil back to Earth, now in a museum.",
+   "text": "Luna 16's return capsule, the small ball that carried 101 grams (3.6 ounces) of Moon soil back to Earth, now in a museum.",
+   "page": "1970-09-20-luna-16-sample-return/",
+   "ref": "commons:Возвращаемый аппарат автоматической станции \"Луна-16\".jpg"
+  },
+  {
+   "ev": "1970-12-15-venera-7",
+   "f": "goal",
+   "fp": "b265a7ff",
+   "was": "The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C.",
+   "text": "The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C (1,000 °F).",
+   "page": "1970-12-15-venera-7/"
+  },
+  {
+   "ev": "1971-07-30-apollo-15",
+   "f": "goal",
+   "fp": "6d1e462c",
+   "was": "Apollo 15 was the first of the longer \"J\" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them miles from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.",
+   "text": "Apollo 15 was the first of the longer \"J\" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them several kilometers from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.",
+   "page": "1971-07-30-apollo-15/"
+  },
+  {
+   "ev": "1971-11-14-mariner-9",
+   "f": "teaser",
+   "fp": "079ad057",
+   "was": "It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.",
+   "text": "It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26 km (16 miles) above the plain around it.",
+   "page": "1971-11-14-mariner-9/"
+  },
+  {
+   "ev": "1971-12-02-mars-3",
+   "f": "moments",
+   "fp": "43af3251",
+   "was": "Its tiny rover, a five-kilogram box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.",
+   "text": "Its tiny rover, a 5-kg (11-pound) box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.",
+   "page": "1971-12-02-mars-3/"
+  },
+  {
+   "ev": "1972-07-23-landsat-1",
+   "f": "teaser",
+   "fp": "69245c28",
+   "was": "Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.",
+   "text": "Within days it showed the whole of a 330-square-kilometer (81,000-acre) Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.",
+   "page": "1972-07-23-landsat-1/"
+  },
+  {
+   "ev": "1979-09-01-pioneer-11-saturn",
+   "f": "teaser",
+   "fp": "545f2ecd",
+   "was": "Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no one knew were there, and very nearly flew into one of them.",
+   "text": "Racing past Saturn at 114,000 km/h (71,000 mph), it found a ring and two moons that no one knew were there, and very nearly flew into one of them.",
+   "page": "1979-09-01-pioneer-11-saturn/"
+  },
+  {
+   "ev": "1982-09-09-conestoga-1",
+   "f": "teaser",
+   "fp": "1be3efac",
+   "was": "Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.",
+   "text": "Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 18 kg (40 pounds) of water into space. Running the countdown was Mercury astronaut Deke Slayton.",
+   "page": "1982-09-09-conestoga-1/"
+  },
+  {
+   "ev": "1983-08-30-guion-bluford",
+   "f": "goal",
+   "fp": "153b82e1",
+   "was": "STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.",
+   "text": "STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on a 3,900-kg (8,500-pound), dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.",
+   "page": "1983-08-30-guion-bluford/"
+  },
+  {
+   "ev": "1984-02-07-mccandless-mmu",
+   "f": "teaser",
+   "fp": "fd4b12a3",
+   "was": "With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.",
+   "text": "With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 98 meters (320 feet) out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.",
+   "page": "1984-02-07-mccandless-mmu/"
+  },
+  {
+   "ev": "1984-02-07-mccandless-mmu",
+   "f": "image",
+   "fp": "76343011",
+   "was": "Bruce McCandless, a speck over the Earth at his farthest from Challenger, about 100 meters out on the first untethered spacewalk. 7 February 1984.",
+   "text": "Bruce McCandless, a speck over the Earth at his farthest from Challenger, 98 meters (320 feet) out on the first untethered spacewalk. 7 February 1984.",
+   "page": "1984-02-07-mccandless-mmu/",
+   "ref": "nasa:S84-27031"
+  },
+  {
+   "ev": "1984-02-07-mccandless-mmu",
+   "f": "image",
+   "fp": "7cdbacc6",
+   "was": "What Bruce McCandless saw: Challenger from 50 to 60 meters away, through the camera on his helmet. 7 February 1984.",
+   "text": "What Bruce McCandless saw: Challenger from 50 to 60 meters (160 to 200 feet) away, through the camera on his helmet. 7 February 1984.",
+   "page": "1984-02-07-mccandless-mmu/",
+   "ref": "nasa:S84-27020"
+  },
+  {
+   "ev": "1984-03-01-landsat-5",
+   "f": "goal",
+   "fp": "c2dd8c92",
+   "was": "Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA fixed those faults in the spare and launched it about a year early, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for repairs.",
+   "text": "Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA fixed those faults in the spare and launched it about a year early, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters (100 feet) per pixel. Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for repairs.",
+   "page": "1984-03-01-landsat-5/"
+  },
+  {
+   "ev": "1984-04-11-solar-max-repair",
+   "f": "moments",
+   "fp": "cd9c7585",
+   "was": "The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading \"Ace Satellite Repair Co.\"",
+   "text": "The culprit was a small thermal button sticking up about 6 millimeters (a quarter of an inch). The crew held their press conference in shirts reading \"Ace Satellite Repair Co.\"",
+   "page": "1984-04-11-solar-max-repair/"
+  },
+  {
+   "ev": "1984-08-30-sts-41d-charles-walker",
+   "f": "teaser",
+   "fp": "ef46e83a",
+   "was": "McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 105 feet long.",
+   "text": "McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 32 meters (105 feet) long.",
+   "page": "1984-08-30-sts-41d-charles-walker/"
+  },
+  {
+   "ev": "1985-09-11-ice-comet",
+   "f": "teaser",
+   "fp": "7fb3b74d",
+   "was": "Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.",
+   "text": "Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 120 km (75 miles) up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.",
+   "page": "1985-09-11-ice-comet/"
+  },
+  {
+   "ev": "1986-02-11-feynman-o-ring",
+   "f": "image",
+   "fp": "08622b0b",
+   "was": "A two-ton piece of Challenger's right booster comes ashore, with a hole burned through it. April 1986.",
+   "text": "A 1,800-kg (4,000-pound) piece of Challenger's right booster comes ashore, with a hole burned through it. April 1986.",
+   "page": "1986-02-11-feynman-o-ring/",
+   "ref": "nasa:S86-30504"
+  },
+  {
+   "ev": "1986-02-20-mir",
+   "f": "moments",
+   "fp": "7cf8eff0",
+   "was": "Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.",
+   "text": "Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 400 kg (880 pounds) of equipment and a guitar.",
+   "page": "1986-02-20-mir/"
+  },
+  {
+   "ev": "1986-03-14-giotto-halley",
+   "f": "teaser",
+   "fp": "367eda55",
+   "was": "When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.",
+   "text": "When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km (370 miles) of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.",
+   "page": "1986-03-14-giotto-halley/"
+  },
+  {
+   "ev": "1986-03-14-giotto-halley",
+   "f": "image",
+   "fp": "a5a9ac92",
+   "was": "Giotto before launch. Its two-layer shield had to stop comet dust hitting at 245,000 km per hour.",
+   "text": "Giotto before launch. Its two-layer shield had to stop comet dust hitting at 245,000 km/h (152,000 mph).",
+   "page": "1986-03-14-giotto-halley/",
+   "ref": "wanted:fleet"
+  },
+  {
+   "ev": "1988-09-02-phobos-1-lost",
+   "f": "goal",
+   "fp": "39fd816d",
+   "was": "The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.",
+   "text": "The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters (160 feet) of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.",
+   "page": "1988-09-02-phobos-1-lost/"
+  },
+  {
+   "ev": "1988-09-06-soyuz-tm-5-stranded",
+   "f": "cause",
+   "fp": "f9523832",
+   "was": "As the ship passed from night into day, sunlight confused the sensor that lines a Soyuz up by Earth's warmth, and the braking engine fired seven minutes late. Vladimir Lyakhov shut it off rather than land hundreds of miles off target, possibly in China. Nobody knew that the computer was still running docking software from the Bulgarian visit in June, and a second try three hours later was cut short too. The government newspaper Izvestia broke with tradition to ask why supposedly fail-proof systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda; another, Nicholas Johnson, doubted the rush had caused it. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.",
+   "text": "As the ship passed from night into day, sunlight confused the sensor that lines a Soyuz up by Earth's warmth, and the braking engine fired seven minutes late. Vladimir Lyakhov shut it off rather than land hundreds of kilometers off target, possibly in China. Nobody knew that the computer was still running docking software from the Bulgarian visit in June, and a second try three hours later was cut short too. The government newspaper Izvestia broke with tradition to ask why supposedly fail-proof systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda; another, Nicholas Johnson, doubted the rush had caused it. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.",
+   "page": "1988-09-06-soyuz-tm-5-stranded/"
+  },
+  {
+   "ev": "1988-09-19-ofeq-1",
+   "f": "teaser",
+   "fp": "c245d7f9",
+   "was": "Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, \"The instructor said there's no such thing, but I say there is\"; Ofeq 1 weighed 343 pounds.",
+   "text": "Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, \"The instructor said there's no such thing, but I say there is\"; Ofeq 1 weighed 156 kg (343 pounds).",
+   "page": "1988-09-19-ofeq-1/"
+  },
+  {
+   "ev": "1990-02-14-pale-blue-dot",
+   "f": "image",
+   "fp": "03cf91ff",
+   "was": "The Pale Blue Dot: Earth is the bright speck in the sunbeam right of center, seen by Voyager 1 from about 6 billion kilometers on 14 February 1990. This is JPL's 2020 reprocessing of the frame, for its 30th anniversary.",
+   "text": "The Pale Blue Dot: Earth is the bright speck in the sunbeam right of center, seen by Voyager 1 from about 6 billion km (3.7 billion miles) on 14 February 1990. This is JPL's 2020 reprocessing of the frame, for its 30th anniversary.",
+   "page": "1990-02-14-pale-blue-dot/",
+   "ref": "nasa:PIA23645"
+  },
+  {
+   "ev": "1990-04-24-hubble-launch",
+   "f": "goal",
+   "fp": "19285a96",
+   "was": "In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost 30 years. He hoped it would help measure the size of the universe, but predicted its greatest discoveries would be things \"not yet imagined.\" Hubble's 2.4-meter mirror promised pictures ten times sharper than the best from the ground.",
+   "text": "In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost 30 years. He hoped it would help measure the size of the universe, but predicted its greatest discoveries would be things \"not yet imagined.\" Hubble's 2.4-meter (7.9-foot) mirror promised pictures ten times sharper than the best from the ground.",
+   "page": "1990-04-24-hubble-launch/"
+  },
+  {
+   "ev": "1990-04-24-hubble-launch",
+   "f": "moments",
+   "fp": "7cde1441",
+   "was": "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place.",
+   "text": "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters (0.05 inches) out of place.",
+   "page": "1990-04-24-hubble-launch/"
+  },
+  {
+   "ev": "1990-08-10-magellan-venus",
+   "f": "image",
+   "fp": "fd5d66ea",
+   "was": "Maat Mons, a volcano about 8 kilometers high, in a 3-D view made from Magellan's radar and altimeter data. The height is exaggerated to bring out the lava flows.",
+   "text": "Maat Mons, a volcano about 8 km (5 miles) high, in a 3-D view made from Magellan's radar and altimeter data. The height is exaggerated to bring out the lava flows.",
+   "page": "1990-08-10-magellan-venus/",
+   "ref": "nasa:PIA00254"
+  },
+  {
+   "ev": "1990-08-10-magellan-venus",
+   "f": "image",
+   "fp": "e2998238",
+   "was": "Pancake domes at the edge of Alpha Regio: flat-topped volcanoes about 25 kilometers across, made of lava too thick to flow far. Magellan, early 1990s.",
+   "text": "Pancake domes at the edge of Alpha Regio: flat-topped volcanoes about 25 km (16 miles) across, made of lava too thick to flow far. Magellan, early 1990s.",
+   "page": "1990-08-10-magellan-venus/",
+   "ref": "nasa:PIA00215"
+  },
+  {
+   "ev": "1992-11-16-europe-america-500",
+   "f": "moments",
+   "fp": "8abb8cb4",
+   "was": "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight.",
+   "text": "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 80 km/h (50 mph) and waves up to 12 meters (40 feet), and carried it into Seattle. It now sits in the Museum of Flight.",
+   "page": "1992-11-16-europe-america-500/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "teaser",
+   "fp": "c504f880",
+   "was": "More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 33 feet of Mir, a rehearsal for docking.",
+   "text": "More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 10 meters (33 feet) of Mir, a rehearsal for docking.",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "moments",
+   "fp": "9e0ae294",
+   "was": "With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go \"one centimeter closer.\"",
+   "text": "With the two ships hanging 10 meters (33 feet) apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. That was the agreed limit, and he had made up his mind not to go \"one centimeter closer.\"",
+   "page": "1995-02-03-sts63-collins-pilot/"
+  },
+  {
+   "ev": "1995-02-03-sts63-collins-pilot",
+   "f": "image",
+   "fp": "ddbffbee",
+   "was": "Mir over the Earth as Discovery closed in, 6 February 1995. The shuttle came within about 11 meters, a rehearsal for the dockings to come.",
+   "text": "Mir over the Earth as Discovery closed in, 6 February 1995. The shuttle came within about 10 meters (33 feet), a rehearsal for the dockings to come.",
+   "page": "1995-02-03-sts63-collins-pilot/",
+   "ref": "nasa:sts063-712-072"
+  },
+  {
+   "ev": "1995-06-29-shuttle-mir-docking",
+   "f": "moments",
+   "fp": "d8adfce9",
+   "was": "Gibson flew Atlantis in to within about an inch of its target point.",
+   "text": "Gibson flew Atlantis in to within about 2.5 centimeters (an inch) of its target point.",
+   "page": "1995-06-29-shuttle-mir-docking/"
+  },
+  {
+   "ev": "1995-10-06-51-pegasi-b",
+   "f": "goal",
+   "fp": "68387460",
+   "was": "In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.",
+   "text": "In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters (33 to 49 feet) per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.",
+   "page": "1995-10-06-51-pegasi-b/"
+  },
+  {
+   "ev": "1995-12-07-galileo-jupiter",
+   "f": "moments",
+   "fp": "38eed15e",
+   "was": "The probe hit Jupiter's atmosphere at about 106,000 mph and braked at forces up to 230 times Earth's gravity.",
+   "text": "The probe hit Jupiter's atmosphere at about 171,000 km/h (106,000 mph) and braked at forces up to 230 times Earth's gravity.",
+   "page": "1995-12-07-galileo-jupiter/"
+  },
+  {
+   "ev": "1995-12-07-galileo-jupiter",
+   "f": "video",
+   "fp": "fe01637a",
+   "was": "The probe that hit Jupiter at 106,000 miles an hour and kept working.",
+   "text": "The probe that hit Jupiter at 171,000 km/h (106,000 mph) and kept working.",
+   "page": "1995-12-07-galileo-jupiter/",
+   "yt": "Ex_5S6fAv6Y"
+  },
+  {
+   "ev": "1996-02-15-xichang-long-march-crash",
+   "f": "moments",
+   "fp": "0ed01772",
+   "was": "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.",
+   "text": "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, 1 km (0.6 miles) from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.",
+   "page": "1996-02-15-xichang-long-march-crash/"
+  },
+  {
+   "ev": "1997-04-21-celestis-founders-flight",
+   "f": "teaser",
+   "fp": "ab0f69ed",
+   "was": "A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized capsules, each holding a quarter-ounce of ashes. They circled Earth for five years before burning up in 2002.",
+   "text": "A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized capsules, each holding 7 grams (a quarter-ounce) of ashes. They circled Earth for five years before burning up in 2002.",
+   "page": "1997-04-21-celestis-founders-flight/"
+  },
+  {
+   "ev": "1998-06-25-soho-lost-and-found",
+   "f": "goal",
+   "fp": "7dd3d595",
+   "was": "ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give scientists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years in April 1998 and was on an extended mission when it was lost.",
+   "text": "ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million km (930,000 miles) sunward of Earth, it was to give scientists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years in April 1998 and was on an extended mission when it was lost.",
+   "page": "1998-06-25-soho-lost-and-found/"
+  },
+  {
+   "ev": "1998-12-04-unity-sts88",
+   "f": "teaser",
+   "fp": "883e8f57",
+   "was": "Built thousands of miles apart and never fitted together on Earth, the two modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by side, so that no one could claim to be first.",
+   "text": "Built thousands of kilometers apart and never fitted together on Earth, the two modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by side, so that no one could claim to be first.",
+   "page": "1998-12-04-unity-sts88/"
+  },
+  {
+   "ev": "1998-12-04-unity-sts88",
+   "f": "image",
+   "fp": "a21b0477",
+   "was": "The Russian Zarya and the American Unity, just joined in Endeavour's cargo bay, a few feet from the camera. 6 December 1998.",
+   "text": "The Russian Zarya and the American Unity, just joined in Endeavour's cargo bay, about a meter (a few feet) from the camera. 6 December 1998.",
+   "page": "1998-12-04-unity-sts88/",
+   "ref": "nasa:sts088-719-071"
+  },
+  {
+   "ev": "1999-09-23-mars-climate-orbiter",
+   "f": "moments",
+   "fp": "54bcb554",
+   "was": "The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.",
+   "text": "The spacecraft was supposed to pass 226 km (140 miles) above Mars and went in at about 57 km (35 miles).",
+   "page": "1999-09-23-mars-climate-orbiter/"
+  },
+  {
+   "ev": "1999-11-20-shenzhou-1",
+   "f": "moments",
+   "fp": "361aa15a",
+   "was": "Its 1,200-square-meter parachute had to be sewn without a single flaw, and one seamstress could make only one a year.",
+   "text": "Its 1,200-square-meter (13,000-square-foot) parachute had to be sewn without a single flaw, and one seamstress could make only one a year.",
+   "page": "1999-11-20-shenzhou-1/"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "teaser",
+   "fp": "64ed5d7b",
+   "was": "When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of humanity lives.",
+   "text": "When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter (200-foot) mast, measured the land where about 95 percent of humanity lives.",
+   "page": "2000-02-11-srtm/"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "image",
+   "fp": "a634cf44",
+   "was": "The radar antenna at the end of its 60-meter mast, sticking out from Endeavour's payload bay, 16 February 2000. The crew worked in two shifts to keep it mapping around the clock.",
+   "text": "The radar antenna at the end of its 60-meter (200-foot) mast, sticking out from Endeavour's payload bay, 16 February 2000. The crew worked in two shifts to keep it mapping around the clock.",
+   "page": "2000-02-11-srtm/",
+   "ref": "nasa:s99e5546"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "video",
+   "fp": "38cc112e",
+   "was": "The AP's report on the shuttle with a 60-meter mast, mapping the Earth.",
+   "text": "The AP's report on the shuttle with a 60-meter (200-foot) mast, mapping the Earth.",
+   "page": "2000-02-11-srtm/",
+   "yt": "ykxPx9KPoFs"
+  },
+  {
+   "ev": "2000-02-11-srtm",
+   "f": "video",
+   "fp": "5272caed",
+   "was": "How a shuttle and a 200-foot mast made the map.",
+   "text": "How a shuttle and a 60-meter (200-foot) mast made the map.",
+   "page": "2000-02-11-srtm/",
+   "yt": "byMqUgQ-PeU"
+  },
+  {
+   "ev": "2000-09-08-blue-origin-founded",
+   "f": "moments",
+   "fp": "db94f11f",
+   "was": "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby.",
+   "text": "In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 670 square kilometers (165,000 acres) he had bought nearby.",
+   "page": "2000-09-08-blue-origin-founded/"
+  },
+  {
+   "ev": "2000-09-08-blue-origin-founded",
+   "f": "image",
+   "fp": "4f05418c",
+   "was": "Charon, Blue Origin's first flying test vehicle, at the Museum of Flight in Seattle. It flew once, in 2005, rising to about 96 meters.",
+   "text": "Charon, Blue Origin's first flying test vehicle, at the Museum of Flight in Seattle. It flew once, in 2005, rising to about 96 meters (316 feet).",
+   "page": "2000-09-08-blue-origin-founded/",
+   "ref": "commons:Blue Origin Charon Test Vehicle - Flickr - brewbooks.jpg"
+  },
+  {
+   "ev": "2001-02-10-destiny-lab",
+   "f": "moments",
+   "fp": "bc674fb8",
+   "was": "Marsha Ivins used the shuttle's robotic arm to lift the 16-ton lab out of the cargo bay, flip it end over end and fit it onto the station.",
+   "text": "Marsha Ivins used the shuttle's robotic arm to lift the 14.5-metric-ton (32,000-pound) lab out of the cargo bay, flip it end over end and fit it onto the station.",
+   "page": "2001-02-10-destiny-lab/"
+  },
+  {
+   "ev": "2001-02-12-near-shoemaker-eros",
+   "f": "moments",
+   "fp": "5348da14",
+   "was": "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away.",
+   "text": "It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about 10 centimeters (four inches) away.",
+   "page": "2001-02-12-near-shoemaker-eros/"
+  },
+  {
+   "ev": "2001-02-12-near-shoemaker-eros",
+   "f": "image",
+   "fp": "9f46ef58",
+   "was": "Eros, about 34 kilometers long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.",
+   "text": "Eros, about 34 km (21 miles) long, in a mosaic of NEAR Shoemaker pictures from orbit, 2000.",
+   "page": "2001-02-12-near-shoemaker-eros/",
+   "ref": "nasa:PIA02923"
+  },
+  {
+   "ev": "2001-02-12-near-shoemaker-eros",
+   "f": "image",
+   "fp": "48273fcf",
+   "was": "The last picture NEAR Shoemaker sent on the way down, from about 120 meters up. The streaks at the bottom are where the signal broke off as it touched down, 12 February 2001.",
+   "text": "The last picture NEAR Shoemaker sent on the way down, from about 120 meters (390 feet) up. The streaks at the bottom are where the signal broke off as it touched down, 12 February 2001.",
+   "page": "2001-02-12-near-shoemaker-eros/",
+   "ref": "nasa:PIA03148"
+  },
+  {
+   "ev": "2001-02-12-near-shoemaker-eros",
+   "f": "image",
+   "fp": "153aca80",
+   "was": "Boulders on Eros from 250 meters, one of the final pictures of the descent, 12 February 2001.",
+   "text": "Boulders on Eros from 250 meters (820 feet), one of the final pictures of the descent, 12 February 2001.",
+   "page": "2001-02-12-near-shoemaker-eros/",
+   "ref": "nasa:PIA03147"
+  },
+  {
+   "ev": "2001-03-23-mir-deorbited",
+   "f": "video",
+   "fp": "2a1bed0b",
+   "was": "How a 135-tonne station was steered down into the South Pacific.",
+   "text": "How a 135-metric-ton (298,000-pound) station was steered down into the South Pacific.",
+   "page": "2001-03-23-mir-deorbited/",
+   "yt": "iT2xmO23LtU"
+  },
+  {
+   "ev": "2004-01-24-opportunity-lands",
+   "f": "image",
+   "fp": "ebfd7681",
+   "was": "Opportunity's route from its landing in Eagle crater (upper left) to the rim of Endeavour crater, passing 40 kilometers of driving in July 2014.",
+   "text": "Opportunity's route from its landing in Eagle crater (upper left) to the rim of Endeavour crater, passing 40 km (25 miles) of driving in July 2014.",
+   "page": "2004-01-24-opportunity-lands/",
+   "ref": "nasa:PIA18404"
+  },
+  {
+   "ev": "2004-10-04-spaceshipone",
+   "f": "goal",
+   "fp": "f76c28f4",
+   "was": "Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted \"to do something in rocketry that no one had done before,\" and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.",
+   "text": "Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted \"to do something in rocketry that no one had done before,\" and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 km (62 miles) twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.",
+   "page": "2004-10-04-spaceshipone/"
+  },
+  {
+   "ev": "2005-01-14-huygens-titan",
+   "f": "image",
+   "fp": "eaa91bb2",
+   "was": "The surface of Titan from Huygens after it landed on 14 January 2005, with rounded pebbles of water ice about 15 centimeters across. The color is reconstructed from the probe's measurements.",
+   "text": "The surface of Titan from Huygens after it landed on 14 January 2005, with rounded pebbles of water ice about 15 centimeters (6 inches) across. The color is reconstructed from the probe's measurements.",
+   "page": "2005-01-14-huygens-titan/",
+   "ref": "nasa:PIA07232"
+  },
+  {
+   "ev": "2005-01-14-huygens-titan",
+   "f": "image",
+   "fp": "40889b3f",
+   "was": "Huygens's whole view of Titan from 10 kilometers up, flattened into one map, 14 January 2005.",
+   "text": "Huygens's whole view of Titan from 10 km (6 miles) up, flattened into one map, 14 January 2005.",
+   "page": "2005-01-14-huygens-titan/",
+   "ref": "nasa:PIA08113"
+  },
+  {
+   "ev": "2005-07-04-deep-impact",
+   "f": "image",
+   "fp": "aac231b5",
+   "was": "The impact site seen before (left) and in 2011 (right), when the Stardust spacecraft flew past and found a crater about 150 meters wide where the probe hit.",
+   "text": "The impact site seen before (left) and in 2011 (right), when the Stardust spacecraft flew past and found a crater about 150 meters (490 feet) wide where the probe hit.",
+   "page": "2005-07-04-deep-impact/",
+   "ref": "nasa:PIA13856"
+  },
+  {
+   "ev": "2006-01-15-stardust-returns",
+   "f": "teaser",
+   "fp": "a86af872",
+   "was": "After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.",
+   "text": "After seven years and 4.6 billion km (2.9 billion miles), the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.",
+   "page": "2006-01-15-stardust-returns/"
+  },
+  {
+   "ev": "2006-01-15-stardust-returns",
+   "f": "image",
+   "fp": "bee37f6c",
+   "was": "Comet Wild 2, about five kilometers across, with jets of dust streaming off it, from Stardust's flyby on 2 January 2004. Some of that dust came home in the capsule two years later.",
+   "text": "Comet Wild 2, about 5 km (3 miles) across, with jets of dust streaming off it, from Stardust's flyby on 2 January 2004. Some of that dust came home in the capsule two years later.",
+   "page": "2006-01-15-stardust-returns/",
+   "ref": "nasa:PIA05578"
+  },
+  {
+   "ev": "2007-01-11-china-asat-test",
+   "f": "teaser",
+   "fp": "9a06ff0e",
+   "was": "The test shattered an old weather satellite at 850 km, high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.",
+   "text": "The test shattered an old weather satellite at 850 km (530 miles), high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.",
+   "page": "2007-01-11-china-asat-test/"
+  },
+  {
+   "ev": "2007-01-11-china-asat-test",
+   "f": "moments",
+   "fp": "f0a5234d",
+   "was": "Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.",
+   "text": "Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters (62 feet) of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.",
+   "page": "2007-01-11-china-asat-test/"
+  },
+  {
+   "ev": "2007-08-08-barbara-morgan",
+   "f": "goal",
+   "fp": "b5a7ac01",
+   "was": "STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 5,000 pounds of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.",
+   "text": "STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 2,300 kg (5,000 pounds) of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.",
+   "page": "2007-08-08-barbara-morgan/"
+  },
+  {
+   "ev": "2007-10-10-muszaphar-shukor",
+   "f": "teaser",
+   "fp": "6a263312",
+   "was": "How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.",
+   "text": "How do you face Mecca at more than 27,000 km/h (17,000 mph), or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.",
+   "page": "2007-10-10-muszaphar-shukor/"
+  },
+  {
+   "ev": "2008-09-28-falcon-1-orbit",
+   "f": "moments",
+   "fp": "131ba003",
+   "was": "The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.",
+   "text": "The payload was a 165-kg (364-pound) aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.",
+   "page": "2008-09-28-falcon-1-orbit/"
+  },
+  {
+   "ev": "2008-12-23-crs-contract",
+   "f": "goal",
+   "fp": "ab39d29b",
+   "was": "NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry everything the station needed: the Government Accountability Office counted a shortfall of 40 metric tons between 2010 and 2015. NASA had meant to wait until the COTS companies had proved their ships, but that would have left the station without deliveries for more than two years. \"We had no choice,\" said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons, and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.",
+   "text": "NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry everything the station needed: the Government Accountability Office counted a shortfall of 40 metric tons (88,000 pounds) between 2010 and 2015. NASA had meant to wait until the COTS companies had proved their ships, but that would have left the station without deliveries for more than two years. \"We had no choice,\" said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons (44,000 pounds), and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.",
+   "page": "2008-12-23-crs-contract/"
+  },
+  {
+   "ev": "2009-02-10-iridium-cosmos-collision",
+   "f": "teaser",
+   "fp": "bd22f318",
+   "was": "A working American communications satellite and a dead Russian one met at about 11.6 km a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.",
+   "text": "A working American communications satellite and a dead Russian one met at about 11.6 km (7.2 miles) a second, 790 km (490 miles) up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.",
+   "page": "2009-02-10-iridium-cosmos-collision/"
+  },
+  {
+   "ev": "2009-02-10-iridium-cosmos-collision",
+   "f": "cause",
+   "fp": "3a8253de",
+   "was": "Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.",
+   "text": "Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters (1,920 feet) that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.",
+   "page": "2009-02-10-iridium-cosmos-collision/"
+  },
+  {
+   "ev": "2010-06-13-hayabusa-returns",
+   "f": "image",
+   "fp": "fd9667d2",
+   "was": "The asteroid Itokawa, about 500 meters long, seen by Hayabusa's own camera.",
+   "text": "The asteroid Itokawa, about 500 meters (1,600 feet) long, seen by Hayabusa's own camera.",
+   "page": "2010-06-13-hayabusa-returns/",
+   "ref": "commons:Itokawa06 hayabusa.jpg"
+  },
+  {
+   "ev": "2012-05-25-dragon-reaches-iss",
+   "f": "goal",
+   "fp": "2ba9ce14",
+   "was": "The flight combined two tests that SpaceX had to pass before regular cargo runs for NASA could begin. First, flying 2.5 kilometers beneath the station, Dragon had to show that its GPS navigation, its radio link and its ability to abort all worked. Only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Its 460 kilograms of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kilograms home.",
+   "text": "The flight combined two tests that SpaceX had to pass before regular cargo runs for NASA could begin. First, flying 2.5 km (1.6 miles) beneath the station, Dragon had to show that its GPS navigation, its radio link and its ability to abort all worked. Only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Its 460 kg (1,014 pounds) of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kg (1,367 pounds) home.",
+   "page": "2012-05-25-dragon-reaches-iss/"
+  },
+  {
+   "ev": "2012-08-05-curiosity-lands",
+   "f": "teaser",
+   "fp": "176971c6",
+   "was": "The landing looked crazy even to its designers: a hovering rocket stage winched the one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.",
+   "text": "The landing looked crazy even to its designers: a hovering rocket stage winched the 900-kg (2,000-pound) rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.",
+   "page": "2012-08-05-curiosity-lands/"
+  },
+  {
+   "ev": "2012-08-25-voyager-1-interstellar",
+   "f": "teaser",
+   "fp": "139698bf",
+   "was": "Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.",
+   "text": "Thirty-five years after launch, about 18 billion km (11 billion miles) out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.",
+   "page": "2012-08-25-voyager-1-interstellar/"
+  },
+  {
+   "ev": "2013-07-19-day-the-earth-smiled",
+   "f": "image",
+   "fp": "58d6652f",
+   "was": "Earth and the Moon from about 1.44 billion kilometers away, magnified. The brighter dot is Earth, 19 July 2013.",
+   "text": "Earth and the Moon from about 1.44 billion km (898 million miles) away, magnified. The brighter dot is Earth, 19 July 2013.",
+   "page": "2013-07-19-day-the-earth-smiled/",
+   "ref": "nasa:PIA17170"
+  },
+  {
+   "ev": "2014-10-31-spaceshiptwo-crash",
+   "f": "moments",
+   "fp": "0979a29e",
+   "was": "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018.",
+   "text": "Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 80 km (50 miles), on 13 December 2018.",
+   "page": "2014-10-31-spaceshiptwo-crash/"
+  },
+  {
+   "ev": "2014-11-12-philae-comet-landing",
+   "f": "teaser",
+   "fp": "1c94e229",
+   "was": "After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.",
+   "text": "After ten years, 500 million km (310 million miles) from home, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.",
+   "page": "2014-11-12-philae-comet-landing/"
+  },
+  {
+   "ev": "2014-11-12-philae-comet-landing",
+   "f": "image",
+   "fp": "156cfef9",
+   "was": "Comet 67P/Churyumov-Gerasimenko from 23 km away on 29 September 2016, the day before Rosetta followed Philae down to its surface.",
+   "text": "Comet 67P/Churyumov-Gerasimenko from 23 km (14 miles) away on 29 September 2016, the day before Rosetta followed Philae down to its surface.",
+   "page": "2014-11-12-philae-comet-landing/",
+   "ref": "nasa:PIA21068"
+  },
+  {
+   "ev": "2015-07-14-new-horizons-pluto",
+   "f": "teaser",
+   "fp": "9b0b02c0",
+   "was": "Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.",
+   "text": "Nine and a half years after launch, the spacecraft swept 12,500 km (7,800 miles) above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.",
+   "page": "2015-07-14-new-horizons-pluto/"
+  },
+  {
+   "ev": "2015-11-23-new-shepard-lands",
+   "f": "teaser",
+   "fp": "2a673ba9",
+   "was": "The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.",
+   "text": "The suborbital booster climbed past 100 km (62 miles), fell back through 192-km/h (119-mph) crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.",
+   "page": "2015-11-23-new-shepard-lands/"
+  },
+  {
+   "ev": "2015-11-23-new-shepard-lands",
+   "f": "goal",
+   "fp": "769de73f",
+   "was": "New Shepard, named for Alan Shepard, the first American in space, was built to carry six paying passengers past 100 kilometers for a few minutes of weightlessness and a view through the largest windows ever flown in space. Jeff Bezos said the deeper aim was full reuse, which he called the Holy Grail of rocketry: throwing rockets away after one flight is what makes spaceflight too expensive for millions of people to live and work in space. He chose landing upright on rocket power because it scales up to very large boosters, and Blue Origin's planned orbital rocket was to use the same design for its first stage.",
+   "text": "New Shepard, named for Alan Shepard, the first American in space, was built to carry six paying passengers past 100 km (62 miles) for a few minutes of weightlessness and a view through the largest windows ever flown in space. Jeff Bezos said the deeper aim was full reuse, which he called the Holy Grail of rocketry: throwing rockets away after one flight is what makes spaceflight too expensive for millions of people to live and work in space. He chose landing upright on rocket power because it scales up to very large boosters, and Blue Origin's planned orbital rocket was to use the same design for its first stage.",
+   "page": "2015-11-23-new-shepard-lands/"
+  },
+  {
+   "ev": "2016-04-16-beam",
+   "f": "moments",
+   "fp": "7049e920",
+   "was": "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 5 inches instead of 72, and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold.",
+   "text": "The first try at inflating it, on 26 May, stalled: after two hours it had grown about 13 centimeters (5 inches) instead of 183 (72), and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked \"pristine,\" and cold.",
+   "page": "2016-04-16-beam/"
+  },
+  {
+   "ev": "2017-05-25-electron-first-launch",
+   "f": "moments",
+   "fp": "bc16b98e",
+   "was": "The first flight, named \"It's a Test,\" was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.",
+   "text": "The first flight, named \"It's a Test,\" was cut short at 224 km (139 miles) because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.",
+   "page": "2017-05-25-electron-first-launch/"
+  },
+  {
+   "ev": "2019-04-11-beresheet",
+   "f": "teaser",
+   "fp": "6956b6fe",
+   "was": "A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.",
+   "text": "A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km (14 miles) above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.",
+   "page": "2019-04-11-beresheet/"
+  },
+  {
+   "ev": "2020-12-06-hayabusa2-returns",
+   "f": "teaser",
+   "fp": "ff2344b6",
+   "was": "Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times its goal. Then it flew on toward another asteroid.",
+   "text": "Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams (0.19 ounces), fifty times its goal. Then it flew on toward another asteroid.",
+   "page": "2020-12-06-hayabusa2-returns/"
+  },
+  {
+   "ev": "2020-12-06-hayabusa2-returns",
+   "f": "image",
+   "fp": "a762ae59",
+   "was": "Ryugu from 6 km up, seen by Hayabusa2 in July 2018.",
+   "text": "Ryugu from 6 km (4 miles) up, seen by Hayabusa2 in July 2018.",
+   "page": "2020-12-06-hayabusa2-returns/",
+   "ref": "wanted:starter"
+  },
+  {
+   "ev": "2020-12-16-change-5",
+   "f": "teaser",
+   "fp": "3e7e4d4c",
+   "was": "In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.",
+   "text": "In a single trip a lander drilled and scooped about 1.7 kg (3.8 pounds) of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.",
+   "page": "2020-12-16-change-5/"
+  },
+  {
+   "ev": "2020-12-16-change-5",
+   "f": "moments",
+   "fp": "0635c5da",
+   "was": "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.",
+   "text": "Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams (0.4 ounces) of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.",
+   "page": "2020-12-16-change-5/"
+  },
+  {
+   "ev": "2020-12-16-change-5",
+   "f": "image",
+   "fp": "3c434849",
+   "was": "Chang'e 5's return capsule and main parachute on display in 2021, after bringing 1.7 kilograms of Moon rock home.",
+   "text": "Chang'e 5's return capsule and main parachute on display in 2021, after bringing 1.7 kg (3.8 pounds) of Moon rock home.",
+   "page": "2020-12-16-change-5/",
+   "ref": "commons:Returner and Main Parachute of Chang'e 5.jpg"
+  },
+  {
+   "ev": "2021-04-19-ingenuity-first-flight",
+   "f": "teaser",
+   "fp": "57bd0deb",
+   "was": "In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.",
+   "text": "In air less than one percent as dense as Earth's, the 1.8-kg (4-pound) drone rose 3 meters (10 feet), hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.",
+   "page": "2021-04-19-ingenuity-first-flight/"
+  },
+  {
+   "ev": "2021-04-19-ingenuity-first-flight",
+   "f": "image",
+   "fp": "43169c63",
+   "was": "Perseverance's selfie with Ingenuity, about 4 meters away, on 6 April 2021, two weeks before the first flight.",
+   "text": "Perseverance's selfie with Ingenuity, about 4 meters (13 feet) away, on 6 April 2021, two weeks before the first flight.",
+   "page": "2021-04-19-ingenuity-first-flight/",
+   "ref": "nasa:PIA24542"
+  },
+  {
+   "ev": "2021-04-29-tiangong-tianhe",
+   "f": "moments",
+   "fp": "e05e7fc0",
+   "was": "The rocket's 30-meter core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.",
+   "text": "The rocket's 30-meter (100-foot) core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.",
+   "page": "2021-04-29-tiangong-tianhe/"
+  },
+  {
+   "ev": "2021-05-14-zhurong-mars",
+   "f": "moments",
+   "fp": "a851ce64",
+   "was": "To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.",
+   "text": "To get a family photo, Zhurong drove 10 meters (33 feet) away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.",
+   "page": "2021-05-14-zhurong-mars/"
+  },
+  {
+   "ev": "2021-09-15-inspiration4",
+   "f": "moments",
+   "fp": "e0eaa9c6",
+   "was": "The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.",
+   "text": "The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 113-kg (250-pound) weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.",
+   "page": "2021-09-15-inspiration4/"
+  },
+  {
+   "ev": "2021-12-25-jwst-launch",
+   "f": "teaser",
+   "fp": "a87add30",
+   "was": "The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from Earth. More than 300 parts had to work the first time, with no way to fix them.",
+   "text": "The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km (930,000 miles) from Earth. More than 300 parts had to work the first time, with no way to fix them.",
+   "page": "2021-12-25-jwst-launch/"
+  },
+  {
+   "ev": "2021-12-25-jwst-launch",
+   "f": "goal",
+   "fp": "c5a8f1b8",
+   "was": "Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km from Earth, with the Sun, Earth and Moon always on one side.",
+   "text": "Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C (minus 370 °F) to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km (930,000 miles) from Earth, with the Sun, Earth and Moon always on one side.",
+   "page": "2021-12-25-jwst-launch/"
+  },
+  {
+   "ev": "2022-06-21-nuri",
+   "f": "goal",
+   "fp": "6d95ac88",
+   "was": "South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-tonne satellite into orbit 600 to 800 kilometers up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.",
+   "text": "South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-metric-ton (3,300-pound) satellite into orbit 600 to 800 km (370 to 500 miles) up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.",
+   "page": "2022-06-21-nuri/"
+  },
+  {
+   "ev": "2022-09-26-dart",
+   "f": "teaser",
+   "fp": "da9fc7e3",
+   "was": "DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500 km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.",
+   "text": "DART flew into Dimorphos, a 160-meter (525-foot) moonlet of the asteroid Didymos, at about 22,500 km/h (14,000 mph), shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.",
+   "page": "2022-09-26-dart/"
+  },
+  {
+   "ev": "2022-09-26-dart",
+   "f": "goal",
+   "fp": "7a207e59",
+   "was": "NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the \"kinetic impactor\" method, judged the most mature idea for deflecting one. An asteroid a few hundred feet across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.",
+   "text": "NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the \"kinetic impactor\" method, judged the most mature idea for deflecting one. An asteroid a hundred meters or more (a few hundred feet) across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.",
+   "page": "2022-09-26-dart/"
+  },
+  {
+   "ev": "2022-11-16-artemis-i",
+   "f": "teaser",
+   "fp": "b034c1ed",
+   "was": "The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.",
+   "text": "The first Space Launch System rocket hurled Orion 432,210 km (268,563 miles) from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.",
+   "page": "2022-11-16-artemis-i/"
+  },
+  {
+   "ev": "2022-11-16-artemis-i",
+   "f": "goal",
+   "fp": "8d7af7b4",
+   "was": "Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 25,000 mph, far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.",
+   "text": "Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 40,000 km/h (25,000 mph), far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.",
+   "page": "2022-11-16-artemis-i/"
+  },
+  {
+   "ev": "2022-11-16-artemis-i",
+   "f": "image",
+   "fp": "2aa26dd4",
+   "was": "Orion on 28 November 2022, at its farthest from Earth, 268,563 miles away, with the Moon and a small Earth behind it.",
+   "text": "Orion on 28 November 2022, at its farthest from Earth, 432,210 km (268,563 miles) away, with the Moon and a small Earth behind it.",
+   "page": "2022-11-16-artemis-i/",
+   "ref": "nasa:art001e000673"
+  },
+  {
+   "ev": "2023-04-20-starship-first-flight",
+   "f": "teaser",
+   "fp": "0ee5c2c0",
+   "was": "The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.",
+   "text": "The 120-meter (394-foot) stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.",
+   "page": "2023-04-20-starship-first-flight/"
+  },
+  {
+   "ev": "2023-04-20-starship-first-flight",
+   "f": "moments",
+   "fp": "f932ffc2",
+   "was": "The liftoff hurled chunks of concrete and metal thousands of feet from the pad, started a 3.5-acre fire in the state park next door and dropped pulverized concrete as far as 6.5 miles away. Federal wildlife officers found no dead birds or other animals.",
+   "text": "The liftoff hurled chunks of concrete and metal hundreds of meters (thousands of feet) from the pad, started a 1.4-hectare (3.5-acre) fire in the state park next door and dropped pulverized concrete as far as 10.5 km (6.5 miles) away. Federal wildlife officers found no dead birds or other animals.",
+   "page": "2023-04-20-starship-first-flight/"
+  },
+  {
+   "ev": "2023-09-24-osiris-rex-sample",
+   "f": "teaser",
+   "fp": "ebbb21bc",
+   "was": "About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.",
+   "text": "About 122 grams (4.3 ounces) of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.",
+   "page": "2023-09-24-osiris-rex-sample/"
+  },
+  {
+   "ev": "2023-09-24-osiris-rex-sample",
+   "f": "goal",
+   "fp": "a4fdc772",
+   "was": "Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.",
+   "text": "Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams (2.1 ounces) could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.",
+   "page": "2023-09-24-osiris-rex-sample/"
+  },
+  {
+   "ev": "2024-01-19-slim-moon",
+   "f": "teaser",
+   "fp": "a4bacb40",
+   "was": "Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters up, and SLIM settled with its solar panels facing away from the Sun.",
+   "text": "Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters (160 feet) up, and SLIM settled with its solar panels facing away from the Sun.",
+   "page": "2024-01-19-slim-moon/"
+  },
+  {
+   "ev": "2024-01-19-slim-moon",
+   "f": "goal",
+   "fp": "6069bbd4",
+   "was": "Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.",
+   "text": "Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters (330 feet) of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.",
+   "page": "2024-01-19-slim-moon/"
+  },
+  {
+   "ev": "2024-06-25-change-6-far-side-samples",
+   "f": "teaser",
+   "fp": "196aa358",
+   "was": "The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.",
+   "text": "The lander drilled and scooped 1,935 grams (4.3 pounds) from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.",
+   "page": "2024-06-25-change-6-far-side-samples/"
+  },
+  {
+   "ev": "2024-09-12-polaris-dawn",
+   "f": "teaser",
+   "fp": "ddbb796d",
+   "was": "Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.",
+   "text": "Two days after climbing to 1,408 km (875 miles), farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.",
+   "page": "2024-09-12-polaris-dawn/"
+  },
+  {
+   "ev": "2024-10-14-europa-clipper",
+   "f": "teaser",
+   "fp": "cfcae1d4",
+   "was": "NASA's largest planetary spacecraft set off on a 1.8-billion-mile trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's \"In Praise of Mystery\" and a chip with 2.6 million people's names.",
+   "text": "NASA's largest planetary spacecraft set off on a 2.9-billion-km (1.8-billion-mile) trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's \"In Praise of Mystery\" and a chip with 2.6 million people's names.",
+   "page": "2024-10-14-europa-clipper/"
+  },
+  {
+   "ev": "2024-10-14-europa-clipper",
+   "f": "moments",
+   "fp": "ef6d148d",
+   "was": "On 3 December 2026 it swung past Earth, about 2,000 miles up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth.",
+   "text": "On 3 December 2026 it swung past Earth, about 3,200 km (2,000 miles) up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth.",
+   "page": "2024-10-14-europa-clipper/"
+  },
+  {
+   "ev": "2025-03-02-blue-ghost",
+   "f": "teaser",
+   "fp": "01e0ed99",
+   "was": "The lander touched down upright within its 100-meter target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.",
+   "text": "The lander touched down upright within its 100-meter (330-foot) target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.",
+   "page": "2025-03-02-blue-ghost/"
+  },
+  {
+   "ev": "2025-03-02-blue-ghost",
+   "f": "goal",
+   "fp": "4d4c55c8",
+   "was": "Firefly Aerospace's Blue Ghost was carrying ten NASA instruments to Mare Crisium under the agency's Commercial Lunar Payload Services program, which buys deliveries to the Moon from American companies. They were to drill three meters down to measure the heat flowing out of the Moon, probe its mantle, test a self-cleaning shield against dust, try navigating by GPS signals from Earth, and photograph from the Moon the edge of the magnetic field that shields Earth from the solar wind, among other experiments to prepare for astronauts.",
+   "text": "Firefly Aerospace's Blue Ghost was carrying ten NASA instruments to Mare Crisium under the agency's Commercial Lunar Payload Services program, which buys deliveries to the Moon from American companies. They were to drill three meters (10 feet) down to measure the heat flowing out of the Moon, probe its mantle, test a self-cleaning shield against dust, try navigating by GPS signals from Earth, and photograph from the Moon the edge of the magnetic field that shields Earth from the solar wind, among other experiments to prepare for astronauts.",
+   "page": "2025-03-02-blue-ghost/"
+  },
+  {
+   "ev": "2025-04-01-fram2-polar-orbit",
+   "f": "moments",
+   "fp": "438672c8",
+   "was": "Jannicke Mikkelsen took a few seconds to recognize her own home, Svalbard, seen sideways and upside down from the dome, nothing like the north-up maps: \"Is this where I live?\" Over the South Pole, Chun Wang had expected to see people's mark on Antarctica; from 460 km up, he wrote, it was pure white.",
+   "text": "Jannicke Mikkelsen took a few seconds to recognize her own home, Svalbard, seen sideways and upside down from the dome, nothing like the north-up maps: \"Is this where I live?\" Over the South Pole, Chun Wang had expected to see people's mark on Antarctica; from 460 km (290 miles) up, he wrote, it was pure white.",
+   "page": "2025-04-01-fram2-polar-orbit/"
+  },
+  {
+   "ev": "2025-11-25-shenzhou-22-emergency-launch",
+   "f": "teaser",
+   "fp": "021ce5d8",
+   "was": "A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.",
+   "text": "A speck of debris under a millimeter (0.04 inches) wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.",
+   "page": "2025-11-25-shenzhou-22-emergency-launch/"
+  },
+  {
+   "ev": "2025-11-27-baikonur-pad-damage",
+   "f": "teaser",
+   "fp": "2f53fb70",
+   "was": "The launch itself went perfectly, but a 19-meter-long service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.",
+   "text": "The launch itself went perfectly, but a 19-meter (62-foot) service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.",
+   "page": "2025-11-27-baikonur-pad-damage/"
+  },
+  {
+   "ev": "2025-11-27-baikonur-pad-damage",
+   "f": "image",
+   "fp": "13d039fb",
+   "was": "Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 19-meter-long service platform into the flame trench below.",
+   "text": "Flame and smoke fill the pad at liftoff, 27 November 2025. The blast threw an unsecured 19-meter (62-foot) service platform into the flame trench below.",
+   "page": "2025-11-27-baikonur-pad-damage/",
+   "ref": "nasa:NHQ202511270067"
+  },
+  {
+   "ev": "2026-04-01-artemis-ii",
+   "f": "teaser",
+   "fp": "977fef49",
+   "was": "The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.",
+   "text": "The first people to fly to the Moon since 1972 swung around its far side and reached 406,771 km (252,756 miles) from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.",
+   "page": "2026-04-01-artemis-ii/"
+  },
+  {
+   "ev": "2026-07-10-long-march-10b-net-catch",
+   "f": "moments",
+   "fp": "41ef8215",
+   "was": "The recovery ship is 144 meters long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.",
+   "text": "The recovery ship is 144 meters (472 feet) long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.",
+   "page": "2026-07-10-long-march-10b-net-catch/"
+  },
+  {
+   "ev": "2026-11-18-voyager-1-light-day",
+   "f": "teaser",
+   "fp": "3ae9f891",
+   "was": "After 49 years of travel, Voyager 1 is about 16.1 billion miles away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.",
+   "text": "After 49 years of travel, Voyager 1 is about 25.9 billion km (16.1 billion miles) away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.",
+   "page": "2026-11-18-voyager-1-light-day/"
+  },
+  {
+   "ev": "2026-11-25-hera-dimorphos",
+   "f": "image",
+   "fp": "14df8d83",
+   "was": "Didymos from 28.5 km away in a 25-color image from Hera's HyperScout H camera, 6 November 2026.",
+   "text": "Didymos from 28.5 km (17.7 miles) away in a 25-color image from Hera's HyperScout H camera, 6 November 2026.",
+   "page": "2026-11-25-hera-dimorphos/",
+   "ref": "commons:Hera HyperScout H image of Didymos asteroid.jpg"
+  },
+  {
+   "ev": "2026-11-25-hera-dimorphos",
+   "f": "image",
+   "fp": "99674c1d",
+   "was": "Dimorphos, the moonlet DART struck, peeks out from behind Didymos in an early preview from 56 km away, released 12 November 2026.",
+   "text": "Dimorphos, the moonlet DART struck, peeks out from behind Didymos in an early preview from 56 km (35 miles) away, released 12 November 2026.",
+   "page": "2026-11-25-hera-dimorphos/",
+   "ref": "commons:Hera spies a half-hidden asteroid moonlet.jpg"
+  },
+  {
+   "ev": "2026-12-05-tianwen-2-kamooalewa",
+   "f": "teaser",
+   "fp": "481e8743",
+   "was": "Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.",
+   "text": "Kamoʻoalewa, a rock less than 100 meters (330 feet) long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.",
+   "page": "2026-12-05-tianwen-2-kamooalewa/"
+  },
+  {
+   "ev": "2026-12-05-tianwen-2-kamooalewa",
+   "f": "image",
+   "fp": "8b699efc",
+   "was": "Kamoʻoalewa from 300 meters away, photographed by Tianwen-2: a tumbling rock that may have been knocked off the Moon.",
+   "text": "Kamoʻoalewa from 300 meters (1,000 feet) away, photographed by Tianwen-2: a tumbling rock that may have been knocked off the Moon.",
+   "page": "2026-12-05-tianwen-2-kamooalewa/",
+   "ref": "commons:Tianwen-2 Image of Kamoʻoalewa from 300 meters.png"
+  },
+  {
+   "ev": "future-starship-propellant-transfer",
+   "f": "cause",
+   "fp": "9b3d5011",
+   "was": "The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still carries well under the 100 to 200 tonnes SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.",
+   "text": "The test has slipped about two years since late 2024 as SpaceX worked through problems with the vehicle. Today's Starship still carries well under the 100 to 200 metric tons (220,000 to 440,000 pounds) SpaceX is aiming for, so how many tankers a Moon landing needs is still an open question.",
+   "page": "future-starship-propellant-transfer/"
+  },
+  {
+   "ev": "future-apophis-flyby",
+   "f": "teaser",
+   "fp": "1e209f99",
+   "was": "A rock more than 300 meters across will pass about 32,000 km above the ground, inside the ring of geostationary satellites. A flyby this close by something this big happens only about once in a thousand years.",
+   "text": "A rock more than 300 meters (1,000 feet) across will pass about 32,000 km (20,000 miles) above the ground, inside the ring of geostationary satellites. A flyby this close by something this big happens only about once in a thousand years.",
+   "page": "future-apophis-flyby/"
+  },
+  {
+   "ev": "future-psyche-arrives",
+   "f": "moments",
+   "fp": "07f694a5",
+   "was": "On the way, a laser communications test aboard Psyche beamed home a 15-second video of Taters, a JPL employee's orange tabby, chasing a laser pointer, from about 31 million km away.",
+   "text": "On the way, a laser communications test aboard Psyche beamed home a 15-second video of Taters, a JPL employee's orange tabby, chasing a laser pointer, from about 31 million km (19 million miles) away.",
+   "page": "future-psyche-arrives/"
+  },
+  {
+   "ev": "future-jupiter-ocean-moons",
+   "f": "moments",
+   "fp": "6443ab81",
+   "was": "Weeks after Juice launched in 2023, its 16-meter radar antenna stuck half-folded. Controllers shook the spacecraft with its thrusters and warmed it in sunlight, and finally a jolt from a small device in the jammed bracket moved a pin a few millimeters and let it unfold.",
+   "text": "Weeks after Juice launched in 2023, its 16-meter (52-foot) radar antenna stuck half-folded. Controllers shook the spacecraft with its thrusters and warmed it in sunlight, and finally a jolt from a small device in the jammed bracket moved a pin a few millimeters and let it unfold.",
+   "page": "future-jupiter-ocean-moons/"
+  },
+  {
+   "ev": "future-mmx-phobos-samples",
+   "f": "teaser",
+   "fp": "69843749",
+   "was": "Its capsule, carrying at least 10 grams of Phobos, is to land in the Australian desert, as Hayabusa2's did. While it's there, MMX will also drop a small French and German rover, Idefix, onto the moon.",
+   "text": "Its capsule, carrying at least 10 grams (0.35 ounces) of Phobos, is to land in the Australian desert, as Hayabusa2's did. While it's there, MMX will also drop a small French and German rover, Idefix, onto the moon.",
+   "page": "future-mmx-phobos-samples/"
+  },
+  {
+   "ev": "future-tianwen-3",
+   "f": "teaser",
+   "fp": "1f3f76f8",
+   "was": "China plans to drill 2 meters down, deeper than anyone has sampled Mars, and to gather more samples with a drone, then launch them off the planet and home.",
+   "text": "China plans to drill 2 meters (6.6 feet) down, deeper than anyone has sampled Mars, and to gather more samples with a drone, then launch them off the planet and home.",
+   "page": "future-tianwen-3/"
+  },
+  {
+   "ev": "future-tianwen-3",
+   "f": "goal",
+   "fp": "ba713d31",
+   "was": "China wants to return at least 500 grams of Mars to Earth around 2031, which would make it the first to bring back material from the planet's surface. The search for signs of life is at the heart of its science. Tianwen-3 is to launch around 2028 on two Long March 5 rockets.",
+   "text": "China wants to return at least 500 grams (1.1 pounds) of Mars to Earth around 2031, which would make it the first to bring back material from the planet's surface. The search for signs of life is at the heart of its science. Tianwen-3 is to launch around 2028 on two Long March 5 rockets.",
+   "page": "future-tianwen-3/"
+  },
+  {
+   "ev": "future-tianwen-3",
+   "f": "moments",
+   "fp": "d0a342b0",
+   "was": "Its chief designer, Liu Jizhong, calls bringing back rock from Mars the hardest exploration mission since Apollo. Even so, China set aside 20 kilograms of the spacecraft for international partners' instruments, and in April 2026 picked five of 28 proposals.",
+   "text": "Its chief designer, Liu Jizhong, calls bringing back rock from Mars the hardest exploration mission since Apollo. Even so, China set aside 20 kg (44 pounds) of the spacecraft for international partners' instruments, and in April 2026 picked five of 28 proposals.",
+   "page": "future-tianwen-3/"
+  },
+  {
+   "ev": "future-dragonfly-titan",
+   "f": "teaser",
+   "fp": "d57f95d7",
+   "was": "About once every 16 Earth days, the rotorcraft is to fly miles through Titan's smoggy orange haze, landing at dunes and a crater to taste the ground.",
+   "text": "About once every 16 Earth days, the rotorcraft is to fly several kilometers through Titan's smoggy orange haze, landing at dunes and a crater to taste the ground.",
+   "page": "future-dragonfly-titan/"
+  },
+  {
+   "ev": "future-dragonfly-titan",
+   "f": "image",
+   "fp": "51182057",
+   "was": "Dragonfly's structure hangs from bungee cords inches above the floor for vibration tests in a clean room at Johns Hopkins APL, May 2026.",
+   "text": "Dragonfly's structure hangs from bungee cords several centimeters above the floor for vibration tests in a clean room at Johns Hopkins APL, May 2026.",
+   "page": "future-dragonfly-titan/",
+   "ref": "commons:2026-05-12-Dragonfly Suspended Tap Test in VTL-8415.jpg"
+  },
+  {
+   "ev": "future-lisa",
+   "f": "teaser",
+   "fp": "0f6ff990",
+   "was": "Three spacecraft 2.5 million km apart will bounce lasers between gold-platinum cubes floating inside them, catching changes in distance of a few billionths of a millimeter as ripples in space-time pass.",
+   "text": "Three spacecraft 2.5 million km (1.6 million miles) apart will bounce lasers between gold-platinum cubes floating inside them, catching changes in distance of a few billionths of a millimeter as ripples in space-time pass.",
+   "page": "future-lisa/"
+  },
+  {
+   "ev": "future-lisa",
+   "f": "video",
+   "fp": "78d6ea92",
+   "was": "Three spacecraft, 1.5 million miles apart, measuring a ripple smaller than an atom.",
+   "text": "Three spacecraft, 2.5 million km (1.6 million miles) apart, measuring a ripple smaller than an atom.",
+   "page": "future-lisa/",
+   "yt": "ufQni4BKtqM"
+  },
+  {
+   "ev": "future-habitable-worlds-observatory",
+   "f": "cause",
+   "fp": "cd1fa7df",
+   "was": "It's still a concept: launch is expected in the 2040s at the earliest, the design (a mirror 6 to 8 meters across) isn't settled, and early in 2026 a budget hold froze new spending on it.",
+   "text": "It's still a concept: launch is expected in the 2040s at the earliest, the design, with a mirror 6 to 8 meters (20 to 26 feet) across, isn't settled, and early in 2026 a budget hold froze new spending on it.",
+   "page": "future-habitable-worlds-observatory/"
+  },
+  {
+   "ev": "future-debris-cascade",
+   "f": "cause",
+   "fp": "b374ab45",
+   "was": "One collision between two big objects, like the 2009 crash of a working Iridium satellite into a dead Cosmos, or another weapons test like China's in 2007 or Russia's in 2021. Researchers say the band from 520 to 1,000 km may already be past the point where debris keeps multiplying on its own, and the number of satellites keeps climbing.",
+   "text": "One collision between two big objects, like the 2009 crash of a working Iridium satellite into a dead Cosmos, or another weapons test like China's in 2007 or Russia's in 2021. Researchers say the band from 520 to 1,000 km (320 to 620 miles) may already be past the point where debris keeps multiplying on its own, and the number of satellites keeps climbing.",
+   "page": "future-debris-cascade/"
+  },
+  {
+   "ev": "future-debris-cascade",
+   "f": "meaning",
+   "fp": "b1db37db",
+   "was": "Rockets would still reach space, crossing the danger zone in minutes. Debris below about 600 km falls back within a few years, so the lowest orbits would clean themselves. Operators would dodge more often, move satellites to safer altitudes and shield new ones. Crews could shelter in their capsules, as the station's crew did in 2021, and cleanup missions could clear the worst of what's left.",
+   "text": "Rockets would still reach space, crossing the danger zone in minutes. Debris below about 600 km (370 miles) falls back within a few years, so the lowest orbits would clean themselves. Operators would dodge more often, move satellites to safer altitudes and shield new ones. Crews could shelter in their capsules, as the station's crew did in 2021, and cleanup missions could clear the worst of what's left.",
+   "page": "future-debris-cascade/"
+  },
+  {
+   "ev": "future-debris-cascade",
+   "f": "moments",
+   "fp": "6a159950",
+   "was": "In 2024 Astroscale's ADRAS-J flew within 15 meters of a spent Japanese H-IIA rocket stage, the first close look at a real piece of space junk.",
+   "text": "In 2024 Astroscale's ADRAS-J flew within 15 meters (50 feet) of a spent Japanese H-IIA rocket stage, the first close look at a real piece of space junk.",
+   "page": "future-debris-cascade/"
+  },
+  {
+   "ev": "future-lunar-ice-fuel",
+   "f": "teaser",
+   "fp": "61301345",
+   "was": "In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg of water. Split into hydrogen and oxygen, that water is rocket fuel.",
+   "text": "In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg (340 pounds) of water. Split into hydrogen and oxygen, that water is rocket fuel.",
+   "page": "future-lunar-ice-fuel/"
+  },
+  {
+   "ev": "future-asteroid-mining",
+   "f": "teaser",
+   "fp": "14f6bbf2",
+   "was": "AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.",
+   "text": "AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter (72-foot) dish in Germany.",
+   "page": "future-asteroid-mining/"
+  },
+  {
+   "ev": "future-spin-gravity",
+   "f": "teaser",
+   "fp": "4126eaa4",
+   "was": "The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.",
+   "text": "The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter (100-foot) tether. It was far too weak to feel.",
+   "page": "future-spin-gravity/"
+  },
+  {
+   "ev": "future-spin-gravity",
+   "f": "goal",
+   "fp": "5f8c3a0b",
+   "was": "Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters long.",
+   "text": "Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters (330 feet) long.",
+   "page": "future-spin-gravity/"
+  },
+  {
+   "ev": "future-oneill-cylinders",
+   "f": "teaser",
+   "fp": "9ba646f9",
+   "was": "It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell miles across could hold soil and air, with gravity like Earth's.",
+   "text": "It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell several kilometers across could hold soil and air, with gravity like Earth's.",
+   "page": "future-oneill-cylinders/"
+  },
+  {
+   "ev": "future-space-elevator",
+   "f": "cause",
+   "fp": "6cc7a0a3",
+   "was": "The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter long.",
+   "text": "The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter (20 inches) long.",
+   "page": "future-space-elevator/"
+  },
+  {
+   "ev": "future-solar-lens-telescope",
+   "f": "meaning",
+   "fp": "4b453abd",
+   "was": "For the Pale Blue Dot, Voyager 1 looked back from about 6 billion km, and Earth filled less than a pixel. Out at the Sun's focus, a telescope could do the opposite, turning a world light-years away into a picture of a place.",
+   "text": "For the Pale Blue Dot, Voyager 1 looked back from about 6 billion km (3.7 billion miles), and Earth filled less than a pixel. Out at the Sun's focus, a telescope could do the opposite, turning a world light-years away into a picture of a place.",
+   "page": "future-solar-lens-telescope/"
+  },
+  {
+   "ev": "future-life-outlives-the-sun",
+   "f": "cause",
+   "fp": "52acf4ac",
+   "was": "Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake (a 100-km rock hitting Earth instead of passing it) would sterilize the very life it was meant to save. Its authors called it \"almost alarmingly feasible.\"",
+   "text": "Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake, a 100-km (60-mile) rock hitting Earth instead of passing it, would sterilize the very life it was meant to save. Its authors called it \"almost alarmingly feasible.\"",
+   "page": "future-life-outlives-the-sun/"
+  },
+  {
+   "ev": "future-life-outlives-the-sun",
+   "f": "image",
+   "fp": "342a7ff7",
+   "was": "Earth from a million miles away, photographed by NASA's EPIC camera on the DSCOVR satellite in 2015.",
+   "text": "Earth from 1.6 million km (a million miles) away, photographed by NASA's EPIC camera on the DSCOVR satellite in 2015.",
+   "page": "future-life-outlives-the-sun/",
+   "ref": "nasa:GSFC_20171208_Archive_e000678"
+  },
+  {
+   "ev": "1865-verne-from-the-earth-to-the-moon",
+   "f": "goal",
+   "fp": "2b0f888a",
+   "was": "Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, 12,000 yards a second, comes within 2 percent of the real speed needed to escape Earth's gravity.",
+   "text": "Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, about 11 km (12,000 yards) a second, comes within 2 percent of the real speed needed to escape Earth's gravity.",
+   "page": "1865-verne-from-the-earth-to-the-moon/"
+  },
+  {
+   "ev": "1926-03-16-goddard-first-liquid-rocket",
+   "f": "image",
+   "fp": "5a983c23",
+   "was": "Goddard's 22-foot rocket in its launch tower near Roswell in 1940, with his crew at work: Nils Ljungquist on the ground, Al Kisk at the rocket and Charles Mansur at the top.",
+   "text": "Goddard's 6.7-meter (22-foot) rocket in its launch tower near Roswell in 1940, with his crew at work: Nils Ljungquist on the ground, Al Kisk at the rocket and Charles Mansur at the top.",
+   "page": "1926-03-16-goddard-first-liquid-rocket/",
+   "ref": "nasa:GSFC_20171208_Archive_e002202"
+  },
+  {
+   "ev": "1933-08-17-gird-09",
+   "f": "teaser",
+   "fp": "3ea64bfe",
+   "was": "Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters over a forest outside Moscow. Twenty-four years later he launched Sputnik.",
+   "text": "Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters (1,300 feet) over a forest outside Moscow. Twenty-four years later he launched Sputnik.",
+   "page": "1933-08-17-gird-09/"
+  },
+  {
+   "ev": "1944-06-20-mw-18014-first-object-in-space",
+   "f": "goal",
+   "fp": "5aefd268",
+   "was": "The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 200 miles away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.",
+   "text": "The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 320 km (200 miles) away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.",
+   "page": "1944-06-20-mw-18014-first-object-in-space/"
+  }
+ ]
+}
