@@ -346,13 +346,13 @@ Instead of handing space to the military, the United States built a civilian age
 <sub>Tier 4 PDF · Sources: [nasa.gov](https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa/) · [nasa.gov](https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/) · [presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/special-message-the-congress-relative-space-science-and-exploration) · [nasa.gov](https://www.nasa.gov/history/monograph10/nasabrth.html/) · [nasa.gov](https://www.nasa.gov/history/60-years-ago-eisenhower-proposes-nasa-to-congress/)</sub>
 
 ### 13 December 1958 · United States · Army
-**Gordo the squirrel monkey is lost at sea after a flight 970 kilometers up**
+**Gordo the squirrel monkey is lost at sea after a flight 500 kilometers up**
 
 Gordo died when his capsule's flotation failed and it sank in the Atlantic, but his heartbeat and breathing, radioed down during the flight, told doctors that a person could survive the same trip.
 
 *What they wanted:* The Army was testing its Jupiter missile, built to carry a warhead 2,400 km (1,500 miles), and the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel monkey and radio down his heartbeat and breathing through launch, about eight minutes of weightlessness and a fiery reentry.
 
-<sub>Tier 2 Text · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [history.redstone.army.mil](https://history.redstone.army.mil/space-pioneer.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf)</sub>
+<sub>Tier 2 Text · Threads: The animals who went first · Sources: [nasa.gov](https://www.nasa.gov/history/a-brief-history-of-animals-in-space/) · [history.redstone.army.mil](https://history.redstone.army.mil/space-pioneer.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19710011034/downloads/19710011034.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1958.pdf)</sub>
 
 ### 19 December 1958 · United States · Army Signal Corps / Air Force
 **The first human voice from space, a Christmas wish for peace**
@@ -1540,7 +1540,7 @@ The team was already in the Australian desert with the rocket when the governmen
 ### 14 November 1971 · United States · NASA / Jet Propulsion Laboratory
 **Mariner 9 becomes the first spacecraft to orbit another planet**
 
-It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26 km (16 miles) above the plain around it.
+It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 22 km (14 miles) above the plain around it.
 
 *What they wanted:* Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
 
@@ -1548,7 +1548,7 @@ It arrived to find Mars hidden by a dust storm that covered the planet, with onl
 
 - One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/) · [astronomy.com](https://www.astronomy.com/science/50-years-on-mars/)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-enters-mars-orbit/) · [science.nasa.gov](https://science.nasa.gov/mission/mariner-9/) · [astronomy.com](https://www.astronomy.com/science/50-years-on-mars/) · [pubs.usgs.gov](https://pubs.usgs.gov/sim/3470/sim3470_pamphlet.pdf)</sub>
 
 ### 2 December 1971 · Soviet Union
 **Mars 3 lands on Mars, then falls silent within seconds**
@@ -1868,12 +1868,19 @@ On a quiet Friday, the day after the reporters had gone home, navigation enginee
 
 Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard the station, the crew came home on a damaged backup engine, shut off by hand, in a steep fall that pressed them with 8 to 10 g.
 
+*What they wanted:* Georgi Ivanov, a Bulgarian air force pilot, was to spend a week aboard Salyut 6 with his commander, Nikolai Rukavishnikov, running experiments built by Bulgarian scientists. They would come home in the station's older Soyuz and leave the fresh one for its crew.
+
+*What went wrong:* Engineers worked around the clock and reproduced the failure on the ground: the gas generator that drives the main engine's pumps had burned through, though that part had passed some 8,000 tests. What it spewed out may have hurt the backup engine too, which ran below its full thrust on the way home. The generator was redesigned, and in June an empty Soyuz 34 tested the fix and gave the station's crew a safe ride down.
+
+*Why it mattered:* Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
+
 - His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian.
 - The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup.
 - The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; his commander, Nikolai Rukavishnikov, said he didn't sleep at all.
 - As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled.
+- The scorched capsule was given to Bulgaria and ended up in Lovech, Ivanov's home town, where the hall that housed it became a disco. It was dumped on a building site, and children pulled out its circuit boards and threw them at each other. When a young reporter told the police chief in 1992, he sent three cars with their sirens on and had it hauled off by crane. It's now in the aviation museum near Plovdiv.
 
-<sub>Tier 2 Text · Threads: Who gets to go, Rivals to partners · Sources: [researchgate.net](https://www.researchgate.net/publication/332321521_40_years_since_the_flight_of_the_first_Bulgarian_cosmonaut) · [capital.bg](https://www.capital.bg/politika_i_ikonomika/bulgaria/2003/02/08/219766_chovek_vse_go_tegli_kum_neizvestnoto/) · [bnrnews.bg](https://bnrnews.bg/en/post/130861/46-years-ago-today-georgi-ivanov-became-the-first-bulgarian-cosmonaut) · [kids.britannica.com](https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553) · [epizodsspace.airbase.ru](https://epizodsspace.airbase.ru/bibl/osvoen-kosm-pr-sssr/1979/02.html)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go, Rivals to partners · Sources: [researchgate.net](https://www.researchgate.net/publication/332321521_40_years_since_the_flight_of_the_first_Bulgarian_cosmonaut) · [capital.bg](https://www.capital.bg/politika_i_ikonomika/bulgaria/2003/02/08/219766_chovek_vse_go_tegli_kum_neizvestnoto/) · [bnrnews.bg](https://bnrnews.bg/en/post/130861/46-years-ago-today-georgi-ivanov-became-the-first-bulgarian-cosmonaut) · [kids.britannica.com](https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553) · [epizodsspace.airbase.ru](https://epizodsspace.airbase.ru/bibl/osvoen-kosm-pr-sssr/1979/02.html) · [epizodsspace.narod.ru](https://epizodsspace.narod.ru/bibl/energia-50/192-193.html) · [files.eric.ed.gov](https://files.eric.ed.gov/fulltext/ED257672.pdf) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf) · [blitz.bg](https://blitz.bg/obshtestvo/kapsulata-na-soyuz-33-zahvarlena-na-stroezh-v-lovech_news43140.html) · [old.aeropress-bg.com](https://www.old.aeropress-bg.com/articles/6098-%D0%BF%D0%BE%D0%BB%D0%B5%D1%82%D1%8A%D1%82-%D0%BD%D0%B0-%D1%81%D0%BE%D1%8E%D0%B7-33) · [airmuseum-bg.com](https://airmuseum-bg.com/kolektsii/kosmonavtika/)</sub>
 
 ### 11 July 1979 · United States · NASA
 **Skylab falls back to Earth over Western Australia**
@@ -2526,7 +2533,7 @@ Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the 
 ### 19 September 1988 · Israel · Israel Space Agency / Israel Aircraft Industries
 **Israel launches its first satellite, Ofeq 1**
 
-Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156 kg (343 pounds).
+Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156 kg (344 pounds).
 
 *What they wanted:* Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links. Officials denied it was a spy satellite, but the program was headed there: Ofeq 3, in 1995, was the first to carry a camera. An article in the CIA's journal says Israel wanted its own eyes in orbit after the 1973 war, when the United States didn't provide the satellite intelligence it asked for; the Israeli Air Force adds that after the 1979 peace with Egypt it needed to watch the Sinai without flying over it. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
 
@@ -2535,7 +2542,7 @@ Haim Eshed, who founded and led Israel's defense satellite program, once asked a
 - Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
 - Haim Eshed recalled that because sending a satellite into space at all was so bold, they first called it Oz, Hebrew for courage.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm) · [iaf.org.il](https://www.iaf.org.il/9613-56241-he/IAF.aspx) · [cia.gov](https://www.cia.gov/resources/csi/static/israel-quest-satellite-intelligence.pdf) · [timesofisrael.com](https://www.timesofisrael.com/30-years-later-israel-declassifies-footage-of-its-first-satellite-launch/)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [upi.com](https://www.upi.com/Archives/1988/09/19/Israel-launches-first-satellite/6038590644800/) · [iafastro.directory](https://iafastro.directory/iac/archive/browse/IAC-13/E4/2/18366/) · [space.skyrocket.de](https://space.skyrocket.de/doc_sdat/ofeq-1.htm) · [iaf.org.il](https://www.iaf.org.il/9613-56241-he/IAF.aspx) · [cia.gov](https://www.cia.gov/resources/csi/static/israel-quest-satellite-intelligence.pdf) · [timesofisrael.com](https://www.timesofisrael.com/30-years-later-israel-declassifies-footage-of-its-first-satellite-launch/) · [astronauticsnow.com](http://astronauticsnow.com/bttp/btt_pp_451-453.pdf)</sub>
 
 ### 29 September 1988 · United States · NASA
 **Discovery returns Americans to space, 32 months after Challenger**
@@ -3252,7 +3259,7 @@ He carried the Chickasaw flag, a traditional flute and an eagle feather given to
 - Near the end of the mission he finally got his flute out and played "Amazing Grace" aboard the station, while Don Pettit, whose didgeridoo was still packed away, played along on a vacuum cleaner hose. Michael López-Alegría floated by and was astonished.
 - Working on the station's girders, he thought of a monument he had visited to Mohawk ironworkers killed when a bridge collapsed in 1907, and sent them his condolences in his thoughts. Tim Johnson, a Mohawk editor who interviewed him in orbit, called him the first Indian steelworker in space.
 
-<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-113/) · [nasa.gov](https://www.nasa.gov/image-article/john-herrington-first-native-american-space/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/) · [ictnews.org](https://ictnews.org/archive/from-space-to-indigenous-ancestral-engineering-commander-john-herrington-charts-new-territory/) · [ictnews.org](https://ictnews.org/archive/catching-up-with-herrington/) · [ictnews.org](https://ictnews.org/archive/from-six-nations-uplink-to-chickasaw-astronaut/)</sub>
+<sub>Tier 4 PDF · Threads: Who gets to go · Sources: [nasa.gov](https://www.nasa.gov/mission/sts-113/) · [nasa.gov](https://www.nasa.gov/image-article/john-herrington-first-native-american-space/) · [www3.nasa.gov](https://www3.nasa.gov/centers/kennedy/pdf/67178main_Nov1.pdf) · [nasa.gov](https://www.nasa.gov/humans-in-space/astronauts/nicole-a-mann/) · [ictnews.org](https://ictnews.org/archive/from-space-to-indigenous-ancestral-engineering-commander-john-herrington-charts-new-territory/) · [ictnews.org](https://ictnews.org/archive/catching-up-with-herrington/) · [ictnews.org](https://ictnews.org/archive/from-six-nations-uplink-to-chickasaw-astronaut/) · [americanindian.si.edu](https://americanindian.si.edu/collections-search/object/NMAI_280448) · [alqpottery.com](https://alqpottery.com/sample-page/)</sub>
 
 ### 1 February 2003 · United States · NASA + Israel
 **Space shuttle Columbia breaks apart, killing its crew of seven**
@@ -3743,7 +3750,7 @@ Dragon carried a "humorous secret payload" that Elon Musk would reveal only if t
 
 - The cheese rode in a canister marked Top Secret, decorated with the poster of the 1984 spoof film of that name, not the government kind.
 
-<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [collectspace.com](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cheese/) · [cbsnews.com](https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cots1_presskit.pdf)</sub>
+<sub>Tier 4 PDF · Threads: Opening space to everyone · Sources: [collectspace.com](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cheese/) · [cbsnews.com](https://www.cbsnews.com/sacramento/news/spacex-test-rockets-secret-payload-wheel-of-cheese/) · [spaceflightnow.com](https://www.spaceflightnow.com/falcon9/002/cots1_presskit.pdf) · [collectspace.com](http://www.collectspace.com/news/news-120122a-spacex-dragon-chicago-museum-science-industry.html)</sub>
 
 ### 21 July 2011 · United States · NASA
 **Atlantis lands for the last time, ending 30 years of space shuttle flights**
@@ -5314,7 +5321,7 @@ With no air and weak gravity, the Moon is the perfect place for an electric trac
 
 - The MIT students who built the 1977 model, with Gerard O'Neill and Henry Kolm, used about $3,000 worth of scrounged parts. It ran several times a day at a Princeton conference that May, while crews from NOVA and the BBC filmed.
 
-<sub>Tier 4 PDF · Threads: The dreamers · Sources: [isfdb.org](https://www.isfdb.org/cgi-bin/title.cgi?1393767=) · [settlement.nss.org](https://settlement.nss.org/spaceresvol2/electromag.html) · [settlement.nss.org](https://settlement.nss.org/spaceres/III-1.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf) · [ssi.org](https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/)</sub>
+<sub>Tier 4 PDF · Threads: The dreamers · Sources: [isfdb.org](https://www.isfdb.org/cgi-bin/title.cgi?1393767=) · [settlement.nss.org](https://settlement.nss.org/spaceresvol2/electromag.html) · [settlement.nss.org](https://settlement.nss.org/spaceres/III-1.html) · [ntrs.nasa.gov](https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf) · [ssi.org](https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/) · [archive.org](https://web.archive.org/web/20200101210053/http://spaceflight.nasa.gov/gallery/images/exploration/lunarexploration/html/s78_23252.html)</sub>
 
 ### Someday
 **The first child is born off Earth**

@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the whole timeline
-366 events, from https://www.kalinflash.com/spaceflight/
+367 events, from https://www.kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -1186,7 +1186,7 @@ Threads: Opening space to everyone
 
 ## 14 November 1971 | United States (NASA / Jet Propulsion Laboratory): Mariner 9 becomes the first spacecraft to orbit another planet
 Page: https://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
-In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26 km (16 miles) above the plain around it.
+In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 22 km (14 miles) above the plain around it.
 What they wanted: Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
 Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 Moments:
@@ -1403,6 +1403,21 @@ Moments:
 - That day at lunch, her fellow navigator Steve Synnott had happened to sit with people discussing the paper that predicted a volcanic Io.
 People: Linda Morabito, Ed Stone
 Threads: New worlds
+
+## 10 April 1979 | Bulgaria; Soviet Union (Interkosmos): Georgi Ivanov becomes the first Bulgarian in space
+Page: https://www.kalinflash.com/spaceflight/1979-04-10-georgi-ivanov/
+In short: Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard the station, the crew came home on a damaged backup engine, shut off by hand, in a steep fall that pressed them with 8 to 10 g.
+What they wanted: Georgi Ivanov, a Bulgarian air force pilot, was to spend a week aboard Salyut 6 with his commander, Nikolai Rukavishnikov, running experiments built by Bulgarian scientists. They would come home in the station's older Soyuz and leave the fresh one for its crew.
+What went wrong: Engineers worked around the clock and reproduced the failure on the ground: the gas generator that drives the main engine's pumps had burned through, though that part had passed some 8,000 tests. What it spewed out may have hurt the backup engine too, which ran below its full thrust on the way home. The generator was redesigned, and in June an empty Soyuz 34 tested the fix and gave the station's crew a safe ride down.
+Why it mattered: Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
+Moments:
+- His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian.
+- The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup.
+- The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; his commander, Nikolai Rukavishnikov, said he didn't sleep at all.
+- As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled.
+- The scorched capsule was given to Bulgaria and ended up in Lovech, Ivanov's home town, where the hall that housed it became a disco. It was dumped on a building site, and children pulled out its circuit boards and threw them at each other. When a young reporter told the police chief in 1992, he sent three cars with their sirens on and had it hauled off by crane. It's now in the aviation museum near Plovdiv.
+People: Georgi Ivanov, Nikolai Rukavishnikov
+Threads: Who gets to go, Rivals to partners
 
 ## 11 July 1979 | United States (NASA): Skylab falls back to Earth over Western Australia
 Page: https://www.kalinflash.com/spaceflight/1979-07-11-skylab-falls/
@@ -1847,7 +1862,7 @@ Threads: Who gets to go
 
 ## 19 September 1988 | Israel (Israel Space Agency / Israel Aircraft Industries): Israel launches its first satellite, Ofeq 1
 Page: https://www.kalinflash.com/spaceflight/1988-09-19-ofeq-1/
-In short: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156 kg (343 pounds).
+In short: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156 kg (344 pounds).
 What they wanted: Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links. Officials denied it was a spy satellite, but the program was headed there: Ofeq 3, in 1995, was the first to carry a camera. An article in the CIA's journal says Israel wanted its own eyes in orbit after the 1973 war, when the United States didn't provide the satellite intelligence it asked for; the Israeli Air Force adds that after the 1979 peace with Egypt it needed to watch the Sinai without flying over it. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
 Why it mattered: It made Israel the eighth nation to reach orbit on its own rocket.
 Moments:

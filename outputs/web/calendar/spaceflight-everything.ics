@@ -1713,8 +1713,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-1971-11-14-mariner-9@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261228T184115Z
+LAST-MODIFIED:20261228T184115Z
 DTSTART;VALUE=DATE:19711114
 DTEND;VALUE=DATE:19711115
 RRULE:FREQ=YEARLY
@@ -1723,7 +1723,7 @@ SUMMARY:1971: Mariner 9 becomes the first spacecraft to orbit another plane
 DESCRIPTION:It arrived to find Mars hidden by a dust storm that covered the
   planet\, with only the south polar cap and one dark spot showing. As the 
  dust settled\, that spot and two others turned out to be volcanoes\, the l
- argest of them Olympus Mons\, rising 26 km (16 miles) above the plain arou
+ argest of them Olympus Mons\, rising 22 km (14 miles) above the plain arou
  nd it.\n\nhttps://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
 URL:https://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
 TRANSP:TRANSPARENT
@@ -2045,6 +2045,21 @@ DESCRIPTION:On a quiet Friday\, the day after the reporters had gone home\,
   Io: the first active volcano ever seen beyond Earth.\n\nhttps://www.kalin
  flash.com/spaceflight/1979-03-09-io-volcanoes/
 URL:https://www.kalinflash.com/spaceflight/1979-03-09-io-volcanoes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:everything-1979-04-10-georgi-ivanov@www.kalinflash.com
+DTSTAMP:20261228T184115Z
+LAST-MODIFIED:20261228T184115Z
+DTSTART;VALUE=DATE:19790410
+DTEND;VALUE=DATE:19790411
+RRULE:FREQ=YEARLY
+SUMMARY:1979: Georgi Ivanov becomes the first Bulgarian in space
+DESCRIPTION:Soyuz 33’s main engine failed as it closed in on Salyut 6. In
+ stead of a week aboard the station\, the crew came home on a damaged backu
+ p engine\, shut off by hand\, in a steep fall that pressed them with 8 to 
+ 10 g.\n\nhttps://www.kalinflash.com/spaceflight/1979-04-10-georgi-ivanov/
+URL:https://www.kalinflash.com/spaceflight/1979-04-10-georgi-ivanov/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2747,8 +2762,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-1988-09-19-ofeq-1@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261228T184115Z
+LAST-MODIFIED:20261228T184115Z
 DTSTART;VALUE=DATE:19880919
 DTEND;VALUE=DATE:19880920
 RRULE:FREQ=YEARLY
@@ -2757,7 +2772,7 @@ DESCRIPTION:Haim Eshed\, who founded and led Israel’s defense satellite p
  rogram\, once asked a lecturer on a course at France’s space agency whet
  her a satellite under a ton could be launched\, and was told there was no 
  such thing. Back home he wrote in his notes\, “The instructor said there
- ’s no such thing\, but I say there is”\; Ofeq 1 weighed 156 kg (343 po
+ ’s no such thing\, but I say there is”\; Ofeq 1 weighed 156 kg (344 po
  unds).\n\nhttps://www.kalinflash.com/spaceflight/1988-09-19-ofeq-1/
 URL:https://www.kalinflash.com/spaceflight/1988-09-19-ofeq-1/
 TRANSP:TRANSPARENT
