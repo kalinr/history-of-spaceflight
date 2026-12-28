@@ -230,6 +230,47 @@
   }
 }
 
+// Pictures (Kalin, 2026-12-28). A click on a picture on an event page opens it over the page, as
+// the videos do. The viewer itself is picture-viewer.js and .css, fetched only when a pointer or
+// the keyboard reaches the first picture. Their addresses are on the page (event.html) because they
+// carry a version. Each picture stays a plain link to its image file: without JavaScript, on
+// Ctrl/Cmd-click or middle-click, and if the viewer can't load. While edit mode or "Suggest an
+// edit" is on, a click on a picture belongs to them.
+{
+  const files = document.getElementById("viewer-files");
+  const links = [...document.querySelectorAll(".pic a.frame")];
+  if (files && links.length && window.HTMLDialogElement) {
+    let ready = null;
+    const load = () => ready || (ready = Promise.all(JSON.parse(files.textContent).map(url => new Promise((done, fail) => {
+      const css = /\.css/.test(url), e = document.createElement(css ? "link" : "script");
+      if (css) { e.rel = "stylesheet"; e.href = url; } else e.src = url;
+      e.onload = done;
+      e.onerror = fail;
+      document.head.append(e);
+    }))));
+    const open = (i, clicked) => load().then(() => {
+      if (!document.body.matches(".hsf-on, .sg-on")) window.HSF_PICTURES(i, clicked);
+    }, () => { location.href = links[i].href; });
+    links.forEach((a, i) => {
+      for (const near of ["pointerenter", "focus"]) a.addEventListener(near, () => load().catch(() => {}), { once: true });
+      a.addEventListener("click", e => {
+        if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        if (a.closest(".missing")) return;                    // its note says "Open the original"
+        e.preventDefault();
+        open(i);
+      });
+    });
+    // The viewer's own history entry (it's what lets the Back button close it): going Forward to it,
+    // reloading, or coming back from a Source link opens the same picture again.
+    const again = () => {
+      const { hsfPic: i, hsfFrom: clicked } = history.state || {};
+      if (links[i]) open(i, clicked);
+    };
+    addEventListener("popstate", again);
+    again();
+  }
+}
+
 {
   // 5. Edit mode (Kalin, 2026-12-18): ?edit on any page's address turns it on in this
   //    browser, ?edit=off turns it off, and once it has been on here, E toggles it. Only

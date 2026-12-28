@@ -368,6 +368,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .pic { margin: 0 0 28px; break-inside: avoid; }
 .pic .frame { display: block; background: var(--night); border-radius: 3px; overflow: hidden; }
 .pic img { width: 100%; }
+/* site.js opens it over the page (picture-viewer.js), unless edit mode or "Suggest an edit" is on */
+.js body:not(.hsf-on, .sg-on) .pic:not(.missing) .frame { cursor: zoom-in; }
 .pic figcaption { margin-top: 10px; font-size: 15px; line-height: 1.45; }
 .pic .caption { display: block; }
 .credit { display: block; font: 13px/1.45 var(--sans); color: var(--muted); margin-top: 4px; }
