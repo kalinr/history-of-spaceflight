@@ -625,7 +625,7 @@ The law committed the United States to a global satellite network and created a 
 
 - Ten senators filibustered, calling it a giveaway to AT&T, and Wayne Morse shouted across the floor, "I do not believe the majority leader!" On 14 August the Senate voted to cut off debate, only the fifth time it ever had and the first since 1927.
 
-<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf) · [senate.gov](https://www.senate.gov/about/powers-procedures/filibusters-cloture/comsat-filibuster-defeated.htm)</sub>
+<sub>Tier 4 PDF · Threads: Gifts to Earth, Opening space to everyone · Sources: [presidency.ucsb.edu](https://www.presidency.ucsb.edu/documents/remarks-upon-signing-the-communications-satellite-act) · [nasa.gov](https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/) · [nasa.gov](https://www.nasa.gov/history/communications-satellites/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch9.htm) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2024/01/presrep1962.pdf) · [senate.gov](https://www.senate.gov/about/powers-procedures/filibusters-cloture/comsat-filibuster-defeated.htm)</sub>
 
 ### 12 September 1962 · United States
 **"We choose to go to the Moon": Kennedy at Rice University**
@@ -1304,7 +1304,7 @@ A robot landed, drilled into the Moon and launched its sample back to Earth, pro
 - The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams (a tenth of an ounce) of their returned samples.
 - Three grains of its soil, a gift from the Soviet state to Korolev's widow, Nina Koroleva, became the first pieces of another world ever offered for sale. She sold them through Sotheby's in 1993 for $442,500, and in 2018 they sold again for $855,000.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [sothebys.com](https://www.sothebys.com/en/auctions/ecatalogue/2018/space-and-exploration-n09897/lot.63.html) · [collectspace.com](https://www.collectspace.com/news/news-112918a-sothebys-moon-rock-auction.html)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/moon/moon-missions/luna-16/) · [science.nasa.gov](https://science.nasa.gov/moon/missions/) · [science.nasa.gov](https://science.nasa.gov/deep-space-exploration/) · [smithsonianmag.com](https://www.smithsonianmag.com/air-space-magazine/the-other-moon-landings-6457729/) · [science.nasa.gov](https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf) · [sothebys.com](https://www.sothebys.com/en/auctions/ecatalogue/2018/space-and-exploration-n09897/lot.63.html) · [collectspace.com](https://www.collectspace.com/news/news-112918a-sothebys-moon-rock-auction.html)</sub>
 
 ### 17 November 1970 · Soviet Union
 **Lunokhod 1 begins driving on the Moon**
@@ -1443,7 +1443,7 @@ It survived the fall to the surface, the first machine to do so, and then its si
 - As the first signal arrived from the surface, an engineer by the display ordered it turned down because it was too strong. Then came a gray picture with no detail, and silence. Soviet scientists judged that one picture worthless and didn't release it until the late 1980s.
 - Its tiny rover, a 5-kg (11-pound) box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.
 
-<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [rferl.org](https://www.rferl.org/a/soviet-mars-shot-everyone-forgot-space-race/30759023.html)</sub>
+<sub>Tier 4 PDF · Threads: New worlds · Sources: [science.nasa.gov](https://science.nasa.gov/mission/viking-1/) · [nasa.gov](https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-mariner-9-launches-to-orbit-mars/) · [rferl.org](https://www.rferl.org/a/soviet-mars-shot-everyone-forgot-space-race/30759023.html)</sub>
 
 ### 2 March 1972 · United States · NASA
 **Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it**
