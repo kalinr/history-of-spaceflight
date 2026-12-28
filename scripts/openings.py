@@ -5,9 +5,9 @@ page by rule: it looks at the event's pictures (their shapes, sizes, faces, how 
 where they're quiet), lists the layouts they allow, and picks the one that cuts least, shows most,
 and differs from the pages on either side of it. Like the book, the pictures decide.
 
-Positions are in "units": the opening is always 70 units tall and at least 144 wide, and one unit
-is sized to the reader's screen (opening.css), so a composition scales as a whole and what fits
-here fits there. Phones don't use the positions; there everything stacks.
+Positions are in "units": the opening is 70 units tall and 144 wide, set inside the site's own
+margins (1,160 px at most, so a unit is about 8 px), and it scales as a whole on smaller screens
+(opening.css), so what fits here fits there. Under 1100 px everything stacks, with no positions.
 
 data/openings.yaml overrides any of it for one event. outputs/openings.json remembers what each page
 got (GitHub's build keeps it, like page-dates.json), so a page keeps its look until its own pictures
@@ -28,7 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 FILE = "outputs/openings.json"
 EDITION = 1
 W, H = 144.0, 70.0
-PAD = 5.0                       # the page's margin
+PAD = 5.0                       # around words and prints that sit on a picture
+GUTTER = 4.5                    # between the words and the picture beside them
 GAP = .45                       # between pictures in a block
 
 # Colored pages, as in the book. "ink" says whether their words are dark or light.
@@ -143,7 +144,7 @@ class Words:
         ev = self.ev
         t = lines(ev["title"], w, title, .53)
         a = " ".join((x["name"] + " " + (x["org"] or "") + "      ") for x in ev["actors"])
-        h = 6.6 + t * title * .108 + 2.2 + (lines(a, w, 15, .5) * 2.3 + 1 if a else 0) + (3 if ev["date_note"] else 0)
+        h = 6.6 + t * title * .108 + 2.2 + (lines(a, w, 16, .5) * 2.4 + 1 if a else 0) + (3 if ev["date_note"] else 0)
         if ev["future"]:
             h += 3
         if self.wish.get("shout"):
@@ -159,8 +160,9 @@ class Words:
             h += 9
         return h
 
-    def fit(self, w, room):
-        for title, size in ((58, 22), (52, 22), (46, 21), (41, 21), (37, 20), (33, 19), (30, 18)):
+    def fit(self, w, room, small=False):
+        """(title size, lead size, height), or None. `small` when a second picture needs the space."""
+        for title, size in ((46, 21), (41, 20), (37, 20), (33, 19), (30, 19)) if small else ((58, 26), (52, 25), (46, 24), (41, 23), (37, 22), (33, 22), (30, 21), (30, 19)):
             h, t = self.head(w, title)
             total = h + self.lead(w, size)
             if total <= room and t <= (4 if title > 41 else 5 if title > 33 else 6) and not (title > 46 and len(self.ev["title"]) > 60):
@@ -179,7 +181,7 @@ def box(p, side, x, y, w, h, cls="", up=False):
 
 def panel(words, wide, extra_pad=0):
     """The words' column beside a picture block `wide` units across."""
-    w = W - wide - PAD - 4.5 - extra_pad
+    w = W - wide - GUTTER - extra_pad
     return w
 
 
@@ -197,6 +199,8 @@ def side_pic(P, words, ev, asked=False):
         cost = 2.2 * b["cut"] + 1.3 * p.soft(wide) + (.8 if b["face"] else 0) + p.n * .16
         out.append({"boxes": [b], "text": {"w": w, "fit": fit, "align": "center"}, "cost": cost + .34, "name": "side"})
         room = H - fit[2] - 10
+        if room < 24 and (less := words.fit(w, H - 9, small=True)) and less[2] < fit[2]:
+            fit, room = less, H - less[2] - 10
         for q in P:
             if q is p or q.n > 5:
                 continue
@@ -233,7 +237,7 @@ def sky(P, words, ev, asked=False):
         wide = p.a * h
         if wide > 92:
             wide, h = 92, 92 / p.a
-        w = panel(words, wide) if wide > 50 else W - wide - PAD - 14
+        w = panel(words, wide) if wide > 50 else W - wide - 14
         w = min(w, 62)
         fit = (asked == "sky2" and words.fit(w, H - 33)) or words.fit(w, H - 9)
         if not fit:
@@ -242,6 +246,8 @@ def sky(P, words, ev, asked=False):
         cost = 1.2 * p.soft(wide) + p.n * .16 - .12
         out.append({"boxes": [b], "text": {"w": w, "fit": fit, "align": "center"}, "cost": cost + .1, "name": "sky", "tone": "black"})
         room = H - fit[2] - 11
+        if room < 24 and (less := words.fit(w, H - 9, small=True)) and less[2] < fit[2]:
+            fit, room = less, H - less[2] - 11
         for q in P:
             if q is p or q.n > 5 or room < 17:
                 continue
@@ -250,7 +256,7 @@ def sky(P, words, ev, asked=False):
             if w2 > w:
                 w2, h2 = w, w / q.a
             if h2 > 14:
-                b2 = box(q, "L", PAD, 5, w2, h2, up=True, cls="print" if q.black < .5 else "")
+                b2 = box(q, "L", 0, 5, w2, h2, up=True, cls="print" if q.black < .5 else "")
                 out.append({"boxes": [b, b2], "text": {"w": w, "fit": fit, "align": "start"}, "cost": cost + q.soft(w2) + q.n * .05 - .1,
                             "name": "sky2", "tone": "black"})
     return out
@@ -386,7 +392,7 @@ def strip(P, words, ev):
         return round(max(k, 1), 3)
 
     quote = words.quote
-    cw, lw = (40, 38) if quote else (60, 58)
+    cw, lw = (44, 44) if quote else (64, 62)
     head, t = words.head(cw, 37)
     lead = words.lead(lw, 19)
     need = max(head, lead) + 7
@@ -394,7 +400,7 @@ def strip(P, words, ev):
         return out
 
     def type_for(room):
-        for title, size in ((58, 23), (52, 22), (46, 21), (41, 20)):
+        for title, size in ((58, 25), (52, 24), (46, 23), (41, 22), (37, 21)):
             h, n = words.head(cw, title)
             if max(h, words.lead(lw, size)) + 9 <= room and n <= 4:
                 return title, size, need
@@ -447,13 +453,13 @@ def said(P, words, ev):
         t = lines(ev["title"], tw, 25, .55) * 2.8 + 3
         for size in (96, 84, 74, 66, 58, 52, 46, 41):
             longest = max(len(x) for x in q["text"].split()) + 1
-            h = 7 + (3 if ev["date_note"] else 0) + lines(q["text"], w, size, .46) * size * .118 + 6 + 4 + max(t, words.lead(tw, 17))
+            h = 7 + (3 if ev["date_note"] else 0) + lines(q["text"], w, size, .46) * size * .118 + 6 + 4 + max(t, words.lead(tw, 19))
             if h <= H - 10 and longest * size * .05 < w and lines(q["text"], w, size, .46) <= 5:
                 break
         else:
             continue
         cost = .2 + 2.2 * b["cut"] + 1.3 * p.soft(wide) + (.8 if b["face"] else 0) + p.n * .16
-        out.append({"boxes": [b], "text": {"w": w, "fit": (25, 17, h), "align": "center", "big": q, "size": size}, "cost": cost, "name": "said", "color": True})
+        out.append({"boxes": [b], "text": {"w": w, "fit": (25, 19, h), "align": "center", "big": q, "size": size}, "cost": cost, "name": "said", "color": True})
     return out
 
 
@@ -465,7 +471,7 @@ def framed(P, words, ev):
         w = min(p.a * (H - 20), 70, max(p.px / 9, 24))
         h = w / p.a
         half = max(w + 20, 56)
-        tw = min(W - half - PAD - 2, 66)
+        tw = min(W - half - 2, 66)
         fit = words.fit(tw, H - 9)
         if not fit:
             continue
@@ -604,7 +610,7 @@ def dress(c, tone, flip, ev, wish):
                 st[2] = f"width:calc(100cqw - {u(c['boxes'][0]['w'])})"
         px, py = wish["focus"] if "focus" in wish and not pics else b["pos"]
         pics.append({"m": p.v, "style": ";".join(st), "pos": f"{px}% {py}%", "cls": b["cls"], "up": b["up"],
-                     "o": round(b["y"] if not b["up"] else H - b["y"] - b["h"]) + round((W - b["x"] - b["w"] if b["side"] in "LR" and (b["side"] == "R") != flip else b["x"]) + 200) * 100 + (100000 if name == "film" and b["up"] else 0), "vw": 100 if b["side"] == "F" else round(b["w"] / W * 100), "a": round(p.a, 3), "main": p.v is ev["hero"]})
+                     "o": round(b["y"] if not b["up"] else H - b["y"] - b["h"]) + round((W - b["x"] - b["w"] if b["side"] in "LR" and (b["side"] == "R") != flip else b["x"]) + 200) * 100 + (100000 if name == "film" and b["up"] else 0), "vw": 100 if b["side"] == "F" else round(b["w"] / W * 100), "a": round(p.a, 3), "px": 1160 if b["side"] == "F" else round(b["w"] / W * 1160), "main": p.v is ev["hero"]})
     # Captions go in reading order under the page; say which picture each one is about
     for pic, where in zip(pics, places(c, flip)):
         pic["where"] = where
@@ -621,7 +627,7 @@ def dress(c, tone, flip, ev, wish):
     elif c["boxes"][0]["side"] == "F":
         style.append(f"--col:{u(t['w'])}")
     else:
-        style.append(f"--col:calc(100cqw - {u(wide + PAD + 4.5)})" if not name.startswith(("sky", "framed")) else f"--col:{u(t['w'])}")
+        style.append(f"--col:calc(100cqw - {u(wide + GUTTER)})" if not name.startswith(("sky", "framed")) else f"--col:{u(t['w'])}")
     if t.get("size"):
         style.append(f"--q:{t['size']}")
     return {"layout": name, "tone": tone, "flip": flip, "pics": pics, "align": t["align"], "style": ";".join(style),

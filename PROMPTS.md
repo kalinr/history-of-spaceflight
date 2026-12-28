@@ -1041,3 +1041,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > in the generated PDF books you've arranged the images around in ways that make them look pretty decent. Could we experiment with doing something like that on the web pages themselves? we still want all the information and all the images though, but if we could make each page look real good and arranged like the book, at least above the fold, I think that could really improve things. what are your thoughts?
 
 > [After a preview of 12 pages] Yeah, I think this is a big improvement. Let's implement this for all the pages. do what you think is right for the horizon
+
+> [Once it was live] now that I see them on the site, they still look really good but I don't like how the main top part of the page is widescreen but the rest of the page and site is centered. I tried looking at it in a thinner window, 1150 pixels wide and that looked about right, so I think the content of the header portion just needs to have left and ride margins like the rest of the site does

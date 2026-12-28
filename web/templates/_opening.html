@@ -16,6 +16,7 @@
 {% macro opening(ev) %}
 {% set o = ev.opening %}
 <header class="event-head op lay-{{ o.layout }} tone-{{ o.tone }} at-{{ o.align }}{% if o.flip %} flip{% endif %}{% if o.limb %} limb{% endif %}" style="{{ o.style }}">
+  <div class="wrap"><div class="op-in"><div class="op-page">
   <div class="op-words">
     <div class="op-head">
       {% if ev.future and ev.future.label != ev.date %}<p class="future-label future-{{ ev.future.kind }}">{{ ev.future.label }}</p>{% endif %}
@@ -35,7 +36,7 @@
     {% for p in o.pics %}{% set m = p.m %}
     <figure class="pic {{ p.cls }}{% if not m.cleared %} not-cleared{% endif %}" style="--a:{{ p.a }};--o:{{ p.o }}" data-f="image" data-ref="{{ m.ref }}" data-fp="{{ m.fp }}"{% if p.main %} data-main{% endif %}{% if m.hero %} data-hero{% endif %}{% if not m.caption %} data-nocap{% endif %}>
       <a class="frame" href="{{ m.full }}" style="{{ p.style }}">
-        <img src="{{ m.src }}"{% if m.srcset %} srcset="{{ m.srcset }}" sizes="(min-width: 1000px) {{ p.vw }}vw, 100vw"{% endif %}{% if m.width %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}
+        <img src="{{ m.src }}"{% if m.srcset %} srcset="{{ m.srcset }}" sizes="(min-width: 1240px) {{ p.px }}px, (min-width: 1100px) {{ p.vw }}vw, 100vw"{% endif %}{% if m.width %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}
           style="object-position:{{ p.pos }}" alt="{{ m.caption }}" {% if loop.first %}fetchpriority="high"{% endif %} decoding="async">
       </a>
       <figcaption>
@@ -46,5 +47,6 @@
     </figure>
     {% endfor %}
   </div>
+  </div></div></div>
 </header>
 {% endmacro %}

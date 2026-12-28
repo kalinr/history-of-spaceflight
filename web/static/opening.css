@@ -1,9 +1,10 @@
 /* An event page's opening: its first screen, set like a spread in the book. scripts/openings.py
-   chooses the layout and places everything in units (--u); a page is 70 units tall and at least
-   144 wide, and the unit is sized so the whole page fits the reader's screen. */
+   chooses the layout and places everything in units (--u); a page is 70 units tall and 144 wide.
+   It sits inside the site's margins (.wrap) like everything else, and only the page's color runs
+   to the window's edges (Kalin, 2026-12-28; it filled the window for its first hour). */
 
-.op { --u: min(100vw / 144, max(7.6px, (100svh - 112px) / 70)); --bg: var(--dust); --fg: var(--ink); --soft: var(--muted);
-  container-type: inline-size; background: var(--bg); color: var(--fg); padding: 0; }
+.op { --u: calc(100cqw / 144); --bg: var(--dust); --fg: var(--ink); --soft: var(--muted);
+  background: var(--bg); color: var(--fg); padding: 0; }
 .op.event-head::after { display: none; }
 .op .actors, .op .date-note, .op .future-note { color: var(--soft); }
 .op h1 { margin: 0; max-width: none; }
@@ -40,15 +41,17 @@
 :is(.tone-gold, .tone-sand, .tone-sky, .tone-rust, .tone-red, .tone-teal, .tone-green, .tone-blue, .tone-plum) .shout { color: inherit; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .tone-quiet { --bg: #232733; --fg: #e7eaf1; --soft: #a9b0bf; } }
 
-/* ---------------- phones and small tablets: the main picture, the words, then the rest */
-@media (max-width: 999px) {
-  .op { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; padding-bottom: 26px; }
+/* ---------------- phones and tablets: the main picture, the words, then the rest */
+@media (max-width: 1099px) {
+  .op { --pad: clamp(16px, 4vw, 40px); }          /* .wrap's own margin; on phones the main picture runs past it */
+  .op > .wrap { padding: 0; }
+  .op-page { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; padding-bottom: 26px; }
   .op-pics { display: contents; }
   .op .frame { width: auto !important; height: auto !important; }
   .op .pic:first-child { grid-column: 1 / -1; order: 1; }
   .op .pic:first-child .frame img { width: 100%; height: auto; aspect-ratio: max(var(--a), .8); max-height: 58svh; object-fit: cover; }
-  .op .pic:first-child figcaption { padding: 0 16px; font-size: 14px; }
-  .op-words { grid-column: 1 / -1; order: 2; padding: 22px 16px 26px; display: grid; gap: 18px; }
+  .op .pic:first-child figcaption { padding: 0 var(--pad); font-size: 14px; }
+  .op-words { grid-column: 1 / -1; order: 2; padding: 22px var(--pad) 26px; display: grid; gap: 18px; }
   .op .big-date { font-size: 34px; }
   .op h1 { font-size: clamp(28px, 8vw, 44px); margin: 14px 0 12px; }
   .op .shout { font-size: 17vw; margin: 16px 0 6px; }
@@ -60,22 +63,27 @@
   .op .pic:not(:first-child) .frame img { width: 100%; aspect-ratio: 1; object-fit: cover; }
   .op .n2 .pic:last-child, .op .pic:last-child:nth-child(even) { grid-column: 1 / -1; }
   .op .n2 .pic:last-child .frame img, .op .pic:last-child:nth-child(even) .frame img { aspect-ratio: auto; }
-  .op .pic:nth-child(even) { padding-left: 16px; } .op .pic:nth-child(odd):not(:first-child) { padding-right: 16px; }
-  .op .n2 .pic:last-child, .op .pic:last-child:nth-child(even) { padding-inline: 16px; }
+  .op .pic:nth-child(even) { padding-left: var(--pad); } .op .pic:nth-child(odd):not(:first-child) { padding-right: var(--pad); }
+  .op .n2 .pic:last-child, .op .pic:last-child:nth-child(even) { padding-inline: var(--pad); }
   .op .where { display: none; }
   .lay-said .op-two { display: grid; gap: 14px; }
-  .tone-quiet .pic:first-child, .lay-framed .pic:first-child, .lay-framed2 .pic:first-child { padding: 16px 16px 0; }
+  .tone-quiet .pic:first-child, .lay-framed .pic:first-child, .lay-framed2 .pic:first-child { padding: 16px var(--pad) 0; }
   :is(.tone-quiet, .lay-framed, .lay-framed2) .pic:first-child figcaption { padding: 0; }
+}
+/* tablets: the main picture keeps to the margin too */
+@media (min-width: 600px) and (max-width: 1099px) {
+  .op > .wrap { padding: 0 var(--pad); }
+  .op-page { --pad: 0px; }
 }
 
 /* ---------------- wide screens: the composed page */
-@media (min-width: 1000px) {
-  .has-opening .masthead .wrap { max-width: none; padding-inline: max(26px, 3.4vw); }
-  .op { display: grid; grid-template: "page" auto "caps" auto / minmax(0, 1fr); position: relative; }
+@media (min-width: 1100px) {
+  .op-in { container-type: inline-size; }
+  .op-page { display: grid; grid-template: "page" auto "caps" auto / minmax(0, 1fr); position: relative; }
   .op-words { grid-area: page; min-height: calc(var(--u) * 70); z-index: 2; display: flex; flex-direction: column; justify-content: center;
-    gap: calc(var(--u) * 1.6); padding: calc(var(--u) * 4.5) 0; margin-left: max(26px, 3.4vw); width: var(--col); pointer-events: none; }
+    gap: calc(var(--u) * 1.6); padding: calc(var(--u) * 4.5) 0; width: var(--col); pointer-events: none; }
   .op-words > * { pointer-events: auto; }
-  .op.flip .op-words { margin-left: auto; margin-right: max(26px, 3.4vw); }
+  .op.flip .op-words { margin-left: auto; }
   .op.at-start .op-words { justify-content: flex-start; }
 
   .op .big-date { font-size: calc(var(--u) * 3.8); }
@@ -91,7 +99,7 @@
   .op .frame { position: absolute; grid-area: page; z-index: 1; }
   .op .frame img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
   .op .print .frame { z-index: 3; outline: max(2px, calc(var(--u) * .28)) solid #fff; box-shadow: 0 calc(var(--u) * .5) calc(var(--u) * 2.2) rgba(0,0,0,.38); }
-  .op-pics { grid-area: caps; display: flex; gap: 14px 32px; padding: 14px max(26px, 3.4vw) 20px; }
+  .op-pics { grid-area: caps; display: flex; gap: 14px 32px; padding: 14px 0 20px; }
   .op-pics .pic { flex: 0 1 46ch; order: var(--o); }
   .op-pics figcaption { margin: 0; font-size: 14px; line-height: 1.4; }
   .op-pics .credit { font-size: 12px; }
@@ -101,21 +109,21 @@
   .op.flip .float .frame img { -webkit-mask-image: linear-gradient(270deg, transparent, #000 9%); mask-image: linear-gradient(270deg, transparent, #000 9%); }
 
   /* edge to edge: the words sit in the picture's quiet side, over a little shade */
-  .tone-photo .op-words { text-shadow: 0 0 18px rgba(0,0,0,.45); }
-  .tone-photo::before { content: ""; grid-area: page; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(0,0,0,.68), rgba(0,0,0,.4) 34%, transparent 58%); }
-  .tone-photo.flip::before { transform: scaleX(-1); }
+  .tone-photo .op-words { margin-inline: calc(var(--u) * 5); text-shadow: 0 0 18px rgba(0,0,0,.45); }
+  .tone-photo .op-page::before { content: ""; grid-area: page; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(0,0,0,.68), rgba(0,0,0,.4) 34%, transparent 58%); }
+  .tone-photo.flip .op-page::before { transform: scaleX(-1); }
 
   /* film: pictures in a row across the page, the words in columns over or under it */
-  .op.at-row .op-words { width: auto; margin-inline: max(26px, 3.4vw); padding: calc(var(--top) + var(--u) * 3) 0 calc(var(--low) + var(--u) * 3);
+  .op.at-row .op-words { width: auto; padding: calc(var(--top) + var(--u) * 3) 0 calc(var(--low) + var(--u) * 3);
     display: grid; grid-template-columns: minmax(0, 41fr) minmax(0, 40fr) minmax(0, 30fr); gap: 0 calc(var(--u) * 5); align-content: center; align-items: start; }
   .op.at-row .op-lead { padding-top: calc(var(--u) * .6); }
   .op.at-row:not(:has(.op-said)) .op-words { grid-template-columns: minmax(0, 60fr) minmax(0, 58fr); }
   .op-said p { font-size: calc(var(--u) * 2.3); line-height: 1.32; }
   .op-said footer { font-size: max(13px, calc(var(--u) * 1.4)); }
   .op-said { padding-top: calc(var(--u) * .4); }
-  .lay-strip .op-pics, .lay-film .op-pics { padding-inline: 0; gap: 14px 3px; }
-  .lay-strip .pic { flex: var(--a) 1 0; } .lay-strip .pic figcaption { padding: 0 14px; } .lay-strip .pic:first-child figcaption { padding-left: max(26px, 3.4vw); }
-  .lay-film .op-pics { display: grid; grid-template-columns: repeat(4, 1fr); padding-inline: max(26px, 3.4vw); gap: 14px 28px; }
+  .lay-strip .op-pics, .lay-film .op-pics { gap: 14px 3px; }
+  .lay-strip .pic { flex: var(--a) 1 0; } .lay-strip .pic figcaption { padding-right: 18px; }
+  .lay-film .op-pics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 28px; }
   .lay-wall .op-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 
   /* a quotation set large */
@@ -130,19 +138,20 @@
   .op.limb.event-head::after { display: block; }
 }
 .op.limb.event-head::after { display: block; }
-@media (max-width: 999px) { .op.limb { padding-bottom: calc(var(--rise) + 40px); } }
+@media (max-width: 1099px) { .op.limb { padding-bottom: calc(var(--rise) + 40px); } }
 
-/* small laptops and tablets on their side: the words stop shrinking, so the second picture gives them room */
-@media (min-width: 1000px) and (max-width: 1299px) {
-  .lay-print .print .frame, .lay-sky2 .pic + .pic .frame { transform: scale(.84); transform-origin: 50% 100%; }
+/* just wide enough to be composed: the smallest type stops shrinking, so a print gives it room */
+@media (min-width: 1100px) and (max-width: 1200px) {
+  .lay-print .print .frame { transform: scale(.84); transform-origin: 50% 100%; }
 }
 
 /* below the opening */
 .has-opening .story > .story-part:first-child { margin-top: 0; }
 /* On paper: the words in black, then the pictures side by side, whole */
 @media print {
-  .op { --bg: #fff; --fg: #141821; --soft: #444; display: block !important; background: none; padding: 0 !important; }
-  .op.event-head::after, .tone-photo::before { display: none !important; }
+  .op { --bg: #fff; --fg: #141821; --soft: #444; background: none; padding: 0 !important; }
+  .op-page { display: block !important; padding: 0 !important; }
+  .op.event-head::after, .tone-photo .op-page::before { display: none !important; }
   .op .shout { color: inherit; font-size: 44pt; }
   .op-words { display: block !important; width: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; text-shadow: none !important; }
   .op h1 { font-size: 24pt !important; margin: 10pt 0 6pt !important; }
