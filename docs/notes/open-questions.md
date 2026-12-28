@@ -17,6 +17,8 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 - [x] **Miles or kilometers first?** *Decided and done 2026-12-28 (Kalin): kilometers first, miles in parentheses; the rule is in VISION, "House style".* Was: Event pages now use one or the other, never both. *Suggestion: miles, with kilometers in parentheses.*
 - [x] **A moment about Margaret Hamilton on Apollo 11?** *Done 2026-12-28 (Kalin: yes, one moment). Her photo is a shot to find on the page, with links.* Was: She led the team that wrote Apollo's flight software, which kept the landing going when the alarms sounded. *Suggestion: yes, one moment.*
+- [ ] **Search, threads and pictures: ready to go live?** (2026-12-28) Blocks 2, 3 and 4 are on the branch `review/preview`; Kalin's private preview is https://claude.ai/artifact/Mw8hA2GbRURGtajP9BbpuU.
+- [ ] **Let search engines in?** (2026-12-28) `noindex: true` in `web/site.yaml`, set for the test run, still puts "stay away" on every page, so Google won't list the site and submitting the sitemap won't help. *Suggestion: turn it off.*
 - [ ] **A free photo of Gagarin in his helmet?** (2026-12-28) The one on his page turned out to be Getty's, so it's hidden. TASS's color photo of him in the same suit is CC BY 4.0 on Commons (link in the hidden picture's `license_note`). *Suggestion: yes, add TASS's.*
 - [ ] **How high did Gordo fly?** (2026-12-28; `1958-12-13-gordo`) His title says 970 kilometers (600 miles), from a 1998 NASA page. Wikipedia says 310 miles, which fits the rocket better: Able and Baker reached 300 on the same kind. *Suggestion: find a better source, then change it to about 500 kilometers.*
 
