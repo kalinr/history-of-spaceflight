@@ -410,7 +410,6 @@ questions:
 
   - id: tsiolkovsky-job
     event: 1903-tsiolkovsky-rocket-equation
-    review: 2
     topic: dreamers
     level: hard
     kind: what
@@ -448,7 +447,6 @@ questions:
 
   - id: gird-spoons
     event: 1933-08-17-gird-09
-    review: 2
     topic: dreamers
     level: medium
     kind: what
@@ -490,7 +488,6 @@ questions:
 
   - id: canaveral-mattresses
     event: 1950-07-24-first-launch-cape-canaveral
-    review: 2
     topic: rockets
     level: hard
     kind: what
@@ -529,7 +526,6 @@ questions:
 
   - id: laika-truth
     event: 1957-11-03-sputnik-2-laika
-    review: 2
     topic: animals
     level: medium
     kind: closest
@@ -568,7 +564,6 @@ questions:
 
   - id: first-voice
     event: 1958-12-19-score-eisenhower-christmas-message
-    review: 2
     topic: rockets
     level: hard
     kind: who
@@ -606,7 +601,6 @@ questions:
 
   - id: khrushchev-gift
     event: 1959-09-13-luna-2-impacts-moon
-    review: 2
     topic: moon
     level: hard
     kind: what
@@ -644,7 +638,6 @@ questions:
 
   - id: corona-catch
     event: 1960-08-11-discoverer-13-corona
-    review: 2
     topic: rockets
     level: medium
     kind: what
@@ -684,7 +677,6 @@ questions:
 
   - id: gagarin-landing
     event: 1961-04-12-gagarin-vostok-1
-    review: 2
     topic: astronauts
     level: hard
     kind: true-false
@@ -722,7 +714,6 @@ questions:
 
   - id: titov-overslept
     event: 1961-08-06-titov-vostok-2
-    review: 2
     topic: astronauts
     level: easy
     kind: what
@@ -760,7 +751,6 @@ questions:
 
   - id: ariel-bomb
     event: 1962-04-26-ariel-1
-    review: 2
     topic: rockets
     level: hard
     kind: what
@@ -800,7 +790,6 @@ questions:
 
   - id: mariner-hyphen
     event: 1962-12-14-mariner-2-venus
-    review: 2
     topic: planets
     level: hard
     kind: true-false
@@ -839,7 +828,6 @@ questions:
 
   - id: tokyo-1964
     event: 1964-10-10-syncom-3-tokyo-olympics
-    review: 2
     topic: rockets
     level: medium
     kind: what
@@ -879,7 +867,6 @@ questions:
 
   - id: space-sandwich
     event: 1965-03-23-gemini-3
-    review: 2
     topic: astronauts
     level: medium
     kind: what
@@ -919,7 +906,6 @@ questions:
 
   - id: first-song
     event: 1965-12-15-gemini-6a-7-rendezvous
-    review: 2
     topic: culture
     level: medium
     kind: what
@@ -958,7 +944,6 @@ questions:
 
   - id: dogs-22-days
     event: 1966-02-22-kosmos-110
-    review: 2
     topic: animals
     level: medium
     kind: closest
@@ -997,7 +982,6 @@ questions:
 
   - id: trek-western
     event: 1966-09-08-star-trek-premieres
-    review: 2
     topic: culture
     level: medium
     kind: what
@@ -1038,7 +1022,6 @@ questions:
 
   - id: brand-button
     event: 1967-11-10-ats-3-whole-earth
-    review: 2
     topic: rockets
     level: hard
     kind: what
@@ -1076,7 +1059,6 @@ questions:
 
   - id: n1-explosion
     event: 1969-07-03-n1-explodes-on-pad
-    review: 2
     topic: moon
     level: medium
     kind: what
@@ -1114,7 +1096,6 @@ questions:
 
   - id: apollo-12-pinups
     event: 1969-11-19-apollo-12
-    review: 2
     topic: moon
     level: medium
     kind: what
@@ -1154,7 +1135,6 @@ questions:
 
   - id: duct-tape
     event: 1970-04-13-apollo-13
-    review: 2
     topic: moon
     level: easy
     kind: what
@@ -1194,7 +1174,6 @@ questions:
 
   - id: uhuru-freedom
     event: 1970-12-12-uhuru
-    review: 2
     topic: planets
     level: medium
     kind: what
@@ -1234,7 +1213,6 @@ questions:
 
   - id: fallen-astronaut
     event: 1971-07-30-apollo-15
-    review: 2
     topic: moon
     level: hard
     kind: why
@@ -1275,13 +1253,13 @@ questions:
 
   - id: mars-skis
     event: 1971-12-02-mars-3
-    review: 2
     topic: planets
     level: hard
     kind: what
     q: In 1971 the Soviets sent a little rover to Mars, but it wasn't meant to roll. How was it supposed to get around?
     a: On skis
-    story: It would have walked on them, tied to its lander by a cable. The lander went silent within seconds of touching down.
+    # The size and the skis: Scientific American, "Skiing To Mars", and Wikipedia, "PrOP-M" (2026-12-27)
+    story: Picture a box the size of a hardcover book with a flat metal ski on each side. It would have gone forward in little shuffling steps, on a 50-foot cable from its lander. But the lander went silent within seconds of touching down.
 
   - id: plaque-filth
     event: 1972-03-02-pioneer-10-plaque
@@ -1316,7 +1294,6 @@ questions:
 
   - id: skylab-parasol
     event: 1973-05-25-skylab-2-rescue
-    review: 2
     topic: stations
     level: hard
     kind: picture
@@ -1357,7 +1334,6 @@ questions:
 
   - id: india-rupee
     event: 1975-04-19-aryabhata
-    review: 2
     topic: rockets
     level: easy
     kind: where
@@ -1395,7 +1371,7 @@ questions:
 
   - id: viking-july-4
     event: 1976-07-20-viking-1
-    review: 2
+    cut: Kalin cut it (batch 2, 2026-12-27)
     topic: planets
     level: easy
     kind: why
@@ -1433,7 +1409,6 @@ questions:
 
   - id: space-trash
     event: 1978-01-22-progress-1
-    review: 2
     topic: stations
     level: easy
     kind: what
@@ -1472,7 +1447,6 @@ questions:
 
   - id: io-volcano
     event: 1979-03-09-io-volcanoes
-    review: 2
     topic: planets
     level: medium
     kind: where
@@ -1511,7 +1485,6 @@ questions:
 
   - id: tamayo
     event: 1980-09-18-tamayo-mendez
-    review: 2
     topic: astronauts
     level: hard
     kind: where
@@ -1550,7 +1523,6 @@ questions:
 
   - id: shuttle-date
     event: 1981-04-12-sts-1
-    review: 2
     topic: astronauts
     level: medium
     kind: what
@@ -1588,7 +1560,6 @@ questions:
 
   - id: cospas-rescue
     event: 1982-09-10-cospas-sarsat-first-rescue
-    review: 2
     topic: rockets
     level: hard
     kind: what
@@ -1628,7 +1599,6 @@ questions:
 
   - id: bluford-giggle
     event: 1983-08-30-guion-bluford
-    review: 2
     topic: astronauts
     level: medium
     kind: what
@@ -1668,7 +1638,6 @@ questions:
 
   - id: mccandless-leap
     event: 1984-02-07-mccandless-mmu
-    review: 2
     topic: astronauts
     level: medium
     kind: quote
@@ -1705,7 +1674,6 @@ questions:
 
   - id: salyut-frozen
     event: 1985-06-08-salyut-7-rescue
-    review: 2
     topic: stations
     level: medium
     kind: what
@@ -1744,7 +1712,6 @@ questions:
 
   - id: mir-meaning
     event: 1986-02-20-mir
-    review: 2
     topic: stations
     level: medium
     kind: what
@@ -1782,7 +1749,6 @@ questions:
 
   - id: phobos-letter
     event: 1988-09-02-phobos-1-lost
-    review: 2
     topic: planets
     level: medium
     kind: what
@@ -1824,7 +1790,6 @@ questions:
 
   - id: pale-blue-cameras
     event: 1990-02-14-pale-blue-dot
-    review: 2
     topic: planets
     level: hard
     kind: what
@@ -1863,7 +1828,6 @@ questions:
 
   - id: akiyama-smoke
     event: 1990-12-02-akiyama
-    review: 2
     topic: astronauts
     level: medium
     kind: what
@@ -1901,7 +1865,6 @@ questions:
 
   - id: jupiter-hit
     event: 1994-07-16-shoemaker-levy-9
-    review: 2
     topic: planets
     level: medium
     kind: what
@@ -1942,7 +1905,6 @@ questions:
 
   - id: galileo-trucks
     event: 1995-12-07-galileo-jupiter
-    review: 2
     topic: planets
     level: hard
     kind: what
@@ -1981,7 +1943,6 @@ questions:
 
   - id: foale-thumb
     event: 1997-06-25-mir-collision
-    review: 2
     topic: stations
     level: hard
     kind: what
@@ -2018,7 +1979,6 @@ questions:
 
   - id: iss-together
     event: 1998-12-04-unity-sts88
-    review: 2
     topic: stations
     level: medium
     kind: why
@@ -2056,7 +2016,6 @@ questions:
 
   - id: bezos-park
     event: 2000-09-08-blue-origin-founded
-    review: 2
     topic: dreamers
     level: hard
     kind: what
@@ -2094,7 +2053,6 @@ questions:
 
   - id: free-taco
     event: 2001-03-23-mir-deorbited
-    review: 2
     topic: stations
     level: medium
     kind: what
@@ -2133,7 +2091,6 @@ questions:
 
   - id: vacuum-duet
     event: 2002-11-23-john-herrington
-    review: 2
     topic: culture
     level: hard
     kind: what
@@ -2171,7 +2128,6 @@ questions:
 
   - id: rover-names
     event: 2004-01-03-spirit-lands
-    review: 2
     topic: planets
     level: medium
     kind: who
@@ -2209,7 +2165,6 @@ questions:
 
   - id: titan-dessert
     event: 2005-01-14-huygens-titan
-    review: 2
     topic: planets
     level: hard
     kind: what
@@ -2248,7 +2203,6 @@ questions:
 
   - id: mark-rocket
     event: 2006-06-rocket-lab-founded
-    review: 2
     topic: dreamers
     level: medium
     kind: what
@@ -2287,7 +2241,6 @@ questions:
 
   - id: mecca-orbit
     event: 2007-10-10-muszaphar-shukor
-    review: 2
     topic: stations
     level: medium
     kind: what
@@ -2326,7 +2279,6 @@ questions:
 
   - id: falcon-failures
     event: 2008-09-28-falcon-1-orbit
-    review: 2
     topic: rockets
     level: medium
     kind: what
@@ -2365,7 +2317,7 @@ questions:
 
   - id: first-tweet
     event: 2009-05-11-hubble-final-servicing
-    review: 2
+    cut: Kalin cut it (batch 2, 2026-12-27)
     topic: stations
     level: medium
     kind: what
@@ -2404,7 +2356,6 @@ questions:
 
   - id: seven-minutes
     event: 2012-08-05-curiosity-lands
-    review: 2
     topic: planets
     level: medium
     kind: quote
@@ -2443,7 +2394,6 @@ questions:
 
   - id: mars-first-try
     event: 2014-09-24-mangalyaan
-    review: 2
     topic: planets
     level: medium
     kind: who
@@ -2481,7 +2431,6 @@ questions:
 
   - id: used-rocket
     event: 2015-11-23-new-shepard-lands
-    review: 2
     topic: rockets
     level: hard
     kind: quote
@@ -2519,7 +2468,6 @@ questions:
 
   - id: still-testing
     event: 2017-05-25-electron-first-launch
-    review: 2
     topic: rockets
     level: medium
     kind: what
@@ -2558,7 +2506,6 @@ questions:
 
   - id: tintin
     event: 2018-02-22-starlink
-    review: 2
     topic: culture
     level: hard
     kind: who
@@ -2597,7 +2544,6 @@ questions:
 
   - id: ryugu-shot
     event: 2020-12-06-hayabusa2-returns
-    review: 2
     topic: planets
     level: medium
     kind: what
@@ -2635,7 +2581,6 @@ questions:
 
   - id: bring-stars
     event: 2021-04-29-tiangong-tianhe
-    review: 2
     topic: stations
     level: medium
     kind: what
@@ -2674,7 +2619,6 @@ questions:
 
   - id: isaacman-job
     event: 2021-09-15-inspiration4
-    review: 2
     topic: astronauts
     level: hard
     kind: what
@@ -2713,7 +2657,6 @@ questions:
 
   - id: webb-basement
     event: 2022-07-12-jwst-first-images
-    review: 2
     topic: planets
     level: hard
     kind: where
@@ -2753,7 +2696,6 @@ questions:
 
   - id: starship-cheer
     event: 2023-04-20-starship-first-flight
-    review: 2
     topic: rockets
     level: medium
     kind: why
@@ -2793,7 +2735,6 @@ questions:
 
   - id: dwight-sculptor
     event: 2024-05-19-ed-dwight
-    review: 2
     topic: astronauts
     level: hard
     kind: what
@@ -2832,7 +2773,6 @@ questions:
 
   - id: chopsticks
     event: 2024-10-13-starship-booster-catch
-    review: 2
     topic: rockets
     level: easy
     kind: what
@@ -2871,7 +2811,6 @@ questions:
 
   - id: jacklyn
     event: 2025-11-13-new-glenn-landing
-    review: 2
     topic: rockets
     level: hard
     kind: who
@@ -2908,7 +2847,6 @@ questions:
 
   - id: rocket-net
     event: 2026-07-10-long-march-10b-net-catch
-    review: 2
     topic: rockets
     level: easy
     kind: what
@@ -2947,7 +2885,6 @@ questions:
 
   - id: baby-come-back
     event: 2026-12-22-starship-double-catch
-    review: 2
     topic: culture
     level: hard
     kind: what
@@ -2986,7 +2923,6 @@ questions:
 
   - id: taters
     event: future-psyche-arrives
-    review: 2
     topic: animals
     level: medium
     kind: what
@@ -3026,7 +2962,6 @@ questions:
 
   - id: next-helicopter
     event: future-dragonfly-titan
-    review: 2
     topic: planets
     level: medium
     kind: where
@@ -3063,7 +2998,6 @@ questions:
 
   - id: starshot-years
     event: future-interstellar-probe
-    review: 2
     topic: dreamers
     level: medium
     kind: closest
@@ -3102,7 +3036,6 @@ questions:
 
   - id: elevator-eiffel
     event: future-space-elevator
-    review: 2
     topic: dreamers
     level: medium
     kind: what

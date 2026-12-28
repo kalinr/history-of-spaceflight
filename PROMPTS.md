@@ -1000,3 +1000,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Trivia, batch 1 marks
 
 > 25 india-toilet: by toilet do you mean bathroom? maybe we should change that? batch one is good. all look good to me. just that one note
+
+## 2026-12-27: Trivia, batch 2 marks
+
+> Cut: 26 viking-july-4, 51 first-tweet. 23 mars-skis: can you clarify the skis a little, i can't visualize what that looks like. batch 2 is good to go
