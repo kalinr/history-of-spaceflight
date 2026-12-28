@@ -8,20 +8,20 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
 
 ## 1. Quick fixes
 
-*Area: `web/`, `scripts/`, `README.md`, one line in `data/threads.yaml`.*
+*Area: `web/`, `scripts/`, `README.md`, one line in `data/threads.yaml`.* **Done 2026-12-28;** how it works and how it was tested: `docs/notes/quick-fixes-2026-12-28.md`.
 
-- [ ] **"Every one of them is named" isn't true.** Plesetsk 1980 names none of its 48 dead, and the Baikonur 1960 page names one of more than 90. Make The fallen's `description` in `data/threads.yaml` "The people who died reaching for space."
-- [ ] **Our own "page not found".** A wrong address under `/spaceflight/` gets the WordPress blog's error page.
+- [x] **"Every one of them is named" isn't true.** Plesetsk 1980 names none of its 48 dead, and the Baikonur 1960 page names one of more than 90. Make The fallen's `description` in `data/threads.yaml` "The people who died reaching for space."
+- [x] **Our own "page not found".** A wrong address under `/spaceflight/` gets the WordPress blog's error page.
   - Build a `404.html` with links to the timeline, threads and (once it exists) search. It can be served at any depth, so its links and assets need full addresses. GitHub Pages picks up the same file by itself.
   - Add a `.htaccess` in the spaceflight folder with `ErrorDocument 404`, and `RewriteEngine On` so WordPress's rules in the folder above don't catch the address first. **A mistake in this file can take the whole section down:** wrap it in `<IfModule>`, and check the live site right after the upload.
-- [ ] **Old addresses.** Send these four, which now give the error page, to their decade on the timeline (Suncatcher's to `future-orbital-data-centers`): `1984-10-30-commercial-space-launch-act`, `1990-12-08-galileo-finds-life-on-earth`, `2024-02-21-varda-w1`, `2026-10-30-suncatcher-haiku`. Send `2026-11-14-starship-ship-catch`, still live from before the automatic upload, to `2026-12-22-starship-double-catch`. Keep the list in the repo, so taking an event off the web later adds a line.
-- [ ] **Printing an event page.** Sally Ride's takes seven sheets. Leave out Videos (its text prints in pale gray) and Earlier/Later, and keep each heading with what follows it.
-- [ ] **README.** It still says what the project "will become" and counts 328 web events, 41 with pictures. The footer sends every visitor there. Say what exists, with links, and that a full copy is over a gigabyte.
-- [ ] **"Play full screen" on the slideshow** as a button with words. Now it's a small icon in the preview's corner.
-- [ ] **Skip to content** on the home page should land on the first event. From where it lands now, that takes 102 presses of Tab.
-- [ ] **The "License unknown" tag** (33 event pages) is too faint: contrast 2.8 in dark mode and 3.9 in light, where 4.5 is the usual minimum.
-- [ ] **You're the editor** is slightly too wide for phones (414 pixels on a 390 screen).
-- [ ] **Source numbers** on event pages: drop them, since nothing in the text refers to them.
+- [x] **Old addresses.** Send these four, which now give the error page, to their decade on the timeline (Suncatcher's to `future-orbital-data-centers`): `1984-10-30-commercial-space-launch-act`, `1990-12-08-galileo-finds-life-on-earth`, `2024-02-21-varda-w1`, `2026-10-30-suncatcher-haiku`. Send `2026-11-14-starship-ship-catch`, still live from before the automatic upload, to `2026-12-22-starship-double-catch`. Keep the list in the repo, so taking an event off the web later adds a line.
+- [x] **Printing an event page.** Sally Ride's takes seven sheets. Leave out Videos (its text prints in pale gray) and Earlier/Later, and keep each heading with what follows it.
+- [x] **README.** It still says what the project "will become" and counts 328 web events, 41 with pictures. The footer sends every visitor there. Say what exists, with links, and that a full copy is over a gigabyte.
+- [x] **"Play full screen" on the slideshow** as a button with words. Now it's a small icon in the preview's corner.
+- [x] **Skip to content** on the home page should land on the first event. From where it lands now, that takes 102 presses of Tab.
+- [x] **The "License unknown" tag** (33 event pages) is too faint: contrast 2.8 in dark mode and 3.9 in light, where 4.5 is the usual minimum.
+- [x] **You're the editor** is slightly too wide for phones (414 pixels on a 390 screen).
+- [x] **Source numbers** on event pages: drop them, since nothing in the text refers to them.
 
 ## 2. Finding things
 
