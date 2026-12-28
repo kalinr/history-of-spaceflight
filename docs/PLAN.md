@@ -3,7 +3,8 @@
 ## Status
 
 - [x] **Done 2026-12-28: the site review's fixes** *(Kalin, 2026-12-28: "I like all of these ideas")*: quick fixes, search and clickable names, following a thread, pictures that open on the page, miles and kilometers, students and kids. Six blocks of about one chat each, in order, in `docs/notes/site-review-2026-12-28.md`; tick items there.
-  - **2026-12-28:** all six blocks are done and live: quick fixes, search and clickable names, following a thread, pictures that open on the page, kilometers first, and students and kids ("Cite this page", a kids' slideshow). Search engines are let in since the same day (`noindex` off; Kalin). Left for Kalin: the sitemap in Google Search Console, and a link from kalinflash.com's front page.
+  - **2026-12-28, later:** Kalin had two pieces taken out again: the thread's previous and next on event pages, and the home page's row of three links.
+  - **2026-12-28:** all six blocks are done and live: quick fixes, search and clickable names, pictures that open on the page, kilometers first, and students and kids ("Cite this page", a kids' slideshow). Search engines are let in since the same day (`noindex` off; Kalin). Left for Kalin: the sitemap in Google Search Console, and a link from kalinflash.com's front page.
 - [x] **Phase 0: Setup.** Repo structure, 2018 list kept as-is, review notes, vision, schema, plan *(2026-12-12)*
 - [x] **Phase 1: Text timeline.** Verified, complete through 2026 *(first full pass done 2026-12-12: 326 events through 12 Dec 2026. Gap-filling pass the same day added 41 more, mostly pre-1980, for 367; see `docs/notes/gap-pass-2026-12-12.md`. 2026-12-19: five Interkosmos firsts added at tier 2 (Hermaszewski, Ivanov, Farkas, Gürragchaa, Prunariu; Kalin), for 372. Open items: 2 disputed entries in the 1990s, and anything that happens in the rest of December 2026)*
   - [x] Decisions made *(2026-12-12, see below)*

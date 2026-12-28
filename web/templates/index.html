@@ -43,12 +43,6 @@
 </nav>
 
 <div class="wrap">
-  {# three ways in besides the timeline (Kalin, 2026-12-28); in the wrap so the chart's fade into the page stays right under it #}
-  <ul class="ways">
-    <li><a href="{{ this_week_url }}">This week</a><span> in past years</span></li>
-    <li><a href="{{ threads_url }}">Threads</a><span> to follow</span></li>
-    <li><a href="{{ trivia_url }}">Trivia</a><span> to play</span></li>
-  </ul>
   {{ ui.timeline(decades) }}
 </div>
 {% endblock %}

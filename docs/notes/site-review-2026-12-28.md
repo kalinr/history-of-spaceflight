@@ -34,11 +34,11 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
   - Give a search an address (`?q=krikalev`), so it can be linked.
   - Test with the seven names above, plus Krikalev, Gürragchaa and "1986".
 - [x] **Names you can click.** 92 people are in more than one event. Link each name in the sidebar to a search for it, but only when it would find another event.
-- [x] **One row on the home page** with three ways in, since everything below the cover links only to events. *Suggestion: This week, Threads, Trivia.* Keep it to a few words each.
+- [x] **One row on the home page** *(removed the same day, Kalin: it cluttered the page)* with three ways in, since everything below the cover links only to events. *Suggestion: This week, Threads, Trivia.* Keep it to a few words each.
 
 ## 3. Following a thread
 
-**Done and live 2026-12-28** (Kalin's yes, from the preview); `docs/notes/follow-a-thread-2026-12-28.md`.
+**Removed the same day (Kalin):** he likes a thread as its own timeline, but not the previous and next on event pages, so Earlier and Later always go by date again. The code is in commit `10306581`, with its notes, if he ever wants it back.
 
 *Area: `web/`, `scripts/build_web.py`. **Show Kalin first.***
 
