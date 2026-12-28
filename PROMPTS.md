@@ -983,3 +983,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > It appears like the trivia night tab isn't updating properly when I update the settings but maybe I'm not understanding how it works. I'm in chrome on android.
 > Can we include all the questions with deaths and stuff by default but add a toggle for them the same way we do on the book builder and slideshow?
+
+## 2026-12-27: Trivia, batch 3 marks
+
+> Cut: 22 black-arrow, 31 alcock-window. 66 haven-wood: add that this doesn't exist yet. [...] just those couple notes, so all the rest in batch 3 are good to go in

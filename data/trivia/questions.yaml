@@ -421,7 +421,6 @@ questions:
 
   - id: goddard-tree
     event: 1926-03-16-goddard-first-liquid-rocket
-    review: 3
     topic: dreamers
     level: medium
     kind: where
@@ -463,7 +462,6 @@ questions:
 
   - id: first-in-space
     event: 1944-06-20-mw-18014-first-object-in-space
-    review: 3
     topic: rockets
     level: medium
     kind: what
@@ -507,7 +505,6 @@ questions:
 
   - id: dog-zib
     event: 1951-07-22-dezik-and-tsygan
-    review: 3
     topic: animals
     level: hard
     kind: what
@@ -550,7 +547,6 @@ questions:
 
   - id: flopnik
     event: 1957-12-06-vanguard-tv3-explodes
-    review: 3
     topic: rockets
     level: medium
     kind: what
@@ -591,7 +587,6 @@ questions:
 
   - id: luna-1-sun
     event: 1959-01-02-luna-1
-    review: 3
     topic: moon
     level: medium
     kind: what
@@ -632,7 +627,6 @@ questions:
 
   - id: lovell-cricket
     event: 1959-09-13-luna-2-impacts-moon
-    review: 3
     topic: moon
     level: hard
     kind: what
@@ -673,7 +667,6 @@ questions:
 
   - id: echo-balloon
     event: 1960-08-12-echo-1
-    review: 3
     topic: rockets
     level: medium
     kind: picture
@@ -716,7 +709,6 @@ questions:
 
   - id: gagarin-envelope
     event: 1961-04-12-gagarin-vostok-1
-    review: 3
     topic: astronauts
     level: hard
     kind: where
@@ -757,7 +749,6 @@ questions:
 
   - id: oscar-sears
     event: 1961-12-12-oscar-1
-    review: 3
     topic: rockets
     level: hard
     kind: where
@@ -800,7 +791,6 @@ questions:
 
   - id: mercury-13-rule
     event: 1962-07-17-mercury-13-hearing
-    review: 3
     topic: astronauts
     level: medium
     kind: why
@@ -841,7 +831,6 @@ questions:
 
   - id: tereshkova-hobby
     event: 1963-06-16-tereshkova-vostok-6
-    review: 3
     topic: astronauts
     level: medium
     kind: what
@@ -884,7 +873,6 @@ questions:
 
   - id: voskhod-suits
     event: 1964-10-12-voskhod-1
-    review: 3
     topic: astronauts
     level: medium
     kind: what
@@ -927,7 +915,6 @@ questions:
 
   - id: white-saddest
     event: 1965-06-03-ed-white-first-american-spacewalk
-    review: 3
     topic: astronauts
     level: medium
     kind: quote
@@ -969,7 +956,6 @@ questions:
 
   - id: korolev-secret
     event: 1966-01-14-korolev-dies
-    review: 3
     topic: dreamers
     level: hard
     kind: what
@@ -1011,7 +997,6 @@ questions:
 
   - id: gemini-8-pilot
     event: 1966-03-16-gemini-8-first-docking
-    review: 3
     topic: astronauts
     level: easy
     kind: who
@@ -1054,7 +1039,6 @@ questions:
 
   - id: grissom-lemon
     event: 1967-01-27-apollo-1-fire
-    review: 3
     topic: astronauts
     level: medium
     kind: what
@@ -1097,7 +1081,6 @@ questions:
 
   - id: zond-voice
     event: 1968-09-18-zond-5
-    review: 3
     topic: moon
     level: hard
     kind: what
@@ -1138,7 +1121,6 @@ questions:
 
   - id: not-interested
     event: 1969-07-20-apollo-11-moon-landing
-    review: 3
     topic: moon
     level: hard
     kind: who
@@ -1178,7 +1160,6 @@ questions:
 
   - id: apollo-12-neighbor
     event: 1969-11-19-apollo-12
-    review: 3
     topic: moon
     level: hard
     kind: what
@@ -1221,7 +1202,6 @@ questions:
 
   - id: china-song
     event: 1970-04-24-dong-fang-hong-1
-    review: 3
     topic: culture
     level: medium
     kind: what
@@ -1264,7 +1244,6 @@ questions:
 
   - id: moon-trees
     event: 1971-02-05-apollo-14
-    review: 3
     topic: moon
     level: medium
     kind: what
@@ -1307,7 +1286,7 @@ questions:
 
   - id: black-arrow
     event: 1971-10-28-prospero-black-arrow
-    review: 3
+    cut: Kalin cut it (batch 3, 2026-12-27)
     topic: rockets
     level: medium
     kind: what
@@ -1349,7 +1328,6 @@ questions:
 
   - id: plaque-filth
     event: 1972-03-02-pioneer-10-plaque
-    review: 3
     topic: planets
     level: medium
     kind: picture
@@ -1396,7 +1374,6 @@ questions:
 
   - id: mariner-sail
     event: 1974-03-29-mariner-10-mercury
-    review: 3
     topic: planets
     level: hard
     kind: what
@@ -1437,7 +1414,6 @@ questions:
 
   - id: docking-ring
     event: 1975-07-17-apollo-soyuz-handshake
-    review: 3
     topic: astronauts
     level: hard
     kind: why
@@ -1478,7 +1454,6 @@ questions:
 
   - id: viking-sky
     event: 1976-07-20-viking-1
-    review: 3
     topic: planets
     level: hard
     kind: true-false
@@ -1518,7 +1493,6 @@ questions:
 
   - id: gps-airliner
     event: 1978-02-22-first-gps-satellite
-    review: 3
     topic: rockets
     level: hard
     kind: why
@@ -1561,7 +1535,6 @@ questions:
 
   - id: skylab-ticket
     event: 1979-07-11-skylab-falls
-    review: 3
     topic: stations
     level: easy
     kind: what
@@ -1602,7 +1575,6 @@ questions:
 
   - id: sagan-tip
     event: 1980-09-28-cosmos-premieres
-    review: 3
     topic: culture
     level: medium
     kind: what
@@ -1644,7 +1616,6 @@ questions:
 
   - id: lens-cap
     event: 1982-03-01-venera-13
-    review: 3
     topic: planets
     level: hard
     kind: what
@@ -1686,7 +1657,7 @@ questions:
 
   - id: alcock-window
     event: 1983-01-25-iras
-    review: 3
+    cut: Kalin cut it (batch 3, 2026-12-27)
     topic: planets
     level: hard
     kind: where
@@ -1728,7 +1699,6 @@ questions:
 
   - id: cosmonaut-cigarette
     event: 1983-09-26-soyuz-t-10-1-pad-abort
-    review: 3
     topic: astronauts
     level: medium
     kind: what
@@ -1770,7 +1740,6 @@ questions:
 
   - id: sharma-yoga
     event: 1984-04-03-rakesh-sharma
-    review: 3
     topic: stations
     level: easy
     kind: what
@@ -1811,7 +1780,6 @@ questions:
 
   - id: ice-mcdonalds
     event: 1985-09-11-ice-comet
-    review: 3
     topic: planets
     level: medium
     kind: where
@@ -1852,7 +1820,6 @@ questions:
 
   - id: mir-guitar
     event: 1986-02-20-mir
-    review: 3
     topic: stations
     level: hard
     kind: what
@@ -1894,7 +1861,6 @@ questions:
 
   - id: israel-west
     event: 1988-09-19-ofeq-1
-    review: 3
     topic: rockets
     level: hard
     kind: why
@@ -1938,7 +1904,6 @@ questions:
 
   - id: pale-blue-pixels
     event: 1990-02-14-pale-blue-dot
-    review: 3
     topic: planets
     level: hard
     kind: picture
@@ -1981,7 +1946,6 @@ questions:
 
   - id: sharman-mars
     event: 1991-05-18-helen-sharman
-    review: 3
     topic: astronauts
     level: medium
     kind: where
@@ -2022,7 +1986,6 @@ questions:
 
   - id: collins-guests
     event: 1995-02-03-sts63-collins-pilot
-    review: 3
     topic: astronauts
     level: hard
     kind: who
@@ -2066,7 +2029,6 @@ questions:
 
   - id: deep-field-count
     event: 1996-01-15-hubble-deep-field
-    review: 3
     topic: planets
     level: medium
     kind: closest
@@ -2107,7 +2069,6 @@ questions:
 
   - id: pathfinder-bounce
     event: 1997-07-04-mars-pathfinder
-    review: 3
     topic: planets
     level: easy
     kind: what
@@ -2147,7 +2108,6 @@ questions:
 
   - id: seti-screensaver
     event: 1999-05-17-seti-at-home
-    review: 3
     topic: culture
     level: medium
     kind: what
@@ -2188,7 +2148,6 @@ questions:
 
   - id: toilet-sign
     event: 2000-11-02-expedition-1
-    review: 3
     topic: stations
     level: medium
     kind: where
@@ -2230,7 +2189,6 @@ questions:
 
   - id: tito-price
     event: 2001-04-28-dennis-tito
-    review: 3
     topic: astronauts
     level: medium
     kind: closest
@@ -2271,7 +2229,6 @@ questions:
 
   - id: ramon-diary
     event: 2003-02-01-columbia
-    review: 3
     topic: astronauts
     level: hard
     kind: what
@@ -2313,7 +2270,6 @@ questions:
 
   - id: opportunity-years
     event: 2004-01-24-opportunity-lands
-    review: 3
     topic: planets
     level: medium
     kind: closest
@@ -2353,7 +2309,6 @@ questions:
 
   - id: horoscope-lawsuit
     event: 2005-07-04-deep-impact
-    review: 3
     topic: planets
     level: medium
     kind: why
@@ -2395,7 +2350,6 @@ questions:
 
   - id: bigelow-missiles
     event: 2006-07-12-genesis-i
-    review: 3
     topic: rockets
     level: hard
     kind: what
@@ -2438,7 +2392,6 @@ questions:
 
   - id: malaysia-jets
     event: 2007-10-10-muszaphar-shukor
-    review: 3
     topic: astronauts
     level: hard
     kind: what
@@ -2479,7 +2432,6 @@ questions:
 
   - id: love-you-guys
     event: 2008-12-23-crs-contract
-    review: 3
     topic: dreamers
     level: medium
     kind: quote
@@ -2522,7 +2474,6 @@ questions:
 
   - id: yesterdays-coffee
     event: 2009-05-20-iss-recycled-water
-    review: 3
     topic: stations
     level: easy
     kind: what
@@ -2563,7 +2514,6 @@ questions:
 
   - id: sky-crane
     event: 2012-08-05-curiosity-lands
-    review: 3
     topic: planets
     level: medium
     kind: what
@@ -2606,7 +2556,6 @@ questions:
 
   - id: philae-bounce
     event: 2014-11-12-philae-comet-landing
-    review: 3
     topic: planets
     level: medium
     kind: what
@@ -2646,7 +2595,6 @@ questions:
 
   - id: rocket-fuel-cost
     event: 2015-12-21-falcon-9-lands
-    review: 3
     topic: rockets
     level: hard
     kind: closest
@@ -2687,7 +2635,6 @@ questions:
 
   - id: cassini-why
     event: 2017-09-15-cassini-grand-finale
-    review: 3
     topic: planets
     level: hard
     kind: why
@@ -2729,7 +2676,6 @@ questions:
 
   - id: parker-alive
     event: 2018-08-12-parker-solar-probe
-    review: 3
     topic: planets
     level: hard
     kind: what
@@ -2771,7 +2717,6 @@ questions:
 
   - id: uae-kids
     event: 2021-02-09-hope-mars
-    review: 3
     topic: planets
     level: hard
     kind: where
@@ -2812,7 +2757,6 @@ questions:
 
   - id: zhurong-photo
     event: 2021-05-14-zhurong-mars
-    review: 3
     topic: planets
     level: medium
     kind: picture
@@ -2854,7 +2798,6 @@ questions:
 
   - id: shatner
     event: 2021-10-13-shatner
-    review: 3
     topic: culture
     level: easy
     kind: who
@@ -2897,7 +2840,6 @@ questions:
 
   - id: dart-target
     event: 2022-09-26-dart
-    review: 3
     topic: planets
     level: easy
     kind: what
@@ -2940,7 +2882,6 @@ questions:
 
   - id: osiris-screws
     event: 2023-09-24-osiris-rex-sample
-    review: 3
     topic: planets
     level: medium
     kind: what
@@ -2983,7 +2924,6 @@ questions:
 
   - id: starliner-days
     event: 2024-06-05-starliner-crew-flight-test
-    review: 3
     topic: stations
     level: medium
     kind: closest
@@ -3025,7 +2965,6 @@ questions:
 
   - id: clipper-poem
     event: 2024-10-14-europa-clipper
-    review: 3
     topic: culture
     level: medium
     kind: what
@@ -3066,7 +3005,6 @@ questions:
 
   - id: window-speck
     event: 2025-11-25-shenzhou-22-emergency-launch
-    review: 3
     topic: stations
     level: medium
     kind: what
@@ -3106,7 +3044,6 @@ questions:
 
   - id: roman-mirror
     event: 2026-08-30-roman-telescope
-    review: 3
     topic: planets
     level: hard
     kind: where
@@ -3148,14 +3085,13 @@ questions:
 
   - id: haven-wood
     event: future-haven-1
-    review: 3
     topic: stations
     level: hard
     kind: what
-    q: The private space station Haven-1 is lined with a material you'd expect in a house, not a spacecraft. What is it?
+    q: Haven-1, a private space station that isn't in space yet, will be lined with a material you'd expect in a house, not a spacecraft. What is it?
     a: Wood
     accept: Maple
-    story: It has been made fire-resistant. The beds inflate, too, to about the size of a queen.
+    story: It's made to resist fire. The beds will inflate, too, to about the size of a queen.
 
   - id: artemis-twin
     event: future-artemis-iv
@@ -3191,7 +3127,6 @@ questions:
 
   - id: mars-reactor-nights
     event: future-moon-reactor
-    review: 3
     topic: moon
     level: hard
     kind: why
@@ -3227,13 +3162,12 @@ questions:
     topic: planets
     level: medium
     kind: where
-    q: NASA's first helicopter on another world flew on Mars. Its next one is bound for a moon of Saturn. Which one?
+    q: NASA's first helicopter on another world flew on Mars. Its next one, still being built, is meant for a moon of Saturn. Which one?
     a: Titan
     story: Two scientists sketched it over dinner at a restaurant in Texas. It will hop to a new place about every 16 days.
 
   - id: odint
     event: future-asteroid-mining
-    review: 3
     topic: planets
     level: hard
     kind: what
@@ -3273,7 +3207,6 @@ questions:
 
   - id: move-earth
     event: future-life-outlives-the-sun
-    review: 3
     topic: dreamers
     level: hard
     kind: what
@@ -3315,7 +3248,6 @@ questions:
 
   - id: elevator-clarke
     event: future-space-elevator
-    review: 3
     topic: dreamers
     level: hard
     kind: who
