@@ -32,15 +32,15 @@ PAD = 5.0                       # around words and prints that sit on a picture
 GUTTER = 4.5                    # between the words and the picture beside them
 GAP = .45                       # between pictures in a block
 
-# What a page's color can be. "picture" is a deep shade of its main picture's own main color (Kalin,
-# 2026-12-28: a color should come from the picture or not be there; most used to take turns).
-# data/openings.yaml can also name one of opening.css's fixed colors.
-PLAIN = ("paper", "black", "photo", "quiet")
+# Every page has a color (Kalin, 2026-12-28: "either all have a color or none of them should"): a dark,
+# quiet shade of its own pictures' main color. This gray is for pages whose pictures are black and white
+# or have next to no color, and for the people who died. Black is for pictures that are black already.
+GRAY = "#282b32"
 
 
 def deep(r, g, b):
-    """A deep shade of a color, as hex, that white words read well on. Worked out in OKLCH, so every hue
-    comes out about as dark. Oranges stay a little lighter, and yellows lean toward amber, because a
+    """A dark, quiet shade of a color, as hex, that white words read well on. Worked out in OKLCH, so every
+    hue comes out about as dark. Oranges stay a little lighter, and yellows lean toward amber, because a
     dark yellow is olive; None for yellow-greens, which only make mud."""
     lin = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in (r / 255, g / 255, b / 255)]
     lms = [sum(k * c for k, c in zip(row, lin)) ** (1 / 3) for row in
@@ -55,7 +55,7 @@ def deep(r, g, b):
         turn = 70 + (turn - 70) * .35
         hue = math.radians(turn)
     warm = max(0, 1 - abs((turn - 55 + 180) % 360 - 180) / 50)      # 1 at orange
-    light, strength = .37 + .09 * warm, min(max(strength, .07) * 1.25, .10 + .03 * warm)
+    light, strength = .30 + .073 * warm, min(max(strength, .07) * 1.25, .10 + .03 * warm) * .62
     while True:                         # and back, with less color if a screen can't show that much
         a, b = strength * math.cos(hue), strength * math.sin(hue)
         x, y, z = ((light + p * a + q * b) ** 3 for p, q in ((.3963377774, .2158037573), (-.1055613458, -.0638541728), (-.0894841775, -1.291485548)))
@@ -495,7 +495,7 @@ def said(P, words, ev):
         else:
             continue
         cost = .2 + 2.2 * b["cut"] + 1.3 * p.soft(wide) + (.8 if b["face"] else 0) + p.n * .16
-        out.append({"boxes": [b], "text": {"w": w, "fit": (25, 19, h), "align": "center", "big": q, "size": size}, "cost": cost, "name": "said", "color": True})
+        out.append({"boxes": [b], "text": {"w": w, "fit": (25, 19, h), "align": "center", "big": q, "size": size}, "cost": cost, "name": "said"})
     return out
 
 
@@ -515,7 +515,7 @@ def framed(P, words, ev):
         cost = .62 + max(0, 34 - w) * .015 + p.n * .16
         if calm:
             cost -= .9
-        base = {"text": {"w": tw, "fit": fit, "align": "center"}, "name": "framed", "color": not calm}
+        base = {"text": {"w": tw, "fit": fit, "align": "center"}, "name": "framed"}
         out.append({**base, "boxes": [b], "cost": cost})
         if not calm and h < 46:
             for q in P:
@@ -534,8 +534,8 @@ LAYOUTS = {"side": side_pic, "sky": sky, "full": full, "mosaic": mosaic, "strip"
 KIN = {"side2": "side", "print": "side", "sky2": "sky", "full2": "full", "film": "strip", "framed2": "framed"}
 
 
-def tone_for(c, ev, state):
-    """The page's color. Gray is for the people who died, black for pictures that are black already."""
+def tone_for(c, ev):
+    """Gray for the people who died, black for pictures that are black already, or else a color."""
     if ev["loss"]:
         return "quiet"
     if c.get("tone"):
@@ -543,8 +543,15 @@ def tone_for(c, ev, state):
     lead = c["boxes"][0]["p"]
     if lead.black > .8 and c["name"] in ("side", "side2", "print"):
         return "black"
-    # Quotations and framed pictures get their picture's color, and so does a page after two plain ones
-    return "picture" if lead.color and (c.get("color") or state["plain"] >= 2) else "paper"
+    return "color"
+
+
+def color_for(c, tone):
+    """The page's color, as hex: its main picture's, or else the first one that has any on the first
+    screen. A color named in data/openings.yaml comes out as dark as the rest."""
+    if tone.startswith("#"):
+        return deep(*bytes.fromhex(tone[1:])) or tone
+    return next((b["p"].color for b in c["boxes"] if b["p"].color), GRAY)
 
 
 def choose(ev, state, img_root, faces, wish, kept=None):
@@ -593,17 +600,12 @@ def choose(ev, state, img_root, faces, wish, kept=None):
     if not same:
         kept = None
     c = min(same or tries, key=lambda c: c["cost"])
-    tone = wish.get("tone") or (kept["tone"] if kept else tone_for(c, ev, state))
-    if tone not in PLAIN and not wish.get("tone"):
-        tone = "picture"          # layouts kept from before 2026-12-28 still name a color
-    if tone == "picture" and not c["boxes"][0]["p"].color:
-        tone = "paper"
+    tone = wish.get("tone") or tone_for(c, ev)
     # Pictures right, then left, unless the picture itself decides
     flip = wish.get("flip", c["flip"] if c.get("fixed") else kept["flip"] if kept else state["flip"])
     if not c.get("fixed") and "flip" not in wish and c["name"] != "strip" and c["name"] != "film":
         state["flip"] = not flip
     state["last"].insert(0, c["name"])
-    state["plain"] = state["plain"] + 1 if tone == "paper" else 0
     return dress(c, tone, flip, ev, wish)
 
 
@@ -648,8 +650,9 @@ def dress(c, tone, flip, ev, wish):
     shown = {p["m"]["ref"] for p in pics}
     title, size, _ = t["fit"]
     style = [f"--t:{wish.get('title', title)}", f"--l:{size}"]
-    if tone == "picture":
-        style.append(f"--bg:{c['boxes'][0]['p'].color}")
+    if tone not in ("black", "photo", "quiet"):
+        style.append(f"--bg:{color_for(c, tone)}")
+        tone = "color"
     if t["align"] == "row":
         def rowh(total, gaps):
             return f"calc((100cqw - {gaps * 3}px)/{total:.4f}*{c.get('grow', 1)})"
@@ -662,10 +665,10 @@ def dress(c, tone, flip, ev, wish):
     if t.get("size"):
         style.append(f"--q:{t['size']}")
     return {"layout": name, "tone": tone, "flip": flip, "pics": pics, "align": t["align"], "style": ";".join(style),
-            "fades": tone not in ("paper", "black", "photo"), "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
+            "fades": tone not in ("black", "photo"), "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
             "limb": tone in ("black", "photo"), "cost": round(c["cost"], 2),
             "rest": [m for m in [ev["hero"], *ev["gallery"]] if m and m["ref"] not in shown],
-            "kept": {"layout": name, "pictures": [b["p"].v["ref"] for b in c["boxes"]], "tone": tone, "flip": flip}}
+            "kept": {"layout": name, "pictures": [b["p"].v["ref"] for b in c["boxes"]], "flip": flip}}
 
 
 def places(c, flip):
@@ -714,7 +717,7 @@ def plan(views, img_root):
     faces = json.loads(fp.read_text(encoding="utf-8")) if fp.exists() else {}     # scripts/picture_faces.py
     for gone in set(wishes) - {v["id"] for v in views}:
         print(f"  opening: data/openings.yaml has {gone}, which isn't on the web")
-    state = {"last": [], "plain": 0, "flip": False}
+    state = {"last": [], "flip": False}
     count, now = {}, {}
     before = earlier()
     for ev in views:

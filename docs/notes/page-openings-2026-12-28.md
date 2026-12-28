@@ -20,22 +20,31 @@ The first screen of every event page (the "opening") is now one composed page, l
 | mosaic | a wall of three to five pictures, barely cropped |
 | strip, film | a row of pictures across the page, or two rows |
 | said | a quotation set large |
-| framed | the whole picture with a margin around it, for small ones; on gray for the lost crews |
+| framed | the whole picture with a margin around it, for small ones; and for the lost crews |
 
 ## Changing a page
 `data/openings.yaml` sets any page by hand: layout, pictures, color, side, crop, a big word, the crew's names. The options are explained at the top of the file. When Kalin asks for a change to a page's first screen (in a chat, or as a note in edit mode, which has two new quick notes for it), it goes there. 21 pages are set by hand so far, some with the book's own big words.
 
 After adding pictures, run `scripts/picture_faces.py` so crops keep off the new faces, and commit `data/picture-faces.json` with them. If it's skipped, the crop is a good guess.
 
-## Color *(Kalin, the same afternoon)*
-Kalin liked the blocks of color but asked how they were chosen, whether they meant anything and whether they'd distract. They mostly meant nothing: of 83 colored pages, 27 matched their picture and the rest mostly took turns. After a comparison page (https://claude.ai/artifact/M3Eug5tywkvNZSNBUbFPSE) he went with Claude's picks:
-- **A color comes from the page's own main picture, in a deep shade, or there's none.** The color has to cover an eighth of the picture. 41 pages have one; the other 42 went off-white, except two that went black like their pictures' skies (Apollo 11, Webb's first images). Tereshkova's red is by hand, from the book.
-- **It fades in from the header's black and out into the page below** (his idea).
-- Gray still means people who died, and black a picture that's already black.
-- A new page gets a color if it's a big quotation or a framed picture, or comes after two off-white pages, and its picture has one.
+## Color *(Kalin, the same day)*
+**Every page has a color, a dark, quiet shade of its own pictures' main color,** fading in from the header's black and out into the page below. It took three tries:
+1. 83 pages had a block of color, and most just took turns. Kalin liked the blocks but asked what they meant and whether they'd distract. Mostly nothing: 27 matched their picture.
+2. Only colors that came from the page's main picture, deep, on 41 pages, with the fade (his idea; https://claude.ai/artifact/M3Eug5tywkvNZSNBUbFPSE). He liked it less: "most pages are the same dark color, then the colored one is surprising, feels like you've gone somewhere else. I feel like they should either all have a color or none of them should".
+3. All of them, in a softer shade, after clicking through 25 neighboring pages each way (https://claude.ai/artifact/Dbah7MyiyhuqKjvtKr8DcQ). Softer because deep colors tire over many pages in a row, and the photos should stay the brightest thing on the page.
+
+| Background | Pages | When |
+|---|---|---|
+| A color | 194 | the main picture has one that covers an eighth of it, or else another picture on the first screen does |
+| Gray | 71 | the pictures are black and white, or have next to no color; mostly the 1940s to 60s |
+| Black | 83 | the picture is black at its edges, or fills the whole space |
+| Gray | 19 | people died: never a color |
+
+- The same in light and dark mode. `deep()` in `scripts/openings.py` makes the shade; its `light` and `strength` set how dark and how strong all of them are.
+- `tone` in `data/openings.yaml` sets one page by hand: `black`, or a color like `"#a8281d"`, which comes out as dark as the rest. Only Tereshkova's red (the book's) is set that way.
 
 ## The horizon (Kalin left it to Claude)
-The curved blue edge stays wherever a page ends in black: the black pages and the edge-to-edge pictures. Colored pages fade out instead, because a blue glow under gold or red looks like a mistake.
+The curved blue edge stays wherever a page ends in black: the black pages and the edge-to-edge pictures. Colored and gray pages fade out instead, because a blue glow under brown or red looks like a mistake.
 
 ## Checked
 - All 367 pages at seven or so sizes, 360 to 1920 px wide, by measuring: no words over a neighboring picture, nothing wider than the screen, everything inside the margins.

@@ -1047,3 +1047,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [After that was fixed] Now with the pages with the colored backgrounds, I do like the block of color for some reason, but I'm wondering why. How did you decide on the colors? to they signify something? Is it possible they will distract people and it might be better to keep the new layout but go back to a more consistent background color? if we do keep the color, I think we should experiment with fading it in and out at the top and bottom. what do you think?
 
 > [After a comparison page, with Claude's picks marked: the color from each page's own picture, fading in and out] Okay, yeah, let's go with your picks for this
+
+> [Once that was live, on 41 pages] so now that only a small number of them have colors, I don't like it as much, because most pages are the same dark color, then the colored one is surprising, feels like you've gone somewhere else. I feel like they should either all have a color or none of them should, but i can't decide which way we should go.
+
+> [After clicking through neighboring pages with all colored, softer or deep, and none] Okay, I think you're right. Let's do soft color on all.

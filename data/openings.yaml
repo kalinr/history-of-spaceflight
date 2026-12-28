@@ -4,8 +4,8 @@
 #   layout    side, side2 (a second picture under the words), print (one laid over the seam), sky,
 #             full, full2, mosaic, strip, film, said (a quote set large), framed, or none
 #   pictures  which ones and in what order, by a piece of the file name; `only: true` leaves the rest below
-#   tone      picture (a deep shade of its main picture's own color), paper, black or quiet; or a
-#             fixed color: gold, sand, sky, rust, red, teal, green, blue, plum
+#   tone      black, or a color as "#a8281d", which comes out as dark as the other pages'; without
+#             it the color comes from the page's own pictures
 #   flip      true puts the pictures on the left (with full and full2, the words on the right)
 #   focus     [across, down] in percent: which part of the first picture stays when it's cropped
 #   wide      how wide the first picture is, of a page 144 across (side, side2 and print)
@@ -20,7 +20,6 @@
 1961-04-12-gagarin-vostok-1:
   layout: side2
   pictures: [yuri-gagarin-1961, vostokpanel]
-  tone: paper
   flip: true
   shout: Poyekhali!
   note: "“Let’s go!” Yuri Gagarin, at liftoff"
@@ -31,7 +30,7 @@
 1963-06-16-tereshkova-vostok-6:
   layout: print
   pictures: [16350, 17060]
-  tone: red
+  tone: "#a8281d"          # the book's red
   flip: true
   shout: Seagull
   note: Her call sign

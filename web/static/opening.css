@@ -3,7 +3,7 @@
    It sits inside the site's margins (.wrap) like everything else, and only the page's color runs
    to the window's edges (Kalin, 2026-12-28; it filled the window for its first hour). */
 
-.op { --u: calc(100cqw / 144); --bg: var(--dust); --fg: var(--ink); --soft: var(--muted);
+.op { --u: calc(100cqw / 144); --bg: #282b32; --fg: #fff; --soft: rgba(255,255,255,.84);
   background: var(--bg); color: var(--fg); padding: 0; }
 .op.event-head::after { display: none; }
 .op .actors, .op .date-note, .op .future-note { color: var(--soft); }
@@ -27,33 +27,18 @@
 .op-names { list-style: none; margin: 0; padding: 0; font: 400 24px/1.45 var(--sans); }
 
 /* ---------------- the page's color
-   Most colored pages are .tone-picture: scripts/openings.py works a deep shade of the main
-   picture's own color out and sets --bg. The named ones are for data/openings.yaml. */
-.tone-picture { --fg: #fff; --soft: rgba(255,255,255,.85); }
-.tone-black, .tone-photo { --bg: #000; --fg: #fff; --soft: rgba(255,255,255,.78); }
-.tone-quiet { --bg: #dfe0dc; --fg: #141821; --soft: #4c5361; }
-.tone-gold { --bg: #eab54a; --fg: #141821; --soft: #40351a; }
-.tone-sand { --bg: #d9c6a0; --fg: #141821; --soft: #4b4230; }
-.tone-sky { --bg: #cbdde8; --fg: #141821; --soft: #3c4b57; }
-.tone-rust { --bg: #a9481f; --fg: #fff; --soft: rgba(255,255,255,.88); }
-.tone-red { --bg: #a8281d; --fg: #fff; --soft: rgba(255,255,255,.86); }
-.tone-teal { --bg: #1a5c66; --fg: #fff; --soft: rgba(255,255,255,.84); }
-.tone-green { --bg: #1f4d3d; --fg: #fff; --soft: rgba(255,255,255,.82); }
-.tone-blue { --bg: #16336f; --fg: #fff; --soft: rgba(255,255,255,.82); }
-.tone-plum { --bg: #432a52; --fg: #fff; --soft: rgba(255,255,255,.82); }
-:is(.tone-picture, .tone-gold, .tone-sand, .tone-sky, .tone-rust, .tone-red, .tone-teal, .tone-green, .tone-blue, .tone-plum) .shout { color: inherit; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .tone-quiet { --bg: #232733; --fg: #e7eaf1; --soft: #a9b0bf; } }
+   Every page has one, the same in light and dark mode: scripts/openings.py works a dark shade of the
+   pictures' own color out and sets --bg. .op's gray is for black-and-white pictures and for the people
+   who died; black is for pictures that are black already. */
+.tone-black, .tone-photo { --bg: #000; --soft: rgba(255,255,255,.78); }
+.tone-color .shout { color: inherit; }
 
 /* The color fades in from the header's black and out into the reading ground (Kalin, 2026-12-28).
-   The words and captions are done before it starts to go. Pale colors come in fast, so the dark
-   date on them stays readable; the gray pages only fade out. */
+   The words and captions are done before it starts to go. */
 .fades { --in: 110px; --out: 120px; }
-:is(.tone-gold, .tone-sand, .tone-sky).fades { --in: 34px; }
 .op.fades { padding-bottom: var(--out); background: linear-gradient(#000, var(--bg) var(--in), var(--bg) calc(100% - var(--out) - 15px), var(--dust)); }
-.op.fades.tone-quiet { background: linear-gradient(var(--bg) calc(100% - var(--out) - 15px), var(--dust)); }
 @supports (background: linear-gradient(in oklab, red, blue)) {      /* no gray in the middle of the fade */
   .op.fades { background: linear-gradient(in oklab, #000, var(--bg) var(--in), var(--bg) calc(100% - var(--out) - 15px), var(--dust)); }
-  .op.fades.tone-quiet { background: linear-gradient(in oklab, var(--bg) calc(100% - var(--out) - 15px), var(--dust)); }
 }
 @media (max-width: 599px) { .fades { --out: 84px; } }
 
