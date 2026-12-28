@@ -78,3 +78,7 @@ noindex: false
 # can try the other with ?player=inline or ?player=popout on its address. Without
 # JavaScript, or opened straight from disk, the cards just open the video's own site.
 video_player: popout
+
+# Event pages open with a first screen composed from their pictures, like a spread in the book
+# (scripts/openings.py; Kalin, 2026-12-28). false brings back words left, picture right.
+openings: true

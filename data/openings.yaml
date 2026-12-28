@@ -1,0 +1,95 @@
+# By-hand choices for an event page's opening (scripts/openings.py). Everything is optional, and
+# an event that isn't here is composed by rule.
+#
+#   layout    side, side2 (a second picture under the words), print (one laid over the seam), sky,
+#             full, full2, mosaic, strip, film, said (a quote set large), framed, or none
+#   pictures  which ones and in what order, by a piece of the file name; `only: true` leaves the rest below
+#   tone      paper, black, quiet, gold, sand, sky, rust, red, teal, green, blue, plum
+#   flip      true puts the pictures on the left (with full and full2, the words on the right)
+#   focus     [across, down] in percent: which part of the first picture stays when it's cropped
+#   wide      how wide the first picture is, of a page 144 across (side, side2 and print)
+#   shout     a word or two set very large; `note` is the small line under it
+#   names     the lost crew, set in a list
+#
+# The shouts are the printed book's own (book/pages_*.py).
+
+1957-11-03-sputnik-2-laika:
+  layout: side
+
+1961-04-12-gagarin-vostok-1:
+  layout: side2
+  pictures: [yuri-gagarin-1961, vostokpanel]
+  tone: paper
+  flip: true
+  shout: Poyekhali!
+  note: "“Let’s go!” Yuri Gagarin, at liftoff"
+
+1962-09-12-kennedy-rice-speech:
+  layout: said
+  tone: sand
+
+1963-06-16-tereshkova-vostok-6:
+  layout: print
+  pictures: [16350, 17060]
+  tone: red
+  flip: true
+  shout: Seagull
+  note: Her call sign
+
+1963-10-18-felicette:      # just wide enough to cut the black bars off her portrait
+  layout: side
+  wide: 50
+
+1967-01-27-apollo-1-fire:
+  names: [Gus Grissom, Ed White, Roger Chaffee]
+
+1968-12-24-apollo-8-earthrise:
+  layout: sky2
+  pictures: [as08-14-2383, s69-16402]
+
+1970-04-13-apollo-13:       # the book's film strip
+  layout: strip
+  pictures: [s70-36485, s70-31774, s70-34902, as13-59-8500]
+  only: true
+
+1971-06-30-soyuz-11:
+  names: [Georgy Dobrovolsky, Vladislav Volkov, Viktor Patsayev]
+
+1971-07-30-apollo-15:
+  layout: side
+
+1983-01-25-iras:          # its main picture has black borders of its own
+  layout: strip
+
+1983-09-26-petrov-false-alarm:
+  layout: said
+  tone: sand
+
+1986-01-28-challenger:
+  pictures: [crew-portrait]
+  names: [Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis, Christa McAuliffe]
+
+1986-02-20-mir:
+  layout: mosaic
+
+1990-02-14-pale-blue-dot:   # edge to edge, as in the book; the dot is in the right-hand beam
+  layout: full
+  flip: false
+  focus: [50, 64]
+
+1996-01-15-hubble-deep-field:
+  layout: sky
+  shout: There is no empty sky.
+
+2003-02-01-columbia:
+  pictures: [columbia-crew]
+  names: [Rick Husband, William McCool, Michael Anderson, Kalpana Chawla, David Brown, Laurel Clark, Ilan Ramon]
+
+2012-08-05-curiosity-lands:
+  layout: full
+
+2018-02-06-falcon-heavy:
+  layout: side
+  pictures: [starman]
+  tone: black
+  shout: Don’t Panic

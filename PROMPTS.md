@@ -1036,3 +1036,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [After Claude's list: four decisions with suggestions, and five things Claude could do alone] yeah, go ahead and do your five items, and I'll say yes to those four quick decisions
 
 > [On swapping three pictures with doubtful rights in the printed book] just make the switch for 44, 79 and 125, if the photos are just as good as the ones we already have
+## 2026-12-28: Event pages that open like the book
+
+> in the generated PDF books you've arranged the images around in ways that make them look pretty decent. Could we experiment with doing something like that on the web pages themselves? we still want all the information and all the images though, but if we could make each page look real good and arranged like the book, at least above the fold, I think that could really improve things. what are your thoughts?
+
+> [After a preview of 12 pages] Yeah, I think this is a big improvement. Let's implement this for all the pages. do what you think is right for the horizon

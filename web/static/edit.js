@@ -42,11 +42,11 @@
   const TEXT_KINDS = new Set(["title", "teaser", "goal", "cause", "meaning", "summary", "craft", "people", "date", "moments", "quote", "quote-credit"]);
   const CHIPS = {
     text: ["Too long", "Punchier", "Simpler words", "Check this fact", "Cut it"],
-    image: ["Find a better picture", "Find a people shot", "Fix the caption", "Check the license"],
+    image: ["Find a better picture", "Find a people shot", "Fix the caption", "Check the license", "Not on the first screen", "Crop it differently"],
     video: ["Find a better video", "Check the start time", "Fix the caption"],
     section: ["Add more", "Reorder these"],
     source: ["Find a better source", "Broken link"],
-    event: ["Check this event", "Merge with another event", "Needs pictures"],
+    event: ["Another layout for the first screen", "Check this event", "Merge with another event", "Needs pictures"],
     note: ["Too big", "Too small", "Hard to read", "Wrong", "Move this"],
   };
 

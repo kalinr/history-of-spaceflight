@@ -1,0 +1,50 @@
+{#- An event page's first screen, composed from its pictures like a spread in the book
+    (scripts/openings.py decides; assets/opening.css draws). The words come first in the
+    page's order, for screen readers, search engines and pages without styles. -#}
+{% import "_macros.html" as ui with context %}
+{% macro teaser(ev) -%}
+<div class="op-lead">
+  {% if ev.future %}<p class="future-note">This hasn't happened yet. {{ ev.future.status }}{% if ev.future.kind == 'planned' %} Dates like these often slip.{% endif %}</p>{% endif %}
+  <p class="teaser" data-f="teaser" data-fp="{{ ev.fp.teaser }}">{{ ev.teaser }}</p>
+</div>
+{%- endmacro %}
+
+{% macro said(q, cls) -%}
+<blockquote class="{{ cls }}"><p>“{{ q.text | trim('“”') }}”</p><footer>{{ q.speaker }}{% if q.context %}, {{ q.context }}{% endif %}</footer></blockquote>
+{%- endmacro %}
+
+{% macro opening(ev) %}
+{% set o = ev.opening %}
+<header class="event-head op lay-{{ o.layout }} tone-{{ o.tone }} at-{{ o.align }}{% if o.flip %} flip{% endif %}{% if o.limb %} limb{% endif %}" style="{{ o.style }}">
+  <div class="op-words">
+    <div class="op-head">
+      {% if ev.future and ev.future.label != ev.date %}<p class="future-label future-{{ ev.future.kind }}">{{ ev.future.label }}</p>{% endif %}
+      <time class="big-date"{% if ev.iso %} datetime="{{ ev.iso }}"{% endif %} data-f="date" data-fp="{{ ev.fp.date }}">{% if ev.when %}{% if ev.when[1] %}<span class="day">{{ ev.when[1] }}</span> {% endif %}<span class="year">{{ ev.when[0] }}</span>{% else %}{{ ev.date }}{% endif %}</time>
+      {% if ev.date_note %}<p class="date-note">{{ ev.date_note }}</p>{% endif %}
+      {% if o.shout %}<p class="shout">{{ o.shout }}</p>{% if o.shout_note %}<p class="shout-note">{{ o.shout_note }}</p>{% endif %}{% endif %}
+      {% if o.big %}{{ said(o.big, "op-big") }}{% else %}
+      <h1 data-f="title" data-fp="{{ ev.fp.title }}">{{ ev.title }}</h1>
+      {{ ui.actors(ev.actors) }}{% endif %}
+    </div>
+    {% if o.big %}<div class="op-two"><div><h1 data-f="title" data-fp="{{ ev.fp.title }}">{{ ev.title }}</h1>{{ ui.actors(ev.actors) }}</div>{{ teaser(ev) }}</div>
+    {% else %}{{ teaser(ev) }}{% endif %}
+    {% if o.names %}<ul class="op-names">{% for n in o.names %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+    {% if o.quote %}{{ said(o.quote, "op-said") }}{% endif %}
+  </div>
+  <div class="op-pics n{{ o.pics | length }}">
+    {% for p in o.pics %}{% set m = p.m %}
+    <figure class="pic {{ p.cls }}{% if not m.cleared %} not-cleared{% endif %}" style="--a:{{ p.a }};--o:{{ p.o }}" data-f="image" data-ref="{{ m.ref }}" data-fp="{{ m.fp }}"{% if p.main %} data-main{% endif %}{% if m.hero %} data-hero{% endif %}{% if not m.caption %} data-nocap{% endif %}>
+      <a class="frame" href="{{ m.full }}" style="{{ p.style }}">
+        <img src="{{ m.src }}"{% if m.srcset %} srcset="{{ m.srcset }}" sizes="(min-width: 1000px) {{ p.vw }}vw, 100vw"{% endif %}{% if m.width %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}
+          style="object-position:{{ p.pos }}" alt="{{ m.caption }}" {% if loop.first %}fetchpriority="high"{% endif %} decoding="async">
+      </a>
+      <figcaption>
+        {% if p.where %}<span class="where">{{ p.where }}</span>{% endif %}
+        {% if m.caption %}<span class="caption">{{ m.caption }}</span>{% endif %}
+        {{ ui.credit(m) }}
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</header>
+{% endmacro %}

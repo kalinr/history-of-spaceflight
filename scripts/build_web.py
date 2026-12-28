@@ -62,6 +62,7 @@ import right_now  # the "Right now" page: live counters and how far we've gone (
 import this_week  # "This week in spaceflight": the week's anniversaries, for teachers (Kalin, 2026-12-19)
 import calendar_feed  # calendar feeds (.ics) and the build-your-own page (PLAN, Phase 8; Kalin, 2026-12-19)
 import find_pictures  # the pictures still to find, for edit mode, and the page listing them (Kalin, 2026-12-21)
+import openings  # each event page's first screen, composed like the book
 import book_maker  # the book page and "Make your own book" (Kalin, 2026-12-26)
 import slideshow  # the full screen slideshow (Kalin, 2026-12-26)
 import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (Kalin, 2026-12-22)
@@ -440,6 +441,7 @@ class Site:
             # A live count in the sidebar, e.g. time since anyone walked on the Moon (scripts/counters.py).
             "counter": counters.view(ev["counter"], self.today, self.fmt_day) if ev.get("counter") else None,
             "prologue": ev.get("prologue", False),
+            "loss": "the-fallen" in (ev.get("threads") or []) and "deaths" in (ev.get("content_notes") or []),
             # Edit mode (Kalin, 2026-12-18): every editable piece carries a fingerprint of its
             # text as the data holds it, so scripts/apply_edits.py can tell whether the page
             # an edit was made on is older than the data. See scripts/edit_mode.py.
@@ -560,6 +562,8 @@ class Site:
 
         # Event pages, each with its neighbours in time.
         views1 = [self.event_view(ev, 1) for ev in self.events]
+        if self.config.get("openings"):
+            self.report["openings"], self.openings = openings.plan(views1, self.out / "img")
         for i, view in enumerate(views1):
             prev = views1[i - 1] if i > 0 else None
             nxt = views1[i + 1] if i + 1 < len(views1) else None
@@ -623,6 +627,8 @@ class Site:
         addresses.build(self)
         # When each page last changed: next to the site's folder, since it's for the next build, not for readers.
         page_dates.write(self.page_dates, self.out.parent)
+        if self.config.get("openings"):      # what each page's first screen got, so it keeps it
+            openings.write(self.openings, self.out.parent)
         for svg in (self.out / "assets" / "flags").glob("*.svg"):   # ship only the flags in use
             if svg.name not in self.flags_used:
                 svg.unlink()
@@ -718,6 +724,8 @@ def main():
     print(f"{report['pages']} pages, {len(site.events)} events ({'draft' if args.draft else 'public'}"
           f"{', noindex' if site.noindex else ''}) -> {site.out.resolve().relative_to(ROOT) if site.out.resolve().is_relative_to(ROOT) else site.out}  ({size / 1e6:.1f} MB)")
     print(f"  {report['local']} media files served from the site")
+    if report.get("openings"):
+        print("  openings: " + ", ".join(f"{k} {v}" for k, v in sorted(report["openings"].items(), key=lambda x: -x[1])))
     if report.get("changes"):
         print(f"  {report['changes']} changes in the current edit round (edit mode shows them)")
     todo = report["to_find"]
