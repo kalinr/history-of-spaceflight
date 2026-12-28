@@ -32,7 +32,7 @@
     for (const a of document.querySelectorAll("a[href]")) {
       const href = a.getAttribute("href");
       if (/^[a-z][a-z0-9+.-]*:/i.test(href) || href.startsWith("#")) continue;
-      const [, path, rest] = /^([^?#]*)(.*)$/.exec(href);      // rest: a search (?q=), a place on the page (#)
+      const [, path, rest] = /^([^?#]*)(.*)$/.exec(href);      // rest: a search (?q=), a thread (?thread=), a place on the page (#)
       if (path.endsWith("/")) a.setAttribute("href", path + "index.html" + rest);
     }
   }
@@ -391,6 +391,32 @@
       if (n) box.append(" ", span("counter-rest", "ago today"));
       facts.prepend(box);
     }
+  }
+}
+
+// Following a thread (Kalin, 2026-12-28). A reader who comes to an event from a thread's page, with
+// ?thread=<its id> in the address, gets that thread's previous and next at the end of the page
+// instead of the dates. Both are in the page already (event.html), and so is the line at the top
+// that says where they are, which a small script there has shown if the event is in that thread.
+// "Go by date" swaps back on the spot; opened in a new tab, it's a plain link that does the same.
+{
+  const line = document.querySelector(".thread-line:not([hidden])");
+  const along = line && [...document.querySelectorAll("div[data-thread]")].find(d => d.dataset.thread === line.dataset.thread);
+  const dates = document.getElementById("by-date");
+  if (along && dates) {
+    along.hidden = false;
+    dates.hidden = true;
+    along.querySelector(".by-date").addEventListener("click", e => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      dates.hidden = false;
+      line.hidden = along.hidden = true;
+      dates.querySelector("a").focus({ preventScroll: true });   // the link that had it is gone
+      const params = new URLSearchParams(location.search);
+      params.delete("thread");
+      const q = params.toString();
+      try { history.replaceState(null, "", location.pathname + (q ? "?" + q : "")); } catch { /* file:// in some browsers */ }
+    });
   }
 }
 
