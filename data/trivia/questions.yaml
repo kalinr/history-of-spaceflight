@@ -431,7 +431,6 @@ questions:
 
   - id: goddard-seconds
     event: 1926-03-16-goddard-first-liquid-rocket
-    review: 4
     topic: dreamers
     level: medium
     kind: closest
@@ -473,7 +472,6 @@ questions:
 
   - id: first-photo-why
     event: 1946-10-24-first-photo-of-earth-from-space
-    review: 4
     topic: rockets
     level: hard
     kind: why
@@ -515,7 +513,6 @@ questions:
 
   - id: disney-von-braun
     event: 1955-03-09-disney-man-in-space
-    review: 4
     topic: culture
     level: easy
     kind: who
@@ -556,7 +553,6 @@ questions:
 
   - id: soviet-aid
     event: 1957-12-06-vanguard-tv3-explodes
-    review: 4
     topic: rockets
     level: hard
     kind: what
@@ -596,7 +592,6 @@ questions:
 
   - id: glenn-hands
     event: 1959-04-09-mercury-seven
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -637,7 +632,6 @@ questions:
   - id: weather-or-gagarin
     event: 1960-04-01-tiros-1
     also: [1961-04-12-gagarin-vostok-1]
-    review: 4
     topic: rockets
     level: medium
     kind: which-first
@@ -678,13 +672,12 @@ questions:
 
   - id: kennedy-puppy
     event: 1960-08-19-belka-and-strelka
-    review: 4
     topic: animals
     level: medium
     kind: who
-    q: Which American president's children had a puppy whose mother had been in orbit?
-    a: John F. Kennedy's
-    story: The mother was Strelka, who circled the Earth for a day in 1960 with another dog, Belka. The puppy was a Cold War gift.
+    q: The Soviets gave an American president's children a puppy whose mother had been in orbit. Which president?
+    a: John F. Kennedy
+    story: The mother was Strelka, who circled the Earth for a day in 1960 with another dog, Belka. The gift came in the middle of the Cold War.
 
   - id: gagarin-word
     event: 1961-04-12-gagarin-vostok-1
@@ -718,7 +711,6 @@ questions:
 
   - id: kennedy-minutes
     event: 1961-05-25-kennedy-moon-goal
-    review: 4
     topic: astronauts
     level: medium
     kind: closest
@@ -758,7 +750,6 @@ questions:
 
   - id: oscar-hi
     event: 1961-12-12-oscar-1
-    review: 4
     topic: rockets
     level: easy
     kind: what
@@ -801,7 +792,6 @@ questions:
 
   - id: rice-football
     event: 1962-09-12-kennedy-rice-speech
-    review: 4
     topic: moon
     level: easy
     kind: what
@@ -841,7 +831,6 @@ questions:
 
   - id: tereshkova-hours
     event: 1963-06-16-tereshkova-vostok-6
-    review: 4
     topic: astronauts
     level: medium
     kind: true-false
@@ -883,7 +872,6 @@ questions:
 
   - id: voskhod-khrushchev
     event: 1964-10-12-voskhod-1
-    review: 4
     topic: astronauts
     level: hard
     kind: why
@@ -925,7 +913,6 @@ questions:
 
   - id: mariner-crayons
     event: 1965-07-14-mariner-4-mars
-    review: 4
     topic: planets
     level: hard
     kind: what
@@ -966,7 +953,6 @@ questions:
 
   - id: luna-9-fax
     event: 1966-02-03-luna-9
-    review: 4
     topic: moon
     level: medium
     kind: what
@@ -1006,7 +992,6 @@ questions:
 
   - id: luna-10-tape
     event: 1966-04-03-luna-10
-    review: 4
     topic: moon
     level: hard
     kind: what
@@ -1049,7 +1034,6 @@ questions:
 
   - id: fourth-star
     event: 1967-10-05-cc-williams
-    review: 4
     topic: astronauts
     level: hard
     kind: why
@@ -1091,7 +1075,6 @@ questions:
 
   - id: space-mail
     event: 1969-01-16-soyuz-4-5
-    review: 4
     topic: astronauts
     level: hard
     kind: what
@@ -1130,7 +1113,7 @@ questions:
 
   - id: turning-blue
     event: 1969-07-20-apollo-11-moon-landing
-    review: 4
+    cut: Kalin cut it (batch 4, 2026-12-27)
     topic: moon
     level: easy
     kind: why
@@ -1171,7 +1154,6 @@ questions:
   - id: four-nations
     event: 1970-02-11-ohsumi
     also: [1965-11-26-asterix, 1970-04-24-dong-fang-hong-1, 1971-10-28-prospero-black-arrow]
-    review: 4
     topic: rockets
     level: hard
     kind: which-first
@@ -1212,9 +1194,8 @@ questions:
 
   - id: moon-auction
     event: 1970-09-20-luna-16-sample-return
-    review: 4
     topic: moon
-    level: medium
+    level: easy
     kind: what
     q: In 1993 three tiny grains of dirt sold at auction for $442,500. Where had they come from?
     a: The Moon
@@ -1253,7 +1234,7 @@ questions:
 
   - id: golf-shepard-age
     event: 1971-02-05-apollo-14
-    review: 4
+    cut: Kalin cut it (batch 4, 2026-12-27)
     topic: moon
     level: hard
     kind: who
@@ -1297,7 +1278,6 @@ questions:
 
   - id: mars-dust
     event: 1971-11-14-mariner-9
-    review: 4
     topic: planets
     level: medium
     kind: why
@@ -1338,7 +1318,6 @@ questions:
 
   - id: moon-geologist
     event: 1972-12-14-apollo-17-last-moonwalk
-    review: 4
     topic: moon
     level: easy
     kind: what
@@ -1383,7 +1362,6 @@ questions:
 
   - id: soyuz-cliff
     event: 1975-04-05-soyuz-18a-abort
-    review: 4
     topic: astronauts
     level: hard
     kind: what
@@ -1423,7 +1401,6 @@ questions:
 
   - id: brand-russian
     event: 1975-07-17-apollo-soyuz-handshake
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -1463,7 +1440,6 @@ questions:
 
   - id: druyan-love
     event: 1977-08-20-voyager-golden-record
-    review: 4
     topic: planets
     level: hard
     kind: what
@@ -1504,7 +1480,6 @@ questions:
 
   - id: gps-labor-day
     event: 1978-02-22-first-gps-satellite
-    review: 4
     topic: rockets
     level: hard
     kind: where
@@ -1544,7 +1519,6 @@ questions:
 
   - id: skylab-prize
     event: 1979-07-11-skylab-falls
-    review: 4
     topic: stations
     level: medium
     kind: why
@@ -1585,7 +1559,6 @@ questions:
 
   - id: sagan-billions
     event: 1980-09-28-cosmos-premieres
-    review: 4
     topic: culture
     level: medium
     kind: quote
@@ -1626,7 +1599,6 @@ questions:
 
   - id: savitskaya-apron
     event: 1982-08-19-savitskaya-second-woman
-    review: 4
     topic: stations
     level: medium
     kind: what
@@ -1668,7 +1640,6 @@ questions:
 
   - id: ride-tampons
     event: 1983-06-18-sally-ride
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -1708,7 +1679,6 @@ questions:
 
   - id: garriott-ham
     event: 1983-11-28-spacelab-1
-    review: 4
     topic: stations
     level: hard
     kind: what
@@ -1749,7 +1719,6 @@ questions:
 
   - id: savitskaya-weld
     event: 1984-07-25-savitskaya-spacewalk
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -1789,7 +1758,6 @@ questions:
 
   - id: uranus-names
     event: 1986-01-24-voyager-2-uranus
-    review: 4
     topic: planets
     level: medium
     kind: who
@@ -1829,7 +1797,6 @@ questions:
 
   - id: mir-fear
     event: 1986-02-20-mir
-    review: 4
     topic: stations
     level: medium
     kind: what
@@ -1871,7 +1838,6 @@ questions:
 
   - id: buran-crew
     event: 1988-11-15-buran
-    review: 4
     topic: rockets
     level: medium
     kind: what
@@ -1915,7 +1881,6 @@ questions:
 
   - id: hubble-mirror
     event: 1990-04-24-hubble-launch
-    review: 4
     topic: planets
     level: easy
     kind: what
@@ -1955,7 +1920,6 @@ questions:
 
   - id: jemison-trek
     event: 1992-09-12-mae-jemison
-    review: 4
     topic: culture
     level: hard
     kind: quote
@@ -1996,7 +1960,6 @@ questions:
 
   - id: polyakov-days
     event: 1995-03-22-polyakov-437-days
-    review: 4
     topic: stations
     level: medium
     kind: closest
@@ -2038,7 +2001,6 @@ questions:
 
   - id: x-prize-model
     event: 1996-05-18-x-prize
-    review: 4
     topic: dreamers
     level: medium
     kind: who
@@ -2078,7 +2040,6 @@ questions:
 
   - id: glenn-age
     event: 1998-10-29-john-glenn-sts95
-    review: 4
     topic: astronauts
     level: medium
     kind: closest
@@ -2118,7 +2079,6 @@ questions:
 
   - id: shoemaker-moon
     event: 1999-07-31-shoemaker-ashes-moon
-    review: 4
     topic: moon
     level: medium
     kind: what
@@ -2157,7 +2117,6 @@ questions:
 
   - id: alpha-name
     event: 2000-11-02-expedition-1
-    review: 4
     topic: stations
     level: hard
     kind: why
@@ -2198,7 +2157,6 @@ questions:
 
   - id: mars-greenhouse
     event: 2002-03-14-spacex-founded
-    review: 4
     topic: dreamers
     level: medium
     kind: what
@@ -2239,7 +2197,6 @@ questions:
 
   - id: un-flag
     event: 2003-10-15-yang-liwei
-    review: 4
     topic: astronauts
     level: hard
     kind: what
@@ -2279,7 +2236,6 @@ questions:
 
   - id: mms-space
     event: 2004-10-04-spaceshipone
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -2318,7 +2274,6 @@ questions:
 
   - id: shuttle-flip
     event: 2005-07-26-return-to-flight
-    review: 4
     topic: stations
     level: medium
     kind: why
@@ -2360,7 +2315,6 @@ questions:
 
   - id: asat-own
     event: 2007-01-11-china-asat-test
-    review: 4
     topic: rockets
     level: medium
     kind: what
@@ -2401,7 +2355,6 @@ questions:
 
   - id: phoenix-tweets
     event: 2008-06-19-phoenix-ice
-    review: 4
     topic: planets
     level: hard
     kind: why
@@ -2441,7 +2394,6 @@ questions:
 
   - id: more-planets
     event: 2009-03-06-kepler
-    review: 4
     topic: planets
     level: medium
     kind: what
@@ -2484,7 +2436,6 @@ questions:
 
   - id: moon-water
     event: 2009-09-24-water-on-the-moon
-    review: 4
     topic: moon
     level: medium
     kind: what
@@ -2524,7 +2475,6 @@ questions:
 
   - id: earth-smiled
     event: 2013-07-19-day-the-earth-smiled
-    review: 4
     topic: planets
     level: medium
     kind: why
@@ -2565,7 +2515,6 @@ questions:
 
   - id: pluto-heart
     event: 2015-07-14-new-horizons-pluto
-    review: 4
     topic: planets
     level: easy
     kind: what
@@ -2604,7 +2553,6 @@ questions:
 
   - id: kelly-twin
     event: 2016-03-01-scott-kelly-year-in-space
-    review: 4
     topic: stations
     level: medium
     kind: why
@@ -2645,7 +2593,6 @@ questions:
 
   - id: musk-car
     event: 2018-02-06-falcon-heavy
-    review: 4
     topic: culture
     level: easy
     kind: picture
@@ -2685,7 +2632,6 @@ questions:
 
   - id: far-side-why
     event: 2019-01-03-change-4-far-side
-    review: 4
     topic: moon
     level: medium
     kind: why
@@ -2726,7 +2672,6 @@ questions:
 
   - id: secret-parachute
     event: 2021-02-18-perseverance-lands
-    review: 4
     topic: planets
     level: medium
     kind: what
@@ -2767,7 +2712,6 @@ questions:
 
   - id: funk-wait
     event: 2021-07-20-wally-funk
-    review: 4
     topic: astronauts
     level: medium
     kind: closest
@@ -2808,7 +2752,6 @@ questions:
 
   - id: webb-aim
     event: 2021-12-25-jwst-launch
-    review: 4
     topic: planets
     level: hard
     kind: what
@@ -2849,7 +2792,6 @@ questions:
 
   - id: moonikin
     event: 2022-11-16-artemis-i
-    review: 4
     topic: moon
     level: medium
     kind: who
@@ -2892,7 +2834,6 @@ questions:
 
   - id: slim-head
     event: 2024-01-19-slim-moon
-    review: 4
     topic: moon
     level: medium
     kind: what
@@ -2933,7 +2874,6 @@ questions:
 
   - id: rock-flag
     event: 2024-06-25-change-6-far-side-samples
-    review: 4
     topic: moon
     level: hard
     kind: what
@@ -2975,7 +2915,6 @@ questions:
 
   - id: fram2-poles
     event: 2025-04-01-fram2-polar-orbit
-    review: 4
     topic: astronauts
     level: hard
     kind: where
@@ -3014,7 +2953,6 @@ questions:
 
   - id: benthaus
     event: 2025-12-20-michaela-benthaus
-    review: 4
     topic: astronauts
     level: medium
     kind: what
@@ -3054,7 +2992,6 @@ questions:
 
   - id: light-day
     event: 2026-11-18-voyager-1-light-day
-    review: 4
     topic: planets
     level: medium
     kind: closest
@@ -3095,7 +3032,6 @@ questions:
 
   - id: artemis-twin
     event: future-artemis-iv
-    review: 4
     topic: moon
     level: medium
     kind: why
@@ -3136,7 +3072,6 @@ questions:
 
   - id: station-end
     event: future-iss-deorbit
-    review: 4
     topic: stations
     level: easy
     kind: where
@@ -3177,7 +3112,6 @@ questions:
 
   - id: fish-first
     event: future-first-child-born-off-earth
-    review: 4
     topic: animals
     level: hard
     kind: what
@@ -3217,7 +3151,6 @@ questions:
 
   - id: moon-crash-ice
     event: future-lunar-ice-fuel
-    review: 4
     topic: moon
     level: medium
     kind: why
@@ -3257,7 +3190,6 @@ questions:
 
   - id: skylab-laps
     event: future-spin-gravity
-    review: 4
     topic: stations
     level: medium
     kind: what

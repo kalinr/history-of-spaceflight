@@ -987,3 +987,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Trivia, batch 3 marks
 
 > Cut: 22 black-arrow, 31 alcock-window. 66 haven-wood: add that this doesn't exist yet. [...] just those couple notes, so all the rest in batch 3 are good to go in
+
+## 2026-12-27: Trivia, batch 4 marks
+
+> Cut: 18 turning-blue, 21 golf-shepard-age. 7 kennedy-puppy: should be a little clearer the puppy was a gift from russia. 20 moon-auction: make this easy. [...] that's all I have for batch 4 so batch 4 can all go in
