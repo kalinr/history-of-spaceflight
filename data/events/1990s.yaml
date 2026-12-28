@@ -185,7 +185,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 5230
       height: 5175
-      caption: "The Pale Blue Dot: Earth is the bright speck in the sunbeam right of center, seen by Voyager 1 from about 6 billion kilometers on 14 February 1990. This is JPL's 2020 reprocessing of the frame, for its 30th anniversary."
+      caption: "The Pale Blue Dot: Earth is the bright speck in the sunbeam right of center, seen by Voyager 1 from about 6 billion km (3.7 billion miles) on 14 February 1990. This is JPL's 2020 reprocessing of the frame, for its 30th anniversary."
       hero: true
       picked_by: claude
       selected: true
@@ -243,8 +243,8 @@
     In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air
     that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost
     30 years. He hoped it would help measure the size of the universe, but predicted its
-    greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter mirror
-    promised pictures ten times sharper than the best from the ground.
+    greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter
+    (7.9-foot) mirror promised pictures ten times sharper than the best from the ground.
   cause: >-
     Perkin-Elmer, the company that polished the mirror, checked its shape with a single
     test instrument, and a lens inside that instrument was out of place. Two other tests
@@ -253,7 +253,7 @@
     and found that cost and schedule pressure kept the warning signs from the people
     qualified to read them.
   moments:
-    - "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place."
+    - "The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters (0.05 inches) out of place."
     - "Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released."
     - "The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a \"techno-turkey.\""
   counter:
@@ -469,7 +469,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 5000
       height: 4000
-      caption: Maat Mons, a volcano about 8 kilometers high, in a 3-D view made from Magellan's radar and altimeter data. The height is exaggerated to bring out the lava flows.
+      caption: Maat Mons, a volcano about 8 km (5 miles) high, in a 3-D view made from Magellan's radar and altimeter data. The height is exaggerated to bring out the lava flows.
       picked_by: claude
       selected: true
     - ref: nasa:PIA00215
@@ -482,7 +482,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 2782
       height: 2666
-      caption: "Pancake domes at the edge of Alpha Regio: flat-topped volcanoes about 25 kilometers across, made of lava too thick to flow far. Magellan, early 1990s."
+      caption: "Pancake domes at the edge of Alpha Regio: flat-topped volcanoes about 25 km (16 miles) across, made of lava too thick to flow far. Magellan, early 1990s."
       picked_by: claude
       selected: true
     - ref: nasa:s30-72-046
@@ -1344,7 +1344,7 @@
     It was Russia's first commercial spacecraft and the first Russian spacecraft
     recovered at sea.
   moments:
-    - "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight."
+    - "A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 80 km/h (50 mph) and waves up to 12 meters (40 feet), and carried it into Seattle. It now sits in the Museum of Flight."
     - "Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there."
   sources:
     - title: The Museum of Flight archives, Resurs-500 collection
@@ -1756,7 +1756,7 @@
   teaser: >-
     More than 30 years after a group of women pilots passed astronaut tests and were
     never allowed to fly, Collins invited the survivors to her launch. Discovery then
-    flew to within 33 feet of Mir, a rehearsal for docking.
+    flew to within 10 meters (33 feet) of Mir, a rehearsal for docking.
   goal: >-
     STS-63 rehearsed docking with Mir: Discovery was to fly up close, hold and back
     away, testing the radio links and procedures the docking flights would need. The
@@ -1772,7 +1772,7 @@
       source: NASA, 30 Years Ago, STS-63
   moments:
     - "Of the eleven Mercury 13 women then living, eight came to the launch as Eileen Collins's guests. Seven posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman."
-    - "With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go \"one centimeter closer.\""
+    - "With the two ships hanging 10 meters (33 feet) apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. That was the agreed limit, and he had made up his mind not to go \"one centimeter closer.\""
     - "Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window."
     - "On the same flight, physician Bernard Harris became the first African American to walk in space."
   sources:
@@ -1820,7 +1820,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 4116
       height: 4086
-      caption: Mir over the Earth as Discovery closed in, 6 February 1995. The shuttle came within about 11 meters, a rehearsal for the dockings to come.
+      caption: Mir over the Earth as Discovery closed in, 6 February 1995. The shuttle came within about 10 meters (33 feet), a rehearsal for the dockings to come.
       picked_by: claude
       selected: true
     - ref: nasa:sts063-711-069
@@ -2103,7 +2103,7 @@
     research along the way.
   moments:
     - "It was the 100th American human spaceflight launch."
-    - "Gibson flew Atlantis in to within about an inch of its target point."
+    - "Gibson flew Atlantis in to within about 2.5 centimeters (an inch) of its target point."
     - "Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket."
   sources:
     - title: NASA History, Space Station 20th, STS-71, First Shuttle-Mir Docking
@@ -2262,11 +2262,11 @@
   goal: >-
     In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague
     Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new
-    spectrograph that could catch a star wobbling by just 10 to 15 meters per second.
-    Mayor, who had long studied double stars, was after their smallest companions: giant
-    planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea
-    what would turn up. Earlier searches had come up empty, and a planet like Jupiter
-    was expected to take ten years or more to circle its star.
+    spectrograph that could catch a star wobbling by just 10 to 15 meters (33 to 49
+    feet) per second. Mayor, who had long studied double stars, was after their smallest
+    companions: giant planets, or brown dwarfs, failed stars no one had yet found. He
+    said he had no idea what would turn up. Earlier searches had come up empty, and a
+    planet like Jupiter was expected to take ten years or more to circle its star.
   moments:
     - "When the strange wobble first showed up, Queloz, still a PhD student, panicked, sure that something was wrong with the spectrograph or his analysis."
     - "Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one."
@@ -2399,7 +2399,7 @@
   moments:
     - "The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays."
     - "Engineers pulsed its motors more than 13,000 times trying to shake it loose."
-    - "The probe hit Jupiter's atmosphere at about 106,000 mph and braked at forces up to 230 times Earth's gravity."
+    - "The probe hit Jupiter's atmosphere at about 171,000 km/h (106,000 mph) and braked at forces up to 230 times Earth's gravity."
   sources:
     - title: NASA JPL, Galileo Jupiter Arrival press kit (1995)
       url: https://www.jpl.nasa.gov/news/press_kits/gllarpk.pdf
@@ -2682,7 +2682,7 @@
     American builder pointed them to the right one, help that a U.S. congressional
     investigation later examined as a possible transfer of rocket know-how.
   moments:
-    - "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash."
+    - "Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, 1 km (0.6 miles) from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash."
     - "According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen."
   sources:
     - title: Smithsonian Air & Space, Disaster at Xichang
@@ -3258,9 +3258,9 @@
   threads: [dreamers]
   tier: 2
   teaser: >-
-    A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized capsules,
-    each holding a quarter-ounce of ashes. They circled Earth for five years before burning
-    up in 2002.
+    A rocket dropped from a plane off the Canary Islands carried 24 lipstick-sized
+    capsules, each holding 7 grams (a quarter-ounce) of ashes. They circled Earth for
+    five years before burning up in 2002.
   moments:
     - "Among them were Gerard O'Neill, who dreamed of space colonies, and rocket engineer Krafft Ehricke."
     - "Roddenberry's ashes had already flown once, tucked aboard a shuttle by an astronaut in 1992."
@@ -3721,10 +3721,10 @@
   goal: >-
     ESA and NASA built SOHO to answer three questions about the Sun: how its interior is
     built and moves, why its corona is heated to about a million degrees, and where the
-    solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of
-    Earth, it was to give scientists their first uninterrupted view of the Sun,
-    listening to its interior through the ripples on its surface. It had finished its
-    planned two years in April 1998 and was on an extended mission when it was lost.
+    solar wind comes from and how it speeds up. Parked 1.5 million km (930,000 miles)
+    sunward of Earth, it was to give scientists their first uninterrupted view of the
+    Sun, listening to its interior through the ripples on its surface. It had finished
+    its planned two years in April 1998 and was on an extended mission when it was lost.
   cause: >-
     The investigation board found nothing wrong aboard SOHO, only three errors on the
     ground. To save money and gyroscope life, the team had changed its command sequences
@@ -4205,9 +4205,9 @@
   threads: [rivals-to-partners]
   tier: 4
   teaser: >-
-    Built thousands of miles apart and never fitted together on Earth, the two modules locked
-    together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by
-    side, so that no one could claim to be first.
+    Built thousands of kilometers apart and never fitted together on Earth, the two
+    modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev
+    floated in side by side, so that no one could claim to be first.
   goal: >-
     Endeavour's crew, led by Bob Cabana, was to start building the station: carry up
     Unity, the first American-built piece, a connecting node for modules still to come,
@@ -4239,7 +4239,7 @@
       license_note: NASA media, not copyrighted in the US (NASA media usage guidelines)
       width: 5232
       height: 5232
-      caption: The Russian Zarya and the American Unity, just joined in Endeavour's cargo bay, a few feet from the camera. 6 December 1998.
+      caption: The Russian Zarya and the American Unity, just joined in Endeavour's cargo bay, about a meter (a few feet) from the camera. 6 December 1998.
       hero: true
       picked_by: claude
       selected: true
@@ -4917,7 +4917,7 @@
       speaker: Ed Weiler, NASA associate administrator for space science
       source: NASA JPL, Mars Climate Orbiter team finds likely cause of loss (1999)
   moments:
-    - "The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km."
+    - "The spacecraft was supposed to pass 226 km (140 miles) above Mars and went in at about 57 km (35 miles)."
     - "Ten weeks later its sister craft, Mars Polar Lander, was lost too."
     - "The orbiter fired its engine and slipped behind Mars on schedule. When no signal came back, project managers at first stayed confident it was safely in orbit; eight hours later Sam Thurman, the flight operations manager, told reporters, \"We fear the worst,\" and said his whole team was stunned."
   sources:
@@ -5081,7 +5081,7 @@
     safely in Inner Mongolia the next morning.
   moments:
     - "President Jiang Zemin chose the name Shenzhou, usually translated as \"divine vessel.\""
-    - "Its 1,200-square-meter parachute had to be sewn without a single flaw, and one seamstress could make only one a year."
+    - "Its 1,200-square-meter (13,000-square-foot) parachute had to be sewn without a single flaw, and one seamstress could make only one a year."
   sources:
     - title: CNSA, Shenzhou I spaceship
       url: https://www.cnsa.gov.cn/english/n6465715/n6465717/c6480738/content.html

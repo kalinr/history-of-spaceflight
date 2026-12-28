@@ -48,6 +48,12 @@ def miles_of(item):
     return round(two_figures(miles) if item.get("about") else miles)
 
 
+def second_unit(item):
+    """What goes in parentheses after the km (Kalin, 2026-12-28): miles, or the source's own feet for
+    an everyday height (a jet's 35,000 feet says more than 7 miles)."""
+    return f"{item['feet']:,} feet" if "feet" in item else f"{miles_of(item):,} miles"
+
+
 def check(data, event_ids=None):
     """Problems with data/right-now.yaml, as readable lines."""
     problems = [f"right-now.yaml: missing '{k}'" for k in ("title", "lead", "farthest") if k not in data]
@@ -76,7 +82,7 @@ def build(site, views):
     far = data["farthest"]
     items = [{"when": i.get("when") or i["year"], "flight": i["flight"], "line": i["line"],
               "source": i["source"], "about": bool(i.get("about")),
-              "km": f"{km_of(i):,}", "miles": f"{miles_of(i):,}",
+              "km": f"{km_of(i):,}", "second": second_unit(i),
               "url": by_id[i["event"]]["url"] if i.get("event") in by_id else None}
              for i in far["items"]]
     # Rows of three when the counters divide into them evenly, otherwise rows of two, so a

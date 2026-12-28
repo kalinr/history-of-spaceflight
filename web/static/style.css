@@ -827,7 +827,7 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .reach-lead { font-size: 19px; line-height: 1.55; max-width: 60ch; margin: 14px 0 0; }
 .reach-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 20px 32px;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); font: 16px/1.45 var(--sans); }
-.reach-km .about { font-weight: 400; font-size: 18px; color: var(--muted); }
+.reach-km .about, .reach-km .second { font-weight: 400; font-size: 18px; color: var(--muted); }
 .reach-list li { border-top: 2px solid var(--ink); padding-top: 8px; }
 .reach-list li > span { display: block; }
 .reach-year { color: var(--muted); font-size: 14px; }

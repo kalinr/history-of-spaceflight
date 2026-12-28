@@ -215,7 +215,7 @@
   - url: https://www.youtube.com/watch?v=EKD-f-KLjNQ
     title: "Pictures Taken From V2 Rocket (1946)"
     channel: British Pathé
-    caption: "The newsreel pictures: the camera that rode the V-2, and what it saw from 65 miles up."
+    caption: "The newsreel pictures: the camera that rode the V-2, and what it saw from 105 km (65 miles) up."
     duration: "1:06"
     published: 2014-04-13
     kind: footage
@@ -409,7 +409,7 @@
   - url: https://www.youtube.com/watch?v=YU7_MVADbJw
     title: "VANGUARD EXPLODES"
     channel: British Movietone
-    caption: "The newsreel of the day: the rocket rises a few feet, sinks back and bursts into flame."
+    caption: "The newsreel of the day: the rocket rises about a meter (a few feet), sinks back and bursts into flame."
     duration: "1:51"
     published: 2015-07-21
     kind: footage
@@ -444,7 +444,7 @@
   - url: https://www.youtube.com/watch?v=xBGkIWGTWkA
     title: "The Oldest Satellite In Space - Vanguard 1"
     channel: Scott Manley
-    caption: "Why a six-inch ball launched in 1958 is still up there, and what it taught us about Earth's shape."
+    caption: "Why a 16-centimeter (six-inch) ball launched in 1958 is still up there, and what it taught us about Earth's shape."
     duration: "6:40"
     published: 2018-03-17
     picked_by: claude
@@ -3888,7 +3888,7 @@
   - url: https://www.youtube.com/watch?v=Ex_5S6fAv6Y
     title: "The Toughest Space Probe Ever - How NASA Dropped A Probe Into Jupiter"
     channel: Scott Manley
-    caption: "The probe that hit Jupiter at 106,000 miles an hour and kept working."
+    caption: "The probe that hit Jupiter at 171,000 km/h (106,000 mph) and kept working."
     duration: "21:37"
     published: 2024-12-15
     picked_by: claude
@@ -4204,7 +4204,7 @@
   - url: https://www.youtube.com/watch?v=ykxPx9KPoFs
     title: "USA: SPACE SHUTTLE ENDEAVOUR EARTH MAPPING MISSION"
     channel: "AP Archive"
-    caption: "The AP's report on the shuttle with a 60-meter mast, mapping the Earth."
+    caption: "The AP's report on the shuttle with a 60-meter (200-foot) mast, mapping the Earth."
     duration: "3:21"
     published: 2015-07-21
     kind: footage
@@ -4212,7 +4212,7 @@
   - url: https://www.youtube.com/watch?v=byMqUgQ-PeU
     title: "NIMA, NASA: Partnering to Map the World"
     channel: National Geospatial-Intelligence Agency
-    caption: "How a shuttle and a 200-foot mast made the map."
+    caption: "How a shuttle and a 60-meter (200-foot) mast made the map."
     duration: "11:12"
     published: 2021-02-16
     picked_by: claude
@@ -4269,7 +4269,7 @@
   - url: https://www.youtube.com/watch?v=iT2xmO23LtU
     title: "How Mir was De-Orbited in 2001"
     channel: "The Space Archive"
-    caption: "How a 135-tonne station was steered down into the South Pacific."
+    caption: "How a 135-metric-ton (298,000-pound) station was steered down into the South Pacific."
     duration: "5:00"
     published: 2019-12-03
     picked_by: claude
@@ -7396,7 +7396,7 @@ future-lisa:
   - url: https://www.youtube.com/watch?v=ufQni4BKtqM
     title: "LISA | The Biggest Space Mission Ever"
     channel: Domain of Science
-    caption: "Three spacecraft, 1.5 million miles apart, measuring a ripple smaller than an atom."
+    caption: "Three spacecraft, 2.5 million km (1.6 million miles) apart, measuring a ripple smaller than an atom."
     duration: "8:00"
     published: 2019-10-03
     picked_by: claude

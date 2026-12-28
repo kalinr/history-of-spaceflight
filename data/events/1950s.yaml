@@ -18,9 +18,9 @@
     White Sands in New Mexico worked for rockets fired straight up, but the military
     needed to test missiles that flew long distances, which meant flying them over the
     ocean. A committee looked at sites from Washington State to California before
-    choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20
-    miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went
-    there because its low, flat flight path needed more room than White Sands had.
+    choosing Cape Canaveral: almost no one lived there, an old naval air station sat 32
+    km (20 miles) away, and Britain agreed to tracking stations in the Bahamas. Bumper 8
+    went there because its low, flat flight path needed more room than White Sands had.
   meaning: >-
     On a remote stretch of Florida coast with a single new launch pad, the place that
     would one day send people to the Moon fired its first rocket.
@@ -147,9 +147,9 @@
   content_notes: [animal-deaths]
   tier: 4
   teaser: >-
-    Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted
-    home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet
-    scientist and lived out her life as a family pet.
+    Two strays from the streets of Moscow rode a rocket about 100 km (60 miles) up and
+    parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a
+    Soviet scientist and lived out her life as a family pet.
   goal: >-
     Sergei Korolev's team needed to know whether a living body could survive a rocket
     ride before they designed a cabin for a person, so they flew animals first, two at a
@@ -387,9 +387,9 @@
   threads: [rivals-to-partners]
   tier: 6
   teaser: >-
-    A polished metal ball about two feet across, beeping as it crossed the sky every hour
-    and a half, told anyone on Earth with a radio that the space age had begun. It also
-    started the race that would carry people to the Moon.
+    A polished metal ball about 60 centimeters (two feet) across, beeping as it crossed
+    the sky every hour and a half, told anyone on Earth with a radio that the space age
+    had begun. It also started the race that would carry people to the Moon.
   goal: >-
     Officially, Sputnik was the Soviet Union's part in the International Geophysical
     Year, a worldwide science effort, and the country's leaders backed it as a show of
@@ -574,10 +574,11 @@
     one could test on the ground: could a living body survive launch and weightlessness?
     There was no time to build a way to bring her home.
   cause: >-
-    Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system
-    had been designed in weeks, for a short flight. Accounts differ on what overwhelmed
-    it: the craft staying fastened to the rocket's spent core stage, insulation torn
-    away at launch, or an orbit that kept it in almost constant sunlight.
+    Telemetry showed her cabin reaching 43 °C (109 °F) during the third orbit. Its
+    cooling system had been designed in weeks, for a short flight. Accounts differ on
+    what overwhelmed it: the craft staying fastened to the rocket's spent core stage,
+    insulation torn away at launch, or an orbit that kept it in almost constant
+    sunlight.
   quotes:
     - text: "I wanted to do something nice for the dog."
       speaker: Vladimir Yazdovsky
@@ -662,9 +663,9 @@
   threads: []
   tier: 4
   teaser: >-
-    The first American answer to Sputnik rose about four feet, fell back and exploded.
-    Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try
-    harder.
+    The first American answer to Sputnik rose about 1.2 meters (four feet), fell back
+    and exploded. Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed
+    the country to try harder.
   goal: >-
     Vanguard was meant to be the calm, scientific face of America in space. Eisenhower's
     government picked the Navy's research rocket over the Army's missile-based plan
@@ -713,7 +714,7 @@
       license_note: "Commons: Public domain; templates: Cc-pd-mark-footer, Fallback, PD-USGov-Military-Navy"
       width: 2400
       height: 3000
-      caption: Vanguard TV3 explodes on its pad at Cape Canaveral, moments after rising about four feet. 6 December 1957.
+      caption: Vanguard TV3 explodes on its pad at Cape Canaveral, moments after rising about 1.2 meters (four feet). 6 December 1957.
       hero: true
       picked_by: claude
       selected: true
@@ -948,15 +949,15 @@
   threads: [machines-that-outlived-their-missions]
   tier: 4
   teaser: >-
-    A six-inch sphere covered in solar cells is still circling the Earth more than 65 years
-    later, the oldest human-made object in orbit. Along the way it showed that our planet
-    is slightly pear-shaped.
+    A 16-centimeter (six-inch) sphere covered in solar cells is still circling the Earth
+    more than 65 years later, the oldest human-made object in orbit. Along the way it
+    showed that our planet is slightly pear-shaped.
   goal: >-
     Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere
     whose orbit would reveal the Earth's shape and the density of the upper air, and a
     test of whether solar cells could keep a spacecraft running. Its designers had
-    shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit,
-    to give an untried rocket a better chance of reaching orbit.
+    shrunk it to 16.3 centimeters (6.4 inches) and 1.5 kg (3.2 pounds), about the size
+    of a grapefruit, to give an untried rocket a better chance of reaching orbit.
   moments:
     - "Nikita Khrushchev mocked it as \"the grapefruit satellite.\""
     - "The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won."
@@ -1147,7 +1148,7 @@
 - id: 1958-12-13-gordo
   date: 1958-12-13
   from_2018: L11
-  title: Gordo the squirrel monkey is lost at sea after a flight 600 miles up
+  title: Gordo the squirrel monkey is lost at sea after a flight 970 kilometers up
   actors:
     - country: US
       org: Army
@@ -1161,10 +1162,10 @@
     heartbeat and breathing, radioed down during the flight, told doctors that a person
     could survive the same trip.
   goal: >-
-    The Army was testing its Jupiter missile, built to carry a warhead 1,500 miles, and
-    the nose cone had room to spare. Army and Navy doctors used it to fly a squirrel
-    monkey and radio down his heartbeat and breathing through launch, about eight
-    minutes of weightlessness and a fiery reentry.
+    The Army was testing its Jupiter missile, built to carry a warhead 2,400 km (1,500
+    miles), and the nose cone had room to spare. Army and Navy doctors used it to fly a
+    squirrel monkey and radio down his heartbeat and breathing through launch, about
+    eight minutes of weightlessness and a fiery reentry.
   sources:
     - title: NASA, A Brief History of Animals in Space
       url: https://www.nasa.gov/history/a-brief-history-of-animals-in-space/
@@ -1195,10 +1196,10 @@
     wish for peace to all of humanity.
   goal: >-
     ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new
-    missile, into orbit: more than four tons, carrying an Army Signal Corps experiment.
-    The test: could a satellite take messages from one ground station and pass them to
-    another, live or recorded? The engineers planned to play a standard test message
-    until Eisenhower agreed to record a holiday greeting instead.
+    missile, into orbit: almost 4 metric tons (8,700 pounds), carrying an Army Signal
+    Corps experiment. The test: could a satellite take messages from one ground station
+    and pass them to another, live or recorded? The engineers planned to play a standard
+    test message until Eisenhower agreed to record a holiday greeting instead.
   quotes:
     - text: "Through this unique means I convey to you and to all mankind America's wish for peace on Earth and goodwill toward men everywhere."
       speaker: President Dwight D. Eisenhower
@@ -1294,12 +1295,12 @@
     The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming
     their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket
     failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage
-    let out a kilogram of sodium vapor, a glowing artificial comet that was supposed to
-    help astronomers on the ground follow it.
+    let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was
+    supposed to help astronomers on the ground follow it.
   cause: >-
     An antenna on the ground that radioed guidance commands to the rocket was set up
     wrong, and the upper stage burned too long. The extra speed carried the probe past
-    the Moon by about 6,000 kilometers and on into orbit around the Sun.
+    the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.
   moments:
     - "Officers at a tracking station celebrated when the probe's signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them."
   sources:
@@ -1550,7 +1551,7 @@
 - id: 1959-05-28-able-and-baker
   date: 1959-05-28
   from_2018: L12
-  title: Able and Baker, two monkeys, fly 300 miles up and come home alive
+  title: Able and Baker, two monkeys, fly 480 kilometers up and come home alive
   actors:
     - country: US
       org: Army
@@ -1561,9 +1562,9 @@
   content_notes: [animal-deaths]
   tier: 4
   teaser: >-
-    Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered
-    unharmed. Able died days later during surgery to remove an electrode; Baker lived to
-    the age of 27.
+    Two small monkeys rode in the nose of an Army missile 480 km (300 miles) up and were
+    recovered unharmed. Able died days later during surgery to remove an electrode;
+    Baker lived to the age of 27.
   goal: >-
     The flight tested the Army's Jupiter nose cone, and whether engineers could build a
     capsule that kept living passengers safe through launch, weightlessness and reentry.
@@ -1682,9 +1683,9 @@
   threads: [looking-back-at-earth]
   tier: 4
   teaser: >-
-    From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the
-    Pacific: the first picture of our planet from orbit, and the start of a long line of
-    satellites watching over it.
+    From 27,000 km (17,000 miles) up, a satellite sent back a blurry patch of sunlit
+    clouds over the Pacific: the first picture of our planet from orbit, and the start
+    of a long line of satellites watching over it.
   goal: >-
     Explorer 6 was built to study the newly found radiation belts, Earth's magnetic
     field and the dust of space, from the most stretched-out orbit any satellite had
@@ -1717,7 +1718,7 @@
       license_note: "Commons: Public domain; templates: Fallback, PD-USGov-NASA"
       width: 2212
       height: 3016
-      caption: The first picture of Earth taken from orbit, a crude scan of sunlit clouds over the central Pacific from about 27,000 km up. 14 August 1959.
+      caption: The first picture of Earth taken from orbit, a crude scan of sunlit clouds over the central Pacific from about 27,000 km (17,000 miles) up. 14 August 1959.
       hero: true
       picked_by: claude
       selected: true
