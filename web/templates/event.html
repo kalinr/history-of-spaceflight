@@ -130,6 +130,11 @@
   </section>
   {% endif %}
 
+  {#- The picture viewer's script and style, for site.js ("Pictures") to load when they're needed. -#}
+  {% if ev.hero or ev.gallery %}
+  <script type="application/json" id="viewer-files">{{ [asset("picture-viewer.js"), asset("picture-viewer.css")] | tojson }}</script>
+  {% endif %}
+
   {% if ev.videos %}
   {#- Videos (scripts/videos.py): YouTube's, then our own films (newsreels, NASA's and Commons'
       films), all as the same cards. Each card is a plain link to the video on its own site, so it
