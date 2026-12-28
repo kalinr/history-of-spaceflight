@@ -43,8 +43,13 @@ After adding pictures, run `scripts/picture_faces.py` so crops keep off the new 
 - The same in light and dark mode. `deep()` in `scripts/openings.py` makes the shade; its `light` and `strength` set how dark and how strong all of them are.
 - `tone` in `data/openings.yaml` sets one page by hand: `black`, or a color like `"#a8281d"`, which comes out as dark as the rest. Only Tereshkova's red (the book's) is set that way.
 
-## The horizon (Kalin left it to Claude)
-The curved blue edge stays wherever a page ends in black: the black pages and the edge-to-edge pictures. Colored and gray pages fade out instead, because a blue glow under brown or red looks like a mistake.
+## The horizon: gone from event pages *(Kalin, the same day)*
+The curved blue edge stayed at first under the 83 black pages (Kalin had left it to Claude). Once every other page faded out, it looked overlooked: he asked if it was. Now black pages fade into the page below like the rest. The home page, Threads and the other pages with a black heading keep their horizon.
+
+## Below the first screen *(Kalin, the same day)*
+- **One color from the opening to the footer.** "More pictures" had a lighter panel, the videos a darker one, and a strip of page color showed between them. He likes the divider lines, so each section has one above and below, and nothing else sets it apart. In light mode the videos are on the pale page too.
+- **Half the gap** between the captions and "What they wanted": about 104 px, from about 207 (`--out` and `.has-opening .event-grid` in `opening.css`).
+- **A short fade into the black footer,** 64 px, on every page of the site (`.colophon` in `style.css`).
 
 ## Checked
 - All 367 pages at seven or so sizes, 360 to 1920 px wide, by measuring: no words over a neighboring picture, nothing wider than the screen, everything inside the margins.

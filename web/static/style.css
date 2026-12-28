@@ -206,7 +206,9 @@ html:has(.search[open]) { overflow: hidden; }
   .search-title, .search-why { grid-column: 2; }
 }
 
-.colophon { background: var(--space); color: var(--on-band-soft); font: 15px/1.6 var(--sans); padding-block: 40px 56px; margin-top: 72px; }
+/* the page fades into the footer's black (Kalin, 2026-12-28) */
+.colophon { --in: 64px; background: linear-gradient(var(--dust), var(--space) var(--in)); color: var(--on-band-soft); font: 15px/1.6 var(--sans); padding-block: calc(var(--in) + 16px) 56px; margin-top: 36px; }
+@supports (background: linear-gradient(in oklab, red, blue)) { .colophon { background: linear-gradient(in oklab, var(--dust), var(--space) var(--in)); } }
 .colophon p { max-width: 70ch; margin: 0 0 10px; }
 .colophon a { color: #fff; }
 
@@ -396,7 +398,7 @@ html:has(.search[open]) { overflow: hidden; }
 .story-part { margin-top: 36px; }
 .story-part p { margin: 0; max-width: 64ch; }
 .moments { margin-top: 40px; }
-.story-part h2, .moments h2, .gallery-band h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
+.story-part h2, .moments h2, .gallery-band h2, .watch-band h2, .docs h2, .sources h2 { font-size: 22px; margin-bottom: 14px; }
 .moments ul { list-style: none; margin: 0; padding: 0; }
 .moments li { position: relative; padding: 0 0 0 30px; margin: 0 0 18px; max-width: 64ch; }
 .moments li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--blue); }
@@ -409,7 +411,12 @@ html:has(.search[open]) { overflow: hidden; }
 .facts dd { margin: 2px 0 0; }
 
 /* pictures keep their own shapes: a column layout, never cropped */
-.gallery-band { background: var(--panel); padding-block: 40px 24px; margin-top: 40px; }
+/* Pictures and videos sit on the page's own ground, with a line above and below: one color all the way
+   from the opening to the footer (Kalin, 2026-12-28; they had a shade each) */
+.gallery-band, .watch-band { border-block: 1px solid var(--rule); padding-block: 34px 36px; margin-top: 40px; }
+.gallery-band ~ .watch-band { border-top: 0; margin-top: 0; }
+.gallery-band ~ .sources, .watch-band ~ .sources, .gallery-band ~ .docs, .watch-band ~ .docs { padding-top: 34px; }
+.docs ~ .sources { padding-top: 24px; }
 .gallery { columns: 3 280px; column-gap: 28px; }
 .pic { margin: 0 0 28px; break-inside: avoid; }
 .pic .frame { display: block; background: var(--night); border-radius: 3px; overflow: hidden; }
@@ -427,21 +434,18 @@ html:has(.search[open]) { overflow: hidden; }
 .pic.missing .frame { min-height: 140px; display: grid; place-items: center; color: #c9d0de; font: 15px/1.4 var(--sans); padding: 20px; text-align: center; }
 .pic.missing img { display: none; }
 
-/* Videos: YouTube's (data/videos.yaml) and our own films, as the same cards on the night side,
-   three to a row and at most six. On a phone they stay one row high and scroll sideways.
-   Cards are links to the video's own site; site.js plays them on the page in a pop-out
-   (dialog) or above the row. */
-.watch-band { background: var(--night); color: #fff; padding-block: 34px 30px; margin-top: 40px; }
-.watch-band h2 { font-size: 22px; color: #fff; margin-bottom: 14px; }
+/* Videos: YouTube's (data/videos.yaml) and our own films, as the same cards, three to a row and
+   at most six. On a phone they stay one row high and scroll sideways. Cards are links to the
+   video's own site; site.js plays them on the page in a pop-out (dialog) or above the row. */
 .watch-row { list-style: none; margin: 0; padding: 0 0 10px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; }
 @media (min-width: 900px) { .watch-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 700px) {
   .watch-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; gap: 16px; margin: 0 -6px; padding: 6px 6px 10px;
-    overflow-x: auto; scroll-padding-inline: 6px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #3a4560 transparent; }
+    overflow-x: auto; scroll-padding-inline: 6px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--muted) transparent; }
   .watch-row > li { scroll-snap-align: start; }
 }
-.watch-card { display: block; color: #fff; text-decoration: none; }
-.watch-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #1c2438; border-radius: 3px; overflow: hidden; }
+.watch-card { display: block; color: inherit; text-decoration: none; }
+.watch-thumb { position: relative; display: block; aspect-ratio: 16 / 9; color: #fff; background: #1c2438; border-radius: 3px; overflow: hidden; }
 .watch-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .watch-thumb.no-thumb img { display: none; }   /* thumbnail didn't load: keep the plain tile */
 .watch-play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
@@ -453,16 +457,14 @@ html:has(.search[open]) { overflow: hidden; }
   padding: 4px 6px; font: 500 13px/1 var(--sans); font-variant-numeric: tabular-nums; }
 .watch-caption { display: block; margin-top: 10px; font-size: 16px; line-height: 1.4; }
 .watch-card:hover .watch-caption { text-decoration: underline; text-decoration-color: var(--flame); text-underline-offset: .18em; }
-.watch-meta { display: block; margin-top: 4px; font: 13px/1.45 var(--sans); color: #a9b2c6; }
+.watch-meta { display: block; margin-top: 4px; font: 13px/1.45 var(--sans); color: var(--muted); }
 .watch-more { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 10px 0 0; }
 .watch-more .uncleared { margin: 0; }
-.watch-license { font: 13px/1.45 var(--sans); color: #a9b2c6; }
+.watch-license { font: 13px/1.45 var(--sans); color: var(--muted); }
 .watch-yt { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px 6px 9px;
-  font: 500 13px/1 var(--sans); color: #fff; text-decoration: none; border: 1px solid rgba(255, 255, 255, .4); border-radius: 3px; }
+  font: 500 13px/1 var(--sans); color: inherit; text-decoration: none; border: 1px solid color-mix(in srgb, currentColor 40%, transparent); border-radius: 3px; }
 .watch-yt:hover, .watch-yt:focus-visible { border-color: var(--flame); background: rgba(232, 71, 29, .18); }
 .watch-card[aria-current] .watch-thumb { outline: 3px solid var(--flame); outline-offset: 3px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .watch-band { border-block: 1px solid var(--rule); } }
-:root[data-theme=dark] .watch-band { border-block: 1px solid var(--rule); }
 
 /* the facts box points down to the row */
 .to-watch { display: inline-flex; align-items: center; gap: 8px; font-family: var(--sans); font-weight: 500; }
@@ -475,7 +477,7 @@ html:has(.search[open]) { overflow: hidden; }
 .watch-x { position: absolute; top: 0; right: 0; width: 44px; height: 44px; display: grid; place-items: center; padding: 0;
   color: #fff; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .45); border-radius: 50%; cursor: pointer; }
 .watch-x:hover, .watch-x:focus-visible { background: var(--flame); border-color: var(--flame); }
-.watch-band .watch-player { max-width: 960px; margin: 0 0 26px; }
+.watch-band .watch-player { max-width: 960px; margin: 0 0 26px; padding: 52px 14px 14px; background: var(--night); border-radius: 4px; }
 .watch-screen { aspect-ratio: 16 / 9; background: #000; border-radius: 3px; overflow: hidden; }
 .watch-screen iframe, .watch-screen video { display: block; width: 100%; height: 100%; border: 0; object-fit: contain; }
 .watch-failed { height: 100%; margin: 0; display: grid; place-items: center; padding: 20px; text-align: center; font: 16px/1.5 var(--sans); color: #c9d0de; }

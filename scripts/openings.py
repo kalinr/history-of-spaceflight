@@ -665,8 +665,8 @@ def dress(c, tone, flip, ev, wish):
     if t.get("size"):
         style.append(f"--q:{t['size']}")
     return {"layout": name, "tone": tone, "flip": flip, "pics": pics, "align": t["align"], "style": ";".join(style),
-            "fades": tone not in ("black", "photo"), "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
-            "limb": tone in ("black", "photo"), "cost": round(c["cost"], 2),
+            "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
+            "cost": round(c["cost"], 2),
             "rest": [m for m in [ev["hero"], *ev["gallery"]] if m and m["ref"] not in shown],
             "kept": {"layout": name, "pictures": [b["p"].v["ref"] for b in c["boxes"]], "flip": flip}}
 
