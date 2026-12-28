@@ -11,6 +11,10 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ## Needs Kalin
 
+### Link previews
+
+- [ ] **Link previews in Discord** (2026-12-27): ask GoDaddy to exempt kalinflash.com from Imunify360's robot check, which likely keeps Discord from seeing the preview card. `docs/notes/link-previews-2026-12-27.md`.
+
 ### From the automatic checks
 
 *(Since 2026-12-22.)* What the monthly mission check and the weekly feedback check found but may not change by themselves (`docs/automation/`). Answer in the run's chat or here; settled items are ticked like the rest.
@@ -34,7 +38,6 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 *(2026-12-22; details in `docs/notes/card-game-2026-12-22.md`.)*
 
-- [ ] **Link previews in Discord** (2026-12-27): ask GoDaddy to exempt kalinflash.com from Imunify360's robot check, which likely keeps Discord from seeing the preview card. `docs/notes/link-previews-2026-12-27.md`.
 - [ ] **Play the four games.** They were checked by computer players only. *Suggestion: print the pocket deck, start with Two Directions, and say what was confusing or dull.*
 - [ ] **The 100 events and their suits are Claude's picks**, and so are the short names on the cards. Eight cards aren't book events (Verne, Goddard, the V-2, SLIM, SRTM, the Iridium-Cosmos collision, The Day the Earth Smiled, Starlink). *Suggestion: leave them until you've played; swaps are one line each in `data/card-game/deck.yaml`.*
 - [ ] **Names:** the suits (People, Moon, Worlds, Earth, Orbit) and the games (Two Directions, Launch Schedule, Programs, Telemetry). *Suggestion: keep, unless one grates.*
