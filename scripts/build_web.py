@@ -67,6 +67,7 @@ import slideshow  # the full screen slideshow (Kalin, 2026-12-26)
 import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (Kalin, 2026-12-22)
 import trivia  # the trivia page: questions to play, read and print (Kalin, 2026-12-27)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
+import addresses  # "Page not found", and where old addresses go now (Kalin, 2026-12-28)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -203,8 +204,10 @@ class Site:
 
     def link(self, depth, path=""):
         """Relative link from a page `depth` folders below the site root.
-        path '' is the timeline; '1958-01-31-explorer-1/' an event; 'assets/x.css' a file."""
-        prefix = "../" * depth
+        path '' is the timeline; '1958-01-31-explorer-1/' an event; 'assets/x.css' a file.
+        With depth None the link starts at the site's own folder ("/spaceflight/threads/"), for
+        the "page not found" page, which is shown at whatever address was asked for."""
+        prefix = urlparse(self.absolute()).path if depth is None else "../" * depth
         if (path == "" or path.endswith("/")) and self.args.explicit_index:
             path += "index.html"
         return (prefix + path) or "./"
@@ -598,6 +601,9 @@ class Site:
         # (data/edits/round.json), with the old text. Only loaded in edit mode.
         self.report["changes"] = write_changes_js(self.out / "assets", self.all_events, self.videos,
                                                   [ev["id"] for ev in self.events])
+        # "Page not found", the redirects from old addresses and .htaccess (web/redirects.yaml). Last,
+        # because it checks that every page an old address points to is there.
+        addresses.build(self)
         for svg in (self.out / "assets" / "flags").glob("*.svg"):   # ship only the flags in use
             if svg.name not in self.flags_used:
                 svg.unlink()

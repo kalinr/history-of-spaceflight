@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{#- "Page not found" (Kalin, 2026-12-28; scripts/addresses.py). It's shown at whatever address was
+    asked for, so every link on it has to come from asset(), home and the *_url variables, which
+    start with the site's folder here, never from a relative link written by hand. -#}
+{% block title %}Page not found | {{ site.title }}{% endblock %}
+{% block body_class %}teach part not-found{% endblock %}
+{% block main %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>Page not found</h1>
+    <p class="lede">There’s nothing at this address. Most of space is like that. The timeline isn’t.</p>
+  </div>
+</header>
+<section class="wrap teach-sec" aria-label="Where to go instead">
+  {# the search box goes here, above the buttons, once there is one (site review, block 2) #}
+  <div class="actions">
+    <a class="btn primary" href="{{ home }}">Go to the timeline</a>
+    <a class="btn" href="{{ threads_url }}">Browse the threads</a>
+  </div>
+</section>
+{% endblock %}

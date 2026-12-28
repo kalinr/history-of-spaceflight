@@ -1,0 +1,18 @@
+# Old addresses, and where they go now (Kalin, 2026-12-28).
+#
+# When an event comes off the web or its id changes, its page is gone but links to it aren't.
+# Add a line here:   old-id: where to
+#   "#d1980s"            a part of the timeline, here the 1980s (YAML needs the quotes)
+#   some-other-event/    a page, with the slash at the end; some-page/#part works too
+#
+# The build (scripts/addresses.py) makes the redirects and stops if a line leads nowhere, or
+# if an old address is a page again.
+
+# Off the web
+1984-10-30-commercial-space-launch-act: "#d1980s"
+1990-12-08-galileo-finds-life-on-earth: "#d1990s"
+2024-02-21-varda-w1: "#d2020s"
+
+# Told on another page
+2026-10-30-suncatcher-haiku: future-orbital-data-centers/
+2026-11-14-starship-ship-catch: 2026-12-22-starship-double-catch/

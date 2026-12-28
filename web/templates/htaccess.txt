@@ -1,0 +1,18 @@
+# Rules for this folder and everything in it. Written by scripts/addresses.py in
+# github.com/kalinr/history-of-spaceflight: change it there, not here.
+# If the whole section ever shows a server error, delete this file. Only the "page not found"
+# page and the redirects from old addresses go with it.
+
+ErrorDocument 404 {{ not_found }}
+
+<IfModule mod_rewrite.c>
+# Without this line, WordPress's rules in the folder above answer for every missing page here.
+RewriteEngine On
+{% if redirects %}
+
+# Old addresses (web/redirects.yaml)
+{% for old, to in redirects %}
+RewriteRule ^{{ old }}(/.*)?$ {{ to }} [R=301,NE,L]
+{% endfor %}
+{% endif %}
+</IfModule>

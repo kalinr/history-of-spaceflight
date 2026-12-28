@@ -415,14 +415,17 @@ def run(args):
     up = Uploader(ftp, dict(done))
     for name in changed:                # not known to be good again until each is sent
         up.done.pop(name, None)
-    # Pictures, scripts and data first, then the pages that use them.
+    # Pictures, scripts and data first, then the pages that use them, then the server's own rules
+    # (.htaccess), which name pages that have to be there already (scripts/addresses.py).
+    rules = [n for n in changed if n.rsplit("/", 1)[-1] == ".htaccess"]
     pages = [n for n in changed if n.endswith(".html")]
-    rest = [n for n in changed if not n.endswith(".html")]
+    rest = [n for n in changed if n not in pages and n not in rules]
     up.save()
     try:
         up.make_folders(changed)
         up.send(rest, hashes)
         up.send(pages, hashes)
+        up.send(rules, hashes)
         up.remove(gone)
     finally:
         up.save()
