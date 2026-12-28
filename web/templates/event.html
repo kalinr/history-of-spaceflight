@@ -96,7 +96,7 @@
       {% if ev.counter %}{{ ui.counter(ev.counter) }}{% endif %}
       <dl>
         {% if ev.craft %}<dt>Craft</dt><dd data-f="craft" data-fp="{{ ev.fp.craft }}">{{ ev.craft }}</dd>{% endif %}
-        {% if ev.people %}<dt>People</dt><dd data-f="people" data-fp="{{ ev.fp.people }}">{{ ev.people | join(', ') }}</dd>{% endif %}
+        {% if ev.people %}<dt>People</dt><dd data-f="people" data-fp="{{ ev.fp.people }}">{% for p in ev.people %}{% if p in ev.people_linked %}<a href="{{ home }}?q={{ p | urlencode }}" data-search>{{ p }}</a>{% else %}{{ p }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}{# a name that's in other events too links to a search for it (Kalin, 2026-12-28) #}
         {% if ev.threads %}
         <dt>Threads</dt>
         <dd>{% for t in ev.threads %}<a href="{{ t.url }}">{{ t.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
