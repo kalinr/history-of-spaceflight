@@ -50,7 +50,7 @@ def credit(ev, m):
     lic = m.get("license")
     if lic == "public-domain":
         return label, by, ""
-    if not by or lic in (None, "unknown", "restricted") or "NC" in lic or "ND" in lic:
+    if not by or lic in (None, "unknown", "restricted", "ESA-standard") or "NC" in lic or "ND" in lic:
         raise SystemExit(f"{ev}: {m['ref']} can't be in a book for sale ({lic})")
     if lic.startswith("CC-BY") and not label:
         raise SystemExit(f"{ev}: {m['ref']} needs a line in data/book.yaml, closing, pictures")

@@ -1,0 +1,94 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-28T18:34:17Z",
+ "from": "claude",
+ "edits": [
+  {
+   "ev": "1958-12-13-gordo",
+   "f": "title",
+   "fp": "a8b27af0",
+   "was": "Gordo the squirrel monkey is lost at sea after a flight 970 kilometers up",
+   "text": "Gordo the squirrel monkey is lost at sea after a flight 500 kilometers up",
+   "page": "1958-12-13-gordo/"
+  },
+  {
+   "ev": "1971-11-14-mariner-9",
+   "f": "teaser",
+   "fp": "15a33bc0",
+   "was": "It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26 km (16 miles) above the plain around it.",
+   "text": "It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 22 km (14 miles) above the plain around it.",
+   "page": "1971-11-14-mariner-9/"
+  },
+  {
+   "ev": "1988-09-19-ofeq-1",
+   "f": "teaser",
+   "fp": "1ed06a83",
+   "was": "Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, \"The instructor said there's no such thing, but I say there is\"; Ofeq 1 weighed 156 kg (343 pounds).",
+   "text": "Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, \"The instructor said there's no such thing, but I say there is\"; Ofeq 1 weighed 156 kg (344 pounds).",
+   "page": "1988-09-19-ofeq-1/"
+  },
+  {
+   "ev": "2001-03-23-mir-deorbited",
+   "f": "video",
+   "fp": "adc54d5b",
+   "was": "How a 135-metric-ton (298,000-pound) station was steered down into the South Pacific.",
+   "text": "How a 130-metric-ton (286,000-pound) station was steered down into the South Pacific.",
+   "page": "2001-03-23-mir-deorbited/",
+   "yt": "iT2xmO23LtU"
+  },
+  {
+   "ev": "2010-12-08-dragon-first-orbit",
+   "f": "image",
+   "fp": "260fdfb1",
+   "was": "A flown Dragon capsule hanging in SpaceX's headquarters in 2012, two years after the first one came back from orbit.",
+   "text": "The very first Dragon to fly, hanging in SpaceX's headquarters in 2012, two years after it came back from orbit.",
+   "page": "2010-12-08-dragon-first-orbit/",
+   "ref": "commons:SpaceX Dragon overhead.jpg"
+  },
+  {
+   "ev": "2010-12-08-dragon-first-orbit",
+   "f": "image",
+   "fp": "674b5f28",
+   "was": "Employees watch a Dragon launch through the glass of mission control, 7 October 2012. A capsule that has flown hangs overhead.",
+   "text": "Employees watch a Dragon launch through the glass of mission control, 7 October 2012. The first Dragon hangs overhead.",
+   "page": "2010-12-08-dragon-first-orbit/",
+   "ref": "commons:CRS-1 SpaceX Employees at HQ.jpg"
+  },
+  {
+   "ev": "2002-11-23-john-herrington",
+   "f": "image",
+   "fp": "546cde9b",
+   "was": "A Chickasaw flute shown at the National Museum of the American Indian among the items flown on his mission.",
+   "text": "The flute Herrington played in orbit, made by Jim Gilliland, now at the National Museum of the American Indian.",
+   "page": "2002-11-23-john-herrington/",
+   "ref": "commons:20180404 STS-113 Chickasaw flute.jpg"
+  },
+  {
+   "ev": "2002-11-23-john-herrington",
+   "f": "image",
+   "fp": "528879bc",
+   "was": "A Chickasaw-decorated eagle feather from the same display.",
+   "text": "An eagle feather from the same display. Elders gave Herrington one the year before he flew, and he said he would take it to space.",
+   "page": "2002-11-23-john-herrington/",
+   "ref": "commons:20180404 STS-113 Chickasaw feather.jpg"
+  },
+  {
+   "ev": "2002-11-23-john-herrington",
+   "f": "image",
+   "fp": "ce190829",
+   "was": "A Chickasaw seed pot from the same display.",
+   "text": "A seed jar with three ears of corn, by the Hopi potter and engineer Al Qöyawayma. It flew with Herrington too.",
+   "page": "2002-11-23-john-herrington/",
+   "ref": "commons:A Chickasaw seed pot that flew on STS-133 on display at the National Museum of the American Indian.jpg"
+  },
+  {
+   "ev": "future-mass-driver",
+   "f": "image",
+   "fp": "ca41ca10",
+   "was": "A 1978 NASA painting of a mining base on the Moon, with a mass driver's straight track running out across the plain.",
+   "text": "A 1977 NASA painting of a base for mining the Moon. The long straight track is a mass driver, meant to throw 4-kg (9-pound) packages of soil to a collecting point in space.",
+   "page": "future-mass-driver/",
+   "ref": "commons:Lunar base concept drawing s78 23252.jpg"
+  }
+ ]
+}

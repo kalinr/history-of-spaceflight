@@ -117,6 +117,7 @@ Each event page can have a **Videos** section, at most six videos *(Kalin, 2026-
 - **No live streams** *(Kalin, 2026-12-17)*: the summaries and highlight videos made afterwards tell it better than hours of stream. Clips of old TV coverage (Cronkite on 20 July 1969, say) are footage, not live streams, and are fine.
 - **Point at the moment.** For a long video, start (and if it helps, end) at the part about this event. A two-hour documentary can serve several events, each with its own start.
 - **The caption is ours**: one line in this project's voice saying why it's worth watching, not the video's title. The title and the channel are on the card too, so the creator gets the credit.
+- **Other languages are fine, labeled** *(Kalin, 2026-12-28)*: where there's little in English, one good video in another language per event. Its caption starts with the language ("In Czech: ...", "In Russian, with English subtitles: ...").
 - **Watch it before it's final.** Claude can find videos and read their descriptions, chapters and transcripts, but can't watch them; a video picked by Claude is `picked_by: claude` until Kalin has seen it.
 - Videos aren't a source. A fact on the page still needs a source in `sources`.
 

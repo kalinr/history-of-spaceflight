@@ -1028,3 +1028,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [On building block 6, students and kids, and adding the new features to CLAUDE.md] sure, go ahead with those updates
 
 > actually, can you remove the "This week in past years / Threads to follow / Trivia to play" text from the homepage. Now I'm thinking it clutters the homepage more than I'd like. Also, I think I changed my mind about the thread following mechanic. I like the thread timeline, but I think we should remove the next/previous mechanic for threads
+
+## 2026-12-28: Loose ends
+
+> what other pending tasks are there to deal with in this project?
+
+> [After Claude's list: four decisions with suggestions, and five things Claude could do alone] yeah, go ahead and do your five items, and I'll say yes to those four quick decisions

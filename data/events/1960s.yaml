@@ -8335,7 +8335,7 @@
       width: 2624
       height: 3456
       caption: An N1 on its pad at Baikonur, photographed from orbit by an American KH-8 Gambit spy satellite, nine months before the explosion. 19 September 1968.
-      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      note: "Seen 2026-12-28: it matches its caption."
       hero: true
       picked_by: claude
       selected: true
@@ -8572,7 +8572,7 @@
       width: 4240
       height: 4240
       caption: Earth from Apollo 11, about 90,000 km (56,000 miles) out.
-      note: Kalin's pick from the image map.
+      note: "Kalin's pick from the image map. NASA's caption says 10,000 nautical miles, which can't be right: through the 250 mm lens its film log lists, Earth's size in the frame puts it about 93,000 km away (worked out 2026-12-28)."
       selected: true
     - ref: nasa:as11-40-5873
       type: image

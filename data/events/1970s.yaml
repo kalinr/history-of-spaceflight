@@ -1814,8 +1814,8 @@
   teaser: >-
     It arrived to find Mars hidden by a dust storm that covered the planet, with only
     the south polar cap and one dark spot showing. As the dust settled, that spot and
-    two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26
-    km (16 miles) above the plain around it.
+    two others turned out to be volcanoes, the largest of them Olympus Mons, rising 22
+    km (14 miles) above the plain around it.
   goal: >-
     Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how
     its surface and air changed over time. When Mariner 8 fell into the Atlantic at
@@ -1836,6 +1836,8 @@
       url: https://science.nasa.gov/mission/mariner-9/
     - title: Astronomy, 50 years on Mars (Jim Bell, 2021)
       url: https://www.astronomy.com/science/50-years-on-mars/
+    - title: U.S. Geological Survey, Geologic Map of Olympus Mons Caldera, Mars (2021)
+      url: https://pubs.usgs.gov/sim/3470/sim3470_pamphlet.pdf
   verified: true
   notes: "The global dust storm and the volcanoes appearing through it are now sourced (NASA, 50 Years Ago, Mariner 9 Enters Mars Orbit). Valles Marineris is in the same piece."
   media:
@@ -4856,16 +4858,32 @@
   people: [Georgi Ivanov, Nikolai Rukavishnikov]
   categories: [first, human-spaceflight]
   threads: [who-gets-to-go, rivals-to-partners]
-  tier: 2
+  tier: 4
   teaser: >-
     Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard
     the station, the crew came home on a damaged backup engine, shut off by hand, in a
     steep fall that pressed them with 8 to 10 g.
+  goal: >-
+    Georgi Ivanov, a Bulgarian air force pilot, was to spend a week aboard Salyut 6 with
+    his commander, Nikolai Rukavishnikov, running experiments built by Bulgarian
+    scientists. They would come home in the station's older Soyuz and leave the fresh
+    one for its crew.
+  cause: >-
+    Engineers worked around the clock and reproduced the failure on the ground: the gas
+    generator that drives the main engine's pumps had burned through, though that part
+    had passed some 8,000 tests. What it spewed out may have hurt the backup engine too,
+    which ran below its full thrust on the way home. The generator was redesigned, and
+    in June an empty Soyuz 34 tested the fix and gave the station's crew a safe ride
+    down.
+  meaning: >-
+    Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander
+    Alexandrov, became the second Bulgarian to fly, nine years later.
   moments:
     - "His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian."
     - "The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup."
     - "The ground left them in orbit for more than 12 hours while it decided what to do. Ivanov said he slept two or three hours; his commander, Nikolai Rukavishnikov, said he didn't sleep at all."
     - "As the g-load passed six, mission control kept asking how they were. Too squeezed to talk, Rukavishnikov finally snapped back: quiet, we're at six g, Ivanov recalled."
+    - "The scorched capsule was given to Bulgaria and ended up in Lovech, Ivanov's home town, where the hall that housed it became a disco. It was dumped on a building site, and children pulled out its circuit boards and threw them at each other. When a young reporter told the police chief in 1992, he sent three cars with their sirens on and had it hauled off by crane. It's now in the aviation museum near Plovdiv."
   sources:
     - title: Rositsa Miteva (Bulgarian Academy of Sciences), 40 years since the flight of the first Bulgarian cosmonaut (2019)
       url: https://www.researchgate.net/publication/332321521_40_years_since_the_flight_of_the_first_Bulgarian_cosmonaut
@@ -4877,8 +4895,80 @@
       url: https://kids.britannica.com/scholars/article/Georgi-Ivanov/471553
     - title: TASS and Pravda reports on Soyuz 33 (April 1979, in Russian), in Exploration of Space in the USSR 1979
       url: https://epizodsspace.airbase.ru/bibl/osvoen-kosm-pr-sssr/1979/02.html
+    - title: RKK Energia, company history 1946-1996, on Soyuz 33 (in Russian)
+      url: https://epizodsspace.narod.ru/bibl/energia-50/192-193.html
+    - title: "U.S. Congress, Soviet Space Programs 1976-80, Soyuz 33: A Tense Initiation for the First Bulgarian Cosmonaut"
+      url: https://files.eric.ed.gov/fulltext/ED257672.pdf
+    - title: NASA, Mir Hardware Heritage, Part 1 (Soyuz 32 to 34)
+      url: https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part1.pdf
+    - title: "Blitz, Soyuz 33's capsule dumped on a building site in Lovech (2009, in Bulgarian)"
+      url: https://blitz.bg/obshtestvo/kapsulata-na-soyuz-33-zahvarlena-na-stroezh-v-lovech_news43140.html
+    - title: Aeropress, The flight of Soyuz 33 (2019, in Bulgarian)
+      url: https://www.old.aeropress-bg.com/articles/6098-%D0%BF%D0%BE%D0%BB%D0%B5%D1%82%D1%8A%D1%82-%D0%BD%D0%B0-%D1%81%D0%BE%D1%8E%D0%B7-33
+    - title: Aviation Museum, Krumovo, Cosmonautics collection (in Bulgarian)
+      url: https://airmuseum-bg.com/kolektsii/kosmonavtika/
   verified: true
-  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 10 April 1979 at 20:34 Moscow time with Nikolai Rukavishnikov (call sign Saturn); the main engine shut down three seconds into a burn about 3-4 km from Salyut 6; the backup didn't stop at 188 seconds and Rukavishnikov cut it by hand at 213; landed 12 April after 31 orbits (1 day 23 h 1 min). Miteva calls it the first failure of a main engine in orbit on a crewed flight. Landing site: 320 km southeast of Dzhezkazgan (TASS, 1979; Miteva's 120 is a typo). Ivanov says a fuel pump failed (Capital); Soyuz 34 went up uncrewed as a fresh lifeboat for the station. Interviews in Bulgarian translated by Claude. A candidate for the web (the failure and the hand-flown return would catch a reader); offered to Kalin 2026-12-19."
+  notes: "Added 2026-12-19 (Kalin: add the missing Interkosmos firsts at tier 2). Launched 10 April 1979 at 20:34 Moscow time with Nikolai Rukavishnikov (call sign Saturn); the main engine shut down three seconds into a burn about 3-4 km from Salyut 6; the backup didn't stop at 188 seconds and Rukavishnikov cut it by hand at 213; landed 12 April after 31 orbits (1 day 23 h 1 min). Miteva calls it the first failure of a main engine in orbit on a crewed flight. Landing site: 320 km southeast of Dzhezkazgan (TASS, 1979; Miteva's 120 is a typo). Ivanov says a fuel pump failed (Capital); Soyuz 34 went up uncrewed as a fresh lifeboat for the station. Interviews in Bulgarian translated by Claude. On the web since 2026-12-28 (Kalin). RKK Energia names the gas generator; the Congress report has the 8,000 tests but not the part's name. Accounts differ on the station: 3 km (Rukavishnikov), under 4 (the 1987 Soviet book). Ivanov tells the capsule's story too, in the page's video."
+  media:
+    - ref: commons:Soyuz 33 descent module.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Soyuz_33_descent_module.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_33_descent_module.jpg
+      credit: Scroch
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2724
+      height: 2160
+      caption: The capsule that brought them home, scorched by its steep fall, at the aviation museum near Plovdiv. Its parachute is behind it. 2016.
+      hero: true
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz 33 descent module inside.jpg
+      type: image
+      subject: craft
+      url: https://upload.wikimedia.org/wikipedia/commons/7/75/Soyuz_33_descent_module_inside.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_33_descent_module_inside.jpg
+      credit: Scroch
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 3840
+      height: 2160
+      caption: Inside the capsule, where the two men lay side by side. 2016.
+      picked_by: claude
+      selected: true
+    - ref: commons:Soyuz 33 space and work suits.jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/1/18/Soyuz_33_space_and_work_suits.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Soyuz_33_space_and_work_suits.jpg
+      credit: Scroch
+      license: CC-BY-SA-4.0
+      license_note: "Commons: CC BY-SA 4.0; templates: Cc-by-sa-4.0, Cc-by-sa-layout"
+      width: 2600
+      height: 2100
+      caption: Georgi Ivanov's work suit and space suit from the flight, in the same museum. 2016.
+      picked_by: claude
+      selected: true
+    - ref: commons:The Soviet Union 1979 CPA 4956 stamp (Soviet-Bulgarian Space Flight. Cosmonauts, space landing capsule, parachute, radar and helicopter).jpg
+      type: image
+      subject: other
+      url: https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Soviet_Union_1979_CPA_4956_stamp_%28Soviet-Bulgarian_Space_Flight._Cosmonauts%2C_space_landing_capsule%2C_parachute%2C_radar_and_helicopter%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1979_CPA_4956_stamp_(Soviet-Bulgarian_Space_Flight._Cosmonauts,_space_landing_capsule,_parachute,_radar_and_helicopter).jpg
+      credit: USSR Post
+      license: public-domain
+      license_note: "Commons: Public domain; templates: PD-RU-exempt"
+      width: 794
+      height: 1552
+      caption: A Soviet stamp issued two weeks after the landing shows the crew beside their capsule and parachute. April 1979.
+      picked_by: claude
+      selected: true
+    - ref: wanted:ivanov-rukavishnikov
+      type: image
+      subject: people
+      wanted: Georgi Ivanov and Nikolai Rukavishnikov in training, or back on the ground, April 1979
+      where: "Commons: https://commons.wikimedia.org/w/index.php?search=Georgi+Ivanov+cosmonaut&title=Special:MediaSearch&type=image"
+      selected: false
 
 - id: 1979-07-11-skylab-falls
   date: 1979-07-11

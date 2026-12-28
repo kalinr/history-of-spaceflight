@@ -109,18 +109,6 @@
 1933-08-17-gird-09: []   # nothing found (2026-12-17)
 
 1938-06-27-korolev-arrested:
-  - url: https://www.youtube.com/watch?v=Jj0arJeE6rE
-    title: "\"He Was Charged as a Saboteur\": N.S. Koroleva (Film #21, My GULAG)"
-    channel: Музей истории ГУЛАГа
-    caption: "Korolev's daughter, Natalia, remembers the arrest of her father."
-    duration: "26:13"
-    published: 2017-07-04
-    kind: interview
-    picked_by: claude
-    selected: false
-    note: >-
-      From the Gulag History Museum's "My Gulag" series. In Russian; the title is
-      YouTube's translation. Left unselected until someone checks for English subtitles.
   - url: https://www.youtube.com/watch?v=EUcv9nYOmvQ
     title: "The Russian Right Stuff: The Invisible Spaceman, PBS Nova, February 26, 1991"
     channel: Space SPAN (Science Policy and News)
@@ -131,6 +119,15 @@
     published: 2021-04-14
     picked_by: claude
     note: "Start and end from the transcript. A reupload of the 1991 broadcast by Space SPAN, a science policy channel, so it could disappear."
+  - url: https://www.youtube.com/watch?v=Jj0arJeE6rE
+    title: "«Он шёл по статье вредитель»: Королёва Н.С. (фильм #21, Мой ГУЛАГ)"
+    channel: "Музей истории ГУЛАГа"
+    caption: "In Russian, with English subtitles: Natalia Koroleva, who was three when they took her father away."
+    duration: "26:13"
+    published: 2017-07-04
+    kind: interview
+    picked_by: claude
+    note: "From the Gulag History Museum's \"My Gulag\" series. It has its own English subtitle track (checked 2026-12-28). Kalin said yes to labeled videos in other languages, 2026-12-28."
 
 1944-06-20-mw-18014-first-object-in-space:
   - url: https://www.youtube.com/watch?v=OEDm1nz4wOE
@@ -791,10 +788,9 @@
     duration: "54:24"
     published: 2023-06-16
     picked_by: claude
-    selected: false
     note: >-
-      Start and end are the video's chapter marks ("Rastronautes"). In French, so left
-      unselected; YouTube shows it with an English title in English-speaking countries.
+      Start and end are the video's chapter marks ("Rastronautes"). French subtitles only;
+      shown since 2026-12-28, when Kalin said yes to labeled videos in other languages.
 
 1961-03-23-valentin-bondarenko:
   - url: https://www.youtube.com/watch?v=dIgUKd5o8Hw
@@ -1994,13 +1990,6 @@
     published: 2019-07-19
     kind: footage
     picked_by: claude
-  - url: https://www.youtube.com/watch?v=_3DfWR3CVlc
-    title: "TV From the Moon - Apollo's Live TV cameras"
-    channel: Curious Droid
-    caption: "How the pictures got from the Moon to half a billion screens."
-    duration: "14:38"
-    published: 2021-10-25
-    picked_by: claude
   - url: https://www.youtube.com/watch?v=xc1SzgGhMKc
     title: "Apollo 11: The Complete Descent"
     channel: Apollo Flight Journal
@@ -2009,8 +1998,16 @@
     published: 2019-07-03
     kind: footage
     picked_by: claude
+    note: "In place of Curious Droid's video on the TV cameras (Kalin, 2026-12-28). From the makers of the Apollo Flight Journal."
+  - url: https://www.youtube.com/watch?v=_3DfWR3CVlc
+    title: "TV From the Moon - Apollo's Live TV cameras"
+    channel: Curious Droid
+    caption: "How the pictures got from the Moon to half a billion screens."
+    duration: "14:38"
+    published: 2021-10-25
+    picked_by: claude
     selected: false
-    note: "A spare: the page is at its limit of six. From the makers of the Apollo Flight Journal, and one of the best Apollo 11 videos there is. To show it, take another one off."
+    note: "A spare since 2026-12-28 (Kalin): The Complete Descent took its place, and the page is at its limit of six."
   - url: https://www.youtube.com/watch?v=kYCZPXSVvOQ
     title: "NASA’s first software engineer: Margaret Hamilton - Matt Porter & Margaret Hamilton"
     channel: TED-Ed
@@ -2746,7 +2743,16 @@
     published: 2022-02-18
     picked_by: claude
 
-1978-03-02-vladimir-remek: []   # nothing in English (2026-12-17)
+1978-03-02-vladimir-remek:
+  - url: https://www.youtube.com/watch?v=pEUzJxH9vOE
+    title: "Vladimír Remek: Na oběžnou dráhu to trvá 9 minut."
+    channel: "Petr Horký"
+    caption: "In Czech: Remek on how he was picked, trained and flown to the station."
+    duration: "26:26"
+    published: 2021-03-01
+    kind: interview
+    picked_by: claude
+    note: "Interview, with chapters; no subtitles. Nothing decent in English. Kalin said yes to labeled videos in other languages, 2026-12-28."
 
 1979-03-09-io-volcanoes:
   - url: https://www.youtube.com/watch?v=TBX8FN4J1nE
@@ -2757,6 +2763,19 @@
     published: 2024-10-08
     picked_by: claude
     note: "BBC Earth Science. It doesn't tell the story of the 1979 discovery; only new AI-narrated channels do."
+
+1979-04-10-georgi-ivanov:
+  - url: https://www.youtube.com/watch?v=BtnyYimfDVc
+    title: "ОТБЛИЗО - ГЕОРГИ ИВАНОВ - Космически разкази от първо лице - част 2/3"
+    channel: "Мира Добрева / Mira Dobreva"
+    caption: "In Bulgarian: Ivanov tells how the engine failed, and how they fell home."
+    start: "2:55"
+    end: "9:26"
+    duration: "15:50"
+    published: 2019-04-07
+    kind: interview
+    picked_by: claude
+    note: "Interview for the 40th anniversary. Start and end from the automatic Bulgarian transcript. The English videos on Soyuz 33 are from weeks-old channels with a handful of views. Kalin said yes to labeled videos in other languages, 2026-12-28."
 
 1979-07-11-skylab-falls:
   - url: https://www.youtube.com/watch?v=Dk8XcnZ9C0o
@@ -3342,7 +3361,15 @@
     published: 2014-05-07
     picked_by: claude
 
-1985-11-26-neri-vela: []   # only Spanish-language videos and new, likely AI-made channels (2026-12-17)
+1985-11-26-neri-vela:
+  - url: https://www.youtube.com/watch?v=rTfv0CmARzI
+    title: "Rodolfo Neri Vela 👨‍🚀  Primer Astronauta Mexicano ‍🚀"
+    channel: "Rodolfo Neri Vela"
+    caption: "In Spanish: his flight in four minutes, tortillas included, from his own channel."
+    duration: "4:30"
+    published: 2022-02-11
+    picked_by: claude
+    note: "Automatic Spanish captions only. Nothing decent in English. Kalin said yes to labeled videos in other languages, 2026-12-28."
 
 1986-01-24-voyager-2-uranus:
   - url: https://www.youtube.com/watch?v=DrKQaDupdWQ
@@ -3489,7 +3516,15 @@
     kind: footage
     picked_by: claude
 
-1988-09-06-soyuz-tm-5-stranded: []   # nothing found (2026-12-17)
+1988-09-06-soyuz-tm-5-stranded:
+  - url: https://www.youtube.com/watch?v=nFmbFrrCg5o
+    title: "مستند از کابل تا کهکشان"
+    channel: "BBC Persian"
+    caption: "In Persian: Abdul Ahad Mohmand tells the story of his flight in a BBC film."
+    duration: "56:47"
+    published: 2014-04-01
+    picked_by: claude
+    note: "\"From Kabul to the Galaxy\", a BBC Persian documentary; no subtitles. Nothing decent in English. Kalin said yes to labeled videos in other languages, 2026-12-28."
 
 1988-09-19-ofeq-1:
   - url: https://www.youtube.com/watch?v=dC2aCOaiGu0
@@ -4269,7 +4304,7 @@
   - url: https://www.youtube.com/watch?v=iT2xmO23LtU
     title: "How Mir was De-Orbited in 2001"
     channel: "The Space Archive"
-    caption: "How a 135-metric-ton (298,000-pound) station was steered down into the South Pacific."
+    caption: "How a 130-metric-ton (286,000-pound) station was steered down into the South Pacific."
     duration: "5:00"
     published: 2019-12-03
     picked_by: claude

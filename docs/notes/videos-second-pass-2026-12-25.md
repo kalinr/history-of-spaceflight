@@ -30,8 +30,8 @@ Good ones in other languages, if Kalin wants them: Neri Vela on his own channel,
 ## For Kalin to look at
 Easiest from the event page with `?edit`: remove a video or leave a note, then Copy for Claude.
 
-- [ ] **Apollo 11** is at its limit of six. *The Complete Descent* (every second of the landing, by the makers of the Apollo Flight Journal) and TED-Ed on Margaret Hamilton are waiting. *Suggestion: show the first instead of Curious Droid on the TV cameras.*
-- [ ] **Other languages:** show good non-English videos, labeled ("In Russian")? They'd fill Neri Vela, Remek, Soyuz TM-5 and Hector, and add Korolev's daughter on his arrest. *Suggestion: yes, one per event, only where there's little in English.*
+- [x] *(Done 2026-12-28, Kalin: yes.)* **Apollo 11** is at its limit of six. *The Complete Descent* (every second of the landing, by the makers of the Apollo Flight Journal) and TED-Ed on Margaret Hamilton are waiting. *Suggestion: show the first instead of Curious Droid on the TV cameras.*
+- [x] *(Done 2026-12-28, Kalin: yes; Phạm Tuân keeps his English one.)* **Other languages:** show good non-English videos, labeled ("In Russian")? They'd fill Neri Vela, Remek, Soyuz TM-5 and Hector, and add Korolev's daughter on his arrest. *Suggestion: yes, one per event, only where there's little in English.*
 - [ ] **Small or unknown channels,** for accuracy and tone: astris (Tsiolkovsky, Oberth), Popular Russia (Dezik and Tsygan), The Raven's Eye and Dark Space (Nedelin), Morbid Curio (Bondarenko), African American History Is AMERICAN History (Robert Lawrence), Histographics (Gagarin's death), Wisioner (Plesetsk), Dark Space (Krikalev).
 - [ ] **No captions, so Claude couldn't check them:** the Luna 9 newsreel; AP on Soyuz T-7 (is Savitskaya in it?); the Guardian's Zhurong clip (the family photo?); CCTV+ on the cracked window (is it in English?).
 - [ ] **Tone:** the NTSB's video of SpaceShipTwo's last flight, which may show the breakup; a 43-second home video of Malaysia's astronaut breaking the fast before his flight.

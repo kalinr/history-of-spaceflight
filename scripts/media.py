@@ -13,7 +13,7 @@ import re
 TYPES = {"image", "video", "audio", "document"}  # document: a page to read (a transcript, a journal), linked
 SUBJECTS = {"people", "craft", "earth", "space", "place", "other"}
 LICENSE_RE = re.compile(
-    r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|KOGL-1|GODL-India|Attribution|GPL-2\.0|"
+    r"^(public-domain|CC0|no-known-restrictions|restricted|unknown|KOGL-1|GODL-India|Attribution|ESA-standard|GPL-2\.0|"
     r"CC-BY(-SA)?(-NC)?(-ND)?-\d\.\d(-IGO)?)$")
 
 # Order fields are written in. Anything else goes after these, before `selected`.
@@ -27,6 +27,7 @@ def is_free(license_):
     # KOGL-1 and GODL-India are Korea's and India's attribution-only government licenses;
     # Attribution is an owner's own "use it, but credit us" (Jodrell Bank);
     # the GPL allows any use that keeps the license.
+    # ESA-standard (ESA's own terms) is left out: anything sold needs ESA's written permission, as with -NC.
     return license_ in ("public-domain", "CC0", "no-known-restrictions", "KOGL-1", "GODL-India",
                         "Attribution", "GPL-2.0") or (
         license_.startswith("CC-BY") and "-NC" not in license_ and "-ND" not in license_)

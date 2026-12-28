@@ -1121,6 +1121,10 @@
       url: https://ictnews.org/archive/catching-up-with-herrington/
     - title: ICT, From Six Nations, uplink to Chickasaw astronaut (2002)
       url: https://ictnews.org/archive/from-six-nations-uplink-to-chickasaw-astronaut/
+    - title: National Museum of the American Indian, Flute, carried and played aboard Endeavour
+      url: https://americanindian.si.edu/collections-search/object/NMAI_280448
+    - title: "Al Qöyawayma, Exhibits, the \"Space Pot\""
+      url: https://alqpottery.com/sample-page/
   verified: true
   notes: "Added 2026-12-12. KSC described him as the first tribally enrolled Native American in space. The eagle feather was a gift from the American Indian Science and Engineering Society's tribal elders. Mann launched 5 Oct 2022."
   media:
@@ -1147,7 +1151,7 @@
       license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
       width: 5578
       height: 2336
-      caption: A Chickasaw flute shown at the National Museum of the American Indian among the items flown on his mission.
+      caption: The flute Herrington played in orbit, made by Jim Gilliland, now at the National Museum of the American Indian.
       note: Commons' description says STS-133; the file name says STS-113, Herrington's flight. Check
       picked_by: claude
       selected: true
@@ -1161,7 +1165,7 @@
       license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
       width: 4989
       height: 1783
-      caption: A Chickasaw-decorated eagle feather from the same display.
+      caption: An eagle feather from the same display. Elders gave Herrington one the year before he flew, and he said he would take it to space.
       note: Commons' description says STS-133; the file name says STS-113, Herrington's flight. Check
       picked_by: claude
       selected: true
@@ -1175,7 +1179,7 @@
       license_note: "Commons: CC0; templates: CC-Layout, Cc-zero"
       width: 4216
       height: 2811
-      caption: A Chickasaw seed pot from the same display.
+      caption: A seed jar with three ears of corn, by the Hopi potter and engineer Al Qöyawayma. It flew with Herrington too.
       note: The file's title and description say STS-133; the display it belongs to is of Herrington's STS-113 items. Check
       picked_by: claude
       selected: true
@@ -5333,8 +5337,8 @@
       url: https://upload.wikimedia.org/wikipedia/commons/5/52/OnInnovation_Interview_-_Elon_Musk_%284334977824%29.jpg
       source_page: https://commons.wikimedia.org/wiki/File:OnInnovation_Interview_-_Elon_Musk_(4334977824).jpg
       credit: OnInnovation
-      license: CC-BY-ND-2.0
-      license_note: "Flickr: CC BY-ND 2.0 (checked 2026-12-25); Commons says CC BY-SA 2.0"
+      license: CC-BY-NC-ND-2.0
+      license_note: Flickr's license field says CC BY-ND 2.0, but the photo's own description (The Henry Ford) says noncommercial, no derivatives, so the stricter one is recorded (2026-12-28). Commons says CC BY-SA 2.0
       width: 4368
       height: 2912
       caption: Elon Musk at SpaceX in June 2008, five weeks before the third Falcon 1 failed.

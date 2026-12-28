@@ -2600,8 +2600,18 @@
       type: image
       subject: craft
       wanted: ESA's artist's view of Athena (2012) or a newer one of NewAthena
-      where: "ESA (ESA Standard Licence: non-commercial use with credit, which SCHEMA has no value for yet): https://www.esa.int/media/athena-advanced-telescope-for-high-energy-astrophysics"
-      selected: false
+      where: "ESA: https://www.esa.int/media/athena-advanced-telescope-for-high-energy-astrophysics"
+      url: https://media.esa.int/legacy/web/images/esa_multimedia/images/2012/05/athena_advanced_telescope_for_high-energy_astrophysics/10304915-2-eng-GB/Athena_Advanced_Telescope_for_High-ENergy_Astrophysics.jpg
+      source_page: https://www.esa.int/media/athena-advanced-telescope-for-high-energy-astrophysics
+      credit: ESA
+      license: ESA-standard
+      license_note: "ESA Standard Licence, on the picture's page: education, editorial and information only, with credit"
+      width: 3072
+      height: 2304
+      caption: Athena, the first version of the mission, drawn by ESA in 2012 looking toward a black hole's jets. It has been redesigned since.
+      note: Claude's pick, once Kalin allowed ESA's license (2026-12-28). It loads from ESA until someone makes a local copy.
+      picked_by: claude
+      selected: true
     - ref: wanted:newathena-people
       type: image
       subject: people
@@ -3244,7 +3254,7 @@
       width: 2018
       height: 1296
       caption: SunTower, a solar power satellite design from NASA's studies of the 1990s.
-      note: Commons gives no date or source page for this NASA picture; check before the book.
+      note: NASA's Marshall center released it in 1999 (photos99-096, archived at web.archive.org/web/20060928231456/http://www.msfc.nasa.gov/news/news/photos/1999/photos99-096.htm, by Commons; the archived page wasn't opened).
       picked_by: claude
       selected: true
     - ref: commons:Solardisk.jpg
@@ -3258,7 +3268,7 @@
       width: 2024
       height: 1320
       caption: Solar Disc, another solar power satellite design from NASA's studies of the 1990s.
-      note: Commons gives no date or source page for this NASA picture; check before the book.
+      note: NASA's Marshall center released it in 1999 (photos99-096, archived at web.archive.org/web/20060928231456/http://www.msfc.nasa.gov/news/news/photos/1999/photos99-096.htm, by Commons; the archived page wasn't opened).
       picked_by: claude
       selected: true
     - ref: wanted:space-solar-power-people
@@ -3310,6 +3320,8 @@
       url: https://ntrs.nasa.gov/api/citations/19930007725/downloads/19930007725.pdf
     - title: "Space Studies Institute, G. K. O'Neill newsletter, 12 June 1977"
       url: https://ssi.org/reading/ssi-newsletter-archive/ssi-newsletters-june-1976/
+    - title: NASA, Lunar supply base with a mass driver, painting S78-23252 (1977, archived)
+      url: https://web.archive.org/web/20200101210053/http://spaceflight.nasa.gov/gallery/images/exploration/lunarexploration/html/s78_23252.html
   verified: true
   notes: >-
     The MIT model ("Mass Driver 1") was built in 1977 under Henry Kolm at the Francis Bitter
@@ -3325,8 +3337,8 @@
       license_note: "Commons: Public domain; templates: PD-USGov-NASA"
       width: 1023
       height: 675
-      caption: A 1978 NASA painting of a mining base on the Moon, with a mass driver's straight track running out across the plain.
-      note: Small (1,023 px), so web only. Commons files it under mass drivers; NASA's own caption for S78-23252 wasn't found.
+      caption: A 1977 NASA painting of a base for mining the Moon. The long straight track is a mass driver, meant to throw 4-kg (9-pound) packages of soil to a collecting point in space.
+      note: Small (1,023 px), so web only. NASA's own caption (S78-23252, June 1977, now archived) confirms the mass driver and the four-kilogram packages.
       hero: true
       picked_by: claude
       selected: true
@@ -3341,7 +3353,7 @@
       width: 3072
       height: 2048
       caption: A lunar base painted by Rick Guidice for NASA Ames in 1978. The long track at right, with a load streaking along it, looks like a mass driver.
-      note: NASA's title says only "manufacturing, habitat and lunar base"; the mass driver is Claude's reading of the painting. Check.
+      note: NASA's title says only "manufacturing, habitat and lunar base", and nothing more was found (2026-12-28), so the caption says "looks like".
       picked_by: claude
       selected: true
     - ref: wanted:mass-driver-1

@@ -95,6 +95,7 @@ def license_label(lic):
         "no-known-restrictions": ("No known copyright restrictions", "https://www.flickr.com/commons/usage/"),
         "KOGL-1": ("KOGL Type 1", "https://www.kogl.or.kr/info/licenseType1.do"),
         "GODL-India": ("GODL-India", "https://www.data.gov.in/Godl"),
+        "ESA-standard": ("ESA Standard Licence (NC)", "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos"),
         "GPL-2.0": ("GPL 2.0", "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"),
         "unknown": ("License unknown", None),
         "restricted": ("Needs permission", None),

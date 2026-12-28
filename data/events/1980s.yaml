@@ -1086,9 +1086,9 @@
       width: 958
       height: 196
       caption: Part of the same view in color, closer to what the lander saw under Venus's orange sky.
-      note: Small (958 px wide), so web only. Commons calls it "recolorized"; check how it was made before the book.
+      note: "Taken off 2026-12-28: Commons calls it \"recolorized\" and doesn't say how, and the page has two of the lander's real color pictures. 958 px wide."
       picked_by: claude
-      selected: true
+      selected: false
     - ref: commons:1982 CPA 5278.jpg
       type: image
       subject: other
@@ -3539,7 +3539,7 @@
       width: 3000
       height: 1980
       caption: A model of Salyut 7 with a Soyuz docked at the front and a Progress cargo ship at the back, outside a pavilion at Moscow's exhibition of economic achievements, three months after the rescue. September 1985.
-      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      note: "Seen 2026-12-28: it matches its caption."
       picked_by: claude
       selected: true
     - ref: commons:Model of a Soyuz spacecraft, 1985.JPEG
@@ -5586,7 +5586,7 @@
     lecturer on a course at France's space agency whether a satellite under a ton could
     be launched, and was told there was no such thing. Back home he wrote in his notes,
     "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156
-    kg (343 pounds).
+    kg (344 pounds).
   goal: >-
     Israel Aircraft Industries said the launch would show that Israel could reach orbit,
     and test a satellite's solar power and radio links. Officials denied it was a spy
@@ -5615,6 +5615,8 @@
       url: https://www.cia.gov/resources/csi/static/israel-quest-satellite-intelligence.pdf
     - title: The Times of Israel, 30 years later, Israel declassifies footage of its first satellite launch (2018)
       url: https://www.timesofisrael.com/30-years-later-israel-declassifies-footage-of-its-first-satellite-launch/
+    - title: Mike Gruntman, Blazing the Trail, The Early History of Spacecraft and Rocketry, on Israel (2004)
+      url: http://astronauticsnow.com/bttp/btt_pp_451-453.pdf
   verified: true
   notes: "ESA's 'on this day' page says ninth; UPI and IAI list it eighth after the USSR, US, France, Japan, China, UK and India. Ofeq means 'horizon.' Expected to last weeks, it stayed up until January 1989."
   media:
@@ -6043,7 +6045,7 @@
       width: 5314
       height: 5255
       caption: Mir's core block, where Titov and Manarov lived for a year, with the Kvant module they shared it with. Seen from the shuttle Atlantis in 1996, after more modules had been added.
-      note: Chosen unseen (Commons wouldn't send the thumbnail); check the picture.
+      note: "Seen 2026-12-28: it matches its caption."
       hero: true
       picked_by: claude
       selected: true
