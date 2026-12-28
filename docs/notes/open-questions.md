@@ -11,6 +11,13 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 ## Needs Kalin
 
+### The site review
+
+*(2026-12-28; the plan is `docs/notes/site-review-2026-12-28.md`.)*
+
+- [ ] **Miles or kilometers first?** Event pages now use one or the other, never both. *Suggestion: miles, with kilometers in parentheses.*
+- [ ] **A moment about Margaret Hamilton on Apollo 11?** She led the team that wrote Apollo's flight software, which kept the landing going when the alarms sounded. *Suggestion: yes, one moment.*
+
 ### Link previews
 
 - [ ] **Link previews in Discord** (2026-12-27): ask GoDaddy to exempt kalinflash.com from Imunify360's robot check, which likely keeps Discord from seeing the preview card. `docs/notes/link-previews-2026-12-27.md`.

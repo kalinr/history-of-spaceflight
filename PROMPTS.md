@@ -1008,3 +1008,11 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Link previews in Discord
 
 > when I paste the link to https://www.kalinflash.com/spaceflight/ into discord, it doesn't show me the neat little preview image in the chat. can we add something for that?
+
+## 2026-12-28: Site review, and a plan from it
+
+> can you go over the whole site as if you were different types of users and rate the experience and take notes about what could be improved
+
+> I like all of these ideas except I don't remember or know anything about Margaret Hamilton
+> I do want to keep the link to my website at the top
+> can you add all of these ideas into a plan for us to tackle starting tomorrow?
