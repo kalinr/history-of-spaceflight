@@ -46,7 +46,7 @@ Threads: Machines that outlived their missions
 ## 25 May 2012 | United States (SpaceX / NASA): Dragon becomes the first commercial spacecraft to reach the space station
 Page: https://www.kalinflash.com/spaceflight/2012-05-25-dragon-reaches-iss/
 In short: Ten months after the shuttle retired, a privately built cargo ship pulled up beneath the station and was caught by its robotic arm. Supply runs to orbit were becoming something NASA could buy.
-What they wanted: The flight combined two tests that SpaceX had to pass before regular cargo runs for NASA could begin. First, flying 2.5 kilometers beneath the station, Dragon had to show that its GPS navigation, its radio link and its ability to abort all worked. Only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Its 460 kilograms of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kilograms home.
+What they wanted: The flight combined two tests that SpaceX had to pass before regular cargo runs for NASA could begin. First, flying 2.5 km (1.6 miles) beneath the station, Dragon had to show that its GPS navigation, its radio link and its ability to abort all worked. Only then would NASA let it close in, hold, back away on the crew's command and wait to be grabbed by the station's arm. Its 460 kg (1,014 pounds) of cargo were things the crew could do without, such as extra food, water and clothing, and it was to bring 620 kg (1,367 pounds) home.
 Moments:
 - Grabbing it with the arm, Don Pettit radioed: "looks like we've got us a dragon by the tail."
 - Pettit joked that the simulation had gone really well, and they were ready to do it for real.
@@ -55,7 +55,7 @@ Threads: Opening space to everyone
 
 ## 5 August 2012 | United States (NASA / JPL): NASA lowers the car-sized Curiosity rover onto Mars on cables from a rocket-powered crane
 Page: https://www.kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
-In short: The landing looked crazy even to its designers: a hovering rocket stage winched the one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
+In short: The landing looked crazy even to its designers: a hovering rocket stage winched the 900-kg (2,000-pound) rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
 What they wanted: Curiosity's main job was to find out whether Mars ever had places where microbes could have lived. It carried two onboard chemistry labs to drill and analyze rock, soil and air. Gale Crater won the landing-site contest because its central mountain is built of layered rock that, seen from orbit, showed signs of water.
 Moments:
 - The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth.
@@ -66,7 +66,7 @@ Threads: New worlds, Machines that outlived their missions
 
 ## 25 August 2012 | United States (NASA / JPL): Voyager 1 leaves the Sun's bubble and becomes the first human-made object in interstellar space
 Page: https://www.kalinflash.com/spaceflight/2012-08-25-voyager-1-interstellar/
-In short: Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
+In short: Thirty-five years after launch, about 18 billion km (11 billion miles) out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 What they wanted: Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
 Why it mattered: Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 Moments:
@@ -139,14 +139,14 @@ What they wanted: Virgin Galactic planned to fly members of the public on short 
 What went wrong: The feather was to be unlocked at Mach 1.4 on the way up, so that a stuck lock couldn't doom the ship on the way down. Copilot Michael Alsbury unlocked it at Mach 0.82, under time pressure and heavy vibration. Scaled's safety analysis had assumed trained pilots would never make that mistake, so nothing in the design prevented it or warned against it. The FAA had waived the rules on human-error hazards three times without checking that the safeguards worked.
 Moments:
 - Pilot Peter Siebold was thrown clear still strapped to his seat. He came to in free fall, unbuckled, and his parachute opened by itself.
-- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 50 miles, on 13 December 2018.
+- Virgin Galactic's next SpaceShipTwo, VSS Unity, reached space by the U.S. definition, above 80 km (50 miles), on 13 December 2018.
 People: Michael Alsbury, Peter Siebold
 Threads: The fallen, Hard truths, Opening space to everyone
 Content notes: People die
 
 ## 12 November 2014 | European Space Agency; Germany (DLR (German Aerospace Center)): Europe's Philae lands on a comet, bounces, and keeps working where it falls
 Page: https://www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
-In short: After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.
+In short: After ten years, 500 million km (310 million miles) from home, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.
 What they wanted: The European Space Agency sent Rosetta and its lander Philae to meet a comet, travel with it around the Sun and land on it, none of which any mission had done. Comets are leftovers from the birth of the Solar System 4.6 billion years ago and have barely changed since, so scientists hoped to read that early history in Comet 67P's ice and dust. They also wanted to know whether comets brought Earth some of its water, and perhaps the ingredients of life.
 What went wrong: The night before landing, controllers found that Philae's active descent system, a thruster meant to press it down at touchdown so it wouldn't rebound, couldn't be switched on. ESA sent it anyway, counting on harpoons and ice screws in its three feet. The touchdown was right on target, but the harpoons didn't fire, and in the comet's faint gravity Philae lifted off again, touching down four times before it came to rest in a shadowed spot later named Abydos.
 Moments:
@@ -158,7 +158,7 @@ Threads: New worlds
 
 ## 14 July 2015 | United States (NASA / Johns Hopkins APL / Southwest Research Institute): New Horizons flies past Pluto and finds a world with a heart
 Page: https://www.kalinflash.com/spaceflight/2015-07-14-new-horizons-pluto/
-In short: Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
+In short: Nine and a half years after launch, the spacecraft swept 12,500 km (7,800 miles) above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
 What they wanted: When New Horizons launched in January 2006, Pluto was the last of the nine planets then counted that no spacecraft had visited, and the U.S. National Academy of Sciences ranked a mission there and to the Kuiper Belt beyond among its top priorities. Icy worlds like Pluto are leftovers from the building of the planets, so a close look could show how the outer solar system formed. The mission was to map the geology and surface makeup of Pluto and its large moon Charon, measure Pluto's thin atmosphere and how fast it escapes, and fly on into the Kuiper Belt.
 Moments:
 - New Horizons stayed silent for 22 hours while it gathered data. When the "phone home" signal finally came, mission operations manager Alice Bowman reported: "We have a healthy spacecraft."
@@ -179,8 +179,8 @@ Threads: Gifts to Earth
 
 ## 23 November 2015 | United States (Blue Origin): Blue Origin's New Shepard flies to space and lands upright, and then does it again with the same rocket
 Page: https://www.kalinflash.com/spaceflight/2015-11-23-new-shepard-lands/
-In short: The suborbital booster climbed past 100 km, fell back through 119-mph crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.
-What they wanted: New Shepard, named for Alan Shepard, the first American in space, was built to carry six paying passengers past 100 kilometers for a few minutes of weightlessness and a view through the largest windows ever flown in space. Jeff Bezos said the deeper aim was full reuse, which he called the Holy Grail of rocketry: throwing rockets away after one flight is what makes spaceflight too expensive for millions of people to live and work in space. He chose landing upright on rocket power because it scales up to very large boosters, and Blue Origin's planned orbital rocket was to use the same design for its first stage.
+In short: The suborbital booster climbed past 100 km (62 miles), fell back through 192-km/h (119-mph) crosswinds and set down on its pad at walking pace, the first rocket to reach space and land vertically. In January 2016 the same booster flew again.
+What they wanted: New Shepard, named for Alan Shepard, the first American in space, was built to carry six paying passengers past 100 km (62 miles) for a few minutes of weightlessness and a view through the largest windows ever flown in space. Jeff Bezos said the deeper aim was full reuse, which he called the Holy Grail of rocketry: throwing rockets away after one flight is what makes spaceflight too expensive for millions of people to live and work in space. He chose landing upright on rocket power because it scales up to very large boosters, and Blue Origin's planned orbital rocket was to use the same design for its first stage.
 Moments:
 - Bezos announced that Blue Origin now owned "the rarest of beasts, a used rocket."
 People: Jeff Bezos
@@ -213,7 +213,7 @@ In short: Bigelow's soft-walled module, descended from its Genesis tests, became
 What they wanted: Expandable modules launch packed tight and swell to full size in orbit, taking up less room on a rocket than rigid ones, and NASA was weighing them as homes for crews on long journeys toward Mars. Under a $17.8 million contract with Bigelow Aerospace, BEAM was a two-year test: would it expand safely and hold its air, and how would it handle radiation, temperature swings and debris compared with the station's aluminum modules? Crew members were to go inside only a few times a year, for a few hours, to collect its data.
 Moments:
 - Expanding it took more than seven hours and 25 short bursts of air.
-- The first try at inflating it, on 26 May, stalled: after two hours it had grown about 5 inches instead of 72, and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked "pristine," and cold.
+- The first try at inflating it, on 26 May, stalled: after two hours it had grown about 13 centimeters (5 inches) instead of 183 (72), and the teams stood down to think. When Jeff Williams first floated inside on 6 June to take an air sample, he told Houston it looked "pristine," and cold.
 Threads: Opening space to everyone
 
 ## 27 September 2016 | United States (SpaceX): Elon Musk unveils a giant reusable spaceship for building a city on Mars, the design that became Starship
@@ -240,7 +240,7 @@ Page: https://www.kalinflash.com/spaceflight/2017-05-25-electron-first-launch/
 In short: Built around 3D-printed engines whose fuel pumps are driven by batteries and electric motors, Electron reached space on its first try and orbit on its second, in January 2018. Cheap, dedicated rides for small satellites were now a business.
 What they wanted: Small satellites, such as the CubeSats that photograph Earth every day or track weather and ships, usually had to ride with bigger ones, going when and where the main customer chose. Rocket Lab's Electron was meant to give them rides of their own, at $4.9 million a flight and eventually as often as twice a week, from a private launch site on New Zealand's Mahia Peninsula. This first of three test flights carried only instruments, recording more than 20,000 channels of data. The priority, said founder Peter Beck, was to learn enough to start flying customers.
 Moments:
-- The first flight, named "It's a Test," was cut short at 224 km because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.
+- The first flight, named "It's a Test," was cut short at 224 km (139 miles) because a contractor had set up its ground telemetry equipment wrong, and the link dropped. Beck said it came down, in essence, to an incorrect tick box.
 - The second flight was named "Still Testing."
 - Hidden aboard the second flight was Peter Beck's own surprise: the Humanity Star, a mirrored ball meant to get people everywhere to look up. Some astronomers called it "space graffiti." It burned up two months later.
 People: Peter Beck
@@ -322,7 +322,7 @@ Threads: New worlds, Opening space to everyone
 
 ## 11 April 2019 | Israel (SpaceIL / Israel Aerospace Industries): Israel's privately funded Beresheet lander crashes on the Moon
 Page: https://www.kalinflash.com/spaceflight/2019-04-11-beresheet/
-In short: A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.
+In short: A nonprofit's $100 million lander, built on donations, reached lunar orbit and sent back a selfie 22 km (14 miles) above the surface before its main engine cut out. Israel became the seventh country to orbit the Moon, and no private group had ever got that close.
 What they wanted: In 2010 three young engineers, Yariv Bash, Kfir Damari and Yonatan Winetraub, decided over beers to enter the Google Lunar X Prize. The prize expired unclaimed in 2018, but SpaceIL kept going, funded mostly by donors, with the aim of inspiring Israeli children the way Apollo had inspired Americans.
 What went wrong: During the descent one of the lander's motion sensors shut down. It had a backup, so on its own that wasn't fatal, but the command controllers sent to restart it set off a chain reaction that rebooted the computer and switched off the main engine. By the time the engine came back on, the lander was too low and too fast to stop.
 Moments:

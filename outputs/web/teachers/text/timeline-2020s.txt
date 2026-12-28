@@ -25,7 +25,7 @@ Threads: Opening space to everyone
 
 ## 6 December 2020 | Japan (JAXA / ISAS): Hayabusa2 drops off a capsule of asteroid Ryugu, including rock from beneath its surface
 Page: https://www.kalinflash.com/spaceflight/2020-12-06-hayabusa2-returns/
-In short: Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams, fifty times its goal. Then it flew on toward another asteroid.
+In short: Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams (0.19 ounces), fifty times its goal. Then it flew on toward another asteroid.
 What they wanted: Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as "where did we come from?": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.
 Why it mattered: In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
 Moments:
@@ -36,10 +36,10 @@ Threads: New worlds, Machines that outlived their missions
 
 ## 16 December 2020 | China (CNSA): China's Chang'e 5 brings home the first Moon rocks in 44 years
 Page: https://www.kalinflash.com/spaceflight/2020-12-16-change-5/
-In short: In a single trip a lander drilled and scooped about 1.7 kg of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.
+In short: In a single trip a lander drilled and scooped about 1.7 kg (3.8 pounds) of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.
 What they wanted: Chang'e 5, the last of three steps in China's robotic Moon program (orbit, land and return), had to master a run of firsts for China: drilling and sealing samples automatically, launching from the Moon, docking in lunar orbit with no one aboard, and hitting Earth's atmosphere at nearly escape speed. Its designers, led by Hu Hao, said it would also lay foundations for landing people on the Moon. Scientists chose a site near Mons Rümker, in the northern Ocean of Storms, because its lava plains looked younger than any rock brought back before, and dating them could show how long the Moon's volcanoes stayed active.
 Moments:
-- Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.
+- Before leaving, it unfurled China's first real cloth flag on the Moon: 12 grams (0.4 ounces) of fabric made with Wuhan Textile University. The team spent eight years on it, more than one of them just choosing the fiber: they tested twenty or thirty candidates for one whose red wouldn't fade in raw sunlight.
 - The rocks turned out to be about 2 billion years old, nearly a billion years younger than any lava sampled before, so the Moon had stayed volcanic far longer than anyone could prove.
 Threads: New worlds, Opening space to everyone
 
@@ -64,7 +64,7 @@ Threads: New worlds
 
 ## 19 April 2021 | United States (NASA / JPL): NASA's Ingenuity helicopter makes the first powered flight on another planet
 Page: https://www.kalinflash.com/spaceflight/2021-04-19-ingenuity-first-flight/
-In short: In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
+In short: In air less than one percent as dense as Earth's, the 1.8-kg (4-pound) drone rose 3 meters (10 feet), hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
 What they wanted: Ingenuity carried no science instruments. It was a technology test by MiMi Aung's team at JPL, meant to show whether a helicopter could fly at all in air with about 1 percent of Earth's surface pressure, and whether future Mars missions could add a view from above. NASA gave it a 30-sol test window for up to five flights, flown on its own, because radio signals take too long to steer it from Earth.
 Moments:
 - Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, "and here it is."
@@ -80,7 +80,7 @@ What they wanted: China approved its human spaceflight program in 1992 with a th
 Moments:
 - Liu Yang, China's first woman in space, was one of the three astronauts aboard when the last module was moved into place in November 2022.
 - Before Shenzhou-13 took her up for six months in October 2021, Wang Yaping promised her five-year-old daughter she would pick stars in space and bring them home for her classmates. That November, from the station, she became the first Chinese woman to walk in space.
-- The rocket's 30-meter core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.
+- The rocket's 30-meter (100-foot) core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.
 Threads: Opening space to everyone
 
 ## 14 May 2021 | China (CNSA): China lands the Zhurong rover on Mars, on its first attempt
@@ -88,7 +88,7 @@ Page: https://www.kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
 In short: No country had tried to put an orbiter, lander and rover on Mars in its first mission. Tianwen-1 did all three, and China became only the second country to land and operate a rover on Mars.
 What they wanted: Tianwen-1, named for "Questions to Heaven," a poem Qu Yuan wrote more than 2,000 years ago, was the first mission of China's planetary program, and it was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.
 Moments:
-- To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
+- To get a family photo, Zhurong drove 10 meters (33 feet) away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
 - When the landing was confirmed, the mission's chief designer, Zhang Rongqiao, was filmed in tears before he hurried out of the room. Asked about it months later, he waved it off: when you see that kind of work done, he said, you can't help but cry.
 - Zhurong explored for about a year, then shut down for the Martian winter in May 2022 and never woke. The mission's chief designer, Zhang Rongqiao, blamed dust on its solar panels.
 Threads: New worlds, Opening space to everyone
@@ -113,7 +113,7 @@ What they wanted: Jared Isaacman, a payments-company founder and pilot, bought t
 Moments:
 - Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
-- The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
+- The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 113-kg (250-pound) weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
 - Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA.
 People: Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski
 Threads: Who gets to go, Opening space to everyone
@@ -147,8 +147,8 @@ Content notes: War and weapons
 
 ## 25 December 2021 | United States (NASA); European Space Agency; Canada (Canadian Space Agency): The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out
 Page: https://www.kalinflash.com/spaceflight/2021-12-25-jwst-launch/
-In short: The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km from Earth. More than 300 parts had to work the first time, with no way to fix them.
-What they wanted: Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km from Earth, with the Sun, Earth and Moon always on one side.
+In short: The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km (930,000 miles) from Earth. More than 300 parts had to work the first time, with no way to fix them.
+What they wanted: Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C (minus 370 °F) to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km (930,000 miles) from Earth, with the Sun, Earth and Moon always on one side.
 Moments:
 - The Ariane 5 put Webb on its path so precisely that its course corrections took less fuel than planned, leaving enough to run well past its 10-year goal.
 - Jane Rigby, Webb's operations project scientist, worked the launch from mission control in Baltimore with photos she had brought for luck: her wife and child in front of the telescope under construction, and her hero, the astronomer Frank Kameny, as a young man at a telescope. When the call came that sunlight was on the solar array, she wrote, the voice loops went deafeningly loud.
@@ -157,7 +157,7 @@ Threads: New worlds
 ## 21 June 2022 | South Korea: South Korea reaches orbit on a rocket entirely its own
 Page: https://www.kalinflash.com/spaceflight/2022-06-21-nuri/
 In short: Before every launch, Han Young-min, who led Nuri's engine team, dreamed night after night that his engine blew up on the pad. When this one reached orbit the control room erupted, and video later caught him drawing a big heart with his hands at his colleagues.
-What they wanted: South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-tonne satellite into orbit 600 to 800 kilometers up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.
+What they wanted: South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-metric-ton (3,300-pound) satellite into orbit 600 to 800 km (370 to 500 miles) up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.
 Why it mattered: Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
 Moments:
 - A faulty sensor in an oxidizer tank threatened to delay the launch by a month or two while the stages were taken apart. Then someone suggested sending a person inside the rocket to replace it, and it worked.
@@ -179,8 +179,8 @@ Threads: New worlds, Looking back at Earth
 
 ## 26 September 2022 | United States (NASA / Johns Hopkins APL); Italy (Italian Space Agency): NASA crashes a spacecraft into an asteroid and changes its orbit, the first test of planetary defense
 Page: https://www.kalinflash.com/spaceflight/2022-09-26-dart/
-In short: DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500 km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
-What they wanted: NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the "kinetic impactor" method, judged the most mature idea for deflecting one. An asteroid a few hundred feet across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.
+In short: DART flew into Dimorphos, a 160-meter (525-foot) moonlet of the asteroid Didymos, at about 22,500 km/h (14,000 mph), shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
+What they wanted: NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the "kinetic impactor" method, judged the most mature idea for deflecting one. An asteroid a hundred meters or more (a few hundred feet) across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.
 Moments:
 - An Italian cubesat that had separated 15 days earlier flew past to photograph the plume of rock blasted off the surface.
 - As the last pictures filled with boulders and the signal stopped, which was the plan, Elena Adams, the mission systems engineer, jumped up and down shouting, "We have impact!" Earthlings should sleep better now, she said afterwards, and she certainly would.
@@ -189,8 +189,8 @@ Threads: Gifts to Earth
 
 ## 16 November 2022 | United States (NASA); European Space Agency: Artemis I sends an empty Orion capsule around the Moon, testing the ship meant to carry crews back
 Page: https://www.kalinflash.com/spaceflight/2022-11-16-artemis-i/
-In short: The first Space Launch System rocket hurled Orion 268,563 miles from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.
-What they wanted: Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 25,000 mph, far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.
+In short: The first Space Launch System rocket hurled Orion 432,210 km (268,563 miles) from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.
+What they wanted: Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 40,000 km/h (25,000 mph), far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.
 Moments:
 - In the commander's seat sat a suited mannequin named, by public vote, Commander Moonikin Campos, after Arturo Campos, an engineer who helped save Apollo 13.
 - The heat shield came back with chunks missing, an unexpected problem that had to be solved before people flew.
@@ -199,12 +199,12 @@ Threads: New worlds
 
 ## 20 April 2023 | United States (SpaceX): SpaceX's Starship, the largest rocket ever built, flies for the first time and blows up
 Page: https://www.kalinflash.com/spaceflight/2023-04-20-starship-first-flight/
-In short: The 120-meter stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.
+In short: The 120-meter (394-foot) stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.
 What they wanted: Starship was built to be the first fully reusable rocket, both stages, carrying crews and cargo to Earth orbit, the Moon and Mars. NASA had chosen it in 2021 to land astronauts on the Moon, and Elon Musk said he had founded SpaceX to build something like it. This first flight, with no payload, was to send the ship nearly around the world to come down north of Hawaii, and the booster into the Gulf of Mexico. SpaceX said success would be measured by how much it learned, and Musk set expectations low: anything that didn't destroy the launch mount would be a win.
 What went wrong: Leaking propellant caught fire in the booster's outer engine bays and set off explosions that cut the flight computer's link to most of the engines and the actuators that steer them. The self-destruct system then took an unexpectedly long time to break the tumbling rocket apart, which the investigation blamed on how it was designed and tested. At liftoff the launch pad's foundation had also given way, throwing sand and debris into the air. The FAA required 63 fixes.
 Moments:
 - Employees watching at headquarters cheered as it exploded. "Everything after clearing the tower was icing on the cake," the webcast host said.
-- The liftoff hurled chunks of concrete and metal thousands of feet from the pad, started a 3.5-acre fire in the state park next door and dropped pulverized concrete as far as 6.5 miles away. Federal wildlife officers found no dead birds or other animals.
+- The liftoff hurled chunks of concrete and metal hundreds of meters (thousands of feet) from the pad, started a 1.4-hectare (3.5-acre) fire in the state park next door and dropped pulverized concrete as far as 10.5 km (6.5 miles) away. Federal wildlife officers found no dead birds or other animals.
 Threads: Opening space to everyone, The dreamers
 
 ## 23 August 2023 | India (ISRO): India lands Chandrayaan-3 near the Moon's south pole, four years after its last lander crashed
@@ -219,8 +219,8 @@ Threads: Opening space to everyone, New worlds
 
 ## 24 September 2023 | United States (NASA / University of Arizona): OSIRIS-REx drops a capsule of asteroid Bennu into the Utah desert, the biggest asteroid sample yet
 Page: https://www.kalinflash.com/spaceflight/2023-09-24-osiris-rex-sample/
-In short: About 122 grams of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.
-What they wanted: Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.
+In short: About 122 grams (4.3 ounces) of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.
+What they wanted: Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams (2.1 ounces) could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.
 Moments:
 - Two of 35 fasteners on the sampler wouldn't budge with the approved tools. Curators scooped what they could and waited months for a custom tool to get the rest.
 - Flying to the landing zone in a helicopter, without the live video, Dante Lauretta braced for the worst and told himself to keep it together. When "main chute" came over the radio, tears streamed down his face. Reaching the capsule felt like seeing an old friend, he said: "I did want to give it a hug."
@@ -229,8 +229,8 @@ Threads: New worlds
 
 ## 19 January 2024 | Japan (JAXA): Japan's SLIM lands on the Moon within meters of its target, but on its nose
 Page: https://www.kalinflash.com/spaceflight/2024-01-19-slim-moon/
-In short: Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters up, and SLIM settled with its solar panels facing away from the Sun.
-What they wanted: Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.
+In short: Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters (160 feet) up, and SLIM settled with its solar panels facing away from the Sun.
+What they wanted: Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters (330 feet) of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.
 Moments:
 - Two tiny rovers hopped off just before touchdown. One, a tennis-ball-sized robot co-built by a toy company, split open, crawled across the dust and sent home the photo of SLIM standing on its head.
 - When the sunlight swung around, SLIM woke up and kept working. It survived three freezing lunar nights it was never built to live through.
@@ -280,7 +280,7 @@ Threads: Hard truths
 
 ## 25 June 2024 | China (CNSA): China's Chang'e 6 brings home the first rocks from the far side of the Moon
 Page: https://www.kalinflash.com/spaceflight/2024-06-25-change-6-far-side-samples/
-In short: The lander drilled and scooped 1,935 grams from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
+In short: The lander drilled and scooped 1,935 grams (4.3 pounds) from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
 What they wanted: China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy, and released a small Pakistani satellite near the Moon.
 Moments:
 - It unfurled a Chinese flag woven from basalt fiber, a thread spun from volcanic rock like the Moon's own.
@@ -289,7 +289,7 @@ Threads: New worlds, Opening space to everyone
 
 ## 12 September 2024 | United States (SpaceX / Jared Isaacman): Polaris Dawn makes the first spacewalk by private astronauts, from the highest crewed orbit since Apollo
 Page: https://www.kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
-In short: Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
+In short: Two days after climbing to 1,408 km (875 miles), farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
 What they wanted: Jared Isaacman's second flight was meant to push privately run spaceflight further: to fly the highest Earth orbit ever, test SpaceX's new spacewalking suits as a step toward suits for longer missions, try Starlink laser links from a crewed ship, and run health research on radiation and decompression sickness. It also raised money for St. Jude.
 Moments:
 - Sarah Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.
@@ -310,18 +310,18 @@ Threads: Opening space to everyone
 
 ## 14 October 2024 | United States (NASA / JPL / Johns Hopkins APL): Europa Clipper leaves for Jupiter's ice-covered ocean moon, carrying a poem in its author's handwriting
 Page: https://www.kalinflash.com/spaceflight/2024-10-14-europa-clipper/
-In short: NASA's largest planetary spacecraft set off on a 1.8-billion-mile trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
+In short: NASA's largest planetary spacecraft set off on a 2.9-billion-km (1.8-billion-mile) trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
 What they wanted: Beneath Europa's ice there seems to be a salty ocean with more water than all of Earth's, long counted among the best places in the solar system to look for life. Europa Clipper was built not to find life but to learn, over 49 close flybys, whether the moon could host it: how thick the ice is, how deep and salty the ocean is, whether water and surface material pass between them, and what the moon is made of. NASA's Message in a Bottle campaign invited people everywhere to sign Ada Limón's poem and share in the question of whether we are alone.
 Moments:
 - Hurricane Milton's eye passed over Kennedy Space Center days before launch. Watching the spacecraft go, the poet laureate, Ada Limón, wiped away a tear, unsure if it was all okay until everyone started clapping.
-- On 3 December 2026 it swung past Earth, about 2,000 miles up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth.
+- On 3 December 2026 it swung past Earth, about 3,200 km (2,000 miles) up, for a push toward Jupiter. As it left, the team turned one of the cameras it steers by back toward home and photographed a thin crescent Earth.
 People: Ada Limón
 Threads: New worlds, The dreamers
 
 ## 2 March 2025 | United States (Firefly Aerospace / NASA CLPS): Firefly's Blue Ghost makes the first fully successful commercial Moon landing, and films a sunset
 Page: https://www.kalinflash.com/spaceflight/2025-03-02-blue-ghost/
-In short: The lander touched down upright within its 100-meter target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.
-What they wanted: Firefly Aerospace's Blue Ghost was carrying ten NASA instruments to Mare Crisium under the agency's Commercial Lunar Payload Services program, which buys deliveries to the Moon from American companies. They were to drill three meters down to measure the heat flowing out of the Moon, probe its mantle, test a self-cleaning shield against dust, try navigating by GPS signals from Earth, and photograph from the Moon the edge of the magnetic field that shields Earth from the solar wind, among other experiments to prepare for astronauts.
+In short: The lander touched down upright within its 100-meter (330-foot) target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.
+What they wanted: Firefly Aerospace's Blue Ghost was carrying ten NASA instruments to Mare Crisium under the agency's Commercial Lunar Payload Services program, which buys deliveries to the Moon from American companies. They were to drill three meters (10 feet) down to measure the heat flowing out of the Moon, probe its mantle, test a self-cleaning shield against dust, try navigating by GPS signals from Earth, and photograph from the Moon the edge of the magnetic field that shields Earth from the solar wind, among other experiments to prepare for astronauts.
 Moments:
 - On the way down, stereo cameras took about 9,000 pictures of the lander's own exhaust blasting the dust, to learn how rockets scour a landing site.
 - In a quiet mission control in Leander, Texas, chief engineer Will Coogan read out that the lander was stable in lunar gravity, then told the team, "Y'all stuck the landing." Down the street, at a middle-of-the-night party for employees and their families, the crowd cheered and raised champagne.
@@ -334,7 +334,7 @@ What they wanted: Chun Wang, an entrepreneur and adventurer from Malta who had d
 Moments:
 - The trip was chartered by Chun Wang, who lives most of the year on Svalbard in the high Arctic. His commander was a Norwegian cinematographer, and an Australian polar explorer came along.
 - They took the first X-ray in space and grew mushrooms, then climbed out of the capsule after landing without help, as an experiment.
-- Jannicke Mikkelsen took a few seconds to recognize her own home, Svalbard, seen sideways and upside down from the dome, nothing like the north-up maps: "Is this where I live?" Over the South Pole, Chun Wang had expected to see people's mark on Antarctica; from 460 km up, he wrote, it was pure white.
+- Jannicke Mikkelsen took a few seconds to recognize her own home, Svalbard, seen sideways and upside down from the dome, nothing like the north-up maps: "Is this where I live?" Over the South Pole, Chun Wang had expected to see people's mark on Antarctica; from 460 km (290 miles) up, he wrote, it was pure white.
 People: Chun Wang, Jannicke Mikkelsen, Rabea Rogge, Eric Philips
 Threads: Looking back at Earth, Opening space to everyone
 
@@ -360,7 +360,7 @@ Threads: Opening space to everyone
 
 ## 25 November 2025 | China (CMSA): A cracked window strands a lifeboat, and China flies its first emergency launch to bring a new one
 Page: https://www.kalinflash.com/spaceflight/2025-11-25-shenzhou-22-emergency-launch/
-In short: A speck of debris under a millimeter wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.
+In short: A speck of debris under a millimeter (0.04 inches) wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.
 What they wanted: Since Shenzhou-12, China has kept a spare rocket and Shenzhou ship ready at the launch site for every crewed mission, a "rolling backup" meant for exactly this: a crew left without a safe way home. Once the crew of the cracked Shenzhou-20 had left in Shenzhou-21, the station's next crew, Zhang Lu, Wu Fei and Zhang Hongzhang, had no lifeboat. So Shenzhou-22 was launched empty on a 16-day emergency schedule, squeezed from the usual 30, to be their ride home. It also carried food, medicine, fresh fruit and vegetables, and tools to repair the window.
 Moments:
 - The day before they were due home, commander Chen Dong spotted a small triangle at the edge of a window and wondered if something was stuck to the glass; to Chen Zhongrui it looked like a leaf. The crew photographed it from every angle and under different lights, with tablets, phones, a magnifier and a 40x microscope, and found what looked like fine cracks.
@@ -370,7 +370,7 @@ Threads: Hard truths
 
 ## 27 November 2025 | Russia (Roscosmos): A Soyuz launch wrecks Russia's only crew pad, and a spare from the 1970s saves it
 Page: https://www.kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/
-In short: The launch itself went perfectly, but a 19-meter-long service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
+In short: The launch itself went perfectly, but a 19-meter (62-foot) service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
 What went wrong: Before launch, the service cabin is rolled into a shelter beneath the pad and locked in place. That day it was not properly secured, and as the rocket rose, the difference in pressure between the exhaust-filled space above and the shelter pulled it out and threw it into the trench. In January 2026 Igor Barmin, head of Roscosmos's ground infrastructure division, blamed human error by the pad crew and said several were under criminal investigation. Unconfirmed reports from Baikonur, published by RussianSpaceWeb, say the crew tried up to five times to lock the cabin before being ordered off the pad, and that the launch went ahead anyway, perhaps so as not to disappoint officials and some 3,000 paying visitors.
 Moments:
 - The replacement came from spare service cabins left over from refurbishment plans in the 1970s. More than 150 workers modified and installed one in under two months.
@@ -388,7 +388,7 @@ Threads: Who gets to go
 
 ## 1 April 2026 | United States (NASA); Canada (Canadian Space Agency): Artemis II carries four people around the Moon, farther from Earth than anyone has ever been
 Page: https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
-In short: The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
+In short: The first people to fly to the Moon since 1972 swung around its far side and reached 406,771 km (252,756 miles) from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
 What they wanted: Artemis II was a test flight with people aboard: to prove that Orion's life support could keep a crew alive in deep space, and to practice what later landing missions would need, from flying Orion by hand near its spent upper stage to emergency procedures and sheltering from radiation. It flew a free-return loop, letting the Moon's gravity swing it back toward Earth.
 Moments:
 - Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for commander Reid Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.
@@ -404,7 +404,7 @@ Page: https://www.kalinflash.com/spaceflight/2026-07-10-long-march-10b-net-catch
 In short: On the rocket's first flight, the spent first stage flew back six minutes after separating and hooked itself onto a giant cross-shaped net on a ship, hanging there unharmed. China became the second country to bring an orbital booster home.
 What they wanted: The Long March 10B was built for China's commercial launch market, to put up large satellites and low-orbit internet constellations far more cheaply by flying its first stage again. CASC's engineer Hao Jinjie estimated reuse could cut launch costs by 20 to 30 percent at first, and by half or more as it matured. The rocket shares its first stage with the Long March 10A, the crew-rated rocket of China's planned Moon landings, so the flight advanced that too. CASC planned to fly the recovered stage again before the end of 2026.
 Moments:
-- The recovery ship is 144 meters long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.
+- The recovery ship is 144 meters (472 feet) long, and lidar at each corner tracks the falling rocket. Its designers said a net is more forgiving of a near miss than a landing pad.
 - "Dead center," said Chen Mingbo, the chairman of CASC, as the stage hung in the net.
 - Less than six weeks later the private company LandSpace set a Zhuque-3 booster down on its legs in the desert, China's second recovery and its first on land.
 Threads: Opening space to everyone
@@ -421,7 +421,7 @@ Threads: New worlds, The dreamers
 
 ## 18 November 2026 | United States (NASA / JPL): Voyager 1 becomes the first spacecraft one light-day from Earth
 Page: https://www.kalinflash.com/spaceflight/2026-11-18-voyager-1-light-day/
-In short: After 49 years of travel, Voyager 1 is about 16.1 billion miles away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.
+In short: After 49 years of travel, Voyager 1 is about 25.9 billion km (16.1 billion miles) away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.
 What they wanted: Long past the planets, Voyager 1 is now part of NASA's heliophysics fleet, measuring how far the Sun's influence reaches. Its project scientist, Linda Spilker, said the open question is where that influence ends and pristine interstellar space begins. The team wants to keep it alive on a nuclear battery that loses about 4 watts a year, with its science instruments running until at least the 50th anniversary of its launch in the summer of 2027, and to keep listening for as long as it can talk.
 Moments:
 - The probe crossed the mark during a glitch: no science data had come down for four days. Engineers confirmed the milestone from its bare carrier signal and the math of its path.
@@ -467,7 +467,7 @@ Threads: Who gets to go, Opening space to everyone
 
 ## 5 December 2026 | China (CNSA): China's Tianwen-2 scoops dust from a tiny asteroid that may be a piece of the Moon
 Page: https://www.kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/
-In short: Kamoʻoalewa, a rock less than 100 meters long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.
+In short: Kamoʻoalewa, a rock less than 100 meters (330 feet) long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.
 What they wanted: Tianwen-2, the second of four planned Chinese deep-space missions, was to bring back samples of Kamoʻoalewa, a "quasi-satellite" that has shadowed Earth around the Sun for about a century, and then fly on to 311P, an object in the main asteroid belt that sheds dust like a comet. It would also test what China needs to bring rock home from Mars, such as a high-speed reentry capsule and long-distance rendezvous, and systems that can last for years in weak sunlight on later trips toward Jupiter. Kamoʻoalewa was picked partly because it is easy to reach and stays close enough for good communications.
 Moments:
 - Its Hawaiian name means an oscillating celestial fragment. Matching its complex spin made the touch-and-go one of the riskiest steps of the mission.

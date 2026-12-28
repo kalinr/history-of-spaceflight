@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## 11 February 1970 | Japan (University of Tokyo, Institute of Space and Astronautical Science): Japan's Ohsumi makes it the fourth nation to launch its own satellite
 Page: https://www.kalinflash.com/spaceflight/1970-02-11-ohsumi/
-In short: After four straight failures and harsh public criticism, a university team's fifth try put a 24-kilogram satellite into orbit.
+In short: After four straight failures and harsh public criticism, a university team's fifth try put a 24-kg (53-pound) satellite into orbit.
 What they wanted: Japan's space science grew out of a university: Hideo Itokawa's team at the University of Tokyo, which had started with pencil-sized rockets in 1955. Barred after the war from guidance technology that could serve weapons, and with far less money than the superpowers, the team let gravity bend the rocket's path and steered only its final stage, a method called a gravity turn. The satellite itself carried little more than thermometers and accelerometers; the point was to prove the method.
 Moments:
 - Its first signal came back over Japan two and a half minutes late, out of the western mountains. Engineer Kozaburo Inoue remembered the team leaping from the depths of worry to joy, and shaking hands with Tamiya Nomura, who had paced a corner of the telemetry room since launch.
@@ -22,9 +22,9 @@ Threads: Opening space to everyone
 
 ## 13 April 1970 | United States (NASA): "Houston, we've had a problem": Apollo 13 fights its way home
 Page: https://www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
-In short: Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
+In short: Some 320,000 km (200,000 miles) from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
 What they wanted: Apollo 13 was to be the third Moon landing, in the hilly Fra Mauro highlands. After the explosion, the goal became simply getting Jim Lovell, Jack Swigert and Fred Haise home alive; Fra Mauro went to Apollo 14.
-What went wrong: The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 1,000 °F, badly damaging the wires' Teflon insulation, but the gauge only read up to 85 °F, so nobody knew. In flight, a routine stir of the tank sparked the fire.
+What went wrong: The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 540 °C (1,000 °F), badly damaging the wires' Teflon insulation, but the gauge only read up to 29 °C (85 °F), so nobody knew. In flight, a routine stir of the tank sparked the fire.
 Moments:
 - The lunar module was built to keep two men alive for two days. It kept three alive for four.
 - Days before launch, blood tests showed that Ken Mattingly had no immunity to German measles, which Charlie Duke had caught from a friend's child. Mattingly phoned his mother to ask if he had ever had it; she didn't think so. Driving back from a flight two days before launch, he heard on his car radio that Jack Swigert would fly in his place.
@@ -50,7 +50,7 @@ Page: https://www.kalinflash.com/spaceflight/1970-09-20-luna-16-sample-return/
 In short: A robot landed, drilled into the Moon and launched its sample back to Earth, proof that machines could bring home pieces of other worlds.
 What they wanted: After Apollo 8 orbited the Moon, Soviet leaders turned to robots as a cheaper way to keep competing, and as a way to present their lunar program as science rather than a race. Luna 15, a sample-return attempt timed to upstage Apollo 11, had crashed. Luna 16 came after five failed tries.
 Moments:
-- The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams of their returned samples.
+- The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams (a tenth of an ounce) of their returned samples.
 - Three grains of its soil, a gift from the Soviet state to Korolev's widow, Nina Koroleva, became the first pieces of another world ever offered for sale. She sold them through Sotheby's in 1993 for $442,500, and in 2018 they sold again for $855,000.
 Voices:
 - "If you don't send anything, you're just defeated." (Alexander Basilevsky, Soviet geologist, on why robotic samples still mattered after Apollo)
@@ -80,7 +80,7 @@ People: Marjorie Townsend, Bruno Rossi
 ## 15 December 1970 | Soviet Union: Venera 7 lands on Venus and sends a signal from the surface
 Page: https://www.kalinflash.com/spaceflight/1970-12-15-venera-7/
 In short: Its signal seemed to stop at landing. Only when computers processed the recording did scientists find 23 minutes of faint data from the surface of Venus, sent by a capsule that had probably tipped onto its side.
-What they wanted: The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C.
+What they wanted: The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C (1,000 °F).
 Why it mattered: A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 Moments:
 - On the way down, a stuck switch cut the probe's data to a single channel. "We were lucky, this switch stuck on a temperature reading," deputy designer Vladimir Perminov said; from the temperature, scientists could work out the pressure too.
@@ -123,7 +123,7 @@ Content notes: People die
 ## 30 July 1971 | United States (NASA): Apollo 15 brings the first car to the Moon, and a memorial to the fallen
 Page: https://www.kalinflash.com/spaceflight/1971-07-30-apollo-15/
 In short: Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
-What they wanted: Apollo 15 was the first of the longer "J" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them miles from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
+What they wanted: Apollo 15 was the first of the longer "J" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them several kilometers from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
 Moments:
 - Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted.
 Voices:
@@ -146,7 +146,7 @@ Threads: Opening space to everyone
 
 ## 14 November 1971 | United States (NASA / Jet Propulsion Laboratory): Mariner 9 becomes the first spacecraft to orbit another planet
 Page: https://www.kalinflash.com/spaceflight/1971-11-14-mariner-9/
-In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 16 miles above the plain around it.
+In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 26 km (16 miles) above the plain around it.
 What they wanted: Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
 Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 Moments:
@@ -160,7 +160,7 @@ What they wanted: Mars 3 and its twin, Mars 2, each carried an orbiter to study 
 What went wrong: No one knows. The lander set down intact and began sending a picture, which stopped after about 15 to 20 seconds and showed only gray. Controllers guessed that electrical discharges in the dust storm had shorted its instruments.
 Moments:
 - As the first signal arrived from the surface, an engineer by the display ordered it turned down because it was too strong. Then came a gray picture with no detail, and silence. Soviet scientists judged that one picture worthless and didn't release it until the late 1980s.
-- Its tiny rover, a five-kilogram box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.
+- Its tiny rover, a 5-kg (11-pound) box meant to walk across the ground on a pair of skis at the end of a cable, never got the chance.
 Threads: New worlds
 
 ## 2 March 1972 | United States (NASA): Pioneer 10 launches toward Jupiter, carrying a message for anyone who finds it
@@ -175,7 +175,7 @@ Threads: Machines that outlived their missions, The dreamers
 
 ## 23 July 1972 | United States (NASA / USGS): Landsat 1 begins watching over Earth's land
 Page: https://www.kalinflash.com/spaceflight/1972-07-23-landsat-1/
-In short: Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
+In short: Within days it showed the whole of a 330-square-kilometer (81,000-acre) Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
 What they wanted: The pictures of Earth from Gemini astronauts convinced William Pecora, director of the U.S. Geological Survey, that satellites could keep track of the planet's land and resources. In 1966 his boss, Interior Secretary Stewart Udall, announced a plan to gather facts about Earth's natural resources from orbit, at a time when NASA was focused on the Moon. Congress backed it, and NASA built the satellite.
 Moments:
 - Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, "the Mother of Landsat," she said she had created it, birthed it and fought for it.
@@ -377,7 +377,7 @@ Voices:
 
 ## 1 September 1979 | United States (NASA): Pioneer 11 makes the first flyby of Saturn
 Page: https://www.kalinflash.com/spaceflight/1979-09-01-pioneer-11-saturn/
-In short: Racing past Saturn at 71,000 miles an hour, it found a ring and two moons that no one knew were there, and very nearly flew into one of them.
+In short: Racing past Saturn at 114,000 km/h (71,000 mph), it found a ring and two moons that no one knew were there, and very nearly flew into one of them.
 What they wanted: Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn, managers had a choice: a risky, more exciting dive inside the rings, or a safer pass just outside them on the path Voyager 2 would need to reach Uranus and Neptune. They chose to scout the road for Voyager.
 Why it mattered: For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
 Moments:

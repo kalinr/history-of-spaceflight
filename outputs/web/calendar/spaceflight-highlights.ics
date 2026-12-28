@@ -65,16 +65,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1946-10-24-first-photo-of-earth-from-space@www.kalinflash.co
  m
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19461024
 DTEND;VALUE=DATE:19461025
 RRULE:FREQ=YEARLY
 SUMMARY:1946: The first photographs of Earth from space
-DESCRIPTION:Grainy frames from a film camera 65 miles up let people see the
- ir own world from above the sky for the first time: the curve of the Earth
-  against the black of space.\n\nhttps://www.kalinflash.com/spaceflight/194
- 6-10-24-first-photo-of-earth-from-space/
+DESCRIPTION:Grainy frames from a film camera 105 km (65 miles) up let peopl
+ e see their own world from above the sky for the first time: the curve of 
+ the Earth against the black of space.\n\nhttps://www.kalinflash.com/spacef
+ light/1946-10-24-first-photo-of-earth-from-space/
 URL:https://www.kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-
  from-space/
 TRANSP:TRANSPARENT
@@ -97,17 +97,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1957-10-04-sputnik-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19571004
 DTEND;VALUE=DATE:19571005
 RRULE:FREQ=YEARLY
 SUMMARY:1957: Sputnik 1\, the first artificial satellite\, orbits the Earth
-DESCRIPTION:A polished metal ball about two feet across\, beeping as it cro
- ssed the sky every hour and a half\, told anyone on Earth with a radio tha
- t the space age had begun. It also started the race that would carry peopl
- e to the Moon.\n\nhttps://www.kalinflash.com/spaceflight/1957-10-04-sputni
- k-1/
+DESCRIPTION:A polished metal ball about 60 centimeters (two feet) across\, 
+ beeping as it crossed the sky every hour and a half\, told anyone on Earth
+  with a radio that the space age had begun. It also started the race that 
+ would carry people to the Moon.\n\nhttps://www.kalinflash.com/spaceflight/
+ 1957-10-04-sputnik-1/
 URL:https://www.kalinflash.com/spaceflight/1957-10-04-sputnik-1/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -379,16 +379,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1963-10-18-felicette@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19631018
 DTEND;VALUE=DATE:19631019
 RRULE:FREQ=YEARLY
 SUMMARY:1963: Félicette becomes the only cat to fly to space and return
-DESCRIPTION:A former stray rode a French rocket 157 km up and parachuted ho
- me alive. Two months later she was put down for an autopsy that\, scientis
- ts later admitted\, taught them nothing useful.\n\nhttps://www.kalinflash.
- com/spaceflight/1963-10-18-felicette/
+DESCRIPTION:A former stray rode a French rocket 157 km (98 miles) up and pa
+ rachuted home alive. Two months later she was put down for an autopsy that
+ \, scientists later admitted\, taught them nothing useful.\n\nhttps://www.
+ kalinflash.com/spaceflight/1963-10-18-felicette/
 URL:https://www.kalinflash.com/spaceflight/1963-10-18-felicette/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -495,17 +495,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-08-23-lunar-orbiter-1-earth-from-moon@www.kalinflash.co
  m
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19660823
 DTEND;VALUE=DATE:19660824
 RRULE:FREQ=YEARLY
 SUMMARY:1966: Lunar Orbiter 1 takes the first picture of Earth from the Moo
  n
-DESCRIPTION:From 380\,000 km away\, a robot camera caught a thin crescent E
- arth hanging over the lunar horizon. It was a first glimpse of the view Ap
- ollo 8’s crew would make famous two years later.\n\nhttps://www.kalinfla
- sh.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-moon/
+DESCRIPTION:From 380\,000 km (240\,000 miles) away\, a robot camera caught 
+ a thin crescent Earth hanging over the lunar horizon. It was a first glimp
+ se of the view Apollo 8’s crew would make famous two years later.\n\nhtt
+ ps://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-
+ moon/
 URL:https://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth
  -from-moon/
 TRANSP:TRANSPARENT
@@ -626,18 +627,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1970-04-13-apollo-13@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19700413
 DTEND;VALUE=DATE:19700414
 RRULE:FREQ=YEARLY
 SUMMARY:1970: “Houston\, we’ve had a problem”: Apollo 13 fights its w
  ay home
-DESCRIPTION:Two hundred thousand miles from home\, an oxygen tank blew apar
- t and a Moon landing became a fight to survive. With the lunar module as a
-  lifeboat and an air-scrubber fix improvised from plastic bags\, cardboard
-  and duct tape\, the crew made it back four days later.\n\nhttps://www.kal
- inflash.com/spaceflight/1970-04-13-apollo-13/
+DESCRIPTION:Some 320\,000 km (200\,000 miles) from home\, an oxygen tank bl
+ ew apart and a Moon landing became a fight to survive. With the lunar modu
+ le as a lifeboat and an air-scrubber fix improvised from plastic bags\, ca
+ rdboard and duct tape\, the crew made it back four days later.\n\nhttps://
+ www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
 URL:https://www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -741,16 +742,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1972-07-23-landsat-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19720723
 DTEND;VALUE=DATE:19720724
 RRULE:FREQ=YEARLY
 SUMMARY:1972: Landsat 1 begins watching over Earth’s land
-DESCRIPTION:Within days it showed the whole of an 81\,000-acre Alaskan wild
- fire while it was still burning. Its successors have watched the planet’
- s land without a break ever since\, tracking crops\, forests\, cities and 
- disasters.\n\nhttps://www.kalinflash.com/spaceflight/1972-07-23-landsat-1/
+DESCRIPTION:Within days it showed the whole of a 330-square-kilometer (81\,
+ 000-acre) Alaskan wildfire while it was still burning. Its successors have
+  watched the planet’s land without a break ever since\, tracking crops\,
+  forests\, cities and disasters.\n\nhttps://www.kalinflash.com/spaceflight
+ /1972-07-23-landsat-1/
 URL:https://www.kalinflash.com/spaceflight/1972-07-23-landsat-1/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1013,17 +1015,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1984-02-07-mccandless-mmu@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:19840207
 DTEND;VALUE=DATE:19840208
 RRULE:FREQ=YEARLY
 SUMMARY:1984: Bruce McCandless flies free of the shuttle on the first untet
  hered spacewalk
 DESCRIPTION:With nothing connecting him to the spacecraft\, he flew a jetpa
- ck he had helped design 320 feet out over the blue Earth. The photo of him
-  alone in the black became one of NASA’s most requested images.\n\nhttps
- ://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
+ ck he had helped design 98 meters (320 feet) out over the blue Earth. The 
+ photo of him alone in the black became one of NASA’s most requested imag
+ es.\n\nhttps://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
 URL:https://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1448,18 +1450,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2007-10-10-muszaphar-shukor@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20071010
 DTEND;VALUE=DATE:20071011
 RRULE:FREQ=YEARLY
 SUMMARY:2007: Malaysia’s first astronaut flies during Ramadan\, with a gu
  idebook on how to pray in orbit
-DESCRIPTION:How do you face Mecca at more than 27\,000 km an hour\, or fast
-  from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scho
- lars and scientists to work it out\, and their guidelines are there for ev
- ery Muslim astronaut who follows.\n\nhttps://www.kalinflash.com/spacefligh
- t/2007-10-10-muszaphar-shukor/
+DESCRIPTION:How do you face Mecca at more than 27\,000 km/h (17\,000 mph)\,
+  or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 
+ 150 scholars and scientists to work it out\, and their guidelines are ther
+ e for every Muslim astronaut who follows.\n\nhttps://www.kalinflash.com/sp
+ aceflight/2007-10-10-muszaphar-shukor/
 URL:https://www.kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1532,34 +1534,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2012-08-05-curiosity-lands@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20120805
 DTEND;VALUE=DATE:20120806
 RRULE:FREQ=YEARLY
 SUMMARY:2012: NASA lowers the car-sized Curiosity rover onto Mars on cables
   from a rocket-powered crane
 DESCRIPTION:The landing looked crazy even to its designers: a hovering rock
- et stage winched the one-ton rover down on nylon cords and flew off to cra
- sh nearby. It worked\, and Curiosity went on to find that Gale Crater once
-  held a lake where microbes could have lived.\n\nhttps://www.kalinflash.co
- m/spaceflight/2012-08-05-curiosity-lands/
+ et stage winched the 900-kg (2\,000-pound) rover down on nylon cords and f
+ lew off to crash nearby. It worked\, and Curiosity went on to find that Ga
+ le Crater once held a lake where microbes could have lived.\n\nhttps://www
+ .kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
 URL:https://www.kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2012-08-25-voyager-1-interstellar@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20120825
 DTEND;VALUE=DATE:20120826
 RRULE:FREQ=YEARLY
 SUMMARY:2012: Voyager 1 leaves the Sun’s bubble and becomes the first hum
  an-made object in interstellar space
-DESCRIPTION:Thirty-five years after launch\, about 18 billion kilometers ou
- t\, the spacecraft carrying the Golden Record crossed into the space betwe
- en the stars. Voyager 2 followed in 2018.\n\nhttps://www.kalinflash.com/sp
- aceflight/2012-08-25-voyager-1-interstellar/
+DESCRIPTION:Thirty-five years after launch\, about 18 billion km (11 billio
+ n miles) out\, the spacecraft carrying the Golden Record crossed into the 
+ space between the stars. Voyager 2 followed in 2018.\n\nhttps://www.kalinf
+ lash.com/spaceflight/2012-08-25-voyager-1-interstellar/
 URL:https://www.kalinflash.com/spaceflight/2012-08-25-voyager-1-interstella
  r/
 TRANSP:TRANSPARENT
@@ -1617,34 +1619,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2014-11-12-philae-comet-landing@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20141112
 DTEND;VALUE=DATE:20141113
 RRULE:FREQ=YEARLY
 SUMMARY:2014: Europe’s Philae lands on a comet\, bounces\, and keeps work
  ing where it falls
-DESCRIPTION:After ten years and 500 million kilometers\, the washing-machin
- e-sized lander touched down on Comet 67P\, but its harpoons never fired an
- d it bounced off into a shadowed crack. It still finished 80 percent of it
- s planned science before its battery died.\n\nhttps://www.kalinflash.com/s
- paceflight/2014-11-12-philae-comet-landing/
+DESCRIPTION:After ten years\, 500 million km (310 million miles) from home\
+ , the washing-machine-sized lander touched down on Comet 67P\, but its har
+ poons never fired and it bounced off into a shadowed crack. It still finis
+ hed 80 percent of its planned science before its battery died.\n\nhttps://
+ www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
 URL:https://www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2015-07-14-new-horizons-pluto@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20150714
 DTEND;VALUE=DATE:20150715
 RRULE:FREQ=YEARLY
 SUMMARY:2015: New Horizons flies past Pluto and finds a world with a heart
 DESCRIPTION:Nine and a half years after launch\, the spacecraft swept 12\,5
- 00 km above Pluto and revealed ice mountains as tall as the Rockies and a 
- vast\, bright\, heart-shaped plain with no craters at all. Scientists had 
- expected a dead ball of ice.\n\nhttps://www.kalinflash.com/spaceflight/201
- 5-07-14-new-horizons-pluto/
+ 00 km (7\,800 miles) above Pluto and revealed ice mountains as tall as the
+  Rockies and a vast\, bright\, heart-shaped plain with no craters at all. 
+ Scientists had expected a dead ball of ice.\n\nhttps://www.kalinflash.com/
+ spaceflight/2015-07-14-new-horizons-pluto/
 URL:https://www.kalinflash.com/spaceflight/2015-07-14-new-horizons-pluto/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1751,18 +1753,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-04-19-ingenuity-first-flight@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20210419
 DTEND;VALUE=DATE:20210420
 RRULE:FREQ=YEARLY
 SUMMARY:2021: NASA’s Ingenuity helicopter makes the first powered flight 
  on another planet
-DESCRIPTION:In air less than one percent as dense as Earth’s\, the 4-poun
- d drone rose 3 meters\, hovered and landed\, 117 years after the Wright br
- others’ first flight. Built for five test hops in a month\, it flew 72 t
- imes over nearly three years.\n\nhttps://www.kalinflash.com/spaceflight/20
- 21-04-19-ingenuity-first-flight/
+DESCRIPTION:In air less than one percent as dense as Earth’s\, the 1.8-kg
+  (4-pound) drone rose 3 meters (10 feet)\, hovered and landed\, 117 years 
+ after the Wright brothers’ first flight. Built for five test hops in a m
+ onth\, it flew 72 times over nearly three years.\n\nhttps://www.kalinflash
+ .com/spaceflight/2021-04-19-ingenuity-first-flight/
 URL:https://www.kalinflash.com/spaceflight/2021-04-19-ingenuity-first-fligh
  t/
 TRANSP:TRANSPARENT
@@ -1868,18 +1870,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2022-09-26-dart@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20220926
 DTEND;VALUE=DATE:20220927
 RRULE:FREQ=YEARLY
 SUMMARY:2022: NASA crashes a spacecraft into an asteroid and changes its or
  bit\, the first test of planetary defense
-DESCRIPTION:DART flew into Dimorphos\, a 160-meter moonlet of the asteroid 
- Didymos\, at about 22\,500 km/h\, shortening its orbit by 32 minutes\, mor
- e than 25 times the minimum for success. For the first time\, people had d
- eliberately moved a world.\n\nhttps://www.kalinflash.com/spaceflight/2022-
- 09-26-dart/
+DESCRIPTION:DART flew into Dimorphos\, a 160-meter (525-foot) moonlet of th
+ e asteroid Didymos\, at about 22\,500 km/h (14\,000 mph)\, shortening its 
+ orbit by 32 minutes\, more than 25 times the minimum for success. For the 
+ first time\, people had deliberately moved a world.\n\nhttps://www.kalinfl
+ ash.com/spaceflight/2022-09-26-dart/
 URL:https://www.kalinflash.com/spaceflight/2022-09-26-dart/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1919,18 +1921,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2024-09-12-polaris-dawn@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20240912
 DTEND;VALUE=DATE:20240913
 RRULE:FREQ=YEARLY
 SUMMARY:2024: Polaris Dawn makes the first spacewalk by private astronauts\
  , from the highest crewed orbit since Apollo
-DESCRIPTION:Two days after climbing to 1\,408 km\, farther from Earth than 
- anyone since 1972\, Jared Isaacman and SpaceX engineer Sarah Gillis leaned
-  out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon w
- ent farther from Earth than any women before.\n\nhttps://www.kalinflash.co
- m/spaceflight/2024-09-12-polaris-dawn/
+DESCRIPTION:Two days after climbing to 1\,408 km (875 miles)\, farther from
+  Earth than anyone since 1972\, Jared Isaacman and SpaceX engineer Sarah G
+ illis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and 
+ Anna Menon went farther from Earth than any women before.\n\nhttps://www.k
+ alinflash.com/spaceflight/2024-09-12-polaris-dawn/
 URL:https://www.kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1954,18 +1956,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2026-04-01-artemis-ii@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261228T075004Z
+LAST-MODIFIED:20261228T075004Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 RRULE:FREQ=YEARLY
 SUMMARY:2026: Artemis II carries four people around the Moon\, farther from
   Earth than anyone has ever been
 DESCRIPTION:The first people to fly to the Moon since 1972 swung around its
-  far side and reached 252\,756 miles from home\, breaking Apollo 13’s re
- cord. Christina Koch\, Victor Glover and Jeremy Hansen became the first wo
- man\, first Black astronaut and first non-American to make that trip.\n\nh
- ttps://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
+  far side and reached 406\,771 km (252\,756 miles) from home\, breaking Ap
+ ollo 13’s record. Christina Koch\, Victor Glover and Jeremy Hansen becam
+ e the first woman\, first Black astronaut and first non-American to make t
+ hat trip.\n\nhttps://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
 URL:https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
 TRANSP:TRANSPARENT
 END:VEVENT

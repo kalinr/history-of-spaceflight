@@ -14,14 +14,14 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 ## 24 July 1950 | United States (Army): The first rocket launch from Cape Canaveral
 Page: https://www.kalinflash.com/spaceflight/1950-07-24-first-launch-cape-canaveral/
 In short: The launch crew worked from a wooden shed behind a wall of sand, and the service tower was painters' scaffolding on wheels. Army mattresses caught the cables as they fell away from the rocket.
-What they wanted: White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 20 miles away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
+What they wanted: White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 32 km (20 miles) away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
 Why it mattered: On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 Moments:
 - In 1998 Norris "Chief" Gray, the Cape's fire safety chief at the first launch, walked onto the overgrown pad and within 30 seconds found a faint stain: the outline of the V-2's launch table. "We launched Bumper from right here," he said.
 
 ## 22 July 1951 | Soviet Union (OKB-1 (Sergei Korolev)): Dezik and Tsygan, the first dogs to fly to space, come home alive
 Page: https://www.kalinflash.com/spaceflight/1951-07-22-dezik-and-tsygan/
-In short: Two strays from the streets of Moscow rode a rocket about 100 km up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.
+In short: Two strays from the streets of Moscow rode a rocket about 100 km (60 miles) up and parachuted home unharmed. Dezik died on her next flight; Tsygan was adopted by a Soviet scientist and lived out her life as a family pet.
 What they wanted: Sergei Korolev's team needed to know whether a living body could survive a rocket ride before they designed a cabin for a person, so they flew animals first, two at a time to compare how each coped. They picked dogs over monkeys, which they judged too nervous and fragile. Dogs' bodies had been studied in detail since Pavlov, and street dogs were hardy and calm. They picked females because the waste-collection gear was easier to fit.
 Moments:
 - Korolev was devastated when Dezik died on her next flight.
@@ -46,7 +46,7 @@ Threads: The dreamers
 
 ## 4 October 1957 | Soviet Union (OKB-1 (Sergei Korolev)): Sputnik 1, the first artificial satellite, orbits the Earth
 Page: https://www.kalinflash.com/spaceflight/1957-10-04-sputnik-1/
-In short: A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
+In short: A polished metal ball about 60 centimeters (two feet) across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 What they wanted: Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and the country's leaders backed it as a show of its science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during that science year. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
 Moments:
 - Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
@@ -62,7 +62,7 @@ Threads: Rivals to partners
 Page: https://www.kalinflash.com/spaceflight/1957-11-03-sputnik-2-laika/
 In short: Laika, a stray picked up from the streets of Moscow, rode a spacecraft that had no way to bring her home. She died of overheating within hours, a truth that stayed hidden for 45 years.
 What they wanted: A month after Sputnik, Khrushchev asked Korolev for something new in orbit in time for the 40th anniversary of the Revolution on 7 November. The engineers had about four weeks and often worked without blueprints. A dog would answer the question no one could test on the ground: could a living body survive launch and weightlessness? There was no time to build a way to bring her home.
-What went wrong: Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
+What went wrong: Telemetry showed her cabin reaching 43 °C (109 °F) during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
 Moments:
 - Her real name was Kudryavka, "Little Curly."
 - The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye, and cried as she stroked her for the last time. "I asked her to forgive us," she said sixty years later.
@@ -75,7 +75,7 @@ Content notes: Animals die
 
 ## 6 December 1957 | United States (Naval Research Laboratory (Project Vanguard)): America's first attempt to launch a satellite explodes on the pad
 Page: https://www.kalinflash.com/spaceflight/1957-12-06-vanguard-tv3-explodes/
-In short: The first American answer to Sputnik rose about four feet, fell back and exploded. Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try harder.
+In short: The first American answer to Sputnik rose about 1.2 meters (four feet), fell back and exploded. Newspapers called it "Flopnik" and "Kaputnik", and the sting pushed the country to try harder.
 What they wanted: Vanguard was meant to be the calm, scientific face of America in space. Eisenhower's government picked the Navy's research rocket over the Army's missile-based plan partly because it wasn't a weapon. Its small satellite was to measure the shape of the Earth and test solar cells for the International Geophysical Year. TV3 was only the first test of the full rocket, but after two Sputniks it was pushed into the spotlight as America's answer, with thousands watching.
 What went wrong: The two companies behind the rocket couldn't agree. Martin, which built the tanks, blamed low fuel-tank pressure that let flames from the engine back into the fuel system; General Electric, which built the engine, blamed a loose fuel line, perhaps from workers using the lines as ladders. With no time for a feud, the project accepted Martin's version and raised the minimum tank pressure by 30 percent. The engine started cleanly in its next 14 firings.
 Moments:
@@ -100,8 +100,8 @@ People: James Van Allen, William Pickering, Wernher von Braun
 
 ## 17 March 1958 | United States (Naval Research Laboratory (Project Vanguard)): Vanguard 1, the first solar-powered satellite and now the oldest object in orbit
 Page: https://www.kalinflash.com/spaceflight/1958-03-17-vanguard-1/
-In short: A six-inch sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.
-What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 6.4 inches and a little over 3 pounds, about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.
+In short: A 16-centimeter (six-inch) sphere covered in solar cells is still circling the Earth more than 65 years later, the oldest human-made object in orbit. Along the way it showed that our planet is slightly pear-shaped.
+What they wanted: Vanguard 1 was the satellite the Navy had meant to launch all along: a small sphere whose orbit would reveal the Earth's shape and the density of the upper air, and a test of whether solar cells could keep a spacecraft running. Its designers had shrunk it to 16.3 centimeters (6.4 inches) and 1.5 kg (3.2 pounds), about the size of a grapefruit, to give an untried rocket a better chance of reaching orbit.
 Moments:
 - Nikita Khrushchev mocked it as "the grapefruit satellite."
 - The Navy had planned to fly batteries alone. Hans Ziegler, an Army engineer, argued for solar cells and won.
@@ -122,7 +122,7 @@ People: Dwight D. Eisenhower, Lyndon B. Johnson, T. Keith Glennan, Eilene Gallow
 ## 19 December 1958 | United States (Army Signal Corps / Air Force): The first human voice from space, a Christmas wish for peace
 Page: https://www.kalinflash.com/spaceflight/1958-12-19-score-eisenhower-christmas-message/
 In short: The world's first communications satellite played back a recorded message from President Eisenhower, so the first human voice to come down from orbit carried a wish for peace to all of humanity.
-What they wanted: ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new missile, into orbit: more than four tons, carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.
+What they wanted: ARPA, the Pentagon's new research agency, sent a whole Atlas, the Air Force's new missile, into orbit: almost 4 metric tons (8,700 pounds), carrying an Army Signal Corps experiment. The test: could a satellite take messages from one ground station and pass them to another, live or recorded? The engineers planned to play a standard test message until Eisenhower agreed to record a holiday greeting instead.
 Moments:
 - Only 35 people knew the President's message was planned; 53 others on the project had been told the launch was cancelled.
 Voices:
@@ -134,8 +134,8 @@ Threads: Gifts to Earth
 ## 2 January 1959 | Soviet Union (OKB-1 (Sergei Korolev)): Luna 1 becomes the first spacecraft to escape Earth's gravity
 Page: https://www.kalinflash.com/spaceflight/1959-01-02-luna-1/
 In short: Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the first human-made object to break free of Earth's gravity and the first to orbit the Sun.
-What they wanted: The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.
-What went wrong: An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 kilometers and on into orbit around the Sun.
+What they wanted: The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.
+What went wrong: An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.
 Moments:
 - Officers at a tracking station celebrated when the probe's signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them.
 Threads: New worlds
@@ -153,9 +153,9 @@ Voices:
 People: Scott Carpenter, Gordon Cooper, John Glenn, Gus Grissom, Wally Schirra, Alan Shepard, Deke Slayton
 Threads: Who gets to go
 
-## 28 May 1959 | United States (Army): Able and Baker, two monkeys, fly 300 miles up and come home alive
+## 28 May 1959 | United States (Army): Able and Baker, two monkeys, fly 480 kilometers up and come home alive
 Page: https://www.kalinflash.com/spaceflight/1959-05-28-able-and-baker/
-In short: Two small monkeys rode in the nose of an Army missile 300 miles up and were recovered unharmed. Able died days later during surgery to remove an electrode; Baker lived to the age of 27.
+In short: Two small monkeys rode in the nose of an Army missile 480 km (300 miles) up and were recovered unharmed. Able died days later during surgery to remove an electrode; Baker lived to the age of 27.
 What they wanted: The flight tested the Army's Jupiter nose cone, and whether engineers could build a capsule that kept living passengers safe through launch, weightlessness and reentry. Riding along with the two monkeys were seeds, fruit-fly pupae, sea urchin sperm and human blood, to see what the trip did to living cells.
 Moments:
 - Miss Baker lived out her days as a celebrity, her last years at the U.S. Space & Rocket Center in Huntsville, Alabama. Visitors still leave bananas on her grave there.
@@ -165,7 +165,7 @@ Content notes: Animals die
 
 ## 14 August 1959 | United States (NASA): Explorer 6 takes the first picture of Earth from orbit
 Page: https://www.kalinflash.com/spaceflight/1959-08-14-explorer-6-first-photo-from-orbit/
-In short: From 17,000 miles up, a satellite sent back a blurry patch of sunlit clouds over the Pacific: the first picture of our planet from orbit, and the start of a long line of satellites watching over it.
+In short: From 27,000 km (17,000 miles) up, a satellite sent back a blurry patch of sunlit clouds over the Pacific: the first picture of our planet from orbit, and the start of a long line of satellites watching over it.
 What they wanted: Explorer 6 was built to study the newly found radiation belts, Earth's magnetic field and the dust of space, from the most stretched-out orbit any satellite had flown. Four "paddlewheel" solar panels powered its 14 experiments. The camera was a trial of scanning a picture line by line from a spinning satellite, a first try at what the TIROS weather satellite would do much better a year later.
 Moments:
 - Engineers built the picture by hand, one strip of paper for each scan line, lined up by eye. It took about six weeks, and when NASA finally showed it some reporters called it a fake.

@@ -13,7 +13,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 
 ## 11 February 2000 | United States (NASA / National Imagery and Mapping Agency); Germany; Italy: In eleven days, Endeavour maps the height of nearly all the land on Earth
 Page: https://www.kalinflash.com/spaceflight/2000-02-11-srtm/
-In short: When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter mast, measured the land where about 95 percent of humanity lives.
+In short: When Endeavour launched, the United States had a better global map of Venus than of Earth. Two radar antennas, one at the end of a 60-meter (200-foot) mast, measured the land where about 95 percent of humanity lives.
 What they wanted: The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with a second radar from the German and Italian space agencies. Its aim was elevation maps of most of the world's land, 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.
 Why it mattered: The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
 Moments:
@@ -25,7 +25,7 @@ Page: https://www.kalinflash.com/spaceflight/2000-09-08-blue-origin-founded/
 In short: Leaving high school in Miami in 1982, Jeff Bezos told the local paper he wanted to build orbiting colonies for two or three million people, and in the end move everyone off Earth and leave it as a national park. "The whole idea is to preserve the earth," he said.
 What they wanted: Jeff Bezos, the Amazon founder, set up a rocket company in Kent, Washington, with the goal of millions of people living and working in space. He says he has been obsessed with space since he watched Neil Armstrong walk on the Moon at age five, and that the first step is much cheaper access, through reusable rockets. His reason, he explained in 2016, is to save Earth, not leave it: humanity's need for energy will outgrow the planet, he argues, so heavy industry should move to space. The company is named for Earth, our "blue origin."
 Moments:
-- In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 165,000 acres he had bought nearby.
+- In January 2005 Jeff Bezos broke the silence himself, walking into the office of the local weekly, The Van Horn Advocate, to tell the editor he would test rockets on the 670 square kilometers (165,000 acres) he had bought nearby.
 - The public didn't learn it existed until May 2003, when Newsweek used state business records to trace a Seattle warehouse with a blue awning to Jeff Bezos.
 People: Jeff Bezos
 Threads: Opening space to everyone
@@ -50,7 +50,7 @@ In short: After a year circling Eros, the little orbiter was steered down to its
 What they wanted: NEAR was built to be the first spacecraft to orbit an asteroid: to circle Eros for a year and measure its mass, makeup, minerals, shape and magnetism, so scientists could learn what these leftovers from the birth of the planets are really like. The landing was an unplanned bonus at the end.
 Moments:
 - Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros.
-- It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away.
+- It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about 10 centimeters (four inches) away.
 People: Robert Farquhar
 Threads: New worlds, Machines that outlived their missions
 
@@ -199,7 +199,7 @@ Threads: New worlds
 ## 4 October 2004 | United States (Scaled Composites / Mojave Aerospace Ventures): SpaceShipOne wins the X Prize, months after the first privately funded human spaceflight
 Page: https://www.kalinflash.com/spaceflight/2004-10-04-spaceshipone/
 In short: A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004, then did it twice in five days that autumn to win the $10 million prize. No government had paid for any of it.
-What they wanted: Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.
+What they wanted: Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 km (62 miles) twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.
 Why it mattered: Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
 Moments:
 - At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
@@ -243,7 +243,7 @@ Threads: Hard truths
 
 ## 15 January 2006 | United States (NASA / JPL): The Stardust capsule parachutes into Utah with dust from a comet
 Page: https://www.kalinflash.com/spaceflight/2006-01-15-stardust-returns/
-In short: After seven years and 3 billion miles, the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.
+In short: After seven years and 4.6 billion km (2.9 billion miles), the capsule brought home grains of Comet Wild 2 caught in aerogel, a foam that is more than 99 percent empty space. In 2009 scientists found glycine in the samples, the first amino acid ever found in a comet.
 What they wanted: Comets are thought to be among the best-preserved leftovers from the birth of the solar system. Stardust was sent to fly through the dust around Comet Wild 2, which had only recently been nudged inward by Jupiter and so was still fresh, catch grains of it along with dust from between the stars, and bring them home for laboratories to study.
 Moments:
 - Volunteers who called themselves "Dusters" scanned more than a million microscope images at home and found the tracks of particles that may have come from outside the solar system.
@@ -297,10 +297,10 @@ Threads: Who gets to go, Opening space to everyone
 
 ## 11 January 2007 | China: China destroys one of its own satellites with a missile, creating the worst debris cloud in history
 Page: https://www.kalinflash.com/spaceflight/2007-01-11-china-asat-test/
-In short: The test shattered an old weather satellite at 850 km, high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
+In short: The test shattered an old weather satellite at 850 km (530 miles), high enough that thousands of fragments will circle Earth for decades, crossing the paths of working satellites and crewed spacecraft. It broke a 20-year pause in debris-making weapons tests.
 What they wanted: China gave no warning and no explanation; 12 days later its foreign ministry said the "experiment" was not aimed at any country and that China opposed weapons in space. It was the missile's fourth known test and the first to destroy a satellite, confirming a program the Pentagon had been reporting since 1998. Chinese military officers and analysts called it a counter to America's dominance in space and dependence on satellites, and some said it was meant to push the United States into talks on banning space weapons. Two American researchers who later spoke with Chinese officials found that the United States had weighed less in the decision than American commentators assumed.
 Moments:
-- Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
+- Within six months NASA had to steer its Terra satellite away from a fragment headed within 19 meters (62 feet) of it. In 2012 the space station fired its engines for 64 seconds to dodge a swarm of the debris.
 Threads: Hard truths, The junk we leave behind
 Content notes: War and weapons
 
@@ -318,7 +318,7 @@ Content notes: People die
 ## 8 August 2007 | United States (NASA): Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger
 Page: https://www.kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
 In short: The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after the disaster, and became NASA's first educator astronaut. In orbit she finally taught the lessons from space.
-What they wanted: STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 5,000 pounds of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.
+What they wanted: STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 2,300 kg (5,000 pounds) of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.
 Moments:
 - She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
 - She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
@@ -327,7 +327,7 @@ Threads: Who gets to go, The fallen
 
 ## 10 October 2007 | Malaysia (ANGKASA (National Space Agency)); Russia: Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit
 Page: https://www.kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
-In short: How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
+In short: How do you face Mecca at more than 27,000 km/h (17,000 mph), or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
 What they wanted: Malaysia's seat came out of a 2003 deal for 18 Russian Sukhoi Su-30MKM fighter jets: Russia agreed to train two Malaysians and fly one to the space station at its own cost. The government wanted to lift the country's image and young people's interest in maths and science, and Mazlan Othman, head of the national space agency, hoped to show the world that Muslims too did cutting-edge science. Sheikh Muszaphar Shukor, an orthopedic surgeon chosen from more than 11,000 applicants, wanted to inspire his country. He flew Malaysian experiments on liver cancer and leukemia cells, bacteria and crystals of an industrial enzyme in weightlessness.
 Moments:
 - The answer for prayer: face the Kaaba in Mecca if you can, or the point in space above it; failing that, the Earth; and failing that, any direction.
@@ -373,14 +373,14 @@ In short: After three failures and with almost no money left, SpaceX launched fr
 What they wanted: Elon Musk founded SpaceX in 2002 after trying to buy rockets to land a small greenhouse on Mars with private money. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.
 Moments:
 - Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
-- The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
+- The payload was a 165-kg (364-pound) aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
 People: Elon Musk, Gwynne Shotwell
 Threads: Opening space to everyone
 
 ## 23 December 2008 | United States (NASA / SpaceX): NASA awards SpaceX $1.6 billion to fly cargo to the space station, days before the company would have run out of money
 Page: https://www.kalinflash.com/spaceflight/2008-12-23-crs-contract/
 In short: NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon capsule had never flown, and a second contract from Orbital Sciences. It saved SpaceX.
-What they wanted: NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry everything the station needed: the Government Accountability Office counted a shortfall of 40 metric tons between 2010 and 2015. NASA had meant to wait until the COTS companies had proved their ships, but that would have left the station without deliveries for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons, and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
+What they wanted: NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry everything the station needed: the Government Accountability Office counted a shortfall of 40 metric tons (88,000 pounds) between 2010 and 2015. NASA had meant to wait until the COTS companies had proved their ships, but that would have left the station without deliveries for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons (44,000 pounds), and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
 Why it mattered: The contract grew out of a bet NASA made in 2006, when it began paying companies fixed sums for reaching milestones as they built their own cargo ships, acting more like an investor than a customer. The same model later carried astronauts.
 Moments:
 - SpaceX president Gwynne Shotwell later said that without NASA's backing, the company would be limping along instead of running.
@@ -399,8 +399,8 @@ Threads: Opening space to everyone
 
 ## 10 February 2009 | United States (Iridium); Russia: Two satellites collide by accident over Siberia, the first crash of its kind
 Page: https://www.kalinflash.com/spaceflight/2009-02-10-iridium-cosmos-collision/
-In short: A working American communications satellite and a dead Russian one met at about 11.6 km a second, 790 km up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.
-What went wrong: Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
+In short: A working American communications satellite and a dead Russian one met at about 11.6 km (7.2 miles) a second, 790 km (490 miles) up. They broke into more than 1,800 tracked pieces, a warning about how crowded low orbit had become.
+What went wrong: Close approaches were predicted constantly, and almost never acted on; many operators believed space was simply too big for a collision. Iridium's own analysis did flag a pass of about 584 meters (1,920 feet) that day, but it didn't stand out among that week's warnings, and there was no routine government screening that included the satellite's planned maneuvers. Iridium had never moved a satellite to dodge one. In the two years afterward, it made 41 avoidance maneuvers.
 Moments:
 - Three years later a fragment of the dead Cosmos was spotted too late for the space station to move out of its way. Its six crew members, woken an hour early, sheltered in their Soyuz capsules until it passed.
 Threads: Hard truths, The junk we leave behind

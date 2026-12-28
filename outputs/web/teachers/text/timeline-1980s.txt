@@ -114,7 +114,7 @@ Threads: Who gets to go
 
 ## 9 September 1982 | United States (Space Services Inc. of America): Conestoga I becomes the first privately funded rocket to reach space
 Page: https://www.kalinflash.com/spaceflight/1982-09-09-conestoga-1/
-In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 40 pounds of water into space. Running the countdown was Mercury astronaut Deke Slayton.
+In short: Built from spare parts, paid for by 57 investors and launched from a Texas cattle ranch, it carried 18 kg (40 pounds) of water into space. Running the countdown was Mercury astronaut Deke Slayton.
 What they wanted: Space Services Inc., a two-year-old Houston company founded by real-estate developer David Hannah, wanted to sell cheap rides to companies that hoped to put their own satellites up without the government's help. Conestoga I was a test: after an earlier rocket blew up in 1981, the plan was an orbital flight within two years and then a commercial business.
 Moments:
 - Getting permission meant a year of dealing with 18 federal agencies. The last approval, an export license, came through the weekend before launch.
@@ -167,7 +167,7 @@ Threads: Who gets to go
 ## 30 August 1983 | United States (NASA): Guion Bluford becomes the first African American in space
 Page: https://www.kalinflash.com/spaceflight/1983-08-30-guion-bluford/
 In short: A high school counselor had told him to learn a trade instead of going to college. After 144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first night launch into a rainy Florida sky and released a weather satellite for India.
-What they wanted: STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
+What they wanted: STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on a 3,900-kg (8,500-pound), dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
 Moments:
 - He'd hoped someone else would go first, figuring the number two spot would be more fun.
 - Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford.
@@ -222,7 +222,7 @@ Threads: Rivals to partners
 
 ## 7 February 1984 | United States (NASA): Bruce McCandless flies free of the shuttle on the first untethered spacewalk
 Page: https://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
-In short: With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
+In short: With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 98 meters (320 feet) out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
 What they wanted: The jetpack flights were a rehearsal. Two months later, astronauts planned to fly out on the same backpacks to catch the broken Solar Max satellite and repair it, so this crew tested the equipment and the techniques first.
 Moments:
 - To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, "but it's a heck of a big leap for me." He had been the capcom talking to Armstrong on the Moon.
@@ -232,7 +232,7 @@ People: Bruce McCandless II, Robert Stewart
 ## 1 March 1984 | United States (NASA / NOAA / USGS): Landsat 5 launches and goes on to watch the Earth for nearly 29 years
 Page: https://www.kalinflash.com/spaceflight/1984-03-01-landsat-5/
 In short: Designed for three years, it sent home millions of images of forests, farms, cities and disasters while the world's population grew from under 5 billion to more than 7 billion. Guinness lists it as the longest-operating Earth-observation satellite.
-What they wanted: Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA fixed those faults in the spare and launched it about a year early, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters per pixel. Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for repairs.
+What they wanted: Landsat 5 began as Landsat D-prime, an identical spare kept in storage. Within a year of its 1982 launch, Landsat 4 had lost half its power and both of its direct radio links, so NASA fixed those faults in the spare and launched it about a year early, to keep the record of Earth's land going. Both carried the new Thematic Mapper, which saw the ground in seven bands of light at about 30 meters (100 feet) per pixel. Landsat 5 also had extra fuel, so a Space Shuttle crew could one day reach it for repairs.
 Moments:
 - When its solar panel drive jammed in 2005, engineers tilted the whole satellite toward the Sun on every orbit to keep its batteries charged.
 - In 2012, with its main camera dead, they switched on an instrument that had been off for 17 years. It worked.
@@ -255,7 +255,7 @@ In short: The first try to grab it failed and set it tumbling, so the crew backe
 What they wanted: Solar Max had been built to be serviced by Shuttle astronauts. Months after its 1980 launch, fuses in its pointing system failed, leaving only three of its seven instruments useful while it waited in a slow spin. The crew was to catch it, replace the broken module and set it free again, or, if the repair failed, bring it home.
 Moments:
 - George "Pinky" Nelson bounced off it three times. Commander Bob Crippen later admitted he thought they'd lost it, and pictured six months in Washington explaining why.
-- The culprit was a small thermal button sticking up a quarter of an inch. The crew held their press conference in shirts reading "Ace Satellite Repair Co."
+- The culprit was a small thermal button sticking up about 6 millimeters (a quarter of an inch). The crew held their press conference in shirts reading "Ace Satellite Repair Co."
 - The long chase left 13 percent of the fuel in the nose thrusters. "It's STS-13 now," Crippen said.
 People: Robert Crippen, Dick Scobee, Terry Hart, James van Hoften, George Nelson
 
@@ -272,7 +272,7 @@ Threads: Who gets to go
 
 ## 30 August 1984 | United States (NASA / McDonnell Douglas): Discovery's first flight carries the first person to fly for a private company
 Page: https://www.kalinflash.com/spaceflight/1984-08-30-sts-41d-charles-walker/
-In short: McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 105 feet long.
+In short: McDonnell Douglas engineer Charles Walker went along to run his company's biotechnology experiment, the first person to go to space for a private business. Judith Resnik, the second American woman in space, unfurled a test solar array 32 meters (105 feet) long.
 What they wanted: McDonnell Douglas had built a machine that used electric fields to separate biological materials, aiming to make very pure medicines in weightlessness, where the process works better than on the ground. After test runs on earlier flights, the company wanted to purify enough of its secret protein for clinical studies, and sent its own engineer to run it.
 Moments:
 - On the first attempt the engines shut down four seconds before liftoff. Steve Hawley broke the silence: "Gee, I thought we'd be a little higher at main engine cutoff."
@@ -315,7 +315,7 @@ Threads: Who gets to go, Looking back at Earth
 
 ## 11 September 1985 | United States (NASA (Goddard Space Flight Center)): A NASA probe flies through a comet's tail, the first visit to a comet
 Page: https://www.kalinflash.com/spaceflight/1985-09-11-ice-comet/
-In short: Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 75 miles up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.
+In short: Robert Farquhar sent an old Sun-watching satellite looping past the Moon five times, the last pass just 120 km (75 miles) up, to fling it toward comet Giacobini-Zinner. It crossed the tail about 50 times farther from Earth than it had been built to talk from.
 What they wanted: ISEE-3 had finished its job watching the solar wind and then surveyed Earth's magnetic tail. Rather than leave it there, NASA agreed in 1982 to Robert Farquhar's plan to send it to a comet, which would make it the first spacecraft to reach one, half a year before the international fleet bound for Halley.
 Moments:
 - The giant Arecibo radio telescope in Puerto Rico was specially fitted to catch its faint signal on encounter day.
@@ -372,14 +372,14 @@ Page: https://www.kalinflash.com/spaceflight/1986-02-20-mir/
 In short: Its name means both "peace" and "world." Built up module by module over ten years, it outlived the country that launched it, hosted more than a hundred people from a dozen countries, and taught former rivals to live together in orbit before the ISS.
 What they wanted: Mir was built to learn what it takes for people to live in space permanently. Instead of launching a whole station at once, the Soviets launched a core with living quarters and six docking ports, so laboratory modules could be added one at a time and cargo ships could keep it supplied.
 Moments:
-- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.
+- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 400 kg (880 pounds) of equipment and a guitar.
 - One evening in 1996, floating around the table with tea and cookies, Shannon Lucid and her crewmates Yuri Onufrienko and Yuri Usachev talked about her childhood in Texas and Oklahoma and theirs in a Ukrainian village and a Russian one, and found they had all grown up afraid of an atomic war between their two countries. Now, she wrote, here they were living together in peace, and having a great time.
 People: Leonid Kizim, Vladimir Solovyov
 Threads: Rivals to partners
 
 ## 14 March 1986 | European Space Agency; Soviet Union; Japan: An international fleet meets Halley's Comet, and Giotto sees its heart
 Page: https://www.kalinflash.com/spaceflight/1986-03-14-giotto-halley/
-In short: When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.
+In short: When America pulled out, Europe went ahead anyway, and two Soviet probes flew in first as pathfinders so Giotto could aim within 600 km (370 miles) of the nucleus. It found a black, potato-shaped core, darker than coal, spraying jets of gas and dust.
 What they wanted: Halley's Comet comes back only every 75 years or so. Europe's first deep-space mission was sent to get as close as it could, photograph a comet's solid core for the first time, and measure the ice, gas and dust it gives off. No one expected it to survive the dust.
 Moments:
 - Seconds before closest approach, a grain of dust sent Giotto spinning and the screens in mission control went blank. Then, to everyone's amazement, bursts of data began to come through.
@@ -401,7 +401,7 @@ Threads: Gifts to Earth, Looking back at Earth
 ## 2 September 1988 | Soviet Union (Space Research Institute (IKI) / Lavochkin): Phobos 1 is lost on the way to Mars because one letter was missing from a command
 Page: https://www.kalinflash.com/spaceflight/1988-09-02-phobos-1-lost/
 In short: A command typed at a different control center lacked a single letter, and the spacecraft's computer read it as an order to switch off its thrusters. With its solar panels turned away from the Sun, it "froze to death," in the words of the head of the institute that ran the mission.
-What they wanted: The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.
+What they wanted: The twin Phobos probes, with instruments from 14 other countries, were to orbit Mars and then skim within about 50 meters (160 feet) of its moon Phobos, vaporizing bits of its surface with a laser to learn what it's made of, and drop a lander anchored by a harpoon.
 What went wrong: The command was meant to switch on an instrument. With one character missing, it instead started a test routine left over from ground checks, still in the probe's permanent memory because there hadn't been time to remove it. The routine ended by switching off attitude control. The command was never run through the usual check first, because the test equipment wasn't working that day, and the probe had no protection against such an error.
 Moments:
 - Mikhail Marov, whose institute had worked out the approach to Phobos, summed it up with a Russian proverb: measure seven times before you cut.
@@ -411,7 +411,7 @@ People: Roald Sagdeev
 Page: https://www.kalinflash.com/spaceflight/1988-09-06-soyuz-tm-5-stranded/
 In short: Told to leave the flying to his commander, Abdul Ahad Mohmand kept watching the displays and saw the computer was about to cast off the engine they needed to get home. Vladimir Lyakhov shut the system down. When mission control asked what he had done, he answered: "Saved our lives."
 What they wanted: The Afghan flight was moved up to happen before Soviet troops, who began leaving in May 1988, were gone from Afghanistan. It was a gesture of support for Mohammad Najibullah's government, which was being left to fend for itself; the American analyst James Oberg called it pure propaganda. Abdul Ahad Mohmand, an Afghan air force officer chosen from more than 400 applicants, trained in about six months instead of the usual year and a half. On Mir, in a program called Shamshad, he was to photograph Afghanistan so it could be mapped in detail for the first time and searched for signs of oil and gas.
-What went wrong: As the ship passed from night into day, sunlight confused the sensor that lines a Soyuz up by Earth's warmth, and the braking engine fired seven minutes late. Vladimir Lyakhov shut it off rather than land hundreds of miles off target, possibly in China. Nobody knew that the computer was still running docking software from the Bulgarian visit in June, and a second try three hours later was cut short too. The government newspaper Izvestia broke with tradition to ask why supposedly fail-proof systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda; another, Nicholas Johnson, doubted the rush had caused it. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
+What went wrong: As the ship passed from night into day, sunlight confused the sensor that lines a Soyuz up by Earth's warmth, and the braking engine fired seven minutes late. Vladimir Lyakhov shut it off rather than land hundreds of kilometers off target, possibly in China. Nobody knew that the computer was still running docking software from the Bulgarian visit in June, and a second try three hours later was cut short too. The government newspaper Izvestia broke with tradition to ask why supposedly fail-proof systems had failed twice. The American analyst James Oberg blamed a flight rushed for propaganda; another, Nicholas Johnson, doubted the rush had caused it. Afterwards the Soviets kept the orbital module, with its docking system, until the braking burn was done.
 Moments:
 - Back on the ground, Lyakhov did something rare for a Soviet commander and took part of the blame: "Errors were made by the commander."
 - Two tries to fire the braking engine failed, and Abdul Ahad Mohmand and Vladimir Lyakhov spent 26 hours squeezed into the tiny descent capsule in their spacesuits, with no toilet and air for about two days, before the third try brought them down.
@@ -421,7 +421,7 @@ Threads: Who gets to go
 
 ## 19 September 1988 | Israel (Israel Space Agency / Israel Aircraft Industries): Israel launches its first satellite, Ofeq 1
 Page: https://www.kalinflash.com/spaceflight/1988-09-19-ofeq-1/
-In short: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 343 pounds.
+In short: Haim Eshed, who founded and led Israel's defense satellite program, once asked a lecturer on a course at France's space agency whether a satellite under a ton could be launched, and was told there was no such thing. Back home he wrote in his notes, "The instructor said there's no such thing, but I say there is"; Ofeq 1 weighed 156 kg (343 pounds).
 What they wanted: Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links. Officials denied it was a spy satellite, but the program was headed there: Ofeq 3, in 1995, was the first to carry a camera. An article in the CIA's journal says Israel wanted its own eyes in orbit after the 1973 war, when the United States didn't provide the satellite intelligence it asked for; the Israeli Air Force adds that after the 1979 peace with Egypt it needed to watch the Sinai without flying over it. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
 Why it mattered: It made Israel the eighth nation to reach orbit on its own rocket.
 Moments:

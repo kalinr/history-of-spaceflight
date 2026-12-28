@@ -14,7 +14,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 ## 1865 | France: Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida
 Page: https://www.kalinflash.com/spaceflight/1865-verne-from-the-earth-to-the-moon/
 In short: Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really be done, all drew inspiration from Verne. His giant cannon would have crushed its passengers, but the dream outlived the physics.
-What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, 12,000 yards a second, comes within 2 percent of the real speed needed to escape Earth's gravity.
+What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, about 11 km (12,000 yards) a second, comes within 2 percent of the real speed needed to escape Earth's gravity.
 Moments:
 - Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida. Verne's cannon was named the Columbiad.
 - He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
@@ -63,7 +63,7 @@ Threads: The dreamers
 ## 20 June 1944 | Nazi Germany: A V-2 test rocket becomes the first human-made object to reach space
 Page: https://www.kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object-in-space/
 In short: Humanity's first touch of space came from a weapon built partly by concentration-camp prisoners, and more people died building the V-2 than were killed by it. The space age began in that shadow, and this story should never forget it.
-What they wanted: The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 200 miles away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
+What they wanted: The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 320 km (200 miles) away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
 Moments:
 - Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon.
 - In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build.
@@ -73,7 +73,7 @@ Content notes: People die, Forced labor, Prison and persecution, War and weapons
 
 ## 24 October 1946 | United States (Army / Johns Hopkins Applied Physics Laboratory): The first photographs of Earth from space
 Page: https://www.kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-from-space/
-In short: Grainy frames from a film camera 65 miles up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.
+In short: Grainy frames from a film camera 105 km (65 miles) up let people see their own world from above the sky for the first time: the curve of the Earth against the black of space.
 What they wanted: The camera wasn't there to take pictures of Earth for their own sake. Engineers needed to know how the rocket turned as it climbed, and cosmic-ray scientists needed to know which way their instruments had pointed, so the photos were mainly a way to track the rocket. Clyde Holliday, the Johns Hopkins engineer who built the camera, saw more in them.
 Moments:
 - Fred Rulli, a 19-year-old soldier on the recovery team, remembered the scientists "jumping up and down like kids" when they found the film intact.
@@ -95,7 +95,7 @@ Threads: The dreamers
 
 ## 4 October 1957 | Soviet Union (OKB-1 (Sergei Korolev)): Sputnik 1, the first artificial satellite, orbits the Earth
 Page: https://www.kalinflash.com/spaceflight/1957-10-04-sputnik-1/
-In short: A polished metal ball about two feet across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
+In short: A polished metal ball about 60 centimeters (two feet) across, beeping as it crossed the sky every hour and a half, told anyone on Earth with a radio that the space age had begun. It also started the race that would carry people to the Moon.
 What they wanted: Officially, Sputnik was the Soviet Union's part in the International Geophysical Year, a worldwide science effort, and the country's leaders backed it as a show of its science that might also have military uses. Its chief designer, Sergei Korolev, was racing the Americans, who had announced in 1955 that they would launch a satellite during that science year. When his big scientific satellite fell behind schedule, Korolev built the simplest one that could reach orbit and send a signal, to make sure he got there first.
 Moments:
 - Most people who thought they were watching Sputnik cross the night sky were really seeing its much bigger rocket stage.
@@ -111,7 +111,7 @@ Threads: Rivals to partners
 Page: https://www.kalinflash.com/spaceflight/1957-11-03-sputnik-2-laika/
 In short: Laika, a stray picked up from the streets of Moscow, rode a spacecraft that had no way to bring her home. She died of overheating within hours, a truth that stayed hidden for 45 years.
 What they wanted: A month after Sputnik, Khrushchev asked Korolev for something new in orbit in time for the 40th anniversary of the Revolution on 7 November. The engineers had about four weeks and often worked without blueprints. A dog would answer the question no one could test on the ground: could a living body survive launch and weightlessness? There was no time to build a way to bring her home.
-What went wrong: Telemetry showed her cabin reaching 43 °C during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
+What went wrong: Telemetry showed her cabin reaching 43 °C (109 °F) during the third orbit. Its cooling system had been designed in weeks, for a short flight. Accounts differ on what overwhelmed it: the craft staying fastened to the rocket's spent core stage, insulation torn away at launch, or an orbit that kept it in almost constant sunlight.
 Moments:
 - Her real name was Kudryavka, "Little Curly."
 - The night before the launch, Adilya Kotovskaya, the biologist who had trained her, went in to say goodbye, and cried as she stroked her for the last time. "I asked her to forgive us," she said sixty years later.
@@ -183,7 +183,7 @@ Threads: Gifts to Earth, Looking back at Earth
 Page: https://www.kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
 In short: Rushing to launch a new missile in time for a national holiday, about 250 people kept working around a fully fueled rocket until it fired on the pad. Families of the dead were told to say their loved ones had died in a plane crash, and the truth stayed hidden for almost 30 years.
 What they wanted: The R-16 was Mikhail Yangel's new intercontinental missile, meant to be the Soviet answer to America's Atlas. Its first launch had been planned for 1961, but Marshal Mitrofan Nedelin, commander of the missile forces, wanted it to fly in time for the 7 November anniversary of the Revolution, and calls kept coming from Moscow asking when it would go.
-What went wrong: When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.
+What went wrong: When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters (50 to 65 feet) from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.
 Moments:
 - Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years.
 Voices:
@@ -298,7 +298,7 @@ Page: https://www.kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
 In short: A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
 What they wanted: After Gagarin, Sergei Korolev wanted to fly a woman. Since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.
 Moments:
-- Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.
+- Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within 5 km (3 miles) of each other.
 Voices:
 - "A bird cannot fly with one wing only." (Valentina Tereshkova, on why spaceflight needs women)
 People: Valentina Tereshkova
@@ -306,7 +306,7 @@ Threads: Who gets to go
 
 ## 18 October 1963 | France: Félicette becomes the only cat to fly to space and return
 Page: https://www.kalinflash.com/spaceflight/1963-10-18-felicette/
-In short: A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
+In short: A former stray rode a French rocket 157 km (98 miles) up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
 What they wanted: After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, the cats had numbers instead of names; she was C341.
 Moments:
 - Her capsule came down with her hanging upside down, and she stayed that way until a helicopter crew arrived.
@@ -377,7 +377,7 @@ People: Neil Armstrong, David Scott
 
 ## 23 August 1966 | United States (NASA): Lunar Orbiter 1 takes the first picture of Earth from the Moon
 Page: https://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-moon/
-In short: From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
+In short: From 380,000 km (240,000 miles) away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
 What they wanted: Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so engineers could check them for boulders and craters. This one covered all nine candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it was an extra, squeezed in among the mapping shots.
 Moments:
 - Boeing's program manager, Robert Helberg, said no at first: turning the camera away from the Moon risked losing the spacecraft before it had done its real job. NASA's Cliff Nelson, Floyd Thompson and Lee Scherer went to JPL to talk him round, promising Boeing compensation if anything went wrong.
@@ -440,7 +440,7 @@ What they wanted: The second N1 was to send an uncrewed ship into orbit around t
 What went wrong: A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
 Why it mattered: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 Moments:
-- Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
+- Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
 - When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.
 
 ## 20 July 1969 | United States (NASA): Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon
@@ -451,6 +451,7 @@ Moments:
 - When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
 - They left behind a patch honoring the Apollo 1 crew.
 - Aldrin summed up the view in two words: "magnificent desolation."
+- The landing alarms meant Eagle's computer had more to do than it had time for, so its software dropped the lesser jobs, restarted and kept flying. When a magazine called that a foul-up, Margaret Hamilton, who led the MIT team that wrote the software, answered that blaming the computer was "like blaming the person who spots a fire and calls the fire department."
 Voices:
 - "That's one small step for a man, one giant leap for mankind." (Neil Armstrong)
 - "Houston, Tranquility Base here. The Eagle has landed." (Neil Armstrong, moments after touchdown)
@@ -460,7 +461,7 @@ Threads: Who gets to go, New worlds
 ## 19 November 1969 | United States (NASA): Apollo 12 survives two lightning strikes and lands beside a waiting robot
 Page: https://www.kalinflash.com/spaceflight/1969-11-19-apollo-12/
 In short: Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
-What they wanted: Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
+What they wanted: Apollo 11 had come down several kilometers from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
 Moments:
 - Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
 - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.
@@ -468,9 +469,9 @@ People: Pete Conrad, Richard Gordon, Alan Bean, John Aaron
 
 ## 13 April 1970 | United States (NASA): "Houston, we've had a problem": Apollo 13 fights its way home
 Page: https://www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
-In short: Two hundred thousand miles from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
+In short: Some 320,000 km (200,000 miles) from home, an oxygen tank blew apart and a Moon landing became a fight to survive. With the lunar module as a lifeboat and an air-scrubber fix improvised from plastic bags, cardboard and duct tape, the crew made it back four days later.
 What they wanted: Apollo 13 was to be the third Moon landing, in the hilly Fra Mauro highlands. After the explosion, the goal became simply getting Jim Lovell, Jack Swigert and Fred Haise home alive; Fra Mauro went to Apollo 14.
-What went wrong: The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 1,000 °F, badly damaging the wires' Teflon insulation, but the gauge only read up to 85 °F, so nobody knew. In flight, a routine stir of the tank sparked the fire.
+What went wrong: The tank's heater switches were rated for 28 volts, but a 1965 change let ground equipment run them at 65, and no one caught it. When the tank wouldn't empty normally before launch, technicians ran its heaters for eight hours. The switches welded shut and temperatures likely reached 540 °C (1,000 °F), badly damaging the wires' Teflon insulation, but the gauge only read up to 29 °C (85 °F), so nobody knew. In flight, a routine stir of the tank sparked the fire.
 Moments:
 - The lunar module was built to keep two men alive for two days. It kept three alive for four.
 - Days before launch, blood tests showed that Ken Mattingly had no immunity to German measles, which Charlie Duke had caught from a friend's child. Mattingly phoned his mother to ask if he had ever had it; she didn't think so. Driving back from a flight two days before launch, he heard on his car radio that Jack Swigert would fly in his place.
@@ -540,7 +541,7 @@ Content notes: People die
 ## 30 July 1971 | United States (NASA): Apollo 15 brings the first car to the Moon, and a memorial to the fallen
 Page: https://www.kalinflash.com/spaceflight/1971-07-30-apollo-15/
 In short: Dave Scott and Jim Irwin drove across the Moon, and before leaving they quietly set down a small figure and a plaque naming 14 astronauts and cosmonauts who had died, Americans and Soviets side by side.
-What they wanted: Apollo 15 was the first of the longer "J" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them miles from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
+What they wanted: Apollo 15 was the first of the longer "J" missions, built for science: about 40 hours of moonwalking between the two astronauts, more than twice as much as before; the first Lunar Roving Vehicle to carry them several kilometers from the lander; and room to bring back far more rock. Dave Scott and Jim Irwin had trained hard in field geology for a site where the Apennine Mountains meet the winding canyon of Hadley Rille.
 Moments:
 - Dave Scott dropped a hammer and a feather on live TV; they hit the dust together, just as Galileo had predicted.
 Voices:
@@ -551,7 +552,7 @@ Threads: The fallen, Rivals to partners
 
 ## 23 July 1972 | United States (NASA / USGS): Landsat 1 begins watching over Earth's land
 Page: https://www.kalinflash.com/spaceflight/1972-07-23-landsat-1/
-In short: Within days it showed the whole of an 81,000-acre Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
+In short: Within days it showed the whole of a 330-square-kilometer (81,000-acre) Alaskan wildfire while it was still burning. Its successors have watched the planet's land without a break ever since, tracking crops, forests, cities and disasters.
 What they wanted: The pictures of Earth from Gemini astronauts convinced William Pecora, director of the U.S. Geological Survey, that satellites could keep track of the planet's land and resources. In 1966 his boss, Interior Secretary Stewart Udall, announced a plan to gather facts about Earth's natural resources from orbit, at a time when NASA was focused on the Moon. Congress backed it, and NASA built the satellite.
 Moments:
 - Few believed Virginia Norwood's experimental scanner would work, so two months before launch her Hughes team put a test model on a turntable in the back of a truck and drove it around California, scanning Half Dome and the San Francisco skyline. In orbit it outshone the satellite's main camera. Of her nickname, "the Mother of Landsat," she said she had created it, birthed it and fought for it.
@@ -712,7 +713,7 @@ Threads: Who gets to go
 ## 30 August 1983 | United States (NASA): Guion Bluford becomes the first African American in space
 Page: https://www.kalinflash.com/spaceflight/1983-08-30-guion-bluford/
 In short: A high school counselor had told him to learn a trade instead of going to college. After 144 combat missions and a doctorate in aerospace engineering, he rode the shuttle's first night launch into a rainy Florida sky and released a weather satellite for India.
-What they wanted: STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on an 8,500-pound, dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
+What they wanted: STS-8's main job was to launch Insat-1B, a weather and communications satellite for India, whose orbit meant the shuttle had to launch and land at night, both firsts. The crew also tested the robot arm on a 3,900-kg (8,500-pound), dumbbell-shaped dummy load and checked the new relay-satellite link that Spacelab would rely on. Physician William Thornton studied them for the space sickness that had hit about a third of early shuttle astronauts. Guion Bluford, from NASA's 1978 astronaut class, released the satellite and ran an experiment that purified biological materials in weightlessness.
 Moments:
 - He'd hoped someone else would go first, figuring the number two spot would be more fun.
 - Replaying the launch tape afterwards, the crew tried to work out who had been giggling all the way to orbit. It was Bluford.
@@ -737,7 +738,7 @@ Content notes: War and weapons
 
 ## 7 February 1984 | United States (NASA): Bruce McCandless flies free of the shuttle on the first untethered spacewalk
 Page: https://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
-In short: With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 320 feet out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
+In short: With nothing connecting him to the spacecraft, he flew a jetpack he had helped design 98 meters (320 feet) out over the blue Earth. The photo of him alone in the black became one of NASA's most requested images.
 What they wanted: The jetpack flights were a rehearsal. Two months later, astronauts planned to fly out on the same backpacks to catch the broken Solar Max satellite and repair it, so this crew tested the equipment and the techniques first.
 Moments:
 - To ease the nerves of his wife and mission control, he joked that it may have been one small step for Neil, "but it's a heck of a big leap for me." He had been the capcom talking to Armstrong on the Moon.
@@ -807,7 +808,7 @@ Page: https://www.kalinflash.com/spaceflight/1986-02-20-mir/
 In short: Its name means both "peace" and "world." Built up module by module over ten years, it outlived the country that launched it, hosted more than a hundred people from a dozen countries, and taught former rivals to live together in orbit before the ISS.
 What they wanted: Mir was built to learn what it takes for people to live in space permanently. Instead of launching a whole station at once, the Soviets launched a core with living quarters and six docking ports, so laboratory modules could be added one at a time and cargo ships could keep it supplied.
 Moments:
-- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 880 pounds of equipment and a guitar.
+- Its first residents later flew their Soyuz to the old Salyut 7 station and back, the only trip ever made between two space stations, bringing home 400 kg (880 pounds) of equipment and a guitar.
 - One evening in 1996, floating around the table with tea and cookies, Shannon Lucid and her crewmates Yuri Onufrienko and Yuri Usachev talked about her childhood in Texas and Oklahoma and theirs in a Ukrainian village and a Russian one, and found they had all grown up afraid of an atomic war between their two countries. Now, she wrote, here they were living together in peace, and having a great time.
 People: Leonid Kizim, Vladimir Solovyov
 Threads: Rivals to partners
@@ -899,7 +900,7 @@ Threads: New worlds, Gifts to Earth
 ## 6 October 1995 | Switzerland (Geneva Observatory); France (Haute-Provence Observatory): Astronomers announce the first planet found orbiting a star like the Sun
 Page: https://www.kalinflash.com/spaceflight/1995-10-06-51-pegasi-b/
 In short: Michel Mayor and his student Didier Queloz found a giant planet whipping around the star 51 Pegasi every four days, closer than any theory said a planet like that could be. Thousands of other worlds have been found since.
-What they wanted: In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.
+What they wanted: In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters (33 to 49 feet) per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.
 Moments:
 - When the strange wobble first showed up, Queloz, still a PhD student, panicked, sure that something was wrong with the spectrograph or his analysis.
 - Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one.
@@ -936,7 +937,7 @@ In short: Ground software reported thruster force in English units while the nav
 What they wanted: Mars Climate Orbiter was to be the first weather satellite at another planet, watching dust storms, clouds and water vapor day by day and looking for signs of how the Martian climate had changed. It was also meant to relay messages from Mars Polar Lander, due to touch down that December. Both belonged to NASA's "faster, better, cheaper" push for smaller, cheaper missions.
 What went wrong: Investigators named the units mix-up as the root cause, but found eight contributing ones. The navigators didn't know the spacecraft well, their team was too small, and the ground software hadn't been tested end to end. An extra engine burn to raise the orbit was discussed shortly before arrival but never made. Mistakes happen on every project, the board wrote; on this one, the checks meant to catch them weren't there.
 Moments:
-- The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.
+- The spacecraft was supposed to pass 226 km (140 miles) above Mars and went in at about 57 km (35 miles).
 - Ten weeks later its sister craft, Mars Polar Lander, was lost too.
 - The orbiter fired its engine and slipped behind Mars on schedule. When no signal came back, project managers at first stayed confident it was safely in orbit; eight hours later Sam Thurman, the flight operations manager, told reporters, "We fear the worst," and said his whole team was stunned.
 Voices:
@@ -963,7 +964,7 @@ In short: After a year circling Eros, the little orbiter was steered down to its
 What they wanted: NEAR was built to be the first spacecraft to orbit an asteroid: to circle Eros for a year and measure its mass, makeup, minerals, shape and magnetism, so scientists could learn what these leftovers from the birth of the planets are really like. The landing was an unplanned bonus at the end.
 Moments:
 - Mission director Robert Farquhar told the cheering control room the spacecraft was safely on the surface of Eros.
-- It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about four inches away.
+- It came to rest on the tips of two solar panels and the edge of its body. The team won two extra weeks to measure the soil from about 10 centimeters (four inches) away.
 People: Robert Farquhar
 Threads: New worlds, Machines that outlived their missions
 
@@ -1010,7 +1011,7 @@ Threads: New worlds, Machines that outlived their missions
 ## 4 October 2004 | United States (Scaled Composites / Mojave Aerospace Ventures): SpaceShipOne wins the X Prize, months after the first privately funded human spaceflight
 Page: https://www.kalinflash.com/spaceflight/2004-10-04-spaceshipone/
 In short: A small company in the Mojave Desert flew a pilot past the edge of space on 21 June 2004, then did it twice in five days that autumn to win the $10 million prize. No government had paid for any of it.
-What they wanted: Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 kilometers twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.
+What they wanted: Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 km (62 miles) twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.
 Why it mattered: Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
 Moments:
 - At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
@@ -1035,7 +1036,7 @@ Threads: New worlds
 ## 8 August 2007 | United States (NASA): Barbara Morgan, Christa McAuliffe's backup, flies 21 years after Challenger
 Page: https://www.kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
 In short: The Idaho schoolteacher trained beside McAuliffe in 1985, went back to her classroom after the disaster, and became NASA's first educator astronaut. In orbit she finally taught the lessons from space.
-What they wanted: STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 5,000 pounds of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.
+What they wanted: STS-118's main job was to add the S5 truss, a spacer the station needed before its last solar arrays, along with a platform for spare parts and a replacement for a failed gyroscope that helps hold the station steady. Barbara Morgan, chosen in 1998 as a full mission specialist, was the loadmaster, in charge of moving 2,300 kg (5,000 pounds) of cargo, and flew the shuttle and station robot arms. NASA flew educators to bring space into classrooms and draw students toward science and engineering. Her lessons were live question-and-answer sessions with students in Idaho, Virginia and Canada.
 Moments:
 - She said she had thought about Christa and the Challenger crew just about every day for more than 20 years.
 - She took 10 million cinnamon basil seeds into orbit so that students could grow them in plant chambers they designed themselves.
@@ -1044,7 +1045,7 @@ Threads: Who gets to go, The fallen
 
 ## 10 October 2007 | Malaysia (ANGKASA (National Space Agency)); Russia: Malaysia's first astronaut flies during Ramadan, with a guidebook on how to pray in orbit
 Page: https://www.kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
-In short: How do you face Mecca at more than 27,000 km an hour, or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
+In short: How do you face Mecca at more than 27,000 km/h (17,000 mph), or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 150 scholars and scientists to work it out, and their guidelines are there for every Muslim astronaut who follows.
 What they wanted: Malaysia's seat came out of a 2003 deal for 18 Russian Sukhoi Su-30MKM fighter jets: Russia agreed to train two Malaysians and fly one to the space station at its own cost. The government wanted to lift the country's image and young people's interest in maths and science, and Mazlan Othman, head of the national space agency, hoped to show the world that Muslims too did cutting-edge science. Sheikh Muszaphar Shukor, an orthopedic surgeon chosen from more than 11,000 applicants, wanted to inspire his country. He flew Malaysian experiments on liver cancer and leukemia cells, bacteria and crystals of an industrial enzyme in weightlessness.
 Moments:
 - The answer for prayer: face the Kaaba in Mecca if you can, or the point in space above it; failing that, the Earth; and failing that, any direction.
@@ -1058,7 +1059,7 @@ In short: After three failures and with almost no money left, SpaceX launched fr
 What they wanted: Elon Musk founded SpaceX in 2002 after trying to buy rockets to land a small greenhouse on Mars with private money. American rockets cost $65 million apiece, and used Russian missiles were cheap only because they had already been built. He decided the real barrier to Mars was the price of rockets, and set out to cut it, with the long-term aim to "make life multi-planetary." Falcon 1 was the first step: a small rocket for small satellites at about $7 million a launch, around a quarter of the going rate.
 Moments:
 - Musk later called 2008 the worst year of his life: three failed launches, Tesla bleeding money, and a divorce.
-- The payload was a 364-pound aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
+- The payload was a 165-kg (364-pound) aluminum stand-in that SpaceX built just for this flight, and it stayed bolted to the rocket's second stage.
 People: Elon Musk, Gwynne Shotwell
 Threads: Opening space to everyone
 
@@ -1097,7 +1098,7 @@ Threads: Machines that outlived their missions
 
 ## 5 August 2012 | United States (NASA / JPL): NASA lowers the car-sized Curiosity rover onto Mars on cables from a rocket-powered crane
 Page: https://www.kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
-In short: The landing looked crazy even to its designers: a hovering rocket stage winched the one-ton rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
+In short: The landing looked crazy even to its designers: a hovering rocket stage winched the 900-kg (2,000-pound) rover down on nylon cords and flew off to crash nearby. It worked, and Curiosity went on to find that Gale Crater once held a lake where microbes could have lived.
 What they wanted: Curiosity's main job was to find out whether Mars ever had places where microbes could have lived. It carried two onboard chemistry labs to drill and analyze rock, soil and air. Gale Crater won the landing-site contest because its central mountain is built of layered rock that, seen from orbit, showed signs of water.
 Moments:
 - The team called the landing the seven minutes of terror; it was over, one way or the other, before the first signal reached Earth.
@@ -1108,7 +1109,7 @@ Threads: New worlds, Machines that outlived their missions
 
 ## 25 August 2012 | United States (NASA / JPL): Voyager 1 leaves the Sun's bubble and becomes the first human-made object in interstellar space
 Page: https://www.kalinflash.com/spaceflight/2012-08-25-voyager-1-interstellar/
-In short: Thirty-five years after launch, about 18 billion kilometers out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
+In short: Thirty-five years after launch, about 18 billion km (11 billion miles) out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 What they wanted: Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
 Why it mattered: Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 Moments:
@@ -1155,7 +1156,7 @@ Threads: Opening space to everyone, New worlds
 
 ## 12 November 2014 | European Space Agency; Germany (DLR (German Aerospace Center)): Europe's Philae lands on a comet, bounces, and keeps working where it falls
 Page: https://www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
-In short: After ten years and 500 million kilometers, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.
+In short: After ten years, 500 million km (310 million miles) from home, the washing-machine-sized lander touched down on Comet 67P, but its harpoons never fired and it bounced off into a shadowed crack. It still finished 80 percent of its planned science before its battery died.
 What they wanted: The European Space Agency sent Rosetta and its lander Philae to meet a comet, travel with it around the Sun and land on it, none of which any mission had done. Comets are leftovers from the birth of the Solar System 4.6 billion years ago and have barely changed since, so scientists hoped to read that early history in Comet 67P's ice and dust. They also wanted to know whether comets brought Earth some of its water, and perhaps the ingredients of life.
 What went wrong: The night before landing, controllers found that Philae's active descent system, a thruster meant to press it down at touchdown so it wouldn't rebound, couldn't be switched on. ESA sent it anyway, counting on harpoons and ice screws in its three feet. The touchdown was right on target, but the harpoons didn't fire, and in the comet's faint gravity Philae lifted off again, touching down four times before it came to rest in a shadowed spot later named Abydos.
 Moments:
@@ -1167,7 +1168,7 @@ Threads: New worlds
 
 ## 14 July 2015 | United States (NASA / Johns Hopkins APL / Southwest Research Institute): New Horizons flies past Pluto and finds a world with a heart
 Page: https://www.kalinflash.com/spaceflight/2015-07-14-new-horizons-pluto/
-In short: Nine and a half years after launch, the spacecraft swept 12,500 km above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
+In short: Nine and a half years after launch, the spacecraft swept 12,500 km (7,800 miles) above Pluto and revealed ice mountains as tall as the Rockies and a vast, bright, heart-shaped plain with no craters at all. Scientists had expected a dead ball of ice.
 What they wanted: When New Horizons launched in January 2006, Pluto was the last of the nine planets then counted that no spacecraft had visited, and the U.S. National Academy of Sciences ranked a mission there and to the Kuiper Belt beyond among its top priorities. Icy worlds like Pluto are leftovers from the building of the planets, so a close look could show how the outer solar system formed. The mission was to map the geology and surface makeup of Pluto and its large moon Charon, measure Pluto's thin atmosphere and how fast it escapes, and fly on into the Kuiper Belt.
 Moments:
 - New Horizons stayed silent for 22 hours while it gathered data. When the "phone home" signal finally came, mission operations manager Alice Bowman reported: "We have a healthy spacecraft."
@@ -1241,7 +1242,7 @@ Threads: Opening space to everyone
 
 ## 19 April 2021 | United States (NASA / JPL): NASA's Ingenuity helicopter makes the first powered flight on another planet
 Page: https://www.kalinflash.com/spaceflight/2021-04-19-ingenuity-first-flight/
-In short: In air less than one percent as dense as Earth's, the 4-pound drone rose 3 meters, hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
+In short: In air less than one percent as dense as Earth's, the 1.8-kg (4-pound) drone rose 3 meters (10 feet), hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
 What they wanted: Ingenuity carried no science instruments. It was a technology test by MiMi Aung's team at JPL, meant to show whether a helicopter could fly at all in air with about 1 percent of Earth's surface pressure, and whether future Mars missions could add a view from above. NASA gave it a 30-sol test window for up to five flights, flown on its own, because radio signals take too long to steer it from Earth.
 Moments:
 - Project manager MiMi Aung said they had been thinking for so long about having their Wright brothers moment on Mars, "and here it is."
@@ -1257,7 +1258,7 @@ What they wanted: China approved its human spaceflight program in 1992 with a th
 Moments:
 - Liu Yang, China's first woman in space, was one of the three astronauts aboard when the last module was moved into place in November 2022.
 - Before Shenzhou-13 took her up for six months in October 2021, Wang Yaping promised her five-year-old daughter she would pick stars in space and bring them home for her classmates. That November, from the station, she became the first Chinese woman to walk in space.
-- The rocket's 30-meter core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.
+- The rocket's 30-meter (100-foot) core stage was left to fall out of orbit on its own. For days people around the world followed its path, until it came down in the Indian Ocean near the Maldives. NASA's administrator, Bill Nelson, said China wasn't meeting responsible standards for space debris.
 Threads: Opening space to everyone
 
 ## 14 May 2021 | China (CNSA): China lands the Zhurong rover on Mars, on its first attempt
@@ -1265,7 +1266,7 @@ Page: https://www.kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
 In short: No country had tried to put an orbiter, lander and rover on Mars in its first mission. Tianwen-1 did all three, and China became only the second country to land and operate a rover on Mars.
 What they wanted: Tianwen-1, named for "Questions to Heaven," a poem Qu Yuan wrote more than 2,000 years ago, was the first mission of China's planetary program, and it was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.
 Moments:
-- To get a family photo, Zhurong drove 10 meters away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
+- To get a family photo, Zhurong drove 10 meters (33 feet) away, dropped a small wireless camera on the ground, and rolled back to pose beside its lander.
 - When the landing was confirmed, the mission's chief designer, Zhang Rongqiao, was filmed in tears before he hurried out of the room. Asked about it months later, he waved it off: when you see that kind of work done, he said, you can't help but cry.
 - Zhurong explored for about a year, then shut down for the Martian winter in May 2022 and never woke. The mission's chief designer, Zhang Rongqiao, blamed dust on its solar panels.
 Threads: New worlds, Opening space to everyone
@@ -1290,7 +1291,7 @@ What they wanted: Jared Isaacman, a payments-company founder and pilot, bought t
 Moments:
 - Hayley Arceneaux, who has an artificial knee and a titanium rod in her thigh from her childhood cancer surgery, became the first person to fly in space with a prosthesis.
 - Sian Proctor, who had once been a finalist for NASA's astronaut corps, became the first African American woman to pilot a spacecraft.
-- The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 250-pound weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
+- The man who won the sweepstakes seat was really Kyle Hippchen, an airline pilot who had bought $600 worth of entries. He was over the 113-kg (250-pound) weight limit, so he gave the seat to his college roommate, Chris Sembroski, and kept it a secret until months after the flight.
 - Four years later, in December 2025, Jared Isaacman was sworn in as the head of NASA.
 People: Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski
 Threads: Who gets to go, Opening space to everyone
@@ -1322,8 +1323,8 @@ Threads: New worlds, Looking back at Earth
 
 ## 26 September 2022 | United States (NASA / Johns Hopkins APL); Italy (Italian Space Agency): NASA crashes a spacecraft into an asteroid and changes its orbit, the first test of planetary defense
 Page: https://www.kalinflash.com/spaceflight/2022-09-26-dart/
-In short: DART flew into Dimorphos, a 160-meter moonlet of the asteroid Didymos, at about 22,500 km/h, shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
-What they wanted: NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the "kinetic impactor" method, judged the most mature idea for deflecting one. An asteroid a few hundred feet across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.
+In short: DART flew into Dimorphos, a 160-meter (525-foot) moonlet of the asteroid Didymos, at about 22,500 km/h (14,000 mph), shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
+What they wanted: NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the "kinetic impactor" method, judged the most mature idea for deflecting one. An asteroid a hundred meters or more (a few hundred feet) across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.
 Moments:
 - An Italian cubesat that had separated 15 days earlier flew past to photograph the plume of rock blasted off the surface.
 - As the last pictures filled with boulders and the signal stopped, which was the plan, Elena Adams, the mission systems engineer, jumped up and down shouting, "We have impact!" Earthlings should sleep better now, she said afterwards, and she certainly would.
@@ -1353,7 +1354,7 @@ Threads: Who gets to go, Hard truths
 
 ## 12 September 2024 | United States (SpaceX / Jared Isaacman): Polaris Dawn makes the first spacewalk by private astronauts, from the highest crewed orbit since Apollo
 Page: https://www.kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
-In short: Two days after climbing to 1,408 km, farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
+In short: Two days after climbing to 1,408 km (875 miles), farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
 What they wanted: Jared Isaacman's second flight was meant to push privately run spaceflight further: to fly the highest Earth orbit ever, test SpaceX's new spacewalking suits as a step toward suits for longer missions, try Starlink laser links from a crewed ship, and run health research on radiation and decompression sickness. It also raised money for St. Jude.
 Moments:
 - Sarah Gillis, the youngest person to spacewalk, played the violin in orbit for a global music event with youth orchestras, sent down over Starlink.
@@ -1374,7 +1375,7 @@ Threads: Opening space to everyone
 
 ## 1 April 2026 | United States (NASA); Canada (Canadian Space Agency): Artemis II carries four people around the Moon, farther from Earth than anyone has ever been
 Page: https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
-In short: The first people to fly to the Moon since 1972 swung around its far side and reached 252,756 miles from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
+In short: The first people to fly to the Moon since 1972 swung around its far side and reached 406,771 km (252,756 miles) from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
 What they wanted: Artemis II was a test flight with people aboard: to prove that Orion's life support could keep a crew alive in deep space, and to practice what later landing missions would need, from flying Orion by hand near its spent upper stage to emergency procedures and sheltering from radiation. It flew a free-return loop, letting the Moon's gravity swing it back toward Earth.
 Moments:
 - Minutes after breaking the record, the crew asked to name two new craters: Integrity, for their capsule, and Carroll, for commander Reid Wiseman's wife, who died of cancer in 2020. Wiseman wept, the four held each other, and Mission Control stayed silent for nearly a minute before answering.
@@ -1388,7 +1389,7 @@ Threads: Who gets to go, Looking back at Earth, The dreamers
 ## Someday: The first rocket fueled with ice from the Moon
 Page: https://www.kalinflash.com/spaceflight/future-lunar-ice-fuel/
 Not yet happened: Someday. An idea since 1961.
-In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg of water. Split into hydrogen and oxygen, that water is rocket fuel.
+In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg (340 pounds) of water. Split into hydrogen and oxygen, that water is rocket fuel.
 The dream: In 1961 three Caltech scientists, Kenneth Watson, Bruce Murray and Harrison Brown, showed that water could collect and last as ice in "cold traps," craters near the Moon's poles that never see sunlight. Planners want to mine it for drinking water, air and propellant, so ships could fill up at the Moon instead of carrying everything up out of Earth's deep gravity.
 What stands in the way: No one knows yet how much ice there is or how hard it is to dig: only about 3.5 percent of the cold traps show ice at the surface, and they are some of the coldest, darkest places in the solar system.
 Why it would matter: It would be the first time people lived off the land on another world, the step that turns an expedition into a settlement.
@@ -1400,7 +1401,7 @@ Threads: New worlds
 ## Someday: The first metal mined from an asteroid comes home
 Page: https://www.kalinflash.com/spaceflight/future-asteroid-mining/
 Not yet happened: Someday. An idea since 1911.
-In short: AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter dish in Germany.
+In short: AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter (72-foot) dish in Germany.
 The dream: In 1911 Konstantin Tsiolkovsky imagined people breaking up small asteroids to build homes in rings around the Sun, and called asteroids the first bodies astronauts would reach. Companies like AstroForge want to mine metal-rich asteroids for platinum-group metals, and in the process open deep space to everyday commercial work.
 What stands in the way: No private mission has reached its asteroid yet, let alone mined one. Odin lost power when its solar panels failed to deploy, and its successor, DeepSpace-2, aims only to photograph its target or land on it.
 Why it would matter: Metal for building in space wouldn't have to be lifted out of Earth's gravity. AstroForge's chief executive, Matt Gialich, says the company's vision is to take all precious-metal mining off Earth, which he calls "hugely environmentally damaging."
@@ -1411,8 +1412,8 @@ People: Konstantin Tsiolkovsky, Matthew Gialich
 ## Someday: The first space station that spins to make its own gravity
 Page: https://www.kalinflash.com/spaceflight/future-spin-gravity/
 Not yet happened: Someday. An idea since 1883.
-In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter tether. It was far too weak to feel.
-The dream: Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters long.
+In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter (100-foot) tether. It was far too weak to feel.
+The dream: Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters (330 feet) long.
 What stands in the way: A station has to be big to turn slowly enough not to make people dizzy: the smaller the wheel, the faster it must spin. No crewed station has ever spun.
 Why it would matter: Nearly every plan for living off Earth for good, from O'Neill's space cities to generation ships, depends on it, because no one knows how little gravity people can live with for a lifetime.
 Moments:
@@ -1448,7 +1449,7 @@ Threads: New worlds
 ## Someday: Whole cities built in space, spinning to make gravity
 Page: https://www.kalinflash.com/spaceflight/future-oneill-cylinders/
 Not yet happened: Someday. An idea since 1974.
-In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell miles across could hold soil and air, with gravity like Earth's.
+In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell several kilometers across could hold soil and air, with gravity like Earth's.
 The dream: Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
 What stands in the way: Scale and cost: the 1975 study priced a first settlement at about $100 billion, and it depended on mining the Moon and cheap launches, neither of which came.
 Why it would matter: It flips the usual question. Instead of searching for a planet to live on, people would build the world they want, choosing its weather, its gravity and its landscape.
@@ -1462,7 +1463,7 @@ Page: https://www.kalinflash.com/spaceflight/future-space-elevator/
 Not yet happened: Someday. An idea since 1895.
 In short: Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
 The dream: In 1960 Yuri Artsutanov described lowering a cable from a satellite in geostationary orbit to the ground, balanced by a counterweight farther out, so that cargo could climb to space without rockets. Arthur C. Clarke made it famous in his 1979 novel The Fountains of Paradise.
-What stands in the way: The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter long.
+What stands in the way: The cable: one of steel or Kevlar would have to be impossibly thick at the top to hold its own weight, and carbon nanotubes, the best hope, have so far been made only about half a meter (20 inches) long.
 Why it would matter: Getting to orbit would stop being a violent, costly event and become more like a long elevator ride, something ordinary people might one day do.
 Moments:
 - Yuri Artsutanov first described his cable in the youth section of the newspaper Komsomolskaya Pravda, on 31 July 1960, under the headline "To the Cosmos by Electric Train."
@@ -1498,7 +1499,7 @@ Page: https://www.kalinflash.com/spaceflight/future-life-outlives-the-sun/
 Not yet happened: The far future. An idea since 1911.
 In short: The Sun grows slowly brighter, and in about a billion years it will make Earth too hot for life as we know it. Three astronomers worked out in 2001 that steering a large asteroid past Earth about once every 6,000 years could nudge the planet outward fast enough to keep it comfortable.
 The dream: Konstantin Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds or carrying life to other stars: those are the only ways anything from here outlives the Sun's aging.
-What stands in the way: Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake (a 100-km rock hitting Earth instead of passing it) would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
+What stands in the way: Time and care more than physics. The asteroid plan would run for hundreds of millions of years, and a single mistake, a 100-km (60-mile) rock hitting Earth instead of passing it, would sterilize the very life it was meant to save. Its authors called it "almost alarmingly feasible."
 Why it would matter: For anyone who asks why we should go to space at all, it is the longest-range answer: Earth won't stay habitable forever.
 Moments:
 - Its authors noted a side effect: the passing rock would probably pull the Moon away from Earth, unless some of the flybys were spent herding it along too.

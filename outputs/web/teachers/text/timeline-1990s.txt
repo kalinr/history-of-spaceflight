@@ -38,10 +38,10 @@ Threads: Looking back at Earth, Machines that outlived their missions
 ## 24 April 1990 | United States (NASA); European Space Agency: The Hubble Space Telescope reaches orbit, and two months later NASA admits its mirror is flawed
 Page: https://www.kalinflash.com/spaceflight/1990-04-24-hubble-launch/
 In short: Discovery's crew set a telescope the size of a school bus above the blur of Earth's air. Its first pictures were fuzzy: the main mirror had been ground to the wrong shape, and Hubble became a national joke.
-What they wanted: In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost 30 years. He hoped it would help measure the size of the universe, but predicted its greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter mirror promised pictures ten times sharper than the best from the ground.
+What they wanted: In 1946 the astronomer Lyman Spitzer argued for a telescope in space, above the air that blurs starlight and blocks ultraviolet light, and he lobbied for it for almost 30 years. He hoped it would help measure the size of the universe, but predicted its greatest discoveries would be things "not yet imagined." Hubble's 2.4-meter (7.9-foot) mirror promised pictures ten times sharper than the best from the ground.
 What went wrong: Perkin-Elmer, the company that polished the mirror, checked its shape with a single test instrument, and a lens inside that instrument was out of place. Two other tests at the time showed the error, but both were dismissed as the faulty ones. The investigation board also faulted NASA for accepting a plan that rested on one test, and found that cost and schedule pressure kept the warning signs from the people qualified to read them.
 Moments:
-- The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters out of place.
+- The error was about 2 microns, a fiftieth of the width of a human hair, traced to a testing tool with a lens 1.3 millimeters (0.05 inches) out of place.
 - Bruce McCandless and Kathy Sullivan, suited up in the airlock in case a spacewalk was needed, were probably the only people aboard who didn't see Hubble released.
 - The Naked Gun 2½ hung Hubble's picture on a wall of famous flops, and Senator Barbara Mikulski called it a "techno-turkey."
 People: Loren Shriver, Charles Bolden, Bruce McCandless II, Steven Hawley, Kathryn Sullivan
@@ -123,7 +123,7 @@ In short: Russians dreamed of a normal breakfast with plenty of eggs, said Genna
 What they wanted: Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion was not of industry but of people.
 Why it mattered: It was Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
 Moments:
-- A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 50 mph and waves up to 40 feet, and carried it into Seattle. It now sits in the Museum of Flight.
+- A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 80 km/h (50 mph) and waves up to 12 meters (40 feet), and carried it into Seattle. It now sits in the Museum of Flight.
 - Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there.
 People: Gennady Alferenko
 Threads: Rivals to partners, Opening space to everyone
@@ -155,11 +155,11 @@ Threads: New worlds, Gifts to Earth
 
 ## 3 February 1995 | United States (NASA); Russia: Eileen Collins becomes the first woman to pilot a space shuttle, with eight of the Mercury 13 watching
 Page: https://www.kalinflash.com/spaceflight/1995-02-03-sts63-collins-pilot/
-In short: More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 33 feet of Mir, a rehearsal for docking.
+In short: More than 30 years after a group of women pilots passed astronaut tests and were never allowed to fly, Collins invited the survivors to her launch. Discovery then flew to within 10 meters (33 feet) of Mir, a rehearsal for docking.
 What they wanted: STS-63 rehearsed docking with Mir: Discovery was to fly up close, hold and back away, testing the radio links and procedures the docking flights would need. The crew also ran 20 experiments in a Spacehab module, flew the SPARTAN-204 ultraviolet telescope on its own for two days and tested spacesuit changes on a spacewalk. Eileen Collins set her sights on the shuttle in 1978, when NASA's first astronaut class with women visited her Air Force base. "I wanted to be part of our nation's space program," she said. "It's the greatest adventure on this planet, or off the planet, for that matter."
 Moments:
 - Of the eleven Mercury 13 women then living, eight came to the launch as Eileen Collins's guests. Seven posed for NASA's camera near the pad: Gene Nora Jessen, Wally Funk, Jerrie Cobb, Jerri Truhill, Sarah Ratley, Myrtle Cagle and Bernice Steadman.
-- With the two ships hanging 33 feet apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. The agreed limit was 10 meters, and he had made up his mind not to go "one centimeter closer."
+- With the two ships hanging 10 meters (33 feet) apart, commander Jim Wetherbee radioed that in bringing the spaceships closer together, they were bringing their nations closer too. That was the agreed limit, and he had made up his mind not to go "one centimeter closer."
 - Valeri Polyakov, then 13 months into his record stay, watched Discovery close in from Mir's window.
 - On the same flight, physician Bernard Harris became the first African American to walk in space.
 Voices:
@@ -183,7 +183,7 @@ In short: Twenty years after Apollo and Soyuz met, commanders Hoot Gibson and Vl
 What they wanted: The Shuttle-Mir flights were practice for the International Space Station. NASA's aims were to learn to work with Russia as a real partner, to try out hardware and procedures before building the new station, to give American astronauts experience of months in orbit (none had lived in space for long since Skylab), and to do research along the way.
 Moments:
 - It was the 100th American human spaceflight launch.
-- Gibson flew Atlantis in to within about an inch of its target point.
+- Gibson flew Atlantis in to within about 2.5 centimeters (an inch) of its target point.
 - Atlantis brought Norman Thagard home. In March he had become the first American to launch on a Russian rocket.
 People: Robert Gibson, Vladimir Dezhurov, Norman Thagard
 Threads: Rivals to partners
@@ -191,7 +191,7 @@ Threads: Rivals to partners
 ## 6 October 1995 | Switzerland (Geneva Observatory); France (Haute-Provence Observatory): Astronomers announce the first planet found orbiting a star like the Sun
 Page: https://www.kalinflash.com/spaceflight/1995-10-06-51-pegasi-b/
 In short: Michel Mayor and his student Didier Queloz found a giant planet whipping around the star 51 Pegasi every four days, closer than any theory said a planet like that could be. Thousands of other worlds have been found since.
-What they wanted: In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.
+What they wanted: In spring 1994 Michel Mayor, his PhD student Didier Queloz and their colleague Antoine Duquennoy began watching 142 nearby Sun-like stars with ELODIE, a new spectrograph that could catch a star wobbling by just 10 to 15 meters (33 to 49 feet) per second. Mayor, who had long studied double stars, was after their smallest companions: giant planets, or brown dwarfs, failed stars no one had yet found. He said he had no idea what would turn up. Earlier searches had come up empty, and a planet like Jupiter was expected to take ten years or more to circle its star.
 Moments:
 - When the strange wobble first showed up, Queloz, still a PhD student, panicked, sure that something was wrong with the spectrograph or his analysis.
 - Mayor had told him not to expect planets during his PhD. He was away on sabbatical in Hawaii when Queloz found one.
@@ -207,7 +207,7 @@ What they wanted: Galileo was sent to study Jupiter for years instead of hours: 
 Moments:
 - The main antenna probably stuck because lubricant wore away during cross-country truck trips while Galileo waited out the Challenger delays.
 - Engineers pulsed its motors more than 13,000 times trying to shake it loose.
-- The probe hit Jupiter's atmosphere at about 106,000 mph and braked at forces up to 230 times Earth's gravity.
+- The probe hit Jupiter's atmosphere at about 171,000 km/h (106,000 mph) and braked at forces up to 230 times Earth's gravity.
 Threads: New worlds, Machines that outlived their missions
 
 ## 15 January 1996 | United States (NASA / Space Telescope Science Institute): Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies
@@ -225,7 +225,7 @@ In short: The first Long March 3B tipped over and hit the ground 22 seconds afte
 What they wanted: The launch was the first commercial flight of the Long March 3B, the largest rocket China had yet built, sold abroad by the state company China Great Wall Industry Corporation. It was to put Intelsat 708, a communications satellite built in the United States by Space Systems/Loral, into orbit for Intelsat, the world's largest commercial satellite operator.
 What went wrong: A tiny bond between gold and aluminum wires in a power module of the rocket's guidance platform had deteriorated, cutting current to one of the platform's motors, so the rocket lost its sense of direction moments after liftoff. Chinese engineers first blamed a different part. An outside review committee set up by the satellite's American builder pointed them to the right one, help that a U.S. congressional investigation later examined as a possible transfer of rocket know-how.
 Moments:
-- Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, a kilometer from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.
+- Bruce Campbell, an American safety specialist who was there, found on a later visit that the village beside the launch center had vanished entirely, Air & Space reported, and there is no memorial to the victims. Chen Lan, writing in The Space Review, found the nearest large village, Mayelin, 1 km (0.6 miles) from the crash site, still standing years later, with more people than before. Another village, Bayi, was moved farther from the pad after the crash.
 - According to Chen Lan, writing in The Space Review, two of the dead were engineers from the rocket's builder, Qian Zhiying and Yang Linzhen.
 People: Qian Zhiying, Yang Linzhen
 Threads: The fallen, Hard truths
@@ -295,7 +295,7 @@ Threads: New worlds, Machines that outlived their missions
 ## 25 June 1998 | European Space Agency; United States (NASA): The Sun-watching SOHO spacecraft goes silent, and is found again by radar a month later
 Page: https://www.kalinflash.com/spaceflight/1998-06-25-soho-lost-and-found/
 In short: A chain of operator mistakes sent the observatory spinning out of control, until the giant Arecibo dish bounced radar off it and found it tumbling. Engineers thawed its frozen fuel, pointed it back at the Sun and brought every instrument back to life.
-What they wanted: ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million kilometers sunward of Earth, it was to give scientists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years in April 1998 and was on an extended mission when it was lost.
+What they wanted: ESA and NASA built SOHO to answer three questions about the Sun: how its interior is built and moves, why its corona is heated to about a million degrees, and where the solar wind comes from and how it speeds up. Parked 1.5 million km (930,000 miles) sunward of Earth, it was to give scientists their first uninterrupted view of the Sun, listening to its interior through the ripples on its surface. It had finished its planned two years in April 1998 and was on an extended mission when it was lost.
 What went wrong: The investigation board found nothing wrong aboard SOHO, only three errors on the ground. To save money and gyroscope life, the team had changed its command sequences without proper review: one shut down the gyro the safe mode relied on without setting the computer to restart it, and another made a second gyro report a roll 20 times too fast. Then, in a hurry, the team took this working gyro for the faulty one and turned it off. The board blamed a packed week with no extra staff, a team too small for emergencies, and a review put off despite warnings. At any point in the five-hour emergency, checking whether the first gyro was spinning would have saved the spacecraft.
 Moments:
 - The first sign of life, picked up in Australia, was a few seconds of signal carrying no data, only proof that SOHO could still hear.
@@ -325,7 +325,7 @@ Threads: Rivals to partners
 
 ## 4 December 1998 | United States (NASA); Russia: Endeavour carries up the American module Unity and joins it to Zarya
 Page: https://www.kalinflash.com/spaceflight/1998-12-04-unity-sts88/
-In short: Built thousands of miles apart and never fitted together on Earth, the two modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by side, so that no one could claim to be first.
+In short: Built thousands of kilometers apart and never fitted together on Earth, the two modules locked together perfectly. On 10 December, Bob Cabana and Sergei Krikalev floated in side by side, so that no one could claim to be first.
 What they wanted: Endeavour's crew, led by Bob Cabana, was to start building the station: carry up Unity, the first American-built piece, a connecting node for modules still to come, and join it to Zarya. Spacewalkers Jerry Ross and James Newman were to wire the two together so power from Zarya's solar panels could reach Unity, and fit the antennas that would let Mission Control in Houston command the station through it.
 Moments:
 - Cabana said an international crew should enter as an international crew.
@@ -374,7 +374,7 @@ In short: Ground software reported thruster force in English units while the nav
 What they wanted: Mars Climate Orbiter was to be the first weather satellite at another planet, watching dust storms, clouds and water vapor day by day and looking for signs of how the Martian climate had changed. It was also meant to relay messages from Mars Polar Lander, due to touch down that December. Both belonged to NASA's "faster, better, cheaper" push for smaller, cheaper missions.
 What went wrong: Investigators named the units mix-up as the root cause, but found eight contributing ones. The navigators didn't know the spacecraft well, their team was too small, and the ground software hadn't been tested end to end. An extra engine burn to raise the orbit was discussed shortly before arrival but never made. Mistakes happen on every project, the board wrote; on this one, the checks meant to catch them weren't there.
 Moments:
-- The spacecraft was supposed to pass 226 km above Mars and went in at about 57 km.
+- The spacecraft was supposed to pass 226 km (140 miles) above Mars and went in at about 57 km (35 miles).
 - Ten weeks later its sister craft, Mars Polar Lander, was lost too.
 - The orbiter fired its engine and slipped behind Mars on schedule. When no signal came back, project managers at first stayed confident it was safely in orbit; eight hours later Sam Thurman, the flight operations manager, told reporters, "We fear the worst," and said his whole team was stunned.
 Voices:

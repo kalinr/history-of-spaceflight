@@ -43,11 +43,11 @@ Moments:
 - An Air Force colonel who hadn't been told the secret took charge of the first capsule and broke it open on the flight home to see what was inside. It was nearly empty.
 - Eisenhower showed the capsule off at the White House. It ended up in the Smithsonian.
 - Captain Harold Mitchell's crew snagged the falling film capsule with gear trailing from their plane on the third pass.
-- The very first picture was of a Soviet bomber base about 400 miles from Nome, Alaska.
+- The very first picture was of a Soviet bomber base about 640 km (400 miles) from Nome, Alaska.
 People: Harold Mitchell, Charles Mathison, Dwight Eisenhower
 Threads: Hard truths
 
-## 12 August 1960 | United States (NASA): Echo 1, a 100-foot balloon, bounces voices across the continent
+## 12 August 1960 | United States (NASA): Echo 1, a 30-meter balloon, bounces voices across the continent
 Page: https://www.kalinflash.com/spaceflight/1960-08-12-echo-1/
 In short: A silvery Mylar balloon as wide as a ten-story building is tall bounced phone calls and radio signals from one side of the country to the other. At night, people could step outside and watch it glide across the sky.
 What they wanted: Echo began as an experiment on how big, light structures behaved in orbit. Bell Labs engineers John Pierce and Rudolf Kompfner saw that a giant shiny balloon could also be a mirror in the sky, and proposed bouncing phone calls and radio off it between distant stations: the first test of whether satellites could carry communications at all.
@@ -71,7 +71,7 @@ Content notes: Animals die
 Page: https://www.kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
 In short: Rushing to launch a new missile in time for a national holiday, about 250 people kept working around a fully fueled rocket until it fired on the pad. Families of the dead were told to say their loved ones had died in a plane crash, and the truth stayed hidden for almost 30 years.
 What they wanted: The R-16 was Mikhail Yangel's new intercontinental missile, meant to be the Soviet answer to America's Atlas. Its first launch had been planned for 1961, but Marshal Mitrofan Nedelin, commander of the missile forces, wanted it to fly in time for the 7 November anniversary of the Revolution, and calls kept coming from Moscow asking when it would go.
-What went wrong: When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.
+What went wrong: When a switch on the rocket's sequencer was turned back to zero, a flaw in the control system sent a command that fired the second-stage engine, which burned straight down into the fully fueled first stage. The rules said everyone not needed should leave once the rocket was fueled, but with Nedelin himself seated 15 to 20 meters (50 to 65 feet) from it, no one enforced them. The rocket had no way to be drained, and a proposal to remove it from the pad had been turned down.
 Moments:
 - Even inside the closed Baikonur site, a memorial at the victims' grave wasn't built for three years.
 Voices:
@@ -92,7 +92,7 @@ Threads: The animals who went first
 
 ## 22 February 1961 | France: France sends Hector the rat to space, its first living passenger
 Page: https://www.kalinflash.com/spaceflight/1961-02-22-hector-the-rat/
-In short: A white rat named Hector rode a French rocket about 150 km up from the Algerian Sahara and was recovered in good health. Later that year France founded its space agency, CNES.
+In short: A white rat named Hector rode a French rocket about 150 km (93 miles) up from the Algerian Sahara and was recovered in good health. Later that year France founded its space agency, CNES.
 What they wanted: France was building its own space program and, like the superpowers, started with animals. Doctors at CERMA, the French military's aviation-medicine center, wired electrodes into rats' brains to see whether a mind stayed alert in weightlessness. Hector rode a Véronique sounding rocket from the Hammaguir range in the Algerian Sahara to find out.
 Moments:
 - The rat first chosen chewed through his recording wires two days before launch and was swapped for a backup, one of ten brought to the Sahara. It was the stand-in who flew, and the press who named him Hector.
@@ -152,7 +152,7 @@ In short: The flight went perfectly; the splashdown didn't. Minutes after it the
 What they wanted: Gus Grissom's flight was meant to repeat Shepard's and prove it hadn't been a fluke before NASA moved on to orbit. His capsule had three upgrades: a redesigned control panel, a real window, and a new explosive hatch the astronaut could blow open to get out fast.
 What went wrong: As Grissom waited for the helicopter, the new hatch blew off and water poured in. A review board found he had not set it off, but with the capsule on the ocean floor, engineers had nothing to examine. Grissom spent weeks trying to make it happen again in other capsules and never could.
 Moments:
-- Raised from more than three miles down in 1999, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.
+- Raised in 1999 from almost 5 km (3 miles) down, the capsule still held Grissom's flight notebook and a stash of souvenirs: 52 Mercury dimes, five dollar bills and a bar of motel soap.
 - In the water Gus Grissom sank lower and lower. He had forgotten to close the air inlet on his suit, and as the air leaked out he wished he could dump the two rolls of dimes he was carrying as gifts for friends' children.
 Voices:
 - "I was just laying there minding my own business when, POW, the hatch went." (Gus Grissom, at the press conference after the flight)
@@ -201,7 +201,7 @@ Threads: Who gets to go
 
 ## 26 April 1962 | United Kingdom; United States (NASA): Britain's Ariel 1, the first satellite built by two nations, is crippled by an American nuclear test in space
 Page: https://www.kalinflash.com/spaceflight/1962-04-26-ariel-1/
-In short: Ten weeks after launch, a 1.4-megaton nuclear test 400 km above the Pacific filled near-Earth space with radiation and wrecked its power supply. Several other satellites were damaged too, and even NASA hadn't been told the test was coming.
+In short: Ten weeks after launch, a 1.4-megaton nuclear test 400 km (250 miles) above the Pacific filled near-Earth space with radiation and wrecked its power supply. Several other satellites were damaged too, and even NASA hadn't been told the test was coming.
 What they wanted: In 1959 the United States offered to launch experiments built by scientists from other countries, and Britain was the first to take up the offer. British scientists built six instruments to study the ionosphere, the electrified layer of air that bounces radio signals around the world but goes haywire when the Sun flares. NASA built the satellite and launched it.
 Moments:
 - Prime Minister Harold Macmillan named it for the sprite in Shakespeare's The Tempest.
@@ -259,7 +259,7 @@ Threads: The dreamers
 ## 29 September 1962 | Canada (Defence Research Telecommunications Establishment (launched by NASA)): Canada's Alouette 1 makes it the third nation to build its own satellite
 Page: https://www.kalinflash.com/spaceflight/1962-09-29-alouette-1/
 In short: A team with no experience building spacecraft made one designed to last a year. It worked for ten, mapping the electrified upper air that carries long-distance radio.
-What they wanted: Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km it was almost unknown, so Canadian scientists proposed a "topside sounder" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.
+What they wanted: Canada wanted to understand the ionosphere, the electrified upper air that long-distance radio bounces off. Ground stations could only probe it from below, and above about 400 km (250 miles) it was almost unknown, so Canadian scientists proposed a "topside sounder" to probe it from above. NASA agreed to launch it if Canada built it, each country paying its own way.
 Moments:
 - NASA later admitted it had been so sure the Canadian satellite would last an hour or two at most that it made no plans to use its data. "Never once were we told that what we were doing was impossible," its chief electrical engineer, Colin Franklin, said at 95.
 People: John Chapman
@@ -281,7 +281,7 @@ Page: https://www.kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
 In short: A 26-year-old textile worker and amateur parachutist, call sign "Seagull," logged more time in orbit than every American astronaut before her combined. No other woman would fly for 19 years.
 What they wanted: After Gagarin, Sergei Korolev wanted to fly a woman. Since Vostok flew itself, she didn't need to be a pilot, only a parachutist, because cosmonauts ejected and landed on their own. A Soviet delegation came back from the U.S. in 1962 wrongly convinced that America was about to fly a woman, which hurried the plan along. Khrushchev made the final pick himself.
 Moments:
-- Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within three miles of each other.
+- Vostok 5 was in orbit at the same time; she and cosmonaut Valery Bykovsky talked by radio as their capsules passed within 5 km (3 miles) of each other.
 Voices:
 - "A bird cannot fly with one wing only." (Valentina Tereshkova, on why spaceflight needs women)
 People: Valentina Tereshkova
@@ -292,7 +292,7 @@ Page: https://www.kalinflash.com/spaceflight/1963-07-19-x15-walker-space/
 In short: Walker rode a rocket plane out of the atmosphere and glided home to land like an airplane. A month later he did it again, the first person to fly to space twice.
 What they wanted: The X-15 was never meant to be a spaceship. It was a flying laboratory, built to find out what happens to an aircraft and its pilot at six times the speed of sound: how hot the skin gets, how to steer where air is too thin for wings, and how to fly back down into the atmosphere. Walker's altitude flights pushed it to the top of that range, and what was learned fed into Mercury, Gemini, Apollo and the Space Shuttle.
 Moments:
-- Only two of the X-15's 199 flights crossed 100 km, and Walker flew both.
+- Only two of the X-15's 199 flights crossed 100 km (62 miles), and Walker flew both.
 - As a civilian, he never received astronaut wings in his lifetime. Decades later NASA presented them to his family.
 - He died in 1966 when his F-104 was caught in the wake of the giant XB-70 bomber during a formation flight.
 Voices:
@@ -302,7 +302,7 @@ Content notes: People die
 
 ## 18 October 1963 | France: Félicette becomes the only cat to fly to space and return
 Page: https://www.kalinflash.com/spaceflight/1963-10-18-felicette/
-In short: A former stray rode a French rocket 157 km up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
+In short: A former stray rode a French rocket 157 km (98 miles) up and parachuted home alive. Two months later she was put down for an autopsy that, scientists later admitted, taught them nothing useful.
 What they wanted: After Hector and two more rats, French researchers at CERMA wanted a larger animal whose brain they could compare with existing lab results, and cats were then widely used in French neuroscience. Fourteen female cats were trained in centrifuges and noise chambers, with electrodes implanted to record their brain activity in flight. To keep the team from getting attached, the cats had numbers instead of names; she was C341.
 Moments:
 - Her capsule came down with her hanging upside down, and she stayed that way until a helicopter crew arrived.
@@ -324,7 +324,7 @@ Threads: New worlds
 ## 10 October 1964 | United States (NASA / Hughes Aircraft): Syncom 3, the first geostationary satellite, carries the Tokyo Olympics across the Pacific
 Page: https://www.kalinflash.com/spaceflight/1964-10-10-syncom-3-tokyo-olympics/
 In short: Hanging over one spot of the Pacific, turning with the Earth, it let Americans watch the opening of the Tokyo Olympics as it happened. Fixed satellites like it still carry much of the world's television.
-What they wanted: In 1962, many experts thought a satellite parked 36,000 km up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.
+What they wanted: In 1962, many experts thought a satellite parked 36,000 km (22,000 miles) up, turning with the Earth, was still beyond reach. A small Hughes team led by Harold Rosen, looking for new work after the Air Force cancelled an interceptor program, designed a light satellite to prove them wrong. Syncom 2 showed it could be done; Syncom 3 went one step further and sat over a single point on the equator, with a wideband channel for television.
 Moments:
 - Europe saw the Games the same day by relay: Syncom 3 to California, a microwave link to Montreal, then jets carrying the tapes across the Atlantic. During the tests one session was lost when a typhoon forced the dish in Japan to be stowed.
 Threads: Gifts to Earth
@@ -400,7 +400,7 @@ Threads: New worlds
 ## 26 November 1965 | France: France launches Astérix on its own rocket, becoming the third space power
 Page: https://www.kalinflash.com/spaceflight/1965-11-26-asterix/
 In short: Its antennas were damaged at launch, so France's first satellite never sent a single signal. It didn't matter: CNES's ground stations tracked it by radar, and its only job had been to get there.
-What they wanted: President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42 kg test to prove the rocket could put something in orbit. Its "A" stood for Armée.
+What they wanted: President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42-kg (93-pound) test to prove the rocket could put something in orbit. Its "A" stood for Armée.
 Why it mattered: Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 Moments:
 - Its nickname winked at the comic-book Gaul. For a while Zébulon, the bouncing character from a children's TV show, was in the running.
@@ -416,7 +416,7 @@ Moments:
 - Before heading home, Tom Stafford reported a strange "satellite" in polar orbit that seemed to be signaling. Then Wally Schirra played "Jingle Bells" on a tiny harmonica while Stafford shook sleigh bells, the first music played in space. They had smuggled the instruments aboard.
 Voices:
 - "That was live, Seven, not taped." (Wally Schirra, after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells)
-- "My gosh, there is a real bright star out there!" (Wally Schirra, on first spotting Gemini 7, 60 miles away)
+- "My gosh, there is a real bright star out there!" (Wally Schirra, on first spotting Gemini 7, about 100 km (60 miles) away)
 People: Wally Schirra, Tom Stafford, Frank Borman, Jim Lovell
 
 ## 14 January 1966 | Soviet Union: Sergei Korolev dies, and the world finally learns the Chief Designer's name
@@ -496,7 +496,7 @@ Threads: New worlds
 
 ## 23 August 1966 | United States (NASA): Lunar Orbiter 1 takes the first picture of Earth from the Moon
 Page: https://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-moon/
-In short: From 380,000 km away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
+In short: From 380,000 km (240,000 miles) away, a robot camera caught a thin crescent Earth hanging over the lunar horizon. It was a first glimpse of the view Apollo 8's crew would make famous two years later.
 What they wanted: Lunar Orbiter's job was to photograph the smooth places where Apollo might land, so engineers could check them for boulders and craters. This one covered all nine candidate sites. The picture of Earth over the Moon's edge wasn't in the plan; it was an extra, squeezed in among the mapping shots.
 Moments:
 - Boeing's program manager, Robert Helberg, said no at first: turning the camera away from the Moon risked losing the spacecraft before it had done its real job. NASA's Cliff Nelson, Floyd Thompson and Lee Scherer went to JPL to talk him round, promising Boeing compensation if anything went wrong.
@@ -563,24 +563,24 @@ Content notes: People die
 ## 18 October 1967 | Soviet Union (Lavochkin design bureau): Venera 4 parachutes into the atmosphere of Venus
 Page: https://www.kalinflash.com/spaceflight/1967-10-18-venera-4/
 In short: For 93 minutes it radioed back what it felt as it sank through air of almost pure carbon dioxide, hotter and denser by the minute, until Venus crushed it. It was the first data ever sent from inside another planet's atmosphere.
-What they wanted: Venera 2 and 3 had both overheated and gone silent before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so it built Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield and hull allowed, land if it survived, and transmit the whole way. Scientists had raised their estimates for the surface to as much as 425°C and 10 atmospheres, and the capsule was redesigned to match.
+What they wanted: Venera 2 and 3 had both overheated and gone silent before reaching Venus. The Lavochkin design bureau, which had just taken over Soviet planetary probes from Korolev's, had little more than a year before the next launch window, so it built Venera 4 for one job: deliver a capsule that would sink as deep as its heat shield and hull allowed, land if it survived, and transmit the whole way. Scientists had raised their estimates for the surface to as much as 425 °C (800 °F) and 10 atmospheres, and the capsule was redesigned to match.
 Moments:
-- Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km up.
+- Soviet scientists first announced it had kept transmitting all the way to the ground; later analysis showed it died about 28 km (17 miles) up.
 Threads: New worlds
 
 ## 9 November 1967 | United States (NASA): Apollo 4, the first flight of the Saturn V Moon rocket
 Page: https://www.kalinflash.com/spaceflight/1967-11-09-apollo-4/
-In short: NASA gambled on testing the whole 363-foot rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site miles away.
+In short: NASA gambled on testing the whole 111-meter (363-foot) rocket at once instead of stage by stage, and it worked. The launch was one of the loudest sounds people have ever made, and it rattled the press site 5 km (3 miles) away.
 What they wanted: NASA's habit was to fly a new rocket one stage at a time. George Mueller, in charge of human spaceflight, ordered the first Saturn V flown complete, all three stages live and an Apollo spacecraft on top, to save about a year and hundreds of millions of dollars. Under a tightening budget, he saw no other way to reach the Moon by the end of the decade.
 Moments:
-- At the press site three miles away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. "Our building's shaking!" he told viewers.
+- At the press site 5 km (3 miles) away, Walter Cronkite and his producer held the shaking window of their CBS booth with their hands as bits of ceiling fell. "Our building's shaking!" he told viewers.
 Voices:
 - "It was a very bold move." (James Webb, NASA Administrator, on the decision to fly the whole rocket at once)
 
 ## 10 November 1967 | United States (NASA): ATS-3 sends back the first color picture of the whole Earth that the public gets to see
 Page: https://www.kalinflash.com/spaceflight/1967-11-10-ats-3-whole-earth/
-In short: From 36,000 km up, a weather satellite caught the whole planet in color, clouds swirling over the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a young activist who had asked why we'd never seen it.
-What they wanted: ATS-3 was a test bed parked 36,000 km up, carrying experiments in communications, navigation and weather watching. One was meteorologist Verner Suomi's spin-scan camera, which used the satellite's own rotation to sweep across the Earth line by line and build a color picture of the whole planet every 24 minutes.
+In short: From 36,000 km (22,000 miles) up, a weather satellite caught the whole planet in color, clouds swirling over the Americas. A year later it was on the cover of the first Whole Earth Catalog, an answer to a young activist who had asked why we'd never seen it.
+What they wanted: ATS-3 was a test bed parked 36,000 km (22,000 miles) up, carrying experiments in communications, navigation and weather watching. One was meteorologist Verner Suomi's spin-scan camera, which used the satellite's own rotation to sweep across the Earth line by line and build a color picture of the whole planet every 24 minutes.
 Moments:
 - In 1966 Stewart Brand made buttons asking, "Why haven't we seen a photograph of the whole Earth yet?" and mailed them to scientists and lawmakers.
 - A military satellite, DODGE, had taken a full-disk color image a few months earlier, but it wasn't released to the public.
@@ -589,7 +589,7 @@ Threads: Looking back at Earth
 
 ## 15 November 1967 | United States (Air Force / NASA): Michael Adams dies when his X-15 breaks apart, the first American killed on a flight to space
 Page: https://www.kalinflash.com/spaceflight/1967-11-15-michael-adams-x15/
-In short: On Michael Adams's first flight above 50 miles, the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
+In short: On Michael Adams's first flight above 80 km (50 miles), the rocket plane went into a spin on the way down and broke apart. He was awarded astronaut wings after his death.
 What they wanted: Flight 3-65 was a high-altitude research flight with a crowded schedule: eight science objectives, from measuring the Sun's spectrum above the atmosphere and the ultraviolet glow of the X-15's own exhaust to collecting micrometeorites and testing an insulating material proposed for the Saturn Moon rocket. Near the top of the climb, Michael Adams was to rock the wings so an onboard camera could scan the horizon, then hold the plane steady so the solar instrument pointed at the Sun.
 What went wrong: An experiment on the wing arced in the thin air, and the electrical disturbance weakened the plane's controls and distracted Michael Adams. The accident board found he let the X-15 drift far off its heading without noticing, through distraction, a confusing display and possibly vertigo, though a later NASA study found no evidence of vertigo. As the plane fell back into thicker air, its flight-control system began to oscillate violently and tore it apart. The later study also found that three of the failures had given warning signs on earlier flights.
 Moments:
@@ -605,7 +605,7 @@ Content notes: People die
 ## 29 November 1967 | Australia (Weapons Research Establishment / University of Adelaide): Australia launches its first satellite, WRESAT, from the Woomera desert
 Page: https://www.kalinflash.com/spaceflight/1967-11-29-wresat/
 In short: A small team designed, built and launched it in just eleven months on a spare American rocket, making Australia one of the first nations to launch a satellite from its own soil. Then the government decided not to have a space program.
-What they wanted: When a joint U.S., British and Australian research program at Woomera finished with a Redstone rocket left over, Australian scientists asked to use it rather than ship it home. The Weapons Research Establishment and the University of Adelaide wanted to extend their upper-atmosphere research, measuring the sunlight that heats the air above 30 km, to better understand Southern Hemisphere weather and climate. It was also a chance to show Australia could build a satellite.
+What they wanted: When a joint U.S., British and Australian research program at Woomera finished with a Redstone rocket left over, Australian scientists asked to use it rather than ship it home. The Weapons Research Establishment and the University of Adelaide wanted to extend their upper-atmosphere research, measuring the sunlight that heats the air above 30 km (19 miles), to better understand Southern Hemisphere weather and climate. It was also a chance to show Australia could build a satellite.
 Moments:
 - The first attempt, the day before, was called off when a tank that kept the satellite cool in the desert heat failed to drop away.
 People: Bryan Rofe, John Carver
@@ -675,7 +675,7 @@ People: Vladimir Shatalov, Boris Volynov, Aleksei Yeliseyev, Yevgeny Khrunov
 
 ## 22 May 1969 | United States (NASA): Apollo 10 swoops to within 15 kilometers of the Moon in a full dress rehearsal for the landing
 Page: https://www.kalinflash.com/spaceflight/1969-05-22-apollo-10/
-In short: Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 47,400 feet over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 24,791 miles an hour.
+In short: Tom Stafford and Gene Cernan flew everything but the touchdown, dropping to 14.4 km (47,400 feet) over the site picked for Apollo 11. Coming home, they and John Young became the fastest humans ever, at 39,897 km/h (24,791 mph).
 What they wanted: Before launch, commander Tom Stafford said Apollo 10 was planned to "sort out all the unknowns" standing between NASA and a Moon landing. It was meant to fly every part of a landing mission except the touchdown: the whole Apollo spacecraft carried to the Moon, the lunar module undocked and flown down over the site chosen for Apollo 11, then back up to rejoin John Young in the command module.
 Moments:
 - "We is down among 'em, Charlie," Cernan radioed as Snoopy skimmed the surface.
@@ -690,7 +690,7 @@ What they wanted: The second N1 was to send an uncrewed ship into orbit around t
 What went wrong: A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
 Why it mattered: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 Moments:
-- Despite the secrecy, families in the town 35 km away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
+- Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
 - When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.
 
 ## 20 July 1969 | United States (NASA): Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon
@@ -701,6 +701,7 @@ Moments:
 - When Eagle landed, Mission Control radioed back: "You got a bunch of guys about to turn blue. We're breathing again."
 - They left behind a patch honoring the Apollo 1 crew.
 - Aldrin summed up the view in two words: "magnificent desolation."
+- The landing alarms meant Eagle's computer had more to do than it had time for, so its software dropped the lesser jobs, restarted and kept flying. When a magazine called that a foul-up, Margaret Hamilton, who led the MIT team that wrote the software, answered that blaming the computer was "like blaming the person who spots a fire and calls the fire department."
 Voices:
 - "That's one small step for a man, one giant leap for mankind." (Neil Armstrong)
 - "Houston, Tranquility Base here. The Eagle has landed." (Neil Armstrong, moments after touchdown)
@@ -710,7 +711,7 @@ Threads: Who gets to go, New worlds
 ## 19 November 1969 | United States (NASA): Apollo 12 survives two lightning strikes and lands beside a waiting robot
 Page: https://www.kalinflash.com/spaceflight/1969-11-19-apollo-12/
 In short: Lightning knocked out its electronics on the way up, until a young flight controller, John Aaron, remembered an obscure switch. Five days later the crew landed within walking distance of Surveyor 3, which had waited on the Moon for two and a half years.
-What they wanted: Apollo 11 had come down several miles from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
+What they wanted: Apollo 11 had come down several kilometers from its target. If later crews were to reach the places geologists most wanted to see, NASA had to show it could land exactly where it aimed. So Apollo 12 was sent to set down beside Surveyor 3, a robot lander waiting on the Moon since 1967, and to bring pieces of it home. The crew also set up the first of Apollo's long-running science stations.
 Moments:
 - Once the crisis passed, Pete Conrad radioed: "I think we need to do a little more all-weather testing."
 - The backup crew pasted Playboy pin-ups into the moonwalkers' wrist checklists. One is open on Conrad's cuff in Bean's photo of him.

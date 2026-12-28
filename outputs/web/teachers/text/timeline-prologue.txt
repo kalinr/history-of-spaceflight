@@ -14,7 +14,7 @@ Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight
 ## 1865 | France: Jules Verne's novel "From the Earth to the Moon" fires three men at the Moon from Florida
 Page: https://www.kalinflash.com/spaceflight/1865-verne-from-the-earth-to-the-moon/
 In short: Tsiolkovsky, Oberth and Goddard, the three who worked out how spaceflight could really be done, all drew inspiration from Verne. His giant cannon would have crushed its passengers, but the dream outlived the physics.
-What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, 12,000 yards a second, comes within 2 percent of the real speed needed to escape Earth's gravity.
+What they wanted: Jules Verne wrote it for Pierre-Jules Hetzel, a Paris publisher who wanted stories that would entertain young readers and teach science. Hetzel announced that the series would sum up everything modern science knew about geography, geology, physics and astronomy. To make a Moon shot believable, Verne consulted his cousin Henri Garcet, a mathematics teacher. The book's launch speed, about 11 km (12,000 yards) a second, comes within 2 percent of the real speed needed to escape Earth's gravity.
 Moments:
 - Verne's crew of three was fired at the Moon from Florida. A century later, Apollo 11's command module Columbia carried a crew of three to the Moon from Florida. Verne's cannon was named the Columbiad.
 - He got weightlessness half right: in the sequel his travelers float free, but only at the point where the pulls of Earth and Moon cancel, not the whole way.
@@ -74,7 +74,7 @@ Threads: The dreamers
 
 ## 17 August 1933 | Soviet Union (GIRD (Group for the Study of Reactive Motion)): The first Soviet rocket to burn liquid oxygen flies, launched by Sergei Korolev's amateur group
 Page: https://www.kalinflash.com/spaceflight/1933-08-17-gird-09/
-In short: Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters over a forest outside Moscow. Twenty-four years later he launched Sputnik.
+In short: Sergei Korolev lit the parachute's fuse with a match, ran for the blockhouse, and saw the rocket climb about 400 meters (1,300 feet) over a forest outside Moscow. Twenty-four years later he launched Sputnik.
 What they wanted: GIRD's members, mostly young engineers and students, wanted to build engines for rocket planes and, in the end, to fly to other planets. Their founder, Friedrich Tsander, believed Mars was the place to go. Money from Osoaviakhim, a civil-defense society, was so thin that members joked GIRD stood for "Group of Engineers Working for Nothing." The GIRD-09 was their first test of whether one of their engines could fly.
 Moments:
 - The rocket's designer, Mikhail Tikhonravov, missed it. Korolev had sent him off fishing to recover from exhaustion, and he learned of the success from a telegram: "Examination passed."
@@ -105,7 +105,7 @@ Content notes: People die, Prison and persecution, Forced labor
 ## 20 June 1944 | Nazi Germany: A V-2 test rocket becomes the first human-made object to reach space
 Page: https://www.kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object-in-space/
 In short: Humanity's first touch of space came from a weapon built partly by concentration-camp prisoners, and more people died building the V-2 than were killed by it. The space age began in that shadow, and this story should never forget it.
-What they wanted: The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 200 miles away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
+What they wanted: The German army paid for the rocket as a weapon, built to drop a ton of explosives on cities 320 km (200 miles) away. Its technical director, Wernher von Braun, wanted spaceflight, and he was briefly arrested in March 1944 after saying the spaceship, not the weapon, was what mattered most to him. MW 18014 was one of a series of test rockets fired straight up from a small Baltic island, partly to study how the missile heated up as it fell back through the air.
 Moments:
 - Three months earlier the Gestapo had arrested von Braun, reportedly over drunken remarks at a party that Germany would lose the war and that he would rather be building a spaceship. Walter Dornberger got him freed, and he went back to work on the weapon.
 - In the tunnels of Mittelbau-Dora, prisoners formed a resistance that tried to slow production and sabotage the rockets they were forced to build.
