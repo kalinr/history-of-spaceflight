@@ -17,7 +17,7 @@
 <link rel="preload" href="../assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/trivia.css?v=76ad6332"></head>
+<link rel="stylesheet" href="../assets/trivia.css?v=b10b225e"></head>
 <body class="teach part trivia" data-page="trivia/" data-root="../">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
@@ -91,6 +91,7 @@
           <select name="kind"><option value="">Any</option><option value="picture">Pictures</option><option value="true-false">True or false</option><option value="closest">Closest guess wins</option><option value="which-first">Which came first</option><option value="quote">Famous words</option></select>
         </label>
       </div>
+      <label class="check"><input type="checkbox" name="hard"> Leave out questions where people or animals die, and other hard topics</label>
     </form>
 
     <div id="play" class="tv-play">
@@ -114,8 +115,9 @@
         </label>
         <label class="check" id="pics-row"><input type="checkbox" name="pics"> Make one a picture round</label>
         <label class="check"><input type="checkbox" name="tie" checked> Add a tiebreaker</label>
-        <p class="actions"><button type="submit" class="btn primary">Make new rounds</button></p>
-        <p class="tip">Rounds start easy and get harder. They use the topic and filters above. To choose a question yourself, open it under “See them all” and add it.</p>
+        <p class="tv-made"><span id="night-status" role="status"></span> <button type="button" class="tv-link" id="to-rounds">See them</button></p>
+        <p class="actions"><button type="submit" class="btn primary">All new questions</button></p>
+        <p class="tip">Rounds start easy and get harder. They follow the topic and filters above. To choose a question yourself, open it under “See them all” and add it.</p>
         <div class="tv-out">
           <h3>Print or save as a PDF</h3>
           <p class="actions">
@@ -130,10 +132,7 @@
           </p>
         </div>
       </form>
-      <div class="tv-sheet">
-        <p class="status" id="night-status" role="status"></p>
-        <div id="rounds"></div>
-      </div>
+      <div id="rounds"></div>
     </div>
 
     <div class="tv-listbar" id="listbar" hidden>
@@ -355,7 +354,7 @@
         <p class="tq-e"><a href="../1977-08-20-voyager-golden-record/">The Voyagers launch, carrying a golden record of life on Earth</a></p>
       </div>
     </details>
-    <details class="tq" id="q-petrov-five" data-id="petrov-five" data-topic="rockets" data-level="medium" data-era="1980s" data-place="russia" data-kind="why">
+    <details class="tq" id="q-petrov-five" data-id="petrov-five" data-topic="rockets" data-level="medium" data-era="1980s" data-place="russia" data-kind="why" data-hard>
       <summary>
         <span class="tq-q">In 1983 a Soviet satellite reported five American nuclear missiles on the way. Why did the officer on duty, Stanislav Petrov, decide it was a false alarm?</span>
         <span class="tq-m">Medium · Rockets and satellites · 1980s</span>
@@ -377,7 +376,7 @@
         <p class="tq-e"><a href="../1985-11-26-neri-vela/">Rodolfo Neri Vela becomes the first Mexican in space, and brings tortillas</a></p>
       </div>
     </details>
-    <details class="tq" id="q-feynman-glass" data-id="feynman-glass" data-topic="astronauts" data-level="medium" data-era="1980s" data-place="us" data-kind="what" data-loss>
+    <details class="tq" id="q-feynman-glass" data-id="feynman-glass" data-topic="astronauts" data-level="medium" data-era="1980s" data-place="us" data-kind="what" data-hard>
       <summary>
         <span class="tq-q">At a televised hearing in 1986, what did physicist Richard Feynman use to show why the space shuttle Challenger was lost?</span>
         <span class="tq-m">Medium · Astronauts · 1980s</span>
@@ -576,6 +575,6 @@
 <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfhi8cDs8nUGELuRsPPEKC7FDMbqW6g29134uA1luBFpFwbFg/viewform?usp=pp_url&amp;entry.915547375=https%3A%2F%2Fwww.kalinflash.com%2Fspaceflight%2Ftrivia%2F" target="_blank" rel="noopener">Send us a note or correction</a> about this page, or see <a href="../contribute/">how to contribute</a>.</p><p>A project by Kalin Ringkvist at <a href="https://www.kalinflash.com/">KalinFlash.com</a>, researched, written and built with <a href="https://claude.ai/">Claude</a>, an AI made by Anthropic.</p>  </div>
 </footer>
 <script src="../assets/site.js" defer></script>
-<script src="../assets/trivia.js?v=a3fa8e8c" defer></script>
+<script src="../assets/trivia.js?v=3d08592c" defer></script>
 </body>
 </html>
