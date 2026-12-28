@@ -23,10 +23,12 @@ Usage: python3 scripts/upload_site.py [--dry-run] [--everything]
 import argparse
 import ftplib
 import hashlib
+import html
 import io
 import json
 import os
 import queue
+import re
 import ssl
 import sys
 import threading
@@ -334,6 +336,45 @@ def check_live(url):
             "GoDaddy catching up; look at the page, and if it's still old, check the FTP account's folder.")
 
 
+# How the bots that make link previews name themselves.
+PREVIEW_BOTS = {
+    "Discord": "Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)",
+    "Facebook": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)",
+    "X": "Twitterbot/1.0",
+    "Slack": "Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)",
+}
+
+
+def check_previews(url):
+    """Would a link to the site get its preview card? (Kalin, 2026-12-27: Discord showed none.)
+    Asks for the home page and its og:image under each bot's name, since a host can turn bots
+    away while people get in. It can't catch a block on a bot's own addresses. A warning,
+    never a failure."""
+    def get(address, agent):
+        req = urllib.request.Request(address, headers={"User-Agent": agent})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.headers.get_content_type(), r.read()
+
+    fine = []
+    for name, agent in PREVIEW_BOTS.items():
+        try:
+            _, page = get(url, agent)
+            found = re.search(rb'<meta property="og:image" content="([^"]+)"', page)
+            if not found:
+                say(f"::warning::{name}'s preview bot gets a page without the preview tags "
+                    f"({len(page)} bytes, starting {page[:120]!r}).")
+                continue
+            kind, picture = get(html.unescape(found[1].decode()), agent)
+            if not kind.startswith("image/"):
+                say(f"::warning::{name}'s preview bot gets {kind} instead of the preview picture.")
+                continue
+            fine.append(name)
+        except Exception as e:
+            say(f"::warning::{name}'s preview bot can't get in ({e}).")
+    if fine:
+        summary(f"Link previews: the page and its picture open for {', '.join(fine)}.")
+
+
 def run(args):
     if not all(os.environ.get(k, "").strip() for k in ("FTP_SERVER", "FTP_USERNAME", "FTP_PASSWORD")):
         summary("Not set up yet: the FTP_SERVER, FTP_USERNAME and FTP_PASSWORD secrets aren't all there, "
@@ -377,6 +418,7 @@ def run(args):
     summary(f"Uploaded {len(changed)} files ({size:.1f} MB) and deleted {len(gone)}.")
     if os.environ.get("SITE_URL"):
         check_live(os.environ["SITE_URL"])
+        check_previews(os.environ["SITE_URL"])
 
 
 def main():

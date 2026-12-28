@@ -276,6 +276,7 @@ class Site:
                 srcset=", ".join(f"{self.link(depth, img_dir + files[s])} {sizes[s][0]}w" for s in sorted(sizes, key=int)),
                 full=self.link(depth, img_dir + files[large]),
                 absolute=self.absolute(img_dir + files[large]),
+                share={"url": self.absolute(img_dir + files[large]), "width": sizes[large][0], "height": sizes[large][1]},
                 width=sizes[small][0], height=sizes[small][1], local=True)
             self.report["local"] += count
         elif view["kind"] == "image" and not is_file_url(item["url"]) and "gstatic.com/images" not in item["url"]:
@@ -295,7 +296,8 @@ class Site:
                 if height:
                     height = round(height * WEB_WIDTH / width)
                 width = WEB_WIDTH
-            view.update(src=url, full=url, absolute=url, width=width, height=height, local=False)
+            view.update(src=url, full=url, absolute=url, width=width, height=height, local=False,
+                        share={"url": url, "width": width, "height": height})
             if count:
                 self.report["linked"].append(f"{ev['id']}  {item['ref']}")
         else:
@@ -459,6 +461,7 @@ class Site:
             "ix": "index.html" if self.args.explicit_index else "",
             "asset": lambda p: self.link(depth, "assets/" + p) + version(p),
             "canonical": self.absolute(page_path),
+            "share": self.share_picture(extra.get("ev")),
             "page_here": page_path,          # edit mode names the page an edit was made on
         }
         label = ((extra.get("ev") or {}).get("title") or (extra.get("thread") or {}).get("name")
@@ -468,6 +471,17 @@ class Site:
         base["suggest"] = take_part.suggest_config(self, page_path) if extra.get("ev") else None
         base.update(extra)
         return base
+
+    def share_picture(self, ev=None):
+        """The picture chat apps and social sites show under a link to a page (og:image): an
+        event's lead picture, or the site's own card (static/share.jpg, made by share_card.py;
+        Kalin, 2026-12-27). The size saves them from measuring it. The card's address changes
+        when the card does, because those sites keep old copies."""
+        hero = (ev or {}).get("hero")
+        if hero and hero.get("cleared") and hero.get("share"):
+            return hero["share"]
+        mark = hashlib.sha256((WEBSRC / "static" / "share.jpg").read_bytes()).hexdigest()[:8]
+        return {"url": self.absolute(f"assets/share.jpg?v={mark}"), "width": 1200, "height": 630}
 
     def report_url(self, page_path, label):
         """Where "Send a note" goes: the feedback form with the page's address filled in, once

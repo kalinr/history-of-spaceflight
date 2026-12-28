@@ -4,7 +4,6 @@
 {% block description %}{{ ev.teaser | striptags | truncate(158, killwords=False, end='…') }}{% endblock %}
 {% block og_title %}{{ ev.title }}{% endblock %}
 {% block og_type %}article{% endblock %}
-{% block og_image %}{% if ev.hero and ev.hero.cleared and ev.hero.absolute %}<meta property="og:image" content="{{ ev.hero.absolute }}">{% endif %}{% endblock %}
 {% block head %}
 <script type="application/ld+json">
 {{ {

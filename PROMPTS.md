@@ -1004,3 +1004,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: Trivia, batch 2 marks
 
 > Cut: 26 viking-july-4, 51 first-tweet. 23 mars-skis: can you clarify the skis a little, i can't visualize what that looks like. batch 2 is good to go
+
+## 2026-12-27: Link previews in Discord
+
+> when I paste the link to https://www.kalinflash.com/spaceflight/ into discord, it doesn't show me the neat little preview image in the chat. can we add something for that?

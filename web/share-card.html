@@ -1,0 +1,18 @@
+{#- The preview card that Discord, Facebook, iMessage and the like show under a link to the site.
+    scripts/share_card.py turns it into web/static/share.jpg, 1200 x 630. Not a page of the site. -#}
+{% import "_logo.html" as art -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="{{ css }}">
+<style>
+  html, body { margin: 0; background: #000; }
+  .share { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #000; color: #fff; }
+  .share img { position: absolute; right: -80px; top: -130px; width: 860px; height: 860px; max-width: none;
+              -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); }
+  .share .logo { position: absolute; left: 70px; top: 190px; font: 600 104px/1 var(--sans); }
+</style>
+</head>
+<body><div class="share"><img src="{{ picture }}" alt="">{{ art.logo(title) }}</div></body>
+</html>
