@@ -1022,3 +1022,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > can you spin up agents to take care of items 1-5 in the todos of the spaceflight site review? Ask me any questions you need before getting started.
 
 > [Answers] The repo plan's blocks 1 to 5. Kilometers first, with miles in parentheses. Yes to one moment about Margaret Hamilton on Apollo 11. Search goes in the header of every page.
+
+> [Later the same day, on publishing search, threads and pictures, letting search engines in, and using TASS's free photo of Gagarin] yes to all three

@@ -68,9 +68,10 @@ home:
 # the public pages; drafts show both.
 show_unknown_licenses: true
 
-# true keeps search engines out (a robots noindex tag on every page). On for the test
-# run, so a half-built version doesn't get indexed; set to false at launch.
-noindex: true
+# true keeps search engines out (a robots noindex tag on every page). It was on for the test
+# run; off since 2026-12-28 (Kalin), so Google can list the site. The GitHub Pages preview and
+# work pages like /find-pictures/ keep their own noindex.
+noindex: false
 
 # How a video in an event page's Videos section plays when it's clicked (Kalin, 2026-12-17):
 # popout (a player over the page) or inline (a player that opens above the row). Any page

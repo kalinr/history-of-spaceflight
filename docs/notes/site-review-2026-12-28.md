@@ -25,28 +25,34 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
 
 ## 2. Finding things
 
+**Done and live 2026-12-28** (Kalin's yes, from the preview); `docs/notes/search-2026-12-28.md`.
+
 *Area: `web/`, `scripts/build_web.py`. **Show Kalin first:** it changes the header or the top of the timeline.*
 
-- [ ] **Search.** The home page is 366 events, about 240 phone screens. Many titles tell the story instead of naming the craft, so even the browser's own Find gets nothing for Rosetta, Mangalyaan, Apollo 14, Vostok 1, Freedom 7, Parker Solar Probe or STS-1.
+- [x] **Search.** The home page is 366 events, about 240 phone screens. Many titles tell the story instead of naming the craft, so even the browser's own Find gets nothing for Rosetta, Mangalyaan, Apollo 14, Vostok 1, Freedom 7, Parker Solar Probe or STS-1.
   - Cover title, teaser, craft, people, country and year, from a small file written by the build and loaded on first use. `calendar.js` already ignores accents and case.
   - Give a search an address (`?q=krikalev`), so it can be linked.
   - Test with the seven names above, plus Krikalev, Gürragchaa and "1986".
-- [ ] **Names you can click.** 92 people are in more than one event. Link each name in the sidebar to a search for it, but only when it would find another event.
-- [ ] **One row on the home page** with three ways in, since everything below the cover links only to events. *Suggestion: This week, Threads, Trivia.* Keep it to a few words each.
+- [x] **Names you can click.** 92 people are in more than one event. Link each name in the sidebar to a search for it, but only when it would find another event.
+- [x] **One row on the home page** with three ways in, since everything below the cover links only to events. *Suggestion: This week, Threads, Trivia.* Keep it to a few words each.
 
 ## 3. Following a thread
 
+**Done and live 2026-12-28** (Kalin's yes, from the preview); `docs/notes/follow-a-thread-2026-12-28.md`.
+
 *Area: `web/`, `scripts/build_web.py`. **Show Kalin first.***
 
-- [ ] Threads says "Follow one from its first step to the latest," but Earlier and Later go by date: in Who gets to go, Later leads to the thread's next event on 9 of 48 pages. When a reader comes from a thread, show that thread's previous and next, named ("Next in Who gets to go"), and keep the dates one click away.
+- [x] Threads says "Follow one from its first step to the latest," but Earlier and Later go by date: in Who gets to go, Later leads to the thread's next event on 9 of 48 pages. When a reader comes from a thread, show that thread's previous and next, named ("Next in Who gets to go"), and keep the dates one click away.
   - Carry the thread in the address, and leave the canonical link as it is.
   - Done when you can go from a thread's first event to its last using only that link.
 
 ## 4. Pictures that open on the page
 
+**Done and live 2026-12-28** (Kalin's yes, from the preview); `docs/notes/picture-viewer-2026-12-28.md`.
+
 *Area: `web/`. **Show Kalin first.***
 
-- [ ] A click on a picture now leaves for a bare image file. Open it over the page instead, like the videos: big, with its caption, credit and source, arrows, swipe, Escape to close, and focus back where it was. Without JavaScript the link stays as it is.
+- [x] A click on a picture now leaves for a bare image file. Open it over the page instead, like the videos: big, with its caption, credit and source, arrows, swipe, Escape to close, and focus back where it was. Without JavaScript the link stays as it is.
 
 ## 5. Miles and kilometers, and small text jobs
 

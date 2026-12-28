@@ -1222,7 +1222,20 @@
       license: restricted
       license_note: "Space.com credits Getty Images, which sells licenses per use (found 2026-12-28; it was \"unknown\" before, and shown). Free to use instead: TASS's color photo of him smiling in the same suit, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Космонавт_Юрий_Гагарин_(cropped).jpg"
       caption: Gagarin smiles in his spacesuit, the helmet's visor open.
-      note: "Kalin's pick from the image map. Hidden from the public page since 2026-12-28, like other Getty photos. Neither Space.com nor Getty's credit gives a date."
+      note: Kalin's pick from the image map. Hidden 2026-12-28, like other Getty photos, and replaced the same day by TASS's free color photo, below (Kalin). Neither Space.com nor Getty's credit gives a date.
+      selected: false
+    - ref: commons:Космонавт Юрий Гагарин (cropped).jpg
+      type: image
+      subject: people
+      url: https://upload.wikimedia.org/wikipedia/commons/0/09/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg
+      source_page: https://commons.wikimedia.org/wiki/File:Космонавт_Юрий_Гагарин_(cropped).jpg
+      credit: TASS, via Mos.ru
+      license: CC-BY-4.0
+      license_note: "Commons: CC BY 4.0, because Moscow's city site (mos.ru) and other Russian government sites that share under it published the photo; it asks for credit to Mos.ru. TASS took it. Check before printing"
+      width: 1306
+      height: 1597
+      caption: Gagarin smiles in his spacesuit, the helmet's visor open.
+      note: In place of the Getty photo above; Claude's suggestion, Kalin's yes (2026-12-28). Commons dates it 12 April 1961, but the helmet doesn't show the letters CCCP painted on for the flight, so the caption gives no date.
       selected: true
     - ref: web:gw2ru-69d51010
       type: image
@@ -1231,9 +1244,9 @@
       source_page: https://www.gw2ru.com/history/247965-yuri-gagarin-rare-photos
       credit: Museum of Cosmonautics, Moscow (via Gateway to Russia)
       license: unknown
-      license_note: "Gateway to Russia shows it courtesy of the museum and gives no license. Moscow's city site, mos.ru, shares some of the museum's pictures under CC BY 4.0; this one hasn't been found there."
+      license_note: Gateway to Russia shows it courtesy of the museum and gives no license. Moscow's city site, mos.ru, shares some of the museum's pictures under CC BY 4.0; this one hasn't been found there.
       caption: Gagarin on 12 April 1961, minutes after landing back on Earth.
-      note: "Kalin's pick from the image map. The page and its caption were found 2026-12-28."
+      note: Kalin's pick from the image map. The page and its caption were found 2026-12-28.
       selected: true
     - ref: commons:Гагарин перед полётом.jpg
       type: image
