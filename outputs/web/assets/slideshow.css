@@ -8,6 +8,7 @@
 @media (min-width: 1000px) { .sh-make { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px; align-items: start; } .sh-main { position: sticky; top: 20px; } }
 .sh-make[hidden] { display: none; }
 .sh-make .actions { margin-top: 16px; }
+.sh-make .btn:disabled { opacity: .5; cursor: default; }
 .sh-make .tip { margin: 12px 0 0; }
 @media (hover: none) { .tip.keys { display: none; } }
 @media (hover: hover) { .tip.touch { display: none; } }
