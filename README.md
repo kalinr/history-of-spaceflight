@@ -2,57 +2,73 @@
 
 A timeline of every significant spaceflight event, about what each one meant to humanity. On the surface it's about spaceships and engineering. Underneath, it's about the human spirit.
 
-It will become:
+**See it at [www.kalinflash.com/spaceflight](https://www.kalinflash.com/spaceflight/).**
 
-1. **A text timeline:** every major event with a flag for the nation or organization behind it, and a sentence on why it matters.
-2. **A series of web pages:** one per event, with images (as many of people as of spacecraft), navigable by timeline, embeddable in WordPress.
-3. **A printable PDF:** one event per page.
-4. **A print book:** the most selective version.
-5. **A music video:** the timeline set to *Icarus* by Monkey3.
-6. **A tweet series:** about one event a day.
+- **[The timeline](https://www.kalinflash.com/spaceflight/):** more than 350 events, from 1865 to the missions still to come and the far future. Each has its own page, with pictures, human moments and sources. [Threads](https://www.kalinflash.com/spaceflight/threads/) follow one story across the decades.
+- **[Right now](https://www.kalinflash.com/spaceflight/right-now/)** and **[this week](https://www.kalinflash.com/spaceflight/this-week/):** live counts, and the week's anniversaries.
+- **[For teachers](https://www.kalinflash.com/spaceflight/teachers/):** lessons, a lesson builder, worksheets and cards to print.
+- **[Card games](https://www.kalinflash.com/spaceflight/card-game/), [trivia](https://www.kalinflash.com/spaceflight/trivia/)** and **[a slideshow](https://www.kalinflash.com/spaceflight/slideshow/)** for a TV or a classroom.
+- **[The picture book](https://www.kalinflash.com/spaceflight/book/):** a free PDF, or make your own from any events.
+- **[Calendars](https://www.kalinflash.com/spaceflight/calendar/)** that put the anniversaries in yours.
+- **[Downloads](https://www.kalinflash.com/spaceflight/downloads/):** the whole timeline as text, a spreadsheet and JSON.
 
-All of them come from the same data. Each output can include a different set of events (see "Choosing what each output includes" in [`docs/SCHEMA.md`](docs/SCHEMA.md)).
+Still to come: the book in print, a PDF with one event per page, a music video set to *Icarus* by Monkey3, and a series of tweets, about one event a day.
 
-Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026.
+All of it comes from the same data. Each output can include a different set of events (see "Choosing what each output includes" in [`docs/SCHEMA.md`](docs/SCHEMA.md)).
+
+Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026. Found a mistake, or know a story we missed? See [how to contribute](https://www.kalinflash.com/spaceflight/contribute/).
+
+## Get a copy
+
+For the events alone, use the [downloads](https://www.kalinflash.com/spaceflight/downloads/).
+
+A full clone is over a gigabyte, because the built site and its pictures are in here too. This leaves them out and takes about 90 MB:
+
+```
+git clone --filter=blob:none --sparse https://github.com/kalinr/history-of-spaceflight
+cd history-of-spaceflight
+git sparse-checkout set .github book data docs scripts web
+```
+
+To get the rest later: `git sparse-checkout disable`.
 
 ## Where things are
 
 | Path | What |
 |---|---|
-| [`docs/PLAN.md`](docs/PLAN.md) | Phased plan, current status, open questions |
+| [`docs/PLAN.md`](docs/PLAN.md) | The plan and where it stands |
 | [`docs/VISION.md`](docs/VISION.md) | Editorial guide: voice, principles, story threads |
 | [`docs/SCHEMA.md`](docs/SCHEMA.md) | Data format for events and media |
-| [`docs/notes/2018-list-review.md`](docs/notes/2018-list-review.md) | Suspected errors and gaps in the 2018 list |
-| [`data/original-2018.txt`](data/original-2018.txt) | The original 2018 list, unchanged |
-| `data/events/` | The structured timeline: `prologue.yaml` plus one YAML file per decade |
+| [`docs/notes/`](docs/notes/) | How each part was built and checked, and the open questions |
+| [`docs/automation/`](docs/automation/) | What runs by itself: the upload, the monthly mission check, the weekly feedback check |
+| [`docs/make-your-own-book.md`](docs/make-your-own-book.md) | Making a picture book from any list of events, from the command line |
+| [`data/original-2018.txt`](data/original-2018.txt) | The original 2018 list, unchanged. [Its errors and gaps](docs/notes/2018-list-review.md), and [what was dropped and why](docs/notes/cuts.md) |
+| `data/events/` | The structured timeline: `prologue.yaml`, one YAML file per decade, and `future.yaml` |
 | `data/actors.yaml`, `data/threads.yaml` | Flags and names; story threads |
 | `data/outputs.yaml` | The outputs, and the tier each one starts at (6 book … 1 tweets) |
-| `scripts/build_text.py` | Validates the data and generates the text timeline |
-| `scripts/selection.py` | Decides which events go into which output (tiers 0–6, plus rare exceptions) |
-| `scripts/review_sheet.py` | Exports the events to a review spreadsheet, and applies the tiers back to the YAML |
-| `scripts/media_lookup.py`, `media_add.py`, `media_review.py` | Phase 2: find images and video with their real sizes and licenses, write them into the data, and round-trip Kalin's picks |
-| `scripts/image_map.py`, `finds_to_spec.py` | Phase 2: build the image map (links into the photo and film collections for each event, from `data/media-sources.yaml`; page in `web/image-map/`), and turn the links Kalin pastes back into media entries |
-| `scripts/find_pictures.py` | Phase 3: the pictures still to find, with searches, for the pages' edit mode, and the `/find-pictures/` page that lists them all |
-| `scripts/fetch_media.py` | Downloads the selected images and video into the gitignored `media/` folder and makes web-sized copies |
-| `scripts/build_web.py`, `web/` | Phase 3: builds the static web pages (timeline, one page per event, threads, sitemap) into `outputs/web/`. Templates and styles in `web/`, settings in `web/site.yaml` |
-| `scripts/teachers.py`, `data/teachers/` | The teacher pages (`/teachers/`): lesson builder and AI prompts, sample lessons, worksheets, printable cards, and the downloads (the timeline as text, `data/events.json` and `.csv`). Run by `build_web.py` |
-| `scripts/card_game.py`, `data/card-game/` | The card game (`/card-game/`): a printable deck of 100 events and four cooperative games, with their rules. `scripts/card_game_playtest/` holds the simulators that checked the rules. Run by `build_web.py` |
+| `data/videos.yaml` | The YouTube videos on each event's page |
 | `data/content-notes.yaml` | The hard-topic labels events can carry in `content_notes` (people die, war and weapons...), for teachers |
-| [`outputs/web/`](outputs/web/) | Generated web pages, ready to upload (with web-sized copies of the images in `img/`; each image's credit and license is on its page) |
+| `data/teachers/`, `data/card-game/`, `data/trivia/` and the other files in `data/` | The words and settings of each page that isn't an event |
+| `scripts/build_text.py` | Validates the data and generates the text timeline |
+| `scripts/build_web.py`, `web/` | Builds the site into `outputs/web/`. Templates and styles are in `web/`, settings in `web/site.yaml`, old addresses in `web/redirects.yaml`. Each page that isn't an event has its own script (`teachers.py`, `trivia.py`, `card_game.py`...), run by this one |
+| `scripts/selection.py` | Decides which events go into which output (tiers 0–6, plus rare exceptions) |
+| `scripts/fetch_media.py` | Downloads the selected images into the gitignored `media/` folder and makes web-sized copies |
+| `scripts/media_*.py`, `image_map.py`, `find_pictures.py`, `finds_to_spec.py`, `starter_sheets.py` | Finding pictures, with their real sizes and licenses, and writing them into the data |
+| `scripts/apply_edits.py` | Applies the edits Kalin makes on the pages themselves (`?edit`) |
+| [`book/`](book/) | The print book: its pages, cover and files for the printer |
+| [`outputs/web/`](outputs/web/) | The built site, with web-sized copies of the images in `img/`; each image's credit and license is on its page |
 | [`outputs/timeline.md`](outputs/timeline.md) | Generated text timeline (also `timeline-no-prologue.md`) |
-| [`docs/notes/cuts.md`](docs/notes/cuts.md) | 2018 entries dropped or replaced, and why |
-| [`docs/notes/media-test-batch-2026-12-13.md`](docs/notes/media-test-batch-2026-12-13.md) | What the Phase 2 test batch found, source by source |
 | [`PROMPTS.md`](PROMPTS.md) | Running log of the prompts that drive the project |
 
-## Status
+## Building it
 
-Phase 1 (the verified text timeline) has its first full pass plus a gap-filling pass: 367 events from 1865 through 12 December 2026. The first editorial review has set each event's tier (6 book … 1 tweets, 0 not used). Phase 2, images and video, has started with a test batch of eight events. See [`docs/PLAN.md`](docs/PLAN.md).
+You rarely need to here: after every push, GitHub builds the site, commits the pages, publishes [a preview](https://kalinr.github.io/history-of-spaceflight/) (kept out of search engines) and uploads what changed to kalinflash.com. In a fork, turn on GitHub Pages with "GitHub Actions" as the source and it does the same for you, except for the upload, which needs [your own server's login](docs/automation/upload.md).
 
-Phase 3, the web pages: all 328 web events are built in `outputs/web/`, 41 of them with pictures so far, headed for www.kalinflash.com/spaceflight/.
+By hand, after `pip install -r requirements.txt`:
 
-To regenerate the timeline after editing the data: `python3 scripts/build_text.py` (needs PyYAML). Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
-
-To rebuild the web pages: `python3 scripts/fetch_media.py` (only needed for newly picked images), then `python3 scripts/build_web.py` (needs `pip install -r requirements.txt`). The pages land in [`outputs/web/`](outputs/web/), which is committed: upload its contents to any web host (Kalin's site serves them at www.kalinflash.com/spaceflight/). You rarely need to run it in this repo: `.github/workflows/pages.yml` builds the site after every push, commits the pages, and publishes a preview at https://kalinr.github.io/history-of-spaceflight/ (kept out of search engines). In a fork, turn on GitHub Pages with "GitHub Actions" as the source and it does the same for you. It builds a page for every web event, whether or not it has pictures yet (`--with-images` limits it to the ones that do). `--draft` writes a private preview to the gitignored `build/web-draft/` that also shows images whose license isn't cleared yet; drafts never go in the repo.
+- `python3 scripts/build_text.py` writes the text timeline. Add `--emoji` for flag emoji (they show as letters on Windows), `--check` to validate only, or `--output book` (or any output name) to see exactly what one output will include.
+- `python3 scripts/build_web.py` writes the site into `outputs/web/`, ready for any web host; `--out DIR` puts it somewhere else. Without the pictures in `outputs/web/img/`, pages link to the originals on their own sites. For newly picked pictures, run `python3 scripts/fetch_media.py` first.
+- `--draft` writes a private preview to the gitignored `build/web-draft/` that also shows images whose license isn't cleared yet; drafts never go in the repo.
 
 ## License
 
@@ -62,8 +78,7 @@ To the extent possible under law, Kalin Ringkvist has waived all copyright and r
 
 Some things here aren't ours to give away, and keep their own terms:
 
-- **Images and video** listed in each event's `media` field belong to their creators. Each entry records its credit and license; most are public domain (NASA) or Creative Commons. Check the entry before reusing one.
-- **Short quotes** in `moments` belong to the people and publications quoted, credited in `sources`.
+- **Images and video** listed in each event's `media` field belong to their creators. Each entry records its credit and license; most are public domain (NASA) or Creative Commons, and a few are marked `unknown` because we haven't traced them. Check the entry before reusing one.
+- **Short quotes** in `quotes` and `moments` belong to the people and publications quoted, credited there or in `sources`.
 - **Fonts** in `web/static/fonts/` (Jost, Source Serif 4) are under the SIL Open Font License; **flags** in `web/static/flags/` are from flag-icons (MIT) and Wikimedia Commons (public domain). Their license files sit beside them.
 - **The music** for the video, *Icarus* by Monkey3, is copyrighted and not covered by CC0. Its use here is arranged separately; a fork would need its own permission.
-
