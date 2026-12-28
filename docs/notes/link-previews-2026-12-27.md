@@ -12,3 +12,14 @@ Kalin pasted the site's address into Discord and got no preview card.
 - After each upload, `check_previews()` in `scripts/upload_site.py` asks the live site for the home page and its picture under the names Discord, Facebook, X and Slack use, and warns if one is turned away. It can't catch a block on a bot's own addresses. When the robot check answers, the run's summary says so.
 
 **If a preview is missing or old:** Discord keeps what it saw for a while, a failure included. Paste the address with `?v=2` on the end to make it look again. Discord's own tester (needs a login): https://discord.com/developers/embeds
+
+**Kalin's test, the same night:** in Discord, the GitHub Pages copy shows a preview and kalinflash.com doesn't. Same pages, same tags, so it's GoDaddy's server.
+
+**What others report** (searched 2026-12-27, before Kalin contacts GoDaddy)
+- The same page on GoDaddy shared hosting, about 7 KB with status 200; support looked in the cPanel logs and couldn't say what made it (Oct 2026): https://stackoverflow.com/questions/80012090/
+- Another GoDaddy-hosted site: a data center was refused 6 times out of 6, home connections got in 326 times out of 334 (Dec 2026): https://github.com/AugusDogus/junkyard-index/pull/1247
+- Imunify360's own list of approved services has Facebook, LinkedIn, Pinterest, Google and Bing, but not Discord, Slack, Telegram or X: https://files.imunify360.com/static/whitelist/v2/ (read from a search index's copy)
+- Discord publishes its bot's addresses, so a host can approve them: https://cdn.discordapp.com/ipranges/discord.json
+- Hosts differ. Hawk Host and HostPress exempt a domain when asked; mijn.host says it can't on shared hosting. No report found of GoDaddy agreeing or refusing.
+
+**If GoDaddy refuses:** serve the timeline from GitHub Pages at an address like spaceflight.kalinflash.com. Decide before publishing the book: its QR codes point to kalinflash.com/spaceflight/.
