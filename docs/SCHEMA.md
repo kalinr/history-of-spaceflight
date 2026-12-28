@@ -245,6 +245,6 @@ The YouTube videos live in `data/videos.yaml`, keyed by event id, not in the eve
 
 ## Dates
 
-Use the date the authoritative source gives, which is usually local time at the launch site or mission control (Explorer 1 is 31 January 1958, as NASA gives it). When UTC or another country's local date differs (Apollo 13, Luna 2), `date_note` says so. Each event uses the date of the moment that matters (the landing, the photo, the docking), and the note gives the launch date if it's different.
+Use the date the authoritative source gives, which is usually local time at the launch site or mission control (Explorer 1 is 31 January 1958, as NASA gives it). When UTC or another country's local date differs (Apollo 13, Luna 2), `date_note` says so. Each event uses the date of the moment that matters (the landing, the photo, the docking), and the note gives the launch date if it's different. **Readers see `date_note`** under the date, so working notes ("confirm", "the 2018 list") go in `notes` instead; six had slipped in and were fixed on 2026-12-28.
 
 *(Changed 2026-12-12 from "always UTC": readers know the dates history books use, and UTC made famous dates look wrong.)*

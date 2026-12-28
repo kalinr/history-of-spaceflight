@@ -1043,3 +1043,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [After a preview of 12 pages] Yeah, I think this is a big improvement. Let's implement this for all the pages. do what you think is right for the horizon
 
 > [Once it was live] now that I see them on the site, they still look really good but I don't like how the main top part of the page is widescreen but the rest of the page and site is centered. I tried looking at it in a thinner window, 1150 pixels wide and that looked about right, so I think the content of the header portion just needs to have left and ride margins like the rest of the site does
+
+> [After that was fixed] Now with the pages with the colored backgrounds, I do like the block of color for some reason, but I'm wondering why. How did you decide on the colors? to they signify something? Is it possible they will distract people and it might be better to keep the new layout but go back to a more consistent background color? if we do keep the color, I think we should experiment with fading it in and out at the top and bottom. what do you think?
+
+> [After a comparison page, with Claude's picks marked: the color from each page's own picture, fading in and out] Okay, yeah, let's go with your picks for this

@@ -32,9 +32,39 @@ PAD = 5.0                       # around words and prints that sit on a picture
 GUTTER = 4.5                    # between the words and the picture beside them
 GAP = .45                       # between pictures in a block
 
-# Colored pages, as in the book. "ink" says whether their words are dark or light.
-HUES = {"rust": 18, "gold": 42, "green": 150, "teal": 188, "blue": 220, "plum": 300, "red": 2}
-TURNS = ["gold", "teal", "red", "sky", "blue", "sand", "green", "rust", "plum"]
+# What a page's color can be. "picture" is a deep shade of its main picture's own main color (Kalin,
+# 2026-12-28: a color should come from the picture or not be there; most used to take turns).
+# data/openings.yaml can also name one of opening.css's fixed colors.
+PLAIN = ("paper", "black", "photo", "quiet")
+
+
+def deep(r, g, b):
+    """A deep shade of a color, as hex, that white words read well on. Worked out in OKLCH, so every hue
+    comes out about as dark. Oranges stay a little lighter, and yellows lean toward amber, because a
+    dark yellow is olive; None for yellow-greens, which only make mud."""
+    lin = [c / 12.92 if c <= .04045 else ((c + .055) / 1.055) ** 2.4 for c in (r / 255, g / 255, b / 255)]
+    lms = [sum(k * c for k, c in zip(row, lin)) ** (1 / 3) for row in
+           ((.4122214708, .5363325363, .0514459929), (.2119034982, .6806995451, .1073969566), (.0883024619, .2817188376, .6299787005))]
+    a = 1.9779984951 * lms[0] - 2.428592205 * lms[1] + .4505937099 * lms[2]
+    b = .0259040371 * lms[0] + .7827717662 * lms[1] - .808675766 * lms[2]
+    hue, strength = math.atan2(b, a), math.hypot(a, b)
+    turn = math.degrees(hue) % 360
+    if 92 < turn < 128:
+        return None
+    if 70 < turn <= 92:
+        turn = 70 + (turn - 70) * .35
+        hue = math.radians(turn)
+    warm = max(0, 1 - abs((turn - 55 + 180) % 360 - 180) / 50)      # 1 at orange
+    light, strength = .37 + .09 * warm, min(max(strength, .07) * 1.25, .10 + .03 * warm)
+    while True:                         # and back, with less color if a screen can't show that much
+        a, b = strength * math.cos(hue), strength * math.sin(hue)
+        x, y, z = ((light + p * a + q * b) ** 3 for p, q in ((.3963377774, .2158037573), (-.1055613458, -.0638541728), (-.0894841775, -1.291485548)))
+        out = (4.0767416621 * x - 3.3077115913 * y + .2309699292 * z, -1.2684380046 * x + 2.6097574011 * y - .3413193965 * z,
+               -.0041960863 * x - .7034186147 * y + 1.707614701 * z)
+        if min(out) >= -.0005:
+            break
+        strength -= .005
+    return "#" + "".join(f"{round(255 * (12.92 * c if c <= .0031308 else 1.055 * c ** (1 / 2.4) - .055)):02x}" for c in (min(max(v, 0), 1) for v in out))
 
 
 class Pic:
@@ -53,7 +83,7 @@ class Pic:
         if view.get("local") and path.exists():
             self.look(path)
         else:
-            self.mean, self.sat, self.hue, self.black = 120, 0, None, 0
+            self.mean, self.color, self.black = 120, None, 0
             self.grid = None
 
     def look(self, path):
@@ -76,13 +106,19 @@ class Pic:
         edge = [g[y][x] for y in range(n) for x in range(n) if x < 2 or x >= n - 2 or y < 2 or y >= n - 2]
         self.black = sum(v < 22 for v in edge) / len(edge)
         self.white = sum(v > 238 for v in edge) / len(edge)
-        self.sat = sum(s for _, s, v in hsv) / len(hsv) / 255
-        # The main color: a vote by strongly colored cells
-        votes = [0] * 24
+        # The main color: strongly colored cells vote by hue, and the winners' average is it. It has
+        # to cover an eighth of the picture, so a flag or a label doesn't color the page. None for
+        # black-and-white and nearly gray pictures.
+        votes, cells = [0] * 24, [0] * 24
         for hh, s, v in hsv:
             if s > 60 and v > 50:
                 votes[hh * 24 // 256] += s * v
-        self.hue = votes.index(max(votes)) * 15 + 7 if sum(votes) > 40 * 255 * 40 else None
+                cells[hh * 24 // 256] += 1
+        self.color = None
+        top = votes.index(max(votes))
+        if cells[top - 1] + cells[top] + cells[(top + 1) % 24] >= len(hsv) * .12:
+            won = [c for c, (hh, s, v) in zip(rgb, hsv) if s > 60 and v > 50 and hh * 24 // 256 == top]
+            self.color = deep(*(sum(c[i] for c in won) / len(won) for i in range(3)))
 
     def area(self, x0, x1, y0=0.0, y1=1.0):
         """(light, detail) of part of the picture; None if it couldn't be looked at."""
@@ -499,26 +535,16 @@ KIN = {"side2": "side", "print": "side", "sky2": "sky", "full2": "full", "film":
 
 
 def tone_for(c, ev, state):
+    """The page's color. Gray is for the people who died, black for pictures that are black already."""
     if ev["loss"]:
         return "quiet"
     if c.get("tone"):
         return c["tone"]
     lead = c["boxes"][0]["p"]
     if lead.black > .8 and c["name"] in ("side", "side2", "print"):
-        return "black"            # black only where the picture is black already
-    color = c.get("color") or state["plain"] >= 2
-    if not color:
-        return "paper"
-    if lead.hue is not None and lead.sat > .22:
-        near = min(HUES, key=lambda k: min(abs(HUES[k] - lead.hue), 360 - abs(HUES[k] - lead.hue)))
-        near = "sky" if near in ("blue", "teal") and lead.mean > 115 else "sand" if near == "gold" and lead.sat < .4 else near
-        if near not in state["tones"][:8]:
-            return near
-    for _ in TURNS:
-        state["turn"] = (state["turn"] + 1) % len(TURNS)
-        if TURNS[state["turn"]] not in state["tones"][:9]:
-            break
-    return TURNS[state["turn"]]
+        return "black"
+    # Quotations and framed pictures get their picture's color, and so does a page after two plain ones
+    return "picture" if lead.color and (c.get("color") or state["plain"] >= 2) else "paper"
 
 
 def choose(ev, state, img_root, faces, wish, kept=None):
@@ -568,12 +594,15 @@ def choose(ev, state, img_root, faces, wish, kept=None):
         kept = None
     c = min(same or tries, key=lambda c: c["cost"])
     tone = wish.get("tone") or (kept["tone"] if kept else tone_for(c, ev, state))
+    if tone not in PLAIN and not wish.get("tone"):
+        tone = "picture"          # layouts kept from before 2026-12-28 still name a color
+    if tone == "picture" and not c["boxes"][0]["p"].color:
+        tone = "paper"
     # Pictures right, then left, unless the picture itself decides
     flip = wish.get("flip", c["flip"] if c.get("fixed") else kept["flip"] if kept else state["flip"])
     if not c.get("fixed") and "flip" not in wish and c["name"] != "strip" and c["name"] != "film":
         state["flip"] = not flip
     state["last"].insert(0, c["name"])
-    state["tones"].insert(0, tone)
     state["plain"] = state["plain"] + 1 if tone == "paper" else 0
     return dress(c, tone, flip, ev, wish)
 
@@ -619,6 +648,8 @@ def dress(c, tone, flip, ev, wish):
     shown = {p["m"]["ref"] for p in pics}
     title, size, _ = t["fit"]
     style = [f"--t:{wish.get('title', title)}", f"--l:{size}"]
+    if tone == "picture":
+        style.append(f"--bg:{c['boxes'][0]['p'].color}")
     if t["align"] == "row":
         def rowh(total, gaps):
             return f"calc((100cqw - {gaps * 3}px)/{total:.4f}*{c.get('grow', 1)})"
@@ -631,7 +662,7 @@ def dress(c, tone, flip, ev, wish):
     if t.get("size"):
         style.append(f"--q:{t['size']}")
     return {"layout": name, "tone": tone, "flip": flip, "pics": pics, "align": t["align"], "style": ";".join(style),
-            "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
+            "fades": tone not in ("paper", "black", "photo"), "quote": t.get("quote"), "big": t.get("big"), "shout": wish.get("shout"), "shout_note": wish.get("note"), "names": wish.get("names"),
             "limb": tone in ("black", "photo"), "cost": round(c["cost"], 2),
             "rest": [m for m in [ev["hero"], *ev["gallery"]] if m and m["ref"] not in shown],
             "kept": {"layout": name, "pictures": [b["p"].v["ref"] for b in c["boxes"]], "tone": tone, "flip": flip}}
@@ -683,7 +714,7 @@ def plan(views, img_root):
     faces = json.loads(fp.read_text(encoding="utf-8")) if fp.exists() else {}     # scripts/picture_faces.py
     for gone in set(wishes) - {v["id"] for v in views}:
         print(f"  opening: data/openings.yaml has {gone}, which isn't on the web")
-    state = {"last": [], "tones": [], "plain": 0, "turn": -1, "flip": False}
+    state = {"last": [], "plain": 0, "flip": False}
     count, now = {}, {}
     before = earlier()
     for ev in views:

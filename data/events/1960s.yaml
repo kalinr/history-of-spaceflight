@@ -2517,7 +2517,6 @@
 
 - id: 1962-08-31-communications-satellite-act
   date: 1962-08-31
-  date_note: "Day from the 2018 list; the NASA sources found so far give only August 1962."
   from_2018: L23
   title: Kennedy signs the Communications Satellite Act
   actors:
@@ -2545,6 +2544,8 @@
   moments:
     - "Ten senators filibustered, calling it a giveaway to AT&T, and Wayne Morse shouted across the floor, \"I do not believe the majority leader!\" On 14 August the Senate voted to cut off debate, only the fifth time it ever had and the first since 1927."
   sources:
+    - title: The American Presidency Project, John F. Kennedy, Remarks Upon Signing the Communications Satellite Act (31 August 1962)
+      url: https://www.presidency.ucsb.edu/documents/remarks-upon-signing-the-communications-satellite-act
     - title: NASA, August 1962, Communications Satellite Act Signed
       url: https://www.nasa.gov/image-article/august-1962-communications-satellite-act-signed/
     - title: NASA, Communications Satellites, Making the Global Village Possible

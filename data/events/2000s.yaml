@@ -2235,7 +2235,7 @@
     - title: NASA JPL, Mars Exploration Rover Launches press kit (2003)
       url: https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf
   verified: true
-  date_note: "24 Jan 2004 Pacific time (25 Jan Eastern/UTC, the 2018 date). Last contact 10 Jun 2018; mission declared over 13 Feb 2019."
+  date_note: "24 Jan 2004 Pacific time (25 Jan Eastern/UTC). Last contact 10 Jun 2018; mission declared over 13 Feb 2019."
   notes: >-
     Corrects the 2018 wording ("still in operation after 14 years"). Drove 28.06 miles (45.16
     km), a record for driving on another world. The battery line is a myth the 2018 review
@@ -4687,7 +4687,7 @@
     - title: "NASDA, Launch! International Space Station public event, the module's name announced (1999, in Japanese)"
       url: https://iss.jaxa.jp/topics/1999/issevent_0424.html
   verified: true
-  date_note: "Launched 7 Feb 2008 (the 2018 date); attached 11 Feb at 22:44 CET; first entered 12 Feb."
+  date_note: "Launched 7 Feb 2008; attached 11 Feb at 22:44 CET; first entered 12 Feb."
   notes: >-
     Its human moment and its control center at Oberpfaffenhofen were sourced in the
     2000s teaser batch. Took in `2008-03-14-kibo` (now tier 2) in the tier audit,

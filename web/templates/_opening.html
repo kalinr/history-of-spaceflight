@@ -15,7 +15,7 @@
 
 {% macro opening(ev) %}
 {% set o = ev.opening %}
-<header class="event-head op lay-{{ o.layout }} tone-{{ o.tone }} at-{{ o.align }}{% if o.flip %} flip{% endif %}{% if o.limb %} limb{% endif %}" style="{{ o.style }}">
+<header class="event-head op lay-{{ o.layout }} tone-{{ o.tone }} at-{{ o.align }}{% if o.flip %} flip{% endif %}{% if o.limb %} limb{% endif %}{% if o.fades %} fades{% endif %}" style="{{ o.style }}">
   <div class="wrap"><div class="op-in"><div class="op-page">
   <div class="op-words">
     <div class="op-head">

@@ -573,7 +573,7 @@
 
 - id: 1970-09-20-luna-16-sample-return
   date: 1970-09-20
-  date_note: "Landed on the Moon 20 Sept 1970 (NASA). The 2018 list gives 24 Sept for the return to Earth; NASA's firsts list gives 12–21 Sept for the whole mission. Verify the return date."
+  date_note: "Launched 12 Sept 1970; landed on the Moon 20 Sept; back on Earth 24 Sept."
   from_2018: L55
   title: Luna 16 brings Moon soil home with no one aboard
   actors:
@@ -600,6 +600,8 @@
     - "The rivals traded Moon dust: in 1971 NASA and the Soviet Academy of Sciences agreed to swap three grams (a tenth of an ounce) of their returned samples."
     - "Three grains of its soil, a gift from the Soviet state to Korolev's widow, Nina Koroleva, became the first pieces of another world ever offered for sale. She sold them through Sotheby's in 1993 for $442,500, and in 2018 they sold again for $855,000."
   sources:
+    - title: NASA Science, Luna 16
+      url: https://science.nasa.gov/moon/moon-missions/luna-16/
     - title: NASA Science, Moon Missions
       url: https://science.nasa.gov/moon/missions/
     - title: NASA Science, Deep Space Robotic Firsts
@@ -1903,7 +1905,6 @@
 
 - id: 1971-12-02-mars-3
   date: 1971-12-02
-  date_note: "Day from memory and Siddiqi's chronicle; confirm."
   title: Mars 3 lands on Mars, then falls silent within seconds
   actors:
     - country: USSR
@@ -1930,6 +1931,8 @@
       url: https://science.nasa.gov/mission/viking-1/
     - title: NASA, Beyond Earth, A Chronicle of Deep Space Exploration (Asif Siddiqi)
       url: https://www.nasa.gov/wp-content/uploads/2018/09/beyond-earth-tagged.pdf
+    - title: "NASA, 50 Years Ago: Mariner 9 Launches to Orbit Mars (John Uri, 2021)"
+      url: https://www.nasa.gov/history/50-years-ago-mariner-9-launches-to-orbit-mars/
     - title: Radio Free Europe/Radio Liberty, The Soviet Mars Shot That Almost Everyone Forgot (Andy Heil, 2020)
       url: https://www.rferl.org/a/soviet-mars-shot-everyone-forgot-space-race/30759023.html
   verified: true
