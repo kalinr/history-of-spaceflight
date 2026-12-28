@@ -50,15 +50,15 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
 
 ## 5. Miles and kilometers, and small text jobs
 
-*Area: `data/events/`, so this belongs to the chat that does pictures and edits.*
+*Area: `data/events/`, so this belongs to the chat that does pictures and edits.* **Done 2026-12-28;** `docs/notes/units-2026-12-28.md`.
 
-- [ ] **One rule for units** *(needs Kalin's pick)*. In their main text 30 event pages use only miles, 40 use only kilometers, and none gives both. Artemis II is 252,756 miles on its page and 406,771 km on Right now.
+- [x] **One rule for units** *(Kalin, 2026-12-28: kilometers first, miles in parentheses)*. In their main text 30 event pages use only miles, 40 use only kilometers, and none gives both. Artemis II is 252,756 miles on its page and 406,771 km on Right now.
   - *Suggestion: miles with kilometers in parentheses, since the site is written in American English and aimed partly at American teachers.* Leave quotes alone.
   - Cover feet, pounds and degrees too, and Right now, trivia, the cards and the lessons.
   - Run it as a Claude batch in the edit round, so "What changed" shows the old text. Add the rule to VISION, "House style".
   - The printed book takes its words from the same data and its pages are laid out by hand, so rebuild it and look for text that no longer fits before the next proof.
-- [ ] **Five pictures without a caption or description,** whose Source links go to a site's front page: TIROS-1, Transit 1B, Belka and Strelka, and two on Gagarin.
-- [ ] **Margaret Hamilton** *(needs Kalin's yes or no)*. She led the MIT team that wrote Apollo's onboard flight software. VISION names her as someone to bring forward, but she's on no event page. She isn't an event of her own; the natural place is one moment on Apollo 11, whose teaser opens "With alarms sounding" and never says why the landing could go on. Her software dropped the less important jobs and kept the landing going. She died on 30 September 2026, at 90 ([Boston Globe](https://www.bostonglobe.com/2026/10/08/metro/nasa-computer-programming-pioneer-margaret-hamilton-dies-at-90/)).
+- [x] **Five pictures without a caption or description,** whose Source links go to a site's front page: TIROS-1, Transit 1B, Belka and Strelka, and two on Gagarin.
+- [x] **Margaret Hamilton** *(Kalin, 2026-12-28: yes)*. She led the MIT team that wrote Apollo's onboard flight software. VISION names her as someone to bring forward, but she's on no event page. She isn't an event of her own; the natural place is one moment on Apollo 11, whose teaser opens "With alarms sounding" and never says why the landing could go on. Her software dropped the less important jobs and kept the landing going. She died on 30 September 2026, at 90 ([Boston Globe](https://www.bostonglobe.com/2026/10/08/metro/nasa-computer-programming-pioneer-margaret-hamilton-dies-at-90/)).
   - Check who designed which part before crediting it; it was a team's work.
   - The 1969 photo of her beside the printed code is well known; check its license.
   - A TED-Ed video about her is already in `data/videos.yaml`, unselected because the page is at its limit of six.
