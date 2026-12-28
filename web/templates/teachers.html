@@ -31,6 +31,7 @@
       <h3>Show a page</h3>
       <p>Project any event's page and read it together. Each one covers what they wanted, what went wrong, why it mattered and what people said, with pictures.</p>
       <p><a href="{{ home }}">Open the timeline</a>, or warm up with <a href="{{ this_week_url }}">This week in spaceflight</a>.</p>
+      <p>Younger class? Play the <a href="../slideshow/{{ ix }}{{ kids_show }}">kids’ slideshow</a>: {{ kids_count }} moments in about {{ kids_minutes }} minutes, with no deaths, war or other hard topics.</p>
     </article>
     <article>
       <h3>Print something</h3>
@@ -193,7 +194,7 @@
 
 <section class="wrap teach-sec" id="hard" aria-labelledby="hard-h">
   <h2 id="hard-h">Before you teach: hard topics</h2>
-  <p class="sec-intro">This timeline tells the hard parts plainly, and the event pages don't carry warnings. Every event with a hard topic is listed here, and the lesson builder can leave them out.</p>
+  <p class="sec-intro">This timeline tells the hard parts plainly, and the event pages don't carry warnings. Every event with a hard topic is listed here, and the lesson builder, <a href="../slideshow/{{ ix }}#hard=1">slideshow</a> and <a href="../trivia/{{ ix }}#hard=1">trivia</a> can leave them out.</p>
   <div class="hard-grid">
   {% for h in hard %}
     <details>

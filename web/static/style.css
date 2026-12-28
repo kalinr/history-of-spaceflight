@@ -505,6 +505,10 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .sources { padding-top: 24px; font-size: 15px; }
 .sources ul { list-style: none; margin: 0; padding: 0; }   /* no numbers: nothing in the text refers to one (Kalin, 2026-12-28) */
 .sources li { margin-bottom: 6px; }
+.cite { margin: 22px 0 0; max-width: 80ch; color: var(--muted); overflow-wrap: anywhere; }
+.cite b { display: block; font-weight: 600; color: var(--ink); }
+.cite button { font: inherit; color: var(--link); background: none; border: 0; padding: 4px 6px; margin: 0 0 0 2px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media print { .cite button { display: none; } }
 
 /* "Know something we don't?", near the end of every event page (Kalin, 2026-12-22) */
 .pitch-in { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 40px; }

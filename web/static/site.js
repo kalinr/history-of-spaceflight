@@ -341,6 +341,23 @@
   }
 }
 
+// "Cite this page" (Kalin, 2026-12-28), under an event's sources: add the day it was read, which
+// only the reader's browser knows, and a button that copies the line. Without this script the line
+// is still there to select, just without "Accessed".
+{
+  const line = document.getElementById("cite");
+  if (line) {
+    line.append(` Accessed ${new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`);
+    const copy = Object.assign(document.createElement("button"), { type: "button", textContent: "Copy" });
+    copy.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(line.textContent); copy.textContent = "Copied"; }
+      catch { getSelection().selectAllChildren(line); copy.textContent = "Selected: now copy it"; }
+      setTimeout(() => { copy.textContent = "Copy"; }, 2500);
+    });
+    line.after(" ", copy);
+  }
+}
+
 // Live counters (Kalin, 2026-12-18). An event's `counter` (scripts/counters.py) carries the
 // count as of the build day; bring it up to the reader's today. Same arithmetic as
 // counters.py, keep them in step: calendar years, months and days, where a month from

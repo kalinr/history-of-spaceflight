@@ -145,6 +145,22 @@ def decade_of(ev):
     return f"{int(str(ev['date'])[:4]) // 10 * 10}s"
 
 
+def kids(events):
+    """The "For kids" set's events (data/kids.yaml; Kalin, 2026-12-28), in timeline order. One that has a
+    content note now, or isn't among `events`, is left out; an id that never existed stops the build."""
+    listed = load_yaml(ROOT / "data" / "kids.yaml")["events"]
+    return [ev["id"] for ev in events if ev["id"] in set(listed) and not ev.get("content_notes")]
+
+
+# The slideshow's address for them, after the page's own (Kalin, 2026-12-28): one picture each, ten seconds to
+# read the title. "hard" is ticked too, so it still holds if someone adds events. /slideshow/ and /teachers/ link to it.
+KIDS_SHOW = "#set=kids&each=1&pace=10&hard=1"
+
+
+def check_kids(all_ids):
+    return [f"data/kids.yaml: no such event: {i}" for i in load_yaml(ROOT / "data" / "kids.yaml")["events"] if i not in all_ids]
+
+
 def event_sets(site, events, outputs):
     """The groups of events a teacher can pick from: decades, threads, and a few others.
     [{id, name, group, ids}] in display order."""
@@ -168,6 +184,7 @@ def event_sets(site, events, outputs):
                  "ids": [ev["id"] for ev in events if ev.get("cause") and not is_future(ev)]})
     sets.append({"id": "book", "name": "The biggest moments (the book picks)", "group": "Other",
                  "ids": [ev["id"] for ev in events if included(ev, "book", outputs)]})
+    sets.append({"id": "kids", "name": load_yaml(ROOT / "data" / "kids.yaml")["name"], "group": "Other", "ids": kids(events)})
     # The whole timeline is far too long to paste, so the builder asks for the file instead.
     # Last, not first: attaching a file is the hardest path for the teacher the builder is
     # written for, so it's an option rather than the default (teacher review, 2026-12-19).
@@ -415,7 +432,9 @@ def build(site, views0):
     }
     builder["prompts"]["steps"] = [flat(s) for s in prompts["steps"]]
     site.write("teachers", "teachers.html", **site.common(
-        1, "teachers/", lessons=lesson_cards, ideas=ideas,
+        1, "teachers/", kids_show=KIDS_SHOW, kids_count=len(kids(events)),
+        kids_minutes=round(len(kids(events)) * 10 / 60),   # ten seconds each, as KIDS_SHOW says
+        lessons=lesson_cards, ideas=ideas,
         hard=hard, notes_table=notes_table, resources=teach["resources"], simple_prompt=simple_prompt(prompts),
         builder=builder, set_groups=grouped(sets), builder_default=BUILDER_DEFAULT_SET,
         feedback_url=feedback_url(site),

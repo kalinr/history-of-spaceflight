@@ -9,6 +9,7 @@ titles:
   "thread:who-gets-to-go": Who Gets to Go
   "thread:new-worlds": New Worlds
   "thread:animals-who-went-first": The Animals Who Went First
+  kids: "Let\u2019s Go!"          # what Gagarin said as he lifted off
 
 # What the form starts on.
 default: {set: "book", count: 24, title: "The Biggest Moments in Space"}

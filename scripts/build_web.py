@@ -68,6 +68,7 @@ import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (K
 import trivia  # the trivia page: questions to play, read and print (Kalin, 2026-12-27)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 import addresses  # "Page not found", and where old addresses go now (Kalin, 2026-12-28)
+import page_dates  # when each event page last changed, for "Cite this page" (Kalin, 2026-12-28)
 import search  # the search index, and the names to link on event pages (Kalin, 2026-12-28)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
@@ -187,6 +188,8 @@ class Site:
         problems += trivia.check(trivia.load(), events)
         # Search's extra words (web/search-words.yaml).
         problems += search.check(search.load(), {ev["id"] for ev in events}, self.actors)
+        # The "For kids" set (data/kids.yaml).
+        problems += teachers.check_kids({ev["id"] for ev in events})
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -197,6 +200,8 @@ class Site:
         chosen = [ev for ev in web_events if has_picked_image(ev)] if args.with_images else web_events
         self.events = sorted(chosen, key=sort_key)   # history, then the future (SCHEMA, "Future events")
         self.search = search.Search(search.load(), self.events, self.actors)
+        # When each page last changed, for "Cite this page" (scripts/page_dates.py).
+        self.page_dates = page_dates.load(web_events, self.today)
 
         self.env = Environment(loader=FileSystemLoader(WEBSRC / "templates"),
                                autoescape=select_autoescape(["html", "xml"]),
@@ -423,6 +428,9 @@ class Site:
             "threads": [{"id": t, "name": self.threads[t]["name"],
                          "url": self.link(depth, f"threads/{t}/")} for t in ev.get("threads") or []],
             "sources": ev["sources"], "verified": ev.get("verified"),
+            # In a citation the title is in quotes, so its own quotes turn single (“‘We choose to go...’”).
+            "cite_title": smart_quotes(ev["title"]).replace("“", "‘").replace("”", "’"),
+            "changed": self.fmt_day(date.fromisoformat(self.page_dates[ev["id"]][1])),
             "hero": hero,
             "gallery": [m for m in media if m["kind"] == "image" and m is not hero],
             "docs": [m for m in media if m["kind"] == "document"],
@@ -613,6 +621,8 @@ class Site:
         # "Page not found", the redirects from old addresses and .htaccess (web/redirects.yaml). Last,
         # because it checks that every page an old address points to is there.
         addresses.build(self)
+        # When each page last changed: next to the site's folder, since it's for the next build, not for readers.
+        page_dates.write(self.page_dates, self.out.parent)
         for svg in (self.out / "assets" / "flags").glob("*.svg"):   # ship only the flags in use
             if svg.name not in self.flags_used:
                 svg.unlink()

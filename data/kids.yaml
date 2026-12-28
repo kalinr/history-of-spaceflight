@@ -1,0 +1,49 @@
+# The "For kids" set (Kalin, 2026-12-28; docs/notes/students-and-kids-2026-12-28.md): events a
+# nine-year-old would enjoy from the title and the first picture alone. It's one of the sets in the
+# slideshow, the book builder, the printable cards and the lesson builder, and what the kids' links on
+# /slideshow/ and /teachers/ play.
+#
+# To add one, look at its first picture as well as its title. An event that gets a content note (deaths,
+# war...; SCHEMA, "Content notes") or leaves the web drops out of the set by itself.
+name: For kids
+events:
+  - 1957-10-04-sputnik-1
+  - 1960-08-12-echo-1
+  - 1961-01-31-ham
+  - 1961-04-12-gagarin-vostok-1
+  - 1963-06-16-tereshkova-vostok-6
+  - 1965-03-18-leonov-first-spacewalk
+  - 1965-03-23-gemini-3                       # the smuggled sandwich
+  - 1966-02-22-kosmos-110                     # two dogs, home safe
+  - 1968-12-24-apollo-8-earthrise
+  - 1969-07-20-apollo-11-moon-landing
+  - 1970-11-17-lunokhod-1
+  - 1971-02-05-apollo-14                      # golf on the Moon
+  - 1972-12-07-blue-marble
+  - 1977-08-20-voyager-golden-record
+  - 1979-03-09-io-volcanoes
+  - 1983-06-18-sally-ride
+  - 1984-02-07-mccandless-mmu
+  - 1985-11-26-neri-vela                      # tortillas in space
+  - 1992-09-12-mae-jemison
+  - 1993-12-02-hubble-repaired
+  - 1997-07-04-mars-pathfinder
+  - 2000-11-02-expedition-1
+  - 2009-05-20-iss-recycled-water
+  - 2012-08-05-curiosity-lands
+  - 2013-05-12-hadfield-space-oddity
+  - 2013-07-19-day-the-earth-smiled
+  - 2013-12-14-change-3-yutu
+  - 2014-11-12-philae-comet-landing
+  - 2015-07-14-new-horizons-pluto             # a heart on Pluto
+  - 2015-08-10-space-lettuce
+  - 2018-02-06-falcon-heavy                   # a car sent toward Mars
+  - 2021-04-19-ingenuity-first-flight
+  - 2022-07-12-jwst-first-images
+  - 2024-10-13-starship-booster-catch
+  - 2025-12-20-michaela-benthaus
+  - 2026-04-01-artemis-ii
+  - future-dragonfly-titan
+  - future-space-elevator
+  - future-mars-city
+  - future-oneill-cylinders

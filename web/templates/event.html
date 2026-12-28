@@ -181,6 +181,9 @@
     <ul>
     {% for s in ev.sources %}<li data-f="source" data-fp="{{ ev.sources_fp[loop.index0] }}"><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
     </ul>
+    {#- For students (Kalin, 2026-12-28). In MLA's order; "updated" is the day this page's words, sources or
+        pictures last changed (scripts/page_dates.py). site.js adds the day it was read, and the button. #}
+    <p class="cite"><b>Cite this page</b> <span id="cite">“{{ ev.cite_title }}{{ '' if ev.cite_title[-1] in '.?!' else '.' }}” <i>{{ site.title }}</i>, {{ site.author }}, updated {{ ev.changed }}, {{ ev.absolute | replace('https://', '') }}.</span></p>
   </section>
 
   {#- Anyone can suggest a change (Kalin, 2026-12-22). "Suggest an edit" loads suggest.js (site.js,

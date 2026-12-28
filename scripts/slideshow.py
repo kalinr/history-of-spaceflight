@@ -13,11 +13,10 @@ from pathlib import Path
 
 from build_text import load_yaml
 from selection import load_outputs
-from teachers import event_sets, grouped
+from teachers import KIDS_SHOW, event_sets, grouped
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT = {"set": "book", "count": 0}      # 0 is all of them (Kalin, 2026-12-26)
-
 
 def build(site):
     """Write the page. Returns its path for the sitemap."""
@@ -27,6 +26,6 @@ def build(site):
     default = {**DEFAULT, "title": words["titles"].get(DEFAULT["set"], site.config["title"])}
     config = {"site": site.config["base_url"], "name": site.config["title"], "titles": words["titles"], "covers": words["covers"]}
     site.write("slideshow", "slideshow.html", **site.common(
-        1, "slideshow/", page_title="Slideshow", config=config, default=default,
+        1, "slideshow/", page_title="Slideshow", kids_show=KIDS_SHOW, config=config, default=default,
         set_groups=grouped([{**s, "count": len(s["ids"])} for s in sets]), page_scripts=["slideshow.js"]))
     return ["slideshow/"]
