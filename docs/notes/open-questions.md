@@ -26,11 +26,11 @@ Images and permissions aren't here; they live in PLAN, Phase 2, and the `docs/no
 
 *(2026-12-28.)* The other picture checks are settled; these are the only doubtful ones the printed book uses. All five are fine on the web. Swaps would go in with the changes from the proof.
 
-- [ ] **Christa McAuliffe, page 79** (S86-25251): NASA credits itself, but a New York Times photographer took it. *Suggestion: swap in NASA's own S85-42472, of her and Barbara Morgan playing leapfrog in weightlessness.*
+- [x] *Done 2026-12-28 (Kalin): the leapfrog photo is in; he had already picked it for her page.* Was: **Christa McAuliffe, page 79** (S86-25251): NASA credits itself, but a New York Times photographer took it. *Suggestion: swap in NASA's own S85-42472, of her and Barbara Morgan playing leapfrog in weightlessness.*
 - [ ] **Savitskaya's spacewalk, page 76** (the large one): no known source or owner, only someone's Flickr page. *Suggestion: keep the page, but find who owns it before publishing; nothing free of the spacewalk was found.*
-- [ ] **The N1 test model, page 44** (the large one): NASA credits the U.S. spy satellite agency, but it's a photo from the ground in the Soviet Union. *Suggestion: make the satellite picture on the same page the large one.*
+- [ ] **The N1 test model, page 44** (the large one): NASA credits the U.S. spy satellite agency, but it's a photo from the ground in the Soviet Union. *Tried 2026-12-28 and not switched: Kalin wanted swaps only where the new picture is just as good, and the satellite view is grainy when large and hides the rocket's shape. So the picture stays; its rights are still open before publishing.*
 - [ ] **Virginia Norwood in 1950, page 53:** Commons says Army work, NASA says used with her permission. *Suggestion: ask NASA's Landsat team; Claude can draft it.*
-- [ ] **Zhurong's selfie, page 125:** posted by China News Service as CC BY 4.0, but the picture is the space agency's. *Suggestion: use NASA's view of the ground near its landing site (PIA24914), already on its page.*
+- [ ] **Zhurong's selfie, page 125:** posted by China News Service as CC BY 4.0, but the picture is the space agency's. *Tried 2026-12-28 and not switched, for the same reason: NASA's view shows no rover, and the page tells the story of this very photo. If the rights can't be settled, the best stand-in is Kalin's pick of children around the full-size Zhurong in Beijing (CC BY-SA 4.0).*
 
 ### Link previews
 

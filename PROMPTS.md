@@ -1034,3 +1034,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > what other pending tasks are there to deal with in this project?
 
 > [After Claude's list: four decisions with suggestions, and five things Claude could do alone] yeah, go ahead and do your five items, and I'll say yes to those four quick decisions
+
+> [On swapping three pictures with doubtful rights in the printed book] just make the switch for 44, 79 and 125, if the photos are just as good as the ones we already have

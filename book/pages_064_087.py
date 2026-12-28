@@ -114,7 +114,7 @@ def p078():
     for x, names in zip((1.55, 4.75), crew):
         a += box(x, 7.6, 3.1, "".join(f"<p>{n}</p>" for n in names.split("|")), "names", "white-space:nowrap")
     a += box(R + .6, 1.75, 6.0, curly(e["title"]), "h") + box(R + .6, 2.95, 6.9, curly(e["teaser"]), "t")
-    a += pic(s, "mcauliffe-training", R + 4.75, 5.75, 2.9, 4.0, .5, .3) + box(R + 4.75, 9.83, 2.9, cap(s, "wanted:mcauliffe"), "c")
+    a += pic(s, "nasa-s85-42472", R + 4.75, 5.75, 2.9, 4.0, .61, 1, 1.1) + box(R + 4.75, 9.83, 2.9, cap(s, "S85-42472"), "c")
     a += box(R + .6, 5.7, 3.6, "".join(f'<p style="margin-bottom:16pt">{curly(e["moments"][n])}</p>' for n in (1, 0, 3)), "s")
     return a + folio(78, 79)
 
