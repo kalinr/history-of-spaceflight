@@ -71,10 +71,12 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
 
 ## 6. Students and kids
 
+**Done and live 2026-12-28**; `docs/notes/students-and-kids-2026-12-28.md`.
+
 *Area: `web/`, `data/teachers/`.*
 
-- [ ] **"Cite this page"** near the sources: a ready line to copy, with the date the page last changed.
-- [ ] **A kids' way in.** The slideshow and trivia can already leave out deaths and other hard topics. Make one ready link to a slideshow set that way. *Suggestion: on For teachers, and on the slideshow page itself.*
+- [x] **"Cite this page"** near the sources: a ready line to copy, with the date the page last changed.
+- [x] **A kids' way in.** The slideshow and trivia can already leave out deaths and other hard topics. Make one ready link to a slideshow set that way. *Suggestion: on For teachers, and on the slideshow page itself.*
 
 ## Kalin's own
 
