@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 {% import "_logo.html" as art %}
 {#- The slideshow (Kalin, 2026-12-26; scripts/slideshow.py). The screen on this page is the show itself:
-    it plays small as a preview, and "Full screen" makes the same element fill the display. slideshow.js
-    fills it; the form works like the book builder's. -#}
+    it plays small as a preview, and "Play full screen" (or the corner button) makes the same element fill
+    the display. slideshow.js fills it; the form works like the book builder's. -#}
 {% block title %}Slideshow | {{ site.title }}{% endblock %}
 {% block description %}The history of spaceflight as a full screen slideshow for a TV or a classroom. Choose the events, the pace and the words.{% endblock %}
 {% block og_title %}Slideshow: the history of spaceflight, full screen{% endblock %}
@@ -34,6 +34,7 @@
         </div>
       </div>
       <div class="actions">
+        <button type="button" class="btn primary" id="play" disabled>Play full screen</button>
         <button type="button" class="btn" id="restart" disabled>Restart</button>
         <button type="button" class="btn" id="link" disabled>Copy a link to this show</button>
         <span class="status" id="status" role="status" aria-live="polite">Loading the events…</span>

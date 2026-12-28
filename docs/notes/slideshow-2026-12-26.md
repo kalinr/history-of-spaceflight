@@ -33,6 +33,9 @@ of the old script ran with the new page. Scripts and styles now carry a version 
 **2026-12-27, from Kalin:** one full screen button in the player's lower right corner, on and off, as video players do; no X, no button for it below,
 and no Restart in full screen, where it could be hit by accident. A tap that wakes the hidden controls doesn't press them.
 
+**2026-12-28** (site review, which Kalin approved): "Play full screen" is also a button with words under the preview, because the corner's icon was easy to
+miss. The icon stays, as the way out of full screen.
+
 **Later, if Kalin wants them**
 - [ ] An AI's recipe, as the book builder has: chapters and words rewritten for an audience.
 - [ ] Music (the reader's own file), and "this week's anniversaries" as a set.

@@ -163,9 +163,9 @@
 
   <section class="wrap sources" aria-labelledby="sources-h">
     <h2 id="sources-h" data-f="section" data-s="sources">Sources</h2>
-    <ol>
+    <ul>
     {% for s in ev.sources %}<li data-f="source" data-fp="{{ ev.sources_fp[loop.index0] }}"><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}
-    </ol>
+    </ul>
   </section>
 
   {#- Anyone can suggest a change (Kalin, 2026-12-22). "Suggest an edit" loads suggest.js (site.js,

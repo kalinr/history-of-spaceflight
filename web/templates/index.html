@@ -2,6 +2,8 @@
 {% import "_macros.html" as ui with context %}
 {% import "_logo.html" as art %}
 {% block body_class %}home{% endblock %}
+{# past the chart of years, whose bars are a hundred links: the next Tab is the first event (Kalin, 2026-12-28) #}
+{% block skip_to %}#h{{ decades[0][0] | anchor }}{% endblock %}
 {% block main %}
 <section class="cover">
   <div class="wrap cover-grid">

@@ -254,6 +254,7 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 
 .timeline { padding-top: 8px; }
 .decade h2 { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: var(--blue); padding: 56px 0 12px; }
+.decade h2:focus { outline: none; }   /* "Skip to content" puts the focus on the first; it isn't something to press */
 .home .timeline { padding-top: 0; }
 /* dark mode: black eases into the navy ground from the chart's line, behind the decade names,
    to the top of the word "Prologue" (Kalin, 2026-12-26). The bar has the first half, this the second. */
@@ -374,7 +375,8 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 600; line-height: 1.08; marg
 .credit a { color: var(--muted); }
 
 .is-draft .not-cleared .frame, .is-draft .thumb.not-cleared img { outline: 3px dashed var(--flame); outline-offset: 3px; }
-.uncleared { display: inline-block; margin-top: 6px; padding: 2px 8px; border-radius: 3px; background: var(--flame); color: #fff; font: 500 13px/1.5 var(--sans); }
+/* darker than --flame, so white reads on it: contrast 5.4 in both modes (2.8 and 3.9 before; Kalin, 2026-12-28) */
+.uncleared { display: inline-block; margin-top: 6px; padding: 2px 8px; border-radius: 3px; background: #c4350f; color: #fff; font: 500 13px/1.5 var(--sans); }
 .pic.missing .frame { min-height: 140px; display: grid; place-items: center; color: #c9d0de; font: 15px/1.4 var(--sans); padding: 20px; text-align: center; }
 .pic.missing img { display: none; }
 
@@ -450,7 +452,7 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .docs li { margin: 0 0 10px; font-size: 17px; }
 .docs .credit { display: block; font-size: 14px; }
 .sources { padding-top: 24px; font-size: 15px; }
-.sources ol { margin: 0; padding-left: 1.4em; }
+.sources ul { list-style: none; margin: 0; padding: 0; }   /* no numbers: nothing in the text refers to one (Kalin, 2026-12-28) */
 .sources li { margin-bottom: 6px; }
 
 /* "Know something we don't?", near the end of every event page (Kalin, 2026-12-22) */
@@ -460,6 +462,10 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .pitch-in h2 { font-size: 24px; }
 .pitch-in p { margin: 6px 0 0; max-width: 62ch; }
 .pitch-in .pitch-buttons { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 0; }
+
+/* "Page not found" (templates/not_found.html) is short: the footer goes to the bottom of the window */
+.not-found { display: flex; flex-direction: column; min-height: 100vh; }
+.not-found main { flex: 1; }
 
 .neighbours { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px;
   background: linear-gradient(var(--rule), var(--rule)) content-box no-repeat top / 100% 1px; }
@@ -696,6 +702,13 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .event-list .c-date { white-space: nowrap; width: 1%; color: #555d6e; }
 .event-list .c-title { font-weight: 500; width: 34%; }
 .event-list .c-teaser { font-size: 13px; line-height: 1.4; }
+/* On a phone the paper gets thin margins and dates may wrap, so the tables fit the screen
+   instead of pushing the whole page sideways (Kalin, 2026-12-28). */
+@media screen and (max-width: 560px) {
+  .sheet { padding: 20px 14px; }
+  .fill-table th, .fill-table td { padding: 5px; }
+  .event-list .c-date { white-space: normal; }
+}
 
 /* cards: print four to a page to cut apart, one to a page for a wall, or as a list */
 .card-form { display: grid; gap: 4px 40px; margin-top: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
@@ -757,6 +770,15 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
   .cards-1 .card { break-after: page; border: 0; height: auto; }
   .cards-1 .card:last-child { break-after: auto; }
   .card { border-color: #999; }
+}
+
+/* An event page on paper (Kalin, 2026-12-28): no videos and no Earlier and Later, which only
+   work on a screen, and every heading stays with what follows it. */
+@media print {
+  .watch-band, .neighbours { display: none; }
+  .facts dt:has(+ dd .to-watch), .facts dd:has(.to-watch) { display: none; }   /* "Videos: 3 below" */
+  .event h2 { break-after: avoid; }
+  .uncleared { color: #000; border: 1px solid #000; }   /* paper gets no backgrounds, so white would vanish */
 }
 
 /* ------------------------------------------------------------ live counters (Kalin, 2026-12-18)
