@@ -8,7 +8,8 @@ Block 1 of `site-review-2026-12-28.md`.
 - Each line is made twice: a 301 in `.htaccess` for the real site, and a tiny page at the old address for GitHub Pages, which ignores `.htaccess`. On the real site the rule answers first, even when the old folder is still there. The tiny pages aren't in the sitemap or the page count.
 - `.htaccess` comes from `web/templates/htaccess.txt`. `RewriteEngine On` in it keeps WordPress's rules in the folder above from answering for this folder. `upload_site.py` sends it last. If the section ever shows a server error, delete it on the server (`docs/automation/upload.md`).
 - Tested on Apache 2.4.58 with WordPress's own `.htaccess` in the folder above: missing pages at any depth, a missing picture, event pages with and without the last slash, the calendars' type, and every redirect, with the old Starship page still in its folder. Also with only `FileInfo` allowed, and without `mod_rewrite` (the site still works; WordPress is out of the picture then too).
-- **To watch:** `RewriteEngine On` turns off *all* rewrite rules from the folder above, so if that `.htaccess` also sends http to https, or adds "www", it stops doing so for `/spaceflight/`. We can't see that file or reach the live site from here.
+- **What the live site taught us, the same day:** GoDaddy ignores `ErrorDocument` in `.htaccess` and shows its own bare "File not found". It leaves alone a "not found" sent by PHP, as WordPress's was, so `.htaccess` now sends every missing address to `not-found.php`, two lines that send `404.html` with status 404. The `ErrorDocument` line stays for other hosts.
+- `RewriteEngine On` turns off *all* rewrite rules from the folder above. Checked on the live site: http still goes to https, and the blog is unchanged.
 
 **Printing an event page:** no Videos (nor "Videos: 3 below" in the facts), no Earlier and Later, and every heading stays with what follows it. "License unknown" prints as a black outline. Letter paper: Sally Ride 7 sheets to 6, Challenger 10 to 8, Apollo 11 9 to 7. Of 42 pages printed, 12 headings were stranded at the foot of a sheet before and none are now. Three columns of pictures would save another sheet or two (5, 6 and 6); not done, since it makes them small.
 
@@ -21,4 +22,4 @@ Block 1 of `site-review-2026-12-28.md`.
 - Sources have no numbers. Edit mode and Suggest an edit find them by their address, not their place in the list.
 - README says what exists, with links, and how to get a copy of about 90 MB instead of 1.4 GB (measured with a clone of this repo from disk, not from GitHub).
 
-**Not tested:** the live server, the GitHub workflow itself (its new step was run by hand on a copy), LiteSpeed, Safari, Firefox, real paper, a real phone or a screen reader.
+**Not tested:** LiteSpeed, Safari, Firefox, real paper, a real phone or a screen reader.
