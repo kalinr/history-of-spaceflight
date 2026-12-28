@@ -410,13 +410,16 @@ html:has(.search[open]) { overflow: hidden; }
 .facts dt:first-child { margin-top: 0; }
 .facts dd { margin: 2px 0 0; }
 
+/* Under the story, every part of an event page opens with the same line, as wide as the words and
+   pictures, and they all sit on the page's own color down to the footer (Kalin, 2026-12-28). "Read more"
+   and Sources share one. */
+.event :is(.gallery-band, .watch-band, .docs, .sources, .pitch-in, .neighbours) { margin-top: 38px; }
+.event :is(.gallery-band > .wrap, .watch-band > .wrap, .docs, .sources, .pitch-in, .neighbours)::before {
+  content: ""; display: block; height: 1px; background: var(--rule); margin-bottom: 32px; }
+.event .docs ~ .sources { margin-top: 26px; }
+.event .docs ~ .sources::before { display: none; }
+
 /* pictures keep their own shapes: a column layout, never cropped */
-/* Pictures and videos sit on the page's own ground, with a line above and below: one color all the way
-   from the opening to the footer (Kalin, 2026-12-28; they had a shade each) */
-.gallery-band, .watch-band { border-block: 1px solid var(--rule); padding-block: 34px 36px; margin-top: 40px; }
-.gallery-band ~ .watch-band { border-top: 0; margin-top: 0; }
-.gallery-band ~ .sources, .watch-band ~ .sources, .gallery-band ~ .docs, .watch-band ~ .docs { padding-top: 34px; }
-.docs ~ .sources { padding-top: 24px; }
 .gallery { columns: 3 280px; column-gap: 28px; }
 .pic { margin: 0 0 28px; break-inside: avoid; }
 .pic .frame { display: block; background: var(--night); border-radius: 3px; overflow: hidden; }
@@ -496,11 +499,10 @@ html:has(.search[open]) { overflow: hidden; }
 .watch-dialog::backdrop { background: rgba(5, 8, 16, .96); }
 html:has(.watch-dialog[open]) { overflow: hidden; }
 
-.docs { padding-top: 32px; }
 .docs ul { list-style: none; margin: 0; padding: 0; }
 .docs li { margin: 0 0 10px; font-size: 17px; }
 .docs .credit { display: block; font-size: 14px; }
-.sources { padding-top: 24px; font-size: 15px; }
+.sources { font-size: 15px; }
 .sources ul { list-style: none; margin: 0; padding: 0; }   /* no numbers: nothing in the text refers to one (Kalin, 2026-12-28) */
 .sources li { margin-bottom: 6px; }
 .cite { margin: 22px 0 0; max-width: 80ch; color: var(--muted); overflow-wrap: anywhere; }
@@ -509,8 +511,8 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 @media print { .cite button { display: none; } }
 
 /* "Know something we don't?", near the end of every event page (Kalin, 2026-12-22) */
-.pitch-in { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 40px; }
-.pitch-in::before { content: ""; flex: 0 0 100%; height: 1px; background: var(--rule); margin-bottom: 14px; }
+.pitch-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 40px; }
+.event .pitch-in::before { flex: 0 0 100%; margin-bottom: 14px; }
 .pitch-in > div { flex: 1 1 380px; }
 .pitch-in h2 { font-size: 24px; }
 .pitch-in p { margin: 6px 0 0; max-width: 62ch; }
@@ -520,8 +522,8 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 .not-found { display: flex; flex-direction: column; min-height: 100vh; }
 .not-found main { flex: 1; }
 
-.neighbours { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px;
-  background: linear-gradient(var(--rule), var(--rule)) content-box no-repeat top / 100% 1px; }
+.neighbours { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.event .neighbours::before { grid-column: 1 / -1; margin-bottom: 0; }
 .neighbours a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 18px; align-items: start; text-decoration: none; color: var(--ink); padding: 28px 0 10px; }
 .neighbours .next { grid-template-columns: minmax(0, 1fr) auto; text-align: right; }
 .neighbours .words { display: flex; flex-direction: column; gap: 2px; }
@@ -555,7 +557,8 @@ html:has(.watch-dialog[open]) { overflow: hidden; }
 
 /* ------------------------------------------------------------ for teachers (scripts/teachers.py) */
 
-.page-toc { display: flex; flex-wrap: wrap; gap: 6px 22px; padding-block: 18px; border-bottom: 1px solid var(--rule);
+.page-toc::after { content: ""; flex: 0 0 100%; height: 1px; margin-top: 12px; background: var(--rule); }   /* as wide as the words */
+.page-toc { display: flex; flex-wrap: wrap; gap: 6px 22px; padding-block: 18px 0;
   font: 500 15px/1.4 var(--sans); }
 .page-toc a { color: var(--muted); text-decoration: none; }
 .page-toc a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--flame); }
