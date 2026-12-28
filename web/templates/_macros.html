@@ -34,17 +34,20 @@
 </figure>
 {% endmacro %}
 
-{% macro row(ev, anchor=true, first_of_year=false) %}
-<article class="row{% if not ev.hero %} no-thumb{% endif %}{% if ev.tier == 6 %} key{% endif %}{% if ev.future %} future future-{{ ev.future.kind }}{% endif %}"{% if first_of_year and ev.year and not ev.future %} id="y{{ ev.year }}"{% endif %} data-ev="{{ ev.id }}">
+{#- `thread`: on a thread's page, its id. The links then carry it (?thread=...), so the event's page
+    can lead on to the thread's next event, and each row can be linked to (Kalin, 2026-12-28). -#}
+{% macro row(ev, anchor=true, first_of_year=false, thread=none) %}
+{%- set url = ev.url ~ ("?thread=" ~ thread if thread else "") %}
+<article class="row{% if not ev.hero %} no-thumb{% endif %}{% if ev.tier == 6 %} key{% endif %}{% if ev.future %} future future-{{ ev.future.kind }}{% endif %}"{% if thread %} id="{{ ev.id }}"{% elif first_of_year and ev.year and not ev.future %} id="y{{ ev.year }}"{% endif %} data-ev="{{ ev.id }}">
   <time class="when"{% if ev.iso %} datetime="{{ ev.iso }}"{% endif %}>{{ ev.date }}</time>
   <div class="dot" aria-hidden="true"></div>
   <div class="body">
-    <h3 data-f="title" data-fp="{{ ev.fp.title }}"><a href="{{ ev.url }}">{{ ev.title }}</a></h3>
+    <h3 data-f="title" data-fp="{{ ev.fp.title }}"><a href="{{ url }}">{{ ev.title }}</a></h3>
     {{ actors(ev.actors) }}
     <p data-f="teaser" data-fp="{{ ev.fp.teaser }}">{{ ev.teaser }}</p>
   </div>
   {% if ev.hero %}
-  <a class="thumb{% if not ev.hero.cleared %} not-cleared{% endif %}" href="{{ ev.url }}" tabindex="-1" aria-hidden="true">
+  <a class="thumb{% if not ev.hero.cleared %} not-cleared{% endif %}" href="{{ url }}" tabindex="-1" aria-hidden="true">
     <img src="{{ ev.hero.src }}" alt="" loading="lazy" decoding="async"{% if ev.hero.width %} width="{{ ev.hero.width }}" height="{{ ev.hero.height }}"{% endif %}>
   </a>
   {% endif %}
@@ -54,14 +57,14 @@
 {#- Future events (Kalin, 2026-12-20): the timeline runs on past today into sections for
     what's in the works, what could happen, Someday and the far future. Their headings and
     dashed lines say so on their own; the "today" line is gone (Kalin, 2026-12-22). -#}
-{% macro timeline(decades) %}
+{% macro timeline(decades, thread=none) %}
 <div class="timeline">
 {% for decade, evs in decades %}
   <section class="decade{% if evs[0].future %} future future-{{ evs[0].future.kind }}{% endif %}" id="d{{ decade|anchor }}" aria-labelledby="h{{ decade|anchor }}"{% if evs[0].future %} data-nav="future"{% endif %}>
     <h2 id="h{{ decade|anchor }}"{% if loop.first %} tabindex="-1"{# "Skip to content" on the home page puts the focus here #}{% endif %}>{{ decade }}</h2>
     {% if evs[0].future and (site.future_intros or {}).get(evs[0].future.kind) %}<p class="span">{{ site.future_intros[evs[0].future.kind] }}</p>{% endif %}
     {% for ev in evs %}
-    {{ row(ev, first_of_year=(loop.first or evs[loop.index0 - 1].year != ev.year)) }}
+    {{ row(ev, first_of_year=(loop.first or evs[loop.index0 - 1].year != ev.year), thread=thread) }}
     {% endfor %}
   </section>
 {% endfor %}

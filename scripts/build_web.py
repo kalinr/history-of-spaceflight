@@ -68,6 +68,7 @@ import take_part  # the Downloads and Contribute pages, and "Suggest an edit" (K
 import trivia  # the trivia page: questions to play, read and print (Kalin, 2026-12-27)
 import card_game  # the card game: a deck of 100 events and four games' rules (Kalin, 2026-12-22)
 import addresses  # "Page not found", and where old addresses go now (Kalin, 2026-12-28)
+import search  # the search index, and the names to link on event pages (Kalin, 2026-12-28)
 from edit_mode import fp, write_changes_js  # edit mode's fingerprints and change list (Kalin, 2026-12-18)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -184,6 +185,8 @@ class Site:
         problems += card_game.check(card_game.load(), events, {ev["id"] for ev in events if included(ev, "web", outputs)})
         # The trivia questions (data/trivia/).
         problems += trivia.check(trivia.load(), events)
+        # Search's extra words (web/search-words.yaml).
+        problems += search.check(search.load(), {ev["id"] for ev in events}, self.actors)
         if problems:
             sys.exit("Data problems; run scripts/build_text.py --check:\n  " + "\n  ".join(problems[:20]))
         # Counters show their count as of the build day; site.js brings them up to the reader's today.
@@ -193,6 +196,7 @@ class Site:
         self.web_total = len(web_events)
         chosen = [ev for ev in web_events if has_picked_image(ev)] if args.with_images else web_events
         self.events = sorted(chosen, key=sort_key)   # history, then the future (SCHEMA, "Future events")
+        self.search = search.Search(search.load(), self.events, self.actors)
 
         self.env = Environment(loader=FileSystemLoader(WEBSRC / "templates"),
                                autoescape=select_autoescape(["html", "xml"]),
@@ -414,6 +418,8 @@ class Site:
             "voices": [self.quote_view(q, ev) for q in ordered_quotes(ev)],
             "actors": self.actor_views(ev, depth),
             "craft": ev.get("craft"), "people": ev.get("people") or [],
+            # The ones a search finds in other events too: linked in the sidebar (scripts/search.py).
+            "people_linked": self.search.linked[ev["id"]],
             "threads": [{"id": t, "name": self.threads[t]["name"],
                          "url": self.link(depth, f"threads/{t}/")} for t in ev.get("threads") or []],
             "sources": ev["sources"], "verified": ev.get("verified"),
@@ -543,13 +549,14 @@ class Site:
     def _build(self):
         shutil.copytree(WEBSRC / "static", self.out / "assets")
 
-        # Event pages, each with its neighbours in time.
+        # Event pages, each with its neighbours in time, and in each thread it's part of.
         views1 = [self.event_view(ev, 1) for ev in self.events]
+        members1 = {tid: [v for v in views1 if any(t["id"] == tid for t in v["threads"])] for tid in self.threads}
         for i, view in enumerate(views1):
             prev = views1[i - 1] if i > 0 else None
             nxt = views1[i + 1] if i + 1 < len(views1) else None
             self.write(view["id"], "event.html", **self.common(
-                1, view["id"] + "/", ev=view, prev=prev, next=nxt))
+                1, view["id"] + "/", ev=view, prev=prev, next=nxt, follow=self.follow(view, members1)))
 
         # The timeline (site root) and the per-year strip.
         views0 = [self.event_view(ev, 0) for ev in self.events]
@@ -569,9 +576,11 @@ class Site:
                                 "count": len(members), "picture": self.thread_picture(tid, views1),
                                 "url": f"{tid}/index.html" if self.args.explicit_index else f"{tid}/"})
             self.write(f"threads/{tid}", "thread.html", **self.common(
-                2, f"threads/{tid}/", thread={"name": info["name"], "description": info["description"]},
+                2, f"threads/{tid}/", thread={"id": tid, "name": info["name"], "description": info["description"]},
                 events=members, decades=self.decades(members)))
         self.write("threads", "threads.html", **self.common(1, "threads/", threads=thread_list))
+        # What the header's search looks through, loaded the first time someone searches (scripts/search.py).
+        self.search.write(self.out / "assets", views0, [[t["id"], t["name"]] for t in thread_list])
 
         # For teachers: the teacher page, sample lessons, worksheets, cards and the downloads
         # (data/events.json and .csv, the timeline as text for AI apps). See scripts/teachers.py.
@@ -610,6 +619,19 @@ class Site:
         return self.report
 
     # ------------------------------------------------------------ navigation data
+
+    @staticmethod
+    def follow(view, members):
+        """An event's place in each of its threads, for a reader following one (Kalin, 2026-12-28):
+        its number, how many there are, and the thread's events before and after it (None at the
+        ends). `members` has each thread's events in order, the same order as the thread's page."""
+        out = []
+        for t in view["threads"]:
+            line = members[t["id"]]
+            i = next(n for n, v in enumerate(line) if v["id"] == view["id"])
+            out.append({**t, "n": i + 1, "count": len(line), "prev": line[i - 1] if i else None,
+                        "next": line[i + 1] if i + 1 < len(line) else None})
+        return out
 
     def decades(self, views):
         """[(decade label, [event views])] in order."""
