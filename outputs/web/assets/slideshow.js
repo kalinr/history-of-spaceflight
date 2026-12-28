@@ -6,7 +6,7 @@
   const $ = id => document.getElementById(id);
   const cfg = JSON.parse($("show-config").textContent), root = "../";
   const form = $("maker"), f = form.elements, list = $("pick-list"), status = $("status");
-  const stage = $("show"), slides = $("slides"), line = $("line"), place = $("place"), fill = $("fill"), restart = $("restart"), link = $("link");
+  const stage = $("show"), slides = $("slides"), line = $("line"), place = $("place"), fill = $("fill"), play = $("play"), restart = $("restart"), link = $("link");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let data = null, byId = null;
   document.querySelectorAll(".js-only").forEach(n => { n.hidden = false; });
@@ -296,7 +296,7 @@
 
   // ---------------------------------------------------------------- filling the display
 
-  let lock = null, still = 0;
+  let lock = null, still = 0, opener = fill;
   const awake = async () => {          // keep the display from going to sleep
     try { lock = await navigator.wakeLock.request("screen"); } catch { lock = null; }
     if (!full) { lock?.release(); lock = null; }
@@ -328,8 +328,8 @@
     if (!full) return;
     full = false;
     showFull();
-    // The button can't take the focus until the page is back
-    (document.fullscreenElement ? document.exitFullscreen() : Promise.resolve()).catch(() => {}).then(() => fill.focus({ preventScroll: true }));
+    // The button that opened it can't take the focus until the page is back
+    (document.fullscreenElement ? document.exitFullscreen() : Promise.resolve()).catch(() => {}).then(() => opener.focus({ preventScroll: true }));
     stage.classList.remove("is-full", "idle");
     document.documentElement.classList.remove("sh-open");
     clearTimeout(still);
@@ -341,13 +341,16 @@
   document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) close(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && full) awake(); });
   restart.addEventListener("click", again);
+  // "Play full screen" in words, since the corner's icon was easy to miss (Kalin, 2026-12-28). The
+  // icon stays: it's the way out of full screen, where a video player has it. This one always plays.
+  play.addEventListener("click", () => { opener = play; paused = false; open(); });
 
   // A tap that only wakes the hidden controls mustn't press the one under it
   let woke = false;
   stage.addEventListener("click", e => {
     if (woke) { woke = false; e.preventDefault(); return; }
     const b = e.target.closest("[data-do]");
-    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, full: () => (full ? close() : open()) })[b.dataset.do]();
+    if (b) ({ back: () => move(-1), next: () => move(1), pause: toggle, full: () => { if (full) close(); else { opener = fill; open(); } } })[b.dataset.do]();
   });
   stage.addEventListener("pointermove", stir);
   let from = null;
@@ -375,7 +378,7 @@
     deck = made.deck;
     turn++;
     ready.clear();
-    fill.disabled = restart.disabled = link.disabled = !deck.length;
+    fill.disabled = play.disabled = restart.disabled = link.disabled = !deck.length;
     if (!deck.length) { clock?.cancel(); slides.replaceChildren(); now = null; place.textContent = ""; say("No events chosen yet."); return; }
     say(`${made.events} event${made.events === 1 ? "" : "s"}, ${made.pictures} picture${made.pictures === 1 ? "" : "s"}, ${howLong(deck.reduce((t, s) => t + (s.ms || 0), 0))}`);
     // A change of look stays on the same picture

@@ -12,6 +12,9 @@ is written:
   on, for GitHub Pages and anywhere else that ignores .htaccess. On the real site the rule
   answers before the folder is looked at, so the tiny page is only seen there if .htaccess goes.
   They aren't in the sitemap or in the count of pages.
+- not-found.php, which sends 404.html with the "404" that search engines look for. The real site
+  needs it because GoDaddy ignores .htaccess's own setting for an error page (ErrorDocument) and
+  shows its own instead, but leaves alone a "not found" that comes from PHP (2026-12-28).
 - .htaccess itself, from web/templates/htaccess.txt. A mistake in it can take the whole section
   down, so the addresses that go into it may hold only letters, digits and hyphens.
   upload_site.py sends it last, once the pages it names are there.
@@ -27,6 +30,13 @@ from pathlib import Path
 from build_text import load_yaml
 
 WEBSRC = Path(__file__).resolve().parent.parent / "web"
+
+NOT_FOUND_PHP = """<?php
+// Sends our "page not found" page (404.html) with the right status. Why it's PHP: scripts/addresses.py.
+http_response_code(404);
+header("Content-Type: text/html; charset=utf-8");
+readfile(__DIR__ . "/404.html");
+"""
 
 OLD = re.compile(r"[\w-]+(/[\w-]+)*", re.ASCII)
 TARGET = re.compile(r"(?:(?P<page>[\w-]+(?:/[\w-]+)*)/)?(?:#(?P<part>[\w-]+))?", re.ASCII)
@@ -65,6 +75,7 @@ def build(site):
     # No "Send us a note about this page" in its footer: there's no page.
     (site.out / "404.html").write_text(render("not_found.html", **{**site.common(
         None, "404.html", page_title="Page not found", noindex=True), "report_url": None}), encoding="utf-8")
+    (site.out / "not-found.php").write_text(NOT_FOUND_PHP, encoding="utf-8")
     for old, to in redirects.items():
         folder = site.out / old
         folder.mkdir(parents=True)
@@ -72,4 +83,5 @@ def build(site):
         (folder / "index.html").write_text(render("moved.html", site=site.config, to=to_here), encoding="utf-8")
     (site.out / ".htaccess").write_text(
         render("htaccess.txt", not_found=site.link(None, "404.html"),
+               not_found_php=site.link(None, "not-found.php"),
                redirects=[(old, site.absolute(to)) for old, to in redirects.items()]) + "\n", encoding="utf-8")

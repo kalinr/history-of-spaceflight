@@ -15,4 +15,11 @@ RewriteEngine On
 RewriteRule ^{{ old }}(/.*)?$ {{ to }} [R=301,NE,L]
 {% endfor %}
 {% endif %}
+
+# "Page not found". GoDaddy ignores the ErrorDocument line above and shows its own page, but leaves
+# alone a "not found" that comes from PHP (that's how WordPress's got through). So a missing address
+# goes to a small PHP file that sends our page.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ {{ not_found_php }} [L]
 </IfModule>
