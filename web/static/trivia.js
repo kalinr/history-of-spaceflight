@@ -18,7 +18,7 @@
   const questions = all(".tq", list).map(el => {
     const text = sel => el.querySelector(sel)?.textContent.trim() || "";
     return { el, id: el.dataset.id, topic: el.dataset.topic, level: el.dataset.level, era: el.dataset.era,
-      place: el.dataset.place.split(" "), kind: el.dataset.kind, loss: "loss" in el.dataset,
+      place: el.dataset.place.split(" "), kind: el.dataset.kind, hard: "hard" in el.dataset,
       q: text(".tq-q"), a: text(".tq-a"), ok: text(".tq-ok"), s: text(".tq-s"), credit: text(".tq-c"),
       pic: el.querySelector(".tq-pic"), topicName: text(".tq-m").split(" · ")[1] };
   });
@@ -46,13 +46,12 @@
   const pick = name => filters.elements[name]?.value || "";
   const fits = (x, anyTopic) => (anyTopic || !topic || x.topic === topic) && (!pick("level") || x.level === pick("level"))
     && (!pick("era") || x.era === pick("era")) && (!pick("place") || x.place.includes(pick("place")))
-    && (!pick("kind") || x.kind === pick("kind"));
-  // Questions about a death are in the list, but never come up by chance.
-  const usable = x => view === "list" || !x.loss;
+    && (!pick("kind") || x.kind === pick("kind")) && !(x.hard && filters.elements.hard.checked);
+  const filtered = () => !!topic || filters.elements.hard.checked || all("select", filters).some(el => el.value);
 
   function filter() {
     for (const b of all("[data-topic]", filters)) {
-      const n = questions.filter(x => usable(x) && fits(x, true) && (!b.dataset.topic || x.topic === b.dataset.topic)).length;
+      const n = questions.filter(x => fits(x, true) && (!b.dataset.topic || x.topic === b.dataset.topic)).length;
       b.querySelector("span").textContent = n;
       b.setAttribute("aria-pressed", b.dataset.topic === topic);
       b.disabled = !n && b.dataset.topic !== topic;
@@ -76,10 +75,8 @@
     $("listbar").hidden = list.hidden = view !== "list";
     filter();
     if (view === "night") {
-      if (!night.length) return newNight();
+      if (!night.length) return makeNight();
       drawNight();
-      const few = night.every(r => r.ids.every(id => picks.has(id)));
-      say(few ? "These are the ones you picked. “Make new rounds” fills in the rest around them." : "");
     }
   }
 
@@ -88,12 +85,13 @@
     if (view !== "play") q.set("view", view);
     if (topic) q.set("topic", topic);
     for (const el of all("select", filters)) if (el.value) q.set(el.name, el.value);
+    if (filters.elements.hard.checked) q.set("hard", 1);
     const hash = q.toString();
     history.replaceState(null, "", location.pathname + location.search + (hash ? "#" + hash : ""));
   }
 
   all("[data-view]", root).forEach(b => b.addEventListener("click", () => { show(b.dataset.view); remember(); }));
-  const changed = () => { filter(); remember(); start(); };
+  const changed = () => { filter(); remember(); start(); view === "night" ? makeNight() : stale = true; };
   all("[data-topic]", filters).forEach(b => b.addEventListener("click", () => { topic = b.dataset.topic; changed(); }));
   filters.addEventListener("change", changed);
   filters.addEventListener("submit", ev => ev.preventDefault());
@@ -102,7 +100,7 @@
   let game;
 
   function start(ids) {
-    const pool = ids ? ids.map(id => byId.get(id)) : questions.filter(x => !x.loss && fits(x));
+    const pool = ids ? ids.map(id => byId.get(id)) : questions.filter(x => fits(x));
     // ones this browser hasn't played yet come first
     const order = ids ? shuffle(pool) : [...shuffle(pool.filter(x => !seen.has(x.id))), ...shuffle(pool.filter(x => seen.has(x.id)))];
     game = { order, i: 0, right: 0, missed: [], open: false };
@@ -196,19 +194,28 @@
 
   // ---------------------------------------------------------------- Trivia night
   // night: [{ name, ids }]; the tiebreaker is a round with tie: true. picks: chosen by hand, so
-  // "Make new rounds" keeps them.
+  // they stay whatever the settings say. Every setting and filter takes effect at once (Kalin,
+  // 2026-12-27: it looked broken when they waited for a button), keeping the questions that still fit.
   const clean = rounds => (rounds || []).map(r => ({ name: String(r.name), tie: !!r.tie, ids: (r.ids || []).filter(id => byId.has(id)) })).filter(r => r.ids.length);
-  let night = clean(kept.night);
+  let night = clean(kept.night), edited = false, stale = false;
+  // edited: a round is short because the reader took a question out. stale: the filters changed in
+  // another view, while looking for a question to add, say; the rounds wait for a change here.
   const picks = new Set((kept.picks || []).filter(id => byId.has(id)));
   const inNight = x => night.some(r => r.ids.includes(x.id));
+  const onlyPicks = () => night.length && night.every(r => r.ids.every(id => picks.has(id)));
   const say = text => { $("night-status").textContent = text; };
   const MIN_PICS = 4;
-  const canPic = questions.filter(x => x.kind === "picture" && !x.loss).length >= MIN_PICS;
+  const canPic = questions.filter(x => x.kind === "picture").length >= MIN_PICS;
   $("pics-row").hidden = !canPic;
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+  const SETTINGS = ["rounds", "each", "style", "tie", "pics"];
+  const setting = n => { const el = maker.elements[n]; return el.type === "checkbox" ? el.checked : el.value; };
 
   function saveNight() {
     kept.night = night;
     kept.picks = [...picks];
+    kept.form = Object.fromEntries(SETTINGS.map(n => [n, setting(n)]));
     keep();
     markAdded();
   }
@@ -217,67 +224,124 @@
     night = night.filter(r => r.ids.length);
     picks.delete(x.id);
   }
-  const byLevel = ids => [...ids].sort((a, b) => LEVEL[byId.get(a).level] - LEVEL[byId.get(b).level]);
-  // n questions with a spread of difficulty: about a quarter easy, half medium, a quarter hard,
-  // then whatever is left if a level runs out.
-  function take(pool, n) {
-    const bag = shuffle(pool), out = [];
+  const byLevel = list => [...list].sort((a, b) => LEVEL[a.level] - LEVEL[b.level]);
+  // Fill `have` up to n from the pool, or cut it down to n (picks last), aiming for about a quarter
+  // easy, half medium and a quarter hard, then whatever is left if a level runs out.
+  function fill(have, pool, n) {
+    const mine = have.filter(x => picks.has(x.id)), out = [...mine];
     const want = { easy: Math.round(n / 4), hard: Math.round(n / 4) };
     want.medium = n - want.easy - want.hard;
-    for (const level of ["easy", "hard", "medium"]) out.push(...bag.filter(x => x.level === level).slice(0, want[level]));
+    const bag = [...have.filter(x => !picks.has(x.id)), ...shuffle(pool)];
+    for (const x of bag) if (out.length < n && out.filter(y => y.level === x.level).length < want[x.level]) out.push(x);
     for (const x of bag) if (out.length < n && !out.includes(x)) out.push(x);
-    return out.slice(0, n).map(x => x.id);
+    return out;
   }
+  // What a round is, from what's in it. Rounds the reader renamed keep their names.
+  const kindOf = r => {
+    const xs = r.ids.map(id => byId.get(id));
+    return r.tie ? "tie" : xs.length > 1 && xs.every(x => x.pic) ? "pics" : xs.length > 1 && new Set(xs.map(x => x.topic)).size === 1 ? "topic" : "mix";
+  };
+  const NAMES = new Set(["Picture round", "Tiebreaker", ...questions.map(x => x.topicName)]);
+  const named = r => r && !NAMES.has(r.name) && !/^Round \d+$/.test(r.name) && r.name.trim() ? r.name : "";
 
-  function newNight() {
-    const f = maker.elements, rounds = +f.rounds.value, each = +f.each.value;
-    const chosen = shuffle([...picks]).map(id => byId.get(id));
-    const fit = questions.filter(x => !x.loss && fits(x) && !picks.has(x.id));
-    let pool = fit.filter(x => x.kind !== "picture");      // a host can't read a picture out loud
-    night = [];
+  function makeNight(fresh) {
+    edited = stale = false;
+    const f = maker.elements, rounds = +f.rounds.value, each = +f.each.value, byTopic = f.style.value === "topic";
+    const old = night.map(r => ({ ...r, kind: kindOf(r), xs: r.ids.map(id => byId.get(id)).filter(x => picks.has(x.id) || (!fresh && fits(x))) }));
+    const ready = shuffle(questions.filter(x => fits(x)));
+    const used = new Set(picks);
+    const free = test => ready.filter(x => !used.has(x.id) && test(x));
+    const claim = xs => { xs.forEach(x => used.add(x.id)); return xs; };
+
     let tie = null;
+    const oldTie = old.find(r => r.tie);
     if (f.tie.checked) {
-      tie = shuffle(pool.filter(x => x.kind === "closest"))[0];
-      pool = pool.filter(x => x !== tie);
+      tie = oldTie?.xs[0] || (() => {
+        const close = free(x => x.kind === "closest");
+        return close.find(x => !old.some(r => r.xs.includes(x))) || close[0];
+      })();
+      if (tie) { claim([tie]); for (const r of old) r.xs = r.xs.filter(x => x !== tie); }
     }
-    const plan = Array.from({ length: rounds }, (_, i) => ({ name: `Round ${i + 1}`, ids: [], from: null }));
+
+    const plan = Array.from({ length: rounds }, () => ({ xs: [] }));
+    let open = plan;
     if (canPic && f.pics.checked) {
-      const pics = shuffle(fit.filter(x => x.kind === "picture"));
-      if (pics.length >= MIN_PICS) {
-        const r = plan[Math.min(rounds - 1, Math.floor(rounds / 2))];
-        Object.assign(r, { name: "Picture round", ids: pics.slice(0, each).map(x => x.id), full: true });
+      const was = old.find(r => r.kind === "pics"), have = was?.xs || [], more = free(x => x.pic && !have.includes(x));
+      if (have.length + more.length >= MIN_PICS) {
+        const spot = plan[Math.min(rounds - 1, Math.floor(rounds / 2))];
+        Object.assign(spot, { name: named(was) || "Picture round", xs: claim(fill(have, more, each)), done: true });
+        open = plan.filter(r => r !== spot);
       }
     }
-    if (f.style.value === "topic") {
-      const groups = new Map();
-      for (const x of pool) groups.set(x.topic, [...(groups.get(x.topic) || []), x]);
-      const big = shuffle([...groups.values()].filter(g => g.length >= Math.min(5, each)));
-      for (const r of plan) if (!r.full && big.length) { r.from = big.pop(); r.name = r.from[0].topicName; }
-      // rounds without a topic of their own mix the topics no other round is using
-      const taken = new Set(plan.filter(r => r.from).map(r => r.from[0].topic));
-      pool = pool.filter(x => !taken.has(x.topic));
+
+    // Each round starts from the one it was, if that was the same kind of round.
+    const before = old.filter(r => r.kind === (byTopic ? "topic" : "mix") && r.xs.length);
+    if (byTopic) {
+      const count = new Map();
+      for (const x of free(x => !x.pic)) count.set(x.topic, (count.get(x.topic) || 0) + 1);
+      const topics = shuffle([...count].filter(([, n]) => n >= Math.min(5, each)).map(([t]) => t));
+      const keepers = before.map(r => r.xs[0].topic).filter((t, i, a) => topics.includes(t) && a.indexOf(t) === i);
+      const order = [...keepers, ...topics.filter(t => !keepers.includes(t))];
+      open.forEach((r, i) => {
+        if (!order[i]) return;
+        const was = before.find(b => b.xs[0].topic === order[i]);
+        Object.assign(r, { topic: order[i], xs: was?.xs || [], name: named(was) });
+      });
+    } else open.forEach((r, i) => { if (before[i]) Object.assign(r, { xs: before[i].xs, name: named(before[i]) }); });
+
+    // Picks whose round is gone find a new one: their topic's, or the emptiest.
+    const placed = new Set(plan.flatMap(r => r.xs));
+    for (const id of picks) {
+      const x = byId.get(id);
+      if (placed.has(x) || x === tie || !plan.length) continue;
+      const to = open.find(r => r.topic === x.topic) || [...(open.length ? open : plan)].sort((a, b) => a.xs.length - b.xs.length)[0];
+      to.xs = [...to.xs, x];
     }
-    const open = plan.filter(r => !r.full);
-    chosen.forEach((x, i) => { if (open.length) open[i % open.length].ids.push(x.id); });
-    const mixed = open.filter(r => !r.from);
-    const share = mixed.length ? Math.floor((pool.length + mixed.reduce((n, r) => n + r.ids.length, 0)) / mixed.length) : 0;
-    for (const r of open) {
-      const need = (r.from ? each : Math.min(each, Math.max(share, 1))) - r.ids.length;
-      if (need > 0) r.ids.push(...take(r.from || pool, need));
-      if (!r.from) pool = pool.filter(x => !r.ids.includes(x.id));
-    }
-    for (const r of plan) r.ids = byLevel(r.ids);
-    night = plan.filter(r => r.ids.length).map(({ name, ids }) => ({ name, ids }));
-    if (tie) night.push({ name: "Tiebreaker", ids: [tie.id], tie: true });
-    const real = night.filter(r => !r.tie);
-    const short = real.length < rounds || real.some(r => r.ids.length < each);
-    say(!real.length ? "No questions fit. Try fewer filters." : short ? "There aren’t enough questions for all of that, so some rounds are short." + (topic || all("select", filters).some(s => s.value) ? " Fewer filters would help." : "") : "");
+
+    const mixed = open.filter(r => !r.topic), taken = new Set(open.map(r => r.topic).filter(Boolean));
+    for (const r of open.filter(r => r.topic)) r.xs = claim(fill(r.xs, free(x => !x.pic && x.topic === r.topic && !r.xs.includes(x)), each));
+    // A host can't read a picture out loud, so mixed rounds have none, unless picked by hand.
+    // Rounds left without a topic of their own mix the topics no other round is using.
+    const mixPool = free(x => !x.pic && !taken.has(x.topic));
+    const total = new Set([...mixPool, ...mixed.flatMap(r => r.xs)]).size;
+    const share = mixed.length ? Math.min(each, Math.max(1, Math.floor(total / mixed.length))) : 0;
+    for (const r of mixed) { r.xs = fill(r.xs.filter(x => !taken.has(x.topic) || picks.has(x.id)), [], share); claim(r.xs); }
+    for (const r of mixed) r.xs = claim(fill(r.xs, free(x => !x.pic && !taken.has(x.topic)), share));
+
+    night = plan.map((r, i) => ({ name: r.name || (r.topic ? r.xs[0]?.topicName : `Round ${i + 1}`), ids: byLevel(r.xs).map(x => x.id) })).filter(r => r.ids.length);
+    if (tie) night.push({ name: named(oldTie) || "Tiebreaker", ids: [tie.id], tie: true });
     saveNight();
     drawNight();
   }
 
+  // Set the form to the rounds it starts with, from last time or from a link, so changing one setting
+  // doesn't change the others too.
+  function matchForm(saved) {
+    if (saved) {
+      for (const n of SETTINGS) { const el = maker.elements[n]; if (n in saved) el[el.type === "checkbox" ? "checked" : "value"] = saved[n]; }
+      return;
+    }
+    const f = maker.elements, main = night.filter(r => !r.tie), kinds = main.map(kindOf);
+    const longest = Math.max(0, ...main.map(r => r.ids.length)), sizes = [...f.each.options].map(o => +o.value);
+    if (main.length) f.rounds.value = Math.min(main.length, f.rounds.options.length);
+    f.each.value = sizes.find(n => n >= longest) || sizes[sizes.length - 1];
+    f.tie.checked = night.length > main.length;
+    f.pics.checked = kinds.includes("pics");
+    f.style.value = kinds.includes("topic") ? "topic" : "mix";
+  }
+
+  function tell() {
+    const f = maker.elements, main = night.filter(r => !r.tie), n = main.reduce((t, r) => t + r.ids.length, 0);
+    if (!night.length) return say("No questions fit. Try fewer filters.");
+    if (onlyPicks()) return say(`${plural(n, "question")} you picked. “All new questions” fills in the rest around ${n === 1 ? "it" : "them"}.`);
+    const short = main.length < +f.rounds.value || main.some(r => r.ids.length < +f.each.value);
+    say(`${plural(main.length, "round")}, ${plural(n, "question")}${night.length > main.length ? " and a tiebreaker" : ""}.`
+      + (short && !edited && !stale ? ` There aren’t enough to fill every round.${filtered() ? " Fewer filters would help." : ""}` : "") + (stale ? " Made before you changed the filters above." : ""));
+  }
+
   function drawNight() {
     const link = (text, label, run) => make("button", { type: "button", className: "tv-link", textContent: text, ariaLabel: label, onclick: run });
+    tell();
     $("rounds").replaceChildren(...night.map(r => {
       const name = make("input", { value: r.name, maxLength: 60, ariaLabel: "Name of this round" });
       name.addEventListener("input", () => { r.name = name.value; saveNight(); });
@@ -285,24 +349,25 @@
         const x = byId.get(id);
         return make("li", {}, x.pic && picture(x), make("p", { className: "q", textContent: x.q }),
           make("p", { className: "a" }, make("b", { textContent: x.a }), ` · ${x.level[0].toUpperCase()}${x.level.slice(1)}`),
-          make("p", { className: "do" }, link("Swap", `Swap this question: ${x.q}`, () => swap(r, x)), link("Remove", `Remove this question: ${x.q}`, () => { remove(x); saveNight(); drawNight(); })));
+          make("p", { className: "do" }, link("Swap", `Swap this question: ${x.q}`, () => swap(r, x)), link("Remove", `Remove this question: ${x.q}`, () => { remove(x); edited = true; saveNight(); drawNight(); })));
       })));
     }));
   }
   function swap(r, x) {
     const used = new Set(night.flatMap(y => y.ids));
-    let pool = questions.filter(y => !y.loss && !used.has(y.id) && fits(y) && (r.tie ? y.kind === "closest" : (y.kind === "picture") === (x.kind === "picture")));
+    let pool = questions.filter(y => !used.has(y.id) && fits(y) && (r.tie ? y.kind === "closest" : !y.pic === !x.pic));
     const same = f => { const p = pool.filter(f); if (p.length) pool = p; };
     if (new Set(r.ids.map(id => byId.get(id).topic)).size === 1 && r.ids.length > 1) same(y => y.topic === x.topic);
     same(y => y.level === x.level);
     if (!pool.length) return say("There’s nothing left to swap it for.");
     r.ids[r.ids.indexOf(x.id)] = shuffle(pool)[0].id;
     picks.delete(x.id);
-    say("");
     saveNight();
     drawNight();
   }
-  maker.addEventListener("submit", ev => { ev.preventDefault(); newNight(); });
+  maker.addEventListener("submit", ev => { ev.preventDefault(); makeNight(true); });
+  maker.addEventListener("change", () => makeNight());
+  $("to-rounds").addEventListener("click", () => $("rounds").scrollIntoView());
 
   // ---------------------------------------------------------------- paper and text
   const listed = () => [{ name: "", ids: questions.filter(x => fits(x)).map(x => x.id) }];
@@ -328,7 +393,9 @@
     return title;
   }
   const pageTitle = document.title;
-  addEventListener("afterprint", () => { document.body.classList.remove("printing"); document.title = pageTitle; });
+  // Clean up at the next touch or key, not on afterprint: Android can still be laying out the sheet then.
+  const printed = () => { document.body.classList.remove("printing"); document.title = pageTitle; };
+  for (const type of ["pointerdown", "keydown"]) addEventListener(type, printed, true);
   async function paper(rounds, kind) {
     if (!count(rounds)) return;
     document.title = sheet(rounds, kind).replace(":", "");      // browsers suggest it as the PDF's name
@@ -373,14 +440,16 @@
     const one = location.hash.startsWith("#q-") && byId.get(location.hash.slice(3));   // a link to one question
     topic = all("[data-topic]", filters).some(b => b.dataset.topic === q.get("topic")) ? q.get("topic") : "";
     for (const el of all("select", filters)) { el.value = q.get(el.name) || ""; if (el.selectedIndex < 0) el.value = ""; }
+    filters.elements.hard.checked = q.get("hard") === "1";
     const sent = [...q].filter(([k]) => k === "r" || k === "tie").map(([k, v]) => { const [name, ...ids] = v.split("~"); return { name, ids, tie: k === "tie" }; });
-    if (sent.length) { night = clean(sent); picks.clear(); saveNight(); }
+    if (sent.length) { night = clean(sent); picks.clear(); stale = false; matchForm(); saveNight(); }
     start();
     show(one ? "list" : ["list", "night"].includes(q.get("view")) ? q.get("view") : "play");
     if (sent.length) remember();          // the rounds are kept now; the long address isn't needed
     if (one) { one.el.open = true; one.el.scrollIntoView(); }
   }
   all(".js-only", root).forEach(el => { el.hidden = false; });
+  if (kept.form || night.length && !onlyPicks()) matchForm(kept.form);
   markAdded();
   recall();
   addEventListener("hashchange", recall);

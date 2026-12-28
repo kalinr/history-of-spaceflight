@@ -11,7 +11,8 @@
 # level       easy | medium | hard
 # kind        what | who | why | where | which-first | quote | true-false | closest | picture
 #             (closest questions are also the tiebreakers, so the number has to be big enough to miss)
-# loss        true when people died: stays in the list, left out of automatic rounds
+# loss        true when people or animals died. In every view unless the reader ticks "Leave out" (Kalin, 2026-12-27)
+# hard        true for other hard topics (nuclear war, say): the same checkbox leaves them out
 # cut         why it was dropped. Cut questions stay here but are never shown
 # review      the batch (1 to 4) this question is in while it waits for Kalin's marks. Once a batch is
 #             marked, take the line out; the site shows only questions without it
@@ -224,6 +225,7 @@ questions:
     topic: rockets
     level: medium
     kind: why
+    hard: true
     q: In 1983 a Soviet satellite reported five American nuclear missiles on the way. Why did the officer on duty, Stanislav Petrov, decide it was a false alarm?
     a: Nobody starts a nuclear war with only five missiles
     story: The "missiles" were sunlight glinting off clouds. Instead of thanks, he got a reprimand, for the mistakes he'd made in his logbook.
@@ -790,6 +792,7 @@ questions:
     topic: rockets
     level: hard
     kind: what
+    hard: true
     q: Britain's first satellite was crippled ten weeks after launch, in 1962. By what?
     a: An American nuclear test in space
     accept: A nuclear bomb
@@ -1863,6 +1866,7 @@ questions:
     topic: stations
     level: medium
     kind: what
+    hard: true
     q: Over tea and cookies on Mir in 1996, an American astronaut and two cosmonauts found out they'd all been afraid of the same thing as children. What was it?
     a: A nuclear war between their countries
     story: The American, Shannon Lucid, wrote that now here they were, living together in peace and having a great time.

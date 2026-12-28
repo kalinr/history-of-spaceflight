@@ -978,3 +978,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-27: The trivia page
 
 > here's a few notes though I have a lot more to go through. but lets also start filling out the trivia page and add it to the 'stuff'. what all should go in a trivia page? how should they be presented? I assume we want category selectors and stuff, an ability to print to a PDF or text file, and a way to play through them one by one? what do other trivia sites do?
+
+## 2026-12-27: Trivia night settings, hard topics
+
+> It appears like the trivia night tab isn't updating properly when I update the settings but maybe I'm not understanding how it works. I'm in chrome on android.
+> Can we include all the questions with deaths and stuff by default but add a toggle for them the same way we do on the book builder and slideshow?
