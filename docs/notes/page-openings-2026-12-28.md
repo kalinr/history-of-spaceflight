@@ -47,7 +47,7 @@ After adding pictures, run `scripts/picture_faces.py` so crops keep off the new 
 The curved blue edge stayed at first under the 83 black pages (Kalin had left it to Claude). Once every other page faded out, it looked overlooked: he asked if it was. Now black pages fade into the page below like the rest. The home page, Threads and the other pages with a black heading keep their horizon.
 
 ## Below the first screen *(Kalin, the same day)*
-- **One color from the opening to the footer.** "More pictures" had a lighter panel, the videos a darker one, and a strip of page color showed between them. He likes the divider lines, so each section has one above and below, and nothing else sets it apart. In light mode the videos are on the pale page too.
+- **One color from the opening to the footer.** "More pictures" had a lighter panel, the videos a darker one, and a strip of page color showed between them. He likes the divider lines, so each section opens with one, all alike and as wide as the words and pictures (Kalin, a little later; some ran the full width of the window), and nothing else sets it apart. One rule in `style.css` draws them all, under "Under the story". "Read more" and Sources share one. In light mode the videos are on the pale page too.
 - **Half the gap** between the captions and "What they wanted": about 104 px, from about 207 (`--out` and `.has-opening .event-grid` in `opening.css`).
 - **A short fade into the black footer,** 64 px, on every page of the site (`.colophon` in `style.css`).
 

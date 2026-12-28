@@ -1053,3 +1053,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [After clicking through neighboring pages with all colored, softer or deep, and none] Okay, I think you're right. Let's do soft color on all.
 
 > [Once that was live] awesome, I think this is better. "Rodolfo Neri Vela becomes the first Mexican in space" page still has the old horizon graphic. was this overlooked? there might be others that still use it too. then in the new colored pages, can we move the lower content starting with "what they wanted" up to cut maybe half of the gap out? then also, the 'more pictures' section is a different background color with a short section at the bottom of it with yet another shade. I like the divider lines but I feel like it should be one solid color after we get past the event-color until we get to the black footer. then at the black footer, i think there should be just a little bit of a fade there too
+
+> sweet! that is much better. now can you make all the divider lines consistent shorter width, to match the centered content
