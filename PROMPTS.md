@@ -1061,3 +1061,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [After GoDaddy exempted kalinflash.com and only the www links still had no preview in Discord] I asked them to add the www to the allowlist because it really should be there either way, but maybe we should change all the official links to remove the www? What's the standard that most people use in these situations? It seems like the www is just kind of extra bloat in a shared URL. Should we remove it in all the official links?
 
 > [On whether to switch and send www links on, once his edit tray was empty] yeah, it's empty. go ahead and switch the timeline and forward
+
+## 2026-12-29: YouTube's regular player
+
+> when the youtube video plays inside the event page, I noticed it made me watch a commercial, which makes me think it doesn't connect with my youtube account unless I click the watch on youtube button. is there any way to get the user's youtube experience inside our video player?
+
+> [On switching from YouTube's no-cookie player to its regular one] yes, please update

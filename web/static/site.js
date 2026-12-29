@@ -57,7 +57,7 @@
   //    the same cards (scripts/videos.py). Every card is a plain link to the video's own site,
   //    so the row works with no script, and nothing but the thumbnails loads until a reader
   //    clicks. With the script, a click plays the video on the page, starting (and stopping) at
-  //    the moment picked for the event: YouTube's in its no-cookie player (data-yt), a film
+  //    the moment picked for the event: YouTube's in its regular player (data-yt), a film
   //    from its own files (data-files) or, failing that, in its host's player (data-embed). Two
   //    ways to show it: "popout", a player over the page, or "inline", a player that opens
   //    above the row. web/site.yaml (video_player) picks one; ?player=inline or ?player=popout
@@ -144,7 +144,10 @@
         const q = new URLSearchParams({ autoplay: "1", rel: "0", playsinline: "1" });
         if (start) q.set("start", start);
         if (end) q.set("end", end);
-        return frame(`https://www.youtube-nocookie.com/embed/${yt}?${q}`, title);
+        // The regular player, not youtube-nocookie.com (Kalin, 2026-12-29): that one never knows who's
+        // signed in, so YouTube Premium members got ads. Whether the sign-in reaches this one is up to
+        // the browser: it needs third-party cookies, which Safari and Firefox restrict.
+        return frame(`https://www.youtube.com/embed/${yt}?${q}`, title);
       }
       const hostFrame = () => {                               // the Internet Archive's player takes these; Commons' ignores them
         const u = new URL(host);
