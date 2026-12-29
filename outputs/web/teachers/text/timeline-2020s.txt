@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the 2020s
-44 events, from https://www.kalinflash.com/spaceflight/
+44 events, from https://kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -9,10 +9,10 @@ Unconfirmed reports are labeled with words like "reportedly" or "according to".
 
 The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
 pages keep their own licenses, shown beside each one.
-Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+Using it with an AI app to plan a lesson: https://kalinflash.com/spaceflight/teachers/
 
 ## 30 May 2020 | United States (NASA / SpaceX): SpaceX launches two NASA astronauts, the first crew to orbit on a privately built spacecraft
-Page: https://www.kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
+Page: https://kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
 In short: From the same pad as the first and last shuttle flights, Bob Behnken and Doug Hurley became the first astronauts launched from the United States in nine years, on a spacecraft NASA bought as a service rather than owned. Ever since, crews have reached the station this way.
 What they wanted: After the shuttle retired, NASA chose not to build its next crew ship itself. It paid companies to design their own and then bought rides at a fixed price, freeing its own money for the Moon. Demo-2 was SpaceX's final test: the first time astronauts would fly Crew Dragon, check its life support, controls and thrusters in orbit, and dock with the station, before NASA certified it for regular crew flights.
 Moments:
@@ -24,7 +24,7 @@ People: Robert Behnken, Douglas Hurley
 Threads: Opening space to everyone
 
 ## 6 December 2020 | Japan (JAXA / ISAS): Hayabusa2 drops off a capsule of asteroid Ryugu, including rock from beneath its surface
-Page: https://www.kalinflash.com/spaceflight/2020-12-06-hayabusa2-returns/
+Page: https://kalinflash.com/spaceflight/2020-12-06-hayabusa2-returns/
 In short: Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams (0.19 ounces), fifty times its goal. Then it flew on toward another asteroid.
 What they wanted: Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as "where did we come from?": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.
 Why it mattered: In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
@@ -35,7 +35,7 @@ People: Yuichi Tsuda
 Threads: New worlds, Machines that outlived their missions
 
 ## 16 December 2020 | China (CNSA): China's Chang'e 5 brings home the first Moon rocks in 44 years
-Page: https://www.kalinflash.com/spaceflight/2020-12-16-change-5/
+Page: https://kalinflash.com/spaceflight/2020-12-16-change-5/
 In short: In a single trip a lander drilled and scooped about 1.7 kg (3.8 pounds) of the Moon, launched it back to orbit, and passed it to a return capsule that landed in Inner Mongolia. China became the third country to return lunar samples, after the United States and the Soviet Union.
 What they wanted: Chang'e 5, the last of three steps in China's robotic Moon program (orbit, land and return), had to master a run of firsts for China: drilling and sealing samples automatically, launching from the Moon, docking in lunar orbit with no one aboard, and hitting Earth's atmosphere at nearly escape speed. Its designers, led by Hu Hao, said it would also lay foundations for landing people on the Moon. Scientists chose a site near Mons Rümker, in the northern Ocean of Storms, because its lava plains looked younger than any rock brought back before, and dating them could show how long the Moon's volcanoes stayed active.
 Moments:
@@ -44,7 +44,7 @@ Moments:
 Threads: New worlds, Opening space to everyone
 
 ## 9 February 2021 | United Arab Emirates (Mohammed Bin Rashid Space Centre / UAE Space Agency): The United Arab Emirates puts the Arab world's first interplanetary probe into orbit around Mars
-Page: https://www.kalinflash.com/spaceflight/2021-02-09-hope-mars/
+Page: https://kalinflash.com/spaceflight/2021-02-09-hope-mars/
 In short: A country with no space agency and no planetary scientists when it set the goal in 2014 built a Mars orbiter in six years, with U.S. university partners, and got it there on the first try. It mapped the whole Martian atmosphere and shared the data freely.
 What they wanted: The United Arab Emirates set out as much to change the country as to study Mars. Timed to arrive for the nation's 50th anniversary, Hope was to build a corps of Emirati engineers and scientists, steer young Arabs toward those careers, and help move an economy built on oil and finance toward science and innovation. Its science aim was the first complete picture of Martian weather, through the day and across the seasons, from a high orbit no Mars spacecraft had used, and of how that weather drives the loss of hydrogen and oxygen, the makings of water, to space.
 Moments:
@@ -54,7 +54,7 @@ People: Sarah Al Amiri
 Threads: Opening space to everyone, New worlds
 
 ## 18 February 2021 | United States (NASA / JPL): The Perseverance rover lands on Mars to collect rocks that might hold signs of ancient life
-Page: https://www.kalinflash.com/spaceflight/2021-02-18-perseverance-lands/
+Page: https://kalinflash.com/spaceflight/2021-02-18-perseverance-lands/
 In short: Perseverance set down in Jezero Crater, an ancient lake bed, carrying tubes to seal up Martian rock samples for a future mission to bring home. A small helicopter rode under its belly.
 What they wanted: Perseverance's main question was whether life ever existed on Mars. NASA chose Jezero Crater because 3 to 4 billion years ago a river there fed a lake about the size of Lake Tahoe, and its delta could have preserved signs of microbial life. Proving that would take laboratories too big to fly, so this was the first rover built to drill intact rock cores and seal them in tubes for a later NASA and ESA mission to bring home. It also carried MOXIE, a test of making oxygen from Martian air for future astronauts to breathe and to burn as rocket propellant.
 Moments:
@@ -63,7 +63,7 @@ People: Ian Clark, Allen Chen
 Threads: New worlds
 
 ## 19 April 2021 | United States (NASA / JPL): NASA's Ingenuity helicopter makes the first powered flight on another planet
-Page: https://www.kalinflash.com/spaceflight/2021-04-19-ingenuity-first-flight/
+Page: https://kalinflash.com/spaceflight/2021-04-19-ingenuity-first-flight/
 In short: In air less than one percent as dense as Earth's, the 1.8-kg (4-pound) drone rose 3 meters (10 feet), hovered and landed, 117 years after the Wright brothers' first flight. Built for five test hops in a month, it flew 72 times over nearly three years.
 What they wanted: Ingenuity carried no science instruments. It was a technology test by MiMi Aung's team at JPL, meant to show whether a helicopter could fly at all in air with about 1 percent of Earth's surface pressure, and whether future Mars missions could add a view from above. NASA gave it a 30-sol test window for up to five flights, flown on its own, because radio signals take too long to steer it from Earth.
 Moments:
@@ -74,7 +74,7 @@ People: MiMi Aung, Bob Balaram
 Threads: New worlds, Machines that outlived their missions
 
 ## 29 April 2021 | China (China Manned Space Engineering): China launches the first module of its own space station, Tiangong
-Page: https://www.kalinflash.com/spaceflight/2021-04-29-tiangong-tianhe/
+Page: https://kalinflash.com/spaceflight/2021-04-29-tiangong-tianhe/
 In short: Kept out of the International Space Station, China built its own. The Tianhe core went up in April 2021, its first crew arrived in June, and by late 2022 the T-shaped, three-module station was complete and permanently staffed.
 What they wanted: China approved its human spaceflight program in 1992 with a three-step plan: crewed spaceships, then a small space laboratory, then a permanent station for larger, long-term research. The station was to master long stays in orbit and the medicine they need, and to become a national laboratory; in 2018 China invited every member of the United Nations to fly experiments on it. It was also China's only way to have a station: since 2011 a U.S. law, the Wolf Amendment, had barred NASA from working with China without special certification, leaving no route into the International Space Station.
 Moments:
@@ -84,7 +84,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## 14 May 2021 | China (CNSA): China lands the Zhurong rover on Mars, on its first attempt
-Page: https://www.kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
+Page: https://kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
 In short: No country had tried to put an orbiter, lander and rover on Mars in its first mission. Tianwen-1 did all three, and China became only the second country to land and operate a rover on Mars.
 What they wanted: Tianwen-1, named for "Questions to Heaven," a poem Qu Yuan wrote more than 2,000 years ago, was the first mission of China's planetary program, and it was to orbit, land and rove on Mars in one go. Its 13 instruments were to study Mars's landscape and geology, its soil and the ice beneath it, what its surface is made of, its thin air and weather, and its magnetic field and interior. The rover's radar was to look for buried water. China's space agency also wanted it to build a deep-space program of China's own.
 Moments:
@@ -94,7 +94,7 @@ Moments:
 Threads: New worlds, Opening space to everyone
 
 ## 20 July 2021 | United States (Blue Origin): Wally Funk, passed over in the 1960s because she was a woman, flies to space at 82
-Page: https://www.kalinflash.com/spaceflight/2021-07-20-wally-funk/
+Page: https://kalinflash.com/spaceflight/2021-07-20-wally-funk/
 In short: One of the Mercury 13 women who passed astronaut tests six decades earlier rode Blue Origin's first crewed flight with Jeff Bezos, his brother Mark and an 18-year-old Dutch student, becoming the oldest person to reach space at the time.
 What they wanted: Wally Funk had wanted to go to space since the early 1960s, when, at 21, she was the youngest of the 13 women who passed the same tests as the Mercury astronauts but were never allowed to fly. "I didn't think I'd ever get to go up," she said. Jeff Bezos invited her on Blue Origin's first crewed flight as his honored guest, saying no one had waited longer. For the company the flight opened its business of flying people on New Shepard: one of the four seats had been sold at auction.
 Moments:
@@ -107,7 +107,7 @@ People: Wally Funk, Jeff Bezos, Mark Bezos, Oliver Daemen
 Threads: Who gets to go, Opening space to everyone
 
 ## 15 September 2021 | United States (SpaceX / Jared Isaacman): Inspiration4 flies the first crew of private citizens to orbit, including a childhood cancer survivor
-Page: https://www.kalinflash.com/spaceflight/2021-09-15-inspiration4/
+Page: https://kalinflash.com/spaceflight/2021-09-15-inspiration4/
 In short: For three days, four people with no government behind them circled Earth higher than the space station. One was Hayley Arceneaux, who had been treated for bone cancer at St. Jude as a child and went back to work there as a physician assistant.
 What they wanted: Jared Isaacman, a payments-company founder and pilot, bought the flight and used it to raise money for St. Jude Children's Research Hospital. Its goal was $200 million; it raised more than $250 million.
 Moments:
@@ -119,7 +119,7 @@ People: Jared Isaacman, Hayley Arceneaux, Sian Proctor, Chris Sembroski
 Threads: Who gets to go, Opening space to everyone
 
 ## 13 October 2021 | United States (Blue Origin): William Shatner, Star Trek's Captain Kirk, flies to space at 90 and comes back shaken
-Page: https://www.kalinflash.com/spaceflight/2021-10-13-shatner/
+Page: https://kalinflash.com/spaceflight/2021-10-13-shatner/
 In short: Fifty-five years after Star Trek first aired, its captain made the ten-minute trip past the edge of space. He stepped out quiet while others popped champagne, and then tried to tell Jeff Bezos what he had seen.
 What they wanted: Blue Origin invited William Shatner, who had played Star Trek's Captain Kirk since 1966, to fly as its guest on its second crewed flight. He said he wanted to see "the vastness of space" and how fragile Earth is next to the forces at work in the universe, and to write a song about his love of the planet after seeing it from there. He also admitted, days before, that he was terrified.
 Moments:
@@ -132,7 +132,7 @@ People: William Shatner, Jeff Bezos
 Threads: The dreamers, Looking back at Earth
 
 ## 15 November 2021 | Russia (Ministry of Defence): Russia blows up one of its own dead satellites with a missile, and the space station crew takes shelter
-Page: https://www.kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
+Page: https://kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
 In short: The seven people on the space station, two of them Russian cosmonauts, were woken and sent to the capsules that could carry them home if the debris hit. The test left more than 1,500 trackable fragments and likely hundreds of thousands too small to track.
 What they wanted: Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had struck with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
 Why it mattered: Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
@@ -146,7 +146,7 @@ Threads: Hard truths, The junk we leave behind
 Content notes: War and weapons
 
 ## 25 December 2021 | United States (NASA); European Space Agency; Canada (Canadian Space Agency): The James Webb Space Telescope launches on Christmas morning and unfolds itself on the way out
-Page: https://www.kalinflash.com/spaceflight/2021-12-25-jwst-launch/
+Page: https://kalinflash.com/spaceflight/2021-12-25-jwst-launch/
 In short: The largest telescope ever sent to space rode an Ariane 5 from French Guiana and spent two weeks unfolding its sunshield and golden mirror on the way to its post 1.5 million km (930,000 miles) from Earth. More than 300 parts had to work the first time, with no way to fix them.
 What they wanted: Webb was built to see what Hubble couldn't: the first galaxies that formed after the Big Bang, and stars and planets forming inside clouds of dust, both best seen in infrared light. Infrared light is heat, so the telescope had to be colder than about minus 223 °C (minus 370 °F) to keep its own warmth from drowning out the signal. That is why it has a sunshield the size of a tennis court and sits 1.5 million km (930,000 miles) from Earth, with the Sun, Earth and Moon always on one side.
 Moments:
@@ -155,7 +155,7 @@ Moments:
 Threads: New worlds
 
 ## 21 June 2022 | South Korea: South Korea reaches orbit on a rocket entirely its own
-Page: https://www.kalinflash.com/spaceflight/2022-06-21-nuri/
+Page: https://kalinflash.com/spaceflight/2022-06-21-nuri/
 In short: Before every launch, Han Young-min, who led Nuri's engine team, dreamed night after night that his engine blew up on the pad. When this one reached orbit the control room erupted, and video later caught him drawing a big heart with his hands at his colleagues.
 What they wanted: South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-metric-ton (3,300-pound) satellite into orbit 600 to 800 km (370 to 500 miles) up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.
 Why it mattered: Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
@@ -166,7 +166,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## 12 July 2022 | United States (NASA); European Space Agency; Canada (Canadian Space Agency): Webb's first pictures show thousands of galaxies in a speck of sky
-Page: https://www.kalinflash.com/spaceflight/2022-07-12-jwst-first-images/
+Page: https://kalinflash.com/spaceflight/2022-07-12-jwst-first-images/
 In short: In 12.5 hours of exposure, Webb went deeper than Hubble's deep fields had in weeks, showing galaxies whose light left them when the universe was less than a billion years old. The patch of sky was about the size of a grain of sand held at arm's length.
 What they wanted: The first pictures were meant to show that Webb was ready for science and could produce spectacular results. Years in advance, a committee from NASA, ESA, the Canadian Space Agency and the Space Telescope Science Institute had secretly ranked about 70 targets, so the team could take whichever were visible when Webb was ready. A flagship paid for by the public has to inspire before it can explain, wrote Klaus Pontoppidan, an astronomer on the team. SMACS 0723 was picked for the deep field because its huge mass works as a lens, magnifying the faint galaxies behind it.
 Moments:
@@ -178,7 +178,7 @@ People: Bill Nelson
 Threads: New worlds, Looking back at Earth
 
 ## 26 September 2022 | United States (NASA / Johns Hopkins APL); Italy (Italian Space Agency): NASA crashes a spacecraft into an asteroid and changes its orbit, the first test of planetary defense
-Page: https://www.kalinflash.com/spaceflight/2022-09-26-dart/
+Page: https://kalinflash.com/spaceflight/2022-09-26-dart/
 In short: DART flew into Dimorphos, a 160-meter (525-foot) moonlet of the asteroid Didymos, at about 22,500 km/h (14,000 mph), shortening its orbit by 32 minutes, more than 25 times the minimum for success. For the first time, people had deliberately moved a world.
 What they wanted: NASA wanted to test, before any real need arose, whether crashing a spacecraft into an asteroid could change its path: the "kinetic impactor" method, judged the most mature idea for deflecting one. An asteroid a hundred meters or more (a few hundred feet) across, like Dimorphos, could devastate a region. Because Dimorphos circles a bigger asteroid, the result could be measured from Earth, with no second spacecraft: telescopes could time its orbit before and after as it passed in front of and behind Didymos. A change of 73 seconds would count as success.
 Moments:
@@ -188,7 +188,7 @@ People: Nancy Chabot
 Threads: Gifts to Earth
 
 ## 16 November 2022 | United States (NASA); European Space Agency: Artemis I sends an empty Orion capsule around the Moon, testing the ship meant to carry crews back
-Page: https://www.kalinflash.com/spaceflight/2022-11-16-artemis-i/
+Page: https://kalinflash.com/spaceflight/2022-11-16-artemis-i/
 In short: The first Space Launch System rocket hurled Orion 432,210 km (268,563 miles) from Earth, farther than any spacecraft built for people had gone. It splashed down 50 years to the day after Apollo 17 landed on the Moon.
 What they wanted: Before anyone flew in Orion, NASA needed to know its heat shield could survive coming home from the Moon at nearly 40,000 km/h (25,000 mph), far faster and hotter than a return from Earth orbit, conditions no test facility on the ground can recreate. The flight also tested the new rocket, the ground systems, the ship's engines, navigation and communications in deep space, and the recovery at sea.
 Moments:
@@ -198,7 +198,7 @@ Moments:
 Threads: New worlds
 
 ## 20 April 2023 | United States (SpaceX): SpaceX's Starship, the largest rocket ever built, flies for the first time and blows up
-Page: https://www.kalinflash.com/spaceflight/2023-04-20-starship-first-flight/
+Page: https://kalinflash.com/spaceflight/2023-04-20-starship-first-flight/
 In short: The 120-meter (394-foot) stack rose from South Texas on 33 engines, lost several of them, failed to separate its stages, tumbled and was destroyed four minutes in. SpaceX counted clearing the tower as a win, and the design meant for the Moon and Mars was finally flying.
 What they wanted: Starship was built to be the first fully reusable rocket, both stages, carrying crews and cargo to Earth orbit, the Moon and Mars. NASA had chosen it in 2021 to land astronauts on the Moon, and Elon Musk said he had founded SpaceX to build something like it. This first flight, with no payload, was to send the ship nearly around the world to come down north of Hawaii, and the booster into the Gulf of Mexico. SpaceX said success would be measured by how much it learned, and Musk set expectations low: anything that didn't destroy the launch mount would be a win.
 What went wrong: Leaking propellant caught fire in the booster's outer engine bays and set off explosions that cut the flight computer's link to most of the engines and the actuators that steer them. The self-destruct system then took an unexpectedly long time to break the tumbling rocket apart, which the investigation blamed on how it was designed and tested. At liftoff the launch pad's foundation had also given way, throwing sand and debris into the air. The FAA required 63 fixes.
@@ -208,7 +208,7 @@ Moments:
 Threads: Opening space to everyone, The dreamers
 
 ## 23 August 2023 | India (ISRO): India lands Chandrayaan-3 near the Moon's south pole, four years after its last lander crashed
-Page: https://www.kalinflash.com/spaceflight/2023-08-23-chandrayaan-3/
+Page: https://kalinflash.com/spaceflight/2023-08-23-chandrayaan-3/
 In short: Days after Russia's Luna 25 crashed trying for the same region, the Vikram lander set down near the lunar south pole, where water ice is thought to wait in the shadows. India became the fourth country to soft-land on the Moon, and the first that far south.
 What they wanted: Chandrayaan-3 was a second try at what Chandrayaan-2 had missed: a safe soft landing, a rover driving on the Moon, and experiments on the spot. ISRO's engineers rebuilt the lander from the lessons of the 2019 crash, with stronger legs, more fuel, software to cope with failed engines and sensors, and a new laser instrument to measure its speed. They aimed it at high southern latitudes because the shadowed craters near the Moon's south pole may hold water ice, a resource for future explorers and a record of the early solar system.
 Moments:
@@ -218,7 +218,7 @@ People: S. Somanath, K. Sivan, Narendra Modi
 Threads: Opening space to everyone, New worlds
 
 ## 24 September 2023 | United States (NASA / University of Arizona): OSIRIS-REx drops a capsule of asteroid Bennu into the Utah desert, the biggest asteroid sample yet
-Page: https://www.kalinflash.com/spaceflight/2023-09-24-osiris-rex-sample/
+Page: https://kalinflash.com/spaceflight/2023-09-24-osiris-rex-sample/
 In short: About 122 grams (4.3 ounces) of a carbon-rich asteroid came home, more than twice the goal. In 2025 scientists reported 14 of the 20 amino acids life uses and all five of the bases that spell out genes, in a rock that never held life.
 What they wanted: Dante Lauretta's team framed the mission around two of the oldest questions: where we came from and what our future holds. Bennu is a carbon-rich leftover from the birth of the solar system, so a clean sample of at least 60 grams (2.1 ounces) could show whether asteroids like it delivered water and the building blocks of life to the young Earth. Bennu is also one of the two most hazardous asteroids known, with a small chance of hitting Earth late in the 22nd century, so the spacecraft was to measure how sunlight slowly nudges its orbit and sharpen that forecast.
 Moments:
@@ -228,7 +228,7 @@ People: Dante Lauretta
 Threads: New worlds
 
 ## 19 January 2024 | Japan (JAXA): Japan's SLIM lands on the Moon within meters of its target, but on its nose
-Page: https://www.kalinflash.com/spaceflight/2024-01-19-slim-moon/
+Page: https://kalinflash.com/spaceflight/2024-01-19-slim-moon/
 In short: Japan became the fifth country to soft-land on the Moon, and proved a landing could be aimed to within a few meters. An engine nozzle broke off 50 meters (160 feet) up, and SLIM settled with its solar panels facing away from the Sun.
 What they wanted: Earlier landers could aim only for an area several kilometers to tens of kilometers wide, so they came down where they could. JAXA wanted to show a craft could land where scientists wanted, within 100 meters (330 feet) of a target, using cameras that matched the ground below to maps. It was also testing small, light landers, so missions to the Moon and planets could fly more often. The target, on a slope beside Shioli crater, was chosen for rocks that may have come up from the Moon's mantle, which only a pinpoint landing could reach.
 Moments:
@@ -240,7 +240,7 @@ Voices:
 Threads: New worlds
 
 ## 22 February 2024 | United States (Intuitive Machines / NASA CLPS): Odysseus becomes the first privately built spacecraft to land on the Moon, and tips over
-Page: https://www.kalinflash.com/spaceflight/2024-02-22-odysseus-im-1/
+Page: https://kalinflash.com/spaceflight/2024-02-22-odysseus-im-1/
 In short: It was the first American landing on the Moon since Apollo 17 and the closest anyone had come to the south pole. Coming down too fast, it caught a foot and ended up on its side, propped on a rock, and still sent back its data.
 What they wanted: Under its Commercial Lunar Payload Services program, NASA buys deliveries to the Moon from American companies, accepting more risk for lower cost to get science to the Moon ahead of astronauts. Intuitive Machines' Nova-C lander, Odysseus, carried six NASA payloads to the region near the south pole where Artemis crews were to land: cameras to film how engine exhaust blasts the dust, a radio experiment, a laser reflector to mark its spot for decades, a fuel gauge for zero gravity and a laser instrument to test precise landing.
 What went wrong: The lander's laser rangefinders, which were to measure its height and speed, never worked: a safety switch that keeps the lasers locked on the ground was never flipped before launch. To save time and money, the company had skipped a test firing that would have caught it. A last-minute software patch to use a NASA laser instrument instead failed too, because of one setting in the software. Odysseus came down at about three times its planned speed, drifting sideways, and broke a leg.
@@ -254,7 +254,7 @@ People: Steve Altemus
 Threads: Opening space to everyone
 
 ## 19 May 2024 | United States (Blue Origin): Ed Dwight, America's first Black astronaut candidate, finally flies to space at 90
-Page: https://www.kalinflash.com/spaceflight/2024-05-19-ed-dwight/
+Page: https://kalinflash.com/spaceflight/2024-05-19-ed-dwight/
 In short: In the early 1960s President Kennedy pushed for a Black astronaut, and Dwight, an Air Force test pilot, was put forward, but NASA never chose him. He became a sculptor of Black history, and 60 years later made the trip, the oldest person to reach space at the time.
 What they wanted: Space for Humanity, a nonprofit that sends people from all walks of life to see Earth whole and come home as its ambassadors, sponsored Ed Dwight's seat, with help from the Jaison and Jamie Robinson Foundation. The idea grew out of the documentary The Space Race, when former astronaut Leland Melvin asked if he'd like to go up. Dwight told CBS News he wanted to fill in an unfinished part of his career, but more to satisfy the people who had wanted him to fly for 60 years, for whom it would be justice. He also wanted to see the small round Earth for himself, and wished every candidate for national office had to circle it three times.
 Moments:
@@ -265,7 +265,7 @@ People: Ed Dwight
 Threads: Who gets to go, Hard truths
 
 ## 5 June 2024 | United States (NASA / Boeing): Boeing's Starliner carries its first crew to the station, and comes home without them
-Page: https://www.kalinflash.com/spaceflight/2024-06-05-starliner-crew-flight-test/
+Page: https://kalinflash.com/spaceflight/2024-06-05-starliner-crew-flight-test/
 In short: Thrusters failed and helium leaked on the way to the station, and NASA judged the capsule too risky to bring Butch Wilmore and Suni Williams home. Planned for about a week, their stay lasted 286 days, and they returned on a SpaceX Dragon.
 What they wanted: This was Starliner's last test before NASA would certify it to carry crews regularly, giving NASA a second American ride alongside SpaceX's Dragon. The flight was planned for 8 to 14 days.
 What went wrong: NASA's investigation found that heat around the thrusters made Teflon seals in the oxidizer valves swell into the flow, and let the oxidizer boil, starving the thrusters. Seven of eight helium lines leaked, from seals that didn't hold up to the oxidizer. Engineers couldn't predict whether the thrusters would last the trip home. The report also faulted gaps in testing and leadership and cultural problems at NASA and Boeing.
@@ -279,7 +279,7 @@ People: Butch Wilmore, Suni Williams
 Threads: Hard truths
 
 ## 25 June 2024 | China (CNSA): China's Chang'e 6 brings home the first rocks from the far side of the Moon
-Page: https://www.kalinflash.com/spaceflight/2024-06-25-change-6-far-side-samples/
+Page: https://kalinflash.com/spaceflight/2024-06-25-change-6-far-side-samples/
 In short: The lander drilled and scooped 1,935 grams (4.3 pounds) from the rim of the Apollo basin inside the Moon's largest, oldest crater, then launched them off the far side, out of direct radio contact, for a 53-day round trip. No one had sampled that side before.
 What they wanted: China wanted the first rocks from the far side of the Moon. It differs from the near side in its landforms, makeup, crust and volcanic past, and why is one of lunar science's open questions. The target was the South Pole–Aitken basin, the largest, deepest and oldest impact scar on the Moon, whose rocks might include material from deep inside. Ge Ping of China's lunar program said samples of different regions and ages were crucial to understanding the Moon. The mission also flew instruments from ESA, France and Italy, and released a small Pakistani satellite near the Moon.
 Moments:
@@ -288,7 +288,7 @@ Moments:
 Threads: New worlds, Opening space to everyone
 
 ## 12 September 2024 | United States (SpaceX / Jared Isaacman): Polaris Dawn makes the first spacewalk by private astronauts, from the highest crewed orbit since Apollo
-Page: https://www.kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
+Page: https://kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
 In short: Two days after climbing to 1,408 km (875 miles), farther from Earth than anyone since 1972, Jared Isaacman and SpaceX engineer Sarah Gillis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and Anna Menon went farther from Earth than any women before.
 What they wanted: Jared Isaacman's second flight was meant to push privately run spaceflight further: to fly the highest Earth orbit ever, test SpaceX's new spacewalking suits as a step toward suits for longer missions, try Starlink laser links from a crewed ship, and run health research on radiation and decompression sickness. It also raised money for St. Jude.
 Moments:
@@ -299,7 +299,7 @@ People: Jared Isaacman, Sarah Gillis, Anna Menon, Scott Poteet
 Threads: Opening space to everyone, Who gets to go
 
 ## 13 October 2024 | United States (SpaceX): The launch tower catches a returning Starship booster in mid-air
-Page: https://www.kalinflash.com/spaceflight/2024-10-13-starship-booster-catch/
+Page: https://kalinflash.com/spaceflight/2024-10-13-starship-booster-catch/
 In short: About seven minutes after launch, the Super Heavy booster flew back to its pad, hovered beside the tower, and was grabbed by two giant mechanical arms, on the first try. A rocket no longer needed legs, a ship or a runway to come home.
 What they wanted: SpaceX wanted Starship's booster to come back to the very tower it launched from, so it could be inspected, refueled and flown again quickly, without trucking it from a landing site or a ship at sea. Rapid reuse was the heart of its plan, since a single Moon landing would take many Starship flights. The catch would be tried only if thousands of checks on the booster and the tower passed and the flight director sent a go command by hand; otherwise the booster would splash down in the Gulf of Mexico.
 Moments:
@@ -309,7 +309,7 @@ People: Kate Tice
 Threads: Opening space to everyone
 
 ## 14 October 2024 | United States (NASA / JPL / Johns Hopkins APL): Europa Clipper leaves for Jupiter's ice-covered ocean moon, carrying a poem in its author's handwriting
-Page: https://www.kalinflash.com/spaceflight/2024-10-14-europa-clipper/
+Page: https://kalinflash.com/spaceflight/2024-10-14-europa-clipper/
 In short: NASA's largest planetary spacecraft set off on a 2.9-billion-km (1.8-billion-mile) trip to study whether the ocean under Europa's ice could support life, arriving in 2030. Its vault plate carries Ada Limón's "In Praise of Mystery" and a chip with 2.6 million people's names.
 What they wanted: Beneath Europa's ice there seems to be a salty ocean with more water than all of Earth's, long counted among the best places in the solar system to look for life. Europa Clipper was built not to find life but to learn, over 49 close flybys, whether the moon could host it: how thick the ice is, how deep and salty the ocean is, whether water and surface material pass between them, and what the moon is made of. NASA's Message in a Bottle campaign invited people everywhere to sign Ada Limón's poem and share in the question of whether we are alone.
 Moments:
@@ -319,7 +319,7 @@ People: Ada Limón
 Threads: New worlds, The dreamers
 
 ## 2 March 2025 | United States (Firefly Aerospace / NASA CLPS): Firefly's Blue Ghost makes the first fully successful commercial Moon landing, and films a sunset
-Page: https://www.kalinflash.com/spaceflight/2025-03-02-blue-ghost/
+Page: https://kalinflash.com/spaceflight/2025-03-02-blue-ghost/
 In short: The lander touched down upright within its 100-meter (330-foot) target in Mare Crisium and ran all ten NASA instruments for a full lunar day. It photographed Earth eclipsing the Sun and the glow of dust above the horizon at sunset, which Gene Cernan had described on Apollo 17.
 What they wanted: Firefly Aerospace's Blue Ghost was carrying ten NASA instruments to Mare Crisium under the agency's Commercial Lunar Payload Services program, which buys deliveries to the Moon from American companies. They were to drill three meters (10 feet) down to measure the heat flowing out of the Moon, probe its mantle, test a self-cleaning shield against dust, try navigating by GPS signals from Earth, and photograph from the Moon the edge of the magnetic field that shields Earth from the solar wind, among other experiments to prepare for astronauts.
 Moments:
@@ -328,7 +328,7 @@ Moments:
 Threads: Opening space to everyone, New worlds
 
 ## 1 April 2025 | United States (SpaceX / Chun Wang): Fram2 carries the first crew over Earth's poles
-Page: https://www.kalinflash.com/spaceflight/2025-04-01-fram2-polar-orbit/
+Page: https://kalinflash.com/spaceflight/2025-04-01-fram2-polar-orbit/
 In short: Every crew before had stayed within 65 degrees of the equator; this private flight circled pole to pole for nearly four days under a domed window. Its crew of four came from Malta, Norway, Germany and Australia, and none were professional astronauts.
 What they wanted: Chun Wang, an entrepreneur and adventurer from Malta who had dreamed since childhood of both the polar regions and space, chartered the flight to be the first to see and photograph Earth's poles from orbit. Other crews had seen them only from far away, on the way to the Moon. He named it for the Fram ("forward"), the Norwegian ship that carried explorers toward both poles, and said the crew would bring back data in the explorers' pioneering spirit. They also ran 22 studies of human health for long missions such as a trip to Mars.
 Moments:
@@ -339,7 +339,7 @@ People: Chun Wang, Jannicke Mikkelsen, Rabea Rogge, Eric Philips
 Threads: Looking back at Earth, Opening space to everyone
 
 ## 2 November 2025 | United States (Starcloud, with NVIDIA): A data-center chip reaches orbit, and the first AI model trained in space learns to talk like Shakespeare
-Page: https://www.kalinflash.com/spaceflight/2025-11-02-starcloud-1/
+Page: https://kalinflash.com/spaceflight/2025-11-02-starcloud-1/
 In short: The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful than any computer flown before. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
 What they wanted: Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found, a kilobyte instead of hundreds of gigabytes.
 Why it mattered: It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
@@ -350,7 +350,7 @@ People: Philip Johnston, Ezra Feilden, Adi Oltean
 Threads: Opening space to everyone
 
 ## 13 November 2025 | United States (Blue Origin): Blue Origin's New Glenn lands its booster at sea on only its second flight
-Page: https://www.kalinflash.com/spaceflight/2025-11-13-new-glenn-landing/
+Page: https://kalinflash.com/spaceflight/2025-11-13-new-glenn-landing/
 In short: After reaching orbit on its first try in January, the giant rocket sent NASA's twin ESCAPADE probes on their way to Mars and set its first stage down on a ship in the Atlantic. A second company could now land orbital boosters.
 What they wanted: Blue Origin built New Glenn, with a first stage designed to land on a ship and fly again, to underpin its plans for a lasting human presence on the Moon and in orbit. This flight's cargo was NASA's ESCAPADE: two small, identical orbiters built for less than $80 million to watch from two places at once how the solar wind strips away the Martian atmosphere, part of how a planet that once had liquid water became the cold, thin-aired world it is today.
 Moments:
@@ -359,7 +359,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## 25 November 2025 | China (CMSA): A cracked window strands a lifeboat, and China flies its first emergency launch to bring a new one
-Page: https://www.kalinflash.com/spaceflight/2025-11-25-shenzhou-22-emergency-launch/
+Page: https://kalinflash.com/spaceflight/2025-11-25-shenzhou-22-emergency-launch/
 In short: A speck of debris under a millimeter (0.04 inches) wide cracked the window of the Shenzhou-20 capsule, so its crew came home in the newer Shenzhou-21, leaving the station's next crew without a ride. Within 20 days China launched an empty Shenzhou-22 to be their lifeboat.
 What they wanted: Since Shenzhou-12, China has kept a spare rocket and Shenzhou ship ready at the launch site for every crewed mission, a "rolling backup" meant for exactly this: a crew left without a safe way home. Once the crew of the cracked Shenzhou-20 had left in Shenzhou-21, the station's next crew, Zhang Lu, Wu Fei and Zhang Hongzhang, had no lifeboat. So Shenzhou-22 was launched empty on a 16-day emergency schedule, squeezed from the usual 30, to be their ride home. It also carried food, medicine, fresh fruit and vegetables, and tools to repair the window.
 Moments:
@@ -369,7 +369,7 @@ Moments:
 Threads: Hard truths
 
 ## 27 November 2025 | Russia (Roscosmos): A Soyuz launch wrecks Russia's only crew pad, and a spare from the 1970s saves it
-Page: https://www.kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/
+Page: https://kalinflash.com/spaceflight/2025-11-27-baikonur-pad-damage/
 In short: The launch itself went perfectly, but a 19-meter (62-foot) service platform that hadn't been locked down was blasted into the flame trench, leaving Russia unable to launch crews or cargo to the station. It took until March 2026 to fly again.
 What went wrong: Before launch, the service cabin is rolled into a shelter beneath the pad and locked in place. That day it was not properly secured, and as the rocket rose, the difference in pressure between the exhaust-filled space above and the shelter pulled it out and threw it into the trench. In January 2026 Igor Barmin, head of Roscosmos's ground infrastructure division, blamed human error by the pad crew and said several were under criminal investigation. Unconfirmed reports from Baikonur, published by RussianSpaceWeb, say the crew tried up to five times to lock the cabin before being ordered off the pad, and that the launch went ahead anyway, perhaps so as not to disappoint officials and some 3,000 paying visitors.
 Moments:
@@ -377,7 +377,7 @@ Moments:
 Threads: Hard truths, Machines that outlived their missions
 
 ## 20 December 2025 | Germany; United States (Blue Origin): Michaela Benthaus becomes the first wheelchair user to fly to space
-Page: https://www.kalinflash.com/spaceflight/2025-12-20-michaela-benthaus/
+Page: https://kalinflash.com/spaceflight/2025-12-20-michaela-benthaus/
 In short: Seven years after a mountain-bike accident injured her spinal cord, the ESA engineer left her wheelchair behind and floated above the Kármán line. The capsule flies itself, and the launch tower has an elevator.
 What they wanted: Michaela Benthaus, an engineer at the European Space Agency, had always wanted to go to space, but after her spinal cord injury she wondered whether someone who couldn't walk could ever fly. The accident, she said, had shown her how inaccessible the world still is for disabled people. She asked Hans Koenigsmann, a retired SpaceX engineer she met online, whether people like her could be astronauts. He arranged the flight with Blue Origin, sponsored it with the company and flew beside her. Blue Origin said her flight showed that space is for everyone.
 Moments:
@@ -387,7 +387,7 @@ People: Michaela Benthaus
 Threads: Who gets to go
 
 ## 1 April 2026 | United States (NASA); Canada (Canadian Space Agency): Artemis II carries four people around the Moon, farther from Earth than anyone has ever been
-Page: https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
+Page: https://kalinflash.com/spaceflight/2026-04-01-artemis-ii/
 In short: The first people to fly to the Moon since 1972 swung around its far side and reached 406,771 km (252,756 miles) from home, breaking Apollo 13's record. Christina Koch, Victor Glover and Jeremy Hansen became the first woman, first Black astronaut and first non-American to make that trip.
 What they wanted: Artemis II was a test flight with people aboard: to prove that Orion's life support could keep a crew alive in deep space, and to practice what later landing missions would need, from flying Orion by hand near its spent upper stage to emergency procedures and sheltering from radiation. It flew a free-return loop, letting the Moon's gravity swing it back toward Earth.
 Moments:
@@ -400,7 +400,7 @@ People: Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen
 Threads: Who gets to go, Looking back at Earth, The dreamers
 
 ## 10 July 2026 | China (CASC): China recovers a rocket booster for the first time, by flying it into a net at sea
-Page: https://www.kalinflash.com/spaceflight/2026-07-10-long-march-10b-net-catch/
+Page: https://kalinflash.com/spaceflight/2026-07-10-long-march-10b-net-catch/
 In short: On the rocket's first flight, the spent first stage flew back six minutes after separating and hooked itself onto a giant cross-shaped net on a ship, hanging there unharmed. China became the second country to bring an orbital booster home.
 What they wanted: The Long March 10B was built for China's commercial launch market, to put up large satellites and low-orbit internet constellations far more cheaply by flying its first stage again. CASC's engineer Hao Jinjie estimated reuse could cut launch costs by 20 to 30 percent at first, and by half or more as it matured. The rocket shares its first stage with the Long March 10A, the crew-rated rocket of China's planned Moon landings, so the flight advanced that too. CASC planned to fly the recovered stage again before the end of 2026.
 Moments:
@@ -410,7 +410,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## 30 August 2026 | United States (NASA): The Nancy Grace Roman Space Telescope launches to map the universe in wide angle
-Page: https://www.kalinflash.com/spaceflight/2026-08-30-roman-telescope/
+Page: https://kalinflash.com/spaceflight/2026-08-30-roman-telescope/
 In short: Roman sees as sharply as Hubble across a field at least 100 times larger, and in December its first images showed why: a billion-pixel view of the Carina Nebula took 9 hours instead of a month. Its data goes public as soon as it is processed.
 What they wanted: Roman was built to survey huge stretches of sky in infrared light and tackle three questions: what dark matter is; why the universe's expansion is speeding up, which it would track through the faint warping of galaxies and thousands of exploding stars; and how common planetary systems like ours are, through a search expected to find more than 1,000 planets in wide orbits, some as small as Mars. Its coronagraph was a test of technology for one day photographing planets like Earth around other stars.
 Moments:
@@ -420,7 +420,7 @@ Moments:
 Threads: New worlds, The dreamers
 
 ## 18 November 2026 | United States (NASA / JPL): Voyager 1 becomes the first spacecraft one light-day from Earth
-Page: https://www.kalinflash.com/spaceflight/2026-11-18-voyager-1-light-day/
+Page: https://kalinflash.com/spaceflight/2026-11-18-voyager-1-light-day/
 In short: After 49 years of travel, Voyager 1 is about 25.9 billion km (16.1 billion miles) away, so far that its radio signal, moving at the speed of light, takes a full day to reach us. It still carries the Golden Record, a message for whoever might someday find it.
 What they wanted: Long past the planets, Voyager 1 is now part of NASA's heliophysics fleet, measuring how far the Sun's influence reaches. Its project scientist, Linda Spilker, said the open question is where that influence ends and pristine interstellar space begins. The team wants to keep it alive on a nuclear battery that loses about 4 watts a year, with its science instruments running until at least the 50th anniversary of its launch in the summer of 2027, and to keep listening for as long as it can talk.
 Moments:
@@ -435,7 +435,7 @@ People: Suzanne Dodd
 Threads: Machines that outlived their missions, The dreamers
 
 ## 21 November 2026 | European Space Agency; Japan (JAXA): Europe and Japan's BepiColombo slips into orbit around Mercury after eight years
-Page: https://www.kalinflash.com/spaceflight/2026-11-21-bepicolombo-mercury/
+Page: https://kalinflash.com/spaceflight/2026-11-21-bepicolombo-mercury/
 In short: Nine planetary flybys and years of electric thrust slowed the spacecraft enough to be caught by the Sun's nearest planet, the first time a weak gravitational capture was used at another planet. It carries two orbiters, one European and one Japanese.
 What they wanted: Mercury was the least explored rocky planet, because orbiting it means braking hard against the pull of the Sun, which makes it harder to reach than Saturn. ESA and JAXA sent two orbiters to study it whole: how a planet forms so close to its star, its large iron core, why so small a planet has a magnetic field, the ice in its polar craters, its thin exosphere and why its surface is so dark. Precise tracking would also test Einstein's general relativity. Scientists hoped Mercury would help explain how all the rocky planets, Earth included, came to be.
 Moments:
@@ -444,7 +444,7 @@ Moments:
 Threads: New worlds, Rivals to partners
 
 ## 25 November 2026 | European Space Agency; Japan (JAXA (thermal camera)): Europe's Hera arrives to inspect the asteroid humanity pushed
-Page: https://www.kalinflash.com/spaceflight/2026-11-25-hera-dimorphos/
+Page: https://kalinflash.com/spaceflight/2026-11-25-hera-dimorphos/
 In short: Four years after DART slammed into Dimorphos, Hera found the impact had flattened one whole face of the little asteroid into a stadium-sized crater and left it tumbling. Knowing what a push does is what could make deflection a tool rather than a stunt.
 What they wanted: DART proved that crashing into an asteroid could move it, but not how well, since no one knew Dimorphos's mass or what the impact had done to it. ESA's Hera, Europe's half of a collaboration first conceived in the 1990s by Andrea Milani of the University of Pisa, was to measure the asteroid's mass and shifted orbit up close and examine the crater, to make striking an asteroid a well-understood, repeatable way of defending Earth. Its two CubeSats, one named Milani in his memory, were to fly closer still, survey the asteroid's minerals and make the first radar soundings inside an asteroid.
 Moments:
@@ -455,7 +455,7 @@ People: Patrick Michel, Ian Carnelli
 Threads: Gifts to Earth
 
 ## 25 November 2026 | China (CMSA); Pakistan: The first Pakistani in orbit becomes the first foreigner to visit China's space station
-Page: https://www.kalinflash.com/spaceflight/2026-11-25-shenzhou-24-pakistan/
+Page: https://kalinflash.com/spaceflight/2026-11-25-shenzhou-24-pakistan/
 In short: Since China's first crewed flight in 2003, every one of its astronauts had been Chinese. Muhammad Zeeshan Ali flew to Tiangong as a payload specialist, opening China's station to other countries much as Soviet Soyuz flights once carried guest cosmonauts.
 What they wanted: In February 2025 China's human spaceflight agency signed an agreement with Pakistan's, SUPARCO, to select and train a foreign astronaut for the first time. China said it hoped the deal would set an example for more developing countries to join human spaceflight. Two Pakistanis trained alongside Chinese astronauts in Beijing, and one was to fly as a payload specialist running Pakistan's own experiments, chosen from more than 300 proposals: a graphene radiation shield and a self-healing composite mounted outside, quinoa seeds exposed to space to breed hardier crops, and microalgae grown inside for oxygen and food.
 Moments:
@@ -466,7 +466,7 @@ People: Muhammad Zeeshan Ali, Tang Hongbo, Wu Yi
 Threads: Who gets to go, Opening space to everyone
 
 ## 5 December 2026 | China (CNSA): China's Tianwen-2 scoops dust from a tiny asteroid that may be a piece of the Moon
-Page: https://www.kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/
+Page: https://kalinflash.com/spaceflight/2026-12-05-tianwen-2-kamooalewa/
 In short: Kamoʻoalewa, a rock less than 100 meters (330 feet) long that shadows Earth around the Sun, became the smallest body any spacecraft has sampled. Some scientists think it was blasted off the Moon by the impact that made the crater Giordano Bruno; the samples it brings home could tell.
 What they wanted: Tianwen-2, the second of four planned Chinese deep-space missions, was to bring back samples of Kamoʻoalewa, a "quasi-satellite" that has shadowed Earth around the Sun for about a century, and then fly on to 311P, an object in the main asteroid belt that sheds dust like a comet. It would also test what China needs to bring rock home from Mars, such as a high-speed reentry capsule and long-distance rendezvous, and systems that can last for years in weak sunlight on later trips toward Jupiter. Kamoʻoalewa was picked partly because it is easy to reach and stays close enough for good communications.
 Moments:
@@ -475,7 +475,7 @@ Moments:
 Threads: New worlds
 
 ## 22 December 2026 | United States (SpaceX): Starship becomes the first orbital rocket to come home whole
-Page: https://www.kalinflash.com/spaceflight/2026-12-22-starship-double-catch/
+Page: https://kalinflash.com/spaceflight/2026-12-22-starship-double-catch/
 In short: The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.
 What they wanted: SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 24 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit.
 Why it mattered: Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.

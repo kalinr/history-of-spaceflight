@@ -1,5 +1,5 @@
 HISTORY OF SPACEFLIGHT: the future (what hasn't happened yet)
-42 events, from https://www.kalinflash.com/spaceflight/
+42 events, from https://kalinflash.com/spaceflight/
 
 Every event has its own web page (the Page line), with pictures, videos and sources.
 "What they wanted" is what the people behind it set out to do; "What went wrong" is
@@ -9,10 +9,10 @@ Unconfirmed reports are labeled with words like "reportedly" or "according to".
 
 The text is in the public domain (CC0): copy it, change it, share it. Pictures on the web
 pages keep their own licenses, shown beside each one.
-Using it with an AI app to plan a lesson: https://www.kalinflash.com/spaceflight/teachers/
+Using it with an AI app to plan a lesson: https://kalinflash.com/spaceflight/teachers/
 
 ## Early 2027 | United States (SpaceX): Two Starships dock in orbit and pump rocket fuel from one to the other
-Page: https://www.kalinflash.com/spaceflight/future-starship-propellant-transfer/
+Page: https://kalinflash.com/spaceflight/future-starship-propellant-transfer/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: No spacecraft has ever handed another a big load of supercold fuel in orbit, and every Starship trip to the Moon or Mars depends on it. NASA plans on as many as 20 tanker launches for each Starship Moon landing; Elon Musk says six to eight.
 What they want: SpaceX plans to launch two Starships, one from Florida and one from Texas, dock them in low orbit, and move what NASA's lander manager, Steve Creech, calls a "meaningful" amount of methane and liquid oxygen from one to the other. Without refueling, a Starship can't leave low Earth orbit. With it, the same ship is meant to land people on the Moon and, later, on Mars. The test will also show how much propellant boils away in the transfer, which sets how many tanker flights each mission needs.
@@ -23,7 +23,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## Probably 2027 | China (CNSA): China sends a hopper into a dark crater at the Moon's south pole to look for ice
-Page: https://www.kalinflash.com/spaceflight/future-change-7/
+Page: https://kalinflash.com/spaceflight/future-change-7/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Future Moon bases want polar ice to drink, breathe and burn. The hopper is one of the mission's four spacecraft, built to go where sunlight never reaches.
 What they want: Chang'e-7 carries an orbiter, a lander, a rover and a hopper to survey the south pole region, where China plans the first part of its International Lunar Research Station. Its search for water ice in permanently shadowed craters is meant to show whether a base there could live off the land.
@@ -34,7 +34,7 @@ Moments:
 Threads: New worlds
 
 ## 2027 (India's target) | India (ISRO): India launches its own astronauts on its own rocket
-Page: https://www.kalinflash.com/spaceflight/future-gaganyaan-crewed/
+Page: https://kalinflash.com/spaceflight/future-gaganyaan-crewed/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Indians have flown on Soviet and American spacecraft. Gaganyaan would carry three of them on an Indian rocket, in an Indian capsule, for up to three days in orbit.
 What they want: ISRO wants to show that India can send people to orbit and bring them home with its own rocket, capsule, control center and recovery ships. The government plans three uncrewed flights first, the first carrying a half-humanoid robot named Vyommitra, and targets the first crewed flight for 2027. The four astronaut-designates named in 2024, all Indian Air Force test pilots, are Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla. Shukla has already flown to the space station, on Axiom-4 in 2025.
@@ -46,7 +46,7 @@ People: Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap, Shubhanshu Shu
 Threads: Who gets to go
 
 ## 2027 | United States (Vast): The first commercial space station goes into orbit
-Page: https://www.kalinflash.com/spaceflight/future-haven-1/
+Page: https://kalinflash.com/spaceflight/future-haven-1/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Haven-1 is a single module, launched whole on one Falcon 9, but Vast means it as the first step toward replacing the International Space Station.
 What they want: Vast, a company in Long Beach, California, wants to show it can safely design, build, test and run space stations, starting with Haven-1, a standalone station for visiting crews. In December 2026 Vast proposed to NASA a larger station built on Haven-1's technology, Haven Station, as the International Space Station's successor, with people aboard without a break by the end of 2030.
@@ -57,7 +57,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## First flights from 2027 | United States (SpaceX, Google, Starcloud, Blue Origin, NVIDIA): The first data centers go into orbit
-Page: https://www.kalinflash.com/spaceflight/future-orbital-data-centers/
+Page: https://kalinflash.com/spaceflight/future-orbital-data-centers/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: In November 2026 the FCC let SpaceX launch up to a million computing satellites, with deadlines running to 2040, though so far the license covers only their backup control radios. The bet is that sunshine in orbit will one day power AI more cheaply than anything on the ground.
 What they want: The companies behind them say AI's data centers are straining power grids and water supplies on Earth, and they want to move that computing into orbit. SpaceX's Starmind plan covers up to 1,000,000 satellites, and NVIDIA says its Kyber Galaxy, built with SpaceX, launches in 2027. Starcloud has filed for 88,000 satellites and Blue Origin for 51,600. Google plans two linked Suncatcher satellites in 2027 and rack-sized ones on a New Glenn in early 2029.
@@ -68,7 +68,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## 2027 | China (China Manned Space Agency): China's Xuntian telescope starts surveying the sky beside its space station
-Page: https://www.kalinflash.com/spaceflight/future-xuntian/
+Page: https://kalinflash.com/spaceflight/future-xuntian/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Its mirror is nearly as big as Hubble's, and it will fly near China's Tiangong station so it can dock there for repairs and upgrades.
 What they want: Xuntian (the name means "surveying the heavens") is China's first flagship space telescope, built to map a large share of the sky. Chinese scientists say its data policy will follow the usual international practice and that they welcome astronomers abroad to use it.
@@ -78,7 +78,7 @@ Moments:
 - Li Ran, one of its project scientists, explained its wide view with a flock of sheep: "Hubble may see a sheep but the CSST sees thousands."
 
 ## April 2027 | European Space Agency: Europe's PLATO goes looking for rocky planets around stars like the Sun
-Page: https://www.kalinflash.com/spaceflight/future-plato/
+Page: https://kalinflash.com/spaceflight/future-plato/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Its 26 cameras will watch for the tiny dimming as a planet crosses its star, hunting for worlds like Earth in orbits out to the zone where water could stay liquid.
 What they want: ESA wants PLATO (PLAnetary Transits and Oscillations of stars) to find terrestrial planets around Sun-like stars, in orbits as far out as their habitable zones. It is also to measure the planets' sizes and discover moons and rings around them.
@@ -88,7 +88,7 @@ Moments:
 - Pierre Royer of KU Leuven, who coordinated aligning its 26 cameras to within microns, first thought building them would be fairly simple. "The following years taught me how optimistic I had been."
 
 ## Mid-2027 | United States (NASA); European Space Agency: Four astronauts test two Moon landers in Earth orbit
-Page: https://www.kalinflash.com/spaceflight/future-artemis-iii/
+Page: https://kalinflash.com/spaceflight/future-artemis-iii/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Artemis III was supposed to be the Moon landing. Instead, three spacecraft launched on three rockets will meet in Earth orbit, so NASA can try out both commercial landers with a crew before trusting one to reach the surface.
 What they want: In 2026 NASA changed Artemis III from a landing into an Earth-orbit test, to rehearse the hardest parts of a Moon landing close to home. On the 14-day flight, Randy Bresnik, Frank Rubio, Andre Douglas and ESA's Luca Parmitano are to dock Orion with a test version of Blue Origin's Blue Moon Mark 2 and spend about two days inside its cabin checking the air and life support. Then they are to join up with a SpaceX Starship test article for up to two hours, without going aboard.
@@ -101,7 +101,7 @@ Voices:
 People: Randy Bresnik, Frank Rubio, Andre Douglas, Luca Parmitano
 
 ## Late 2027 or early 2028 | United States (SpaceX and Blue Origin, for NASA): Starship and Blue Moon each land on the Moon with no one aboard
-Page: https://www.kalinflash.com/spaceflight/future-uncrewed-moon-landings/
+Page: https://kalinflash.com/spaceflight/future-uncrewed-moon-landings/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Apollo's lunar module never touched the Moon before Armstrong and Aldrin rode one down. This time NASA wants each company's lander to land and take off again empty before anyone rides it.
 What they want: NASA requires SpaceX and Blue Origin each to fly an uncrewed landing before a crewed one, and later added a takeoff from the Moon to the test. Blue Moon is to land and climb all the way back to where it would meet Orion. Starship is to land, lift off and land a second time. Elon Musk said in December 2026 that SpaceX expects its uncrewed landings in 2028.
@@ -112,7 +112,7 @@ Moments:
 Threads: Opening space to everyone
 
 ## By the end of 2028 | United States (NASA): People walk on the Moon again, for the first time since 1972
-Page: https://www.kalinflash.com/spaceflight/future-artemis-iv/
+Page: https://kalinflash.com/spaceflight/future-artemis-iv/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Two of the four astronauts are to spend about four days near the Moon's south pole, where no one has ever walked. NASA hasn't yet picked whose lander will take them down: SpaceX's Starship or Blue Origin's Blue Moon.
 What they want: NASA wants Americans back on the lunar surface in 2028, as the start of an enduring presence there. It says it must move with urgency as strategic competitors pursue a permanent presence beyond Earth. The first moonwalks will use a lighter "Sortie" spacesuit from Axiom, about half the weight of its main suit, so NASA can move faster on the earliest landings.
@@ -123,7 +123,7 @@ Moments:
 Threads: New worlds
 
 ## Late 2028 at the earliest | United States (SpaceX): The first Starship heads for Mars, with no one aboard
-Page: https://www.kalinflash.com/spaceflight/future-first-starship-to-mars/
+Page: https://kalinflash.com/spaceflight/future-first-starship-to-mars/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: Elon Musk once said Starships would reach Mars in 2026. In December 2026 he said it would "probably" happen within five or six years, after SpaceX made a city on the Moon its first priority.
 What they want: SpaceX was founded to make humans a multiplanetary species. It wants uncrewed Starships to land on Mars first, proving the landing and delivering cargo ahead of crews and, eventually, a self-sustaining city.
@@ -134,7 +134,7 @@ Moments:
 Threads: New worlds
 
 ## December 2028 | United States (NASA, with the Department of Energy): The first spacecraft driven by a nuclear reactor sets out for Mars
-Page: https://www.kalinflash.com/spaceflight/future-sr-1-freedom/
+Page: https://kalinflash.com/spaceflight/future-sr-1-freedom/
 Not yet happened: Coming up, as of 22 December 2026.
 In short: It's built around the power and propulsion module NASA made for the Gateway, its paused lunar station. It will carry three helicopters like Ingenuity to scout Mars for landing sites and buried water.
 What they want: NASA wants to be the first to use a fission reactor to drive a spacecraft beyond Earth orbit. Once it has left Earth orbit, SR-1 Freedom is to start its reactor and run electric thrusters on its power for a first stretch, then shut it down and cruise to Mars on solar power. There it is to deliver the Skyfall helicopters, which carry cameras and ground-penetrating radar, and start the reactor again. It's also a dress rehearsal for Lunar Reactor-1 on the Moon.
@@ -145,7 +145,7 @@ Moments:
 Threads: New worlds
 
 ## 13 April 2029 | European Space Agency (Ramses); Japan (JAXA); United States (NASA (OSIRIS-APEX)): The asteroid Apophis skims past Earth, closer than many satellites, as spacecraft watch
-Page: https://www.kalinflash.com/spaceflight/future-apophis-flyby/
+Page: https://kalinflash.com/spaceflight/future-apophis-flyby/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: A rock more than 300 meters (1,000 feet) across will pass about 32,000 km (20,000 miles) above the ground, inside the ring of geostationary satellites. A flyby this close by something this big happens only about once in a thousand years.
 What they want: Scientists want to see what Earth does to Apophis: our gravity may change its spin and set off quakes and landslides on its surface. ESA and JAXA's Ramses is to arrive two months early and ride along through the flyby for a before-and-after view. NASA's OSIRIS-APEX, the spacecraft that brought back samples of the asteroid Bennu, arrives about a month after.
@@ -157,7 +157,7 @@ Moments:
 Threads: New worlds
 
 ## August 2029 | United States (NASA): NASA's Psyche reaches a world made largely of metal
-Page: https://www.kalinflash.com/spaceflight/future-psyche-arrives/
+Page: https://kalinflash.com/spaceflight/future-psyche-arrives/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: It will be the first close look at an asteroid with more metal than rock or ice. Its principal investigator, Lindy Elkins-Tanton, says the mission will "color in another kind of world in our solar system."
 What they want: The spacecraft is to orbit the asteroid Psyche for about two years, photographing and mapping it and working out what it's made of.
@@ -168,7 +168,7 @@ Moments:
 Threads: New worlds
 
 ## By 2030 | China (China Manned Space Agency): China lands its first astronauts on the Moon
-Page: https://www.kalinflash.com/spaceflight/future-china-moonwalk/
+Page: https://kalinflash.com/spaceflight/future-china-moonwalk/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: It would make China the second country to put people on the Moon. The rocket, capsule and lander are all new, and the rocket and capsule flew their first combined test in February 2026.
 What they want: China plans to land astronauts on the Moon by 2030, as a step toward the research station it is building with partners at the south pole. In May 2026 it merged its robotic and crewed Moon programs.
@@ -179,7 +179,7 @@ Moments:
 Threads: Who gets to go
 
 ## 2030 | United States (NASA, with the Department of Energy): A nuclear reactor starts making electricity on the Moon
-Page: https://www.kalinflash.com/spaceflight/future-moon-reactor/
+Page: https://kalinflash.com/spaceflight/future-moon-reactor/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Nights on the Moon last about two weeks, too long for batteries. NASA wants a 20-kilowatt reactor, enough for about 16 American homes, to keep a Moon base running through the dark.
 What they want: NASA aims to have Lunar Reactor-1 ready to launch by 2030 and running on the Moon for at least five years, powering habitats, rovers, radios and instruments, especially in places sunlight doesn't reach. A 2025 NASA directive gave the reason for haste: China and Russia had announced a joint reactor on the Moon by the mid-2030s, and the first country to put one there might declare a keep-out zone around it.
@@ -189,7 +189,7 @@ Moments:
 - In 2018 engineers in Nevada ran a small test reactor called KRUSTY through simulated failures of its engines and heat pipes. "KRUSTY passed with flying colors," said its chief designer, David Poston.
 
 ## April 2030 and July 2031 | United States (NASA); European Space Agency: Two spacecraft reach Jupiter to explore its ocean moons
-Page: https://www.kalinflash.com/spaceflight/future-jupiter-ocean-moons/
+Page: https://kalinflash.com/spaceflight/future-jupiter-ocean-moons/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Europa Clipper will use the moon Ganymede as a brake on the way in, then swoop past Europa 49 times. Europe's Juice will end its tour circling Ganymede, the largest moon in the solar system.
 What they want: NASA built Europa Clipper to find out whether Europa, with its ocean under the ice, has conditions that could support life. ESA's Juice is to study Jupiter and three of its icy moons, Ganymede, Callisto and Europa, for at least three years.
@@ -200,7 +200,7 @@ Moments:
 Threads: New worlds
 
 ## End of 2030 or early 2031 | International Space Station partners: The International Space Station comes down
-Page: https://www.kalinflash.com/spaceflight/future-iss-deorbit/
+Page: https://kalinflash.com/spaceflight/future-iss-deorbit/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: A SpaceX-built tug will push the station that former rivals spent more than a decade building into a remote stretch of the Pacific, where whatever survives the fall will sink.
 What they want: NASA and its partners want to bring the station down in a controlled way, over open ocean, rather than let it fall where it might. NASA decides in 2027 whether to go ahead on schedule or extend the station's life, depending on whether commercial stations are ready to take over.
@@ -211,7 +211,7 @@ Moments:
 Threads: Rivals to partners
 
 ## 2031 | Japan (JAXA): Japan's MMX brings home samples from the Martian moon Phobos
-Page: https://www.kalinflash.com/spaceflight/future-mmx-phobos-samples/
+Page: https://kalinflash.com/spaceflight/future-mmx-phobos-samples/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Its capsule, carrying at least 10 grams (0.35 ounces) of Phobos, is to land in the Australian desert, as Hayabusa2's did. While it's there, MMX will also drop a small French and German rover, Idefix, onto the moon.
 What they want: JAXA wants to settle how Mars's two moons formed, and learn how Mars and the solar system evolved. MMX is to orbit Phobos, land on it twice to collect samples, observe Deimos and bring the samples back. It would be the first spacecraft to return to Earth from the Mars system.
@@ -222,7 +222,7 @@ Moments:
 Threads: New worlds
 
 ## Around 2031 | China (CNSA): China brings rock home from Mars
-Page: https://www.kalinflash.com/spaceflight/future-tianwen-3/
+Page: https://kalinflash.com/spaceflight/future-tianwen-3/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: China plans to drill 2 meters (6.6 feet) down, deeper than anyone has sampled Mars, and to gather more samples with a drone, then launch them off the planet and home.
 What they want: China wants to return at least 500 grams (1.1 pounds) of Mars to Earth around 2031, which would make it the first to bring back material from the planet's surface. The search for signs of life is at the heart of its science. Tianwen-3 is to launch around 2028 on two Long March 5 rockets.
@@ -233,7 +233,7 @@ Moments:
 Threads: New worlds
 
 ## Late 2034 | United States (NASA, Johns Hopkins APL): NASA's Dragonfly starts flying across Saturn's moon Titan
-Page: https://www.kalinflash.com/spaceflight/future-dragonfly-titan/
+Page: https://kalinflash.com/spaceflight/future-dragonfly-titan/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: About once every 16 Earth days, the rotorcraft is to fly several kilometers through Titan's smoggy orange haze, landing at dunes and a crater to taste the ground.
 What they want: NASA wants Dragonfly to work out how habitable Titan is and how far its chemistry has gone toward life. Principal investigator Elizabeth "Zibi" Turtle said that "Dragonfly isn't a mission to detect life," but one about the chemistry that came before biology on Earth. It is to launch in July 2028 and fly for more than three years after arriving.
@@ -245,7 +245,7 @@ People: Elizabeth Turtle
 Threads: New worlds
 
 ## 2035 | European Space Agency: LISA starts listening for gravitational waves from space
-Page: https://www.kalinflash.com/spaceflight/future-lisa/
+Page: https://kalinflash.com/spaceflight/future-lisa/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Three spacecraft 2.5 million km (1.6 million miles) apart will bounce lasers between gold-platinum cubes floating inside them, catching changes in distance of a few billionths of a millimeter as ripples in space-time pass.
 What they want: ESA wants the first gravitational-wave observatory in space, to hear what detectors on the ground can't: the slow ripples from giant black holes merging at the centers of galaxies, tens of thousands of pairs of stars in our own galaxy, and perhaps echoes from the earliest moments of the universe.
@@ -255,7 +255,7 @@ Moments:
 - When LISA Pathfinder tested the idea in 2016, it reached the precision it was built to prove within its first day, and the team spent the following weeks making it five times better.
 
 ## By about 2036 | United States (NASA JPL): The Voyagers fall silent
-Page: https://www.kalinflash.com/spaceflight/future-voyagers-fall-silent/
+Page: https://kalinflash.com/spaceflight/future-voyagers-fall-silent/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Their plutonium power drops by about 4 watts a year. When it runs out, the two farthest things people have made will drift on toward the stars in silence, each carrying a golden record.
 What they want: JPL's engineers want to keep the last instruments running as long as they can, switching off heaters and instruments in an order the science and engineering teams agreed years ago. In 2026 a switch to leaner heaters, nicknamed the "Big Bang," bought both spacecraft at least an extra year.
@@ -266,7 +266,7 @@ Moments:
 Threads: Machines that outlived their missions
 
 ## Late 2030s | European Space Agency: NewAthena, the largest X-ray observatory ever built, goes up
-Page: https://www.kalinflash.com/spaceflight/future-newathena/
+Page: https://kalinflash.com/spaceflight/future-newathena/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: It's meant to map gas millions of degrees hot in the space between galaxies, and to find black holes from the universe's first few hundred million years.
 What they want: ESA wants NewAthena to answer how ordinary matter gathers into galaxies and clusters, and how black holes grow and shape what's around them. It's designed to beat any X-ray mission so far by more than ten times in several ways, and to turn quickly toward sudden events, such as those LISA is to hear.
@@ -276,7 +276,7 @@ Moments:
 - When ESA ordered Athena redesigned in 2022, its director of science, Günther Hasinger, wrote to the scientists who had spent years on it that the change would "create turbulence" for them, but that a new flagship would emerge.
 
 ## The 2040s | United States (NASA): A telescope built to find signs of life on another Earth
-Page: https://www.kalinflash.com/spaceflight/future-habitable-worlds-observatory/
+Page: https://kalinflash.com/spaceflight/future-habitable-worlds-observatory/
 Not yet happened: Coming up, as of 20 December 2026.
 In short: Its main job: take pictures of about 25 possibly habitable planets around other stars, and test their air for gases like oxygen and methane that could mean life.
 What they want: NASA wants its next great observatory after Roman to be the first telescope designed from the start to search for signs of life on planets around other stars. It will need a coronagraph to block a star's glare well enough to see a faint planet beside it. Roman's coronagraph, which worked in its first test in December 2026, is a step toward that.
@@ -287,7 +287,7 @@ Moments:
 Threads: New worlds
 
 ## Slowly, over decades | European Space Agency; United States (FCC); Japan (Astroscale): Colliding satellites set off a chain reaction of debris that ruins the orbits we depend on
-Page: https://www.kalinflash.com/spaceflight/future-debris-cascade/
+Page: https://kalinflash.com/spaceflight/future-debris-cascade/
 Not yet happened: Could happen, as of 22 December 2026.
 In short: If every satellite suddenly lost the ability to steer, say in a huge solar storm, researchers estimate the first collision would come within about five and a half days, against 164 days in 2018. A cascade wouldn't trap us on Earth, but over decades it could make the busiest orbits too dangerous to use.
 How we're trying to stop it: The main fix is to stop leaving junk behind: the FCC now requires the satellites it licenses in low orbit to come down within five years of finishing their missions, instead of the old 25-year guideline. More than 210 organizations and 21 governments have signed ESA's Zero Debris Charter, which aims for no new debris by 2030. Since 2022 the United States and the UN General Assembly have called for an end to debris-making weapons tests. Cleanup is starting too: Japan's ADRAS-J2 and ESA's ClearSpace-1 are to grab old spacecraft and pull them down.
@@ -300,7 +300,7 @@ People: Donald Kessler
 Threads: The junk we leave behind
 
 ## Someday: The first rocket fueled with ice from the Moon
-Page: https://www.kalinflash.com/spaceflight/future-lunar-ice-fuel/
+Page: https://kalinflash.com/spaceflight/future-lunar-ice-fuel/
 Not yet happened: Someday. An idea since 1961.
 In short: In 2009 NASA crashed a spent rocket stage into a crater at the Moon's south pole on purpose, and the plume it threw up held about 155 kg (340 pounds) of water. Split into hydrogen and oxygen, that water is rocket fuel.
 The dream: In 1961 three Caltech scientists, Kenneth Watson, Bruce Murray and Harrison Brown, showed that water could collect and last as ice in "cold traps," craters near the Moon's poles that never see sunlight. Planners want to mine it for drinking water, air and propellant, so ships could fill up at the Moon instead of carrying everything up out of Earth's deep gravity.
@@ -312,7 +312,7 @@ People: Kenneth Watson, Bruce Murray, Harrison Brown
 Threads: New worlds
 
 ## Someday: The first metal mined from an asteroid comes home
-Page: https://www.kalinflash.com/spaceflight/future-asteroid-mining/
+Page: https://kalinflash.com/spaceflight/future-asteroid-mining/
 Not yet happened: Someday. An idea since 1911.
 In short: AstroForge's first deep-space spacecraft, Odin, got past the Moon in 2025 and was lost. Its first faint signal home was picked up by Peter, an amateur radio operator with a 22-meter (72-foot) dish in Germany.
 The dream: In 1911 Konstantin Tsiolkovsky imagined people breaking up small asteroids to build homes in rings around the Sun, and called asteroids the first bodies astronauts would reach. Companies like AstroForge want to mine metal-rich asteroids for platinum-group metals, and in the process open deep space to everyday commercial work.
@@ -323,7 +323,7 @@ Moments:
 People: Konstantin Tsiolkovsky, Matthew Gialich
 
 ## Someday: The first space station that spins to make its own gravity
-Page: https://www.kalinflash.com/spaceflight/future-spin-gravity/
+Page: https://kalinflash.com/spaceflight/future-spin-gravity/
 Not yet happened: Someday. An idea since 1883.
 In short: The first artificial gravity in space was a camera drifting to the back of Gemini 11's cabin in 1966, as Pete Conrad and Dick Gordon spun their capsule around a rocket stage on a 30-meter (100-foot) tether. It was far too weak to feel.
 The dream: Konstantin Tsiolkovsky sketched a spinning spacecraft in 1883, and Herman Potočnik drew a wheel-shaped station in 1928. In 1952 Wernher von Braun's wheel in Collier's, turning three times a minute, made the idea famous. A spinning station would let people live in space for years with gravity under their feet, instead of losing bone and muscle while floating. Vast, the company building Haven-1, was founded to build such stations: its long-term goal is a spinning station 100 meters (330 feet) long.
@@ -336,7 +336,7 @@ Voices:
 People: Konstantin Tsiolkovsky, Herman Potočnik, Wernher von Braun, Pete Conrad, Dick Gordon
 
 ## Someday: Power stations in orbit beam sunlight down to Earth
-Page: https://www.kalinflash.com/spaceflight/future-space-solar-power/
+Page: https://kalinflash.com/spaceflight/future-space-solar-power/
 Not yet happened: Someday. An idea since 1968.
 In short: In 2023 a small Caltech experiment called MAPLE pointed a beam of energy from orbit at a receiver on a Pasadena rooftop, and the receiver picked it up: the first power beamed from space to be detected on the ground.
 The dream: In 1968 engineer Peter Glaser proposed in Science that satellites in geostationary orbit, almost always in sunlight and beyond the reach of clouds, night and dust, could collect solar energy and beam it to receiving stations on Earth.
@@ -348,7 +348,7 @@ People: Peter Glaser, Ali Hajimiri
 Threads: Gifts to Earth
 
 ## Someday: A mass driver on the Moon flings cargo into space without rockets
-Page: https://www.kalinflash.com/spaceflight/future-mass-driver/
+Page: https://kalinflash.com/spaceflight/future-mass-driver/
 Not yet happened: Someday. An idea since 1950.
 In short: With no air and weak gravity, the Moon is the perfect place for an electric track that throws rock into space. In 1977 a team at MIT built a working model that accelerated its load at tens of g's.
 The dream: Arthur C. Clarke proposed an electromagnetic launcher on the Moon in 1950. Gerard O'Neill revived the idea in the 1970s as the way to build his space settlements: a mass driver would hurl raw lunar material, a few kilograms at a time, to a construction site in space, far more cheaply than lifting it from Earth.
@@ -360,7 +360,7 @@ People: Arthur C. Clarke, Gerard K. O'Neill, Henry Kolm
 Threads: The dreamers
 
 ## Someday: The first child is born off Earth
-Page: https://www.kalinflash.com/spaceflight/future-first-child-born-off-earth/
+Page: https://kalinflash.com/spaceflight/future-first-child-born-off-earth/
 Not yet happened: Someday.
 In short: No mammal has ever been conceived, carried and born in space. Mouse embryos have grown in orbit, and in some the cluster of inner cells split in two, a hint that twins could be more common off Earth.
 The dream: If people are to live on the Moon, on Mars or in space for generations, they will have to be able to have children there. Researchers such as Teruhiko and Sayaka Wakayama in Japan have spent years testing what space does to mouse sperm and embryos, to learn whether it can be done safely.
@@ -372,7 +372,7 @@ People: Teruhiko Wakayama, Sayaka Wakayama
 Threads: Who gets to go
 
 ## Someday: A city on Mars
-Page: https://www.kalinflash.com/spaceflight/future-mars-city/
+Page: https://kalinflash.com/spaceflight/future-mars-city/
 Not yet happened: Someday. An idea since 1948.
 In short: Wernher von Braun planned the first Mars expedition on paper in 1948, in his spare time, with a slide rule: ten ships, 70 men and 950 launches to build them in orbit. He wrapped it in a novel, but only its technical appendix came out in his lifetime.
 The dream: Elon Musk founded SpaceX to make humans a multiplanetary species. Its plan is a self-sustaining city on Mars, reached by fleets of refueled Starships. In February 2026 SpaceX put a "self-growing city" on the Moon first, as the faster step.
@@ -384,7 +384,7 @@ People: Wernher von Braun, Elon Musk
 Threads: New worlds
 
 ## Someday: Whole cities built in space, spinning to make gravity
-Page: https://www.kalinflash.com/spaceflight/future-oneill-cylinders/
+Page: https://kalinflash.com/spaceflight/future-oneill-cylinders/
 Not yet happened: Someday. An idea since 1974.
 In short: It began as a question for Princeton freshmen in 1969: is a planet's surface the right place for a growing technological civilization? Their calculations showed that a spinning steel shell several kilometers across could hold soil and air, with gravity like Earth's.
 The dream: Physicist Gerard O'Neill argued in Physics Today in 1974 that settlements built from lunar and asteroid material could house far more people than Earth, move most heavy industry off our fragile planet within a century, and lift the sense that humanity had run out of room. NASA's 1975 summer study at Ames found no problem that couldn't be overcome.
@@ -396,7 +396,7 @@ People: Gerard K. O'Neill, Rick Guidice, Don Davis
 Threads: The dreamers
 
 ## Someday: A space elevator, a cable from the ground to orbit
-Page: https://www.kalinflash.com/spaceflight/future-space-elevator/
+Page: https://kalinflash.com/spaceflight/future-space-elevator/
 Not yet happened: Someday. An idea since 1895.
 In short: Konstantin Tsiolkovsky got the idea in 1895 from the Eiffel Tower: what if a tower kept rising until whatever reached the top was in orbit? Nothing yet is strong enough for one on Earth, but on the Moon, with its weaker pull, today's fibers could do it.
 The dream: In 1960 Yuri Artsutanov described lowering a cable from a satellite in geostationary orbit to the ground, balanced by a counterweight farther out, so that cargo could climb to space without rockets. Arthur C. Clarke made it famous in his 1979 novel The Fountains of Paradise.
@@ -408,7 +408,7 @@ People: Konstantin Tsiolkovsky, Yuri Artsutanov, Arthur C. Clarke, Jerome Pearso
 Threads: The dreamers
 
 ## Someday: A telescope far beyond Pluto uses the Sun itself as a lens
-Page: https://www.kalinflash.com/spaceflight/future-solar-lens-telescope/
+Page: https://kalinflash.com/spaceflight/future-solar-lens-telescope/
 Not yet happened: Someday. An idea since 1979.
 In short: The Sun's gravity bends starlight to a focus that begins about 550 times as far from the Sun as Earth is. A telescope out there could photograph a planet around another star sharply enough to see oceans and continents.
 The dream: Stanford's Von Eshleman pointed out in 1979 that a spacecraft on the Sun's focal line could observe and communicate across the distances between stars. A NASA-funded study led by JPL's Slava Turyshev concluded in 2020 that imaging an Earth-like planet this way is hard but possible with technology that exists or is being developed.
@@ -419,7 +419,7 @@ Moments:
 People: Von Eshleman, Claudio Maccone, Slava Turyshev
 
 ## Someday: A probe reaches another star
-Page: https://www.kalinflash.com/spaceflight/future-interstellar-probe/
+Page: https://kalinflash.com/spaceflight/future-interstellar-probe/
 Not yet happened: Someday. An idea since 2016.
 In short: Breakthrough Starshot's plan was a fleet of chips weighing about as much as a paperclip, pushed by lasers on the ground to a fifth of the speed of light so they would reach Alpha Centauri in about 20 years. By 2025 it was on hold, a few million dollars into a $100 million pledge.
 The dream: Yuri Milner announced Starshot in April 2016, with Stephen Hawking and former astronaut Mae Jemison beside him, aiming to fly past the nearest stars within a generation. Four months later astronomers found an Earth-sized planet circling Proxima Centauri, and sending home a look at it became Starshot's main aim.
@@ -431,7 +431,7 @@ People: Yuri Milner, Stephen Hawking, Mae Jemison, Pete Worden
 Threads: New worlds
 
 ## Someday: Mars is warmed and given air thick enough for water to flow again
-Page: https://www.kalinflash.com/spaceflight/future-terraforming-mars/
+Page: https://kalinflash.com/spaceflight/future-terraforming-mars/
 Not yet happened: Someday. An idea since 1973.
 In short: In 2018 a NASA-funded study added up all the carbon dioxide Mars still holds, in its ice caps, soil and rocks. Releasing every bit of it would thicken the air only to about 7 percent of Earth's.
 The dream: Carl Sagan and two colleagues argued in 1973 that Mars has two stable climates, today's and one with air about as thick as Earth's, and that changing how much sunlight its polar caps reflect might tip it from one to the other. Supporters of terraforming hope a warmer Mars would let people live and work there without pressure suits.
@@ -443,7 +443,7 @@ People: Carl Sagan, Bruce Jakosky, Christopher Edwards
 Threads: New worlds
 
 ## Someday: A generation ship sets out for another star
-Page: https://www.kalinflash.com/spaceflight/future-generation-ship/
+Page: https://kalinflash.com/spaceflight/future-generation-ship/
 Not yet happened: Someday. An idea since 1918.
 In short: In January 1918 Robert Goddard wrote out how humanity might escape a dying Sun, sealed it in an envelope marked to be read only by an optimist, and left it in a friend's safe. It wasn't published until after his death.
 The dream: Robert Goddard imagined ships made from asteroids or small moons, driven by atomic energy, carrying all of humanity's knowledge, literature and art so that "a new civilization could begin where the old ended." He guessed the passengers might change over the generations. Konstantin Tsiolkovsky wrote in 1928 of thousand-year voyages aboard a kind of Noah's Ark.
@@ -455,7 +455,7 @@ People: Robert Goddard, Konstantin Tsiolkovsky
 Threads: The dreamers
 
 ## Someday: Star lifting, mining a star to make it last longer
-Page: https://www.kalinflash.com/spaceflight/future-star-lifting/
+Page: https://kalinflash.com/spaceflight/future-star-lifting/
 Not yet happened: Someday. An idea since 1985.
 In short: Taking mass off a star could slow its aging and even dim it, keeping its planets habitable longer. In 1985 physicist David Criswell proposed doing exactly that to the Sun.
 The dream: David Criswell first described it at a 1983 conference at Los Alamos, in a chapter published in the 1985 book Interstellar Migration and the Human Experience. He imagined a civilization that could use its own star's energy to lift gas from its surface, harvesting the material for building and fuel and steadying the star, which he thought could keep the Sun from ever swelling into a red giant. A 2023 study found it could add up to 3 billion years to the life of a star like the Sun, though not stop it from swelling in the end.
@@ -466,7 +466,7 @@ Moments:
 People: David Criswell
 
 ## In about a billion years | Everyone on Earth: Life from Earth escapes a brightening Sun
-Page: https://www.kalinflash.com/spaceflight/future-life-outlives-the-sun/
+Page: https://kalinflash.com/spaceflight/future-life-outlives-the-sun/
 Not yet happened: The far future. An idea since 1911.
 In short: The Sun grows slowly brighter, and in about a billion years it will make Earth too hot for life as we know it. Three astronomers worked out in 2001 that steering a large asteroid past Earth about once every 6,000 years could nudge the planet outward fast enough to keep it comfortable.
 The dream: Konstantin Tsiolkovsky wrote in 1911 that when the Sun's energy runs out, people will leave it for a younger star. Moving Earth, moving to other worlds or carrying life to other stars: those are the only ways anything from here outlives the Sun's aging.
@@ -479,7 +479,7 @@ Voices:
 People: Konstantin Tsiolkovsky, Donald Korycansky, Gregory Laughlin, Fred Adams
 
 ## In millions of years | Everyone on Earth: Humanity spreads across the Milky Way
-Page: https://www.kalinflash.com/spaceflight/future-settling-the-galaxy/
+Page: https://kalinflash.com/spaceflight/future-settling-the-galaxy/
 Not yet happened: The far future. An idea since 1918.
 In short: Astronomers calculated in 2019 that even ships no faster than today's probes, hopping from star to star, could spread across the whole galaxy in a few hundred million years, a small fraction of its age. Faster ones might do it in under a million.
 The dream: Robert Goddard's 1918 notes imagined expeditions sent to every part of the Milky Way where stars crowd thickly, each carrying all of human knowledge. Konstantin Tsiolkovsky pictured humanity "swarming" to new suns again and again.

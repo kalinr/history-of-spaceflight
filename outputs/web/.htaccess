@@ -1,7 +1,7 @@
 # Rules for this folder and everything in it. Written by scripts/addresses.py in
 # github.com/kalinr/history-of-spaceflight: change it there, not here.
 # If the whole section ever shows a server error, delete this file. Only the "page not found"
-# page and the redirects from old addresses go with it.
+# page and the redirects from old addresses and from www go with it.
 
 ErrorDocument 404 /spaceflight/404.html
 
@@ -10,11 +10,18 @@ ErrorDocument 404 /spaceflight/404.html
 RewriteEngine On
 
 # Old addresses (web/redirects.yaml)
-RewriteRule ^1984-10-30-commercial-space-launch-act(/.*)?$ https://www.kalinflash.com/spaceflight/#d1980s [R=301,NE,L]
-RewriteRule ^1990-12-08-galileo-finds-life-on-earth(/.*)?$ https://www.kalinflash.com/spaceflight/#d1990s [R=301,NE,L]
-RewriteRule ^2024-02-21-varda-w1(/.*)?$ https://www.kalinflash.com/spaceflight/#d2020s [R=301,NE,L]
-RewriteRule ^2026-10-30-suncatcher-haiku(/.*)?$ https://www.kalinflash.com/spaceflight/future-orbital-data-centers/ [R=301,NE,L]
-RewriteRule ^2026-11-14-starship-ship-catch(/.*)?$ https://www.kalinflash.com/spaceflight/2026-12-22-starship-double-catch/ [R=301,NE,L]
+RewriteRule ^1984-10-30-commercial-space-launch-act(/.*)?$ https://kalinflash.com/spaceflight/#d1980s [R=301,NE,L]
+RewriteRule ^1990-12-08-galileo-finds-life-on-earth(/.*)?$ https://kalinflash.com/spaceflight/#d1990s [R=301,NE,L]
+RewriteRule ^2024-02-21-varda-w1(/.*)?$ https://kalinflash.com/spaceflight/#d2020s [R=301,NE,L]
+RewriteRule ^2026-10-30-suncatcher-haiku(/.*)?$ https://kalinflash.com/spaceflight/future-orbital-data-centers/ [R=301,NE,L]
+RewriteRule ^2026-11-14-starship-ship-catch(/.*)?$ https://kalinflash.com/spaceflight/2026-12-22-starship-double-catch/ [R=301,NE,L]
+
+# The site's address has no www (Kalin, 2026-12-29), so www addresses are sent on to the same page
+# without it. The calendars answer at both, so that a calendar subscribed to with www never depends
+# on its app following the change.
+RewriteCond %{HTTP_HOST} ^www\.kalinflash\.com$ [NC]
+RewriteCond %{REQUEST_URI} !\.ics$
+RewriteRule ^(.*)$ https://kalinflash.com/spaceflight/$1 [R=301,L]
 
 # "Page not found". GoDaddy ignores the ErrorDocument line above and shows its own page, but leaves
 # alone a "not found" that comes from PHP (that's how WordPress's got through). So a missing address

@@ -7,13 +7,13 @@ X-WR-CALNAME:History of Spaceflight: highlights
 NAME:History of Spaceflight: highlights
 X-WR-CALDESC:The biggest events\, about one every three days.
 DESCRIPTION:The biggest events\, about one every three days.
-URL:https://www.kalinflash.com/spaceflight/calendar/
+URL:https://kalinflash.com/spaceflight/calendar/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:highlights-1926-03-16-goddard-first-liquid-rocket@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19260316
 DTEND;VALUE=DATE:19260317
 RRULE:FREQ=YEARLY
@@ -21,16 +21,16 @@ SUMMARY:1926: Robert Goddard launches the world’s first liquid-fueled roc
  ket
 DESCRIPTION:It flew for two and a half seconds and landed in a snowy cabbag
  e patch. Forty-three years later\, the same kind of rocket carried people 
- to the Moon.\n\nhttps://www.kalinflash.com/spaceflight/1926-03-16-goddard-
- first-liquid-rocket/
-URL:https://www.kalinflash.com/spaceflight/1926-03-16-goddard-first-liquid-
- rocket/
+ to the Moon.\n\nhttps://kalinflash.com/spaceflight/1926-03-16-goddard-firs
+ t-liquid-rocket/
+URL:https://kalinflash.com/spaceflight/1926-03-16-goddard-first-liquid-rock
+ et/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1929-10-15-frau-im-mond-countdown@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19291015
 DTEND;VALUE=DATE:19291016
 RRULE:FREQ=YEARLY
@@ -38,16 +38,14 @@ SUMMARY:1929: Fritz Lang’s film “Woman in the Moon” invents the launc
  h countdown
 DESCRIPTION:To build suspense before his movie rocket lifted off\, Lang cou
  nted backward to zero on screen. Every real launch since has done the same
- .\n\nhttps://www.kalinflash.com/spaceflight/1929-10-15-frau-im-mond-countd
- own/
-URL:https://www.kalinflash.com/spaceflight/1929-10-15-frau-im-mond-countdow
- n/
+ .\n\nhttps://kalinflash.com/spaceflight/1929-10-15-frau-im-mond-countdown/
+URL:https://kalinflash.com/spaceflight/1929-10-15-frau-im-mond-countdown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1944-06-20-mw-18014-first-object-in-space@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19440620
 DTEND;VALUE=DATE:19440621
 RRULE:FREQ=YEARLY
@@ -56,33 +54,33 @@ SUMMARY:1944: A V-2 test rocket becomes the first human-made object to reac
 DESCRIPTION:Humanity’s first touch of space came from a weapon built part
  ly by concentration-camp prisoners\, and more people died building the V-2
   than were killed by it. The space age began in that shadow\, and this sto
- ry should never forget it.\n\nhttps://www.kalinflash.com/spaceflight/1944-
- 06-20-mw-18014-first-object-in-space/
-URL:https://www.kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object
- -in-space/
+ ry should never forget it.\n\nhttps://kalinflash.com/spaceflight/1944-06-2
+ 0-mw-18014-first-object-in-space/
+URL:https://kalinflash.com/spaceflight/1944-06-20-mw-18014-first-object-in-
+ space/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1946-10-24-first-photo-of-earth-from-space@www.kalinflash.co
  m
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19461024
 DTEND;VALUE=DATE:19461025
 RRULE:FREQ=YEARLY
 SUMMARY:1946: The first photographs of Earth from space
 DESCRIPTION:Grainy frames from a film camera 105 km (65 miles) up let peopl
  e see their own world from above the sky for the first time: the curve of 
- the Earth against the black of space.\n\nhttps://www.kalinflash.com/spacef
- light/1946-10-24-first-photo-of-earth-from-space/
-URL:https://www.kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-
- from-space/
+ the Earth against the black of space.\n\nhttps://kalinflash.com/spacefligh
+ t/1946-10-24-first-photo-of-earth-from-space/
+URL:https://kalinflash.com/spaceflight/1946-10-24-first-photo-of-earth-from
+ -space/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1955-03-09-disney-man-in-space@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19550309
 DTEND;VALUE=DATE:19550310
 RRULE:FREQ=YEARLY
@@ -90,15 +88,15 @@ SUMMARY:1955: Disney’s “Man in Space” shows American families how peo
  ple could really go to space
 DESCRIPTION:When Apollo 8 orbited the Moon in 1968\, Wernher von Braun phon
  ed the show’s director\, Ward Kimball\, to say they were “following ou
- r script.”\n\nhttps://www.kalinflash.com/spaceflight/1955-03-09-disney-m
- an-in-space/
-URL:https://www.kalinflash.com/spaceflight/1955-03-09-disney-man-in-space/
+ r script.”\n\nhttps://kalinflash.com/spaceflight/1955-03-09-disney-man-i
+ n-space/
+URL:https://kalinflash.com/spaceflight/1955-03-09-disney-man-in-space/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1957-10-04-sputnik-1@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19571004
 DTEND;VALUE=DATE:19571005
 RRULE:FREQ=YEARLY
@@ -106,15 +104,15 @@ SUMMARY:1957: Sputnik 1\, the first artificial satellite\, orbits the Earth
 DESCRIPTION:A polished metal ball about 60 centimeters (two feet) across\, 
  beeping as it crossed the sky every hour and a half\, told anyone on Earth
   with a radio that the space age had begun. It also started the race that 
- would carry people to the Moon.\n\nhttps://www.kalinflash.com/spaceflight/
- 1957-10-04-sputnik-1/
-URL:https://www.kalinflash.com/spaceflight/1957-10-04-sputnik-1/
+ would carry people to the Moon.\n\nhttps://kalinflash.com/spaceflight/1957
+ -10-04-sputnik-1/
+URL:https://kalinflash.com/spaceflight/1957-10-04-sputnik-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1957-11-03-sputnik-2-laika@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19571103
 DTEND;VALUE=DATE:19571104
 RRULE:FREQ=YEARLY
@@ -122,15 +120,15 @@ SUMMARY:1957: Laika becomes the first animal to orbit the Earth\, on a one-
  way trip
 DESCRIPTION:Laika\, a stray picked up from the streets of Moscow\, rode a s
  pacecraft that had no way to bring her home. She died of overheating withi
- n hours\, a truth that stayed hidden for 45 years.\n\nhttps://www.kalinfla
- sh.com/spaceflight/1957-11-03-sputnik-2-laika/
-URL:https://www.kalinflash.com/spaceflight/1957-11-03-sputnik-2-laika/
+ n hours\, a truth that stayed hidden for 45 years.\n\nhttps://kalinflash.c
+ om/spaceflight/1957-11-03-sputnik-2-laika/
+URL:https://kalinflash.com/spaceflight/1957-11-03-sputnik-2-laika/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1958-01-31-explorer-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19580131
 DTEND;VALUE=DATE:19580201
 RRULE:FREQ=YEARLY
@@ -138,44 +136,44 @@ SUMMARY:1958: Explorer 1\, America’s first satellite\, discovers the Van
  Allen radiation belts
 DESCRIPTION:JPL had quietly built a backup satellite “just in case\,” s
  o America’s first was ready to launch 84 days after the go-ahead.\n\nhtt
- ps://www.kalinflash.com/spaceflight/1958-01-31-explorer-1/
-URL:https://www.kalinflash.com/spaceflight/1958-01-31-explorer-1/
+ ps://kalinflash.com/spaceflight/1958-01-31-explorer-1/
+URL:https://kalinflash.com/spaceflight/1958-01-31-explorer-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1959-04-09-mercury-seven@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19590409
 DTEND;VALUE=DATE:19590410
 RRULE:FREQ=YEARLY
 SUMMARY:1959: NASA introduces the Mercury Seven\, America’s first astrona
  uts
 DESCRIPTION:Asked whether they expected to come back\, every one of the sev
- en raised a hand. John Glenn raised both.\n\nhttps://www.kalinflash.com/sp
- aceflight/1959-04-09-mercury-seven/
-URL:https://www.kalinflash.com/spaceflight/1959-04-09-mercury-seven/
+ en raised a hand. John Glenn raised both.\n\nhttps://kalinflash.com/spacef
+ light/1959-04-09-mercury-seven/
+URL:https://kalinflash.com/spaceflight/1959-04-09-mercury-seven/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1959-09-13-luna-2-impacts-moon@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19590913
 DTEND;VALUE=DATE:19590914
 RRULE:FREQ=YEARLY
 SUMMARY:1959: Luna 2 becomes the first human-made object to reach the Moon
 DESCRIPTION:A few days after it hit\, on his only visit to the United State
  s\, Nikita Khrushchev gave President Eisenhower a replica of the Soviet em
- blem ball it had carried to the Moon.\n\nhttps://www.kalinflash.com/spacef
- light/1959-09-13-luna-2-impacts-moon/
-URL:https://www.kalinflash.com/spaceflight/1959-09-13-luna-2-impacts-moon/
+ blem ball it had carried to the Moon.\n\nhttps://kalinflash.com/spacefligh
+ t/1959-09-13-luna-2-impacts-moon/
+URL:https://kalinflash.com/spaceflight/1959-09-13-luna-2-impacts-moon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1959-10-07-luna-3-far-side@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19591007
 DTEND;VALUE=DATE:19591008
 RRULE:FREQ=YEARLY
@@ -184,14 +182,14 @@ SUMMARY:1959: Luna 3 sends back the first pictures of the far side of the M
 DESCRIPTION:The film that photographed the Moon’s hidden side came from a
  n American spy balloon that had drifted over the Soviet Union. Soviet engi
  neers found it stood up to heat and radiation\, and put it to use.\n\nhttp
- s://www.kalinflash.com/spaceflight/1959-10-07-luna-3-far-side/
-URL:https://www.kalinflash.com/spaceflight/1959-10-07-luna-3-far-side/
+ s://kalinflash.com/spaceflight/1959-10-07-luna-3-far-side/
+URL:https://kalinflash.com/spaceflight/1959-10-07-luna-3-far-side/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1960-04-01-tiros-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19600401
 DTEND;VALUE=DATE:19600402
 RRULE:FREQ=YEARLY
@@ -199,15 +197,15 @@ SUMMARY:1960: TIROS-1\, the first weather satellite\, sends back pictures o
  f Earth’s clouds
 DESCRIPTION:It sent back television pictures of clouds and the spiral shape
  s of great storms\, the start of the forecasts that now give people days o
- f warning before a hurricane reaches the coast.\n\nhttps://www.kalinflash.
- com/spaceflight/1960-04-01-tiros-1/
-URL:https://www.kalinflash.com/spaceflight/1960-04-01-tiros-1/
+ f warning before a hurricane reaches the coast.\n\nhttps://kalinflash.com/
+ spaceflight/1960-04-01-tiros-1/
+URL:https://kalinflash.com/spaceflight/1960-04-01-tiros-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1960-10-24-nedelin-disaster@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19601024
 DTEND;VALUE=DATE:19601025
 RRULE:FREQ=YEARLY
@@ -217,14 +215,14 @@ DESCRIPTION:Rushing to launch a new missile in time for a national holiday\
  , about 250 people kept working around a fully fueled rocket until it fire
  d on the pad. Families of the dead were told to say their loved ones had d
  ied in a plane crash\, and the truth stayed hidden for almost 30 years.\n\
- nhttps://www.kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
-URL:https://www.kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
+ nhttps://kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
+URL:https://kalinflash.com/spaceflight/1960-10-24-nedelin-disaster/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1961-01-31-ham@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19610131
 DTEND;VALUE=DATE:19610201
 RRULE:FREQ=YEARLY
@@ -233,15 +231,15 @@ SUMMARY:1961: Ham the chimpanzee flies a Mercury capsule and splashes down
 DESCRIPTION:Officially he was just No. 65 until he came home alive\, becaus
  e NASA didn’t want the public growing attached to a chimpanzee who might
   die. Once a veterinarian on the recovery ship pronounced him healthy\, he
-  was given the name Ham.\n\nhttps://www.kalinflash.com/spaceflight/1961-01
- -31-ham/
-URL:https://www.kalinflash.com/spaceflight/1961-01-31-ham/
+  was given the name Ham.\n\nhttps://kalinflash.com/spaceflight/1961-01-31-
+ ham/
+URL:https://kalinflash.com/spaceflight/1961-01-31-ham/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1961-03-23-valentin-bondarenko@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19610323
 DTEND;VALUE=DATE:19610324
 RRULE:FREQ=YEARLY
@@ -249,45 +247,45 @@ SUMMARY:1961: Cosmonaut trainee Valentin Bondarenko dies in a training fire
  \, 20 days before Gagarin’s flight
 DESCRIPTION:Valentin Bondarenko\, at 24 the youngest of the first cosmonaut
  s\, died after a fire swept through the oxygen-rich test chamber where he 
- was training. His name was kept secret for 25 years.\n\nhttps://www.kalinf
- lash.com/spaceflight/1961-03-23-valentin-bondarenko/
-URL:https://www.kalinflash.com/spaceflight/1961-03-23-valentin-bondarenko/
+ was training. His name was kept secret for 25 years.\n\nhttps://kalinflash
+ .com/spaceflight/1961-03-23-valentin-bondarenko/
+URL:https://kalinflash.com/spaceflight/1961-03-23-valentin-bondarenko/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1961-04-12-gagarin-vostok-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19610412
 DTEND;VALUE=DATE:19610413
 RRULE:FREQ=YEARLY
 SUMMARY:1961: Yuri Gagarin becomes the first human in space
 DESCRIPTION:The 27-year-old pilot circled the Earth once in 108 minutes. He
   parachuted into a farm field and told a frightened woman and a girl not t
- o be afraid: he was a friend who had just come from space.\n\nhttps://www.
- kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
-URL:https://www.kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
+ o be afraid: he was a friend who had just come from space.\n\nhttps://kali
+ nflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
+URL:https://kalinflash.com/spaceflight/1961-04-12-gagarin-vostok-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1961-05-05-shepard-freedom-7@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19610505
 DTEND;VALUE=DATE:19610506
 RRULE:FREQ=YEARLY
 SUMMARY:1961: Alan Shepard becomes the first American in space
 DESCRIPTION:Fifteen minutes in a cramped capsule\, 23 days behind Gagarin\,
   gave America’s answer a human face. Twenty days later\, President Kenne
- dy asked the country to aim for the Moon.\n\nhttps://www.kalinflash.com/sp
- aceflight/1961-05-05-shepard-freedom-7/
-URL:https://www.kalinflash.com/spaceflight/1961-05-05-shepard-freedom-7/
+ dy asked the country to aim for the Moon.\n\nhttps://kalinflash.com/spacef
+ light/1961-05-05-shepard-freedom-7/
+URL:https://kalinflash.com/spaceflight/1961-05-05-shepard-freedom-7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1961-05-25-kennedy-moon-goal@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19610525
 DTEND;VALUE=DATE:19610526
 RRULE:FREQ=YEARLY
@@ -295,15 +293,15 @@ SUMMARY:1961: President Kennedy asks Congress to commit to landing a man on
   the Moon within the decade
 DESCRIPTION:America’s entire experience of human spaceflight was one 15-m
  inute hop\, and a president bet the nation on the Moon anyway. NASA’s bu
- dget nearly doubled that year\, then doubled again.\n\nhttps://www.kalinfl
- ash.com/spaceflight/1961-05-25-kennedy-moon-goal/
-URL:https://www.kalinflash.com/spaceflight/1961-05-25-kennedy-moon-goal/
+ dget nearly doubled that year\, then doubled again.\n\nhttps://kalinflash.
+ com/spaceflight/1961-05-25-kennedy-moon-goal/
+URL:https://kalinflash.com/spaceflight/1961-05-25-kennedy-moon-goal/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1962-02-20-glenn-friendship-7@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19620220
 DTEND;VALUE=DATE:19620221
 RRULE:FREQ=YEARLY
@@ -311,30 +309,30 @@ SUMMARY:1962: John Glenn becomes the first American to orbit the Earth
 DESCRIPTION:Before he would fly\, Glenn asked for one person to check the c
  omputer’s math by hand: Katherine Johnson\, a Black mathematician at Lan
  gley. “If she says they’re good\,” he said\, “then I’m ready to 
- go.”\n\nhttps://www.kalinflash.com/spaceflight/1962-02-20-glenn-friendsh
- ip-7/
-URL:https://www.kalinflash.com/spaceflight/1962-02-20-glenn-friendship-7/
+ go.”\n\nhttps://kalinflash.com/spaceflight/1962-02-20-glenn-friendship-7
+ /
+URL:https://kalinflash.com/spaceflight/1962-02-20-glenn-friendship-7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1962-07-10-telstar@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19620710
 DTEND;VALUE=DATE:19620711
 RRULE:FREQ=YEARLY
 SUMMARY:1962: Telstar relays the first live television across the Atlantic
 DESCRIPTION:Hours after launch\, live pictures of an American flag flickere
  d onto screens in France. For the first time\, people could watch events o
- n another continent as they happened.\n\nhttps://www.kalinflash.com/spacef
- light/1962-07-10-telstar/
-URL:https://www.kalinflash.com/spaceflight/1962-07-10-telstar/
+ n another continent as they happened.\n\nhttps://kalinflash.com/spacefligh
+ t/1962-07-10-telstar/
+URL:https://kalinflash.com/spaceflight/1962-07-10-telstar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1962-07-17-mercury-13-hearing@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19620717
 DTEND;VALUE=DATE:19620718
 RRULE:FREQ=YEARLY
@@ -342,60 +340,60 @@ SUMMARY:1962: Women who passed the astronaut medical tests take their case
  to Congress\, and lose
 DESCRIPTION:Thirteen pilots had passed the same exams as the Mercury Seven\
  , but NASA required military jet test pilots\, a job closed to women. It w
- ould be 16 more years before NASA picked a woman astronaut.\n\nhttps://www
- .kalinflash.com/spaceflight/1962-07-17-mercury-13-hearing/
-URL:https://www.kalinflash.com/spaceflight/1962-07-17-mercury-13-hearing/
+ ould be 16 more years before NASA picked a woman astronaut.\n\nhttps://kal
+ inflash.com/spaceflight/1962-07-17-mercury-13-hearing/
+URL:https://kalinflash.com/spaceflight/1962-07-17-mercury-13-hearing/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1962-09-12-kennedy-rice-speech@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19620912
 DTEND;VALUE=DATE:19620913
 RRULE:FREQ=YEARLY
 SUMMARY:1962: “We choose to go to the Moon”: Kennedy at Rice University
 DESCRIPTION:In a Houston football stadium\, before 35\,000 people\, Kennedy
   gave the reason: because it was hard. He also asked whether space would b
- ecome a sea of peace or a new theater of war.\n\nhttps://www.kalinflash.co
- m/spaceflight/1962-09-12-kennedy-rice-speech/
-URL:https://www.kalinflash.com/spaceflight/1962-09-12-kennedy-rice-speech/
+ ecome a sea of peace or a new theater of war.\n\nhttps://kalinflash.com/sp
+ aceflight/1962-09-12-kennedy-rice-speech/
+URL:https://kalinflash.com/spaceflight/1962-09-12-kennedy-rice-speech/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1963-06-16-tereshkova-vostok-6@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19630616
 DTEND;VALUE=DATE:19630617
 RRULE:FREQ=YEARLY
 SUMMARY:1963: Valentina Tereshkova becomes the first woman in space
 DESCRIPTION:A 26-year-old textile worker and amateur parachutist\, call sig
  n “Seagull\,” logged more time in orbit than every American astronaut 
- before her combined. No other woman would fly for 19 years.\n\nhttps://www
- .kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
-URL:https://www.kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
+ before her combined. No other woman would fly for 19 years.\n\nhttps://kal
+ inflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
+URL:https://kalinflash.com/spaceflight/1963-06-16-tereshkova-vostok-6/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1963-10-18-felicette@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19631018
 DTEND;VALUE=DATE:19631019
 RRULE:FREQ=YEARLY
 SUMMARY:1963: Félicette becomes the only cat to fly to space and return
 DESCRIPTION:A former stray rode a French rocket 157 km (98 miles) up and pa
  rachuted home alive. Two months later she was put down for an autopsy that
- \, scientists later admitted\, taught them nothing useful.\n\nhttps://www.
- kalinflash.com/spaceflight/1963-10-18-felicette/
-URL:https://www.kalinflash.com/spaceflight/1963-10-18-felicette/
+ \, scientists later admitted\, taught them nothing useful.\n\nhttps://kali
+ nflash.com/spaceflight/1963-10-18-felicette/
+URL:https://kalinflash.com/spaceflight/1963-10-18-felicette/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1965-03-18-leonov-first-spacewalk@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19650318
 DTEND;VALUE=DATE:19650319
 RRULE:FREQ=YEARLY
@@ -404,33 +402,32 @@ DESCRIPTION:Twelve minutes alone in the void nearly killed him: his suit sw
  elled so stiff he couldn’t get back inside\, so without telling the grou
  nd he bled off its air to squeeze through the hatch. Then the capsule came
   down far off course\, and the crew spent a night in a forest surrounded b
- y wolves.\n\nhttps://www.kalinflash.com/spaceflight/1965-03-18-leonov-firs
- t-spacewalk/
-URL:https://www.kalinflash.com/spaceflight/1965-03-18-leonov-first-spacewal
- k/
+ y wolves.\n\nhttps://kalinflash.com/spaceflight/1965-03-18-leonov-first-sp
+ acewalk/
+URL:https://kalinflash.com/spaceflight/1965-03-18-leonov-first-spacewalk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1965-06-03-ed-white-first-american-spacewalk@www.kalinflash.
  com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19650603
 DTEND;VALUE=DATE:19650604
 RRULE:FREQ=YEARLY
 SUMMARY:1965: Ed White becomes the first American to walk in space
 DESCRIPTION:His hand-held gas gun ran dry in three minutes\, so he kept mov
  ing by tugging his tether and twisting his body\, and stayed out 23 minute
- s. Less than two years later he died in the Apollo 1 fire.\n\nhttps://www.
- kalinflash.com/spaceflight/1965-06-03-ed-white-first-american-spacewalk/
-URL:https://www.kalinflash.com/spaceflight/1965-06-03-ed-white-first-americ
- an-spacewalk/
+ s. Less than two years later he died in the Apollo 1 fire.\n\nhttps://kali
+ nflash.com/spaceflight/1965-06-03-ed-white-first-american-spacewalk/
+URL:https://kalinflash.com/spaceflight/1965-06-03-ed-white-first-american-s
+ pacewalk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1965-07-14-mariner-4-mars@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19650714
 DTEND;VALUE=DATE:19650715
 RRULE:FREQ=YEARLY
@@ -438,15 +435,15 @@ SUMMARY:1965: Mariner 4 sends back the first close-up pictures of Mars
 DESCRIPTION:Too impatient to wait for the computers\, JPL engineers colored
   the first image by hand from strips of printed numbers. What the pictures
   showed\, a cratered\, Moon-like desert\, ended a century of dreams about 
- canals and Martians.\n\nhttps://www.kalinflash.com/spaceflight/1965-07-14-
- mariner-4-mars/
-URL:https://www.kalinflash.com/spaceflight/1965-07-14-mariner-4-mars/
+ canals and Martians.\n\nhttps://kalinflash.com/spaceflight/1965-07-14-mari
+ ner-4-mars/
+URL:https://kalinflash.com/spaceflight/1965-07-14-mariner-4-mars/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-01-14-korolev-dies@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19660114
 DTEND;VALUE=DATE:19660115
 RRULE:FREQ=YEARLY
@@ -454,15 +451,15 @@ SUMMARY:1966: Sergei Korolev dies\, and the world finally learns the Chief
  Designer’s name
 DESCRIPTION:Sergei Korolev\, the man behind Sputnik\, Laika and Gagarin\, h
  ad survived torture and a Stalin-era labor camp\, and he died on an operat
- ing table at 59. Only his obituary told the world who he was.\n\nhttps://w
- ww.kalinflash.com/spaceflight/1966-01-14-korolev-dies/
-URL:https://www.kalinflash.com/spaceflight/1966-01-14-korolev-dies/
+ ing table at 59. Only his obituary told the world who he was.\n\nhttps://k
+ alinflash.com/spaceflight/1966-01-14-korolev-dies/
+URL:https://kalinflash.com/spaceflight/1966-01-14-korolev-dies/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-02-03-luna-9@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19660203
 DTEND;VALUE=DATE:19660204
 RRULE:FREQ=YEARLY
@@ -470,15 +467,15 @@ SUMMARY:1966: Luna 9 makes the first soft landing on the Moon
 DESCRIPTION:The first pictures from the surface of another world reached th
  e West through a British radio telescope and a fax machine borrowed from a
   newspaper\, which printed them before Moscow did. They settled a real fea
- r: the Moon’s dust would hold up a spacecraft.\n\nhttps://www.kalinflash
- .com/spaceflight/1966-02-03-luna-9/
-URL:https://www.kalinflash.com/spaceflight/1966-02-03-luna-9/
+ r: the Moon’s dust would hold up a spacecraft.\n\nhttps://kalinflash.com
+ /spaceflight/1966-02-03-luna-9/
+URL:https://kalinflash.com/spaceflight/1966-02-03-luna-9/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-03-16-gemini-8-first-docking@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19660316
 DTEND;VALUE=DATE:19660317
 RRULE:FREQ=YEARLY
@@ -487,16 +484,15 @@ SUMMARY:1966: Gemini 8 makes the first docking in space\, then nearly spins
 DESCRIPTION:Soon after the triumph\, a stuck thruster sent the linked space
  craft spinning wildly. Neil Armstrong cut loose and wrestled the capsule b
  ack under control\, three years before he would land on the Moon.\n\nhttps
- ://www.kalinflash.com/spaceflight/1966-03-16-gemini-8-first-docking/
-URL:https://www.kalinflash.com/spaceflight/1966-03-16-gemini-8-first-dockin
- g/
+ ://kalinflash.com/spaceflight/1966-03-16-gemini-8-first-docking/
+URL:https://kalinflash.com/spaceflight/1966-03-16-gemini-8-first-docking/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-08-23-lunar-orbiter-1-earth-from-moon@www.kalinflash.co
  m
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19660823
 DTEND;VALUE=DATE:19660824
 RRULE:FREQ=YEARLY
@@ -505,16 +501,16 @@ SUMMARY:1966: Lunar Orbiter 1 takes the first picture of Earth from the Moo
 DESCRIPTION:From 380\,000 km (240\,000 miles) away\, a robot camera caught 
  a thin crescent Earth hanging over the lunar horizon. It was a first glimp
  se of the view Apollo 8’s crew would make famous two years later.\n\nhtt
- ps://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-
- moon/
-URL:https://www.kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth
- -from-moon/
+ ps://kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-from-moon
+ /
+URL:https://kalinflash.com/spaceflight/1966-08-23-lunar-orbiter-1-earth-fro
+ m-moon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1966-09-08-star-trek-premieres@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19660908
 DTEND;VALUE=DATE:19660909
 RRULE:FREQ=YEARLY
@@ -522,15 +518,15 @@ SUMMARY:1966: Star Trek premieres
 DESCRIPTION:Nichelle Nichols meant to quit after the first season\, until M
  artin Luther King Jr. introduced himself as her biggest fan and told her s
  he couldn’t. Seeing her on the bridge\, he said\, showed people what the
- y were fighting for.\n\nhttps://www.kalinflash.com/spaceflight/1966-09-08-
- star-trek-premieres/
-URL:https://www.kalinflash.com/spaceflight/1966-09-08-star-trek-premieres/
+ y were fighting for.\n\nhttps://kalinflash.com/spaceflight/1966-09-08-star
+ -trek-premieres/
+URL:https://kalinflash.com/spaceflight/1966-09-08-star-trek-premieres/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1967-01-27-apollo-1-fire@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19670127
 DTEND;VALUE=DATE:19670128
 RRULE:FREQ=YEARLY
@@ -539,15 +535,15 @@ SUMMARY:1967: Apollo 1: Gus Grissom\, Ed White and Roger Chaffee die in a l
 DESCRIPTION:In a test considered safe\, a spark in the pure-oxygen cabin be
  came an inferno in seconds\, and the pressure held the inward-opening hatc
  h shut. Every Apollo after Gus Grissom\, Ed White and Roger Chaffee flew w
- ith a hatch that opened in three seconds.\n\nhttps://www.kalinflash.com/sp
- aceflight/1967-01-27-apollo-1-fire/
-URL:https://www.kalinflash.com/spaceflight/1967-01-27-apollo-1-fire/
+ ith a hatch that opened in three seconds.\n\nhttps://kalinflash.com/spacef
+ light/1967-01-27-apollo-1-fire/
+URL:https://kalinflash.com/spaceflight/1967-01-27-apollo-1-fire/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1967-04-24-soyuz-1-komarov@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19670424
 DTEND;VALUE=DATE:19670425
 RRULE:FREQ=YEARLY
@@ -555,15 +551,15 @@ SUMMARY:1967: Vladimir Komarov becomes the first person to die during a spa
  ceflight
 DESCRIPTION:Vladimir Komarov’s new spacecraft failed in orbit\, and on th
  e way home its parachutes tangled and never opened. He flew at a time of r
- elentless Kremlin pressure for space spectaculars.\n\nhttps://www.kalinfla
- sh.com/spaceflight/1967-04-24-soyuz-1-komarov/
-URL:https://www.kalinflash.com/spaceflight/1967-04-24-soyuz-1-komarov/
+ elentless Kremlin pressure for space spectaculars.\n\nhttps://kalinflash.c
+ om/spaceflight/1967-04-24-soyuz-1-komarov/
+URL:https://kalinflash.com/spaceflight/1967-04-24-soyuz-1-komarov/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1968-12-24-apollo-8-earthrise@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19681224
 DTEND;VALUE=DATE:19681225
 RRULE:FREQ=YEARLY
@@ -572,29 +568,29 @@ SUMMARY:1968: Apollo 8: the first humans to orbit the Moon see the Earth ri
 DESCRIPTION:The famous picture wasn’t in the flight plan. “Hey\, don’
  t take that\, it’s not scheduled\,” one of the crew joked\, as Bill An
  ders called for a roll of color film and Jim Lovell scrambled to find one.
- \n\nhttps://www.kalinflash.com/spaceflight/1968-12-24-apollo-8-earthrise/
-URL:https://www.kalinflash.com/spaceflight/1968-12-24-apollo-8-earthrise/
+ \n\nhttps://kalinflash.com/spaceflight/1968-12-24-apollo-8-earthrise/
+URL:https://kalinflash.com/spaceflight/1968-12-24-apollo-8-earthrise/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1969-07-03-n1-explodes-on-pad@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19690703
 DTEND;VALUE=DATE:19690704
 RRULE:FREQ=YEARLY
 SUMMARY:1969: The second N1 falls back onto its pad and explodes
 DESCRIPTION:Seconds after liftoff the giant came back down\, destroying its
   launch complex and any Soviet hope of reaching the Moon first. Seventeen 
- days later\, Apollo 11 landed.\n\nhttps://www.kalinflash.com/spaceflight/1
- 969-07-03-n1-explodes-on-pad/
-URL:https://www.kalinflash.com/spaceflight/1969-07-03-n1-explodes-on-pad/
+ days later\, Apollo 11 landed.\n\nhttps://kalinflash.com/spaceflight/1969-
+ 07-03-n1-explodes-on-pad/
+URL:https://kalinflash.com/spaceflight/1969-07-03-n1-explodes-on-pad/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1969-07-20-apollo-11-moon-landing@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19690720
 DTEND;VALUE=DATE:19690721
 RRULE:FREQ=YEARLY
@@ -602,16 +598,15 @@ SUMMARY:1969: Apollo 11: Neil Armstrong and Buzz Aldrin walk on the Moon
 DESCRIPTION:With alarms sounding and about 30 seconds of fuel left\, Armstr
  ong steered past a field of boulders and set Eagle down. Hours later more 
  than half a billion people watched him step onto another world\, beside a 
- plaque that read “We came in peace for all mankind.”\n\nhttps://www.ka
- linflash.com/spaceflight/1969-07-20-apollo-11-moon-landing/
-URL:https://www.kalinflash.com/spaceflight/1969-07-20-apollo-11-moon-landin
- g/
+ plaque that read “We came in peace for all mankind.”\n\nhttps://kalinf
+ lash.com/spaceflight/1969-07-20-apollo-11-moon-landing/
+URL:https://kalinflash.com/spaceflight/1969-07-20-apollo-11-moon-landing/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1969-11-19-apollo-12@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19691119
 DTEND;VALUE=DATE:19691120
 RRULE:FREQ=YEARLY
@@ -620,15 +615,15 @@ SUMMARY:1969: Apollo 12 survives two lightning strikes and lands beside a w
 DESCRIPTION:Lightning knocked out its electronics on the way up\, until a y
  oung flight controller\, John Aaron\, remembered an obscure switch. Five d
  ays later the crew landed within walking distance of Surveyor 3\, which ha
- d waited on the Moon for two and a half years.\n\nhttps://www.kalinflash.c
- om/spaceflight/1969-11-19-apollo-12/
-URL:https://www.kalinflash.com/spaceflight/1969-11-19-apollo-12/
+ d waited on the Moon for two and a half years.\n\nhttps://kalinflash.com/s
+ paceflight/1969-11-19-apollo-12/
+URL:https://kalinflash.com/spaceflight/1969-11-19-apollo-12/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1970-04-13-apollo-13@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19700413
 DTEND;VALUE=DATE:19700414
 RRULE:FREQ=YEARLY
@@ -638,14 +633,14 @@ DESCRIPTION:Some 320\,000 km (200\,000 miles) from home\, an oxygen tank bl
  ew apart and a Moon landing became a fight to survive. With the lunar modu
  le as a lifeboat and an air-scrubber fix improvised from plastic bags\, ca
  rdboard and duct tape\, the crew made it back four days later.\n\nhttps://
- www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
-URL:https://www.kalinflash.com/spaceflight/1970-04-13-apollo-13/
+ kalinflash.com/spaceflight/1970-04-13-apollo-13/
+URL:https://kalinflash.com/spaceflight/1970-04-13-apollo-13/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1970-04-24-dong-fang-hong-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19700424
 DTEND;VALUE=DATE:19700425
 RRULE:FREQ=YEARLY
@@ -654,15 +649,15 @@ SUMMARY:1970: China’s first satellite\, Dong Fang Hong 1\, plays “The E
 DESCRIPTION:Built in hard\, turbulent years\, sometimes by scientists eatin
  g one meal a day\, it made China the fifth nation to reach orbit on its ow
  n. Crowds filled the streets to hear its song on the radio\, and it is sti
- ll circling the Earth.\n\nhttps://www.kalinflash.com/spaceflight/1970-04-2
- 4-dong-fang-hong-1/
-URL:https://www.kalinflash.com/spaceflight/1970-04-24-dong-fang-hong-1/
+ ll circling the Earth.\n\nhttps://kalinflash.com/spaceflight/1970-04-24-do
+ ng-fang-hong-1/
+URL:https://kalinflash.com/spaceflight/1970-04-24-dong-fang-hong-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1970-11-17-lunokhod-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19701117
 DTEND;VALUE=DATE:19701118
 RRULE:FREQ=YEARLY
@@ -670,15 +665,15 @@ SUMMARY:1970: Lunokhod 1 begins driving on the Moon
 DESCRIPTION:Mission managers measured success in meters driven\, which look
  ed good in Pravda. When the geologist Alexander Basilevsky asked to stop f
  or panoramas of some interesting rocks\, the chief designer’s deputies t
- old him: “Sasha\, it is Lunokhod\, not Lunostop.”\n\nhttps://www.kalin
- flash.com/spaceflight/1970-11-17-lunokhod-1/
-URL:https://www.kalinflash.com/spaceflight/1970-11-17-lunokhod-1/
+ old him: “Sasha\, it is Lunokhod\, not Lunostop.”\n\nhttps://kalinflas
+ h.com/spaceflight/1970-11-17-lunokhod-1/
+URL:https://kalinflash.com/spaceflight/1970-11-17-lunokhod-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1971-02-05-apollo-14@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19710205
 DTEND;VALUE=DATE:19710206
 RRULE:FREQ=YEARLY
@@ -687,15 +682,15 @@ SUMMARY:1971: Alan Shepard\, grounded for five years\, walks on the Moon at
 DESCRIPTION:America’s first astronaut had been grounded by an inner-ear d
  isorder until experimental surgery fixed it\, and he became the only Mercu
  ry astronaut to walk on the Moon. Orbiting overhead\, Stuart Roosa\, a for
- mer smoke jumper\, carried hundreds of tree seeds.\n\nhttps://www.kalinfla
- sh.com/spaceflight/1971-02-05-apollo-14/
-URL:https://www.kalinflash.com/spaceflight/1971-02-05-apollo-14/
+ mer smoke jumper\, carried hundreds of tree seeds.\n\nhttps://kalinflash.c
+ om/spaceflight/1971-02-05-apollo-14/
+URL:https://kalinflash.com/spaceflight/1971-02-05-apollo-14/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1971-04-19-salyut-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19710419
 DTEND;VALUE=DATE:19710420
 RRULE:FREQ=YEARLY
@@ -703,14 +698,14 @@ SUMMARY:1971: Salyut 1\, humanity’s first space station
 DESCRIPTION:For the first time people had somewhere to live in orbit\, not 
  just a capsule to ride. Its first crew stayed more than three weeks\, and 
  Viktor Patsayev became the first person to celebrate a birthday in space.\
- n\nhttps://www.kalinflash.com/spaceflight/1971-04-19-salyut-1/
-URL:https://www.kalinflash.com/spaceflight/1971-04-19-salyut-1/
+ n\nhttps://kalinflash.com/spaceflight/1971-04-19-salyut-1/
+URL:https://kalinflash.com/spaceflight/1971-04-19-salyut-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1971-06-30-soyuz-11@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19710630
 DTEND;VALUE=DATE:19710701
 RRULE:FREQ=YEARLY
@@ -719,15 +714,15 @@ SUMMARY:1971: The Soyuz 11 crew die on the way home from the first space st
 DESCRIPTION:Thirty minutes from landing\, a valve jolted open and their cap
  sule’s air rushed out into space in under a minute. Recovery crews opene
  d the hatch to find Georgy Dobrovolsky\, Vladislav Volkov and Viktor Patsa
- yev still strapped in their seats.\n\nhttps://www.kalinflash.com/spaceflig
- ht/1971-06-30-soyuz-11/
-URL:https://www.kalinflash.com/spaceflight/1971-06-30-soyuz-11/
+ yev still strapped in their seats.\n\nhttps://kalinflash.com/spaceflight/1
+ 971-06-30-soyuz-11/
+URL:https://kalinflash.com/spaceflight/1971-06-30-soyuz-11/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1971-07-30-apollo-15@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19710730
 DTEND;VALUE=DATE:19710731
 RRULE:FREQ=YEARLY
@@ -736,14 +731,14 @@ SUMMARY:1971: Apollo 15 brings the first car to the Moon\, and a memorial t
 DESCRIPTION:Dave Scott and Jim Irwin drove across the Moon\, and before lea
  ving they quietly set down a small figure and a plaque naming 14 astronaut
  s and cosmonauts who had died\, Americans and Soviets side by side.\n\nhtt
- ps://www.kalinflash.com/spaceflight/1971-07-30-apollo-15/
-URL:https://www.kalinflash.com/spaceflight/1971-07-30-apollo-15/
+ ps://kalinflash.com/spaceflight/1971-07-30-apollo-15/
+URL:https://kalinflash.com/spaceflight/1971-07-30-apollo-15/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1972-07-23-landsat-1@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19720723
 DTEND;VALUE=DATE:19720724
 RRULE:FREQ=YEARLY
@@ -751,45 +746,44 @@ SUMMARY:1972: Landsat 1 begins watching over Earth’s land
 DESCRIPTION:Within days it showed the whole of a 330-square-kilometer (81\,
  000-acre) Alaskan wildfire while it was still burning. Its successors have
   watched the planet’s land without a break ever since\, tracking crops\,
-  forests\, cities and disasters.\n\nhttps://www.kalinflash.com/spaceflight
- /1972-07-23-landsat-1/
-URL:https://www.kalinflash.com/spaceflight/1972-07-23-landsat-1/
+  forests\, cities and disasters.\n\nhttps://kalinflash.com/spaceflight/197
+ 2-07-23-landsat-1/
+URL:https://kalinflash.com/spaceflight/1972-07-23-landsat-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1972-12-07-blue-marble@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19721207
 DTEND;VALUE=DATE:19721208
 RRULE:FREQ=YEARLY
 SUMMARY:1972: The Blue Marble\, the whole Earth in one photograph
 DESCRIPTION:As the crew saw it\, Antarctica was at the top. NASA turned the
   picture north-up before releasing it\, and that’s the version the world
-  knows.\n\nhttps://www.kalinflash.com/spaceflight/1972-12-07-blue-marble/
-URL:https://www.kalinflash.com/spaceflight/1972-12-07-blue-marble/
+  knows.\n\nhttps://kalinflash.com/spaceflight/1972-12-07-blue-marble/
+URL:https://kalinflash.com/spaceflight/1972-12-07-blue-marble/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1972-12-14-apollo-17-last-moonwalk@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19721214
 DTEND;VALUE=DATE:19721215
 RRULE:FREQ=YEARLY
 SUMMARY:1972: Apollo 17: the last people to walk on the Moon
 DESCRIPTION:A geologist finally walked on the Moon\, and then Gene Cernan c
  limbed the ladder as the last person to leave its surface\, promising to c
- ome back.\n\nhttps://www.kalinflash.com/spaceflight/1972-12-14-apollo-17-l
- ast-moonwalk/
-URL:https://www.kalinflash.com/spaceflight/1972-12-14-apollo-17-last-moonwa
- lk/
+ ome back.\n\nhttps://kalinflash.com/spaceflight/1972-12-14-apollo-17-last-
+ moonwalk/
+URL:https://kalinflash.com/spaceflight/1972-12-14-apollo-17-last-moonwalk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1973-05-25-skylab-2-rescue@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19730525
 DTEND;VALUE=DATE:19730526
 RRULE:FREQ=YEARLY
@@ -798,29 +792,29 @@ SUMMARY:1973: Skylab\, America’s first space station\, is crippled at lau
 DESCRIPTION:Three astronauts flew up with a sunshade built partly from fish
  ing rods\, pushed it out through an airlock and saved the station. Skylab 
  went on to host three crews studying the Sun\, the Earth and the human bod
- y.\n\nhttps://www.kalinflash.com/spaceflight/1973-05-25-skylab-2-rescue/
-URL:https://www.kalinflash.com/spaceflight/1973-05-25-skylab-2-rescue/
+ y.\n\nhttps://kalinflash.com/spaceflight/1973-05-25-skylab-2-rescue/
+URL:https://kalinflash.com/spaceflight/1973-05-25-skylab-2-rescue/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1974-03-29-mariner-10-mercury@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19740329
 DTEND;VALUE=DATE:19740330
 RRULE:FREQ=YEARLY
 SUMMARY:1974: Mariner 10 reaches Mercury by slingshotting past Venus
 DESCRIPTION:To reach the innermost planet it borrowed Venus’s gravity on 
  the way\, the first time a spacecraft used one world to fling itself to an
- other.\n\nhttps://www.kalinflash.com/spaceflight/1974-03-29-mariner-10-mer
- cury/
-URL:https://www.kalinflash.com/spaceflight/1974-03-29-mariner-10-mercury/
+ other.\n\nhttps://kalinflash.com/spaceflight/1974-03-29-mariner-10-mercury
+ /
+URL:https://kalinflash.com/spaceflight/1974-03-29-mariner-10-mercury/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1975-07-17-apollo-soyuz-handshake@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19750717
 DTEND;VALUE=DATE:19750718
 RRULE:FREQ=YEARLY
@@ -829,16 +823,15 @@ DESCRIPTION:Eighteen years after Sputnik started the race\, American and So
  viet crews docked and shook hands through an open hatch. Waiting on the So
  viet side was Alexei Leonov\, the first spacewalker\; on the American side
  \, Deke Slayton\, a Mercury Seven astronaut flying at last after years gro
- unded by a heart condition.\n\nhttps://www.kalinflash.com/spaceflight/1975
- -07-17-apollo-soyuz-handshake/
-URL:https://www.kalinflash.com/spaceflight/1975-07-17-apollo-soyuz-handshak
- e/
+ unded by a heart condition.\n\nhttps://kalinflash.com/spaceflight/1975-07-
+ 17-apollo-soyuz-handshake/
+URL:https://kalinflash.com/spaceflight/1975-07-17-apollo-soyuz-handshake/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1975-10-22-venera-9@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19751022
 DTEND;VALUE=DATE:19751023
 RRULE:FREQ=YEARLY
@@ -846,15 +839,15 @@ SUMMARY:1975: Venera 9 sends the first photograph from the surface of anoth
  er planet
 DESCRIPTION:It lasted 53 minutes on the scorching surface of Venus\, long e
  nough to show flat rocks under light like a cloudy day on Earth. Its orbit
- er became the first spacecraft to circle Venus.\n\nhttps://www.kalinflash.
- com/spaceflight/1975-10-22-venera-9/
-URL:https://www.kalinflash.com/spaceflight/1975-10-22-venera-9/
+ er became the first spacecraft to circle Venus.\n\nhttps://kalinflash.com/
+ spaceflight/1975-10-22-venera-9/
+URL:https://kalinflash.com/spaceflight/1975-10-22-venera-9/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1976-07-20-viking-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19760720
 DTEND;VALUE=DATE:19760721
 RRULE:FREQ=YEARLY
@@ -862,15 +855,15 @@ SUMMARY:1976: Viking 1 makes the first successful landing on Mars
 DESCRIPTION:Seven years to the day after Apollo 11\, a robot set down on Ma
  rs and within minutes sent back a picture of its own footpad on the rocky 
  ground. Its experiments tested the soil for life and found no clear answer
- \, a question that still drives Mars exploration.\n\nhttps://www.kalinflas
- h.com/spaceflight/1976-07-20-viking-1/
-URL:https://www.kalinflash.com/spaceflight/1976-07-20-viking-1/
+ \, a question that still drives Mars exploration.\n\nhttps://kalinflash.co
+ m/spaceflight/1976-07-20-viking-1/
+URL:https://kalinflash.com/spaceflight/1976-07-20-viking-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1977-08-20-voyager-golden-record@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19770820
 DTEND;VALUE=DATE:19770821
 RRULE:FREQ=YEARLY
@@ -879,60 +872,59 @@ SUMMARY:1977: The Voyagers launch\, carrying a golden record of life on Ear
 DESCRIPTION:Each carries greetings in 55 languages\, music from many cultur
  es and the sounds of surf\, wind\, whales and birds\, a message in a bottl
  e for anyone out there. In Carl Sagan’s words\, launching it said someth
- ing very hopeful about life on this planet.\n\nhttps://www.kalinflash.com/
- spaceflight/1977-08-20-voyager-golden-record/
-URL:https://www.kalinflash.com/spaceflight/1977-08-20-voyager-golden-record
- /
+ ing very hopeful about life on this planet.\n\nhttps://kalinflash.com/spac
+ eflight/1977-08-20-voyager-golden-record/
+URL:https://kalinflash.com/spaceflight/1977-08-20-voyager-golden-record/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1978-02-22-first-gps-satellite@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19780222
 DTEND;VALUE=DATE:19780223
 RRULE:FREQ=YEARLY
 SUMMARY:1978: The first GPS satellite is launched
 DESCRIPTION:A military navigation satellite was the first of a constellatio
  n that now guides ships\, planes\, farm tractors\, hikers and anyone with 
- a phone.\n\nhttps://www.kalinflash.com/spaceflight/1978-02-22-first-gps-sa
- tellite/
-URL:https://www.kalinflash.com/spaceflight/1978-02-22-first-gps-satellite/
+ a phone.\n\nhttps://kalinflash.com/spaceflight/1978-02-22-first-gps-satell
+ ite/
+URL:https://kalinflash.com/spaceflight/1978-02-22-first-gps-satellite/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1979-03-09-io-volcanoes@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19790309
 DTEND;VALUE=DATE:19790310
 RRULE:FREQ=YEARLY
 SUMMARY:1979: Voyager 1 reveals erupting volcanoes on Jupiter’s moon Io
 DESCRIPTION:On a quiet Friday\, the day after the reporters had gone home\,
   navigation engineer Linda Morabito noticed a plume rising off the edge of
-  Io: the first active volcano ever seen beyond Earth.\n\nhttps://www.kalin
- flash.com/spaceflight/1979-03-09-io-volcanoes/
-URL:https://www.kalinflash.com/spaceflight/1979-03-09-io-volcanoes/
+  Io: the first active volcano ever seen beyond Earth.\n\nhttps://kalinflas
+ h.com/spaceflight/1979-03-09-io-volcanoes/
+URL:https://kalinflash.com/spaceflight/1979-03-09-io-volcanoes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1980-09-28-cosmos-premieres@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19800928
 DTEND;VALUE=DATE:19800929
 RRULE:FREQ=YEARLY
 SUMMARY:1980: Carl Sagan’s Cosmos premieres on public television
 DESCRIPTION:A porter at Washington’s Union Station once refused a tip fro
- m Carl Sagan\, telling him\, “You gave me the universe.”\n\nhttps://ww
- w.kalinflash.com/spaceflight/1980-09-28-cosmos-premieres/
-URL:https://www.kalinflash.com/spaceflight/1980-09-28-cosmos-premieres/
+ m Carl Sagan\, telling him\, “You gave me the universe.”\n\nhttps://ka
+ linflash.com/spaceflight/1980-09-28-cosmos-premieres/
+URL:https://kalinflash.com/spaceflight/1980-09-28-cosmos-premieres/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1981-04-12-sts-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19810412
 DTEND;VALUE=DATE:19810413
 RRULE:FREQ=YEARLY
@@ -940,15 +932,15 @@ SUMMARY:1981: Columbia makes the first Space Shuttle flight
 DESCRIPTION:Twenty years to the day after Gagarin\, two men rode a winged s
  paceship on the first launch of a rocket that had never flown\, something 
  no crew bound for orbit has done since. Two days later it glided onto a de
- sert lakebed like an airplane\, ready to fly again.\n\nhttps://www.kalinfl
- ash.com/spaceflight/1981-04-12-sts-1/
-URL:https://www.kalinflash.com/spaceflight/1981-04-12-sts-1/
+ sert lakebed like an airplane\, ready to fly again.\n\nhttps://kalinflash.
+ com/spaceflight/1981-04-12-sts-1/
+URL:https://kalinflash.com/spaceflight/1981-04-12-sts-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1982-09-10-cospas-sarsat-first-rescue@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19820910
 DTEND;VALUE=DATE:19820911
 RRULE:FREQ=YEARLY
@@ -958,16 +950,16 @@ DESCRIPTION:The three men went down in the mountains of British Columbia wh
  ile searching on their own for a missing pilot\, the son of one of them\, 
  after an official search had been called off. A Soviet satellite switched 
  on only days earlier heard their crash beacon\, and a Canadian ground stat
- ion pinned down the spot.\n\nhttps://www.kalinflash.com/spaceflight/1982-0
- 9-10-cospas-sarsat-first-rescue/
-URL:https://www.kalinflash.com/spaceflight/1982-09-10-cospas-sarsat-first-r
- escue/
+ ion pinned down the spot.\n\nhttps://kalinflash.com/spaceflight/1982-09-10
+ -cospas-sarsat-first-rescue/
+URL:https://kalinflash.com/spaceflight/1982-09-10-cospas-sarsat-first-rescu
+ e/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1983-06-18-sally-ride@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19830618
 DTEND;VALUE=DATE:19830619
 RRULE:FREQ=YEARLY
@@ -975,15 +967,15 @@ SUMMARY:1983: Sally Ride becomes the first American woman in space
 DESCRIPTION:Reporters had asked whether she cried when things went wrong in
   training\; she spent the mission running the robot arm and launching sate
  llites. Hundreds of thousands of people gathered at the Cape\, under signs
-  reading “Ride\, Sally Ride.”\n\nhttps://www.kalinflash.com/spacefligh
- t/1983-06-18-sally-ride/
-URL:https://www.kalinflash.com/spaceflight/1983-06-18-sally-ride/
+  reading “Ride\, Sally Ride.”\n\nhttps://kalinflash.com/spaceflight/19
+ 83-06-18-sally-ride/
+URL:https://kalinflash.com/spaceflight/1983-06-18-sally-ride/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1983-08-30-guion-bluford@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19830830
 DTEND;VALUE=DATE:19830831
 RRULE:FREQ=YEARLY
@@ -991,15 +983,15 @@ SUMMARY:1983: Guion Bluford becomes the first African American in space
 DESCRIPTION:A high school counselor had told him to learn a trade instead o
  f going to college. After 144 combat missions and a doctorate in aerospace
   engineering\, he rode the shuttle’s first night launch into a rainy Flo
- rida sky and released a weather satellite for India.\n\nhttps://www.kalinf
- lash.com/spaceflight/1983-08-30-guion-bluford/
-URL:https://www.kalinflash.com/spaceflight/1983-08-30-guion-bluford/
+ rida sky and released a weather satellite for India.\n\nhttps://kalinflash
+ .com/spaceflight/1983-08-30-guion-bluford/
+URL:https://kalinflash.com/spaceflight/1983-08-30-guion-bluford/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1983-09-26-petrov-false-alarm@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19830926
 DTEND;VALUE=DATE:19830927
 RRULE:FREQ=YEARLY
@@ -1008,15 +1000,15 @@ SUMMARY:1983: A Soviet early-warning satellite reports an American missile
 DESCRIPTION:Sunlight glinting off high clouds looked to the new satellite s
  ystem like five missile launches. Lieutenant Colonel Stanislav Petrov reas
  oned that no one starts a nuclear war with five missiles\, and reported a 
- malfunction instead of an attack.\n\nhttps://www.kalinflash.com/spacefligh
- t/1983-09-26-petrov-false-alarm/
-URL:https://www.kalinflash.com/spaceflight/1983-09-26-petrov-false-alarm/
+ malfunction instead of an attack.\n\nhttps://kalinflash.com/spaceflight/19
+ 83-09-26-petrov-false-alarm/
+URL:https://kalinflash.com/spaceflight/1983-09-26-petrov-false-alarm/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1984-02-07-mccandless-mmu@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19840207
 DTEND;VALUE=DATE:19840208
 RRULE:FREQ=YEARLY
@@ -1025,14 +1017,14 @@ SUMMARY:1984: Bruce McCandless flies free of the shuttle on the first untet
 DESCRIPTION:With nothing connecting him to the spacecraft\, he flew a jetpa
  ck he had helped design 98 meters (320 feet) out over the blue Earth. The 
  photo of him alone in the black became one of NASA’s most requested imag
- es.\n\nhttps://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
-URL:https://www.kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
+ es.\n\nhttps://kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
+URL:https://kalinflash.com/spaceflight/1984-02-07-mccandless-mmu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1984-04-03-rakesh-sharma@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19840403
 DTEND;VALUE=DATE:19840404
 RRULE:FREQ=YEARLY
@@ -1040,30 +1032,30 @@ SUMMARY:1984: Rakesh Sharma becomes the first Indian in space
 DESCRIPTION:On a live link watched across India\, Prime Minister Indira Gan
  dhi asked him how India looked from up there. He answered with a patriotic
   line every schoolchild knew: “Saare jahan se achha\,” better than the
-  whole world.\n\nhttps://www.kalinflash.com/spaceflight/1984-04-03-rakesh-
- sharma/
-URL:https://www.kalinflash.com/spaceflight/1984-04-03-rakesh-sharma/
+  whole world.\n\nhttps://kalinflash.com/spaceflight/1984-04-03-rakesh-shar
+ ma/
+URL:https://kalinflash.com/spaceflight/1984-04-03-rakesh-sharma/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1984-07-25-savitskaya-spacewalk@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19840725
 DTEND;VALUE=DATE:19840726
 RRULE:FREQ=YEARLY
 SUMMARY:1984: Svetlana Savitskaya becomes the first woman to walk in space
 DESCRIPTION:Outside Salyut 7 she spent three and a half hours cutting\, wel
  ding and soldering metal with an experimental hand tool. On the same trip 
- she became the first woman to fly to space twice.\n\nhttps://www.kalinflas
- h.com/spaceflight/1984-07-25-savitskaya-spacewalk/
-URL:https://www.kalinflash.com/spaceflight/1984-07-25-savitskaya-spacewalk/
+ she became the first woman to fly to space twice.\n\nhttps://kalinflash.co
+ m/spaceflight/1984-07-25-savitskaya-spacewalk/
+URL:https://kalinflash.com/spaceflight/1984-07-25-savitskaya-spacewalk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1985-06-08-salyut-7-rescue@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19850608
 DTEND;VALUE=DATE:19850609
 RRULE:FREQ=YEARLY
@@ -1073,15 +1065,15 @@ DESCRIPTION:Salyut 7 had lost all power and gone silent\, so Vladimir Dzhan
  ibekov had to dock with it by hand. Inside\, in winter gear among frost-co
  vered walls\, he and Viktor Savinykh rewired the drained batteries one by 
  one until the station came back to life\, after power engineers had said i
- t couldn’t be done.\n\nhttps://www.kalinflash.com/spaceflight/1985-06-08
- -salyut-7-rescue/
-URL:https://www.kalinflash.com/spaceflight/1985-06-08-salyut-7-rescue/
+ t couldn’t be done.\n\nhttps://kalinflash.com/spaceflight/1985-06-08-sal
+ yut-7-rescue/
+URL:https://kalinflash.com/spaceflight/1985-06-08-salyut-7-rescue/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1986-01-28-challenger@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19860128
 DTEND;VALUE=DATE:19860129
 RRULE:FREQ=YEARLY
@@ -1093,14 +1085,14 @@ DESCRIPTION:On the coldest morning NASA had ever launched\, a rubber seal i
   Resnik\, Ellison Onizuka\, Ronald McNair\, Gregory Jarvis and Christa McA
  uliffe\, who was to be America’s first teacher in space. Engineers had w
  arned the night before that the cold could do exactly this\, and were over
- ruled.\n\nhttps://www.kalinflash.com/spaceflight/1986-01-28-challenger/
-URL:https://www.kalinflash.com/spaceflight/1986-01-28-challenger/
+ ruled.\n\nhttps://kalinflash.com/spaceflight/1986-01-28-challenger/
+URL:https://kalinflash.com/spaceflight/1986-01-28-challenger/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1986-02-11-feynman-o-ring@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19860211
 DTEND;VALUE=DATE:19860212
 RRULE:FREQ=YEARLY
@@ -1109,15 +1101,15 @@ SUMMARY:1986: Richard Feynman drops a piece of O-ring into ice water and sh
 DESCRIPTION:In a televised hearing\, the physicist squeezed a sliver of the
   seal’s rubber in a small clamp\, chilled it in his glass of ice water\,
   and showed that it no longer sprang back. His report ended with a warning
-  to NASA that nature cannot be fooled.\n\nhttps://www.kalinflash.com/space
- flight/1986-02-11-feynman-o-ring/
-URL:https://www.kalinflash.com/spaceflight/1986-02-11-feynman-o-ring/
+  to NASA that nature cannot be fooled.\n\nhttps://kalinflash.com/spaceflig
+ ht/1986-02-11-feynman-o-ring/
+URL:https://kalinflash.com/spaceflight/1986-02-11-feynman-o-ring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1986-02-20-mir@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19860220
 DTEND;VALUE=DATE:19860221
 RRULE:FREQ=YEARLY
@@ -1126,15 +1118,15 @@ SUMMARY:1986: The Soviet Union launches the core of Mir\, the first modular
 DESCRIPTION:Its name means both “peace” and “world.” Built up modul
  e by module over ten years\, it outlived the country that launched it\, ho
  sted more than a hundred people from a dozen countries\, and taught former
-  rivals to live together in orbit before the ISS.\n\nhttps://www.kalinflas
- h.com/spaceflight/1986-02-20-mir/
-URL:https://www.kalinflash.com/spaceflight/1986-02-20-mir/
+  rivals to live together in orbit before the ISS.\n\nhttps://kalinflash.co
+ m/spaceflight/1986-02-20-mir/
+URL:https://kalinflash.com/spaceflight/1986-02-20-mir/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1987-09-16-ozone-montreal-protocol@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 RRULE:FREQ=YEARLY
@@ -1144,16 +1136,15 @@ DESCRIPTION:British scientists measuring from the ground in Antarctica foun
  d the ozone layer thinning each spring\, and NASA’s satellite maps then 
  showed the hole was as big as the continent. The Montreal Protocol that fo
  llowed\, now ratified by every country\, has been called the most successf
- ul international agreement ever.\n\nhttps://www.kalinflash.com/spaceflight
- /1987-09-16-ozone-montreal-protocol/
-URL:https://www.kalinflash.com/spaceflight/1987-09-16-ozone-montreal-protoc
- ol/
+ ul international agreement ever.\n\nhttps://kalinflash.com/spaceflight/198
+ 7-09-16-ozone-montreal-protocol/
+URL:https://kalinflash.com/spaceflight/1987-09-16-ozone-montreal-protocol/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1989-08-25-voyager-2-neptune@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19890825
 DTEND;VALUE=DATE:19890826
 RRULE:FREQ=YEARLY
@@ -1162,15 +1153,15 @@ SUMMARY:1989: Voyager 2 reaches Neptune\, completing the first tour of all
 DESCRIPTION:Twelve years after launch\, with its pictures taking four hours
   to reach home\, it showed a deep-blue world with a great dark storm and a
   frozen moon\, Triton\, shooting geysers into its thin sky. No spacecraft 
- has been back since.\n\nhttps://www.kalinflash.com/spaceflight/1989-08-25-
- voyager-2-neptune/
-URL:https://www.kalinflash.com/spaceflight/1989-08-25-voyager-2-neptune/
+ has been back since.\n\nhttps://kalinflash.com/spaceflight/1989-08-25-voya
+ ger-2-neptune/
+URL:https://kalinflash.com/spaceflight/1989-08-25-voyager-2-neptune/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1990-02-14-pale-blue-dot@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19900214
 DTEND;VALUE=DATE:19900215
 RRULE:FREQ=YEARLY
@@ -1179,14 +1170,14 @@ SUMMARY:1990: Voyager 1 looks back from 6 billion kilometers and photograph
 DESCRIPTION:Earth fills less than a single pixel\, a speck caught in a band
   of scattered sunlight. Carl Sagan\, who had pushed for the picture for ye
  ars\, turned it into one of the most quoted reflections on what our planet
-  is.\n\nhttps://www.kalinflash.com/spaceflight/1990-02-14-pale-blue-dot/
-URL:https://www.kalinflash.com/spaceflight/1990-02-14-pale-blue-dot/
+  is.\n\nhttps://kalinflash.com/spaceflight/1990-02-14-pale-blue-dot/
+URL:https://kalinflash.com/spaceflight/1990-02-14-pale-blue-dot/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1992-03-25-krikalev-returns@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19920325
 DTEND;VALUE=DATE:19920326
 RRULE:FREQ=YEARLY
@@ -1195,30 +1186,30 @@ SUMMARY:1992: Sergei Krikalev lands after ten months on Mir\, having left E
 DESCRIPTION:He launched as a Soviet citizen in May 1991 and agreed to stay 
  on when his relief flight was cut. While he circled Earth\, the Soviet Uni
  on broke up\, his hometown of Leningrad became St. Petersburg\, and his ca
- psule came down in a newly independent Kazakhstan.\n\nhttps://www.kalinfla
- sh.com/spaceflight/1992-03-25-krikalev-returns/
-URL:https://www.kalinflash.com/spaceflight/1992-03-25-krikalev-returns/
+ psule came down in a newly independent Kazakhstan.\n\nhttps://kalinflash.c
+ om/spaceflight/1992-03-25-krikalev-returns/
+URL:https://kalinflash.com/spaceflight/1992-03-25-krikalev-returns/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1992-09-12-mae-jemison@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19920912
 DTEND;VALUE=DATE:19920913
 RRULE:FREQ=YEARLY
 SUMMARY:1992: Mae Jemison becomes the first African American woman in space
 DESCRIPTION:A physician and engineer who had applied after the Challenger d
  isaster\, Jemison opened her shifts aboard Endeavour with Uhura’s line f
- rom Star Trek: “Hailing frequencies open.”\n\nhttps://www.kalinflash.c
- om/spaceflight/1992-09-12-mae-jemison/
-URL:https://www.kalinflash.com/spaceflight/1992-09-12-mae-jemison/
+ rom Star Trek: “Hailing frequencies open.”\n\nhttps://kalinflash.com/s
+ paceflight/1992-09-12-mae-jemison/
+URL:https://kalinflash.com/spaceflight/1992-09-12-mae-jemison/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1993-12-02-hubble-repaired@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19931202
 DTEND;VALUE=DATE:19931203
 RRULE:FREQ=YEARLY
@@ -1226,14 +1217,14 @@ SUMMARY:1993: Astronauts fix Hubble’s eyesight in five spacewalks
 DESCRIPTION:In more than 35 hours of spacewalks\, Endeavour’s crew gave H
  ubble corrective optics\, like a pair of glasses\, and a new main camera. 
  The first sharp images turned a national joke into a scientific triumph.\n
- \nhttps://www.kalinflash.com/spaceflight/1993-12-02-hubble-repaired/
-URL:https://www.kalinflash.com/spaceflight/1993-12-02-hubble-repaired/
+ \nhttps://kalinflash.com/spaceflight/1993-12-02-hubble-repaired/
+URL:https://kalinflash.com/spaceflight/1993-12-02-hubble-repaired/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1994-07-16-shoemaker-levy-9@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19940716
 DTEND;VALUE=DATE:19940717
 RRULE:FREQ=YEARLY
@@ -1243,15 +1234,14 @@ DESCRIPTION:Over six days\, 21 fragments of Comet Shoemaker–Levy 9 plunge
  d into Jupiter while the newly repaired Hubble and the Galileo spacecraft 
  watched. Seeing a planet get hit made “planetary defense” a serious id
  ea\, and Congress soon told NASA to find the big asteroids that could hit 
- Earth.\n\nhttps://www.kalinflash.com/spaceflight/1994-07-16-shoemaker-levy
- -9/
-URL:https://www.kalinflash.com/spaceflight/1994-07-16-shoemaker-levy-9/
+ Earth.\n\nhttps://kalinflash.com/spaceflight/1994-07-16-shoemaker-levy-9/
+URL:https://kalinflash.com/spaceflight/1994-07-16-shoemaker-levy-9/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1995-10-06-51-pegasi-b@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19951006
 DTEND;VALUE=DATE:19951007
 RRULE:FREQ=YEARLY
@@ -1260,15 +1250,14 @@ SUMMARY:1995: Astronomers announce the first planet found orbiting a star l
 DESCRIPTION:Michel Mayor and his student Didier Queloz found a giant planet
   whipping around the star 51 Pegasi every four days\, closer than any theo
  ry said a planet like that could be. Thousands of other worlds have been f
- ound since.\n\nhttps://www.kalinflash.com/spaceflight/1995-10-06-51-pegasi
- -b/
-URL:https://www.kalinflash.com/spaceflight/1995-10-06-51-pegasi-b/
+ ound since.\n\nhttps://kalinflash.com/spaceflight/1995-10-06-51-pegasi-b/
+URL:https://kalinflash.com/spaceflight/1995-10-06-51-pegasi-b/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1996-01-15-hubble-deep-field@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19960115
 DTEND;VALUE=DATE:19960116
 RRULE:FREQ=YEARLY
@@ -1277,15 +1266,14 @@ SUMMARY:1996: Hubble stares at an empty-looking speck of sky for ten days a
 DESCRIPTION:Pointed at a patch near the Big Dipper no bigger than a pinhead
   held at arm’s length\, Hubble took 342 exposures and found about 3\,000
   galaxies\, some seen as they were billions of years ago. There is no empt
- y sky.\n\nhttps://www.kalinflash.com/spaceflight/1996-01-15-hubble-deep-fi
- eld/
-URL:https://www.kalinflash.com/spaceflight/1996-01-15-hubble-deep-field/
+ y sky.\n\nhttps://kalinflash.com/spaceflight/1996-01-15-hubble-deep-field/
+URL:https://kalinflash.com/spaceflight/1996-01-15-hubble-deep-field/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1997-07-04-mars-pathfinder@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19970704
 DTEND;VALUE=DATE:19970705
 RRULE:FREQ=YEARLY
@@ -1294,15 +1282,15 @@ SUMMARY:1997: Mars Pathfinder bounces onto Mars on airbags and sends out th
 DESCRIPTION:Wrapped in airbags\, the lander bounced at least 15 times befor
  e rolling to a stop. The little six-wheeled Sojourner then rolled down a r
  amp to study rocks named Barnacle Bill and Yogi\, and kept going 12 times 
- longer than planned.\n\nhttps://www.kalinflash.com/spaceflight/1997-07-04-
- mars-pathfinder/
-URL:https://www.kalinflash.com/spaceflight/1997-07-04-mars-pathfinder/
+ longer than planned.\n\nhttps://kalinflash.com/spaceflight/1997-07-04-mars
+ -pathfinder/
+URL:https://kalinflash.com/spaceflight/1997-07-04-mars-pathfinder/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-1999-09-23-mars-climate-orbiter@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:19990923
 DTEND;VALUE=DATE:19990924
 RRULE:FREQ=YEARLY
@@ -1311,15 +1299,15 @@ SUMMARY:1999: Mars Climate Orbiter is lost because one team used pounds and
 DESCRIPTION:Ground software reported thruster force in English units while 
  the navigators assumed metric\, so small errors piled up for months and th
  e spacecraft flew far too low into the Martian atmosphere. Navigators had 
- noticed the drift but raised it only informally.\n\nhttps://www.kalinflash
- .com/spaceflight/1999-09-23-mars-climate-orbiter/
-URL:https://www.kalinflash.com/spaceflight/1999-09-23-mars-climate-orbiter/
+ noticed the drift but raised it only informally.\n\nhttps://kalinflash.com
+ /spaceflight/1999-09-23-mars-climate-orbiter/
+URL:https://kalinflash.com/spaceflight/1999-09-23-mars-climate-orbiter/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2000-11-02-expedition-1@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20001102
 DTEND;VALUE=DATE:20001103
 RRULE:FREQ=YEARLY
@@ -1327,15 +1315,15 @@ SUMMARY:2000: The first crew moves into the International Space Station\, a
  nd humans have lived in space ever since
 DESCRIPTION:Sergei Krikalev floated into the dark Zvezda module and switche
  d on the lights\, with Yuri Gidzenko and Bill Shepherd behind him. Since t
- hat day there has always been someone living off the Earth.\n\nhttps://www
- .kalinflash.com/spaceflight/2000-11-02-expedition-1/
-URL:https://www.kalinflash.com/spaceflight/2000-11-02-expedition-1/
+ hat day there has always been someone living off the Earth.\n\nhttps://kal
+ inflash.com/spaceflight/2000-11-02-expedition-1/
+URL:https://kalinflash.com/spaceflight/2000-11-02-expedition-1/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2001-02-12-near-shoemaker-eros@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20010212
 DTEND;VALUE=DATE:20010213
 RRULE:FREQ=YEARLY
@@ -1343,15 +1331,15 @@ SUMMARY:2001: NEAR Shoemaker lands on the asteroid Eros\, though it was nev
  er built to land
 DESCRIPTION:After a year circling Eros\, the little orbiter was steered dow
  n to its surface at walking pace\, and to everyone’s amazement it kept t
- alking. It was the first spacecraft to land on an asteroid.\n\nhttps://www
- .kalinflash.com/spaceflight/2001-02-12-near-shoemaker-eros/
-URL:https://www.kalinflash.com/spaceflight/2001-02-12-near-shoemaker-eros/
+ alking. It was the first spacecraft to land on an asteroid.\n\nhttps://kal
+ inflash.com/spaceflight/2001-02-12-near-shoemaker-eros/
+URL:https://kalinflash.com/spaceflight/2001-02-12-near-shoemaker-eros/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2003-02-01-columbia@www.kalinflash.com
-DTSTAMP:20261225T190840Z
-LAST-MODIFIED:20261225T190840Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20030201
 DTEND;VALUE=DATE:20030202
 RRULE:FREQ=YEARLY
@@ -1361,15 +1349,15 @@ DESCRIPTION:Foam that broke off the fuel tank 82 seconds after launch punch
  ed a hole in the left wing\, and sixteen days later superheated air tore t
  he orbiter apart over Texas. Rick Husband\, William McCool\, Michael Ander
  son\, Kalpana Chawla\, David Brown\, Laurel Clark and Ilan Ramon died 16 m
- inutes before landing.\n\nhttps://www.kalinflash.com/spaceflight/2003-02-0
- 1-columbia/
-URL:https://www.kalinflash.com/spaceflight/2003-02-01-columbia/
+ inutes before landing.\n\nhttps://kalinflash.com/spaceflight/2003-02-01-co
+ lumbia/
+URL:https://kalinflash.com/spaceflight/2003-02-01-columbia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2003-10-15-yang-liwei@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20031015
 DTEND;VALUE=DATE:20031016
 RRULE:FREQ=YEARLY
@@ -1377,15 +1365,15 @@ SUMMARY:2003: Yang Liwei becomes China’s first astronaut\, making China t
  he third country to send a person into space
 DESCRIPTION:Before launch\, Yang Liwei offered to teach his wife\, Zhang Yu
  mei\, how to set the alarm clock\, a job that was always his. She refused:
-  he could do it himself when he got back.\n\nhttps://www.kalinflash.com/sp
- aceflight/2003-10-15-yang-liwei/
-URL:https://www.kalinflash.com/spaceflight/2003-10-15-yang-liwei/
+  he could do it himself when he got back.\n\nhttps://kalinflash.com/spacef
+ light/2003-10-15-yang-liwei/
+URL:https://kalinflash.com/spaceflight/2003-10-15-yang-liwei/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2004-01-24-opportunity-lands@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20040124
 DTEND;VALUE=DATE:20040125
 RRULE:FREQ=YEARLY
@@ -1394,15 +1382,14 @@ SUMMARY:2004: Opportunity lands on the other side of Mars for 90 days\, and
 DESCRIPTION:Spirit’s twin rolled to a stop inside a small crater\, an int
  erplanetary hole in one\, right beside bedrock that showed liquid water ha
  d once soaked the ground. It went on to drive more than a marathon across 
- Mars.\n\nhttps://www.kalinflash.com/spaceflight/2004-01-24-opportunity-lan
- ds/
-URL:https://www.kalinflash.com/spaceflight/2004-01-24-opportunity-lands/
+ Mars.\n\nhttps://kalinflash.com/spaceflight/2004-01-24-opportunity-lands/
+URL:https://kalinflash.com/spaceflight/2004-01-24-opportunity-lands/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2004-10-04-spaceshipone@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20041004
 DTEND;VALUE=DATE:20041005
 RRULE:FREQ=YEARLY
@@ -1411,14 +1398,14 @@ SUMMARY:2004: SpaceShipOne wins the X Prize\, months after the first privat
 DESCRIPTION:A small company in the Mojave Desert flew a pilot past the edge
   of space on 21 June 2004\, then did it twice in five days that autumn to 
  win the $10 million prize. No government had paid for any of it.\n\nhttps:
- //www.kalinflash.com/spaceflight/2004-10-04-spaceshipone/
-URL:https://www.kalinflash.com/spaceflight/2004-10-04-spaceshipone/
+ //kalinflash.com/spaceflight/2004-10-04-spaceshipone/
+URL:https://kalinflash.com/spaceflight/2004-10-04-spaceshipone/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2005-01-14-huygens-titan@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20050114
 DTEND;VALUE=DATE:20050115
 RRULE:FREQ=YEARLY
@@ -1427,15 +1414,15 @@ SUMMARY:2005: Europe’s Huygens probe lands on Titan\, the most distant la
 DESCRIPTION:After a parachute ride of two and a half hours\, Huygens set do
  wn on Saturn’s largest moon\, among pebbles of water ice\, on ground lik
  e damp sand. Its pictures on the way down showed what looked like drainage
-  channels and a shoreline.\n\nhttps://www.kalinflash.com/spaceflight/2005-
- 01-14-huygens-titan/
-URL:https://www.kalinflash.com/spaceflight/2005-01-14-huygens-titan/
+  channels and a shoreline.\n\nhttps://kalinflash.com/spaceflight/2005-01-1
+ 4-huygens-titan/
+URL:https://kalinflash.com/spaceflight/2005-01-14-huygens-titan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2007-08-08-barbara-morgan@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20070808
 DTEND;VALUE=DATE:20070809
 RRULE:FREQ=YEARLY
@@ -1444,14 +1431,14 @@ SUMMARY:2007: Barbara Morgan\, Christa McAuliffe’s backup\, flies 21 year
 DESCRIPTION:The Idaho schoolteacher trained beside McAuliffe in 1985\, went
   back to her classroom after the disaster\, and became NASA’s first educ
  ator astronaut. In orbit she finally taught the lessons from space.\n\nhtt
- ps://www.kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
-URL:https://www.kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
+ ps://kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
+URL:https://kalinflash.com/spaceflight/2007-08-08-barbara-morgan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2007-10-10-muszaphar-shukor@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20071010
 DTEND;VALUE=DATE:20071011
 RRULE:FREQ=YEARLY
@@ -1460,15 +1447,15 @@ SUMMARY:2007: Malaysia’s first astronaut flies during Ramadan\, with a gu
 DESCRIPTION:How do you face Mecca at more than 27\,000 km/h (17\,000 mph)\,
   or fast from sunrise to sunset with 16 sunrises a day? Malaysia gathered 
  150 scholars and scientists to work it out\, and their guidelines are ther
- e for every Muslim astronaut who follows.\n\nhttps://www.kalinflash.com/sp
- aceflight/2007-10-10-muszaphar-shukor/
-URL:https://www.kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
+ e for every Muslim astronaut who follows.\n\nhttps://kalinflash.com/spacef
+ light/2007-10-10-muszaphar-shukor/
+URL:https://kalinflash.com/spaceflight/2007-10-10-muszaphar-shukor/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2008-09-28-falcon-1-orbit@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20080928
 DTEND;VALUE=DATE:20080929
 RRULE:FREQ=YEARLY
@@ -1477,14 +1464,14 @@ SUMMARY:2008: On its fourth try\, SpaceX’s Falcon 1 reaches orbit\, the f
 DESCRIPTION:After three failures and with almost no money left\, SpaceX lau
  nched from a tiny island in the Pacific and put a dummy payload into orbit
  . A fourth failure\, Musk later said\, would have ended the company.\n\nht
- tps://www.kalinflash.com/spaceflight/2008-09-28-falcon-1-orbit/
-URL:https://www.kalinflash.com/spaceflight/2008-09-28-falcon-1-orbit/
+ tps://kalinflash.com/spaceflight/2008-09-28-falcon-1-orbit/
+URL:https://kalinflash.com/spaceflight/2008-09-28-falcon-1-orbit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2009-09-24-water-on-the-moon@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20090924
 DTEND;VALUE=DATE:20090925
 RRULE:FREQ=YEARLY
@@ -1493,14 +1480,14 @@ SUMMARY:2009: India’s Chandrayaan-1 and NASA instruments find water on th
 DESCRIPTION:A NASA instrument riding on India’s first Moon mission found 
  traces of water and hydroxyl bound into the lunar soil\, after a search la
  sting 40 years. That water could one day help supply people living there.\
- n\nhttps://www.kalinflash.com/spaceflight/2009-09-24-water-on-the-moon/
-URL:https://www.kalinflash.com/spaceflight/2009-09-24-water-on-the-moon/
+ n\nhttps://kalinflash.com/spaceflight/2009-09-24-water-on-the-moon/
+URL:https://kalinflash.com/spaceflight/2009-09-24-water-on-the-moon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2010-06-13-hayabusa-returns@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20100613
 DTEND;VALUE=DATE:20100614
 RRULE:FREQ=YEARLY
@@ -1510,14 +1497,14 @@ DESCRIPTION:After seven years\, a fuel leak\, two months of lost contact an
  d the failure of every ion engine but parts of two\, Hayabusa dropped its 
  capsule over the Australian desert and burned up behind it like a shooting
   star. Inside were about 1\,500 grains of the asteroid Itokawa.\n\nhttps:/
- /www.kalinflash.com/spaceflight/2010-06-13-hayabusa-returns/
-URL:https://www.kalinflash.com/spaceflight/2010-06-13-hayabusa-returns/
+ /kalinflash.com/spaceflight/2010-06-13-hayabusa-returns/
+URL:https://kalinflash.com/spaceflight/2010-06-13-hayabusa-returns/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2011-07-21-last-shuttle-flight@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20110721
 DTEND;VALUE=DATE:20110722
 RRULE:FREQ=YEARLY
@@ -1527,15 +1514,15 @@ DESCRIPTION:Before leaving\, the last crew hung a small American flag on th
  e station’s hatch\, one that had flown on the first shuttle mission\, to
   wait for the next crew launched from U.S. soil. It waited nine years\, un
  til Atlantis’s pilot\, Doug Hurley\, floated back through that hatch on 
- SpaceX’s Crew Dragon to take it home.\n\nhttps://www.kalinflash.com/spac
- eflight/2011-07-21-last-shuttle-flight/
-URL:https://www.kalinflash.com/spaceflight/2011-07-21-last-shuttle-flight/
+ SpaceX’s Crew Dragon to take it home.\n\nhttps://kalinflash.com/spacefli
+ ght/2011-07-21-last-shuttle-flight/
+URL:https://kalinflash.com/spaceflight/2011-07-21-last-shuttle-flight/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2012-08-05-curiosity-lands@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20120805
 DTEND;VALUE=DATE:20120806
 RRULE:FREQ=YEARLY
@@ -1544,15 +1531,15 @@ SUMMARY:2012: NASA lowers the car-sized Curiosity rover onto Mars on cables
 DESCRIPTION:The landing looked crazy even to its designers: a hovering rock
  et stage winched the 900-kg (2\,000-pound) rover down on nylon cords and f
  lew off to crash nearby. It worked\, and Curiosity went on to find that Ga
- le Crater once held a lake where microbes could have lived.\n\nhttps://www
- .kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
-URL:https://www.kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
+ le Crater once held a lake where microbes could have lived.\n\nhttps://kal
+ inflash.com/spaceflight/2012-08-05-curiosity-lands/
+URL:https://kalinflash.com/spaceflight/2012-08-05-curiosity-lands/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2012-08-25-voyager-1-interstellar@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20120825
 DTEND;VALUE=DATE:20120826
 RRULE:FREQ=YEARLY
@@ -1560,16 +1547,15 @@ SUMMARY:2012: Voyager 1 leaves the Sun’s bubble and becomes the first hum
  an-made object in interstellar space
 DESCRIPTION:Thirty-five years after launch\, about 18 billion km (11 billio
  n miles) out\, the spacecraft carrying the Golden Record crossed into the 
- space between the stars. Voyager 2 followed in 2018.\n\nhttps://www.kalinf
- lash.com/spaceflight/2012-08-25-voyager-1-interstellar/
-URL:https://www.kalinflash.com/spaceflight/2012-08-25-voyager-1-interstella
- r/
+ space between the stars. Voyager 2 followed in 2018.\n\nhttps://kalinflash
+ .com/spaceflight/2012-08-25-voyager-1-interstellar/
+URL:https://kalinflash.com/spaceflight/2012-08-25-voyager-1-interstellar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2013-05-12-hadfield-space-oddity@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20130512
 DTEND;VALUE=DATE:20130513
 RRULE:FREQ=YEARLY
@@ -1578,15 +1564,14 @@ SUMMARY:2013: Chris Hadfield sings “Space Oddity” aboard the space stat
 DESCRIPTION:Hadfield was reluctant to sing a song in which the astronaut di
  es\, so his son Evan rewrote the words to let him live. Bowie called the r
  esult possibly the most poignant version of the song ever created.\n\nhttp
- s://www.kalinflash.com/spaceflight/2013-05-12-hadfield-space-oddity/
-URL:https://www.kalinflash.com/spaceflight/2013-05-12-hadfield-space-oddity
- /
+ s://kalinflash.com/spaceflight/2013-05-12-hadfield-space-oddity/
+URL:https://kalinflash.com/spaceflight/2013-05-12-hadfield-space-oddity/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2013-07-19-day-the-earth-smiled@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20130719
 DTEND;VALUE=DATE:20130720
 RRULE:FREQ=YEARLY
@@ -1595,15 +1580,15 @@ SUMMARY:2013: Cassini photographs Earth from Saturn while people around the
 DESCRIPTION:Hidden in Saturn’s shadow\, Cassini turned toward home and ca
  ught Earth as a pale dot beneath the rings\, with the Moon beside it. For 
  the first time\, the people being photographed from that far away knew it 
- was happening.\n\nhttps://www.kalinflash.com/spaceflight/2013-07-19-day-th
- e-earth-smiled/
-URL:https://www.kalinflash.com/spaceflight/2013-07-19-day-the-earth-smiled/
+ was happening.\n\nhttps://kalinflash.com/spaceflight/2013-07-19-day-the-ea
+ rth-smiled/
+URL:https://kalinflash.com/spaceflight/2013-07-19-day-the-earth-smiled/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2014-09-24-mangalyaan@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 RRULE:FREQ=YEARLY
@@ -1612,15 +1597,15 @@ SUMMARY:2014: India reaches Mars orbit on its first try\, for less than the
 DESCRIPTION:After a 24-minute engine burn and 20 agonizing minutes out of c
  ontact behind the planet\, India’s $74 million orbiter was circling Mars
  . No country had ever got there on its first attempt\, and no Asian countr
- y had got there at all.\n\nhttps://www.kalinflash.com/spaceflight/2014-09-
- 24-mangalyaan/
-URL:https://www.kalinflash.com/spaceflight/2014-09-24-mangalyaan/
+ y had got there at all.\n\nhttps://kalinflash.com/spaceflight/2014-09-24-m
+ angalyaan/
+URL:https://kalinflash.com/spaceflight/2014-09-24-mangalyaan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2014-11-12-philae-comet-landing@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20141112
 DTEND;VALUE=DATE:20141113
 RRULE:FREQ=YEARLY
@@ -1630,14 +1615,14 @@ DESCRIPTION:After ten years\, 500 million km (310 million miles) from home\
  , the washing-machine-sized lander touched down on Comet 67P\, but its har
  poons never fired and it bounced off into a shadowed crack. It still finis
  hed 80 percent of its planned science before its battery died.\n\nhttps://
- www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
-URL:https://www.kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
+ kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
+URL:https://kalinflash.com/spaceflight/2014-11-12-philae-comet-landing/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2015-07-14-new-horizons-pluto@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20150714
 DTEND;VALUE=DATE:20150715
 RRULE:FREQ=YEARLY
@@ -1645,15 +1630,15 @@ SUMMARY:2015: New Horizons flies past Pluto and finds a world with a heart
 DESCRIPTION:Nine and a half years after launch\, the spacecraft swept 12\,5
  00 km (7\,800 miles) above Pluto and revealed ice mountains as tall as the
   Rockies and a vast\, bright\, heart-shaped plain with no craters at all. 
- Scientists had expected a dead ball of ice.\n\nhttps://www.kalinflash.com/
- spaceflight/2015-07-14-new-horizons-pluto/
-URL:https://www.kalinflash.com/spaceflight/2015-07-14-new-horizons-pluto/
+ Scientists had expected a dead ball of ice.\n\nhttps://kalinflash.com/spac
+ eflight/2015-07-14-new-horizons-pluto/
+URL:https://kalinflash.com/spaceflight/2015-07-14-new-horizons-pluto/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2015-12-21-falcon-9-lands@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20151221
 DTEND;VALUE=DATE:20151222
 RRULE:FREQ=YEARLY
@@ -1662,15 +1647,15 @@ SUMMARY:2015: A Falcon 9 booster comes back from launching satellites and l
 DESCRIPTION:After delivering 11 satellites toward orbit\, the 15-story firs
  t stage flew back and touched down on a giant X near the launch pad. It wa
  s the first time an orbital-class booster had returned intact\, and the be
- ginning of the end of throwaway rockets.\n\nhttps://www.kalinflash.com/spa
- ceflight/2015-12-21-falcon-9-lands/
-URL:https://www.kalinflash.com/spaceflight/2015-12-21-falcon-9-lands/
+ ginning of the end of throwaway rockets.\n\nhttps://kalinflash.com/spacefl
+ ight/2015-12-21-falcon-9-lands/
+URL:https://kalinflash.com/spaceflight/2015-12-21-falcon-9-lands/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2017-09-15-cassini-grand-finale@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20170915
 DTEND;VALUE=DATE:20170916
 RRULE:FREQ=YEARLY
@@ -1679,15 +1664,15 @@ SUMMARY:2017: Cassini dives into Saturn on purpose\, to protect moons that
 DESCRIPTION:Low on fuel after 13 years at Saturn\, Cassini was steered into
   the planet so it could never crash into Enceladus or Titan\, moons it had
   shown might be habitable. It sent back data until the moment the atmosphe
- re tore it apart.\n\nhttps://www.kalinflash.com/spaceflight/2017-09-15-cas
- sini-grand-finale/
-URL:https://www.kalinflash.com/spaceflight/2017-09-15-cassini-grand-finale/
+ re tore it apart.\n\nhttps://kalinflash.com/spaceflight/2017-09-15-cassini
+ -grand-finale/
+URL:https://kalinflash.com/spaceflight/2017-09-15-cassini-grand-finale/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2018-02-06-falcon-heavy@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20180206
 DTEND;VALUE=DATE:20180207
 RRULE:FREQ=YEARLY
@@ -1697,14 +1682,14 @@ DESCRIPTION:The most powerful rocket flying at the time carried Elon Musk
  ’s own red Tesla Roadster\, with a dummy astronaut called Starman at the
   wheel\, into an orbit reaching past Mars. Its two side boosters came back
   and touched down on neighboring pads at almost the same instant.\n\nhttps
- ://www.kalinflash.com/spaceflight/2018-02-06-falcon-heavy/
-URL:https://www.kalinflash.com/spaceflight/2018-02-06-falcon-heavy/
+ ://kalinflash.com/spaceflight/2018-02-06-falcon-heavy/
+URL:https://kalinflash.com/spaceflight/2018-02-06-falcon-heavy/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2018-08-12-parker-solar-probe@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20180812
 DTEND;VALUE=DATE:20180813
 RRULE:FREQ=YEARLY
@@ -1712,15 +1697,15 @@ SUMMARY:2018: NASA launches a probe to touch the Sun\, with the scientist i
  t is named for watching
 DESCRIPTION:The spacecraft was built to fly through the Sun’s outer atmos
  phere\, and became both the closest any object has come to the Sun and the
-  fastest object people have ever made.\n\nhttps://www.kalinflash.com/space
- flight/2018-08-12-parker-solar-probe/
-URL:https://www.kalinflash.com/spaceflight/2018-08-12-parker-solar-probe/
+  fastest object people have ever made.\n\nhttps://kalinflash.com/spaceflig
+ ht/2018-08-12-parker-solar-probe/
+URL:https://kalinflash.com/spaceflight/2018-08-12-parker-solar-probe/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2019-01-03-change-4-far-side@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20190103
 DTEND;VALUE=DATE:20190104
 RRULE:FREQ=YEARLY
@@ -1729,15 +1714,15 @@ SUMMARY:2019: China’s Chang’e 4 makes the first landing on the far side
 DESCRIPTION:All 27 earlier Moon landings had been on the side that faces us
  \, because the Moon blocks radio contact with the far side. China first pa
  rked a relay satellite beyond the Moon\, then set a lander and rover down 
- in Von Kármán crater.\n\nhttps://www.kalinflash.com/spaceflight/2019-01-
- 03-change-4-far-side/
-URL:https://www.kalinflash.com/spaceflight/2019-01-03-change-4-far-side/
+ in Von Kármán crater.\n\nhttps://kalinflash.com/spaceflight/2019-01-03-c
+ hange-4-far-side/
+URL:https://kalinflash.com/spaceflight/2019-01-03-change-4-far-side/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2020-05-30-crew-dragon-demo-2@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20200530
 DTEND;VALUE=DATE:20200531
 RRULE:FREQ=YEARLY
@@ -1747,14 +1732,14 @@ DESCRIPTION:From the same pad as the first and last shuttle flights\, Bob B
  ehnken and Doug Hurley became the first astronauts launched from the Unite
  d States in nine years\, on a spacecraft NASA bought as a service rather t
  han owned. Ever since\, crews have reached the station this way.\n\nhttps:
- //www.kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
-URL:https://www.kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
+ //kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
+URL:https://kalinflash.com/spaceflight/2020-05-30-crew-dragon-demo-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-04-19-ingenuity-first-flight@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20210419
 DTEND;VALUE=DATE:20210420
 RRULE:FREQ=YEARLY
@@ -1763,16 +1748,15 @@ SUMMARY:2021: NASA’s Ingenuity helicopter makes the first powered flight
 DESCRIPTION:In air less than one percent as dense as Earth’s\, the 1.8-kg
   (4-pound) drone rose 3 meters (10 feet)\, hovered and landed\, 117 years 
  after the Wright brothers’ first flight. Built for five test hops in a m
- onth\, it flew 72 times over nearly three years.\n\nhttps://www.kalinflash
- .com/spaceflight/2021-04-19-ingenuity-first-flight/
-URL:https://www.kalinflash.com/spaceflight/2021-04-19-ingenuity-first-fligh
- t/
+ onth\, it flew 72 times over nearly three years.\n\nhttps://kalinflash.com
+ /spaceflight/2021-04-19-ingenuity-first-flight/
+URL:https://kalinflash.com/spaceflight/2021-04-19-ingenuity-first-flight/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-04-29-tiangong-tianhe@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20210429
 DTEND;VALUE=DATE:20210430
 RRULE:FREQ=YEARLY
@@ -1781,30 +1765,30 @@ SUMMARY:2021: China launches the first module of its own space station\, Ti
 DESCRIPTION:Kept out of the International Space Station\, China built its o
  wn. The Tianhe core went up in April 2021\, its first crew arrived in June
  \, and by late 2022 the T-shaped\, three-module station was complete and p
- ermanently staffed.\n\nhttps://www.kalinflash.com/spaceflight/2021-04-29-t
- iangong-tianhe/
-URL:https://www.kalinflash.com/spaceflight/2021-04-29-tiangong-tianhe/
+ ermanently staffed.\n\nhttps://kalinflash.com/spaceflight/2021-04-29-tiang
+ ong-tianhe/
+URL:https://kalinflash.com/spaceflight/2021-04-29-tiangong-tianhe/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-05-14-zhurong-mars@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20210514
 DTEND;VALUE=DATE:20210515
 RRULE:FREQ=YEARLY
 SUMMARY:2021: China lands the Zhurong rover on Mars\, on its first attempt
 DESCRIPTION:No country had tried to put an orbiter\, lander and rover on Ma
  rs in its first mission. Tianwen-1 did all three\, and China became only t
- he second country to land and operate a rover on Mars.\n\nhttps://www.kali
- nflash.com/spaceflight/2021-05-14-zhurong-mars/
-URL:https://www.kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
+ he second country to land and operate a rover on Mars.\n\nhttps://kalinfla
+ sh.com/spaceflight/2021-05-14-zhurong-mars/
+URL:https://kalinflash.com/spaceflight/2021-05-14-zhurong-mars/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-07-20-wally-funk@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20210720
 DTEND;VALUE=DATE:20210721
 RRULE:FREQ=YEARLY
@@ -1813,15 +1797,15 @@ SUMMARY:2021: Wally Funk\, passed over in the 1960s because she was a woman
 DESCRIPTION:One of the Mercury 13 women who passed astronaut tests six deca
  des earlier rode Blue Origin’s first crewed flight with Jeff Bezos\, his
   brother Mark and an 18-year-old Dutch student\, becoming the oldest perso
- n to reach space at the time.\n\nhttps://www.kalinflash.com/spaceflight/20
- 21-07-20-wally-funk/
-URL:https://www.kalinflash.com/spaceflight/2021-07-20-wally-funk/
+ n to reach space at the time.\n\nhttps://kalinflash.com/spaceflight/2021-0
+ 7-20-wally-funk/
+URL:https://kalinflash.com/spaceflight/2021-07-20-wally-funk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-09-15-inspiration4@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20210915
 DTEND;VALUE=DATE:20210916
 RRULE:FREQ=YEARLY
@@ -1830,15 +1814,15 @@ SUMMARY:2021: Inspiration4 flies the first crew of private citizens to orbi
 DESCRIPTION:For three days\, four people with no government behind them cir
  cled Earth higher than the space station. One was Hayley Arceneaux\, who h
  ad been treated for bone cancer at St. Jude as a child and went back to wo
- rk there as a physician assistant.\n\nhttps://www.kalinflash.com/spaceflig
- ht/2021-09-15-inspiration4/
-URL:https://www.kalinflash.com/spaceflight/2021-09-15-inspiration4/
+ rk there as a physician assistant.\n\nhttps://kalinflash.com/spaceflight/2
+ 021-09-15-inspiration4/
+URL:https://kalinflash.com/spaceflight/2021-09-15-inspiration4/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2021-10-13-shatner@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20211013
 DTEND;VALUE=DATE:20211014
 RRULE:FREQ=YEARLY
@@ -1847,14 +1831,14 @@ SUMMARY:2021: William Shatner\, Star Trek’s Captain Kirk\, flies to space
 DESCRIPTION:Fifty-five years after Star Trek first aired\, its captain made
   the ten-minute trip past the edge of space. He stepped out quiet while ot
  hers popped champagne\, and then tried to tell Jeff Bezos what he had seen
- .\n\nhttps://www.kalinflash.com/spaceflight/2021-10-13-shatner/
-URL:https://www.kalinflash.com/spaceflight/2021-10-13-shatner/
+ .\n\nhttps://kalinflash.com/spaceflight/2021-10-13-shatner/
+URL:https://kalinflash.com/spaceflight/2021-10-13-shatner/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2022-07-12-jwst-first-images@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20220712
 DTEND;VALUE=DATE:20220713
 RRULE:FREQ=YEARLY
@@ -1863,15 +1847,15 @@ SUMMARY:2022: Webb’s first pictures show thousands of galaxies in a speck
 DESCRIPTION:In 12.5 hours of exposure\, Webb went deeper than Hubble’s de
  ep fields had in weeks\, showing galaxies whose light left them when the u
  niverse was less than a billion years old. The patch of sky was about the 
- size of a grain of sand held at arm’s length.\n\nhttps://www.kalinflash.
- com/spaceflight/2022-07-12-jwst-first-images/
-URL:https://www.kalinflash.com/spaceflight/2022-07-12-jwst-first-images/
+ size of a grain of sand held at arm’s length.\n\nhttps://kalinflash.com/
+ spaceflight/2022-07-12-jwst-first-images/
+URL:https://kalinflash.com/spaceflight/2022-07-12-jwst-first-images/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2022-09-26-dart@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20220926
 DTEND;VALUE=DATE:20220927
 RRULE:FREQ=YEARLY
@@ -1880,15 +1864,15 @@ SUMMARY:2022: NASA crashes a spacecraft into an asteroid and changes its or
 DESCRIPTION:DART flew into Dimorphos\, a 160-meter (525-foot) moonlet of th
  e asteroid Didymos\, at about 22\,500 km/h (14\,000 mph)\, shortening its 
  orbit by 32 minutes\, more than 25 times the minimum for success. For the 
- first time\, people had deliberately moved a world.\n\nhttps://www.kalinfl
- ash.com/spaceflight/2022-09-26-dart/
-URL:https://www.kalinflash.com/spaceflight/2022-09-26-dart/
+ first time\, people had deliberately moved a world.\n\nhttps://kalinflash.
+ com/spaceflight/2022-09-26-dart/
+URL:https://kalinflash.com/spaceflight/2022-09-26-dart/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2023-08-23-chandrayaan-3@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20230823
 DTEND;VALUE=DATE:20230824
 RRULE:FREQ=YEARLY
@@ -1897,15 +1881,15 @@ SUMMARY:2023: India lands Chandrayaan-3 near the Moon’s south pole\, four
 DESCRIPTION:Days after Russia’s Luna 25 crashed trying for the same regio
  n\, the Vikram lander set down near the lunar south pole\, where water ice
   is thought to wait in the shadows. India became the fourth country to sof
- t-land on the Moon\, and the first that far south.\n\nhttps://www.kalinfla
- sh.com/spaceflight/2023-08-23-chandrayaan-3/
-URL:https://www.kalinflash.com/spaceflight/2023-08-23-chandrayaan-3/
+ t-land on the Moon\, and the first that far south.\n\nhttps://kalinflash.c
+ om/spaceflight/2023-08-23-chandrayaan-3/
+URL:https://kalinflash.com/spaceflight/2023-08-23-chandrayaan-3/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2024-05-19-ed-dwight@www.kalinflash.com
-DTSTAMP:20261225T223825Z
-LAST-MODIFIED:20261225T223825Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 RRULE:FREQ=YEARLY
@@ -1914,15 +1898,15 @@ SUMMARY:2024: Ed Dwight\, America’s first Black astronaut candidate\, fin
 DESCRIPTION:In the early 1960s President Kennedy pushed for a Black astrona
  ut\, and Dwight\, an Air Force test pilot\, was put forward\, but NASA nev
  er chose him. He became a sculptor of Black history\, and 60 years later m
- ade the trip\, the oldest person to reach space at the time.\n\nhttps://ww
- w.kalinflash.com/spaceflight/2024-05-19-ed-dwight/
-URL:https://www.kalinflash.com/spaceflight/2024-05-19-ed-dwight/
+ ade the trip\, the oldest person to reach space at the time.\n\nhttps://ka
+ linflash.com/spaceflight/2024-05-19-ed-dwight/
+URL:https://kalinflash.com/spaceflight/2024-05-19-ed-dwight/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2024-09-12-polaris-dawn@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20240912
 DTEND;VALUE=DATE:20240913
 RRULE:FREQ=YEARLY
@@ -1931,15 +1915,15 @@ SUMMARY:2024: Polaris Dawn makes the first spacewalk by private astronauts\
 DESCRIPTION:Two days after climbing to 1\,408 km (875 miles)\, farther from
   Earth than anyone since 1972\, Jared Isaacman and SpaceX engineer Sarah G
  illis leaned out of an open Dragon hatch in SpaceX-made suits. Gillis and 
- Anna Menon went farther from Earth than any women before.\n\nhttps://www.k
- alinflash.com/spaceflight/2024-09-12-polaris-dawn/
-URL:https://www.kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
+ Anna Menon went farther from Earth than any women before.\n\nhttps://kalin
+ flash.com/spaceflight/2024-09-12-polaris-dawn/
+URL:https://kalinflash.com/spaceflight/2024-09-12-polaris-dawn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2024-10-13-starship-booster-catch@www.kalinflash.com
-DTSTAMP:20261223T050001Z
-LAST-MODIFIED:20261223T050001Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20241013
 DTEND;VALUE=DATE:20241014
 RRULE:FREQ=YEARLY
@@ -1948,16 +1932,15 @@ SUMMARY:2024: The launch tower catches a returning Starship booster in mid-
 DESCRIPTION:About seven minutes after launch\, the Super Heavy booster flew
   back to its pad\, hovered beside the tower\, and was grabbed by two giant
   mechanical arms\, on the first try. A rocket no longer needed legs\, a sh
- ip or a runway to come home.\n\nhttps://www.kalinflash.com/spaceflight/202
- 4-10-13-starship-booster-catch/
-URL:https://www.kalinflash.com/spaceflight/2024-10-13-starship-booster-catc
- h/
+ ip or a runway to come home.\n\nhttps://kalinflash.com/spaceflight/2024-10
+ -13-starship-booster-catch/
+URL:https://kalinflash.com/spaceflight/2024-10-13-starship-booster-catch/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2026-04-01-artemis-ii@www.kalinflash.com
-DTSTAMP:20261228T075004Z
-LAST-MODIFIED:20261228T075004Z
+DTSTAMP:20261229T171731Z
+LAST-MODIFIED:20261229T171731Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 RRULE:FREQ=YEARLY
@@ -1967,8 +1950,8 @@ DESCRIPTION:The first people to fly to the Moon since 1972 swung around its
   far side and reached 406\,771 km (252\,756 miles) from home\, breaking Ap
  ollo 13’s record. Christina Koch\, Victor Glover and Jeremy Hansen becam
  e the first woman\, first Black astronaut and first non-American to make t
- hat trip.\n\nhttps://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
-URL:https://www.kalinflash.com/spaceflight/2026-04-01-artemis-ii/
+ hat trip.\n\nhttps://kalinflash.com/spaceflight/2026-04-01-artemis-ii/
+URL:https://kalinflash.com/spaceflight/2026-04-01-artemis-ii/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
