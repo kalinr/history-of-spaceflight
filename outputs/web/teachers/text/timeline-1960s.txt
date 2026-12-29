@@ -59,7 +59,7 @@ Threads: Gifts to Earth
 Page: https://kalinflash.com/spaceflight/1960-08-19-belka-and-strelka/
 In short: One of Strelka's puppies later became a Cold War gift to President Kennedy's children.
 What they wanted: This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
-Why it mattered: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
+Why it matters: Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
 Moments:
 - For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
 - They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
@@ -84,7 +84,7 @@ Content notes: People die
 Page: https://kalinflash.com/spaceflight/1961-01-31-ham/
 In short: Officially he was just No. 65 until he came home alive, because NASA didn't want the public growing attached to a chimpanzee who might die. Once a veterinarian on the recovery ship pronounced him healthy, he was given the name Ham.
 What they wanted: Ham's flight was the last test before NASA would put a person on the same rocket and capsule. Doctors wanted to know whether a primate could keep doing a task, pulling levers when lights flashed, through launch, weightlessness and reentry. Engineers wanted to check the capsule's new life support, its landing bag and its automatic abort system.
-Why it mattered: A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
+Why it matters: A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
 Moments:
 - Back at the Cape, flashbulbs and crowding reporters upset him. When a handler led him toward a capsule again for TV pictures, it took three men to calm him.
 People: Ham
@@ -162,7 +162,7 @@ People: Gus Grissom
 Page: https://kalinflash.com/spaceflight/1961-08-06-titov-vostok-2/
 In short: Trying to sleep, he found his arms floating above him and tucked them under his belts. Then he overslept by 35 minutes.
 What they wanted: Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Sergei Korolev pushed for a full day: after the third orbit, no good landing zone in European Russia came around until a day later, so the leap had to come sooner or later. It would also show that a person could live through a whole cycle of waking and sleeping. The official goals were to study long weightlessness, test manual control, and observe and film the Earth.
-Why it mattered: Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
+Why it matters: Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
 Moments:
 - Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
 People: Gherman Titov
@@ -315,7 +315,7 @@ Content notes: Animals die
 Page: https://kalinflash.com/spaceflight/1964-07-31-ranger-7/
 In short: On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerves. JPL has passed around lucky peanuts at big mission moments ever since.
 What they wanted: No one knew what the Moon's surface looked like up close, and some scientists feared a deep layer of dust that would swallow any lander. JPL's Ranger was the answer: fly straight at the Moon and send back TV pictures right up to the moment of impact. Six Rangers had failed, the last because its cameras shorted out, and the whole program was riding on this one.
-Why it mattered: In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
+Why it matters: In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
 Moments:
 - When someone forgot the peanuts for Cassini's first launch attempt in 1997, the launch was scrubbed for weather. They were on hand two days later, when it flew.
 People: Dick Wallace
@@ -401,7 +401,7 @@ Threads: New worlds
 Page: https://kalinflash.com/spaceflight/1965-11-26-asterix/
 In short: Its antennas were damaged at launch, so France's first satellite never sent a single signal. It didn't matter: CNES's ground stations tracked it by radar, and its only job had been to get there.
 What they wanted: President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42-kg (93-pound) test to prove the rocket could put something in orbit. Its "A" stood for Armée.
-Why it mattered: Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+Why it matters: Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 Moments:
 - Its nickname winked at the comic-book Gaul. For a while Zébulon, the bouncing character from a children's TV show, was in the running.
 - Christian Lardier was 13 and kept every newspaper about the launch. He grew up to cover space for Air & Cosmos and to lead the French Institute of Space History.
@@ -411,7 +411,7 @@ Threads: Opening space to everyone
 Page: https://kalinflash.com/spaceflight/1965-12-15-gemini-6a-7-rendezvous/
 In short: Three days earlier, Gemini 6A's engines had lit and shut down on the pad, and its clock said they had lifted off. The rules said eject; Wally Schirra felt no motion and stayed put: "I knew we hadn't gone anywhere."
 What they wanted: NASA had chosen to land on the Moon by sending a lander down from lunar orbit and meeting the mothership again afterward, so rendezvous had to work. Gemini 6 was to chase an unpiloted Agena target, but the Agena blew up on its way to orbit. Gemini 7 became the target instead: Frank Borman and Jim Lovell were already flying two weeks to prove a crew could last as long as a lunar mission, and Wally Schirra and Tom Stafford went up to meet them.
-Why it mattered: Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+Why it matters: Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
 Moments:
 - Before heading home, Tom Stafford reported a strange "satellite" in polar orbit that seemed to be signaling. Then Wally Schirra played "Jingle Bells" on a tiny harmonica while Stafford shook sleigh bells, the first music played in space. They had smuggled the instruments aboard.
 Voices:
@@ -479,7 +479,7 @@ People: Neil Armstrong, David Scott
 Page: https://kalinflash.com/spaceflight/1966-04-03-luna-10/
 In short: It was rigged to play the Internationale live from lunar orbit for the Communist Party Congress in Moscow. When a note went missing the next morning, controllers played the previous night's rehearsal tape and called it live.
 What they wanted: Luna 10 was thrown together in a hurry from spare lander parts, partly to beat America's Lunar Orbiter and partly to have something to celebrate at the 23rd Communist Party Congress, under way in Moscow. The first attempt never left Earth orbit; this was the backup.
-Why it mattered: Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
+Why it matters: Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
 Moments:
 - The Soviet anthem was ruled out, in case playing it from the Moon sounded like a territorial claim, and so was a patriotic song judged too nationalistic. The Internationale was thought neutral enough.
 - The controllers who swapped in the tape kept their secret for 30 years, until a biography of their chief designer, Georgy Babakin, came out in 1996.
@@ -489,7 +489,7 @@ Threads: New worlds
 Page: https://kalinflash.com/spaceflight/1966-06-02-surveyor-1/
 In short: Its camera team gave it a 10 to 15 percent chance of success. Half an hour before touchdown, a TV network told JPL's director that the landing was going out live around the world.
 What they wanted: Surveyor was built to prove that America could land softly on the Moon, and to find out whether the ground would bear the weight of an Apollo lander. Besides its pictures, it sent back the first American measurement of how firm the lunar surface was.
-Why it mattered: Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
+Why it matters: Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
 Moments:
 - Its first picture was programmed in advance to show one of its own footpads, in case it was the only one that ever came back. The pad sat on firm ground, not deep dust.
 Threads: New worlds
@@ -506,7 +506,7 @@ Threads: Looking back at Earth
 Page: https://kalinflash.com/spaceflight/1966-09-08-star-trek-premieres/
 In short: Nichelle Nichols meant to quit after the first season, until Martin Luther King Jr. introduced himself as her biggest fan and told her she couldn't. Seeing her on the bridge, he said, showed people what they were fighting for.
 What they wanted: Gene Roddenberry pitched the show to NBC as a "Wagon Train to the stars," a western set in space. Underneath, he wanted a way past TV's censors: a story about religion, politics or Vietnam might get on the air, he said, if it happened on another planet. He also wanted what Nichelle Nichols called a crew of equals, men and women of every race, though NBC made him drop the woman who was second-in-command in the first pilot.
-Why it mattered: At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+Why it matters: At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
 Moments:
 - NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one.
 People: Gene Roddenberry, Nichelle Nichols
@@ -654,7 +654,7 @@ People: Wally Schirra, Donn Eisele, Walter Cunningham
 Page: https://kalinflash.com/spaceflight/1968-12-24-apollo-8-earthrise/
 In short: The famous picture wasn't in the flight plan. "Hey, don't take that, it's not scheduled," one of the crew joked, as Bill Anders called for a roll of color film and Jim Lovell scrambled to find one.
 What they wanted: Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft, proposed sending the command module alone to orbit the Moon instead, to keep the program on schedule and to practice navigating and communicating at lunar distance. Intelligence that the Soviets might fly cosmonauts around the Moon before the year was out added urgency.
-Why it mattered: Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
+Why it matters: Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
 Moments:
 - On Christmas Eve the crew read from the book of Genesis in a live broadcast from lunar orbit.
 Voices:
@@ -688,7 +688,7 @@ Page: https://kalinflash.com/spaceflight/1969-07-03-n1-explodes-on-pad/
 In short: Seconds after liftoff the giant came back down, destroying its launch complex and any Soviet hope of reaching the Moon first. Seventeen days later, Apollo 11 landed.
 What they wanted: The second N1 was to send an uncrewed ship into orbit around the Moon, a signal that the Soviets were close, with Apollo 11 already on its launch pad.
 What went wrong: A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
-Why it mattered: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
+Why it matters: It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 Moments:
 - Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
 - When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.

@@ -35,7 +35,7 @@ Threads: Opening space to everyone
 Page: https://kalinflash.com/spaceflight/2011-07-21-last-shuttle-flight/
 In short: Before leaving, the last crew hung a small American flag on the station's hatch, one that had flown on the first shuttle mission, to wait for the next crew launched from U.S. soil. It waited nine years, until Atlantis's pilot, Doug Hurley, floated back through that hatch on SpaceX's Crew Dragon to take it home.
 What they wanted: Atlantis's main job was to stock the space station with more than a year of spare parts, food and other supplies, carried in the Raffaello cargo module, before the shuttles retired. It also delivered an experiment to test whether robots could refuel satellites in orbit, and brought home a failed cooling pump so engineers could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the crew to four. If Atlantis were damaged, Russian Soyuz ships could bring them home one at a time, but the last might wait on the station for nearly a year.
-Why it mattered: The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
+Why it matters: The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
 Moments:
 - On the runway commander Chris Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.
 - Told that the rescue plan could leave him on the station for nearly a year, Hurley called it a bonus: nine months of training for a year in space.
@@ -68,7 +68,7 @@ Threads: New worlds, Machines that outlived their missions
 Page: https://kalinflash.com/spaceflight/2012-08-25-voyager-1-interstellar/
 In short: Thirty-five years after launch, about 18 billion km (11 billion miles) out, the spacecraft carrying the Golden Record crossed into the space between the stars. Voyager 2 followed in 2018.
 What they wanted: Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
-Why it mattered: Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
+Why it matters: Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 Moments:
 - Nobody could be sure at first, because the instrument built to tell had failed in 1980. A solar outburst finally set the surrounding plasma ringing "like a violin string" and gave the answer.
 - Don Gurnett's team said they literally jumped out of their seats when they saw the oscillations.
@@ -92,7 +92,7 @@ Content notes: War and weapons
 Page: https://kalinflash.com/spaceflight/2013-05-12-hadfield-space-oddity/
 In short: Hadfield was reluctant to sing a song in which the astronaut dies, so his son Evan rewrote the words to let him live. Bowie called the result possibly the most poignant version of the song ever created.
 What they wanted: Chris Hadfield wanted to share spaceflight, which he said was far too good to keep to himself. His son Evan, who ran his social media without pay, said the point was to get people interested, since in a democracy a space program needs public support. People online kept asking for "Space Oddity," so Hadfield recorded it one Saturday. Two musician friends on the ground added the instruments, and permission from Bowie's publisher was arranged with the Canadian Space Agency. He hoped it would show where space exploration really stands, with humans living and working in orbit: "science fiction come to life."
-Why it mattered: On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
+Why it matters: On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
 Moments:
 - Three years before the flight, the family talked over dinner about how he could reach people from orbit. Evan's brother suggested Twitter, and Evan set it up and taught his father to use it.
 People: Chris Hadfield, David Bowie
@@ -272,7 +272,7 @@ Threads: Opening space to everyone, The dreamers
 Page: https://kalinflash.com/spaceflight/2018-02-22-starlink/
 In short: Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in May 2019 and a plan for nearly 12,000, beaming internet to remote places from orbit. Astronomers warned that the bright, moving dots could threaten their view of the universe.
 What they wanted: Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money toward a city on Mars, he said. Tintin A and B were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
-Why it mattered: By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
+Why it matters: By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
 Moments:
 - Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
@@ -282,7 +282,7 @@ Threads: Opening space to everyone, Hard truths
 Page: https://kalinflash.com/spaceflight/2018-05-11-bangabandhu-1/
 In short: People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida, and as the rocket climbed, many began singing the national anthem.
 What they wanted: Bangladesh was paying foreign satellite operators about $14 million a year for the capacity its satellite TV channels and other services used. Bangabandhu-1, named for Sheikh Mujibur Rahman, the country's founding leader, was to bring that home, carry TV and internet to remote places, from the haor wetlands and hill districts to the coast and the sea, and keep communications going in natural disasters when other networks fail. The government also planned to rent out half of its 40 transponders to neighboring countries.
-Why it mattered: The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
+Why it matters: The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
 Moments:
 - At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
 - In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1.
@@ -337,7 +337,7 @@ Threads: Opening space to everyone, Hard truths
 Page: https://kalinflash.com/spaceflight/2019-10-18-all-woman-spacewalk/
 In short: The first try, that March, was called off over spacesuit sizes: Anne McClain had found on her first spacewalk that a medium top fit her best, and only one could be made ready in time. In October a broken battery charger sent Christina Koch and Jessica Meir outside together instead.
 What they wanted: NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones. After the first new ones went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could supply power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.
-Why it mattered: Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
+Why it matters: Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
 Moments:
 - Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
 - NASA said it had enough spacesuit tops in orbit. Readying the spare medium would have taken 12 hours of crew time, and two cargo ships were about to arrive.

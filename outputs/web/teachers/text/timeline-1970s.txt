@@ -60,7 +60,7 @@ Threads: New worlds
 Page: https://kalinflash.com/spaceflight/1970-11-17-lunokhod-1/
 In short: Mission managers measured success in meters driven, which looked good in Pravda. When the geologist Alexander Basilevsky asked to stop for panoramas of some interesting rocks, the chief designer's deputies told him: "Sasha, it is Lunokhod, not Lunostop."
 What they wanted: Lunokhod was first conceived in the early 1960s as part of the Soviet plan to land cosmonauts on the Moon. With the crewed landing in limbo, the rover became a stand-in for human explorers. A five-person team of drivers steered it from Earth, coping with a five-second delay on every command.
-Why it mattered: Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+Why it matters: Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
 Moments:
 - Its drivers and their crewmates were picked from the military's missile-defense corps, and some assumed they were training to be cosmonauts until they learned what the job was. The Soviet Union didn't credit them publicly until 1990.
 - Unseen since 1971, it was spotted in 2010 by NASA's Lunar Reconnaissance Orbiter. Scientists in New Mexico then bounced a laser off its French-built reflector, and the echo was so strong that the team leader first thought his detector was acting up.
@@ -81,7 +81,7 @@ People: Marjorie Townsend, Bruno Rossi
 Page: https://kalinflash.com/spaceflight/1970-12-15-venera-7/
 In short: Its signal seemed to stop at landing. Only when computers processed the recording did scientists find 23 minutes of faint data from the surface of Venus, sent by a capsule that had probably tipped onto its side.
 What they wanted: The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C (1,000 °F).
-Why it mattered: A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+Why it matters: A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 Moments:
 - On the way down, a stuck switch cut the probe's data to a single channel. "We were lucky, this switch stuck on a temperature reading," deputy designer Vladimir Perminov said; from the temperature, scientists could work out the pressure too.
 Threads: New worlds
@@ -112,7 +112,7 @@ Page: https://kalinflash.com/spaceflight/1971-06-30-soyuz-11/
 In short: Thirty minutes from landing, a valve jolted open and their capsule's air rushed out into space in under a minute. Recovery crews opened the hatch to find Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev still strapped in their seats.
 What they wanted: Salyut, the world's first space station, had been in orbit since April, and the first crew sent to it couldn't get inside. Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev were to be the first people to live aboard one. Their job was to learn how the body copes with weeks of weightlessness, and to work the station's telescopes and Earth cameras.
 What went wrong: The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
-Why it mattered: They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
+Why it matters: They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 Moments:
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 - They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
@@ -148,7 +148,7 @@ Threads: Opening space to everyone
 Page: https://kalinflash.com/spaceflight/1971-11-14-mariner-9/
 In short: It arrived to find Mars hidden by a dust storm that covered the planet, with only the south polar cap and one dark spot showing. As the dust settled, that spot and two others turned out to be volcanoes, the largest of them Olympus Mons, rising 22 km (14 miles) above the plain around it.
 What they wanted: Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
-Why it mattered: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
+Why it matters: Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 Moments:
 - One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
 Threads: New worlds
@@ -187,7 +187,7 @@ Threads: Gifts to Earth, Looking back at Earth
 Page: https://kalinflash.com/spaceflight/1972-12-07-blue-marble/
 In short: As the crew saw it, Antarctica was at the top. NASA turned the picture north-up before releasing it, and that's the version the world knows.
 What they wanted: The crew's job was the Moon. Apollo 17, the last landing of the program and the first with a scientist aboard, the geologist Harrison Schmitt, was bound for the Taurus-Littrow valley, chosen because it might hold rocks both older and younger than any brought home before. The picture came on the way out: with the Sun behind them, Eugene Cernan, Ronald Evans and Schmitt could see the whole planet lit, and for the first time an Apollo path let a crew photograph the south polar ice cap.
-Why it mattered: On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
+Why it matters: On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
 Moments:
 - No one can say for sure which of the three took it. Later analysis points to Harrison Schmitt.
 People: Eugene Cernan, Ronald Evans, Harrison Schmitt
@@ -208,7 +208,7 @@ Page: https://kalinflash.com/spaceflight/1973-05-25-skylab-2-rescue/
 In short: Three astronauts flew up with a sunshade built partly from fishing rods, pushed it out through an airlock and saved the station. Skylab went on to host three crews studying the Sun, the Earth and the human body.
 What they wanted: The first crew's mission changed before launch from moving in to saving the station. With the inside heating toward unlivable without its sunshield, Pete Conrad, Joe Kerwin and Paul Weitz flew up with improvised shades and tools to cover the workshop and free the jammed solar wing, so the science could go ahead.
 What went wrong: About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
-Why it mattered: Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.
+Why it matters: Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.
 Moments:
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 - Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk.
@@ -218,7 +218,7 @@ People: Pete Conrad, Joseph Kerwin, Paul Weitz
 Page: https://kalinflash.com/spaceflight/1973-12-04-pioneer-10-jupiter/
 In short: After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and out of touch. When its signal returned, its camera built up a thin crescent one bright spot at a time: sunrise on Jupiter, and proof that it had survived.
 What they wanted: Jupiter's radiation belts were estimated at up to a million times stronger than Earth's, strong enough to cripple a spacecraft that came too close. Pioneer 10 was sent to measure them, along with the planet's magnetic field, its heat and its moons, and to take the first close-up pictures. Learning what Jupiter's radiation could do was as important as anything it saw.
-Why it mattered: Getting there meant the first crossing of the asteroid belt, which some astronomers feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10 spent seven months in it and came out untouched, opening the way to the outer planets. The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+Why it matters: Getting there meant the first crossing of the asteroid belt, which some astronomers feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10 spent seven months in it and came out untouched, opening the way to the outer planets. The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
 Moments:
 - Project manager Charles Hall told reporters they were only twelve generations from Galileo's first crude look at the planet, and now they were there, measuring it.
 - Jupiter's radiation kept setting off false commands in the camera, so controllers sent correcting commands on a schedule, before they could even see what had gone wrong. Only the close-up of the moon Io and a few partial views of Jupiter were lost.
@@ -334,7 +334,7 @@ Content notes: People die
 Page: https://kalinflash.com/spaceflight/1978-03-02-vladimir-remek/
 In short: He flew less than ten years after Soviet tanks crushed the Prague Spring, and some saw his seat as a peace offering to Czechoslovakia. Remek disagreed: his country, he said, had earned it as one of the strongest partners in Interkosmos.
 What they wanted: Since 1967 the Soviet Interkosmos program had flown experiments from allied countries on Soviet satellites. In 1978 it began flying their citizens too: a guest cosmonaut from each partner country, flying with a Soviet commander. Vladimír Remek, a Czechoslovak pilot, went first, with Alexei Gubarev.
-Why it mattered: A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+Why it matters: A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
 Moments:
 - When the power supply for one of the Czechoslovak experiments failed, Remek and the station crew built a new one from spare batteries and sewed it a cover like a sock.
 People: Vladimír Remek, Aleksei Gubarev
@@ -344,7 +344,7 @@ Threads: Who gets to go, Opening space to everyone
 Page: https://kalinflash.com/spaceflight/1978-06-01-kessler-debris-warning/
 In short: Each crash would scatter fragments that cause more crashes, until a miniature asteroid belt circled Earth. Donald Kessler published the math without his managers' permission, and a friend at NORAD named it the Kessler syndrome.
 What they wanted: Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he began to wonder how long satellites would take to grind themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of building huge solar power stations in orbit. He used the chance to show that debris could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted action early: their paper said that limiting what launches leave in orbit could delay the belt significantly.
-Why it mattered: It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
+Why it matters: It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
 Moments:
 - Donald Kessler's interest began in 1963, when his first boss, Burton Cour-Palais, asked him, then a young co-op student, to work out the danger meteoroids posed to a crewed mission to Mars.
 - Donald Kessler's friend at NORAD, John Gabbard, kept an unofficial record of satellite breakups. The name came up when Gabbard talked to a reporter about the paper, and it stuck.
@@ -369,7 +369,7 @@ Page: https://kalinflash.com/spaceflight/1979-04-10-georgi-ivanov/
 In short: Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week aboard the station, the crew came home on a damaged backup engine, shut off by hand, in a steep fall that pressed them with 8 to 10 g.
 What they wanted: Georgi Ivanov, a Bulgarian air force pilot, was to spend a week aboard Salyut 6 with his commander, Nikolai Rukavishnikov, running experiments built by Bulgarian scientists. They would come home in the station's older Soyuz and leave the fresh one for its crew.
 What went wrong: Engineers worked around the clock and reproduced the failure on the ground: the gas generator that drives the main engine's pumps had burned through, though that part had passed some 8,000 tests. What it spewed out may have hurt the backup engine too, which ran below its full thrust on the way home. The generator was redesigned, and in June an empty Soyuz 34 tested the fix and gave the station's crew a safe ride down.
-Why it mattered: Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
+Why it matters: Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
 Moments:
 - His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian.
 - The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup.
@@ -394,7 +394,7 @@ Voices:
 Page: https://kalinflash.com/spaceflight/1979-09-01-pioneer-11-saturn/
 In short: Racing past Saturn at 114,000 km/h (71,000 mph), it found a ring and two moons that no one knew were there, and very nearly flew into one of them.
 What they wanted: Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn, managers had a choice: a risky, more exciting dive inside the rings, or a safer pass just outside them on the path Voyager 2 would need to reach Uranus and Neptune. They chose to scout the road for Voyager.
-Why it mattered: For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+Why it matters: For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
 Moments:
 - Signals took 86 minutes to cross from Saturn, so the team at Ames watched their screens long after the ring crossing had already happened. When the data kept flowing past 9:04 a.m., someone called out, "We made it."
 Voices:

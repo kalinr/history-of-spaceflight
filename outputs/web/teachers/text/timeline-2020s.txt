@@ -27,7 +27,7 @@ Threads: Opening space to everyone
 Page: https://kalinflash.com/spaceflight/2020-12-06-hayabusa2-returns/
 In short: Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a small crater in Ryugu, touched down beside it, and brought home about 5.4 grams (0.19 ounces), fifty times its goal. Then it flew on toward another asteroid.
 What they wanted: Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as "where did we come from?": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.
-Why it mattered: In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
+Why it matters: In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
 Moments:
 - The capsule streaked over the Australian desert like a shooting star before dawn.
 - Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest.
@@ -135,7 +135,7 @@ Threads: The dreamers, Looking back at Earth
 Page: https://kalinflash.com/spaceflight/2021-11-15-russia-asat-test/
 In short: The seven people on the space station, two of them Russian cosmonauts, were woken and sent to the capsules that could carry them home if the debris hit. The test left more than 1,500 trackable fragments and likely hundreds of thousands too small to track.
 What they wanted: Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had struck with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
-Why it mattered: Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
+Why it matters: Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
 Moments:
 - The station's crew sheltered in the docked Soyuz MS-19 and Crew Dragon spacecraft through two passes near the debris cloud, from about 2 to 4 a.m. Eastern time.
 - The hatches to Columbus, Kibo and the station's other outlying modules stayed closed for two days, until the early hours of 17 November.
@@ -158,7 +158,7 @@ Threads: New worlds
 Page: https://kalinflash.com/spaceflight/2022-06-21-nuri/
 In short: Before every launch, Han Young-min, who led Nuri's engine team, dreamed night after night that his engine blew up on the pad. When this one reached orbit the control room erupted, and video later caught him drawing a big heart with his hands at his colleagues.
 What they wanted: South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-metric-ton (3,300-pound) satellite into orbit 600 to 800 km (370 to 500 miles) up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.
-Why it mattered: Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
+Why it matters: Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
 Moments:
 - A faulty sensor in an oxidizer tank threatened to delay the launch by a month or two while the stages were taken apart. Then someone suggested sending a person inside the rocket to replace it, and it worked.
 - When Han later saw video of himself making the big hand-heart, his wife complained that he had never once made one for her.
@@ -342,7 +342,7 @@ Threads: Looking back at Earth, Opening space to everyone
 Page: https://kalinflash.com/spaceflight/2025-11-02-starcloud-1/
 In short: The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful than any computer flown before. A copy of Google's Gemma model, also aboard, opened its first message from orbit with "Greetings, Earthlings!"
 What they wanted: Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found, a kilobyte instead of hundreds of gigabytes.
-Why it mattered: It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
+Why it matters: It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
 Moments:
 - Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
 - Within weeks of launch, the H100 had trained a small language model on the complete works of Shakespeare.
@@ -478,7 +478,7 @@ Threads: New worlds
 Page: https://kalinflash.com/spaceflight/2026-12-22-starship-double-catch/
 In short: The booster was back in the launch tower's arms six and a half minutes after liftoff. The ship released its satellites, circled Earth 14 times and dropped into the same arms the next afternoon.
 What they wanted: SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 24 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit.
-Why it mattered: Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
+Why it matters: Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
 Moments:
 - The first try, on Flight 15 in November, got only half the rocket back. The booster ran low on fuel, diverted to the Gulf and blew up over the water. The ship made it: employees went outside to watch it drop through the clouds, and the webcast played "Baby Come Back" as it settled into the arms.
 - The booster came home one engine short. One of the three center engines it needed for landing didn't light, and the others made up for it.

@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-402 events · generated 2026-12-28 from `data/events/` · this file is generated, so edit the data, not this file.
+402 events · generated 2026-12-29 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -88,7 +88,7 @@ The launch crew worked from a wooden shed behind a wall of sand, and the service
 
 *What they wanted:* White Sands in New Mexico worked for rockets fired straight up, but the military needed to test missiles that flew long distances, which meant flying them over the ocean. A committee looked at sites from Washington State to California before choosing Cape Canaveral: almost no one lived there, an old naval air station sat 32 km (20 miles) away, and Britain agreed to tracking stations in the Bahamas. Bumper 8 went there because its low, flat flight path needed more room than White Sands had.
 
-*Why it mattered:* On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
+*Why it matters:* On a remote stretch of Florida coast with a single new launch pad, the place that would one day send people to the Moon fired its first rocket.
 
 - In 1998 Norris "Chief" Gray, the Cape's fire safety chief at the first launch, walked onto the overgrown pad and within 30 seconds found a faint stain: the outline of the V-2's launch table. "We launched Bumper from right here," he said.
 
@@ -124,7 +124,7 @@ When Apollo 8 orbited the Moon in 1968, Wernher von Braun phoned the show's dire
 
 *What they wanted:* Walt Disney needed shows for the Tomorrowland part of his new Disneyland TV series and had no old films to fill them, so he asked animator Ward Kimball for "science-factual" programs about the future. Wernher von Braun had his own reason to sign on: he was struggling to convince the military to build big rockets, and television reached far more people than his magazine articles had.
 
-*Why it mattered:* Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen. Counting a rerun that June, an estimated 42 million people saw it.
+*Why it matters:* Before any satellite had flown, a Disney TV special mixed animation with real engineering to show how humans might travel to space. It helped turn science fiction into something the public expected to happen. Counting a rerun that June, an estimated 42 million people saw it.
 
 > “Disney has close to 100,000,000 Americans believing.” — Scholer Bangs, Los Angeles Herald & Express, reviewing the show in 1955  
 
@@ -189,7 +189,7 @@ JPL had quietly built a backup satellite "just in case," so America's first was 
 
 *What they wanted:* The government had chosen the Navy's Vanguard to launch America's first satellite, but after Sputnik, Wernher von Braun told the new Defense Secretary that his Army team could do it within 60 days of a go-ahead. When Vanguard blew up on the pad, the job went to the Army and JPL: put something American in orbit, fast. James Van Allen of the University of Iowa had designed his cosmic-ray detector to fit either rocket, so real science rode along.
 
-*Why it mattered:* America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
+*Why it matters:* America's first satellite carried a simple radiation counter, and it found something nobody expected: belts of charged particles trapped around the Earth by its magnetic field. It was the first scientific discovery of the space age.
 
 > “The longest 8 minutes I've ever spent in my life.” — William Pickering, JPL's director, on waiting at the Pentagon for the first signal from orbit  
 > “Make it 90 days, Wernher.” — Maj. Gen. John Medaris, the Army missile chief, cutting in when von Braun promised a satellite in 60  
@@ -269,7 +269,7 @@ Asked whether they expected to come back, every one of the seven raised a hand. 
 
 *What they wanted:* Project Mercury's aims were simple to state: put a man in orbit, find out whether he could work there, and bring him and his capsule home safely. No one knew what kind of person was right for the job. With President Eisenhower's agreement, NASA chose from military test pilots, people used to the newest and most dangerous aircraft, which also made the search far simpler.
 
-*Why it mattered:* Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for.
+*Why it matters:* Seven test pilots became national heroes before any of them had flown, giving the public human faces to cheer for.
 
 > “We have gone about as far as we can on this globe.” — Deke Slayton, answering a reporter's question about why they volunteered, at the press conference  
 > “…it probably would be the nearest to Heaven I will ever get and I wanted to make the most of it.” — John Glenn, repeating, as a joke, what he'd told someone else about why he signed up  
@@ -307,7 +307,7 @@ A few days after it hit, on his only visit to the United States, Nikita Khrushch
 
 *What they wanted:* This time Korolev's team was aiming to hit the Moon, and to leave proof of who had got there: two small metal balls covered in Soviet emblems. The probe's instruments also checked whether the Moon had a magnetic field or radiation belts like Earth's. They found neither.
 
-*Why it mattered:* Less than two years after the first satellite, something made by human hands touched another world for the first time, when the probe Luna 2 crashed into the Moon.
+*Why it matters:* Less than two years after the first satellite, something made by human hands touched another world for the first time, when the probe Luna 2 crashed into the Moon.
 
 - The replica Khrushchev gave Eisenhower is now at the Eisenhower Presidential Library in Abilene, Kansas.
 - When Moscow announced the launch, Bernard Lovell of Jodrell Bank was on his way to captain his village cricket team, and told a reporter he was going to do just that. That evening he found a telex from Moscow spilling onto the floor with aiming directions for his telescope. Many in the West had doubted that Luna 1 flew at all, and this time the Soviets wanted an outside witness. The next night Jodrell Bank heard the signal stop a few minutes after 10 p.m., the world's first independent confirmation that it had hit the Moon.
@@ -321,7 +321,7 @@ The film that photographed the Moon's hidden side came from an American spy ball
 
 *What they wanted:* Luna 3 had one job: photograph the side of the Moon no one had ever seen. It carried a two-lens camera, a tiny darkroom that developed, fixed and dried the film on board, and a scanner that turned each picture into a radio signal, like a fax. Its path was planned so that every picture would include some of the familiar near side, for reference.
 
-*Why it mattered:* For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
+*Why it matters:* For all of human history, people had seen only one face of the Moon. Luna 3 looped behind it and sent home grainy pictures of the hidden side, a rugged landscape strikingly different from the one we know.
 
 - One of the craters in its first picture was later named for Tsiolkovsky.
 - As the first far-side picture printed out line by line at the Crimean receiving station, so faint it showed little but a disc, Boris Chertok told Korolev they had established that the Moon is round. Yevgeny Boguslavsky tore it up, promising cleaner frames, and Korolev, for once not angry, asked why so hasty: it was the first. Later Korolev signed a print for the astronomer Andrei Severny, who had warned that radiation would fog the film: the first photograph of the far side, he wrote, which was not supposed to come out.
@@ -400,7 +400,7 @@ One of Strelka's puppies later became a Cold War gift to President Kennedy's chi
 
 *What they wanted:* This was a dress rehearsal for a human flight: a prototype of the Vostok capsule, flown to show that its life support, its return from orbit, and the ejection and parachute landing all worked with living passengers aboard. The first try, three weeks earlier, had ended when the rocket exploded, killing the dogs Bars and Lisichka.
 
-*Why it mattered:* Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
+*Why it matters:* Two dogs, along with a rabbit, mice, rats, flies and plants, circled the Earth for a day in a prototype of the capsule Gagarin would fly, and became the first living things to go into orbit and come home alive.
 
 - For three orbits the TV pictures showed neither dog moving at all, which alarmed the doctors. On the fourth, Belka shuddered and vomited, and both dogs perked up. Partly because of her, the first human flight was held to a single orbit.
 - They were first named Albina and Marquise. Marshal Mitrofan Nedelin found those "too French and bourgeois" and ordered proper Russian names.
@@ -429,7 +429,7 @@ Officially he was just No. 65 until he came home alive, because NASA didn't want
 
 *What they wanted:* Ham's flight was the last test before NASA would put a person on the same rocket and capsule. Doctors wanted to know whether a primate could keep doing a task, pulling levers when lights flashed, through launch, weightlessness and reentry. Engineers wanted to check the capsule's new life support, its landing bag and its automatic abort system.
 
-*Why it mattered:* A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
+*Why it matters:* A three-year-old chimpanzee born in Cameroon rode the capsule built for America's astronauts on a 16-minute flight, did his trained tasks in weightlessness, and came back tired but healthy, clearing the way for Alan Shepard three months later.
 
 - Back at the Cape, flashbulbs and crowding reporters upset him. When a handler led him toward a capsule again for TV pictures, it took three men to calm him.
 
@@ -522,7 +522,7 @@ Trying to sleep, he found his arms floating above him and tucked them under his 
 
 *What they wanted:* Doctors wanted three orbits, worried by dogs that had grown disoriented after six or seven. Sergei Korolev pushed for a full day: after the third orbit, no good landing zone in European Russia came around until a day later, so the leap had to come sooner or later. It would also show that a person could live through a whole cycle of waking and sleeping. The official goals were to study long weightlessness, test manual control, and observe and film the Earth.
 
-*Why it mattered:* Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
+*Why it matters:* Gagarin's 25-year-old backup ate, slept and got space-sick through 17 orbits. He proved a person could live up there, not just pass through.
 
 - Asked by his backup what the flight was like, he answered: "Andryukha, train your vestibular system!"
 
@@ -712,7 +712,7 @@ On launch day, trajectory engineer Dick Wallace handed out peanuts to calm nerve
 
 *What they wanted:* No one knew what the Moon's surface looked like up close, and some scientists feared a deep layer of dust that would swallow any lander. JPL's Ranger was the answer: fly straight at the Moon and send back TV pictures right up to the moment of impact. Six Rangers had failed, the last because its cameras shorted out, and the whole program was riding on this one.
 
-*Why it mattered:* In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
+*Why it matters:* In its last 15 minutes before crashing into the Moon, it radioed back more than 4,000 pictures up to a thousand times sharper than any telescope's. They showed the smooth lunar plains were safe enough to land on.
 
 - When someone forgot the peanuts for Cassini's first launch attempt in 1997, the launch was scrubbed for weather. They were on hand two days later, when it flew.
 
@@ -820,7 +820,7 @@ Its antennas were damaged at launch, so France's first satellite never sent a si
 
 *What they wanted:* President Charles de Gaulle wanted France to stand apart from both superpowers, with its own nuclear deterrent and its own way into space. The Diamant rocket grew out of the military ballistic-missile program, and Astérix carried no science at all: it was a 42-kg (93-pound) test to prove the rocket could put something in orbit. Its "A" stood for Armée.
 
-*Why it mattered:* Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
+*Why it matters:* Launched from the Algerian Sahara on a French rocket, a small satellite made France the third nation able to reach orbit on its own. It was the seed of Europe's Ariane program.
 
 - Its nickname winked at the comic-book Gaul. For a while Zébulon, the bouncing character from a children's TV show, was in the running.
 - Christian Lardier was 13 and kept every newspaper about the launch. He grew up to cover space for Air & Cosmos and to lead the French Institute of Space History.
@@ -834,7 +834,7 @@ Three days earlier, Gemini 6A's engines had lit and shut down on the pad, and it
 
 *What they wanted:* NASA had chosen to land on the Moon by sending a lander down from lunar orbit and meeting the mothership again afterward, so rendezvous had to work. Gemini 6 was to chase an unpiloted Agena target, but the Agena blew up on its way to orbit. Gemini 7 became the target instead: Frank Borman and Jim Lovell were already flying two weeks to prove a crew could last as long as a lunar mission, and Wally Schirra and Tom Stafford went up to meet them.
 
-*Why it mattered:* Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
+*Why it matters:* Two crewed ships found each other in orbit and flew in formation, the maneuver every Moon landing would depend on. Gemini 7's Borman and Lovell stayed up a record two weeks.
 
 > “That was live, Seven, not taped.” — Wally Schirra, after he and Stafford played "Jingle Bells" on a smuggled harmonica and bells  
 > “My gosh, there is a real bright star out there!” — Wally Schirra, on first spotting Gemini 7, about 100 km (60 miles) away  
@@ -919,7 +919,7 @@ It was rigged to play the Internationale live from lunar orbit for the Communist
 
 *What they wanted:* Luna 10 was thrown together in a hurry from spare lander parts, partly to beat America's Lunar Orbiter and partly to have something to celebrate at the 23rd Communist Party Congress, under way in Moscow. The first attempt never left Earth orbit; this was the backup.
 
-*Why it mattered:* Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
+*Why it matters:* Eight and a half years after Sputnik, people had built a moon for the Moon: the first machine to circle another world.
 
 - The Soviet anthem was ruled out, in case playing it from the Moon sounded like a territorial claim, and so was a patriotic song judged too nationalistic. The Internationale was thought neutral enough.
 - The controllers who swapped in the tape kept their secret for 30 years, until a biography of their chief designer, Georgy Babakin, came out in 1996.
@@ -933,7 +933,7 @@ Its camera team gave it a 10 to 15 percent chance of success. Half an hour befor
 
 *What they wanted:* Surveyor was built to prove that America could land softly on the Moon, and to find out whether the ground would bear the weight of an Apollo lander. Besides its pictures, it sent back the first American measurement of how firm the lunar surface was.
 
-*Why it mattered:* Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
+*Why it matters:* Four months after Luna 9, an American robot set down gently too and began scouting the ground that astronauts would walk on.
 
 - Its first picture was programmed in advance to show one of its own footpads, in case it was the only one that ever came back. The pad sat on firm ground, not deep dust.
 
@@ -957,7 +957,7 @@ Nichelle Nichols meant to quit after the first season, until Martin Luther King 
 
 *What they wanted:* Gene Roddenberry pitched the show to NBC as a "Wagon Train to the stars," a western set in space. Underneath, he wanted a way past TV's censors: a story about religion, politics or Vietnam might get on the air, he said, if it happened on another planet. He also wanted what Nichelle Nichols called a crew of equals, men and women of every race, though NBC made him drop the woman who was second-in-command in the first pilot.
 
-*Why it mattered:* At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
+*Why it matters:* At the height of the Cold War, prime-time TV showed a crew with a Black woman officer, an Asian-American helmsman and, soon, a Russian ensign exploring the galaxy together. A decade later Lt. Uhura herself, Nichelle Nichols, helped NASA recruit its first women and minority astronauts.
 
 - NBC turned down the first pilot as too cerebral, then took the almost unheard-of step of paying for a second one.
 
@@ -1099,7 +1099,7 @@ It rode into orbit on the Saturn IB that was to have carried Gus Grissom, Ed Whi
 
 *What they wanted:* Before NASA would let astronauts fly the lunar module, Grumman's first flight unit had to prove itself in Earth orbit with no one aboard. Apollo 5 was to rehearse a landing's key engine firings: the descent engine at changing thrust, as if coming down to the Moon, then a "fire-in-the-hole" abort, lighting the ascent engine while still attached to the descent stage. That was the escape a crew would need if a landing went wrong. Since it would never land, it flew without legs.
 
-*Why it mattered:* The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
+*Why it matters:* The spidery craft that would land on the Moon flew for the first time, with no one aboard. Despite a glitch, NASA decided the next one would carry people.
 
 <sub>Tier 2 Text · Sources: [nasa.gov](https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-6.html) · [nasa.gov](https://www.nasa.gov/history/55-years-ago-the-first-test-flight-of-the-apollo-lunar-module/) · [nasa.gov](https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/)</sub>
 
@@ -1145,7 +1145,7 @@ The famous picture wasn't in the flight plan. "Hey, don't take that, it's not sc
 
 *What they wanted:* Apollo 8 was supposed to test the lunar module in Earth orbit, but the lander wouldn't be ready until 1969. George Low, who managed the Apollo spacecraft, proposed sending the command module alone to orbit the Moon instead, to keep the program on schedule and to practice navigating and communicating at lunar distance. Intelligence that the Soviets might fly cosmonauts around the Moon before the year was out added urgency.
 
-*Why it mattered:* Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
+*Why it matters:* Three men went to study the Moon and found themselves photographing home: a small blue Earth rising over a dead gray horizon. That picture is credited with helping spark the environmental movement.
 
 > “Oh, my god, look at that picture over there. Here's the Earth coming up.” — Bill Anders, spotting the Earthrise on the fourth orbit  
 > “The Earth from here is a grand oasis in the big vastness of space.” — Jim Lovell, in a television broadcast from lunar orbit  
@@ -1200,7 +1200,7 @@ Seconds after liftoff the giant came back down, destroying its launch complex an
 
 *What went wrong:* A quarter of a second before liftoff, the oxygen pump of engine No. 8 exploded, cutting lines to its neighbors and starting a fire. The KORD system began shutting engines down; with one still firing on one side, the rocket tilted and fell back onto the pad. Engineers blamed a stray object sucked into the pump but could never prove it. A pump that blew up on its own would have halted the whole program, so "foreign object" became the standard explanation.
 
-*Why it mattered:* It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
+*Why it matters:* It was the N1's second failure in five months. In February the first one, with 30 engines in its first stage, had crashed about a minute after liftoff, when a fire in its tail fooled the safety system into shutting every engine down. All four N1 launches failed, and the program was cancelled in 1974.
 
 - Despite the secrecy, families in the town 35 km (22 miles) away climbed onto their roofs to watch, shouting the countdown to neighbors. After the blast the phone lines to town were cut, and for hours they didn't know whether their loved ones were alive.
 - When officials were let out of their bunker half an hour later, a drizzle of unburned kerosene was still coming down. Most of the rocket's fuel had never exploded.
@@ -1313,7 +1313,7 @@ Mission managers measured success in meters driven, which looked good in Pravda.
 
 *What they wanted:* Lunokhod was first conceived in the early 1960s as part of the Soviet plan to land cosmonauts on the Moon. With the crewed landing in limbo, the rover became a stand-in for human explorers. A five-person team of drivers steered it from Earth, coping with a five-second delay on every command.
 
-*Why it mattered:* Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
+*Why it matters:* Steered by drivers back on Earth, a Soviet robot became the first vehicle to roam another world, the forerunner of every rover since.
 
 > “It's got a lot to say after almost 40 years of silence.” — Tom Murphy, UC San Diego physicist, after his team's first laser echo from the rover's reflector in April 2010  
 
@@ -1341,7 +1341,7 @@ Its signal seemed to stop at landing. Only when computers processed the recordin
 
 *What they wanted:* The aim was the first landing on Venus that a probe could survive. Learning from the earlier Venera capsules, engineers redesigned the lander to withstand 180 times Earth's air pressure and 540 °C (1,000 °F).
 
-*Why it mattered:* A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
+*Why it matters:* A capsule hardened against Venus's crushing heat parachuted down and kept transmitting after it hit the ground: the first message ever sent from the surface of another planet.
 
 - On the way down, a stuck switch cut the probe's data to a single channel. "We were lucky, this switch stuck on a temperature reading," deputy designer Vladimir Perminov said; from the temperature, scientists could work out the pressure too.
 
@@ -1383,7 +1383,7 @@ Thirty minutes from landing, a valve jolted open and their capsule's air rushed 
 
 *What went wrong:* The explosive bolts that split the spacecraft apart fired all at once instead of in sequence, and the official investigation concluded that the shock, together with flaws in how the valve had been assembled, forced it open. The valve sat under a seat, where the crew couldn't close it in time, and nothing warned them it had opened. Behind it all was a design choice: the capsule could carry three people only if they left their pressure suits behind.
 
-*Why it mattered:* They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
+*Why it matters:* They are still the only people known to have died in space itself. Since then, every cosmonaut has worn a pressure suit for launch and landing.
 
 - At their state funeral, American astronaut Tom Stafford represented the President of the United States.
 - They weren't meant to fly. Three days before launch an X-ray showed a spot on Valery Kubasov's lung. The rules said the whole crew had to go, so Alexei Leonov's crew stood down for their backups. Kubasov never had any lung trouble.
@@ -1425,7 +1425,7 @@ It arrived to find Mars hidden by a dust storm that covered the planet, with onl
 
 *What they wanted:* Two Mariners were meant to go: one to map 70 percent of Mars and one to watch how its surface and air changed over time. When Mariner 8 fell into the Atlantic at launch, Mariner 9 took on both jobs, and beat the Soviet Mars 2, launched 11 days earlier, to become the first spacecraft to orbit another planet.
 
-*Why it mattered:* Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
+*Why it matters:* Mars stopped being a world glimpsed in quick flybys and became a place under steady watch. Its pictures also revealed a canyon system nearly as long as the United States is wide, now called Valles Marineris.
 
 - One day Carl Sagan came running into the science team's room waving a Polaroid snapped off a TV screen: a crater on top of a mountain poking through the dust. That, the scientist William Hartmann recalled, was when everyone realized the dark spots were giant volcanoes.
 
@@ -1486,7 +1486,7 @@ As the crew saw it, Antarctica was at the top. NASA turned the picture north-up 
 
 *What they wanted:* The crew's job was the Moon. Apollo 17, the last landing of the program and the first with a scientist aboard, the geologist Harrison Schmitt, was bound for the Taurus-Littrow valley, chosen because it might hold rocks both older and younger than any brought home before. The picture came on the way out: with the Sun behind them, Eugene Cernan, Ronald Evans and Schmitt could see the whole planet lit, and for the first time an Apollo path let a crew photograph the south polar ice cap.
 
-*Why it mattered:* On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
+*Why it matters:* On the way to the Moon, the last Apollo crew photographed the entire sunlit Earth, from the Mediterranean to the Antarctic ice. It became one of the most widely known pictures ever taken.
 
 - No one can say for sure which of the three took it. Later analysis points to Harrison Schmitt.
 
@@ -1525,7 +1525,7 @@ Three astronauts flew up with a sunshade built partly from fishing rods, pushed 
 
 *What went wrong:* About a minute after launch, air got under the meteoroid shield and tore it off, and the debris ripped loose one solar wing and jammed the other. The investigation board found the shield had never been designed for the loads of launch: it was meant to fit tight to the hull, but in practice it was loose and hard to fit, and gaps let air in. No single engineer was responsible for it, and the people working on aerodynamics, structure and manufacturing hadn't talked enough to catch the problem.
 
-*Why it mattered:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.
+*Why it matters:* Skylab was built from leftover Apollo hardware, a Saturn rocket stage turned into a laboratory, to find out how people cope with months in space, watch the Sun, survey Earth and try making materials in weightlessness. It reached orbit on 14 May 1973, and the crew's flight was postponed while engineers scrambled for a fix.
 
 - While they assembled the sunshade, the crew kept retreating into their command module to escape the heat.
 - Joe Kerwin, a Navy flight surgeon, was the first American doctor in space. He and Pete Conrad freed the jammed solar wing on a spacewalk.
@@ -1539,7 +1539,7 @@ After the worst of Jupiter's radiation, Pioneer 10 passed behind the planet and 
 
 *What they wanted:* Jupiter's radiation belts were estimated at up to a million times stronger than Earth's, strong enough to cripple a spacecraft that came too close. Pioneer 10 was sent to measure them, along with the planet's magnetic field, its heat and its moons, and to take the first close-up pictures. Learning what Jupiter's radiation could do was as important as anything it saw.
 
-*Why it mattered:* Getting there meant the first crossing of the asteroid belt, which some astronomers feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10 spent seven months in it and came out untouched, opening the way to the outer planets. The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
+*Why it matters:* Getting there meant the first crossing of the asteroid belt, which some astronomers feared was a minefield of dust and rock that would shred any spacecraft. Pioneer 10 spent seven months in it and came out untouched, opening the way to the outer planets. The first visit to a giant planet was only the beginning. Pioneer 10 kept going, and in 1983 it crossed Neptune's orbit, the first object we ever sent beyond the planets.
 
 > “We can say that we sent Pioneer 10 off to tweak a dragon's tail, and it did that and more. It gave it a really good yank and … it managed to survive.” — Robert Kraemer, NASA Headquarters, during the Jupiter encounter  
 
@@ -1688,7 +1688,7 @@ He flew less than ten years after Soviet tanks crushed the Prague Spring, and so
 
 *What they wanted:* Since 1967 the Soviet Interkosmos program had flown experiments from allied countries on Soviet satellites. In 1978 it began flying their citizens too: a guest cosmonaut from each partner country, flying with a Soviet commander. Vladimír Remek, a Czechoslovak pilot, went first, with Alexei Gubarev.
 
-*Why it mattered:* A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
+*Why it matters:* A Czechoslovak pilot flew to a Soviet space station, the first person to go to space who was neither American nor Soviet. Within months, Poland and East Germany followed.
 
 - When the power supply for one of the Czechoslovak experiments failed, Remek and the station crew built a new one from spare batteries and sewed it a cover like a sock.
 
@@ -1701,7 +1701,7 @@ Each crash would scatter fragments that cause more crashes, until a miniature as
 
 *What they wanted:* Donald Kessler had spent years working out how often meteoroids would hit spacecraft, and he began to wonder how long satellites would take to grind themselves into a miniature asteroid belt around Earth. In 1976 NASA asked him to study the environmental effects of building huge solar power stations in orbit. He used the chance to show that debris could threaten every spacecraft, not just giant ones. He and Burton Cour-Palais wanted action early: their paper said that limiting what launches leave in orbit could delay the belt significantly.
 
-*Why it mattered:* It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
+*Why it matters:* It turned space junk from a nuisance into an environmental problem. Once the director of NASA's Johnson Space Center was briefed, NASA set up an orbital debris program and sent Donald Kessler to explain the danger to the other countries that flew in space.
 
 > “I was convinced that it couldn't not be bad.” — Donald Kessler, in 2025, remembering why he did the math  
 
@@ -1753,7 +1753,7 @@ Soyuz 33's main engine failed as it closed in on Salyut 6. Instead of a week abo
 
 *What went wrong:* Engineers worked around the clock and reproduced the failure on the ground: the gas generator that drives the main engine's pumps had burned through, though that part had passed some 8,000 tests. What it spewed out may have hurt the backup engine too, which ran below its full thrust on the way home. The generator was redesigned, and in June an empty Soyuz 34 tested the fix and gave the station's crew a safe ride down.
 
-*Why it mattered:* Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
+*Why it matters:* Bulgaria became the sixth country with someone in space. Ivanov's backup, Alexander Alexandrov, became the second Bulgarian to fly, nine years later.
 
 - His family name was Kakalov; the Soviet side asked him to change it, because it sounded obscene in Russian.
 - The two cosmonauts aboard Salyut 6 watched flames spray sideways out of the failing engine, toward the backup.
@@ -1786,7 +1786,7 @@ Racing past Saturn at 114,000 km/h (71,000 mph), it found a ring and two moons t
 
 *What they wanted:* Pioneer 11 was built as a backup for Pioneer 10. Once Pioneer 10 had made it past Jupiter, NASA used Jupiter's gravity to send its twin on to Saturn. At Saturn, managers had a choice: a risky, more exciting dive inside the rings, or a safer pass just outside them on the path Voyager 2 would need to reach Uranus and Neptune. They chose to scout the road for Voyager.
 
-*Why it mattered:* For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
+*Why it matters:* For all of history Saturn had been a ringed jewel seen only through telescopes. Pioneer 11 swept past and showed it to us up close.
 
 > “We can report to Voyager: 'Come on through, the rings are clear.'” — A. Thomas Young, deputy director of NASA's Ames Research Center, after the flyby  
 
@@ -1885,7 +1885,7 @@ A porter at Washington's Union Station once refused a tip from Carl Sagan, telli
 
 *What they wanted:* KCET, the public television station in Los Angeles, wanted a major series that would make science popular and easier to teach, and its programmers chose Carl Sagan after watching him explain the universe on The Tonight Show. Sagan, who wrote it with Ann Druyan and others, told a television critic he hoped to astonish his viewers. He also used it to warn: much of the last episode, "Who Speaks for Earth?", is about the danger of nuclear war.
 
-*Why it mattered:* Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
+*Why it matters:* Thirteen hours on everything from the Library of Alexandria to the death of stars reached hundreds of millions of people, and made an astronomer the most famous scientist in America.
 
 - "Billions and billions" became his catchphrase, though he insisted he had never said it. When he wrote to Johnny Carson to say so, Carson answered that even if he hadn't, he should have.
 
@@ -1936,7 +1936,7 @@ Twenty years to the day after Gagarin, two men rode a winged spaceship on the fi
 
 *What they wanted:* NASA expected the reusable Shuttle to replace most of America's rockets and make launches cheaper and routine. STS-1 was the first of four test flights, and its basic aim was simple: show that Columbia could get its crew to orbit and bring them safely home. The flight plan was kept gentle to spare the vehicle, while sensors recorded how the whole stack and the heat tiles behaved.
 
-*Why it mattered:* Columbia did fly again, that November. It was the first time a crewed spacecraft had gone back to orbit.
+*Why it matters:* Columbia did fly again, that November. It was the first time a crewed spacecraft had gone back to orbit.
 
 - Rolling to a stop, John Young asked mission control, "Do I have to take it up to the hangar, Joe?" The capcom, Joe Allen, said they would dust it off first.
 - Their lunch on day two was corned beef sandwiches, a wink at the one Young had smuggled aboard Gemini 3 in 1965.
@@ -1949,7 +1949,7 @@ Twenty years to the day after Gagarin, two men rode a winged spaceship on the fi
 
 Hours before launch a spacesuit buckle cut his thumb. His commander told him to say nothing, since a medical problem could get them swapped for the backup crew, so he hid the blood under his glove and kept it on all the way to orbit.
 
-*Why it mattered:* His was the last guest crew to visit Salyut 6 and the last flight of the two-seat Soyuz. It closed the first round of flights that had taken nine Soviet-bloc countries into space, one citizen at a time.
+*Why it matters:* His was the last guest crew to visit Salyut 6 and the last flight of the two-seat Soyuz. It closed the first round of flights that had taken nine Soviet-bloc countries into space, one citizen at a time.
 
 - On the bus to the rocket the crew doctor handed them a bunch of green onions wrapped in newspaper. Vladimir Kovalyonok, two months aboard Salyut 6, had told his wife he craved fresh onions, and she had ordered the doctor to get some up to him. Prunariu stuffed them into the pocket on his right shin.
 - When the last stage fell away, the only sound left in the cabin was the ticking of the onboard clock. Leonid Popov told him not to look out the window straight away, perhaps worried the sight would make him sick.
@@ -1975,7 +1975,7 @@ The two men already aboard Salyut 7 welcomed her with an apron, and Valentin Leb
 
 *What they wanted:* In April 1982 NASA named Sally Ride to a Shuttle crew. Within months Svetlana Savitskaya was on the crew of a Soviet flight set for August. Historian Ben Evans writes that beating the Americans by flying another woman first was the mission's main point; she also ran experiments on how her body adapted to weightlessness.
 
-*Why it mattered:* Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
+*Why it matters:* Nineteen years passed between the first woman in space and the second, a Soviet test pilot who flew ten months before America's first.
 
 - Looking back, she said her first flight had a job to do: silence the people who said space was no work for a woman.
 
@@ -2002,7 +2002,7 @@ The three men went down in the mountains of British Columbia while searching on 
 
 *What they wanted:* In 1972 a plane carrying two U.S. congressmen vanished in Alaska and was never found. Congress then required planes to carry crash beacons, but a beacon could only be heard by another aircraft flying close enough. NASA engineers saw that a satellite passing overhead could hear beacons anywhere, ships' too. The United States, Canada and France built one system, the Soviet Union a matching one, and in 1979 the four agreed to join them.
 
-*Why it mattered:* The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
+*Why it matters:* The system that began that day, run jointly by Cold War rivals, has since helped rescue more than 60,000 people.
 
 - Pilot Jonathan Ziegelheim freed the beacon's antenna with an axe; it flew off and nobody knew if it still worked. Rescuers told him he would have bled to death within a day.
 
@@ -2418,7 +2418,7 @@ Haim Eshed, who founded and led Israel's defense satellite program, once asked a
 
 *What they wanted:* Israel Aircraft Industries said the launch would show that Israel could reach orbit, and test a satellite's solar power and radio links. Officials denied it was a spy satellite, but the program was headed there: Ofeq 3, in 1995, was the first to carry a camera. An article in the CIA's journal says Israel wanted its own eyes in orbit after the 1973 war, when the United States didn't provide the satellite intelligence it asked for; the Israeli Air Force adds that after the 1979 peace with Egypt it needed to watch the Sinai without flying over it. Yuval Ne'eman, head of the Israel Space Agency, also spoke of joining "the most beautiful adventure," the conquest of the solar system.
 
-*Why it mattered:* It made Israel the eighth nation to reach orbit on its own rocket.
+*Why it matters:* It made Israel the eighth nation to reach orbit on its own rocket.
 
 - Israel launches westward over the Mediterranean, against the Earth's spin, so its rockets never fly over hostile neighbors or drop stages on populated land, a choice that costs it payload.
 - Haim Eshed recalled that because sending a satellite into space at all was so bold, they first called it Oz, Hebrew for courage.
@@ -2486,7 +2486,7 @@ Hiten wasn't built to orbit the Moon and lacked the fuel to get there the usual 
 
 *What they wanted:* Hiten was a test flight for Japan's future trips to the Moon and planets. Its job was to try out the techniques: precise orbit control, efficient data links, swinging past the Moon to change course, and aerobraking, dipping into Earth's upper air to slow down without fuel. It also released a tiny orbiter near the Moon and counted cosmic dust for a German university.
 
-*Why it mattered:* The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
+*Why it matters:* The first lunar probe from any country since 1976, Hiten swung past the Moon again and again, tested aerobraking by skimming Earth's upper atmosphere, and was finally crashed onto the lunar surface in 1993.
 
 - Hiten is named for a flying, music-playing angel from Buddhist art.
 - The radio on its tiny orbiter had failed before release, so a telescope in Japan watched for the flash of the orbiter's motor, and caught it. Japan counts it as having reached lunar orbit. NASA says nobody knows whether it later hit the Moon or drifted off around the Sun.
@@ -2625,7 +2625,7 @@ Russians dreamed of a normal breakfast with plenty of eggs, said Gennady Alferen
 
 *What they wanted:* Gennady Alferenko of the Foundation for Social Inventions, its chief promoter, said the flight was meant to show that private Russian citizens could pull off something this big, to win business for missile and space factories losing their state orders, and to encourage Russians to think big after seven decades of communism. Private investors paid, renting the launch site and a navy ship to fetch the capsule. The name marked 500 years since Columbus reached the Americas. Ilya Baskin, a businessman who backed it, said the real conversion was not of industry but of people.
 
-*Why it mattered:* It was Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
+*Why it matters:* It was Russia's first commercial spacecraft and the first Russian spacecraft recovered at sea.
 
 - A Russian navy ship, the Marshal Krylov, netted the capsule in the Pacific in winds over 80 km/h (50 mph) and waves up to 12 meters (40 feet), and carried it into Seattle. It now sits in the Museum of Flight.
 - Among the gifts were a toy dog named Digswell, a Christmas present for President-elect Bill Clinton and a pair of wedding rings: a Russian couple living in Seattle planned to collect them from the capsule and marry there.
@@ -2861,7 +2861,7 @@ Aboard was a disc of signatures sent by people in 81 countries, and two much old
 
 *What they wanted:* Cassini was built to study the whole Saturn system up close for years: the planet's weather and interior, the rings, the icy moons and the magnetic field. Its European probe, Huygens, was to parachute through the haze of Titan, the only moon with a thick atmosphere, and find out what lay underneath.
 
-*Why it mattered:* The American, European and Italian mission would orbit Saturn for 13 years and land a probe on its moon Titan.
+*Why it matters:* The American, European and Italian mission would orbit Saturn for 13 years and land a probe on its moon Titan.
 
 > “Some of us dream of venturing into the cosmos. Sending our signatures can substitute for making the journey ourselves.” — Charley Kohlhase, Cassini's science and mission design manager, who oversaw the signature disc, 1997  
 
@@ -2914,7 +2914,7 @@ Built in Moscow and launched on a Russian rocket, the first piece of the station
 
 *What they wanted:* Zarya was to steer and power the bare station and keep it in touch with the ground until Russia's living quarters, the service module, arrived. President Reagan had proposed an American station in 1984. President Clinton invited Russia aboard in 1993 to save money and draw on its experience, but mainly, in the Congressional Research Service's reading, to give its rocket builders civilian work and a reason to stop selling missile technology abroad. "Instead of building weapons in space," Clinton said in his 1994 State of the Union address, "Russian scientists will help us to build the international space station."
 
-*Why it mattered:* A Russian Proton rocket lifted the first module of a station built by the two old rivals together.
+*Why it matters:* A Russian Proton rocket lifted the first module of a station built by the two old rivals together.
 
 - Some of what Russia brought to the partnership had been designed for Mir 2, the station it once planned to build on its own. The frame of the station's future living quarters, Zvezda, had sat in storage at the factory for years, labeled "Mir-2".
 - Bob Cabana, who would fly up to meet Zarya two weeks later, had his whole shuttle crew over to his house to watch it launch. Once it was up, he said, they knew they had a mission.
@@ -2998,7 +2998,7 @@ With no time to build a proper flight model by the 1999 deadline, its designers 
 
 *What they wanted:* The first flight tested the new Long March 2F rocket and the capsule's most critical skills, above all coming home: separating its modules, turning and braking, steering through reentry and landing. Project leaders had promised a first uncrewed flight by 1999. Their target was a ship as good as Russia's Soyuz, able to carry three people for a week, and later to dock with a space lab.
 
-*Why it mattered:* Seven years after China approved a three-step plan to fly people, build a space lab and then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in Inner Mongolia the next morning.
+*Why it matters:* Seven years after China approved a three-step plan to fly people, build a space lab and then a station, the first Shenzhou capsule launched from Jiuquan and landed safely in Inner Mongolia the next morning.
 
 - President Jiang Zemin chose the name Shenzhou, usually translated as "divine vessel."
 - Its 1,200-square-meter (13,000-square-foot) parachute had to be sewn without a single flaw, and one seamstress could make only one a year.
@@ -3014,7 +3014,7 @@ When Endeavour launched, the United States had a better global map of Venus than
 
 *What they wanted:* The mission was a partnership between NASA and the Pentagon's mapping agency, NIMA, with a second radar from the German and Italian space agencies. Its aim was elevation maps of most of the world's land, 30 times as precise as the best global maps in use. NASA wanted them to study floods, erosion, earthquakes, volcanoes and how the land changes; NIMA wanted them for military planning, flight simulators and missile guidance. The flight also tested how to unfold a large rigid structure in space and measure its flexing very precisely.
 
-*Why it mattered:* The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
+*Why it matters:* The elevation data, still publicly available, went into flood control, aircraft ground-collision warnings and the placing of cell towers.
 
 - Its project manager predicted its maps would be among the most useful data any science mission had ever produced, for everyone from earthquake researchers to city planners.
 
@@ -3055,7 +3055,7 @@ As Bob Curbeam hooked up the new lab's cooling lines, ammonia leaked onto his sp
 
 *What they wanted:* Atlantis's main job was to deliver Destiny, the American laboratory, which had been under construction since 1995. Destiny was to be the center of NASA's research on the station, with room for 13 research racks and 10 for the station's own systems, and a window of optical quality pointing down at Earth. It went up with only five of the system racks, for power, cooling and fresh air, because the shuttle couldn't carry more weight; the rest followed on later flights.
 
-*Why it mattered:* Destiny became the station's main American science lab and grew its living space by 41 percent, the start of the ISS as a working research facility.
+*Why it matters:* Destiny became the station's main American science lab and grew its living space by 41 percent, the start of the ISS as a working research facility.
 
 - Marsha Ivins used the shuttle's robotic arm to lift the 14.5-metric-ton (32,000-pound) lab out of the cargo bay, flip it end over end and fit it onto the station.
 
@@ -3110,7 +3110,7 @@ SpaceX began as a plan to grow plants on Mars. When the Russians raised the pric
 
 *What they wanted:* Elon Musk, who had made his money with Zip2 and PayPal, first wanted to land a small greenhouse on Mars: a picture of green plants on red ground, he hoped, would get the public excited about going there. Launch cost was the obstacle, so he changed the goal to making it "technically and financially possible" to extend life to Mars, starting with rockets designed for low cost and, in time, reuse. SpaceX still gives its mission as making humanity multiplanetary.
 
-*Why it mattered:* SpaceX went on to make reusable rockets routine.
+*Why it matters:* SpaceX went on to make reusable rockets routine.
 
 - On the flight home from his last failed attempt to buy a refurbished Russian missile, Musk turned around in his seat and told Jim Cantrell, "I think we can build a rocket ourselves."
 - He showed Cantrell a spreadsheet of the costs. He had been borrowing Cantrell's college textbooks on rocketry.
@@ -3181,7 +3181,7 @@ Before launch, Yang Liwei offered to teach his wife, Zhang Yumei, how to set the
 
 *What they wanted:* Shenzhou 5 was the first step of a three-step plan China's leaders approved in September 1992 as Project 921: a crewed spacecraft, then spacewalks, docking and a small space lab, and finally a permanent space station. The officials who drew it up that summer listed what it was for: national strength, scientific progress, a new generation of engineers, international prestige and national pride. The flight itself was to test the cabin with a person inside and gather data on how a taikonaut lived and stayed safe in orbit.
 
-*Why it mattered:* A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
+*Why it matters:* A 38-year-old fighter pilot circled Earth 14 times in 21 hours, and China joined the Soviet Union and the United States as the only nations to launch people on their own.
 
 > “I thought I was going to die.” — Yang Liwei, on 26 seconds of violent shaking during launch  
 
@@ -3251,7 +3251,7 @@ A small company in the Mojave Desert flew a pilot past the edge of space on 21 J
 
 *What they wanted:* Burt Rutan called SpaceShipOne a technological challenge first, and a dream he had had since he was 12. He believed affordable space travel would come from a small company with a business reason, not from government. Paul Allen, the Microsoft co-founder, wanted "to do something in rocketry that no one had done before," and put about $25 million into Rutan's design. Winning the Ansari X Prize, which meant reaching 100 km (62 miles) twice within two weeks in a reusable craft carrying the weight of three people, would show that a small private team could fly people to space cheaply and safely.
 
-*Why it mattered:* Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
+*Why it matters:* Congress took notice. That December a new law let companies fly paying passengers as long as they warned them in writing that the government had not certified the vehicle as safe, and it held off most passenger-safety rules for a "learning period" that has been extended ever since.
 
 - At the top of his June flight, Mike Melvill opened a bag of M&M's, picked up on a whim that morning, and watched them float around the cockpit.
 - Afterward he rode on top of SpaceShipOne holding a sign a spectator had brought: "SpaceShipOne, GovernmentZero."
@@ -3276,7 +3276,7 @@ After a parachute ride of two and a half hours, Huygens set down on Saturn's lar
 
 *What they wanted:* Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.
 
-*Why it mattered:* Scientists concluded that the channels had probably been cut by liquid methane falling as rain. Titan has river channels, canyons and flood plains to rival Earth's.
+*Why it matters:* Scientists concluded that the channels had probably been cut by liquid methane falling as rain. Titan has river channels, canyons and flood plains to rival Earth's.
 
 - In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
 - On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
@@ -3353,7 +3353,7 @@ Robert Bigelow's prototype space habitats rode to orbit on converted Soviet nucl
 
 *What they wanted:* Robert Bigelow, owner of the Budget Suites of America hotel chain, had put about $75 million of his own money into expandable space habitats, launched packed tight and inflated in orbit. Genesis I was the idea's first test in space: did the packing and expansion work, and how would the module's systems and soft walls stand up to radiation and debris? The company expected six to ten small demonstrators before a full-size private habitat, the BA-330, for research and manufacturing. Bigelow wanted the benefits of space to come "not just for the privileged few, but for all of humanity."
 
-*Why it mattered:* Robert Bigelow's company launched a one-third-scale module that expanded like a balloon once in orbit. Genesis II followed in 2007, and both kept working for over two years.
+*Why it matters:* Robert Bigelow's company launched a one-third-scale module that expanded like a balloon once in orbit. Genesis II followed in 2007, and both kept working for over two years.
 
 - Genesis II carried photos and keepsakes the public paid $295 to fly, plus Madagascar hissing cockroaches and a scorpion named Antares by a fifth-grade class.
 - Before launch, Bigelow had his granddaughter's name, Blair, stitched on the outside of the spacecraft.
@@ -3463,7 +3463,7 @@ Within five weeks, Europe's Columbus laboratory and the first piece of Japan's K
 
 *What they wanted:* Columbus was the cornerstone of Europe's share in the space station and its first laboratory for long-term research in orbit; its earlier experiments, on the shuttle's Spacelab, had been short-term. Inside were racks for biology, human physiology, materials science and fluid physics, and outside, a platform for space science and Earth observation, all run from a control center at Oberpfaffenhofen, near Munich. With it, ESA said, Europe would become an essential partner in running the station. It had been due to fly in 2004, but the loss of Columbia grounded the shuttles.
 
-*Why it mattered:* Columbus gave Europe its own permanent research laboratory in orbit, and a French astronaut, Léopold Eyharts, stayed aboard to bring it to life. Kibo was Japan's first facility built for people in space, a laboratory where experiments could run far longer than the week or two of a shuttle flight.
+*Why it matters:* Columbus gave Europe its own permanent research laboratory in orbit, and a French astronaut, Léopold Eyharts, stayed aboard to bring it to life. Kibo was Japan's first facility built for people in space, a laboratory where experiments could run far longer than the week or two of a shuttle flight.
 
 - Hans Schlegel, one of the two European astronauts who flew up with Columbus, developed a medical problem before the first spacewalk. Stanley Love went out in his place to help install the lab, while Schlegel coordinated the spacewalk from inside.
 - Takao Doi installed Kibo's first piece himself with the shuttle's robotic arm, the largest module a Japanese astronaut had ever handled.
@@ -3526,7 +3526,7 @@ NASA bought 12 cargo flights from a company whose Falcon 9 rocket and Dragon cap
 
 *What they wanted:* NASA was to retire the shuttle in 2010, and its partners' cargo ships couldn't carry everything the station needed: the Government Accountability Office counted a shortfall of 40 metric tons (88,000 pounds) between 2010 and 2015. NASA had meant to wait until the COTS companies had proved their ships, but that would have left the station without deliveries for more than two years. "We had no choice," said Bill Gerstenmaier, NASA's head of space operations. Each contract called for at least 20 metric tons (44,000 pounds), and SpaceX's Dragon would be the only ship able to bring much cargo back to Earth.
 
-*Why it mattered:* The contract grew out of a bet NASA made in 2006, when it began paying companies fixed sums for reaching milestones as they built their own cargo ships, acting more like an investor than a customer. The same model later carried astronauts.
+*Why it matters:* The contract grew out of a bet NASA made in 2006, when it began paying companies fixed sums for reaching milestones as they built their own cargo ships, acting more like an investor than a customer. The same model later carried astronauts.
 
 > “I couldn't even hold the phone, I just blurted out, 'I love you guys!'” — Elon Musk, on NASA's call  
 
@@ -3640,7 +3640,7 @@ Before leaving, the last crew hung a small American flag on the station's hatch,
 
 *What they wanted:* Atlantis's main job was to stock the space station with more than a year of spare parts, food and other supplies, carried in the Raffaello cargo module, before the shuttles retired. It also delivered an experiment to test whether robots could refuel satellites in orbit, and brought home a failed cooling pump so engineers could learn why it broke. With no other shuttle left to fly a rescue, NASA cut the crew to four. If Atlantis were damaged, Russian Soyuz ships could bring them home one at a time, but the last might wait on the station for nearly a year.
 
-*Why it mattered:* The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
+*Why it matters:* The final crew, just four veterans, stocked the space station with a year of supplies and glided home before dawn. For the next nine years, the only way for anyone to reach the station was a Russian Soyuz.
 
 - On the runway commander Chris Ferguson said he hoped everyone who had ever worked on, touched or admired a shuttle had shared a little of the journey.
 - Told that the rescue plan could leave him on the station for nearly a year, Hurley called it a bonus: nine months of training for a year in space.
@@ -3690,7 +3690,7 @@ Thirty-five years after launch, about 18 billion km (11 billion miles) out, the 
 
 *What they wanted:* Voyager 1 was funded only to fly past Jupiter and Saturn, and its close look at Saturn's moon Titan in 1980 bent its path up out of the plane of the planets, with no other world in reach. In 1990 NASA extended the twins' journey as the Voyager Interstellar Mission, to explore the outer reaches of the Sun's influence and search for the heliopause, the boundary where the solar wind gives way to interstellar space. Crossing it would let them make the first direct measurements of the magnetic fields and particles between the stars.
 
-*Why it mattered:* Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
+*Why it matters:* Voyager 2 crossed in a different place, its plasma instrument, the one Voyager 1 had lost, still working. That gave humanity its first direct measurements of the matter between the stars.
 
 > “'Are we there yet?' Yes, we are.” — Ed Stone, Voyager project scientist  
 
@@ -3719,7 +3719,7 @@ Hadfield was reluctant to sing a song in which the astronaut dies, so his son Ev
 
 *What they wanted:* Chris Hadfield wanted to share spaceflight, which he said was far too good to keep to himself. His son Evan, who ran his social media without pay, said the point was to get people interested, since in a democracy a space program needs public support. People online kept asking for "Space Oddity," so Hadfield recorded it one Saturday. Two musician friends on the ground added the instruments, and permission from Bowie's publisher was arranged with the Canadian Space Agency. He hoped it would show where space exploration really stands, with humans living and working in orbit: "science fiction come to life."
 
-*Why it mattered:* On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
+*Why it matters:* On his last days as the station's first Canadian commander, Hadfield floated through the modules with a guitar, singing Bowie's song about an astronaut lost in space. Years of tweeted photos and kitchen experiments had already made him the most public astronaut of his time.
 
 - Three years before the flight, the family talked over dinner about how he could reach people from orbit. Evan's brother suggested Twitter, and Evan set it up and taught his father to use it.
 
@@ -3951,7 +3951,7 @@ Two test satellites, nicknamed Tintin A and B, led to the first batch of 60 in M
 
 *What they wanted:* Elon Musk announced the plan in 2015 as "rebuilding the Internet in space": thousands of satellites in low orbit to carry long-distance internet traffic faster than fiber, and to reach sparsely populated places and poor countries with no fiber at all, through dishes cheap enough to sell anywhere. It was also meant to earn a great deal of money toward a city on Mars, he said. Tintin A and B were to check the spacecraft's design and its links with test stations on the ground before SpaceX began building the network.
 
-*Why it mattered:* By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
+*Why it matters:* By late November 2026 more than 11,000 Starlink satellites were working in orbit, nearly two out of every three active satellites.
 
 - Days after the first 60 launched, the satellite tracker Marco Langbroek filmed them crossing the night sky in a single line, like a train of lights.
 - The International Astronomical Union said the night sky is a resource for all humanity and urged a regulatory framework.
@@ -3965,7 +3965,7 @@ People across Bangladesh stayed up past 2 a.m. to watch the launch from Florida,
 
 *What they wanted:* Bangladesh was paying foreign satellite operators about $14 million a year for the capacity its satellite TV channels and other services used. Bangabandhu-1, named for Sheikh Mujibur Rahman, the country's founding leader, was to bring that home, carry TV and internet to remote places, from the haor wetlands and hill districts to the coast and the sea, and keep communications going in natural disasters when other networks fail. The government also planned to rent out half of its 40 transponders to neighboring countries.
 
-*Why it mattered:* The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
+*Why it matters:* The communications satellite gave Bangladesh its own broadcasting capacity in orbit. Its rocket was the first Falcon 9 Block 5, built to fly ten times or more with little work between flights.
 
 - At Dhaka University, students and teachers watched the launch on two big projectors the university set up for the night.
 - In 2025, after a change of government, the satellite was renamed Bangladesh Satellite-1.
@@ -4052,7 +4052,7 @@ The first try, that March, was called off over spacesuit sizes: Anne McClain had
 
 *What they wanted:* NASA had planned a run of October spacewalks to swap the station's old nickel-hydrogen batteries for lithium-ion ones. After the first new ones went in on 11 October, one of the charge-discharge units that control how the batteries store solar power for the station's nights failed to switch on. Managers postponed the battery work and sent Christina Koch and Jessica Meir out to replace it, so the new batteries could supply power. NASA said it doesn't assign spacewalks by gender, and its leaders used the day to look ahead to landing the first woman on the Moon by 2024.
 
-*Why it mattered:* Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
+*Why it matters:* Fifty-four years after the first spacewalk, two women went outside together to replace a broken battery charger, the first time men weren't part of the job. Both came from the 2013 astronaut class, the first with equal numbers of women and men.
 
 - Koch stayed nearly 11 months, giving researchers their first long look at a woman's body in space.
 - NASA said it had enough spacesuit tops in orbit. Readying the spare medium would have taken 12 hours of crew time, and two cargo ships were about to arrive.
@@ -4082,7 +4082,7 @@ Learning from its battered predecessor, Hayabusa2 fired a projectile to blast a 
 
 *What they wanted:* Hayabusa2 was the sequel to Hayabusa, sent to a different kind of asteroid: Ryugu, a dark, carbon-rich C-type thought to still hold water and organic matter from the birth of the solar system 4.6 billion years ago. JAXA put its scientific question as "where did we come from?": the samples could show whether asteroids like it brought Earth its oceans and the raw materials of life. Its engineers also set out to make the technology that had nearly failed on Hayabusa dependable, and to try something new, firing a copper projectile to blast a crater and collect fresh rock from beneath the surface.
 
-*Why it mattered:* In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
+*Why it matters:* In the grains scientists found minerals altered by water, 15 kinds of amino acids, and uracil, one of the building blocks of RNA. The raw materials of life really do travel on asteroids.
 
 - The capsule streaked over the Australian desert like a shooting star before dawn.
 - Project manager Yuichi Tsuda said they had been able to unload the probe's treasure chest.
@@ -4214,7 +4214,7 @@ The seven people on the space station, two of them Russian cosmonauts, were woke
 
 *What they wanted:* Russia's Defense Ministry said the next day that it had destroyed the dead Tselina-D satellite, in orbit since 1982, in routine work to strengthen the country's defenses. It pointed to the U.S. strategy of seeking military advantage in space, and noted that the United States, China and India had run such tests before. Defense Minister Sergei Shoigu said the new system had struck with "precision worthy of a goldsmith," and that the debris threatened no one. American officials said they had warned Moscow beforehand how dangerous such a test would be.
 
-*Why it mattered:* Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
+*Why it matters:* Five months later the United States became the first country to promise never to run a destructive anti-satellite missile test again. In December 2022 the UN General Assembly voted 155 to 9 to call on every country to make the same promise.
 
 > “With its long and storied history in human spaceflight, it is unthinkable that Russia would endanger not only the American and international partner astronauts on the ISS, but also their own cosmonauts.” — Bill Nelson, NASA Administrator, the day of the test  
 
@@ -4242,7 +4242,7 @@ Before every launch, Han Young-min, who led Nuri's engine team, dreamed night af
 
 *What they wanted:* South Korea's first rocket to reach orbit, Naro, had flown in 2013 on a Russian first stage. Buying engine technology abroad was all but impossible, so the Korea Aerospace Research Institute set out to build all of Nuri at home, engines included, to put a 1.5-metric-ton (3,300-pound) satellite into orbit 600 to 800 km (370 to 500 miles) up. With its own satellites, rocket and launch site, Korea could launch when it chose. In 2021 the first Nuri's third stage had shut down early because a helium tank inside it came loose. This second flight carried a satellite to check its performance, a dummy satellite and four university CubeSats.
 
-*Why it mattered:* Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
+*Why it matters:* Eight months after the first Nuri fell short, the second carried satellites up from Goheung on the country's south coast. South Korea joined the short list of nations that can put satellites in orbit with homegrown rockets.
 
 - A faulty sensor in an oxidizer tank threatened to delay the launch by a month or two while the stages were taken apart. Then someone suggested sending a person inside the rocket to replace it, and it worked.
 - When Han later saw video of himself making the big hand-heart, his wife complained that he had never once made one for her.
@@ -4498,7 +4498,7 @@ The fridge-sized satellite's NVIDIA H100 was about a hundred times more powerful
 
 *What they wanted:* Starcloud, a Redmond, Washington, startup founded in 2024, wanted to prove that AI data centers can work in orbit, where solar panels get far more sunlight than on the ground. Its chief executive, Philip Johnston, argued that data centers on Earth strain power grids and water supplies, and predicted that within ten years almost all new ones would be built in space. The satellite was also to process images from Capella's radar satellites in orbit and send down only what it found, a kilobyte instead of hundreds of gigabytes.
 
-*Why it mattered:* It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
+*Why it matters:* It started a race. Within about a year Google had flown its own AI chips, and SpaceX had permission to launch up to a million computing satellites.
 
 - Philip Johnston said that when Starcloud-1 looked down it saw a world of blue and green, and that keeping it that way was the point of moving computing off Earth.
 - Within weeks of launch, the H100 had trained a small language model on the complete works of Shakespeare.
@@ -4680,7 +4680,7 @@ The booster was back in the launch tower's arms six and a half minutes after lif
 
 *What they wanted:* SpaceX wanted to recover an entire orbital rocket: catch the booster minutes after launch, then, after the ship had released 24 Starlink satellites and spent most of a day in orbit, catch the ship too. SpaceX called full recovery the breakthrough that would make Starship rapidly reusable and open the door to airline-like flight rates. Elon Musk was aiming for more than one launch an hour by 2030, and NASA's Moon landings would need many tanker flights to refuel the lander in orbit.
 
-*Why it mattered:* Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
+*Why it matters:* Every rocket that had reached orbit before left some part of itself behind. One 2026 study estimated that a fully reusable Starship could carry a kilogram to orbit for about a third of what a Falcon 9 costs. The harder test is flying the same ship twice, which SpaceX hadn't yet done; the space shuttle was meant to be cheap and routine too, until its heat shield proved so hard to refurbish.
 
 > “There it is, the holy grail...” — Kate Tice, SpaceX, on the webcast, as the ship settled into the arms  
 > “Plummeting through fire to be snatched out of the air by steel.” — Dan Huot, SpaceX, on the webcast of the first ship catch, five weeks earlier  
