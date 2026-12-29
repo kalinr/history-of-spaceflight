@@ -1078,3 +1078,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > second question is, are we really telling it "through the people who made it happen", is that fully accurate since most of our text is from a narrator's perspective? That won't mislead people into thinking we're going to be focusing on quotes from the real people?
 
 > [On "and the people who made it happen" in place of "told through", the same line in search results, and "Why it mattered" becoming "Why it matters"] yes, please make all those changes. Good calls. Also, update the link preview that we were just working on in another chat to match the new homepage line.
+
+## 2026-12-29: A monthly look for new events
+
+> Can we add a recurring check, either once every lets say 3 months, or maybe we could roll it in as part of the monthly future check that checks for new significant space events, then asks me if I want a new page built for each?

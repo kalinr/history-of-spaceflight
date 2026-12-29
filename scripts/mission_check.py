@@ -4,6 +4,7 @@
     python3 scripts/mission_check.py                 # every event to check, soonest target first
     python3 scripts/mission_check.py --show ID ...   # one event's entry from future.yaml, without its pictures
     python3 scripts/mission_check.py --mark ID ...   # record that these were checked today (as_of)
+    python3 scripts/mission_check.py --recent DATE   # what the timeline already has since DATE, cuts included
 
 --mark changes only the `as_of` line, so the file's comments and layout stay as they are.
 (Kalin, 2026-12-22)
@@ -39,11 +40,27 @@ def mark(text, event_id, day):
     return text[:a] + block + text[b:]
 
 
+def recent(since):
+    """Every event in the decade files since a day, cuts included, so nothing already decided is proposed again."""
+    events = [e for path in sorted((DATA / "events").glob("*.yaml")) if path != FUTURE
+              for e in yaml.safe_load(path.read_text(encoding="utf-8")) or []]
+    events = sorted((e for e in events if as_date(e["date"]) >= since), key=sort_key)
+    for ev in events:
+        print(f"{ev['id']} (tier {ev.get('tier', 0)})\n  {ev['title']}")
+        if not ev.get("tier"):
+            print(f"  cut: {' '.join(str(ev.get('notes') or 'no reason given').split())[:200]}")
+    print(f"\n{len(events)} events since {since}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--show", nargs="+", metavar="ID")
     ap.add_argument("--mark", nargs="+", metavar="ID")
+    ap.add_argument("--recent", metavar="DATE", type=dt.date.fromisoformat)
     args = ap.parse_args()
+    if args.recent:
+        recent(args.recent)
+        return
     text = FUTURE.read_text(encoding="utf-8")
     today = dt.date.today()
 
