@@ -1082,3 +1082,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-29: A monthly look for new events
 
 > Can we add a recurring check, either once every lets say 3 months, or maybe we could roll it in as part of the monthly future check that checks for new significant space events, then asks me if I want a new page built for each?
+
+## 2026-12-29: The card games on a screen, Programs first
+
+> Can you build out digital versions of the four card games that allow multiple people to play the game on one screen. You can put them live but just link to them from the card games. Don't make them prominent until I've tested.
+> Actually start with just Programs and let me test that first. It should work just like the one described in the paper instructions version.

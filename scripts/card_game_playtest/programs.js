@@ -27,6 +27,8 @@ function game(opts, rnd) {
   const NEED = opts.need || 3;
   const OPEN = opts.open || 2;          // cards needed to start a program (2 = a pair; 3 = a full run)
   const deck = shuffled(DECK.map(c => c.n), rnd);
+  const trace = opts.trace || (() => {}); // told every move, for programs_screen_check.js
+  trace("deck", deck.slice());
   const hands = [];
   for (let p = 0; p < P; p++) hands.push(deck.splice(0, START).map(n => CARD[n]));
   const market = deck.splice(0, M).map(n => CARD[n]);
@@ -86,8 +88,8 @@ function game(opts, rnd) {
         if (stoodDown(s)) continue;
         // add to programs
         for (const g of table[s]) for (const c of h.filter(x => x.s === s)) {
-          if (c.r === g.min - 1) { g.min--; h.splice(h.indexOf(c), 1); changed = true; did++; }
-          else if (c.r === g.max + 1) { g.max++; h.splice(h.indexOf(c), 1); changed = true; did++; }
+          if (c.r === g.min - 1) { g.min--; h.splice(h.indexOf(c), 1); changed = true; did++; trace("add", c.n); }
+          else if (c.r === g.max + 1) { g.max++; h.splice(h.indexOf(c), 1); changed = true; did++; trace("add", c.n); }
         }
         // start a program
         if (!live(s).length) {
@@ -97,6 +99,7 @@ function game(opts, rnd) {
             if (hi - r + 1 >= OPEN) {
               const g = { min: r, max: hi };
               table[s].push(g);
+              trace("start", h.filter(c => c.s === s && c.r >= r && c.r <= hi).map(c => c.n));
               for (let k = r; k <= hi; k++) h.splice(h.findIndex(c => c.s === s && c.r === k), 1);
               changed = true; did++; break;
             }
@@ -121,6 +124,7 @@ function game(opts, rnd) {
       }
       if (v > bv) { bv = v; bi = i; }
     }
+    trace("take", market[bi].n);
     h.push(market.splice(bi, 1)[0]);
     if (!deck.length) return lost();
     market.push(CARD[deck.pop()]);
@@ -141,15 +145,18 @@ function game(opts, rnd) {
           if (gain > 0 && (!best || gain > best.gain)) best = { c, q, gain };
         }
       }
-      if (best) { h.splice(h.indexOf(best.c), 1); hands[best.q].push(best.c); passes++; }
+      if (best) { h.splice(h.indexOf(best.c), 1); hands[best.q].push(best.c); passes++; trace("give", best.c.n, best.q); }
     }
     // 3. hand limit
+    const out = [];
     while (h.length > LIMIT) {
       let wi = 0, wv = Infinity;
       for (let i = 0; i < h.length; i++) { const v = value(h[i], p); if (v < wv) { wv = v; wi = i; } }
       gone[h[wi].s].add(h[wi].r);
+      out.push(h[wi].n);
       h.splice(wi, 1);
     }
+    trace("end", out);
     // 4. the budget cut: the oldest proposal goes
     const cut = market.shift();
     gone[cut.s].add(cut.r);

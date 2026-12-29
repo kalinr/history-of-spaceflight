@@ -35,6 +35,7 @@
         <h2 id="goal-h">The short version</h2>
         <p class="cg-goal">{{ game.goal }}</p>
         <ul class="cg-points cg-short">{% for line in game.short %}<li>{{ line }}</li>{% endfor %}</ul>
+        {% if game.screen %}<p class="no-print"><a href="play/{{ ix }}">Play it on a screen</a> instead of with printed cards{% if game.screen.testing %} (new, and still being tested){% endif %}.</p>{% endif %}
       </section>
 
       <section class="cg-sec" aria-labelledby="cards-h">

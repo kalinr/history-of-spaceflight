@@ -892,6 +892,24 @@ games:
               from one player's hand. So if Ben had been holding {zarya:suit} and Ana
               {mir:suit}, he could give her his card, and she could put both down on her turn.
 
+    # The same game on one shared screen (Kalin, 2026-12-29): /card-game/programs/play/, by
+    # card_game.py. Only this game's rules link to it, and search engines are kept off it, until
+    # Kalin has tested it (`testing`). The rules it plays by are written as code in
+    # web/static/card-game-programs-rules.js: change a rule here and there together, then run
+    # scripts/card_game_playtest/programs_screen_check.js.
+    screen:
+      testing: true
+      title: Programs on a screen
+      lead: One to six people, one screen, no cards to print.
+      rules:
+        - "**The goal:** finish a program in every suit before the budget runs out. A program is a row of cards from one suit, with their numbers in order and none missing."
+        - "**1. Take a card.** Pick one of the five proposals."
+        - "**2. Put cards down.** Start a program with two neighbors from your hand, like Moon 4 and Moon 5, or add the next number to either end of any program. Once a turn, you can also give a card to a player who has fewer than five."
+        - "**3. Check your hand.** Keep five cards at most, or eight if you play alone."
+        - "**4. The budget cut.** The screen does this one. The proposal at the left end is thrown away, and a new card comes in at the right."
+        - "**Memorial cards:** while one is in the line, nobody can put down cards in its suit. Taking it opens the suit again."
+        - "**You all lose** if a card is needed from the budget and there are none left."
+
     levels:
       - name: First game
         text: Each suit needs a program of four cards.

@@ -3,7 +3,8 @@
 The card game (Kalin, 2026-12-22): one deck of 100 events and four cooperative games.
 
 Builds /card-game/ (the hub), /card-game/print/ (the cards to print, in two sizes, with
-backs, pile markers, reference cards and picture credits) and one rules page per game, from:
+backs, pile markers, reference cards and picture credits), one rules page per game, and a page
+to play a game on one shared screen for each that has a `screen` block (Programs so far), from:
 
     data/card-game/deck.yaml    which events are cards, their suits and short names
     data/card-game/games.yaml   the page text and the four games' rules and examples
@@ -24,6 +25,7 @@ Run by build_web.py (card_game.check and card_game.build).
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -441,7 +443,7 @@ def rich(node, deck, cards_by_key, write):
     if isinstance(node, dict):
         if "zones" in node:
             return figure_view(node, deck, cards_by_key, write)
-        return {k: (v if k in ("id", "checks", "kind", "level") else rich(v, deck, cards_by_key, write))
+        return {k: (v if k in ("id", "checks", "kind", "level", "testing") else rich(v, deck, cards_by_key, write))
                 for k, v in node.items()}
     return node
 
@@ -521,7 +523,39 @@ def build(site, views1, views2):
             2, f"card-game/{g['id']}/", game=view, memorial=[c for c in cards2 if c["memorial"]],
             tested=rich(games.get("tested") or {}, deck, by_key2, write), page_title=g["name"]))
         pages.append(f"card-game/{g['id']}/")
+        if g.get("screen"):
+            play_path = play_page(site, deck, g, view, pages_common)
+            if not g["screen"].get("testing"):      # not in the sitemap until Kalin has tested it
+                pages.append(play_path)
     return pages
+
+
+def play_page(site, deck, game, view, pages_common):
+    """A game to play on one shared screen (Kalin, 2026-12-29). The page holds the deck as JSON;
+    web/static/card-game-<id>-rules.js knows the rules and card-game-<id>.js draws the table.
+    While `testing` is on, only the game's own rules page links here and search engines are
+    kept off it. Returns the page's path."""
+    path = f"card-game/{game['id']}/play/"
+    cards = []
+    for c in deck.cards:
+        v = card_view(c, site.event_view(c["ev"], 3), deck.suits)
+        pic = v["picture"]
+        cards.append({
+            **{k: v[k] for k in ("n", "suit", "rank", "name", "date", "teaser", "moment", "url")}, "mem": v["memorial"],
+            "pic": pic and {"src": pic["src"], "credit": " ".join(str(pic.get("credit") or "").split()).rstrip("."),
+                            "license": pic.get("license") or ""},
+        })
+    # A game saved in someone's browser is only good with the deck it was dealt from.
+    mark = hashlib.sha256(" ".join(c["id"] for c in deck.cards).encode()).hexdigest()[:8]
+    config = {"deck": mark, "cards": cards, "suits": [{"id": sid, "name": s["name"], "mark": s["mark"]} for sid, s in deck.suits.items()]}
+    context = pages_common(3, path, game=view, config=config, page_title=game["screen"]["title"],
+                           rules_url=site.link(3, f"card-game/{game['id']}/"))
+    context["page_styles"] = ["card-game.css", "card-game-play.css"]
+    context["page_scripts"] = [f"card-game-{game['id']}-rules.js", f"card-game-{game['id']}.js"]
+    if game["screen"].get("testing"):
+        context["noindex"] = True
+    site.write(path.rstrip("/"), "card_game_play.html", **context)
+    return path
 
 
 # ------------------------------------------------------------ command line

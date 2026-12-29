@@ -61,6 +61,7 @@ New events: looked through 2026-12-12. *(The mission check's own marker; `docs/a
 
 *(2026-12-22; details in `docs/notes/card-game-2026-12-22.md`.)*
 
+- [ ] **Try Programs on a screen** *(2026-12-29)*: `/card-game/programs/play/`. *Suggestion: one game with someone else, then say what was confusing; after that, where to link it, and whether to build the other three.*
 - [ ] **Play the four games.** They were checked by computer players only. *Suggestion: print the pocket deck, start with Two Directions, and say what was confusing or dull.*
 - [ ] **The 100 events and their suits are Claude's picks**, and so are the short names on the cards. Eight cards aren't book events (Verne, Goddard, the V-2, SLIM, SRTM, the Iridium-Cosmos collision, The Day the Earth Smiled, Starlink). *Suggestion: leave them until you've played; swaps are one line each in `data/card-game/deck.yaml`.*
 - [ ] **Names:** the suits (People, Moon, Worlds, Earth, Orbit) and the games (Two Directions, Launch Schedule, Programs, Telemetry). *Suggestion: keep, unless one grates.*
