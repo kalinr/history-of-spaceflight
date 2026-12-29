@@ -8,8 +8,10 @@ intro: >-
 lang: en
 
 # Where the built folder is served. Links between pages are relative, so this is only
-# used for the canonical URL, social previews and the sitemap.
-base_url: https://www.kalinflash.com/spaceflight/
+# used for the canonical URL, social previews, the sitemap, the calendars' links and the like.
+# No www since 2026-12-29 (Kalin): the server sends www addresses here (scripts/addresses.py).
+# The blog around it (home, below) still uses www.
+base_url: https://kalinflash.com/spaceflight/
 
 # An optional line under a future section's heading, by kind: planned, possible, someday, far
 # (SCHEMA, "Future events"). Kalin dropped the first three on 2026-12-22: the headings say enough.

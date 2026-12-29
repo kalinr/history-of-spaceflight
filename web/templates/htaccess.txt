@@ -1,7 +1,7 @@
 # Rules for this folder and everything in it. Written by scripts/addresses.py in
 # github.com/kalinr/history-of-spaceflight: change it there, not here.
 # If the whole section ever shows a server error, delete this file. Only the "page not found"
-# page and the redirects from old addresses go with it.
+# page and the redirects from old addresses and from www go with it.
 
 ErrorDocument 404 {{ not_found }}
 
@@ -14,6 +14,15 @@ RewriteEngine On
 {% for old, to in redirects %}
 RewriteRule ^{{ old }}(/.*)?$ {{ to }} [R=301,NE,L]
 {% endfor %}
+{% endif %}
+{% if www %}
+
+# The site's address has no www (Kalin, 2026-12-29), so www addresses are sent on to the same page
+# without it. The calendars answer at both, so that a calendar subscribed to with www never depends
+# on its app following the change.
+RewriteCond %{HTTP_HOST} ^{{ www }}$ [NC]
+RewriteCond %{REQUEST_URI} !\.ics$
+RewriteRule ^(.*)$ {{ base_url }}$1 [R=301,L]
 {% endif %}
 
 # "Page not found". GoDaddy ignores the ErrorDocument line above and shows its own page, but leaves

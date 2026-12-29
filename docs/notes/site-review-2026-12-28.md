@@ -81,7 +81,7 @@ Each block below is about one chat's work. Do them in order unless Kalin says ot
 ## Kalin's own
 
 - [ ] **Link to the timeline from kalinflash.com's front page,** which doesn't mention it.
-- [ ] **Tell search engines about it.** The domain's `robots.txt` lists only the WordPress sitemap. The simplest way is to submit `https://www.kalinflash.com/spaceflight/sitemap.xml` in Google Search Console.
+- [ ] **Tell search engines about it.** The domain's `robots.txt` lists only the WordPress sitemap. The simplest way is to submit `https://kalinflash.com/spaceflight/sitemap.xml` in Google Search Console.
 
 ## Decided
 

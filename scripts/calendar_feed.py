@@ -22,7 +22,7 @@ Each event says when it last changed (DTSTAMP and LAST-MODIFIED), because a cale
 skip an event whose date isn't newer than its own copy's. A build compares each event with the
 last committed .ics: the same words keep their old date, anything new or edited gets the
 build's (see Revisions). So an .ics still only changes in Git when its events do. UIDs are
-built from the feed and event id, so an edited event updates in people's calendars instead of
+built from the feed and event id (and uid_host in calendar.yaml), so an edited event updates in people's calendars instead of
 appearing twice. The builder's file
 uses the event id alone, so importing a newer download over an older one updates rather than
 doubles in apps that match by UID.
@@ -232,7 +232,7 @@ def build(site, views):
     from selection import load_outputs
     data = load()
     outputs = load_outputs()
-    host = urlparse(site.config["base_url"]).netloc or "history-of-spaceflight"
+    host = data.get("uid_host") or urlparse(site.config["base_url"]).netloc or "history-of-spaceflight"
     entries = items(site.events, {v["id"]: v for v in views}, site.actors, site.threads, outputs)
     folder = site.out / "calendar"
     folder.mkdir(parents=True, exist_ok=True)

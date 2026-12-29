@@ -1,4 +1,4 @@
-# Uploads the built site to www.kalinflash.com/spaceflight/ after every successful build
+# Uploads the built site to kalinflash.com/spaceflight/ after every successful build
 # (Kalin, 2026-12-22). Only the files that changed are sent. How it works, and what it
 # refuses to do, is at the top of scripts/upload_site.py; setup and fixes are in
 # docs/automation/upload.md.
@@ -53,7 +53,7 @@ jobs:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          SITE_URL: https://www.kalinflash.com/spaceflight/
+          SITE_URL: https://kalinflash.com/spaceflight/
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
           EVERYTHING: ${{ inputs.everything && '--everything' || '' }}
         run: python3 scripts/upload_site.py $DRY_RUN $EVERYTHING

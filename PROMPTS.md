@@ -1055,3 +1055,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > [Once that was live] awesome, I think this is better. "Rodolfo Neri Vela becomes the first Mexican in space" page still has the old horizon graphic. was this overlooked? there might be others that still use it too. then in the new colored pages, can we move the lower content starting with "what they wanted" up to cut maybe half of the gap out? then also, the 'more pictures' section is a different background color with a short section at the bottom of it with yet another shade. I like the divider lines but I feel like it should be one solid color after we get past the event-color until we get to the black footer. then at the black footer, i think there should be just a little bit of a fade there too
 
 > sweet! that is much better. now can you make all the divider lines consistent shorter width, to match the centered content
+
+## 2026-12-29: The address without www
+
+> [After GoDaddy exempted kalinflash.com and only the www links still had no preview in Discord] I asked them to add the www to the allowlist because it really should be there either way, but maybe we should change all the official links to remove the www? What's the standard that most people use in these situations? It seems like the www is just kind of extra bloat in a shared URL. Should we remove it in all the official links?
+
+> [On whether to switch and send www links on, once his edit tray was empty] yeah, it's empty. go ahead and switch the timeline and forward

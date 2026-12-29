@@ -25,7 +25,7 @@ from build import E, REPO, box, curly, fill, load_yaml, pic, spreads
 sys.modules["build"] = build
 FOLDER, PUBLIC = REPO / "build" / "screen", REPO / "web" / "book"
 NAME = "history-of-spaceflight.pdf"
-SITE = "https://www.kalinflash.com/spaceflight/"
+SITE = "https://kalinflash.com/spaceflight/"
 BOOK = load_yaml(REPO / "data/book.yaml")
 
 

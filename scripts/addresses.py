@@ -15,17 +15,20 @@ is written:
 - not-found.php, which sends 404.html with the "404" that search engines look for. The real site
   needs it because GoDaddy ignores .htaccess's own setting for an error page (ErrorDocument) and
   shows its own instead, but leaves alone a "not found" that comes from PHP (2026-12-28).
+- A rule in .htaccess that sends www addresses to the same page without www, when base_url in
+  web/site.yaml has none (Kalin, 2026-12-29). Calendar files are left out: they answer at both.
 - .htaccess itself, from web/templates/htaccess.txt. A mistake in it can take the whole section
   down, so the addresses that go into it may hold only letters, digits and hyphens.
   upload_site.py sends it last, once the pages it names are there.
 
-How it was tested: docs/notes/quick-fixes-2026-12-28.md.
+How it was tested: docs/notes/quick-fixes-2026-12-28.md and docs/notes/no-www-2026-12-29.md.
 """
 
 import re
 import sys
 
 from pathlib import Path
+from urllib.parse import urlparse
 
 from build_text import load_yaml
 
@@ -81,7 +84,9 @@ def build(site):
         folder.mkdir(parents=True)
         to_here = "../" * (old.count("/") + 1) + to
         (folder / "index.html").write_text(render("moved.html", site=site.config, to=to_here), encoding="utf-8")
+    host = urlparse(site.config["base_url"]).hostname or ""
+    www = "" if not host or host.startswith("www.") else re.escape("www." + host)
     (site.out / ".htaccess").write_text(
-        render("htaccess.txt", not_found=site.link(None, "404.html"),
+        render("htaccess.txt", www=www, base_url=site.absolute(""), not_found=site.link(None, "404.html"),
                not_found_php=site.link(None, "not-found.php"),
                redirects=[(old, site.absolute(to)) for old, to in redirects.items()]) + "\n", encoding="utf-8")

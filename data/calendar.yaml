@@ -15,6 +15,11 @@
 title: Spaceflight in your calendar
 lead: Every anniversary on this timeline, in your own calendar, every year.
 
+# The end of every event's hidden id (UID). It was the site's address when the feeds began and has to
+# stay as it is, even though the address lost its www on 2026-12-29: calendar apps go by the id, so a
+# new one could show every event twice. A fork should put its own name here.
+uid_host: www.kalinflash.com
+
 feeds:
   - id: highlights
     name: "History of Spaceflight: highlights"   # what the calendar is called in people's apps

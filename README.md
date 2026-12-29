@@ -2,25 +2,25 @@
 
 A timeline of every significant spaceflight event, about what each one meant to humanity. On the surface it's about spaceships and engineering. Underneath, it's about the human spirit.
 
-**See it at [www.kalinflash.com/spaceflight](https://www.kalinflash.com/spaceflight/).**
+**See it at [kalinflash.com/spaceflight](https://kalinflash.com/spaceflight/).**
 
-- **[The timeline](https://www.kalinflash.com/spaceflight/):** more than 350 events, from 1865 to the missions still to come and the far future. Each has its own page, with pictures, human moments and sources. [Threads](https://www.kalinflash.com/spaceflight/threads/) follow one story across the decades.
-- **[Right now](https://www.kalinflash.com/spaceflight/right-now/)** and **[this week](https://www.kalinflash.com/spaceflight/this-week/):** live counts, and the week's anniversaries.
-- **[For teachers](https://www.kalinflash.com/spaceflight/teachers/):** lessons, a lesson builder, worksheets and cards to print.
-- **[Card games](https://www.kalinflash.com/spaceflight/card-game/), [trivia](https://www.kalinflash.com/spaceflight/trivia/)** and **[a slideshow](https://www.kalinflash.com/spaceflight/slideshow/)** for a TV or a classroom.
-- **[The picture book](https://www.kalinflash.com/spaceflight/book/):** a free PDF, or make your own from any events.
-- **[Calendars](https://www.kalinflash.com/spaceflight/calendar/)** that put the anniversaries in yours.
-- **[Downloads](https://www.kalinflash.com/spaceflight/downloads/):** the whole timeline as text, a spreadsheet and JSON.
+- **[The timeline](https://kalinflash.com/spaceflight/):** more than 350 events, from 1865 to the missions still to come and the far future. Each has its own page, with pictures, human moments and sources. [Threads](https://kalinflash.com/spaceflight/threads/) follow one story across the decades.
+- **[Right now](https://kalinflash.com/spaceflight/right-now/)** and **[this week](https://kalinflash.com/spaceflight/this-week/):** live counts, and the week's anniversaries.
+- **[For teachers](https://kalinflash.com/spaceflight/teachers/):** lessons, a lesson builder, worksheets and cards to print.
+- **[Card games](https://kalinflash.com/spaceflight/card-game/), [trivia](https://kalinflash.com/spaceflight/trivia/)** and **[a slideshow](https://kalinflash.com/spaceflight/slideshow/)** for a TV or a classroom.
+- **[The picture book](https://kalinflash.com/spaceflight/book/):** a free PDF, or make your own from any events.
+- **[Calendars](https://kalinflash.com/spaceflight/calendar/)** that put the anniversaries in yours.
+- **[Downloads](https://kalinflash.com/spaceflight/downloads/):** the whole timeline as text, a spreadsheet and JSON.
 
 Still to come: the book in print, a PDF with one event per page, a music video set to *Icarus* by Monkey3, and a series of tweets, about one event a day.
 
 All of it comes from the same data. Each output can include a different set of events (see "Choosing what each output includes" in [`docs/SCHEMA.md`](docs/SCHEMA.md)).
 
-Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026. Found a mistake, or know a story we missed? See [how to contribute](https://www.kalinflash.com/spaceflight/contribute/).
+Started in 2018 by Kalin Ringkvist; restarted with Claude in December 2026. Found a mistake, or know a story we missed? See [how to contribute](https://kalinflash.com/spaceflight/contribute/).
 
 ## Get a copy
 
-For the events alone, use the [downloads](https://www.kalinflash.com/spaceflight/downloads/).
+For the events alone, use the [downloads](https://kalinflash.com/spaceflight/downloads/).
 
 A full clone is over a gigabyte, because the built site and its pictures are in here too. This leaves them out and takes about 90 MB:
 

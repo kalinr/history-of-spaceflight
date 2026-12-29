@@ -2,7 +2,7 @@
 
 *(Kalin, 2026-12-22: "did you say we can set github to automatically push the build to kalinflash.com/spaceflight? can we set that up?")*
 
-After every successful build, `.github/workflows/upload.yml` ("Upload to kalinflash.com") sends what changed in `outputs/web/` to www.kalinflash.com/spaceflight/ over encrypted FTP. The work is in `scripts/upload_site.py`, which uses only Python's standard library, so the login never passes through someone else's action.
+After every successful build, `.github/workflows/upload.yml` ("Upload to kalinflash.com") sends what changed in `outputs/web/` to kalinflash.com/spaceflight/ over encrypted FTP. The work is in `scripts/upload_site.py`, which uses only Python's standard library, so the login never passes through someone else's action.
 
 So **a push to `main` goes live**, a few minutes later, including pushes by the automatic checks.
 

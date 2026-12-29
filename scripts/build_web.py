@@ -9,7 +9,7 @@ output folder can be uploaded anywhere (Kalin's site serves it at /spaceflight/)
     python3 scripts/build_web.py --with-images --draft # private preview -> build/web-draft/  (gitignored)
 
 The public build is committed, so Kalin can `git pull` and upload outputs/web/ to
-www.kalinflash.com/spaceflight/ by FTP. Drafts never go in the repo: they can show
+kalinflash.com/spaceflight/ by FTP. Drafts never go in the repo: they can show
 images whose license isn't cleared, and the repo is public.
 
 Options:

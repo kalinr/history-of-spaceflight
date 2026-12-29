@@ -1,6 +1,6 @@
 # Card game playtests
 
-Simulators for the four games on [/card-game/](https://www.kalinflash.com/spaceflight/card-game/)
+Simulators for the four games on [/card-game/](https://kalinflash.com/spaceflight/card-game/)
 *(Kalin, 2026-12-22: "double check that the four will legitimately work as games")*. Each
 one plays a game thousands of times with computer players that follow the rules exactly, so
 a rule can be checked before anyone prints a card: can the game be won, can it be lost, does

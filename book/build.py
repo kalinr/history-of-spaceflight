@@ -82,7 +82,7 @@ def when(e, x, y=.52, cls=""):
 
 def qr(e, x, y=.5):
     code = qrcode.QRCode(border=2, error_correction=qrcode.constants.ERROR_CORRECT_L)
-    code.add_data(f"https://www.kalinflash.com/spaceflight/{e['id']}/")
+    code.add_data(f"https://kalinflash.com/spaceflight/{e['id']}/")
     m = code.get_matrix()
     n = len(m)
     path = "".join(f"M{c} {r}h1v1h-1z" for r, row in enumerate(m) for c, v in enumerate(row) if v)

@@ -23,3 +23,5 @@ Kalin pasted the site's address into Discord and got no preview card.
 - Hosts differ. Hawk Host and HostPress exempt a domain when asked; mijn.host says it can't on shared hosting. No report found of GoDaddy agreeing or refusing.
 
 **If GoDaddy refuses:** serve the timeline from GitHub Pages at an address like spaceflight.kalinflash.com. Decide before publishing the book: its QR codes point to kalinflash.com/spaceflight/.
+
+**Settled, 2026-12-29:** GoDaddy put `kalinflash.com` on the robot check's allowlist. Links without www now preview in Discord; www ones still didn't, most likely because the entry doesn't cover that name, and Kalin has asked GoDaddy to add it. X and Facebook showed both. The site's own address lost its www the same day (`no-www-2026-12-29.md`).
