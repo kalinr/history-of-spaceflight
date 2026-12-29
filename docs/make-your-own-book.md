@@ -47,7 +47,7 @@ python3 book/make.py recipe.json my-book.pdf --look build/look
 1. Each layout in `LAYOUTS` says whether it can use the event's pictures, and what it costs: how much it cuts off them, whether the
    last pages looked the same, and whether a color page is due.
 2. The cheapest one where the title, lead and captions fit wins.
-3. More of the story goes in while it fits: a quote, what they wanted, moments, why it mattered.
+3. More of the story goes in while it fits: a quote, what they wanted, moments, why it matters.
 4. Leftover room goes to a taller picture, another picture under a short column, then larger words.
 
 Text is measured on the page itself, so nothing spills. A lead that's far too long for one page is reported under the buttons.

@@ -48,7 +48,7 @@ def dataset(site, count):
     data = {
         "@context": "https://schema.org", "@type": "Dataset", "name": site.config["title"],
         "description": f"{count} events in the history of spaceflight, from 1865 to what's planned next: dates, "
-                       "countries, people, spacecraft, what each set out to do, what went wrong, why it mattered, "
+                       "countries, people, spacecraft, what each set out to do, what went wrong, why it matters, "
                        "human moments, quotes and sources.",
         "url": site.absolute("downloads/"), "license": "https://creativecommons.org/publicdomain/zero/1.0/",
         "isAccessibleForFree": True, "creator": {"@type": "Person", "name": site.config["author"]},

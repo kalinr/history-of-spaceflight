@@ -31,7 +31,7 @@
   const FORMAT = "hsf-edits/1";
   const TIERS = [[6, "6 Book"], [5, "5 Video"], [4, "4 PDF"], [3, "3 Web"], [2, "2 Text (leaves the web)"], [1, "1 Tweets (leaves the web)"], [0, "0 Not used (leaves the web)"]];
   const LABELS = {
-    title: "Title", teaser: "Teaser", goal: "What they wanted", cause: "What went wrong", meaning: "Why it mattered",
+    title: "Title", teaser: "Teaser", goal: "What they wanted", cause: "What went wrong", meaning: "Why it matters",
     summary: "Summary", craft: "Craft", people: "People", date: "Date", moments: "Moment", quote: "Quote",
     "quote-credit": "Quote credit", image: "Picture", film: "Video", doc: "Read more link", video: "Video",
     source: "Source", section: "Section", event: "Whole event", gallery: "Picture order",

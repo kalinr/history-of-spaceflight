@@ -1,10 +1,12 @@
 # Settings for the web build (scripts/build_web.py). A fork changes these and rebuilds.
 
 title: History of Spaceflight
-description: Every major step off our planet, one page each, with what it meant to the people who lived it.
-intro: >-
-  Every major step off our planet, from the first rockets to the return to the Moon:
-  who took it, what it cost, and what it meant to the people watching from the ground.
+# The line on the home page's cover (Kalin, 2026-12-29). Search engines and link previews (Discord,
+# Facebook and the like) show the same line, so the two can't drift apart.
+intro: &line >-
+  Every major step off our planet and the people who made it happen: what they wanted,
+  what went wrong, and what it means to humanity.
+description: *line
 lang: en
 
 # Where the built folder is served. Links between pages are relative, so this is only

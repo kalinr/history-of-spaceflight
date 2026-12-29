@@ -56,7 +56,7 @@ One structured data source feeds every output: the text timeline, the web pages,
 
 **Quotes** *(changed 2026-12-16: the single `quote` became the `quotes` list)*: all of them are listed under "Voices" on the web page, the featured one (or the first) leading. *(Kalin, 2026-12-17: the big pull quote above "Moments" is gone; it now leads the Voices list.)* The text timeline lists them all. `build_text.py` checks each has `text`, `speaker` and a `source` or `url`, and that any `url` is also in `sources`.
 
-`goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it mattered", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
+`goal`, `cause` and `meaning` are left out (not left empty) where they don't fit. They appear on the web pages, after the teaser, under "What they wanted", "What went wrong" and "Why it matters", and in the text timeline as labeled lines. `scripts/set_text.py spec.yaml` writes them (and `teaser` and `summary`) into the event files from a short spec, without reformatting anything else, and appends any new quotes, moments and sources (*added 2026-12-16*).
 
 *(Changed 2026-12-16: `why_it_matters` was renamed `teaser`, because it's now whatever hooks a reader, not necessarily the event's significance (Kalin). Where the significance is no longer in the teaser, it goes in the new `meaning` field.)*
 

@@ -47,7 +47,7 @@ DATE_PRECISIONS = ("day", "month", "quarter", "year", "decade")
 # "today" line: first what's in the works (dated by its target), then what could happen,
 # then Someday ideas and the far future (undated, in `future.order`). Each kind has its own
 # label and its own headings for the goal, cause and meaning sections.
-PAST_HEADINGS = {"goal": "What they wanted", "cause": "What went wrong", "meaning": "Why it mattered"}
+PAST_HEADINGS = {"goal": "What they wanted", "cause": "What went wrong", "meaning": "Why it matters"}
 FUTURE_KINDS = {
     "planned":  {"label": "Coming up", "goal": "What they want",
                  "cause": "What stands in the way", "meaning": "Why it would matter"},

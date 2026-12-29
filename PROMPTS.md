@@ -1067,3 +1067,14 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > when the youtube video plays inside the event page, I noticed it made me watch a commercial, which makes me think it doesn't connect with my youtube account unless I click the watch on youtube button. is there any way to get the user's youtube experience inside our video player?
 
 > [On switching from YouTube's no-cookie player to its regular one] yes, please update
+
+## 2026-12-29: The home page's line, and "Why it matters"
+
+> [After reading a few elevator pitches for the project] now that I'm reading these, I'm thinking about changing the wording on the homepage. it's currently "Every major step off our planet, from the first rockets to the return to the Moon: who took it, what it cost, and what it meant to the people watching from the ground."
+> what if we changed it to:
+> "Every major step off our planet, told through the people who made it happen: what they wanted, what went wrong, and what it means to humanity."
+>
+> but two questions: I'm using 'means' in present tense because I feel like these events are still meaningful. their value lives on long after the mission is complete. do you think this works here in present tense?
+> second question is, are we really telling it "through the people who made it happen", is that fully accurate since most of our text is from a narrator's perspective? That won't mislead people into thinking we're going to be focusing on quotes from the real people?
+
+> [On "and the people who made it happen" in place of "told through", the same line in search results, and "Why it mattered" becoming "Why it matters"] yes, please make all those changes. Good calls. Also, update the link preview that we were just working on in another chat to match the new homepage line.

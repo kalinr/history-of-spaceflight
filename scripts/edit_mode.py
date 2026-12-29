@@ -45,7 +45,7 @@ EMPTY_FP = hashlib.sha1(b"").hexdigest()[:8]     # da39a3ee: a field that isn't 
 # Readable names for the pieces of a page, as edit mode and the reports call them.
 LABELS = {
     "title": "Title", "teaser": "Teaser", "goal": "What they wanted", "cause": "What went wrong",
-    "meaning": "Why it mattered", "summary": "Summary", "craft": "Craft", "people": "People",
+    "meaning": "Why it matters", "summary": "Summary", "craft": "Craft", "people": "People",
     "date": "Date", "tier": "Tier", "moments": "Moment", "quote": "Quote", "quote-credit": "Quote credit",
     "image": "Picture", "film": "Video", "doc": "Read more link", "video": "Video", "source": "Source",
     "gallery": "Picture order", "moments-order": "Moment order", "event": "Whole event",

@@ -19,7 +19,7 @@
   // The pieces a reader can edit: [name, is it text to reword?]. The rest get "What should change?".
   const PIECES = {
     title: ["Title", true], teaser: ["Opening", true], summary: ["Summary", true], goal: ["What they wanted", true],
-    cause: ["What went wrong", true], meaning: ["Why it mattered", true], craft: ["Craft", true], people: ["People", true],
+    cause: ["What went wrong", true], meaning: ["Why it matters", true], craft: ["Craft", true], people: ["People", true],
     date: ["Date", true], moments: ["Moment", true], quote: ["Quote", false], image: ["Picture", false],
     film: ["Video", false], video: ["Video", false], doc: ["Link", false], source: ["Source", false],
   };
