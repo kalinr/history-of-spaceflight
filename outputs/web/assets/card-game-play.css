@@ -1,5 +1,6 @@
-/* A card game on one shared screen (Kalin, 2026-12-29; card_game_play.html, card-game-programs.js).
-   Loaded after card-game.css, whose suit marks (.mk) and --suit colors it uses.
+/* The card games on one shared screen (Kalin, 2026-12-29; card_game_play.html, card-game-table.js).
+   Loaded after card-game.css, whose suit marks (.mk) and --suit colors it uses. What every game
+   shares comes first, with Programs' own parts; the other three games are at the end.
 
    The table fills the window (under 1000px wide it scrolls instead) and is dark in both themes, like
    the black at the top of every page, so the cards are the bright things on it. Sizes come from
@@ -261,7 +262,7 @@
   .pg-who h2 { font-size: 20px; }
   .pg-steps { margin: 0; font-size: 13px; }
   .pg-steps li:not(.on) { display: none; }
-  .pg-steps .on::before { content: "Step " counter(s) " of 4: "; }
+  .pg-steps .on::before { content: "Step " counter(s) " of " var(--of, "4") ": "; }
   .pg-steps li { counter-increment: none; }
   .pg-steps li + li { margin: 0; }
   /* the hidden steps no longer count themselves, so each says its own number */
@@ -279,6 +280,207 @@
 /* Edit mode's tray is fixed to the bottom of the window, over the bar. While a game is on, it
    goes to the end of the page instead, so Kalin can play with edit mode on. */
 body:has(#pg:not([hidden])) .hsf-tray { position: static; margin: 8px; }
+
+/* ------------------------------------------------------------ hidden hands */
+
+/* A card face down: nothing of its front shows, not even that it's a memorial card. */
+.k.down { background: #fff repeating-linear-gradient(45deg, #1e46b4 0 2px, transparent 2px 7px); box-shadow: inset 0 0 0 2px #1e46b4; }
+.k.down > :not(.k-told) { display: none; }
+.k.down.up { box-shadow: inset 0 0 0 2px #1e46b4, 0 0 0 4px var(--flame), 0 10px 18px rgba(0, 0, 0, .5); }
+/* just drawn */
+.k.new { box-shadow: 0 0 0 4px #ffd76a; z-index: 1; }
+/* the seconds left in a peek */
+.pg-left { flex: none; width: 74px; height: 5px; border-radius: 3px; background: #ffd76a; transform-origin: 0 50%; animation: pg-left linear forwards; }
+@keyframes pg-left { to { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { .pg-left { display: none; } }
+.pg-seat h3 button:not(.fit) { background: none; border: 1px solid rgba(255, 255, 255, .5); color: #fff; cursor: pointer; }
+.pg-seat h3 button:not(.fit):hover { border-color: #fff; }
+.pg-seat.looking { box-shadow: inset 0 0 0 3px #ffd76a; }
+.pg-seat.looking.now { box-shadow: inset 0 0 0 3px var(--flame); }
+/* a hand its owner has put down: one line, with the backs of the cards beside the name */
+.pg .pg-seat.shut { display: flex; flex-direction: row; align-items: center; gap: 14px; padding: 6px 10px; }
+.pg .pg-seat.shut h3 { flex: 1; flex-direction: row; align-items: center; justify-content: flex-start; }
+.pg .pg-seat.shut .pg-hand { flex: none; display: flex; gap: 3px; height: 28px; }
+.pg .pg-seat.shut .k { flex: none; width: 19px; height: 28px; border-radius: 3px; box-shadow: inset 0 0 0 1px #1e46b4; background-size: auto; }
+.pg-where { font-weight: 600; }
+
+/* ------------------------------------------------------------ Two Directions: the four piles */
+
+.pg-piles { grid-area: piles; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, .72fr); gap: 10px; }
+.pg-stack { display: grid; grid-template-rows: auto 86px minmax(0, 1fr) 40px; gap: 6px; padding: 8px 9px 6px; border-radius: 6px; background: rgba(255, 255, 255, .07); }
+.pg-stack h3 { white-space: nowrap; font-size: clamp(16px, 1.25vw, 24px); }
+.pg-stack h3 small { display: block; }
+.pg-arrow { font-size: .72em; }
+.goes-up { border-top: 5px solid #6d93ff; } .goes-up .pg-arrow { color: #9db7ff; }
+.goes-down { border-top: 5px solid #f08a5b; } .goes-down .pg-arrow { color: #ffab84; }
+/* the cards under the top one: a line each, number and name */
+.pg-trail { display: grid; align-content: end; gap: 2px; }
+.pg-trail .k { flex-direction: row; height: 27px; border-radius: 4px; }
+.pg-trail .k .k-no { flex: none; width: 42px; height: 100%; font-size: 17px; }
+.pg-trail .k .k-name { flex: 1; display: block; min-height: 0; padding: 0 7px; font: 500 13px/27px var(--sans); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pg-trail .k :is(.k-pic, .k-mem) { display: none; }
+.pg-trail .k.mem .k-no { border: 0; }
+.pg-top-card { container-type: size; min-height: 0; }
+.pg-hole { display: grid; place-items: center; height: 100%; border: 2px dashed rgba(255, 255, 255, .38); border-radius: 6px; color: rgba(255, 255, 255, .45); font-size: clamp(22px, 3vw, 52px); }
+.pg-foot { display: grid; place-items: center; width: 100%; padding: 2px 4px; border-radius: 5px; text-align: center; font-size: 14px; line-height: 1.15; color: rgba(255, 255, 255, .8); }
+.pg-foot.fit { color: #fff; font-size: 15px; }
+.pg-foot.jump { background: #b3261e; }
+.pg-draw { grid-template-rows: auto minmax(0, 1fr) 40px; background: none; border-top: 5px solid transparent; padding-inline: 0; }
+.pg-draw .pg-pile { max-height: 300px; }
+/* a stand-down: the memorial card lies sideways and nothing goes on it */
+.pg-stack.closed { background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .05) 0 8px, rgba(255, 255, 255, .11) 8px 16px); }
+.pg-stack.closed .pg-top-card { display: grid; place-items: center; }
+.pg-stack.closed .pg-top-card .k { width: min(66cqw, 70cqh); height: min(94cqw, 100cqh); rotate: 90deg; }
+.pg-shut-pile { color: #fff; font-weight: 600; }
+
+/* ------------------------------------------------------------ Launch Schedule: the grid */
+
+.pg-grid { grid-area: grid; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.pg-spot { position: relative; min-height: 0; border-radius: 5px; }
+.pg-empty { display: grid; place-items: center; width: 100%; height: 100%; padding: 0; border: 2px dashed rgba(255, 255, 255, .3); border-radius: 5px; background: rgba(255, 255, 255, .05); color: rgba(255, 255, 255, .6); font-size: clamp(13px, 1.1vw, 20px); font-weight: 600; cursor: pointer; }
+.pg-empty:hover { border-color: rgba(255, 255, 255, .7); }
+.pg .pg-empty.fit { background: color-mix(in srgb, var(--flame) 62%, var(--night)); }   /* softer than one button: there can be twenty of them */
+.pg-spot.can-swap .k { box-shadow: 0 0 0 3px #fff; }
+.pg-spot.can-swap::after { content: "Swap"; position: absolute; right: 3px; bottom: 3px; z-index: 1; padding: 1px 7px; border-radius: 3px; background: var(--flame); color: #fff; font: 650 clamp(11px, .9vw, 16px)/1.35 var(--sans); pointer-events: none; }
+.pg-spot.closed .k { opacity: .5; }
+.pg-spot.closed .pg-empty { border-style: solid; background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .05) 0 8px, rgba(255, 255, 255, .13) 8px 16px); }
+.pg-side { grid-area: side; display: flex; flex-direction: column; gap: 14px; }
+.pg-side .pg-pile { flex: 0 1 150px; }
+.pg-side .pg-gone span { margin-bottom: 2px; }
+.pg-side .pg-gone { font-size: 16px; }
+.pg-row-shut { font-weight: 600; font-size: 15px; }
+.pg-tokens h3 { font-size: 15px; }
+.pg-tokens p { font-size: 14px; color: rgba(255, 255, 255, .8); }
+.pg-tokens.low p:not(.pg-dots) { color: #ffab84; font-weight: 600; }
+.pg .pg-dots { display: flex; flex-wrap: wrap; gap: 5px; margin: 5px 0; }
+.pg-dots i { width: 17px; height: 17px; border: 2px solid rgba(255, 255, 255, .55); border-radius: 50%; }
+.pg-dots .bad { background: var(--flame); border-color: var(--flame); }
+.pg-dots .good { background: #ffd76a; border-color: #ffd76a; }
+
+/* ------------------------------------------------------------ Telemetry: tokens, rows, and hints on the cards */
+
+.pg-strip { grid-area: strip; display: flex; align-items: stretch; gap: 10px 30px; }
+.pg-strip .pg-pile { margin-inline-start: auto; width: 150px; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 12px; }
+.pg-strip .pg-pile b { font-size: clamp(24px, 1.9vw, 34px); }
+.pg-strip .pg-pile span { font-size: 14px; }
+.pg-tokens .pg-score { font: 700 25px/1.1 var(--sans); color: #fff; margin-top: 2px; }
+/* on this game's cards the number, the suit and the decade all count */
+.pg-telemetry .k-no { flex-direction: column; gap: 0; font-size: min(38cqh, 40cqw); line-height: .95; }
+.pg-telemetry .k-sub { display: flex; align-items: center; justify-content: center; gap: .22em; font-size: max(9px, .46em); font-weight: 600; line-height: 1.15; white-space: nowrap; }
+.pg-telemetry .k-sub i { font-style: normal; font-weight: 500; }
+@container (min-width: 50px) and (min-height: 62px) {
+  .pg-telemetry .k-no { height: 55cqh; font-size: min(31cqh, 38cqw, 50px); }
+  .pg-telemetry .k-name { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; min-height: 0; margin-block: auto; padding-block: 0; overflow: hidden; }
+  .pg-telemetry .k:not(.down):has(.k-told) .k-name { visibility: hidden; }   /* what it has been told takes the name's place */
+}
+@container (max-height: 119px) { .pg-telemetry .k-pic { display: none; } }
+@container (min-width: 56px) and (min-height: 120px) {
+  .pg-telemetry .k-no { height: 42cqh; font-size: min(24cqh, 36cqw, 56px); }
+  .pg-telemetry .k-name { margin-block: 3px 5px; padding-block: 0; }
+}
+/* what a card has been told, on its back and its front */
+.k-told { position: absolute; left: 0; right: 0; bottom: 3px; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; pointer-events: none; }
+.k-told i { display: inline-flex; align-items: center; gap: .2em; padding: .12em .4em; border-radius: 3px; background: #141821; color: #fff; box-shadow: 0 0 0 1px #fff; font: 650 max(9.5px, min(11.5cqw, 17px))/1.2 var(--sans); }
+.k-told i[class] { background: var(--suit); }
+.k-told .mk { width: .9em; height: .9em; }
+.k.down .k-told { inset: 0; align-content: center; gap: 4px; }
+.k.down .k-told i { font-size: max(10.5px, min(16cqw, 24px)); }
+.k.hit { box-shadow: 0 0 0 4px #ffd76a; }
+@media (prefers-reduced-motion: no-preference) { .k.hit { animation: pg-hit .55s ease-in-out 5 alternate; } }
+@keyframes pg-hit { from { translate: 0 0; } to { translate: 0 -6px; } }
+.pg-telemetry .pg-end { width: auto; max-width: 58px; padding-inline: 6px; font-size: clamp(12px, .95vw, 17px); line-height: 1.05; text-align: center; }
+.pg-telemetry .would { border: 2px solid #ffd76a; color: #ffd76a; }
+.pg-none.would { border-style: dashed; border-radius: 4px; padding: 4px 10px; }
+
+/* wide: these three games' own plans of the table */
+@media (min-width: 1000px) {
+  .pg.pg-two-directions { grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "top top" "piles seats" "bar bar"; }
+  .pg.pg-launch-schedule { grid-template-columns: minmax(0, 1.5fr) clamp(130px, 11vw, 200px) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "top top top" "grid side seats" "bar bar bar"; }
+  .pg.pg-telemetry { grid-template-rows: auto auto minmax(0, 1fr) auto; grid-template-areas: "top top" "strip seats" "lanes seats" "bar bar"; }
+  /* the hand that's showing takes the room the others don't need */
+  .pg:is(.pg-two-directions, .pg-launch-schedule) .pg-seat { flex: 1 1 auto; max-height: 460px; }
+  .pg.pg-launch-schedule .pg-seat { max-height: 290px; }
+  .pg .pg-seat.shut { flex: 0 1 58px; min-height: 40px; }
+}
+@media (min-width: 1000px) and (max-height: 760px) { .pg-stack:not(.pg-draw) { grid-template-rows: auto 56px minmax(0, 1fr) 40px; } .pg-trail .k:nth-last-child(n + 3) { display: none; } }
+@media (min-width: 1700px) and (min-height: 850px) {
+  .pg-stack:not(.pg-draw) { grid-template-rows: auto 122px minmax(0, 1fr) 54px; }
+  .pg-trail .k { height: 38px; } .pg-trail .k .k-no { width: 60px; font-size: 24px; } .pg-trail .k .k-name { font-size: 18px; line-height: 38px; }
+  .pg-foot { font-size: 19px; } .pg-foot.fit { font-size: 21px; }
+  .pg-draw { grid-template-rows: auto minmax(0, 1fr) 54px; }
+  .pg-tokens h3 { font-size: 20px; } .pg-tokens p { font-size: 18px; } .pg-dots i { width: 24px; height: 24px; }
+  .pg-side .pg-gone { font-size: 21px; } .pg-side .pg-pile { flex-basis: 220px; } .pg-row-shut { font-size: 19px; }
+  .pg-strip .pg-pile { width: 230px; } .pg-strip .pg-pile span { font-size: 18px; } .pg-tokens .pg-score { font-size: 32px; line-height: 1; } .pg-strip { min-height: 72px; }
+  .pg.pg-launch-schedule .pg-seat { max-height: 400px; }
+  .pg .pg-seat.shut { flex-basis: 76px; } .pg .pg-seat.shut .pg-hand { height: 40px; } .pg .pg-seat.shut .k { width: 27px; height: 40px; }
+  .pg-seat h3 button:not(.fit) { font-size: 18px; height: 36px; }
+}
+
+/* the bar: two hints, or a line and a button, one above the other */
+@media (min-width: 1000px) {
+  .pg:is(.pg-telemetry, .pg-launch-schedule) .pg-do { flex-direction: column; align-items: stretch; flex-wrap: nowrap; gap: 6px; text-align: center; }
+  .pg:is(.pg-telemetry, .pg-launch-schedule) .pg-do .btn { padding-block: 9px; }
+}
+@media (min-width: 1000px) and (max-width: 1250px) {
+  .pg:not(.pg-programs) .pg-tell.has-card img { display: none; }
+  .pg:not(.pg-programs) .pg-quiet { flex-direction: column; }
+  .pg:not(.pg-programs) .pg-quiet .btn { padding-block: 7px; }
+}
+/* narrower: they scroll */
+@media (max-width: 999px) {
+  .pg.pg-two-directions { grid-template-areas: "top" "piles" "seats" "bar"; grid-template-rows: auto auto 1fr auto; }
+  .pg.pg-launch-schedule { grid-template-columns: minmax(0, 1fr) 132px; grid-template-areas: "top top" "grid side" "seats seats" "bar bar"; grid-template-rows: auto auto 1fr auto; }
+  .pg.pg-telemetry { grid-template-areas: "top" "strip" "lanes" "seats" "bar"; grid-template-rows: auto auto auto 1fr auto; }
+  .pg-stack:not(.pg-draw) { grid-template-rows: auto 56px clamp(150px, 24vw, 210px) 40px; }
+  .pg-trail .k:nth-last-child(n + 3) { display: none; }
+  .pg-draw { grid-template-rows: auto minmax(0, 1fr) 40px; }
+  .pg-grid { grid-template-rows: repeat(5, clamp(84px, 12.5vw, 118px)); }
+  .pg:is(.pg-two-directions, .pg-launch-schedule) .pg-seat:not(.shut) { grid-column: 1 / -1; }
+  .pg:is(.pg-two-directions, .pg-launch-schedule) .pg-hand { grid-auto-rows: 112px; }
+  .pg-telemetry .pg-lanes { grid-auto-rows: 74px; }
+  .pg-telemetry .pg-prog .k { flex-basis: 74px; width: 74px; }
+}
+@media (max-width: 760px) { .pg-stack h3 { min-height: 2.4em; font-size: 14px; line-height: 1.2; white-space: normal; } .pg-stack h3 small { display: none; } }
+@media (max-width: 599px) {
+  .pg-top { order: -2; }
+  .pg-piles { position: relative; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; padding-top: 26px; }
+  .pg-stack:not(.pg-draw) { grid-template-rows: auto 104px 38px; gap: 4px; padding: 5px 5px 4px; }
+  .pg-stack h3 { font-size: 13px; } .pg-trail, .pg-draw h3, .pg-draw .pg-foot { display: none; }
+  .pg-foot { font-size: 11.5px; } .pg-foot.fit { font-size: 12.5px; padding: 0; } .pg-foot.fit b { display: block; }
+  .pg-draw { display: contents; }
+  .pg-piles .pg-pile, .pg-side .pg-pile { position: absolute; right: 0; top: -4px; }
+  .pg-piles .pg-pile::before, .pg-side .pg-pile::before, .pg-strip .pg-pile::before { content: "Draw pile"; font-size: 14px; font-weight: 500; }
+  .pg-grid { order: 0; gap: 4px; grid-template-rows: repeat(5, 66px); }
+  .pg-side { order: -1; position: relative; flex-flow: row wrap; align-items: center; gap: 2px 12px; min-height: 28px; }
+  .pg-side .pg-tokens { display: flex; align-items: center; gap: 8px; }
+  .pg-side .pg-tokens h3 { font-size: 14px; }
+  .pg-side .pg-tokens > p:last-child { display: none; }
+  .pg-side .pg-gone { padding: 0; font-size: 14px; flex: 1 0 100%; }
+  .pg-side .pg-gone span { font-size: 13px; margin-inline-end: 5px; }
+  .pg-row-shut { flex: 1 0 100%; font-size: 14px; }
+  .pg-dots i { width: 14px; height: 14px; } .pg .pg-dots { margin: 2px 0; }
+  .pg-two-directions .pg-seat.now:not(.shut) .pg-hand, .pg-two-directions .pg-seat:not(.shut) .pg-hand { grid-auto-rows: 74px; }
+  .pg-two-directions[data-players="1"] .pg-hand { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .pg-launch-schedule .pg-seat:not(.shut) .pg-hand { grid-auto-rows: 84px; }
+  .pg .pg-seat.shut { padding-block: 5px; } .pg .pg-seat.shut .pg-hand { gap: 2px; } .pg .pg-seat.shut .k { width: 15px; height: 26px; }
+  .pg-seat h3 button:not(.fit) { display: block; }
+  .pg-strip { order: 0; display: grid; grid-template-columns: auto auto; justify-content: space-between; align-items: center; gap: 4px 10px; }
+  .pg-strip .pg-dots { gap: 4px; } .pg-strip .pg-dots i { width: 12px; height: 12px; } .pg-strip .pg-pile b { font-size: 20px; }
+  .pg-strip .pg-dots { flex-wrap: nowrap; } .pg-strip .pg-tokens h3 { white-space: nowrap; }
+  .pg-strip .pg-tokens { display: flex; align-items: center; gap: 7px; }
+  .pg-strip .pg-tokens h3 { font-size: 14px; font-weight: 500; }
+  .pg-tokens .pg-score { font-size: 17px; margin: 0; }
+  .pg-strip .pg-pile { position: static; width: auto; min-height: 0; padding: 2px 9px; }
+  .pg-telemetry .pg-lanes { grid-auto-rows: auto; }
+  .pg-telemetry .pg-row { height: 50px; } .pg-telemetry .pg-prog .k { flex-basis: 50px; width: 50px; }
+  .pg-telemetry .pg-end { max-width: 42px; padding-inline: 2px; font-size: 11px; }
+  .pg-telemetry .pg-seat .pg-hand { grid-auto-rows: 66px; } .pg-telemetry .pg-seat.now .pg-hand { grid-auto-rows: 58px; }
+  .pg-strip .pg-pile { order: 1; } .pg-strip .pg-tokens:nth-child(n + 2) { order: 2; } .pg-strip .pg-tokens:nth-child(3) { justify-self: end; }
+  .pg-telemetry .pg-do { gap: 6px; } .pg-telemetry .pg-do .btn { padding: 9px 10px; font-size: 14px; }
+  .pg-telemetry .pg-seat.now { order: 3; } .pg-telemetry .pg-bar { order: 4; }
+}
+
+@media (max-width: 380px) { .pg-strip .pg-tokens { gap: 5px; } .pg-strip .pg-dots { gap: 3px; } .pg-strip .pg-dots i { width: 10px; height: 10px; } }
 
 /* ------------------------------------------------------------ the dialogs, and the rocket for a win */
 
