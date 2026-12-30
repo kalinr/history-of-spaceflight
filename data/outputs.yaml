@@ -16,7 +16,7 @@
 
 tweets:
   name: Tweet series
-  description: About one a day.
+  description: About one a day. Follows the web pages (Kalin, 2026-12-30), so scripts/tweets.py skips tiers 1 and 2.
   min_tier: 1
 
 text:

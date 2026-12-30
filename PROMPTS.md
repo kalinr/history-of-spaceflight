@@ -1097,3 +1097,8 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 ## 2026-12-30: The tweet series starts
 
 > Okay, lets start drafting up tweets. How should we start this? I just upgraded my typefully. We should just do up 5 or 6 (the next ones coming up in the calendar) and let me review before doing all of them. I want them to happen on the event's date, saying "Today in [year]," then go on to the teaser, then have an image, then a link to the page. How should we do this? do we need another output script? any other thoughts?
+
+> [On Claude's three questions: which account, events with no page, and the six drafts] 1) yeah, Kalinbooks
+> 2) oh yeah, let's leave those out. lets just make the tweets match the website events
+> 3) actually, now that I think about it, I think we need to say something about this being history of spaceflight, like "Today in spaceflight history, [year]"
+> and your note about the teaser needing the title. Should we, instead of rewriting just start with the title?

@@ -1,76 +1,59 @@
 # The tweet series (PLAN, Phase 7; Kalin, 2026-12-30). One entry per event, keyed by event id.
-# scripts/tweets.py puts each one together as
+# scripts/tweets.py puts each one together from the event's own title and teaser, word for word:
 #
-#   Today in <year>, <text>
-#   <credit>                 (only when the picture's license asks for one)
+#   Today in spaceflight history, <year>: <title>.
+#
+#   <teaser>
+#
 #   <link to the event's page>
+#   <photo>
 #
-# and checks that it fits in 280 characters. It goes out on the event's own date.
+# It goes out on the event's own date. Only events with a web page are tweeted. To change the
+# words, change the event; nothing is written twice.
 #
-#   text       starts mid-sentence, after "Today in 1959, ". Take the facts from the event;
-#              nothing goes here that isn't in data/events/.
 #   picture    a file in outputs/web/img/<event id>/, without the -800 or -1600 ending
 #   alt        what the picture shows, for people who can't see it
-#   credit     short; the linked page has the full credit and license
+#   photo      optional line about the picture: what it shows when the teaser doesn't say, and
+#              a short credit when its license asks for one (the page has the full credit)
 #   status     draft, or approved once Kalin has said yes
 #   typefully  the draft's number in Typefully, so it's never made twice
 
 1959-01-02-luna-1:
-  text: >-
-    the Soviet Union launched Luna 1 to hit the Moon. It missed and kept going: the first
-    human-made object to break free of Earth's gravity, and the first to orbit the Sun.
   picture: rian-archive-470099-gennady-ushakov-makhmud-alikov
   alt: Two young men in headphones at a home radio station in 1959, picking up Luna 1's signals.
-  credit: "Photo: radio hams picking up its signals, Ya. Liberchuk/RIA Novosti"
+  photo: "Photo: radio hams picking up Luna 1's signals. Ya. Liberchuk/RIA Novosti"
   status: draft
   typefully: 13098009
 
 2004-01-03-spirit-lands:
-  text: >-
-    the Spirit rover bounced down on Mars for a 90-day mission and roved for six years.
-    Nine-year-old Sofi Collis, pictured with a model, had named it. Her essay began: "I used to
-    live in an orphanage."
   picture: sofi-collis-mer
   alt: Sofi Collis, in a pink dress, stands beside a full-size model of the rover she named, June 2003.
+  photo: "Photo: Sofi Collis, who named the twin rovers at nine, with a full-size model. NASA"
   status: draft
   typefully: 13098010
 
 2019-01-03-change-4-far-side:
-  text: >-
-    China's Chang'e 4 made the first landing on the Moon's far side. The Moon blocks radio from
-    there, so China parked a relay satellite beyond it first. All 27 earlier landings were on the
-    side facing us.
   picture: starter
   alt: The gold-colored Chang'e 4 lander on the gray far side of the Moon under a black sky, its ramps down.
-  credit: "Photo: CNSA/Siyu Zhang/Kevin M. Gill"
+  photo: "Photo: CNSA/Siyu Zhang/Kevin M. Gill"
   status: draft
   typefully: 13098011
 
 2007-01-11-china-asat-test:
-  text: >-
-    China destroyed one of its own weather satellites with a missile, creating the worst debris
-    cloud in history. Thousands of pieces will circle Earth for decades. In red, the known ones a
-    month later. In white, the space station's orbit.
   picture: starter
   alt: Earth ringed by a thick band of red orbits, the tracked debris, crossed by one white line, the space station's orbit.
+  photo: "Picture: the known pieces a month later, in red, and the space station's orbit, in white. NASA"
   status: draft
   typefully: 13098013
 
 1966-01-14-korolev-dies:
-  text: >-
-    Sergei Korolev, the man behind Sputnik, Laika and Gagarin, died on an operating table at 59.
-    He had survived torture and a Stalin-era labor camp. Only his obituary told the world who he was.
   picture: korolev
   alt: Black-and-white portrait of Sergei Korolev in a suit and tie.
-  credit: "Photo: Mos.ru"
+  photo: "Photo: Mos.ru"
   status: draft
   typefully: 13098015
 
 2005-01-14-huygens-titan:
-  text: >-
-    Europe's Huygens probe landed on Titan, Saturn's largest moon, the most distant landing ever
-    made. On the way down, by parachute, it photographed what looked like drainage channels and a
-    shoreline.
   picture: nasa-pia08113
   alt: Titan's surface from 10 km up, flattened into one orange and brown map, with bright hills and dark branching channels.
   status: draft

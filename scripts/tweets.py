@@ -2,13 +2,17 @@
 """
 The tweet series (PLAN, Phase 7; Kalin, 2026-12-30): each event tweeted on its own date.
 
-The words and picture choices are in data/tweets.yaml. This puts each tweet together
-("Today in 1959, ...", credit, link), checks it, and works out when it goes out. Claude makes
-the Typefully drafts from the JSON; this script never posts anything.
+Each tweet is the event's own title and teaser, word for word, then the link to its page. The
+picture choices are in data/tweets.yaml. This puts each tweet together, checks it, and works out
+when it goes out. Claude makes the Typefully drafts from the JSON; this script never posts
+anything. Only events with a web page are tweeted (Kalin, 2026-12-30).
 
-    python3 scripts/tweets.py               the written tweets, in posting order, and any problems
+Most run past 280 characters, which @KalinBooks can post. X folds a long post in the timeline
+after about 280 characters, behind "Show more".
+
+    python3 scripts/tweets.py               the tweets so far, in posting order, and any problems
     python3 scripts/tweets.py --json        the same as JSON, for making the drafts
-    python3 scripts/tweets.py --next 20     the next 20 events, and what each still needs
+    python3 scripts/tweets.py --next 20     the next 20 events, and where each one stands
 """
 
 import argparse
@@ -26,7 +30,6 @@ from selection import included, load_outputs
 ROOT = Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "outputs" / "web" / "img"
 EASTERN = ZoneInfo("America/New_York")
-LIMIT = 280
 LINK_LENGTH = 23        # X counts every link as 23 characters, however long it is
 STATUSES = ("draft", "approved")
 
@@ -39,13 +42,12 @@ def read(path):
 
 
 def load_events():
-    """Events in the tweet series that have an exact day behind them, by id."""
+    """Events with a web page and an exact day behind them, by id."""
     outputs, events = load_outputs(), {}
     for path in sorted((ROOT / "data" / "events").glob("*.yaml")):
         for ev in read(path):
-            if included(ev, "tweets", outputs) and not ev.get("future") \
+            if included(ev, "web", outputs) and not ev.get("future") \
                     and (ev.get("date_precision") or "day") == "day":
-                ev["has_page"] = included(ev, "web", outputs)
                 events[ev["id"]] = ev
     return events
 
@@ -80,10 +82,12 @@ def picture_file(event_id, name):
 
 def compose(ev, tweet, base_url):
     """(the whole tweet, its length on X)"""
-    body = f"Today in {str(ev['date'])[:4]}, {tweet['text'].strip()}\n\n"
-    if tweet.get("credit"):
-        body += tweet["credit"].strip() + "\n"
-    return body + f"{base_url}{ev['id']}/", x_length(body) + LINK_LENGTH
+    title = ev["title"].strip()
+    if title[-1] not in ".!?":
+        title += "."
+    before = f"Today in spaceflight history, {str(ev['date'])[:4]}: {title}\n\n{ev['teaser'].strip()}\n\n"
+    after = f"\n{tweet['photo'].strip()}" if tweet.get("photo") else ""
+    return f"{before}{base_url}{ev['id']}/{after}", x_length(before + after) + LINK_LENGTH
 
 
 def build(today):
@@ -94,22 +98,18 @@ def build(today):
     for event_id, tweet in tweets.items():
         ev = events.get(event_id)
         if not ev:
-            problems.append(f"{event_id}: not an event with an exact date in the tweet series")
+            problems.append(f"{event_id}: not a past event with a web page and an exact date")
             continue
-        missing = [k for k in ("text", "picture", "alt") if not tweet.get(k)]
+        missing = [k for k in ("picture", "alt") if not tweet.get(k)]
         if missing:
             problems.append(f"{event_id}: missing {', '.join(missing)}")
             continue
-        if not ev["has_page"]:
-            problems.append(f"{event_id}: has no web page to link to")
         if tweet.get("status") not in STATUSES:
             problems.append(f"{event_id}: status must be {' or '.join(STATUSES)}")
         picture = picture_file(event_id, tweet["picture"])
         if not picture:
             problems.append(f"{event_id}: no picture named {tweet['picture']} in outputs/web/img/{event_id}/")
         text, length = compose(ev, tweet, base_url)
-        if length > LIMIT:
-            problems.append(f"{event_id}: {length} characters, {length - LIMIT} too many")
         by_day[next_date(ev, today)].append({
             "id": event_id, "event_date": str(ev["date"]), "text": text, "length": length,
             "picture": str(picture.relative_to(ROOT)) if picture else None, "alt": tweet["alt"],
@@ -128,10 +128,8 @@ def show_next(count, today):
     dated = sorted(((next_date(ev, today), str(ev["date"]), ev) for ev in load_events().values()),
                    key=lambda row: row[:2])
     for day, _, ev in dated[:count]:
-        has_picture = any(m.get("selected") and m.get("type") == "image" for m in ev.get("media") or [])
-        needs = [what for what, ok in (("a tweet", ev["id"] in tweets), ("a page", ev["has_page"]),
-                                       ("a picture", has_picture)) if not ok]
-        print(f"{day:%a %d %b %Y}  {ev['id']}: {'needs ' + ', '.join(needs) if needs else 'written'}")
+        state = (tweets.get(ev["id"]) or {}).get("status") or "to do"
+        print(f"{day:%a %d %b %Y}  {ev['id']}: {state}")
 
 
 def main():
@@ -148,7 +146,7 @@ def main():
         print(json.dumps(tweets, ensure_ascii=False, indent=2))
     else:
         for t in tweets:
-            print(f"--- {t['post_at'][:16]} · {t['length']}/{LIMIT} · {t['status']} · {t['picture']}\n{t['text']}\n")
+            print(f"--- {t['post_at'][:16]} · {t['length']} characters · {t['status']} · {t['picture']}\n{t['text']}\n")
     for problem in problems:
         print("PROBLEM", problem, file=sys.stderr)
     return 1 if problems else 0
