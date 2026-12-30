@@ -1093,3 +1093,7 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > Can you go ahead and build out the next three games to the same level of quality as this first one?
 >
 > For hidden hands, I'm not sure. What do other card game apps do for this? Hide it by default and have a show button that shows it for 6 seconds when clicked. I'm not sure. What do you think?
+
+## 2026-12-30: The tweet series starts
+
+> Okay, lets start drafting up tweets. How should we start this? I just upgraded my typefully. We should just do up 5 or 6 (the next ones coming up in the calendar) and let me review before doing all of them. I want them to happen on the event's date, saying "Today in [year]," then go on to the teaser, then have an image, then a link to the page. How should we do this? do we need another output script? any other thoughts?

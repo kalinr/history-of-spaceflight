@@ -493,6 +493,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 - Each event will need its own short text for this format (a `tweet` field in the data, written in Phase 3 or later), plus an image from Phase 2.
 - **Scheduling:** 361 of the 367 events have an exact day, but they fall on only 220 calendar days (up to 5 on one day). Posting on anniversaries ("on this day") would leave about 145 days a year empty; posting in order at one a day takes about a year for 365 events.
 - Kalin has the Typefully connector, so the series could be queued there directly.
+- **Started 2026-12-30 (Kalin):** each event is tweeted on its own date: "Today in [year]," the teaser, a picture, a link. Words are in `data/tweets.yaml`, `scripts/tweets.py` checks and dates them, and Claude makes the Typefully drafts. The first six are with Kalin to review. How it works and what's open: `docs/notes/tweets-2026-12-30.md`.
 
 ---
 
