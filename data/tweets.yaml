@@ -22,39 +22,90 @@
   picture: rian-archive-470099-gennady-ushakov-makhmud-alikov
   alt: Two young men in headphones at a home radio station in 1959, picking up Luna 1's signals.
   photo: "Photo: radio hams picking up Luna 1's signals. Ya. Liberchuk/RIA Novosti"
-  status: draft
+  status: approved
   typefully: 13098009
 
 2004-01-03-spirit-lands:
   picture: sofi-collis-mer
   alt: Sofi Collis, in a pink dress, stands beside a full-size model of the rover she named, June 2003.
   photo: "Photo: Sofi Collis, who named the twin rovers at nine, with a full-size model. NASA"
-  status: draft
+  status: approved
   typefully: 13098010
 
 2019-01-03-change-4-far-side:
   picture: starter
   alt: The gold-colored Chang'e 4 lander on the gray far side of the Moon under a black sky, its ramps down.
   photo: "Photo: CNSA/Siyu Zhang/Kevin M. Gill"
-  status: draft
+  status: approved
   typefully: 13098011
 
 2007-01-11-china-asat-test:
   picture: starter
   alt: Earth ringed by a thick band of red orbits, the tracked debris, crossed by one white line, the space station's orbit.
   photo: "Picture: the known pieces a month later, in red, and the space station's orbit, in white. NASA"
-  status: draft
+  status: approved
   typefully: 13098013
 
 1966-01-14-korolev-dies:
   picture: korolev
   alt: Black-and-white portrait of Sergei Korolev in a suit and tie.
   photo: "Photo: Mos.ru"
-  status: draft
+  status: approved
   typefully: 13098015
 
 2005-01-14-huygens-titan:
   picture: nasa-pia08113
   alt: Titan's surface from 10 km up, flattened into one orange and brown map, with bright hills and dark branching channels.
-  status: draft
+  status: approved
   typefully: 13098016
+
+1996-01-15-hubble-deep-field:
+  picture: hubbledeepfield-800px
+  alt: Thousands of galaxies of every shape and color, scattered across black space in the Hubble Deep Field.
+  status: approved
+
+2006-01-15-stardust-returns:
+  picture: stardust-capsule-utah
+  alt: At night in the Utah desert, a recovery team in orange jackets lifts the Stardust capsule.
+  status: approved
+
+1969-01-16-soyuz-4-5:
+  picture: soyuz45-1
+  alt: Illustration of two green Soyuz spacecraft docked nose to nose above the Earth, their solar panels spread.
+  photo: "Illustration: the two ships docked. Lunokhod 2/Wikimedia Commons"
+  status: approved
+
+2006-01-19-new-horizons-pluto:
+  picture: clyde-w-tombaugh
+  alt: Black-and-white photo of a young Clyde Tombaugh in a field, standing beside a large homemade telescope.
+  photo: "Photo: Clyde Tombaugh, who discovered Pluto, with a telescope he built himself, about 1930"
+  status: approved
+
+2024-01-19-slim-moon:
+  picture: slim-at-expo2025-01
+  alt: A model of the SLIM lander, wrapped in gold foil, in a glass case.
+  photo: "Photo: a model of SLIM. Artem.G"
+  status: approved
+
+1978-01-22-progress-1:
+  picture: unloading
+  alt: Cosmonauts Yuri Romanenko and Georgi Grechko, smiling in their white spacesuits and helmets, before their launch in December 1977.
+  photo: "Photo: Yuri Romanenko and Georgi Grechko, who unloaded it. Mos.ru/Museum of Cosmonautics"
+  status: approved
+
+1986-01-24-voyager-2-uranus:
+  picture: nasa-pia18182
+  alt: Uranus as Voyager 2 saw it, a smooth, pale blue-green ball against black space.
+  status: approved
+
+1990-01-24-hiten:
+  picture: muses-a-hiten-sagamihara-city-museum01
+  alt: A ground-test model of Hiten, a drum covered in blue solar cells with its small orbiter on top, in a museum in Sagamihara, Japan.
+  photo: "Photo: a ground-test model of Hiten. テレストレラッソ"
+  status: approved
+
+2004-01-24-opportunity-lands:
+  picture: nasa-pia06739
+  alt: The long shadow of the Opportunity rover stretches across the rippled slope of a Martian crater.
+  photo: "Photo: Opportunity's own shadow, six months into its 90-day mission. NASA"
+  status: approved

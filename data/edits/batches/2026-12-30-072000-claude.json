@@ -1,0 +1,32 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-30T07:20:00.000Z",
+ "from": "claude",
+ "where": "",
+ "edits": [
+  {
+   "key": "2004-01-03-spirit-lands|teaser|f8de7a66",
+   "ev": "2004-01-03-spirit-lands",
+   "event": "The Spirit rover lands on Mars for a 90-day mission and works for six years",
+   "page": "2004-01-03-spirit-lands/",
+   "f": "teaser",
+   "label": "teaser",
+   "fp": "f8de7a66",
+   "was": "The first of two golf-cart-sized rovers bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.",
+   "text": "The first of two golf-cart-sized rovers bounced down in Gusev Crater, phoned home after about 15 agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.",
+   "at": "2026-12-30T07:20:00.000Z"
+  },
+  {
+   "key": "1969-01-16-soyuz-4-5|goal|b418d5d0",
+   "ev": "1969-01-16-soyuz-4-5",
+   "event": "Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other",
+   "page": "1969-01-16-soyuz-4-5/",
+   "f": "goal",
+   "label": "goal",
+   "fp": "b418d5d0",
+   "was": "Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.",
+   "text": "Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk. The Soviet plan for landing on the Moon would need both.",
+   "at": "2026-12-30T07:20:00.000Z"
+  }
+ ]
+}

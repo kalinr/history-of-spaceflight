@@ -1,0 +1,129 @@
+{
+ "format": "hsf-edits/1",
+ "made": "2026-12-30T07:10:44.748Z",
+ "from": "pages",
+ "where": "https://kalinflash.com/spaceflight/2004-01-24-opportunity-lands/",
+ "edits": [
+  {
+   "key": "1959-01-02-luna-1|goal|2db1f347",
+   "ev": "1959-01-02-luna-1",
+   "event": "Luna 1 becomes the first spacecraft to escape Earth’s gravity",
+   "page": "1959-01-02-luna-1/",
+   "f": "goal",
+   "label": "What they wanted",
+   "fp": "2db1f347",
+   "was": "The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.",
+   "text": "The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon. On the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.",
+   "at": "2026-12-30T06:33:37.265Z"
+  },
+  {
+   "key": "1959-01-02-luna-1|cause|e68b19ce",
+   "ev": "1959-01-02-luna-1",
+   "event": "Luna 1 becomes the first spacecraft to escape Earth’s gravity",
+   "page": "1959-01-02-luna-1/",
+   "f": "cause",
+   "label": "What went wrong",
+   "fp": "e68b19ce",
+   "was": "An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.",
+   "text": "An antenna on the ground that radioed guidance commands to the rocket was set up incorrectly, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.",
+   "at": "2026-12-30T06:34:12.680Z"
+  },
+  {
+   "key": "2004-01-03-spirit-lands|teaser|d53f0601",
+   "ev": "2004-01-03-spirit-lands",
+   "event": "The Spirit rover lands on Mars for a 90-day mission and works for six years",
+   "page": "2004-01-03-spirit-lands/",
+   "f": "teaser",
+   "label": "Teaser",
+   "fp": "d53f0601",
+   "was": "The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.",
+   "text": "The first of two golf-cart-sized rovers bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.",
+   "ask": "can we specify the minutes?",
+   "at": "2026-12-30T06:36:21.882Z"
+  },
+  {
+   "key": "2004-01-03-spirit-lands|goal|90d6b17c",
+   "ev": "2004-01-03-spirit-lands",
+   "event": "The Spirit rover lands on Mars for a 90-day mission and works for six years",
+   "page": "2004-01-03-spirit-lands/",
+   "f": "goal",
+   "label": "What they wanted",
+   "fp": "90d6b17c",
+   "was": "The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once acted there, with instruments to find minerals formed in water and judge whether those wet places could ever have supported life.",
+   "text": "The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once existed there, with instruments to find minerals formed in water and judge whether those places could ever have supported life.",
+   "at": "2026-12-30T06:37:12.209Z"
+  },
+  {
+   "key": "2005-01-14-huygens-titan|title|4690fc27",
+   "ev": "2005-01-14-huygens-titan",
+   "event": "Europe’s Huygens probe lands on Titan, the most distant landing ever made",
+   "page": "2005-01-14-huygens-titan/",
+   "f": "title",
+   "label": "Title",
+   "fp": "4690fc27",
+   "was": "Europe’s Huygens probe lands on Titan, the most distant landing ever made",
+   "text": "Europe's Huygens probe lands on Titan, the most distant landing ever",
+   "at": "2026-12-30T06:45:19.106Z"
+  },
+  {
+   "key": "2005-01-14-huygens-titan|goal|579479a6",
+   "ev": "2005-01-14-huygens-titan",
+   "event": "Europe’s Huygens probe lands on Titan, the most distant landing ever made",
+   "page": "2005-01-14-huygens-titan/",
+   "f": "goal",
+   "label": "What they wanted",
+   "fp": "579479a6",
+   "was": "Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth’s before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA’s project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.",
+   "text": "Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds. Some scientists thought it resembled the early Earth before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.",
+   "at": "2026-12-30T06:46:59.089Z"
+  },
+  {
+   "key": "2005-01-14-huygens-titan|moments|7ba379d0",
+   "ev": "2005-01-14-huygens-titan",
+   "event": "Europe’s Huygens probe lands on Titan, the most distant landing ever made",
+   "page": "2005-01-14-huygens-titan/",
+   "f": "moments",
+   "label": "Moment",
+   "fp": "7ba379d0",
+   "was": "One scientist compared the surface to crème brûlée, a crust over something softer.",
+   "text": "One scientist compared the surface crust to crème brûlée.",
+   "at": "2026-12-30T06:49:34.497Z"
+  },
+  {
+   "key": "1996-01-15-hubble-deep-field|goal|606fb795",
+   "ev": "1996-01-15-hubble-deep-field",
+   "event": "Hubble stares at an empty-looking speck of sky for ten days and finds thousands of galaxies",
+   "page": "1996-01-15-hubble-deep-field/",
+   "f": "goal",
+   "label": "What they wanted",
+   "fp": "606fb795",
+   "was": "Robert Williams wanted to look as far out, and so as far back in time, as Hubble could, at galaxies too faint for any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground couldn’t. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.",
+   "text": "Robert Williams wanted to look as far out, as far back in time, as Hubble could, at galaxies too faint for any other telescope. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground could not. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.",
+   "at": "2026-12-30T06:52:44.717Z"
+  },
+  {
+   "key": "1969-01-16-soyuz-4-5|goal|b418d5d0",
+   "ev": "1969-01-16-soyuz-4-5",
+   "event": "Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other",
+   "page": "1969-01-16-soyuz-4-5/",
+   "f": "goal",
+   "label": "What they wanted",
+   "fp": "b418d5d0",
+   "was": "Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.",
+   "ask": "clean this up to be less clunky at the end",
+   "at": "2026-12-30T06:56:35.047Z"
+  },
+  {
+   "key": "2006-01-19-new-horizons-pluto|teaser|14f8d71b",
+   "ev": "2006-01-19-new-horizons-pluto",
+   "event": "New Horizons leaves for Pluto with its discoverer’s ashes aboard, and seven months later Pluto is no longer a planet",
+   "page": "2006-01-19-new-horizons-pluto/",
+   "f": "teaser",
+   "label": "Teaser",
+   "fp": "14f8d71b",
+   "was": "The fastest spacecraft ever launched passed the Moon’s orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and New Horizons flew on anyway.",
+   "text": "The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet. New Horizons flew on anyway.",
+   "at": "2026-12-30T06:57:31.817Z"
+  }
+ ]
+}
