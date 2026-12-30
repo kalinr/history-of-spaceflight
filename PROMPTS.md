@@ -1102,3 +1102,5 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 > 2) oh yeah, let's leave those out. lets just make the tweets match the website events
 > 3) actually, now that I think about it, I think we need to say something about this being history of spaceflight, like "Today in spaceflight history, [year]"
 > and your note about the teaser needing the title. Should we, instead of rewriting just start with the title?
+
+> I added that site into the capabilities. you can go ahead and upload. but no, let's not schedule them. Now that you mention that the tweets won't update on site updates, I'm thinking I should focus more on reading the events and giving feedback on text before moving on. But maybe if i start with these. Yeah, can you just give me links to the first 15 events, in order, that we'll be posting, and I will go through and edit those, then we can really create the first 15, then I just have to keep editing faster than the events come up, though I'd really prefer to get all of them done within a month or so
