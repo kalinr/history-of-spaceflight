@@ -667,7 +667,7 @@ Threads: Looking back at Earth
 ## 16 January 1969 | Soviet Union: Two crewed Soyuz spacecraft dock, and two cosmonauts climb outside from one to the other
 Page: https://kalinflash.com/spaceflight/1969-01-16-soyuz-4-5/
 In short: For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov, left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
-What they wanted: Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.
+What they wanted: Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk. The Soviet plan for landing on the Moon would need both.
 Moments:
 - The spacewalkers, Aleksei Yeliseyev and Yevgeny Khrunov, carried newspapers and letters for Soyuz 4's Vladimir Shatalov, including papers with news of his own launch: the first space mail.
 - Yevgeny Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Aleksei Yeliseyev freed it.

@@ -1404,13 +1404,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:highlights-2005-01-14-huygens-titan@www.kalinflash.com
-DTSTAMP:20261229T171731Z
-LAST-MODIFIED:20261229T171731Z
+DTSTAMP:20261230T071525Z
+LAST-MODIFIED:20261230T071525Z
 DTSTART;VALUE=DATE:20050114
 DTEND;VALUE=DATE:20050115
 RRULE:FREQ=YEARLY
 SUMMARY:2005: Europe’s Huygens probe lands on Titan\, the most distant la
- nding ever made
+ nding ever
 DESCRIPTION:After a parachute ride of two and a half hours\, Huygens set do
  wn on Saturn’s largest moon\, among pebbles of water ice\, on ground lik
  e damp sand. Its pictures on the way down showed what looked like drainage

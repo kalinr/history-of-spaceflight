@@ -3560,17 +3560,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-2004-01-03-spirit-lands@www.kalinflash.com
-DTSTAMP:20261229T171731Z
-LAST-MODIFIED:20261229T171731Z
+DTSTAMP:20261230T071525Z
+LAST-MODIFIED:20261230T071525Z
 DTSTART;VALUE=DATE:20040103
 DTEND;VALUE=DATE:20040104
 RRULE:FREQ=YEARLY
 SUMMARY:2004: The Spirit rover lands on Mars for a 90-day mission and works
   for six years
-DESCRIPTION:The first of two golf-cart-sized twins bounced down in Gusev Cr
- ater\, phoned home after agonizing minutes\, and roved for six years. It f
- inally got stuck in hidden sand in 2009 and went silent the next March.\n\
- nhttps://kalinflash.com/spaceflight/2004-01-03-spirit-lands/
+DESCRIPTION:The first of two golf-cart-sized rovers bounced down in Gusev C
+ rater\, phoned home after about 15 agonizing minutes\, and roved for six y
+ ears. It finally got stuck in hidden sand in 2009 and went silent the next
+  March.\n\nhttps://kalinflash.com/spaceflight/2004-01-03-spirit-lands/
 URL:https://kalinflash.com/spaceflight/2004-01-03-spirit-lands/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3625,13 +3625,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-2005-01-14-huygens-titan@www.kalinflash.com
-DTSTAMP:20261229T171731Z
-LAST-MODIFIED:20261229T171731Z
+DTSTAMP:20261230T071525Z
+LAST-MODIFIED:20261230T071525Z
 DTSTART;VALUE=DATE:20050114
 DTEND;VALUE=DATE:20050115
 RRULE:FREQ=YEARLY
 SUMMARY:2005: Europe’s Huygens probe lands on Titan\, the most distant la
- nding ever made
+ nding ever
 DESCRIPTION:After a parachute ride of two and a half hours\, Huygens set do
  wn on Saturn’s largest moon\, among pebbles of water ice\, on ground lik
  e damp sand. Its pictures on the way down showed what looked like drainage
@@ -3693,8 +3693,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:everything-2006-01-19-new-horizons-pluto@www.kalinflash.com
-DTSTAMP:20261229T171731Z
-LAST-MODIFIED:20261229T171731Z
+DTSTAMP:20261230T071525Z
+LAST-MODIFIED:20261230T071525Z
 DTSTART;VALUE=DATE:20060119
 DTEND;VALUE=DATE:20060120
 RRULE:FREQ=YEARLY
@@ -3702,8 +3702,8 @@ SUMMARY:2006: New Horizons leaves for Pluto with its discoverer’s ashes a
  board\, and seven months later Pluto is no longer a planet
 DESCRIPTION:The fastest spacecraft ever launched passed the Moon’s orbit 
  in nine hours on its way to the last unexplored planet. That August\, astr
- onomers voted Pluto a dwarf planet\, and New Horizons flew on anyway.\n\nh
- ttps://kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
+ onomers voted Pluto a dwarf planet. New Horizons flew on anyway.\n\nhttps:
+ //kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
 URL:https://kalinflash.com/spaceflight/2006-01-19-new-horizons-pluto/
 TRANSP:TRANSPARENT
 END:VEVENT

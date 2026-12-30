@@ -2,7 +2,7 @@
 
 *What each step off our planet meant to the people who took it, and to the rest of us.*
 
-402 events · generated 2026-12-29 from `data/events/` · this file is generated, so edit the data, not this file.
+402 events · generated 2026-12-30 from `data/events/` · this file is generated, so edit the data, not this file.
 
 ## 1940s
 
@@ -254,9 +254,9 @@ The world's first communications satellite played back a recorded message from P
 
 Aimed at the Moon, it missed by a few thousand kilometers and kept going. It became the first human-made object to break free of Earth's gravity and the first to orbit the Sun.
 
-*What they wanted:* The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon, and on the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.
+*What they wanted:* The Soviet Union wanted to be first to reach the Moon, and the Americans were aiming their Pioneer probes there too. Three Soviet tries in 1958 had ended in rocket failures. Luna 1 was meant to crash into the Moon. On the way its upper stage let out a kilogram (2.2 pounds) of sodium vapor, a glowing artificial comet that was supposed to help astronomers on the ground follow it.
 
-*What went wrong:* An antenna on the ground that radioed guidance commands to the rocket was set up wrong, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.
+*What went wrong:* An antenna on the ground that radioed guidance commands to the rocket was set up incorrectly, and the upper stage burned too long. The extra speed carried the probe past the Moon by about 6,000 km (3,700 miles) and on into orbit around the Sun.
 
 - Officers at a tracking station celebrated when the probe's signal came in, until a call from Yevgeni Gubenko asking for the velocity readings showed that nobody had recorded them.
 
@@ -1160,7 +1160,7 @@ The famous picture wasn't in the flight plan. "Hey, don't take that, it's not sc
 
 For the first time, people left Earth in one spacecraft and came home in another. Boris Volynov, left alone in Soyuz 5, then barely survived reentry when part of his ship failed to separate.
 
-*What they wanted:* Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk, steps the Soviet plan for landing on the Moon would need.
+*What they wanted:* Soyuz 4 and 5 were a test of docking two crewed ships and moving people between them by spacewalk. The Soviet plan for landing on the Moon would need both.
 
 - The spacewalkers, Aleksei Yeliseyev and Yevgeny Khrunov, carried newspapers and letters for Soyuz 4's Vladimir Shatalov, including papers with news of his own launch: the first space mail.
 - Yevgeny Khrunov got stuck halfway out of the hatch when a cable snagged on his backpack. Aleksei Yeliseyev freed it.
@@ -2744,7 +2744,7 @@ The first spacecraft to orbit a giant planet did its work through a small backup
 
 Pointed at a patch near the Big Dipper no bigger than a pinhead held at arm's length, Hubble took 342 exposures and found about 3,000 galaxies, some seen as they were billions of years ago. There is no empty sky.
 
-*What they wanted:* Robert Williams wanted to look as far out, and so as far back in time, as Hubble could, at galaxies too faint for any telescope yet. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground couldn't. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.
+*What they wanted:* Robert Williams wanted to look as far out, as far back in time, as Hubble could, at galaxies too faint for any other telescope. Some astronomers, among them the Hubble advocate John Bahcall, had argued in 1990 that it would find none the ground could not. Williams used the telescope time he controlled as director of the Space Telescope Science Institute, and released the pictures to everyone at once, skipping the usual proposals and waiting period. His team spent nearly a year choosing a dark patch of sky, away from the Milky Way and bright stars, where Hubble could stare without interruption.
 
 - Looking at the result, Williams said he wondered whether they were somehow seeing their own origins.
 
@@ -3209,14 +3209,14 @@ Colin Pillinger's tiny lander rode to Mars on Europe's Mars Express and went sil
 ### 3 January 2004 · United States · NASA / JPL
 **The Spirit rover lands on Mars for a 90-day mission and works for six years**
 
-The first of two golf-cart-sized twins bounced down in Gusev Crater, phoned home after agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.
+The first of two golf-cart-sized rovers bounced down in Gusev Crater, phoned home after about 15 agonizing minutes, and roved for six years. It finally got stuck in hidden sand in 2009 and went silent the next March.
 
-*What they wanted:* The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once acted there, with instruments to find minerals formed in water and judge whether those wet places could ever have supported life.
+*What they wanted:* The twin rovers were sent to read the history of water on Mars in its rocks. Each landed at a site picked from orbit for signs that liquid water had once existed there, with instruments to find minerals formed in water and judge whether those places could ever have supported life.
 
 - Nine-year-old Sofi Collis, born in Siberia and adopted to Arizona, named both rovers. Her essay began: "I used to live in an orphanage."
 - She ended it: "Thank you for the Spirit and the Opportunity." It was picked from nearly 10,000 entries.
 
-<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [jpl.nasa.gov](https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/) · [planetary.org](https://www.planetary.org/articles/02-mer-update-opportunity-complete) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-objectives/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf)</sub>
+<sub>Tier 4 PDF · Threads: New worlds, Machines that outlived their missions · Sources: [spaceflightnow.com](https://www.spaceflightnow.com/mars/mera/status3.html) · [planetary.org](https://www.planetary.org/articles/01-04-mer-update) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/girl-with-dreams-names-mars-rovers-spirit-and-opportunity/) · [planetary.org](https://www.planetary.org/articles/02-mer-update-opportunity-complete) · [nasa.gov](https://www.nasa.gov/podcasts/on-a-mission/a-lifetime-on-mars-the-adventures-of-spirit-and-opportunity-s4e4/) · [science.nasa.gov](https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-objectives/) · [jpl.nasa.gov](https://www.jpl.nasa.gov/news/press_kits/merlaunch.pdf)</sub>
 
 ### 24 January 2004 · United States · NASA / JPL
 **Opportunity lands on the other side of Mars for 90 days, and keeps going for nearly 15 years**
@@ -3270,17 +3270,17 @@ The Commercial Space Launch Amendments Act let companies fly paying passengers a
 <sub>Tier 2 Text · Threads: Opening space to everyone · Sources: [congress.gov](https://www.congress.gov/bill/108th-congress/house-bill/5382) · [congress.gov](https://www.congress.gov/108/plaws/publ492/PLAW-108publ492.pdf) · [uscode.house.gov](https://uscode.house.gov/us/usc/119-124/t51/s50905/)</sub>
 
 ### 14 January 2005 · European Space Agency + United States · NASA / JPL + Italy · Italian Space Agency
-**Europe's Huygens probe lands on Titan, the most distant landing ever made**
+**Europe's Huygens probe lands on Titan, the most distant landing ever**
 
 After a parachute ride of two and a half hours, Huygens set down on Saturn's largest moon, among pebbles of water ice, on ground like damp sand. Its pictures on the way down showed what looked like drainage channels and a shoreline.
 
-*What they wanted:* Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds, and some scientists thought it resembled the early Earth's before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.
+*What they wanted:* Titan was the only moon with a thick atmosphere, of nitrogen and methane, where sunlight builds complex carbon compounds. Some scientists thought it resembled the early Earth before life began. Huygens was to measure its makeup, winds and temperatures on the way down. ESA's project scientist, Jean-Pierre Lebreton, said a key question was how complex its organic molecules had grown. No one knew whether the probe would come down on solid ground or in a sea of liquid methane and ethane, so its surface instruments could measure either, even the depth of a liquid.
 
 *Why it matters:* Scientists concluded that the channels had probably been cut by liquid methane falling as rain. Titan has river channels, canyons and flood plains to rival Earth's.
 
 - In 2000, during a test from a dish in the Mojave Desert, engineer Boris Smeds found that the probe's radio link would scramble its data. His hunch about the Doppler shift saved the mission; Cassini's whole flight path was redesigned around it.
 - On landing day a single command was missed, so one of the two radio channels was never switched on. Half the pictures were lost, and a network of radio telescopes on Earth stepped in to recover the wind data.
-- One scientist compared the surface to crème brûlée, a crust over something softer.
+- One scientist compared the surface crust to crème brûlée.
 
 <sub>Tier 6 Book · Threads: New worlds · Sources: [spectrum.ieee.org](https://spectrum.ieee.org/titan-calling) · [spectrum.ieee.org](https://spectrum.ieee.org/huygens-probe-delivers-data-from-saturnian-moon) · [archives.esac.esa.int](https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/HUYGENS_HK/HP-SSA-HK-2-3-V1.0/DOCUMENT/PUBLICATIONS/HUYGENS_OVERVIEW_NATURE2005.PDF) · [bbc.co.uk](https://www.bbc.co.uk/news/resources/idt-sh/cassini_huygens_saturn) · [sci.esa.int](https://sci.esa.int/web/cassini-huygens/-/31902-the-huygens-probe) · [sci.esa.int](https://sci.esa.int/web/cassini-huygens/-/31193-instruments) · [esa.int](https://www.esa.int/el/articles/about-us/directorates/science/cassini-huygens/esa-to-search-for-life-but-not-as-we-know-it) · [esa.int](https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/revealing-titan-s-rugged-surface)</sub>
 
@@ -3325,7 +3325,7 @@ After seven years and 4.6 billion km (2.9 billion miles), the capsule brought ho
 ### 19 January 2006 · United States · NASA / Johns Hopkins APL / Southwest Research Institute
 **New Horizons leaves for Pluto with its discoverer's ashes aboard, and seven months later Pluto is no longer a planet**
 
-The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet, and New Horizons flew on anyway.
+The fastest spacecraft ever launched passed the Moon's orbit in nine hours on its way to the last unexplored planet. That August, astronomers voted Pluto a dwarf planet. New Horizons flew on anyway.
 
 *What they wanted:* New Horizons was built for the first look at Pluto and its moon Charon: to map their geology and what their surfaces are made of, and to study Pluto's thin atmosphere before it froze back onto the ground as Pluto moved farther from the Sun. After that it would fly on into the Kuiper Belt.
 
