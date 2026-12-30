@@ -22,6 +22,8 @@ function game(opts, rnd) {
   const P = opts.players, H = opts.hand || 3, R = opts.rows || 5, C = opts.cols || 5, L = opts.limit;
   const N = R * C;
   const deck = shuffled(DECK.map(c => c.n), rnd);
+  const trace = opts.trace || (() => {}); // told every move, for launch_schedule_screen_check.js
+  trace("deck", deck.slice());
   const hands = [];
   for (let p = 0; p < P; p++) hands.push(deck.splice(0, H));
   const grid = new Int16Array(N);
@@ -130,6 +132,7 @@ function game(opts, rnd) {
     if (move) {
       const best = move;
       const v = hand[best.i];
+      trace(best.kind, v, best.cell);
       if (best.kind === "place") {
         grid[best.cell] = v; hand.splice(best.i, 1); gone[v] = 1; placed++;
         if (deck.length) hand.push(deck.pop());
@@ -149,6 +152,7 @@ function game(opts, rnd) {
     } else {
       let worst = 0;
       for (let i = 1; i < hand.length; i++) if (perCard[i] > perCard[worst]) worst = i;
+      trace("scrub", hand[worst]);
       gone[hand[worst]] = 1;
       hand.splice(worst, 1);
       debris++;

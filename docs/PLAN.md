@@ -544,7 +544,7 @@ Kalin wants to fine-tune nearly everything Claude has made, sometimes writing th
 - **Changing the deck:** swap a line in `deck.yaml`, keep 100 cards and 20 per suit, bump `version`. The rules' examples name cards by key and check themselves, so the build says if a swap breaks one.
 - Design, decisions, sources and what's open: `docs/notes/card-game-2026-12-22.md`.
 - **Rules reworded for clarity** *(Kalin, 2026-12-22)*: three readings as a 12-year-old and as someone a few drinks in; the rules play the same. `docs/notes/card-game-rules-readings-2026-12-22.md`.
-- **The games on a screen** *(Kalin, 2026-12-29)*: several people around one screen, playing by the printed rules. Programs is built, at `/card-game/programs/play/`, linked only from its rules page until Kalin has tested it. Next: his notes, then the other three. `docs/notes/programs-on-screen-2026-12-29.md`.
+- **The games on a screen** *(Kalin, 2026-12-29)*: several people around one screen, playing by the printed rules. All four are built, at `/card-game/<game>/play/` (Programs first; Kalin: "works really well"), each linked only from its rules page until he has tested it. Next: his notes on the other three, and a redesign of the scoring, which he may want later. `docs/notes/card-games-on-screen-2026-12-29.md`.
 
 ## Working efficiently
 

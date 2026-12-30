@@ -1087,3 +1087,9 @@ Answered on cards (Claude's suggestion in brackets where he chose differently):
 
 > Can you build out digital versions of the four card games that allow multiple people to play the game on one screen. You can put them live but just link to them from the card games. Don't make them prominent until I've tested.
 > Actually start with just Programs and let me test that first. It should work just like the one described in the paper instructions version.
+
+> [After playing Programs] Programs works really well actually. I may want to redesign the way the game scores but we can do that later.
+>
+> Can you go ahead and build out the next three games to the same level of quality as this first one?
+>
+> For hidden hands, I'm not sure. What do other card game apps do for this? Hide it by default and have a show button that shows it for 6 seconds when clicked. I'm not sure. What do you think?

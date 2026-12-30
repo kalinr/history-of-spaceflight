@@ -21,6 +21,8 @@ function game(opts, rnd) {
   const minPlay = opts.minPlay || 2;
   const jump = opts.jump === undefined ? 10 : opts.jump;
   const deck = shuffled(DECK.map(c => c.n), rnd);
+  const trace = opts.trace || (() => {}); // told every move, for two_directions_screen_check.js
+  trace("deck", deck.slice());
   const hands = [];
   for (let p = 0; p < P; p++) hands.push(deck.splice(0, H));
   const piles = [{ dir: 1, top: 0 }, { dir: 1, top: 0 }, { dir: -1, top: 101 }, { dir: -1, top: 101 }];
@@ -84,6 +86,7 @@ function game(opts, rnd) {
         const limit = opts.extra === undefined ? 2 : opts.extra;
         if (!(best.k < 0 || best.score <= limit)) break;
       }
+      trace("play", best.c, best.j);
       hand.splice(best.i, 1);
       piles[best.j].top = best.c;
       played++;
@@ -97,6 +100,7 @@ function game(opts, rnd) {
       const left = deck.length + hands.reduce((a, h) => a + h.length, 0);
       return { win: false, left, turns: turn, standdowns, blockedBySD };
     }
+    trace("draw");
     while (hand.length < H && deck.length) hand.push(deck.pop());
     if (deck.length === 0 && hands.every(h => h.length === 0)) return { win: true, left: 0, turns: turn, standdowns, blockedBySD };
     p = (p + 1) % P; turn++;

@@ -3,8 +3,9 @@
 {% import "_logo.html" as art %}
 {#- A card game to play on one shared screen (Kalin, 2026-12-29; scripts/card_game.py, play_page).
     First a short form (how many, names, level), then the table, which takes over the window
-    under the site's header. The table's parts are empty here: card-game-programs.js fills them
-    from the deck in #pg-config and the rules in card-game-programs-rules.js. -#}
+    under the site's header. The table's parts are empty here: card-game-table.js and the game's
+    own script fill them from the deck in #pg-config and the rules in card-game-<game>-rules.js. -#}
+{% set scr = game.screen %}
 {% block title %}{{ game.screen.title }} | {{ site.title }}{% endblock %}
 {% block description %}{{ game.screen.lead | striptags | trim }}{% endblock %}
 {% block og_title %}{{ game.screen.title }}{% endblock %}
@@ -27,17 +28,17 @@
     <form id="pg-setup" class="js-only" autocomplete="off" hidden>
       <fieldset class="pg-pick">
         <legend>How many players?</legend>
-        <div class="pg-count">{% for n in range(1, 7) %}<label><input type="radio" name="players" value="{{ n }}"{% if n == 2 %} checked{% endif %}><span>{{ n }}</span></label>{% endfor %}</div>
+        <div class="pg-count">{% for n in range(scr.least or 1, 7) %}<label><input type="radio" name="players" value="{{ n }}"{% if n == 2 %} checked{% endif %}><span>{{ n }}</span></label>{% endfor %}</div>
       </fieldset>
       <fieldset class="pg-names">
         <legend>Names</legend>
-        <p>Youngest first, then clockwise.</p>
+        <p>{{ scr.first }}</p>
         <div>{% for n in range(1, 7) %}<input class="text" name="name{{ n }}" maxlength="14" placeholder="Player {{ n }}" aria-label="Player {{ n }}’s name">{% endfor %}</div>
       </fieldset>
       <fieldset class="pg-level">
         <legend>Level</legend>
-        {# in the order games.yaml lists them; the numbers are what a program needs to be finished #}
-        {% for l in game.levels %}<label><input type="radio" name="need" value="{{ [4, 5, 6][loop.index0] }}"{% if loop.index0 == 1 %} checked{% endif %}><span><b>{{ l.name }}.</b> {{ l.text }}</span></label>{% endfor %}
+        {# the rules page's own levels, in its order, unless `screen` has its own; `values` is the number each one stands for in the rules #}
+        {% for l in scr.levels or game.levels %}<label><input type="radio" name="level" value="{{ scr["values"][loop.index0] }}"{% if loop.index0 == scr.standard %} checked{% endif %}><span><b>{{ l.name }}.</b> {{ l.text }}</span></label>{% endfor %}
       </fieldset>
       <button class="btn primary" type="submit">Deal the cards</button>
     </form>
@@ -54,8 +55,7 @@
       <button type="button" data-do="full" aria-label="Full screen" title="Full screen" hidden>{{ icon("M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5") }}</button>
     </div>
   </div>
-  <div class="pg-line" id="pg-line"></div>
-  <div class="pg-lanes" id="pg-lanes"></div>
+  {# the game's script puts its own parts of the table here #}
   <div class="pg-seats" id="pg-seats"></div>
   <div class="pg-bar" id="pg-bar"></div>
   <svg class="pg-rocket" id="pg-rocket" viewBox="-7 -32 14 62" aria-hidden="true" focusable="false">

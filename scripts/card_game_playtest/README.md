@@ -19,9 +19,10 @@ They need Node (any recent version) and the deck as JSON, which the site's own d
     node scripts/card_game_playtest/programs.js        [default 2000]
     node scripts/card_game_playtest/telemetry.js       [default 400]
 
-`programs_screen_check.js` is different: it checks that Programs on a screen
-(`/card-game/programs/play/`) keeps the printed rules, by the rules page's own example, rule by
-rule, and by replaying `programs.js`'s games. How to run it is at the top of the file.
+The `*_screen_check.js` files are different: each checks that a game on a screen
+(`/card-game/<game>/play/`) keeps the printed rules, by the rules page's own examples, rule by
+rule, with random games, and by replaying that game's playtest move by move. How they work and
+how to run them is at the top of `screen_check.js`.
 
 Each takes under 20 seconds at its default. The shuffles are seeded, so the same deck gives
 the same numbers. `DECK=path/to/deck.json` points at another deck.

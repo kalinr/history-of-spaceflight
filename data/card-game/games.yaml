@@ -361,6 +361,26 @@ games:
               - {kind: back, label: Looking back, cards: ["elevator*"]}
               - {kind: row, wide: true, label: "Ben's hand, before he draws", cards: [gps, mccandless, hubble, opportunity, dragon, webb]}
 
+    # The same game on one shared screen (Kalin, 2026-12-29); see the note at Programs' `screen`.
+    # Its rules are also code, in web/static/card-game-two-directions-rules.js: change both together, then
+    # run scripts/card_game_playtest/two_directions_screen_check.js.
+    screen:
+      testing: true
+      title: Two Directions on a screen
+      lead: One to six people, one screen, no cards to print.
+      first: Whoever looked at the Moon most recently, then clockwise.
+      values: [0, 1, 2]            # cards fewer in each hand
+      standard: 0
+      rules:
+        - "**The goal:** get all 100 cards onto the four piles."
+        - "**1. Play two or more cards.** A Forward pile takes a higher card than the one on top. A Looking Back pile takes a lower one. An empty pile takes any card."
+        - "**2. Draw** until your hand is full again. When the draw pile is empty, one card a turn is enough."
+        - "**The ten-jump:** a card exactly 10 the wrong way is allowed, and it's the best move in the game."
+        - "**Memorial cards:** the pile is closed until the next player's turn is over. That player has to play only one card."
+        - "**Hidden cards:** on your turn, take the screen and show your cards. They hide again when you pass it on. At any other time, Peek shows yours for six seconds."
+        - "**Talk,** but never say a number or name a card in your hand."
+        - "**The game is over** if someone can't play enough cards. Your score is the number of cards left over. Lower is better."
+
     levels:
       - name: Standard
         text: Start with 9 cards each for two players, 8 each for three to six, or 11 alone.
@@ -638,6 +658,26 @@ games:
               Then you tell the others: "I can also fill the end of the second row and the end
               of the fourth row. Leave those for me."
 
+    # The same game on one shared screen (Kalin, 2026-12-29); see the note at Programs' `screen`.
+    # Its rules are also code, in web/static/card-game-launch-schedule-rules.js: change both together, then
+    # run scripts/card_game_playtest/launch_schedule_screen_check.js.
+    screen:
+      testing: true
+      title: Launch Schedule on a screen
+      lead: One to six people, one screen, no cards to print.
+      first: Youngest first, then clockwise.
+      values: [5, 7, 3]            # debris tokens
+      standard: 0
+      rules:
+        - "**The goal:** fill all 25 spots. Numbers get bigger going right and going down. Diagonals don't count."
+        - "**Your turn is one move:** place a card, swap one, or throw one away."
+        - "**Place** a card in an empty spot where it fits. Then draw."
+        - "**Swap** a card for one in the grid. Yours has to fit there. The old card comes into your hand, and you don't draw."
+        - "**Throw a card away** and use up a debris token. Then draw. When the last token is used up, you all lose."
+        - "**Memorial cards:** the row is closed until the next player's turn is over."
+        - "**Hidden cards:** on your turn, take the screen and show your cards. They hide again when you pass it on. At any other time, Peek shows yours for six seconds."
+        - "**Talk,** but never say a number or name a card in your hand."
+
     levels:
       - name: Standard
         text: Play with 5 debris tokens. You lose when all 5 are used up.
@@ -893,14 +933,17 @@ games:
               {mir:suit}, he could give her his card, and she could put both down on her turn.
 
     # The same game on one shared screen (Kalin, 2026-12-29): /card-game/programs/play/, by
-    # card_game.py. Only this game's rules link to it, and search engines are kept off it, until
-    # Kalin has tested it (`testing`). The rules it plays by are written as code in
+    # card_game.py; every game has one. Only the game's own rules link to it, and search engines are
+    # kept off it, while `testing` is on. The rules it plays by are written as code in
     # web/static/card-game-programs-rules.js: change a rule here and there together, then run
     # scripts/card_game_playtest/programs_screen_check.js.
     screen:
       testing: true
       title: Programs on a screen
       lead: One to six people, one screen, no cards to print.
+      first: Youngest first, then clockwise.
+      values: [4, 5, 6]            # what each of the levels below means to the rules: the length of a finished program
+      standard: 1                  # the level that starts out picked, counted from 0
       rules:
         - "**The goal:** finish a program in every suit before the budget runs out. A program is a row of cards from one suit, with their numbers in order and none missing."
         - "**1. Take a card.** Pick one of the five proposals."
@@ -1162,6 +1205,32 @@ games:
               **What a bad play looks like.** Suppose Carlos had taken a guess instead and
               played his first card. It is {51-peg:n}, and it belongs between {hubble:n} and
               {deep-field:n}. The card is lost, and that is one bad play for the team.
+
+    # The same game on one shared screen (Kalin, 2026-12-29); see the note at Programs' `screen`.
+    # Its rules are also code, in web/static/card-game-telemetry-rules.js: change both together, then
+    # run scripts/card_game_playtest/telemetry_screen_check.js.
+    screen:
+      testing: true
+      title: Telemetry on a screen
+      lead: Two to six people, one screen, no cards to print.
+      first: Youngest first, then clockwise.
+      least: 2
+      values: [0, 1]               # 1: every card face up
+      standard: 0
+      levels:
+        - name: The real game
+          text: You see everyone's cards but your own.
+        - name: A practice round
+          text: Every card is face up, so you can talk about each hint.
+      rules:
+        - "**The goal:** get as many cards as you can onto five rows, one for each suit. Each row runs from low to high."
+        - "**Hidden cards:** you never see your own. On your turn, take the screen while everyone else looks away, and show the others' cards. They hide again after your move."
+        - "**Your turn is one move:** give a hint, throw a card away, or launch one."
+        - "**A hint** costs a comms token. Pick a card in someone else's hand and tell them its suit or its decade. The screen points at every card that matches and keeps what was said on the backs."
+        - "**Throw a card away** to get a token back. Then you draw."
+        - "**Launch** one of your cards. It goes on the low or high end of its suit's row. If it belongs in the middle, it's lost, and that's a bad play. Then you draw."
+        - "**Memorial cards:** after one goes onto a row, the next player can't launch."
+        - "**The game ends** at the third bad play, or one turn each after the last card is drawn. Your score is the number of cards in the rows."
 
     levels:
       - name: Your first game

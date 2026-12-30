@@ -1,5 +1,8 @@
 # Programs on a screen (Kalin, 2026-12-29)
 
+*The other three games followed the same day, and the table's code moved into a file all four share: `card-games-on-screen-2026-12-29.md`. That
+note is the current one for how the pages work; this one has how Programs was made and checked.*
+
 Kalin: "Can you build out digital versions of the four card games that allow multiple people to play the game on one screen. You can put them
 live but just link to them from the card games. Don't make them prominent until I've tested. Actually start with just Programs and let me test that
 first. It should work just like the one described in the paper instructions version."
@@ -28,14 +31,9 @@ where else it should be linked.
 - From 1000px wide the whole table fits the window, up to a TV. Below that it scrolls, with the bar at the bottom. On phones the hand that's playing sits right under the proposals.
 - The game is kept in the browser (`localStorage`, `spaceflight-programs`), so a reload doesn't lose it. A game dealt from an older deck is dropped.
 - Edit mode's tray would cover the bar, so while a game is on it moves to the end of the page.
-- Files: `scripts/card_game.py` (`play_page`), `web/templates/card_game_play.html`, `web/static/card-game-programs.js` (the table), `card-game-play.css`; words in `games.yaml`, `screen`.
+- Files: `scripts/card_game.py` (`play_page`), `web/templates/card_game_play.html`, `web/static/card-game-table.js` (the table, shared), `card-game-programs.js` (what only Programs has), `card-game-play.css`; words in `games.yaml`, `screen`.
 
 ## Tested
 Ten whole games played by clicking, at laptop and phone size, comparing the table with the saved game after every move; dragging, undo, reload, keyboard,
 full screen, winning, losing, edit mode; eight window sizes from a 360px phone to a 1920px TV. In Chrome only: not Safari, Firefox, a real
 phone, tablet or TV, and not by people.
-
-## The other three games
-Each gets its own rules file, checked against its own playtest the same way, and a table script; `play_page` already builds a page for any game with a `screen` block.
-Two Directions and Telemetry need something Programs doesn't: hidden hands. On one screen that means passing it around, or covering the
-other hands (in Telemetry it's your *own* hand you can't see). Ask Kalin before building those.

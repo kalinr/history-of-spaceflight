@@ -30,6 +30,8 @@ function game(opts, rnd) {
   const P = opts.players, H = opts.hand || handSize(P);
   const D = opts.deck || (P <= 4 ? 50 : 60), TOK = opts.tokens || 8, MAXDEB = opts.debris || 3;
   const deck = shuffled(CARDS, rnd).slice(0, D);
+  const trace = opts.trace || (() => {}); // told every move, for telemetry_screen_check.js
+  trace("deck", deck.map(c => c.n));
   const inGame = new Uint8Array(101); deck.forEach(c => { inGame[c.n] = 1; });
   // each held card: {c, sm: possible suits (bitmask), dm: possible decades (bitmask), age}
   const hands = [];
@@ -144,9 +146,10 @@ function game(opts, rnd) {
 
     noLaunch = false;
     if (act.kind === "clue") { tokens--; clues++; }
-    if (act.kind === "clue") applyClue(act);
+    if (act.kind === "clue") { applyClue(act); trace("hint", act.q, act.clueKind === "s" ? "suit" : "decade", act.clueKind === "s" ? SUITS[act.val] : DECADES[act.val]); }
     else {
       const k = h.splice(act.i, 1)[0];
+      trace(act.kind, k.c.n);
       if (act.kind === "launch") {
         launches++;
         if (fits(k.c)) {

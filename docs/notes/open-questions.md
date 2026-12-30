@@ -61,7 +61,9 @@ New events: looked through 2026-12-12. *(The mission check's own marker; `docs/a
 
 *(2026-12-22; details in `docs/notes/card-game-2026-12-22.md`.)*
 
-- [ ] **Try Programs on a screen** *(2026-12-29)*: `/card-game/programs/play/`. *Suggestion: one game with someone else, then say what was confusing; after that, where to link it, and whether to build the other three.*
+- [x] **Try Programs on a screen.** *Done 2026-12-29 (Kalin: "Programs works really well actually"); he asked for the other three the same day.*
+- [ ] **Try the other three on a screen** *(2026-12-29)*: `/card-game/two-directions/play/`, `/card-game/launch-schedule/play/`, `/card-game/telemetry/play/`. Above all the hidden hands: is showing your cards for your whole turn, and a six-second Peek the rest of the time, right for a real group? *Suggestion: Two Directions with one other person. Then say where the four should be linked.*
+- [ ] **Scoring** *(Kalin, 2026-12-29: "I may want to redesign the way the game scores but we can do that later")*: said about Programs, which counts the budget cards left. The four score differently: cards left in the budget (more is better), cards left over (fewer is better), win or lose, and cards in the rows. *Suggestion: decide it for all four at once, on paper and on screen together.*
 - [ ] **Play the four games.** They were checked by computer players only. *Suggestion: print the pocket deck, start with Two Directions, and say what was confusing or dull.*
 - [ ] **The 100 events and their suits are Claude's picks**, and so are the short names on the cards. Eight cards aren't book events (Verne, Goddard, the V-2, SLIM, SRTM, the Iridium-Cosmos collision, The Day the Earth Smiled, Starlink). *Suggestion: leave them until you've played; swaps are one line each in `data/card-game/deck.yaml`.*
 - [ ] **Names:** the suits (People, Moon, Worlds, Earth, Orbit) and the games (Two Directions, Launch Schedule, Programs, Telemetry). *Suggestion: keep, unless one grates.*
